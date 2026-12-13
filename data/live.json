@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-13T19:09:03+05:30",
- "generated_ist": "13 Dec, 07:09 PM IST",
+ "generated": "2026-12-13T19:12:03+05:30",
+ "generated_ist": "13 Dec, 07:12 PM IST",
  "match": {
   "id": "151613",
   "label": "IND vs SL",
@@ -9,7 +9,7 @@
   "venue": "ACA-VDCA Cricket Stadium",
   "city": "Visakhapatnam",
   "state": "In Progress",
-  "status": "Sri Lanka need 290 runs",
+  "status": "Sri Lanka need 289 runs",
   "start": "2:00 PM",
   "toss": {
    "tossWinnerId": 5,
@@ -46,6 +46,26 @@
    "kind": "over",
    "runs": 7,
    "ts": 1797169036762
+  },
+  {
+   "k": "2-7.4",
+   "innings": 2,
+   "over": 7.4,
+   "txt": "Gurnoor Brar to Pavan Rathnayake, wide, full and down leg, Pavan Rathnayake flicks and misses",
+   "bat": "Pavan Rathnayake",
+   "bowl": "Gurnoor Brar",
+   "tags": [],
+   "ts": 1797169284817
+  },
+  {
+   "k": "2-7.3",
+   "innings": 2,
+   "over": 7.3,
+   "txt": "Gurnoor Brar to Pavan Rathnayake, no run, beaten. Full and angled in towards the off-stump, Pavan Rathnayake gets forward to push and the ball just misses the outside edge and the off-stump. 144.7kph that delivery",
+   "bat": "Pavan Rathnayake",
+   "bowl": "Gurnoor Brar",
+   "tags": [],
+   "ts": 1797169242907
   },
   {
    "k": "2-7.2",
@@ -872,31 +892,17 @@
    "bowl": "Dushmantha Chameera",
    "tags": [],
    "ts": 1797163902753
-  },
-  {
-   "k": "ov-45",
-   "innings": 1,
-   "over": 45.99,
-   "txt": "Over 45 — 1 1 1 1 2 0",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 6,
-   "ts": 1797163456535
-  },
-  {
-   "k": "1-45.6",
-   "innings": 1,
-   "over": 45.6,
-   "txt": "Asitha Fernando to Ravindra Jadeja, 1 run, on a length around off, Ravindra Jadeja knocks it towards cover",
-   "bat": "Ravindra Jadeja",
-   "bowl": "Asitha Fernando",
-   "tags": [],
-   "ts": 1797163838313
   }
  ],
  "posts": [
+  {
+   "file": "live_151613_1909.jpg",
+   "label": "Over 7 • Gurnoor Brar",
+   "kind": "LIVE",
+   "ts": "2026-12-13T19:09",
+   "link": "posted",
+   "img": "images/live_151613_1909.jpg"
+  },
   {
    "file": "live_151613_1903.jpg",
    "label": "Over 5 • Rahul",
@@ -984,14 +990,6 @@
    "ts": "2026-12-13T16:18",
    "link": "posted",
    "img": "images/hit_151613_s1797158742550.jpg"
-  },
-  {
-   "file": "mile_151613_p1413_100.jpg",
-   "label": "Milestone",
-   "kind": "MILESTONE",
-   "ts": "2026-12-13T16:12",
-   "link": "posted",
-   "img": "images/mile_151613_p1413_100.jpg"
   }
  ]
 }
