@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-13T21:36:02+05:30",
- "generated_ist": "13 Dec, 09:36 PM IST",
+ "generated": "2026-12-13T21:39:01+05:30",
+ "generated_ist": "13 Dec, 09:39 PM IST",
  "match": {
   "id": "151613",
   "label": "IND vs SL",
@@ -9,7 +9,7 @@
   "venue": "ACA-VDCA Cricket Stadium",
   "city": "Visakhapatnam",
   "state": "In Progress",
-  "status": "Sri Lanka need 43 runs in 74 balls",
+  "status": "Sri Lanka need 36 runs in 72 balls",
   "start": "2:00 PM",
   "day": "2026-12-13",
   "toss": {
@@ -37,6 +37,18 @@
  },
  "balls": [
   {
+   "k": "ov-38",
+   "innings": 2,
+   "over": 38.99,
+   "txt": "Over 38 — 0 1 1 W 1 6",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 9,
+   "ts": 1797178087152
+  },
+  {
    "k": "ov-37",
    "innings": 2,
    "over": 37.99,
@@ -47,6 +59,28 @@
    "kind": "over",
    "runs": 3,
    "ts": 1797177693245
+  },
+  {
+   "k": "2-37.6",
+   "innings": 2,
+   "over": 37.6,
+   "txt": "Kuldeep Yadav to Janith Liyanage, SIX, to long-off",
+   "bat": "Janith Liyanage",
+   "bowl": "Kuldeep Yadav",
+   "tags": [
+    "6"
+   ],
+   "ts": 1797178087150
+  },
+  {
+   "k": "2-37.5",
+   "innings": 2,
+   "over": 37.5,
+   "txt": "Kuldeep Yadav to Dasun Shanaka, 1 run, to cover",
+   "bat": "Dasun Shanaka",
+   "bowl": "Kuldeep Yadav",
+   "tags": [],
+   "ts": 1797178053976
   },
   {
    "k": "2-37.4",
@@ -870,41 +904,17 @@
    "bowl": "Jasprit Bumrah",
    "tags": [],
    "ts": 1797174546200
-  },
-  {
-   "k": "2-26.5",
-   "innings": 2,
-   "over": 26.5,
-   "txt": "Jasprit Bumrah to Pavan Rathnayake, no run",
-   "bat": "Pavan Rathnayake",
-   "bowl": "Jasprit Bumrah",
-   "tags": [],
-   "ts": 1797174506318
-  },
-  {
-   "k": "2-26.4",
-   "innings": 2,
-   "over": 26.4,
-   "txt": "Jasprit Bumrah to Pavan Rathnayake, FOUR, a juicy full toss gifted by Jasprit Bumrah in his quest to bowl a slower one. Doesn't land it and the batsman makes sure to dispatch this away to the deep mid-wicket fence",
-   "bat": "Pavan Rathnayake",
-   "bowl": "Jasprit Bumrah",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797174471403
-  },
-  {
-   "k": "2-26.3",
-   "innings": 2,
-   "over": 26.3,
-   "txt": "Jasprit Bumrah to Kusal Mendis, 1 run, short and quick around off, Kusal plays it on the rise, getting an outside edge to third man",
-   "bat": "Kusal Mendis",
-   "bowl": "Jasprit Bumrah",
-   "tags": [],
-   "ts": 1797174431296
   }
  ],
  "posts": [
+  {
+   "file": "live_151613_2136.jpg",
+   "label": "Over 37 • Kuldeep Yadav",
+   "kind": "LIVE",
+   "ts": "2026-12-13T21:36",
+   "link": "posted",
+   "img": "images/live_151613_2136.jpg"
+  },
   {
    "file": "live_151613_2127.jpg",
    "label": "Over 36 • Arshdeep Singh",
@@ -992,14 +1002,6 @@
    "ts": "2026-12-13T19:09",
    "link": "posted",
    "img": "images/live_151613_1909.jpg"
-  },
-  {
-   "file": "live_151613_1903.jpg",
-   "label": "Over 5 • Rahul",
-   "kind": "LIVE",
-   "ts": "2026-12-13T19:03",
-   "link": "posted",
-   "img": "images/live_151613_1903.jpg"
   }
  ]
 }
