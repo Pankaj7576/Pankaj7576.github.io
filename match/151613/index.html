@@ -155,6 +155,35 @@ tr:hover td{background:rgba(255,255,255,.02)}
 .shot .cap small{display:block;color:var(--muted);font-weight:500;margin-top:2px}
 .shot .fbl{color:#79b8ff;margin-left:6px}
 
+/* ---------- matches tabs */
+.tabs{display:flex;gap:8px;margin-bottom:14px;flex-wrap:wrap}
+.tab{background:var(--panel);border:1px solid var(--line);color:var(--muted);font:inherit;
+  font-size:12.5px;font-weight:800;padding:8px 14px;border-radius:10px;cursor:pointer}
+.tab b{color:var(--soft);font-weight:900;margin-left:3px}
+.tab.on{background:rgba(0,224,138,.14);border-color:rgba(0,224,138,.4);color:#8dffc9}
+.tab.on b{color:#8dffc9}
+.tabp{display:none}
+.tabp.on{display:block}
+.mrow{display:grid;grid-template-columns:1fr auto;gap:14px;align-items:center;
+  padding:12px 14px;border:1px solid var(--line);border-radius:14px;margin-bottom:9px;
+  background:var(--panel);transition:.15s}
+a.mrow:hover{border-color:rgba(0,224,138,.35);background:rgba(0,224,138,.05)}
+.mrs{font-size:10.5px;letter-spacing:.6px;text-transform:uppercase;color:var(--muted);font-weight:800}
+.mrt{font-size:15px;font-weight:600;margin-top:3px;display:flex;flex-wrap:wrap;gap:6px;align-items:baseline}
+.mrt b{font-weight:900}
+.mrt i{font-style:normal;color:var(--muted);font-size:11.5px;font-weight:700}
+.mrsco{color:#8dffc9;font-weight:800;font-size:13px;font-variant-numeric:tabular-nums}
+.mrst{color:var(--muted);font-size:12.5px;margin-top:3px}
+.mrr{text-align:right;white-space:nowrap}
+.mrp{display:inline-block;font-size:9.5px;font-weight:900;letter-spacing:1.2px;padding:3px 8px;
+  border-radius:999px;background:var(--panel2);color:var(--soft);border:1px solid var(--line)}
+.mrp.live{background:rgba(255,93,108,.16);color:#ff97a2;border-color:rgba(255,93,108,.4)}
+.mrp.done{background:rgba(255,255,255,.06);color:var(--muted)}
+.mrp.up{background:rgba(18,176,255,.14);color:#8ec9ff;border-color:rgba(18,176,255,.32)}
+.mrtime{font-size:11.5px;color:var(--muted);margin-top:5px}
+.mrven{font-size:11px;color:#6f8399;margin-top:2px;max-width:190px;overflow:hidden;
+  text-overflow:ellipsis;white-space:nowrap;margin-left:auto}
+
 /* ---------- fixtures */
 .fx{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
 .fxcard{position:relative;background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:16px;overflow:hidden}
@@ -249,13 +278,13 @@ footer a{color:#79b8ff}
 <div class='heronote'>
 <span>📍 Visakhapatnam</span>
 <span>🗓️ Sun, 13 Dec</span>
-<span style='color:#8dffc9;font-weight:800'>Sri Lanka need 217 runs</span>
+<span style='color:#8dffc9;font-weight:800'>Sri Lanka need 216 runs</span>
 </div></div></section>
 <main class='wrap'>
 <div class='boardwrap'><div class='board'><div class='left'>
-<div class='bhead'><div class='st'>Sri Lanka need 217 runs</div><span class='tag'>LIVE</span></div>
+<div class='bhead'><div class='st'>Sri Lanka need 216 runs</div><span class='tag'>LIVE</span></div>
 <div class='trow'><span class='tbadge'>IND</span><div class='tn'>India</div><div><span class='ts'>340</span><span class='to'>(49.5 ov)</span></div></div>
-<div class='trow'><span class='tbadge'>SL</span><div class='tn'>Sri Lanka</div><div><span class='ts'>124/2</span><span class='to'>(19 ov)</span></div></div>
+<div class='trow'><span class='tbadge'>SL</span><div class='tn'>Sri Lanka</div><div><span class='ts'>125/2</span><span class='to'>(19.2 ov)</span></div></div>
 <div class='chips'>
 <a class='btnsite' href='../../index.html'>Poora live match →</a>
 </div>
