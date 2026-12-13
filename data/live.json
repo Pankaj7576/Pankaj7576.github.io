@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-13T21:03:03+05:30",
- "generated_ist": "13 Dec, 09:03 PM IST",
+ "generated": "2026-12-13T21:06:02+05:30",
+ "generated_ist": "13 Dec, 09:06 PM IST",
  "match": {
   "id": "151613",
   "label": "IND vs SL",
@@ -9,7 +9,7 @@
   "venue": "ACA-VDCA Cricket Stadium",
   "city": "Visakhapatnam",
   "state": "In Progress",
-  "status": "Sri Lanka need 109 runs",
+  "status": "Sri Lanka need 100 runs",
   "start": "2:00 PM",
   "day": "2026-12-13",
   "toss": {
@@ -47,6 +47,60 @@
    "kind": "over",
    "runs": 13,
    "ts": 1797175960834
+  },
+  {
+   "k": "2-31.5",
+   "innings": 2,
+   "over": 31.5,
+   "txt": "Kuldeep Yadav to Kusal Mendis, 1 run, to square leg",
+   "bat": "Kusal Mendis",
+   "bowl": "Kuldeep Yadav",
+   "tags": [],
+   "ts": 1797176159150
+  },
+  {
+   "k": "2-31.4",
+   "innings": 2,
+   "over": 31.4,
+   "txt": "Kuldeep Yadav to Kusal Mendis, no run, tossed up delivery around middle and leg, pushed back to the bowler",
+   "bat": "Kusal Mendis",
+   "bowl": "Kuldeep Yadav",
+   "tags": [],
+   "ts": 1797176133757
+  },
+  {
+   "k": "2-31.3",
+   "innings": 2,
+   "over": 31.3,
+   "txt": "Kuldeep Yadav to Kusal Mendis, FOUR, moves to 99*! On the shorter side outside off, Kusal Mendis picks the length nicely and punches this through cover. Races away to the fence and he's just a hit away from his ton",
+   "bat": "Kusal Mendis",
+   "bowl": "Kuldeep Yadav",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797176098525
+  },
+  {
+   "k": "2-31.2",
+   "innings": 2,
+   "over": 31.2,
+   "txt": "Kuldeep Yadav to Kusal Mendis, FOUR, short and punished! Kusal Mendis rocks back in the crease and pulls it towards deep mid-wicket",
+   "bat": "Kusal Mendis",
+   "bowl": "Kuldeep Yadav",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797176056801
+  },
+  {
+   "k": "2-31.1",
+   "innings": 2,
+   "over": 31.1,
+   "txt": "Kuldeep Yadav to Kusal Mendis, no run",
+   "bat": "Kusal Mendis",
+   "bowl": "Kuldeep Yadav",
+   "tags": [],
+   "ts": 1797176033182
   },
   {
    "k": "ov-30",
@@ -844,63 +898,17 @@
    "bowl": "Ravindra Jadeja",
    "tags": [],
    "ts": 1797172877728
-  },
-  {
-   "k": "2-20.3",
-   "innings": 2,
-   "over": 20.3,
-   "txt": "Ravindra Jadeja to Kusal Mendis, no run, short and wide outside off, Kusal Mendis cuts it to the fielder at point",
-   "bat": "Kusal Mendis",
-   "bowl": "Ravindra Jadeja",
-   "tags": [],
-   "ts": 1797172863797
-  },
-  {
-   "k": "2-20.2",
-   "innings": 2,
-   "over": 20.2,
-   "txt": "Ravindra Jadeja to Kusal Mendis, no run, short and wide outside off, Kusal Mendis rocks back and cuts it to backward point",
-   "bat": "Kusal Mendis",
-   "bowl": "Ravindra Jadeja",
-   "tags": [],
-   "ts": 1797172846638
-  },
-  {
-   "k": "2-20.1",
-   "innings": 2,
-   "over": 20.1,
-   "txt": "Ravindra Jadeja to Pavan Rathnayake, 1 run, driven to wide long-off as the bowler goes full",
-   "bat": "Pavan Rathnayake",
-   "bowl": "Ravindra Jadeja",
-   "tags": [],
-   "ts": 1797172825166
-  },
-  {
-   "k": "ov-19",
-   "innings": 2,
-   "over": 19.99,
-   "txt": "Over 19 — 1 2 0 4 1 1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 9,
-   "ts": 1797172551647
-  },
-  {
-   "k": "2-19.6",
-   "innings": 2,
-   "over": 19.6,
-   "txt": "Kuldeep Yadav to Kusal Mendis, FOUR, India's fielding has been pretty disappointing today.",
-   "bat": "Kusal Mendis",
-   "bowl": "Kuldeep Yadav",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797172769400
   }
  ],
  "posts": [
+  {
+   "file": "hit_151613_s1797175921510.jpg",
+   "label": "Big hit",
+   "kind": "HIT",
+   "ts": "2026-12-13T21:03",
+   "link": "posted",
+   "img": "images/hit_151613_s1797175921510.jpg"
+  },
   {
    "file": "mile_151613_p15081_50.jpg",
    "label": "Milestone",
@@ -988,14 +996,6 @@
    "ts": "2026-12-13T17:12",
    "link": "posted",
    "img": "images/live_151613_1712.jpg"
-  },
-  {
-   "file": "mile_151613_p576_100.jpg",
-   "label": "Rohit Sharma 100",
-   "kind": "MILESTONE",
-   "ts": "2026-12-13T16:42",
-   "link": "posted",
-   "img": "images/mile_151613_p576_100.jpg"
   }
  ]
 }
