@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-13T19:06:03+05:30",
- "generated_ist": "13 Dec, 07:06 PM IST",
+ "generated": "2026-12-13T19:09:03+05:30",
+ "generated_ist": "13 Dec, 07:09 PM IST",
  "match": {
   "id": "151613",
   "label": "IND vs SL",
@@ -9,7 +9,7 @@
   "venue": "ACA-VDCA Cricket Stadium",
   "city": "Visakhapatnam",
   "state": "In Progress",
-  "status": "Sri Lanka need 291 runs",
+  "status": "Sri Lanka need 290 runs",
   "start": "2:00 PM",
   "toss": {
    "tossWinnerId": 5,
@@ -36,6 +36,40 @@
  },
  "balls": [
   {
+   "k": "ov-7",
+   "innings": 2,
+   "over": 7.99,
+   "txt": "Over 7 — 1 0 1 4 1 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 7,
+   "ts": 1797169036762
+  },
+  {
+   "k": "2-7.2",
+   "innings": 2,
+   "over": 7.2,
+   "txt": "Gurnoor Brar to Avishka Fernando, out Bowled!! Avishka Fernando b Gurnoor Brar 39(26) [4s-7]",
+   "bat": "Avishka Fernando",
+   "bowl": "Gurnoor Brar",
+   "tags": [
+    "W"
+   ],
+   "ts": 1797169120193
+  },
+  {
+   "k": "2-7.1",
+   "innings": 2,
+   "over": 7.1,
+   "txt": "Gurnoor Brar to Avishka Fernando, no run, fullish outside off, Avishka Fernando gets forward to drive and picks out cover",
+   "bat": "Avishka Fernando",
+   "bowl": "Gurnoor Brar",
+   "tags": [],
+   "ts": 1797169087988
+  },
+  {
    "k": "ov-6",
    "innings": 2,
    "over": 6.99,
@@ -46,6 +80,26 @@
    "kind": "over",
    "runs": 9,
    "ts": 1797168770887
+  },
+  {
+   "k": "2-6.6",
+   "innings": 2,
+   "over": 6.6,
+   "txt": "Jasprit Bumrah to Kusal Mendis, no run",
+   "bat": "Kusal Mendis",
+   "bowl": "Jasprit Bumrah",
+   "tags": [],
+   "ts": 1797169036760
+  },
+  {
+   "k": "2-6.5",
+   "innings": 2,
+   "over": 6.5,
+   "txt": "Jasprit Bumrah to Avishka Fernando, 1 run, to deep backward point",
+   "bat": "Avishka Fernando",
+   "bowl": "Jasprit Bumrah",
+   "tags": [],
+   "ts": 1797168998735
   },
   {
    "k": "2-6.4",
@@ -840,58 +894,6 @@
    "bowl": "Asitha Fernando",
    "tags": [],
    "ts": 1797163838313
-  },
-  {
-   "k": "1-45.5",
-   "innings": 1,
-   "over": 45.5,
-   "txt": "Asitha Fernando to Nitish Reddy, 1 run, yorker length delivery at the stumps, squeezed to long-on for one",
-   "bat": "Nitish Kumar Reddy",
-   "bowl": "Asitha Fernando",
-   "tags": [],
-   "ts": 1797163793432
-  },
-  {
-   "k": "1-45.4",
-   "innings": 1,
-   "over": 45.4,
-   "txt": "Asitha Fernando to Nitish Reddy, no run, low full toss by Asitha Fernando and Nitish Kumar Reddy has squeezed it back to the bowler. The bowler is appealing for a caught and bowled, but it was a clear bump ball",
-   "bat": "Nitish Kumar Reddy",
-   "bowl": "Asitha Fernando",
-   "tags": [],
-   "ts": 1797163746171
-  },
-  {
-   "k": "1-45.3",
-   "innings": 1,
-   "over": 45.3,
-   "txt": "Asitha Fernando to Ishan Kishan, out Caught by Avishka Fernando!! Another one bites the dust, India have lost half their side. Sri Lanka continue to impress towards the closing stage. Has been an excellent comeback since that Kohli-Sharma partnership which was worth 230.. This was pitched up by the bowler around off and Ishan Kishan went for a slog. Loses his shape in the process and gets a top edge over cover-point. Avishka comes running in from the deep and takes a well judged controlled catch. India's innings has somewhat lost steam. Ishan Kishan c Avishka Fernando b Asitha Fernando 26(27) [4s-2]",
-   "bat": "Ishan Kishan",
-   "bowl": "Asitha Fernando",
-   "tags": [
-    "W"
-   ],
-   "ts": 1797163636172
-  },
-  {
-   "k": "1-45.2",
-   "innings": 1,
-   "over": 45.2,
-   "txt": "Asitha Fernando to Ravindra Jadeja, 1 run, full toss on the pads, Ravindra Jadeja flicks it towards mid-wicket and scampers across to the other end. The fielder has a shy at the bowler's end with one stump to aim at, fails to hit though",
-   "bat": "Ravindra Jadeja",
-   "bowl": "Asitha Fernando",
-   "tags": [],
-   "ts": 1797163586410
-  },
-  {
-   "k": "1-45.1",
-   "innings": 1,
-   "over": 45.1,
-   "txt": "Asitha Fernando to Ishan Kishan, 1 run, yorker length delivery around middle and leg, squeezed past the bowler's left side. He tried to grab it with a hand, however, wasn't able to do so",
-   "bat": "Ishan Kishan",
-   "bowl": "Asitha Fernando",
-   "tags": [],
-   "ts": 1797163534642
   }
  ],
  "posts": [
