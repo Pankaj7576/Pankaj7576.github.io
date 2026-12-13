@@ -1,0 +1,323 @@
+<!doctype html><html lang='en'><head><meta charset='utf-8'>
+<meta name='viewport' content='width=device-width,initial-scale=1'>
+<title>Live, Upcoming &amp; Recent Cricket Matches | CricketBuzz</title>
+<meta name='description' content='Aaj ke live cricket matches, upcoming schedule aur recent results — CricketBuzz par ek jagah.'>
+<link rel='canonical' href='https://pankaj7576.github.io/matches/'>
+<meta name='robots' content='index,follow'>
+<meta name='theme-color' content='#070d14'>
+<meta property='og:title' content='Live, Upcoming &amp; Recent Cricket Matches | CricketBuzz'>
+<meta property='og:description' content='Aaj ke live cricket matches, upcoming schedule aur recent results — CricketBuzz par ek jagah.'>
+<meta property='og:url' content='https://pankaj7576.github.io/matches/'>
+<meta property='og:image' content='https://pankaj7576.github.io/assets/cover.jpg'>
+<link rel='icon' href='../assets/logo.jpg'>
+<style>
+:root{
+  --bg:#05080d; --bg2:#0a121c; --panel:rgba(255,255,255,.035); --panel2:rgba(255,255,255,.06);
+  --line:rgba(255,255,255,.09); --text:#f2f7fd; --muted:#8ea3ba; --soft:#c8d6e6;
+  --green:#00e08a; --cyan:#12b0ff; --gold:#ffc857; --red:#ff5d6c;
+  --grad:linear-gradient(90deg,#00e08a,#12b0ff);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{background:var(--bg);color:var(--text);font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased}
+body:before{content:"";position:fixed;inset:0;z-index:-1;background:
+  radial-gradient(900px 500px at 12% -10%,rgba(0,224,138,.10),transparent 70%),
+  radial-gradient(800px 500px at 92% 0%,rgba(18,176,255,.10),transparent 70%)}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1140px;margin:0 auto;padding:0 20px}
+
+/* ---------- header */
+header.top{position:sticky;top:0;z-index:60;background:rgba(5,8,13,.82);backdrop-filter:blur(16px) saturate(140%);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;gap:22px;height:70px}
+.brand{display:flex;align-items:center;gap:11px}
+.brand img{width:38px;height:38px;border-radius:50%;object-fit:cover;box-shadow:0 0 0 2px rgba(0,224,138,.55),0 6px 18px rgba(0,0,0,.45)}
+.brand .nm{display:flex;flex-direction:column;justify-content:center;line-height:1.05}
+.brand .bn{font-weight:900;font-size:18px;letter-spacing:-.3px;white-space:nowrap}
+.brand .bn b{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.brand .bt{color:var(--muted);font-size:9.5px;font-weight:800;letter-spacing:1.5px;text-transform:uppercase;white-space:nowrap;margin-top:3px}
+.nav .links{display:flex;align-items:center;gap:2px;margin-left:6px}
+.nav a.link{color:var(--muted);font-size:13.5px;font-weight:700;padding:9px 12px;border-radius:9px;transition:.15s;white-space:nowrap}
+.nav a.link:hover{color:var(--text);background:var(--panel2)}
+.nav .spacer{flex:1}
+.livepill{display:inline-flex;align-items:center;gap:7px;background:rgba(255,93,108,.13);color:#ff97a2;border:1px solid rgba(255,93,108,.35);padding:6px 12px;border-radius:999px;font-size:11.5px;font-weight:900;letter-spacing:1px;white-space:nowrap}
+.livepill i{width:7px;height:7px;border-radius:50%;background:var(--red);display:inline-block;animation:pulse 1.5s infinite}
+.livepill.idle{background:rgba(255,200,87,.12);color:#ffe0a3;border-color:rgba(255,200,87,.35)}
+.livepill.idle i{background:var(--gold);animation:none}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(255,93,108,.6)}70%{box-shadow:0 0 0 9px rgba(255,93,108,0)}100%{box-shadow:0 0 0 0 rgba(255,93,108,0)}}
+.follow{display:inline-flex;align-items:center;gap:8px;background:#1877f2;color:#fff;font-weight:800;font-size:13px;padding:9px 14px;border-radius:10px;box-shadow:0 6px 18px rgba(24,119,242,.3)}
+.follow:hover{filter:brightness(1.08)}
+
+/* ---------- hero */
+.hero{position:relative;overflow:hidden;border-bottom:1px solid var(--line)}
+.hero .cover{position:absolute;inset:0}
+.hero .cover img{width:100%;height:100%;object-fit:cover;object-position:center 38%;filter:saturate(105%)}
+.hero .cover:after{content:"";position:absolute;inset:0;background:
+  linear-gradient(180deg,rgba(5,8,13,.62) 0%,rgba(5,8,13,.72) 45%,rgba(5,8,13,.97) 100%),
+  radial-gradient(700px 320px at 20% 10%,rgba(0,224,138,.22),transparent 65%)}
+.hero-inner{position:relative;padding:44px 20px 88px}
+.crumbs{color:#9fe9cb;font-size:11.5px;letter-spacing:1.6px;text-transform:uppercase;font-weight:800}
+.matchline{display:flex;flex-wrap:wrap;align-items:center;gap:14px;margin-top:14px}
+.matchline h1{font-size:46px;line-height:1.05;letter-spacing:-1.6px;font-weight:900;text-shadow:0 8px 30px rgba(0,0,0,.45)}
+.matchline .vs{color:var(--muted);font-weight:800;font-size:20px}
+.heronote{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px;margin-top:12px;color:var(--soft);font-size:14px}
+.heronote span{display:inline-flex;align-items:center;gap:6px}
+.heronote b{color:#fff;font-weight:700}
+.tag{display:inline-flex;align-items:center;gap:6px;font-size:11px;font-weight:900;letter-spacing:1.2px;padding:5px 10px;border-radius:999px;background:rgba(0,224,138,.14);color:#8dffc9;border:1px solid rgba(0,224,138,.35)}
+
+/* ---------- scoreboard */
+.boardwrap{position:relative;z-index:5;margin-top:-58px}
+.board{display:grid;grid-template-columns:1.15fr .85fr;gap:0;background:linear-gradient(180deg,rgba(18,28,40,.92),rgba(9,15,23,.96));border:1px solid var(--line);border-radius:20px;overflow:hidden;box-shadow:0 26px 60px rgba(0,0,0,.5);backdrop-filter:blur(10px)}
+.board .left{padding:22px 24px}
+.board .right{padding:22px 24px;border-left:1px solid var(--line);background:rgba(255,255,255,.02)}
+.bhead{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:14px}
+.bhead .st{font-size:12.5px;color:var(--muted);font-weight:700;letter-spacing:.3px}
+.trow{display:grid;grid-template-columns:auto 1fr auto;align-items:baseline;gap:12px;padding:11px 0;border-top:1px solid rgba(255,255,255,.055)}
+.trow:first-of-type{border-top:0}
+.tbadge{font-size:10.5px;font-weight:900;letter-spacing:.6px;padding:4px 8px;border-radius:7px;background:var(--panel2);color:var(--soft);border:1px solid var(--line)}
+.trow.on .tbadge{background:rgba(0,224,138,.16);color:#8dffc9;border-color:rgba(0,224,138,.35)}
+.trow .tn{font-size:17px;font-weight:800;letter-spacing:-.2px}
+.trow.on .tn{color:#fff}
+.trow .ts{font-size:27px;font-weight:900;letter-spacing:-1px;font-variant-numeric:tabular-nums}
+.trow .to{color:var(--muted);font-size:12.5px;font-weight:700;margin-left:7px}
+.trow .yet{font-size:13px;color:var(--muted);font-weight:700}
+.blabel{font-size:10.5px;letter-spacing:1.4px;text-transform:uppercase;color:var(--muted);font-weight:800;margin-bottom:10px}
+.batline{display:grid;grid-template-columns:1fr auto auto;gap:10px;align-items:baseline;padding:8px 0;font-size:15px}
+.batline .bn{font-weight:700}
+.batline .bn small{color:var(--green);font-weight:800;font-size:11px;margin-left:4px}
+.batline .bs{font-weight:800;font-variant-numeric:tabular-nums}
+.batline .bb{color:var(--muted);font-size:12.5px;font-variant-numeric:tabular-nums;min-width:52px;text-align:right}
+.bowl{display:flex;align-items:baseline;justify-content:space-between;gap:10px;margin-top:10px;padding-top:12px;border-top:1px solid rgba(255,255,255,.06);font-size:13.5px;color:var(--soft)}
+.bowl b{color:#fff}
+.bowl .fig{font-variant-numeric:tabular-nums;color:var(--muted);font-weight:700}
+.chips{display:flex;flex-wrap:wrap;gap:7px;margin-top:14px}
+.chip{background:rgba(255,255,255,.055);border:1px solid var(--line);color:var(--soft);font-size:11.5px;font-weight:800;padding:5px 10px;border-radius:999px;letter-spacing:.2px}
+.chip.g{color:#8dffc9;border-color:rgba(0,224,138,.32);background:rgba(0,224,138,.09)}
+.lw{font-size:14px;font-weight:700;color:#ffd9dd}
+.lw small{display:block;color:var(--muted);font-weight:700;font-size:10.5px;letter-spacing:1.2px;text-transform:uppercase;margin-bottom:6px}
+
+/* ---------- this over */
+.overbox{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:16px;padding:12px 16px;background:var(--panel);border:1px solid var(--line);border-radius:14px}
+.overbox .lb{font-size:10.5px;letter-spacing:1.4px;text-transform:uppercase;color:var(--muted);font-weight:800}
+.balls{display:flex;gap:7px;flex-wrap:wrap}
+.bl{width:31px;height:31px;border-radius:50%;display:grid;place-items:center;font-size:12px;font-weight:900;background:rgba(255,255,255,.06);border:1px solid var(--line);color:var(--soft)}
+.bl.w{background:rgba(255,93,108,.18);border-color:rgba(255,93,108,.45);color:#ffb3ba}
+.bl.six{background:rgba(0,224,138,.18);border-color:rgba(0,224,138,.45);color:#8dffc9}
+.bl.four{background:rgba(255,200,87,.18);border-color:rgba(255,200,87,.45);color:#ffe3a3}
+
+/* ---------- sections */
+section{padding-top:34px}
+.sechead{display:flex;align-items:flex-end;justify-content:space-between;gap:14px;margin-bottom:14px}
+.kicker{font-size:10.5px;letter-spacing:1.6px;text-transform:uppercase;color:#6fe6b4;font-weight:900}
+.sechead h2{font-size:22px;letter-spacing:-.6px;margin-top:4px}
+.sechead .hint{color:var(--muted);font-size:12.5px;font-weight:600}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:20px}
+
+/* ---------- scorecard */
+.innings{margin-bottom:18px;overflow:hidden}
+.ihead{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:6px}
+.ihead .it{font-size:19px;font-weight:900;letter-spacing:-.3px}
+.ihead .is{font-size:13px;color:var(--muted);font-weight:700}
+table{width:100%;border-collapse:collapse;font-size:14.5px}
+th{color:var(--muted);font-weight:800;font-size:10.5px;letter-spacing:1.1px;text-transform:uppercase;text-align:right;padding:10px 6px;border-bottom:1px solid var(--line)}
+th.l,td.l{text-align:left}
+td{padding:10px 6px;border-bottom:1px solid rgba(255,255,255,.05);text-align:right;font-variant-numeric:tabular-nums}
+td.l{font-weight:700}
+td .d{color:var(--muted);font-size:12px;font-weight:500;display:block;margin-top:1px}
+tr.strike td.l{color:#8dffc9}
+tr:hover td{background:rgba(255,255,255,.02)}
+.tbl2{margin-top:16px}
+.fow{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:12.5px;color:var(--muted);margin-top:12px;padding-top:12px;border-top:1px solid rgba(255,255,255,.06)}
+.fow b{color:var(--soft)}
+
+/* ---------- commentary */
+.ballsfeed{max-height:640px;overflow:auto;padding-right:6px}
+.ball{display:grid;grid-template-columns:48px 1fr auto;gap:14px;padding:12px 0;border-bottom:1px solid rgba(255,255,255,.05)}
+.ball.new{background:linear-gradient(90deg,rgba(0,224,138,.08),transparent 70%);border-radius:12px;padding-left:12px;margin-left:-12px}
+.ov{font-weight:900;color:var(--muted);font-size:13.5px;font-variant-numeric:tabular-nums;padding-top:2px}
+.ball .who{font-weight:800;font-size:14.5px}
+.ball .who span{color:var(--muted);font-weight:600;font-size:12.5px}
+.ball p{color:var(--soft);font-size:14px;margin-top:3px}
+.ovsep{display:flex;align-items:center;gap:10px;margin:14px -4px;padding:8px 12px;background:rgba(18,176,255,.07);border:1px solid rgba(18,176,255,.2);border-radius:10px;font-size:11.5px;color:var(--muted);letter-spacing:.6px}
+.ovsep span{font-weight:900;color:#8ec9ff}
+.ovsep b{color:var(--soft)}
+.ovsep em{font-style:normal;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.badge{width:28px;height:28px;border-radius:50%;display:grid;place-items:center;font-size:12px;font-weight:900;border:1px solid var(--line);color:var(--muted)}
+.badge.w{background:rgba(255,93,108,.16);color:#ffb3ba;border-color:rgba(255,93,108,.4)}
+.badge.six{background:rgba(0,224,138,.16);color:#8dffc9;border-color:rgba(0,224,138,.4)}
+.badge.four{background:rgba(255,200,87,.16);color:#ffe3a3;border-color:rgba(255,200,87,.4)}
+
+/* ---------- gallery */
+.gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:16px}
+.shot{background:var(--panel);border:1px solid var(--line);border-radius:16px;overflow:hidden;transition:.18s}
+.shot:hover{transform:translateY(-3px);border-color:rgba(0,224,138,.35);box-shadow:0 18px 40px rgba(0,0,0,.35)}
+.shot img{width:100%;display:block;aspect-ratio:4/5;object-fit:cover;background:#0a1119}
+.shot .cap{padding:11px 13px;font-size:13px;color:var(--soft);font-weight:700}
+.shot .cap small{display:block;color:var(--muted);font-weight:500;margin-top:2px}
+.shot .fbl{color:#79b8ff;margin-left:6px}
+
+/* ---------- matches tabs */
+.tabs{display:flex;gap:8px;margin-bottom:14px;flex-wrap:wrap}
+.tab{background:var(--panel);border:1px solid var(--line);color:var(--muted);font:inherit;
+  font-size:12.5px;font-weight:800;padding:8px 14px;border-radius:10px;cursor:pointer}
+.tab b{color:var(--soft);font-weight:900;margin-left:3px}
+.tab.on{background:rgba(0,224,138,.14);border-color:rgba(0,224,138,.4);color:#8dffc9}
+.tab.on b{color:#8dffc9}
+.tabp{display:none}
+.tabp.on{display:block}
+.mrow{display:grid;grid-template-columns:1fr auto;gap:14px;align-items:center;
+  padding:12px 14px;border:1px solid var(--line);border-radius:14px;margin-bottom:9px;
+  background:var(--panel);transition:.15s}
+a.mrow:hover{border-color:rgba(0,224,138,.35);background:rgba(0,224,138,.05)}
+.mrs{font-size:10.5px;letter-spacing:.6px;text-transform:uppercase;color:var(--muted);font-weight:800}
+.mrt{font-size:15px;font-weight:600;margin-top:3px;display:flex;flex-wrap:wrap;gap:6px;align-items:baseline}
+.mrt b{font-weight:900}
+.mrt i{font-style:normal;color:var(--muted);font-size:11.5px;font-weight:700}
+.mrsco{color:#8dffc9;font-weight:800;font-size:13px;font-variant-numeric:tabular-nums}
+.mrst{color:var(--muted);font-size:12.5px;margin-top:3px}
+.mrr{text-align:right;white-space:nowrap}
+.mrp{display:inline-block;font-size:9.5px;font-weight:900;letter-spacing:1.2px;padding:3px 8px;
+  border-radius:999px;background:var(--panel2);color:var(--soft);border:1px solid var(--line)}
+.mrp.live{background:rgba(255,93,108,.16);color:#ff97a2;border-color:rgba(255,93,108,.4)}
+.mrp.done{background:rgba(255,255,255,.06);color:var(--muted)}
+.mrp.up{background:rgba(18,176,255,.14);color:#8ec9ff;border-color:rgba(18,176,255,.32)}
+.mrtime{font-size:11.5px;color:var(--muted);margin-top:5px}
+.mrven{font-size:11px;color:#6f8399;margin-top:2px;max-width:190px;overflow:hidden;
+  text-overflow:ellipsis;white-space:nowrap;margin-left:auto}
+
+/* ---------- fixtures */
+.fx{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.fxcard{position:relative;background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:16px;overflow:hidden}
+.fxcard:before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:var(--grad);opacity:.65}
+.fxcard .d{color:#8dffc9;font-size:10.5px;font-weight:900;letter-spacing:1.4px;text-transform:uppercase}
+.fxcard .m{font-weight:900;font-size:16px;margin-top:6px}
+.fxcard .v{color:var(--muted);font-size:12.5px;margin-top:3px}
+.empty{color:var(--muted);font-size:14px;padding:14px 0}
+
+/* ---------- about */
+.about p{color:var(--soft);font-size:14px;line-height:1.75;margin-bottom:10px}
+.about p:last-child{margin-bottom:0}
+.about b{color:#fff}
+
+/* ---------- follow band */
+.band{display:flex;flex-wrap:wrap;align-items:center;gap:18px;padding:22px;border-radius:20px;
+  background:linear-gradient(100deg,rgba(24,119,242,.18),rgba(0,224,138,.10) 70%);
+  border:1px solid rgba(24,119,242,.30)}
+.band>img{width:56px;height:56px;border-radius:50%;object-fit:cover;box-shadow:0 0 0 2px rgba(255,255,255,.16),0 8px 22px rgba(0,0,0,.4)}
+.band .txt{flex:1;min-width:190px}
+.band .bk{font-size:10.5px;letter-spacing:1.7px;text-transform:uppercase;color:#8fc0ff;font-weight:900}
+.band h3{font-size:19px;margin:3px 0 3px;letter-spacing:-.4px}
+.band p{color:var(--soft);font-size:13px;line-height:1.5}
+.band p b{color:#fff}
+.btnfb{display:inline-flex;align-items:center;gap:9px;background:#1877f2;color:#fff;font-weight:800;
+  font-size:14px;padding:12px 18px;border-radius:12px;box-shadow:0 10px 26px rgba(24,119,242,.35)}
+.btnfb:hover{filter:brightness(1.09)}
+.btnfb svg{width:17px;height:17px}
+.band .acts{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.btnsite{display:inline-flex;align-items:center;gap:8px;background:rgba(0,224,138,.14);color:#8dffc9;
+  border:1px solid rgba(0,224,138,.42);font-weight:800;font-size:14px;padding:11px 17px;border-radius:12px}
+.btnsite:hover{background:rgba(0,224,138,.22)}
+
+/* ---------- footer */
+footer{margin:44px 0 34px;border-top:1px solid var(--line);padding-top:22px;color:var(--muted);font-size:12.5px;line-height:1.9}
+.fbrand{display:flex;align-items:center;gap:10px;margin-bottom:10px}
+.fbrand img{width:30px;height:30px;border-radius:50%;object-fit:cover}
+.fbrand b{color:#fff;font-size:14px}
+footer a{color:#79b8ff}
+
+/* ---------- responsive */
+@media(max-width:900px){
+  .board{grid-template-columns:1fr}
+  .board .right{border-left:0;border-top:1px solid var(--line)}
+  .matchline h1{font-size:34px}
+  .hero-inner{padding:30px 20px 74px}
+}
+@media(max-width:720px){
+  .wrap{padding:0 14px}
+  .nav{height:60px;gap:12px;overflow-x:auto;scrollbar-width:none}
+  .nav::-webkit-scrollbar{display:none}
+  .nav a.link{font-size:13px;padding:8px 9px}
+  .brand .bn{font-size:16px}
+  .brand .bt{display:none}
+  .brand img{width:32px;height:32px}
+  .matchline h1{font-size:27px}
+  .matchline{gap:8px}
+  .heronote{font-size:12.5px}
+  .hero-inner{padding:24px 14px 66px}
+  .boardwrap{margin-top:-46px}
+  .board .left,.board .right{padding:16px}
+  .trow .ts{font-size:22px}
+  .trow .tn{font-size:15px}
+  table{font-size:13px}
+  th{font-size:10px;padding:8px 3px}
+  td{padding:8px 3px}
+  td .d{font-size:11px}
+  .s-only{display:none}
+  .ballsfeed{max-height:none}
+  .sechead h2{font-size:18px}
+  .card{padding:14px;border-radius:14px}
+  .gallery{grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+  .follow span{display:none}
+}
+</style>
+<script type='application/ld+json'>{"@context": "https://schema.org", "@type": "WebSite", "name": "CricketBuzz", "url": "https://pankaj7576.github.io/"}</script>
+</head><body>
+<header class='top'><div class='wrap nav'>
+<a class='brand' href='../index.html'><img src='../assets/logo.jpg' alt='CricketBuzz logo'><span class='nm'><span class='bn'>Cricket<b>Buzz</b></span><span class='bt'>Live Cricket • Ball by Ball</span></span></a>
+<div class='links'><a class='link' href='../index.html'>Live</a><a class='link' href='../index.html#scorecard'>Scorecard</a><a class='link' href='../index.html#photos'>Photos</a><a class='link' href='../matches/'>Matches</a><a class='link' href='../series/'>Series</a></div>
+<span class='spacer'></span>
+<a class='follow' href='https://www.facebook.com/profile.php?id=806962179177907' target='_blank' rel='noopener'>f <span>Follow</span></a>
+</div></header>
+<a id='top'></a><main class='wrap'>
+<section><div class='sechead'><div><div class='kicker'>Cricket schedule</div><h2>Live, upcoming &amp; recent matches</h2></div><div class='hint'>Cricbuzz schedule se, har 4 min update</div></div><div class='tabs'><button class='tab on' data-tab='live'>Live <b>6</b></button><button class='tab' data-tab='up'>Upcoming <b>35</b></button><button class='tab' data-tab='recent'>Recent <b>25</b></button></div><div class='tabp on' id='tab-live'><div class='mrow'><div class='mrl'><div class='mrs'>England Lions tour of South Africa, 2026 · 1st Unofficial Test</div><div class='mrt'><b>ENGA</b> <span class='mrsco'>173 (50.2) &amp; 78/1 (24)</span> <i>vs</i> <b>RSAA</b> <span class='mrsco'>295 (88.5)</span></div><div class='mrst'>Day 3: Stumps - England Lions trail by 44 runs</div></div><div class='mrr'><span class='mrp live'>LIVE</span><div class='mrtime'>10 Dec, 01:30 PM</div><div class='mrven'>LC de Villiers Oval</div></div></div><div class='mrow'><div class='mrl'><div class='mrs'>CSA Four-Day Series Division One 2026-27 · 21st Match</div><div class='mrt'><b>LIONS</b> <span class='mrsco'>312 (105.4)</span> <i>vs</i> <b>WAR</b> <span class='mrsco'>190/4 (62.6)</span></div><div class='mrst'>Day 3: Stumps - Warriors trail by 122 runs</div></div><div class='mrr'><span class='mrp live'>LIVE</span><div class='mrtime'>10 Dec, 01:30 PM</div><div class='mrven'>Walter Milton Oval</div></div></div><a class='mrow' href='../match/151613/'><div class='mrl'><div class='mrs'>India v Sri Lanka · 1st ODI</div><div class='mrt'><b>IND</b> <span class='mrsco'>340 (49.5)</span> <i>vs</i> <b>SL</b> <span class='mrsco'>124/2 (18.6)</span></div><div class='mrst'>Sri Lanka need 217 runs</div></div><div class='mrr'><span class='mrp live'>LIVE</span><div class='mrtime'>13 Dec, 02:00 PM</div><div class='mrven'>ACA-VDCA Cricket Stadium</div></div></a><div class='mrow'><div class='mrl'><div class='mrs'>Super 90 League 2026 · Final</div><div class='mrt'><b>PT</b> <span class='mrsco'>131/8 (14.6)</span> <i>vs</i> <b>NL</b> <span class='mrsco'>109/2 (9.5)</span></div><div class='mrst'>Nairobi Lions need 23 runs in 31 balls</div></div><div class='mrr'><span class='mrp live'>LIVE</span><div class='mrtime'>13 Dec, 05:00 PM</div><div class='mrven'>Gymkhana Club Ground</div></div></div><div class='mrow'><div class='mrl'><div class='mrs'>Indian Softball Cricket League 2026 · 72nd Match, Group A</div><div class='mrt'><b>RAJY</b> <span class='mrsco'>61/5 (7.1)</span> <i>vs</i> <b>VIDK</b></div><div class='mrst'>Vidarbha Kesari opt to bowl</div></div><div class='mrr'><span class='mrp live'>LIVE</span><div class='mrtime'>13 Dec, 07:00 PM</div><div class='mrven'>Acharya Stadium</div></div></div><div class='mrow'><div class='mrl'><div class='mrs'>ILT20 026 · 29th Match</div><div class='mrt'><b>DV</b> <span class='mrsco'>13 (1.3)</span> <i>vs</i> <b>GG</b></div><div class='mrst'>Gulf Giants opt to bowl</div></div><div class='mrr'><span class='mrp live'>LIVE</span><div class='mrtime'>13 Dec, 08:00 PM</div><div class='mrven'>Dubai International Cricket Stadium</div></div></div></div><div class='tabp' id='tab-up'><div class='mrow'><div class='mrl'><div class='mrs'>CSA Provincial One-Day Challenge Division Two 2026-27 · 11th Match</div><div class='mrt'><b>KZNIN</b> <i>vs</i> <b>MPR</b></div><div class='mrst'>Match starts at Dec 13, 07:00 GMT</div></div><div class='mrr'><span class='mrp up'>UPCOMING</span><div class='mrtime'>13 Dec, 12:30 PM</div><div class='mrven'>City Oval</div></div></div><div class='mrow'><div class='mrl'><div class='mrs'>CSA Provincial One-Day Challenge Division Two 2026-27 · 10th Match</div><div class='mrt'><b>SWD</b> <i>vs</i> <b>NCAPE</b></div><div class='mrst'>Match starts at Dec 13, 08:00 GMT</div></div><div class='mrr'><span class='mrp up'>UPCOMING</span><div class='mrtime'>13 Dec, 01:30 PM</div><div class='mrven'>Recreation Ground</div></div></div><div class='mrow'><div class='mrl'><div class='mrs'>CSA Provincial One-Day Challenge Division Two 2026-27 · 12th Match</div><div class='mrt'><b>LIMPO</b> <i>vs</i> <b>ESTORM</b></div><div class='mrst'>Match starts at Dec 13, 08:00 GMT</div></div><div class='mrr'><span class='mrp up'>UPCOMING</span><div class='mrtime'>13 Dec, 01:30 PM</div><div class='mrven'>Polokwane Cricket Club</div></div></div><div class='mrow'><div class='mrl'><div class='mrs'>Mali tour of Gambia · 2nd T20I</div><div class='mrt'><b>GM</b> <i>vs</i> <b>MALI</b></div><div class='mrst'>Match starts at Dec 13, 13:00 GMT</div></div><div class='mrr'><span class='mrp up'>UPCOMING</span><div class='mrtime'>13 Dec, 06:30 PM</div><div class='mrven'>MRC Cricket Oval</div></div></div><div class='mrow'><div class='mrl'><div class='mrs'>Indian Softball Cricket League 2026 · 73rd Match, Group A</div><div class='mrt'><b>KGP</b> <i>vs</i> <b>KKK XI</b></div><div class='mrst'>Match starts at Dec 13, 15:30 GMT</div></div><div class='mrr'><span class='mrp up'>UPCOMING</span><div class='mrtime'>13 Dec, 09:00 PM</div><div class='mrven'>Acharya Stadium</div></div></div><div class='mrow'><div class='mrl'><div class='mrs'>SA v BAN 2026 · 3rd T20I</div><div class='mrt'><b>RSA</b> <i>vs</i> <b>BAN</b></div><div class='mrst'>Match starts at Dec 13, 16:00 GMT</div></div><div class='mrr'><span class='mrp up'>UPCOMING</span><div class='mrtime'>13 Dec, 09:30 PM</div><div class='mrven'>SuperSport Park</div></div></div><div class='mrow'><div class='mrl'><div class='mrs'>Cambodia tour of Indonesia, 2026 · 5th Match</div><div class='mrt'><b>IDN</b> <i>vs</i> <b>CBD</b></div><div class='mrst'>Match starts at Dec 14, 01:30 GMT</div></div><div class='mrr'><span class='mrp up'>UPCOMING</span><div class='mrtime'>14 Dec, 07:00 AM</div><div class='mrven'>Udayana Cricket Ground</div></div></div><div class='mrow'><div class='mrl'><div class='mrs'>ICC Cricket World Cup Qualifier Play-off 2026 · 17th Match</div><div class='mrt'><b>NEP</b> <i>vs</i> <b>CAN</b></div><div class='mrst'>Match starts at Dec 14, 03:15 GMT</div></div><div class='mrr'><span class='mrp up'>UPCOMING</span><div class='mrtime'>14 Dec, 08:45 AM</div><div class='mrven'>Tribhuvan University International Cricket Ground</div></div></div><div class='mrow'><div class='mrl'><div class='mrs'>ICC Cricket World Cup Qualifier Play-off 2026 · 18th Match</div><div class='mrt'><b>JER</b> <i>vs</i> <b>NAM</b></div><div class='mrst'>Match starts at Dec 14, 03:15 GMT</div></div><div class='mrr'><span class='mrp up'>UPCOMING</span><div class='mrtime'>14 Dec, 08:45 AM</div><div class='mrven'>Mulpani Cricket Ground</div></div></div><div class='mrow'><div class='mrl'><div class='mrs'>Vijay Hazare Trophy Elite 2026-27 · Group A</div><div class='mrt'><b>BRD</b> <i>vs</i> <b>VID</b></div><div class='mrst'>Match starts at Dec 14, 03:30 GMT</div></div><div class='mrr'><span class='mrp up'>UPCOMING</span><div class='mrtime'>14 Dec, 09:00 AM</div><div class='mrven'>Niranjan Shah Stadium, Khandheri</div></div></div><div class='mrow'><div class='mrl'><div class='mrs'>Vijay Hazare Trophy Elite 2026-27 · Group A</div><div class='mrt'><b>RLYS</b> <i>vs</i> <b>UTK</b></div><div class='mrst'>Match starts at Dec 14, 03:30 GMT</div></div><div class='mrr'><span class='mrp up'>UPCOMING</span><div class='mrtime'>14 Dec, 09:00 AM</div><div class='mrven'>Niranjan Shah Stadium C</div></div></div><div class='mrow'><div class='mrl'><div class='mrs'>Vijay Hazare Trophy Elite 2026-27 · Group A</div><div class='mrt'><b>TN</b> <i>vs</i> <b>BIH</b></div><div class='mrst'>Match starts at Dec 14, 03:30 GMT</div></div><div class='mrr'><span class='mrp up'>UPCOMING</span><div class='mrtime'>14 Dec, 09:00 AM</div><div class='mrven'>Sanosara Cricket Ground A</div></div></div><div class='mrow'><div class='mrl'><div class='mrs'>Vijay Hazare Trophy Elite 2026-27 · Group A</div><div class='mrt'><b>MP</b> <i>vs</i> <b>AP</b></div><div class='mrst'>Match starts at Dec 14, 03:30 GMT</div></div><div class='mrr'><span class='mrp up'>UPCOMING</span><div class='mrtime'>14 Dec, 09:00 AM</div><div class='mrven'>Sanosara Cricket Ground B</div></div></div><div class='mrow'><div class='mrl'><div class='mrs'>Vijay Hazare Trophy Elite 2026-27 · Group B</div><div class='mrt'><b>HAR</b> <i>vs</i> <b>HYD</b></div><div class='mrst'>Match starts at Dec 14, 03:30 GMT</div></div><div class='mrr'><span class='mrp up'>UPCOMING</span><div class='mrtime'>14 Dec, 09:00 AM</div><div class='mrven'>BCCI Centre of Excellence Ground 1</div></div></div><div class='mrow'><div class='mrl'><div class='mrs'>Vijay Hazare Trophy Elite 2026-27 · Group B</div><div class='mrt'><b>JK</b> <i>vs</i> <b>GUJ</b></div><div class='mrst'>Match starts at Dec 14, 03:30 GMT</div></div><div class='mrr'><span class='mrp up'>UPCOMING</span><div class='mrtime'>14 Dec, 09:00 AM</div><div class='mrven'>KSCA Cricket Ground</div></div></div><div class='mrow'><div class='mrl'><div class='mrs'>Vijay Hazare Trophy Elite 2026-27 · Group B</div><div class='mrt'><b>SAUR</b> <i>vs</i> <b>JHKD</b></div><div class='mrst'>Match starts at Dec 14, 03:30 GMT</div></div><div class='mrr'><span class='mrp up'>UPCOMING</span><div class='mrtime'>14 Dec, 09:00 AM</div><div class='mrven'>KSCA Cricket (2) Ground</div></div></div><div class='mrow'><div class='mrl'><div class='mrs'>Vijay Hazare Trophy Elite 2026-27 · Group B</div><div class='mrt'><b>SER</b> <i>vs</i> <b>MUM</b></div><div class='mrst'>Match starts at Dec 14, 03:30 GMT</div></div><div class='mrr'><span class='mrp up'>UPCOMING</span><div class='mrtime'>14 Dec, 09:00 AM</div><div class='mrven'>KSCA Cricket (3) Ground</div></div></div><div class='mrow'><div class='mrl'><div class='mrs'>Vijay Hazare Trophy Elite 2026-27 · Group C</div><div class='mrt'><b>MAH</b> <i>vs</i> <b>CG</b></div><div class='mrst'>Match starts at Dec 14, 03:30 GMT</div></div><div class='mrr'><span class='mrp up'>UPCOMING</span><div class='mrtime'>14 Dec, 09:00 AM</div><div class='mrven'>Narendra Modi Stadium B Ground</div></div></div><div class='mrow'><div class='mrl'><div class='mrs'>Vijay Hazare Trophy Elite 2026-27 · Group C</div><div class='mrt'><b>PUN</b> <i>vs</i> <b>HP</b></div><div class='mrst'>Match starts at Dec 14, 03:30 GMT</div></div><div class='mrr'><span class='mrp up'>UPCOMING</span><div class='mrtime'>14 Dec, 09:00 AM</div><div class='mrven'>Gujarat College Ground</div></div></div><div class='mrow'><div class='mrl'><div class='mrs'>Vijay Hazare Trophy Elite 2026-27 · Group C</div><div class='mrt'><b>CDG</b> <i>vs</i> <b>RAJ</b></div><div class='mrst'>Match starts at Dec 14, 03:30 GMT</div></div><div class='mrr'><span class='mrp up'>UPCOMING</span><div class='mrtime'>14 Dec, 09:00 AM</div><div class='mrven'>ADSA Railways Cricket Ground</div></div></div><div class='mrow'><div class='mrl'><div class='mrs'>Vijay Hazare Trophy Elite 2026-27 · Group C</div><div class='mrt'><b>GOA</b> <i>vs</i> <b>DEL</b></div><div class='mrst'>Match starts at Dec 14, 03:30 GMT</div></div><div class='mrr'><span class='mrp up'>UPCOMING</span><div class='mrtime'>14 Dec, 09:00 AM</div><div class='mrven'>Gokulbhai Somabhai Patel Stadium</div></div></div><div class='mrow'><div class='mrl'><div class='mrs'>Vijay Hazare Trophy Elite 2026-27 · Group D</div><div class='mrt'><b>ASM</b> <i>vs</i> <b>KER</b></div><div class='mrst'>Match starts at Dec 14, 03:30 GMT</div></div><div class='mrr'><span class='mrp up'>UPCOMING</span><div class='mrtime'>14 Dec, 09:00 AM</div><div class='mrven'>JSCA International Stadium Complex</div></div></div><div class='mrow'><div class='mrl'><div class='mrs'>Vijay Hazare Trophy Elite 2026-27 · Group D</div><div class='mrt'><b>KAR</b> <i>vs</i> <b>TRI</b></div><div class='mrst'>Match starts at Dec 14, 03:30 GMT</div></div><div class='mrr'><span class='mrp up'>UPCOMING</span><div class='mrtime'>14 Dec, 09:00 AM</div><div class='mrven'>JSCA Oval Ground</div></div></div><div class='mrow'><div class='mrl'><div class='mrs'>Vijay Hazare Trophy Elite 2026-27 · Group D</div><div class='mrt'><b>PDC</b> <i>vs</i> <b>ODSA</b></div><div class='mrst'>Match starts at Dec 14, 03:30 GMT</div></div><div class='mrr'><span class='mrp up'>UPCOMING</span><div class='mrtime'>14 Dec, 09:00 AM</div><div class='mrven'>Usha Martin Ground</div></div></div><div class='mrow'><div class='mrl'><div class='mrs'>Vijay Hazare Trophy Elite 2026-27 · Group D</div><div class='mrt'><b>UP</b> <i>vs</i> <b>BEN</b></div><div class='mrst'>Match starts at Dec 14, 03:30 GMT</div></div><div class='mrr'><span class='mrp up'>UPCOMING</span><div class='mrtime'>14 Dec, 09:00 AM</div><div class='mrven'>Taurian World School Ground</div></div></div><div class='mrow'><div class='mrl'><div class='mrs'>Vijay Hazare Trophy Plate 2026 · Plate</div><div class='mrt'><b>SKM</b> <i>vs</i> <b>MIZ</b></div><div class='mrst'>Match starts at Dec 14, 03:30 GMT</div></div><div class='mrr'><span class='mrp up'>UPCOMING</span><div class='mrtime'>14 Dec, 09:00 AM</div><div class='mrven'>Holkar Stadium</div></div></div><div class='mrow'><div class='mrl'><div class='mrs'>Vijay Hazare Trophy Plate 2026 · Plate</div><div class='mrt'><b>MGLY</b> <i>vs</i> <b>NGL</b></div><div class='mrst'>Match starts at Dec 14, 03:30 GMT</div></div><div class='mrr'><span class='mrp up'>UPCOMING</span><div class='mrtime'>14 Dec, 09:00 AM</div><div class='mrven'>Emerald High School Ground</div></div></div><div class='mrow'><div class='mrl'><div class='mrs'>Vijay Hazare Trophy Plate 2026 · Plate</div><div class='mrt'><b>ARNP</b> <i>vs</i> <b>MNP</b></div><div class='mrst'>Match starts at Dec 14, 03:30 GMT</div></div><div class='mrr'><span class='mrp up'>UPCOMING</span><div class='mrtime'>14 Dec, 09:00 AM</div><div class='mrven'>Neena Vinod Agarwal Sports Academy</div></div></div><div class='mrow'><div class='mrl'><div class='mrs'>ACC Women&#x27;s U19 Asia Cup 2026 · 7th Match, Group B</div><div class='mrt'><b>SLWU19</b> <i>vs</i> <b>UAEWU19</b></div><div class='mrst'>Match starts at Dec 14, 05:00 GMT</div></div><div class='mrr'><span class='mrp up'>UPCOMING</span><div class='mrtime'>14 Dec, 10:30 AM</div><div class='mrven'>ICC Academy Ground No 2</div></div></div><div class='mrow'><div class='mrl'><div class='mrs'>England A Women tour of India 2026 · 3rd unofficial ODI</div><div class='mrt'><b>INDWA</b> <i>vs</i> <b>ENGAW</b></div><div class='mrst'>Match starts at Dec 14, 08:30 GMT</div></div><div class='mrr'><span class='mrp up'>UPCOMING</span><div class='mrtime'>14 Dec, 02:00 PM</div><div class='mrven'>Wankhede Stadium</div></div></div><div class='mrow'><div class='mrl'><div class='mrs'>ACC Women&#x27;s U19 Asia Cup 2026 · 8th Match, Group B</div><div class='mrt'><b>BANWU19</b> <i>vs</i> <b>NPLWU19</b></div><div class='mrst'>Match starts at Dec 14, 09:00 GMT</div></div><div class='mrr'><span class='mrp up'>UPCOMING</span><div class='mrtime'>14 Dec, 02:30 PM</div><div class='mrven'>ICC Academy Ground No 2</div></div></div><div class='mrow'><div class='mrl'><div class='mrs'>Indian Softball Cricket League 2026 · 74th Match, Group A</div><div class='mrt'><b>VIDK</b> <i>vs</i> <b>CGC</b></div><div class='mrst'>Match starts at Dec 14, 09:30 GMT</div></div><div class='mrr'><span class='mrp up'>UPCOMING</span><div class='mrtime'>14 Dec, 03:00 PM</div><div class='mrven'>Acharya Stadium</div></div></div><div class='mrow'><div class='mrl'><div class='mrs'>Indian Softball Cricket League 2026 · 75th Match, Group A</div><div class='mrt'><b>RAJY</b> <i>vs</i> <b>MUMR</b></div><div class='mrst'>Match starts at Dec 14, 11:30 GMT</div></div><div class='mrr'><span class='mrp up'>UPCOMING</span><div class='mrtime'>14 Dec, 05:00 PM</div><div class='mrven'>Acharya Stadium</div></div></div><div class='mrow'><div class='mrl'><div class='mrs'>Indian Softball Cricket League 2026 · 76th Match, Group A</div><div class='mrt'><b>UTR</b> <i>vs</i> <b>KKG</b></div><div class='mrst'>Match starts at Dec 14, 13:30 GMT</div></div><div class='mrr'><span class='mrp up'>UPCOMING</span><div class='mrtime'>14 Dec, 07:00 PM</div><div class='mrven'>Acharya Stadium</div></div></div><div class='mrow'><div class='mrl'><div class='mrs'>ILT20 026 · 30th Match</div><div class='mrt'><b>ADKR</b> <i>vs</i> <b>DCP</b></div><div class='mrst'>Match starts at Dec 14, 14:30 GMT</div></div><div class='mrr'><span class='mrp up'>UPCOMING</span><div class='mrtime'>14 Dec, 08:00 PM</div><div class='mrven'>Zayed Cricket Stadium</div></div></div></div><div class='tabp' id='tab-recent'><div class='mrow'><div class='mrl'><div class='mrs'>Indian Softball Cricket League 2026 · 71st Match, Group A</div><div class='mrt'><b>UTR</b> <span class='mrsco'>108/6 (8.6)</span> <i>vs</i> <b>MUMR</b> <span class='mrsco'>68/8 (8.6)</span></div><div class='mrst'>Uttara Raptors won by 40 runs</div></div><div class='mrr'><span class='mrp done'>RESULT</span><div class='mrtime'>13 Dec, 05:00 PM</div><div class='mrven'>Acharya Stadium</div></div></div><div class='mrow'><div class='mrl'><div class='mrs'>Uzbekistan tour of Singapore, 2026 · 3rd T20I</div><div class='mrt'><b>SIN</b> <i>vs</i> <b>UZ</b></div><div class='mrst'>Match abandoned due to rain</div></div><div class='mrr'><span class='mrp done'>RESULT</span><div class='mrtime'>13 Dec, 03:30 PM</div><div class='mrven'>Singapore National Cricket Ground</div></div></div><div class='mrow'><div class='mrl'><div class='mrs'>ILT20 026 · 28th Match</div><div class='mrt'><b>MIE</b> <span class='mrsco'>140/9 (19.6)</span> <i>vs</i> <b>DCP</b> <span class='mrsco'>142/4 (17.1)</span></div><div class='mrst'>Dubai Capitals won by 6 wkts</div></div><div class='mrr'><span class='mrp done'>RESULT</span><div class='mrtime'>13 Dec, 03:30 PM</div><div class='mrven'>Zayed Cricket Stadium</div></div></div><div class='mrow'><div class='mrl'><div class='mrs'>Indian Softball Cricket League 2026 · 70th Match, Group A</div><div class='mrt'><b>KKG</b> <span class='mrsco'>107/7 (8.6)</span> <i>vs</i> <b>KKK XI</b> <span class='mrsco'>101/5 (8.6)</span></div><div class='mrst'>Kadhamba Kings Goa won by 6 runs</div></div><div class='mrr'><span class='mrp done'>RESULT</span><div class='mrtime'>13 Dec, 03:00 PM</div><div class='mrven'>Acharya Stadium</div></div></div><div class='mrow'><div class='mrl'><div class='mrs'>ACC Women&#x27;s U19 Asia Cup 2026 · 6th Match, Group A</div><div class='mrt'><b>INDWU19</b> <span class='mrsco'>188/4 (19.6)</span> <i>vs</i> <b>PAKWU19</b> <span class='mrsco'>89 (19.2)</span></div><div class='mrst'>India Women U19 won by 99 runs</div></div><div class='mrr'><span class='mrp done'>RESULT</span><div class='mrtime'>13 Dec, 02:30 PM</div><div class='mrven'>ICC Academy Ground No 2</div></div></div><div class='mrow'><div class='mrl'><div class='mrs'>Gelephu Men&#x27;s T20I Series, 2026 · Final</div><div class='mrt'><b>NEP A</b> <span class='mrsco'>118 (19.6)</span> <i>vs</i> <b>BHR</b> <span class='mrsco'>91 (18.3)</span></div><div class='mrst'>Nepal A won by 27 runs</div></div><div class='mrr'><span class='mrp done'>RESULT</span><div class='mrtime'>13 Dec, 01:30 PM</div><div class='mrven'>Gelephu International Cricket Ground</div></div></div><div class='mrow'><div class='mrl'><div class='mrs'>ACC Women&#x27;s U19 Asia Cup 2026 · 5th Match, Group A</div><div class='mrt'><b>IDNWU19</b> <span class='mrsco'>98 (19.5)</span> <i>vs</i> <b>TWU19</b> <span class='mrsco'>98/6 (19.6)</span></div><div class='mrst'>Match tied (Indonesia Women U19 won the super over)</div></div><div class='mrr'><span class='mrp done'>RESULT</span><div class='mrtime'>13 Dec, 10:30 AM</div><div class='mrven'>ICC Academy Ground No 2</div></div></div><div class='mrow'><div class='mrl'><div class='mrs'>Gelephu Men&#x27;s T20I Series, 2026 · 4th and 5th Place Play-off</div><div class='mrt'><b>MDV</b> <span class='mrsco'>174/6 (19.6)</span> <i>vs</i> <b>THAI</b> <span class='mrsco'>56 (13.1)</span></div><div class='mrst'>Maldives won by 118 runs</div></div><div class='mrr'><span class='mrp done'>RESULT</span><div class='mrtime'>13 Dec, 09:30 AM</div><div class='mrven'>Gelephu International Cricket Ground</div></div></div><div class='mrow'><div class='mrl'><div class='mrs'>ICC Cricket World Cup Qualifier Play-off 2026 · 15th Match</div><div class='mrt'><b>UGA</b> <span class='mrsco'>246 (49.6)</span> <i>vs</i> <b>KUW</b> <span class='mrsco'>231 (48.3)</span></div><div class='mrst'>Uganda won by 15 runs</div></div><div class='mrr'><span class='mrp done'>RESULT</span><div class='mrtime'>13 Dec, 08:45 AM</div><div class='mrven'>Tribhuvan University International Cricket Ground</div></div></div><div class='mrow'><div class='mrl'><div class='mrs'>ICC Cricket World Cup Qualifier Play-off 2026 · 16th Match</div><div class='mrt'><b>ITA</b> <span class='mrsco'>187 (42.5)</span> <i>vs</i> <b>UAE</b> <span class='mrsco'>193/4 (45.5)</span></div><div class='mrst'>United Arab Emirates won by 6 wkts</div></div><div class='mrr'><span class='mrp done'>RESULT</span><div class='mrtime'>13 Dec, 08:45 AM</div><div class='mrven'>Mulpani Cricket Ground</div></div></div><div class='mrow'><div class='mrl'><div class='mrs'>Cambodia tour of Indonesia, 2026 · 4th T20I</div><div class='mrt'><b>CBD</b> <span class='mrsco'>147/4 (19.6)</span> <i>vs</i> <b>IDN</b> <span class='mrsco'>148/2 (17.4)</span></div><div class='mrst'>Indonesia won by 8 wkts</div></div><div class='mrr'><span class='mrp done'>RESULT</span><div class='mrtime'>13 Dec, 07:00 AM</div><div class='mrven'>Udayana Cricket Ground</div></div></div><div class='mrow'><div class='mrl'><div class='mrs'>Pakistan Women tour of West Indies, 2026 · 3rd T20I</div><div class='mrt'><b>PAKW</b> <span class='mrsco'>128/9 (19.6)</span> <i>vs</i> <b>WIW</b> <span class='mrsco'>131/7 (17.6)</span></div><div class='mrst'>West Indies Women won by 3 wkts</div></div><div class='mrr'><span class='mrp done'>RESULT</span><div class='mrtime'>13 Dec, 04:00 AM</div><div class='mrven'>Windsor Park</div></div></div><div class='mrow'><div class='mrl'><div class='mrs'>SA v BAN 2026 · 2nd T20I</div><div class='mrt'><b>RSA</b> <span class='mrsco'>215/4 (19.6)</span> <i>vs</i> <b>BAN</b></div><div class='mrst'>No result due to rain</div></div><div class='mrr'><span class='mrp done'>RESULT</span><div class='mrtime'>12 Dec, 09:30 PM</div><div class='mrven'>Willowmoore Park</div></div></div><div class='mrow'><div class='mrl'><div class='mrs'>Indian Softball Cricket League 2026 · 69th Match, Group A</div><div class='mrt'><b>CGC</b> <span class='mrsco'>78/7 (8.6)</span> <i>vs</i> <b>KGP</b> <span class='mrsco'>79/2 (7.1)</span></div><div class='mrst'>Karunada Gaja Pade won by 8 wkts</div></div><div class='mrr'><span class='mrp done'>RESULT</span><div class='mrtime'>12 Dec, 09:00 PM</div><div class='mrven'>Acharya Stadium</div></div></div><div class='mrow'><div class='mrl'><div class='mrs'>ILT20 026 · 27th Match</div><div class='mrt'><b>DV</b> <span class='mrsco'>122/9 (19.6)</span> <i>vs</i> <b>ADKR</b> <span class='mrsco'>123/9 (19.3)</span></div><div class='mrst'>Abu Dhabi Knight Riders won by 1 wkt</div></div><div class='mrr'><span class='mrp done'>RESULT</span><div class='mrtime'>12 Dec, 08:00 PM</div><div class='mrven'>Dubai International Cricket Stadium</div></div></div><div class='mrow'><div class='mrl'><div class='mrs'>Indian Softball Cricket League 2026 · 68th Match, Group A</div><div class='mrt'><b>UTR</b> <span class='mrsco'>85/6 (8.6)</span> <i>vs</i> <b>VIDK</b> <span class='mrsco'>86/7 (8.6)</span></div><div class='mrst'>Vidarbha Kesari won by 3 wkts</div></div><div class='mrr'><span class='mrp done'>RESULT</span><div class='mrtime'>12 Dec, 07:00 PM</div><div class='mrven'>Acharya Stadium</div></div></div><div class='mrow'><div class='mrl'><div class='mrs'>Mali tour of Gambia · 1st T20I</div><div class='mrt'><b>GM</b> <span class='mrsco'>129/8 (19.6)</span> <i>vs</i> <b>MALI</b> <span class='mrsco'>65 (14.4)</span></div><div class='mrst'>Gambia won by 64 runs</div></div><div class='mrr'><span class='mrp done'>RESULT</span><div class='mrtime'>12 Dec, 06:30 PM</div><div class='mrven'>MRC Cricket Oval</div></div></div><div class='mrow'><div class='mrl'><div class='mrs'>Super 90 League 2026 · Eliminator (2v3)</div><div class='mrt'><b>PT</b> <i>vs</i> <b>ET</b></div><div class='mrst'>Match abandoned due to wet outfield</div></div><div class='mrr'><span class='mrp done'>RESULT</span><div class='mrtime'>12 Dec, 05:00 PM</div><div class='mrven'>Gymkhana Club Ground</div></div></div><div class='mrow'><div class='mrl'><div class='mrs'>Indian Softball Cricket League 2026 · 67th Match, Group A</div><div class='mrt'><b>MUMR</b> <span class='mrsco'>87/8 (8.6)</span> <i>vs</i> <b>KKK XI</b> <span class='mrsco'>86/8 (8.6)</span></div><div class='mrst'>Mumbai Royals won by 1 run</div></div><div class='mrr'><span class='mrp done'>RESULT</span><div class='mrtime'>12 Dec, 05:00 PM</div><div class='mrven'>Acharya Stadium</div></div></div><div class='mrow'><div class='mrl'><div class='mrs'>CSA Three-Day Series Division Two 2026-27 · 10th Match</div><div class='mrt'><b>SWD</b> <span class='mrsco'>460 (124.5)</span> <i>vs</i> <b>NCAPE</b> <span class='mrsco'>346/9 (131.6)</span></div><div class='mrst'>Match drawn</div></div><div class='mrr'><span class='mrp done'>RESULT</span><div class='mrtime'>10 Dec, 01:30 PM</div><div class='mrven'>Recreation Ground</div></div></div><div class='mrow'><div class='mrl'><div class='mrs'>CSA Three-Day Series Division Two 2026-27 · 11th Match</div><div class='mrt'><b>MPR</b> <span class='mrsco'>139 (45.3) &amp; 155/7 (61.2)</span> <i>vs</i> <b>KZNIN</b> <span class='mrsco'>454/7 (97.4)</span></div><div class='mrst'>Match drawn</div></div><div class='mrr'><span class='mrp done'>RESULT</span><div class='mrtime'>10 Dec, 01:30 PM</div><div class='mrven'>City Oval</div></div></div><div class='mrow'><div class='mrl'><div class='mrs'>CSA Three-Day Series Division Two 2026-27 · 12th Match</div><div class='mrt'><b>LIMPO</b> <span class='mrsco'>268 (88.5) &amp; 255/5 (63.6)</span> <i>vs</i> <b>ESTORM</b> <span class='mrsco'>213 (69.4) &amp; 181/4 (39.3)</span></div><div class='mrst'>Match drawn</div></div><div class='mrr'><span class='mrp done'>RESULT</span><div class='mrtime'>10 Dec, 01:30 PM</div><div class='mrven'>Polokwane Cricket Club</div></div></div><div class='mrow'><div class='mrl'><div class='mrs'>CSA Four-Day Series Division One 2026-27 · 20th Match</div><div class='mrt'><b>WPR</b> <span class='mrsco'>369 (93.2) &amp; 310/8 (78.6)</span> <i>vs</i> <b>NWEST</b> <span class='mrsco'>238 (66.6) &amp; 201/3 (50.6)</span></div><div class='mrst'>Match drawn</div></div><div class='mrr'><span class='mrp done'>RESULT</span><div class='mrtime'>09 Dec, 01:30 PM</div><div class='mrven'>Senwes Park</div></div></div><div class='mrow'><div class='mrl'><div class='mrs'>India Women tour of South Africa, 2026 · One-off Test</div><div class='mrt'><b>RSAW</b> <span class='mrsco'>276 (98.5) &amp; 358/6 (141.6)</span> <i>vs</i> <b>INDW</b> <span class='mrsco'>457 (116.6) &amp; 103/6 (27.3)</span></div><div class='mrst'>Match drawn</div></div><div class='mrr'><span class='mrp done'>RESULT</span><div class='mrtime'>09 Dec, 01:30 PM</div><div class='mrven'>St George&#x27;s Park</div></div></div><div class='mrow'><div class='mrl'><div class='mrs'>New Zealand tour of Australia, 2026-27 · 1st Test</div><div class='mrt'><b>AUS</b> <span class='mrsco'>379 (112.5) &amp; 307/6 (135.1)</span> <i>vs</i> <b>NZ</b> <span class='mrsco'>480 (168.2)</span></div><div class='mrst'>Match drawn</div></div><div class='mrr'><span class='mrp done'>RESULT</span><div class='mrtime'>09 Dec, 07:50 AM</div><div class='mrven'>Perth Stadium</div></div></div></div></section>
+<footer><div class='fbrand'><img src='../assets/logo.jpg' alt=''><b>CricketBuzz</b> — News &amp; More</div><div>Live data: Cricbuzz · Player photos: Cricbuzz · Stadium &amp; fielding photos: Wikimedia Commons (CC).</div><div><a href='../index.html'>Live match</a> &nbsp;·&nbsp; <a href='https://www.facebook.com/profile.php?id=806962179177907' target='_blank' rel='noopener'>Facebook page</a></div></footer>
+</main>
+<script>
+(function(){
+  var gen=null, base='data/live.json';
+  function pad(n){return (n<10?'0':'')+n}
+  function rel(iso){
+    try{
+      var t=new Date(iso).getTime(), d=Math.max(0,Date.now()-t)/1000;
+      if(d<50)return 'just now';
+      if(d<3600)return Math.round(d/60)+' min ago';
+      return Math.round(d/3600)+' h ago';
+    }catch(e){return ''}
+  }
+  var el=document.getElementById('updated');
+  function tick(){
+    fetch(base+'?t='+Date.now(),{cache:'no-store'}).then(function(r){return r.json()}).then(function(j){
+      if(gen===null){gen=j.generated;}
+      else if(gen!==j.generated){location.reload();return;}
+      if(el)el.textContent='Updated '+rel(j.generated);
+      var p=document.getElementById('pill');
+      if(p)p.style.opacity=(j.match.state==='In Progress')?1:.55;
+    }).catch(function(){});
+  }
+  tick();setInterval(tick,20000);
+  setInterval(function(){if(el){}},60000);
+})();
+
+/* ---- match tabs */
+document.addEventListener('click',function(e){
+  var b=e.target.closest && e.target.closest('.tab'); if(!b)return;
+  document.querySelectorAll('.tab').forEach(function(x){x.classList.remove('on')});
+  document.querySelectorAll('.tabp').forEach(function(x){x.classList.remove('on')});
+  b.classList.add('on');
+  var p=document.getElementById('tab-'+b.getAttribute('data-tab')); if(p)p.classList.add('on');
+});
+
+/* ---- visits counter (anonymous, no cookies, no login) */
+(function(){
+  var NS='cricketbuzz-806962179177907';
+  function hit(k){try{fetch('https://abacus.jasoncameron.dev/hit/'+NS+'/'+k,{cache:'no-store'}).catch(function(){})}catch(e){}}
+  try{
+    var now=Date.now(), last=+(localStorage.getItem('cb_hit')||0);
+    if(now-last>1800000){
+      localStorage.setItem('cb_hit',now);
+      var d=new Date();
+      var day='d-'+d.getFullYear()+'-'+('0'+(d.getMonth()+1)).slice(-2)+'-'+('0'+d.getDate()).slice(-2);
+      hit('total'); hit(day);
+    }
+  }catch(e){}
+})();
+</script></body></html>
