@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-13T20:02:10+05:30",
- "generated_ist": "13 Dec, 08:02 PM IST",
+ "generated": "2026-12-13T20:03:02+05:30",
+ "generated_ist": "13 Dec, 08:03 PM IST",
  "match": {
   "id": "151613",
   "label": "IND vs SL",
@@ -9,7 +9,7 @@
   "venue": "ACA-VDCA Cricket Stadium",
   "city": "Visakhapatnam",
   "state": "In Progress",
-  "status": "Sri Lanka need 227 runs",
+  "status": "Sri Lanka need 226 runs",
   "start": "2:00 PM",
   "day": "2026-12-13",
   "toss": {
@@ -37,6 +37,18 @@
  },
  "balls": [
   {
+   "k": "ov-18",
+   "innings": 2,
+   "over": 18.99,
+   "txt": "Over 18 — 0 1 1 1 1 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 5,
+   "ts": 1797172320539
+  },
+  {
    "k": "ov-17",
    "innings": 2,
    "over": 17.99,
@@ -47,6 +59,16 @@
    "kind": "over",
    "runs": 2,
    "ts": 1797172106398
+  },
+  {
+   "k": "2-17.6",
+   "innings": 2,
+   "over": 17.6,
+   "txt": "Kuldeep Yadav to Pavan Rathnayake, 1 run, on a good length outside off, the googly, Pavan Rathnayake goes on the back foot and punches to long-off",
+   "bat": "Pavan Rathnayake",
+   "bowl": "Kuldeep Yadav",
+   "tags": [],
+   "ts": 1797172320537
   },
   {
    "k": "2-17.5",
@@ -859,28 +881,6 @@
    "bowl": "Jasprit Bumrah",
    "tags": [],
    "ts": 1797169036760
-  },
-  {
-   "k": "2-6.5",
-   "innings": 2,
-   "over": 6.5,
-   "txt": "Jasprit Bumrah to Avishka Fernando, 1 run, to deep backward point",
-   "bat": "Avishka Fernando",
-   "bowl": "Jasprit Bumrah",
-   "tags": [],
-   "ts": 1797168998735
-  },
-  {
-   "k": "2-6.4",
-   "innings": 2,
-   "over": 6.4,
-   "txt": "Jasprit Bumrah to Avishka Fernando, FOUR, to third man",
-   "bat": "Avishka Fernando",
-   "bowl": "Jasprit Bumrah",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797168957372
   }
  ],
  "posts": [
