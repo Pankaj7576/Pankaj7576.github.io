@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-13T19:24:03+05:30",
- "generated_ist": "13 Dec, 07:24 PM IST",
+ "generated": "2026-12-13T19:27:02+05:30",
+ "generated_ist": "13 Dec, 07:27 PM IST",
  "match": {
   "id": "151613",
   "label": "IND vs SL",
@@ -9,7 +9,7 @@
   "venue": "ACA-VDCA Cricket Stadium",
   "city": "Visakhapatnam",
   "state": "In Progress",
-  "status": "Sri Lanka need 275 runs",
+  "status": "Sri Lanka need 273 runs",
   "start": "2:00 PM",
   "toss": {
    "tossWinnerId": 5,
@@ -46,6 +46,46 @@
    "kind": "over",
    "runs": 13,
    "ts": 1797169952416
+  },
+  {
+   "k": "2-10.4",
+   "innings": 2,
+   "over": 10.4,
+   "txt": "Arshdeep Singh to Kusal Mendis, no run",
+   "bat": "Kusal Mendis",
+   "bowl": "Arshdeep Singh",
+   "tags": [],
+   "ts": 1797170207062
+  },
+  {
+   "k": "2-10.3",
+   "innings": 2,
+   "over": 10.3,
+   "txt": "Arshdeep Singh to Kusal Mendis, no run, so close to off-stump.",
+   "bat": "Kusal Mendis",
+   "bowl": "Arshdeep Singh",
+   "tags": [],
+   "ts": 1797170168936
+  },
+  {
+   "k": "2-10.2",
+   "innings": 2,
+   "over": 10.2,
+   "txt": "Arshdeep Singh to Pavan Rathnayake, 1 run, fullish just outside off, Pavan Rathnayake gets forward and pushes, the thick inside edge goes to deep backward square-leg",
+   "bat": "Pavan Rathnayake",
+   "bowl": "Arshdeep Singh",
+   "tags": [],
+   "ts": 1797170125001
+  },
+  {
+   "k": "2-10.1",
+   "innings": 2,
+   "over": 10.1,
+   "txt": "Arshdeep Singh to Pavan Rathnayake, no run, short of length outside off, Pavan Rathnayake goes on the back foot and punches to backward point. Nicely timed but straight to the fielder",
+   "bat": "Pavan Rathnayake",
+   "bowl": "Arshdeep Singh",
+   "tags": [],
+   "ts": 1797170046056
   },
   {
    "k": "ov-9",
@@ -848,51 +888,17 @@
     "W"
    ],
    "ts": 1797164927295
-  },
-  {
-   "k": "ov-48",
-   "innings": 1,
-   "over": 48.99,
-   "txt": "Over 48 — 2 1 0 0 4 4",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 11,
-   "ts": 1797164496696
-  },
-  {
-   "k": "1-48.6",
-   "innings": 1,
-   "over": 48.6,
-   "txt": "Dushmantha Chameera to Arshdeep Singh, no run",
-   "bat": "Arshdeep Singh",
-   "bowl": "Dushmantha Chameera",
-   "tags": [],
-   "ts": 1797164865958
-  },
-  {
-   "k": "1-48.5",
-   "innings": 1,
-   "over": 48.5,
-   "txt": "Dushmantha Chameera to Arshdeep Singh, no run, three precious dot balls for Sri Lanka. Short and quick on leg, Arshdeep Singh gets beaten again. He's no able to connect a single ball, getting beaten by the short ball",
-   "bat": "Arshdeep Singh",
-   "bowl": "Dushmantha Chameera",
-   "tags": [],
-   "ts": 1797164826078
-  },
-  {
-   "k": "1-48.4",
-   "innings": 1,
-   "over": 48.4,
-   "txt": "Dushmantha Chameera to Arshdeep Singh, no run, banged in short by Dushmantha Chameera once again, Arshdeep Singh looks to slog it away, gets beaten due to the steep bounce",
-   "bat": "Arshdeep Singh",
-   "bowl": "Dushmantha Chameera",
-   "tags": [],
-   "ts": 1797164775745
   }
  ],
  "posts": [
+  {
+   "file": "hit_151613_s1797169952414.jpg",
+   "label": "Big hit",
+   "kind": "HIT",
+   "ts": "2026-12-13T19:24",
+   "link": "posted",
+   "img": "images/hit_151613_s1797169952414.jpg"
+  },
   {
    "file": "live_151613_1909.jpg",
    "label": "Over 7 • Gurnoor Brar",
@@ -980,14 +986,6 @@
    "ts": "2026-12-13T16:21",
    "link": "posted",
    "img": "images/live_151613_1621.jpg"
-  },
-  {
-   "file": "hit_151613_s1797158742550.jpg",
-   "label": "Big hit",
-   "kind": "HIT",
-   "ts": "2026-12-13T16:18",
-   "link": "posted",
-   "img": "images/hit_151613_s1797158742550.jpg"
   }
  ]
 }
