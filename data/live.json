@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-13T18:45:03+05:30",
- "generated_ist": "13 Dec, 06:45 PM IST",
+ "generated": "2026-12-13T18:48:02+05:30",
+ "generated_ist": "13 Dec, 06:48 PM IST",
  "match": {
   "id": "151613",
   "label": "IND vs SL",
@@ -9,7 +9,7 @@
   "venue": "ACA-VDCA Cricket Stadium",
   "city": "Visakhapatnam",
   "state": "In Progress",
-  "status": "Sri Lanka need 324 runs",
+  "status": "Sri Lanka need 323 runs",
   "start": "2:00 PM",
   "toss": {
    "tossWinnerId": 5,
@@ -36,6 +36,18 @@
  },
  "balls": [
   {
+   "k": "ov-3",
+   "innings": 2,
+   "over": 3.99,
+   "txt": "Over 3 — 0 4 0 1 0 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 5,
+   "ts": 1797167836355
+  },
+  {
    "k": "ov-2",
    "innings": 2,
    "over": 2.99,
@@ -46,6 +58,46 @@
    "kind": "over",
    "runs": 11,
    "ts": 1797167594378
+  },
+  {
+   "k": "2-2.6",
+   "innings": 2,
+   "over": 2.6,
+   "txt": "Jasprit Bumrah to Pathum Nissanka, no run, short of length outside off, Pathum Nissanka goes on the back foot and punches to the left of cover",
+   "bat": "Pathum Nissanka",
+   "bowl": "Jasprit Bumrah",
+   "tags": [],
+   "ts": 1797167836353
+  },
+  {
+   "k": "2-2.5",
+   "innings": 2,
+   "over": 2.5,
+   "txt": "Jasprit Bumrah to Pathum Nissanka, no run",
+   "bat": "Pathum Nissanka",
+   "bowl": "Jasprit Bumrah",
+   "tags": [],
+   "ts": 1797167801339
+  },
+  {
+   "k": "2-2.4",
+   "innings": 2,
+   "over": 2.4,
+   "txt": "Jasprit Bumrah to Avishka Fernando, 1 run, fullish and down leg, Avishka Fernando gets forward and flicks to deep backward square-leg",
+   "bat": "Avishka Fernando",
+   "bowl": "Jasprit Bumrah",
+   "tags": [],
+   "ts": 1797167764098
+  },
+  {
+   "k": "2-2.3",
+   "innings": 2,
+   "over": 2.3,
+   "txt": "Jasprit Bumrah to Avishka Fernando, no run, short of length outside off, Avishka Fernando goes on the back foot and taps to backward point.",
+   "bat": "Avishka Fernando",
+   "bowl": "Jasprit Bumrah",
+   "tags": [],
+   "ts": 1797167725126
   },
   {
    "k": "2-2.2",
