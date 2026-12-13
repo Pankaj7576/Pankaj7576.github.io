@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-13T18:42:47+05:30",
- "generated_ist": "13 Dec, 06:42 PM IST",
+ "generated": "2026-12-13T18:45:03+05:30",
+ "generated_ist": "13 Dec, 06:45 PM IST",
  "match": {
   "id": "151613",
   "label": "IND vs SL",
@@ -9,7 +9,7 @@
   "venue": "ACA-VDCA Cricket Stadium",
   "city": "Visakhapatnam",
   "state": "In Progress",
-  "status": "Sri Lanka need 332 runs",
+  "status": "Sri Lanka need 324 runs",
   "start": "2:00 PM",
   "toss": {
    "tossWinnerId": 5,
@@ -36,6 +36,40 @@
  },
  "balls": [
   {
+   "k": "ov-2",
+   "innings": 2,
+   "over": 2.99,
+   "txt": "Over 2 — 2 4 0 1 0 4",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 11,
+   "ts": 1797167594378
+  },
+  {
+   "k": "2-2.2",
+   "innings": 2,
+   "over": 2.2,
+   "txt": "Jasprit Bumrah to Avishka Fernando, FOUR, to fine leg",
+   "bat": "Avishka Fernando",
+   "bowl": "Jasprit Bumrah",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797167687048
+  },
+  {
+   "k": "2-2.1",
+   "innings": 2,
+   "over": 2.1,
+   "txt": "Jasprit Bumrah to Avishka Fernando, no run, beaten. Fullish outside off, Avishka Fernando wants to get forward to push and the ball goes over the edge. No feet there",
+   "bat": "Avishka Fernando",
+   "bowl": "Jasprit Bumrah",
+   "tags": [],
+   "ts": 1797167645267
+  },
+  {
    "k": "ov-1",
    "innings": 2,
    "over": 1.99,
@@ -46,6 +80,18 @@
    "kind": "over",
    "runs": 2,
    "ts": 1797167291190
+  },
+  {
+   "k": "2-1.6",
+   "innings": 2,
+   "over": 1.6,
+   "txt": "Arshdeep Singh to Pathum Nissanka, FOUR, beautiful drive that. Full on middle, hint of shape back in but Pathum Nissanka gets forward and shows the full face of the bat to drive it wide of Arshdeep Singh and Gurnoor at mid-on had no chance to his left",
+   "bat": "Pathum Nissanka",
+   "bowl": "Arshdeep Singh",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797167594376
   },
   {
    "k": "2-1.5",
