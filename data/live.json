@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-13T21:09:02+05:30",
- "generated_ist": "13 Dec, 09:09 PM IST",
+ "generated": "2026-12-13T21:12:02+05:30",
+ "generated_ist": "13 Dec, 09:12 PM IST",
  "match": {
   "id": "151613",
   "label": "IND vs SL",
@@ -9,7 +9,7 @@
   "venue": "ACA-VDCA Cricket Stadium",
   "city": "Visakhapatnam",
   "state": "In Progress",
-  "status": "Sri Lanka need 88 runs",
+  "status": "Sri Lanka need 80 runs",
   "start": "2:00 PM",
   "day": "2026-12-13",
   "toss": {
@@ -37,6 +37,18 @@
  },
  "balls": [
   {
+   "k": "ov-33",
+   "innings": 2,
+   "over": 33.99,
+   "txt": "Over 33 — 4 6 0 4 4 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 18,
+   "ts": 1797176481103
+  },
+  {
    "k": "ov-32",
    "innings": 2,
    "over": 32.99,
@@ -47,6 +59,50 @@
    "kind": "over",
    "runs": 11,
    "ts": 1797176222648
+  },
+  {
+   "k": "2-32.6",
+   "innings": 2,
+   "over": 32.6,
+   "txt": "Gurnoor Brar to Kusal Mendis, no run",
+   "bat": "Kusal Mendis",
+   "bowl": "Gurnoor Brar",
+   "tags": [],
+   "ts": 1797176481101
+  },
+  {
+   "k": "2-32.5",
+   "innings": 2,
+   "over": 32.5,
+   "txt": "Gurnoor Brar to Kusal Mendis, FOUR, to third man",
+   "bat": "Kusal Mendis",
+   "bowl": "Gurnoor Brar",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797176439338
+  },
+  {
+   "k": "2-32.4",
+   "innings": 2,
+   "over": 32.4,
+   "txt": "Gurnoor Brar to Kusal Mendis, FOUR, smashed! Now Brar misses the yorker and Mendis picks up four more. This is a half volley and Mendis goes full throttle on the drive, hammers it straight of mid-off and doesn't bother to run",
+   "bat": "Kusal Mendis",
+   "bowl": "Gurnoor Brar",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797176395643
+  },
+  {
+   "k": "2-32.3",
+   "innings": 2,
+   "over": 32.3,
+   "txt": "Gurnoor Brar to Kusal Mendis, no run",
+   "bat": "Kusal Mendis",
+   "bowl": "Gurnoor Brar",
+   "tags": [],
+   "ts": 1797176365045
   },
   {
    "k": "2-32.2",
@@ -848,63 +904,25 @@
    "bowl": "Kuldeep Yadav",
    "tags": [],
    "ts": 1797173197377
-  },
-  {
-   "k": "2-21.5",
-   "innings": 2,
-   "over": 21.5,
-   "txt": "Kuldeep Yadav to Pavan Rathnayake, no run, drifting on the pads, clipped to mid-wicket for a single",
-   "bat": "Pavan Rathnayake",
-   "bowl": "Kuldeep Yadav",
-   "tags": [],
-   "ts": 1797173168224
-  },
-  {
-   "k": "2-21.4",
-   "innings": 2,
-   "over": 21.4,
-   "txt": "Kuldeep Yadav to Pavan Rathnayake, no run, fraction short outside off, Pavan Rathnayake punches it into the off-side",
-   "bat": "Pavan Rathnayake",
-   "bowl": "Kuldeep Yadav",
-   "tags": [],
-   "ts": 1797173140616
-  },
-  {
-   "k": "2-21.3",
-   "innings": 2,
-   "over": 21.3,
-   "txt": "Kuldeep Yadav to Pavan Rathnayake, no run, appeal for an lbw, turned down! Spins in sharply from a length and raps him on the pads. This was pitching in line, and the impact was in line, but I guess it would have missed the leg-stump due to its height. Umpire's call on hitting",
-   "bat": "Pavan Rathnayake",
-   "bowl": "Kuldeep Yadav",
-   "tags": [],
-   "ts": 1797173105389
-  },
-  {
-   "k": "2-21.2",
-   "innings": 2,
-   "over": 21.2,
-   "txt": "Kuldeep Yadav to Pavan Rathnayake, FOUR, quality shot. This was on a length outside off, Pavan Rathnayake plays it late, steering it away to the third man fence. Deft touch",
-   "bat": "Pavan Rathnayake",
-   "bowl": "Kuldeep Yadav",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797173045558
-  },
-  {
-   "k": "2-21.1",
-   "innings": 2,
-   "over": 21.1,
-   "txt": "Kuldeep Yadav to Pavan Rathnayake, FOUR, tossed up delivery around middle and leg, Pavan Rathnayake advances down the wicket and whips this away to the deep mid-wicket fence",
-   "bat": "Pavan Rathnayake",
-   "bowl": "Kuldeep Yadav",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797173011534
   }
  ],
  "posts": [
+  {
+   "file": "mile_151613_p9494_100.jpg",
+   "label": "Milestone",
+   "kind": "MILESTONE",
+   "ts": "2026-12-13T21:09",
+   "link": "posted",
+   "img": "images/mile_151613_p9494_100.jpg"
+  },
+  {
+   "file": "hit_151613_s1797176322360.jpg",
+   "label": "Big hit",
+   "kind": "HIT",
+   "ts": "2026-12-13T21:09",
+   "link": "posted",
+   "img": "images/hit_151613_s1797176322360.jpg"
+  },
   {
    "file": "hit_151613_s1797175921510.jpg",
    "label": "Big hit",
@@ -984,22 +1002,6 @@
    "ts": "2026-12-13T17:54",
    "link": "posted",
    "img": "images/hit_151613_s1797164522660.jpg"
-  },
-  {
-   "file": "live_151613_1736.jpg",
-   "label": "Over 45 • Ishan Kishan",
-   "kind": "LIVE",
-   "ts": "2026-12-13T17:36",
-   "link": "posted",
-   "img": "images/live_151613_1736.jpg"
-  },
-  {
-   "file": "live_151613_1712.jpg",
-   "label": "Over 40 • Dilshan Madushanka",
-   "kind": "LIVE",
-   "ts": "2026-12-13T17:12",
-   "link": "posted",
-   "img": "images/live_151613_1712.jpg"
   }
  ]
 }
