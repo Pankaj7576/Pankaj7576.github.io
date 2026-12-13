@@ -6,151 +6,244 @@
 <meta property='og:type' content='website'>
 <meta property='og:title' content='IND vs SL — Live Score | CricketBuzz'>
 <meta property='og:description' content='Ball by ball commentary, live scorecard aur match photos.'>
-<link rel='icon' href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%2300e08a'/%3E%3Ctext y='68' x='50' font-size='54' text-anchor='middle'%3E%F0%9F%8F%8F%3C/text%3E%3C/svg%3E">
+<link rel='icon' href='assets/logo.jpg'>
+<link rel='apple-touch-icon' href='assets/logo.jpg'>
 <style>
 :root{
-  --bg:#070d14; --bg2:#0d1722; --panel:#111d2b; --panel2:#16273a;
-  --line:#22364b; --text:#eaf2fb; --muted:#93a7be; --soft:#c9d7e6;
-  --green:#00e08a; --gold:#ffc857; --red:#ff5d5d; --blue:#4aa8ff;
+  --bg:#05080d; --bg2:#0a121c; --panel:rgba(255,255,255,.035); --panel2:rgba(255,255,255,.06);
+  --line:rgba(255,255,255,.09); --text:#f2f7fd; --muted:#8ea3ba; --soft:#c8d6e6;
+  --green:#00e08a; --cyan:#12b0ff; --gold:#ffc857; --red:#ff5d6c;
+  --grad:linear-gradient(90deg,#00e08a,#12b0ff);
 }
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{background:var(--bg);color:var(--text);font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{background:var(--bg);color:var(--text);font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased}
+body:before{content:"";position:fixed;inset:0;z-index:-1;background:
+  radial-gradient(900px 500px at 12% -10%,rgba(0,224,138,.10),transparent 70%),
+  radial-gradient(800px 500px at 92% 0%,rgba(18,176,255,.10),transparent 70%)}
 a{color:inherit;text-decoration:none}
-.wrap{max-width:1120px;margin:0 auto;padding:0 18px}
-header.top{position:sticky;top:0;z-index:50;background:rgba(7,13,20,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
-.nav{display:flex;align-items:center;gap:18px;height:64px}
-.brand{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:.4px}
-.brand .dot{width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,#00e08a,#0aa1ff);display:grid;place-items:center;color:#04121b;font-size:18px}
-.brand span.t{font-size:17px;white-space:nowrap}
-.nav a.link{color:var(--muted);font-size:14px;font-weight:600;padding:8px 2px;border-bottom:2px solid transparent}
-.nav a.link:hover{color:var(--text);border-color:var(--green)}
+.wrap{max-width:1140px;margin:0 auto;padding:0 20px}
+
+/* ---------- header */
+header.top{position:sticky;top:0;z-index:60;background:rgba(5,8,13,.82);backdrop-filter:blur(16px) saturate(140%);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;gap:22px;height:70px}
+.brand{display:flex;align-items:center;gap:11px}
+.brand img{width:38px;height:38px;border-radius:50%;object-fit:cover;box-shadow:0 0 0 2px rgba(0,224,138,.55),0 6px 18px rgba(0,0,0,.45)}
+.brand .nm{font-weight:900;font-size:18px;letter-spacing:-.2px;line-height:1.1;white-space:nowrap}
+.brand .nm b{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.brand .tag{display:block;color:var(--muted);font-size:10.5px;font-weight:700;letter-spacing:1.4px;text-transform:uppercase;white-space:nowrap}
+.nav .links{display:flex;align-items:center;gap:2px;margin-left:6px}
+.nav a.link{color:var(--muted);font-size:13.5px;font-weight:700;padding:9px 12px;border-radius:9px;transition:.15s;white-space:nowrap}
+.nav a.link:hover{color:var(--text);background:var(--panel2)}
 .nav .spacer{flex:1}
-.livepill{display:flex;align-items:center;gap:7px;background:rgba(255,93,93,.12);color:#ff8f8f;border:1px solid rgba(255,93,93,.35);padding:6px 12px;border-radius:999px;font-size:12px;font-weight:800;letter-spacing:.8px}
-.livepill i{width:8px;height:8px;border-radius:50%;background:var(--red);display:inline-block;animation:pulse 1.4s infinite}
-@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(255,93,93,.55)}70%{box-shadow:0 0 0 9px rgba(255,93,93,0)}100%{box-shadow:0 0 0 0 rgba(255,93,93,0)}}
-.hero{padding:26px 0 8px}
-.crumbs{color:var(--muted);font-size:13px;letter-spacing:.6px;text-transform:uppercase;font-weight:700}
-.matchline{display:flex;flex-wrap:wrap;align-items:baseline;gap:12px;margin-top:12px}
-.matchline h1{font-size:30px;letter-spacing:-.4px}
-.matchline .sub{color:var(--muted);font-size:14px}
-.grid{display:grid;grid-template-columns:1.35fr .9fr;gap:18px;margin-top:18px}
-@media(max-width:900px){.grid{grid-template-columns:1fr}}
-.card{background:linear-gradient(180deg,var(--panel),var(--bg2));border:1px solid var(--line);border-radius:16px;padding:18px}
-.scorehead{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;border-bottom:1px solid var(--line);padding-bottom:14px;margin-bottom:14px}
-.teamrow{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:9px 0}
-.teamrow .n{font-size:17px;font-weight:700}
-.teamrow .s{font-size:22px;font-weight:800;font-variant-numeric:tabular-nums}
-.teamrow .o{color:var(--muted);font-size:13px;font-weight:600;margin-left:6px}
-.teamrow.active .n{color:var(--green)}
-.batnow{display:grid;grid-template-columns:1fr auto;gap:4px 10px;font-size:15px;padding:7px 0}
-.batnow .r{font-variant-numeric:tabular-nums;font-weight:700}
-.batnow small{color:var(--muted);font-weight:600}
-.statrow{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
-.chip{background:var(--panel2);border:1px solid var(--line);color:var(--soft);font-size:12.5px;font-weight:700;padding:6px 10px;border-radius:999px}
-.chip.g{color:#8effc8;border-color:rgba(0,224,138,.35);background:rgba(0,224,138,.08)}
-.meta{color:var(--muted);font-size:13px;line-height:1.7}
-.meta b{color:var(--soft);font-weight:700}
-h2.sec{font-size:18px;letter-spacing:-.2px;margin:26px 0 12px;display:flex;align-items:center;gap:10px}
-h2.sec:before{content:"";width:4px;height:18px;border-radius:2px;background:linear-gradient(180deg,var(--green),#0aa1ff)}
+.livepill{display:inline-flex;align-items:center;gap:7px;background:rgba(255,93,108,.13);color:#ff97a2;border:1px solid rgba(255,93,108,.35);padding:6px 12px;border-radius:999px;font-size:11.5px;font-weight:900;letter-spacing:1px;white-space:nowrap}
+.livepill i{width:7px;height:7px;border-radius:50%;background:var(--red);display:inline-block;animation:pulse 1.5s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(255,93,108,.6)}70%{box-shadow:0 0 0 9px rgba(255,93,108,0)}100%{box-shadow:0 0 0 0 rgba(255,93,108,0)}}
+.follow{display:inline-flex;align-items:center;gap:8px;background:#1877f2;color:#fff;font-weight:800;font-size:13px;padding:9px 14px;border-radius:10px;box-shadow:0 6px 18px rgba(24,119,242,.3)}
+.follow:hover{filter:brightness(1.08)}
+
+/* ---------- hero */
+.hero{position:relative;overflow:hidden;border-bottom:1px solid var(--line)}
+.hero .cover{position:absolute;inset:0}
+.hero .cover img{width:100%;height:100%;object-fit:cover;object-position:center 38%;filter:saturate(105%)}
+.hero .cover:after{content:"";position:absolute;inset:0;background:
+  linear-gradient(180deg,rgba(5,8,13,.62) 0%,rgba(5,8,13,.72) 45%,rgba(5,8,13,.97) 100%),
+  radial-gradient(700px 320px at 20% 10%,rgba(0,224,138,.22),transparent 65%)}
+.hero-inner{position:relative;padding:44px 0 88px}
+.crumbs{color:#9fe9cb;font-size:11.5px;letter-spacing:1.6px;text-transform:uppercase;font-weight:800}
+.matchline{display:flex;flex-wrap:wrap;align-items:center;gap:14px;margin-top:14px}
+.matchline h1{font-size:46px;line-height:1.05;letter-spacing:-1.6px;font-weight:900;text-shadow:0 8px 30px rgba(0,0,0,.45)}
+.matchline .vs{color:var(--muted);font-weight:800;font-size:20px}
+.heronote{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px;margin-top:12px;color:var(--soft);font-size:14px}
+.heronote span{display:inline-flex;align-items:center;gap:6px}
+.heronote b{color:#fff;font-weight:700}
+.tag{display:inline-flex;align-items:center;gap:6px;font-size:11px;font-weight:900;letter-spacing:1.2px;padding:5px 10px;border-radius:999px;background:rgba(0,224,138,.14);color:#8dffc9;border:1px solid rgba(0,224,138,.35)}
+
+/* ---------- scoreboard */
+.boardwrap{position:relative;z-index:5;margin-top:-58px}
+.board{display:grid;grid-template-columns:1.15fr .85fr;gap:0;background:linear-gradient(180deg,rgba(18,28,40,.92),rgba(9,15,23,.96));border:1px solid var(--line);border-radius:20px;overflow:hidden;box-shadow:0 26px 60px rgba(0,0,0,.5);backdrop-filter:blur(10px)}
+.board .left{padding:22px 24px}
+.board .right{padding:22px 24px;border-left:1px solid var(--line);background:rgba(255,255,255,.02)}
+.bhead{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:14px}
+.bhead .st{font-size:12.5px;color:var(--muted);font-weight:700;letter-spacing:.3px}
+.trow{display:grid;grid-template-columns:auto 1fr auto;align-items:baseline;gap:12px;padding:11px 0;border-top:1px solid rgba(255,255,255,.055)}
+.trow:first-of-type{border-top:0}
+.tbadge{font-size:10.5px;font-weight:900;letter-spacing:.6px;padding:4px 8px;border-radius:7px;background:var(--panel2);color:var(--soft);border:1px solid var(--line)}
+.trow.on .tbadge{background:rgba(0,224,138,.16);color:#8dffc9;border-color:rgba(0,224,138,.35)}
+.trow .tn{font-size:17px;font-weight:800;letter-spacing:-.2px}
+.trow.on .tn{color:#fff}
+.trow .ts{font-size:27px;font-weight:900;letter-spacing:-1px;font-variant-numeric:tabular-nums}
+.trow .to{color:var(--muted);font-size:12.5px;font-weight:700;margin-left:7px}
+.trow .yet{font-size:13px;color:var(--muted);font-weight:700}
+.blabel{font-size:10.5px;letter-spacing:1.4px;text-transform:uppercase;color:var(--muted);font-weight:800;margin-bottom:10px}
+.batline{display:grid;grid-template-columns:1fr auto auto;gap:10px;align-items:baseline;padding:8px 0;font-size:15px}
+.batline .bn{font-weight:700}
+.batline .bn small{color:var(--green);font-weight:800;font-size:11px;margin-left:4px}
+.batline .bs{font-weight:800;font-variant-numeric:tabular-nums}
+.batline .bb{color:var(--muted);font-size:12.5px;font-variant-numeric:tabular-nums;min-width:52px;text-align:right}
+.bowl{display:flex;align-items:baseline;justify-content:space-between;gap:10px;margin-top:10px;padding-top:12px;border-top:1px solid rgba(255,255,255,.06);font-size:13.5px;color:var(--soft)}
+.bowl b{color:#fff}
+.bowl .fig{font-variant-numeric:tabular-nums;color:var(--muted);font-weight:700}
+.chips{display:flex;flex-wrap:wrap;gap:7px;margin-top:14px}
+.chip{background:rgba(255,255,255,.055);border:1px solid var(--line);color:var(--soft);font-size:11.5px;font-weight:800;padding:5px 10px;border-radius:999px;letter-spacing:.2px}
+.chip.g{color:#8dffc9;border-color:rgba(0,224,138,.32);background:rgba(0,224,138,.09)}
+.lw{font-size:14px;font-weight:700;color:#ffd9dd}
+.lw small{display:block;color:var(--muted);font-weight:700;font-size:10.5px;letter-spacing:1.2px;text-transform:uppercase;margin-bottom:6px}
+
+/* ---------- this over */
+.overbox{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:16px;padding:12px 16px;background:var(--panel);border:1px solid var(--line);border-radius:14px}
+.overbox .lb{font-size:10.5px;letter-spacing:1.4px;text-transform:uppercase;color:var(--muted);font-weight:800}
+.balls{display:flex;gap:7px;flex-wrap:wrap}
+.bl{width:31px;height:31px;border-radius:50%;display:grid;place-items:center;font-size:12px;font-weight:900;background:rgba(255,255,255,.06);border:1px solid var(--line);color:var(--soft)}
+.bl.w{background:rgba(255,93,108,.18);border-color:rgba(255,93,108,.45);color:#ffb3ba}
+.bl.six{background:rgba(0,224,138,.18);border-color:rgba(0,224,138,.45);color:#8dffc9}
+.bl.four{background:rgba(255,200,87,.18);border-color:rgba(255,200,87,.45);color:#ffe3a3}
+
+/* ---------- sections */
+section{padding-top:34px}
+.sechead{display:flex;align-items:flex-end;justify-content:space-between;gap:14px;margin-bottom:14px}
+.kicker{font-size:10.5px;letter-spacing:1.6px;text-transform:uppercase;color:#6fe6b4;font-weight:900}
+.sechead h2{font-size:22px;letter-spacing:-.6px;margin-top:4px}
+.sechead .hint{color:var(--muted);font-size:12.5px;font-weight:600}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:20px}
+
+/* ---------- scorecard */
+.innings{margin-bottom:18px;overflow:hidden}
+.ihead{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:6px}
+.ihead .it{font-size:19px;font-weight:900;letter-spacing:-.3px}
+.ihead .is{font-size:13px;color:var(--muted);font-weight:700}
 table{width:100%;border-collapse:collapse;font-size:14.5px}
-th{color:var(--muted);font-weight:700;font-size:12px;letter-spacing:.6px;text-transform:uppercase;text-align:right;padding:8px 6px;border-bottom:1px solid var(--line)}
+th{color:var(--muted);font-weight:800;font-size:10.5px;letter-spacing:1.1px;text-transform:uppercase;text-align:right;padding:10px 6px;border-bottom:1px solid var(--line)}
 th.l,td.l{text-align:left}
-td{padding:9px 6px;border-bottom:1px solid rgba(34,54,75,.55);text-align:right;font-variant-numeric:tabular-nums}
-td.l{font-weight:600}
-td .d{color:var(--muted);font-size:12.5px;font-weight:500;display:block;margin-top:2px}
-tr.strike td.l{color:var(--green)}
-.fow{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:13px;color:var(--muted);margin-top:10px}
+td{padding:10px 6px;border-bottom:1px solid rgba(255,255,255,.05);text-align:right;font-variant-numeric:tabular-nums}
+td.l{font-weight:700}
+td .d{color:var(--muted);font-size:12px;font-weight:500;display:block;margin-top:1px}
+tr.strike td.l{color:#8dffc9}
+tr:hover td{background:rgba(255,255,255,.02)}
+.tbl2{margin-top:16px}
+.fow{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:12.5px;color:var(--muted);margin-top:12px;padding-top:12px;border-top:1px solid rgba(255,255,255,.06)}
 .fow b{color:var(--soft)}
-.balls{max-height:620px;overflow:auto;padding-right:6px}
-.ball{display:grid;grid-template-columns:46px 1fr auto;gap:12px;padding:11px 0;border-bottom:1px solid rgba(34,54,75,.5)}
-.ball:first-child{background:linear-gradient(90deg,rgba(0,224,138,.07),transparent);border-radius:10px;padding-left:10px;margin-left:-10px}
-.ov{font-weight:800;color:var(--muted);font-size:14px;font-variant-numeric:tabular-nums}
-.ball .who{font-weight:700;font-size:14.5px}
+
+/* ---------- commentary */
+.ballsfeed{max-height:640px;overflow:auto;padding-right:6px}
+.ball{display:grid;grid-template-columns:48px 1fr auto;gap:14px;padding:12px 0;border-bottom:1px solid rgba(255,255,255,.05)}
+.ball.new{background:linear-gradient(90deg,rgba(0,224,138,.08),transparent 70%);border-radius:12px;padding-left:12px;margin-left:-12px}
+.ov{font-weight:900;color:var(--muted);font-size:13.5px;font-variant-numeric:tabular-nums;padding-top:2px}
+.ball .who{font-weight:800;font-size:14.5px}
 .ball .who span{color:var(--muted);font-weight:600;font-size:12.5px}
 .ball p{color:var(--soft);font-size:14px;margin-top:3px}
-.ovsep{display:flex;align-items:center;gap:10px;margin:12px -6px;padding:7px 12px;background:rgba(74,168,255,.07);border:1px solid rgba(74,168,255,.18);border-radius:9px;font-size:12px;color:var(--muted);letter-spacing:.5px}
-.ovsep span{font-weight:800;color:#8ec9ff}
+.ovsep{display:flex;align-items:center;gap:10px;margin:14px -4px;padding:8px 12px;background:rgba(18,176,255,.07);border:1px solid rgba(18,176,255,.2);border-radius:10px;font-size:11.5px;color:var(--muted);letter-spacing:.6px}
+.ovsep span{font-weight:900;color:#8ec9ff}
 .ovsep b{color:var(--soft)}
 .ovsep em{font-style:normal;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-.badge{width:28px;height:28px;border-radius:50%;display:grid;place-items:center;font-size:12.5px;font-weight:900;border:1px solid var(--line);color:var(--muted)}
-.badge.w{background:rgba(255,93,93,.15);color:#ff8f8f;border-color:rgba(255,93,93,.4)}
-.badge.six{background:rgba(0,224,138,.15);color:#8effc8;border-color:rgba(0,224,138,.4)}
-.badge.four{background:rgba(255,200,87,.15);color:#ffe39f;border-color:rgba(255,200,87,.4)}
-.gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:14px}
-.shot{background:var(--panel);border:1px solid var(--line);border-radius:14px;overflow:hidden;transition:.18s}
-.shot:hover{transform:translateY(-2px);border-color:#2f4a68}
+.badge{width:28px;height:28px;border-radius:50%;display:grid;place-items:center;font-size:12px;font-weight:900;border:1px solid var(--line);color:var(--muted)}
+.badge.w{background:rgba(255,93,108,.16);color:#ffb3ba;border-color:rgba(255,93,108,.4)}
+.badge.six{background:rgba(0,224,138,.16);color:#8dffc9;border-color:rgba(0,224,138,.4)}
+.badge.four{background:rgba(255,200,87,.16);color:#ffe3a3;border-color:rgba(255,200,87,.4)}
+
+/* ---------- gallery */
+.gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:16px}
+.shot{background:var(--panel);border:1px solid var(--line);border-radius:16px;overflow:hidden;transition:.18s}
+.shot:hover{transform:translateY(-3px);border-color:rgba(0,224,138,.35);box-shadow:0 18px 40px rgba(0,0,0,.35)}
 .shot img{width:100%;display:block;aspect-ratio:4/5;object-fit:cover;background:#0a1119}
-.shot .cap{padding:10px 12px;font-size:13px;color:var(--soft);font-weight:600}
+.shot .cap{padding:11px 13px;font-size:13px;color:var(--soft);font-weight:700}
 .shot .cap small{display:block;color:var(--muted);font-weight:500;margin-top:2px}
-.shot .fbl{color:var(--blue);margin-left:6px}
-.fx{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px}
-.fxcard{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:14px}
-.fxcard .d{color:var(--green);font-size:12px;font-weight:800;letter-spacing:.7px;text-transform:uppercase}
-.fxcard .m{font-weight:800;font-size:16px;margin-top:6px}
-.fxcard .v{color:var(--muted);font-size:13px;margin-top:3px}
-footer{margin:40px 0 30px;color:var(--muted);font-size:12.5px;line-height:1.8;border-top:1px solid var(--line);padding-top:18px}
-footer a{color:var(--blue)}
-.cta{display:inline-flex;align-items:center;gap:8px;background:#1877f2;color:#fff;font-weight:800;font-size:13.5px;padding:9px 14px;border-radius:10px;margin-top:10px}
+.shot .fbl{color:#79b8ff;margin-left:6px}
+
+/* ---------- fixtures */
+.fx{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.fxcard{position:relative;background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:16px;overflow:hidden}
+.fxcard:before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:var(--grad);opacity:.65}
+.fxcard .d{color:#8dffc9;font-size:10.5px;font-weight:900;letter-spacing:1.4px;text-transform:uppercase}
+.fxcard .m{font-weight:900;font-size:16px;margin-top:6px}
+.fxcard .v{color:var(--muted);font-size:12.5px;margin-top:3px}
 .empty{color:var(--muted);font-size:14px;padding:14px 0}
+
+/* ---------- footer */
+footer{margin:44px 0 34px;border-top:1px solid var(--line);padding-top:22px;color:var(--muted);font-size:12.5px;line-height:1.9}
+.fbrand{display:flex;align-items:center;gap:10px;margin-bottom:10px}
+.fbrand img{width:30px;height:30px;border-radius:50%;object-fit:cover}
+.fbrand b{color:#fff;font-size:14px}
+footer a{color:#79b8ff}
+
+/* ---------- responsive */
+@media(max-width:900px){
+  .board{grid-template-columns:1fr}
+  .board .right{border-left:0;border-top:1px solid var(--line)}
+  .matchline h1{font-size:34px}
+  .hero-inner{padding:30px 0 74px}
+}
 @media(max-width:720px){
-  .wrap{padding:0 12px}
-  .nav{height:58px;gap:12px;overflow-x:auto;scrollbar-width:none}
+  .wrap{padding:0 14px}
+  .nav{height:60px;gap:12px;overflow-x:auto;scrollbar-width:none}
   .nav::-webkit-scrollbar{display:none}
-  .nav a.link{font-size:13px;white-space:nowrap}
-  .brand span.t{font-size:15px}
-  .brand .dot{width:30px;height:30px;font-size:16px}
-  .matchline h1{font-size:24px}
-  .livepill{font-size:11px;padding:5px 9px;white-space:nowrap}
-  .card{padding:14px;border-radius:14px}
+  .nav a.link{font-size:13px;padding:8px 9px}
+  .brand .nm{font-size:16px}
+  .brand .tag{display:none}
+  .brand img{width:32px;height:32px}
+  .matchline h1{font-size:27px}
+  .matchline{gap:8px}
+  .heronote{font-size:12.5px}
+  .hero-inner{padding:24px 0 66px}
+  .boardwrap{margin-top:-46px}
+  .board .left,.board .right{padding:16px}
+  .trow .ts{font-size:22px}
+  .trow .tn{font-size:15px}
   table{font-size:13px}
-  th{font-size:10.5px;padding:7px 3px}
+  th{font-size:10px;padding:8px 3px}
   td{padding:8px 3px}
-  td .d{font-size:11.5px}
+  td .d{font-size:11px}
   .s-only{display:none}
-  .balls{max-height:none}
-  h2.sec{font-size:16px;margin:20px 0 10px}
+  .ballsfeed{max-height:none}
+  .sechead h2{font-size:18px}
+  .card{padding:14px;border-radius:14px}
+  .gallery{grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+  .follow span{display:none}
 }
 </style></head><body>
 <header class='top'><div class='wrap nav'>
-<a class='brand' href='#'><span class='dot'>🏏</span><span class='t'>CricketBuzz</span></a>
-<a class='link' href='#live'>Live</a><a class='link' href='#scorecard'>Scorecard</a><a class='link' href='#commentary'>Commentary</a><a class='link' href='#photos'>Photos</a><a class='link' href='#fixtures'>Fixtures</a>
+<a class='brand' href='#top'><img src='assets/logo.jpg' alt='CricketBuzz logo'><span class='nm'>Cricket<b>Buzz</b><span class='tag'>Live Cricket • Ball by Ball</span></span></a>
+<div class='links'><a class='link' href='#live'>Live</a><a class='link' href='#scorecard'>Scorecard</a><a class='link' href='#commentary'>Commentary</a><a class='link' href='#photos'>Photos</a><a class='link' href='#fixtures'>Fixtures</a></div>
 <span class='spacer'></span>
 <span class='livepill' id='pill'><i></i>INNINGS BREAK</span>
+<a class='follow' href='https://www.facebook.com/profile.php?id=806962179177907' target='_blank' rel='noopener'>f <span>Follow</span></a>
 </div></header>
-<main class='wrap'>
-<section class='hero' id='live'>
+<a id='top'></a><section class='hero' id='live'>
+<div class='cover'><img src='assets/cover.jpg' alt='CricketBuzz cover'></div>
+<div class='wrap hero-inner'>
 <div class='crumbs'>Sri Lanka tour of India, 2026 • 1st ODI</div>
-<div class='matchline'><h1>IND vs SL</h1><div class='sub'>ACA-VDCA Cricket Stadium • 2:00 PM IST</div></div>
-<div class='grid'>
-<div class='card'>
-<div class='scorehead'><div>
-<div class='meta'>Innings Break</div>
-<div class='meta'>Toss: <b>Sri Lanka</b> — Bowling</div>
+<div class='matchline'>
+<h1>IND <span class='vs'>vs</span> SL</h1>
+<span class='tag'>INNINGS BREAK</span>
+</div><div class='heronote'>
+<span>📍 ACA-VDCA Cricket Stadium</span>
+<span>🕒 2:00 PM IST</span>
+<span>🎯 Toss: <b>Sri Lanka</b> — Bowling</span>
+</div></div></section>
+<main class='wrap'>
+<div class='boardwrap'><div class='board'>
+<div class='left'>
+<div class='bhead'><div class='st'>Innings Break</div><span class='tag'>RESULT</span></div>
+<div class='trow'><span class='tbadge'>IND</span><div class='tn'>India</div><div><span class='ts'>340</span><span class='to'>(49.5 ov)</span></div></div>
+<div class='trow'><span class='tbadge'>SL</span><div class='tn' style='color:var(--muted)'>Sri Lanka</div><div class='yet'>Yet to bat</div></div>
 </div>
-<div class='livepill' style='font-size:11px'><i></i>RESULT</div>
-</div>
-<div class='teamrow'><div class='n'>India</div><div><span class='s'>340/9</span><span class='o'>(49.4 ov)</span></div></div>
-<div class='teamrow'><div class='n' style='color:var(--muted)'>Sri Lanka</div><div><span class='s' style='font-size:15px;color:var(--muted)'>Yet to bat</span></div></div>
-<div style='margin-top:14px;border-top:1px solid var(--line);padding-top:12px'>
-<div class='batnow'><div>Kuldeep Yadav <small>(strike)</small></div><div class='r'>1 (1)</div>
-</div>
-<div class='meta' style='margin-top:8px'>Bowling: <b>Asitha Fernando</b> 9.5-0-72-4</div>
-</div>
-<div class='statrow'><span class='chip'>CRR 6.82</span><span class='chip'>Last 10 overs: 62/7</span><span class='chip'>Last 5 overs: 24/6</span></div>
-</div>
-<div class='card'>
-<div class='meta' style='text-transform:uppercase;letter-spacing:.7px;font-weight:800;font-size:12px;color:var(--muted)'>Last wicket</div>
-<div style='font-weight:700;margin-top:8px'>Jasprit Bumrah   c and b Asitha Fernando 0(1)  - 340/10 in 49.5 ov.</div>
-<div style='margin-top:16px;border-top:1px solid var(--line);padding-top:14px'>
-<div class='meta'>Total posts: <b>12</b> • Auto-refresh: <b>20s</b></div>
-<div class='meta' id='updated' style='margin-top:4px'>Updated 13 Dec, 06:06 PM IST</div>
-<a class='cta' href='https://www.facebook.com/profile.php?id=806962179177907' target='_blank' rel='noopener'>Follow on Facebook</a>
+<div class='right'>
+<div class='blabel'>At the crease</div>
+<div class='batline'><div class='bn'>Kuldeep Yadav<small>*</small></div><div class='bs'>1</div><div class='bb'>(1)</div></div>
+<div class='bowl'><div><div class='blabel' style='margin:0 0 3px'>Bowling</div><b>Asitha Fernando</b></div><div class='fig'>9.5-0-72-4</div></div>
+<div class='chips'><span class='chip g'>CRR 6.82</span><span class='chip'>Last 10 overs: 62/7</span><span class='chip'>Last 5 overs: 24/6</span></div>
+<div style='margin-top:12px;padding-top:10px;border-top:1px solid rgba(255,255,255,.06);font-size:12px;color:var(--muted)'>Last wicket: <b style='color:#ffd9dd'>Jasprit Bumrah   c and b Asitha Fernando 0(1)  - 340/10 in 49.5 ov.</b></div>
+</div></div></div>
+<div class='overbox'><span class='lb'>This over · 49</span><div class='balls'>
+<span class='bl w' title='Asitha Fernando to Ravindra Jadeja, out Caught by Pathum Nissanka!! Ravindra Jadeja c Pathum Nissanka b Asitha Fernando '>W</span>
+<span class='bl' title='Asitha Fernando to Kuldeep Yadav, 1 run, drifting on the pads, flicked through square leg for a single'>•</span>
+<span class='bl' title='Asitha Fernando to Arshdeep Singh, no run'>•</span>
+<span class='bl w' title='Asitha Fernando to Arshdeep Singh, out Caught&amp;Bowled!! The only ball he makes contact, he has been caught. A good catch '>W</span>
+<span class='bl w' title='Asitha Fernando to Jasprit Bumrah, out Caught&amp;Bowled!! India have been bowled out for 340!Jasprit Bumrah c and b Asitha '>W</span>
 </div></div>
-</div></section>
-<section id='scorecard'><h2 class='sec'>Scorecard</h2>
-<div class='card' style='margin-bottom:16px'>
-<div class='scorehead'><div><div class='n' style='font-weight:800;font-size:18px'>India</div><div class='meta'>340/9 in 49.4 ov • RR 6.85</div></div></div>
+<section id='scorecard'><div class='sechead'><div><div class='kicker'>Match centre</div><h2>Full scorecard</h2></div><div class='hint'>Batting • Bowling • Fall of wickets</div></div>
+<div class='card innings'>
+<div class='ihead'><div class='it'>India</div><div class='is'>340/10 in 49.5 ov • RR 6.82</div></div>
 <table><thead><tr><th class='l'>Batter</th><th>R</th><th>B</th><th class='s-only'>4s</th><th class='s-only'>6s</th><th>SR</th></tr></thead><tbody>
 <tr class=''><td class='l'>Rohit Sharma<span class='d'>b Dilshan Madushanka</span></td><td>116</td><td>108</td><td class='s-only'>13</td><td class='s-only'>4</td><td>107.41</td></tr>
 <tr class=''><td class='l'>Shubman Gill<span class='d'>c Kusal Mendis b Dilshan Madushanka</span></td><td>2</td><td>7</td><td class='s-only'>0</td><td class='s-only'>0</td><td>28.57</td></tr>
@@ -161,11 +254,12 @@ footer a{color:var(--blue)}
 <tr class=''><td class='l'>Nitish Kumar Reddy<span class='d'>c and b Dushmantha Chameera</span></td><td>2</td><td>4</td><td class='s-only'>0</td><td class='s-only'>0</td><td>50</td></tr>
 <tr class=''><td class='l'>Gurnoor Brar<span class='d'>c Kusal Mendis b Dushmantha Chameera</span></td><td>11</td><td>6</td><td class='s-only'>1</td><td class='s-only'>1</td><td>183.33</td></tr>
 <tr class=''><td class='l'>Arshdeep Singh<span class='d'>c and b Asitha Fernando</span></td><td>0</td><td>6</td><td class='s-only'>0</td><td class='s-only'>0</td><td>0</td></tr>
-<tr class='strike'><td class='l'>Kuldeep Yadav *<span class='d'>batting</span></td><td>1</td><td>1</td><td class='s-only'>0</td><td class='s-only'>0</td><td>100</td></tr>
+<tr class='strike'><td class='l'>Kuldeep Yadav *<span class='d'>not out</span></td><td>1</td><td>1</td><td class='s-only'>0</td><td class='s-only'>0</td><td>100</td></tr>
+<tr class=''><td class='l'>Jasprit Bumrah<span class='d'>c and b Asitha Fernando</span></td><td>0</td><td>1</td><td class='s-only'>0</td><td class='s-only'>0</td><td>0</td></tr>
 <tr><td class='l' style='color:var(--muted)'>Extras<span class='d'>b 0, lb 4, w 2, nb 1</span></td><td colspan='5' style='color:var(--muted)'>7</td></tr>
 </tbody></table>
 <table style='margin-top:14px'><thead><tr><th class='l'>Bowler</th><th>O</th><th>M</th><th>R</th><th>W</th><th>Econ</th></tr></thead><tbody>
-<tr><td class='l'>Asitha Fernando</td><td>9.4</td><td>0</td><td>72</td><td>3</td><td>7.4</td></tr>
+<tr><td class='l'>Asitha Fernando</td><td>9.5</td><td>0</td><td>72</td><td>4</td><td>7.3</td></tr>
 <tr><td class='l'>Dilshan Madushanka</td><td>10</td><td>0</td><td>74</td><td>2</td><td>7.4</td></tr>
 <tr><td class='l'>Dushmantha Chameera</td><td>8</td><td>0</td><td>61</td><td>2</td><td>7.6</td></tr>
 <tr><td class='l'>Dunith Wellalage</td><td>10</td><td>0</td><td>64</td><td>1</td><td>6.4</td></tr>
@@ -182,10 +276,11 @@ footer a{color:var(--blue)}
 <span>339/7 <b>Gurnoor Brar</b> (48.2)</span>
 <span>339/8 <b>Ravindra Jadeja</b> (49.1)</span>
 <span>340/9 <b>Arshdeep Singh</b> (49.4)</span>
+<span>340/10 <b>Jasprit Bumrah</b> (49.5)</span>
 </div>
 </div>
 </section>
-<section id='commentary'><h2 class='sec'>Ball by ball</h2><div class='card'><div class='balls'>
+<section id='commentary'><div class='sechead'><div><div class='kicker'>Live commentary</div><h2>Ball by ball</h2></div><div class='hint'>Har ball ka update, 4 · 6 · W ke saath</div></div><div class='card'><div class='ballsfeed'>
 <div class='ovsep'><span>OVER 49</span><b>1 runs</b><em>1 W 0 0 0 0</em></div>
 <div class='ball'><div class='ov'>49.5</div><div><div class='who'>Jasprit Bumrah <span>vs Asitha Fernando</span></div><p>Asitha Fernando to Jasprit Bumrah, out Caught&amp;Bowled!! India have been bowled out for 340!Jasprit Bumrah c and b Asitha Fernando 0(1)</p></div><div class='badge w'>W</div></div>
 <div class='ball'><div class='ov'>49.4</div><div><div class='who'>Arshdeep Singh <span>vs Asitha Fernando</span></div><p>Asitha Fernando to Arshdeep Singh, out Caught&amp;Bowled!! The only ball he makes contact, he has been caught. A good catch by Asitha Fernando running to his left. Arshdeep Singh c and b Asitha Fernando 0(6)</p></div><div class='badge w'>W</div></div>
@@ -229,7 +324,7 @@ footer a{color:var(--blue)}
 <div class='ball'><div class='ov'>44.1</div><div><div class='who'>Ravindra Jadeja <span>vs Dushmantha Chameera</span></div><p>Dushmantha Chameera to Ravindra Jadeja, 1 run, pitched up by the bowler around off, squeezed to long-off for a single</p></div><div class='badge'>•</div></div>
 <div class='ball'><div class='ov'>43.6</div><div><div class='who'>Ishan Kishan <span>vs Wanindu Hasaranga</span></div><p>Wanindu Hasaranga to Ishan Kishan, 2 runs, on a length around middle and leg, nudged towards wide long-on for two runs. End of Wanindu Hasaranga&#x27;s spell</p></div><div class='badge'>•</div></div>
 </div></div></section>
-<section id='photos'><h2 class='sec'>Latest from our page</h2><div class='gallery'>
+<section id='photos'><div class='sechead'><div><div class='kicker'>CricketBuzz page</div><h2>Latest posts</h2></div><div class='hint' id='updated'>Updated 13 Dec, 06:09 PM IST • auto-refresh 20s</div></div><div class='gallery'>
 <div class='shot'><a href='images/hit_151613_s1797164522660.jpg' target='_blank' rel='noopener'><img src='images/hit_151613_s1797164522660.jpg' alt='Big hit' loading='lazy'></a><div class='cap'>Big hit<small>13 Dec, 5:54 PM IST </small></div></div>
 <div class='shot'><a href='images/live_151613_1736.jpg' target='_blank' rel='noopener'><img src='images/live_151613_1736.jpg' alt='Over 45 • Ishan Kishan' loading='lazy'></a><div class='cap'>Over 45 • Ishan Kishan<small>13 Dec, 5:36 PM IST </small></div></div>
 <div class='shot'><a href='images/live_151613_1712.jpg' target='_blank' rel='noopener'><img src='images/live_151613_1712.jpg' alt='Over 40 • Dilshan Madushanka' loading='lazy'></a><div class='cap'>Over 40 • Dilshan Madushanka<small>13 Dec, 5:12 PM IST </small></div></div>
@@ -243,14 +338,15 @@ footer a{color:var(--blue)}
 <div class='shot'><a href='images/hit_151613_s1797158328515.jpg' target='_blank' rel='noopener'><img src='images/hit_151613_s1797158328515.jpg' alt='Big hit' loading='lazy'></a><div class='cap'>Big hit<small>13 Dec, 4:12 PM IST </small></div></div>
 <div class='shot'><a href='images/live_151613_1600.jpg' target='_blank' rel='noopener'><img src='images/live_151613_1600.jpg' alt='Over 25 • Virat Kohli' loading='lazy'></a><div class='cap'>Over 25 • Virat Kohli<small>13 Dec, 4:00 PM IST </small></div></div>
 </div></section>
-<section id='fixtures'><h2 class='sec'>Fixtures</h2><div class='fx'>
+<section id='fixtures'><div class='sechead'><div><div class='kicker'>Schedule</div><h2>Fixtures</h2></div></div><div class='fx'>
 <div class='fxcard'><div class='d'>Live now</div><div class='m'>IND vs SL</div><div class='v'>1st ODI, Visakhapatnam, 14:00 IST</div><div class='v'>Sun, 13 Dec</div></div>
 <div class='fxcard'><div class='d'>Upcoming</div><div class='m'>IND vs SL</div><div class='v'>2nd ODI, Bengaluru, 14:00 IST</div><div class='v'>Wed, 16 Dec</div></div>
 <div class='fxcard'><div class='d'>Upcoming</div><div class='m'>IND vs SL</div><div class='v'>3rd ODI, Ahmedabad, 14:00 IST</div><div class='v'>Sat, 19 Dec</div></div>
 </div></section>
 <footer>
-<div><b>CricketBuzz</b> — har over, har ball update. Live data: Cricbuzz. Player photos: Cricbuzz. Stadium & fielding photos: Wikimedia Commons (CC).</div>
-<div>Yeh page automatic update hota hai — last generated 13 Dec, 06:06 PM IST. Facebook page: <a href='https://www.facebook.com/profile.php?id=806962179177907' target='_blank' rel='noopener'>Cricket and other news</a>.</div>
+<div class='fbrand'><img src='assets/logo.jpg' alt='CricketBuzz'><b>CricketBuzz</b> — News &amp; More</div>
+<div>Har over, har ball update. Live data: Cricbuzz. Player photos: Cricbuzz. Stadium & fielding photos: Wikimedia Commons (CC).</div>
+<div>Yeh page automatic update hota hai — last generated 13 Dec, 06:09 PM IST. Facebook page: <a href='https://www.facebook.com/profile.php?id=806962179177907' target='_blank' rel='noopener'>Cricket and other news</a>.</div>
 </footer>
 </main>
 <script>
