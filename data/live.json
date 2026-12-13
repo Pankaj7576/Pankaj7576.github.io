@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-13T19:45:04+05:30",
- "generated_ist": "13 Dec, 07:45 PM IST",
+ "generated": "2026-12-13T19:48:03+05:30",
+ "generated_ist": "13 Dec, 07:48 PM IST",
  "match": {
   "id": "151613",
   "label": "IND vs SL",
@@ -9,7 +9,7 @@
   "venue": "ACA-VDCA Cricket Stadium",
   "city": "Visakhapatnam",
   "state": "In Progress",
-  "status": "Sri Lanka need 257 runs",
+  "status": "Sri Lanka need 244 runs",
   "start": "2:00 PM",
   "day": "2026-12-13",
   "toss": {
@@ -37,6 +37,18 @@
  },
  "balls": [
   {
+   "k": "ov-15",
+   "innings": 2,
+   "over": 15.99,
+   "txt": "Over 15 — 0 1 4 4 4 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 14,
+   "ts": 1797171433476
+  },
+  {
    "k": "ov-14",
    "innings": 2,
    "over": 14.99,
@@ -47,6 +59,52 @@
    "kind": "over",
    "runs": 0,
    "ts": 1797171142084
+  },
+  {
+   "k": "2-14.6",
+   "innings": 2,
+   "over": 14.6,
+   "txt": "Arshdeep Singh to Kusal Mendis, 1 run, to square third man",
+   "bat": "Kusal Mendis",
+   "bowl": "Arshdeep Singh",
+   "tags": [],
+   "ts": 1797171433474
+  },
+  {
+   "k": "2-14.5",
+   "innings": 2,
+   "over": 14.5,
+   "txt": "Arshdeep Singh to Kusal Mendis, FOUR, to third man",
+   "bat": "Kusal Mendis",
+   "bowl": "Arshdeep Singh",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797171388188
+  },
+  {
+   "k": "2-14.4",
+   "innings": 2,
+   "over": 14.4,
+   "txt": "Arshdeep Singh to Kusal Mendis, FOUR, to third man",
+   "bat": "Kusal Mendis",
+   "bowl": "Arshdeep Singh",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797171343057
+  },
+  {
+   "k": "2-14.3",
+   "innings": 2,
+   "over": 14.3,
+   "txt": "Arshdeep Singh to Kusal Mendis, FOUR, fullish outside off, from over the wicket, Kusal Mendis gets forward to heave",
+   "bat": "Kusal Mendis",
+   "bowl": "Arshdeep Singh",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797171301745
   },
   {
    "k": "2-14.2",
@@ -829,60 +887,6 @@
     "4"
    ],
    "ts": 1797168105087
-  },
-  {
-   "k": "2-3.5",
-   "innings": 2,
-   "over": 3.5,
-   "txt": "Arshdeep Singh to Pathum Nissanka, no run, full outside off, Pathum Nissanka gets forward to drive, off the thick inside half and it goes to mid-on",
-   "bat": "Pathum Nissanka",
-   "bowl": "Arshdeep Singh",
-   "tags": [],
-   "ts": 1797168062257
-  },
-  {
-   "k": "2-3.4",
-   "innings": 2,
-   "over": 3.4,
-   "txt": "Arshdeep Singh to Pathum Nissanka, no run, short of length and tight on off, Pathum Nissanka goes on the back foot and taps it to cover",
-   "bat": "Pathum Nissanka",
-   "bowl": "Arshdeep Singh",
-   "tags": [],
-   "ts": 1797168019990
-  },
-  {
-   "k": "2-3.3",
-   "innings": 2,
-   "over": 3.3,
-   "txt": "Arshdeep Singh to Avishka Fernando, 1 run, short of length on leg-stump, Avishka Fernando goes on the back foot and tucks to deep backward square-leg",
-   "bat": "Avishka Fernando",
-   "bowl": "Arshdeep Singh",
-   "tags": [],
-   "ts": 1797167978027
-  },
-  {
-   "k": "2-3.2",
-   "innings": 2,
-   "over": 3.2,
-   "txt": "Arshdeep Singh to Avishka Fernando, FOUR, full on middle, now Avishka Fernando gets forward and unfurls a fine flick. Gurnoor at mid-on should've dove to his right, but didn't and that's consecutive fours",
-   "bat": "Avishka Fernando",
-   "bowl": "Arshdeep Singh",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797167938089
-  },
-  {
-   "k": "2-3.1",
-   "innings": 2,
-   "over": 3.1,
-   "txt": "Arshdeep Singh to Avishka Fernando, FOUR, full just outside off, Avishka Fernando gets forward and drives nicely, wide of cover. The face opens and it goes into the gap",
-   "bat": "Avishka Fernando",
-   "bowl": "Arshdeep Singh",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797167887796
   }
  ],
  "posts": [
