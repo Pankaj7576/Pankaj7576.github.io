@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-13T19:21:19+05:30",
- "generated_ist": "13 Dec, 07:21 PM IST",
+ "generated": "2026-12-13T19:24:03+05:30",
+ "generated_ist": "13 Dec, 07:24 PM IST",
  "match": {
   "id": "151613",
   "label": "IND vs SL",
@@ -9,7 +9,7 @@
   "venue": "ACA-VDCA Cricket Stadium",
   "city": "Visakhapatnam",
   "state": "In Progress",
-  "status": "Sri Lanka need 284 runs",
+  "status": "Sri Lanka need 275 runs",
   "start": "2:00 PM",
   "toss": {
    "tossWinnerId": 5,
@@ -36,6 +36,18 @@
  },
  "balls": [
   {
+   "k": "ov-10",
+   "innings": 2,
+   "over": 10.99,
+   "txt": "Over 10 — 0 0 4 2 1 6",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 13,
+   "ts": 1797169952416
+  },
+  {
    "k": "ov-9",
    "innings": 2,
    "over": 9.99,
@@ -46,6 +58,38 @@
    "kind": "over",
    "runs": 1,
    "ts": 1797169701898
+  },
+  {
+   "k": "2-9.6",
+   "innings": 2,
+   "over": 9.6,
+   "txt": "Gurnoor Brar to Kusal Mendis, SIX, to backward square leg",
+   "bat": "Kusal Mendis",
+   "bowl": "Gurnoor Brar",
+   "tags": [
+    "6"
+   ],
+   "ts": 1797169952414
+  },
+  {
+   "k": "2-9.5",
+   "innings": 2,
+   "over": 9.5,
+   "txt": "Gurnoor Brar to Pavan Rathnayake, 1 run, yorker just outside off, Pavan Rathnayake stays low, opens the face of the bat and guides it to square third man",
+   "bat": "Pavan Rathnayake",
+   "bowl": "Gurnoor Brar",
+   "tags": [],
+   "ts": 1797169915830
+  },
+  {
+   "k": "2-9.4",
+   "innings": 2,
+   "over": 9.4,
+   "txt": "Gurnoor Brar to Pavan Rathnayake, 2 runs, wry smile from Jadeja at backward point. He seems to have lost the ball. Full on off, Pavan Rathnayake gets forward to drive, the face opens and it's to the right of Jadeja",
+   "bat": "Pavan Rathnayake",
+   "bowl": "Gurnoor Brar",
+   "tags": [],
+   "ts": 1797169872943
   },
   {
    "k": "2-9.3",
@@ -846,50 +890,6 @@
    "bowl": "Dushmantha Chameera",
    "tags": [],
    "ts": 1797164775745
-  },
-  {
-   "k": "1-48.3",
-   "innings": 1,
-   "over": 48.3,
-   "txt": "Dushmantha Chameera to Arshdeep Singh, no run",
-   "bat": "Arshdeep Singh",
-   "bowl": "Dushmantha Chameera",
-   "tags": [],
-   "ts": 1797164736993
-  },
-  {
-   "k": "1-48.2",
-   "innings": 1,
-   "over": 48.2,
-   "txt": "Dushmantha Chameera to Gurnoor Brar, out Caught by Kusal Mendis!! Gurnoor Brar c Kusal Mendis b Dushmantha Chameera 11(6) [4s-1 6s-1]",
-   "bat": "Gurnoor Brar",
-   "bowl": "Dushmantha Chameera",
-   "tags": [
-    "W"
-   ],
-   "ts": 1797164629667
-  },
-  {
-   "k": "1-48.1",
-   "innings": 1,
-   "over": 48.1,
-   "txt": "Dushmantha Chameera to Ravindra Jadeja, 1 run, low full toss around off, drilled to cover for a single",
-   "bat": "Ravindra Jadeja",
-   "bowl": "Dushmantha Chameera",
-   "tags": [],
-   "ts": 1797164583240
-  },
-  {
-   "k": "ov-47",
-   "innings": 1,
-   "over": 47.99,
-   "txt": "Over 47 — 1 1 1 W 1 1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 5,
-   "ts": 1797164199822
   }
  ],
  "posts": [
