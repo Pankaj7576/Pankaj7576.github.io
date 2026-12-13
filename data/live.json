@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-13T21:27:02+05:30",
- "generated_ist": "13 Dec, 09:27 PM IST",
+ "generated": "2026-12-13T21:30:02+05:30",
+ "generated_ist": "13 Dec, 09:30 PM IST",
  "match": {
   "id": "151613",
   "label": "IND vs SL",
@@ -9,7 +9,7 @@
   "venue": "ACA-VDCA Cricket Stadium",
   "city": "Visakhapatnam",
   "state": "In Progress",
-  "status": "Sri Lanka need 47 runs in 82 balls",
+  "status": "Sri Lanka need 47 runs in 81 balls",
   "start": "2:00 PM",
   "day": "2026-12-13",
   "toss": {
@@ -47,6 +47,16 @@
    "kind": "over",
    "runs": 10,
    "ts": 1797177299007
+  },
+  {
+   "k": "2-36.3",
+   "innings": 2,
+   "over": 36.3,
+   "txt": "Jasprit Bumrah to Janith Liyanage, no run, 133.1ks fuller and around off, Liyanage defends to cover",
+   "bat": "Janith Liyanage",
+   "bowl": "Jasprit Bumrah",
+   "tags": [],
+   "ts": 1797177545296
   },
   {
    "k": "2-36.2",
@@ -892,19 +902,17 @@
     "4"
    ],
    "ts": 1797174148698
-  },
-  {
-   "k": "2-25.1",
-   "innings": 2,
-   "over": 25.1,
-   "txt": "Ravindra Jadeja to Kusal Mendis, no run, slower through the air on middle and leg, pushed down the pitch by Kusal Mendis",
-   "bat": "Kusal Mendis",
-   "bowl": "Ravindra Jadeja",
-   "tags": [],
-   "ts": 1797174130593
   }
  ],
  "posts": [
+  {
+   "file": "live_151613_2127.jpg",
+   "label": "Over 36 • Arshdeep Singh",
+   "kind": "LIVE",
+   "ts": "2026-12-13T21:27",
+   "link": "posted",
+   "img": "images/live_151613_2127.jpg"
+  },
   {
    "file": "mile_151613_p15081_100.jpg",
    "label": "Milestone",
@@ -992,14 +1000,6 @@
    "ts": "2026-12-13T19:03",
    "link": "posted",
    "img": "images/live_151613_1903.jpg"
-  },
-  {
-   "file": "live_151613_1836.jpg",
-   "label": "Over 49 • Asitha Fernando",
-   "kind": "LIVE",
-   "ts": "2026-12-13T18:36",
-   "link": "posted",
-   "img": "images/live_151613_1836.jpg"
   }
  ]
 }
