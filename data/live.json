@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-13T21:06:02+05:30",
- "generated_ist": "13 Dec, 09:06 PM IST",
+ "generated": "2026-12-13T21:09:02+05:30",
+ "generated_ist": "13 Dec, 09:09 PM IST",
  "match": {
   "id": "151613",
   "label": "IND vs SL",
@@ -9,7 +9,7 @@
   "venue": "ACA-VDCA Cricket Stadium",
   "city": "Visakhapatnam",
   "state": "In Progress",
-  "status": "Sri Lanka need 100 runs",
+  "status": "Sri Lanka need 88 runs",
   "start": "2:00 PM",
   "day": "2026-12-13",
   "toss": {
@@ -37,6 +37,42 @@
  },
  "balls": [
   {
+   "k": "ov-32",
+   "innings": 2,
+   "over": 32.99,
+   "txt": "Over 32 — 0 4 4 0 1 2",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 11,
+   "ts": 1797176222648
+  },
+  {
+   "k": "2-32.2",
+   "innings": 2,
+   "over": 32.2,
+   "txt": "Gurnoor Brar to Kusal Mendis, SIX, to deep mid-wicket, the partnership between Kusal Mendis and Pavan Rathnayake is now",
+   "bat": "Kusal Mendis",
+   "bowl": "Gurnoor Brar",
+   "tags": [
+    "6"
+   ],
+   "ts": 1797176322360
+  },
+  {
+   "k": "2-32.1",
+   "innings": 2,
+   "over": 32.1,
+   "txt": "Gurnoor Brar to Kusal Mendis, FOUR, this is good bowling but equally poor bowling. Brar offers a full toss on the pads, no batter will miss that let alone one batting on a hundred",
+   "bat": "Kusal Mendis",
+   "bowl": "Gurnoor Brar",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797176283197
+  },
+  {
    "k": "ov-31",
    "innings": 2,
    "over": 31.99,
@@ -47,6 +83,16 @@
    "kind": "over",
    "runs": 13,
    "ts": 1797175960834
+  },
+  {
+   "k": "2-31.6",
+   "innings": 2,
+   "over": 31.6,
+   "txt": "Kuldeep Yadav to Pavan Rathnayake, 2 runs, tad short outside off, Pavan Rathnayake punches this through cover for two runs",
+   "bat": "Pavan Rathnayake",
+   "bowl": "Kuldeep Yadav",
+   "tags": [],
+   "ts": 1797176222646
   },
   {
    "k": "2-31.5",
@@ -856,48 +902,6 @@
     "4"
    ],
    "ts": 1797173011534
-  },
-  {
-   "k": "ov-20",
-   "innings": 2,
-   "over": 20.99,
-   "txt": "Over 20 — 0 1 0 0 0 4",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 5,
-   "ts": 1797172769402
-  },
-  {
-   "k": "2-20.6",
-   "innings": 2,
-   "over": 20.6,
-   "txt": "Ravindra Jadeja to Pavan Rathnayake, 1 run, nicely tossed up delivery around off, driven to long-off along the carpet",
-   "bat": "Pavan Rathnayake",
-   "bowl": "Ravindra Jadeja",
-   "tags": [],
-   "ts": 1797172946280
-  },
-  {
-   "k": "2-20.5",
-   "innings": 2,
-   "over": 20.5,
-   "txt": "Ravindra Jadeja to Kusal Mendis, 1 run, flatter through the air at the stumps, knocked to long-off for a single",
-   "bat": "Kusal Mendis",
-   "bowl": "Ravindra Jadeja",
-   "tags": [],
-   "ts": 1797172912735
-  },
-  {
-   "k": "2-20.4",
-   "innings": 2,
-   "over": 20.4,
-   "txt": "Ravindra Jadeja to Kusal Mendis, no run, quicker through the air outside off, cut to the man at point yet again",
-   "bat": "Kusal Mendis",
-   "bowl": "Ravindra Jadeja",
-   "tags": [],
-   "ts": 1797172877728
   }
  ],
  "posts": [
