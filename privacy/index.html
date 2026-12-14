@@ -394,24 +394,9 @@ document.addEventListener('click',function(e){
   var em=p.querySelector('.catempty');
   if(em)em.style.display=vis?'none':'';
 });
-function fbOpen(e){
-  var ua=navigator.userAgent||'';
-  if(!/Android|iPhone|iPad|iPod/i.test(ua))return true;
-  e.preventDefault();
-  var web='https://www.facebook.com/806962179177907';
-  var opened=false;
-  function onVis(){if(document.hidden)opened=true;}
-  document.addEventListener('visibilitychange',onVis);
-  try{window.location.href='fb://profile/806962179177907';}catch(err){}
-  setTimeout(function(){
-    document.removeEventListener('visibilitychange',onVis);
-    if(!opened)window.open(web,'_blank');
-  },1800);
-  return false;
-}
-document.querySelectorAll('a[href*="facebook.com/806962179177907"]').forEach(function(a){
-  a.addEventListener('click',fbOpen);
-});
+/* FB page button: seedha normal link (fb:// deep-link mobile browsers me
+   todti thi aur popup-blocker window.open ko block kar deta tha — isliye
+   koi JS hijack nahi, link apne aap Facebook page par khulta hai). */
 function copyLink(b){
   var u=b.getAttribute('data-url');
   function done(){b.textContent='Copied!';setTimeout(function(){b.textContent='Copy link'},1600);}
