@@ -169,11 +169,10 @@ tr:hover td{background:rgba(255,255,255,.02)}
 .inningscard table{margin-top:4px}
 .inningscard .fow{font-size:12px}
 .tabp.on{display:block}
-.viewbar{position:sticky;top:69px;z-index:6;background:rgba(6,12,20,.94);padding:10px 2px 6px;
-  margin-bottom:10px;backdrop-filter:blur(8px)}
-.nav a.link.on{color:#8dffc9;background:rgba(0,224,138,.12)}
-@media(max-width:640px){.viewbar{top:59px}}
-#tab-view-live .boardwrap{margin-top:10px}
+.nav a.link.on{color:#8dffc9;background:rgba(0,224,138,.2);font-weight:800;
+  box-shadow:inset 0 0 0 1px rgba(0,224,138,.55)}
+#viewtabs{scroll-margin-top:78px}
+@media(max-width:640px){#viewtabs{scroll-margin-top:68px}}
 .mrow{display:grid;grid-template-columns:1fr auto;gap:14px;align-items:center;
   padding:12px 14px;border:1px solid var(--line);border-radius:14px;margin-bottom:9px;
   background:var(--panel);transition:.15s}
@@ -377,26 +376,27 @@ document.addEventListener('click',function(e){
   if(tid && tid.indexOf('view-')===0){try{history.replaceState(null,'','#'+tid)}catch(err){}}
 });
 /* ---- header links -> Live / Scorecard / Commentary / Photos views */
+function activateView(id){
+  var g=document.getElementById('viewtabs'); if(!g)return;
+  g.querySelectorAll('.tabp').forEach(function(x){
+    if(x.closest('.tabgroup')===g)x.classList.remove('on');
+  });
+  var p=document.getElementById('tab-'+id); if(p)p.classList.add('on');
+  document.querySelectorAll('[data-goto]').forEach(function(a){
+    a.classList.toggle('on', a.getAttribute('data-goto')===id);
+  });
+  try{history.replaceState(null,'','#'+id)}catch(err){}
+}
 document.addEventListener('click',function(e){
   var a=e.target.closest && e.target.closest('[data-goto]'); if(!a)return;
   e.preventDefault();
-  var id=a.getAttribute('data-goto');
-  var b=document.querySelector('.tab[data-tab="'+id+'"]');
-  if(b)b.click();
-  document.querySelectorAll('[data-goto]').forEach(function(x){
-    x.classList.toggle('on', x.getAttribute('data-goto')===id);
-  });
-  var bar=document.getElementById('viewtabs-bar');
-  if(bar)bar.scrollIntoView({behavior:'smooth',block:'start'});
+  activateView(a.getAttribute('data-goto'));
+  var g=document.getElementById('viewtabs');
+  if(g)g.scrollIntoView({behavior:'smooth',block:'start'});
 });
 window.addEventListener('load',function(){
   var h=(location.hash||'').replace('#','');
-  if(/^view-(live|scorecard|commentary|photos)$/.test(h)){
-    var b=document.querySelector('.tab[data-tab="'+h+'"]'); if(b)b.click();
-    document.querySelectorAll('[data-goto]').forEach(function(a){
-      a.classList.toggle('on', a.getAttribute('data-goto')===h);
-    });
-  }
+  if(/^view-(live|scorecard|commentary|photos)$/.test(h))activateView(h);
 });
 /* ---- cricket sections (Overall / International / IPL / Domestic / Ranji...) */
 document.addEventListener('click',function(e){
