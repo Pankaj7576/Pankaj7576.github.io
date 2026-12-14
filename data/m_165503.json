@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-14T13:30:21+05:30",
- "generated_ist": "14 Dec, 01:30 PM IST",
+ "generated": "2026-12-14T13:41:16+05:30",
+ "generated_ist": "14 Dec, 01:41 PM IST",
  "match": {
   "id": "165503",
   "label": "JHKD vs SAUR",
@@ -9,7 +9,7 @@
   "venue": "KSCA Cricket (2) Ground",
   "city": "Alur",
   "state": "In Progress",
-  "status": "Saurashtra need 277 runs",
+  "status": "Saurashtra need 264 runs",
   "start": "9:00 AM",
   "day": "2026-12-14",
   "toss": {
@@ -37,251 +37,248 @@
  },
  "balls": [
   {
-   "k": "t-1797235176737",
+   "k": "t-1797235591485",
    "innings": 2,
    "over": 0.0,
-   "txt": "Shubham Kumar Singh, right-arm fast medium, comes into the attack",
+   "txt": "Prerak Mankad, right handed bat, comes to the crease",
    "bat": "Harvik Desai",
+   "bowl": "Sushant Mishra",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797235591485
+  },
+  {
+   "k": "t-1797235589318",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Shubham Kumar Singh to Vishvaraj Jadeja, THATS OUT!! Caught!!",
+   "bat": "Vishvaraj Jadeja",
    "bowl": "Shubham Kumar Singh",
    "tags": [],
    "kind": "text",
-   "ts": 1797235176737
+   "ts": 1797235589318
   },
   {
-   "k": "t-1797235074976",
+   "k": "ov-5",
    "innings": 2,
-   "over": 0.0,
-   "txt": "Vishvaraj Jadeja and Harvik Desai are at the crease. Vishvaraj Jadeja is on strike. Sushant Mishra will open the attack",
-   "bat": "SAUR",
-   "bowl": "",
-   "tags": [],
-   "kind": "text",
-   "ts": 1797235074976
-  },
-  {
-   "k": "t-1797232748785",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "12:49 Local Time, 07:19 GMT, 12:49 IST:Innings Break- Jharkhand 284-6(50)",
-   "bat": "JHKD",
-   "bowl": "",
-   "tags": [],
-   "kind": "text",
-   "ts": 1797232748785
-  },
-  {
-   "k": "ov-2",
-   "innings": 2,
-   "over": 2.99,
-   "txt": "Over 2 — 0 0 0 4 0 0",
+   "over": 5.99,
+   "txt": "Over 5 — 0 0 0 0 0 6",
    "bat": "",
    "bowl": "",
    "tags": [],
    "kind": "over",
-   "runs": 4,
-   "ts": 1797235182594
+   "runs": 6,
+   "ts": 1797235749980
   },
   {
-   "k": "ov-1",
+   "k": "ov-4",
    "innings": 2,
-   "over": 1.99,
-   "txt": "Over 1 — 0 0 0 0 4 0",
+   "over": 4.99,
+   "txt": "Over 4 — 0 0 0 0 0 W",
    "bat": "",
    "bowl": "",
    "tags": [],
    "kind": "over",
-   "runs": 4,
-   "ts": 1797235142768
+   "runs": 0,
+   "ts": 1797235590099
   },
   {
-   "k": "2-1.6",
+   "k": "2-4.6",
    "innings": 2,
-   "over": 1.6,
-   "txt": "Shubham Kumar Singh to Harvik Desai, no run",
+   "over": 4.6,
+   "txt": "Sushant Mishra to Harvik Desai, SIX",
    "bat": "Harvik Desai",
-   "bowl": "Shubham Kumar Singh",
+   "bowl": "Sushant Mishra",
+   "tags": [
+    "6"
+   ],
+   "ts": 1797235749978
+  },
+  {
+   "k": "2-4.5",
+   "innings": 2,
+   "over": 4.5,
+   "txt": "Sushant Mishra to Harvik Desai, no run",
+   "bat": "Harvik Desai",
+   "bowl": "Sushant Mishra",
    "tags": [],
-   "ts": 1797235182592
+   "ts": 1797235747099
   },
   {
-   "k": "2-1.5",
+   "k": "2-4.4",
    "innings": 2,
-   "over": 1.5,
-   "txt": "Shubham Kumar Singh to Harvik Desai, no run",
+   "over": 4.4,
+   "txt": "Sushant Mishra to Harvik Desai, no run",
    "bat": "Harvik Desai",
-   "bowl": "Shubham Kumar Singh",
+   "bowl": "Sushant Mishra",
    "tags": [],
-   "ts": 1797235182324
+   "ts": 1797235746778
   },
   {
-   "k": "2-1.4",
+   "k": "2-4.3",
    "innings": 2,
-   "over": 1.4,
-   "txt": "Shubham Kumar Singh to Harvik Desai, FOUR",
+   "over": 4.3,
+   "txt": "Sushant Mishra to Harvik Desai, no run",
    "bat": "Harvik Desai",
+   "bowl": "Sushant Mishra",
+   "tags": [],
+   "ts": 1797235746456
+  },
+  {
+   "k": "2-4.2",
+   "innings": 2,
+   "over": 4.2,
+   "txt": "Sushant Mishra to Harvik Desai, no run",
+   "bat": "Harvik Desai",
+   "bowl": "Sushant Mishra",
+   "tags": [],
+   "ts": 1797235746103
+  },
+  {
+   "k": "2-4.1",
+   "innings": 2,
+   "over": 4.1,
+   "txt": "Sushant Mishra to Harvik Desai, no run",
+   "bat": "Harvik Desai",
+   "bowl": "Sushant Mishra",
+   "tags": [],
+   "ts": 1797235745722
+  },
+  {
+   "k": "ov-3",
+   "innings": 2,
+   "over": 3.99,
+   "txt": "Over 3 — 1 1 4 0 0 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 7,
+   "ts": 1797235416766
+  },
+  {
+   "k": "2-3.6",
+   "innings": 2,
+   "over": 3.6,
+   "txt": "Shubham Kumar Singh to Vishvaraj Jadeja, out Caught by Shikhar Mohan!! Vishvaraj Jadeja c Shikhar Mohan b Shubham Kumar Singh 10(17) [4s-2]",
+   "bat": "Vishvaraj Jadeja",
    "bowl": "Shubham Kumar Singh",
    "tags": [
-    "4"
+    "W"
    ],
-   "ts": 1797235181971
+   "ts": 1797235590097
   },
   {
-   "k": "2-1.3",
+   "k": "2-3.5",
    "innings": 2,
-   "over": 1.3,
-   "txt": "Shubham Kumar Singh to Harvik Desai, no run",
-   "bat": "Harvik Desai",
+   "over": 3.5,
+   "txt": "Shubham Kumar Singh to Vishvaraj Jadeja, no run",
+   "bat": "Vishvaraj Jadeja",
    "bowl": "Shubham Kumar Singh",
    "tags": [],
-   "ts": 1797235180186
+   "ts": 1797235424528
   },
   {
-   "k": "2-1.2",
+   "k": "2-3.4",
    "innings": 2,
-   "over": 1.2,
-   "txt": "Shubham Kumar Singh to Harvik Desai, no run",
-   "bat": "Harvik Desai",
+   "over": 3.4,
+   "txt": "Shubham Kumar Singh to Vishvaraj Jadeja, no run",
+   "bat": "Vishvaraj Jadeja",
    "bowl": "Shubham Kumar Singh",
    "tags": [],
-   "ts": 1797235179853
+   "ts": 1797235424218
   },
   {
-   "k": "2-1.1",
+   "k": "2-3.3",
    "innings": 2,
-   "over": 1.1,
-   "txt": "Shubham Kumar Singh to Harvik Desai, no run",
-   "bat": "Harvik Desai",
+   "over": 3.3,
+   "txt": "Shubham Kumar Singh to Vishvaraj Jadeja, no run",
+   "bat": "Vishvaraj Jadeja",
    "bowl": "Shubham Kumar Singh",
    "tags": [],
-   "ts": 1797235179514
+   "ts": 1797235423940
   },
   {
-   "k": "2-0.6",
+   "k": "2-3.2",
    "innings": 2,
-   "over": 0.6,
+   "over": 3.2,
+   "txt": "Shubham Kumar Singh to Vishvaraj Jadeja, no run",
+   "bat": "Vishvaraj Jadeja",
+   "bowl": "Shubham Kumar Singh",
+   "tags": [],
+   "ts": 1797235423632
+  },
+  {
+   "k": "2-3.1",
+   "innings": 2,
+   "over": 3.1,
+   "txt": "Shubham Kumar Singh to Vishvaraj Jadeja, no run",
+   "bat": "Vishvaraj Jadeja",
+   "bowl": "Shubham Kumar Singh",
+   "tags": [],
+   "ts": 1797235423260
+  },
+  {
+   "k": "2-2.6",
+   "innings": 2,
+   "over": 2.6,
+   "txt": "Sushant Mishra to Vishvaraj Jadeja, 1 run",
+   "bat": "Vishvaraj Jadeja",
+   "bowl": "Sushant Mishra",
+   "tags": [],
+   "ts": 1797235416764
+  },
+  {
+   "k": "2-2.5",
+   "innings": 2,
+   "over": 2.5,
    "txt": "Sushant Mishra to Vishvaraj Jadeja, no run",
    "bat": "Vishvaraj Jadeja",
    "bowl": "Sushant Mishra",
    "tags": [],
-   "ts": 1797235142766
+   "ts": 1797235415172
   },
   {
-   "k": "2-0.5",
+   "k": "2-2.4",
    "innings": 2,
-   "over": 0.5,
+   "over": 2.4,
+   "txt": "Sushant Mishra to Vishvaraj Jadeja, no run",
+   "bat": "Vishvaraj Jadeja",
+   "bowl": "Sushant Mishra",
+   "tags": [],
+   "ts": 1797235414826
+  },
+  {
+   "k": "2-2.3",
+   "innings": 2,
+   "over": 2.3,
    "txt": "Sushant Mishra to Vishvaraj Jadeja, FOUR",
    "bat": "Vishvaraj Jadeja",
    "bowl": "Sushant Mishra",
    "tags": [
     "4"
    ],
-   "ts": 1797235142379
+   "ts": 1797235414408
   },
   {
-   "k": "2-0.4",
+   "k": "2-2.2",
    "innings": 2,
-   "over": 0.4,
-   "txt": "Sushant Mishra to Vishvaraj Jadeja, no run",
+   "over": 2.2,
+   "txt": "Sushant Mishra to Harvik Desai, 1 run",
+   "bat": "Harvik Desai",
+   "bowl": "Sushant Mishra",
+   "tags": [],
+   "ts": 1797235413102
+  },
+  {
+   "k": "2-2.1",
+   "innings": 2,
+   "over": 2.1,
+   "txt": "Sushant Mishra to Vishvaraj Jadeja, 1 run",
    "bat": "Vishvaraj Jadeja",
    "bowl": "Sushant Mishra",
    "tags": [],
-   "ts": 1797235140801
-  },
-  {
-   "k": "2-0.3",
-   "innings": 2,
-   "over": 0.3,
-   "txt": "Sushant Mishra to Vishvaraj Jadeja, no run",
-   "bat": "Vishvaraj Jadeja",
-   "bowl": "Sushant Mishra",
-   "tags": [],
-   "ts": 1797235139722
-  },
-  {
-   "k": "2-0.2",
-   "innings": 2,
-   "over": 0.2,
-   "txt": "Sushant Mishra to Vishvaraj Jadeja, no run",
-   "bat": "Vishvaraj Jadeja",
-   "bowl": "Sushant Mishra",
-   "tags": [],
-   "ts": 1797235139279
-  },
-  {
-   "k": "2-0.1",
-   "innings": 2,
-   "over": 0.1,
-   "txt": "Sushant Mishra to Vishvaraj Jadeja, no run",
-   "bat": "Vishvaraj Jadeja",
-   "bowl": "Sushant Mishra",
-   "tags": [],
-   "ts": 1797235138992
-  },
-  {
-   "k": "ov-50",
-   "innings": 1,
-   "over": 50.99,
-   "txt": "Over 50 — 0 6 0 6 0 1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 13,
-   "ts": 1797232745699
-  },
-  {
-   "k": "1-49.6",
-   "innings": 1,
-   "over": 49.6,
-   "txt": "Prerak Mankad to Virat Singh, 1 run",
-   "bat": "Virat Singh",
-   "bowl": "Prerak Mankad",
-   "tags": [],
-   "ts": 1797232745697
-  },
-  {
-   "k": "1-49.5",
-   "innings": 1,
-   "over": 49.5,
-   "txt": "Prerak Mankad to Virat Singh, no run",
-   "bat": "Virat Singh",
-   "bowl": "Prerak Mankad",
-   "tags": [],
-   "ts": 1797232303354
-  },
-  {
-   "k": "1-49.4",
-   "innings": 1,
-   "over": 49.4,
-   "txt": "Prerak Mankad to Virat Singh, SIX",
-   "bat": "Virat Singh",
-   "bowl": "Prerak Mankad",
-   "tags": [
-    "6"
-   ],
-   "ts": 1797232302930
-  },
-  {
-   "k": "1-49.3",
-   "innings": 1,
-   "over": 49.3,
-   "txt": "Prerak Mankad to Virat Singh, no run",
-   "bat": "Virat Singh",
-   "bowl": "Prerak Mankad",
-   "tags": [],
-   "ts": 1797232300901
-  },
-  {
-   "k": "1-49.2",
-   "innings": 1,
-   "over": 49.2,
-   "txt": "Prerak Mankad to Virat Singh, SIX",
-   "bat": "Virat Singh",
-   "bowl": "Prerak Mankad",
-   "tags": [
-    "6"
-   ],
-   "ts": 1797232300488
+   "ts": 1797235411736
   }
  ],
  "posts": []

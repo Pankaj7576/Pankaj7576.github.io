@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-14T13:30:22+05:30",
- "generated_ist": "14 Dec, 01:30 PM IST",
+ "generated": "2026-12-14T13:41:18+05:30",
+ "generated_ist": "14 Dec, 01:41 PM IST",
  "match": {
   "id": "165511",
   "label": "MUM vs SER",
@@ -8,8 +8,8 @@
   "series": "Vijay Hazare Trophy Elite 2026-27",
   "venue": "KSCA Cricket (3) Ground",
   "city": "Alur",
-  "state": "Innings Break",
-  "status": "Innings Break",
+  "state": "In Progress",
+  "status": "Services need 375 runs",
   "start": "9:00 AM",
   "day": "2026-12-14",
   "toss": {
@@ -17,7 +17,7 @@
    "tossWinnerName": "Services",
    "decision": "Bowling"
   },
-  "result": "Innings Break",
+  "result": "",
   "team1": "Services",
   "team2": "Mumbai",
   "team1s": "SER",
@@ -37,6 +37,50 @@
  },
  "balls": [
   {
+   "k": "t-1797235550277",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Shivam Tiwari, right handed bat, comes to the crease",
+   "bat": "Rohilla",
+   "bowl": "Tushar Deshpande",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797235550277
+  },
+  {
+   "k": "t-1797235541957",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Tushar Deshpande, right-arm fast medium, comes into the attack",
+   "bat": "Rohilla",
+   "bowl": "Tushar Deshpande",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797235541957
+  },
+  {
+   "k": "t-1797235503448",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Shardul Thakur to Mudda Abhishek Reddy, THATS OUT!! Caught!!",
+   "bat": "Mudda Abhishek Reddy",
+   "bowl": "Shardul Thakur",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797235503448
+  },
+  {
+   "k": "t-1797235228891",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Mudda Abhishek Reddy and Shubham Rohilla are at the crease. Mudda Abhishek Reddy is on strike. Shardul Thakur will open the attack",
+   "bat": "SER",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797235228891
+  },
+  {
    "k": "t-1797233118447",
    "innings": 1,
    "over": 0.0,
@@ -48,247 +92,184 @@
    "ts": 1797233118447
   },
   {
-   "k": "t-1797232924461",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Shams Mulani, left handed bat, comes to the crease",
-   "bat": "Shams Mulani",
-   "bowl": "Poonia",
-   "tags": [],
-   "kind": "text",
-   "ts": 1797232924461
-  },
-  {
-   "k": "t-1797232903923",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Poonia to Tushar Deshpande, THATS OUT!! Caught&Bowled!!",
-   "bat": "Tushar Deshpande",
-   "bowl": "Poonia",
-   "tags": [],
-   "kind": "text",
-   "ts": 1797232903923
-  },
-  {
-   "k": "t-1797232851942",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Tushar Deshpande, left handed bat, comes to the crease",
-   "bat": "Tushar Deshpande",
-   "bowl": "Mohit Kumar",
-   "tags": [],
-   "kind": "text",
-   "ts": 1797232851942
-  },
-  {
-   "k": "t-1797232830371",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Mohit Kumar to Shivam Dube, THATS OUT!! Caught!!",
-   "bat": "Shivam Dube",
-   "bowl": "Mohit Kumar",
-   "tags": [],
-   "kind": "text",
-   "ts": 1797232830371
-  },
-  {
-   "k": "t-1797232794722",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Mohit Kumar [9.0-0-61-0] is back into the attack",
-   "bat": "Tanush Kotian",
-   "bowl": "Mohit Kumar",
-   "tags": [],
-   "kind": "text",
-   "ts": 1797232794722
-  },
-  {
-   "k": "ov-50",
-   "innings": 1,
-   "over": 50.99,
-   "txt": "Over 50 — 4 4 6 2 W 1",
+   "k": "ov-2",
+   "innings": 2,
+   "over": 2.99,
+   "txt": "Over 2 — L1 4 0 0 0 1",
    "bat": "",
    "bowl": "",
    "tags": [],
    "kind": "over",
-   "runs": 17,
-   "ts": 1797232940060
+   "runs": 6,
+   "ts": 1797235599210
   },
   {
-   "k": "ov-49",
-   "innings": 1,
-   "over": 49.99,
-   "txt": "Over 49 — 1 0 0 6 W 1",
+   "k": "2-2.3",
+   "innings": 2,
+   "over": 2.3,
+   "txt": "Shardul Thakur to Shivam Tiwari, 1 run",
+   "bat": "Shivam Tiwari",
+   "bowl": "Shardul Thakur",
+   "tags": [],
+   "ts": 1797235863090
+  },
+  {
+   "k": "2-2.2",
+   "innings": 2,
+   "over": 2.2,
+   "txt": "Shardul Thakur to Shivam Tiwari, no run",
+   "bat": "Shivam Tiwari",
+   "bowl": "Shardul Thakur",
+   "tags": [],
+   "ts": 1797235857589
+  },
+  {
+   "k": "2-2.1",
+   "innings": 2,
+   "over": 2.1,
+   "txt": "Shardul Thakur to Shivam Tiwari, no run",
+   "bat": "Shivam Tiwari",
+   "bowl": "Shardul Thakur",
+   "tags": [],
+   "ts": 1797235843651
+  },
+  {
+   "k": "ov-1",
+   "innings": 2,
+   "over": 1.99,
+   "txt": "Over 1 — L1 4 1 0 0 W",
    "bat": "",
    "bowl": "",
    "tags": [],
    "kind": "over",
-   "runs": 8,
-   "ts": 1797232863946
+   "runs": 6,
+   "ts": 1797235506999
   },
   {
-   "k": "1-49.6",
-   "innings": 1,
-   "over": 49.6,
-   "txt": "Poonia to Shams Mulani, 1 run",
-   "bat": "Shams Mulani",
-   "bowl": "Poonam Poonia",
+   "k": "2-1.6",
+   "innings": 2,
+   "over": 1.6,
+   "txt": "Tushar Deshpande to Shivam Tiwari, 1 run",
+   "bat": "Shivam Tiwari",
+   "bowl": "Tushar Deshpande",
    "tags": [],
-   "ts": 1797232940058
+   "ts": 1797235599208
   },
   {
-   "k": "1-49.5",
-   "innings": 1,
-   "over": 49.5,
-   "txt": "Poonia to Tushar Deshpande, out Caught&Bowled!! Tushar Deshpande c and b Poonia 17(6) [4s-2 6s-1]",
-   "bat": "Tushar Deshpande",
-   "bowl": "Poonam Poonia",
-   "tags": [
-    "W"
-   ],
-   "ts": 1797232907136
-  },
-  {
-   "k": "1-49.4",
-   "innings": 1,
-   "over": 49.4,
-   "txt": "Poonia to Tushar Deshpande, 2 runs",
-   "bat": "Tushar Deshpande",
-   "bowl": "Poonam Poonia",
+   "k": "2-1.5",
+   "innings": 2,
+   "over": 1.5,
+   "txt": "Tushar Deshpande to Shivam Tiwari, no run",
+   "bat": "Shivam Tiwari",
+   "bowl": "Tushar Deshpande",
    "tags": [],
-   "ts": 1797232895687
+   "ts": 1797235588062
   },
   {
-   "k": "1-49.3",
-   "innings": 1,
-   "over": 49.3,
-   "txt": "Poonia to Tushar Deshpande, SIX",
-   "bat": "Tushar Deshpande",
-   "bowl": "Poonam Poonia",
-   "tags": [
-    "6"
-   ],
-   "ts": 1797232887379
+   "k": "2-1.4",
+   "innings": 2,
+   "over": 1.4,
+   "txt": "Tushar Deshpande to Shivam Tiwari, no run",
+   "bat": "Shivam Tiwari",
+   "bowl": "Tushar Deshpande",
+   "tags": [],
+   "ts": 1797235583570
   },
   {
-   "k": "1-49.2",
-   "innings": 1,
-   "over": 49.2,
-   "txt": "Poonia to Tushar Deshpande, FOUR",
-   "bat": "Tushar Deshpande",
-   "bowl": "Poonam Poonia",
+   "k": "2-1.3",
+   "innings": 2,
+   "over": 1.3,
+   "txt": "Tushar Deshpande to Shivam Tiwari, no run",
+   "bat": "Shivam Tiwari",
+   "bowl": "Tushar Deshpande",
+   "tags": [],
+   "ts": 1797235580125
+  },
+  {
+   "k": "2-1.2",
+   "innings": 2,
+   "over": 1.2,
+   "txt": "Tushar Deshpande to Shivam Tiwari, FOUR",
+   "bat": "Shivam Tiwari",
+   "bowl": "Tushar Deshpande",
    "tags": [
     "4"
    ],
-   "ts": 1797232881796
+   "ts": 1797235573948
   },
   {
-   "k": "1-49.1",
-   "innings": 1,
-   "over": 49.1,
-   "txt": "Poonia to Tushar Deshpande, FOUR",
-   "bat": "Tushar Deshpande",
-   "bowl": "Poonam Poonia",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797232877337
-  },
-  {
-   "k": "ov-48",
-   "innings": 1,
-   "over": 48.99,
-   "txt": "Over 48 — 6 1 W Wd 2 Wd 2 1",
-   "bat": "",
-   "bowl": "",
+   "k": "2-1.1",
+   "innings": 2,
+   "over": 1.1,
+   "txt": "Tushar Deshpande to Rohilla, leg byes, 1 run",
+   "bat": "Shubham Rohilla",
+   "bowl": "Tushar Deshpande",
    "tags": [],
-   "kind": "over",
-   "runs": 14,
-   "ts": 1797232783395
+   "ts": 1797235562571
   },
   {
-   "k": "1-48.6",
-   "innings": 1,
-   "over": 48.6,
-   "txt": "Mohit Kumar to Tushar Deshpande, 1 run",
-   "bat": "Tushar Deshpande",
-   "bowl": "Mohit Kumar",
-   "tags": [],
-   "ts": 1797232863944
-  },
-  {
-   "k": "1-48.5",
-   "innings": 1,
-   "over": 48.5,
-   "txt": "Mohit Kumar to Shivam Dube, out Caught by Arjun Sharma!! Shivam Dube c Arjun Sharma b Mohit Kumar 38(26) [4s-3 6s-2]",
-   "bat": "Shivam Dube",
-   "bowl": "Mohit Kumar",
+   "k": "2-0.6",
+   "innings": 2,
+   "over": 0.6,
+   "txt": "Shardul Thakur to Mudda Abhishek Reddy, out Caught by Akash Anand!! Mudda Abhishek Reddy c Akash Anand b Shardul Thakur 0(4)",
+   "bat": "Mudda Abhishek Reddy",
+   "bowl": "Shardul Thakur",
    "tags": [
     "W"
    ],
-   "ts": 1797232844433
+   "ts": 1797235506997
   },
   {
-   "k": "1-48.4",
-   "innings": 1,
-   "over": 48.4,
-   "txt": "Mohit Kumar to Shivam Dube, SIX",
-   "bat": "Shivam Dube",
-   "bowl": "Mohit Kumar",
+   "k": "2-0.5",
+   "innings": 2,
+   "over": 0.5,
+   "txt": "Shardul Thakur to Mudda Abhishek Reddy, no run",
+   "bat": "Mudda Abhishek Reddy",
+   "bowl": "Shardul Thakur",
+   "tags": [],
+   "ts": 1797235485876
+  },
+  {
+   "k": "2-0.4",
+   "innings": 2,
+   "over": 0.4,
+   "txt": "Shardul Thakur to Mudda Abhishek Reddy, no run",
+   "bat": "Mudda Abhishek Reddy",
+   "bowl": "Shardul Thakur",
+   "tags": [],
+   "ts": 1797235482157
+  },
+  {
+   "k": "2-0.3",
+   "innings": 2,
+   "over": 0.3,
+   "txt": "Shardul Thakur to Rohilla, 1 run",
+   "bat": "Shubham Rohilla",
+   "bowl": "Shardul Thakur",
+   "tags": [],
+   "ts": 1797235477046
+  },
+  {
+   "k": "2-0.2",
+   "innings": 2,
+   "over": 0.2,
+   "txt": "Shardul Thakur to Rohilla, FOUR",
+   "bat": "Shubham Rohilla",
+   "bowl": "Shardul Thakur",
    "tags": [
-    "6"
+    "4"
    ],
-   "ts": 1797232815338
+   "ts": 1797235466772
   },
   {
-   "k": "1-48.3",
-   "innings": 1,
-   "over": 48.3,
-   "txt": "Mohit Kumar to Shivam Dube, no run",
-   "bat": "Shivam Dube",
-   "bowl": "Mohit Kumar",
+   "k": "2-0.1",
+   "innings": 2,
+   "over": 0.1,
+   "txt": "Shardul Thakur to Mudda Abhishek Reddy, leg byes, 1 run",
+   "bat": "Mudda Abhishek Reddy",
+   "bowl": "Shardul Thakur",
    "tags": [],
-   "ts": 1797232809415
-  },
-  {
-   "k": "1-48.2",
-   "innings": 1,
-   "over": 48.2,
-   "txt": "Mohit Kumar to Shivam Dube, no run",
-   "bat": "Shivam Dube",
-   "bowl": "Mohit Kumar",
-   "tags": [],
-   "ts": 1797232806088
-  },
-  {
-   "k": "1-48.1",
-   "innings": 1,
-   "over": 48.1,
-   "txt": "Mohit Kumar to Tanush Kotian, 1 run",
-   "bat": "Tanush Kotian",
-   "bowl": "Mohit Kumar",
-   "tags": [],
-   "ts": 1797232803479
-  },
-  {
-   "k": "1-47.6",
-   "innings": 1,
-   "over": 47.6,
-   "txt": "Poonia to Tanush Kotian, 1 run",
-   "bat": "Tanush Kotian",
-   "bowl": "Poonam Poonia",
-   "tags": [],
-   "ts": 1797232783393
-  },
-  {
-   "k": "1-47.5",
-   "innings": 1,
-   "over": 47.5,
-   "txt": "Poonia to Tanush Kotian, 2 runs",
-   "bat": "Tanush Kotian",
-   "bowl": "Poonam Poonia",
-   "tags": [],
-   "ts": 1797232774738
+   "ts": 1797235252336
   }
  ],
  "posts": []
