@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-14T14:56:12+05:30",
- "generated_ist": "14 Dec, 02:56 PM IST",
+ "generated": "2026-12-14T15:07:05+05:30",
+ "generated_ist": "14 Dec, 03:07 PM IST",
  "match": {
   "id": "185750",
   "label": "CBD vs IDN",
@@ -8,8 +8,8 @@
   "series": "Cambodia tour of Indonesia, 2026",
   "venue": "Udayana Cricket Ground",
   "city": "Bali",
-  "state": "Innings Break",
-  "status": "Innings Break",
+  "state": "In Progress",
+  "status": "Indonesia need 43 runs in 54 balls",
   "start": "7:00 AM",
   "day": "2026-12-14",
   "toss": {
@@ -17,7 +17,7 @@
    "tossWinnerName": "Indonesia",
    "decision": "Bowling"
   },
-  "result": "Innings Break",
+  "result": "",
   "team1": "Indonesia",
   "team2": "Cambodia",
   "team1s": "IDN",
@@ -37,260 +37,236 @@
  },
  "balls": [
   {
-   "k": "t-1797239699215",
-   "innings": 1,
+   "k": "t-1797240896634",
+   "innings": 2,
    "over": 0.0,
-   "txt": "Ajay Praveen Kumar, right handed bat, comes to the crease",
-   "bat": "Nived Gireesh",
-   "bowl": "Gede Wiguna",
+   "txt": "Nived Gireesh, right-arm medium, comes into the attack",
+   "bat": "Sampath Kharvi",
+   "bowl": "Nived Gireesh",
    "tags": [],
    "kind": "text",
-   "ts": 1797239699215
+   "ts": 1797240896634
   },
   {
-   "k": "t-1797239696270",
-   "innings": 1,
+   "k": "t-1797240872108",
+   "innings": 2,
    "over": 0.0,
-   "txt": "Gede Wiguna to Etienne Beukes, THATS OUT!! Caught!!",
-   "bat": "Ajay Praveen Kumar",
-   "bowl": "Gede Wiguna",
+   "txt": "Osama, comes into the attack",
+   "bat": "Sampath Kharvi",
+   "bowl": "Osama",
    "tags": [],
    "kind": "text",
-   "ts": 1797239696270
+   "ts": 1797240872108
   },
   {
-   "k": "t-1797239689866",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Gede Wiguna [3.0-0-17-1] is back into the attack",
-   "bat": "Etienne Beukes",
-   "bowl": "Gede Wiguna",
-   "tags": [],
-   "kind": "text",
-   "ts": 1797239689866
-  },
-  {
-   "k": "t-1797239626059",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Danilson Hawoe to Etienne Beukes, THATS OUT!! Run Out!!",
-   "bat": "Etienne Beukes",
-   "bowl": "Danilson Hawoe",
-   "tags": [],
-   "kind": "text",
-   "ts": 1797239626059
-  },
-  {
-   "k": "ov-20",
-   "innings": 1,
-   "over": 20.99,
-   "txt": "Over 20 — W 1 4 4 0 1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 10,
-   "ts": 1797239712179
-  },
-  {
-   "k": "ov-19",
-   "innings": 1,
-   "over": 19.99,
-   "txt": "Over 19 — 4 1 W1 1 0 4",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 11,
-   "ts": 1797239664878
-  },
-  {
-   "k": "1-19.6",
-   "innings": 1,
-   "over": 19.6,
-   "txt": "Gede Wiguna to Nived Gireesh, 1 run",
-   "bat": "Nived Gireesh",
-   "bowl": "Gede Wiguna",
-   "tags": [],
-   "ts": 1797239712177
-  },
-  {
-   "k": "1-19.5",
-   "innings": 1,
-   "over": 19.5,
-   "txt": "Gede Wiguna to Nived Gireesh, no run",
-   "bat": "Nived Gireesh",
-   "bowl": "Gede Wiguna",
-   "tags": [],
-   "ts": 1797239708525
-  },
-  {
-   "k": "1-19.4",
-   "innings": 1,
-   "over": 19.4,
-   "txt": "Gede Wiguna to Nived Gireesh, FOUR",
-   "bat": "Nived Gireesh",
-   "bowl": "Gede Wiguna",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797239707434
-  },
-  {
-   "k": "1-19.3",
-   "innings": 1,
-   "over": 19.3,
-   "txt": "Gede Wiguna to Nived Gireesh, FOUR",
-   "bat": "Nived Gireesh",
-   "bowl": "Gede Wiguna",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797239704610
-  },
-  {
-   "k": "1-19.2",
-   "innings": 1,
-   "over": 19.2,
-   "txt": "Gede Wiguna to Ajay Praveen Kumar, 1 run",
-   "bat": "Ajay Praveen Kumar",
-   "bowl": "Gede Wiguna",
-   "tags": [],
-   "ts": 1797239701710
-  },
-  {
-   "k": "1-19.1",
-   "innings": 1,
-   "over": 19.1,
-   "txt": "Gede Wiguna to Etienne Beukes, out Caught by Sampath Kharvi!! Etienne Beukes c Sampath Kharvi b Gede Wiguna 50(18) [4s-1 6s-7]",
-   "bat": "Etienne Beukes",
-   "bowl": "Gede Wiguna",
-   "tags": [
-    "W"
-   ],
-   "ts": 1797239697215
-  },
-  {
-   "k": "ov-18",
-   "innings": 1,
-   "over": 18.99,
-   "txt": "Over 18 — 0 1 6 L1 L1 6",
+   "k": "ov-11",
+   "innings": 2,
+   "over": 11.99,
+   "txt": "Over 11 — 4 1 1 1 Wd Wd 0 6",
    "bat": "",
    "bowl": "",
    "tags": [],
    "kind": "over",
    "runs": 15,
-   "ts": 1797239569696
+   "ts": 1797240912850
   },
   {
-   "k": "1-18.6",
-   "innings": 1,
-   "over": 18.6,
-   "txt": "Danilson Hawoe to Nived Gireesh, FOUR",
-   "bat": "Nived Gireesh",
-   "bowl": "Danilson Hawoe",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797239664876
-  },
-  {
-   "k": "1-18.5",
-   "innings": 1,
-   "over": 18.5,
-   "txt": "Danilson Hawoe to Nived Gireesh, no run",
-   "bat": "Nived Gireesh",
-   "bowl": "Danilson Hawoe",
+   "k": "ov-10",
+   "innings": 2,
+   "over": 10.99,
+   "txt": "Over 10 — 4 1 1",
+   "bat": "",
+   "bowl": "",
    "tags": [],
-   "ts": 1797239661857
+   "kind": "over",
+   "runs": 6,
+   "ts": 1797240885401
   },
   {
-   "k": "1-18.4",
-   "innings": 1,
-   "over": 18.4,
-   "txt": "Danilson Hawoe to Etienne Beukes, 1 run",
-   "bat": "Etienne Beukes",
-   "bowl": "Danilson Hawoe",
-   "tags": [],
-   "ts": 1797239660355
-  },
-  {
-   "k": "1-18.3",
-   "innings": 1,
-   "over": 18.3,
-   "txt": "Danilson Hawoe to Etienne Beukes, out Osama Run Out!! 1 run completed Osama run out (Gede Priandana/Danilson Hawoe) 36(42) [4s-2 6s-1]",
-   "bat": "Etienne Beukes",
-   "bowl": "Danilson Hawoe",
-   "tags": [
-    "W"
-   ],
-   "ts": 1797239627452
-  },
-  {
-   "k": "1-18.2",
-   "innings": 1,
-   "over": 18.2,
-   "txt": "Danilson Hawoe to Osama, 1 run",
-   "bat": "Osama",
-   "bowl": "Danilson Hawoe",
-   "tags": [],
-   "ts": 1797239589081
-  },
-  {
-   "k": "1-18.1",
-   "innings": 1,
-   "over": 18.1,
-   "txt": "Danilson Hawoe to Osama, FOUR",
-   "bat": "Osama",
-   "bowl": "Danilson Hawoe",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797239586908
-  },
-  {
-   "k": "1-17.6",
-   "innings": 1,
-   "over": 17.6,
-   "txt": "Sampath Kharvi to Etienne Beukes, SIX",
-   "bat": "Etienne Beukes",
-   "bowl": "Sampath Kharvi",
+   "k": "2-10.6",
+   "innings": 2,
+   "over": 10.6,
+   "txt": "Nived Gireesh to Kadek Gamantika, SIX",
+   "bat": "Kadek Gamantika",
+   "bowl": "Nived Gireesh",
    "tags": [
     "6"
    ],
-   "ts": 1797239569694
+   "ts": 1797240912848
   },
   {
-   "k": "1-17.5",
-   "innings": 1,
-   "over": 17.5,
-   "txt": "Sampath Kharvi to Osama, leg byes, 1 run",
-   "bat": "Osama",
-   "bowl": "Sampath Kharvi",
+   "k": "2-10.5",
+   "innings": 2,
+   "over": 10.5,
+   "txt": "Nived Gireesh to Kadek Gamantika, no run",
+   "bat": "Kadek Gamantika",
+   "bowl": "Nived Gireesh",
    "tags": [],
-   "ts": 1797239565896
+   "ts": 1797240909892
   },
   {
-   "k": "1-17.4",
-   "innings": 1,
-   "over": 17.4,
-   "txt": "Sampath Kharvi to Etienne Beukes, leg byes, 1 run",
-   "bat": "Etienne Beukes",
-   "bowl": "Sampath Kharvi",
+   "k": "2-10.4",
+   "innings": 2,
+   "over": 10.4,
+   "txt": "Nived Gireesh to Sampath Kharvi, 1 run",
+   "bat": "Sampath Kharvi",
+   "bowl": "Nived Gireesh",
    "tags": [],
-   "ts": 1797239563926
+   "ts": 1797240905479
   },
   {
-   "k": "1-17.3",
-   "innings": 1,
-   "over": 17.3,
-   "txt": "Sampath Kharvi to Etienne Beukes, SIX, the partnership between Etienne Beukes and Osama is now",
-   "bat": "Etienne Beukes",
-   "bowl": "Sampath Kharvi",
+   "k": "2-10.3",
+   "innings": 2,
+   "over": 10.3,
+   "txt": "Nived Gireesh to Kadek Gamantika, 1 run",
+   "bat": "Kadek Gamantika",
+   "bowl": "Nived Gireesh",
+   "tags": [],
+   "ts": 1797240903676
+  },
+  {
+   "k": "2-10.2",
+   "innings": 2,
+   "over": 10.2,
+   "txt": "Nived Gireesh to Sampath Kharvi, 1 run",
+   "bat": "Sampath Kharvi",
+   "bowl": "Nived Gireesh",
+   "tags": [],
+   "ts": 1797240900898
+  },
+  {
+   "k": "2-10.1",
+   "innings": 2,
+   "over": 10.1,
+   "txt": "Nived Gireesh to Sampath Kharvi, FOUR",
+   "bat": "Sampath Kharvi",
+   "bowl": "Nived Gireesh",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797240898390
+  },
+  {
+   "k": "ov-9",
+   "innings": 2,
+   "over": 9.99,
+   "txt": "Over 9 — 4 4 6 4 4 2",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 24,
+   "ts": 1797240852132
+  },
+  {
+   "k": "2-9.6",
+   "innings": 2,
+   "over": 9.6,
+   "txt": "Osama to Kadek Gamantika, FOUR",
+   "bat": "Kadek Gamantika",
+   "bowl": "Osama",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797240885399
+  },
+  {
+   "k": "2-9.5",
+   "innings": 2,
+   "over": 9.5,
+   "txt": "Osama to Kadek Gamantika, FOUR",
+   "bat": "Kadek Gamantika",
+   "bowl": "Osama",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797240881423
+  },
+  {
+   "k": "2-9.4",
+   "innings": 2,
+   "over": 9.4,
+   "txt": "Osama to Kadek Gamantika, 2 runs",
+   "bat": "Kadek Gamantika",
+   "bowl": "Osama",
+   "tags": [],
+   "ts": 1797240879444
+  },
+  {
+   "k": "2-9.3",
+   "innings": 2,
+   "over": 9.3,
+   "txt": "Osama to Sampath Kharvi, 1 run",
+   "bat": "Sampath Kharvi",
+   "bowl": "Osama",
+   "tags": [],
+   "ts": 1797240876556
+  },
+  {
+   "k": "2-9.2",
+   "innings": 2,
+   "over": 9.2,
+   "txt": "Osama to Kadek Gamantika, 1 run",
+   "bat": "Kadek Gamantika",
+   "bowl": "Osama",
+   "tags": [],
+   "ts": 1797240875174
+  },
+  {
+   "k": "2-9.1",
+   "innings": 2,
+   "over": 9.1,
+   "txt": "Osama to Sampath Kharvi, 1 run",
+   "bat": "Sampath Kharvi",
+   "bowl": "Osama",
+   "tags": [],
+   "ts": 1797240873771
+  },
+  {
+   "k": "2-8.6",
+   "innings": 2,
+   "over": 8.6,
+   "txt": "Ajay Praveen Kumar to Kadek Gamantika, 2 runs",
+   "bat": "Kadek Gamantika",
+   "bowl": "Ajay Praveen Kumar",
+   "tags": [],
+   "ts": 1797240852130
+  },
+  {
+   "k": "2-8.5",
+   "innings": 2,
+   "over": 8.5,
+   "txt": "Ajay Praveen Kumar to Kadek Gamantika, FOUR",
+   "bat": "Kadek Gamantika",
+   "bowl": "Ajay Praveen Kumar",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797240849219
+  },
+  {
+   "k": "2-8.4",
+   "innings": 2,
+   "over": 8.4,
+   "txt": "Ajay Praveen Kumar to Kadek Gamantika, FOUR",
+   "bat": "Kadek Gamantika",
+   "bowl": "Ajay Praveen Kumar",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797240846931
+  },
+  {
+   "k": "2-8.3",
+   "innings": 2,
+   "over": 8.3,
+   "txt": "Ajay Praveen Kumar to Kadek Gamantika, SIX",
+   "bat": "Kadek Gamantika",
+   "bowl": "Ajay Praveen Kumar",
    "tags": [
     "6"
    ],
-   "ts": 1797239560797
+   "ts": 1797240844737
   }
  ],
  "posts": []
