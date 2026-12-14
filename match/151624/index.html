@@ -10,6 +10,7 @@
 <meta property='og:url' content='https://pankaj7576.github.io/match/151624/'>
 <meta property='og:image' content='https://pankaj7576.github.io/assets/cover.jpg'>
 <link rel='icon' href='../../assets/logo.jpg'>
+<script async src='https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7348177698387130' crossorigin='anonymous'></script>
 <style>
 :root{
   --bg:#05080d; --bg2:#0a121c; --panel:rgba(255,255,255,.035); --panel2:rgba(255,255,255,.06);
@@ -155,6 +156,39 @@ tr:hover td{background:rgba(255,255,255,.02)}
 .shot .cap small{display:block;color:var(--muted);font-weight:500;margin-top:2px}
 .shot .fbl{color:#79b8ff;margin-left:6px}
 
+/* ---------- matches tabs */
+.tabs{display:flex;gap:8px;margin-bottom:14px;flex-wrap:wrap}
+.tab{background:var(--panel);border:1px solid var(--line);color:var(--muted);font:inherit;
+  font-size:12.5px;font-weight:800;padding:8px 14px;border-radius:10px;cursor:pointer}
+.tab b{color:var(--soft);font-weight:900;margin-left:3px}
+.tab.on{background:rgba(0,224,138,.14);border-color:rgba(0,224,138,.4);color:#8dffc9}
+.tab.on b{color:#8dffc9}
+.tabp{display:none}
+.tabs.ib .tab{font-size:13px;padding:9px 15px}
+.inningscard{padding:16px 18px;margin-bottom:14px}
+.inningscard table{margin-top:4px}
+.inningscard .fow{font-size:12px}
+.tabp.on{display:block}
+.mrow{display:grid;grid-template-columns:1fr auto;gap:14px;align-items:center;
+  padding:12px 14px;border:1px solid var(--line);border-radius:14px;margin-bottom:9px;
+  background:var(--panel);transition:.15s}
+a.mrow:hover{border-color:rgba(0,224,138,.35);background:rgba(0,224,138,.05)}
+.mrs{font-size:10.5px;letter-spacing:.6px;text-transform:uppercase;color:var(--muted);font-weight:800}
+.mrt{font-size:15px;font-weight:600;margin-top:3px;display:flex;flex-wrap:wrap;gap:6px;align-items:baseline}
+.mrt b{font-weight:900}
+.mrt i{font-style:normal;color:var(--muted);font-size:11.5px;font-weight:700}
+.mrsco{color:#8dffc9;font-weight:800;font-size:13px;font-variant-numeric:tabular-nums}
+.mrst{color:var(--muted);font-size:12.5px;margin-top:3px}
+.mrr{text-align:right;white-space:nowrap}
+.mrp{display:inline-block;font-size:9.5px;font-weight:900;letter-spacing:1.2px;padding:3px 8px;
+  border-radius:999px;background:var(--panel2);color:var(--soft);border:1px solid var(--line)}
+.mrp.live{background:rgba(255,93,108,.16);color:#ff97a2;border-color:rgba(255,93,108,.4)}
+.mrp.done{background:rgba(255,255,255,.06);color:var(--muted)}
+.mrp.up{background:rgba(18,176,255,.14);color:#8ec9ff;border-color:rgba(18,176,255,.32)}
+.mrtime{font-size:11.5px;color:var(--muted);margin-top:5px}
+.mrven{font-size:11px;color:#6f8399;margin-top:2px;max-width:190px;overflow:hidden;
+  text-overflow:ellipsis;white-space:nowrap;margin-left:auto}
+
 /* ---------- fixtures */
 .fx{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
 .fxcard{position:relative;background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:16px;overflow:hidden}
@@ -187,6 +221,15 @@ tr:hover td{background:rgba(255,255,255,.02)}
 .btnsite{display:inline-flex;align-items:center;gap:8px;background:rgba(0,224,138,.14);color:#8dffc9;
   border:1px solid rgba(0,224,138,.42);font-weight:800;font-size:14px;padding:11px 17px;border-radius:12px}
 .btnsite:hover{background:rgba(0,224,138,.22)}
+.sharebar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:18px 2px 2px}
+.sharelb{font-size:11px;font-weight:900;letter-spacing:1.4px;text-transform:uppercase;color:var(--muted);margin-right:2px}
+.shbtn{font-size:13px;font-weight:800;padding:9px 15px;border-radius:999px;text-decoration:none;
+  border:1px solid rgba(255,255,255,.14);color:#fff;background:#182232;cursor:pointer;font-family:inherit}
+.shbtn:hover{filter:brightness(1.12)}
+.shbtn.wa{background:#1faa55;border-color:#1faa55}
+.shbtn.fb{background:#1877f2;border-color:#1877f2}
+.shbtn.x{background:#05080d;border-color:rgba(255,255,255,.25)}
+.shbtn.cp{background:transparent;color:#8dffc9;border-color:rgba(0,224,138,.4)}
 
 /* ---------- footer */
 footer{margin:44px 0 34px;border-top:1px solid var(--line);padding-top:22px;color:var(--muted);font-size:12.5px;line-height:1.9}
@@ -234,10 +277,10 @@ footer a{color:#79b8ff}
 </head><body>
 <header class='top'><div class='wrap nav'>
 <a class='brand' href='../../index.html'><img src='../../assets/logo.jpg' alt='CricketBuzz logo'><span class='nm'><span class='bn'>Cricket<b>Buzz</b></span><span class='bt'>Live Cricket • Ball by Ball</span></span></a>
-<div class='links'><a class='link' href='../../index.html'>Live</a><a class='link' href='../../index.html#scorecard'>Scorecard</a><a class='link' href='../../index.html#commentary'>Commentary</a><a class='link' href='../../index.html#photos'>Photos</a></div>
+<div class='links'><a class='link' href='../../index.html'>Live</a><a class='link' href='../../index.html#scorecard'>Scorecard</a><a class='link' href='../../index.html#commentary'>Commentary</a><a class='link' href='../../index.html#photos'>Photos</a><a class='link' href='../../matches/'>Matches</a><a class='link' href='../../series/'>Series</a></div>
 <span class='spacer'></span>
 <span class='livepill idle'><i></i>PREVIEW</span>
-<a class='follow' href='https://www.facebook.com/profile.php?id=806962179177907' target='_blank' rel='noopener'>f <span>Follow</span></a>
+<a class='follow' href='https://www.facebook.com/806962179177907' target='_blank' rel='noopener'>f <span>Follow</span></a>
 </div></header>
 <a id='top'></a><section class='hero'>
 <div class='cover'><img src='../../assets/cover.jpg' alt=''></div>
@@ -269,7 +312,83 @@ footer a{color:#79b8ff}
 <a class='fxcard' href='../../match/151624/'><div class='d'>Yeh match</div><div class='m'>IND vs SL</div><div class='v'>2nd ODI, Bengaluru, 14:00 IST</div><div class='v'>Wed, 16 Dec</div></a>
 <a class='fxcard' href='../../match/151635/'><div class='d'>Upcoming</div><div class='m'>IND vs SL</div><div class='v'>3rd ODI, Ahmedabad, 14:00 IST</div><div class='v'>Sat, 19 Dec</div></a>
 </div></section>
+<div class='sharebar'><span class='sharelb'>Share karo</span><a class='shbtn wa' href='https://wa.me/?text=IND%20vs%20SL%20LIVE%20score%20%E2%80%94%20CricketBuzz%3A%20https%3A%2F%2Fpankaj7576.github.io%2Fmatch%2F151624%2F' target='_blank' rel='noopener'>WhatsApp</a><a class='shbtn fb' href='https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fpankaj7576.github.io%2Fmatch%2F151624%2F' target='_blank' rel='noopener'>Facebook</a><a class='shbtn x' href='https://twitter.com/intent/tweet?text=IND%20vs%20SL%20LIVE%20score%20%E2%80%94%20CricketBuzz%3A&url=https%3A%2F%2Fpankaj7576.github.io%2Fmatch%2F151624%2F' target='_blank' rel='noopener'>X (Twitter)</a><button class='shbtn cp' type='button' data-url='https://pankaj7576.github.io/match/151624/' onclick='copyLink(this)'>Copy link</button></div>
 <footer><div class='fbrand'><img src='../../assets/logo.jpg' alt=''><b>CricketBuzz</b> — News &amp; More</div>
 <div>Live data: Cricbuzz · Player photos: Cricbuzz · Stadium &amp; fielding photos: Wikimedia Commons (CC).</div>
-<div><a href='../../index.html'>Live match</a> &nbsp;·&nbsp; <a href='https://www.facebook.com/profile.php?id=806962179177907' target='_blank' rel='noopener'>Facebook page</a></div></footer>
-</main></body></html>
+<div><a href='../../index.html'>Live match</a> &nbsp;·&nbsp; <a href='https://www.facebook.com/806962179177907' target='_blank' rel='noopener'>Facebook page</a></div></footer>
+</main>
+<script>
+(function(){
+  var gen=null, base='data/live.json';
+  function pad(n){return (n<10?'0':'')+n}
+  function rel(iso){
+    try{
+      var t=new Date(iso).getTime(), d=Math.max(0,Date.now()-t)/1000;
+      if(d<50)return 'just now';
+      if(d<3600)return Math.round(d/60)+' min ago';
+      return Math.round(d/3600)+' h ago';
+    }catch(e){return ''}
+  }
+  var el=document.getElementById('updated');
+  function tick(){
+    fetch(base+'?t='+Date.now(),{cache:'no-store'}).then(function(r){return r.json()}).then(function(j){
+      if(gen===null){gen=j.generated;}
+      else if(gen!==j.generated){location.reload();return;}
+      if(el)el.textContent='Updated '+rel(j.generated);
+      var p=document.getElementById('pill');
+      if(p)p.style.opacity=(j.match.state==='In Progress')?1:.55;
+    }).catch(function(){});
+  }
+  tick();setInterval(tick,20000);
+  setInterval(function(){if(el){}},60000);
+})();
+
+/* ---- match tabs */
+document.addEventListener('click',function(e){
+  var b=e.target.closest && e.target.closest('.tab'); if(!b)return;
+  var g=b.closest('.tabgroup')||document;
+  g.querySelectorAll('.tab').forEach(function(x){x.classList.remove('on')});
+  g.querySelectorAll('.tabp').forEach(function(x){x.classList.remove('on')});
+  b.classList.add('on');
+  var p=g.querySelector("#tab-"+b.getAttribute('data-tab')); if(p)p.classList.add('on');
+});
+function fbOpen(e){
+  var ua=navigator.userAgent||'';
+  if(!/Android|iPhone|iPad|iPod/i.test(ua))return true;
+  e.preventDefault();
+  var web='https://www.facebook.com/806962179177907';
+  var opened=false;
+  function onVis(){if(document.hidden)opened=true;}
+  document.addEventListener('visibilitychange',onVis);
+  try{window.location.href='fb://profile/806962179177907';}catch(err){}
+  setTimeout(function(){
+    document.removeEventListener('visibilitychange',onVis);
+    if(!opened)window.open(web,'_blank');
+  },1800);
+  return false;
+}
+document.querySelectorAll('a[href*="facebook.com/806962179177907"]').forEach(function(a){
+  a.addEventListener('click',fbOpen);
+});
+function copyLink(b){
+  var u=b.getAttribute('data-url');
+  function done(){b.textContent='Copied!';setTimeout(function(){b.textContent='Copy link'},1600);}
+  if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(u).then(done,function(){prompt('Link copy karo:',u);});}
+  else{prompt('Link copy karo:',u);}
+}
+
+/* ---- visits counter (anonymous, no cookies, no login) */
+(function(){
+  var NS='cricketbuzz-806962179177907';
+  function hit(k){try{fetch('https://abacus.jasoncameron.dev/hit/'+NS+'/'+k,{cache:'no-store'}).catch(function(){})}catch(e){}}
+  try{
+    var now=Date.now(), last=+(localStorage.getItem('cb_hit')||0);
+    if(now-last>1800000){
+      localStorage.setItem('cb_hit',now);
+      var d=new Date();
+      var day='d-'+d.getFullYear()+'-'+('0'+(d.getMonth()+1)).slice(-2)+'-'+('0'+d.getDate()).slice(-2);
+      hit('total'); hit(day);
+    }
+  }catch(e){}
+})();
+</script></body></html>

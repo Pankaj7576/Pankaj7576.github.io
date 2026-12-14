@@ -279,7 +279,7 @@ footer a{color:#79b8ff}
 <a class='brand' href='../../index.html'><img src='../../assets/logo.jpg' alt='CricketBuzz logo'><span class='nm'><span class='bn'>Cricket<b>Buzz</b></span><span class='bt'>Live Cricket • Ball by Ball</span></span></a>
 <div class='links'><a class='link' href='../../index.html'>Live</a><a class='link' href='../../index.html#scorecard'>Scorecard</a><a class='link' href='../../index.html#commentary'>Commentary</a><a class='link' href='../../index.html#photos'>Photos</a><a class='link' href='../../matches/'>Matches</a><a class='link' href='../../series/'>Series</a></div>
 <span class='spacer'></span>
-<span class='livepill'><i></i>LIVE</span>
+<span class='livepill idle'><i></i>PREVIEW</span>
 <a class='follow' href='https://www.facebook.com/806962179177907' target='_blank' rel='noopener'>f <span>Follow</span></a>
 </div></header>
 <a id='top'></a><section class='hero'>
@@ -288,25 +288,24 @@ footer a{color:#79b8ff}
 <div class='crumbs'>Sri Lanka tour of India 2026 • 1st ODI, Visakhapatnam, 14:00 IST</div>
 <div class='matchline'>
 <h1>IND vs SL</h1>
-<span class='tag'>LIVE NOW</span></div>
+<span class='tag'>UPCOMING</span></div>
 <div class='heronote'>
 <span>📍 Visakhapatnam</span>
 <span>🗓️ Sun, 13 Dec</span>
-<span style='color:#8dffc9;font-weight:800'>Sri Lanka won by 6 wkts</span>
 </div></div></section>
 <main class='wrap'>
 <div class='boardwrap'><div class='board'><div class='left'>
-<div class='bhead'><div class='st'>Sri Lanka won by 6 wkts</div><span class='tag'>LIVE</span></div>
-<div class='trow'><span class='tbadge'>IND</span><div class='tn'>India</div><div><span class='ts'>340</span><span class='to'>(49.5 ov)</span></div></div>
-<div class='trow on'><span class='tbadge'>SL</span><div class='tn'>Sri Lanka</div><div><span class='ts'>345/4</span><span class='to'>(42.1 ov)</span></div></div>
+<div class='bhead'><div class='st'>Match preview</div><span class='tag'>UPCOMING</span></div>
+<div style='font-size:17px;font-weight:800'>IND vs SL</div>
+<div style='color:var(--muted);font-size:13.5px;margin-top:6px'>1st ODI, Visakhapatnam, 14:00 IST</div>
+<div style='color:var(--soft);font-size:13.5px;margin-top:10px'>Match shuru hone par yahan score, ball-by-ball commentary aur scorecard apne aap aa jayega — page update hota rehta hai.</div>
 <div class='chips'>
-<a class='btnsite' href='../../index.html'>Poora live match →</a>
+<a class='chip g' href='../../index.html'>Abhi ka live match →</a>
 </div>
 </div><div class='right'>
 <div class='blabel'>Match info</div>
 <div class='batline'><div class='bn'>IND vs SL</div><div class='bs'></div><div class='bb'>Sun, 13 Dec</div></div>
 <div class='bowl'><div><b>1st ODI, Visakhapatnam, 14:00 IST</b></div></div>
-<div class='bowl'><div><div class='blabel' style='margin:0 0 3px'>Venue</div><b>ACA-VDCA Cricket Stadium</b></div></div>
 </div></div></div>
 <section style='padding-top:26px'><div class='sechead'><div><div class='kicker'>Schedule</div><h2>Series ke baaki match</h2></div></div><div class='fx'>
 <a class='fxcard' href='../../match/151613/'><div class='d'>Yeh match</div><div class='m'>IND vs SL</div><div class='v'>1st ODI, Visakhapatnam, 14:00 IST</div><div class='v'>Sun, 13 Dec</div></a>
@@ -317,4 +316,79 @@ footer a{color:#79b8ff}
 <footer><div class='fbrand'><img src='../../assets/logo.jpg' alt=''><b>CricketBuzz</b> — News &amp; More</div>
 <div>Live data: Cricbuzz · Player photos: Cricbuzz · Stadium &amp; fielding photos: Wikimedia Commons (CC).</div>
 <div><a href='../../index.html'>Live match</a> &nbsp;·&nbsp; <a href='https://www.facebook.com/806962179177907' target='_blank' rel='noopener'>Facebook page</a></div></footer>
-</main></body></html>
+</main>
+<script>
+(function(){
+  var gen=null, base='data/live.json';
+  function pad(n){return (n<10?'0':'')+n}
+  function rel(iso){
+    try{
+      var t=new Date(iso).getTime(), d=Math.max(0,Date.now()-t)/1000;
+      if(d<50)return 'just now';
+      if(d<3600)return Math.round(d/60)+' min ago';
+      return Math.round(d/3600)+' h ago';
+    }catch(e){return ''}
+  }
+  var el=document.getElementById('updated');
+  function tick(){
+    fetch(base+'?t='+Date.now(),{cache:'no-store'}).then(function(r){return r.json()}).then(function(j){
+      if(gen===null){gen=j.generated;}
+      else if(gen!==j.generated){location.reload();return;}
+      if(el)el.textContent='Updated '+rel(j.generated);
+      var p=document.getElementById('pill');
+      if(p)p.style.opacity=(j.match.state==='In Progress')?1:.55;
+    }).catch(function(){});
+  }
+  tick();setInterval(tick,20000);
+  setInterval(function(){if(el){}},60000);
+})();
+
+/* ---- match tabs */
+document.addEventListener('click',function(e){
+  var b=e.target.closest && e.target.closest('.tab'); if(!b)return;
+  var g=b.closest('.tabgroup')||document;
+  g.querySelectorAll('.tab').forEach(function(x){x.classList.remove('on')});
+  g.querySelectorAll('.tabp').forEach(function(x){x.classList.remove('on')});
+  b.classList.add('on');
+  var p=g.querySelector("#tab-"+b.getAttribute('data-tab')); if(p)p.classList.add('on');
+});
+function fbOpen(e){
+  var ua=navigator.userAgent||'';
+  if(!/Android|iPhone|iPad|iPod/i.test(ua))return true;
+  e.preventDefault();
+  var web='https://www.facebook.com/806962179177907';
+  var opened=false;
+  function onVis(){if(document.hidden)opened=true;}
+  document.addEventListener('visibilitychange',onVis);
+  try{window.location.href='fb://profile/806962179177907';}catch(err){}
+  setTimeout(function(){
+    document.removeEventListener('visibilitychange',onVis);
+    if(!opened)window.open(web,'_blank');
+  },1800);
+  return false;
+}
+document.querySelectorAll('a[href*="facebook.com/806962179177907"]').forEach(function(a){
+  a.addEventListener('click',fbOpen);
+});
+function copyLink(b){
+  var u=b.getAttribute('data-url');
+  function done(){b.textContent='Copied!';setTimeout(function(){b.textContent='Copy link'},1600);}
+  if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(u).then(done,function(){prompt('Link copy karo:',u);});}
+  else{prompt('Link copy karo:',u);}
+}
+
+/* ---- visits counter (anonymous, no cookies, no login) */
+(function(){
+  var NS='cricketbuzz-806962179177907';
+  function hit(k){try{fetch('https://abacus.jasoncameron.dev/hit/'+NS+'/'+k,{cache:'no-store'}).catch(function(){})}catch(e){}}
+  try{
+    var now=Date.now(), last=+(localStorage.getItem('cb_hit')||0);
+    if(now-last>1800000){
+      localStorage.setItem('cb_hit',now);
+      var d=new Date();
+      var day='d-'+d.getFullYear()+'-'+('0'+(d.getMonth()+1)).slice(-2)+'-'+('0'+d.getDate()).slice(-2);
+      hit('total'); hit(day);
+    }
+  }catch(e){}
+})();
+</script></body></html>
