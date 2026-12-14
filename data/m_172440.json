@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-14T13:08:47+05:30",
- "generated_ist": "14 Dec, 01:08 PM IST",
+ "generated": "2026-12-14T13:28:13+05:30",
+ "generated_ist": "14 Dec, 01:28 PM IST",
  "match": {
   "id": "172440",
   "label": "KZNIN vs MPR",
@@ -17,7 +17,7 @@
    "tossWinnerName": "Mpumalanga Rhinos",
    "decision": "Bowling"
   },
-  "result": "",
+  "result": "No result due to rain",
   "team1": "KwaZulu-Natal Inland Tuskers",
   "team2": "Mpumalanga Rhinos",
   "team1s": "KZNIN",
@@ -35,6 +35,95 @@
    }
   ]
  },
- "balls": [],
+ "balls": [
+  {
+   "k": "t-1797206277955",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Match result: No result due to rain",
+   "bat": "MPR",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797206277955
+  },
+  {
+   "k": "t-1797206084595",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Innings break: KwaZulu-Natal Inland 287/5 in 37 overs",
+   "bat": "KZNIN",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797206084595
+  },
+  {
+   "k": "t-1797173674543",
+   "innings": "$undefined",
+   "over": 0.0,
+   "txt": "Scorecardupdates only:",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797173674543
+  },
+  {
+   "k": "t-1797173658240",
+   "innings": "$undefined",
+   "over": 0.0,
+   "txt": "Mpumalanga Rhinos (Playing XI): Garnett Tarr(w), Ruben du Toit, Yassar Cook, Muhammed Mayet(c), Bryn Brokensha, Karabo Mogotsi, Thebe Gazedi, Thabile Hlatuka, Themba Maupa, Tetelo Maphaka, Suhail Patel",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797173658240
+  },
+  {
+   "k": "t-1797173616670",
+   "innings": "$undefined",
+   "over": 0.0,
+   "txt": "KwaZulu-Natal Inland Tuskers (Playing XI): Malcolm Nofal, Kagiso Rapulana, Ludwig Kaestner, Jack Lees, Chad Laycock, Cameron Shekleton(w/c), Daelen Fynn, Rowan Rajah, Ziyaad Abrahams, Yves Kamanzi, Liyema Waqu",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797173616670
+  },
+  {
+   "k": "t-1797173584113",
+   "innings": "$undefined",
+   "over": 0.0,
+   "txt": "Mpumalanga Rhinos have won the toss and have opted to field",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797173584113
+  },
+  {
+   "k": "t-1797088986427",
+   "innings": "$undefined",
+   "over": 0.0,
+   "txt": "KwaZulu-Natal Inland Tuskers Squad: Jack Lees, Malcolm Nofal, Ludwig Kaestner, Cameron Shekleton(w/c), Michael Erlank, Matthew Urquhart, Chad Laycock, Rowan Rajah, Thandolwami Ndlovu, Ziyaad Abrahams, Kagiso Rapulana, Bamanye Xenxe, Liyema Waqu, Daelen Fynn, Thabiso Ndlela",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797088986427
+  },
+  {
+   "k": "t-1797088925943",
+   "innings": "$undefined",
+   "over": 0.0,
+   "txt": "Mpumalanga Rhinos Squad: Garnett Tarr, Zakir Kathrada(w), Yassar Cook, Muhammed Mayet(c), Benjamin van Niekerk, Bryn Brokensha, Thebe Gazedi, Jon Hinrichsen, Tetelo Maphaka, Thabile Hlatuka, Ricus Kramm, Suhail Patel",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797088925943
+  }
+ ],
  "posts": []
 }

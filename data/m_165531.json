@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-14T13:19:20+05:30",
- "generated_ist": "14 Dec, 01:19 PM IST",
+ "generated": "2026-12-14T13:30:26+05:30",
+ "generated_ist": "14 Dec, 01:30 PM IST",
  "match": {
   "id": "165531",
   "label": "HP vs PUN",
@@ -8,8 +8,8 @@
   "series": "Vijay Hazare Trophy Elite 2026-27",
   "venue": "Gujarat College Ground",
   "city": "Ahmedabad",
-  "state": "Innings Break",
-  "status": "Innings Break",
+  "state": "In Progress",
+  "status": "Punjab need 299 runs",
   "start": "9:00 AM",
   "day": "2026-12-14",
   "toss": {
@@ -37,188 +37,239 @@
  },
  "balls": [
   {
-   "k": "ov-50",
+   "k": "t-1797234920741",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Vipin Sharma, right-arm medium, comes into the attack",
+   "bat": "Prabhsimran Singh",
+   "bowl": "Vipin Sharma",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797234920741
+  },
+  {
+   "k": "t-1797234908378",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Abhishek Sharma and Prabhsimran Singh are at the crease. Abhishek Sharma is on strike. Rohit Kumar will open the attack",
+   "bat": "PUN",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797234908378
+  },
+  {
+   "k": "t-1797233244624",
    "innings": 1,
-   "over": 50.99,
-   "txt": "Over 50 — 0 2 2 0 2 W1",
+   "over": 0.0,
+   "txt": "12:57 Local Time, 07:27 GMT, 12:57 IST: Innings Break- Himachal Pradesh 317-9(50)",
+   "bat": "HP",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797233244624
+  },
+  {
+   "k": "ov-2",
+   "innings": 2,
+   "over": 2.99,
+   "txt": "Over 2 — 0 0 0 0 0 1",
    "bat": "",
    "bowl": "",
    "tags": [],
    "kind": "over",
-   "runs": 7,
-   "ts": 1797233240085
+   "runs": 1,
+   "ts": 1797235190032
   },
   {
-   "k": "ov-49",
-   "innings": 1,
-   "over": 49.99,
-   "txt": "Over 49 — 0 1 0 6 Wd 4 W",
-   "bat": "",
-   "bowl": "",
+   "k": "2-2.5",
+   "innings": 2,
+   "over": 2.5,
+   "txt": "Rohit Kumar to Prabhsimran Singh, no run",
+   "bat": "Prabhsimran Singh",
+   "bowl": "Rohit Kumar",
    "tags": [],
-   "kind": "over",
-   "runs": 12,
-   "ts": 1797233177532
+   "ts": 1797235204229
   },
   {
-   "k": "1-49.6",
-   "innings": 1,
-   "over": 49.6,
-   "txt": "Sukhdeep Bajwa to Mukul Negi, out Mukul Negi Run Out!! 1 run completed Mukul Negi run out (Gursimran Singh) 37(37) [4s-4]",
-   "bat": "Mukul Negi",
-   "bowl": "Sukhdeep Bajwa",
-   "tags": [
-    "W"
-   ],
-   "ts": 1797233240083
-  },
-  {
-   "k": "1-49.5",
-   "innings": 1,
-   "over": 49.5,
-   "txt": "Sukhdeep Bajwa to Mukul Negi, 2 runs",
-   "bat": "Mukul Negi",
-   "bowl": "Sukhdeep Bajwa",
+   "k": "2-2.4",
+   "innings": 2,
+   "over": 2.4,
+   "txt": "Rohit Kumar to Prabhsimran Singh, no run",
+   "bat": "Prabhsimran Singh",
+   "bowl": "Rohit Kumar",
    "tags": [],
-   "ts": 1797233206848
+   "ts": 1797235203937
   },
   {
-   "k": "1-49.4",
-   "innings": 1,
-   "over": 49.4,
-   "txt": "Sukhdeep Bajwa to Mukul Negi, no run",
-   "bat": "Mukul Negi",
-   "bowl": "Sukhdeep Bajwa",
-   "tags": [],
-   "ts": 1797233204521
-  },
-  {
-   "k": "1-49.3",
-   "innings": 1,
-   "over": 49.3,
-   "txt": "Sukhdeep Bajwa to Mukul Negi, 2 runs",
-   "bat": "Mukul Negi",
-   "bowl": "Sukhdeep Bajwa",
-   "tags": [],
-   "ts": 1797233203930
-  },
-  {
-   "k": "1-49.2",
-   "innings": 1,
-   "over": 49.2,
-   "txt": "Sukhdeep Bajwa to Mukul Negi, 2 runs",
-   "bat": "Mukul Negi",
-   "bowl": "Sukhdeep Bajwa",
-   "tags": [],
-   "ts": 1797233201693
-  },
-  {
-   "k": "1-49.1",
-   "innings": 1,
-   "over": 49.1,
-   "txt": "Sukhdeep Bajwa to Mukul Negi, no run",
-   "bat": "Mukul Negi",
-   "bowl": "Sukhdeep Bajwa",
-   "tags": [],
-   "ts": 1797233200283
-  },
-  {
-   "k": "ov-48",
-   "innings": 1,
-   "over": 48.99,
-   "txt": "Over 48 — 0 1 0 4 1 1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 7,
-   "ts": 1797233140990
-  },
-  {
-   "k": "1-48.6",
-   "innings": 1,
-   "over": 48.6,
-   "txt": "Ashwani Kumar to Arpit Guleria, out Caught by Ramandeep Singh!! Arpit Guleria c Ramandeep Singh b Ashwani Kumar 23(14) [4s-3 6s-1]",
-   "bat": "Arpit Guleria",
-   "bowl": "Ashwani Kumar",
-   "tags": [
-    "W"
-   ],
-   "ts": 1797233177530
-  },
-  {
-   "k": "1-48.5",
-   "innings": 1,
-   "over": 48.5,
-   "txt": "Ashwani Kumar to Arpit Guleria, FOUR",
-   "bat": "Arpit Guleria",
-   "bowl": "Ashwani Kumar",
+   "k": "2-2.3",
+   "innings": 2,
+   "over": 2.3,
+   "txt": "Rohit Kumar to Prabhsimran Singh, FOUR",
+   "bat": "Prabhsimran Singh",
+   "bowl": "Rohit Kumar",
    "tags": [
     "4"
    ],
-   "ts": 1797233157919
+   "ts": 1797235203542
   },
   {
-   "k": "1-48.4",
-   "innings": 1,
-   "over": 48.4,
-   "txt": "Ashwani Kumar to Arpit Guleria, SIX",
-   "bat": "Arpit Guleria",
-   "bowl": "Ashwani Kumar",
+   "k": "2-2.2",
+   "innings": 2,
+   "over": 2.2,
+   "txt": "Rohit Kumar to Prabhsimran Singh, no run",
+   "bat": "Prabhsimran Singh",
+   "bowl": "Rohit Kumar",
+   "tags": [],
+   "ts": 1797235202136
+  },
+  {
+   "k": "2-2.1",
+   "innings": 2,
+   "over": 2.1,
+   "txt": "Rohit Kumar to Prabhsimran Singh, FOUR",
+   "bat": "Prabhsimran Singh",
+   "bowl": "Rohit Kumar",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797235201776
+  },
+  {
+   "k": "ov-1",
+   "innings": 2,
+   "over": 1.99,
+   "txt": "Over 1 — 6 0 0 0 0 4",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 10,
+   "ts": 1797234916404
+  },
+  {
+   "k": "2-1.6",
+   "innings": 2,
+   "over": 1.6,
+   "txt": "Vipin Sharma to Prabhsimran Singh, 1 run",
+   "bat": "Prabhsimran Singh",
+   "bowl": "Vipin Sharma",
+   "tags": [],
+   "ts": 1797235190030
+  },
+  {
+   "k": "2-1.5",
+   "innings": 2,
+   "over": 1.5,
+   "txt": "Vipin Sharma to Prabhsimran Singh, no run",
+   "bat": "Prabhsimran Singh",
+   "bowl": "Vipin Sharma",
+   "tags": [],
+   "ts": 1797234925902
+  },
+  {
+   "k": "2-1.4",
+   "innings": 2,
+   "over": 1.4,
+   "txt": "Vipin Sharma to Prabhsimran Singh, no run",
+   "bat": "Prabhsimran Singh",
+   "bowl": "Vipin Sharma",
+   "tags": [],
+   "ts": 1797234925682
+  },
+  {
+   "k": "2-1.3",
+   "innings": 2,
+   "over": 1.3,
+   "txt": "Vipin Sharma to Prabhsimran Singh, no run",
+   "bat": "Prabhsimran Singh",
+   "bowl": "Vipin Sharma",
+   "tags": [],
+   "ts": 1797234925432
+  },
+  {
+   "k": "2-1.2",
+   "innings": 2,
+   "over": 1.2,
+   "txt": "Vipin Sharma to Prabhsimran Singh, no run",
+   "bat": "Prabhsimran Singh",
+   "bowl": "Vipin Sharma",
+   "tags": [],
+   "ts": 1797234925201
+  },
+  {
+   "k": "2-1.1",
+   "innings": 2,
+   "over": 1.1,
+   "txt": "Vipin Sharma to Prabhsimran Singh, no run",
+   "bat": "Prabhsimran Singh",
+   "bowl": "Vipin Sharma",
+   "tags": [],
+   "ts": 1797234924923
+  },
+  {
+   "k": "2-0.6",
+   "innings": 2,
+   "over": 0.6,
+   "txt": "Rohit Kumar to Abhishek Sharma, FOUR",
+   "bat": "Abhishek Sharma",
+   "bowl": "Rohit Kumar",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797234916402
+  },
+  {
+   "k": "2-0.5",
+   "innings": 2,
+   "over": 0.5,
+   "txt": "Rohit Kumar to Abhishek Sharma, no run",
+   "bat": "Abhishek Sharma",
+   "bowl": "Rohit Kumar",
+   "tags": [],
+   "ts": 1797234914292
+  },
+  {
+   "k": "2-0.4",
+   "innings": 2,
+   "over": 0.4,
+   "txt": "Rohit Kumar to Abhishek Sharma, no run",
+   "bat": "Abhishek Sharma",
+   "bowl": "Rohit Kumar",
+   "tags": [],
+   "ts": 1797234913057
+  },
+  {
+   "k": "2-0.3",
+   "innings": 2,
+   "over": 0.3,
+   "txt": "Rohit Kumar to Abhishek Sharma, no run",
+   "bat": "Abhishek Sharma",
+   "bowl": "Rohit Kumar",
+   "tags": [],
+   "ts": 1797234912839
+  },
+  {
+   "k": "2-0.2",
+   "innings": 2,
+   "over": 0.2,
+   "txt": "Rohit Kumar to Abhishek Sharma, no run",
+   "bat": "Abhishek Sharma",
+   "bowl": "Rohit Kumar",
+   "tags": [],
+   "ts": 1797234912587
+  },
+  {
+   "k": "2-0.1",
+   "innings": 2,
+   "over": 0.1,
+   "txt": "Rohit Kumar to Abhishek Sharma, SIX",
+   "bat": "Abhishek Sharma",
+   "bowl": "Rohit Kumar",
    "tags": [
     "6"
    ],
-   "ts": 1797233155031
-  },
-  {
-   "k": "1-48.3",
-   "innings": 1,
-   "over": 48.3,
-   "txt": "Ashwani Kumar to Arpit Guleria, no run",
-   "bat": "Arpit Guleria",
-   "bowl": "Ashwani Kumar",
-   "tags": [],
-   "ts": 1797233152795
-  },
-  {
-   "k": "1-48.2",
-   "innings": 1,
-   "over": 48.2,
-   "txt": "Ashwani Kumar to Mukul Negi, 1 run",
-   "bat": "Mukul Negi",
-   "bowl": "Ashwani Kumar",
-   "tags": [],
-   "ts": 1797233152376
-  },
-  {
-   "k": "1-48.1",
-   "innings": 1,
-   "over": 48.1,
-   "txt": "Ashwani Kumar to Mukul Negi, no run",
-   "bat": "Mukul Negi",
-   "bowl": "Ashwani Kumar",
-   "tags": [],
-   "ts": 1797233151023
-  },
-  {
-   "k": "1-47.6",
-   "innings": 1,
-   "over": 47.6,
-   "txt": "Sukhdeep Bajwa to Mukul Negi, 1 run",
-   "bat": "Mukul Negi",
-   "bowl": "Sukhdeep Bajwa",
-   "tags": [],
-   "ts": 1797233140988
-  },
-  {
-   "k": "1-47.5",
-   "innings": 1,
-   "over": 47.5,
-   "txt": "Sukhdeep Bajwa to Arpit Guleria, 1 run",
-   "bat": "Arpit Guleria",
-   "bowl": "Sukhdeep Bajwa",
-   "tags": [],
-   "ts": 1797233139569
+   "ts": 1797234911568
   }
  ],
  "posts": []

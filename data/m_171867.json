@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-14T13:08:51+05:30",
- "generated_ist": "14 Dec, 01:08 PM IST",
+ "generated": "2026-12-14T13:28:13+05:30",
+ "generated_ist": "14 Dec, 01:28 PM IST",
  "match": {
   "id": "171867",
   "label": "LIONS vs WAR",
@@ -17,7 +17,7 @@
    "tossWinnerName": "Lions",
    "decision": "Batting"
   },
-  "result": "",
+  "result": "Match drawn",
   "team1": "Lions",
   "team2": "Warriors",
   "team1s": "LIONS",
@@ -35,6 +35,128 @@
    }
   ]
  },
- "balls": [],
+ "balls": [
+  {
+   "k": "t-1797205591220",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Match result - Match drawn",
+   "bat": "WAR",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797205591220
+  },
+  {
+   "k": "t-1797113092269",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Day 3: Stumps - Warriors 190/4, trail by 122 runs",
+   "bat": "WAR",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797113092269
+  },
+  {
+   "k": "t-1797027501063",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Day 2: Stumps - Warriors 10/0, trail by 302 runs",
+   "bat": "WAR",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797027501063
+  },
+  {
+   "k": "t-1797027395483",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Innings break: Lions 312 all-out in 105.4 overs",
+   "bat": "LIONS",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797027395483
+  },
+  {
+   "k": "t-1796942251452",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Day 1: Stumps - Lions 115/2 in 35 overs",
+   "bat": "LIONS",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1796942251452
+  },
+  {
+   "k": "t-1796928597886",
+   "innings": "$undefined",
+   "over": 0.0,
+   "txt": "Scorecard updates only:",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1796928597886
+  },
+  {
+   "k": "t-1796928548790",
+   "innings": "$undefined",
+   "over": 0.0,
+   "txt": "Lions (Playing XI): Dominic Hendricks(c), Tiaan Brits, Armaan Manack, Mitchell Van Buuren, Onkgomoditse R Seletswane, Wandile Makwetu(w), Delano Potgieter, Jason Rowles, Wilco de Bruin, Dayalan Boyce, Sipho Potsane",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1796928548790
+  },
+  {
+   "k": "t-1796928544647",
+   "innings": "$undefined",
+   "over": 0.0,
+   "txt": "Warriors (Playing XI): Modiri Litheko, Andile Mokgakane, Muhammad Manack, JP King, Jean du Plessis(w), Sibonelo Makhanya(c), Patrick Kruger, Thomas Kaber, Gideon Peters, Duanne Olivier, Beuran Hendricks",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1796928544647
+  },
+  {
+   "k": "t-1796928532941",
+   "innings": "$undefined",
+   "over": 0.0,
+   "txt": "Lions have won the toss and have opted to bat",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1796928532941
+  },
+  {
+   "k": "t-1796928072356",
+   "innings": "$undefined",
+   "over": 0.0,
+   "txt": "Lions Squad: Dominic Hendricks(c), Armaan Manack, Mitchell Van Buuren, Onkgomoditse R Seletswane, Wandile Makwetu(w), Delano Potgieter, Jason Rowles, Wilco de Bruin, Greg Oldfield, Zubayr Hamza, Lutho Sipamla, Siya Plaatjie, Codi Yusuf, Rafeeq Patel, JJ Basson, Greg Ford",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1796928072356
+  },
+  {
+   "k": "t-1796927861395",
+   "innings": "$undefined",
+   "over": 0.0,
+   "txt": "Warriors Squad: Modiri Litheko, Andile Mokgakane, Muhammad Manack, JP King, Jean du Plessis(w), Sibonelo Makhanya(c), Patrick Kruger, Thomas Kaber, Gideon Peters, Duanne Olivier, Beuran Hendricks, Tladi Bokako, Kerwin Mungroo, Christopher King, Jordan Morris, Matthew de Villiers, Ethan Frosler, Wesley Bedja, Jason Raubenheimer, Matthew Boast, Jade Smith",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1796927861395
+  }
+ ],
  "posts": []
 }
