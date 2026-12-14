@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-14T15:46:02+05:30",
- "generated_ist": "14 Dec, 03:46 PM IST",
+ "generated": "2026-12-14T15:57:02+05:30",
+ "generated_ist": "14 Dec, 03:57 PM IST",
  "match": {
   "id": "179031",
   "label": "CGC vs VIDK",
@@ -8,8 +8,8 @@
   "series": "Indian Softball Cricket League 2026",
   "venue": "Acharya Stadium",
   "city": "Bengaluru",
-  "state": "In Progress",
-  "status": "Vidarbha Kesari opt to bowl",
+  "state": "Innings Break",
+  "status": "Innings Break",
   "start": "3:00 PM",
   "day": "2026-12-14",
   "toss": {
@@ -17,7 +17,7 @@
    "tossWinnerName": "Vidarbha Kesari",
    "decision": "Bowling"
   },
-  "result": "",
+  "result": "Innings Break",
   "team1": "Vidarbha Kesari",
   "team2": "Chhattisgarh Cheetahs",
   "team1s": "VIDK",
@@ -37,6 +37,72 @@
  },
  "balls": [
   {
+   "k": "t-1797243544617",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Somen Majumdar, right handed bat, comes to the crease",
+   "bat": "Balchand Rajwade",
+   "bowl": "Nihal Chetnani",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797243544617
+  },
+  {
+   "k": "t-1797243537562",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Nihal Chetnani to Balchand Rajwade, THATS OUT!! Run Out!!",
+   "bat": "Balchand Rajwade",
+   "bowl": "Nihal Chetnani",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797243537562
+  },
+  {
+   "k": "t-1797243371330",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Faiz Siddiqui, right handed bat, comes to the crease",
+   "bat": "Faiz Siddiqui",
+   "bowl": "Nihal Chetnani",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797243371330
+  },
+  {
+   "k": "t-1797243355761",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Nihal Chetnani to Gopi Patel, THATS OUT!! Caught!!",
+   "bat": "Gopi Patel",
+   "bowl": "Nihal Chetnani",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797243355761
+  },
+  {
+   "k": "t-1797243334449",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Gopi Patel, right handed bat, comes to the crease",
+   "bat": "Gopi Patel",
+   "bowl": "Nihal Chetnani",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797243334449
+  },
+  {
+   "k": "t-1797243296364",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Nihal Chetnani to Nilesh Kumar Mishra, THATS OUT!! Lbw!!",
+   "bat": "Nilesh Kumar Mishra",
+   "bowl": "Nihal Chetnani",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797243296364
+  },
+  {
    "k": "t-1797243176949",
    "innings": 1,
    "over": 0.0,
@@ -48,26 +114,16 @@
    "ts": 1797243176949
   },
   {
-   "k": "t-1797242959957",
+   "k": "ov-9",
    "innings": 1,
-   "over": 0.0,
-   "txt": "Aadesh Tiwari [1.0-0-5-0] is back into the attack",
-   "bat": "Nilesh Kumar Mishra",
-   "bowl": "Aadesh Tiwari",
+   "over": 9.99,
+   "txt": "Over 9 — W W 1 0 W1 1",
+   "bat": "",
+   "bowl": "",
    "tags": [],
-   "kind": "text",
-   "ts": 1797242959957
-  },
-  {
-   "k": "t-1797242605299",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Raees Shaikh Waseemuddin [1.0-0-8-0] is back into the attack",
-   "bat": "Balchand Rajwade",
-   "bowl": "Raees Shaikh Waseemuddin",
-   "tags": [],
-   "kind": "text",
-   "ts": 1797242605299
+   "kind": "over",
+   "runs": 3,
+   "ts": 1797243553702
   },
   {
    "k": "ov-8",
@@ -82,16 +138,70 @@
    "ts": 1797243107355
   },
   {
-   "k": "ov-7",
+   "k": "1-8.6",
    "innings": 1,
-   "over": 7.99,
-   "txt": "Over 7 — 1 1 0 4 0 0",
-   "bat": "",
-   "bowl": "",
+   "over": 8.6,
+   "txt": "Nihal Chetnani to Balchand Rajwade, 1 run",
+   "bat": "Balchand Rajwade",
+   "bowl": "Nihal Ramesh Chetnani",
    "tags": [],
-   "kind": "over",
-   "runs": 6,
-   "ts": 1797242797256
+   "ts": 1797243553700
+  },
+  {
+   "k": "1-8.5",
+   "innings": 1,
+   "over": 8.5,
+   "txt": "Nihal Chetnani to Balchand Rajwade, out Faiz Siddiqui Run Out!! 1 run completed Faiz Siddiqui run out (Tejas Bondre) 1(1)",
+   "bat": "Balchand Rajwade",
+   "bowl": "Nihal Ramesh Chetnani",
+   "tags": [
+    "W"
+   ],
+   "ts": 1797243539833
+  },
+  {
+   "k": "1-8.4",
+   "innings": 1,
+   "over": 8.4,
+   "txt": "Nihal Chetnani to Balchand Rajwade, no run",
+   "bat": "Balchand Rajwade",
+   "bowl": "Nihal Ramesh Chetnani",
+   "tags": [],
+   "ts": 1797243426631
+  },
+  {
+   "k": "1-8.3",
+   "innings": 1,
+   "over": 8.3,
+   "txt": "Nihal Chetnani to Faiz Siddiqui, 1 run",
+   "bat": "Faiz Siddiqui",
+   "bowl": "Nihal Ramesh Chetnani",
+   "tags": [],
+   "ts": 1797243400378
+  },
+  {
+   "k": "1-8.2",
+   "innings": 1,
+   "over": 8.2,
+   "txt": "Nihal Chetnani to Gopi Patel, out Caught by Dhananjay Lohi!! Gopi Patel c Dhananjay Lohi b Nihal Chetnani 0(1)",
+   "bat": "Gopi Patel",
+   "bowl": "Nihal Ramesh Chetnani",
+   "tags": [
+    "W"
+   ],
+   "ts": 1797243363040
+  },
+  {
+   "k": "1-8.1",
+   "innings": 1,
+   "over": 8.1,
+   "txt": "Nihal Chetnani to Nilesh Kumar Mishra, out Lbw!! Nilesh Kumar Mishra lbw b Nihal Chetnani 12(5) [4s-1 6s-1]",
+   "bat": "Nilesh Kumar Mishra",
+   "bowl": "Nihal Ramesh Chetnani",
+   "tags": [
+    "W"
+   ],
+   "ts": 1797243297198
   },
   {
    "k": "1-7.6",
@@ -158,124 +268,6 @@
    "bowl": "Aadesh Tiwari",
    "tags": [],
    "ts": 1797242965496
-  },
-  {
-   "k": "ov-6",
-   "innings": 1,
-   "over": 6.99,
-   "txt": "Over 6 — 4 0 Wd 6 0 6 1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 18,
-   "ts": 1797242530193
-  },
-  {
-   "k": "1-6.6",
-   "innings": 1,
-   "over": 6.6,
-   "txt": "Raees Shaikh Waseemuddin to Balchand Rajwade, no run",
-   "bat": "Balchand Rajwade",
-   "bowl": "Raees Shaikh Waseemuddin",
-   "tags": [],
-   "ts": 1797242797254
-  },
-  {
-   "k": "1-6.5",
-   "innings": 1,
-   "over": 6.5,
-   "txt": "Raees Shaikh Waseemuddin to Balchand Rajwade, no run",
-   "bat": "Balchand Rajwade",
-   "bowl": "Raees Shaikh Waseemuddin",
-   "tags": [],
-   "ts": 1797242796381
-  },
-  {
-   "k": "1-6.4",
-   "innings": 1,
-   "over": 6.4,
-   "txt": "Raees Shaikh Waseemuddin to Balchand Rajwade, FOUR",
-   "bat": "Balchand Rajwade",
-   "bowl": "Raees Shaikh Waseemuddin",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797242795706
-  },
-  {
-   "k": "1-6.3",
-   "innings": 1,
-   "over": 6.3,
-   "txt": "Raees Shaikh Waseemuddin to Balchand Rajwade, no run",
-   "bat": "Balchand Rajwade",
-   "bowl": "Raees Shaikh Waseemuddin",
-   "tags": [],
-   "ts": 1797242726172
-  },
-  {
-   "k": "1-6.2",
-   "innings": 1,
-   "over": 6.2,
-   "txt": "Raees Shaikh Waseemuddin to Nilesh Kumar Mishra, 1 run",
-   "bat": "Nilesh Kumar Mishra",
-   "bowl": "Raees Shaikh Waseemuddin",
-   "tags": [],
-   "ts": 1797242658545
-  },
-  {
-   "k": "1-6.1",
-   "innings": 1,
-   "over": 6.1,
-   "txt": "Raees Shaikh Waseemuddin to Balchand Rajwade, 1 run",
-   "bat": "Balchand Rajwade",
-   "bowl": "Raees Shaikh Waseemuddin",
-   "tags": [],
-   "ts": 1797242624624
-  },
-  {
-   "k": "1-5.6",
-   "innings": 1,
-   "over": 5.6,
-   "txt": "Nitin Kharwade to Balchand Rajwade, 1 run",
-   "bat": "Balchand Rajwade",
-   "bowl": "Nitin Suresh Kharwade",
-   "tags": [],
-   "ts": 1797242530191
-  },
-  {
-   "k": "1-5.5",
-   "innings": 1,
-   "over": 5.5,
-   "txt": "Nitin Kharwade to Balchand Rajwade, SIX",
-   "bat": "Balchand Rajwade",
-   "bowl": "Nitin Suresh Kharwade",
-   "tags": [
-    "6"
-   ],
-   "ts": 1797242487447
-  },
-  {
-   "k": "1-5.4",
-   "innings": 1,
-   "over": 5.4,
-   "txt": "Nitin Kharwade to Balchand Rajwade, no run",
-   "bat": "Balchand Rajwade",
-   "bowl": "Nitin Suresh Kharwade",
-   "tags": [],
-   "ts": 1797242444670
-  },
-  {
-   "k": "1-5.3",
-   "innings": 1,
-   "over": 5.3,
-   "txt": "Nitin Kharwade to Balchand Rajwade, SIX",
-   "bat": "Balchand Rajwade",
-   "bowl": "Nitin Suresh Kharwade",
-   "tags": [
-    "6"
-   ],
-   "ts": 1797242370439
   }
  ],
  "posts": []
