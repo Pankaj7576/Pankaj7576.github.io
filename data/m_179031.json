@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-14T16:08:03+05:30",
- "generated_ist": "14 Dec, 04:08 PM IST",
+ "generated": "2026-12-14T16:18:04+05:30",
+ "generated_ist": "14 Dec, 04:18 PM IST",
  "match": {
   "id": "179031",
   "label": "CGC vs VIDK",
@@ -9,7 +9,7 @@
   "venue": "Acharya Stadium",
   "city": "Bengaluru",
   "state": "In Progress",
-  "status": "Vidarbha Kesari need 69 runs in 48 balls",
+  "status": "Vidarbha Kesari need 60 runs in 42 balls",
   "start": "3:00 PM",
   "day": "2026-12-14",
   "toss": {
@@ -36,6 +36,28 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1797245072526",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Faiz Siddiqui, right-arm medium, comes into the attack",
+   "bat": "Nadeem Sheikh",
+   "bowl": "Faiz Siddiqui",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797245072526
+  },
+  {
+   "k": "t-1797244687536",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Rohit Bajaj, right-arm medium, comes into the attack",
+   "bat": "Nadeem Sheikh",
+   "bowl": "Rohit Bajaj",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797244687536
+  },
   {
    "k": "t-1797244271936",
    "innings": 2,
@@ -81,48 +103,16 @@
    "ts": 1797243537562
   },
   {
-   "k": "t-1797243371330",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Faiz Siddiqui, right handed bat, comes to the crease",
-   "bat": "Faiz Siddiqui",
-   "bowl": "Nihal Chetnani",
+   "k": "ov-2",
+   "innings": 2,
+   "over": 2.99,
+   "txt": "Over 2 — 1 6 0 0 1 1",
+   "bat": "",
+   "bowl": "",
    "tags": [],
-   "kind": "text",
-   "ts": 1797243371330
-  },
-  {
-   "k": "t-1797243355761",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Nihal Chetnani to Gopi Patel, THATS OUT!! Caught!!",
-   "bat": "Gopi Patel",
-   "bowl": "Nihal Chetnani",
-   "tags": [],
-   "kind": "text",
-   "ts": 1797243355761
-  },
-  {
-   "k": "t-1797243334449",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Gopi Patel, right handed bat, comes to the crease",
-   "bat": "Gopi Patel",
-   "bowl": "Nihal Chetnani",
-   "tags": [],
-   "kind": "text",
-   "ts": 1797243334449
-  },
-  {
-   "k": "t-1797243296364",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Nihal Chetnani to Nilesh Kumar Mishra, THATS OUT!! Lbw!!",
-   "bat": "Nilesh Kumar Mishra",
-   "bowl": "Nihal Chetnani",
-   "tags": [],
-   "kind": "text",
-   "ts": 1797243296364
+   "kind": "over",
+   "runs": 9,
+   "ts": 1797244954701
   },
   {
    "k": "ov-1",
@@ -135,6 +125,68 @@
    "kind": "over",
    "runs": 22,
    "ts": 1797244498965
+  },
+  {
+   "k": "2-1.6",
+   "innings": 2,
+   "over": 1.6,
+   "txt": "Rohit Bajaj to Nadeem Sheikh, 1 run",
+   "bat": "Nadeem Yusuf Sheikh",
+   "bowl": "Rohit Bajaj",
+   "tags": [],
+   "ts": 1797244954699
+  },
+  {
+   "k": "2-1.5",
+   "innings": 2,
+   "over": 1.5,
+   "txt": "Rohit Bajaj to Abhishek Chavan, 1 run",
+   "bat": "Abhishek Sunil Chavan",
+   "bowl": "Rohit Bajaj",
+   "tags": [],
+   "ts": 1797244903313
+  },
+  {
+   "k": "2-1.4",
+   "innings": 2,
+   "over": 1.4,
+   "txt": "Rohit Bajaj to Abhishek Chavan, no run",
+   "bat": "Abhishek Sunil Chavan",
+   "bowl": "Rohit Bajaj",
+   "tags": [],
+   "ts": 1797244901559
+  },
+  {
+   "k": "2-1.3",
+   "innings": 2,
+   "over": 1.3,
+   "txt": "Rohit Bajaj to Abhishek Chavan, no run",
+   "bat": "Abhishek Sunil Chavan",
+   "bowl": "Rohit Bajaj",
+   "tags": [],
+   "ts": 1797244900884
+  },
+  {
+   "k": "2-1.2",
+   "innings": 2,
+   "over": 1.2,
+   "txt": "Rohit Bajaj to Abhishek Chavan, SIX",
+   "bat": "Abhishek Sunil Chavan",
+   "bowl": "Rohit Bajaj",
+   "tags": [
+    "6"
+   ],
+   "ts": 1797244719800
+  },
+  {
+   "k": "2-1.1",
+   "innings": 2,
+   "over": 1.1,
+   "txt": "Rohit Bajaj to Nadeem Sheikh, 1 run",
+   "bat": "Nadeem Yusuf Sheikh",
+   "bowl": "Rohit Bajaj",
+   "tags": [],
+   "ts": 1797244716867
   },
   {
    "k": "2-0.6",
@@ -237,50 +289,6 @@
     "W"
    ],
    "ts": 1797243539833
-  },
-  {
-   "k": "1-8.4",
-   "innings": 1,
-   "over": 8.4,
-   "txt": "Nihal Chetnani to Balchand Rajwade, no run",
-   "bat": "Balchand Rajwade",
-   "bowl": "Nihal Ramesh Chetnani",
-   "tags": [],
-   "ts": 1797243426631
-  },
-  {
-   "k": "1-8.3",
-   "innings": 1,
-   "over": 8.3,
-   "txt": "Nihal Chetnani to Faiz Siddiqui, 1 run",
-   "bat": "Faiz Siddiqui",
-   "bowl": "Nihal Ramesh Chetnani",
-   "tags": [],
-   "ts": 1797243400378
-  },
-  {
-   "k": "1-8.2",
-   "innings": 1,
-   "over": 8.2,
-   "txt": "Nihal Chetnani to Gopi Patel, out Caught by Dhananjay Lohi!! Gopi Patel c Dhananjay Lohi b Nihal Chetnani 0(1)",
-   "bat": "Gopi Patel",
-   "bowl": "Nihal Ramesh Chetnani",
-   "tags": [
-    "W"
-   ],
-   "ts": 1797243363040
-  },
-  {
-   "k": "1-8.1",
-   "innings": 1,
-   "over": 8.1,
-   "txt": "Nihal Chetnani to Nilesh Kumar Mishra, out Lbw!! Nilesh Kumar Mishra lbw b Nihal Chetnani 12(5) [4s-1 6s-1]",
-   "bat": "Nilesh Kumar Mishra",
-   "bowl": "Nihal Ramesh Chetnani",
-   "tags": [
-    "W"
-   ],
-   "ts": 1797243297198
   }
  ],
  "posts": []
