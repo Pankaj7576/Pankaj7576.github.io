@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-14T16:57:11+05:30",
- "generated_ist": "14 Dec, 04:57 PM IST",
+ "generated": "2026-12-14T17:05:05+05:30",
+ "generated_ist": "14 Dec, 05:05 PM IST",
  "match": {
   "id": "165541",
   "label": "GOA vs DEL",
@@ -8,8 +8,8 @@
   "series": "Vijay Hazare Trophy Elite 2026-27",
   "venue": "Gokulbhai Somabhai Patel Stadium",
   "city": "Nadiad",
-  "state": "In Progress",
-  "status": "Delhi need 25 runs in 6 balls",
+  "state": "Complete",
+  "status": "Goa won by 24 runs",
   "start": "9:00 AM",
   "day": "2026-12-14",
   "toss": {
@@ -17,7 +17,7 @@
    "tossWinnerName": "Delhi",
    "decision": "Bowling"
   },
-  "result": "",
+  "result": "Goa won by 24 runs",
   "team1": "Goa",
   "team2": "Delhi",
   "team1s": "GOA",
@@ -36,6 +36,39 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1797247821562",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Result - Goa won by 24 runs",
+   "bat": "DEL",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797247821562
+  },
+  {
+   "k": "t-1797247784377",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Ruthvik Naik to Digvesh Singh Rathi, THATS OUT!! Caught!!",
+   "bat": "Digvesh Singh Rathi",
+   "bowl": "Ruthvik Naik",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797247784377
+  },
+  {
+   "k": "t-1797247777285",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Ruthvik Naik [8.0-2-27-2] is back into the attack",
+   "bat": "Digvesh Singh Rathi",
+   "bowl": "Ruthvik Naik",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797247777285
+  },
   {
    "k": "t-1797247023755",
    "innings": 2,
@@ -91,6 +124,18 @@
    "kind": "over",
    "runs": 7,
    "ts": 1797247398752
+  },
+  {
+   "k": "2-49.1",
+   "innings": 2,
+   "over": 49.1,
+   "txt": "Ruthvik Naik to Digvesh Singh Rathi, out Caught by Rajashekhar Harikant!! Digvesh Singh Rathi c Rajashekhar Harikant b Ruthvik Naik 13(7) [4s-1 6s-1]",
+   "bat": "Digvesh Singh Rathi",
+   "bowl": "Ruthvik Naik",
+   "tags": [
+    "W"
+   ],
+   "ts": 1797247785462
   },
   {
    "k": "ov-48",
@@ -167,18 +212,6 @@
    "ts": 1797247388218
   },
   {
-   "k": "ov-47",
-   "innings": 2,
-   "over": 47.99,
-   "txt": "Over 47 — 1 0 1 1 0 Wd 1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 5,
-   "ts": 1797246976301
-  },
-  {
    "k": "2-47.6",
    "innings": 2,
    "over": 47.6,
@@ -231,36 +264,6 @@
     "W"
    ],
    "ts": 1797246993227
-  },
-  {
-   "k": "2-47.1",
-   "innings": 2,
-   "over": 47.1,
-   "txt": "Lalit Yadav to Navdeep Saini, 1 run",
-   "bat": "Navdeep Saini",
-   "bowl": "Lalit Yadav",
-   "tags": [],
-   "ts": 1797246980573
-  },
-  {
-   "k": "2-46.6",
-   "innings": 2,
-   "over": 46.6,
-   "txt": "V Koushik to Navdeep Saini, 1 run",
-   "bat": "Navdeep Saini",
-   "bowl": "Vasuki Koushik",
-   "tags": [],
-   "ts": 1797246976299
-  },
-  {
-   "k": "2-46.5",
-   "innings": 2,
-   "over": 46.5,
-   "txt": "V Koushik to Navdeep Saini, no run",
-   "bat": "Navdeep Saini",
-   "bowl": "Vasuki Koushik",
-   "tags": [],
-   "ts": 1797246553287
   }
  ],
  "posts": []

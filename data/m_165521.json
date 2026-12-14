@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-14T16:57:09+05:30",
- "generated_ist": "14 Dec, 04:57 PM IST",
+ "generated": "2026-12-14T17:05:03+05:30",
+ "generated_ist": "14 Dec, 05:05 PM IST",
  "match": {
   "id": "165521",
   "label": "CG vs MAH",
@@ -8,8 +8,8 @@
   "series": "Vijay Hazare Trophy Elite 2026-27",
   "venue": "Narendra Modi Stadium B Ground",
   "city": "Ahmedabad",
-  "state": "In Progress",
-  "status": "Maharashtra need 21 runs in 8 balls",
+  "state": "Complete",
+  "status": "Chhattisgarh won by 8 runs",
   "start": "9:00 AM",
   "day": "2026-12-14",
   "toss": {
@@ -17,7 +17,7 @@
    "tossWinnerName": "Maharashtra",
    "decision": "Bowling"
   },
-  "result": "",
+  "result": "Chhattisgarh won by 8 runs",
   "team1": "Maharashtra",
   "team2": "Chhattisgarh",
   "team1s": "MAH",
@@ -37,18 +37,51 @@
  },
  "balls": [
   {
-   "k": "t-1797247262978",
+   "k": "t-1797247828155",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "17:00 Local Time, 11:30 GMT, 17:00 IST: Result: Chhattisgarh won by 8 runs",
+   "bat": "MAH",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797247828155
+  },
+  {
+   "k": "t-1797247801445",
    "innings": 2,
    "over": 0.0,
    "txt": "Pradeep Dadhe, right handed bat, comes to the crease",
    "bat": "Pradeep Dadhe",
+   "bowl": "Vijay Yadav",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797247801445
+  },
+  {
+   "k": "t-1797247798894",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Vijay Yadav to Mukesh Choudhary, THATS OUT!! Bowled!!",
+   "bat": "Mukesh Choudhary",
+   "bowl": "Vijay Yadav",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797247798894
+  },
+  {
+   "k": "t-1797247765801",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Vivek Shelar, right handed bat, comes to the crease",
+   "bat": "Vivek Shelar",
    "bowl": "Sourabh Majumdar",
    "tags": [],
    "kind": "text",
-   "ts": 1797247262978
+   "ts": 1797247765801
   },
   {
-   "k": "t-1797247258337",
+   "k": "t-1797247759637",
    "innings": 2,
    "over": 0.0,
    "txt": "Sourabh Majumdar to Arshin Kulkarni, THATS OUT!! Caught!!",
@@ -56,18 +89,7 @@
    "bowl": "Sourabh Majumdar",
    "tags": [],
    "kind": "text",
-   "ts": 1797247258337
-  },
-  {
-   "k": "t-1797247237337",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Mukesh Choudhary, left handed bat, comes to the crease",
-   "bat": "Arshin Kulkarni",
-   "bowl": "Sourabh Majumdar",
-   "tags": [],
-   "kind": "text",
-   "ts": 1797247237337
+   "ts": 1797247759637
   },
   {
    "k": "t-1797247233551",
@@ -81,15 +103,92 @@
    "ts": 1797247233551
   },
   {
-   "k": "t-1797247210430",
+   "k": "ov-50",
    "innings": 2,
-   "over": 0.0,
-   "txt": "Vijay Yadav [3.0-0-33-1] is back into the attack",
-   "bat": "Shamshuzama Kazi",
+   "over": 50.99,
+   "txt": "Over 50 — 6 Wd 1 L1 0 W 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 10,
+   "ts": 1797247811295
+  },
+  {
+   "k": "ov-49",
+   "innings": 2,
+   "over": 49.99,
+   "txt": "Over 49 — 0 0 4 W 1 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 6,
+   "ts": 1797247777033
+  },
+  {
+   "k": "2-49.6",
+   "innings": 2,
+   "over": 49.6,
+   "txt": "Vijay Yadav to Pradeep Dadhe, 1 run",
+   "bat": "Pradeep Dadhe",
    "bowl": "Vijay Yadav",
    "tags": [],
-   "kind": "text",
-   "ts": 1797247210430
+   "ts": 1797247811293
+  },
+  {
+   "k": "2-49.5",
+   "innings": 2,
+   "over": 49.5,
+   "txt": "Vijay Yadav to Mukesh Choudhary, out Bowled!! Mukesh Choudhary b Vijay Yadav 8(5) [6s-1]",
+   "bat": "Mukesh Choudhary",
+   "bowl": "Vijay Yadav",
+   "tags": [
+    "W"
+   ],
+   "ts": 1797247799847
+  },
+  {
+   "k": "2-49.4",
+   "innings": 2,
+   "over": 49.4,
+   "txt": "Vijay Yadav to Mukesh Choudhary, no run",
+   "bat": "Mukesh Choudhary",
+   "bowl": "Vijay Yadav",
+   "tags": [],
+   "ts": 1797247791821
+  },
+  {
+   "k": "2-49.3",
+   "innings": 2,
+   "over": 49.3,
+   "txt": "Vijay Yadav to Vivek Shelar, leg byes, 1 run",
+   "bat": "Vivek Shelar",
+   "bowl": "Vijay Yadav",
+   "tags": [],
+   "ts": 1797247790528
+  },
+  {
+   "k": "2-49.2",
+   "innings": 2,
+   "over": 49.2,
+   "txt": "Vijay Yadav to Mukesh Choudhary, 1 run",
+   "bat": "Mukesh Choudhary",
+   "bowl": "Vijay Yadav",
+   "tags": [],
+   "ts": 1797247786871
+  },
+  {
+   "k": "2-49.1",
+   "innings": 2,
+   "over": 49.1,
+   "txt": "Vijay Yadav to Mukesh Choudhary, SIX",
+   "bat": "Mukesh Choudhary",
+   "bowl": "Vijay Yadav",
+   "tags": [
+    "6"
+   ],
+   "ts": 1797247781693
   },
   {
    "k": "ov-48",
@@ -104,6 +203,26 @@
    "ts": 1797247234496
   },
   {
+   "k": "2-48.6",
+   "innings": 2,
+   "over": 48.6,
+   "txt": "Sourabh Majumdar to Mukesh Choudhary, 1 run",
+   "bat": "Mukesh Choudhary",
+   "bowl": "Sourabh Majumdar",
+   "tags": [],
+   "ts": 1797247777031
+  },
+  {
+   "k": "2-48.5",
+   "innings": 2,
+   "over": 48.5,
+   "txt": "Sourabh Majumdar to Vivek Shelar, 1 run",
+   "bat": "Vivek Shelar",
+   "bowl": "Sourabh Majumdar",
+   "tags": [],
+   "ts": 1797247773691
+  },
+  {
    "k": "2-48.4",
    "innings": 2,
    "over": 48.4,
@@ -113,7 +232,7 @@
    "tags": [
     "W"
    ],
-   "ts": 1797247259201
+   "ts": 1797247760551
   },
   {
    "k": "2-48.3",
@@ -125,7 +244,7 @@
    "tags": [
     "4"
    ],
-   "ts": 1797247250148
+   "ts": 1797247745219
   },
   {
    "k": "2-48.2",
@@ -135,7 +254,7 @@
    "bat": "Arshin Kulkarni",
    "bowl": "Sourabh Majumdar",
    "tags": [],
-   "ts": 1797247246016
+   "ts": 1797247741923
   },
   {
    "k": "2-48.1",
@@ -145,19 +264,7 @@
    "bat": "Arshin Kulkarni",
    "bowl": "Sourabh Majumdar",
    "tags": [],
-   "ts": 1797247245421
-  },
-  {
-   "k": "ov-47",
-   "innings": 2,
-   "over": 47.99,
-   "txt": "Over 47 — 0 6 1 1 1 4",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 13,
-   "ts": 1797246663658
+   "ts": 1797247740896
   },
   {
    "k": "2-47.6",
@@ -170,100 +277,6 @@
     "W"
    ],
    "ts": 1797247234494
-  },
-  {
-   "k": "2-47.5",
-   "innings": 2,
-   "over": 47.5,
-   "txt": "Vijay Yadav to Shamshuzama Kazi, SIX",
-   "bat": "Shamshuzama Kazi",
-   "bowl": "Vijay Yadav",
-   "tags": [
-    "6"
-   ],
-   "ts": 1797247221098
-  },
-  {
-   "k": "2-47.4",
-   "innings": 2,
-   "over": 47.4,
-   "txt": "Vijay Yadav to Shamshuzama Kazi, no run",
-   "bat": "Shamshuzama Kazi",
-   "bowl": "Vijay Yadav",
-   "tags": [],
-   "ts": 1797247217998
-  },
-  {
-   "k": "2-47.3",
-   "innings": 2,
-   "over": 47.3,
-   "txt": "Vijay Yadav to Arshin Kulkarni, 1 run",
-   "bat": "Arshin Kulkarni",
-   "bowl": "Vijay Yadav",
-   "tags": [],
-   "ts": 1797247217223
-  },
-  {
-   "k": "2-47.2",
-   "innings": 2,
-   "over": 47.2,
-   "txt": "Vijay Yadav to Arshin Kulkarni, no run",
-   "bat": "Arshin Kulkarni",
-   "bowl": "Vijay Yadav",
-   "tags": [],
-   "ts": 1797247213706
-  },
-  {
-   "k": "2-47.1",
-   "innings": 2,
-   "over": 47.1,
-   "txt": "Vijay Yadav to Shamshuzama Kazi, 1 run",
-   "bat": "Shamshuzama Kazi",
-   "bowl": "Vijay Yadav",
-   "tags": [],
-   "ts": 1797247212888
-  },
-  {
-   "k": "2-46.6",
-   "innings": 2,
-   "over": 46.6,
-   "txt": "Sourabh Majumdar to Arshin Kulkarni, FOUR",
-   "bat": "Arshin Kulkarni",
-   "bowl": "Sourabh Majumdar",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797246663656
-  },
-  {
-   "k": "2-46.5",
-   "innings": 2,
-   "over": 46.5,
-   "txt": "Sourabh Majumdar to Shamshuzama Kazi, 1 run",
-   "bat": "Shamshuzama Kazi",
-   "bowl": "Sourabh Majumdar",
-   "tags": [],
-   "ts": 1797246659536
-  },
-  {
-   "k": "2-46.4",
-   "innings": 2,
-   "over": 46.4,
-   "txt": "Sourabh Majumdar to Arshin Kulkarni, 1 run",
-   "bat": "Arshin Kulkarni",
-   "bowl": "Sourabh Majumdar",
-   "tags": [],
-   "ts": 1797246657972
-  },
-  {
-   "k": "2-46.3",
-   "innings": 2,
-   "over": 46.3,
-   "txt": "Sourabh Majumdar to Shamshuzama Kazi, 1 run",
-   "bat": "Shamshuzama Kazi",
-   "bowl": "Sourabh Majumdar",
-   "tags": [],
-   "ts": 1797246656338
   }
  ],
  "posts": []
