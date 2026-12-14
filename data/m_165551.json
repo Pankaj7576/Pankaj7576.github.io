@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-14T15:51:05+05:30",
- "generated_ist": "14 Dec, 03:51 PM IST",
+ "generated": "2026-12-14T16:02:02+05:30",
+ "generated_ist": "14 Dec, 04:02 PM IST",
  "match": {
   "id": "165551",
   "label": "KER vs ASM",
@@ -9,7 +9,7 @@
   "venue": "JSCA International Stadium Complex",
   "city": "Ranchi",
   "state": "In Progress",
-  "status": "Assam need 113 runs in 78 balls",
+  "status": "Assam need 104 runs in 66 balls",
   "start": "8:45 AM",
   "day": "2026-12-14",
   "toss": {
@@ -37,37 +37,123 @@
  },
  "balls": [
   {
-   "k": "t-1797243444675",
+   "k": "t-1797243806893",
    "innings": 2,
    "over": 0.0,
-   "txt": "Anand Joseph [6.0-0-29-1] is back into the attack",
-   "bat": "Saahil Jain",
+   "txt": "Akash Sengupta, right handed bat, comes to the crease",
+   "bat": "Akash Sengupta",
+   "bowl": "Sijomon Joseph",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797243806893
+  },
+  {
+   "k": "t-1797243729836",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Sijomon Joseph to Reshabh Dipak, THATS OUT!! Caught!!",
+   "bat": "Reshabh Dipak",
+   "bowl": "Sijomon Joseph",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797243729836
+  },
+  {
+   "k": "t-1797243700176",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Sijomon Joseph [7.0-0-38-0] is back into the attack",
+   "bat": "Reshabh Dipak",
+   "bowl": "Sijomon Joseph",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797243700176
+  },
+  {
+   "k": "ov-39",
+   "innings": 2,
+   "over": 39.99,
+   "txt": "Over 39 — 0 0 0 2 4 2",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 8,
+   "ts": 1797244222389
+  },
+  {
+   "k": "ov-38",
+   "innings": 2,
+   "over": 38.99,
+   "txt": "Over 38 — W 0 0 0 0 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 1,
+   "ts": 1797243925830
+  },
+  {
+   "k": "2-38.6",
+   "innings": 2,
+   "over": 38.6,
+   "txt": "Anand Joseph to Akash Sengupta, 2 runs",
+   "bat": "Akash Sengupta",
    "bowl": "Anand Joseph",
    "tags": [],
-   "kind": "text",
-   "ts": 1797243444675
+   "ts": 1797244222387
   },
   {
-   "k": "t-1797243111023",
+   "k": "2-38.5",
    "innings": 2,
-   "over": 0.0,
-   "txt": "Reshabh Dipak, left handed bat, comes to the crease",
-   "bat": "Reshabh Dipak",
-   "bowl": "Akhil Scaria",
-   "tags": [],
-   "kind": "text",
-   "ts": 1797243111023
+   "over": 38.5,
+   "txt": "Anand Joseph to Akash Sengupta, FOUR",
+   "bat": "Akash Sengupta",
+   "bowl": "Anand Joseph",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797244203184
   },
   {
-   "k": "t-1797243106513",
+   "k": "2-38.4",
    "innings": 2,
-   "over": 0.0,
-   "txt": "Akhil Scaria to Sumit Ghadigaonkar, THATS OUT!! Caught!!",
-   "bat": "Sumit Ghadigaonkar",
-   "bowl": "Akhil Scaria",
+   "over": 38.4,
+   "txt": "Anand Joseph to Akash Sengupta, 2 runs",
+   "bat": "Akash Sengupta",
+   "bowl": "Anand Joseph",
    "tags": [],
-   "kind": "text",
-   "ts": 1797243106513
+   "ts": 1797244201372
+  },
+  {
+   "k": "2-38.3",
+   "innings": 2,
+   "over": 38.3,
+   "txt": "Anand Joseph to Akash Sengupta, no run",
+   "bat": "Akash Sengupta",
+   "bowl": "Anand Joseph",
+   "tags": [],
+   "ts": 1797244196806
+  },
+  {
+   "k": "2-38.2",
+   "innings": 2,
+   "over": 38.2,
+   "txt": "Anand Joseph to Akash Sengupta, no run",
+   "bat": "Akash Sengupta",
+   "bowl": "Anand Joseph",
+   "tags": [],
+   "ts": 1797244190173
+  },
+  {
+   "k": "2-38.1",
+   "innings": 2,
+   "over": 38.1,
+   "txt": "Anand Joseph to Akash Sengupta, no run",
+   "bat": "Akash Sengupta",
+   "bowl": "Anand Joseph",
+   "tags": [],
+   "ts": 1797244189760
   },
   {
    "k": "ov-37",
@@ -82,16 +168,66 @@
    "ts": 1797243625775
   },
   {
-   "k": "ov-36",
+   "k": "2-37.6",
    "innings": 2,
-   "over": 36.99,
-   "txt": "Over 36 — 1 1 1 1 1 1",
-   "bat": "",
-   "bowl": "",
+   "over": 37.6,
+   "txt": "Sijomon Joseph to Akash Sengupta, 1 run",
+   "bat": "Akash Sengupta",
+   "bowl": "Sijomon Joseph",
    "tags": [],
-   "kind": "over",
-   "runs": 6,
-   "ts": 1797243337701
+   "ts": 1797243925828
+  },
+  {
+   "k": "2-37.5",
+   "innings": 2,
+   "over": 37.5,
+   "txt": "Sijomon Joseph to Akash Sengupta, no run",
+   "bat": "Akash Sengupta",
+   "bowl": "Sijomon Joseph",
+   "tags": [],
+   "ts": 1797243899443
+  },
+  {
+   "k": "2-37.4",
+   "innings": 2,
+   "over": 37.4,
+   "txt": "Sijomon Joseph to Akash Sengupta, no run",
+   "bat": "Akash Sengupta",
+   "bowl": "Sijomon Joseph",
+   "tags": [],
+   "ts": 1797243869784
+  },
+  {
+   "k": "2-37.3",
+   "innings": 2,
+   "over": 37.3,
+   "txt": "Sijomon Joseph to Akash Sengupta, no run",
+   "bat": "Akash Sengupta",
+   "bowl": "Sijomon Joseph",
+   "tags": [],
+   "ts": 1797243869202
+  },
+  {
+   "k": "2-37.2",
+   "innings": 2,
+   "over": 37.2,
+   "txt": "Sijomon Joseph to Akash Sengupta, no run",
+   "bat": "Akash Sengupta",
+   "bowl": "Sijomon Joseph",
+   "tags": [],
+   "ts": 1797243868603
+  },
+  {
+   "k": "2-37.1",
+   "innings": 2,
+   "over": 37.1,
+   "txt": "Sijomon Joseph to Reshabh Dipak, out Caught by Salman Nizar!! Reshabh Dipak c Salman Nizar b Sijomon Joseph 7(10)",
+   "bat": "Reshabh Dipak",
+   "bowl": "Sijomon Joseph",
+   "tags": [
+    "W"
+   ],
+   "ts": 1797243731799
   },
   {
    "k": "2-36.6",
@@ -142,140 +278,6 @@
    "bowl": "Anand Joseph",
    "tags": [],
    "ts": 1797243599302
-  },
-  {
-   "k": "2-36.1",
-   "innings": 2,
-   "over": 36.1,
-   "txt": "Anand Joseph to Saahil Jain, no run",
-   "bat": "Saahil Jain",
-   "bowl": "Anand Joseph",
-   "tags": [],
-   "ts": 1797243595851
-  },
-  {
-   "k": "ov-35",
-   "innings": 2,
-   "over": 35.99,
-   "txt": "Over 35 — 0 W 1 1 0 1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 3,
-   "ts": 1797243199937
-  },
-  {
-   "k": "2-35.6",
-   "innings": 2,
-   "over": 35.6,
-   "txt": "Jalaj Saxena to Saahil Jain, 1 run",
-   "bat": "Saahil Jain",
-   "bowl": "Jalaj Saxena",
-   "tags": [],
-   "ts": 1797243337699
-  },
-  {
-   "k": "2-35.5",
-   "innings": 2,
-   "over": 35.5,
-   "txt": "Jalaj Saxena to Reshabh Dipak, 1 run",
-   "bat": "Reshabh Dipak",
-   "bowl": "Jalaj Saxena",
-   "tags": [],
-   "ts": 1797243335999
-  },
-  {
-   "k": "2-35.4",
-   "innings": 2,
-   "over": 35.4,
-   "txt": "Jalaj Saxena to Saahil Jain, 1 run",
-   "bat": "Saahil Jain",
-   "bowl": "Jalaj Saxena",
-   "tags": [],
-   "ts": 1797243267381
-  },
-  {
-   "k": "2-35.3",
-   "innings": 2,
-   "over": 35.3,
-   "txt": "Jalaj Saxena to Reshabh Dipak, 1 run",
-   "bat": "Reshabh Dipak",
-   "bowl": "Jalaj Saxena",
-   "tags": [],
-   "ts": 1797243263825
-  },
-  {
-   "k": "2-35.2",
-   "innings": 2,
-   "over": 35.2,
-   "txt": "Jalaj Saxena to Saahil Jain, 1 run",
-   "bat": "Saahil Jain",
-   "bowl": "Jalaj Saxena",
-   "tags": [],
-   "ts": 1797243261981
-  },
-  {
-   "k": "2-35.1",
-   "innings": 2,
-   "over": 35.1,
-   "txt": "Jalaj Saxena to Reshabh Dipak, 1 run",
-   "bat": "Reshabh Dipak",
-   "bowl": "Jalaj Saxena",
-   "tags": [],
-   "ts": 1797243259744
-  },
-  {
-   "k": "2-34.6",
-   "innings": 2,
-   "over": 34.6,
-   "txt": "Akhil Scaria to Reshabh Dipak, 1 run",
-   "bat": "Reshabh Dipak",
-   "bowl": "Akhil Scaria",
-   "tags": [],
-   "ts": 1797243199935
-  },
-  {
-   "k": "2-34.5",
-   "innings": 2,
-   "over": 34.5,
-   "txt": "Akhil Scaria to Reshabh Dipak, no run",
-   "bat": "Reshabh Dipak",
-   "bowl": "Akhil Scaria",
-   "tags": [],
-   "ts": 1797243159059
-  },
-  {
-   "k": "2-34.4",
-   "innings": 2,
-   "over": 34.4,
-   "txt": "Akhil Scaria to Saahil Jain, 1 run",
-   "bat": "Saahil Jain",
-   "bowl": "Akhil Scaria",
-   "tags": [],
-   "ts": 1797243122999
-  },
-  {
-   "k": "2-34.3",
-   "innings": 2,
-   "over": 34.3,
-   "txt": "Akhil Scaria to Reshabh Dipak, 1 run",
-   "bat": "Reshabh Dipak",
-   "bowl": "Akhil Scaria",
-   "tags": [],
-   "ts": 1797243120329
-  },
-  {
-   "k": "2-34.2",
-   "innings": 2,
-   "over": 34.2,
-   "txt": "Akhil Scaria to Sumit Ghadigaonkar, out Caught by Krishna Prasad!! Sumit Ghadigaonkar c Krishna Prasad b Akhil Scaria 43(55) [4s-4]",
-   "bat": "Sumit Ghadigaonkar",
-   "bowl": "Akhil Scaria",
-   "tags": [
-    "W"
-   ],
-   "ts": 1797243107955
   }
  ],
  "posts": []

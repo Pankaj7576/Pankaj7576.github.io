@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-14T15:51:24+05:30",
- "generated_ist": "14 Dec, 03:51 PM IST",
+ "generated": "2026-12-14T16:02:20+05:30",
+ "generated_ist": "14 Dec, 04:02 PM IST",
  "match": {
   "id": "163197",
   "label": "SKM vs MIZ",
@@ -9,7 +9,7 @@
   "venue": "Holkar Stadium",
   "city": "Indore",
   "state": "In Progress",
-  "status": "Mizoram need 165 runs in 89 balls",
+  "status": "Mizoram need 141 runs in 72 balls",
   "start": "9:00 AM",
   "day": "2026-12-14",
   "toss": {
@@ -37,7 +37,7 @@
  },
  "balls": [
   {
-   "k": "t-1797243558312",
+   "k": "t-1797243773104",
    "innings": 2,
    "over": 0.0,
    "txt": "Khiangte Vanrotlinga, left handed bat, comes to the crease",
@@ -45,10 +45,10 @@
    "bowl": "Lee Yong Lepcha",
    "tags": [],
    "kind": "text",
-   "ts": 1797243558312
+   "ts": 1797243773104
   },
   {
-   "k": "t-1797243553907",
+   "k": "t-1797243756452",
    "innings": 2,
    "over": 0.0,
    "txt": "Lee Yong Lepcha to Vikash Kumar, THATS OUT!! Caught!!",
@@ -56,30 +56,219 @@
    "bowl": "Lee Yong Lepcha",
    "tags": [],
    "kind": "text",
-   "ts": 1797243553907
+   "ts": 1797243756452
   },
   {
-   "k": "t-1797243526781",
+   "k": "ov-38",
    "innings": 2,
-   "over": 0.0,
-   "txt": "Satyajeet Bachhav [6.0-2-11-0] is back into the attack",
-   "bat": "Chinmay Sutar",
-   "bowl": "Satyajeet Bachhav",
+   "over": 38.99,
+   "txt": "Over 38 — 4 1 0 B1 1 0",
+   "bat": "",
+   "bowl": "",
    "tags": [],
-   "kind": "text",
-   "ts": 1797243526781
+   "kind": "over",
+   "runs": 7,
+   "ts": 1797244094087
   },
   {
-   "k": "ov-35",
+   "k": "ov-37",
    "innings": 2,
-   "over": 35.99,
-   "txt": "Over 35 — 0 1 2 0 0 1",
+   "over": 37.99,
+   "txt": "Over 37 — 6 0 1 4 1 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 13,
+   "ts": 1797243802496
+  },
+  {
+   "k": "2-37.6",
+   "innings": 2,
+   "over": 37.6,
+   "txt": "Lee Yong Lepcha to Khiangte Vanrotlinga, no run",
+   "bat": "Khiangte Vanrotlinga",
+   "bowl": "Lee Yong Lepcha",
+   "tags": [],
+   "ts": 1797244094085
+  },
+  {
+   "k": "2-37.5",
+   "innings": 2,
+   "over": 37.5,
+   "txt": "Lee Yong Lepcha to Chinmay Sutar, 1 run",
+   "bat": "Chinmay Sutar",
+   "bowl": "Lee Yong Lepcha",
+   "tags": [],
+   "ts": 1797244093605
+  },
+  {
+   "k": "2-37.4",
+   "innings": 2,
+   "over": 37.4,
+   "txt": "Lee Yong Lepcha to Khiangte Vanrotlinga, byes, 1 run",
+   "bat": "Khiangte Vanrotlinga",
+   "bowl": "Lee Yong Lepcha",
+   "tags": [],
+   "ts": 1797244092090
+  },
+  {
+   "k": "2-37.3",
+   "innings": 2,
+   "over": 37.3,
+   "txt": "Lee Yong Lepcha to Khiangte Vanrotlinga, no run",
+   "bat": "Khiangte Vanrotlinga",
+   "bowl": "Lee Yong Lepcha",
+   "tags": [],
+   "ts": 1797243811253
+  },
+  {
+   "k": "2-37.2",
+   "innings": 2,
+   "over": 37.2,
+   "txt": "Lee Yong Lepcha to Chinmay Sutar, 1 run",
+   "bat": "Chinmay Sutar",
+   "bowl": "Lee Yong Lepcha",
+   "tags": [],
+   "ts": 1797243810804
+  },
+  {
+   "k": "2-37.1",
+   "innings": 2,
+   "over": 37.1,
+   "txt": "Lee Yong Lepcha to Chinmay Sutar, FOUR",
+   "bat": "Chinmay Sutar",
+   "bowl": "Lee Yong Lepcha",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797243809368
+  },
+  {
+   "k": "ov-36",
+   "innings": 2,
+   "over": 36.99,
+   "txt": "Over 36 — W 1 1 1 1 0",
    "bat": "",
    "bowl": "",
    "tags": [],
    "kind": "over",
    "runs": 4,
-   "ts": 1797243533673
+   "ts": 1797243780181
+  },
+  {
+   "k": "2-36.6",
+   "innings": 2,
+   "over": 36.6,
+   "txt": "Bachhav to Chinmay Sutar, 1 run",
+   "bat": "Chinmay Sutar",
+   "bowl": "Satyajeet Bachhav",
+   "tags": [],
+   "ts": 1797243802494
+  },
+  {
+   "k": "2-36.5",
+   "innings": 2,
+   "over": 36.5,
+   "txt": "Bachhav to Khiangte Vanrotlinga, 1 run",
+   "bat": "Khiangte Vanrotlinga",
+   "bowl": "Satyajeet Bachhav",
+   "tags": [],
+   "ts": 1797243800217
+  },
+  {
+   "k": "2-36.4",
+   "innings": 2,
+   "over": 36.4,
+   "txt": "Bachhav to Khiangte Vanrotlinga, FOUR",
+   "bat": "Khiangte Vanrotlinga",
+   "bowl": "Satyajeet Bachhav",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797243796320
+  },
+  {
+   "k": "2-36.3",
+   "innings": 2,
+   "over": 36.3,
+   "txt": "Bachhav to Chinmay Sutar, 1 run",
+   "bat": "Chinmay Sutar",
+   "bowl": "Satyajeet Bachhav",
+   "tags": [],
+   "ts": 1797243793369
+  },
+  {
+   "k": "2-36.2",
+   "innings": 2,
+   "over": 36.2,
+   "txt": "Bachhav to Chinmay Sutar, no run",
+   "bat": "Chinmay Sutar",
+   "bowl": "Satyajeet Bachhav",
+   "tags": [],
+   "ts": 1797243788096
+  },
+  {
+   "k": "2-36.1",
+   "innings": 2,
+   "over": 36.1,
+   "txt": "Bachhav to Chinmay Sutar, SIX",
+   "bat": "Chinmay Sutar",
+   "bowl": "Satyajeet Bachhav",
+   "tags": [
+    "6"
+   ],
+   "ts": 1797243787173
+  },
+  {
+   "k": "2-35.6",
+   "innings": 2,
+   "over": 35.6,
+   "txt": "Lee Yong Lepcha to Khiangte Vanrotlinga, no run",
+   "bat": "Khiangte Vanrotlinga",
+   "bowl": "Lee Yong Lepcha",
+   "tags": [],
+   "ts": 1797243780179
+  },
+  {
+   "k": "2-35.5",
+   "innings": 2,
+   "over": 35.5,
+   "txt": "Lee Yong Lepcha to Chinmay Sutar, 1 run",
+   "bat": "Chinmay Sutar",
+   "bowl": "Lee Yong Lepcha",
+   "tags": [],
+   "ts": 1797243779498
+  },
+  {
+   "k": "2-35.4",
+   "innings": 2,
+   "over": 35.4,
+   "txt": "Lee Yong Lepcha to Khiangte Vanrotlinga, 1 run",
+   "bat": "Khiangte Vanrotlinga",
+   "bowl": "Lee Yong Lepcha",
+   "tags": [],
+   "ts": 1797243777975
+  },
+  {
+   "k": "2-35.3",
+   "innings": 2,
+   "over": 35.3,
+   "txt": "Lee Yong Lepcha to Chinmay Sutar, 1 run",
+   "bat": "Chinmay Sutar",
+   "bowl": "Lee Yong Lepcha",
+   "tags": [],
+   "ts": 1797243776600
+  },
+  {
+   "k": "2-35.2",
+   "innings": 2,
+   "over": 35.2,
+   "txt": "Lee Yong Lepcha to Khiangte Vanrotlinga, 1 run",
+   "bat": "Khiangte Vanrotlinga",
+   "bowl": "Lee Yong Lepcha",
+   "tags": [],
+   "ts": 1797243775270
   },
   {
    "k": "2-35.1",
@@ -91,193 +280,7 @@
    "tags": [
     "W"
    ],
-   "ts": 1797243554698
-  },
-  {
-   "k": "ov-34",
-   "innings": 2,
-   "over": 34.99,
-   "txt": "Over 34 — 6 0 0 2 0 0",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 8,
-   "ts": 1797243518491
-  },
-  {
-   "k": "2-34.6",
-   "innings": 2,
-   "over": 34.6,
-   "txt": "Bachhav to Vikash Kumar, 1 run",
-   "bat": "Vikash Kumar",
-   "bowl": "Satyajeet Bachhav",
-   "tags": [],
-   "ts": 1797243533671
-  },
-  {
-   "k": "2-34.5",
-   "innings": 2,
-   "over": 34.5,
-   "txt": "Bachhav to Vikash Kumar, no run",
-   "bat": "Vikash Kumar",
-   "bowl": "Satyajeet Bachhav",
-   "tags": [],
-   "ts": 1797243531543
-  },
-  {
-   "k": "2-34.4",
-   "innings": 2,
-   "over": 34.4,
-   "txt": "Bachhav to Vikash Kumar, no run",
-   "bat": "Vikash Kumar",
-   "bowl": "Satyajeet Bachhav",
-   "tags": [],
-   "ts": 1797243531249
-  },
-  {
-   "k": "2-34.3",
-   "innings": 2,
-   "over": 34.3,
-   "txt": "Bachhav to Vikash Kumar, 2 runs",
-   "bat": "Vikash Kumar",
-   "bowl": "Satyajeet Bachhav",
-   "tags": [],
-   "ts": 1797243530905
-  },
-  {
-   "k": "2-34.2",
-   "innings": 2,
-   "over": 34.2,
-   "txt": "Bachhav to Chinmay Sutar, 1 run",
-   "bat": "Chinmay Sutar",
-   "bowl": "Satyajeet Bachhav",
-   "tags": [],
-   "ts": 1797243529181
-  },
-  {
-   "k": "2-34.1",
-   "innings": 2,
-   "over": 34.1,
-   "txt": "Bachhav to Chinmay Sutar, no run",
-   "bat": "Chinmay Sutar",
-   "bowl": "Satyajeet Bachhav",
-   "tags": [],
-   "ts": 1797243527901
-  },
-  {
-   "k": "ov-33",
-   "innings": 2,
-   "over": 33.99,
-   "txt": "Over 33 — 6 4 1 1 1 1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 14,
-   "ts": 1797243508997
-  },
-  {
-   "k": "2-33.6",
-   "innings": 2,
-   "over": 33.6,
-   "txt": "Lee Yong Lepcha to Vikash Kumar, no run",
-   "bat": "Vikash Kumar",
-   "bowl": "Lee Yong Lepcha",
-   "tags": [],
-   "ts": 1797243518489
-  },
-  {
-   "k": "2-33.5",
-   "innings": 2,
-   "over": 33.5,
-   "txt": "Lee Yong Lepcha to Vikash Kumar, no run",
-   "bat": "Vikash Kumar",
-   "bowl": "Lee Yong Lepcha",
-   "tags": [],
-   "ts": 1797243518162
-  },
-  {
-   "k": "2-33.4",
-   "innings": 2,
-   "over": 33.4,
-   "txt": "Lee Yong Lepcha to Vikash Kumar, 2 runs",
-   "bat": "Vikash Kumar",
-   "bowl": "Lee Yong Lepcha",
-   "tags": [],
-   "ts": 1797243517778
-  },
-  {
-   "k": "2-33.3",
-   "innings": 2,
-   "over": 33.3,
-   "txt": "Lee Yong Lepcha to Vikash Kumar, no run",
-   "bat": "Vikash Kumar",
-   "bowl": "Lee Yong Lepcha",
-   "tags": [],
-   "ts": 1797243515493
-  },
-  {
-   "k": "2-33.2",
-   "innings": 2,
-   "over": 33.2,
-   "txt": "Lee Yong Lepcha to Vikash Kumar, no run",
-   "bat": "Vikash Kumar",
-   "bowl": "Lee Yong Lepcha",
-   "tags": [],
-   "ts": 1797243515208
-  },
-  {
-   "k": "2-33.1",
-   "innings": 2,
-   "over": 33.1,
-   "txt": "Lee Yong Lepcha to Vikash Kumar, SIX, the partnership between Vikash Kumar and Chinmay Sutar is now",
-   "bat": "Vikash Kumar",
-   "bowl": "Lee Yong Lepcha",
-   "tags": [
-    "6"
-   ],
-   "ts": 1797243514860
-  },
-  {
-   "k": "2-32.6",
-   "innings": 2,
-   "over": 32.6,
-   "txt": "Palzor Tamang to Vikash Kumar, 1 run",
-   "bat": "Vikash Kumar",
-   "bowl": "Palzor Tamang",
-   "tags": [],
-   "ts": 1797243508995
-  },
-  {
-   "k": "2-32.5",
-   "innings": 2,
-   "over": 32.5,
-   "txt": "Palzor Tamang to Chinmay Sutar, 1 run",
-   "bat": "Chinmay Sutar",
-   "bowl": "Palzor Tamang",
-   "tags": [],
-   "ts": 1797243507082
-  },
-  {
-   "k": "2-32.4",
-   "innings": 2,
-   "over": 32.4,
-   "txt": "Palzor Tamang to Vikash Kumar, 1 run",
-   "bat": "Vikash Kumar",
-   "bowl": "Palzor Tamang",
-   "tags": [],
-   "ts": 1797242347302
-  },
-  {
-   "k": "2-32.3",
-   "innings": 2,
-   "over": 32.3,
-   "txt": "Palzor Tamang to Chinmay Sutar, 1 run",
-   "bat": "Chinmay Sutar",
-   "bowl": "Palzor Tamang",
-   "tags": [],
-   "ts": 1797242345774
+   "ts": 1797243757478
   }
  ],
  "posts": []

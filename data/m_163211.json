@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-14T15:51:26+05:30",
- "generated_ist": "14 Dec, 03:51 PM IST",
+ "generated": "2026-12-14T16:02:23+05:30",
+ "generated_ist": "14 Dec, 04:02 PM IST",
  "match": {
   "id": "163211",
   "label": "MNP vs ARNP",
@@ -9,7 +9,7 @@
   "venue": "Neena Vinod Agarwal Sports Academy",
   "city": "Indore",
   "state": "In Progress",
-  "status": "Arunachal Pradesh need 159 runs",
+  "status": "Arunachal Pradesh need 144 runs in 84 balls",
   "start": "9:00 AM",
   "day": "2026-12-14",
   "toss": {
@@ -37,226 +37,237 @@
  },
  "balls": [
   {
-   "k": "t-1797243637000",
+   "k": "t-1797243877722",
    "innings": 2,
    "over": 0.0,
-   "txt": "Kamsha Yangfo, right handed bat, comes to the crease",
+   "txt": "Shuhel Ansari, right handed bat, comes to the crease",
+   "bat": "Shuhel Ansari",
+   "bowl": "Yumnam Chingkhei",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797243877722
+  },
+  {
+   "k": "t-1797243702232",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Yumnam Chingkhei to Techi Neri, THATS OUT!! Caught!!",
+   "bat": "Techi Neri",
+   "bowl": "Yumnam Chingkhei",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797243702232
+  },
+  {
+   "k": "t-1797243679285",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Yumnam Chingkhei Nganba [6.0-0-18-0] is back into the attack",
    "bat": "Kamsha Yangfo",
-   "bowl": "Rex Singh",
+   "bowl": "Yumnam Chingkhei",
    "tags": [],
    "kind": "text",
-   "ts": 1797243637000
+   "ts": 1797243679285
   },
   {
-   "k": "t-1797243633949",
+   "k": "ov-36",
    "innings": 2,
-   "over": 0.0,
-   "txt": "Rex Singh to Amarjeet Sharma, THATS OUT!! Bowled!!",
-   "bat": "Amarjeet Sharma",
-   "bowl": "Rex Singh",
+   "over": 36.99,
+   "txt": "Over 36 — 0 1 Wd 0 0 W 0",
+   "bat": "",
+   "bowl": "",
    "tags": [],
-   "kind": "text",
-   "ts": 1797243633949
+   "kind": "over",
+   "runs": 2,
+   "ts": 1797243879958
   },
   {
-   "k": "ov-32",
+   "k": "ov-35",
    "innings": 2,
-   "over": 32.99,
-   "txt": "Over 32 — 0 2 1 0 1 0",
+   "over": 35.99,
+   "txt": "Over 35 — 0 1 2 0 0 6",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 9,
+   "ts": 1797243673221
+  },
+  {
+   "k": "2-35.6",
+   "innings": 2,
+   "over": 35.6,
+   "txt": "Yumnam Chingkhei to Shuhel Ansari, no run",
+   "bat": "Shuhel Ansari",
+   "bowl": "Yumnam Chingkhei Nganba",
+   "tags": [],
+   "ts": 1797243879956
+  },
+  {
+   "k": "2-35.5",
+   "innings": 2,
+   "over": 35.5,
+   "txt": "Yumnam Chingkhei to Techi Neri, out Caught by Kishan Singha!! Techi Neri c Kishan Singha b Yumnam Chingkhei 14(18) [6s-1]",
+   "bat": "Techi Neri",
+   "bowl": "Yumnam Chingkhei Nganba",
+   "tags": [
+    "W"
+   ],
+   "ts": 1797243703030
+  },
+  {
+   "k": "2-35.4",
+   "innings": 2,
+   "over": 35.4,
+   "txt": "Yumnam Chingkhei to Techi Neri, no run",
+   "bat": "Techi Neri",
+   "bowl": "Yumnam Chingkhei Nganba",
+   "tags": [],
+   "ts": 1797243689296
+  },
+  {
+   "k": "2-35.3",
+   "innings": 2,
+   "over": 35.3,
+   "txt": "Yumnam Chingkhei to Techi Neri, no run",
+   "bat": "Techi Neri",
+   "bowl": "Yumnam Chingkhei Nganba",
+   "tags": [],
+   "ts": 1797243686870
+  },
+  {
+   "k": "2-35.2",
+   "innings": 2,
+   "over": 35.2,
+   "txt": "Yumnam Chingkhei to Kamsha Yangfo, 1 run",
+   "bat": "Kamsha Yangfo",
+   "bowl": "Yumnam Chingkhei Nganba",
+   "tags": [],
+   "ts": 1797243682949
+  },
+  {
+   "k": "2-35.1",
+   "innings": 2,
+   "over": 35.1,
+   "txt": "Yumnam Chingkhei to Kamsha Yangfo, no run",
+   "bat": "Kamsha Yangfo",
+   "bowl": "Yumnam Chingkhei Nganba",
+   "tags": [],
+   "ts": 1797243680964
+  },
+  {
+   "k": "ov-34",
+   "innings": 2,
+   "over": 34.99,
+   "txt": "Over 34 — 0 1 1 1 1 0",
    "bat": "",
    "bowl": "",
    "tags": [],
    "kind": "over",
    "runs": 4,
-   "ts": 1797243617237
+   "ts": 1797243656662
   },
   {
-   "k": "2-32.5",
+   "k": "2-34.6",
    "innings": 2,
-   "over": 32.5,
-   "txt": "Rex Singh to Kamsha Yangfo, no run",
-   "bat": "Kamsha Yangfo",
-   "bowl": "Rex Rajkumar",
-   "tags": [],
-   "ts": 1797243638449
-  },
-  {
-   "k": "2-32.4",
-   "innings": 2,
-   "over": 32.4,
-   "txt": "Rex Singh to Amarjeet Sharma, out Bowled!! Amarjeet Sharma b Rex Singh 61(80) [4s-5 6s-1]",
-   "bat": "Amarjeet Sharma",
+   "over": 34.6,
+   "txt": "Rex Singh to Techi Neri, SIX",
+   "bat": "Techi Neri",
    "bowl": "Rex Rajkumar",
    "tags": [
-    "W"
+    "6"
    ],
-   "ts": 1797243635103
+   "ts": 1797243673219
   },
   {
-   "k": "2-32.3",
+   "k": "2-34.5",
    "innings": 2,
-   "over": 32.3,
-   "txt": "Rex Singh to Amarjeet Sharma, FOUR",
-   "bat": "Amarjeet Sharma",
-   "bowl": "Rex Rajkumar",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797243628519
-  },
-  {
-   "k": "2-32.2",
-   "innings": 2,
-   "over": 32.2,
-   "txt": "Rex Singh to Amarjeet Sharma, no run",
-   "bat": "Amarjeet Sharma",
-   "bowl": "Rex Rajkumar",
-   "tags": [],
-   "ts": 1797243623611
-  },
-  {
-   "k": "2-32.1",
-   "innings": 2,
-   "over": 32.1,
-   "txt": "Rex Singh to Amarjeet Sharma, 2 runs",
-   "bat": "Amarjeet Sharma",
-   "bowl": "Rex Rajkumar",
-   "tags": [],
-   "ts": 1797243621403
-  },
-  {
-   "k": "ov-31",
-   "innings": 2,
-   "over": 31.99,
-   "txt": "Over 31 — 2 0 1 0 1 4",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 8,
-   "ts": 1797242460180
-  },
-  {
-   "k": "2-31.6",
-   "innings": 2,
-   "over": 31.6,
-   "txt": "Kishan Singha to Techi Neri, no run",
-   "bat": "Techi Neri",
-   "bowl": "L Kishan Singha",
-   "tags": [],
-   "ts": 1797243617235
-  },
-  {
-   "k": "2-31.5",
-   "innings": 2,
-   "over": 31.5,
-   "txt": "Kishan Singha to Amarjeet Sharma, 1 run",
-   "bat": "Amarjeet Sharma",
-   "bowl": "L Kishan Singha",
-   "tags": [],
-   "ts": 1797243614705
-  },
-  {
-   "k": "2-31.4",
-   "innings": 2,
-   "over": 31.4,
-   "txt": "Kishan Singha to Amarjeet Sharma, no run",
-   "bat": "Amarjeet Sharma",
-   "bowl": "L Kishan Singha",
-   "tags": [],
-   "ts": 1797243612230
-  },
-  {
-   "k": "2-31.3",
-   "innings": 2,
-   "over": 31.3,
-   "txt": "Kishan Singha to Techi Neri, 1 run",
-   "bat": "Techi Neri",
-   "bowl": "L Kishan Singha",
-   "tags": [],
-   "ts": 1797243609924
-  },
-  {
-   "k": "2-31.2",
-   "innings": 2,
-   "over": 31.2,
-   "txt": "Kishan Singha to Techi Neri, 2 runs",
-   "bat": "Techi Neri",
-   "bowl": "L Kishan Singha",
-   "tags": [],
-   "ts": 1797243607399
-  },
-  {
-   "k": "2-31.1",
-   "innings": 2,
-   "over": 31.1,
-   "txt": "Kishan Singha to Techi Neri, no run",
-   "bat": "Techi Neri",
-   "bowl": "L Kishan Singha",
-   "tags": [],
-   "ts": 1797243605588
-  },
-  {
-   "k": "2-30.6",
-   "innings": 2,
-   "over": 30.6,
-   "txt": "Rex Singh to Amarjeet Sharma, FOUR",
-   "bat": "Amarjeet Sharma",
-   "bowl": "Rex Rajkumar",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797242460178
-  },
-  {
-   "k": "2-30.5",
-   "innings": 2,
-   "over": 30.5,
-   "txt": "Rex Singh to Techi Neri, 1 run",
-   "bat": "Techi Neri",
-   "bowl": "Rex Rajkumar",
-   "tags": [],
-   "ts": 1797242457469
-  },
-  {
-   "k": "2-30.4",
-   "innings": 2,
-   "over": 30.4,
+   "over": 34.5,
    "txt": "Rex Singh to Techi Neri, no run",
    "bat": "Techi Neri",
    "bowl": "Rex Rajkumar",
    "tags": [],
-   "ts": 1797242455216
+   "ts": 1797243670365
   },
   {
-   "k": "2-30.3",
+   "k": "2-34.4",
    "innings": 2,
-   "over": 30.3,
-   "txt": "Rex Singh to Amarjeet Sharma, 1 run",
-   "bat": "Amarjeet Sharma",
+   "over": 34.4,
+   "txt": "Rex Singh to Techi Neri, no run",
+   "bat": "Techi Neri",
    "bowl": "Rex Rajkumar",
    "tags": [],
-   "ts": 1797242453071
+   "ts": 1797243666762
   },
   {
-   "k": "2-30.2",
+   "k": "2-34.3",
    "innings": 2,
-   "over": 30.2,
-   "txt": "Rex Singh to Amarjeet Sharma, no run",
-   "bat": "Amarjeet Sharma",
+   "over": 34.3,
+   "txt": "Rex Singh to Techi Neri, 2 runs",
+   "bat": "Techi Neri",
    "bowl": "Rex Rajkumar",
    "tags": [],
-   "ts": 1797242450924
+   "ts": 1797243664086
   },
   {
-   "k": "2-30.1",
+   "k": "2-34.2",
    "innings": 2,
-   "over": 30.1,
-   "txt": "Rex Singh to Amarjeet Sharma, 2 runs",
-   "bat": "Amarjeet Sharma",
+   "over": 34.2,
+   "txt": "Rex Singh to Kamsha Yangfo, 1 run",
+   "bat": "Kamsha Yangfo",
    "bowl": "Rex Rajkumar",
    "tags": [],
-   "ts": 1797242448811
+   "ts": 1797243661845
+  },
+  {
+   "k": "2-34.1",
+   "innings": 2,
+   "over": 34.1,
+   "txt": "Rex Singh to Kamsha Yangfo, no run",
+   "bat": "Kamsha Yangfo",
+   "bowl": "Rex Rajkumar",
+   "tags": [],
+   "ts": 1797243659619
+  },
+  {
+   "k": "2-33.6",
+   "innings": 2,
+   "over": 33.6,
+   "txt": "Kishan Singha to Techi Neri, no run",
+   "bat": "Techi Neri",
+   "bowl": "L Kishan Singha",
+   "tags": [],
+   "ts": 1797243656660
+  },
+  {
+   "k": "2-33.5",
+   "innings": 2,
+   "over": 33.5,
+   "txt": "Kishan Singha to Kamsha Yangfo, 1 run",
+   "bat": "Kamsha Yangfo",
+   "bowl": "L Kishan Singha",
+   "tags": [],
+   "ts": 1797243653762
+  },
+  {
+   "k": "2-33.4",
+   "innings": 2,
+   "over": 33.4,
+   "txt": "Kishan Singha to Techi Neri, 1 run",
+   "bat": "Techi Neri",
+   "bowl": "L Kishan Singha",
+   "tags": [],
+   "ts": 1797243651121
+  },
+  {
+   "k": "2-33.3",
+   "innings": 2,
+   "over": 33.3,
+   "txt": "Kishan Singha to Kamsha Yangfo, 1 run",
+   "bat": "Kamsha Yangfo",
+   "bowl": "L Kishan Singha",
+   "tags": [],
+   "ts": 1797243648696
   }
  ],
  "posts": []
