@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-14T17:49:14+05:30",
- "generated_ist": "14 Dec, 05:49 PM IST",
+ "generated": "2026-12-14T18:00:35+05:30",
+ "generated_ist": "14 Dec, 06:00 PM IST",
  "match": {
   "id": "165471",
   "label": "TN vs BIH",
@@ -9,7 +9,7 @@
   "venue": "Sanosara Cricket Ground A",
   "city": "Rajkot",
   "state": "In Progress",
-  "status": "Bihar need 15 runs in 6 balls",
+  "status": "Tamil Nadu won by 4 runs",
   "start": "9:00 AM",
   "day": "2026-12-14",
   "toss": {
@@ -70,15 +70,16 @@
    "ts": 1797250298071
   },
   {
-   "k": "t-1797249909057",
+   "k": "ov-50",
    "innings": 2,
-   "over": 0.0,
-   "txt": "Sonu Yadav [9.0-0-74-1] is back into the attack",
-   "bat": "Piyush Singh",
-   "bowl": "Sonu Yadav",
+   "over": 50.99,
+   "txt": "Over 50 — Wd 0 0 4 0 1 4",
+   "bat": "",
+   "bowl": "",
    "tags": [],
-   "kind": "text",
-   "ts": 1797249909057
+   "kind": "over",
+   "runs": 10,
+   "ts": 1797250797327
   },
   {
    "k": "ov-49",
@@ -91,6 +92,70 @@
    "kind": "over",
    "runs": 4,
    "ts": 1797250694636
+  },
+  {
+   "k": "2-49.6",
+   "innings": 2,
+   "over": 49.6,
+   "txt": "Deepesh Devendran to Mohammed Izhar, FOUR",
+   "bat": "Mohammed Salahuddin Izhar",
+   "bowl": "Deepesh Devendran",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797250797325
+  },
+  {
+   "k": "2-49.5",
+   "innings": 2,
+   "over": 49.5,
+   "txt": "Deepesh Devendran to Piyush Singh, 1 run",
+   "bat": "Piyush Singh",
+   "bowl": "Deepesh Devendran",
+   "tags": [],
+   "ts": 1797250761486
+  },
+  {
+   "k": "2-49.4",
+   "innings": 2,
+   "over": 49.4,
+   "txt": "Deepesh Devendran to Piyush Singh, no run",
+   "bat": "Piyush Singh",
+   "bowl": "Deepesh Devendran",
+   "tags": [],
+   "ts": 1797250756975
+  },
+  {
+   "k": "2-49.3",
+   "innings": 2,
+   "over": 49.3,
+   "txt": "Deepesh Devendran to Piyush Singh, FOUR",
+   "bat": "Piyush Singh",
+   "bowl": "Deepesh Devendran",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797250754289
+  },
+  {
+   "k": "2-49.2",
+   "innings": 2,
+   "over": 49.2,
+   "txt": "Deepesh Devendran to Piyush Singh, no run",
+   "bat": "Piyush Singh",
+   "bowl": "Deepesh Devendran",
+   "tags": [],
+   "ts": 1797250748804
+  },
+  {
+   "k": "2-49.1",
+   "innings": 2,
+   "over": 49.1,
+   "txt": "Deepesh Devendran to Piyush Singh, no run",
+   "bat": "Piyush Singh",
+   "bowl": "Deepesh Devendran",
+   "tags": [],
+   "ts": 1797250748104
   },
   {
    "k": "ov-48",
@@ -167,18 +232,6 @@
    "ts": 1797250676973
   },
   {
-   "k": "ov-47",
-   "innings": 2,
-   "over": 47.99,
-   "txt": "Over 47 — Wd Wd 1 0 1 0 1 0",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 5,
-   "ts": 1797249849642
-  },
-  {
    "k": "2-47.6",
    "innings": 2,
    "over": 47.6,
@@ -213,66 +266,6 @@
     "W"
    ],
    "ts": 1797250300188
-  },
-  {
-   "k": "2-47.3",
-   "innings": 2,
-   "over": 47.3,
-   "txt": "Sonu Yadav to Himanshu Singh, 1 run",
-   "bat": "Himanshu Singh",
-   "bowl": "Sonu Yadav",
-   "tags": [],
-   "ts": 1797250122086
-  },
-  {
-   "k": "2-47.2",
-   "innings": 2,
-   "over": 47.2,
-   "txt": "Sonu Yadav to Piyush Singh, 1 run",
-   "bat": "Piyush Singh",
-   "bowl": "Sonu Yadav",
-   "tags": [],
-   "ts": 1797249919514
-  },
-  {
-   "k": "2-47.1",
-   "innings": 2,
-   "over": 47.1,
-   "txt": "Sonu Yadav to Piyush Singh, no run",
-   "bat": "Piyush Singh",
-   "bowl": "Sonu Yadav",
-   "tags": [],
-   "ts": 1797249917251
-  },
-  {
-   "k": "2-46.6",
-   "innings": 2,
-   "over": 46.6,
-   "txt": "Gurjapneet Singh to Himanshu Singh, no run",
-   "bat": "Himanshu Singh",
-   "bowl": "Gurjapneet Singh",
-   "tags": [],
-   "ts": 1797249849640
-  },
-  {
-   "k": "2-46.5",
-   "innings": 2,
-   "over": 46.5,
-   "txt": "Gurjapneet Singh to Piyush Singh, 1 run",
-   "bat": "Piyush Singh",
-   "bowl": "Gurjapneet Singh",
-   "tags": [],
-   "ts": 1797249848789
-  },
-  {
-   "k": "2-46.4",
-   "innings": 2,
-   "over": 46.4,
-   "txt": "Gurjapneet Singh to Piyush Singh, no run",
-   "bat": "Piyush Singh",
-   "bowl": "Gurjapneet Singh",
-   "tags": [],
-   "ts": 1797249846508
   }
  ],
  "posts": []
