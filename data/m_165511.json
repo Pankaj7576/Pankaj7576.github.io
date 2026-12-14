@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-14T16:57:08+05:30",
- "generated_ist": "14 Dec, 04:57 PM IST",
+ "generated": "2026-12-14T17:08:07+05:30",
+ "generated_ist": "14 Dec, 05:08 PM IST",
  "match": {
   "id": "165511",
   "label": "MUM vs SER",
@@ -9,7 +9,7 @@
   "venue": "KSCA Cricket (3) Ground",
   "city": "Alur",
   "state": "In Progress",
-  "status": "Services need 115 runs in 12 balls",
+  "status": "Services need 104 runs in 1 ball",
   "start": "9:00 AM",
   "day": "2026-12-14",
   "toss": {
@@ -37,15 +37,92 @@
  },
  "balls": [
   {
-   "k": "t-1797247314770",
+   "k": "t-1797247863475",
    "innings": 2,
    "over": 0.0,
-   "txt": "Shardul Thakur [7.0-0-25-3] is back into the attack",
-   "bat": "Suraj Vashisht",
+   "txt": "Mohit Kumar, right handed bat, comes to the crease",
+   "bat": "Mohit Kumar",
    "bowl": "Shardul Thakur",
    "tags": [],
    "kind": "text",
-   "ts": 1797247314770
+   "ts": 1797247863475
+  },
+  {
+   "k": "t-1797247857398",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Shardul Thakur to Poonia, THATS OUT!! Caught!!",
+   "bat": "Poonia",
+   "bowl": "Shardul Thakur",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797247857398
+  },
+  {
+   "k": "ov-49",
+   "innings": 2,
+   "over": 49.99,
+   "txt": "Over 49 — 1 0 1 0 Wd 1 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 5,
+   "ts": 1797247750743
+  },
+  {
+   "k": "2-49.5",
+   "innings": 2,
+   "over": 49.5,
+   "txt": "Shardul Thakur to Mohit Kumar, FOUR",
+   "bat": "Mohit Kumar",
+   "bowl": "Shardul Thakur",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797247917183
+  },
+  {
+   "k": "2-49.4",
+   "innings": 2,
+   "over": 49.4,
+   "txt": "Shardul Thakur to Suraj Vashisht, 1 run",
+   "bat": "Suraj Vashisht",
+   "bowl": "Shardul Thakur",
+   "tags": [],
+   "ts": 1797247882956
+  },
+  {
+   "k": "2-49.3",
+   "innings": 2,
+   "over": 49.3,
+   "txt": "Shardul Thakur to Mohit Kumar, 1 run",
+   "bat": "Mohit Kumar",
+   "bowl": "Shardul Thakur",
+   "tags": [],
+   "ts": 1797247873398
+  },
+  {
+   "k": "2-49.2",
+   "innings": 2,
+   "over": 49.2,
+   "txt": "Shardul Thakur to Mohit Kumar, no run",
+   "bat": "Mohit Kumar",
+   "bowl": "Shardul Thakur",
+   "tags": [],
+   "ts": 1797247869302
+  },
+  {
+   "k": "2-49.1",
+   "innings": 2,
+   "over": 49.1,
+   "txt": "Shardul Thakur to Poonia, out Caught by (sub)Divyaansh Saxena!! Poonia c (sub)Divyaansh Saxena b Shardul Thakur 7(15)",
+   "bat": "Poonam Poonia",
+   "bowl": "Shardul Thakur",
+   "tags": [
+    "W"
+   ],
+   "ts": 1797247860784
   },
   {
    "k": "ov-48",
@@ -60,16 +137,64 @@
    "ts": 1797247485622
   },
   {
-   "k": "ov-47",
+   "k": "2-48.6",
    "innings": 2,
-   "over": 47.99,
-   "txt": "Over 47 — 1 2 1 4 0 1",
-   "bat": "",
-   "bowl": "",
+   "over": 48.6,
+   "txt": "Shivam Dube to Poonia, 1 run",
+   "bat": "Poonam Poonia",
+   "bowl": "Shivam Dube",
    "tags": [],
-   "kind": "over",
-   "runs": 9,
-   "ts": 1797247295362
+   "ts": 1797247750741
+  },
+  {
+   "k": "2-48.5",
+   "innings": 2,
+   "over": 48.5,
+   "txt": "Shivam Dube to Suraj Vashisht, 1 run",
+   "bat": "Suraj Vashisht",
+   "bowl": "Shivam Dube",
+   "tags": [],
+   "ts": 1797247747546
+  },
+  {
+   "k": "2-48.4",
+   "innings": 2,
+   "over": 48.4,
+   "txt": "Shivam Dube to Suraj Vashisht, no run",
+   "bat": "Suraj Vashisht",
+   "bowl": "Shivam Dube",
+   "tags": [],
+   "ts": 1797247730583
+  },
+  {
+   "k": "2-48.3",
+   "innings": 2,
+   "over": 48.3,
+   "txt": "Shivam Dube to Poonia, 1 run",
+   "bat": "Poonam Poonia",
+   "bowl": "Shivam Dube",
+   "tags": [],
+   "ts": 1797247688375
+  },
+  {
+   "k": "2-48.2",
+   "innings": 2,
+   "over": 48.2,
+   "txt": "Shivam Dube to Poonia, no run",
+   "bat": "Poonam Poonia",
+   "bowl": "Shivam Dube",
+   "tags": [],
+   "ts": 1797247678403
+  },
+  {
+   "k": "2-48.1",
+   "innings": 2,
+   "over": 48.1,
+   "txt": "Shivam Dube to Suraj Vashisht, 1 run",
+   "bat": "Suraj Vashisht",
+   "bowl": "Shivam Dube",
+   "tags": [],
+   "ts": 1797247669159
   },
   {
    "k": "2-47.6",
@@ -120,150 +245,6 @@
    "bowl": "Shardul Thakur",
    "tags": [],
    "ts": 1797247464608
-  },
-  {
-   "k": "2-47.1",
-   "innings": 2,
-   "over": 47.1,
-   "txt": "Shardul Thakur to Suraj Vashisht, no run",
-   "bat": "Suraj Vashisht",
-   "bowl": "Shardul Thakur",
-   "tags": [],
-   "ts": 1797247459353
-  },
-  {
-   "k": "ov-46",
-   "innings": 2,
-   "over": 46.99,
-   "txt": "Over 46 — 1 0 0 1 0 0",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 2,
-   "ts": 1797246941442
-  },
-  {
-   "k": "2-46.6",
-   "innings": 2,
-   "over": 46.6,
-   "txt": "Shivam Dube to Suraj Vashisht, 1 run",
-   "bat": "Suraj Vashisht",
-   "bowl": "Shivam Dube",
-   "tags": [],
-   "ts": 1797247295360
-  },
-  {
-   "k": "2-46.5",
-   "innings": 2,
-   "over": 46.5,
-   "txt": "Shivam Dube to Suraj Vashisht, no run",
-   "bat": "Suraj Vashisht",
-   "bowl": "Shivam Dube",
-   "tags": [],
-   "ts": 1797247288275
-  },
-  {
-   "k": "2-46.4",
-   "innings": 2,
-   "over": 46.4,
-   "txt": "Shivam Dube to Suraj Vashisht, FOUR",
-   "bat": "Suraj Vashisht",
-   "bowl": "Shivam Dube",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797247281762
-  },
-  {
-   "k": "2-46.3",
-   "innings": 2,
-   "over": 46.3,
-   "txt": "Shivam Dube to Poonia, 1 run",
-   "bat": "Poonam Poonia",
-   "bowl": "Shivam Dube",
-   "tags": [],
-   "ts": 1797247278329
-  },
-  {
-   "k": "2-46.2",
-   "innings": 2,
-   "over": 46.2,
-   "txt": "Shivam Dube to Poonia, 2 runs",
-   "bat": "Poonam Poonia",
-   "bowl": "Shivam Dube",
-   "tags": [],
-   "ts": 1797247269569
-  },
-  {
-   "k": "2-46.1",
-   "innings": 2,
-   "over": 46.1,
-   "txt": "Shivam Dube to Suraj Vashisht, 1 run",
-   "bat": "Suraj Vashisht",
-   "bowl": "Shivam Dube",
-   "tags": [],
-   "ts": 1797247265019
-  },
-  {
-   "k": "2-45.6",
-   "innings": 2,
-   "over": 45.6,
-   "txt": "Shams Mulani to Poonia, no run",
-   "bat": "Poonam Poonia",
-   "bowl": "Shams Mulani",
-   "tags": [],
-   "ts": 1797246941440
-  },
-  {
-   "k": "2-45.5",
-   "innings": 2,
-   "over": 45.5,
-   "txt": "Shams Mulani to Poonia, no run",
-   "bat": "Poonam Poonia",
-   "bowl": "Shams Mulani",
-   "tags": [],
-   "ts": 1797246939223
-  },
-  {
-   "k": "2-45.4",
-   "innings": 2,
-   "over": 45.4,
-   "txt": "Shams Mulani to Suraj Vashisht, 1 run",
-   "bat": "Suraj Vashisht",
-   "bowl": "Shams Mulani",
-   "tags": [],
-   "ts": 1797246935719
-  },
-  {
-   "k": "2-45.3",
-   "innings": 2,
-   "over": 45.3,
-   "txt": "Shams Mulani to Suraj Vashisht, no run",
-   "bat": "Suraj Vashisht",
-   "bowl": "Shams Mulani",
-   "tags": [],
-   "ts": 1797246930601
-  },
-  {
-   "k": "2-45.2",
-   "innings": 2,
-   "over": 45.2,
-   "txt": "Shams Mulani to Suraj Vashisht, no run",
-   "bat": "Suraj Vashisht",
-   "bowl": "Shams Mulani",
-   "tags": [],
-   "ts": 1797246925502
-  },
-  {
-   "k": "2-45.1",
-   "innings": 2,
-   "over": 45.1,
-   "txt": "Shams Mulani to Poonia, 1 run",
-   "bat": "Poonam Poonia",
-   "bowl": "Shams Mulani",
-   "tags": [],
-   "ts": 1797246921199
   }
  ],
  "posts": []

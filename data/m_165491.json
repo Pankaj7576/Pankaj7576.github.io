@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-14T16:57:06+05:30",
- "generated_ist": "14 Dec, 04:57 PM IST",
+ "generated": "2026-12-14T17:08:06+05:30",
+ "generated_ist": "14 Dec, 05:08 PM IST",
  "match": {
   "id": "165491",
   "label": "HYD vs HAR",
@@ -9,7 +9,7 @@
   "venue": "BCCI Centre of Excellence Ground 1",
   "city": "Bengaluru",
   "state": "In Progress",
-  "status": "Haryana need 34 runs in 30 balls",
+  "status": "Haryana need 24 runs in 18 balls",
   "start": "9:00 AM",
   "day": "2026-12-14",
   "toss": {
@@ -37,6 +37,39 @@
  },
  "balls": [
   {
+   "k": "t-1797247904542",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Chinntla Rakshan Readdi [8.0-2-39-0] is back into the attack",
+   "bat": "Rahul Tewatia",
+   "bowl": "Chinntla Rakshan Readdi",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797247904542
+  },
+  {
+   "k": "t-1797247788354",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Sumit Kumar, right handed bat, comes to the crease",
+   "bat": "Sumit Kumar",
+   "bowl": "Ajay Dev Goud",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797247788354
+  },
+  {
+   "k": "t-1797247726743",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Ajay Dev Goud to Kanishk Chouhan, THATS OUT!! Caught!!",
+   "bat": "Kanishk Chouhan",
+   "bowl": "Ajay Dev Goud",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797247726743
+  },
+  {
    "k": "t-1797247507768",
    "innings": 2,
    "over": 0.0,
@@ -48,37 +81,90 @@
    "ts": 1797247507768
   },
   {
-   "k": "t-1797247138099",
+   "k": "ov-47",
    "innings": 2,
-   "over": 0.0,
-   "txt": "Kanishk Chouhan, right handed bat, comes to the crease",
-   "bat": "Kanishk Chouhan",
-   "bowl": "Anikethreddy",
+   "over": 47.99,
+   "txt": "Over 47 — 1 0 4 0 0 2",
+   "bat": "",
+   "bowl": "",
    "tags": [],
-   "kind": "text",
-   "ts": 1797247138099
+   "kind": "over",
+   "runs": 7,
+   "ts": 1797248217991
   },
   {
-   "k": "t-1797247065604",
+   "k": "ov-46",
    "innings": 2,
-   "over": 0.0,
-   "txt": "Anikethreddy to Himanshu Rana, THATS OUT!! Caught&Bowled!!",
-   "bat": "Himanshu Rana",
-   "bowl": "Anikethreddy",
+   "over": 46.99,
+   "txt": "Over 46 — 2 1 0 0 W 0",
+   "bat": "",
+   "bowl": "",
    "tags": [],
-   "kind": "text",
-   "ts": 1797247065604
+   "kind": "over",
+   "runs": 3,
+   "ts": 1797247818467
   },
   {
-   "k": "t-1797246924041",
+   "k": "2-46.6",
    "innings": 2,
-   "over": 0.0,
-   "txt": "Anikethreddy [9.0-1-43-1] is back into the attack",
-   "bat": "Himanshu Rana",
-   "bowl": "Anikethreddy",
+   "over": 46.6,
+   "txt": "Rakshan Readdi to Sumit Kumar, 2 runs",
+   "bat": "Sumit Kumar",
+   "bowl": "Chinntla Rakshan Readdi",
    "tags": [],
-   "kind": "text",
-   "ts": 1797246924041
+   "ts": 1797248217989
+  },
+  {
+   "k": "2-46.5",
+   "innings": 2,
+   "over": 46.5,
+   "txt": "Rakshan Readdi to Sumit Kumar, no run",
+   "bat": "Sumit Kumar",
+   "bowl": "Chinntla Rakshan Readdi",
+   "tags": [],
+   "ts": 1797248206844
+  },
+  {
+   "k": "2-46.4",
+   "innings": 2,
+   "over": 46.4,
+   "txt": "Rakshan Readdi to Sumit Kumar, no run",
+   "bat": "Sumit Kumar",
+   "bowl": "Chinntla Rakshan Readdi",
+   "tags": [],
+   "ts": 1797248157257
+  },
+  {
+   "k": "2-46.3",
+   "innings": 2,
+   "over": 46.3,
+   "txt": "Rakshan Readdi to Sumit Kumar, FOUR",
+   "bat": "Sumit Kumar",
+   "bowl": "Chinntla Rakshan Readdi",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797247978756
+  },
+  {
+   "k": "2-46.2",
+   "innings": 2,
+   "over": 46.2,
+   "txt": "Rakshan Readdi to Sumit Kumar, no run",
+   "bat": "Sumit Kumar",
+   "bowl": "Chinntla Rakshan Readdi",
+   "tags": [],
+   "ts": 1797247951119
+  },
+  {
+   "k": "2-46.1",
+   "innings": 2,
+   "over": 46.1,
+   "txt": "Rakshan Readdi to Rahul Tewatia, 1 run",
+   "bat": "Rahul Tewatia",
+   "bowl": "Chinntla Rakshan Readdi",
+   "tags": [],
+   "ts": 1797247948241
   },
   {
    "k": "ov-45",
@@ -93,16 +179,66 @@
    "ts": 1797247445994
   },
   {
-   "k": "ov-44",
+   "k": "2-45.6",
    "innings": 2,
-   "over": 44.99,
-   "txt": "Over 44 — 1 1 1 1 W 1",
-   "bat": "",
-   "bowl": "",
+   "over": 45.6,
+   "txt": "Ajay Dev Goud to Sumit Kumar, no run",
+   "bat": "Sumit Kumar",
+   "bowl": "Ajay Dev Goud",
    "tags": [],
-   "kind": "over",
-   "runs": 5,
-   "ts": 1797247206199
+   "ts": 1797247818465
+  },
+  {
+   "k": "2-45.5",
+   "innings": 2,
+   "over": 45.5,
+   "txt": "Ajay Dev Goud to Kanishk Chouhan, out Caught by Anikethreddy!! Kanishk Chouhan c Anikethreddy b Ajay Dev Goud 13(8) [4s-1 6s-1]",
+   "bat": "Kanishk Chouhan",
+   "bowl": "Ajay Dev Goud",
+   "tags": [
+    "W"
+   ],
+   "ts": 1797247727575
+  },
+  {
+   "k": "2-45.4",
+   "innings": 2,
+   "over": 45.4,
+   "txt": "Ajay Dev Goud to Kanishk Chouhan, no run",
+   "bat": "Kanishk Chouhan",
+   "bowl": "Ajay Dev Goud",
+   "tags": [],
+   "ts": 1797247680357
+  },
+  {
+   "k": "2-45.3",
+   "innings": 2,
+   "over": 45.3,
+   "txt": "Ajay Dev Goud to Kanishk Chouhan, no run",
+   "bat": "Kanishk Chouhan",
+   "bowl": "Ajay Dev Goud",
+   "tags": [],
+   "ts": 1797247679336
+  },
+  {
+   "k": "2-45.2",
+   "innings": 2,
+   "over": 45.2,
+   "txt": "Ajay Dev Goud to Rahul Tewatia, 1 run",
+   "bat": "Rahul Tewatia",
+   "bowl": "Ajay Dev Goud",
+   "tags": [],
+   "ts": 1797247677800
+  },
+  {
+   "k": "2-45.1",
+   "innings": 2,
+   "over": 45.1,
+   "txt": "Ajay Dev Goud to Rahul Tewatia, 2 runs",
+   "bat": "Rahul Tewatia",
+   "bowl": "Ajay Dev Goud",
+   "tags": [],
+   "ts": 1797247675539
   },
   {
    "k": "2-44.6",
@@ -145,144 +281,6 @@
    "bowl": "Kodimela Himateja",
    "tags": [],
    "ts": 1797247373306
-  },
-  {
-   "k": "2-44.2",
-   "innings": 2,
-   "over": 44.2,
-   "txt": "Kodimela Himateja to Kanishk Chouhan, 1 run",
-   "bat": "Kanishk Chouhan",
-   "bowl": "Kodimela Himateja",
-   "tags": [],
-   "ts": 1797247288632
-  },
-  {
-   "k": "2-44.1",
-   "innings": 2,
-   "over": 44.1,
-   "txt": "Kodimela Himateja to Kanishk Chouhan, FOUR",
-   "bat": "Kanishk Chouhan",
-   "bowl": "Kodimela Himateja",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797247253071
-  },
-  {
-   "k": "ov-43",
-   "innings": 2,
-   "over": 43.99,
-   "txt": "Over 43 — 2 0 1 0 4 1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 8,
-   "ts": 1797246841289
-  },
-  {
-   "k": "2-43.6",
-   "innings": 2,
-   "over": 43.6,
-   "txt": "Anikethreddy to Kanishk Chouhan, 1 run",
-   "bat": "Kanishk Chouhan",
-   "bowl": "Anikethreddy",
-   "tags": [],
-   "ts": 1797247206197
-  },
-  {
-   "k": "2-43.5",
-   "innings": 2,
-   "over": 43.5,
-   "txt": "Anikethreddy to Himanshu Rana, out Caught&Bowled!! Himanshu Rana c and b Anikethreddy 113(117) [4s-15]",
-   "bat": "Himanshu Rana",
-   "bowl": "Anikethreddy",
-   "tags": [
-    "W"
-   ],
-   "ts": 1797247069521
-  },
-  {
-   "k": "2-43.4",
-   "innings": 2,
-   "over": 43.4,
-   "txt": "Anikethreddy to Rahul Tewatia, 1 run",
-   "bat": "Rahul Tewatia",
-   "bowl": "Anikethreddy",
-   "tags": [],
-   "ts": 1797247030000
-  },
-  {
-   "k": "2-43.3",
-   "innings": 2,
-   "over": 43.3,
-   "txt": "Anikethreddy to Himanshu Rana, 1 run",
-   "bat": "Himanshu Rana",
-   "bowl": "Anikethreddy",
-   "tags": [],
-   "ts": 1797247008750
-  },
-  {
-   "k": "2-43.2",
-   "innings": 2,
-   "over": 43.2,
-   "txt": "Anikethreddy to Rahul Tewatia, 1 run",
-   "bat": "Rahul Tewatia",
-   "bowl": "Anikethreddy",
-   "tags": [],
-   "ts": 1797246963575
-  },
-  {
-   "k": "2-43.1",
-   "innings": 2,
-   "over": 43.1,
-   "txt": "Anikethreddy to Himanshu Rana, 1 run",
-   "bat": "Himanshu Rana",
-   "bowl": "Anikethreddy",
-   "tags": [],
-   "ts": 1797246927500
-  },
-  {
-   "k": "2-42.6",
-   "innings": 2,
-   "over": 42.6,
-   "txt": "Kodimela Himateja to Himanshu Rana, 1 run",
-   "bat": "Himanshu Rana",
-   "bowl": "Kodimela Himateja",
-   "tags": [],
-   "ts": 1797246841287
-  },
-  {
-   "k": "2-42.5",
-   "innings": 2,
-   "over": 42.5,
-   "txt": "Kodimela Himateja to Himanshu Rana, FOUR",
-   "bat": "Himanshu Rana",
-   "bowl": "Kodimela Himateja",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797246802239
-  },
-  {
-   "k": "2-42.4",
-   "innings": 2,
-   "over": 42.4,
-   "txt": "Kodimela Himateja to Himanshu Rana, no run",
-   "bat": "Himanshu Rana",
-   "bowl": "Kodimela Himateja",
-   "tags": [],
-   "ts": 1797246779430
-  },
-  {
-   "k": "2-42.3",
-   "innings": 2,
-   "over": 42.3,
-   "txt": "Kodimela Himateja to Rahul Tewatia, 1 run",
-   "bat": "Rahul Tewatia",
-   "bowl": "Kodimela Himateja",
-   "tags": [],
-   "ts": 1797246768879
   }
  ],
  "posts": []
