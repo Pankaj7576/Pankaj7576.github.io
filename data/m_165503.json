@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-14T14:46:20+05:30",
- "generated_ist": "14 Dec, 02:46 PM IST",
+ "generated": "2026-12-14T14:56:24+05:30",
+ "generated_ist": "14 Dec, 02:56 PM IST",
  "match": {
   "id": "165503",
   "label": "JHKD vs SAUR",
@@ -9,7 +9,7 @@
   "venue": "KSCA Cricket (2) Ground",
   "city": "Alur",
   "state": "In Progress",
-  "status": "Saurashtra need 191 runs",
+  "status": "Saurashtra need 179 runs",
   "start": "9:00 AM",
   "day": "2026-12-14",
   "toss": {
@@ -48,15 +48,90 @@
    "ts": 1797239701160
   },
   {
-   "k": "t-1797239686216",
+   "k": "ov-21",
    "innings": 2,
-   "over": 0.0,
-   "txt": "Amit Kumar, right-arm leg break, comes into the attack",
-   "bat": "Sammar Gajjar",
-   "bowl": "Amit Kumar",
+   "over": 21.99,
+   "txt": "Over 21 — 0 0 0 4 1 0",
+   "bat": "",
+   "bowl": "",
    "tags": [],
-   "kind": "text",
-   "ts": 1797239686216
+   "kind": "over",
+   "runs": 5,
+   "ts": 1797240240633
+  },
+  {
+   "k": "ov-20",
+   "innings": 2,
+   "over": 20.99,
+   "txt": "Over 20 — 1 1 1 1 1 2",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 7,
+   "ts": 1797240231123
+  },
+  {
+   "k": "2-20.6",
+   "innings": 2,
+   "over": 20.6,
+   "txt": "Shubham Kumar Singh to Sammar Gajjar, no run",
+   "bat": "Sammar Gajjar",
+   "bowl": "Shubham Kumar Singh",
+   "tags": [],
+   "ts": 1797240240631
+  },
+  {
+   "k": "2-20.5",
+   "innings": 2,
+   "over": 20.5,
+   "txt": "Shubham Kumar Singh to Harvik Desai, 1 run",
+   "bat": "Harvik Desai",
+   "bowl": "Shubham Kumar Singh",
+   "tags": [],
+   "ts": 1797240240212
+  },
+  {
+   "k": "2-20.4",
+   "innings": 2,
+   "over": 20.4,
+   "txt": "Shubham Kumar Singh to Harvik Desai, FOUR",
+   "bat": "Harvik Desai",
+   "bowl": "Shubham Kumar Singh",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797240238646
+  },
+  {
+   "k": "2-20.3",
+   "innings": 2,
+   "over": 20.3,
+   "txt": "Shubham Kumar Singh to Harvik Desai, no run",
+   "bat": "Harvik Desai",
+   "bowl": "Shubham Kumar Singh",
+   "tags": [],
+   "ts": 1797240236746
+  },
+  {
+   "k": "2-20.2",
+   "innings": 2,
+   "over": 20.2,
+   "txt": "Shubham Kumar Singh to Harvik Desai, no run",
+   "bat": "Harvik Desai",
+   "bowl": "Shubham Kumar Singh",
+   "tags": [],
+   "ts": 1797240236452
+  },
+  {
+   "k": "2-20.1",
+   "innings": 2,
+   "over": 20.1,
+   "txt": "Shubham Kumar Singh to Harvik Desai, no run",
+   "bat": "Harvik Desai",
+   "bowl": "Shubham Kumar Singh",
+   "tags": [],
+   "ts": 1797240236163
   },
   {
    "k": "ov-19",
@@ -69,6 +144,66 @@
    "kind": "over",
    "runs": 3,
    "ts": 1797239708258
+  },
+  {
+   "k": "2-19.6",
+   "innings": 2,
+   "over": 19.6,
+   "txt": "Amit Kumar to Sammar Gajjar, 2 runs",
+   "bat": "Sammar Gajjar",
+   "bowl": "Amit Kumar",
+   "tags": [],
+   "ts": 1797240231121
+  },
+  {
+   "k": "2-19.5",
+   "innings": 2,
+   "over": 19.5,
+   "txt": "Amit Kumar to Harvik Desai, 1 run",
+   "bat": "Harvik Desai",
+   "bowl": "Amit Kumar",
+   "tags": [],
+   "ts": 1797240229840
+  },
+  {
+   "k": "2-19.4",
+   "innings": 2,
+   "over": 19.4,
+   "txt": "Amit Kumar to Sammar Gajjar, 1 run",
+   "bat": "Sammar Gajjar",
+   "bowl": "Amit Kumar",
+   "tags": [],
+   "ts": 1797240228338
+  },
+  {
+   "k": "2-19.3",
+   "innings": 2,
+   "over": 19.3,
+   "txt": "Amit Kumar to Harvik Desai, 1 run",
+   "bat": "Harvik Desai",
+   "bowl": "Amit Kumar",
+   "tags": [],
+   "ts": 1797240226978
+  },
+  {
+   "k": "2-19.2",
+   "innings": 2,
+   "over": 19.2,
+   "txt": "Amit Kumar to Sammar Gajjar, 1 run",
+   "bat": "Sammar Gajjar",
+   "bowl": "Amit Kumar",
+   "tags": [],
+   "ts": 1797240225725
+  },
+  {
+   "k": "2-19.1",
+   "innings": 2,
+   "over": 19.1,
+   "txt": "Amit Kumar to Harvik Desai, 1 run",
+   "bat": "Harvik Desai",
+   "bowl": "Amit Kumar",
+   "tags": [],
+   "ts": 1797240224308
   },
   {
    "k": "ov-18",
@@ -143,18 +278,6 @@
    "ts": 1797239703107
   },
   {
-   "k": "ov-17",
-   "innings": 2,
-   "over": 17.99,
-   "txt": "Over 17 — 1 1 6 0 1 1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 10,
-   "ts": 1797239670914
-  },
-  {
    "k": "2-17.6",
    "innings": 2,
    "over": 17.6,
@@ -165,118 +288,6 @@
     "6"
    ],
    "ts": 1797239695424
-  },
-  {
-   "k": "2-17.5",
-   "innings": 2,
-   "over": 17.5,
-   "txt": "Amit Kumar to Sammar Gajjar, no run",
-   "bat": "Sammar Gajjar",
-   "bowl": "Amit Kumar",
-   "tags": [],
-   "ts": 1797239693101
-  },
-  {
-   "k": "2-17.4",
-   "innings": 2,
-   "over": 17.4,
-   "txt": "Amit Kumar to Sammar Gajjar, no run",
-   "bat": "Sammar Gajjar",
-   "bowl": "Amit Kumar",
-   "tags": [],
-   "ts": 1797239692717
-  },
-  {
-   "k": "2-17.3",
-   "innings": 2,
-   "over": 17.3,
-   "txt": "Amit Kumar to Harvik Desai, 1 run",
-   "bat": "Harvik Desai",
-   "bowl": "Amit Kumar",
-   "tags": [],
-   "ts": 1797239692111
-  },
-  {
-   "k": "2-17.2",
-   "innings": 2,
-   "over": 17.2,
-   "txt": "Amit Kumar to Harvik Desai, no run",
-   "bat": "Harvik Desai",
-   "bowl": "Amit Kumar",
-   "tags": [],
-   "ts": 1797239688227
-  },
-  {
-   "k": "2-17.1",
-   "innings": 2,
-   "over": 17.1,
-   "txt": "Amit Kumar to Sammar Gajjar, 1 run",
-   "bat": "Sammar Gajjar",
-   "bowl": "Amit Kumar",
-   "tags": [],
-   "ts": 1797239687890
-  },
-  {
-   "k": "2-16.6",
-   "innings": 2,
-   "over": 16.6,
-   "txt": "Anukul Roy to Sammar Gajjar, 1 run",
-   "bat": "Sammar Gajjar",
-   "bowl": "Anukul Roy",
-   "tags": [],
-   "ts": 1797239670912
-  },
-  {
-   "k": "2-16.5",
-   "innings": 2,
-   "over": 16.5,
-   "txt": "Anukul Roy to Harvik Desai, 1 run",
-   "bat": "Harvik Desai",
-   "bowl": "Anukul Roy",
-   "tags": [],
-   "ts": 1797239669776
-  },
-  {
-   "k": "2-16.4",
-   "innings": 2,
-   "over": 16.4,
-   "txt": "Anukul Roy to Harvik Desai, no run",
-   "bat": "Harvik Desai",
-   "bowl": "Anukul Roy",
-   "tags": [],
-   "ts": 1797239668431
-  },
-  {
-   "k": "2-16.3",
-   "innings": 2,
-   "over": 16.3,
-   "txt": "Anukul Roy to Harvik Desai, SIX",
-   "bat": "Harvik Desai",
-   "bowl": "Anukul Roy",
-   "tags": [
-    "6"
-   ],
-   "ts": 1797239668029
-  },
-  {
-   "k": "2-16.2",
-   "innings": 2,
-   "over": 16.2,
-   "txt": "Anukul Roy to Sammar Gajjar, 1 run",
-   "bat": "Sammar Gajjar",
-   "bowl": "Anukul Roy",
-   "tags": [],
-   "ts": 1797239666228
-  },
-  {
-   "k": "2-16.1",
-   "innings": 2,
-   "over": 16.1,
-   "txt": "Anukul Roy to Harvik Desai, 1 run",
-   "bat": "Harvik Desai",
-   "bowl": "Anukul Roy",
-   "tags": [],
-   "ts": 1797239664865
   }
  ],
  "posts": []
