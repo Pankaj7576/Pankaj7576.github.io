@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-14T17:22:04+05:30",
- "generated_ist": "14 Dec, 05:22 PM IST",
+ "generated": "2026-12-14T17:33:02+05:30",
+ "generated_ist": "14 Dec, 05:33 PM IST",
  "match": {
   "id": "155706",
   "label": "INDWA vs ENGAW",
@@ -8,8 +8,8 @@
   "series": "England A Women tour of India 2026",
   "venue": "Wankhede Stadium",
   "city": "Mumbai",
-  "state": "In Progress",
-  "status": "India A Women opt to bat",
+  "state": "Innings Break",
+  "status": "Innings Break",
   "start": "2:00 PM",
   "day": "2026-12-14",
   "toss": {
@@ -17,7 +17,7 @@
    "tossWinnerName": "India A Women",
    "decision": "Batting"
   },
-  "result": "",
+  "result": "Innings Break",
   "team1": "India A Women",
   "team2": "England A Women",
   "team1s": "INDWA",
@@ -37,250 +37,253 @@
  },
  "balls": [
   {
-   "k": "t-1797249036112",
+   "k": "t-1797249664190",
    "innings": 1,
    "over": 0.0,
-   "txt": "Kashvee Gautam, right handed bat, comes to the crease",
+   "txt": "17:31 Local Time, 12:01 GMT, 17:31 IST: Innings Break - India A Women 368-9 (50)",
+   "bat": "INDWA",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797249664190
+  },
+  {
+   "k": "t-1797249598134",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Amisha Bahukhandi, right handed bat, comes to the crease",
+   "bat": "Amisha Bahukhandi",
+   "bowl": "Ryana MacDonald-Gay",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797249598134
+  },
+  {
+   "k": "t-1797249559495",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Ryana MacDonald-Gay to Kashvee Gautam, THATS OUT!! Stumped!!",
    "bat": "Kashvee Gautam",
    "bowl": "Ryana MacDonald-Gay",
    "tags": [],
    "kind": "text",
-   "ts": 1797249036112
+   "ts": 1797249559495
   },
   {
-   "k": "t-1797249028677",
+   "k": "t-1797249522041",
    "innings": 1,
    "over": 0.0,
-   "txt": "Ryana MacDonald-Gay to Niki Prasad, THATS OUT!! Bowled!!",
-   "bat": "Niki Prasad",
+   "txt": "Ryana MacDonald-Gay [9.0-1-65-1] is back into the attack",
+   "bat": "Kashvee Gautam",
    "bowl": "Ryana MacDonald-Gay",
    "tags": [],
    "kind": "text",
-   "ts": 1797249028677
+   "ts": 1797249522041
   },
   {
-   "k": "t-1797249018732",
+   "k": "t-1797249392174",
    "innings": 1,
    "over": 0.0,
-   "txt": "Ryana MacDonald-Gay [8.0-1-60-0] is back into the attack",
-   "bat": "Niki Prasad",
-   "bowl": "Ryana MacDonald-Gay",
+   "txt": "Saima Thakor, right handed bat, comes to the crease",
+   "bat": "Saima Thakor",
+   "bowl": "Grace Ballinger",
    "tags": [],
    "kind": "text",
-   "ts": 1797249018732
+   "ts": 1797249392174
   },
   {
-   "k": "t-1797248961187",
+   "k": "t-1797249387644",
    "innings": 1,
    "over": 0.0,
-   "txt": "Shreyanka Patil, right handed bat, comes to the crease",
+   "txt": "Grace Ballinger to Shreyanka Patil, THATS OUT!! Caught!!",
    "bat": "Shreyanka Patil",
-   "bowl": "Grace Scrivens",
+   "bowl": "Grace Ballinger",
    "tags": [],
    "kind": "text",
-   "ts": 1797248961187
+   "ts": 1797249387644
   },
   {
-   "k": "t-1797248955192",
+   "k": "t-1797249365533",
    "innings": 1,
    "over": 0.0,
-   "txt": "Grace Scrivens to Minnu Mani, THATS OUT!! Stumped!!",
-   "bat": "Minnu Mani",
-   "bowl": "Grace Scrivens",
+   "txt": "Grace Ballinger [6.0-1-42-0] is back into the attack",
+   "bat": "Shreyanka Patil",
+   "bowl": "Grace Ballinger",
    "tags": [],
    "kind": "text",
-   "ts": 1797248955192
+   "ts": 1797249365533
   },
   {
-   "k": "t-1797248942222",
+   "k": "ov-50",
    "innings": 1,
-   "over": 0.0,
-   "txt": "Grace Scrivens [8.0-0-56-2] is back into the attack",
-   "bat": "Niki Prasad",
-   "bowl": "Grace Scrivens",
-   "tags": [],
-   "kind": "text",
-   "ts": 1797248942222
-  },
-  {
-   "k": "ov-47",
-   "innings": 1,
-   "over": 47.99,
-   "txt": "Over 47 — 2 W 1 1 1 0",
+   "over": 50.99,
+   "txt": "Over 50 — 1 1 0 W 0 1",
    "bat": "",
    "bowl": "",
    "tags": [],
    "kind": "over",
-   "runs": 5,
-   "ts": 1797249042413
+   "runs": 3,
+   "ts": 1797249659689
   },
   {
-   "k": "ov-46",
+   "k": "ov-49",
    "innings": 1,
-   "over": 46.99,
-   "txt": "Over 46 — 1 1 1 0 W 2",
+   "over": 49.99,
+   "txt": "Over 49 — 1 1 W 4 1 1",
    "bat": "",
    "bowl": "",
    "tags": [],
    "kind": "over",
-   "runs": 5,
-   "ts": 1797248963725
+   "runs": 8,
+   "ts": 1797249406480
   },
   {
-   "k": "1-46.6",
+   "k": "1-49.6",
    "innings": 1,
-   "over": 46.6,
-   "txt": "Ryana MacDonald-Gay to Shreyanka Patil, no run",
-   "bat": "Shreyanka Patil",
+   "over": 49.6,
+   "txt": "Ryana MacDonald-Gay to Amisha Bahukhandi, 1 run",
+   "bat": "Amisha Bahukhandi",
    "bowl": "Ryana MacDonald-Gay",
    "tags": [],
-   "ts": 1797249042411
+   "ts": 1797249659687
   },
   {
-   "k": "1-46.5",
+   "k": "1-49.5",
    "innings": 1,
-   "over": 46.5,
-   "txt": "Ryana MacDonald-Gay to Kashvee Gautam, 1 run",
+   "over": 49.5,
+   "txt": "Ryana MacDonald-Gay to Amisha Bahukhandi, no run",
+   "bat": "Amisha Bahukhandi",
+   "bowl": "Ryana MacDonald-Gay",
+   "tags": [],
+   "ts": 1797249612465
+  },
+  {
+   "k": "1-49.4",
+   "innings": 1,
+   "over": 49.4,
+   "txt": "Ryana MacDonald-Gay to Kashvee Gautam, out Stumped!! Kashvee Gautam st Kira Chathli b Ryana MacDonald-Gay 11(10) [4s-1]",
    "bat": "Kashvee Gautam",
-   "bowl": "Ryana MacDonald-Gay",
-   "tags": [],
-   "ts": 1797249042100
-  },
-  {
-   "k": "1-46.4",
-   "innings": 1,
-   "over": 46.4,
-   "txt": "Ryana MacDonald-Gay to Shreyanka Patil, 1 run",
-   "bat": "Shreyanka Patil",
-   "bowl": "Ryana MacDonald-Gay",
-   "tags": [],
-   "ts": 1797249040909
-  },
-  {
-   "k": "1-46.3",
-   "innings": 1,
-   "over": 46.3,
-   "txt": "Ryana MacDonald-Gay to Kashvee Gautam, 1 run",
-   "bat": "Kashvee Gautam",
-   "bowl": "Ryana MacDonald-Gay",
-   "tags": [],
-   "ts": 1797249038628
-  },
-  {
-   "k": "1-46.2",
-   "innings": 1,
-   "over": 46.2,
-   "txt": "Ryana MacDonald-Gay to Niki Prasad, out Bowled!! Niki Prasad b Ryana MacDonald-Gay 11(11)",
-   "bat": "Niki Prasad",
    "bowl": "Ryana MacDonald-Gay",
    "tags": [
     "W"
    ],
-   "ts": 1797249029433
+   "ts": 1797249560852
   },
   {
-   "k": "1-46.1",
+   "k": "1-49.3",
    "innings": 1,
-   "over": 46.1,
-   "txt": "Ryana MacDonald-Gay to Niki Prasad, 2 runs",
-   "bat": "Niki Prasad",
+   "over": 49.3,
+   "txt": "Ryana MacDonald-Gay to Kashvee Gautam, no run",
+   "bat": "Kashvee Gautam",
    "bowl": "Ryana MacDonald-Gay",
    "tags": [],
-   "ts": 1797249021561
+   "ts": 1797249537899
   },
   {
-   "k": "ov-45",
+   "k": "1-49.2",
    "innings": 1,
-   "over": 45.99,
-   "txt": "Over 45 — 0 W 0 4 1 1",
+   "over": 49.2,
+   "txt": "Ryana MacDonald-Gay to Saima Thakor, 1 run",
+   "bat": "Saima Thakor",
+   "bowl": "Ryana MacDonald-Gay",
+   "tags": [],
+   "ts": 1797249535321
+  },
+  {
+   "k": "1-49.1",
+   "innings": 1,
+   "over": 49.1,
+   "txt": "Ryana MacDonald-Gay to Kashvee Gautam, 1 run",
+   "bat": "Kashvee Gautam",
+   "bowl": "Ryana MacDonald-Gay",
+   "tags": [],
+   "ts": 1797249531065
+  },
+  {
+   "k": "ov-48",
+   "innings": 1,
+   "over": 48.99,
+   "txt": "Over 48 — 1 4 1 4 1 1",
    "bat": "",
    "bowl": "",
    "tags": [],
    "kind": "over",
-   "runs": 6,
-   "ts": 1797248930246
+   "runs": 12,
+   "ts": 1797249315420
   },
   {
-   "k": "1-45.6",
+   "k": "1-48.6",
    "innings": 1,
-   "over": 45.6,
-   "txt": "Grace Scrivens to Shreyanka Patil, 2 runs",
-   "bat": "Shreyanka Patil",
-   "bowl": "Grace Scrivens",
+   "over": 48.6,
+   "txt": "Grace Ballinger to Kashvee Gautam, 1 run",
+   "bat": "Kashvee Gautam",
+   "bowl": "Grace Ballinger",
    "tags": [],
-   "ts": 1797248963723
+   "ts": 1797249406478
   },
   {
-   "k": "1-45.5",
+   "k": "1-48.5",
    "innings": 1,
-   "over": 45.5,
-   "txt": "Grace Scrivens to Minnu Mani, out Stumped!! Minnu Mani st Kira Chathli b Grace Scrivens 6(6) [4s-1]",
-   "bat": "Minnu Mani",
-   "bowl": "Grace Scrivens",
+   "over": 48.5,
+   "txt": "Grace Ballinger to Saima Thakor, 1 run",
+   "bat": "Saima Thakor",
+   "bowl": "Grace Ballinger",
+   "tags": [],
+   "ts": 1797249405389
+  },
+  {
+   "k": "1-48.4",
+   "innings": 1,
+   "over": 48.4,
+   "txt": "Grace Ballinger to Saima Thakor, FOUR",
+   "bat": "Saima Thakor",
+   "bowl": "Grace Ballinger",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797249402940
+  },
+  {
+   "k": "1-48.3",
+   "innings": 1,
+   "over": 48.3,
+   "txt": "Grace Ballinger to Shreyanka Patil, out Caught by Jodi Grewcock!! Shreyanka Patil c Jodi Grewcock b Grace Ballinger 10(8) [4s-1]",
+   "bat": "Shreyanka Patil",
+   "bowl": "Grace Ballinger",
    "tags": [
     "W"
    ],
-   "ts": 1797248955929
+   "ts": 1797249388310
   },
   {
-   "k": "1-45.4",
+   "k": "1-48.2",
    "innings": 1,
-   "over": 45.4,
-   "txt": "Grace Scrivens to Minnu Mani, no run",
-   "bat": "Minnu Mani",
-   "bowl": "Grace Scrivens",
+   "over": 48.2,
+   "txt": "Grace Ballinger to Kashvee Gautam, 1 run",
+   "bat": "Kashvee Gautam",
+   "bowl": "Grace Ballinger",
    "tags": [],
-   "ts": 1797248948833
+   "ts": 1797249369687
   },
   {
-   "k": "1-45.3",
+   "k": "1-48.1",
    "innings": 1,
-   "over": 45.3,
-   "txt": "Grace Scrivens to Niki Prasad, 1 run",
-   "bat": "Niki Prasad",
-   "bowl": "Grace Scrivens",
+   "over": 48.1,
+   "txt": "Grace Ballinger to Shreyanka Patil, 1 run",
+   "bat": "Shreyanka Patil",
+   "bowl": "Grace Ballinger",
    "tags": [],
-   "ts": 1797248948541
+   "ts": 1797249368497
   },
   {
-   "k": "1-45.2",
+   "k": "1-47.6",
    "innings": 1,
-   "over": 45.2,
-   "txt": "Grace Scrivens to Minnu Mani, 1 run",
-   "bat": "Minnu Mani",
-   "bowl": "Grace Scrivens",
-   "tags": [],
-   "ts": 1797248946519
-  },
-  {
-   "k": "1-45.1",
-   "innings": 1,
-   "over": 45.1,
-   "txt": "Grace Scrivens to Niki Prasad, 1 run",
-   "bat": "Niki Prasad",
-   "bowl": "Grace Scrivens",
-   "tags": [],
-   "ts": 1797248945404
-  },
-  {
-   "k": "1-44.6",
-   "innings": 1,
-   "over": 44.6,
-   "txt": "Tilly Corteen-Coleman to Niki Prasad, 1 run",
-   "bat": "Niki Prasad",
+   "over": 47.6,
+   "txt": "Tilly Corteen-Coleman to Shreyanka Patil, 1 run",
+   "bat": "Shreyanka Patil",
    "bowl": "Tilly Corteen-Coleman",
    "tags": [],
-   "ts": 1797248930244
-  },
-  {
-   "k": "1-44.5",
-   "innings": 1,
-   "over": 44.5,
-   "txt": "Tilly Corteen-Coleman to Minnu Mani, 1 run",
-   "bat": "Minnu Mani",
-   "bowl": "Tilly Corteen-Coleman",
-   "tags": [],
-   "ts": 1797248928185
+   "ts": 1797249315418
   }
  ],
  "posts": []
