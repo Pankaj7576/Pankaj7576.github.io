@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-14T18:09:05+05:30",
- "generated_ist": "14 Dec, 06:09 PM IST",
+ "generated": "2026-12-14T18:20:06+05:30",
+ "generated_ist": "14 Dec, 06:20 PM IST",
  "match": {
   "id": "179033",
   "label": "MUMR vs RAJY",
@@ -9,7 +9,7 @@
   "venue": "Acharya Stadium",
   "city": "Bengaluru",
   "state": "In Progress",
-  "status": "Rajasthani Yodhas need 31 runs in 42 balls",
+  "status": "Rajasthani Yodhas need 13 runs in 30 balls",
   "start": "5:00 PM",
   "day": "2026-12-14",
   "toss": {
@@ -37,59 +37,149 @@
  },
  "balls": [
   {
-   "k": "t-1797251734313",
+   "k": "t-1797252400207",
    "innings": 2,
    "over": 0.0,
-   "txt": "Pintu Meena, right handed bat, comes to the crease",
+   "txt": "Mayank Jangir, right handed bat, comes to the crease",
+   "bat": "Mayank Jangir",
+   "bowl": "Amey Agashe",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797252400207
+  },
+  {
+   "k": "t-1797252377750",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Amey Agashe to Aamir Soyal, THATS OUT!! Caught!!",
+   "bat": "Aamir Soyal",
+   "bowl": "Amey Agashe",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797252377750
+  },
+  {
+   "k": "t-1797252249319",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Amey Agashe, right-arm medium, comes into the attack",
+   "bat": "Aamir Soyal",
+   "bowl": "Amey Agashe",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797252249319
+  },
+  {
+   "k": "t-1797252082789",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Aamir Soyal, right handed bat, comes to the crease",
+   "bat": "Aamir Soyal",
+   "bowl": "Maniratnam Surya",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797252082789
+  },
+  {
+   "k": "t-1797252044662",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Maniratnam Surya to Pintu Meena, THATS OUT!! Caught!!",
    "bat": "Pintu Meena",
-   "bowl": "Sohail Shaikh",
+   "bowl": "Maniratnam Surya",
    "tags": [],
    "kind": "text",
-   "ts": 1797251734313
+   "ts": 1797252044662
   },
   {
-   "k": "t-1797251691501",
+   "k": "ov-4",
    "innings": 2,
-   "over": 0.0,
-   "txt": "Sohail Shaikh to Vijendra Verma, THATS OUT!! Caught!!",
-   "bat": "Vijendra Verma",
-   "bowl": "Sohail Shaikh",
-   "tags": [],
-   "kind": "text",
-   "ts": 1797251691501
-  },
-  {
-   "k": "t-1797251635678",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Sohail Shaikh, right-arm medium, comes into the attack",
-   "bat": "Prashant Kumar",
-   "bowl": "Sohail Shaikh",
-   "tags": [],
-   "kind": "text",
-   "ts": 1797251635678
-  },
-  {
-   "k": "t-1797251391024",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Vijendra Verma and Prashant Kumar are at the crease. Vijendra Verma is on strike. Maniratnam Surya will open the attack",
-   "bat": "RAJY",
+   "over": 4.99,
+   "txt": "Over 4 — 2 W 4 1 1 4",
+   "bat": "",
    "bowl": "",
    "tags": [],
-   "kind": "text",
-   "ts": 1797251391024
+   "kind": "over",
+   "runs": 12,
+   "ts": 1797252534996
   },
   {
-   "k": "t-1797251032549",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Vishal Godara to Amey Agashe, THATS OUT!! Caught!!",
-   "bat": "Amey Agashe",
-   "bowl": "Vishal Godara",
+   "k": "ov-3",
+   "innings": 2,
+   "over": 3.99,
+   "txt": "Over 3 — 1 4 W 0 0 1",
+   "bat": "",
+   "bowl": "",
    "tags": [],
-   "kind": "text",
-   "ts": 1797251032549
+   "kind": "over",
+   "runs": 6,
+   "ts": 1797252148379
+  },
+  {
+   "k": "2-3.6",
+   "innings": 2,
+   "over": 3.6,
+   "txt": "Amey Agashe to Mayank Jangir, FOUR",
+   "bat": "Mayank Jangir",
+   "bowl": "Amey Agashe",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797252534994
+  },
+  {
+   "k": "2-3.5",
+   "innings": 2,
+   "over": 3.5,
+   "txt": "Amey Agashe to Prashant Kumar, 1 run",
+   "bat": "Prashant Kumar",
+   "bowl": "Amey Agashe",
+   "tags": [],
+   "ts": 1797252479789
+  },
+  {
+   "k": "2-3.4",
+   "innings": 2,
+   "over": 3.4,
+   "txt": "Amey Agashe to Mayank Jangir, 1 run",
+   "bat": "Mayank Jangir",
+   "bowl": "Amey Agashe",
+   "tags": [],
+   "ts": 1797252441831
+  },
+  {
+   "k": "2-3.3",
+   "innings": 2,
+   "over": 3.3,
+   "txt": "Amey Agashe to Mayank Jangir, FOUR",
+   "bat": "Mayank Jangir",
+   "bowl": "Amey Agashe",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797252404661
+  },
+  {
+   "k": "2-3.2",
+   "innings": 2,
+   "over": 3.2,
+   "txt": "Amey Agashe to Aamir Soyal, out Caught by Krishna Satpute!! Aamir Soyal c Krishna Satpute b Amey Agashe 3(5)",
+   "bat": "Aamir Soyal",
+   "bowl": "Amey Agashe",
+   "tags": [
+    "W"
+   ],
+   "ts": 1797252378663
+  },
+  {
+   "k": "2-3.1",
+   "innings": 2,
+   "over": 3.1,
+   "txt": "Amey Agashe to Aamir Soyal, 2 runs",
+   "bat": "Aamir Soyal",
+   "bowl": "Amey Agashe",
+   "tags": [],
+   "ts": 1797252269675
   },
   {
    "k": "ov-2",
@@ -104,16 +194,68 @@
    "ts": 1797251845681
   },
   {
-   "k": "ov-1",
+   "k": "2-2.6",
    "innings": 2,
-   "over": 1.99,
-   "txt": "Over 1 — 1 0 Wd 1 0 4 0",
-   "bat": "",
-   "bowl": "",
+   "over": 2.6,
+   "txt": "Maniratnam Surya to Aamir Soyal, 1 run",
+   "bat": "Aamir Soyal",
+   "bowl": "Maniratnam Surya",
    "tags": [],
-   "kind": "over",
-   "runs": 7,
-   "ts": 1797251541733
+   "ts": 1797252148377
+  },
+  {
+   "k": "2-2.5",
+   "innings": 2,
+   "over": 2.5,
+   "txt": "Maniratnam Surya to Aamir Soyal, no run",
+   "bat": "Aamir Soyal",
+   "bowl": "Maniratnam Surya",
+   "tags": [],
+   "ts": 1797252137226
+  },
+  {
+   "k": "2-2.4",
+   "innings": 2,
+   "over": 2.4,
+   "txt": "Maniratnam Surya to Aamir Soyal, no run",
+   "bat": "Aamir Soyal",
+   "bowl": "Maniratnam Surya",
+   "tags": [],
+   "ts": 1797252120596
+  },
+  {
+   "k": "2-2.3",
+   "innings": 2,
+   "over": 2.3,
+   "txt": "Maniratnam Surya to Pintu Meena, out Caught by Mukesh Gaikar!! Pintu Meena c Mukesh Gaikar b Maniratnam Surya 18(6) [4s-3 6s-1]",
+   "bat": "Pintu Meena",
+   "bowl": "Maniratnam Surya",
+   "tags": [
+    "W"
+   ],
+   "ts": 1797252046502
+  },
+  {
+   "k": "2-2.2",
+   "innings": 2,
+   "over": 2.2,
+   "txt": "Maniratnam Surya to Pintu Meena, FOUR",
+   "bat": "Pintu Meena",
+   "bowl": "Maniratnam Surya",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797251955706
+  },
+  {
+   "k": "2-2.1",
+   "innings": 2,
+   "over": 2.1,
+   "txt": "Maniratnam Surya to Prashant Kumar, 1 run",
+   "bat": "Prashant Kumar",
+   "bowl": "Maniratnam Surya",
+   "tags": [],
+   "ts": 1797251935534
   },
   {
    "k": "2-1.6",
@@ -150,134 +292,6 @@
     "6"
    ],
    "ts": 1797251787787
-  },
-  {
-   "k": "2-1.3",
-   "innings": 2,
-   "over": 1.3,
-   "txt": "Sohail Shaikh to Pintu Meena, no run",
-   "bat": "Pintu Meena",
-   "bowl": "Sohail Shaikh",
-   "tags": [],
-   "ts": 1797251753359
-  },
-  {
-   "k": "2-1.2",
-   "innings": 2,
-   "over": 1.2,
-   "txt": "Sohail Shaikh to Vijendra Verma, out Caught by Dhananjay Naik!! Vijendra Verma c Dhananjay Naik b Sohail Shaikh 5(5) [4s-1]",
-   "bat": "Vijendra Verma",
-   "bowl": "Sohail Shaikh",
-   "tags": [
-    "W"
-   ],
-   "ts": 1797251692218
-  },
-  {
-   "k": "2-1.1",
-   "innings": 2,
-   "over": 1.1,
-   "txt": "Sohail Shaikh to Prashant Kumar, 1 run",
-   "bat": "Prashant Kumar",
-   "bowl": "Sohail Shaikh",
-   "tags": [],
-   "ts": 1797251639180
-  },
-  {
-   "k": "2-0.6",
-   "innings": 2,
-   "over": 0.6,
-   "txt": "Maniratnam Surya to Vijendra Verma, no run",
-   "bat": "Vijendra Verma",
-   "bowl": "Maniratnam Surya",
-   "tags": [],
-   "ts": 1797251541731
-  },
-  {
-   "k": "2-0.5",
-   "innings": 2,
-   "over": 0.5,
-   "txt": "Maniratnam Surya to Vijendra Verma, FOUR",
-   "bat": "Vijendra Verma",
-   "bowl": "Maniratnam Surya",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797251517861
-  },
-  {
-   "k": "2-0.4",
-   "innings": 2,
-   "over": 0.4,
-   "txt": "Maniratnam Surya to Vijendra Verma, no run",
-   "bat": "Vijendra Verma",
-   "bowl": "Maniratnam Surya",
-   "tags": [],
-   "ts": 1797251503981
-  },
-  {
-   "k": "2-0.3",
-   "innings": 2,
-   "over": 0.3,
-   "txt": "Maniratnam Surya to Prashant Kumar, 1 run",
-   "bat": "Prashant Kumar",
-   "bowl": "Maniratnam Surya",
-   "tags": [],
-   "ts": 1797251477193
-  },
-  {
-   "k": "2-0.2",
-   "innings": 2,
-   "over": 0.2,
-   "txt": "Maniratnam Surya to Prashant Kumar, no run",
-   "bat": "Prashant Kumar",
-   "bowl": "Maniratnam Surya",
-   "tags": [],
-   "ts": 1797251420497
-  },
-  {
-   "k": "2-0.1",
-   "innings": 2,
-   "over": 0.1,
-   "txt": "Maniratnam Surya to Vijendra Verma, 1 run",
-   "bat": "Vijendra Verma",
-   "bowl": "Maniratnam Surya",
-   "tags": [],
-   "ts": 1797251395494
-  },
-  {
-   "k": "ov-9",
-   "innings": 1,
-   "over": 9.99,
-   "txt": "Over 9 — 1 W 1 1 1 W",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 4,
-   "ts": 1797251033422
-  },
-  {
-   "k": "1-8.6",
-   "innings": 1,
-   "over": 8.6,
-   "txt": "Vishal Godara to Amey Agashe, out Caught by Vijendra Verma!! Amey Agashe c Vijendra Verma b Vishal Godara 3(7)",
-   "bat": "Amey Agashe",
-   "bowl": "Vishal Godara",
-   "tags": [
-    "W"
-   ],
-   "ts": 1797251033420
-  },
-  {
-   "k": "1-8.5",
-   "innings": 1,
-   "over": 8.5,
-   "txt": "Vishal Godara to Karan Dhule, 1 run",
-   "bat": "Karan Dhule",
-   "bowl": "Vishal Godara",
-   "tags": [],
-   "ts": 1797251026826
   }
  ],
  "posts": []
