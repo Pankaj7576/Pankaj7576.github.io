@@ -308,6 +308,66 @@ footer a{color:#79b8ff}
   .gallery{grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
   .follow span{display:none}
 }
+
+/* ---------- FOUR / SIX / WICKET animation (score update par) */
+#fxlayer{position:fixed;inset:0;pointer-events:none;z-index:9999;overflow:hidden}
+.fx{position:absolute;left:0;top:50%;width:100%;height:0;display:flex;align-items:center;justify-content:center}
+.fx .lbl{position:relative;z-index:3;font-style:italic;font-weight:900;line-height:1;
+  font-size:clamp(56px,15vw,132px);letter-spacing:3px;opacity:0;
+  text-shadow:0 0 26px rgba(0,0,0,.65),0 6px 0 rgba(0,0,0,.35);
+  transform:scale(.25) rotate(-10deg);
+  animation:fxpop .48s .30s cubic-bezier(.18,1.7,.42,1) forwards, fxout .4s 1.35s ease-in forwards}
+@keyframes fxpop{0%{opacity:0;transform:scale(.25) rotate(-10deg)}
+  55%{opacity:1;transform:scale(1.22) rotate(3deg)}
+  100%{opacity:1;transform:scale(1) rotate(0)}}
+@keyframes fxout{to{opacity:0;transform:scale(1.35) translateY(-18px)}}
+.fx4 .lbl{background:linear-gradient(180deg,#e8fff4,#00e08a 55%,#009e63);-webkit-background-clip:text;background-clip:text;color:transparent}
+.fx6 .lbl{background:linear-gradient(180deg,#fff7dc,#ffc857 55%,#ff8c1a);-webkit-background-clip:text;background-clip:text;color:transparent}
+.fxw .lbl{background:linear-gradient(180deg,#ffe9ec,#ff5d6c 55%,#d4001f);-webkit-background-clip:text;background-clip:text;color:transparent;
+  animation-delay:.52s,1.55s}
+
+/* cricket ball jo screen par left se right udta hai (FOUR / SIX) */
+.fx .fxball{position:absolute;z-index:2;left:-90px;top:-23px;width:46px;height:46px;border-radius:50%;
+  background:radial-gradient(circle at 34% 28%,#ff9a9a,#e01b2c 55%,#8d0713 100%);
+  box-shadow:0 0 26px rgba(255,70,70,.85),-70px 0 34px -10px rgba(255,120,60,.55),inset -7px -9px 15px rgba(0,0,0,.5);
+  animation:fxfly .62s cubic-bezier(.25,.65,.3,1) forwards}
+.fx .fxball:after{content:"";position:absolute;left:19px;top:5px;bottom:5px;width:8px;
+  border-left:2px solid rgba(255,255,255,.8);border-right:2px solid rgba(255,255,255,.8);border-radius:50%}
+@keyframes fxfly{0%{left:-90px;transform:rotate(0) scale(.9)}
+  100%{left:112%;transform:rotate(1600deg) scale(1.05)}}
+
+/* wicket: ball aakar stumps ko hit karta hai, stumps tut-te hain */
+.fxw .pitch{position:relative;z-index:1;width:min(340px,78vw);height:170px;display:flex;align-items:flex-end;justify-content:center}
+.fxw .stumps{position:relative;width:78px;height:118px;margin-bottom:6px}
+.fxw .stumps i{position:absolute;bottom:0;width:9px;height:112px;border-radius:5px 5px 0 0;
+  background:linear-gradient(180deg,#fff2c4,#f4b41a 60%,#c98a05);box-shadow:0 0 12px rgba(255,205,90,.65)}
+.fxw .s1{left:8px}.fxw .s2{left:34px}.fxw .s3{left:60px}
+.fxw .stumps i.bail{bottom:112px;height:7px;width:36px;border-radius:5px;background:linear-gradient(180deg,#ffeab0,#e8a91a)}
+.fxw .b1{left:6px}.fxw .b2{left:36px}
+.fxw .fxball{animation:fxwball .5s cubic-bezier(.3,.65,.4,1) forwards}
+@keyframes fxwball{0%{left:-80px;transform:rotate(0) scale(1);opacity:1}
+  88%{opacity:1}
+  100%{left:50%;margin-left:-23px;transform:rotate(1350deg) scale(.55);opacity:0}}
+.fxw .s1{animation:fxst1 .75s .5s ease-out forwards}
+.fxw .s2{animation:fxst2 .75s .5s ease-out forwards}
+.fxw .s3{animation:fxst3 .75s .5s ease-out forwards}
+.fxw .b1{animation:fxbl1 .85s .5s ease-out forwards}
+.fxw .b2{animation:fxbl2 .85s .5s ease-out forwards}
+@keyframes fxst1{0%{transform:rotate(0)}25%{transform:rotate(-26deg)}
+  100%{transform:rotate(-84deg) translate(-34px,14px);opacity:.9}}
+@keyframes fxst2{0%{transform:rotate(0)}30%{transform:rotate(10deg) translateY(-6px)}
+  100%{transform:rotate(46deg) translate(26px,20px);opacity:.9}}
+@keyframes fxst3{0%{transform:rotate(0)}25%{transform:rotate(30deg)}
+  100%{transform:rotate(92deg) translate(40px,10px);opacity:.9}}
+@keyframes fxbl1{0%{transform:rotate(0) translateY(0)}
+  100%{transform:rotate(-320deg) translate(-52px,-72px);opacity:.85}}
+@keyframes fxbl2{0%{transform:rotate(0) translateY(0)}
+  100%{transform:rotate(360deg) translate(56px,-84px);opacity:.85}}
+.fxw .flash{position:absolute;left:50%;top:34px;width:230px;height:230px;margin-left:-115px;border-radius:50%;
+  background:radial-gradient(circle,rgba(255,255,255,.95),rgba(255,90,90,.45) 42%,transparent 68%);
+  opacity:0;animation:fxflash .4s .47s ease-out}
+@keyframes fxflash{0%{opacity:0;transform:scale(.4)}35%{opacity:1;transform:scale(1)}100%{opacity:0;transform:scale(1.3)}}
+@media (prefers-reduced-motion:reduce){.fx,.fx *{animation-duration:.01s!important;animation-delay:0s!important}}
 </style>
 <script>window.CB_BASE="../../data/m_165481.json";</script>
 <script type='application/ld+json'>{"@context": "https://schema.org", "@type": "WebSite", "name": "CricketBuzz", "url": "https://pankaj7576.github.io/"}</script>
@@ -545,6 +605,52 @@ footer a{color:#79b8ff}
 </footer>
 </main>
 <script>
+/* ---- FOUR / SIX / WICKET animation — naya ball aate hi score par play */
+var cbFx=(function(){
+  var last=null;
+  try{last=localStorage.getItem('cb_lastball')}catch(e){}
+  function save(k){try{localStorage.setItem('cb_lastball',k)}catch(e){}}
+  function tag(b){var t=(b&&b.tags)||[];return t.length?String(t[0]):''}
+  function play(kind){
+    if(document.hidden)return;          // tab background me mat bajao
+    var layer=document.getElementById('fxlayer');
+    if(!layer){layer=document.createElement('div');layer.id='fxlayer';document.body.appendChild(layer)}
+    var cls=(kind==='4')?'fx4':(kind==='6')?'fx6':'fxw';
+    var lbl=(kind==='4')?'FOUR':(kind==='6')?'SIX':'OUT!';
+    var el=document.createElement('div');
+    el.className='fx '+cls;
+    if(cls==='fxw'){
+      el.innerHTML="<div class='pitch'><div class='stumps'>"+
+        "<i class='s1'></i><i class='s2'></i><i class='s3'></i>"+
+        "<i class='bail b1'></i><i class='bail b2'></i></div>"+
+        "<span class='fxball'></span><div class='flash'></div></div>"+
+        "<b class='lbl'>"+lbl+"</b>";
+    }else{
+      el.innerHTML="<span class='fxball'></span><b class='lbl'>"+lbl+"</b>";
+    }
+    layer.appendChild(el);
+    setTimeout(function(){if(el.parentNode)el.parentNode.removeChild(el)}, cls==='fxw'?2900:2100);
+  }
+  function maybe(j){
+    var balls=(j&&j.balls)||[];
+    if(!balls.length)return;
+    var top=balls[0].k;
+    if(last===null){last=top;save(top);return;}   // pehli baar: sirf baseline
+    if(top===last)return;                          // koi naya ball nahi
+    var idx=-1;
+    for(var i=0;i<balls.length;i++){if(balls[i].k===last){idx=i;break}}
+    var fresh=(idx>0)?balls.slice(0,idx):balls.slice(0,1);
+    last=top;save(top);
+    var evs=[];
+    for(var n=fresh.length-1;n>=0&&evs.length<3;n--){
+      var t=tag(fresh[n]);
+      if(t==='4'||t==='6'||t==='W')evs.push(t);
+    }
+    evs.forEach(function(t,i){setTimeout(function(){play(t)},i*1500)});
+  }
+  return {maybe:maybe, play:play};
+})();
+
 (function(){
   var gen=null, base=(window.CB_BASE!==undefined?window.CB_BASE:'data/live.json');
   function pad(n){return (n<10?'0':'')+n}
@@ -564,6 +670,7 @@ footer a{color:#79b8ff}
       if(el)el.textContent='Updated '+rel(j.generated);
       var p=document.getElementById('pill');
       if(p)p.style.opacity=(j.match.state==='In Progress')?1:.55;
+      try{cbFx.maybe(j);}catch(e){}
     }).catch(function(){});
   }
   if(base){tick();setInterval(tick,20000);}

@@ -308,6 +308,66 @@ footer a{color:#79b8ff}
   .gallery{grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
   .follow span{display:none}
 }
+
+/* ---------- FOUR / SIX / WICKET animation (score update par) */
+#fxlayer{position:fixed;inset:0;pointer-events:none;z-index:9999;overflow:hidden}
+.fx{position:absolute;left:0;top:50%;width:100%;height:0;display:flex;align-items:center;justify-content:center}
+.fx .lbl{position:relative;z-index:3;font-style:italic;font-weight:900;line-height:1;
+  font-size:clamp(56px,15vw,132px);letter-spacing:3px;opacity:0;
+  text-shadow:0 0 26px rgba(0,0,0,.65),0 6px 0 rgba(0,0,0,.35);
+  transform:scale(.25) rotate(-10deg);
+  animation:fxpop .48s .30s cubic-bezier(.18,1.7,.42,1) forwards, fxout .4s 1.35s ease-in forwards}
+@keyframes fxpop{0%{opacity:0;transform:scale(.25) rotate(-10deg)}
+  55%{opacity:1;transform:scale(1.22) rotate(3deg)}
+  100%{opacity:1;transform:scale(1) rotate(0)}}
+@keyframes fxout{to{opacity:0;transform:scale(1.35) translateY(-18px)}}
+.fx4 .lbl{background:linear-gradient(180deg,#e8fff4,#00e08a 55%,#009e63);-webkit-background-clip:text;background-clip:text;color:transparent}
+.fx6 .lbl{background:linear-gradient(180deg,#fff7dc,#ffc857 55%,#ff8c1a);-webkit-background-clip:text;background-clip:text;color:transparent}
+.fxw .lbl{background:linear-gradient(180deg,#ffe9ec,#ff5d6c 55%,#d4001f);-webkit-background-clip:text;background-clip:text;color:transparent;
+  animation-delay:.52s,1.55s}
+
+/* cricket ball jo screen par left se right udta hai (FOUR / SIX) */
+.fx .fxball{position:absolute;z-index:2;left:-90px;top:-23px;width:46px;height:46px;border-radius:50%;
+  background:radial-gradient(circle at 34% 28%,#ff9a9a,#e01b2c 55%,#8d0713 100%);
+  box-shadow:0 0 26px rgba(255,70,70,.85),-70px 0 34px -10px rgba(255,120,60,.55),inset -7px -9px 15px rgba(0,0,0,.5);
+  animation:fxfly .62s cubic-bezier(.25,.65,.3,1) forwards}
+.fx .fxball:after{content:"";position:absolute;left:19px;top:5px;bottom:5px;width:8px;
+  border-left:2px solid rgba(255,255,255,.8);border-right:2px solid rgba(255,255,255,.8);border-radius:50%}
+@keyframes fxfly{0%{left:-90px;transform:rotate(0) scale(.9)}
+  100%{left:112%;transform:rotate(1600deg) scale(1.05)}}
+
+/* wicket: ball aakar stumps ko hit karta hai, stumps tut-te hain */
+.fxw .pitch{position:relative;z-index:1;width:min(340px,78vw);height:170px;display:flex;align-items:flex-end;justify-content:center}
+.fxw .stumps{position:relative;width:78px;height:118px;margin-bottom:6px}
+.fxw .stumps i{position:absolute;bottom:0;width:9px;height:112px;border-radius:5px 5px 0 0;
+  background:linear-gradient(180deg,#fff2c4,#f4b41a 60%,#c98a05);box-shadow:0 0 12px rgba(255,205,90,.65)}
+.fxw .s1{left:8px}.fxw .s2{left:34px}.fxw .s3{left:60px}
+.fxw .stumps i.bail{bottom:112px;height:7px;width:36px;border-radius:5px;background:linear-gradient(180deg,#ffeab0,#e8a91a)}
+.fxw .b1{left:6px}.fxw .b2{left:36px}
+.fxw .fxball{animation:fxwball .5s cubic-bezier(.3,.65,.4,1) forwards}
+@keyframes fxwball{0%{left:-80px;transform:rotate(0) scale(1);opacity:1}
+  88%{opacity:1}
+  100%{left:50%;margin-left:-23px;transform:rotate(1350deg) scale(.55);opacity:0}}
+.fxw .s1{animation:fxst1 .75s .5s ease-out forwards}
+.fxw .s2{animation:fxst2 .75s .5s ease-out forwards}
+.fxw .s3{animation:fxst3 .75s .5s ease-out forwards}
+.fxw .b1{animation:fxbl1 .85s .5s ease-out forwards}
+.fxw .b2{animation:fxbl2 .85s .5s ease-out forwards}
+@keyframes fxst1{0%{transform:rotate(0)}25%{transform:rotate(-26deg)}
+  100%{transform:rotate(-84deg) translate(-34px,14px);opacity:.9}}
+@keyframes fxst2{0%{transform:rotate(0)}30%{transform:rotate(10deg) translateY(-6px)}
+  100%{transform:rotate(46deg) translate(26px,20px);opacity:.9}}
+@keyframes fxst3{0%{transform:rotate(0)}25%{transform:rotate(30deg)}
+  100%{transform:rotate(92deg) translate(40px,10px);opacity:.9}}
+@keyframes fxbl1{0%{transform:rotate(0) translateY(0)}
+  100%{transform:rotate(-320deg) translate(-52px,-72px);opacity:.85}}
+@keyframes fxbl2{0%{transform:rotate(0) translateY(0)}
+  100%{transform:rotate(360deg) translate(56px,-84px);opacity:.85}}
+.fxw .flash{position:absolute;left:50%;top:34px;width:230px;height:230px;margin-left:-115px;border-radius:50%;
+  background:radial-gradient(circle,rgba(255,255,255,.95),rgba(255,90,90,.45) 42%,transparent 68%);
+  opacity:0;animation:fxflash .4s .47s ease-out}
+@keyframes fxflash{0%{opacity:0;transform:scale(.4)}35%{opacity:1;transform:scale(1)}100%{opacity:0;transform:scale(1.3)}}
+@media (prefers-reduced-motion:reduce){.fx,.fx *{animation-duration:.01s!important;animation-delay:0s!important}}
 </style>
 <script>window.CB_BASE="../../data/m_178323.json";</script>
 <script type='application/ld+json'>{"@context": "https://schema.org", "@type": "WebSite", "name": "CricketBuzz", "url": "https://pankaj7576.github.io/"}</script>
@@ -337,33 +397,30 @@ footer a{color:#79b8ff}
 <div class='tabp on' id='tab-view-live'>
 <div class='boardwrap'><div class='board'>
 <div class='left'>
-<div class='bhead'><div class='st'>Nepal need 76 runs</div><span class='tag'>LIVE</span></div>
+<div class='bhead'><div class='st'>Nepal need 7 runs in 69 balls</div><span class='tag'>LIVE</span></div>
 <div class='trow'><span class='tbadge'>CAN</span><div class='tn'>Canada</div><div><span class='ts'>199</span><span class='to'>(44.4 ov)</span></div></div>
-<div class='trow on'><span class='tbadge'>NEP</span><div class='tn'>Nepal</div><div><span class='ts'>124/2</span><span class='to'>(25 ov)</span></div></div>
-<div class='bowl' style='margin-top:auto'><div><div class='blabel' style='margin:0 0 3px'>Top scorer</div><b>Kushal Bhurtel</b></div><div class='fig'>67 (82)</div></div>
+<div class='trow on'><span class='tbadge'>NEP</span><div class='tn'>Nepal</div><div><span class='ts'>200/5</span><span class='to'>(40 ov)</span></div></div>
+<div class='bowl' style='margin-top:auto'><div><div class='blabel' style='margin:0 0 3px'>Top scorer</div><b>Kushal Bhurtel</b></div><div class='fig'>91 (102)</div></div>
 </div>
 <div class='right'>
 <div class='blabel'>At the crease</div>
-<div class='batline'><div class='bn'>Kushal Bhurtel<small>*</small></div><div class='bs'>67</div><div class='bb'>(82)</div></div>
-<div class='batline'><div class='bn'>Rohit Paudel</div><div class='bs'>25</div><div class='bb'>(36)</div></div>
-<div class='bowl'><div><div class='blabel' style='margin:0 0 3px'>Bowling</div><b>Shivam Sharma</b></div><div class='fig'>2-0-11-1</div></div>
-<div class='chips'><span class='chip g'>CRR 4.96</span><span class='chip'>RRR 3.04</span><span class='chip'>Target 200</span><span class='chip'>Partnership 39 (58)</span><span class='chip'>Last 10 overs: 40/1</span><span class='chip'>Last 5 overs: 22/0</span></div>
-<div style='margin-top:12px;padding-top:10px;border-top:1px solid rgba(255,255,255,.06);font-size:12px;color:var(--muted)'>Last wicket: <b style='color:#ffd9dd'>Ishan Pandey  c Ali Nadeem b Shivam Sharma 3(6)  - 85/2 in 15.2 ov.</b></div>
+<div class='batline'><div class='bn'>Gulsan Jha<small>*</small></div><div class='bs'>20</div><div class='bb'>(12)</div></div>
+<div class='batline'><div class='bn'>Dipendra Singh Airee</div><div class='bs'>6</div><div class='bb'>(24)</div></div>
+<div class='bowl'><div><div class='blabel' style='margin:0 0 3px'>Bowling</div><b>Saad Bin Zafar</b></div><div class='fig'>6.3-0-47-0</div></div>
+<div class='chips'><span class='chip g'>CRR 5.01</span><span class='chip'>RRR 0.61</span><span class='chip'>Target 200</span><span class='chip'>Partnership 24 (24)</span><span class='chip'>Last 10 overs: 49/3</span><span class='chip'>Last 5 overs: 24/1</span></div>
+<div style='margin-top:12px;padding-top:10px;border-top:1px solid rgba(255,255,255,.06);font-size:12px;color:var(--muted)'>Last wicket: <b style='color:#ffd9dd'>Basir Ahamad  c Nicholas Kirton b Sheel Patel 1(8)  - 169/5 in 34.3 ov.</b></div>
 </div></div></div>
-<div class='overbox'><span class='lb'>This over · 24</span><div class='balls'>
-<span class='bl' title='Sukhjinder Singh to Rohit Paudel, no run'>•</span>
-<span class='bl' title='Sukhjinder Singh to Rohit Paudel, no run'>•</span>
-<span class='bl' title='Sukhjinder Singh to Rohit Paudel, 1 run'>•</span>
-<span class='bl' title='Sukhjinder Singh to Kushal Bhurtel, no run'>•</span>
-<span class='bl' title='Sukhjinder Singh to Kushal Bhurtel, 1 run'>•</span>
-<span class='bl' title='Sukhjinder Singh to Rohit Paudel, no run'>•</span>
+<div class='overbox'><span class='lb'>This over · 38</span><div class='balls'>
+<span class='bl' title='Saad Bin Zafar to Dipendra Singh Airee, 1 run'>•</span>
+<span class='bl' title='Saad Bin Zafar to Gulsan Jha, 1 run'>•</span>
+<span class='bl' title='Saad Bin Zafar to Dipendra Singh Airee, 1 run'>•</span>
 </div></div>
 <div class='sharebar'><span class='sharelb'>Share karo</span><a class='shbtn wa' href='https://wa.me/?text=CAN%20vs%20NEP%20LIVE%20score%20%E2%80%94%20CricketBuzz%20par%20har%20ball%20update%3A%20https%3A%2F%2Fpankaj7576.github.io%2Fmatch%2F178323%2F' target='_blank' rel='noopener'>WhatsApp</a><a class='shbtn fb' href='https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fpankaj7576.github.io%2Fmatch%2F178323%2F' target='_blank' rel='noopener'>Facebook</a><a class='shbtn x' href='https://twitter.com/intent/tweet?text=CAN%20vs%20NEP%20LIVE%20score%20%E2%80%94%20CricketBuzz%20par%20har%20ball%20update%3A&url=https%3A%2F%2Fpankaj7576.github.io%2Fmatch%2F178323%2F' target='_blank' rel='noopener'>X (Twitter)</a><button class='shbtn cp' type='button' data-url='https://pankaj7576.github.io/match/178323/' onclick='copyLink(this)'>Copy link</button></div>
 </div>
 <div class='tabp' id='tab-view-scorecard'>
 <div class='tabgroup'><div class='tabs ib'>
 <button class='tab' data-tab='inn-26'>CAN 199 <em style='font-style:normal;color:var(--muted);font-weight:700'>(44.4)</em></button>
-<button class='tab on' data-tab='inn-72'>NEP 124/2 <em style='font-style:normal;color:var(--muted);font-weight:700'>(25)</em></button>
+<button class='tab on' data-tab='inn-72'>NEP 200/5 <em style='font-style:normal;color:var(--muted);font-weight:700'>(40)</em></button>
 </div>
 <div class='tabp' id='tab-inn-26'><div class='card inningscard'>
 <div class='ihead'><div class='it'>Canada</div><div class='is'>199 in 44.4 ov &nbsp;·&nbsp; RR 4.46</div></div>
@@ -385,16 +442,19 @@ footer a{color:#79b8ff}
 <div class='fow'><b>FOW:</b> Samit Gohel 21-1 &nbsp; Ali Nadeem 24-2 &nbsp; Harsh Thaker 25-3 &nbsp; Yuvraaj Samra 60-4 &nbsp; Saad Bin Zafar 79-5 &nbsp; Hamza Tariq 177-6 &nbsp; Nicholas Kirton 184-7 &nbsp; Shivam Sharma 185-8 &nbsp; Sheel Patel 199-9 &nbsp; Kaleem Sana 199-10</div>
 </div></div>
 <div class='tabp on' id='tab-inn-72'><div class='card inningscard'>
-<div class='ihead'><div class='it'>Nepal</div><div class='is'>124/2 in 25 ov &nbsp;·&nbsp; RR 4.96</div></div>
+<div class='ihead'><div class='it'>Nepal</div><div class='is'>200/5 in 40 ov &nbsp;·&nbsp; RR 5</div></div>
 <table><thead><tr><th class='l'>Batter</th><th>R</th><th>B</th><th class='s-only'>4s</th><th class='s-only'>6s</th><th>SR</th></tr></thead><tbody>
-<tr><td class='l'>Kushal Bhurtel<span class='d'>batting</span></td><td><b>67</b></td><td>82</td><td class='s-only'>4</td><td class='s-only'>3</td><td>81.71</td></tr>
+<tr><td class='l'>Kushal Bhurtel<span class='d'>c (sub)Warren Campbell b Sukhjinder Singh</span></td><td><b>91</b></td><td>102</td><td class='s-only'>5</td><td class='s-only'>4</td><td>89.22</td></tr>
 <tr><td class='l'>Aasif Sheikh<span class='d'>lbw b Sheel Patel</span></td><td><b>12</b></td><td>27</td><td class='s-only'>2</td><td class='s-only'>0</td><td>44.44</td></tr>
 <tr><td class='l'>Ishan Pandey<span class='d'>c Ali Nadeem b Shivam Sharma</span></td><td><b>3</b></td><td>6</td><td class='s-only'>0</td><td class='s-only'>0</td><td>50</td></tr>
-<tr><td class='l'>Rohit Paudel<span class='d'>batting</span></td><td><b>25</b></td><td>36</td><td class='s-only'>1</td><td class='s-only'>0</td><td>69.44</td></tr>
+<tr><td class='l'>Rohit Paudel<span class='d'>c Saad Bin Zafar b Kaleem Sana</span></td><td><b>43</b></td><td>53</td><td class='s-only'>3</td><td class='s-only'>1</td><td>81.13</td></tr>
+<tr><td class='l'>Dipendra Singh Airee<span class='d'>batting</span></td><td><b>11</b></td><td>29</td><td class='s-only'>0</td><td class='s-only'>0</td><td>37.93</td></tr>
+<tr><td class='l'>Basir Ahamad<span class='d'>c Nicholas Kirton b Sheel Patel</span></td><td><b>1</b></td><td>8</td><td class='s-only'>0</td><td class='s-only'>0</td><td>12.5</td></tr>
+<tr><td class='l'>Gulsan Jha<span class='d'>batting</span></td><td><b>22</b></td><td>16</td><td class='s-only'>1</td><td class='s-only'>2</td><td>137.5</td></tr>
 <tr><td class='l' style='color:var(--muted)'>Extras</td><td colspan='5' style='color:var(--muted);text-align:left'>17</td></tr>
-<tr><td class='l' style='font-weight:900'>Total</td><td colspan='5' style='text-align:left;font-weight:900'>124/2 (25 ov)</td></tr>
+<tr><td class='l' style='font-weight:900'>Total</td><td colspan='5' style='text-align:left;font-weight:900'>200/5 (40 ov)</td></tr>
 </tbody></table>
-<div class='fow'><b>FOW:</b> Aasif Sheikh 71-1 &nbsp; Ishan Pandey 85-2</div>
+<div class='fow'><b>FOW:</b> Aasif Sheikh 71-1 &nbsp; Ishan Pandey 85-2 &nbsp; Rohit Paudel 157-3 &nbsp; Kushal Bhurtel 167-4 &nbsp; Basir Ahamad 169-5</div>
 </div></div>
 </div>
 <section id='scorecard'><div class='sechead'><div><div class='kicker'>Match centre</div><h2>Full scorecard</h2></div><div class='hint'>Batting • Bowling • Fall of wickets</div></div>
@@ -437,58 +497,63 @@ footer a{color:#79b8ff}
 </div>
 </div>
 <div class='card innings'>
-<div class='ihead'><div class='it'>Nepal</div><div class='is'>124/2 in 25 ov • RR 4.96</div></div>
+<div class='ihead'><div class='it'>Nepal</div><div class='is'>200/5 in 40 ov • RR 5</div></div>
 <table><thead><tr><th class='l'>Batter</th><th>R</th><th>B</th><th class='s-only'>4s</th><th class='s-only'>6s</th><th>SR</th></tr></thead><tbody>
-<tr class='strike'><td class='l'>Kushal Bhurtel *<span class='d'>batting</span></td><td>67</td><td>82</td><td class='s-only'>4</td><td class='s-only'>3</td><td>81.71</td></tr>
+<tr class=''><td class='l'>Kushal Bhurtel<span class='d'>c (sub)Warren Campbell b Sukhjinder Singh</span></td><td>91</td><td>102</td><td class='s-only'>5</td><td class='s-only'>4</td><td>89.22</td></tr>
 <tr class=''><td class='l'>Aasif Sheikh<span class='d'>lbw b Sheel Patel</span></td><td>12</td><td>27</td><td class='s-only'>2</td><td class='s-only'>0</td><td>44.44</td></tr>
 <tr class=''><td class='l'>Ishan Pandey<span class='d'>c Ali Nadeem b Shivam Sharma</span></td><td>3</td><td>6</td><td class='s-only'>0</td><td class='s-only'>0</td><td>50</td></tr>
-<tr class=''><td class='l'>Rohit Paudel<span class='d'>batting</span></td><td>25</td><td>36</td><td class='s-only'>1</td><td class='s-only'>0</td><td>69.44</td></tr>
+<tr class=''><td class='l'>Rohit Paudel<span class='d'>c Saad Bin Zafar b Kaleem Sana</span></td><td>43</td><td>53</td><td class='s-only'>3</td><td class='s-only'>1</td><td>81.13</td></tr>
+<tr class=''><td class='l'>Dipendra Singh Airee<span class='d'>batting</span></td><td>11</td><td>29</td><td class='s-only'>0</td><td class='s-only'>0</td><td>37.93</td></tr>
+<tr class=''><td class='l'>Basir Ahamad<span class='d'>c Nicholas Kirton b Sheel Patel</span></td><td>1</td><td>8</td><td class='s-only'>0</td><td class='s-only'>0</td><td>12.5</td></tr>
+<tr class='strike'><td class='l'>Gulsan Jha *<span class='d'>batting</span></td><td>22</td><td>16</td><td class='s-only'>1</td><td class='s-only'>2</td><td>137.5</td></tr>
 <tr><td class='l' style='color:var(--muted)'>Extras<span class='d'>b 2, lb 0, w 14, nb 1</span></td><td colspan='5' style='color:var(--muted)'>17</td></tr>
 </tbody></table>
 <table style='margin-top:14px'><thead><tr><th class='l'>Bowler</th><th>O</th><th>M</th><th>R</th><th>W</th><th>Econ</th></tr></thead><tbody>
-<tr><td class='l'>Sukhjinder Singh</td><td>8</td><td>1</td><td>23</td><td>0</td><td>2.9</td></tr>
-<tr><td class='l'>Sheel Patel</td><td>8</td><td>0</td><td>31</td><td>1</td><td>3.9</td></tr>
-<tr><td class='l'>Kaleem Sana</td><td>3</td><td>0</td><td>26</td><td>0</td><td>8.7</td></tr>
-<tr><td class='l'>Saad Bin Zafar</td><td>4</td><td>0</td><td>31</td><td>0</td><td>7.8</td></tr>
-<tr><td class='l'>Shivam Sharma</td><td>2</td><td>0</td><td>11</td><td>1</td><td>5.5</td></tr>
+<tr><td class='l'>Sukhjinder Singh</td><td>10</td><td>2</td><td>24</td><td>1</td><td>2.4</td></tr>
+<tr><td class='l'>Sheel Patel</td><td>10</td><td>0</td><td>48</td><td>2</td><td>4.8</td></tr>
+<tr><td class='l'>Kaleem Sana</td><td>5</td><td>0</td><td>42</td><td>1</td><td>8.4</td></tr>
+<tr><td class='l'>Saad Bin Zafar</td><td>7</td><td>0</td><td>49</td><td>0</td><td>7</td></tr>
+<tr><td class='l'>Shivam Sharma</td><td>8</td><td>0</td><td>35</td><td>1</td><td>4.4</td></tr>
 </tbody></table>
 <div class='fow'>
 <span>71/1 <b>Aasif Sheikh</b> (12.2)</span>
 <span>85/2 <b>Ishan Pandey</b> (15.2)</span>
+<span>157/3 <b>Rohit Paudel</b> (29.5)</span>
+<span>167/4 <b>Kushal Bhurtel</b> (32.2)</span>
+<span>169/5 <b>Basir Ahamad</b> (34.3)</span>
 </div>
 </div>
 </section>
 </div>
 <div class='tabp' id='tab-view-commentary'>
 <section id='commentary'><div class='sechead'><div><div class='kicker'>Live commentary</div><h2>Ball by ball</h2></div><div class='hint'>Har ball ka update, 4 · 6 · W ke saath</div></div><div class='card'><div class='ballsfeed'>
-<div class='ball'><div class='ov'>⏰</div><div><div class='who'>Rohit Paudel <span>01:41 PM</span></div><p>Shivam Sharma [1.0-0-4-1] is back into the attack</p></div><div class='badge'>•</div></div>
-<div class='ovsep'><span>OVER 25</span><b>2 runs</b><em>0 0 1 0 1 0</em></div>
-<div class='ovsep'><span>OVER 24</span><b>9 runs</b><em>2 1 B2 1 2 1</em></div>
-<div class='ball'><div class='ov'>24.6</div><div><div class='who'>Rohit Paudel <span>vs Sukhjinder Singh</span></div><p>Sukhjinder Singh to Rohit Paudel, no run</p></div><div class='badge'>•</div></div>
-<div class='ball'><div class='ov'>24.5</div><div><div class='who'>Kushal Bhurtel <span>vs Sukhjinder Singh</span></div><p>Sukhjinder Singh to Kushal Bhurtel, 1 run</p></div><div class='badge'>•</div></div>
-<div class='ball'><div class='ov'>24.4</div><div><div class='who'>Kushal Bhurtel <span>vs Sukhjinder Singh</span></div><p>Sukhjinder Singh to Kushal Bhurtel, no run</p></div><div class='badge'>•</div></div>
-<div class='ball'><div class='ov'>24.3</div><div><div class='who'>Rohit Paudel <span>vs Sukhjinder Singh</span></div><p>Sukhjinder Singh to Rohit Paudel, 1 run</p></div><div class='badge'>•</div></div>
-<div class='ball'><div class='ov'>24.2</div><div><div class='who'>Rohit Paudel <span>vs Sukhjinder Singh</span></div><p>Sukhjinder Singh to Rohit Paudel, no run</p></div><div class='badge'>•</div></div>
-<div class='ball'><div class='ov'>24.1</div><div><div class='who'>Rohit Paudel <span>vs Sukhjinder Singh</span></div><p>Sukhjinder Singh to Rohit Paudel, no run</p></div><div class='badge'>•</div></div>
-<div class='ovsep'><span>OVER 23</span><b>2 runs</b><em>0 0 0 1 1 0</em></div>
-<div class='ball'><div class='ov'>23.6</div><div><div class='who'>Rohit Paudel <span>vs Shivam Sharma</span></div><p>Shivam Sharma to Rohit Paudel, 1 run</p></div><div class='badge'>•</div></div>
-<div class='ball'><div class='ov'>23.5</div><div><div class='who'>Rohit Paudel <span>vs Shivam Sharma</span></div><p>Shivam Sharma to Rohit Paudel, 2 runs</p></div><div class='badge'>•</div></div>
-<div class='ball'><div class='ov'>23.4</div><div><div class='who'>Kushal Bhurtel <span>vs Shivam Sharma</span></div><p>Shivam Sharma to Kushal Bhurtel, 1 run</p></div><div class='badge'>•</div></div>
-<div class='ball'><div class='ov'>23.3</div><div><div class='who'>Kushal Bhurtel <span>vs Shivam Sharma</span></div><p>Shivam Sharma to Kushal Bhurtel, byes, 2 runs</p></div><div class='badge'>•</div></div>
-<div class='ball'><div class='ov'>23.2</div><div><div class='who'>Rohit Paudel <span>vs Shivam Sharma</span></div><p>Shivam Sharma to Rohit Paudel, 1 run</p></div><div class='badge'>•</div></div>
-<div class='ball'><div class='ov'>23.1</div><div><div class='who'>Rohit Paudel <span>vs Shivam Sharma</span></div><p>Shivam Sharma to Rohit Paudel, 2 runs</p></div><div class='badge'>•</div></div>
-<div class='ovsep'><span>OVER 22</span><b>8 runs</b><em>4 1 1 0 1 1</em></div>
-<div class='ball'><div class='ov'>22.6</div><div><div class='who'>Kushal Bhurtel <span>vs Sukhjinder Singh</span></div><p>Sukhjinder Singh to Kushal Bhurtel, no run</p></div><div class='badge'>•</div></div>
-<div class='ball'><div class='ov'>22.5</div><div><div class='who'>Rohit Paudel <span>vs Sukhjinder Singh</span></div><p>Sukhjinder Singh to Rohit Paudel, 1 run</p></div><div class='badge'>•</div></div>
-<div class='ball'><div class='ov'>22.4</div><div><div class='who'>Kushal Bhurtel <span>vs Sukhjinder Singh</span></div><p>Sukhjinder Singh to Kushal Bhurtel, 1 run</p></div><div class='badge'>•</div></div>
-<div class='ball'><div class='ov'>22.3</div><div><div class='who'>Kushal Bhurtel <span>vs Sukhjinder Singh</span></div><p>Sukhjinder Singh to Kushal Bhurtel, no run</p></div><div class='badge'>•</div></div>
-<div class='ball'><div class='ov'>22.2</div><div><div class='who'>Kushal Bhurtel <span>vs Sukhjinder Singh</span></div><p>Sukhjinder Singh to Kushal Bhurtel, no run</p></div><div class='badge'>•</div></div>
-<div class='ball'><div class='ov'>22.1</div><div><div class='who'>Kushal Bhurtel <span>vs Sukhjinder Singh</span></div><p>Sukhjinder Singh to Kushal Bhurtel, no run</p></div><div class='badge'>•</div></div>
-<div class='ball'><div class='ov'>21.6</div><div><div class='who'>Kushal Bhurtel <span>vs Saad Bin Zafar</span></div><p>Saad Bin Zafar to Kushal Bhurtel, 1 run</p></div><div class='badge'>•</div></div>
+<div class='ball'><div class='ov'>⏰</div><div><div class='who'>Dipendra Singh Airee <span>02:49 PM</span></div><p>Saad Bin Zafar [6.0-0-44-0] is back into the attack</p></div><div class='badge'>•</div></div>
+<div class='ovsep'><span>OVER 38</span><b>2 runs</b><em>1 0 0 0 0 1</em></div>
+<div class='ball'><div class='ov'>38.3</div><div><div class='who'>Dipendra Singh Airee <span>vs Saad Bin Zafar</span></div><p>Saad Bin Zafar to Dipendra Singh Airee, 1 run</p></div><div class='badge'>•</div></div>
+<div class='ball'><div class='ov'>38.2</div><div><div class='who'>Gulsan Jha <span>vs Saad Bin Zafar</span></div><p>Saad Bin Zafar to Gulsan Jha, 1 run</p></div><div class='badge'>•</div></div>
+<div class='ball'><div class='ov'>38.1</div><div><div class='who'>Dipendra Singh Airee <span>vs Saad Bin Zafar</span></div><p>Saad Bin Zafar to Dipendra Singh Airee, 1 run</p></div><div class='badge'>•</div></div>
+<div class='ovsep'><span>OVER 37</span><b>13 runs</b><em>0 6 0 6 0 1</em></div>
+<div class='ball'><div class='ov'>37.6</div><div><div class='who'>Dipendra Singh Airee <span>vs Shivam Sharma</span></div><p>Shivam Sharma to Dipendra Singh Airee, 1 run</p></div><div class='badge'>•</div></div>
+<div class='ball'><div class='ov'>37.5</div><div><div class='who'>Dipendra Singh Airee <span>vs Shivam Sharma</span></div><p>Shivam Sharma to Dipendra Singh Airee, no run</p></div><div class='badge'>•</div></div>
+<div class='ball'><div class='ov'>37.4</div><div><div class='who'>Dipendra Singh Airee <span>vs Shivam Sharma</span></div><p>Shivam Sharma to Dipendra Singh Airee, no run</p></div><div class='badge'>•</div></div>
+<div class='ball'><div class='ov'>37.3</div><div><div class='who'>Dipendra Singh Airee <span>vs Shivam Sharma</span></div><p>Shivam Sharma to Dipendra Singh Airee, no run</p></div><div class='badge'>•</div></div>
+<div class='ball'><div class='ov'>37.2</div><div><div class='who'>Dipendra Singh Airee <span>vs Shivam Sharma</span></div><p>Shivam Sharma to Dipendra Singh Airee, no run</p></div><div class='badge'>•</div></div>
+<div class='ball'><div class='ov'>37.1</div><div><div class='who'>Gulsan Jha <span>vs Shivam Sharma</span></div><p>Shivam Sharma to Gulsan Jha, 1 run</p></div><div class='badge'>•</div></div>
+<div class='ovsep'><span>OVER 36</span><b>2 runs</b><em>0 0 0 0 1 1</em></div>
+<div class='ball'><div class='ov'>36.6</div><div><div class='who'>Gulsan Jha <span>vs Sheel Patel</span></div><p>Sheel Patel to Gulsan Jha, 1 run</p></div><div class='badge'>•</div></div>
+<div class='ball'><div class='ov'>36.5</div><div><div class='who'>Gulsan Jha <span>vs Sheel Patel</span></div><p>Sheel Patel to Gulsan Jha, no run</p></div><div class='badge'>•</div></div>
+<div class='ball'><div class='ov'>36.4</div><div><div class='who'>Gulsan Jha <span>vs Sheel Patel</span></div><p>Sheel Patel to Gulsan Jha, SIX</p></div><div class='badge six'>6</div></div>
+<div class='ball'><div class='ov'>36.3</div><div><div class='who'>Gulsan Jha <span>vs Sheel Patel</span></div><p>Sheel Patel to Gulsan Jha, no run</p></div><div class='badge'>•</div></div>
+<div class='ball'><div class='ov'>36.2</div><div><div class='who'>Gulsan Jha <span>vs Sheel Patel</span></div><p>Sheel Patel to Gulsan Jha, SIX</p></div><div class='badge six'>6</div></div>
+<div class='ball'><div class='ov'>36.1</div><div><div class='who'>Gulsan Jha <span>vs Sheel Patel</span></div><p>Sheel Patel to Gulsan Jha, no run</p></div><div class='badge'>•</div></div>
+<div class='ball'><div class='ov'>35.6</div><div><div class='who'>Gulsan Jha <span>vs Shivam Sharma</span></div><p>Shivam Sharma to Gulsan Jha, 1 run</p></div><div class='badge'>•</div></div>
+<div class='ball'><div class='ov'>35.5</div><div><div class='who'>Dipendra Singh Airee <span>vs Shivam Sharma</span></div><p>Shivam Sharma to Dipendra Singh Airee, 1 run</p></div><div class='badge'>•</div></div>
+<div class='ball'><div class='ov'>35.4</div><div><div class='who'>Dipendra Singh Airee <span>vs Shivam Sharma</span></div><p>Shivam Sharma to Dipendra Singh Airee, no run</p></div><div class='badge'>•</div></div>
+<div class='ball'><div class='ov'>35.3</div><div><div class='who'>Dipendra Singh Airee <span>vs Shivam Sharma</span></div><p>Shivam Sharma to Dipendra Singh Airee, no run</p></div><div class='badge'>•</div></div>
 </div></div></section>
 </div>
 <div class='tabp' id='tab-view-photos'>
-<section id='photos'><div class='sechead'><div><div class='kicker'>CricketBuzz page</div><h2>Latest posts</h2></div><div class='hint' id='updated'>Updated 14 Dec, 02:39 PM IST • auto-refresh 20s</div></div><div class='gallery'>
+<section id='photos'><div class='sechead'><div><div class='kicker'>CricketBuzz page</div><h2>Latest posts</h2></div><div class='hint' id='updated'>Updated 14 Dec, 02:49 PM IST • auto-refresh 20s</div></div><div class='gallery'>
 <div class='card empty'>Abhi koi post nahi.</div>
 </div></section>
 </div></div>
@@ -528,11 +593,11 @@ footer a{color:#79b8ff}
 </div></section>
 <section id='news-section'><div class='sechead'><div><div class='kicker'>Match news</div><h2>News</h2></div><a class='hint' href='../../news/' style='color:#8dffc9;font-weight:700'>Poori news →</a></div>
 <div class='ntgrid'>
-<article class='ntcard'><div class='ntk'>Live khabar</div><h3>CAN vs NEP LIVE: Nepal need 76 runs</h3><p>Nepal need 76 runs Score: CAN 199 (44.4 ov) • NEP 124/2 (25 ov). Crease par Kushal Bhurtel* 67 (82) aur Rohit Paudel 25 (36) batting par hain. Gendbazi Shivam Sharma: 2-0-11-1. CRR 4.96 • RRR 3.04 • Target 200 • Partnership 39 (58).</p><div class='nttime'>14 Dec, 02:39 PM IST • CricketBuzz</div></article>
-<article class='ntcard'><div class='ntk'>Top performance</div><h3>Kushal Bhurtel — 67 (82)</h3><p>Nepal ke liye 4 chauke aur 3 chhakke lagaye. Innings score: NEP 124/2 (25 ov).</p><div class='nttime'>14 Dec, 02:39 PM IST • CricketBuzz</div></article>
-<article class='ntcard'><div class='ntk'>Best bowling</div><h3>Sandeep Lamichhane — 3/49</h3><p>Sandeep Lamichhane ki gendbazi: 9.4 over, 0 maiden, 49 run dekar 3 wicket liye.</p><div class='nttime'>14 Dec, 02:39 PM IST • CricketBuzz</div></article>
-<article class='ntcard'><div class='ntk'>Aakhri ball</div><h3>Maidan se taaza: Rohit Paudel vs Shivam Sharma (Over 0.0)</h3><p>Shivam Sharma [1.0-0-4-1] is back into the attack  |  Is match me ab tak 0 chauke, 0 chhakke aur 0 wicket gire hain.</p><div class='nttime'>14 Dec, 02:39 PM IST • CricketBuzz</div></article>
-<article class='ntcard'><div class='ntk'>Agla match</div><h3>IND vs SL — 2nd ODI, Bengaluru, 14:00 IST</h3><p>Agla match Wed, 16 Dec ko hai. Jaise hi match shuru hoga, yahan uski khabar, live score aur ball-by-ball commentary aati rahegi.</p><div class='nttime'>14 Dec, 02:39 PM IST • CricketBuzz</div></article>
+<article class='ntcard'><div class='ntk'>Live khabar</div><h3>CAN vs NEP LIVE: Nepal need 7 runs in 69 balls</h3><p>Nepal need 7 runs in 69 balls Score: CAN 199 (44.4 ov) • NEP 200/5 (40 ov). Crease par Gulsan Jha* 20 (12) aur Dipendra Singh Airee 6 (24) batting par hain. Gendbazi Saad Bin Zafar: 6.3-0-47-0. CRR 5.01 • RRR 0.61 • Target 200 • Partnership 24 (24).</p><div class='nttime'>14 Dec, 02:49 PM IST • CricketBuzz</div></article>
+<article class='ntcard'><div class='ntk'>Top performance</div><h3>Kushal Bhurtel — 91 (102)</h3><p>Nepal ke liye 5 chauke aur 4 chhakke lagaye. Innings score: NEP 200/5 (40 ov).</p><div class='nttime'>14 Dec, 02:49 PM IST • CricketBuzz</div></article>
+<article class='ntcard'><div class='ntk'>Best bowling</div><h3>Sandeep Lamichhane — 3/49</h3><p>Sandeep Lamichhane ki gendbazi: 9.4 over, 0 maiden, 49 run dekar 3 wicket liye.</p><div class='nttime'>14 Dec, 02:49 PM IST • CricketBuzz</div></article>
+<article class='ntcard'><div class='ntk'>Aakhri ball</div><h3>Maidan se taaza: Dipendra Singh Airee vs Saad Bin Zafar (Over 0.0)</h3><p>Saad Bin Zafar [6.0-0-44-0] is back into the attack  |  Is match me ab tak 0 chauke, 2 chhakke aur 0 wicket gire hain.</p><div class='nttime'>14 Dec, 02:49 PM IST • CricketBuzz</div></article>
+<article class='ntcard'><div class='ntk'>Agla match</div><h3>IND vs SL — 2nd ODI, Bengaluru, 14:00 IST</h3><p>Agla match Wed, 16 Dec ko hai. Jaise hi match shuru hoga, yahan uski khabar, live score aur ball-by-ball commentary aati rahegi.</p><div class='nttime'>14 Dec, 02:49 PM IST • CricketBuzz</div></article>
 </div></section>
 <section id='about'><div class='sechead'><div><div class='kicker'>About</div><h2>CricketBuzz — live cricket, har ball</h2></div></div>
 <div class='card about'>
@@ -552,11 +617,57 @@ footer a{color:#79b8ff}
 <footer>
 <div class='fbrand'><img src='../../assets/logo.jpg' alt='CricketBuzz'><b>CricketBuzz</b> — News &amp; More</div>
 <div>Har over, har ball update. Live data: CricketBuzz. Player photos: CricketBuzz. Stadium & fielding photos: Wikimedia Commons (CC).</div>
-<div>Yeh page automatic update hota hai — last generated 14 Dec, 02:39 PM IST.</div>
+<div>Yeh page automatic update hota hai — last generated 14 Dec, 02:49 PM IST.</div>
 <div>Facebook: <a href='https://www.facebook.com/806962179177907' target='_blank' rel='noopener'>Cricket and other news</a> &nbsp;·&nbsp; Website: <a href='https://pankaj7576.github.io/'>CricketBuzz</a> &nbsp;·&nbsp; <a href='../../news/'>News</a> &nbsp;·&nbsp; <a href='../../privacy/'>Privacy Policy</a></div>
 </footer>
 </main>
 <script>
+/* ---- FOUR / SIX / WICKET animation — naya ball aate hi score par play */
+var cbFx=(function(){
+  var last=null;
+  try{last=localStorage.getItem('cb_lastball')}catch(e){}
+  function save(k){try{localStorage.setItem('cb_lastball',k)}catch(e){}}
+  function tag(b){var t=(b&&b.tags)||[];return t.length?String(t[0]):''}
+  function play(kind){
+    if(document.hidden)return;          // tab background me mat bajao
+    var layer=document.getElementById('fxlayer');
+    if(!layer){layer=document.createElement('div');layer.id='fxlayer';document.body.appendChild(layer)}
+    var cls=(kind==='4')?'fx4':(kind==='6')?'fx6':'fxw';
+    var lbl=(kind==='4')?'FOUR':(kind==='6')?'SIX':'OUT!';
+    var el=document.createElement('div');
+    el.className='fx '+cls;
+    if(cls==='fxw'){
+      el.innerHTML="<div class='pitch'><div class='stumps'>"+
+        "<i class='s1'></i><i class='s2'></i><i class='s3'></i>"+
+        "<i class='bail b1'></i><i class='bail b2'></i></div>"+
+        "<span class='fxball'></span><div class='flash'></div></div>"+
+        "<b class='lbl'>"+lbl+"</b>";
+    }else{
+      el.innerHTML="<span class='fxball'></span><b class='lbl'>"+lbl+"</b>";
+    }
+    layer.appendChild(el);
+    setTimeout(function(){if(el.parentNode)el.parentNode.removeChild(el)}, cls==='fxw'?2900:2100);
+  }
+  function maybe(j){
+    var balls=(j&&j.balls)||[];
+    if(!balls.length)return;
+    var top=balls[0].k;
+    if(last===null){last=top;save(top);return;}   // pehli baar: sirf baseline
+    if(top===last)return;                          // koi naya ball nahi
+    var idx=-1;
+    for(var i=0;i<balls.length;i++){if(balls[i].k===last){idx=i;break}}
+    var fresh=(idx>0)?balls.slice(0,idx):balls.slice(0,1);
+    last=top;save(top);
+    var evs=[];
+    for(var n=fresh.length-1;n>=0&&evs.length<3;n--){
+      var t=tag(fresh[n]);
+      if(t==='4'||t==='6'||t==='W')evs.push(t);
+    }
+    evs.forEach(function(t,i){setTimeout(function(){play(t)},i*1500)});
+  }
+  return {maybe:maybe, play:play};
+})();
+
 (function(){
   var gen=null, base=(window.CB_BASE!==undefined?window.CB_BASE:'data/live.json');
   function pad(n){return (n<10?'0':'')+n}
@@ -576,6 +687,7 @@ footer a{color:#79b8ff}
       if(el)el.textContent='Updated '+rel(j.generated);
       var p=document.getElementById('pill');
       if(p)p.style.opacity=(j.match.state==='In Progress')?1:.55;
+      try{cbFx.maybe(j);}catch(e){}
     }).catch(function(){});
   }
   if(base){tick();setInterval(tick,20000);}
