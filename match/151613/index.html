@@ -188,6 +188,23 @@ a.mrow:hover{border-color:rgba(0,224,138,.35);background:rgba(0,224,138,.05)}
 .mrtime{font-size:11.5px;color:var(--muted);margin-top:5px}
 .mrven{font-size:11px;color:#6f8399;margin-top:2px;max-width:190px;overflow:hidden;
   text-overflow:ellipsis;white-space:nowrap;margin-left:auto}
+.catbar{display:flex;gap:7px;flex-wrap:wrap;margin:0 0 14px}
+.catchip{background:var(--panel);border:1px solid var(--line);color:var(--muted);font:inherit;
+  font-size:12px;font-weight:800;padding:7px 12px;border-radius:999px;cursor:pointer}
+.catchip b{color:var(--soft);font-weight:900;margin-left:3px}
+.catchip.on{background:rgba(0,224,138,.14);border-color:rgba(0,224,138,.45);color:#8dffc9}
+.catchip.on b{color:#8dffc9}
+.catchip.ipl.on{background:rgba(255,209,102,.16);border-color:rgba(255,209,102,.55);color:#ffd166}
+.catchip.ipl.on b{color:#ffd166}
+.mrcat{display:inline-block;font-size:9px;font-weight:900;letter-spacing:1px;padding:3px 8px;
+  border-radius:999px;margin-top:5px;background:var(--panel2);color:var(--soft);
+  border:1px solid var(--line)}
+.mrcat.ipl{background:rgba(255,209,102,.15);color:#ffd166;border-color:rgba(255,209,102,.45)}
+.mrcat.ranji{background:rgba(190,140,255,.14);color:#cda6ff;border-color:rgba(190,140,255,.4)}
+.mrcat.international{background:rgba(18,176,255,.13);color:#8ec9ff;border-color:rgba(18,176,255,.35)}
+.mrcat.domestic{background:rgba(0,224,138,.1);color:#8dffc9;border-color:rgba(0,224,138,.3)}
+.mrcat.women{background:rgba(255,140,200,.12);color:#ffb1da;border-color:rgba(255,140,200,.38)}
+.mrcat.league{background:rgba(255,170,80,.12);color:#ffcf9e;border-color:rgba(255,170,80,.35)}
 
 /* ---------- fixtures */
 .fx{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
@@ -351,6 +368,21 @@ document.addEventListener('click',function(e){
   g.querySelectorAll('.tabp').forEach(function(x){x.classList.remove('on')});
   b.classList.add('on');
   var p=g.querySelector("#tab-"+b.getAttribute('data-tab')); if(p)p.classList.add('on');
+});
+/* ---- cricket sections (Overall / International / IPL / Domestic / Ranji...) */
+document.addEventListener('click',function(e){
+  var c=e.target.closest && e.target.closest('.catchip'); if(!c)return;
+  var bar=c.closest('.catbar');
+  if(bar)bar.querySelectorAll('.catchip').forEach(function(x){x.classList.remove('on')});
+  c.classList.add('on');
+  var p=c.closest('.tabp'); if(!p)return;
+  var cat=c.getAttribute('data-cat'), vis=0;
+  p.querySelectorAll('.mrow[data-cat]').forEach(function(r){
+    var show=(cat==='overall'||r.getAttribute('data-cat')===cat);
+    r.style.display=show?'':'none'; if(show)vis++;
+  });
+  var em=p.querySelector('.catempty');
+  if(em)em.style.display=vis?'none':'';
 });
 function fbOpen(e){
   var ua=navigator.userAgent||'';
