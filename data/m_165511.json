@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-14T15:29:23+05:30",
- "generated_ist": "14 Dec, 03:29 PM IST",
+ "generated": "2026-12-14T15:40:18+05:30",
+ "generated_ist": "14 Dec, 03:40 PM IST",
  "match": {
   "id": "165511",
   "label": "MUM vs SER",
@@ -9,7 +9,7 @@
   "venue": "KSCA Cricket (3) Ground",
   "city": "Alur",
   "state": "In Progress",
-  "status": "Services need 228 runs",
+  "status": "Services need 205 runs",
   "start": "9:00 AM",
   "day": "2026-12-14",
   "toss": {
@@ -37,15 +37,164 @@
  },
  "balls": [
   {
-   "k": "t-1797242152415",
+   "k": "ov-29",
    "innings": 2,
-   "over": 0.0,
-   "txt": "Tushar Deshpande [4.0-0-29-0] is back into the attack",
+   "over": 29.99,
+   "txt": "Over 29 — 1 0 1 6 1 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 10,
+   "ts": 1797242665309
+  },
+  {
+   "k": "ov-28",
+   "innings": 2,
+   "over": 28.99,
+   "txt": "Over 28 — 0 0 1 4 0 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 6,
+   "ts": 1797242597098
+  },
+  {
+   "k": "2-28.6",
+   "innings": 2,
+   "over": 28.6,
+   "txt": "Shams Mulani to Rohilla, 1 run",
+   "bat": "Shubham Rohilla",
+   "bowl": "Shams Mulani",
+   "tags": [],
+   "ts": 1797242665307
+  },
+  {
+   "k": "2-28.5",
+   "innings": 2,
+   "over": 28.5,
+   "txt": "Shams Mulani to Mohit Ahlawat, 1 run",
+   "bat": "Mohit Ahlawat",
+   "bowl": "Shams Mulani",
+   "tags": [],
+   "ts": 1797242653552
+  },
+  {
+   "k": "2-28.4",
+   "innings": 2,
+   "over": 28.4,
+   "txt": "Shams Mulani to Mohit Ahlawat, SIX",
+   "bat": "Mohit Ahlawat",
+   "bowl": "Shams Mulani",
+   "tags": [
+    "6"
+   ],
+   "ts": 1797242647127
+  },
+  {
+   "k": "2-28.3",
+   "innings": 2,
+   "over": 28.3,
+   "txt": "Shams Mulani to Rohilla, 1 run",
+   "bat": "Shubham Rohilla",
+   "bowl": "Shams Mulani",
+   "tags": [],
+   "ts": 1797242639048
+  },
+  {
+   "k": "2-28.2",
+   "innings": 2,
+   "over": 28.2,
+   "txt": "Shams Mulani to Rohilla, no run",
+   "bat": "Shubham Rohilla",
+   "bowl": "Shams Mulani",
+   "tags": [],
+   "ts": 1797242631591
+  },
+  {
+   "k": "2-28.1",
+   "innings": 2,
+   "over": 28.1,
+   "txt": "Shams Mulani to Mohit Ahlawat, 1 run",
+   "bat": "Mohit Ahlawat",
+   "bowl": "Shams Mulani",
+   "tags": [],
+   "ts": 1797242618975
+  },
+  {
+   "k": "ov-27",
+   "innings": 2,
+   "over": 27.99,
+   "txt": "Over 27 — 0 1 1 4 0 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 7,
+   "ts": 1797242520488
+  },
+  {
+   "k": "2-27.6",
+   "innings": 2,
+   "over": 27.6,
+   "txt": "Tushar Deshpande to Mohit Ahlawat, 1 run",
    "bat": "Mohit Ahlawat",
    "bowl": "Tushar Deshpande",
    "tags": [],
-   "kind": "text",
-   "ts": 1797242152415
+   "ts": 1797242597096
+  },
+  {
+   "k": "2-27.5",
+   "innings": 2,
+   "over": 27.5,
+   "txt": "Tushar Deshpande to Mohit Ahlawat, no run",
+   "bat": "Mohit Ahlawat",
+   "bowl": "Tushar Deshpande",
+   "tags": [],
+   "ts": 1797242590918
+  },
+  {
+   "k": "2-27.4",
+   "innings": 2,
+   "over": 27.4,
+   "txt": "Tushar Deshpande to Mohit Ahlawat, FOUR",
+   "bat": "Mohit Ahlawat",
+   "bowl": "Tushar Deshpande",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797242583303
+  },
+  {
+   "k": "2-27.3",
+   "innings": 2,
+   "over": 27.3,
+   "txt": "Tushar Deshpande to Rohilla, 1 run",
+   "bat": "Shubham Rohilla",
+   "bowl": "Tushar Deshpande",
+   "tags": [],
+   "ts": 1797242567289
+  },
+  {
+   "k": "2-27.2",
+   "innings": 2,
+   "over": 27.2,
+   "txt": "Tushar Deshpande to Rohilla, no run",
+   "bat": "Shubham Rohilla",
+   "bowl": "Tushar Deshpande",
+   "tags": [],
+   "ts": 1797242559931
+  },
+  {
+   "k": "2-27.1",
+   "innings": 2,
+   "over": 27.1,
+   "txt": "Tushar Deshpande to Rohilla, no run",
+   "bat": "Shubham Rohilla",
+   "bowl": "Tushar Deshpande",
+   "tags": [],
+   "ts": 1797242557577
   },
   {
    "k": "ov-26",
@@ -60,16 +209,66 @@
    "ts": 1797242200240
   },
   {
-   "k": "ov-25",
+   "k": "2-26.6",
    "innings": 2,
-   "over": 25.99,
-   "txt": "Over 25 — 1 6 1 1 4 1",
-   "bat": "",
-   "bowl": "",
+   "over": 26.6,
+   "txt": "Shams Mulani to Rohilla, 1 run",
+   "bat": "Shubham Rohilla",
+   "bowl": "Shams Mulani",
    "tags": [],
-   "kind": "over",
-   "runs": 14,
-   "ts": 1797241688596
+   "ts": 1797242520486
+  },
+  {
+   "k": "2-26.5",
+   "innings": 2,
+   "over": 26.5,
+   "txt": "Shams Mulani to Rohilla, no run",
+   "bat": "Shubham Rohilla",
+   "bowl": "Shams Mulani",
+   "tags": [],
+   "ts": 1797242515620
+  },
+  {
+   "k": "2-26.4",
+   "innings": 2,
+   "over": 26.4,
+   "txt": "Shams Mulani to Rohilla, FOUR",
+   "bat": "Shubham Rohilla",
+   "bowl": "Shams Mulani",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797242511325
+  },
+  {
+   "k": "2-26.3",
+   "innings": 2,
+   "over": 26.3,
+   "txt": "Shams Mulani to Mohit Ahlawat, 1 run",
+   "bat": "Mohit Ahlawat",
+   "bowl": "Shams Mulani",
+   "tags": [],
+   "ts": 1797242469459
+  },
+  {
+   "k": "2-26.2",
+   "innings": 2,
+   "over": 26.2,
+   "txt": "Shams Mulani to Rohilla, 1 run",
+   "bat": "Shubham Rohilla",
+   "bowl": "Shams Mulani",
+   "tags": [],
+   "ts": 1797242456699
+  },
+  {
+   "k": "2-26.1",
+   "innings": 2,
+   "over": 26.1,
+   "txt": "Shams Mulani to Rohilla, no run",
+   "bat": "Shubham Rohilla",
+   "bowl": "Shams Mulani",
+   "tags": [],
+   "ts": 1797242450394
   },
   {
    "k": "2-25.6",
@@ -92,184 +291,6 @@
     "4"
    ],
    "ts": 1797242194331
-  },
-  {
-   "k": "2-25.4",
-   "innings": 2,
-   "over": 25.4,
-   "txt": "Tushar Deshpande to Mohit Ahlawat, 1 run",
-   "bat": "Mohit Ahlawat",
-   "bowl": "Tushar Deshpande",
-   "tags": [],
-   "ts": 1797242185101
-  },
-  {
-   "k": "2-25.3",
-   "innings": 2,
-   "over": 25.3,
-   "txt": "Tushar Deshpande to Rohilla, 1 run",
-   "bat": "Shubham Rohilla",
-   "bowl": "Tushar Deshpande",
-   "tags": [],
-   "ts": 1797242172306
-  },
-  {
-   "k": "2-25.2",
-   "innings": 2,
-   "over": 25.2,
-   "txt": "Tushar Deshpande to Rohilla, no run",
-   "bat": "Shubham Rohilla",
-   "bowl": "Tushar Deshpande",
-   "tags": [],
-   "ts": 1797242166576
-  },
-  {
-   "k": "2-25.1",
-   "innings": 2,
-   "over": 25.1,
-   "txt": "Tushar Deshpande to Mohit Ahlawat, 1 run",
-   "bat": "Mohit Ahlawat",
-   "bowl": "Tushar Deshpande",
-   "tags": [],
-   "ts": 1797242160042
-  },
-  {
-   "k": "ov-24",
-   "innings": 2,
-   "over": 24.99,
-   "txt": "Over 24 — 3 4 1 1 1 1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 11,
-   "ts": 1797241441819
-  },
-  {
-   "k": "2-24.6",
-   "innings": 2,
-   "over": 24.6,
-   "txt": "Shams Mulani to Mohit Ahlawat, 1 run",
-   "bat": "Mohit Ahlawat",
-   "bowl": "Shams Mulani",
-   "tags": [],
-   "ts": 1797241688594
-  },
-  {
-   "k": "2-24.5",
-   "innings": 2,
-   "over": 24.5,
-   "txt": "Shams Mulani to Mohit Ahlawat, FOUR",
-   "bat": "Mohit Ahlawat",
-   "bowl": "Shams Mulani",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797241685026
-  },
-  {
-   "k": "2-24.4",
-   "innings": 2,
-   "over": 24.4,
-   "txt": "Shams Mulani to Rohilla, 1 run",
-   "bat": "Shubham Rohilla",
-   "bowl": "Shams Mulani",
-   "tags": [],
-   "ts": 1797241679147
-  },
-  {
-   "k": "2-24.3",
-   "innings": 2,
-   "over": 24.3,
-   "txt": "Shams Mulani to Mohit Ahlawat, 1 run",
-   "bat": "Mohit Ahlawat",
-   "bowl": "Shams Mulani",
-   "tags": [],
-   "ts": 1797241676572
-  },
-  {
-   "k": "2-24.2",
-   "innings": 2,
-   "over": 24.2,
-   "txt": "Shams Mulani to Mohit Ahlawat, SIX",
-   "bat": "Mohit Ahlawat",
-   "bowl": "Shams Mulani",
-   "tags": [
-    "6"
-   ],
-   "ts": 1797241670290
-  },
-  {
-   "k": "2-24.1",
-   "innings": 2,
-   "over": 24.1,
-   "txt": "Shams Mulani to Rohilla, 1 run",
-   "bat": "Shubham Rohilla",
-   "bowl": "Shams Mulani",
-   "tags": [],
-   "ts": 1797241663843
-  },
-  {
-   "k": "2-23.6",
-   "innings": 2,
-   "over": 23.6,
-   "txt": "Musheer Khan to Rohilla, 1 run",
-   "bat": "Shubham Rohilla",
-   "bowl": "Musheer Khan",
-   "tags": [],
-   "ts": 1797241441817
-  },
-  {
-   "k": "2-23.5",
-   "innings": 2,
-   "over": 23.5,
-   "txt": "Musheer Khan to Mohit Ahlawat, 1 run",
-   "bat": "Mohit Ahlawat",
-   "bowl": "Musheer Khan",
-   "tags": [],
-   "ts": 1797241439180
-  },
-  {
-   "k": "2-23.4",
-   "innings": 2,
-   "over": 23.4,
-   "txt": "Musheer Khan to Rohilla, 1 run",
-   "bat": "Shubham Rohilla",
-   "bowl": "Musheer Khan",
-   "tags": [],
-   "ts": 1797241436350
-  },
-  {
-   "k": "2-23.3",
-   "innings": 2,
-   "over": 23.3,
-   "txt": "Musheer Khan to Mohit Ahlawat, 1 run",
-   "bat": "Mohit Ahlawat",
-   "bowl": "Musheer Khan",
-   "tags": [],
-   "ts": 1797241433566
-  },
-  {
-   "k": "2-23.2",
-   "innings": 2,
-   "over": 23.2,
-   "txt": "Musheer Khan to Mohit Ahlawat, FOUR",
-   "bat": "Mohit Ahlawat",
-   "bowl": "Musheer Khan",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797241428002
-  },
-  {
-   "k": "2-23.1",
-   "innings": 2,
-   "over": 23.1,
-   "txt": "Musheer Khan to Rohilla, 3 runs",
-   "bat": "Shubham Rohilla",
-   "bowl": "Musheer Khan",
-   "tags": [],
-   "ts": 1797241422866
   }
  ],
  "posts": []

@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-14T15:29:18+05:30",
- "generated_ist": "14 Dec, 03:29 PM IST",
+ "generated": "2026-12-14T15:40:14+05:30",
+ "generated_ist": "14 Dec, 03:40 PM IST",
  "match": {
   "id": "165491",
   "label": "HYD vs HAR",
@@ -9,7 +9,7 @@
   "venue": "BCCI Centre of Excellence Ground 1",
   "city": "Bengaluru",
   "state": "In Progress",
-  "status": "Haryana need 172 runs",
+  "status": "Haryana need 152 runs",
   "start": "9:00 AM",
   "day": "2026-12-14",
   "toss": {
@@ -37,6 +37,17 @@
  },
  "balls": [
   {
+   "k": "t-1797242993971",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Tilak Varma, right-arm off break, comes into the attack",
+   "bat": "Himanshu Rana",
+   "bowl": "Tilak Varma",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797242993971
+  },
+  {
    "k": "t-1797242354032",
    "innings": 2,
    "over": 0.0,
@@ -46,6 +57,132 @@
    "tags": [],
    "kind": "text",
    "ts": 1797242354032
+  },
+  {
+   "k": "ov-28",
+   "innings": 2,
+   "over": 28.99,
+   "txt": "Over 28 — 0 0 1 1 0 4",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 6,
+   "ts": 1797242613890
+  },
+  {
+   "k": "2-28.4",
+   "innings": 2,
+   "over": 28.4,
+   "txt": "Tilak Varma to Himanshu Rana, 1 run",
+   "bat": "Himanshu Rana",
+   "bowl": "Tilak Varma",
+   "tags": [],
+   "ts": 1797243004739
+  },
+  {
+   "k": "2-28.3",
+   "innings": 2,
+   "over": 28.3,
+   "txt": "Tilak Varma to Nishant Sindhu, 1 run",
+   "bat": "Nishant Sindhu",
+   "bowl": "Tilak Varma",
+   "tags": [],
+   "ts": 1797243003131
+  },
+  {
+   "k": "2-28.2",
+   "innings": 2,
+   "over": 28.2,
+   "txt": "Tilak Varma to Nishant Sindhu, no run",
+   "bat": "Nishant Sindhu",
+   "bowl": "Tilak Varma",
+   "tags": [],
+   "ts": 1797243000264
+  },
+  {
+   "k": "2-28.1",
+   "innings": 2,
+   "over": 28.1,
+   "txt": "Tilak Varma to Himanshu Rana, 1 run",
+   "bat": "Himanshu Rana",
+   "bowl": "Tilak Varma",
+   "tags": [],
+   "ts": 1797242999147
+  },
+  {
+   "k": "ov-27",
+   "innings": 2,
+   "over": 27.99,
+   "txt": "Over 27 — 1 4 1 0 4 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 11,
+   "ts": 1797242438071
+  },
+  {
+   "k": "2-27.6",
+   "innings": 2,
+   "over": 27.6,
+   "txt": "Nitin Sai Yadav to Nishant Sindhu, FOUR",
+   "bat": "Nishant Sindhu",
+   "bowl": "Nitin Sai Yadav",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797242613888
+  },
+  {
+   "k": "2-27.5",
+   "innings": 2,
+   "over": 27.5,
+   "txt": "Nitin Sai Yadav to Nishant Sindhu, no run",
+   "bat": "Nishant Sindhu",
+   "bowl": "Nitin Sai Yadav",
+   "tags": [],
+   "ts": 1797242610658
+  },
+  {
+   "k": "2-27.4",
+   "innings": 2,
+   "over": 27.4,
+   "txt": "Nitin Sai Yadav to Himanshu Rana, 1 run",
+   "bat": "Himanshu Rana",
+   "bowl": "Nitin Sai Yadav",
+   "tags": [],
+   "ts": 1797242574404
+  },
+  {
+   "k": "2-27.3",
+   "innings": 2,
+   "over": 27.3,
+   "txt": "Nitin Sai Yadav to Nishant Sindhu, 1 run",
+   "bat": "Nishant Sindhu",
+   "bowl": "Nitin Sai Yadav",
+   "tags": [],
+   "ts": 1797242565472
+  },
+  {
+   "k": "2-27.2",
+   "innings": 2,
+   "over": 27.2,
+   "txt": "Nitin Sai Yadav to Nishant Sindhu, no run",
+   "bat": "Nishant Sindhu",
+   "bowl": "Nitin Sai Yadav",
+   "tags": [],
+   "ts": 1797242561996
+  },
+  {
+   "k": "2-27.1",
+   "innings": 2,
+   "over": 27.1,
+   "txt": "Nitin Sai Yadav to Nishant Sindhu, no run",
+   "bat": "Nishant Sindhu",
+   "bowl": "Nitin Sai Yadav",
+   "tags": [],
+   "ts": 1797242561402
   },
   {
    "k": "ov-26",
@@ -60,16 +197,68 @@
    "ts": 1797242143196
   },
   {
-   "k": "ov-25",
+   "k": "2-26.6",
    "innings": 2,
-   "over": 25.99,
-   "txt": "Over 25 — 1 1 4 1 1 1",
-   "bat": "",
-   "bowl": "",
+   "over": 26.6,
+   "txt": "T Ravi Teja to Nishant Sindhu, 1 run",
+   "bat": "Nishant Sindhu",
+   "bowl": "Telukupalli Ravi Teja",
    "tags": [],
-   "kind": "over",
-   "runs": 9,
-   "ts": 1797241968593
+   "ts": 1797242438069
+  },
+  {
+   "k": "2-26.5",
+   "innings": 2,
+   "over": 26.5,
+   "txt": "T Ravi Teja to Nishant Sindhu, FOUR",
+   "bat": "Nishant Sindhu",
+   "bowl": "Telukupalli Ravi Teja",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797242430421
+  },
+  {
+   "k": "2-26.4",
+   "innings": 2,
+   "over": 26.4,
+   "txt": "T Ravi Teja to Nishant Sindhu, no run",
+   "bat": "Nishant Sindhu",
+   "bowl": "Telukupalli Ravi Teja",
+   "tags": [],
+   "ts": 1797242428481
+  },
+  {
+   "k": "2-26.3",
+   "innings": 2,
+   "over": 26.3,
+   "txt": "T Ravi Teja to Himanshu Rana, 1 run",
+   "bat": "Himanshu Rana",
+   "bowl": "Telukupalli Ravi Teja",
+   "tags": [],
+   "ts": 1797242427747
+  },
+  {
+   "k": "2-26.2",
+   "innings": 2,
+   "over": 26.2,
+   "txt": "T Ravi Teja to Himanshu Rana, FOUR",
+   "bat": "Himanshu Rana",
+   "bowl": "Telukupalli Ravi Teja",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797242425135
+  },
+  {
+   "k": "2-26.1",
+   "innings": 2,
+   "over": 26.1,
+   "txt": "T Ravi Teja to Nishant Sindhu, 1 run",
+   "bat": "Nishant Sindhu",
+   "bowl": "Telukupalli Ravi Teja",
+   "tags": [],
+   "ts": 1797242423211
   },
   {
    "k": "2-25.6",
@@ -90,202 +279,6 @@
    "bowl": "Nitin Sai Yadav",
    "tags": [],
    "ts": 1797242121960
-  },
-  {
-   "k": "2-25.4",
-   "innings": 2,
-   "over": 25.4,
-   "txt": "Nitin Sai Yadav to Himanshu Rana, no run",
-   "bat": "Himanshu Rana",
-   "bowl": "Nitin Sai Yadav",
-   "tags": [],
-   "ts": 1797242113607
-  },
-  {
-   "k": "2-25.3",
-   "innings": 2,
-   "over": 25.3,
-   "txt": "Nitin Sai Yadav to Nishant Sindhu, 1 run",
-   "bat": "Nishant Sindhu",
-   "bowl": "Nitin Sai Yadav",
-   "tags": [],
-   "ts": 1797242113208
-  },
-  {
-   "k": "2-25.2",
-   "innings": 2,
-   "over": 25.2,
-   "txt": "Nitin Sai Yadav to Nishant Sindhu, no run",
-   "bat": "Nishant Sindhu",
-   "bowl": "Nitin Sai Yadav",
-   "tags": [],
-   "ts": 1797242110843
-  },
-  {
-   "k": "2-25.1",
-   "innings": 2,
-   "over": 25.1,
-   "txt": "Nitin Sai Yadav to Himanshu Rana, 1 run",
-   "bat": "Himanshu Rana",
-   "bowl": "Nitin Sai Yadav",
-   "tags": [],
-   "ts": 1797242109181
-  },
-  {
-   "k": "ov-24",
-   "innings": 2,
-   "over": 24.99,
-   "txt": "Over 24 — 0 0 0 1 0 0",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 1,
-   "ts": 1797241869908
-  },
-  {
-   "k": "2-24.6",
-   "innings": 2,
-   "over": 24.6,
-   "txt": "Ajay Dev Goud to Himanshu Rana, 1 run",
-   "bat": "Himanshu Rana",
-   "bowl": "Ajay Dev Goud",
-   "tags": [],
-   "ts": 1797241968591
-  },
-  {
-   "k": "2-24.5",
-   "innings": 2,
-   "over": 24.5,
-   "txt": "Ajay Dev Goud to Nishant Sindhu, 1 run",
-   "bat": "Nishant Sindhu",
-   "bowl": "Ajay Dev Goud",
-   "tags": [],
-   "ts": 1797241951259
-  },
-  {
-   "k": "2-24.4",
-   "innings": 2,
-   "over": 24.4,
-   "txt": "Ajay Dev Goud to Himanshu Rana, 1 run",
-   "bat": "Himanshu Rana",
-   "bowl": "Ajay Dev Goud",
-   "tags": [],
-   "ts": 1797241896676
-  },
-  {
-   "k": "2-24.3",
-   "innings": 2,
-   "over": 24.3,
-   "txt": "Ajay Dev Goud to Himanshu Rana, FOUR",
-   "bat": "Himanshu Rana",
-   "bowl": "Ajay Dev Goud",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797241890738
-  },
-  {
-   "k": "2-24.2",
-   "innings": 2,
-   "over": 24.2,
-   "txt": "Ajay Dev Goud to Nishant Sindhu, 1 run",
-   "bat": "Nishant Sindhu",
-   "bowl": "Ajay Dev Goud",
-   "tags": [],
-   "ts": 1797241887299
-  },
-  {
-   "k": "2-24.1",
-   "innings": 2,
-   "over": 24.1,
-   "txt": "Ajay Dev Goud to Himanshu Rana, 1 run",
-   "bat": "Himanshu Rana",
-   "bowl": "Ajay Dev Goud",
-   "tags": [],
-   "ts": 1797241876009
-  },
-  {
-   "k": "ov-23",
-   "innings": 2,
-   "over": 23.99,
-   "txt": "Over 23 — 1 0 0 0 4 0",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 5,
-   "ts": 1797241766312
-  },
-  {
-   "k": "2-23.6",
-   "innings": 2,
-   "over": 23.6,
-   "txt": "Nitin Sai Yadav to Nishant Sindhu, no run",
-   "bat": "Nishant Sindhu",
-   "bowl": "Nitin Sai Yadav",
-   "tags": [],
-   "ts": 1797241869906
-  },
-  {
-   "k": "2-23.5",
-   "innings": 2,
-   "over": 23.5,
-   "txt": "Nitin Sai Yadav to Nishant Sindhu, no run",
-   "bat": "Nishant Sindhu",
-   "bowl": "Nitin Sai Yadav",
-   "tags": [],
-   "ts": 1797241869453
-  },
-  {
-   "k": "2-23.4",
-   "innings": 2,
-   "over": 23.4,
-   "txt": "Nitin Sai Yadav to Himanshu Rana, 1 run",
-   "bat": "Himanshu Rana",
-   "bowl": "Nitin Sai Yadav",
-   "tags": [],
-   "ts": 1797241868706
-  },
-  {
-   "k": "2-23.3",
-   "innings": 2,
-   "over": 23.3,
-   "txt": "Nitin Sai Yadav to Himanshu Rana, no run",
-   "bat": "Himanshu Rana",
-   "bowl": "Nitin Sai Yadav",
-   "tags": [],
-   "ts": 1797241797390
-  },
-  {
-   "k": "2-23.2",
-   "innings": 2,
-   "over": 23.2,
-   "txt": "Nitin Sai Yadav to Himanshu Rana, no run",
-   "bat": "Himanshu Rana",
-   "bowl": "Nitin Sai Yadav",
-   "tags": [],
-   "ts": 1797241780253
-  },
-  {
-   "k": "2-23.1",
-   "innings": 2,
-   "over": 23.1,
-   "txt": "Nitin Sai Yadav to Himanshu Rana, no run",
-   "bat": "Himanshu Rana",
-   "bowl": "Nitin Sai Yadav",
-   "tags": [],
-   "ts": 1797241778413
-  },
-  {
-   "k": "2-22.6",
-   "innings": 2,
-   "over": 22.6,
-   "txt": "Ajay Dev Goud to Nishant Sindhu, no run",
-   "bat": "Nishant Sindhu",
-   "bowl": "Ajay Dev Goud",
-   "tags": [],
-   "ts": 1797241766310
   }
  ],
  "posts": []
