@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-14T17:08:05+05:30",
- "generated_ist": "14 Dec, 05:08 PM IST",
+ "generated": "2026-12-14T17:18:12+05:30",
+ "generated_ist": "14 Dec, 05:18 PM IST",
  "match": {
   "id": "165481",
   "label": "MP vs AP",
@@ -9,7 +9,7 @@
   "venue": "Sanosara Cricket Ground B",
   "city": "Rajkot",
   "state": "In Progress",
-  "status": "Andhra need 23 runs in 18 balls",
+  "status": "Andhra need 1 run in 4 balls",
   "start": "9:00 AM",
   "day": "2026-12-14",
   "toss": {
@@ -37,6 +37,17 @@
  },
  "balls": [
   {
+   "k": "t-1797248756162",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Kumar Kartikeya [8.0-0-47-1] is back into the attack",
+   "bat": "Saurabh Kumar",
+   "bowl": "Kumar Kartikeya",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797248756162
+  },
+  {
    "k": "t-1797248167165",
    "innings": 2,
    "over": 0.0,
@@ -48,37 +59,112 @@
    "ts": 1797248167165
   },
   {
-   "k": "t-1797248159872",
+   "k": "ov-49",
    "innings": 2,
-   "over": 0.0,
-   "txt": "Arshad Khan to Ashwin Hebbar, THATS OUT!! Caught!!",
-   "bat": "Ashwin Hebbar",
-   "bowl": "Arshad Khan",
+   "over": 49.99,
+   "txt": "Over 49 — 1 2 1 4 4 0",
+   "bat": "",
+   "bowl": "",
    "tags": [],
-   "kind": "text",
-   "ts": 1797248159872
+   "kind": "over",
+   "runs": 12,
+   "ts": 1797248651208
   },
   {
-   "k": "t-1797248148432",
+   "k": "2-49.2",
    "innings": 2,
-   "over": 0.0,
-   "txt": "Arshad Khan [8.0-0-37-2] is back into the attack",
+   "over": 49.2,
+   "txt": "Kartikeya to Saurabh Kumar, 1 run",
+   "bat": "Saurabh Kumar",
+   "bowl": "Kumar Kartikeya",
+   "tags": [],
+   "ts": 1797248797092
+  },
+  {
+   "k": "2-49.1",
+   "innings": 2,
+   "over": 49.1,
+   "txt": "Kartikeya to Saurabh Kumar, no run",
+   "bat": "Saurabh Kumar",
+   "bowl": "Kumar Kartikeya",
+   "tags": [],
+   "ts": 1797248757689
+  },
+  {
+   "k": "ov-48",
+   "innings": 2,
+   "over": 48.99,
+   "txt": "Over 48 — 1 1 1 1 1 4",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 9,
+   "ts": 1797248454480
+  },
+  {
+   "k": "2-48.6",
+   "innings": 2,
+   "over": 48.6,
+   "txt": "Arshad Khan to K S Narasimha Raju, no run",
    "bat": "K S Narasimha Raju",
    "bowl": "Arshad Khan",
    "tags": [],
-   "kind": "text",
-   "ts": 1797248148432
+   "ts": 1797248651206
   },
   {
-   "k": "t-1797248128757",
+   "k": "2-48.5",
    "innings": 2,
-   "over": 0.0,
-   "txt": "Ravi Kiran [8.0-0-35-0] is back into the attack",
-   "bat": "Ashwin Hebbar",
-   "bowl": "Ravi Kiran",
+   "over": 48.5,
+   "txt": "Arshad Khan to K S Narasimha Raju, FOUR",
+   "bat": "K S Narasimha Raju",
+   "bowl": "Arshad Khan",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797248560567
+  },
+  {
+   "k": "2-48.4",
+   "innings": 2,
+   "over": 48.4,
+   "txt": "Arshad Khan to K S Narasimha Raju, FOUR",
+   "bat": "K S Narasimha Raju",
+   "bowl": "Arshad Khan",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797248557117
+  },
+  {
+   "k": "2-48.3",
+   "innings": 2,
+   "over": 48.3,
+   "txt": "Arshad Khan to Saurabh Kumar, 1 run",
+   "bat": "Saurabh Kumar",
+   "bowl": "Arshad Khan",
    "tags": [],
-   "kind": "text",
-   "ts": 1797248128757
+   "ts": 1797248554625
+  },
+  {
+   "k": "2-48.2",
+   "innings": 2,
+   "over": 48.2,
+   "txt": "Arshad Khan to Saurabh Kumar, 2 runs",
+   "bat": "Saurabh Kumar",
+   "bowl": "Arshad Khan",
+   "tags": [],
+   "ts": 1797248552175
+  },
+  {
+   "k": "2-48.1",
+   "innings": 2,
+   "over": 48.1,
+   "txt": "Arshad Khan to K S Narasimha Raju, 1 run",
+   "bat": "K S Narasimha Raju",
+   "bowl": "Arshad Khan",
+   "tags": [],
+   "ts": 1797248549429
   },
   {
    "k": "ov-47",
@@ -93,16 +179,66 @@
    "ts": 1797248171763
   },
   {
-   "k": "ov-46",
+   "k": "2-47.6",
    "innings": 2,
-   "over": 46.99,
-   "txt": "Over 46 — 1 1 1 2 1 0",
-   "bat": "",
-   "bowl": "",
+   "over": 47.6,
+   "txt": "Ravi Kiran to Saurabh Kumar, FOUR",
+   "bat": "Saurabh Kumar",
+   "bowl": "Ravi Kiran",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797248454478
+  },
+  {
+   "k": "2-47.5",
+   "innings": 2,
+   "over": 47.5,
+   "txt": "Ravi Kiran to K S Narasimha Raju, 1 run",
+   "bat": "K S Narasimha Raju",
+   "bowl": "Ravi Kiran",
    "tags": [],
-   "kind": "over",
-   "runs": 6,
-   "ts": 1797248141802
+   "ts": 1797248451148
+  },
+  {
+   "k": "2-47.4",
+   "innings": 2,
+   "over": 47.4,
+   "txt": "Ravi Kiran to Saurabh Kumar, 1 run",
+   "bat": "Saurabh Kumar",
+   "bowl": "Ravi Kiran",
+   "tags": [],
+   "ts": 1797248448379
+  },
+  {
+   "k": "2-47.3",
+   "innings": 2,
+   "over": 47.3,
+   "txt": "Ravi Kiran to K S Narasimha Raju, 1 run",
+   "bat": "K S Narasimha Raju",
+   "bowl": "Ravi Kiran",
+   "tags": [],
+   "ts": 1797248447050
+  },
+  {
+   "k": "2-47.2",
+   "innings": 2,
+   "over": 47.2,
+   "txt": "Ravi Kiran to Saurabh Kumar, 1 run",
+   "bat": "Saurabh Kumar",
+   "bowl": "Ravi Kiran",
+   "tags": [],
+   "ts": 1797248445508
+  },
+  {
+   "k": "2-47.1",
+   "innings": 2,
+   "over": 47.1,
+   "txt": "Ravi Kiran to K S Narasimha Raju, 1 run",
+   "bat": "K S Narasimha Raju",
+   "bowl": "Ravi Kiran",
+   "tags": [],
+   "ts": 1797248443265
   },
   {
    "k": "2-46.6",
@@ -145,138 +281,6 @@
     "W"
    ],
    "ts": 1797248160623
-  },
-  {
-   "k": "2-46.2",
-   "innings": 2,
-   "over": 46.2,
-   "txt": "Arshad Khan to Ashwin Hebbar, no run",
-   "bat": "Ashwin Hebbar",
-   "bowl": "Arshad Khan",
-   "tags": [],
-   "ts": 1797248150893
-  },
-  {
-   "k": "2-46.1",
-   "innings": 2,
-   "over": 46.1,
-   "txt": "Arshad Khan to K S Narasimha Raju, 1 run",
-   "bat": "K S Narasimha Raju",
-   "bowl": "Arshad Khan",
-   "tags": [],
-   "ts": 1797248150153
-  },
-  {
-   "k": "ov-45",
-   "innings": 2,
-   "over": 45.99,
-   "txt": "Over 45 — 4 0 1 0 1 1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 7,
-   "ts": 1797248120237
-  },
-  {
-   "k": "2-45.6",
-   "innings": 2,
-   "over": 45.6,
-   "txt": "Ravi Kiran to Ashwin Hebbar, no run",
-   "bat": "Ashwin Hebbar",
-   "bowl": "Ravi Kiran",
-   "tags": [],
-   "ts": 1797248141800
-  },
-  {
-   "k": "2-45.5",
-   "innings": 2,
-   "over": 45.5,
-   "txt": "Ravi Kiran to K S Narasimha Raju, 1 run",
-   "bat": "K S Narasimha Raju",
-   "bowl": "Ravi Kiran",
-   "tags": [],
-   "ts": 1797248138544
-  },
-  {
-   "k": "2-45.4",
-   "innings": 2,
-   "over": 45.4,
-   "txt": "Ravi Kiran to K S Narasimha Raju, 2 runs",
-   "bat": "K S Narasimha Raju",
-   "bowl": "Ravi Kiran",
-   "tags": [],
-   "ts": 1797248136897
-  },
-  {
-   "k": "2-45.3",
-   "innings": 2,
-   "over": 45.3,
-   "txt": "Ravi Kiran to Ashwin Hebbar, 1 run",
-   "bat": "Ashwin Hebbar",
-   "bowl": "Ravi Kiran",
-   "tags": [],
-   "ts": 1797248135106
-  },
-  {
-   "k": "2-45.2",
-   "innings": 2,
-   "over": 45.2,
-   "txt": "Ravi Kiran to K S Narasimha Raju, 1 run",
-   "bat": "K S Narasimha Raju",
-   "bowl": "Ravi Kiran",
-   "tags": [],
-   "ts": 1797248133673
-  },
-  {
-   "k": "2-45.1",
-   "innings": 2,
-   "over": 45.1,
-   "txt": "Ravi Kiran to Ashwin Hebbar, 1 run",
-   "bat": "Ashwin Hebbar",
-   "bowl": "Ravi Kiran",
-   "tags": [],
-   "ts": 1797248130760
-  },
-  {
-   "k": "2-44.6",
-   "innings": 2,
-   "over": 44.6,
-   "txt": "Avesh Khan to Ashwin Hebbar, 1 run",
-   "bat": "Ashwin Hebbar",
-   "bowl": "Avesh Khan",
-   "tags": [],
-   "ts": 1797248120235
-  },
-  {
-   "k": "2-44.5",
-   "innings": 2,
-   "over": 44.5,
-   "txt": "Avesh Khan to K S Narasimha Raju, 1 run",
-   "bat": "K S Narasimha Raju",
-   "bowl": "Avesh Khan",
-   "tags": [],
-   "ts": 1797248115377
-  },
-  {
-   "k": "2-44.4",
-   "innings": 2,
-   "over": 44.4,
-   "txt": "Avesh Khan to K S Narasimha Raju, no run",
-   "bat": "K S Narasimha Raju",
-   "bowl": "Avesh Khan",
-   "tags": [],
-   "ts": 1797248113694
-  },
-  {
-   "k": "2-44.3",
-   "innings": 2,
-   "over": 44.3,
-   "txt": "Avesh Khan to Ashwin Hebbar, 1 run",
-   "bat": "Ashwin Hebbar",
-   "bowl": "Avesh Khan",
-   "tags": [],
-   "ts": 1797248113083
   }
  ],
  "posts": []
