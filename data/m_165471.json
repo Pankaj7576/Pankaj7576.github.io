@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-14T16:24:08+05:30",
- "generated_ist": "14 Dec, 04:24 PM IST",
+ "generated": "2026-12-14T16:35:07+05:30",
+ "generated_ist": "14 Dec, 04:35 PM IST",
  "match": {
   "id": "165471",
   "label": "TN vs BIH",
@@ -9,7 +9,7 @@
   "venue": "Sanosara Cricket Ground A",
   "city": "Rajkot",
   "state": "In Progress",
-  "status": "Bihar need 146 runs",
+  "status": "Bihar need 126 runs in 90 balls",
   "start": "9:00 AM",
   "day": "2026-12-14",
   "toss": {
@@ -48,15 +48,92 @@
    "ts": 1797245222199
   },
   {
-   "k": "t-1797245020797",
+   "k": "ov-35",
    "innings": 2,
-   "over": 0.0,
-   "txt": "Gurjapneet Singh [4.0-0-31-0] is back into the attack",
+   "over": 35.99,
+   "txt": "Over 35 — 1 4 Wd 4 1 0 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 11,
+   "ts": 1797246097153
+  },
+  {
+   "k": "ov-34",
+   "innings": 2,
+   "over": 34.99,
+   "txt": "Over 34 — 0 4 0 4 0 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 9,
+   "ts": 1797245658070
+  },
+  {
+   "k": "2-34.6",
+   "innings": 2,
+   "over": 34.6,
+   "txt": "Gurjapneet Singh to Piyush Singh, no run",
+   "bat": "Piyush Singh",
+   "bowl": "Gurjapneet Singh",
+   "tags": [],
+   "ts": 1797246097151
+  },
+  {
+   "k": "2-34.5",
+   "innings": 2,
+   "over": 34.5,
+   "txt": "Gurjapneet Singh to Piyush Singh, no run",
+   "bat": "Piyush Singh",
+   "bowl": "Gurjapneet Singh",
+   "tags": [],
+   "ts": 1797245685548
+  },
+  {
+   "k": "2-34.4",
+   "innings": 2,
+   "over": 34.4,
+   "txt": "Gurjapneet Singh to Bipin Saurabh, 1 run",
    "bat": "Bipin Saurabh",
    "bowl": "Gurjapneet Singh",
    "tags": [],
-   "kind": "text",
-   "ts": 1797245020797
+   "ts": 1797245684801
+  },
+  {
+   "k": "2-34.3",
+   "innings": 2,
+   "over": 34.3,
+   "txt": "Gurjapneet Singh to Bipin Saurabh, FOUR",
+   "bat": "Bipin Saurabh",
+   "bowl": "Gurjapneet Singh",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797245682254
+  },
+  {
+   "k": "2-34.2",
+   "innings": 2,
+   "over": 34.2,
+   "txt": "Gurjapneet Singh to Bipin Saurabh, FOUR",
+   "bat": "Bipin Saurabh",
+   "bowl": "Gurjapneet Singh",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797245669519
+  },
+  {
+   "k": "2-34.1",
+   "innings": 2,
+   "over": 34.1,
+   "txt": "Gurjapneet Singh to Piyush Singh, 1 run",
+   "bat": "Piyush Singh",
+   "bowl": "Gurjapneet Singh",
+   "tags": [],
+   "ts": 1797245667453
   },
   {
    "k": "ov-33",
@@ -71,16 +148,68 @@
    "ts": 1797245143441
   },
   {
-   "k": "ov-32",
+   "k": "2-33.6",
    "innings": 2,
-   "over": 32.99,
-   "txt": "Over 32 — 4 1 0 4 1 4",
-   "bat": "",
-   "bowl": "",
+   "over": 33.6,
+   "txt": "Varun Chakaravarthy to Piyush Singh, 1 run",
+   "bat": "Piyush Singh",
+   "bowl": "Varun Chakaravarthy",
    "tags": [],
-   "kind": "over",
-   "runs": 14,
-   "ts": 1797245011265
+   "ts": 1797245658068
+  },
+  {
+   "k": "2-33.5",
+   "innings": 2,
+   "over": 33.5,
+   "txt": "Varun Chakaravarthy to Piyush Singh, no run",
+   "bat": "Piyush Singh",
+   "bowl": "Varun Chakaravarthy",
+   "tags": [],
+   "ts": 1797245655477
+  },
+  {
+   "k": "2-33.4",
+   "innings": 2,
+   "over": 33.4,
+   "txt": "Varun Chakaravarthy to Piyush Singh, FOUR",
+   "bat": "Piyush Singh",
+   "bowl": "Varun Chakaravarthy",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797245651765
+  },
+  {
+   "k": "2-33.3",
+   "innings": 2,
+   "over": 33.3,
+   "txt": "Varun Chakaravarthy to Piyush Singh, no run",
+   "bat": "Piyush Singh",
+   "bowl": "Varun Chakaravarthy",
+   "tags": [],
+   "ts": 1797245649474
+  },
+  {
+   "k": "2-33.2",
+   "innings": 2,
+   "over": 33.2,
+   "txt": "Varun Chakaravarthy to Piyush Singh, FOUR",
+   "bat": "Piyush Singh",
+   "bowl": "Varun Chakaravarthy",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797245648739
+  },
+  {
+   "k": "2-33.1",
+   "innings": 2,
+   "over": 33.1,
+   "txt": "Varun Chakaravarthy to Piyush Singh, no run",
+   "bat": "Piyush Singh",
+   "bowl": "Varun Chakaravarthy",
+   "tags": [],
+   "ts": 1797245645974
   },
   {
    "k": "2-32.6",
@@ -145,138 +274,6 @@
    "bowl": "Gurjapneet Singh",
    "tags": [],
    "ts": 1797245026249
-  },
-  {
-   "k": "ov-31",
-   "innings": 2,
-   "over": 31.99,
-   "txt": "Over 31 — 4 4 6 L2 0 Wd 0",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 17,
-   "ts": 1797244675061
-  },
-  {
-   "k": "2-31.6",
-   "innings": 2,
-   "over": 31.6,
-   "txt": "Sai Kishore to Piyush Singh, FOUR",
-   "bat": "Piyush Singh",
-   "bowl": "Ravisrinivasan Sai Kishore",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797245011263
-  },
-  {
-   "k": "2-31.5",
-   "innings": 2,
-   "over": 31.5,
-   "txt": "Sai Kishore to Bipin Saurabh, 1 run",
-   "bat": "Bipin Saurabh",
-   "bowl": "Ravisrinivasan Sai Kishore",
-   "tags": [],
-   "ts": 1797245008892
-  },
-  {
-   "k": "2-31.4",
-   "innings": 2,
-   "over": 31.4,
-   "txt": "Sai Kishore to Bipin Saurabh, FOUR",
-   "bat": "Bipin Saurabh",
-   "bowl": "Ravisrinivasan Sai Kishore",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797245003091
-  },
-  {
-   "k": "2-31.3",
-   "innings": 2,
-   "over": 31.3,
-   "txt": "Sai Kishore to Bipin Saurabh, no run",
-   "bat": "Bipin Saurabh",
-   "bowl": "Ravisrinivasan Sai Kishore",
-   "tags": [],
-   "ts": 1797245000785
-  },
-  {
-   "k": "2-31.2",
-   "innings": 2,
-   "over": 31.2,
-   "txt": "Sai Kishore to Piyush Singh, 1 run",
-   "bat": "Piyush Singh",
-   "bowl": "Ravisrinivasan Sai Kishore",
-   "tags": [],
-   "ts": 1797244999869
-  },
-  {
-   "k": "2-31.1",
-   "innings": 2,
-   "over": 31.1,
-   "txt": "Sai Kishore to Piyush Singh, FOUR",
-   "bat": "Piyush Singh",
-   "bowl": "Ravisrinivasan Sai Kishore",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797244997165
-  },
-  {
-   "k": "2-30.6",
-   "innings": 2,
-   "over": 30.6,
-   "txt": "Sonu Yadav to Bipin Saurabh, no run",
-   "bat": "Bipin Saurabh",
-   "bowl": "Sonu Yadav",
-   "tags": [],
-   "ts": 1797244675059
-  },
-  {
-   "k": "2-30.5",
-   "innings": 2,
-   "over": 30.5,
-   "txt": "Sonu Yadav to Bipin Saurabh, no run",
-   "bat": "Bipin Saurabh",
-   "bowl": "Sonu Yadav",
-   "tags": [],
-   "ts": 1797244668722
-  },
-  {
-   "k": "2-30.4",
-   "innings": 2,
-   "over": 30.4,
-   "txt": "Sonu Yadav to Bipin Saurabh, leg byes, 2 runs",
-   "bat": "Bipin Saurabh",
-   "bowl": "Sonu Yadav",
-   "tags": [],
-   "ts": 1797244665331
-  },
-  {
-   "k": "2-30.3",
-   "innings": 2,
-   "over": 30.3,
-   "txt": "Sonu Yadav to Bipin Saurabh, SIX",
-   "bat": "Bipin Saurabh",
-   "bowl": "Sonu Yadav",
-   "tags": [
-    "6"
-   ],
-   "ts": 1797244659281
-  },
-  {
-   "k": "2-30.2",
-   "innings": 2,
-   "over": 30.2,
-   "txt": "Sonu Yadav to Bipin Saurabh, FOUR",
-   "bat": "Bipin Saurabh",
-   "bowl": "Sonu Yadav",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797244656905
   }
  ],
  "posts": []

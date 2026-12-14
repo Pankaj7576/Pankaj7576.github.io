@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-14T16:24:17+05:30",
- "generated_ist": "14 Dec, 04:24 PM IST",
+ "generated": "2026-12-14T16:35:17+05:30",
+ "generated_ist": "14 Dec, 04:35 PM IST",
  "match": {
   "id": "165531",
   "label": "HP vs PUN",
@@ -9,7 +9,7 @@
   "venue": "Gujarat College Ground",
   "city": "Ahmedabad",
   "state": "In Progress",
-  "status": "Punjab need 70 runs in 60 balls",
+  "status": "Punjab need 59 runs in 45 balls",
   "start": "9:00 AM",
   "day": "2026-12-14",
   "toss": {
@@ -37,250 +37,226 @@
  },
  "balls": [
   {
-   "k": "t-1797244934889",
+   "k": "t-1797246156533",
    "innings": 2,
    "over": 0.0,
-   "txt": "Harpreet Brar, left handed bat, comes to the crease",
-   "bat": "Sanvir Singh",
+   "txt": "Ashwani Kumar, left handed bat, comes to the crease",
+   "bat": "Ashwani Kumar",
    "bowl": "Arpit Guleria",
    "tags": [],
    "kind": "text",
-   "ts": 1797244934889
+   "ts": 1797246156533
   },
   {
-   "k": "t-1797244711541",
+   "k": "t-1797246151337",
    "innings": 2,
    "over": 0.0,
-   "txt": "Akash Vasisht to Ramandeep Singh, THATS OUT!! Lbw!!",
-   "bat": "Ramandeep Singh",
+   "txt": "Arpit Guleria to Sukhdeep Bajwa, THATS OUT!! Bowled!!",
+   "bat": "Sukhdeep Bajwa",
+   "bowl": "Arpit Guleria",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797246151337
+  },
+  {
+   "k": "t-1797246134746",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Sukhdeep Bajwa, right handed bat, comes to the crease",
+   "bat": "Sukhdeep Bajwa",
    "bowl": "Akash Vasisht",
    "tags": [],
    "kind": "text",
-   "ts": 1797244711541
+   "ts": 1797246134746
   },
   {
-   "k": "t-1797244705499",
+   "k": "t-1797246125496",
    "innings": 2,
    "over": 0.0,
-   "txt": "Ramandeep Singh, right handed bat, comes to the crease",
-   "bat": "Ramandeep Singh",
+   "txt": "Akash Vasisht to Sanvir Singh, THATS OUT!! Caught!!",
+   "bat": "Sanvir Singh",
    "bowl": "Akash Vasisht",
    "tags": [],
    "kind": "text",
-   "ts": 1797244705499
+   "ts": 1797246125496
   },
   {
-   "k": "t-1797244617757",
+   "k": "ov-42",
    "innings": 2,
-   "over": 0.0,
-   "txt": "Akash Vasisht to Uday Saharan, THATS OUT!! Caught!!",
-   "bat": "Uday Saharan",
-   "bowl": "Akash Vasisht",
+   "over": 42.99,
+   "txt": "Over 42 — 1 1 W 0 0 0",
+   "bat": "",
+   "bowl": "",
    "tags": [],
-   "kind": "text",
-   "ts": 1797244617757
+   "kind": "over",
+   "runs": 2,
+   "ts": 1797246136670
   },
   {
-   "k": "ov-40",
+   "k": "2-42.3",
    "innings": 2,
-   "over": 40.99,
-   "txt": "Over 40 — 6 1 0 0 0 0",
+   "over": 42.3,
+   "txt": "Arpit Guleria to Ashwani Kumar, no run",
+   "bat": "Ashwani Kumar",
+   "bowl": "Arpit Guleria",
+   "tags": [],
+   "ts": 1797246159163
+  },
+  {
+   "k": "2-42.2",
+   "innings": 2,
+   "over": 42.2,
+   "txt": "Arpit Guleria to Sukhdeep Bajwa, out Bowled!! Sukhdeep Bajwa b Arpit Guleria 0(4)",
+   "bat": "Sukhdeep Bajwa",
+   "bowl": "Arpit Guleria",
+   "tags": [
+    "W"
+   ],
+   "ts": 1797246151944
+  },
+  {
+   "k": "2-42.1",
+   "innings": 2,
+   "over": 42.1,
+   "txt": "Arpit Guleria to Harpreet Brar, 1 run",
+   "bat": "Harpreet Brar",
+   "bowl": "Arpit Guleria",
+   "tags": [],
+   "ts": 1797246144344
+  },
+  {
+   "k": "ov-41",
+   "innings": 2,
+   "over": 41.99,
+   "txt": "Over 41 — 2 1 0 1 2 1",
    "bat": "",
    "bowl": "",
    "tags": [],
    "kind": "over",
    "runs": 7,
-   "ts": 1797245421156
+   "ts": 1797246110029
   },
   {
-   "k": "ov-39",
+   "k": "2-41.6",
    "innings": 2,
-   "over": 39.99,
-   "txt": "Over 39 — 0 1 1 0 0 1",
-   "bat": "",
-   "bowl": "",
+   "over": 41.6,
+   "txt": "Akash Vasisht to Sukhdeep Bajwa, no run",
+   "bat": "Sukhdeep Bajwa",
+   "bowl": "Akash Vasisht",
    "tags": [],
-   "kind": "over",
-   "runs": 3,
-   "ts": 1797245410781
+   "ts": 1797246136668
   },
   {
-   "k": "2-39.6",
+   "k": "2-41.5",
    "innings": 2,
-   "over": 39.6,
-   "txt": "Akash Vasisht to Harpreet Brar, no run",
+   "over": 41.5,
+   "txt": "Akash Vasisht to Sukhdeep Bajwa, no run",
+   "bat": "Sukhdeep Bajwa",
+   "bowl": "Akash Vasisht",
+   "tags": [],
+   "ts": 1797246136297
+  },
+  {
+   "k": "2-41.4",
+   "innings": 2,
+   "over": 41.4,
+   "txt": "Akash Vasisht to Sukhdeep Bajwa, no run",
+   "bat": "Sukhdeep Bajwa",
+   "bowl": "Akash Vasisht",
+   "tags": [],
+   "ts": 1797246135914
+  },
+  {
+   "k": "2-41.3",
+   "innings": 2,
+   "over": 41.3,
+   "txt": "Akash Vasisht to Sanvir Singh, out Caught by Aryaman Singh Dhaliwal!! Sanvir Singh c Aryaman Singh Dhaliwal b Akash Vasisht 29(25) [6s-2]",
+   "bat": "Sanvir Singh",
+   "bowl": "Akash Vasisht",
+   "tags": [
+    "W"
+   ],
+   "ts": 1797246126488
+  },
+  {
+   "k": "2-41.2",
+   "innings": 2,
+   "over": 41.2,
+   "txt": "Akash Vasisht to Harpreet Brar, 1 run",
    "bat": "Harpreet Brar",
    "bowl": "Akash Vasisht",
    "tags": [],
-   "ts": 1797245421154
+   "ts": 1797246116092
   },
   {
-   "k": "2-39.5",
+   "k": "2-41.1",
    "innings": 2,
-   "over": 39.5,
-   "txt": "Akash Vasisht to Harpreet Brar, no run",
-   "bat": "Harpreet Brar",
-   "bowl": "Akash Vasisht",
-   "tags": [],
-   "ts": 1797245420350
-  },
-  {
-   "k": "2-39.4",
-   "innings": 2,
-   "over": 39.4,
-   "txt": "Akash Vasisht to Harpreet Brar, no run",
-   "bat": "Harpreet Brar",
-   "bowl": "Akash Vasisht",
-   "tags": [],
-   "ts": 1797245420025
-  },
-  {
-   "k": "2-39.3",
-   "innings": 2,
-   "over": 39.3,
-   "txt": "Akash Vasisht to Harpreet Brar, no run",
-   "bat": "Harpreet Brar",
-   "bowl": "Akash Vasisht",
-   "tags": [],
-   "ts": 1797245419688
-  },
-  {
-   "k": "2-39.2",
-   "innings": 2,
-   "over": 39.2,
+   "over": 41.1,
    "txt": "Akash Vasisht to Sanvir Singh, 1 run",
    "bat": "Sanvir Singh",
    "bowl": "Akash Vasisht",
    "tags": [],
-   "ts": 1797245419326
+   "ts": 1797246114943
   },
   {
-   "k": "2-39.1",
+   "k": "2-40.6",
    "innings": 2,
-   "over": 39.1,
-   "txt": "Akash Vasisht to Sanvir Singh, SIX",
-   "bat": "Sanvir Singh",
-   "bowl": "Akash Vasisht",
-   "tags": [
-    "6"
-   ],
-   "ts": 1797245417896
-  },
-  {
-   "k": "ov-38",
-   "innings": 2,
-   "over": 38.99,
-   "txt": "Over 38 — 1 6 1 0 W W",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 8,
-   "ts": 1797244712083
-  },
-  {
-   "k": "2-38.6",
-   "innings": 2,
-   "over": 38.6,
+   "over": 40.6,
    "txt": "Arpit Guleria to Sanvir Singh, 1 run",
    "bat": "Sanvir Singh",
    "bowl": "Arpit Guleria",
    "tags": [],
-   "ts": 1797245410779
+   "ts": 1797246110027
   },
   {
-   "k": "2-38.5",
+   "k": "2-40.5",
    "innings": 2,
-   "over": 38.5,
-   "txt": "Arpit Guleria to Sanvir Singh, no run",
+   "over": 40.5,
+   "txt": "Arpit Guleria to Sanvir Singh, 2 runs",
    "bat": "Sanvir Singh",
    "bowl": "Arpit Guleria",
    "tags": [],
-   "ts": 1797244942738
+   "ts": 1797246108397
   },
   {
-   "k": "2-38.4",
+   "k": "2-40.4",
    "innings": 2,
-   "over": 38.4,
-   "txt": "Arpit Guleria to Sanvir Singh, no run",
-   "bat": "Sanvir Singh",
-   "bowl": "Arpit Guleria",
-   "tags": [],
-   "ts": 1797244942209
-  },
-  {
-   "k": "2-38.3",
-   "innings": 2,
-   "over": 38.3,
+   "over": 40.4,
    "txt": "Arpit Guleria to Harpreet Brar, 1 run",
    "bat": "Harpreet Brar",
    "bowl": "Arpit Guleria",
    "tags": [],
-   "ts": 1797244941742
+   "ts": 1797246106728
   },
   {
-   "k": "2-38.2",
+   "k": "2-40.3",
    "innings": 2,
-   "over": 38.2,
+   "over": 40.3,
+   "txt": "Arpit Guleria to Harpreet Brar, no run",
+   "bat": "Harpreet Brar",
+   "bowl": "Arpit Guleria",
+   "tags": [],
+   "ts": 1797246105362
+  },
+  {
+   "k": "2-40.2",
+   "innings": 2,
+   "over": 40.2,
    "txt": "Arpit Guleria to Sanvir Singh, 1 run",
    "bat": "Sanvir Singh",
    "bowl": "Arpit Guleria",
    "tags": [],
-   "ts": 1797244940139
+   "ts": 1797246104936
   },
   {
-   "k": "2-38.1",
+   "k": "2-40.1",
    "innings": 2,
-   "over": 38.1,
-   "txt": "Arpit Guleria to Sanvir Singh, no run",
+   "over": 40.1,
+   "txt": "Arpit Guleria to Sanvir Singh, 2 runs",
    "bat": "Sanvir Singh",
    "bowl": "Arpit Guleria",
    "tags": [],
-   "ts": 1797244937549
-  },
-  {
-   "k": "2-37.6",
-   "innings": 2,
-   "over": 37.6,
-   "txt": "Akash Vasisht to Ramandeep Singh, out Lbw!! Ramandeep Singh lbw b Akash Vasisht 0(1)",
-   "bat": "Ramandeep Singh",
-   "bowl": "Akash Vasisht",
-   "tags": [
-    "W"
-   ],
-   "ts": 1797244712081
-  },
-  {
-   "k": "2-37.5",
-   "innings": 2,
-   "over": 37.5,
-   "txt": "Akash Vasisht to Uday Saharan, out Caught by Rohit Kumar!! Uday Saharan c Rohit Kumar b Akash Vasisht 85(90) [4s-6 6s-3]",
-   "bat": "Uday Saharan",
-   "bowl": "Akash Vasisht",
-   "tags": [
-    "W"
-   ],
-   "ts": 1797244618455
-  },
-  {
-   "k": "2-37.4",
-   "innings": 2,
-   "over": 37.4,
-   "txt": "Akash Vasisht to Uday Saharan, no run",
-   "bat": "Uday Saharan",
-   "bowl": "Akash Vasisht",
-   "tags": [],
-   "ts": 1797244603259
-  },
-  {
-   "k": "2-37.3",
-   "innings": 2,
-   "over": 37.3,
-   "txt": "Akash Vasisht to Sanvir Singh, 1 run",
-   "bat": "Sanvir Singh",
-   "bowl": "Akash Vasisht",
-   "tags": [],
-   "ts": 1797244602536
+   "ts": 1797246103579
   }
  ],
  "posts": []

@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-14T16:24:11+05:30",
- "generated_ist": "14 Dec, 04:24 PM IST",
+ "generated": "2026-12-14T16:35:10+05:30",
+ "generated_ist": "14 Dec, 04:35 PM IST",
  "match": {
   "id": "165491",
   "label": "HYD vs HAR",
@@ -9,7 +9,7 @@
   "venue": "BCCI Centre of Excellence Ground 1",
   "city": "Bengaluru",
   "state": "In Progress",
-  "status": "Haryana need 82 runs in 69 balls",
+  "status": "Haryana need 67 runs in 54 balls",
   "start": "9:00 AM",
   "day": "2026-12-14",
   "toss": {
@@ -37,6 +37,17 @@
  },
  "balls": [
   {
+   "k": "t-1797245998630",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Chinntla Rakshan Readdi [7.0-2-33-0] is back into the attack",
+   "bat": "Himanshu Rana",
+   "bowl": "Chinntla Rakshan Readdi",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797245998630
+  },
+  {
    "k": "t-1797245576318",
    "innings": 2,
    "over": 0.0,
@@ -48,49 +59,194 @@
    "ts": 1797245576318
   },
   {
-   "k": "t-1797245158804",
+   "k": "ov-41",
    "innings": 2,
-   "over": 0.0,
-   "txt": "Parth Vats, right handed bat, comes to the crease",
-   "bat": "Parth Vats",
-   "bowl": "Kodimela Himateja",
-   "tags": [],
-   "kind": "text",
-   "ts": 1797245158804
-  },
-  {
-   "k": "t-1797245090650",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Kodimela Himateja to Nishant Sindhu, THATS OUT!! Caught!!",
-   "bat": "Nishant Sindhu",
-   "bowl": "Kodimela Himateja",
-   "tags": [],
-   "kind": "text",
-   "ts": 1797245090650
-  },
-  {
-   "k": "t-1797245025766",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Kodimela Himateja, right-arm off break, comes into the attack",
-   "bat": "Nishant Sindhu",
-   "bowl": "Kodimela Himateja",
-   "tags": [],
-   "kind": "text",
-   "ts": 1797245025766
-  },
-  {
-   "k": "ov-38",
-   "innings": 2,
-   "over": 38.99,
-   "txt": "Over 38 — 3 1 1 0 4 0",
+   "over": 41.99,
+   "txt": "Over 41 — 0 4 1 1 0 0",
    "bat": "",
    "bowl": "",
    "tags": [],
    "kind": "over",
-   "runs": 9,
-   "ts": 1797245410819
+   "runs": 6,
+   "ts": 1797246293006
+  },
+  {
+   "k": "ov-40",
+   "innings": 2,
+   "over": 40.99,
+   "txt": "Over 40 — 1 2 0 4 0 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 8,
+   "ts": 1797245949149
+  },
+  {
+   "k": "2-40.6",
+   "innings": 2,
+   "over": 40.6,
+   "txt": "Rakshan Readdi to Himanshu Rana, no run",
+   "bat": "Himanshu Rana",
+   "bowl": "Chinntla Rakshan Readdi",
+   "tags": [],
+   "ts": 1797246293004
+  },
+  {
+   "k": "2-40.5",
+   "innings": 2,
+   "over": 40.5,
+   "txt": "Rakshan Readdi to Himanshu Rana, no run",
+   "bat": "Himanshu Rana",
+   "bowl": "Chinntla Rakshan Readdi",
+   "tags": [],
+   "ts": 1797246251875
+  },
+  {
+   "k": "2-40.4",
+   "innings": 2,
+   "over": 40.4,
+   "txt": "Rakshan Readdi to Parth Vats, 1 run",
+   "bat": "Parth Vats",
+   "bowl": "Chinntla Rakshan Readdi",
+   "tags": [],
+   "ts": 1797246242810
+  },
+  {
+   "k": "2-40.3",
+   "innings": 2,
+   "over": 40.3,
+   "txt": "Rakshan Readdi to Himanshu Rana, 1 run",
+   "bat": "Himanshu Rana",
+   "bowl": "Chinntla Rakshan Readdi",
+   "tags": [],
+   "ts": 1797246240565
+  },
+  {
+   "k": "2-40.2",
+   "innings": 2,
+   "over": 40.2,
+   "txt": "Rakshan Readdi to Himanshu Rana, FOUR",
+   "bat": "Himanshu Rana",
+   "bowl": "Chinntla Rakshan Readdi",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797246079761
+  },
+  {
+   "k": "2-40.1",
+   "innings": 2,
+   "over": 40.1,
+   "txt": "Rakshan Readdi to Himanshu Rana, no run",
+   "bat": "Himanshu Rana",
+   "bowl": "Chinntla Rakshan Readdi",
+   "tags": [],
+   "ts": 1797246039652
+  },
+  {
+   "k": "ov-39",
+   "innings": 2,
+   "over": 39.99,
+   "txt": "Over 39 — 1 0 0 0 0 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 2,
+   "ts": 1797245716799
+  },
+  {
+   "k": "2-39.6",
+   "innings": 2,
+   "over": 39.6,
+   "txt": "Nitin Sai Yadav to Himanshu Rana, 1 run",
+   "bat": "Himanshu Rana",
+   "bowl": "Nitin Sai Yadav",
+   "tags": [],
+   "ts": 1797245949147
+  },
+  {
+   "k": "2-39.5",
+   "innings": 2,
+   "over": 39.5,
+   "txt": "Nitin Sai Yadav to Himanshu Rana, no run",
+   "bat": "Himanshu Rana",
+   "bowl": "Nitin Sai Yadav",
+   "tags": [],
+   "ts": 1797245896735
+  },
+  {
+   "k": "2-39.4",
+   "innings": 2,
+   "over": 39.4,
+   "txt": "Nitin Sai Yadav to Himanshu Rana, FOUR",
+   "bat": "Himanshu Rana",
+   "bowl": "Nitin Sai Yadav",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797245855889
+  },
+  {
+   "k": "2-39.3",
+   "innings": 2,
+   "over": 39.3,
+   "txt": "Nitin Sai Yadav to Himanshu Rana, no run",
+   "bat": "Himanshu Rana",
+   "bowl": "Nitin Sai Yadav",
+   "tags": [],
+   "ts": 1797245852656
+  },
+  {
+   "k": "2-39.2",
+   "innings": 2,
+   "over": 39.2,
+   "txt": "Nitin Sai Yadav to Himanshu Rana, 2 runs",
+   "bat": "Himanshu Rana",
+   "bowl": "Nitin Sai Yadav",
+   "tags": [],
+   "ts": 1797245851736
+  },
+  {
+   "k": "2-39.1",
+   "innings": 2,
+   "over": 39.1,
+   "txt": "Nitin Sai Yadav to Parth Vats, 1 run",
+   "bat": "Parth Vats",
+   "bowl": "Nitin Sai Yadav",
+   "tags": [],
+   "ts": 1797245849088
+  },
+  {
+   "k": "2-38.6",
+   "innings": 2,
+   "over": 38.6,
+   "txt": "Ajay Dev Goud to Parth Vats, 1 run",
+   "bat": "Parth Vats",
+   "bowl": "Ajay Dev Goud",
+   "tags": [],
+   "ts": 1797245716797
+  },
+  {
+   "k": "2-38.5",
+   "innings": 2,
+   "over": 38.5,
+   "txt": "Ajay Dev Goud to Parth Vats, no run",
+   "bat": "Parth Vats",
+   "bowl": "Ajay Dev Goud",
+   "tags": [],
+   "ts": 1797245700371
+  },
+  {
+   "k": "2-38.4",
+   "innings": 2,
+   "over": 38.4,
+   "txt": "Ajay Dev Goud to Parth Vats, no run",
+   "bat": "Parth Vats",
+   "bowl": "Ajay Dev Goud",
+   "tags": [],
+   "ts": 1797245699773
   },
   {
    "k": "2-38.3",
@@ -121,164 +277,6 @@
    "bowl": "Ajay Dev Goud",
    "tags": [],
    "ts": 1797245580140
-  },
-  {
-   "k": "ov-37",
-   "innings": 2,
-   "over": 37.99,
-   "txt": "Over 37 — 1 2 1 0 W 0",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 4,
-   "ts": 1797245201281
-  },
-  {
-   "k": "2-37.6",
-   "innings": 2,
-   "over": 37.6,
-   "txt": "Nitin Sai Yadav to Parth Vats, no run",
-   "bat": "Parth Vats",
-   "bowl": "Nitin Sai Yadav",
-   "tags": [],
-   "ts": 1797245410817
-  },
-  {
-   "k": "2-37.5",
-   "innings": 2,
-   "over": 37.5,
-   "txt": "Nitin Sai Yadav to Parth Vats, FOUR",
-   "bat": "Parth Vats",
-   "bowl": "Nitin Sai Yadav",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797245408889
-  },
-  {
-   "k": "2-37.4",
-   "innings": 2,
-   "over": 37.4,
-   "txt": "Nitin Sai Yadav to Parth Vats, no run",
-   "bat": "Parth Vats",
-   "bowl": "Nitin Sai Yadav",
-   "tags": [],
-   "ts": 1797245353696
-  },
-  {
-   "k": "2-37.3",
-   "innings": 2,
-   "over": 37.3,
-   "txt": "Nitin Sai Yadav to Himanshu Rana, 1 run",
-   "bat": "Himanshu Rana",
-   "bowl": "Nitin Sai Yadav",
-   "tags": [],
-   "ts": 1797245351101
-  },
-  {
-   "k": "2-37.2",
-   "innings": 2,
-   "over": 37.2,
-   "txt": "Nitin Sai Yadav to Parth Vats, 1 run",
-   "bat": "Parth Vats",
-   "bowl": "Nitin Sai Yadav",
-   "tags": [],
-   "ts": 1797245348530
-  },
-  {
-   "k": "2-37.1",
-   "innings": 2,
-   "over": 37.1,
-   "txt": "Nitin Sai Yadav to Himanshu Rana, 3 runs",
-   "bat": "Himanshu Rana",
-   "bowl": "Nitin Sai Yadav",
-   "tags": [],
-   "ts": 1797245345814
-  },
-  {
-   "k": "ov-36",
-   "innings": 2,
-   "over": 36.99,
-   "txt": "Over 36 — 0 0 2 1 1 1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 5,
-   "ts": 1797244833086
-  },
-  {
-   "k": "2-36.6",
-   "innings": 2,
-   "over": 36.6,
-   "txt": "Kodimela Himateja to Parth Vats, no run",
-   "bat": "Parth Vats",
-   "bowl": "Kodimela Himateja",
-   "tags": [],
-   "ts": 1797245201279
-  },
-  {
-   "k": "2-36.5",
-   "innings": 2,
-   "over": 36.5,
-   "txt": "Kodimela Himateja to Nishant Sindhu, out Caught by Patkuri Nitish Reddy!! Nishant Sindhu c Patkuri Nitish Reddy b Kodimela Himateja 38(51) [4s-4]",
-   "bat": "Nishant Sindhu",
-   "bowl": "Kodimela Himateja",
-   "tags": [
-    "W"
-   ],
-   "ts": 1797245092599
-  },
-  {
-   "k": "2-36.4",
-   "innings": 2,
-   "over": 36.4,
-   "txt": "Kodimela Himateja to Nishant Sindhu, no run",
-   "bat": "Nishant Sindhu",
-   "bowl": "Kodimela Himateja",
-   "tags": [],
-   "ts": 1797245034569
-  },
-  {
-   "k": "2-36.3",
-   "innings": 2,
-   "over": 36.3,
-   "txt": "Kodimela Himateja to Himanshu Rana, 1 run",
-   "bat": "Himanshu Rana",
-   "bowl": "Kodimela Himateja",
-   "tags": [],
-   "ts": 1797245033948
-  },
-  {
-   "k": "2-36.2",
-   "innings": 2,
-   "over": 36.2,
-   "txt": "Kodimela Himateja to Himanshu Rana, 2 runs",
-   "bat": "Himanshu Rana",
-   "bowl": "Kodimela Himateja",
-   "tags": [],
-   "ts": 1797245031493
-  },
-  {
-   "k": "2-36.1",
-   "innings": 2,
-   "over": 36.1,
-   "txt": "Kodimela Himateja to Nishant Sindhu, 1 run",
-   "bat": "Nishant Sindhu",
-   "bowl": "Kodimela Himateja",
-   "tags": [],
-   "ts": 1797245029206
-  },
-  {
-   "k": "2-35.6",
-   "innings": 2,
-   "over": 35.6,
-   "txt": "Nitin Sai Yadav to Nishant Sindhu, 1 run",
-   "bat": "Nishant Sindhu",
-   "bowl": "Nitin Sai Yadav",
-   "tags": [],
-   "ts": 1797244833084
   }
  ],
  "posts": []
