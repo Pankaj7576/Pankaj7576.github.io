@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-14T15:40:09+05:30",
- "generated_ist": "14 Dec, 03:40 PM IST",
+ "generated": "2026-12-14T15:51:10+05:30",
+ "generated_ist": "14 Dec, 03:51 PM IST",
  "match": {
   "id": "165451",
   "label": "VID vs BRD",
@@ -9,7 +9,7 @@
   "venue": "Niranjan Shah Stadium, Khandheri",
   "city": "Rajkot",
   "state": "In Progress",
-  "status": "Baroda need 218 runs",
+  "status": "Baroda need 205 runs",
   "start": "9:00 AM",
   "day": "2026-12-14",
   "toss": {
@@ -37,15 +37,121 @@
  },
  "balls": [
   {
-   "k": "t-1797242407253",
+   "k": "t-1797243446057",
    "innings": 2,
    "over": 0.0,
-   "txt": "Yash Thakur [5.0-0-34-0] is back into the attack",
+   "txt": "Harsh Dubey [8.0-1-31-3] is back into the attack",
+   "bat": "Parikshit Patidar",
+   "bowl": "Harsh Dubey",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797243446057
+  },
+  {
+   "k": "t-1797243419514",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Rasikh Salam Dar, right handed bat, comes to the crease",
+   "bat": "Rasikh Salam Dar",
+   "bowl": "Yash Thakur",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797243419514
+  },
+  {
+   "k": "t-1797243408978",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Yash Thakur to Vishnu Solanki, THATS OUT!! Caught!!",
    "bat": "V Solanki",
    "bowl": "Yash Thakur",
    "tags": [],
    "kind": "text",
-   "ts": 1797242407253
+   "ts": 1797243408978
+  },
+  {
+   "k": "ov-33",
+   "innings": 2,
+   "over": 33.99,
+   "txt": "Over 33 — 1 0 1 1 0 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 4,
+   "ts": 1797243469668
+  },
+  {
+   "k": "ov-32",
+   "innings": 2,
+   "over": 32.99,
+   "txt": "Over 32 — 1 2 W 1 1 4",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 9,
+   "ts": 1797243434530
+  },
+  {
+   "k": "2-32.6",
+   "innings": 2,
+   "over": 32.6,
+   "txt": "Harsh Dubey to Rasikh Salam Dar, 1 run",
+   "bat": "Rasikh Salam Dar",
+   "bowl": "Harsh Dubey",
+   "tags": [],
+   "ts": 1797243469666
+  },
+  {
+   "k": "2-32.5",
+   "innings": 2,
+   "over": 32.5,
+   "txt": "Harsh Dubey to Rasikh Salam Dar, no run",
+   "bat": "Rasikh Salam Dar",
+   "bowl": "Harsh Dubey",
+   "tags": [],
+   "ts": 1797243466992
+  },
+  {
+   "k": "2-32.4",
+   "innings": 2,
+   "over": 32.4,
+   "txt": "Harsh Dubey to Parikshit Patidar, 1 run",
+   "bat": "Parikshit Patidar",
+   "bowl": "Harsh Dubey",
+   "tags": [],
+   "ts": 1797243464699
+  },
+  {
+   "k": "2-32.3",
+   "innings": 2,
+   "over": 32.3,
+   "txt": "Harsh Dubey to Rasikh Salam Dar, 1 run",
+   "bat": "Rasikh Salam Dar",
+   "bowl": "Harsh Dubey",
+   "tags": [],
+   "ts": 1797243461864
+  },
+  {
+   "k": "2-32.2",
+   "innings": 2,
+   "over": 32.2,
+   "txt": "Harsh Dubey to Rasikh Salam Dar, no run",
+   "bat": "Rasikh Salam Dar",
+   "bowl": "Harsh Dubey",
+   "tags": [],
+   "ts": 1797243454851
+  },
+  {
+   "k": "2-32.1",
+   "innings": 2,
+   "over": 32.1,
+   "txt": "Harsh Dubey to Parikshit Patidar, 1 run",
+   "bat": "Parikshit Patidar",
+   "bowl": "Harsh Dubey",
+   "tags": [],
+   "ts": 1797243454060
   },
   {
    "k": "ov-31",
@@ -60,16 +166,68 @@
    "ts": 1797242619208
   },
   {
-   "k": "ov-30",
+   "k": "2-31.6",
    "innings": 2,
-   "over": 30.99,
-   "txt": "Over 30 — 0 Wd 0 1 0 0 1",
-   "bat": "",
-   "bowl": "",
+   "over": 31.6,
+   "txt": "Yash Thakur to Rasikh Salam Dar, FOUR",
+   "bat": "Rasikh Salam Dar",
+   "bowl": "Yash Thakur",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797243434528
+  },
+  {
+   "k": "2-31.5",
+   "innings": 2,
+   "over": 31.5,
+   "txt": "Yash Thakur to Parikshit Patidar, 1 run",
+   "bat": "Parikshit Patidar",
+   "bowl": "Yash Thakur",
    "tags": [],
-   "kind": "over",
-   "runs": 3,
-   "ts": 1797242519318
+   "ts": 1797243431628
+  },
+  {
+   "k": "2-31.4",
+   "innings": 2,
+   "over": 31.4,
+   "txt": "Yash Thakur to Rasikh Salam Dar, 1 run",
+   "bat": "Rasikh Salam Dar",
+   "bowl": "Yash Thakur",
+   "tags": [],
+   "ts": 1797243428860
+  },
+  {
+   "k": "2-31.3",
+   "innings": 2,
+   "over": 31.3,
+   "txt": "Yash Thakur to Vishnu Solanki, out Caught by Vaibhav Chouksey!! Vishnu Solanki c Vaibhav Chouksey b Yash Thakur 7(13)",
+   "bat": "Vishnu Solanki",
+   "bowl": "Yash Thakur",
+   "tags": [
+    "W"
+   ],
+   "ts": 1797243410082
+  },
+  {
+   "k": "2-31.2",
+   "innings": 2,
+   "over": 31.2,
+   "txt": "Yash Thakur to Vishnu Solanki, 2 runs",
+   "bat": "Vishnu Solanki",
+   "bowl": "Yash Thakur",
+   "tags": [],
+   "ts": 1797243393384
+  },
+  {
+   "k": "2-31.1",
+   "innings": 2,
+   "over": 31.1,
+   "txt": "Yash Thakur to Parikshit Patidar, 1 run",
+   "bat": "Parikshit Patidar",
+   "bowl": "Yash Thakur",
+   "tags": [],
+   "ts": 1797243390262
   },
   {
    "k": "2-30.6",
@@ -122,148 +280,6 @@
    "bowl": "Yash Kadam",
    "tags": [],
    "ts": 1797242588407
-  },
-  {
-   "k": "2-30.1",
-   "innings": 2,
-   "over": 30.1,
-   "txt": "Yash Kadam to Parikshit Patidar, no run",
-   "bat": "Parikshit Patidar",
-   "bowl": "Yash Kadam",
-   "tags": [],
-   "ts": 1797242585989
-  },
-  {
-   "k": "ov-29",
-   "innings": 2,
-   "over": 29.99,
-   "txt": "Over 29 — 0 0 0 1 1 0",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 2,
-   "ts": 1797242262170
-  },
-  {
-   "k": "2-29.6",
-   "innings": 2,
-   "over": 29.6,
-   "txt": "Yash Thakur to Parikshit Patidar, 1 run",
-   "bat": "Parikshit Patidar",
-   "bowl": "Yash Thakur",
-   "tags": [],
-   "ts": 1797242519316
-  },
-  {
-   "k": "2-29.5",
-   "innings": 2,
-   "over": 29.5,
-   "txt": "Yash Thakur to Parikshit Patidar, no run",
-   "bat": "Parikshit Patidar",
-   "bowl": "Yash Thakur",
-   "tags": [],
-   "ts": 1797242426446
-  },
-  {
-   "k": "2-29.4",
-   "innings": 2,
-   "over": 29.4,
-   "txt": "Yash Thakur to Parikshit Patidar, no run",
-   "bat": "Parikshit Patidar",
-   "bowl": "Yash Thakur",
-   "tags": [],
-   "ts": 1797242425717
-  },
-  {
-   "k": "2-29.3",
-   "innings": 2,
-   "over": 29.3,
-   "txt": "Yash Thakur to Vishnu Solanki, 1 run",
-   "bat": "Vishnu Solanki",
-   "bowl": "Yash Thakur",
-   "tags": [],
-   "ts": 1797242423006
-  },
-  {
-   "k": "2-29.2",
-   "innings": 2,
-   "over": 29.2,
-   "txt": "Yash Thakur to Vishnu Solanki, no run",
-   "bat": "Vishnu Solanki",
-   "bowl": "Yash Thakur",
-   "tags": [],
-   "ts": 1797242420519
-  },
-  {
-   "k": "2-29.1",
-   "innings": 2,
-   "over": 29.1,
-   "txt": "Yash Thakur to Vishnu Solanki, no run",
-   "bat": "Vishnu Solanki",
-   "bowl": "Yash Thakur",
-   "tags": [],
-   "ts": 1797242414373
-  },
-  {
-   "k": "2-28.6",
-   "innings": 2,
-   "over": 28.6,
-   "txt": "Yash Kadam to Parikshit Patidar, no run",
-   "bat": "Parikshit Patidar",
-   "bowl": "Yash Kadam",
-   "tags": [],
-   "ts": 1797242262168
-  },
-  {
-   "k": "2-28.5",
-   "innings": 2,
-   "over": 28.5,
-   "txt": "Yash Kadam to Vishnu Solanki, 1 run",
-   "bat": "Vishnu Solanki",
-   "bowl": "Yash Kadam",
-   "tags": [],
-   "ts": 1797242260145
-  },
-  {
-   "k": "2-28.4",
-   "innings": 2,
-   "over": 28.4,
-   "txt": "Yash Kadam to Parikshit Patidar, 1 run",
-   "bat": "Parikshit Patidar",
-   "bowl": "Yash Kadam",
-   "tags": [],
-   "ts": 1797242257818
-  },
-  {
-   "k": "2-28.3",
-   "innings": 2,
-   "over": 28.3,
-   "txt": "Yash Kadam to Parikshit Patidar, no run",
-   "bat": "Parikshit Patidar",
-   "bowl": "Yash Kadam",
-   "tags": [],
-   "ts": 1797242251359
-  },
-  {
-   "k": "2-28.2",
-   "innings": 2,
-   "over": 28.2,
-   "txt": "Yash Kadam to Parikshit Patidar, no run",
-   "bat": "Parikshit Patidar",
-   "bowl": "Yash Kadam",
-   "tags": [],
-   "ts": 1797242250717
-  },
-  {
-   "k": "2-28.1",
-   "innings": 2,
-   "over": 28.1,
-   "txt": "Yash Kadam to Parikshit Patidar, no run",
-   "bat": "Parikshit Patidar",
-   "bowl": "Yash Kadam",
-   "tags": [],
-   "ts": 1797242249907
   }
  ],
  "posts": []
