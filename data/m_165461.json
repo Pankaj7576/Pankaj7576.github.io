@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-14T16:46:09+05:30",
- "generated_ist": "14 Dec, 04:46 PM IST",
+ "generated": "2026-12-14T16:57:12+05:30",
+ "generated_ist": "14 Dec, 04:57 PM IST",
  "match": {
   "id": "165461",
   "label": "UTK vs RLYS",
@@ -9,7 +9,7 @@
   "venue": "Niranjan Shah Stadium C",
   "city": "Rajkot",
   "state": "In Progress",
-  "status": "Railways need 5 runs in 13 balls",
+  "status": "Railways won by 8 wkts",
   "start": "9:00 AM",
   "day": "2026-12-14",
   "toss": {
@@ -37,7 +37,29 @@
  },
  "balls": [
   {
-   "k": "t-1797246691111",
+   "k": "t-1797247533625",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "16:55 Local Time, 11:25 GMT, 16:55 IST: Result- Railways won by 8 wkts",
+   "bat": "RLYS",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797247533625
+  },
+  {
+   "k": "t-1797247517452",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Janmejay Joshi [9.0-1-50-1] is back into the attack",
+   "bat": "Jayant Lakhan",
+   "bowl": "Janmejay Joshi",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797247517452
+  },
+  {
+   "k": "t-1797247491522",
    "innings": 2,
    "over": 0.0,
    "txt": "Abhay Negi [9.0-0-50-0] is back into the attack",
@@ -45,18 +67,123 @@
    "bowl": "Abhay Negi",
    "tags": [],
    "kind": "text",
-   "ts": 1797246691111
+   "ts": 1797247491522
   },
   {
-   "k": "t-1797246674951",
+   "k": "ov-49",
    "innings": 2,
-   "over": 0.0,
-   "txt": "Devendra Singh Bora [8.0-0-47-1] is back into the attack",
+   "over": 49.99,
+   "txt": "Over 49 — 0 1 0 0 1 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 2,
+   "ts": 1797247512585
+  },
+  {
+   "k": "2-49.3",
+   "innings": 2,
+   "over": 49.3,
+   "txt": "Janmejay Joshi to Suraj Ahuja, FOUR",
+   "bat": "Suraj Ahuja",
+   "bowl": "Janmejay Joshi",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797247522469
+  },
+  {
+   "k": "2-49.2",
+   "innings": 2,
+   "over": 49.2,
+   "txt": "Janmejay Joshi to Jayant Lakhan, 1 run",
+   "bat": "Jayant Lakhan",
+   "bowl": "Janmejay Joshi",
+   "tags": [],
+   "ts": 1797247520900
+  },
+  {
+   "k": "2-49.1",
+   "innings": 2,
+   "over": 49.1,
+   "txt": "Janmejay Joshi to Jayant Lakhan, no run",
+   "bat": "Jayant Lakhan",
+   "bowl": "Janmejay Joshi",
+   "tags": [],
+   "ts": 1797247519216
+  },
+  {
+   "k": "ov-48",
+   "innings": 2,
+   "over": 48.99,
+   "txt": "Over 48 — 2 1 1 Wd2 1 1 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 9,
+   "ts": 1797247503101
+  },
+  {
+   "k": "2-48.6",
+   "innings": 2,
+   "over": 48.6,
+   "txt": "Devendra Singh Bora to Suraj Ahuja, no run",
+   "bat": "Suraj Ahuja",
+   "bowl": "Devendra Singh Bora",
+   "tags": [],
+   "ts": 1797247512583
+  },
+  {
+   "k": "2-48.5",
+   "innings": 2,
+   "over": 48.5,
+   "txt": "Devendra Singh Bora to Jayant Lakhan, 1 run",
    "bat": "Jayant Lakhan",
    "bowl": "Devendra Singh Bora",
    "tags": [],
-   "kind": "text",
-   "ts": 1797246674951
+   "ts": 1797247512212
+  },
+  {
+   "k": "2-48.4",
+   "innings": 2,
+   "over": 48.4,
+   "txt": "Devendra Singh Bora to Jayant Lakhan, no run",
+   "bat": "Jayant Lakhan",
+   "bowl": "Devendra Singh Bora",
+   "tags": [],
+   "ts": 1797247510224
+  },
+  {
+   "k": "2-48.3",
+   "innings": 2,
+   "over": 48.3,
+   "txt": "Devendra Singh Bora to Jayant Lakhan, no run",
+   "bat": "Jayant Lakhan",
+   "bowl": "Devendra Singh Bora",
+   "tags": [],
+   "ts": 1797247509736
+  },
+  {
+   "k": "2-48.2",
+   "innings": 2,
+   "over": 48.2,
+   "txt": "Devendra Singh Bora to Suraj Ahuja, 1 run, the partnership between Suraj Ahuja and Jayant Lakhan is now",
+   "bat": "Suraj Ahuja",
+   "bowl": "Devendra Singh Bora",
+   "tags": [],
+   "ts": 1797247509296
+  },
+  {
+   "k": "2-48.1",
+   "innings": 2,
+   "over": 48.1,
+   "txt": "Devendra Singh Bora to Suraj Ahuja, no run",
+   "bat": "Suraj Ahuja",
+   "bowl": "Devendra Singh Bora",
+   "tags": [],
+   "ts": 1797247507757
   },
   {
    "k": "ov-47",
@@ -68,7 +195,17 @@
    "tags": [],
    "kind": "over",
    "runs": 7,
-   "ts": 1797246685962
+   "ts": 1797247484507
+  },
+  {
+   "k": "2-47.6",
+   "innings": 2,
+   "over": 47.6,
+   "txt": "Abhay Negi to Suraj Ahuja, 1 run",
+   "bat": "Suraj Ahuja",
+   "bowl": "Abhay Negi",
+   "tags": [],
+   "ts": 1797247503099
   },
   {
    "k": "2-47.5",
@@ -78,7 +215,7 @@
    "bat": "Jayant Lakhan",
    "bowl": "Abhay Negi",
    "tags": [],
-   "ts": 1797246820435
+   "ts": 1797247501665
   },
   {
    "k": "2-47.4",
@@ -88,7 +225,7 @@
    "bat": "Suraj Ahuja",
    "bowl": "Abhay Negi",
    "tags": [],
-   "ts": 1797246819330
+   "ts": 1797247500399
   },
   {
    "k": "2-47.3",
@@ -98,7 +235,7 @@
    "bat": "Suraj Ahuja",
    "bowl": "Abhay Negi",
    "tags": [],
-   "ts": 1797246815878
+   "ts": 1797247497270
   },
   {
    "k": "2-47.2",
@@ -108,7 +245,7 @@
    "bat": "Jayant Lakhan",
    "bowl": "Abhay Negi",
    "tags": [],
-   "ts": 1797246814542
+   "ts": 1797247495929
   },
   {
    "k": "2-47.1",
@@ -118,19 +255,7 @@
    "bat": "Jayant Lakhan",
    "bowl": "Abhay Negi",
    "tags": [],
-   "ts": 1797246812801
-  },
-  {
-   "k": "ov-46",
-   "innings": 2,
-   "over": 46.99,
-   "txt": "Over 46 — 1 4 2 1 4 0",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 12,
-   "ts": 1797246401819
+   "ts": 1797247494000
   },
   {
    "k": "2-46.6",
@@ -140,99 +265,7 @@
    "bat": "Jayant Lakhan",
    "bowl": "Devendra Singh Bora",
    "tags": [],
-   "ts": 1797246685960
-  },
-  {
-   "k": "2-46.5",
-   "innings": 2,
-   "over": 46.5,
-   "txt": "Devendra Singh Bora to Suraj Ahuja, 1 run",
-   "bat": "Suraj Ahuja",
-   "bowl": "Devendra Singh Bora",
-   "tags": [],
-   "ts": 1797246684730
-  },
-  {
-   "k": "2-46.4",
-   "innings": 2,
-   "over": 46.4,
-   "txt": "Devendra Singh Bora to Suraj Ahuja, no run",
-   "bat": "Suraj Ahuja",
-   "bowl": "Devendra Singh Bora",
-   "tags": [],
-   "ts": 1797246680482
-  },
-  {
-   "k": "2-46.3",
-   "innings": 2,
-   "over": 46.3,
-   "txt": "Devendra Singh Bora to Jayant Lakhan, 1 run",
-   "bat": "Jayant Lakhan",
-   "bowl": "Devendra Singh Bora",
-   "tags": [],
-   "ts": 1797246680005
-  },
-  {
-   "k": "2-46.2",
-   "innings": 2,
-   "over": 46.2,
-   "txt": "Devendra Singh Bora to Suraj Ahuja, 1 run",
-   "bat": "Suraj Ahuja",
-   "bowl": "Devendra Singh Bora",
-   "tags": [],
-   "ts": 1797246678576
-  },
-  {
-   "k": "2-46.1",
-   "innings": 2,
-   "over": 46.1,
-   "txt": "Devendra Singh Bora to Jayant Lakhan, 1 run",
-   "bat": "Jayant Lakhan",
-   "bowl": "Devendra Singh Bora",
-   "tags": [],
-   "ts": 1797246676704
-  },
-  {
-   "k": "2-45.6",
-   "innings": 2,
-   "over": 45.6,
-   "txt": "Janmejay Joshi to Suraj Ahuja, no run",
-   "bat": "Suraj Ahuja",
-   "bowl": "Janmejay Joshi",
-   "tags": [],
-   "ts": 1797246401817
-  },
-  {
-   "k": "2-45.5",
-   "innings": 2,
-   "over": 45.5,
-   "txt": "Janmejay Joshi to Suraj Ahuja, FOUR",
-   "bat": "Suraj Ahuja",
-   "bowl": "Janmejay Joshi",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797246401429
-  },
-  {
-   "k": "2-45.4",
-   "innings": 2,
-   "over": 45.4,
-   "txt": "Janmejay Joshi to Jayant Lakhan, 1 run",
-   "bat": "Jayant Lakhan",
-   "bowl": "Janmejay Joshi",
-   "tags": [],
-   "ts": 1797246400102
-  },
-  {
-   "k": "2-45.3",
-   "innings": 2,
-   "over": 45.3,
-   "txt": "Janmejay Joshi to Jayant Lakhan, 2 runs",
-   "bat": "Jayant Lakhan",
-   "bowl": "Janmejay Joshi",
-   "tags": [],
-   "ts": 1797246398474
+   "ts": 1797247484505
   }
  ],
  "posts": []

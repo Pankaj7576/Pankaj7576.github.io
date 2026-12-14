@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-14T16:46:14+05:30",
- "generated_ist": "14 Dec, 04:46 PM IST",
+ "generated": "2026-12-14T16:57:06+05:30",
+ "generated_ist": "14 Dec, 04:57 PM IST",
  "match": {
   "id": "165491",
   "label": "HYD vs HAR",
@@ -9,7 +9,7 @@
   "venue": "BCCI Centre of Excellence Ground 1",
   "city": "Bengaluru",
   "state": "In Progress",
-  "status": "Haryana need 52 runs in 41 balls",
+  "status": "Haryana need 34 runs in 30 balls",
   "start": "9:00 AM",
   "day": "2026-12-14",
   "toss": {
@@ -37,6 +37,39 @@
  },
  "balls": [
   {
+   "k": "t-1797247507768",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Ajay Dev Goud [8.0-0-51-1] is back into the attack",
+   "bat": "Rahul Tewatia",
+   "bowl": "Ajay Dev Goud",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797247507768
+  },
+  {
+   "k": "t-1797247138099",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Kanishk Chouhan, right handed bat, comes to the crease",
+   "bat": "Kanishk Chouhan",
+   "bowl": "Anikethreddy",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797247138099
+  },
+  {
+   "k": "t-1797247065604",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Anikethreddy to Himanshu Rana, THATS OUT!! Caught&Bowled!!",
+   "bat": "Himanshu Rana",
+   "bowl": "Anikethreddy",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797247065604
+  },
+  {
    "k": "t-1797246924041",
    "innings": 2,
    "over": 0.0,
@@ -48,37 +81,92 @@
    "ts": 1797246924041
   },
   {
-   "k": "t-1797246757455",
+   "k": "ov-45",
    "innings": 2,
-   "over": 0.0,
-   "txt": "Kodimela Himateja [1.0-0-4-1] is back into the attack",
+   "over": 45.99,
+   "txt": "Over 45 — 4 1 1 6 1 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 14,
+   "ts": 1797247445994
+  },
+  {
+   "k": "ov-44",
+   "innings": 2,
+   "over": 44.99,
+   "txt": "Over 44 — 1 1 1 1 W 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 5,
+   "ts": 1797247206199
+  },
+  {
+   "k": "2-44.6",
+   "innings": 2,
+   "over": 44.6,
+   "txt": "Kodimela Himateja to Rahul Tewatia, 1 run",
    "bat": "Rahul Tewatia",
    "bowl": "Kodimela Himateja",
    "tags": [],
-   "kind": "text",
-   "ts": 1797246757455
+   "ts": 1797247445992
   },
   {
-   "k": "t-1797246474933",
+   "k": "2-44.5",
    "innings": 2,
-   "over": 0.0,
-   "txt": "Rahul Tewatia, left handed bat, comes to the crease",
+   "over": 44.5,
+   "txt": "Kodimela Himateja to Kanishk Chouhan, 1 run",
+   "bat": "Kanishk Chouhan",
+   "bowl": "Kodimela Himateja",
+   "tags": [],
+   "ts": 1797247401264
+  },
+  {
+   "k": "2-44.4",
+   "innings": 2,
+   "over": 44.4,
+   "txt": "Kodimela Himateja to Kanishk Chouhan, SIX",
+   "bat": "Kanishk Chouhan",
+   "bowl": "Kodimela Himateja",
+   "tags": [
+    "6"
+   ],
+   "ts": 1797247377451
+  },
+  {
+   "k": "2-44.3",
+   "innings": 2,
+   "over": 44.3,
+   "txt": "Kodimela Himateja to Rahul Tewatia, 1 run",
    "bat": "Rahul Tewatia",
-   "bowl": "Nitin Sai Yadav",
+   "bowl": "Kodimela Himateja",
    "tags": [],
-   "kind": "text",
-   "ts": 1797246474933
+   "ts": 1797247373306
   },
   {
-   "k": "t-1797246468167",
+   "k": "2-44.2",
    "innings": 2,
-   "over": 0.0,
-   "txt": "Nitin Sai Yadav to Parth Vats, THATS OUT!! Caught!!",
-   "bat": "Parth Vats",
-   "bowl": "Nitin Sai Yadav",
+   "over": 44.2,
+   "txt": "Kodimela Himateja to Kanishk Chouhan, 1 run",
+   "bat": "Kanishk Chouhan",
+   "bowl": "Kodimela Himateja",
    "tags": [],
-   "kind": "text",
-   "ts": 1797246468167
+   "ts": 1797247288632
+  },
+  {
+   "k": "2-44.1",
+   "innings": 2,
+   "over": 44.1,
+   "txt": "Kodimela Himateja to Kanishk Chouhan, FOUR",
+   "bat": "Kanishk Chouhan",
+   "bowl": "Kodimela Himateja",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797247253071
   },
   {
    "k": "ov-43",
@@ -93,6 +181,58 @@
    "ts": 1797246841289
   },
   {
+   "k": "2-43.6",
+   "innings": 2,
+   "over": 43.6,
+   "txt": "Anikethreddy to Kanishk Chouhan, 1 run",
+   "bat": "Kanishk Chouhan",
+   "bowl": "Anikethreddy",
+   "tags": [],
+   "ts": 1797247206197
+  },
+  {
+   "k": "2-43.5",
+   "innings": 2,
+   "over": 43.5,
+   "txt": "Anikethreddy to Himanshu Rana, out Caught&Bowled!! Himanshu Rana c and b Anikethreddy 113(117) [4s-15]",
+   "bat": "Himanshu Rana",
+   "bowl": "Anikethreddy",
+   "tags": [
+    "W"
+   ],
+   "ts": 1797247069521
+  },
+  {
+   "k": "2-43.4",
+   "innings": 2,
+   "over": 43.4,
+   "txt": "Anikethreddy to Rahul Tewatia, 1 run",
+   "bat": "Rahul Tewatia",
+   "bowl": "Anikethreddy",
+   "tags": [],
+   "ts": 1797247030000
+  },
+  {
+   "k": "2-43.3",
+   "innings": 2,
+   "over": 43.3,
+   "txt": "Anikethreddy to Himanshu Rana, 1 run",
+   "bat": "Himanshu Rana",
+   "bowl": "Anikethreddy",
+   "tags": [],
+   "ts": 1797247008750
+  },
+  {
+   "k": "2-43.2",
+   "innings": 2,
+   "over": 43.2,
+   "txt": "Anikethreddy to Rahul Tewatia, 1 run",
+   "bat": "Rahul Tewatia",
+   "bowl": "Anikethreddy",
+   "tags": [],
+   "ts": 1797246963575
+  },
+  {
    "k": "2-43.1",
    "innings": 2,
    "over": 43.1,
@@ -101,18 +241,6 @@
    "bowl": "Anikethreddy",
    "tags": [],
    "ts": 1797246927500
-  },
-  {
-   "k": "ov-42",
-   "innings": 2,
-   "over": 42.99,
-   "txt": "Over 42 — 1 1 W 1 Wd 1 1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 6,
-   "ts": 1797246685280
   },
   {
    "k": "2-42.6",
@@ -155,120 +283,6 @@
    "bowl": "Kodimela Himateja",
    "tags": [],
    "ts": 1797246768879
-  },
-  {
-   "k": "2-42.2",
-   "innings": 2,
-   "over": 42.2,
-   "txt": "Kodimela Himateja to Rahul Tewatia, no run",
-   "bat": "Rahul Tewatia",
-   "bowl": "Kodimela Himateja",
-   "tags": [],
-   "ts": 1797246761359
-  },
-  {
-   "k": "2-42.1",
-   "innings": 2,
-   "over": 42.1,
-   "txt": "Kodimela Himateja to Rahul Tewatia, 2 runs",
-   "bat": "Rahul Tewatia",
-   "bowl": "Kodimela Himateja",
-   "tags": [],
-   "ts": 1797246759888
-  },
-  {
-   "k": "ov-41",
-   "innings": 2,
-   "over": 41.99,
-   "txt": "Over 41 — 0 4 1 1 0 0",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 6,
-   "ts": 1797246293006
-  },
-  {
-   "k": "2-41.6",
-   "innings": 2,
-   "over": 41.6,
-   "txt": "Nitin Sai Yadav to Rahul Tewatia, 1 run",
-   "bat": "Rahul Tewatia",
-   "bowl": "Nitin Sai Yadav",
-   "tags": [],
-   "ts": 1797246685278
-  },
-  {
-   "k": "2-41.5",
-   "innings": 2,
-   "over": 41.5,
-   "txt": "Nitin Sai Yadav to Himanshu Rana, 1 run",
-   "bat": "Himanshu Rana",
-   "bowl": "Nitin Sai Yadav",
-   "tags": [],
-   "ts": 1797246682823
-  },
-  {
-   "k": "2-41.4",
-   "innings": 2,
-   "over": 41.4,
-   "txt": "Nitin Sai Yadav to Rahul Tewatia, 1 run",
-   "bat": "Rahul Tewatia",
-   "bowl": "Nitin Sai Yadav",
-   "tags": [],
-   "ts": 1797246543587
-  },
-  {
-   "k": "2-41.3",
-   "innings": 2,
-   "over": 41.3,
-   "txt": "Nitin Sai Yadav to Parth Vats, out Caught by Rahul Radesh!! Parth Vats c Rahul Radesh b Nitin Sai Yadav 9(14) [4s-1]",
-   "bat": "Parth Vats",
-   "bowl": "Nitin Sai Yadav",
-   "tags": [
-    "W"
-   ],
-   "ts": 1797246470249
-  },
-  {
-   "k": "2-41.2",
-   "innings": 2,
-   "over": 41.2,
-   "txt": "Nitin Sai Yadav to Himanshu Rana, 1 run",
-   "bat": "Himanshu Rana",
-   "bowl": "Nitin Sai Yadav",
-   "tags": [],
-   "ts": 1797246403928
-  },
-  {
-   "k": "2-41.1",
-   "innings": 2,
-   "over": 41.1,
-   "txt": "Nitin Sai Yadav to Parth Vats, 1 run",
-   "bat": "Parth Vats",
-   "bowl": "Nitin Sai Yadav",
-   "tags": [],
-   "ts": 1797246353918
-  },
-  {
-   "k": "2-40.6",
-   "innings": 2,
-   "over": 40.6,
-   "txt": "Rakshan Readdi to Himanshu Rana, no run",
-   "bat": "Himanshu Rana",
-   "bowl": "Chinntla Rakshan Readdi",
-   "tags": [],
-   "ts": 1797246293004
-  },
-  {
-   "k": "2-40.5",
-   "innings": 2,
-   "over": 40.5,
-   "txt": "Rakshan Readdi to Himanshu Rana, no run",
-   "bat": "Himanshu Rana",
-   "bowl": "Chinntla Rakshan Readdi",
-   "tags": [],
-   "ts": 1797246251875
   }
  ],
  "posts": []

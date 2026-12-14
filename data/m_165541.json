@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-14T16:46:08+05:30",
- "generated_ist": "14 Dec, 04:46 PM IST",
+ "generated": "2026-12-14T16:57:11+05:30",
+ "generated_ist": "14 Dec, 04:57 PM IST",
  "match": {
   "id": "165541",
   "label": "GOA vs DEL",
@@ -9,7 +9,7 @@
   "venue": "Gokulbhai Somabhai Patel Stadium",
   "city": "Nadiad",
   "state": "In Progress",
-  "status": "Delhi need 44 runs in 19 balls",
+  "status": "Delhi need 25 runs in 6 balls",
   "start": "9:00 AM",
   "day": "2026-12-14",
   "toss": {
@@ -37,70 +37,220 @@
  },
  "balls": [
   {
-   "k": "t-1797246544305",
+   "k": "t-1797247023755",
    "innings": 2,
    "over": 0.0,
-   "txt": "Vasuki Koushik [8.0-1-50-0] is back into the attack",
-   "bat": "Harsh Tyagi",
-   "bowl": "V Koushik",
+   "txt": "Prince Yadav, right handed bat, comes to the crease",
+   "bat": "Prince Yadav",
+   "bowl": "Lalit Yadav",
    "tags": [],
    "kind": "text",
-   "ts": 1797246544305
+   "ts": 1797247023755
   },
   {
-   "k": "t-1797246526432",
+   "k": "t-1797247020286",
    "innings": 2,
    "over": 0.0,
-   "txt": "Navdeep Saini, right handed bat, comes to the crease",
+   "txt": "Lalit Yadav to Navdeep Saini, THATS OUT!! Caught!!",
    "bat": "Navdeep Saini",
    "bowl": "Lalit Yadav",
    "tags": [],
    "kind": "text",
-   "ts": 1797246526432
+   "ts": 1797247020286
   },
   {
-   "k": "t-1797246522906",
+   "k": "t-1797246999555",
    "innings": 2,
    "over": 0.0,
-   "txt": "Lalit Yadav to Money Grewal, THATS OUT!! Stumped!!",
-   "bat": "Money Grewal",
+   "txt": "Digvesh Singh Rathi, right handed bat, comes to the crease",
+   "bat": "Digvesh Singh Rathi",
    "bowl": "Lalit Yadav",
    "tags": [],
    "kind": "text",
-   "ts": 1797246522906
+   "ts": 1797246999555
   },
   {
-   "k": "t-1797246501848",
+   "k": "t-1797246992345",
    "innings": 2,
    "over": 0.0,
-   "txt": "Money Grewal, right handed bat, comes to the crease",
-   "bat": "Money Grewal",
-   "bowl": "Darshan Misal",
+   "txt": "Lalit Yadav to Harsh Tyagi, THATS OUT!! Caught!!",
+   "bat": "Harsh Tyagi",
+   "bowl": "Lalit Yadav",
    "tags": [],
    "kind": "text",
-   "ts": 1797246501848
+   "ts": 1797246992345
   },
   {
-   "k": "ov-46",
+   "k": "ov-49",
    "innings": 2,
-   "over": 46.99,
-   "txt": "Over 46 — W L1 1 0 1 1",
+   "over": 49.99,
+   "txt": "Over 49 — 1 1 4 0 1 0",
    "bat": "",
    "bowl": "",
    "tags": [],
    "kind": "over",
-   "runs": 4,
-   "ts": 1797246536498
+   "runs": 7,
+   "ts": 1797247398752
+  },
+  {
+   "k": "ov-48",
+   "innings": 2,
+   "over": 48.99,
+   "txt": "Over 48 — 1 W N6 1 2 W 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 11,
+   "ts": 1797247025424
+  },
+  {
+   "k": "2-48.6",
+   "innings": 2,
+   "over": 48.6,
+   "txt": "V Koushik to Prince Yadav, no run",
+   "bat": "Prince Yadav",
+   "bowl": "Vasuki Koushik",
+   "tags": [],
+   "ts": 1797247398750
+  },
+  {
+   "k": "2-48.5",
+   "innings": 2,
+   "over": 48.5,
+   "txt": "V Koushik to Digvesh Singh Rathi, 1 run",
+   "bat": "Digvesh Singh Rathi",
+   "bowl": "Vasuki Koushik",
+   "tags": [],
+   "ts": 1797247396215
+  },
+  {
+   "k": "2-48.4",
+   "innings": 2,
+   "over": 48.4,
+   "txt": "V Koushik to Digvesh Singh Rathi, no run",
+   "bat": "Digvesh Singh Rathi",
+   "bowl": "Vasuki Koushik",
+   "tags": [],
+   "ts": 1797247394152
+  },
+  {
+   "k": "2-48.3",
+   "innings": 2,
+   "over": 48.3,
+   "txt": "V Koushik to Digvesh Singh Rathi, FOUR",
+   "bat": "Digvesh Singh Rathi",
+   "bowl": "Vasuki Koushik",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797247392325
+  },
+  {
+   "k": "2-48.2",
+   "innings": 2,
+   "over": 48.2,
+   "txt": "V Koushik to Prince Yadav, 1 run",
+   "bat": "Prince Yadav",
+   "bowl": "Vasuki Koushik",
+   "tags": [],
+   "ts": 1797247390039
+  },
+  {
+   "k": "2-48.1",
+   "innings": 2,
+   "over": 48.1,
+   "txt": "V Koushik to Digvesh Singh Rathi, 1 run",
+   "bat": "Digvesh Singh Rathi",
+   "bowl": "Vasuki Koushik",
+   "tags": [],
+   "ts": 1797247388218
+  },
+  {
+   "k": "ov-47",
+   "innings": 2,
+   "over": 47.99,
+   "txt": "Over 47 — 1 0 1 1 0 Wd 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 5,
+   "ts": 1797246976301
+  },
+  {
+   "k": "2-47.6",
+   "innings": 2,
+   "over": 47.6,
+   "txt": "Lalit Yadav to Prince Yadav, no run",
+   "bat": "Prince Yadav",
+   "bowl": "Lalit Yadav",
+   "tags": [],
+   "ts": 1797247025422
+  },
+  {
+   "k": "2-47.5",
+   "innings": 2,
+   "over": 47.5,
+   "txt": "Lalit Yadav to Navdeep Saini, out Caught by Manthan Khutkar!! Navdeep Saini c Manthan Khutkar b Lalit Yadav 6(10)",
+   "bat": "Navdeep Saini",
+   "bowl": "Lalit Yadav",
+   "tags": [
+    "W"
+   ],
+   "ts": 1797247021143
+  },
+  {
+   "k": "2-47.4",
+   "innings": 2,
+   "over": 47.4,
+   "txt": "Lalit Yadav to Navdeep Saini, 2 runs",
+   "bat": "Navdeep Saini",
+   "bowl": "Lalit Yadav",
+   "tags": [],
+   "ts": 1797247007636
+  },
+  {
+   "k": "2-47.3",
+   "innings": 2,
+   "over": 47.3,
+   "txt": "Lalit Yadav to Digvesh Singh Rathi, 1 run",
+   "bat": "Digvesh Singh Rathi",
+   "bowl": "Lalit Yadav",
+   "tags": [],
+   "ts": 1797247005638
+  },
+  {
+   "k": "2-47.2",
+   "innings": 2,
+   "over": 47.2,
+   "txt": "Lalit Yadav to Harsh Tyagi, out Caught by Deepraj Gaonkar!! Harsh Tyagi c Deepraj Gaonkar b Lalit Yadav 16(12) [6s-1]",
+   "bat": "Harsh Tyagi",
+   "bowl": "Lalit Yadav",
+   "tags": [
+    "W"
+   ],
+   "ts": 1797246993227
+  },
+  {
+   "k": "2-47.1",
+   "innings": 2,
+   "over": 47.1,
+   "txt": "Lalit Yadav to Navdeep Saini, 1 run",
+   "bat": "Navdeep Saini",
+   "bowl": "Lalit Yadav",
+   "tags": [],
+   "ts": 1797246980573
   },
   {
    "k": "2-46.6",
    "innings": 2,
    "over": 46.6,
-   "txt": "V Koushik to Navdeep Saini, wide",
+   "txt": "V Koushik to Navdeep Saini, 1 run",
    "bat": "Navdeep Saini",
    "bowl": "Vasuki Koushik",
    "tags": [],
-   "ts": 1797246555128
+   "ts": 1797246976299
   },
   {
    "k": "2-46.5",
@@ -111,162 +261,6 @@
    "bowl": "Vasuki Koushik",
    "tags": [],
    "ts": 1797246553287
-  },
-  {
-   "k": "2-46.4",
-   "innings": 2,
-   "over": 46.4,
-   "txt": "V Koushik to Harsh Tyagi, 1 run",
-   "bat": "Harsh Tyagi",
-   "bowl": "Vasuki Koushik",
-   "tags": [],
-   "ts": 1797246551618
-  },
-  {
-   "k": "2-46.3",
-   "innings": 2,
-   "over": 46.3,
-   "txt": "V Koushik to Navdeep Saini, 1 run",
-   "bat": "Navdeep Saini",
-   "bowl": "Vasuki Koushik",
-   "tags": [],
-   "ts": 1797246549820
-  },
-  {
-   "k": "2-46.2",
-   "innings": 2,
-   "over": 46.2,
-   "txt": "V Koushik to Navdeep Saini, no run",
-   "bat": "Navdeep Saini",
-   "bowl": "Vasuki Koushik",
-   "tags": [],
-   "ts": 1797246547971
-  },
-  {
-   "k": "2-46.1",
-   "innings": 2,
-   "over": 46.1,
-   "txt": "V Koushik to Harsh Tyagi, 1 run",
-   "bat": "Harsh Tyagi",
-   "bowl": "Vasuki Koushik",
-   "tags": [],
-   "ts": 1797246546829
-  },
-  {
-   "k": "ov-45",
-   "innings": 2,
-   "over": 45.99,
-   "txt": "Over 45 — 0 W 1 6 0 2",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 9,
-   "ts": 1797246509898
-  },
-  {
-   "k": "2-45.6",
-   "innings": 2,
-   "over": 45.6,
-   "txt": "Lalit Yadav to Harsh Tyagi, 1 run",
-   "bat": "Harsh Tyagi",
-   "bowl": "Lalit Yadav",
-   "tags": [],
-   "ts": 1797246536496
-  },
-  {
-   "k": "2-45.5",
-   "innings": 2,
-   "over": 45.5,
-   "txt": "Lalit Yadav to Navdeep Saini, 1 run",
-   "bat": "Navdeep Saini",
-   "bowl": "Lalit Yadav",
-   "tags": [],
-   "ts": 1797246534098
-  },
-  {
-   "k": "2-45.4",
-   "innings": 2,
-   "over": 45.4,
-   "txt": "Lalit Yadav to Navdeep Saini, no run",
-   "bat": "Navdeep Saini",
-   "bowl": "Lalit Yadav",
-   "tags": [],
-   "ts": 1797246532297
-  },
-  {
-   "k": "2-45.3",
-   "innings": 2,
-   "over": 45.3,
-   "txt": "Lalit Yadav to Harsh Tyagi, 1 run",
-   "bat": "Harsh Tyagi",
-   "bowl": "Lalit Yadav",
-   "tags": [],
-   "ts": 1797246531111
-  },
-  {
-   "k": "2-45.2",
-   "innings": 2,
-   "over": 45.2,
-   "txt": "Lalit Yadav to Navdeep Saini, leg byes, 1 run",
-   "bat": "Navdeep Saini",
-   "bowl": "Lalit Yadav",
-   "tags": [],
-   "ts": 1797246529242
-  },
-  {
-   "k": "2-45.1",
-   "innings": 2,
-   "over": 45.1,
-   "txt": "Lalit Yadav to Money Grewal, out Stumped!! Money Grewal st Rajashekhar Harikant b Lalit Yadav 1(2)",
-   "bat": "Money Grewal",
-   "bowl": "Lalit Yadav",
-   "tags": [
-    "W"
-   ],
-   "ts": 1797246523762
-  },
-  {
-   "k": "2-44.6",
-   "innings": 2,
-   "over": 44.6,
-   "txt": "Darshan Misal to Harsh Tyagi, 2 runs",
-   "bat": "Harsh Tyagi",
-   "bowl": "Darshan Misal",
-   "tags": [],
-   "ts": 1797246509896
-  },
-  {
-   "k": "2-44.5",
-   "innings": 2,
-   "over": 44.5,
-   "txt": "Darshan Misal to Harsh Tyagi, no run",
-   "bat": "Harsh Tyagi",
-   "bowl": "Darshan Misal",
-   "tags": [],
-   "ts": 1797246507911
-  },
-  {
-   "k": "2-44.4",
-   "innings": 2,
-   "over": 44.4,
-   "txt": "Darshan Misal to Harsh Tyagi, SIX",
-   "bat": "Harsh Tyagi",
-   "bowl": "Darshan Misal",
-   "tags": [
-    "6"
-   ],
-   "ts": 1797246506201
-  },
-  {
-   "k": "2-44.3",
-   "innings": 2,
-   "over": 44.3,
-   "txt": "Darshan Misal to Money Grewal, 1 run",
-   "bat": "Money Grewal",
-   "bowl": "Darshan Misal",
-   "tags": [],
-   "ts": 1797246504395
   }
  ],
  "posts": []
