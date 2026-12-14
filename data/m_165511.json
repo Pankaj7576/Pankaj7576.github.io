@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-14T17:08:07+05:30",
- "generated_ist": "14 Dec, 05:08 PM IST",
+ "generated": "2026-12-14T17:14:03+05:30",
+ "generated_ist": "14 Dec, 05:14 PM IST",
  "match": {
   "id": "165511",
   "label": "MUM vs SER",
@@ -8,8 +8,8 @@
   "series": "Vijay Hazare Trophy Elite 2026-27",
   "venue": "KSCA Cricket (3) Ground",
   "city": "Alur",
-  "state": "In Progress",
-  "status": "Services need 104 runs in 1 ball",
+  "state": "Complete",
+  "status": "Mumbai won by 102 runs",
   "start": "9:00 AM",
   "day": "2026-12-14",
   "toss": {
@@ -17,7 +17,7 @@
    "tossWinnerName": "Services",
    "decision": "Bowling"
   },
-  "result": "",
+  "result": "Mumbai won by 102 runs",
   "team1": "Services",
   "team2": "Mumbai",
   "team1s": "SER",
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1797248297942",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "17:05 Local Time, 11:35 GMT: Mumbai won by 102 runs",
+   "bat": "SER",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797248297942
+  },
   {
    "k": "t-1797247863475",
    "innings": 2,
@@ -59,6 +70,18 @@
    "ts": 1797247857398
   },
   {
+   "k": "ov-50",
+   "innings": 2,
+   "over": 50.99,
+   "txt": "Over 50 — W 0 1 1 4 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 7,
+   "ts": 1797248282701
+  },
+  {
    "k": "ov-49",
    "innings": 2,
    "over": 49.99,
@@ -69,6 +92,16 @@
    "kind": "over",
    "runs": 5,
    "ts": 1797247750743
+  },
+  {
+   "k": "2-49.6",
+   "innings": 2,
+   "over": 49.6,
+   "txt": "Shardul Thakur to Mohit Kumar, 1 run",
+   "bat": "Mohit Kumar",
+   "bowl": "Shardul Thakur",
+   "tags": [],
+   "ts": 1797248282699
   },
   {
    "k": "2-49.5",
@@ -235,16 +268,6 @@
    "bowl": "Shardul Thakur",
    "tags": [],
    "ts": 1797247478841
-  },
-  {
-   "k": "2-47.2",
-   "innings": 2,
-   "over": 47.2,
-   "txt": "Shardul Thakur to Suraj Vashisht, 1 run",
-   "bat": "Suraj Vashisht",
-   "bowl": "Shardul Thakur",
-   "tags": [],
-   "ts": 1797247464608
   }
  ],
  "posts": []
