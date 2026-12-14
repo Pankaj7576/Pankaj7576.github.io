@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-14T16:02:18+05:30",
- "generated_ist": "14 Dec, 04:02 PM IST",
+ "generated": "2026-12-14T16:13:19+05:30",
+ "generated_ist": "14 Dec, 04:13 PM IST",
  "match": {
   "id": "165533",
   "label": "RAJ vs CDG",
@@ -9,7 +9,7 @@
   "venue": "ADSA Railways Cricket Ground",
   "city": "Ahmedabad",
   "state": "In Progress",
-  "status": "Chandigarh need 154 runs",
+  "status": "Chandigarh need 140 runs",
   "start": "9:00 AM",
   "day": "2026-12-14",
   "toss": {
@@ -37,26 +37,162 @@
  },
  "balls": [
   {
-   "k": "t-1797243458080",
+   "k": "ov-34",
    "innings": 2,
-   "over": 0.0,
-   "txt": "Manav Suthar [4.0-0-14-0] is back into the attack",
-   "bat": "Sanyam Saini",
-   "bowl": "Manav Suthar",
+   "over": 34.99,
+   "txt": "Over 34 — 0 L1 0 0 0 1",
+   "bat": "",
+   "bowl": "",
    "tags": [],
-   "kind": "text",
-   "ts": 1797243458080
+   "kind": "over",
+   "runs": 2,
+   "ts": 1797244448482
   },
   {
-   "k": "t-1797243436645",
+   "k": "ov-33",
    "innings": 2,
-   "over": 0.0,
-   "txt": "Arafat Khan [4.0-0-21-0] is back into the attack",
+   "over": 33.99,
+   "txt": "Over 33 — 0 1 1 0 6 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 9,
+   "ts": 1797244434791
+  },
+  {
+   "k": "2-33.6",
+   "innings": 2,
+   "over": 33.6,
+   "txt": "Arafat Khan to Sanyam Saini, 1 run",
+   "bat": "Sanyam Saini",
+   "bowl": "Arafat Khan",
+   "tags": [],
+   "ts": 1797244448480
+  },
+  {
+   "k": "2-33.5",
+   "innings": 2,
+   "over": 33.5,
+   "txt": "Arafat Khan to Sanyam Saini, no run",
+   "bat": "Sanyam Saini",
+   "bowl": "Arafat Khan",
+   "tags": [],
+   "ts": 1797244446103
+  },
+  {
+   "k": "2-33.4",
+   "innings": 2,
+   "over": 33.4,
+   "txt": "Arafat Khan to Sanyam Saini, no run",
+   "bat": "Sanyam Saini",
+   "bowl": "Arafat Khan",
+   "tags": [],
+   "ts": 1797244443817
+  },
+  {
+   "k": "2-33.3",
+   "innings": 2,
+   "over": 33.3,
+   "txt": "Arafat Khan to Sanyam Saini, no run",
+   "bat": "Sanyam Saini",
+   "bowl": "Arafat Khan",
+   "tags": [],
+   "ts": 1797244442087
+  },
+  {
+   "k": "2-33.2",
+   "innings": 2,
+   "over": 33.2,
+   "txt": "Arafat Khan to Akshit Rana, leg byes, 1 run",
    "bat": "Akshit Rana",
    "bowl": "Arafat Khan",
    "tags": [],
-   "kind": "text",
-   "ts": 1797243436645
+   "ts": 1797244440078
+  },
+  {
+   "k": "2-33.1",
+   "innings": 2,
+   "over": 33.1,
+   "txt": "Arafat Khan to Akshit Rana, no run",
+   "bat": "Akshit Rana",
+   "bowl": "Arafat Khan",
+   "tags": [],
+   "ts": 1797244437759
+  },
+  {
+   "k": "ov-32",
+   "innings": 2,
+   "over": 32.99,
+   "txt": "Over 32 — 4 0 1 1 0 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 7,
+   "ts": 1797244421226
+  },
+  {
+   "k": "2-32.6",
+   "innings": 2,
+   "over": 32.6,
+   "txt": "Manav Suthar to Akshit Rana, 1 run",
+   "bat": "Akshit Rana",
+   "bowl": "Manav Suthar",
+   "tags": [],
+   "ts": 1797244434789
+  },
+  {
+   "k": "2-32.5",
+   "innings": 2,
+   "over": 32.5,
+   "txt": "Manav Suthar to Akshit Rana, SIX",
+   "bat": "Akshit Rana",
+   "bowl": "Manav Suthar",
+   "tags": [
+    "6"
+   ],
+   "ts": 1797244432433
+  },
+  {
+   "k": "2-32.4",
+   "innings": 2,
+   "over": 32.4,
+   "txt": "Manav Suthar to Akshit Rana, no run",
+   "bat": "Akshit Rana",
+   "bowl": "Manav Suthar",
+   "tags": [],
+   "ts": 1797244430739
+  },
+  {
+   "k": "2-32.3",
+   "innings": 2,
+   "over": 32.3,
+   "txt": "Manav Suthar to Sanyam Saini, 1 run",
+   "bat": "Sanyam Saini",
+   "bowl": "Manav Suthar",
+   "tags": [],
+   "ts": 1797244428966
+  },
+  {
+   "k": "2-32.2",
+   "innings": 2,
+   "over": 32.2,
+   "txt": "Manav Suthar to Akshit Rana, 1 run",
+   "bat": "Akshit Rana",
+   "bowl": "Manav Suthar",
+   "tags": [],
+   "ts": 1797244427200
+  },
+  {
+   "k": "2-32.1",
+   "innings": 2,
+   "over": 32.1,
+   "txt": "Manav Suthar to Akshit Rana, no run",
+   "bat": "Akshit Rana",
+   "bowl": "Manav Suthar",
+   "tags": [],
+   "ts": 1797244424731
   },
   {
    "k": "ov-31",
@@ -71,6 +207,56 @@
    "ts": 1797243469630
   },
   {
+   "k": "2-31.6",
+   "innings": 2,
+   "over": 31.6,
+   "txt": "Arafat Khan to Akshit Rana, 1 run",
+   "bat": "Akshit Rana",
+   "bowl": "Arafat Khan",
+   "tags": [],
+   "ts": 1797244421224
+  },
+  {
+   "k": "2-31.5",
+   "innings": 2,
+   "over": 31.5,
+   "txt": "Arafat Khan to Akshit Rana, no run",
+   "bat": "Akshit Rana",
+   "bowl": "Arafat Khan",
+   "tags": [],
+   "ts": 1797244419409
+  },
+  {
+   "k": "2-31.4",
+   "innings": 2,
+   "over": 31.4,
+   "txt": "Arafat Khan to Sanyam Saini, 1 run",
+   "bat": "Sanyam Saini",
+   "bowl": "Arafat Khan",
+   "tags": [],
+   "ts": 1797244417775
+  },
+  {
+   "k": "2-31.3",
+   "innings": 2,
+   "over": 31.3,
+   "txt": "Arafat Khan to Akshit Rana, 1 run",
+   "bat": "Akshit Rana",
+   "bowl": "Arafat Khan",
+   "tags": [],
+   "ts": 1797244415870
+  },
+  {
+   "k": "2-31.2",
+   "innings": 2,
+   "over": 31.2,
+   "txt": "Arafat Khan to Akshit Rana, no run",
+   "bat": "Akshit Rana",
+   "bowl": "Arafat Khan",
+   "tags": [],
+   "ts": 1797244413653
+  },
+  {
    "k": "2-31.1",
    "innings": 2,
    "over": 31.1,
@@ -81,18 +267,6 @@
     "4"
    ],
    "ts": 1797243473459
-  },
-  {
-   "k": "ov-30",
-   "innings": 2,
-   "over": 30.99,
-   "txt": "Over 30 — 0 1 1 0 0 0",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 2,
-   "ts": 1797243451042
   },
   {
    "k": "2-30.6",
@@ -113,170 +287,6 @@
    "bowl": "Manav Suthar",
    "tags": [],
    "ts": 1797243467391
-  },
-  {
-   "k": "2-30.4",
-   "innings": 2,
-   "over": 30.4,
-   "txt": "Manav Suthar to Akshit Rana, no run",
-   "bat": "Akshit Rana",
-   "bowl": "Manav Suthar",
-   "tags": [],
-   "ts": 1797243465288
-  },
-  {
-   "k": "2-30.3",
-   "innings": 2,
-   "over": 30.3,
-   "txt": "Manav Suthar to Sanyam Saini, 1 run",
-   "bat": "Sanyam Saini",
-   "bowl": "Manav Suthar",
-   "tags": [],
-   "ts": 1797243463369
-  },
-  {
-   "k": "2-30.2",
-   "innings": 2,
-   "over": 30.2,
-   "txt": "Manav Suthar to Sanyam Saini, no run",
-   "bat": "Sanyam Saini",
-   "bowl": "Manav Suthar",
-   "tags": [],
-   "ts": 1797243461493
-  },
-  {
-   "k": "2-30.1",
-   "innings": 2,
-   "over": 30.1,
-   "txt": "Manav Suthar to Sanyam Saini, no run",
-   "bat": "Sanyam Saini",
-   "bowl": "Manav Suthar",
-   "tags": [],
-   "ts": 1797243459392
-  },
-  {
-   "k": "ov-29",
-   "innings": 2,
-   "over": 29.99,
-   "txt": "Over 29 — 3 1 4 0 1 0",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 9,
-   "ts": 1797243431454
-  },
-  {
-   "k": "2-29.6",
-   "innings": 2,
-   "over": 29.6,
-   "txt": "Arafat Khan to Akshit Rana, no run",
-   "bat": "Akshit Rana",
-   "bowl": "Arafat Khan",
-   "tags": [],
-   "ts": 1797243451040
-  },
-  {
-   "k": "2-29.5",
-   "innings": 2,
-   "over": 29.5,
-   "txt": "Arafat Khan to Akshit Rana, no run",
-   "bat": "Akshit Rana",
-   "bowl": "Arafat Khan",
-   "tags": [],
-   "ts": 1797243448663
-  },
-  {
-   "k": "2-29.4",
-   "innings": 2,
-   "over": 29.4,
-   "txt": "Arafat Khan to Akshit Rana, no run",
-   "bat": "Akshit Rana",
-   "bowl": "Arafat Khan",
-   "tags": [],
-   "ts": 1797243446613
-  },
-  {
-   "k": "2-29.3",
-   "innings": 2,
-   "over": 29.3,
-   "txt": "Arafat Khan to Sanyam Saini, 1 run",
-   "bat": "Sanyam Saini",
-   "bowl": "Arafat Khan",
-   "tags": [],
-   "ts": 1797243444680
-  },
-  {
-   "k": "2-29.2",
-   "innings": 2,
-   "over": 29.2,
-   "txt": "Arafat Khan to Akshit Rana, 1 run",
-   "bat": "Akshit Rana",
-   "bowl": "Arafat Khan",
-   "tags": [],
-   "ts": 1797243442598
-  },
-  {
-   "k": "2-29.1",
-   "innings": 2,
-   "over": 29.1,
-   "txt": "Arafat Khan to Akshit Rana, no run",
-   "bat": "Akshit Rana",
-   "bowl": "Arafat Khan",
-   "tags": [],
-   "ts": 1797243440713
-  },
-  {
-   "k": "2-28.6",
-   "innings": 2,
-   "over": 28.6,
-   "txt": "Kukna Ajay Singh to Sanyam Saini, no run",
-   "bat": "Sanyam Saini",
-   "bowl": "Kukna Ajay Singh",
-   "tags": [],
-   "ts": 1797243431452
-  },
-  {
-   "k": "2-28.5",
-   "innings": 2,
-   "over": 28.5,
-   "txt": "Kukna Ajay Singh to Akshit Rana, 1 run",
-   "bat": "Akshit Rana",
-   "bowl": "Kukna Ajay Singh",
-   "tags": [],
-   "ts": 1797243429196
-  },
-  {
-   "k": "2-28.4",
-   "innings": 2,
-   "over": 28.4,
-   "txt": "Kukna Ajay Singh to Akshit Rana, no run",
-   "bat": "Akshit Rana",
-   "bowl": "Kukna Ajay Singh",
-   "tags": [],
-   "ts": 1797243426575
-  },
-  {
-   "k": "2-28.3",
-   "innings": 2,
-   "over": 28.3,
-   "txt": "Kukna Ajay Singh to Akshit Rana, FOUR",
-   "bat": "Akshit Rana",
-   "bowl": "Kukna Ajay Singh",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797243424276
-  },
-  {
-   "k": "2-28.2",
-   "innings": 2,
-   "over": 28.2,
-   "txt": "Kukna Ajay Singh to Sanyam Saini, 1 run",
-   "bat": "Sanyam Saini",
-   "bowl": "Kukna Ajay Singh",
-   "tags": [],
-   "ts": 1797243421728
   }
  ],
  "posts": []

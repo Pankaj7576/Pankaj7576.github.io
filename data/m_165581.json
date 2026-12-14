@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-14T16:02:06+05:30",
- "generated_ist": "14 Dec, 04:02 PM IST",
+ "generated": "2026-12-14T16:13:06+05:30",
+ "generated_ist": "14 Dec, 04:13 PM IST",
  "match": {
   "id": "165581",
   "label": "UP vs BEN",
@@ -9,7 +9,7 @@
   "venue": "Taurian World School Ground",
   "city": "Ranchi",
   "state": "In Progress",
-  "status": "Bengal need 112 runs",
+  "status": "Bengal need 109 runs",
   "start": "8:45 AM",
   "day": "2026-12-14",
   "toss": {
@@ -37,15 +37,90 @@
  },
  "balls": [
   {
-   "k": "t-1797241020484",
+   "k": "t-1797244955923",
    "innings": 2,
    "over": 0.0,
-   "txt": "Kartik Yadav [6.0-0-22-1] is back into the attack",
+   "txt": "Vipraj Nigam [6.0-0-34-1] is back into the attack",
    "bat": "Shakir H Gandhi",
-   "bowl": "Kartik Yadav",
+   "bowl": "Vipraj Nigam",
    "tags": [],
    "kind": "text",
-   "ts": 1797241020484
+   "ts": 1797244955923
+  },
+  {
+   "k": "t-1797244937885",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Shashank Singh, right handed bat, comes to the crease",
+   "bat": "Shashank Singh",
+   "bowl": "Kartik Tyagi",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797244937885
+  },
+  {
+   "k": "t-1797244930673",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Kartik Tyagi to Sudip Gharami, THATS OUT!! Lbw!!",
+   "bat": "Sudip Gharami",
+   "bowl": "Kartik Tyagi",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797244930673
+  },
+  {
+   "k": "t-1797244924203",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Kartik Tyagi [2.0-0-20-0] is back into the attack",
+   "bat": "Sudip Gharami",
+   "bowl": "Kartik Tyagi",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797244924203
+  },
+  {
+   "k": "ov-30",
+   "innings": 2,
+   "over": 30.99,
+   "txt": "Over 30 — W 0 0 0 0 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 0,
+   "ts": 1797244941909
+  },
+  {
+   "k": "2-30.3",
+   "innings": 2,
+   "over": 30.3,
+   "txt": "Vipraj Nigam to Shashank Singh, 1 run",
+   "bat": "Shashank Singh",
+   "bowl": "Vipraj Nigam",
+   "tags": [],
+   "ts": 1797244962253
+  },
+  {
+   "k": "2-30.2",
+   "innings": 2,
+   "over": 30.2,
+   "txt": "Vipraj Nigam to Habib Gandhi, 1 run",
+   "bat": "Shakir Habib Gandhi",
+   "bowl": "Vipraj Nigam",
+   "tags": [],
+   "ts": 1797244960632
+  },
+  {
+   "k": "2-30.1",
+   "innings": 2,
+   "over": 30.1,
+   "txt": "Vipraj Nigam to Habib Gandhi, no run",
+   "bat": "Shakir Habib Gandhi",
+   "bowl": "Vipraj Nigam",
+   "tags": [],
+   "ts": 1797244958799
   },
   {
    "k": "ov-29",
@@ -58,6 +133,68 @@
    "kind": "over",
    "runs": 3,
    "ts": 1797241216242
+  },
+  {
+   "k": "2-29.6",
+   "innings": 2,
+   "over": 29.6,
+   "txt": "Kartik Tyagi to Shashank Singh, no run",
+   "bat": "Shashank Singh",
+   "bowl": "Kartik Tyagi",
+   "tags": [],
+   "ts": 1797244941907
+  },
+  {
+   "k": "2-29.5",
+   "innings": 2,
+   "over": 29.5,
+   "txt": "Kartik Tyagi to Shashank Singh, no run",
+   "bat": "Shashank Singh",
+   "bowl": "Kartik Tyagi",
+   "tags": [],
+   "ts": 1797244941590
+  },
+  {
+   "k": "2-29.4",
+   "innings": 2,
+   "over": 29.4,
+   "txt": "Kartik Tyagi to Shashank Singh, no run",
+   "bat": "Shashank Singh",
+   "bowl": "Kartik Tyagi",
+   "tags": [],
+   "ts": 1797244941287
+  },
+  {
+   "k": "2-29.3",
+   "innings": 2,
+   "over": 29.3,
+   "txt": "Kartik Tyagi to Shashank Singh, no run",
+   "bat": "Shashank Singh",
+   "bowl": "Kartik Tyagi",
+   "tags": [],
+   "ts": 1797244940956
+  },
+  {
+   "k": "2-29.2",
+   "innings": 2,
+   "over": 29.2,
+   "txt": "Kartik Tyagi to Shashank Singh, no run",
+   "bat": "Shashank Singh",
+   "bowl": "Kartik Tyagi",
+   "tags": [],
+   "ts": 1797244940574
+  },
+  {
+   "k": "2-29.1",
+   "innings": 2,
+   "over": 29.1,
+   "txt": "Kartik Tyagi to Sudip Gharami, out Lbw!! Sudip Gharami lbw b Kartik Tyagi 44(50) [4s-2 6s-2]",
+   "bat": "Sudip Kumar Gharami",
+   "bowl": "Kartik Tyagi",
+   "tags": [
+    "W"
+   ],
+   "ts": 1797244931358
   },
   {
    "k": "ov-28",
@@ -132,18 +269,6 @@
    "ts": 1797241208976
   },
   {
-   "k": "ov-27",
-   "innings": 2,
-   "over": 27.99,
-   "txt": "Over 27 — 0 0 4 0 1 2",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 7,
-   "ts": 1797241031070
-  },
-  {
    "k": "2-27.6",
    "innings": 2,
    "over": 27.6,
@@ -152,144 +277,6 @@
    "bowl": "Vipraj Nigam",
    "tags": [],
    "ts": 1797241043321
-  },
-  {
-   "k": "2-27.5",
-   "innings": 2,
-   "over": 27.5,
-   "txt": "Vipraj Nigam to Habib Gandhi, FOUR",
-   "bat": "Shakir Habib Gandhi",
-   "bowl": "Vipraj Nigam",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797241042929
-  },
-  {
-   "k": "2-27.4",
-   "innings": 2,
-   "over": 27.4,
-   "txt": "Vipraj Nigam to Habib Gandhi, no run",
-   "bat": "Shakir Habib Gandhi",
-   "bowl": "Vipraj Nigam",
-   "tags": [],
-   "ts": 1797241040189
-  },
-  {
-   "k": "2-27.3",
-   "innings": 2,
-   "over": 27.3,
-   "txt": "Vipraj Nigam to Sudip Gharami, 1 run",
-   "bat": "Sudip Kumar Gharami",
-   "bowl": "Vipraj Nigam",
-   "tags": [],
-   "ts": 1797241039835
-  },
-  {
-   "k": "2-27.2",
-   "innings": 2,
-   "over": 27.2,
-   "txt": "Vipraj Nigam to Sudip Gharami, SIX",
-   "bat": "Sudip Kumar Gharami",
-   "bowl": "Vipraj Nigam",
-   "tags": [
-    "6"
-   ],
-   "ts": 1797241037176
-  },
-  {
-   "k": "2-27.1",
-   "innings": 2,
-   "over": 27.1,
-   "txt": "Vipraj Nigam to Habib Gandhi, 1 run",
-   "bat": "Shakir Habib Gandhi",
-   "bowl": "Vipraj Nigam",
-   "tags": [],
-   "ts": 1797241035005
-  },
-  {
-   "k": "ov-26",
-   "innings": 2,
-   "over": 26.99,
-   "txt": "Over 26 — 1 1 0 1 1 1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 5,
-   "ts": 1797241013163
-  },
-  {
-   "k": "2-26.6",
-   "innings": 2,
-   "over": 26.6,
-   "txt": "Kartik Yadav to Sudip Gharami, 2 runs",
-   "bat": "Sudip Kumar Gharami",
-   "bowl": "Kartik Yadav",
-   "tags": [],
-   "ts": 1797241031068
-  },
-  {
-   "k": "2-26.5",
-   "innings": 2,
-   "over": 26.5,
-   "txt": "Kartik Yadav to Habib Gandhi, 1 run",
-   "bat": "Shakir Habib Gandhi",
-   "bowl": "Kartik Yadav",
-   "tags": [],
-   "ts": 1797241028838
-  },
-  {
-   "k": "2-26.4",
-   "innings": 2,
-   "over": 26.4,
-   "txt": "Kartik Yadav to Habib Gandhi, no run",
-   "bat": "Shakir Habib Gandhi",
-   "bowl": "Kartik Yadav",
-   "tags": [],
-   "ts": 1797241025078
-  },
-  {
-   "k": "2-26.3",
-   "innings": 2,
-   "over": 26.3,
-   "txt": "Kartik Yadav to Habib Gandhi, FOUR",
-   "bat": "Shakir Habib Gandhi",
-   "bowl": "Kartik Yadav",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797241024734
-  },
-  {
-   "k": "2-26.2",
-   "innings": 2,
-   "over": 26.2,
-   "txt": "Kartik Yadav to Habib Gandhi, no run",
-   "bat": "Shakir Habib Gandhi",
-   "bowl": "Kartik Yadav",
-   "tags": [],
-   "ts": 1797241022835
-  },
-  {
-   "k": "2-26.1",
-   "innings": 2,
-   "over": 26.1,
-   "txt": "Kartik Yadav to Habib Gandhi, no run",
-   "bat": "Shakir Habib Gandhi",
-   "bowl": "Kartik Yadav",
-   "tags": [],
-   "ts": 1797241022480
-  },
-  {
-   "k": "2-25.6",
-   "innings": 2,
-   "over": 25.6,
-   "txt": "Vipraj Nigam to Habib Gandhi, 1 run",
-   "bat": "Shakir Habib Gandhi",
-   "bowl": "Vipraj Nigam",
-   "tags": [],
-   "ts": 1797241013161
   }
  ],
  "posts": []
