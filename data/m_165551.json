@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-14T16:57:03+05:30",
- "generated_ist": "14 Dec, 04:57 PM IST",
+ "generated": "2026-12-14T17:00:09+05:30",
+ "generated_ist": "14 Dec, 05:00 PM IST",
  "match": {
   "id": "165551",
   "label": "KER vs ASM",
@@ -8,8 +8,8 @@
   "series": "Vijay Hazare Trophy Elite 2026-27",
   "venue": "JSCA International Stadium Complex",
   "city": "Ranchi",
-  "state": "In Progress",
-  "status": "Assam need 28 runs in 4 balls",
+  "state": "Complete",
+  "status": "Kerala won by 27 runs",
   "start": "8:45 AM",
   "day": "2026-12-14",
   "toss": {
@@ -17,7 +17,7 @@
    "tossWinnerName": "Assam",
    "decision": "Bowling"
   },
-  "result": "",
+  "result": "Kerala won by 27 runs",
   "team1": "Assam",
   "team2": "Kerala",
   "team1s": "ASM",
@@ -36,6 +36,28 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1797247620610",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "16:57 Local Time, 11:27 GMT: Kerala won by 27 runs",
+   "bat": "ASM",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797247620610
+  },
+  {
+   "k": "t-1797247615159",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Nikhil Muraleedharan to Hridip Deka, THATS OUT!! Caught!!",
+   "bat": "Hridip Deka",
+   "bowl": "Nikhil Muraleedharan",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797247615159
+  },
   {
    "k": "t-1797247335240",
    "innings": 2,
@@ -70,17 +92,6 @@
    "ts": 1797247215372
   },
   {
-   "k": "t-1797246860719",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Nikhil Muraleedharan [8.0-0-46-1] is back into the attack",
-   "bat": "Akash Sengupta",
-   "bowl": "Nikhil Muraleedharan",
-   "tags": [],
-   "kind": "text",
-   "ts": 1797246860719
-  },
-  {
    "k": "ov-49",
    "innings": 2,
    "over": 49.99,
@@ -91,6 +102,18 @@
    "kind": "over",
    "runs": 1,
    "ts": 1797247458059
+  },
+  {
+   "k": "2-49.3",
+   "innings": 2,
+   "over": 49.3,
+   "txt": "Nikhil Muraleedharan to Hridip Deka, out Caught by (sub)Varun Nayanar!! Hridip Deka c (sub)Varun Nayanar b Nikhil Muraleedharan 0(5)",
+   "bat": "Hridip Deka",
+   "bowl": "Nikhil Muraleedharan",
+   "tags": [
+    "W"
+   ],
+   "ts": 1797247616710
   },
   {
    "k": "2-49.2",
@@ -187,18 +210,6 @@
    "ts": 1797247220501
   },
   {
-   "k": "ov-47",
-   "innings": 2,
-   "over": 47.99,
-   "txt": "Over 47 — W 0 0 0 Wd 1 1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 3,
-   "ts": 1797246721673
-  },
-  {
    "k": "2-47.6",
    "innings": 2,
    "over": 47.6,
@@ -247,26 +258,6 @@
    "bowl": "Nikhil Muraleedharan",
    "tags": [],
    "ts": 1797246870855
-  },
-  {
-   "k": "2-47.1",
-   "innings": 2,
-   "over": 47.1,
-   "txt": "Nikhil Muraleedharan to Akash Sengupta, no run",
-   "bat": "Akash Sengupta",
-   "bowl": "Nikhil Muraleedharan",
-   "tags": [],
-   "ts": 1797246867375
-  },
-  {
-   "k": "2-46.6",
-   "innings": 2,
-   "over": 46.6,
-   "txt": "Anand Joseph to Akash Sengupta, 1 run",
-   "bat": "Akash Sengupta",
-   "bowl": "Anand Joseph",
-   "tags": [],
-   "ts": 1797246721671
   }
  ],
  "posts": []
