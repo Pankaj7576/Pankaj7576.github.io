@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-14T14:51:03+05:30",
- "generated_ist": "14 Dec, 02:51 PM IST",
+ "generated": "2026-12-14T15:02:03+05:30",
+ "generated_ist": "14 Dec, 03:02 PM IST",
  "match": {
   "id": "179031",
   "label": "CGC vs VIDK",
@@ -8,7 +8,7 @@
   "series": "Indian Softball Cricket League 2026",
   "venue": "Acharya Stadium",
   "city": "Bengaluru",
-  "state": "Toss",
+  "state": "In Progress",
   "status": "Vidarbha Kesari opt to bowl",
   "start": "3:00 PM",
   "day": "2026-12-14",
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1797240678830",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Abhishek Yadav and Balchand Rajwade are at the crease. Abhishek Yadav is on strike. Raees Shaikh Waseemuddin will open the attack",
+   "bat": "CGC",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797240678830
+  },
   {
    "k": "t-1797239854327",
    "innings": 1,
@@ -90,6 +101,16 @@
    "tags": [],
    "kind": "text",
    "ts": 1797184911777
+  },
+  {
+   "k": "1-0.1",
+   "innings": 1,
+   "over": 0.1,
+   "txt": "Raees Shaikh Waseemuddin to Abhishek Yadav, 1 run",
+   "bat": "Abhishek Yadav",
+   "bowl": "Raees Shaikh Waseemuddin",
+   "tags": [],
+   "ts": 1797240685329
   }
  ],
  "posts": []
