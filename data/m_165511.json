@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-14T13:41:18+05:30",
- "generated_ist": "14 Dec, 01:41 PM IST",
+ "generated": "2026-12-14T13:52:19+05:30",
+ "generated_ist": "14 Dec, 01:52 PM IST",
  "match": {
   "id": "165511",
   "label": "MUM vs SER",
@@ -9,7 +9,7 @@
   "venue": "KSCA Cricket (3) Ground",
   "city": "Alur",
   "state": "In Progress",
-  "status": "Services need 375 runs",
+  "status": "Services need 361 runs",
   "start": "9:00 AM",
   "day": "2026-12-14",
   "toss": {
@@ -37,59 +37,164 @@
  },
  "balls": [
   {
-   "k": "t-1797235550277",
+   "k": "ov-5",
    "innings": 2,
-   "over": 0.0,
-   "txt": "Shivam Tiwari, right handed bat, comes to the crease",
-   "bat": "Rohilla",
-   "bowl": "Tushar Deshpande",
+   "over": 5.99,
+   "txt": "Over 5 — 0 1 0 1 2 0",
+   "bat": "",
+   "bowl": "",
    "tags": [],
-   "kind": "text",
-   "ts": 1797235550277
+   "kind": "over",
+   "runs": 4,
+   "ts": 1797236434649
   },
   {
-   "k": "t-1797235541957",
+   "k": "ov-4",
    "innings": 2,
-   "over": 0.0,
-   "txt": "Tushar Deshpande, right-arm fast medium, comes into the attack",
-   "bat": "Rohilla",
-   "bowl": "Tushar Deshpande",
+   "over": 4.99,
+   "txt": "Over 4 — 0 0 4 0 4 0",
+   "bat": "",
+   "bowl": "",
    "tags": [],
-   "kind": "text",
-   "ts": 1797235541957
+   "kind": "over",
+   "runs": 8,
+   "ts": 1797236157156
   },
   {
-   "k": "t-1797235503448",
+   "k": "2-4.6",
    "innings": 2,
-   "over": 0.0,
-   "txt": "Shardul Thakur to Mudda Abhishek Reddy, THATS OUT!! Caught!!",
-   "bat": "Mudda Abhishek Reddy",
+   "over": 4.6,
+   "txt": "Shardul Thakur to Shivam Tiwari, no run",
+   "bat": "Shivam Tiwari",
    "bowl": "Shardul Thakur",
    "tags": [],
-   "kind": "text",
-   "ts": 1797235503448
+   "ts": 1797236434647
   },
   {
-   "k": "t-1797235228891",
+   "k": "2-4.5",
    "innings": 2,
-   "over": 0.0,
-   "txt": "Mudda Abhishek Reddy and Shubham Rohilla are at the crease. Mudda Abhishek Reddy is on strike. Shardul Thakur will open the attack",
-   "bat": "SER",
-   "bowl": "",
+   "over": 4.5,
+   "txt": "Shardul Thakur to Shivam Tiwari, 2 runs",
+   "bat": "Shivam Tiwari",
+   "bowl": "Shardul Thakur",
    "tags": [],
-   "kind": "text",
-   "ts": 1797235228891
+   "ts": 1797236426473
   },
   {
-   "k": "t-1797233118447",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Innings Break - Mumbai 387/8 (50 overs)",
-   "bat": "MUM",
+   "k": "2-4.4",
+   "innings": 2,
+   "over": 4.4,
+   "txt": "Shardul Thakur to Rohilla, 1 run",
+   "bat": "Shubham Rohilla",
+   "bowl": "Shardul Thakur",
+   "tags": [],
+   "ts": 1797236420566
+  },
+  {
+   "k": "2-4.3",
+   "innings": 2,
+   "over": 4.3,
+   "txt": "Shardul Thakur to Rohilla, no run",
+   "bat": "Shubham Rohilla",
+   "bowl": "Shardul Thakur",
+   "tags": [],
+   "ts": 1797236416839
+  },
+  {
+   "k": "2-4.2",
+   "innings": 2,
+   "over": 4.2,
+   "txt": "Shardul Thakur to Shivam Tiwari, 1 run",
+   "bat": "Shivam Tiwari",
+   "bowl": "Shardul Thakur",
+   "tags": [],
+   "ts": 1797236410484
+  },
+  {
+   "k": "2-4.1",
+   "innings": 2,
+   "over": 4.1,
+   "txt": "Shardul Thakur to Shivam Tiwari, no run",
+   "bat": "Shivam Tiwari",
+   "bowl": "Shardul Thakur",
+   "tags": [],
+   "ts": 1797236402978
+  },
+  {
+   "k": "ov-3",
+   "innings": 2,
+   "over": 3.99,
+   "txt": "Over 3 — 0 0 1 0 0 Wd 1",
+   "bat": "",
    "bowl": "",
    "tags": [],
-   "kind": "text",
-   "ts": 1797233118447
+   "kind": "over",
+   "runs": 3,
+   "ts": 1797235898087
+  },
+  {
+   "k": "2-3.6",
+   "innings": 2,
+   "over": 3.6,
+   "txt": "Tushar Deshpande to Rohilla, no run",
+   "bat": "Shubham Rohilla",
+   "bowl": "Tushar Deshpande",
+   "tags": [],
+   "ts": 1797236157154
+  },
+  {
+   "k": "2-3.5",
+   "innings": 2,
+   "over": 3.5,
+   "txt": "Tushar Deshpande to Rohilla, FOUR",
+   "bat": "Shubham Rohilla",
+   "bowl": "Tushar Deshpande",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797236153614
+  },
+  {
+   "k": "2-3.4",
+   "innings": 2,
+   "over": 3.4,
+   "txt": "Tushar Deshpande to Rohilla, no run",
+   "bat": "Shubham Rohilla",
+   "bowl": "Tushar Deshpande",
+   "tags": [],
+   "ts": 1797236148772
+  },
+  {
+   "k": "2-3.3",
+   "innings": 2,
+   "over": 3.3,
+   "txt": "Tushar Deshpande to Rohilla, FOUR",
+   "bat": "Shubham Rohilla",
+   "bowl": "Tushar Deshpande",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797236144267
+  },
+  {
+   "k": "2-3.2",
+   "innings": 2,
+   "over": 3.2,
+   "txt": "Tushar Deshpande to Rohilla, no run",
+   "bat": "Shubham Rohilla",
+   "bowl": "Tushar Deshpande",
+   "tags": [],
+   "ts": 1797236140431
+  },
+  {
+   "k": "2-3.1",
+   "innings": 2,
+   "over": 3.1,
+   "txt": "Tushar Deshpande to Rohilla, no run",
+   "bat": "Shubham Rohilla",
+   "bowl": "Tushar Deshpande",
+   "tags": [],
+   "ts": 1797236136131
   },
   {
    "k": "ov-2",
@@ -102,6 +207,36 @@
    "kind": "over",
    "runs": 6,
    "ts": 1797235599210
+  },
+  {
+   "k": "2-2.6",
+   "innings": 2,
+   "over": 2.6,
+   "txt": "Shardul Thakur to Rohilla, 1 run",
+   "bat": "Shubham Rohilla",
+   "bowl": "Shardul Thakur",
+   "tags": [],
+   "ts": 1797235898085
+  },
+  {
+   "k": "2-2.5",
+   "innings": 2,
+   "over": 2.5,
+   "txt": "Shardul Thakur to Rohilla, no run",
+   "bat": "Shubham Rohilla",
+   "bowl": "Shardul Thakur",
+   "tags": [],
+   "ts": 1797235884574
+  },
+  {
+   "k": "2-2.4",
+   "innings": 2,
+   "over": 2.4,
+   "txt": "Shardul Thakur to Rohilla, no run",
+   "bat": "Shubham Rohilla",
+   "bowl": "Shardul Thakur",
+   "tags": [],
+   "ts": 1797235876995
   },
   {
    "k": "2-2.3",
@@ -134,18 +269,6 @@
    "ts": 1797235843651
   },
   {
-   "k": "ov-1",
-   "innings": 2,
-   "over": 1.99,
-   "txt": "Over 1 — L1 4 1 0 0 W",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 6,
-   "ts": 1797235506999
-  },
-  {
    "k": "2-1.6",
    "innings": 2,
    "over": 1.6,
@@ -154,122 +277,6 @@
    "bowl": "Tushar Deshpande",
    "tags": [],
    "ts": 1797235599208
-  },
-  {
-   "k": "2-1.5",
-   "innings": 2,
-   "over": 1.5,
-   "txt": "Tushar Deshpande to Shivam Tiwari, no run",
-   "bat": "Shivam Tiwari",
-   "bowl": "Tushar Deshpande",
-   "tags": [],
-   "ts": 1797235588062
-  },
-  {
-   "k": "2-1.4",
-   "innings": 2,
-   "over": 1.4,
-   "txt": "Tushar Deshpande to Shivam Tiwari, no run",
-   "bat": "Shivam Tiwari",
-   "bowl": "Tushar Deshpande",
-   "tags": [],
-   "ts": 1797235583570
-  },
-  {
-   "k": "2-1.3",
-   "innings": 2,
-   "over": 1.3,
-   "txt": "Tushar Deshpande to Shivam Tiwari, no run",
-   "bat": "Shivam Tiwari",
-   "bowl": "Tushar Deshpande",
-   "tags": [],
-   "ts": 1797235580125
-  },
-  {
-   "k": "2-1.2",
-   "innings": 2,
-   "over": 1.2,
-   "txt": "Tushar Deshpande to Shivam Tiwari, FOUR",
-   "bat": "Shivam Tiwari",
-   "bowl": "Tushar Deshpande",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797235573948
-  },
-  {
-   "k": "2-1.1",
-   "innings": 2,
-   "over": 1.1,
-   "txt": "Tushar Deshpande to Rohilla, leg byes, 1 run",
-   "bat": "Shubham Rohilla",
-   "bowl": "Tushar Deshpande",
-   "tags": [],
-   "ts": 1797235562571
-  },
-  {
-   "k": "2-0.6",
-   "innings": 2,
-   "over": 0.6,
-   "txt": "Shardul Thakur to Mudda Abhishek Reddy, out Caught by Akash Anand!! Mudda Abhishek Reddy c Akash Anand b Shardul Thakur 0(4)",
-   "bat": "Mudda Abhishek Reddy",
-   "bowl": "Shardul Thakur",
-   "tags": [
-    "W"
-   ],
-   "ts": 1797235506997
-  },
-  {
-   "k": "2-0.5",
-   "innings": 2,
-   "over": 0.5,
-   "txt": "Shardul Thakur to Mudda Abhishek Reddy, no run",
-   "bat": "Mudda Abhishek Reddy",
-   "bowl": "Shardul Thakur",
-   "tags": [],
-   "ts": 1797235485876
-  },
-  {
-   "k": "2-0.4",
-   "innings": 2,
-   "over": 0.4,
-   "txt": "Shardul Thakur to Mudda Abhishek Reddy, no run",
-   "bat": "Mudda Abhishek Reddy",
-   "bowl": "Shardul Thakur",
-   "tags": [],
-   "ts": 1797235482157
-  },
-  {
-   "k": "2-0.3",
-   "innings": 2,
-   "over": 0.3,
-   "txt": "Shardul Thakur to Rohilla, 1 run",
-   "bat": "Shubham Rohilla",
-   "bowl": "Shardul Thakur",
-   "tags": [],
-   "ts": 1797235477046
-  },
-  {
-   "k": "2-0.2",
-   "innings": 2,
-   "over": 0.2,
-   "txt": "Shardul Thakur to Rohilla, FOUR",
-   "bat": "Shubham Rohilla",
-   "bowl": "Shardul Thakur",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797235466772
-  },
-  {
-   "k": "2-0.1",
-   "innings": 2,
-   "over": 0.1,
-   "txt": "Shardul Thakur to Mudda Abhishek Reddy, leg byes, 1 run",
-   "bat": "Mudda Abhishek Reddy",
-   "bowl": "Shardul Thakur",
-   "tags": [],
-   "ts": 1797235252336
   }
  ],
  "posts": []

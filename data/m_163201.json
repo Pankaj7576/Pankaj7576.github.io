@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-14T13:41:25+05:30",
- "generated_ist": "14 Dec, 01:41 PM IST",
+ "generated": "2026-12-14T13:52:30+05:30",
+ "generated_ist": "14 Dec, 01:52 PM IST",
  "match": {
   "id": "163201",
   "label": "MGLY vs NGL",
@@ -9,7 +9,7 @@
   "venue": "Emerald High School Ground",
   "city": "Indore",
   "state": "In Progress",
-  "status": "Nagaland need 251 runs",
+  "status": "Nagaland need 258 runs",
   "start": "9:00 AM",
   "day": "2026-12-14",
   "toss": {
@@ -37,27 +37,37 @@
  },
  "balls": [
   {
-   "k": "t-1797235062032",
+   "k": "t-1797235040271",
    "innings": 2,
    "over": 0.0,
-   "txt": "Chengkam Sangma, right-arm medium, comes into the attack",
-   "bat": "Joshua Ozukum",
-   "bowl": "Chengkam Sangma",
-   "tags": [],
-   "kind": "text",
-   "ts": 1797235062032
-  },
-  {
-   "k": "ov-3",
-   "innings": 2,
-   "over": 3.99,
-   "txt": "Over 3 — Wd 0 1 1 0 4 0",
-   "bat": "",
+   "txt": "Joshua Ozukum and Mughavi Sumi are at the crease. Joshua Ozukum is on strike. Swarajeet Das will open the attack",
+   "bat": "NGL",
    "bowl": "",
    "tags": [],
-   "kind": "over",
-   "runs": 7,
-   "ts": 1797235111142
+   "kind": "text",
+   "ts": 1797235040271
+  },
+  {
+   "k": "t-1797232846393",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "12:50 Local Time, 07:20 GMT, 12:50 IST: Innings Break: Meghalaya 262(49.4)",
+   "bat": "MGLY",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797232846393
+  },
+  {
+   "k": "t-1797232837587",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Hem Chetri to Sharath, THATS OUT!! Caught!!",
+   "bat": "Srinivas Sharath",
+   "bowl": "Hem Chetri",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797232837587
   },
   {
    "k": "ov-2",
@@ -69,69 +79,7 @@
    "tags": [],
    "kind": "over",
    "runs": 3,
-   "ts": 1797235073615
-  },
-  {
-   "k": "2-2.6",
-   "innings": 2,
-   "over": 2.6,
-   "txt": "Swarajeet Das to Joshua Ozukum, no run",
-   "bat": "Joshua Ozukum",
-   "bowl": "Swarajeet Das",
-   "tags": [],
-   "ts": 1797235111140
-  },
-  {
-   "k": "2-2.5",
-   "innings": 2,
-   "over": 2.5,
-   "txt": "Swarajeet Das to Joshua Ozukum, FOUR",
-   "bat": "Joshua Ozukum",
-   "bowl": "Swarajeet Das",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797235107179
-  },
-  {
-   "k": "2-2.4",
-   "innings": 2,
-   "over": 2.4,
-   "txt": "Swarajeet Das to Joshua Ozukum, no run",
-   "bat": "Joshua Ozukum",
-   "bowl": "Swarajeet Das",
-   "tags": [],
-   "ts": 1797235103133
-  },
-  {
-   "k": "2-2.3",
-   "innings": 2,
-   "over": 2.3,
-   "txt": "Swarajeet Das to Mughavi Sumi, 1 run",
-   "bat": "Mughavi Sumi",
-   "bowl": "Swarajeet Das",
-   "tags": [],
-   "ts": 1797235102338
-  },
-  {
-   "k": "2-2.2",
-   "innings": 2,
-   "over": 2.2,
-   "txt": "Swarajeet Das to Joshua Ozukum, 1 run",
-   "bat": "Joshua Ozukum",
-   "bowl": "Swarajeet Das",
-   "tags": [],
-   "ts": 1797235100305
-  },
-  {
-   "k": "2-2.1",
-   "innings": 2,
-   "over": 2.1,
-   "txt": "Swarajeet Das to Joshua Ozukum, no run",
-   "bat": "Joshua Ozukum",
-   "bowl": "Swarajeet Das",
-   "tags": [],
-   "ts": 1797235098481
+   "ts": 1797236044627
   },
   {
    "k": "ov-1",
@@ -153,7 +101,7 @@
    "bat": "Joshua Ozukum",
    "bowl": "Chengkam Sangma",
    "tags": [],
-   "ts": 1797235073613
+   "ts": 1797236044625
   },
   {
    "k": "2-1.5",
@@ -163,7 +111,7 @@
    "bat": "Joshua Ozukum",
    "bowl": "Chengkam Sangma",
    "tags": [],
-   "ts": 1797235070540
+   "ts": 1797236039729
   },
   {
    "k": "2-1.4",
@@ -173,7 +121,7 @@
    "bat": "Mughavi Sumi",
    "bowl": "Chengkam Sangma",
    "tags": [],
-   "ts": 1797235069497
+   "ts": 1797236038152
   },
   {
    "k": "2-1.3",
@@ -183,7 +131,7 @@
    "bat": "Mughavi Sumi",
    "bowl": "Chengkam Sangma",
    "tags": [],
-   "ts": 1797235066221
+   "ts": 1797236036285
   },
   {
    "k": "2-1.2",
@@ -193,7 +141,7 @@
    "bat": "Mughavi Sumi",
    "bowl": "Chengkam Sangma",
    "tags": [],
-   "ts": 1797235065415
+   "ts": 1797236035397
   },
   {
    "k": "2-1.1",
@@ -203,7 +151,7 @@
    "bat": "Joshua Ozukum",
    "bowl": "Chengkam Sangma",
    "tags": [],
-   "ts": 1797235064557
+   "ts": 1797236034478
   },
   {
    "k": "2-0.6",
@@ -254,6 +202,60 @@
    "bowl": "Swarajeet Das",
    "tags": [],
    "ts": 1797235046738
+  },
+  {
+   "k": "2-0.1",
+   "innings": 2,
+   "over": 0.1,
+   "txt": "Swarajeet Das to Joshua Ozukum, no run",
+   "bat": "Joshua Ozukum",
+   "bowl": "Swarajeet Das",
+   "tags": [],
+   "ts": 1797235042411
+  },
+  {
+   "k": "1-49.4",
+   "innings": 1,
+   "over": 49.4,
+   "txt": "Hem Chetri to Sharath, out Caught by Anil Gupta!! Sharath c Anil Gupta b Hem Chetri 32(31) [4s-4]",
+   "bat": "Srinivas Sharath",
+   "bowl": "Hem Chetri",
+   "tags": [
+    "W"
+   ],
+   "ts": 1797232838505
+  },
+  {
+   "k": "1-49.3",
+   "innings": 1,
+   "over": 49.3,
+   "txt": "Hem Chetri to Sharath, no run",
+   "bat": "Srinivas Sharath",
+   "bowl": "Hem Chetri",
+   "tags": [],
+   "ts": 1797232824774
+  },
+  {
+   "k": "1-49.2",
+   "innings": 1,
+   "over": 49.2,
+   "txt": "Hem Chetri to Sharath, no run",
+   "bat": "Srinivas Sharath",
+   "bowl": "Hem Chetri",
+   "tags": [],
+   "ts": 1797232823936
+  },
+  {
+   "k": "1-49.1",
+   "innings": 1,
+   "over": 49.1,
+   "txt": "Hem Chetri to Sharath, FOUR",
+   "bat": "Srinivas Sharath",
+   "bowl": "Hem Chetri",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797232822987
   }
  ],
  "posts": []

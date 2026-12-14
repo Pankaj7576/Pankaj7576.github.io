@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-14T13:41:12+05:30",
- "generated_ist": "14 Dec, 01:41 PM IST",
+ "generated": "2026-12-14T13:52:27+05:30",
+ "generated_ist": "14 Dec, 01:52 PM IST",
  "match": {
   "id": "165471",
   "label": "TN vs BIH",
@@ -8,8 +8,8 @@
   "series": "Vijay Hazare Trophy Elite 2026-27",
   "venue": "Sanosara Cricket Ground A",
   "city": "Rajkot",
-  "state": "Innings Break",
-  "status": "Innings Break",
+  "state": "In Progress",
+  "status": "Bihar need 409 runs",
   "start": "9:00 AM",
   "day": "2026-12-14",
   "toss": {
@@ -17,7 +17,7 @@
    "tossWinnerName": "Bihar",
    "decision": "Bowling"
   },
-  "result": "Innings Break",
+  "result": "",
   "team1": "Tamil Nadu",
   "team2": "Bihar",
   "team1s": "TN",
@@ -37,48 +37,214 @@
  },
  "balls": [
   {
-   "k": "t-1797233684787",
-   "innings": 1,
+   "k": "t-1797236422417",
+   "innings": 2,
    "over": 0.0,
-   "txt": "Varun Chakaravarthy, right handed bat, comes to the crease",
-   "bat": "Varun Chakaravarthy",
-   "bowl": "Sakib Hussain",
+   "txt": "Sonu Yadav, right-arm fast medium, comes into the attack",
+   "bat": "Vaibhav Sooryavanshi",
+   "bowl": "Sonu Yadav",
    "tags": [],
    "kind": "text",
-   "ts": 1797233684787
+   "ts": 1797236422417
   },
   {
-   "k": "t-1797233627349",
-   "innings": 1,
+   "k": "t-1797235929139",
+   "innings": 2,
    "over": 0.0,
-   "txt": "Sakib Hussain to Sonu Yadav, THATS OUT!! Caught!!",
-   "bat": "Sonu Yadav",
-   "bowl": "Sakib Hussain",
+   "txt": "Vaibhav Sooryavanshi and Ashish Kumar are at the crease. Vaibhav Sooryavanshi is on strike. Gurjapneet Singh will open the attack",
+   "bat": "BIH",
+   "bowl": "",
    "tags": [],
    "kind": "text",
-   "ts": 1797233627349
+   "ts": 1797235929139
   },
   {
-   "k": "t-1797233484274",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Sakib Hussain [9.0-0-65-1] is back into the attack",
-   "bat": "Sonu Yadav",
-   "bowl": "Sakib Hussain",
+   "k": "ov-2",
+   "innings": 2,
+   "over": 2.99,
+   "txt": "Over 2 — 0 1 0 4 1 0",
+   "bat": "",
+   "bowl": "",
    "tags": [],
-   "kind": "text",
-   "ts": 1797233484274
+   "kind": "over",
+   "runs": 6,
+   "ts": 1797236446437
   },
   {
-   "k": "t-1797232928430",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Pradosh Ranjan Paul, left handed bat, comes to the crease",
-   "bat": "Pradosh Paul",
-   "bowl": "Mohammed Izhar",
+   "k": "2-2.4",
+   "innings": 2,
+   "over": 2.4,
+   "txt": "Gurjapneet Singh to Vaibhav Sooryavanshi, SIX",
+   "bat": "Vaibhav Sooryavanshi",
+   "bowl": "Gurjapneet Singh",
+   "tags": [
+    "6"
+   ],
+   "ts": 1797236472058
+  },
+  {
+   "k": "2-2.3",
+   "innings": 2,
+   "over": 2.3,
+   "txt": "Gurjapneet Singh to Vaibhav Sooryavanshi, no run",
+   "bat": "Vaibhav Sooryavanshi",
+   "bowl": "Gurjapneet Singh",
    "tags": [],
-   "kind": "text",
-   "ts": 1797232928430
+   "ts": 1797236466783
+  },
+  {
+   "k": "2-2.2",
+   "innings": 2,
+   "over": 2.2,
+   "txt": "Gurjapneet Singh to Vaibhav Sooryavanshi, no run",
+   "bat": "Vaibhav Sooryavanshi",
+   "bowl": "Gurjapneet Singh",
+   "tags": [],
+   "ts": 1797236466212
+  },
+  {
+   "k": "2-2.1",
+   "innings": 2,
+   "over": 2.1,
+   "txt": "Gurjapneet Singh to Ashish Kumar, 1 run",
+   "bat": "Ashish Kumar",
+   "bowl": "Gurjapneet Singh",
+   "tags": [],
+   "ts": 1797236464365
+  },
+  {
+   "k": "ov-1",
+   "innings": 2,
+   "over": 1.99,
+   "txt": "Over 1 — 1 0 0 0 0 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 1,
+   "ts": 1797235944056
+  },
+  {
+   "k": "2-1.6",
+   "innings": 2,
+   "over": 1.6,
+   "txt": "Sonu Yadav to Vaibhav Sooryavanshi, no run",
+   "bat": "Vaibhav Sooryavanshi",
+   "bowl": "Sonu Yadav",
+   "tags": [],
+   "ts": 1797236446435
+  },
+  {
+   "k": "2-1.5",
+   "innings": 2,
+   "over": 1.5,
+   "txt": "Sonu Yadav to Ashish Kumar, 1 run",
+   "bat": "Ashish Kumar",
+   "bowl": "Sonu Yadav",
+   "tags": [],
+   "ts": 1797236444206
+  },
+  {
+   "k": "2-1.4",
+   "innings": 2,
+   "over": 1.4,
+   "txt": "Sonu Yadav to Ashish Kumar, FOUR",
+   "bat": "Ashish Kumar",
+   "bowl": "Sonu Yadav",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797236438883
+  },
+  {
+   "k": "2-1.3",
+   "innings": 2,
+   "over": 1.3,
+   "txt": "Sonu Yadav to Ashish Kumar, no run",
+   "bat": "Ashish Kumar",
+   "bowl": "Sonu Yadav",
+   "tags": [],
+   "ts": 1797236434542
+  },
+  {
+   "k": "2-1.2",
+   "innings": 2,
+   "over": 1.2,
+   "txt": "Sonu Yadav to Vaibhav Sooryavanshi, 1 run",
+   "bat": "Vaibhav Sooryavanshi",
+   "bowl": "Sonu Yadav",
+   "tags": [],
+   "ts": 1797236432448
+  },
+  {
+   "k": "2-1.1",
+   "innings": 2,
+   "over": 1.1,
+   "txt": "Sonu Yadav to Vaibhav Sooryavanshi, no run",
+   "bat": "Vaibhav Sooryavanshi",
+   "bowl": "Sonu Yadav",
+   "tags": [],
+   "ts": 1797236428526
+  },
+  {
+   "k": "2-0.6",
+   "innings": 2,
+   "over": 0.6,
+   "txt": "Gurjapneet Singh to Ashish Kumar, no run",
+   "bat": "Ashish Kumar",
+   "bowl": "Gurjapneet Singh",
+   "tags": [],
+   "ts": 1797235944054
+  },
+  {
+   "k": "2-0.5",
+   "innings": 2,
+   "over": 0.5,
+   "txt": "Gurjapneet Singh to Ashish Kumar, no run",
+   "bat": "Ashish Kumar",
+   "bowl": "Gurjapneet Singh",
+   "tags": [],
+   "ts": 1797235943460
+  },
+  {
+   "k": "2-0.4",
+   "innings": 2,
+   "over": 0.4,
+   "txt": "Gurjapneet Singh to Ashish Kumar, no run",
+   "bat": "Ashish Kumar",
+   "bowl": "Gurjapneet Singh",
+   "tags": [],
+   "ts": 1797235942839
+  },
+  {
+   "k": "2-0.3",
+   "innings": 2,
+   "over": 0.3,
+   "txt": "Gurjapneet Singh to Ashish Kumar, no run",
+   "bat": "Ashish Kumar",
+   "bowl": "Gurjapneet Singh",
+   "tags": [],
+   "ts": 1797235942238
+  },
+  {
+   "k": "2-0.2",
+   "innings": 2,
+   "over": 0.2,
+   "txt": "Gurjapneet Singh to Ashish Kumar, no run",
+   "bat": "Ashish Kumar",
+   "bowl": "Gurjapneet Singh",
+   "tags": [],
+   "ts": 1797235941622
+  },
+  {
+   "k": "2-0.1",
+   "innings": 2,
+   "over": 0.1,
+   "txt": "Gurjapneet Singh to Vaibhav Sooryavanshi, 1 run",
+   "bat": "Vaibhav Sooryavanshi",
+   "bowl": "Gurjapneet Singh",
+   "tags": [],
+   "ts": 1797235940684
   },
   {
    "k": "ov-50",
@@ -91,18 +257,6 @@
    "kind": "over",
    "runs": 11,
    "ts": 1797233815448
-  },
-  {
-   "k": "ov-49",
-   "innings": 1,
-   "over": 49.99,
-   "txt": "Over 49 — 6 1 6 1 3 4",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 21,
-   "ts": 1797233412016
   },
   {
    "k": "1-49.6",
@@ -125,160 +279,6 @@
    "bowl": "Sakib Hussain",
    "tags": [],
    "ts": 1797233812196
-  },
-  {
-   "k": "1-49.4",
-   "innings": 1,
-   "over": 49.4,
-   "txt": "Sakib Hussain to Pradosh Paul, 1 run",
-   "bat": "Pradosh Ranjan Paul",
-   "bowl": "Sakib Hussain",
-   "tags": [],
-   "ts": 1797233702734
-  },
-  {
-   "k": "1-49.3",
-   "innings": 1,
-   "over": 49.3,
-   "txt": "Sakib Hussain to Varun Chakaravarthy, 1 run",
-   "bat": "Varun Chakaravarthy",
-   "bowl": "Sakib Hussain",
-   "tags": [],
-   "ts": 1797233700348
-  },
-  {
-   "k": "1-49.2",
-   "innings": 1,
-   "over": 49.2,
-   "txt": "Sakib Hussain to Sonu Yadav, out Caught by Ayush Loharuka!! Sonu Yadav c Ayush Loharuka b Sakib Hussain 16(7) [4s-1 6s-1]",
-   "bat": "Sonu Yadav",
-   "bowl": "Sakib Hussain",
-   "tags": [
-    "W"
-   ],
-   "ts": 1797233629338
-  },
-  {
-   "k": "1-49.1",
-   "innings": 1,
-   "over": 49.1,
-   "txt": "Sakib Hussain to Sonu Yadav, FOUR",
-   "bat": "Sonu Yadav",
-   "bowl": "Sakib Hussain",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797233491857
-  },
-  {
-   "k": "ov-48",
-   "innings": 1,
-   "over": 48.99,
-   "txt": "Over 48 — W 1 4 W Wd 3 1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 10,
-   "ts": 1797233070034
-  },
-  {
-   "k": "1-48.6",
-   "innings": 1,
-   "over": 48.6,
-   "txt": "Prashant Singh to Pradosh Paul, FOUR",
-   "bat": "Pradosh Ranjan Paul",
-   "bowl": "Prashant Singh",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797233412014
-  },
-  {
-   "k": "1-48.5",
-   "innings": 1,
-   "over": 48.5,
-   "txt": "Prashant Singh to Sonu Yadav, 3 runs",
-   "bat": "Sonu Yadav",
-   "bowl": "Prashant Singh",
-   "tags": [],
-   "ts": 1797233397471
-  },
-  {
-   "k": "1-48.4",
-   "innings": 1,
-   "over": 48.4,
-   "txt": "Prashant Singh to Pradosh Paul, 1 run",
-   "bat": "Pradosh Ranjan Paul",
-   "bowl": "Prashant Singh",
-   "tags": [],
-   "ts": 1797233394958
-  },
-  {
-   "k": "1-48.3",
-   "innings": 1,
-   "over": 48.3,
-   "txt": "Prashant Singh to Pradosh Paul, SIX",
-   "bat": "Pradosh Ranjan Paul",
-   "bowl": "Prashant Singh",
-   "tags": [
-    "6"
-   ],
-   "ts": 1797233236629
-  },
-  {
-   "k": "1-48.2",
-   "innings": 1,
-   "over": 48.2,
-   "txt": "Prashant Singh to Sonu Yadav, 1 run",
-   "bat": "Sonu Yadav",
-   "bowl": "Prashant Singh",
-   "tags": [],
-   "ts": 1797233233803
-  },
-  {
-   "k": "1-48.1",
-   "innings": 1,
-   "over": 48.1,
-   "txt": "Prashant Singh to Sonu Yadav, SIX",
-   "bat": "Sonu Yadav",
-   "bowl": "Prashant Singh",
-   "tags": [
-    "6"
-   ],
-   "ts": 1797233188028
-  },
-  {
-   "k": "1-47.6",
-   "innings": 1,
-   "over": 47.6,
-   "txt": "Mohammed Izhar to Sonu Yadav, 1 run",
-   "bat": "Sonu Yadav",
-   "bowl": "Mohammed Salahuddin Izhar",
-   "tags": [],
-   "ts": 1797233070032
-  },
-  {
-   "k": "1-47.5",
-   "innings": 1,
-   "over": 47.5,
-   "txt": "Mohammed Izhar to Pradosh Paul, 3 runs",
-   "bat": "Pradosh Ranjan Paul",
-   "bowl": "Mohammed Salahuddin Izhar",
-   "tags": [],
-   "ts": 1797233066795
-  },
-  {
-   "k": "1-47.4",
-   "innings": 1,
-   "over": 47.4,
-   "txt": "Mohammed Izhar to B Sachin, out Caught by Altamish Ashraf!! B Sachin c Altamish Ashraf b Mohammed Izhar 13(5) [4s-3]",
-   "bat": "Balasubramaniam Sachin",
-   "bowl": "Mohammed Salahuddin Izhar",
-   "tags": [
-    "W"
-   ],
-   "ts": 1797232927182
   }
  ],
  "posts": []
