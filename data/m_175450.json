@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-14T21:24:07+05:30",
- "generated_ist": "14 Dec, 09:24 PM IST",
+ "generated": "2026-12-14T21:35:04+05:30",
+ "generated_ist": "14 Dec, 09:35 PM IST",
  "match": {
   "id": "175450",
   "label": "DCP vs ADKR",
@@ -37,6 +37,72 @@
  },
  "balls": [
   {
+   "k": "t-1797264283654",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Karim Janat, right handed bat, comes to the crease",
+   "bat": "Tom Moores",
+   "bowl": "Jason Holder",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797264283654
+  },
+  {
+   "k": "t-1797264230536",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Andre Russell to Hassan Khan, THATS OUT!! Caught!!",
+   "bat": "Hassan Khan",
+   "bowl": "Andre Russell",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797264230536
+  },
+  {
+   "k": "t-1797264153397",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "A chat regarding the field and tactics. He switches to over the wicket",
+   "bat": "DCP",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797264153397
+  },
+  {
+   "k": "t-1797263964589",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Andre Russell [3.0-0-30-0] is back into the attack",
+   "bat": "Tom Moores",
+   "bowl": "Andre Russell",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797263964589
+  },
+  {
+   "k": "t-1797263692358",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Hassan Khan, right handed bat, comes to the crease",
+   "bat": "Tom Moores",
+   "bowl": "Jason Holder",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797263692358
+  },
+  {
+   "k": "t-1797263691550",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Jason Holder [3.0-0-32-2] is back into the attack",
+   "bat": "Tom Moores",
+   "bowl": "Jason Holder",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797263691550
+  },
+  {
    "k": "t-1797263594396",
    "innings": 1,
    "over": 0.0,
@@ -48,37 +114,96 @@
    "ts": 1797263594396
   },
   {
-   "k": "t-1797263385055",
+   "k": "ov-19",
    "innings": 1,
-   "over": 0.0,
-   "txt": "Tahir Zaman [3.0-0-26-1] is back into the attack",
-   "bat": "du Plessis",
-   "bowl": "Tahir Zaman",
-   "tags": [],
-   "kind": "text",
-   "ts": 1797263385055
-  },
-  {
-   "k": "t-1797263202356",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Timeout! Scoring has slowed down in the last few overs, but with wickets in hand, Capitals will be eyeing a big finish. They've also played Narine out safely. All eyes on Faf as he approaches a hundred.",
-   "bat": "DCP",
+   "over": 19.99,
+   "txt": "Over 19 — 0 1 6 4 4 W",
+   "bat": "",
    "bowl": "",
    "tags": [],
-   "kind": "text",
-   "ts": 1797263202356
+   "kind": "over",
+   "runs": 15,
+   "ts": 1797264233838
   },
   {
-   "k": "t-1797263055786",
+   "k": "ov-18",
    "innings": 1,
-   "over": 0.0,
-   "txt": "Sunil Narine [3.0-0-20-0] is back into the attack",
-   "bat": "Tom Moores",
-   "bowl": "Sunil Narine",
+   "over": 18.99,
+   "txt": "Over 18 — 0 0 1 1 0 1",
+   "bat": "",
+   "bowl": "",
    "tags": [],
-   "kind": "text",
-   "ts": 1797263055786
+   "kind": "over",
+   "runs": 3,
+   "ts": 1797263881777
+  },
+  {
+   "k": "1-18.6",
+   "innings": 1,
+   "over": 18.6,
+   "txt": "Andre Russell to Hassan Khan, out Caught by Moeen Ali!! Slower ball brings him a wicket. Takes pace off on a length,Hassan Khan c Moeen Ali b Andre Russell 15(5) [4s-2 6s-1]",
+   "bat": "Hassan Khan",
+   "bowl": "Andre Russell",
+   "tags": [
+    "W"
+   ],
+   "ts": 1797264233836
+  },
+  {
+   "k": "1-18.5",
+   "innings": 1,
+   "over": 18.5,
+   "txt": "Andre Russell to Hassan Khan, FOUR, Russell waves his arms in frustration as the keeper fails to hold on! Spiceman should've done better. Full in the slot, tries a lofted drive and gets a healthy edge. Goes wide of Spiceman who dives one-handed but drops it",
+   "bat": "Hassan Khan",
+   "bowl": "Andre Russell",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797264168831
+  },
+  {
+   "k": "1-18.4",
+   "innings": 1,
+   "over": 18.4,
+   "txt": "Andre Russell to Hassan Khan, FOUR, now the reverse-ramp over short third! Knows it will be full and wide, gets in position and makes good contact",
+   "bat": "Hassan Khan",
+   "bowl": "Andre Russell",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797264097892
+  },
+  {
+   "k": "1-18.3",
+   "innings": 1,
+   "over": 18.3,
+   "txt": "Andre Russell to Hassan Khan, SIX, tries a yorker from round the wicket, misses the mark and gets carted over long-off by Hassan! While it wasn't in the blockhole, it was quite full and he did well to get under it",
+   "bat": "Hassan Khan",
+   "bowl": "Andre Russell",
+   "tags": [
+    "6"
+   ],
+   "ts": 1797264048101
+  },
+  {
+   "k": "1-18.2",
+   "innings": 1,
+   "over": 18.2,
+   "txt": "Andre Russell to Tom Moores, 1 run, slingy yorker, Moores squeezes it away through square leg",
+   "bat": "Tom Moores",
+   "bowl": "Andre Russell",
+   "tags": [],
+   "ts": 1797263997829
+  },
+  {
+   "k": "1-18.1",
+   "innings": 1,
+   "over": 18.1,
+   "txt": "Andre Russell to Tom Moores, no run, yorker on off, squeezed back down the pitch",
+   "bat": "Tom Moores",
+   "bowl": "Andre Russell",
+   "tags": [],
+   "ts": 1797263966365
   },
   {
    "k": "ov-17",
@@ -93,194 +218,76 @@
    "ts": 1797263596668
   },
   {
-   "k": "ov-16",
+   "k": "1-17.6",
    "innings": 1,
-   "over": 16.99,
-   "txt": "Over 16 — 0 1 0 1 1 1",
-   "bat": "",
-   "bowl": "",
+   "over": 17.6,
+   "txt": "Jason Holder to Tom Moores, 1 run, again tries a wide yorker, would've been wide had Moores left it alone but he reaches out and slices to deep backward point",
+   "bat": "Tom Moores",
+   "bowl": "Jason Holder",
    "tags": [],
-   "kind": "over",
-   "runs": 4,
-   "ts": 1797263173684
+   "ts": 1797263881775
+  },
+  {
+   "k": "1-17.5",
+   "innings": 1,
+   "over": 17.5,
+   "txt": "Jason Holder to Tom Moores, no run, wide yorker outside off, swing and a miss",
+   "bat": "Tom Moores",
+   "bowl": "Jason Holder",
+   "tags": [],
+   "ts": 1797263848486
+  },
+  {
+   "k": "1-17.4",
+   "innings": 1,
+   "over": 17.4,
+   "txt": "Jason Holder to Hassan Khan, 1 run, yorker at the stumps, squeezed to long-on",
+   "bat": "Hassan Khan",
+   "bowl": "Jason Holder",
+   "tags": [],
+   "ts": 1797263818682
+  },
+  {
+   "k": "1-17.3",
+   "innings": 1,
+   "over": 17.3,
+   "txt": "Jason Holder to Tom Moores, 1 run, another attempted wide yorker, execution not perfect but Moores can only slice it to deep backward point",
+   "bat": "Tom Moores",
+   "bowl": "Jason Holder",
+   "tags": [],
+   "ts": 1797263775303
+  },
+  {
+   "k": "1-17.2",
+   "innings": 1,
+   "over": 17.2,
+   "txt": "Jason Holder to Tom Moores, no run, again nails the yorker outside off and again Moores fails to get bat on it",
+   "bat": "Tom Moores",
+   "bowl": "Jason Holder",
+   "tags": [],
+   "ts": 1797263725895
+  },
+  {
+   "k": "1-17.1",
+   "innings": 1,
+   "over": 17.1,
+   "txt": "Jason Holder to Tom Moores, no run, wide yorker outside off, Moores beaten on the drive",
+   "bat": "Tom Moores",
+   "bowl": "Jason Holder",
+   "tags": [],
+   "ts": 1797263695682
   },
   {
    "k": "1-16.6",
    "innings": 1,
    "over": 16.6,
-   "txt": "Tahir Zaman to du Plessis, out Caught by Gulbadin Naib!! Full outside off, du Plessis c Gulbadin Naib b Tahir Zaman 100(53) [4s-12 6s-3]",
+   "txt": "Tahir Zaman to du Plessis, out Caught by Gulbadin Naib!! Full outside off, Faf tries hammering it away but slices it off the outside half to deep extra. Zaman claps him off in acknowledgement of a good knock and Russell also shakes his hand. A knock that's given Capitals hope of securing the big win margin they're looking for. du Plessis c Gulbadin Naib b Tahir Zaman 100(53) [4s-12 6s-3]",
    "bat": "Faf du Plessis",
    "bowl": "Tahir Zaman",
    "tags": [
     "W"
    ],
    "ts": 1797263596666
-  },
-  {
-   "k": "1-16.5",
-   "innings": 1,
-   "over": 16.5,
-   "txt": "Tahir Zaman to Tom Moores, 1 run, another brilliant yorker, squeezed down the ground",
-   "bat": "Tom Moores",
-   "bowl": "Tahir Zaman",
-   "tags": [],
-   "ts": 1797263550506
-  },
-  {
-   "k": "1-16.4",
-   "innings": 1,
-   "over": 16.4,
-   "txt": "Tahir Zaman to du Plessis, 1 run, Faf raises the arms in celebration before getting a hug from Moores! Hundred for him in a match where they're eyeing a finish in the top two. Spoke about wanting to be aggressive with the bat and has led the way himself. Good delivery though, right in the blockhole and he can only squeeze it through cover",
-   "bat": "Faf du Plessis",
-   "bowl": "Tahir Zaman",
-   "tags": [],
-   "ts": 1797263502895
-  },
-  {
-   "k": "1-16.3",
-   "innings": 1,
-   "over": 16.3,
-   "txt": "Tahir Zaman to du Plessis, SIX, clears the long boundary at deep extra cover! Full and wide, misses the yorker and Faf hammers it over the man at the boundary",
-   "bat": "Faf du Plessis",
-   "bowl": "Tahir Zaman",
-   "tags": [
-    "6"
-   ],
-   "ts": 1797263457388
-  },
-  {
-   "k": "1-16.2",
-   "innings": 1,
-   "over": 16.2,
-   "txt": "Tahir Zaman to du Plessis, 2 runs, low full toss, driven wide of long-off where Russell makes a tumbling stop",
-   "bat": "Faf du Plessis",
-   "bowl": "Tahir Zaman",
-   "tags": [],
-   "ts": 1797263422723
-  },
-  {
-   "k": "1-16.1",
-   "innings": 1,
-   "over": 16.1,
-   "txt": "Tahir Zaman to du Plessis, no run, wide yorker outside off, has been his preferred line of attack, nails the execution and beats Faf",
-   "bat": "Faf du Plessis",
-   "bowl": "Tahir Zaman",
-   "tags": [],
-   "ts": 1797263386325
-  },
-  {
-   "k": "ov-15",
-   "innings": 1,
-   "over": 15.99,
-   "txt": "Over 15 — 1 2 1 1 4 2",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 11,
-   "ts": 1797262975469
-  },
-  {
-   "k": "1-15.6",
-   "innings": 1,
-   "over": 15.6,
-   "txt": "Sunil Narine to du Plessis, 1 run, floated up on off, turning in, Faf works it behind square and Narine bowls out with 0/24",
-   "bat": "Faf du Plessis",
-   "bowl": "Sunil Narine",
-   "tags": [],
-   "ts": 1797263173682
-  },
-  {
-   "k": "1-15.5",
-   "innings": 1,
-   "over": 15.5,
-   "txt": "Sunil Narine to Tom Moores, 1 run, length ball turning in at the stumps, Moores works it behind square. Just seeing Narine off",
-   "bat": "Tom Moores",
-   "bowl": "Sunil Narine",
-   "tags": [],
-   "ts": 1797263150955
-  },
-  {
-   "k": "1-15.4",
-   "innings": 1,
-   "over": 15.4,
-   "txt": "Sunil Narine to du Plessis, 1 run, length ball outside off, away-turner, Faf picks it and tucks it behind square",
-   "bat": "Faf du Plessis",
-   "bowl": "Sunil Narine",
-   "tags": [],
-   "ts": 1797263121863
-  },
-  {
-   "k": "1-15.3",
-   "innings": 1,
-   "over": 15.3,
-   "txt": "Sunil Narine to du Plessis, no run, tossed up on off, away-turner, Faf shuffles across and works it to midwicket",
-   "bat": "Faf du Plessis",
-   "bowl": "Sunil Narine",
-   "tags": [],
-   "ts": 1797263098743
-  },
-  {
-   "k": "1-15.2",
-   "innings": 1,
-   "over": 15.2,
-   "txt": "Sunil Narine to Tom Moores, 1 run, turns in sharply off a length this time, Moores gets an inside edge onto pad as he hangs back",
-   "bat": "Tom Moores",
-   "bowl": "Sunil Narine",
-   "tags": [],
-   "ts": 1797263076119
-  },
-  {
-   "k": "1-15.1",
-   "innings": 1,
-   "over": 15.1,
-   "txt": "Sunil Narine to Tom Moores, no run, straightens just a little from round the wicket and that's enough to open Moores up in defence. Goes past the edge to the keeper",
-   "bat": "Tom Moores",
-   "bowl": "Sunil Narine",
-   "tags": [],
-   "ts": 1797263057410
-  },
-  {
-   "k": "1-14.6",
-   "innings": 1,
-   "over": 14.6,
-   "txt": "Andre Russell to du Plessis, 2 runs, full and wide, mistimes it down the ground, back for two as long-off gets across",
-   "bat": "Faf du Plessis",
-   "bowl": "Andre Russell",
-   "tags": [],
-   "ts": 1797262975467
-  },
-  {
-   "k": "1-14.5",
-   "innings": 1,
-   "over": 14.5,
-   "txt": "Andre Russell to du Plessis, FOUR, carved over extra! A few inches short of the wide yorker, and Faf takes toll as he finds the gap nicely, opening the face of the bat on impact",
-   "bat": "Faf du Plessis",
-   "bowl": "Andre Russell",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797262934724
-  },
-  {
-   "k": "1-14.4",
-   "innings": 1,
-   "over": 14.4,
-   "txt": "Andre Russell to Tom Moores, 1 run, slower one on leg, back of a length, and Moores tucks it behind square",
-   "bat": "Tom Moores",
-   "bowl": "Andre Russell",
-   "tags": [],
-   "ts": 1797262900561
-  },
-  {
-   "k": "1-14.3",
-   "innings": 1,
-   "over": 14.3,
-   "txt": "Andre Russell to du Plessis, 1 run, goes very wide outside off from round the wicket, Faf reaches out and mistimes the drive to deep extra",
-   "bat": "Faf du Plessis",
-   "bowl": "Andre Russell",
-   "tags": [],
-   "ts": 1797262865296
   }
  ],
  "posts": []
