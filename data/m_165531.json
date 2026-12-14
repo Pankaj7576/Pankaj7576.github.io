@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-14T14:03:10+05:30",
- "generated_ist": "14 Dec, 02:03 PM IST",
+ "generated": "2026-12-14T14:13:56+05:30",
+ "generated_ist": "14 Dec, 02:13 PM IST",
  "match": {
   "id": "165531",
   "label": "HP vs PUN",
@@ -9,7 +9,7 @@
   "venue": "Gujarat College Ground",
   "city": "Ahmedabad",
   "state": "In Progress",
-  "status": "Punjab need 256 runs",
+  "status": "Punjab need 243 runs",
   "start": "9:00 AM",
   "day": "2026-12-14",
   "toss": {
@@ -37,6 +37,145 @@
  },
  "balls": [
   {
+   "k": "t-1797237563948",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Akash Vasisht, Left arm orthodox, comes into the attack",
+   "bat": "Anmolpreet Singh",
+   "bowl": "Akash Vasisht",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797237563948
+  },
+  {
+   "k": "t-1797237252448",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Uday Saharan, right handed bat, comes to the crease",
+   "bat": "Uday Saharan",
+   "bowl": "Vipin Sharma",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797237252448
+  },
+  {
+   "k": "t-1797237248818",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Vipin Sharma to Abhishek Sharma, THATS OUT!! Caught!!",
+   "bat": "Abhishek Sharma",
+   "bowl": "Vipin Sharma",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797237248818
+  },
+  {
+   "k": "ov-11",
+   "innings": 2,
+   "over": 11.99,
+   "txt": "Over 11 — 0 1 1 1 1 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 5,
+   "ts": 1797237678971
+  },
+  {
+   "k": "2-11.2",
+   "innings": 2,
+   "over": 11.2,
+   "txt": "Vipin Sharma to Anmolpreet Singh, FOUR",
+   "bat": "Anmolpreet Singh",
+   "bowl": "Vipin Sharma",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797237772347
+  },
+  {
+   "k": "2-11.1",
+   "innings": 2,
+   "over": 11.1,
+   "txt": "Vipin Sharma to Anmolpreet Singh, no run",
+   "bat": "Anmolpreet Singh",
+   "bowl": "Vipin Sharma",
+   "tags": [],
+   "ts": 1797237768641
+  },
+  {
+   "k": "ov-10",
+   "innings": 2,
+   "over": 10.99,
+   "txt": "Over 10 — W 4 0 0 0 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 4,
+   "ts": 1797237549749
+  },
+  {
+   "k": "2-10.6",
+   "innings": 2,
+   "over": 10.6,
+   "txt": "Akash Vasisht to Anmolpreet Singh, 1 run",
+   "bat": "Anmolpreet Singh",
+   "bowl": "Akash Vasisht",
+   "tags": [],
+   "ts": 1797237678969
+  },
+  {
+   "k": "2-10.5",
+   "innings": 2,
+   "over": 10.5,
+   "txt": "Akash Vasisht to Uday Saharan, 1 run",
+   "bat": "Uday Saharan",
+   "bowl": "Akash Vasisht",
+   "tags": [],
+   "ts": 1797237676400
+  },
+  {
+   "k": "2-10.4",
+   "innings": 2,
+   "over": 10.4,
+   "txt": "Akash Vasisht to Anmolpreet Singh, 1 run",
+   "bat": "Anmolpreet Singh",
+   "bowl": "Akash Vasisht",
+   "tags": [],
+   "ts": 1797237673902
+  },
+  {
+   "k": "2-10.3",
+   "innings": 2,
+   "over": 10.3,
+   "txt": "Akash Vasisht to Uday Saharan, 1 run",
+   "bat": "Uday Saharan",
+   "bowl": "Akash Vasisht",
+   "tags": [],
+   "ts": 1797237571897
+  },
+  {
+   "k": "2-10.2",
+   "innings": 2,
+   "over": 10.2,
+   "txt": "Akash Vasisht to Anmolpreet Singh, 1 run",
+   "bat": "Anmolpreet Singh",
+   "bowl": "Akash Vasisht",
+   "tags": [],
+   "ts": 1797237569150
+  },
+  {
+   "k": "2-10.1",
+   "innings": 2,
+   "over": 10.1,
+   "txt": "Akash Vasisht to Anmolpreet Singh, no run",
+   "bat": "Anmolpreet Singh",
+   "bowl": "Akash Vasisht",
+   "tags": [],
+   "ts": 1797237566544
+  },
+  {
    "k": "ov-9",
    "innings": 2,
    "over": 9.99,
@@ -49,16 +188,68 @@
    "ts": 1797237076657
   },
   {
-   "k": "ov-8",
+   "k": "2-9.6",
    "innings": 2,
-   "over": 8.99,
-   "txt": "Over 8 — 0 0 1 1 1 0",
-   "bat": "",
-   "bowl": "",
+   "over": 9.6,
+   "txt": "Vipin Sharma to Uday Saharan, no run",
+   "bat": "Uday Saharan",
+   "bowl": "Vipin Sharma",
    "tags": [],
-   "kind": "over",
-   "runs": 3,
-   "ts": 1797236591813
+   "ts": 1797237549747
+  },
+  {
+   "k": "2-9.5",
+   "innings": 2,
+   "over": 9.5,
+   "txt": "Vipin Sharma to Uday Saharan, no run",
+   "bat": "Uday Saharan",
+   "bowl": "Vipin Sharma",
+   "tags": [],
+   "ts": 1797237548085
+  },
+  {
+   "k": "2-9.4",
+   "innings": 2,
+   "over": 9.4,
+   "txt": "Vipin Sharma to Uday Saharan, no run",
+   "bat": "Uday Saharan",
+   "bowl": "Vipin Sharma",
+   "tags": [],
+   "ts": 1797237305064
+  },
+  {
+   "k": "2-9.3",
+   "innings": 2,
+   "over": 9.3,
+   "txt": "Vipin Sharma to Uday Saharan, no run",
+   "bat": "Uday Saharan",
+   "bowl": "Vipin Sharma",
+   "tags": [],
+   "ts": 1797237260739
+  },
+  {
+   "k": "2-9.2",
+   "innings": 2,
+   "over": 9.2,
+   "txt": "Vipin Sharma to Uday Saharan, FOUR",
+   "bat": "Uday Saharan",
+   "bowl": "Vipin Sharma",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797237260341
+  },
+  {
+   "k": "2-9.1",
+   "innings": 2,
+   "over": 9.1,
+   "txt": "Vipin Sharma to Abhishek Sharma, out Caught by Rohit Kumar!! Abhishek Sharma c Rohit Kumar b Vipin Sharma 34(25) [4s-3 6s-2]",
+   "bat": "Abhishek Sharma",
+   "bowl": "Vipin Sharma",
+   "tags": [
+    "W"
+   ],
+   "ts": 1797237250426
   },
   {
    "k": "2-8.6",
@@ -91,202 +282,6 @@
    "bowl": "Rohit Kumar",
    "tags": [],
    "ts": 1797236988944
-  },
-  {
-   "k": "2-8.3",
-   "innings": 2,
-   "over": 8.3,
-   "txt": "Rohit Kumar to Abhishek Sharma, SIX",
-   "bat": "Abhishek Sharma",
-   "bowl": "Rohit Kumar",
-   "tags": [
-    "6"
-   ],
-   "ts": 1797236922451
-  },
-  {
-   "k": "2-8.2",
-   "innings": 2,
-   "over": 8.2,
-   "txt": "Rohit Kumar to Anmolpreet Singh, 1 run",
-   "bat": "Anmolpreet Singh",
-   "bowl": "Rohit Kumar",
-   "tags": [],
-   "ts": 1797236919797
-  },
-  {
-   "k": "2-8.1",
-   "innings": 2,
-   "over": 8.1,
-   "txt": "Rohit Kumar to Anmolpreet Singh, no run",
-   "bat": "Anmolpreet Singh",
-   "bowl": "Rohit Kumar",
-   "tags": [],
-   "ts": 1797236715241
-  },
-  {
-   "k": "ov-7",
-   "innings": 2,
-   "over": 7.99,
-   "txt": "Over 7 — 0 0 1 1 1 1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 4,
-   "ts": 1797236373987
-  },
-  {
-   "k": "2-7.6",
-   "innings": 2,
-   "over": 7.6,
-   "txt": "Vipin Sharma to Abhishek Sharma, no run",
-   "bat": "Abhishek Sharma",
-   "bowl": "Vipin Sharma",
-   "tags": [],
-   "ts": 1797236591811
-  },
-  {
-   "k": "2-7.5",
-   "innings": 2,
-   "over": 7.5,
-   "txt": "Vipin Sharma to Anmolpreet Singh, 1 run",
-   "bat": "Anmolpreet Singh",
-   "bowl": "Vipin Sharma",
-   "tags": [],
-   "ts": 1797236591415
-  },
-  {
-   "k": "2-7.4",
-   "innings": 2,
-   "over": 7.4,
-   "txt": "Vipin Sharma to Abhishek Sharma, 1 run",
-   "bat": "Abhishek Sharma",
-   "bowl": "Vipin Sharma",
-   "tags": [],
-   "ts": 1797236590054
-  },
-  {
-   "k": "2-7.3",
-   "innings": 2,
-   "over": 7.3,
-   "txt": "Vipin Sharma to Anmolpreet Singh, 1 run",
-   "bat": "Anmolpreet Singh",
-   "bowl": "Vipin Sharma",
-   "tags": [],
-   "ts": 1797236441695
-  },
-  {
-   "k": "2-7.2",
-   "innings": 2,
-   "over": 7.2,
-   "txt": "Vipin Sharma to Anmolpreet Singh, no run",
-   "bat": "Anmolpreet Singh",
-   "bowl": "Vipin Sharma",
-   "tags": [],
-   "ts": 1797236433581
-  },
-  {
-   "k": "2-7.1",
-   "innings": 2,
-   "over": 7.1,
-   "txt": "Vipin Sharma to Anmolpreet Singh, no run",
-   "bat": "Anmolpreet Singh",
-   "bowl": "Vipin Sharma",
-   "tags": [],
-   "ts": 1797236411755
-  },
-  {
-   "k": "ov-6",
-   "innings": 2,
-   "over": 6.99,
-   "txt": "Over 6 — 1 1 1 1 0 1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 5,
-   "ts": 1797236164400
-  },
-  {
-   "k": "2-6.6",
-   "innings": 2,
-   "over": 6.6,
-   "txt": "Rohit Kumar to Anmolpreet Singh, 1 run",
-   "bat": "Anmolpreet Singh",
-   "bowl": "Rohit Kumar",
-   "tags": [],
-   "ts": 1797236373985
-  },
-  {
-   "k": "2-6.5",
-   "innings": 2,
-   "over": 6.5,
-   "txt": "Rohit Kumar to Abhishek Sharma, 1 run",
-   "bat": "Abhishek Sharma",
-   "bowl": "Rohit Kumar",
-   "tags": [],
-   "ts": 1797236372338
-  },
-  {
-   "k": "2-6.4",
-   "innings": 2,
-   "over": 6.4,
-   "txt": "Rohit Kumar to Anmolpreet Singh, 1 run",
-   "bat": "Anmolpreet Singh",
-   "bowl": "Rohit Kumar",
-   "tags": [],
-   "ts": 1797236370110
-  },
-  {
-   "k": "2-6.3",
-   "innings": 2,
-   "over": 6.3,
-   "txt": "Rohit Kumar to Abhishek Sharma, 1 run",
-   "bat": "Abhishek Sharma",
-   "bowl": "Rohit Kumar",
-   "tags": [],
-   "ts": 1797236265509
-  },
-  {
-   "k": "2-6.2",
-   "innings": 2,
-   "over": 6.2,
-   "txt": "Rohit Kumar to Abhishek Sharma, no run",
-   "bat": "Abhishek Sharma",
-   "bowl": "Rohit Kumar",
-   "tags": [],
-   "ts": 1797236175172
-  },
-  {
-   "k": "2-6.1",
-   "innings": 2,
-   "over": 6.1,
-   "txt": "Rohit Kumar to Abhishek Sharma, no run",
-   "bat": "Abhishek Sharma",
-   "bowl": "Rohit Kumar",
-   "tags": [],
-   "ts": 1797236174823
-  },
-  {
-   "k": "2-5.6",
-   "innings": 2,
-   "over": 5.6,
-   "txt": "Vipin Sharma to Abhishek Sharma, 1 run",
-   "bat": "Abhishek Sharma",
-   "bowl": "Vipin Sharma",
-   "tags": [],
-   "ts": 1797236164398
-  },
-  {
-   "k": "2-5.5",
-   "innings": 2,
-   "over": 5.5,
-   "txt": "Vipin Sharma to Abhishek Sharma, no run",
-   "bat": "Abhishek Sharma",
-   "bowl": "Vipin Sharma",
-   "tags": [],
-   "ts": 1797235993669
   }
  ],
  "posts": []
