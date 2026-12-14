@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-14T15:07:13+05:30",
- "generated_ist": "14 Dec, 03:07 PM IST",
+ "generated": "2026-12-14T15:18:17+05:30",
+ "generated_ist": "14 Dec, 03:18 PM IST",
  "match": {
   "id": "165461",
   "label": "UTK vs RLYS",
@@ -9,7 +9,7 @@
   "venue": "Niranjan Shah Stadium C",
   "city": "Rajkot",
   "state": "In Progress",
-  "status": "Railways need 175 runs",
+  "status": "Railways need 165 runs",
   "start": "9:00 AM",
   "day": "2026-12-14",
   "toss": {
@@ -37,6 +37,17 @@
  },
  "balls": [
   {
+   "k": "t-1797241682209",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Lakshya Rajesh Raichandani, right-arm off break, comes into the attack",
+   "bat": "Sahab Yuvraj",
+   "bowl": "Lakshya Raichandani",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797241682209
+  },
+  {
    "k": "t-1797240890014",
    "innings": 2,
    "over": 0.0,
@@ -48,15 +59,46 @@
    "ts": 1797240890014
   },
   {
-   "k": "t-1797240872067",
+   "k": "ov-27",
    "innings": 2,
-   "over": 0.0,
-   "txt": "Janmejay Joshi [5.0-1-19-0] is back into the attack",
-   "bat": "Sahab Yuvraj",
-   "bowl": "Janmejay Joshi",
+   "over": 27.99,
+   "txt": "Over 27 — 4 0 1 0 2 0",
+   "bat": "",
+   "bowl": "",
    "tags": [],
-   "kind": "text",
-   "ts": 1797240872067
+   "kind": "over",
+   "runs": 7,
+   "ts": 1797241671294
+  },
+  {
+   "k": "2-27.3",
+   "innings": 2,
+   "over": 27.3,
+   "txt": "Lakshya Raichandani to Sahab Yuvraj, 1 run",
+   "bat": "Sahab Yuvraj",
+   "bowl": "Lakshya Rajesh Raichandani",
+   "tags": [],
+   "ts": 1797241687490
+  },
+  {
+   "k": "2-27.2",
+   "innings": 2,
+   "over": 27.2,
+   "txt": "Lakshya Raichandani to Jayant Lakhan, 1 run",
+   "bat": "Jayant Lakhan",
+   "bowl": "Lakshya Rajesh Raichandani",
+   "tags": [],
+   "ts": 1797241686083
+  },
+  {
+   "k": "2-27.1",
+   "innings": 2,
+   "over": 27.1,
+   "txt": "Lakshya Raichandani to Sahab Yuvraj, 1 run",
+   "bat": "Sahab Yuvraj",
+   "bowl": "Lakshya Rajesh Raichandani",
+   "tags": [],
+   "ts": 1797241684763
   },
   {
    "k": "ov-26",
@@ -69,6 +111,68 @@
    "kind": "over",
    "runs": 9,
    "ts": 1797240906572
+  },
+  {
+   "k": "2-26.6",
+   "innings": 2,
+   "over": 26.6,
+   "txt": "Janmejay Joshi to Jayant Lakhan, no run",
+   "bat": "Jayant Lakhan",
+   "bowl": "Janmejay Joshi",
+   "tags": [],
+   "ts": 1797241671292
+  },
+  {
+   "k": "2-26.5",
+   "innings": 2,
+   "over": 26.5,
+   "txt": "Janmejay Joshi to Jayant Lakhan, 2 runs",
+   "bat": "Jayant Lakhan",
+   "bowl": "Janmejay Joshi",
+   "tags": [],
+   "ts": 1797241670117
+  },
+  {
+   "k": "2-26.4",
+   "innings": 2,
+   "over": 26.4,
+   "txt": "Janmejay Joshi to Jayant Lakhan, no run",
+   "bat": "Jayant Lakhan",
+   "bowl": "Janmejay Joshi",
+   "tags": [],
+   "ts": 1797241660496
+  },
+  {
+   "k": "2-26.3",
+   "innings": 2,
+   "over": 26.3,
+   "txt": "Janmejay Joshi to Sahab Yuvraj, 1 run",
+   "bat": "Sahab Yuvraj",
+   "bowl": "Janmejay Joshi",
+   "tags": [],
+   "ts": 1797241660078
+  },
+  {
+   "k": "2-26.2",
+   "innings": 2,
+   "over": 26.2,
+   "txt": "Janmejay Joshi to Sahab Yuvraj, no run",
+   "bat": "Sahab Yuvraj",
+   "bowl": "Janmejay Joshi",
+   "tags": [],
+   "ts": 1797241658646
+  },
+  {
+   "k": "2-26.1",
+   "innings": 2,
+   "over": 26.1,
+   "txt": "Janmejay Joshi to Sahab Yuvraj, FOUR",
+   "bat": "Sahab Yuvraj",
+   "bowl": "Janmejay Joshi",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797241658244
   },
   {
    "k": "ov-25",
@@ -145,18 +249,6 @@
    "ts": 1797240893682
   },
   {
-   "k": "ov-24",
-   "innings": 2,
-   "over": 24.99,
-   "txt": "Over 24 — 1 1 4 1 1 4",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 12,
-   "ts": 1797240860229
-  },
-  {
    "k": "2-24.6",
    "innings": 2,
    "over": 24.6,
@@ -175,100 +267,6 @@
    "bowl": "Janmejay Joshi",
    "tags": [],
    "ts": 1797240879074
-  },
-  {
-   "k": "2-24.4",
-   "innings": 2,
-   "over": 24.4,
-   "txt": "Janmejay Joshi to Jayant Lakhan, 1 run",
-   "bat": "Jayant Lakhan",
-   "bowl": "Janmejay Joshi",
-   "tags": [],
-   "ts": 1797240878658
-  },
-  {
-   "k": "2-24.3",
-   "innings": 2,
-   "over": 24.3,
-   "txt": "Janmejay Joshi to Jayant Lakhan, 2 runs",
-   "bat": "Jayant Lakhan",
-   "bowl": "Janmejay Joshi",
-   "tags": [],
-   "ts": 1797240877088
-  },
-  {
-   "k": "2-24.2",
-   "innings": 2,
-   "over": 24.2,
-   "txt": "Janmejay Joshi to Jayant Lakhan, 2 runs",
-   "bat": "Jayant Lakhan",
-   "bowl": "Janmejay Joshi",
-   "tags": [],
-   "ts": 1797240875555
-  },
-  {
-   "k": "2-24.1",
-   "innings": 2,
-   "over": 24.1,
-   "txt": "Janmejay Joshi to Sahab Yuvraj, 1 run",
-   "bat": "Sahab Yuvraj",
-   "bowl": "Janmejay Joshi",
-   "tags": [],
-   "ts": 1797240874069
-  },
-  {
-   "k": "2-23.6",
-   "innings": 2,
-   "over": 23.6,
-   "txt": "Yuvraj Chaudhary to Jayant Lakhan, FOUR",
-   "bat": "Jayant Lakhan",
-   "bowl": "Yuvraj Chaudhary",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797240860227
-  },
-  {
-   "k": "2-23.5",
-   "innings": 2,
-   "over": 23.5,
-   "txt": "Yuvraj Chaudhary to Sahab Yuvraj, 1 run",
-   "bat": "Sahab Yuvraj",
-   "bowl": "Yuvraj Chaudhary",
-   "tags": [],
-   "ts": 1797240858684
-  },
-  {
-   "k": "2-23.4",
-   "innings": 2,
-   "over": 23.4,
-   "txt": "Yuvraj Chaudhary to Jayant Lakhan, 1 run",
-   "bat": "Jayant Lakhan",
-   "bowl": "Yuvraj Chaudhary",
-   "tags": [],
-   "ts": 1797240215736
-  },
-  {
-   "k": "2-23.3",
-   "innings": 2,
-   "over": 23.3,
-   "txt": "Yuvraj Chaudhary to Jayant Lakhan, FOUR",
-   "bat": "Jayant Lakhan",
-   "bowl": "Yuvraj Chaudhary",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797240214419
-  },
-  {
-   "k": "2-23.2",
-   "innings": 2,
-   "over": 23.2,
-   "txt": "Yuvraj Chaudhary to Sahab Yuvraj, 1 run",
-   "bat": "Sahab Yuvraj",
-   "bowl": "Yuvraj Chaudhary",
-   "tags": [],
-   "ts": 1797240213085
   }
  ],
  "posts": []
