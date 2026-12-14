@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-14T19:59:06+05:30",
- "generated_ist": "14 Dec, 07:59 PM IST",
+ "generated": "2026-12-14T20:10:03+05:30",
+ "generated_ist": "14 Dec, 08:10 PM IST",
  "match": {
   "id": "179043",
   "label": "KKG vs UTR",
@@ -8,8 +8,8 @@
   "series": "Indian Softball Cricket League 2026",
   "venue": "Acharya Stadium",
   "city": "Bengaluru",
-  "state": "Innings Break",
-  "status": "Innings Break",
+  "state": "In Progress",
+  "status": "Uttara Raptors need 62 runs in 46 balls",
   "start": "7:00 PM",
   "day": "2026-12-14",
   "toss": {
@@ -17,7 +17,7 @@
    "tossWinnerName": "Kadhamba Kings Goa",
    "decision": "Batting"
   },
-  "result": "Innings Break",
+  "result": "",
   "team1": "Uttara Raptors",
   "team2": "Kadhamba Kings Goa",
   "team1s": "UTR",
@@ -36,6 +36,28 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1797259082442",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Harshad Matonkar, right-arm medium, comes into the attack",
+   "bat": "Mejar Ansari",
+   "bowl": "Harshad Matonkar",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797259082442
+  },
+  {
+   "k": "t-1797258849302",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Jay Singh and Mejar Ansari are at the crease. Jay Singh is on strike. Pranal Sawant will open the attack",
+   "bat": "UTR",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797258849302
+  },
   {
    "k": "t-1797258205358",
    "innings": 1,
@@ -114,26 +136,102 @@
    "ts": 1797257990069
   },
   {
-   "k": "t-1797257977802",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Manthan Mishra to Guraprasad Araskar, THATS OUT!! Run Out!!",
-   "bat": "Guraprasad Araskar",
-   "bowl": "Manthan Mishra",
+   "k": "ov-1",
+   "innings": 2,
+   "over": 1.99,
+   "txt": "Over 1 — 0 0 0 2 4 4",
+   "bat": "",
+   "bowl": "",
    "tags": [],
-   "kind": "text",
-   "ts": 1797257977802
+   "kind": "over",
+   "runs": 10,
+   "ts": 1797259011494
   },
   {
-   "k": "t-1797257645199",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Manthan Mishra, right-arm medium, comes into the attack",
-   "bat": "Guraprasad Araskar",
-   "bowl": "Manthan Mishra",
+   "k": "2-1.2",
+   "innings": 2,
+   "over": 1.2,
+   "txt": "Harshad Matonkar to Mejar Ansari, no run",
+   "bat": "Mejar Ansari",
+   "bowl": "Harshad Matonkar",
    "tags": [],
-   "kind": "text",
-   "ts": 1797257645199
+   "ts": 1797259133533
+  },
+  {
+   "k": "2-1.1",
+   "innings": 2,
+   "over": 1.1,
+   "txt": "Harshad Matonkar to Mejar Ansari, SIX",
+   "bat": "Mejar Ansari",
+   "bowl": "Harshad Matonkar",
+   "tags": [
+    "6"
+   ],
+   "ts": 1797259092476
+  },
+  {
+   "k": "2-0.6",
+   "innings": 2,
+   "over": 0.6,
+   "txt": "Pranal Sawant to Jay Singh, FOUR",
+   "bat": "Jay Singh",
+   "bowl": "Pranal Sawant",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797259011492
+  },
+  {
+   "k": "2-0.5",
+   "innings": 2,
+   "over": 0.5,
+   "txt": "Pranal Sawant to Jay Singh, FOUR",
+   "bat": "Jay Singh",
+   "bowl": "Pranal Sawant",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797258968369
+  },
+  {
+   "k": "2-0.4",
+   "innings": 2,
+   "over": 0.4,
+   "txt": "Pranal Sawant to Jay Singh, 2 runs",
+   "bat": "Jay Singh",
+   "bowl": "Pranal Sawant",
+   "tags": [],
+   "ts": 1797258966024
+  },
+  {
+   "k": "2-0.3",
+   "innings": 2,
+   "over": 0.3,
+   "txt": "Pranal Sawant to Jay Singh, no run",
+   "bat": "Jay Singh",
+   "bowl": "Pranal Sawant",
+   "tags": [],
+   "ts": 1797258907688
+  },
+  {
+   "k": "2-0.2",
+   "innings": 2,
+   "over": 0.2,
+   "txt": "Pranal Sawant to Jay Singh, no run",
+   "bat": "Jay Singh",
+   "bowl": "Pranal Sawant",
+   "tags": [],
+   "ts": 1797258883066
+  },
+  {
+   "k": "2-0.1",
+   "innings": 2,
+   "over": 0.1,
+   "txt": "Pranal Sawant to Jay Singh, no run",
+   "bat": "Jay Singh",
+   "bowl": "Pranal Sawant",
+   "tags": [],
+   "ts": 1797258850540
   },
   {
    "k": "ov-9",
@@ -146,18 +244,6 @@
    "kind": "over",
    "runs": 1,
    "ts": 1797258201683
-  },
-  {
-   "k": "ov-8",
-   "innings": 1,
-   "over": 8.99,
-   "txt": "Over 8 — 0 0 1 1 6 1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 9,
-   "ts": 1797257582459
   },
   {
    "k": "1-8.6",
@@ -194,90 +280,6 @@
     "W"
    ],
    "ts": 1797257999485
-  },
-  {
-   "k": "1-8.3",
-   "innings": 1,
-   "over": 8.3,
-   "txt": "Manthan Mishra to Guraprasad Araskar, out Harshad Matonkar Run Out!! 1 run completed Harshad Matonkar run out (Abhishek/Yash Singh/Manthan Mishra) 2(3)",
-   "bat": "Guraprasad Araskar",
-   "bowl": "Manthan Mishra",
-   "tags": [
-    "W"
-   ],
-   "ts": 1797257979752
-  },
-  {
-   "k": "1-8.2",
-   "innings": 1,
-   "over": 8.2,
-   "txt": "Manthan Mishra to Guraprasad Araskar, no run",
-   "bat": "Guraprasad Araskar",
-   "bowl": "Manthan Mishra",
-   "tags": [],
-   "ts": 1797257888582
-  },
-  {
-   "k": "1-8.1",
-   "innings": 1,
-   "over": 8.1,
-   "txt": "Manthan Mishra to Guraprasad Araskar, no run",
-   "bat": "Guraprasad Araskar",
-   "bowl": "Manthan Mishra",
-   "tags": [],
-   "ts": 1797257816778
-  },
-  {
-   "k": "1-7.6",
-   "innings": 1,
-   "over": 7.6,
-   "txt": "Ankit Singh Negi to Guraprasad Araskar, 1 run",
-   "bat": "Guraprasad Araskar",
-   "bowl": "Ankit Singh Negi",
-   "tags": [],
-   "ts": 1797257582457
-  },
-  {
-   "k": "1-7.5",
-   "innings": 1,
-   "over": 7.5,
-   "txt": "Ankit Singh Negi to Guraprasad Araskar, SIX",
-   "bat": "Guraprasad Araskar",
-   "bowl": "Ankit Singh Negi",
-   "tags": [
-    "6"
-   ],
-   "ts": 1797257552410
-  },
-  {
-   "k": "1-7.4",
-   "innings": 1,
-   "over": 7.4,
-   "txt": "Ankit Singh Negi to Harshad Matonkar, 1 run",
-   "bat": "Harshad Matonkar",
-   "bowl": "Ankit Singh Negi",
-   "tags": [],
-   "ts": 1797257496836
-  },
-  {
-   "k": "1-7.3",
-   "innings": 1,
-   "over": 7.3,
-   "txt": "Ankit Singh Negi to Guraprasad Araskar, 1 run",
-   "bat": "Guraprasad Araskar",
-   "bowl": "Ankit Singh Negi",
-   "tags": [],
-   "ts": 1797257450954
-  },
-  {
-   "k": "1-7.2",
-   "innings": 1,
-   "over": 7.2,
-   "txt": "Ankit Singh Negi to Guraprasad Araskar, no run",
-   "bat": "Guraprasad Araskar",
-   "bowl": "Ankit Singh Negi",
-   "tags": [],
-   "ts": 1797257361442
   }
  ],
  "posts": []
