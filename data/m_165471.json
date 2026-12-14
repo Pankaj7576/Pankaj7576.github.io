@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-14T17:39:03+05:30",
- "generated_ist": "14 Dec, 05:39 PM IST",
+ "generated": "2026-12-14T17:49:14+05:30",
+ "generated_ist": "14 Dec, 05:49 PM IST",
  "match": {
   "id": "165471",
   "label": "TN vs BIH",
@@ -9,7 +9,7 @@
   "venue": "Sanosara Cricket Ground A",
   "city": "Rajkot",
   "state": "In Progress",
-  "status": "Bihar need 28 runs in 15 balls",
+  "status": "Bihar need 15 runs in 6 balls",
   "start": "9:00 AM",
   "day": "2026-12-14",
   "toss": {
@@ -37,6 +37,39 @@
  },
  "balls": [
   {
+   "k": "t-1797250710168",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Mohammed Salahuddin Izhar, right handed bat, comes to the crease",
+   "bat": "Piyush Singh",
+   "bowl": "Sonu Yadav",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797250710168
+  },
+  {
+   "k": "t-1797250693260",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Gurjapneet Singh to Prashant Singh, THATS OUT!! Caught!!",
+   "bat": "Prashant Singh",
+   "bowl": "Gurjapneet Singh",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797250693260
+  },
+  {
+   "k": "t-1797250298071",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Sonu Yadav to Piyush Singh, THATS OUT!! Run Out!!",
+   "bat": "Piyush Singh",
+   "bowl": "Sonu Yadav",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797250298071
+  },
+  {
    "k": "t-1797249909057",
    "innings": 2,
    "over": 0.0,
@@ -48,26 +81,90 @@
    "ts": 1797249909057
   },
   {
-   "k": "t-1797249319565",
+   "k": "ov-49",
    "innings": 2,
-   "over": 0.0,
-   "txt": "Gurjapneet Singh [8.0-0-74-0] is back into the attack",
+   "over": 49.99,
+   "txt": "Over 49 — 1 1 0 0 2 W",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 4,
+   "ts": 1797250694636
+  },
+  {
+   "k": "ov-48",
+   "innings": 2,
+   "over": 48.99,
+   "txt": "Over 48 — 0 1 1 Wd W1 4 4",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 12,
+   "ts": 1797250656284
+  },
+  {
+   "k": "2-48.6",
+   "innings": 2,
+   "over": 48.6,
+   "txt": "Gurjapneet Singh to Prashant Singh, out Caught by Andre Siddarth C!! Prashant Singh c Andre Siddarth C b Gurjapneet Singh 3(5)",
+   "bat": "Prashant Singh",
+   "bowl": "Gurjapneet Singh",
+   "tags": [
+    "W"
+   ],
+   "ts": 1797250694634
+  },
+  {
+   "k": "2-48.5",
+   "innings": 2,
+   "over": 48.5,
+   "txt": "Gurjapneet Singh to Prashant Singh, 2 runs",
+   "bat": "Prashant Singh",
+   "bowl": "Gurjapneet Singh",
+   "tags": [],
+   "ts": 1797250687750
+  },
+  {
+   "k": "2-48.4",
+   "innings": 2,
+   "over": 48.4,
+   "txt": "Gurjapneet Singh to Prashant Singh, no run",
+   "bat": "Prashant Singh",
+   "bowl": "Gurjapneet Singh",
+   "tags": [],
+   "ts": 1797250683907
+  },
+  {
+   "k": "2-48.3",
+   "innings": 2,
+   "over": 48.3,
+   "txt": "Gurjapneet Singh to Prashant Singh, no run",
+   "bat": "Prashant Singh",
+   "bowl": "Gurjapneet Singh",
+   "tags": [],
+   "ts": 1797250683272
+  },
+  {
+   "k": "2-48.2",
+   "innings": 2,
+   "over": 48.2,
+   "txt": "Gurjapneet Singh to Piyush Singh, 1 run",
    "bat": "Piyush Singh",
    "bowl": "Gurjapneet Singh",
    "tags": [],
-   "kind": "text",
-   "ts": 1797249319565
+   "ts": 1797250679805
   },
   {
-   "k": "t-1797249195454",
+   "k": "2-48.1",
    "innings": 2,
-   "over": 0.0,
-   "txt": "Himanshu Singh, right handed bat, comes to the crease",
-   "bat": "Himanshu Singh",
-   "bowl": "Varun Chakaravarthy",
+   "over": 48.1,
+   "txt": "Gurjapneet Singh to Prashant Singh, 1 run",
+   "bat": "Prashant Singh",
+   "bowl": "Gurjapneet Singh",
    "tags": [],
-   "kind": "text",
-   "ts": 1797249195454
+   "ts": 1797250676973
   },
   {
    "k": "ov-47",
@@ -82,14 +179,40 @@
    "ts": 1797249849642
   },
   {
+   "k": "2-47.6",
+   "innings": 2,
+   "over": 47.6,
+   "txt": "Sonu Yadav to Piyush Singh, FOUR",
+   "bat": "Piyush Singh",
+   "bowl": "Sonu Yadav",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797250656282
+  },
+  {
+   "k": "2-47.5",
+   "innings": 2,
+   "over": 47.5,
+   "txt": "Sonu Yadav to Piyush Singh, FOUR",
+   "bat": "Piyush Singh",
+   "bowl": "Sonu Yadav",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797250654129
+  },
+  {
    "k": "2-47.4",
    "innings": 2,
    "over": 47.4,
-   "txt": "Sonu Yadav to Piyush Singh, wide",
+   "txt": "Sonu Yadav to Piyush Singh, out Himanshu Singh Run Out!! 1 run completed Himanshu Singh run out (Andre Siddarth C) 4(7)",
    "bat": "Piyush Singh",
    "bowl": "Sonu Yadav",
-   "tags": [],
-   "ts": 1797250133429
+   "tags": [
+    "W"
+   ],
+   "ts": 1797250300188
   },
   {
    "k": "2-47.3",
@@ -122,18 +245,6 @@
    "ts": 1797249917251
   },
   {
-   "k": "ov-46",
-   "innings": 2,
-   "over": 46.99,
-   "txt": "Over 46 — W 0 1 1 1 1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 4,
-   "ts": 1797249213672
-  },
-  {
    "k": "2-46.6",
    "innings": 2,
    "over": 46.6,
@@ -162,86 +273,6 @@
    "bowl": "Gurjapneet Singh",
    "tags": [],
    "ts": 1797249846508
-  },
-  {
-   "k": "2-46.3",
-   "innings": 2,
-   "over": 46.3,
-   "txt": "Gurjapneet Singh to Himanshu Singh, 1 run",
-   "bat": "Himanshu Singh",
-   "bowl": "Gurjapneet Singh",
-   "tags": [],
-   "ts": 1797249842229
-  },
-  {
-   "k": "2-46.2",
-   "innings": 2,
-   "over": 46.2,
-   "txt": "Gurjapneet Singh to Himanshu Singh, no run",
-   "bat": "Himanshu Singh",
-   "bowl": "Gurjapneet Singh",
-   "tags": [],
-   "ts": 1797249840002
-  },
-  {
-   "k": "2-46.1",
-   "innings": 2,
-   "over": 46.1,
-   "txt": "Gurjapneet Singh to Piyush Singh, 1 run",
-   "bat": "Piyush Singh",
-   "bowl": "Gurjapneet Singh",
-   "tags": [],
-   "ts": 1797249839307
-  },
-  {
-   "k": "2-45.6",
-   "innings": 2,
-   "over": 45.6,
-   "txt": "Varun Chakaravarthy to Piyush Singh, 1 run",
-   "bat": "Piyush Singh",
-   "bowl": "Varun Chakaravarthy",
-   "tags": [],
-   "ts": 1797249213670
-  },
-  {
-   "k": "2-45.5",
-   "innings": 2,
-   "over": 45.5,
-   "txt": "Varun Chakaravarthy to Himanshu Singh, 1 run",
-   "bat": "Himanshu Singh",
-   "bowl": "Varun Chakaravarthy",
-   "tags": [],
-   "ts": 1797249211112
-  },
-  {
-   "k": "2-45.4",
-   "innings": 2,
-   "over": 45.4,
-   "txt": "Varun Chakaravarthy to Piyush Singh, 1 run",
-   "bat": "Piyush Singh",
-   "bowl": "Varun Chakaravarthy",
-   "tags": [],
-   "ts": 1797249209056
-  },
-  {
-   "k": "2-45.3",
-   "innings": 2,
-   "over": 45.3,
-   "txt": "Varun Chakaravarthy to Himanshu Singh, 1 run",
-   "bat": "Himanshu Singh",
-   "bowl": "Varun Chakaravarthy",
-   "tags": [],
-   "ts": 1797249206586
-  },
-  {
-   "k": "2-45.2",
-   "innings": 2,
-   "over": 45.2,
-   "txt": "Varun Chakaravarthy to Himanshu Singh, no run",
-   "bat": "Himanshu Singh",
-   "bowl": "Varun Chakaravarthy",
-   "tags": [],
-   "ts": 1797249202582
   }
  ],
  "posts": []
