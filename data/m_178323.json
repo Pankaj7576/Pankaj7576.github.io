@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-14T14:49:58+05:30",
- "generated_ist": "14 Dec, 02:49 PM IST",
+ "generated": "2026-12-14T14:52:54+05:30",
+ "generated_ist": "14 Dec, 02:52 PM IST",
  "match": {
   "id": "178323",
   "label": "CAN vs NEP",
@@ -8,8 +8,8 @@
   "series": "ICC Cricket World Cup Qualifier Play-off 2026",
   "venue": "Tribhuvan University International Cricket Ground",
   "city": "Kirtipur",
-  "state": "In Progress",
-  "status": "Nepal need 7 runs in 69 balls",
+  "state": "Complete",
+  "status": "Nepal won by 5 wkts",
   "start": "8:45 AM",
   "day": "2026-12-14",
   "toss": {
@@ -17,7 +17,7 @@
    "tossWinnerName": "Canada",
    "decision": "Batting"
   },
-  "result": "",
+  "result": "Nepal won by 5 wkts",
   "team1": "Nepal",
   "team2": "Canada",
   "team1s": "NEP",
@@ -37,6 +37,17 @@
  },
  "balls": [
   {
+   "k": "t-1797240025461",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Result - Nepal won by 5 wkts",
+   "bat": "NEP",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797240025461
+  },
+  {
    "k": "t-1797239951003",
    "innings": 2,
    "over": 0.0,
@@ -46,6 +57,90 @@
    "tags": [],
    "kind": "text",
    "ts": 1797239951003
+  },
+  {
+   "k": "ov-40",
+   "innings": 2,
+   "over": 40.99,
+   "txt": "Over 40 — 1 0 0 1 2 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 5,
+   "ts": 1797239984750
+  },
+  {
+   "k": "ov-39",
+   "innings": 2,
+   "over": 39.99,
+   "txt": "Over 39 — 1 1 1 1 0 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 5,
+   "ts": 1797239966752
+  },
+  {
+   "k": "2-39.6",
+   "innings": 2,
+   "over": 39.6,
+   "txt": "Shivam Sharma to Dipendra Singh Airee, 1 run",
+   "bat": "Dipendra Singh Airee",
+   "bowl": "Shivam Sharma",
+   "tags": [],
+   "ts": 1797239984748
+  },
+  {
+   "k": "2-39.5",
+   "innings": 2,
+   "over": 39.5,
+   "txt": "Shivam Sharma to Dipendra Singh Airee, 2 runs",
+   "bat": "Dipendra Singh Airee",
+   "bowl": "Shivam Sharma",
+   "tags": [],
+   "ts": 1797239981087
+  },
+  {
+   "k": "2-39.4",
+   "innings": 2,
+   "over": 39.4,
+   "txt": "Shivam Sharma to Gulsan Jha, 1 run",
+   "bat": "Gulsan Jha",
+   "bowl": "Shivam Sharma",
+   "tags": [],
+   "ts": 1797239978512
+  },
+  {
+   "k": "2-39.3",
+   "innings": 2,
+   "over": 39.3,
+   "txt": "Shivam Sharma to Gulsan Jha, no run",
+   "bat": "Gulsan Jha",
+   "bowl": "Shivam Sharma",
+   "tags": [],
+   "ts": 1797239976539
+  },
+  {
+   "k": "2-39.2",
+   "innings": 2,
+   "over": 39.2,
+   "txt": "Shivam Sharma to Gulsan Jha, no run",
+   "bat": "Gulsan Jha",
+   "bowl": "Shivam Sharma",
+   "tags": [],
+   "ts": 1797239974332
+  },
+  {
+   "k": "2-39.1",
+   "innings": 2,
+   "over": 39.1,
+   "txt": "Shivam Sharma to Dipendra Singh Airee, 1 run",
+   "bat": "Dipendra Singh Airee",
+   "bowl": "Shivam Sharma",
+   "tags": [],
+   "ts": 1797239972414
   },
   {
    "k": "ov-38",
@@ -58,6 +153,36 @@
    "kind": "over",
    "runs": 2,
    "ts": 1797239944034
+  },
+  {
+   "k": "2-38.6",
+   "innings": 2,
+   "over": 38.6,
+   "txt": "Saad Bin Zafar to Dipendra Singh Airee, 1 run",
+   "bat": "Dipendra Singh Airee",
+   "bowl": "Saad Bin Zafar",
+   "tags": [],
+   "ts": 1797239966750
+  },
+  {
+   "k": "2-38.5",
+   "innings": 2,
+   "over": 38.5,
+   "txt": "Saad Bin Zafar to Dipendra Singh Airee, no run",
+   "bat": "Dipendra Singh Airee",
+   "bowl": "Saad Bin Zafar",
+   "tags": [],
+   "ts": 1797239963877
+  },
+  {
+   "k": "2-38.4",
+   "innings": 2,
+   "over": 38.4,
+   "txt": "Saad Bin Zafar to Gulsan Jha, 1 run",
+   "bat": "Gulsan Jha",
+   "bowl": "Saad Bin Zafar",
+   "tags": [],
+   "ts": 1797239961661
   },
   {
    "k": "2-38.3",
@@ -88,18 +213,6 @@
    "bowl": "Saad Bin Zafar",
    "tags": [],
    "ts": 1797239953699
-  },
-  {
-   "k": "ov-37",
-   "innings": 2,
-   "over": 37.99,
-   "txt": "Over 37 — 0 6 0 6 0 1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 13,
-   "ts": 1797239905334
   },
   {
    "k": "2-37.6",
@@ -160,122 +273,6 @@
    "bowl": "Shivam Sharma",
    "tags": [],
    "ts": 1797239934300
-  },
-  {
-   "k": "ov-36",
-   "innings": 2,
-   "over": 36.99,
-   "txt": "Over 36 — 0 0 0 0 1 1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 2,
-   "ts": 1797239887774
-  },
-  {
-   "k": "2-36.6",
-   "innings": 2,
-   "over": 36.6,
-   "txt": "Sheel Patel to Gulsan Jha, 1 run",
-   "bat": "Gulsan Jha",
-   "bowl": "Sheel Patel",
-   "tags": [],
-   "ts": 1797239905332
-  },
-  {
-   "k": "2-36.5",
-   "innings": 2,
-   "over": 36.5,
-   "txt": "Sheel Patel to Gulsan Jha, no run",
-   "bat": "Gulsan Jha",
-   "bowl": "Sheel Patel",
-   "tags": [],
-   "ts": 1797239902544
-  },
-  {
-   "k": "2-36.4",
-   "innings": 2,
-   "over": 36.4,
-   "txt": "Sheel Patel to Gulsan Jha, SIX",
-   "bat": "Gulsan Jha",
-   "bowl": "Sheel Patel",
-   "tags": [
-    "6"
-   ],
-   "ts": 1797239900527
-  },
-  {
-   "k": "2-36.3",
-   "innings": 2,
-   "over": 36.3,
-   "txt": "Sheel Patel to Gulsan Jha, no run",
-   "bat": "Gulsan Jha",
-   "bowl": "Sheel Patel",
-   "tags": [],
-   "ts": 1797239898026
-  },
-  {
-   "k": "2-36.2",
-   "innings": 2,
-   "over": 36.2,
-   "txt": "Sheel Patel to Gulsan Jha, SIX",
-   "bat": "Gulsan Jha",
-   "bowl": "Sheel Patel",
-   "tags": [
-    "6"
-   ],
-   "ts": 1797239896061
-  },
-  {
-   "k": "2-36.1",
-   "innings": 2,
-   "over": 36.1,
-   "txt": "Sheel Patel to Gulsan Jha, no run",
-   "bat": "Gulsan Jha",
-   "bowl": "Sheel Patel",
-   "tags": [],
-   "ts": 1797239893696
-  },
-  {
-   "k": "2-35.6",
-   "innings": 2,
-   "over": 35.6,
-   "txt": "Shivam Sharma to Gulsan Jha, 1 run",
-   "bat": "Gulsan Jha",
-   "bowl": "Shivam Sharma",
-   "tags": [],
-   "ts": 1797239887772
-  },
-  {
-   "k": "2-35.5",
-   "innings": 2,
-   "over": 35.5,
-   "txt": "Shivam Sharma to Dipendra Singh Airee, 1 run",
-   "bat": "Dipendra Singh Airee",
-   "bowl": "Shivam Sharma",
-   "tags": [],
-   "ts": 1797239885185
-  },
-  {
-   "k": "2-35.4",
-   "innings": 2,
-   "over": 35.4,
-   "txt": "Shivam Sharma to Dipendra Singh Airee, no run",
-   "bat": "Dipendra Singh Airee",
-   "bowl": "Shivam Sharma",
-   "tags": [],
-   "ts": 1797239882652
-  },
-  {
-   "k": "2-35.3",
-   "innings": 2,
-   "over": 35.3,
-   "txt": "Shivam Sharma to Dipendra Singh Airee, no run",
-   "bat": "Dipendra Singh Airee",
-   "bowl": "Shivam Sharma",
-   "tags": [],
-   "ts": 1797239880225
   }
  ],
  "posts": []

@@ -458,6 +458,14 @@ var cbFx=(function(){
   return {maybe:maybe, play:play};
 })();
 
+/* demo: #fx4 / #fx6 / #fxw hash par animation khud play (testing ke liye) */
+window.addEventListener('load',function(){
+  var h=(location.hash||'').replace('#','');
+  if(h==='fx4'||h==='fx6'||h==='fxw'){
+    setTimeout(function(){try{cbFx.play(h==='fxw'?'W':(h==='fx6'?'6':'4'))}catch(e){}},700);
+  }
+});
+
 (function(){
   var gen=null, base=(window.CB_BASE!==undefined?window.CB_BASE:'data/live.json');
   function pad(n){return (n<10?'0':'')+n}
