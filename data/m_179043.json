@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-14T20:32:02+05:30",
- "generated_ist": "14 Dec, 08:32 PM IST",
+ "generated": "2026-12-14T20:39:05+05:30",
+ "generated_ist": "14 Dec, 08:39 PM IST",
  "match": {
   "id": "179043",
   "label": "KKG vs UTR",
@@ -8,8 +8,8 @@
   "series": "Indian Softball Cricket League 2026",
   "venue": "Acharya Stadium",
   "city": "Bengaluru",
-  "state": "In Progress",
-  "status": "Uttara Raptors need 12 runs in 24 balls",
+  "state": "Complete",
+  "status": "Uttara Raptors won by 7 wkts",
   "start": "7:00 PM",
   "day": "2026-12-14",
   "toss": {
@@ -17,7 +17,7 @@
    "tossWinnerName": "Kadhamba Kings Goa",
    "decision": "Batting"
   },
-  "result": "",
+  "result": "Uttara Raptors won by 7 wkts",
   "team1": "Uttara Raptors",
   "team2": "Kadhamba Kings Goa",
   "team1s": "UTR",
@@ -36,6 +36,39 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1797260747879",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "20:35 Local Time, 15:05 GMT, 20:35 IST: Result: Uttara Raptors won by 7 wkts",
+   "bat": "UTR",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797260747879
+  },
+  {
+   "k": "t-1797260611803",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Muhammad Kaif, right handed bat, comes to the crease",
+   "bat": "Muhammad Kaif",
+   "bowl": "Shubham Jha",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797260611803
+  },
+  {
+   "k": "t-1797260526963",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Shubham Jha to Yash Singh, THATS OUT!! Caught!!",
+   "bat": "Yash Singh",
+   "bowl": "Shubham Jha",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797260526963
+  },
   {
    "k": "t-1797260424125",
    "innings": 2,
@@ -92,28 +125,6 @@
    "ts": 1797260022896
   },
   {
-   "k": "t-1797259968290",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Sahil Vaigankar to Jay Singh, THATS OUT!! Caught!!",
-   "bat": "Jay Singh",
-   "bowl": "Sahil Vaigankar",
-   "tags": [],
-   "kind": "text",
-   "ts": 1797259968290
-  },
-  {
-   "k": "t-1797259729209",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Sahil Vaigankar, right-arm off break, comes into the attack",
-   "bat": "Mejar Ansari",
-   "bowl": "Sahil Vaigankar",
-   "tags": [],
-   "kind": "text",
-   "ts": 1797259729209
-  },
-  {
    "k": "ov-5",
    "innings": 2,
    "over": 5.99,
@@ -124,6 +135,64 @@
    "kind": "over",
    "runs": 11,
    "ts": 1797260330964
+  },
+  {
+   "k": "2-5.5",
+   "innings": 2,
+   "over": 5.5,
+   "txt": "Shubham Jha to Saurav Rawat, SIX",
+   "bat": "Saurav Rawat",
+   "bowl": "Shubham Jha",
+   "tags": [
+    "6"
+   ],
+   "ts": 1797260744731
+  },
+  {
+   "k": "2-5.4",
+   "innings": 2,
+   "over": 5.4,
+   "txt": "Shubham Jha to Saurav Rawat, FOUR",
+   "bat": "Saurav Rawat",
+   "bowl": "Shubham Jha",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797260686886
+  },
+  {
+   "k": "2-5.3",
+   "innings": 2,
+   "over": 5.3,
+   "txt": "Shubham Jha to Saurav Rawat, SIX",
+   "bat": "Saurav Rawat",
+   "bowl": "Shubham Jha",
+   "tags": [
+    "6"
+   ],
+   "ts": 1797260638457
+  },
+  {
+   "k": "2-5.2",
+   "innings": 2,
+   "over": 5.2,
+   "txt": "Shubham Jha to Muhammad Kaif, 1 run",
+   "bat": "Muhammad Kaif",
+   "bowl": "Shubham Jha",
+   "tags": [],
+   "ts": 1797260634897
+  },
+  {
+   "k": "2-5.1",
+   "innings": 2,
+   "over": 5.1,
+   "txt": "Shubham Jha to Yash Singh, out Caught by Sahil Vaigankar!! Yash Singh c Sahil Vaigankar b Shubham Jha 3(4)",
+   "bat": "Yash Singh",
+   "bowl": "Shubham Jha",
+   "tags": [
+    "W"
+   ],
+   "ts": 1797260528121
   },
   {
    "k": "ov-4",
@@ -212,60 +281,6 @@
    "bowl": "Sahil Vaigankar",
    "tags": [],
    "ts": 1797260026890
-  },
-  {
-   "k": "2-3.5",
-   "innings": 2,
-   "over": 3.5,
-   "txt": "Sahil Vaigankar to Jay Singh, out Caught by Shubham Jha!! Jay Singh c Shubham Jha b Sahil Vaigankar 29(13) [4s-3 6s-2]",
-   "bat": "Jay Singh",
-   "bowl": "Sahil Vaigankar",
-   "tags": [
-    "W"
-   ],
-   "ts": 1797259969067
-  },
-  {
-   "k": "2-3.4",
-   "innings": 2,
-   "over": 3.4,
-   "txt": "Sahil Vaigankar to Jay Singh, 2 runs",
-   "bat": "Jay Singh",
-   "bowl": "Sahil Vaigankar",
-   "tags": [],
-   "ts": 1797259909559
-  },
-  {
-   "k": "2-3.3",
-   "innings": 2,
-   "over": 3.3,
-   "txt": "Sahil Vaigankar to Mejar Ansari, 1 run",
-   "bat": "Mejar Ansari",
-   "bowl": "Sahil Vaigankar",
-   "tags": [],
-   "ts": 1797259858149
-  },
-  {
-   "k": "2-3.2",
-   "innings": 2,
-   "over": 3.2,
-   "txt": "Sahil Vaigankar to Mejar Ansari, FOUR",
-   "bat": "Mejar Ansari",
-   "bowl": "Sahil Vaigankar",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797259811704
-  },
-  {
-   "k": "2-3.1",
-   "innings": 2,
-   "over": 3.1,
-   "txt": "Sahil Vaigankar to Mejar Ansari, no run",
-   "bat": "Mejar Ansari",
-   "bowl": "Sahil Vaigankar",
-   "tags": [],
-   "ts": 1797259781209
   }
  ],
  "posts": []
