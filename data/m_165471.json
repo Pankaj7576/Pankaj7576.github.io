@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-14T17:29:02+05:30",
- "generated_ist": "14 Dec, 05:29 PM IST",
+ "generated": "2026-12-14T17:39:03+05:30",
+ "generated_ist": "14 Dec, 05:39 PM IST",
  "match": {
   "id": "165471",
   "label": "TN vs BIH",
@@ -9,7 +9,7 @@
   "venue": "Sanosara Cricket Ground A",
   "city": "Rajkot",
   "state": "In Progress",
-  "status": "Bihar need 34 runs in 24 balls",
+  "status": "Bihar need 28 runs in 15 balls",
   "start": "9:00 AM",
   "day": "2026-12-14",
   "toss": {
@@ -37,6 +37,17 @@
  },
  "balls": [
   {
+   "k": "t-1797249909057",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Sonu Yadav [9.0-0-74-1] is back into the attack",
+   "bat": "Piyush Singh",
+   "bowl": "Sonu Yadav",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797249909057
+  },
+  {
    "k": "t-1797249319565",
    "innings": 2,
    "over": 0.0,
@@ -59,26 +70,56 @@
    "ts": 1797249195454
   },
   {
-   "k": "t-1797249179673",
+   "k": "ov-47",
    "innings": 2,
-   "over": 0.0,
-   "txt": "Varun Chakaravarthy to Suraj Kashyap, THATS OUT!! Caught!!",
-   "bat": "Suraj Kashyap",
-   "bowl": "Varun Chakaravarthy",
+   "over": 47.99,
+   "txt": "Over 47 — Wd Wd 1 0 1 0 1 0",
+   "bat": "",
+   "bowl": "",
    "tags": [],
-   "kind": "text",
-   "ts": 1797249179673
+   "kind": "over",
+   "runs": 5,
+   "ts": 1797249849642
   },
   {
-   "k": "t-1797249164971",
+   "k": "2-47.4",
    "innings": 2,
-   "over": 0.0,
-   "txt": "Varun Chakaravarthy [9.0-0-58-2] is back into the attack",
-   "bat": "Suraj Kashyap",
-   "bowl": "Varun Chakaravarthy",
+   "over": 47.4,
+   "txt": "Sonu Yadav to Piyush Singh, wide",
+   "bat": "Piyush Singh",
+   "bowl": "Sonu Yadav",
    "tags": [],
-   "kind": "text",
-   "ts": 1797249164971
+   "ts": 1797250133429
+  },
+  {
+   "k": "2-47.3",
+   "innings": 2,
+   "over": 47.3,
+   "txt": "Sonu Yadav to Himanshu Singh, 1 run",
+   "bat": "Himanshu Singh",
+   "bowl": "Sonu Yadav",
+   "tags": [],
+   "ts": 1797250122086
+  },
+  {
+   "k": "2-47.2",
+   "innings": 2,
+   "over": 47.2,
+   "txt": "Sonu Yadav to Piyush Singh, 1 run",
+   "bat": "Piyush Singh",
+   "bowl": "Sonu Yadav",
+   "tags": [],
+   "ts": 1797249919514
+  },
+  {
+   "k": "2-47.1",
+   "innings": 2,
+   "over": 47.1,
+   "txt": "Sonu Yadav to Piyush Singh, no run",
+   "bat": "Piyush Singh",
+   "bowl": "Sonu Yadav",
+   "tags": [],
+   "ts": 1797249917251
   },
   {
    "k": "ov-46",
@@ -93,26 +134,64 @@
    "ts": 1797249213672
   },
   {
-   "k": "2-46.1",
+   "k": "2-46.6",
    "innings": 2,
-   "over": 46.1,
-   "txt": "Gurjapneet Singh to Piyush Singh, wide",
+   "over": 46.6,
+   "txt": "Gurjapneet Singh to Himanshu Singh, no run",
+   "bat": "Himanshu Singh",
+   "bowl": "Gurjapneet Singh",
+   "tags": [],
+   "ts": 1797249849640
+  },
+  {
+   "k": "2-46.5",
+   "innings": 2,
+   "over": 46.5,
+   "txt": "Gurjapneet Singh to Piyush Singh, 1 run",
    "bat": "Piyush Singh",
    "bowl": "Gurjapneet Singh",
    "tags": [],
-   "ts": 1797249329766
+   "ts": 1797249848789
   },
   {
-   "k": "ov-45",
+   "k": "2-46.4",
    "innings": 2,
-   "over": 45.99,
-   "txt": "Over 45 — 0 4 2 2 4 1",
-   "bat": "",
-   "bowl": "",
+   "over": 46.4,
+   "txt": "Gurjapneet Singh to Piyush Singh, no run",
+   "bat": "Piyush Singh",
+   "bowl": "Gurjapneet Singh",
    "tags": [],
-   "kind": "over",
-   "runs": 13,
-   "ts": 1797248876390
+   "ts": 1797249846508
+  },
+  {
+   "k": "2-46.3",
+   "innings": 2,
+   "over": 46.3,
+   "txt": "Gurjapneet Singh to Himanshu Singh, 1 run",
+   "bat": "Himanshu Singh",
+   "bowl": "Gurjapneet Singh",
+   "tags": [],
+   "ts": 1797249842229
+  },
+  {
+   "k": "2-46.2",
+   "innings": 2,
+   "over": 46.2,
+   "txt": "Gurjapneet Singh to Himanshu Singh, no run",
+   "bat": "Himanshu Singh",
+   "bowl": "Gurjapneet Singh",
+   "tags": [],
+   "ts": 1797249840002
+  },
+  {
+   "k": "2-46.1",
+   "innings": 2,
+   "over": 46.1,
+   "txt": "Gurjapneet Singh to Piyush Singh, 1 run",
+   "bat": "Piyush Singh",
+   "bowl": "Gurjapneet Singh",
+   "tags": [],
+   "ts": 1797249839307
   },
   {
    "k": "2-45.6",
@@ -163,114 +242,6 @@
    "bowl": "Varun Chakaravarthy",
    "tags": [],
    "ts": 1797249202582
-  },
-  {
-   "k": "2-45.1",
-   "innings": 2,
-   "over": 45.1,
-   "txt": "Varun Chakaravarthy to Suraj Kashyap, out Caught by Ajitesh Guruswamy!! Suraj Kashyap c Ajitesh Guruswamy b Varun Chakaravarthy 32(27) [4s-2 6s-1]",
-   "bat": "Suraj Kashyap",
-   "bowl": "Varun Chakaravarthy",
-   "tags": [
-    "W"
-   ],
-   "ts": 1797249180861
-  },
-  {
-   "k": "ov-44",
-   "innings": 2,
-   "over": 44.99,
-   "txt": "Over 44 — 6 0 6 Wd 4 1 1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 19,
-   "ts": 1797248797904
-  },
-  {
-   "k": "2-44.6",
-   "innings": 2,
-   "over": 44.6,
-   "txt": "Sonu Yadav to Suraj Kashyap, 1 run",
-   "bat": "Suraj Kashyap",
-   "bowl": "Sonu Yadav",
-   "tags": [],
-   "ts": 1797248876388
-  },
-  {
-   "k": "2-44.5",
-   "innings": 2,
-   "over": 44.5,
-   "txt": "Sonu Yadav to Suraj Kashyap, FOUR",
-   "bat": "Suraj Kashyap",
-   "bowl": "Sonu Yadav",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797248822621
-  },
-  {
-   "k": "2-44.4",
-   "innings": 2,
-   "over": 44.4,
-   "txt": "Sonu Yadav to Suraj Kashyap, 2 runs",
-   "bat": "Suraj Kashyap",
-   "bowl": "Sonu Yadav",
-   "tags": [],
-   "ts": 1797248818196
-  },
-  {
-   "k": "2-44.3",
-   "innings": 2,
-   "over": 44.3,
-   "txt": "Sonu Yadav to Suraj Kashyap, 2 runs",
-   "bat": "Suraj Kashyap",
-   "bowl": "Sonu Yadav",
-   "tags": [],
-   "ts": 1797248815528
-  },
-  {
-   "k": "2-44.2",
-   "innings": 2,
-   "over": 44.2,
-   "txt": "Sonu Yadav to Suraj Kashyap, FOUR",
-   "bat": "Suraj Kashyap",
-   "bowl": "Sonu Yadav",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797248810958
-  },
-  {
-   "k": "2-44.1",
-   "innings": 2,
-   "over": 44.1,
-   "txt": "Sonu Yadav to Suraj Kashyap, no run",
-   "bat": "Suraj Kashyap",
-   "bowl": "Sonu Yadav",
-   "tags": [],
-   "ts": 1797248808396
-  },
-  {
-   "k": "2-43.6",
-   "innings": 2,
-   "over": 43.6,
-   "txt": "Sai Kishore to Suraj Kashyap, 1 run",
-   "bat": "Suraj Kashyap",
-   "bowl": "Ravisrinivasan Sai Kishore",
-   "tags": [],
-   "ts": 1797248797902
-  },
-  {
-   "k": "2-43.5",
-   "innings": 2,
-   "over": 43.5,
-   "txt": "Sai Kishore to Piyush Singh, 1 run",
-   "bat": "Piyush Singh",
-   "bowl": "Ravisrinivasan Sai Kishore",
-   "tags": [],
-   "ts": 1797248793224
   }
  ],
  "posts": []
