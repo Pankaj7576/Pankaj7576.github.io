@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-14T14:13:54+05:30",
- "generated_ist": "14 Dec, 02:13 PM IST",
+ "generated": "2026-12-14T14:24:21+05:30",
+ "generated_ist": "14 Dec, 02:24 PM IST",
  "match": {
   "id": "165521",
   "label": "CG vs MAH",
@@ -9,7 +9,7 @@
   "venue": "Narendra Modi Stadium B Ground",
   "city": "Ahmedabad",
   "state": "In Progress",
-  "status": "Maharashtra need 301 runs",
+  "status": "Maharashtra need 297 runs",
   "start": "9:00 AM",
   "day": "2026-12-14",
   "toss": {
@@ -37,6 +37,105 @@
  },
  "balls": [
   {
+   "k": "t-1797238418549",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Vijay Yadav to Siddhesh Veer, THATS OUT!! Caught!!",
+   "bat": "Siddhesh Veer",
+   "bowl": "Vijay Yadav",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797238418549
+  },
+  {
+   "k": "t-1797238402039",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Vijay Yadav, right-arm off break, comes into the attack",
+   "bat": "Siddhesh Veer",
+   "bowl": "Vijay Yadav",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797238402039
+  },
+  {
+   "k": "t-1797238386352",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Ankit Bawne, right handed bat, comes to the crease",
+   "bat": "Ankit Bawne",
+   "bowl": "Jayant Yadav",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797238386352
+  },
+  {
+   "k": "t-1797238381355",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Jayant Yadav to Sahil Parakh, THATS OUT!! Caught!!",
+   "bat": "Sahil Parakh",
+   "bowl": "Jayant Yadav",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797238381355
+  },
+  {
+   "k": "t-1797238367527",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Jayant Yadav, right-arm off break, comes into the attack",
+   "bat": "Sahil Parakh",
+   "bowl": "Jayant Yadav",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797238367527
+  },
+  {
+   "k": "ov-6",
+   "innings": 2,
+   "over": 6.99,
+   "txt": "Over 6 — 0 0 W 1 1 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 2,
+   "ts": 1797238395693
+  },
+  {
+   "k": "2-6.3",
+   "innings": 2,
+   "over": 6.3,
+   "txt": "Vijay Yadav to Siddhesh Veer, out Caught by Sourabh Majumdar!! Siddhesh Veer c Sourabh Majumdar b Vijay Yadav 22(19) [4s-4]",
+   "bat": "Siddhesh Veer",
+   "bowl": "Vijay Yadav",
+   "tags": [
+    "W"
+   ],
+   "ts": 1797238419417
+  },
+  {
+   "k": "2-6.2",
+   "innings": 2,
+   "over": 6.2,
+   "txt": "Vijay Yadav to Ankit Bawne, 1 run",
+   "bat": "Ankit Bawne",
+   "bowl": "Vijay Yadav",
+   "tags": [],
+   "ts": 1797238405760
+  },
+  {
+   "k": "2-6.1",
+   "innings": 2,
+   "over": 6.1,
+   "txt": "Vijay Yadav to Siddhesh Veer, 1 run",
+   "bat": "Siddhesh Veer",
+   "bowl": "Vijay Yadav",
+   "tags": [],
+   "ts": 1797238404108
+  },
+  {
    "k": "ov-5",
    "innings": 2,
    "over": 5.99,
@@ -49,16 +148,66 @@
    "ts": 1797236673405
   },
   {
-   "k": "ov-4",
+   "k": "2-5.6",
    "innings": 2,
-   "over": 4.99,
-   "txt": "Over 4 — 4 0 0",
-   "bat": "",
-   "bowl": "",
+   "over": 5.6,
+   "txt": "Jayant Yadav to Ankit Bawne, no run",
+   "bat": "Ankit Bawne",
+   "bowl": "Jayant Yadav",
    "tags": [],
-   "kind": "over",
-   "runs": 4,
-   "ts": 1797236325255
+   "ts": 1797238395691
+  },
+  {
+   "k": "2-5.5",
+   "innings": 2,
+   "over": 5.5,
+   "txt": "Jayant Yadav to Siddhesh Veer, 1 run",
+   "bat": "Siddhesh Veer",
+   "bowl": "Jayant Yadav",
+   "tags": [],
+   "ts": 1797238392194
+  },
+  {
+   "k": "2-5.4",
+   "innings": 2,
+   "over": 5.4,
+   "txt": "Jayant Yadav to Ankit Bawne, 1 run",
+   "bat": "Ankit Bawne",
+   "bowl": "Jayant Yadav",
+   "tags": [],
+   "ts": 1797238389632
+  },
+  {
+   "k": "2-5.3",
+   "innings": 2,
+   "over": 5.3,
+   "txt": "Jayant Yadav to Sahil Parakh, out Caught by Dev Aditya Singh!! Sahil Parakh c Dev Aditya Singh b Jayant Yadav 20(16) [4s-3 6s-1]",
+   "bat": "Sahil Parakh",
+   "bowl": "Jayant Yadav",
+   "tags": [
+    "W"
+   ],
+   "ts": 1797238382136
+  },
+  {
+   "k": "2-5.2",
+   "innings": 2,
+   "over": 5.2,
+   "txt": "Jayant Yadav to Sahil Parakh, no run",
+   "bat": "Sahil Parakh",
+   "bowl": "Jayant Yadav",
+   "tags": [],
+   "ts": 1797238369226
+  },
+  {
+   "k": "2-5.1",
+   "innings": 2,
+   "over": 5.1,
+   "txt": "Jayant Yadav to Sahil Parakh, no run",
+   "bat": "Sahil Parakh",
+   "bowl": "Jayant Yadav",
+   "tags": [],
+   "ts": 1797238368494
   },
   {
    "k": "2-4.6",
@@ -125,136 +274,6 @@
     "4"
    ],
    "ts": 1797236330100
-  },
-  {
-   "k": "ov-3",
-   "innings": 2,
-   "over": 3.99,
-   "txt": "Over 3 — Wd 0 1 4 1 Wd 0 6",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 14,
-   "ts": 1797236298775
-  },
-  {
-   "k": "2-3.6",
-   "innings": 2,
-   "over": 3.6,
-   "txt": "Dev Aditya Singh to Siddhesh Veer, byes, 2 runs",
-   "bat": "Siddhesh Veer",
-   "bowl": "Dev Aditya Singh",
-   "tags": [],
-   "ts": 1797236325253
-  },
-  {
-   "k": "2-3.5",
-   "innings": 2,
-   "over": 3.5,
-   "txt": "Dev Aditya Singh to Siddhesh Veer, FOUR",
-   "bat": "Siddhesh Veer",
-   "bowl": "Dev Aditya Singh",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797236321304
-  },
-  {
-   "k": "2-3.4",
-   "innings": 2,
-   "over": 3.4,
-   "txt": "Dev Aditya Singh to Siddhesh Veer, FOUR",
-   "bat": "Siddhesh Veer",
-   "bowl": "Dev Aditya Singh",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797236318509
-  },
-  {
-   "k": "2-3.3",
-   "innings": 2,
-   "over": 3.3,
-   "txt": "Dev Aditya Singh to Siddhesh Veer, no run",
-   "bat": "Siddhesh Veer",
-   "bowl": "Dev Aditya Singh",
-   "tags": [],
-   "ts": 1797236314748
-  },
-  {
-   "k": "2-3.2",
-   "innings": 2,
-   "over": 3.2,
-   "txt": "Dev Aditya Singh to Siddhesh Veer, 2 runs",
-   "bat": "Siddhesh Veer",
-   "bowl": "Dev Aditya Singh",
-   "tags": [],
-   "ts": 1797236313707
-  },
-  {
-   "k": "2-3.1",
-   "innings": 2,
-   "over": 3.1,
-   "txt": "Dev Aditya Singh to Siddhesh Veer, no run",
-   "bat": "Siddhesh Veer",
-   "bowl": "Dev Aditya Singh",
-   "tags": [],
-   "ts": 1797236309184
-  },
-  {
-   "k": "2-2.6",
-   "innings": 2,
-   "over": 2.6,
-   "txt": "Sourabh Majumdar to Sahil Parakh, SIX",
-   "bat": "Sahil Parakh",
-   "bowl": "Sourabh Majumdar",
-   "tags": [
-    "6"
-   ],
-   "ts": 1797236298773
-  },
-  {
-   "k": "2-2.5",
-   "innings": 2,
-   "over": 2.5,
-   "txt": "Sourabh Majumdar to Sahil Parakh, no run",
-   "bat": "Sahil Parakh",
-   "bowl": "Sourabh Majumdar",
-   "tags": [],
-   "ts": 1797236295169
-  },
-  {
-   "k": "2-2.4",
-   "innings": 2,
-   "over": 2.4,
-   "txt": "Sourabh Majumdar to Siddhesh Veer, 1 run",
-   "bat": "Siddhesh Veer",
-   "bowl": "Sourabh Majumdar",
-   "tags": [],
-   "ts": 1797236292156
-  },
-  {
-   "k": "2-2.3",
-   "innings": 2,
-   "over": 2.3,
-   "txt": "Sourabh Majumdar to Siddhesh Veer, FOUR",
-   "bat": "Siddhesh Veer",
-   "bowl": "Sourabh Majumdar",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797236289714
-  },
-  {
-   "k": "2-2.2",
-   "innings": 2,
-   "over": 2.2,
-   "txt": "Sourabh Majumdar to Sahil Parakh, 1 run",
-   "bat": "Sahil Parakh",
-   "bowl": "Sourabh Majumdar",
-   "tags": [],
-   "ts": 1797236287271
   }
  ],
  "posts": []
