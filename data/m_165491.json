@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-14T17:18:15+05:30",
- "generated_ist": "14 Dec, 05:18 PM IST",
+ "generated": "2026-12-14T17:29:03+05:30",
+ "generated_ist": "14 Dec, 05:29 PM IST",
  "match": {
   "id": "165491",
   "label": "HYD vs HAR",
@@ -8,8 +8,8 @@
   "series": "Vijay Hazare Trophy Elite 2026-27",
   "venue": "BCCI Centre of Excellence Ground 1",
   "city": "Bengaluru",
-  "state": "In Progress",
-  "status": "Haryana need 18 runs in 6 balls",
+  "state": "Complete",
+  "status": "Hyderabad won by 4 runs",
   "start": "9:00 AM",
   "day": "2026-12-14",
   "toss": {
@@ -17,7 +17,7 @@
    "tossWinnerName": "Haryana",
    "decision": "Bowling"
   },
-  "result": "",
+  "result": "Hyderabad won by 4 runs",
   "team1": "Haryana",
   "team2": "Hyderabad",
   "team1s": "HAR",
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1797248911459",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Chinntla Rakshan Readdi [9.0-2-46-0] is back into the attack",
+   "bat": "Rahul Tewatia",
+   "bowl": "Chinntla Rakshan Readdi",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797248911459
+  },
   {
    "k": "t-1797248793891",
    "innings": 2,
@@ -70,26 +81,16 @@
    "ts": 1797248629259
   },
   {
-   "k": "t-1797248471897",
+   "k": "ov-50",
    "innings": 2,
-   "over": 0.0,
-   "txt": "Anshul Kamboj, right handed bat, comes to the crease",
-   "bat": "Anshul Kamboj",
-   "bowl": "Ajay Dev Goud",
+   "over": 50.99,
+   "txt": "Over 50 — 4 1 1 0 Wd 6 0",
+   "bat": "",
+   "bowl": "",
    "tags": [],
-   "kind": "text",
-   "ts": 1797248471897
-  },
-  {
-   "k": "t-1797248340116",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Ajay Dev Goud to Sumit Kumar, THATS OUT!! Caught!!",
-   "bat": "Sumit Kumar",
-   "bowl": "Ajay Dev Goud",
-   "tags": [],
-   "kind": "text",
-   "ts": 1797248340116
+   "kind": "over",
+   "runs": 13,
+   "ts": 1797249398488
   },
   {
    "k": "ov-49",
@@ -102,6 +103,70 @@
    "kind": "over",
    "runs": 3,
    "ts": 1797248832917
+  },
+  {
+   "k": "2-49.6",
+   "innings": 2,
+   "over": 49.6,
+   "txt": "Rakshan Readdi to Rahul Tewatia, no run",
+   "bat": "Rahul Tewatia",
+   "bowl": "Chinntla Rakshan Readdi",
+   "tags": [],
+   "ts": 1797249398486
+  },
+  {
+   "k": "2-49.5",
+   "innings": 2,
+   "over": 49.5,
+   "txt": "Rakshan Readdi to Rahul Tewatia, SIX",
+   "bat": "Rahul Tewatia",
+   "bowl": "Chinntla Rakshan Readdi",
+   "tags": [
+    "6"
+   ],
+   "ts": 1797249280215
+  },
+  {
+   "k": "2-49.4",
+   "innings": 2,
+   "over": 49.4,
+   "txt": "Rakshan Readdi to Rahul Tewatia, no run",
+   "bat": "Rahul Tewatia",
+   "bowl": "Chinntla Rakshan Readdi",
+   "tags": [],
+   "ts": 1797249195565
+  },
+  {
+   "k": "2-49.3",
+   "innings": 2,
+   "over": 49.3,
+   "txt": "Rakshan Readdi to Ganesh Suthar, 1 run",
+   "bat": "Ganesh Suthar",
+   "bowl": "Chinntla Rakshan Readdi",
+   "tags": [],
+   "ts": 1797249158044
+  },
+  {
+   "k": "2-49.2",
+   "innings": 2,
+   "over": 49.2,
+   "txt": "Rakshan Readdi to Rahul Tewatia, 1 run",
+   "bat": "Rahul Tewatia",
+   "bowl": "Chinntla Rakshan Readdi",
+   "tags": [],
+   "ts": 1797249122903
+  },
+  {
+   "k": "2-49.1",
+   "innings": 2,
+   "over": 49.1,
+   "txt": "Rakshan Readdi to Rahul Tewatia, FOUR",
+   "bat": "Rahul Tewatia",
+   "bowl": "Chinntla Rakshan Readdi",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797248974872
   },
   {
    "k": "ov-48",
@@ -178,18 +243,6 @@
    "ts": 1797248633529
   },
   {
-   "k": "ov-47",
-   "innings": 2,
-   "over": 47.99,
-   "txt": "Over 47 — 1 0 4 0 0 2",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 7,
-   "ts": 1797248217991
-  },
-  {
    "k": "2-47.6",
    "innings": 2,
    "over": 47.6,
@@ -218,68 +271,6 @@
    "bowl": "Ajay Dev Goud",
    "tags": [],
    "ts": 1797248477451
-  },
-  {
-   "k": "2-47.3",
-   "innings": 2,
-   "over": 47.3,
-   "txt": "Ajay Dev Goud to Anshul Kamboj, 1 run",
-   "bat": "Anshul Kamboj",
-   "bowl": "Ajay Dev Goud",
-   "tags": [],
-   "ts": 1797248476340
-  },
-  {
-   "k": "2-47.2",
-   "innings": 2,
-   "over": 47.2,
-   "txt": "Ajay Dev Goud to Sumit Kumar, out Caught by Kodimela Himateja!! Sumit Kumar c Kodimela Himateja b Ajay Dev Goud 6(7) [4s-1]",
-   "bat": "Sumit Kumar",
-   "bowl": "Ajay Dev Goud",
-   "tags": [
-    "W"
-   ],
-   "ts": 1797248341302
-  },
-  {
-   "k": "2-47.1",
-   "innings": 2,
-   "over": 47.1,
-   "txt": "Ajay Dev Goud to Rahul Tewatia, 1 run",
-   "bat": "Rahul Tewatia",
-   "bowl": "Ajay Dev Goud",
-   "tags": [],
-   "ts": 1797248289273
-  },
-  {
-   "k": "2-46.6",
-   "innings": 2,
-   "over": 46.6,
-   "txt": "Rakshan Readdi to Sumit Kumar, 2 runs",
-   "bat": "Sumit Kumar",
-   "bowl": "Chinntla Rakshan Readdi",
-   "tags": [],
-   "ts": 1797248217989
-  },
-  {
-   "k": "2-46.5",
-   "innings": 2,
-   "over": 46.5,
-   "txt": "Rakshan Readdi to Sumit Kumar, no run",
-   "bat": "Sumit Kumar",
-   "bowl": "Chinntla Rakshan Readdi",
-   "tags": [],
-   "ts": 1797248206844
-  },
-  {
-   "k": "2-46.4",
-   "innings": 2,
-   "over": 46.4,
-   "txt": "Rakshan Readdi to Sumit Kumar, no run",
-   "bat": "Sumit Kumar",
-   "bowl": "Chinntla Rakshan Readdi",
-   "tags": [],
-   "ts": 1797248157257
   }
  ],
  "posts": []
