@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-14T14:37:03+05:30",
- "generated_ist": "14 Dec, 02:37 PM IST",
+ "generated": "2026-12-14T14:48:02+05:30",
+ "generated_ist": "14 Dec, 02:48 PM IST",
  "match": {
   "id": "180786",
   "label": "NPLWU19 vs BANWU19",
@@ -8,7 +8,7 @@
   "series": "ACC Women's U19 Asia Cup 2026",
   "venue": "ICC Academy Ground No 2",
   "city": "Dubai",
-  "state": "Toss",
+  "state": "In Progress",
   "status": "Nepal Women U19 opt to bat",
   "start": "2:30 PM",
   "day": "2026-12-14",
@@ -37,59 +37,234 @@
  },
  "balls": [
   {
-   "k": "t-1797239150597",
+   "k": "t-1797239522244",
    "innings": 1,
    "over": 0.0,
-   "txt": "Nepal Women U19 (Playing XI): Sabitri Dhami, Trisana Bishwokarma, Sony Pakhrin(c), Tika Shah, Anjila Pathak, Prinsha Magar(w), Rachana Chaudhary, Riya Sharma, Manisha Chaudhary, Aashika Mahara, Purnima Rajbanshi",
-   "bat": "",
-   "bowl": "",
+   "txt": "Afrin Akter Mim, Left arm orthodox, comes into the attack",
+   "bat": "Sabitri Dhami",
+   "bowl": "Afrin Akter Mim",
    "tags": [],
    "kind": "text",
-   "ts": 1797239150597
+   "ts": 1797239522244
   },
   {
-   "k": "t-1797239004097",
+   "k": "t-1797239413631",
    "innings": 1,
    "over": 0.0,
-   "txt": "Bangladesh Women U19 (Playing XI): Shamiha Saba, Achena Jannat(w), Nishita Akter Nishi, Sadia Islam(c), Farjana Easmin, Sadia Akter, Bibi Ayesha, Shirina Khatun, Lima Khatun, Tithi Das, Afrin Akter Mim",
-   "bat": "",
-   "bowl": "",
+   "txt": "Lima Khatun, right-arm medium, comes into the attack",
+   "bat": "Sabitri Dhami",
+   "bowl": "Lima Khatun",
    "tags": [],
    "kind": "text",
-   "ts": 1797239004097
+   "ts": 1797239413631
   },
   {
-   "k": "t-1797238359072",
+   "k": "ov-3",
    "innings": 1,
-   "over": 0.0,
-   "txt": "Nepal Women U19 have won the toss and have opted to bat",
+   "over": 3.99,
+   "txt": "Over 3 — 0 0 1 2 0 Wd 0",
    "bat": "",
    "bowl": "",
    "tags": [],
-   "kind": "text",
-   "ts": 1797238359072
+   "kind": "over",
+   "runs": 4,
+   "ts": 1797239533037
   },
   {
-   "k": "t-1797168652769",
+   "k": "ov-2",
    "innings": 1,
-   "over": 0.0,
-   "txt": "Bangladesh Women U19 Squad: Shamiha Saba, Achena Jannat(w), Nishita Akter Nishi, Sadia Islam(c), Sadia Akter, Farjana Easmin, Mymuna Naher, Shirina Khatun, Lima Khatun, Tithi Das, Afrin Akter Mim, Oddrita Nowshin, Faniha Yasmin, Bibi Ayesha, Otoshi Mojumder",
+   "over": 2.99,
+   "txt": "Over 2 — 1 0 0 4 0 0",
    "bat": "",
    "bowl": "",
    "tags": [],
-   "kind": "text",
-   "ts": 1797168652769
+   "kind": "over",
+   "runs": 5,
+   "ts": 1797239427899
   },
   {
-   "k": "t-1797168332102",
+   "k": "1-2.6",
    "innings": 1,
-   "over": 0.0,
-   "txt": "Nepal Women U19 Squad: Sabitri Dhami(w), Trisana Bishwokarma, Sony Pakhrin(c), Tika Shah, Anjila Pathak, Prinsha Magar, Rachana Chaudhary, Riya Sharma, Manisha Chaudhary, Aashika Mahara, Sakshi Yadav, Purnima Rajbanshi, Ashna Chaudhary, Pratha Shrestha, Anju Parki",
+   "over": 2.6,
+   "txt": "Afrin Akter Mim to Trisana Bishwokarma, no run",
+   "bat": "Trisana Bishwokarma",
+   "bowl": "Afrin Akter Mim",
+   "tags": [],
+   "ts": 1797239533035
+  },
+  {
+   "k": "1-2.5",
+   "innings": 1,
+   "over": 2.5,
+   "txt": "Afrin Akter Mim to Trisana Bishwokarma, no run",
+   "bat": "Trisana Bishwokarma",
+   "bowl": "Afrin Akter Mim",
+   "tags": [],
+   "ts": 1797239530466
+  },
+  {
+   "k": "1-2.4",
+   "innings": 1,
+   "over": 2.4,
+   "txt": "Afrin Akter Mim to Trisana Bishwokarma, 2 runs",
+   "bat": "Trisana Bishwokarma",
+   "bowl": "Afrin Akter Mim",
+   "tags": [],
+   "ts": 1797239529086
+  },
+  {
+   "k": "1-2.3",
+   "innings": 1,
+   "over": 2.3,
+   "txt": "Afrin Akter Mim to Sabitri Dhami, 1 run",
+   "bat": "Sabitri Dhami",
+   "bowl": "Afrin Akter Mim",
+   "tags": [],
+   "ts": 1797239527778
+  },
+  {
+   "k": "1-2.2",
+   "innings": 1,
+   "over": 2.2,
+   "txt": "Afrin Akter Mim to Sabitri Dhami, no run",
+   "bat": "Sabitri Dhami",
+   "bowl": "Afrin Akter Mim",
+   "tags": [],
+   "ts": 1797239524920
+  },
+  {
+   "k": "1-2.1",
+   "innings": 1,
+   "over": 2.1,
+   "txt": "Afrin Akter Mim to Sabitri Dhami, no run",
+   "bat": "Sabitri Dhami",
+   "bowl": "Afrin Akter Mim",
+   "tags": [],
+   "ts": 1797239524653
+  },
+  {
+   "k": "ov-1",
+   "innings": 1,
+   "over": 1.99,
+   "txt": "Over 1 — 1 2 0 0 0 0",
    "bat": "",
    "bowl": "",
    "tags": [],
-   "kind": "text",
-   "ts": 1797168332102
+   "kind": "over",
+   "runs": 3,
+   "ts": 1797239399379
+  },
+  {
+   "k": "1-1.6",
+   "innings": 1,
+   "over": 1.6,
+   "txt": "Lima Khatun to Trisana Bishwokarma, no run",
+   "bat": "Trisana Bishwokarma",
+   "bowl": "Lima Khatun",
+   "tags": [],
+   "ts": 1797239427897
+  },
+  {
+   "k": "1-1.5",
+   "innings": 1,
+   "over": 1.5,
+   "txt": "Lima Khatun to Trisana Bishwokarma, no run",
+   "bat": "Trisana Bishwokarma",
+   "bowl": "Lima Khatun",
+   "tags": [],
+   "ts": 1797239427668
+  },
+  {
+   "k": "1-1.4",
+   "innings": 1,
+   "over": 1.4,
+   "txt": "Lima Khatun to Trisana Bishwokarma, FOUR",
+   "bat": "Trisana Bishwokarma",
+   "bowl": "Lima Khatun",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797239426449
+  },
+  {
+   "k": "1-1.3",
+   "innings": 1,
+   "over": 1.3,
+   "txt": "Lima Khatun to Trisana Bishwokarma, no run",
+   "bat": "Trisana Bishwokarma",
+   "bowl": "Lima Khatun",
+   "tags": [],
+   "ts": 1797239425107
+  },
+  {
+   "k": "1-1.2",
+   "innings": 1,
+   "over": 1.2,
+   "txt": "Lima Khatun to Trisana Bishwokarma, no run",
+   "bat": "Trisana Bishwokarma",
+   "bowl": "Lima Khatun",
+   "tags": [],
+   "ts": 1797239424856
+  },
+  {
+   "k": "1-1.1",
+   "innings": 1,
+   "over": 1.1,
+   "txt": "Lima Khatun to Sabitri Dhami, 1 run",
+   "bat": "Sabitri Dhami",
+   "bowl": "Lima Khatun",
+   "tags": [],
+   "ts": 1797239423800
+  },
+  {
+   "k": "1-0.6",
+   "innings": 1,
+   "over": 0.6,
+   "txt": "Farjana Easmin to Trisana Bishwokarma, no run",
+   "bat": "Trisana Bishwokarma",
+   "bowl": "Farjana Easmin",
+   "tags": [],
+   "ts": 1797239399377
+  },
+  {
+   "k": "1-0.5",
+   "innings": 1,
+   "over": 0.5,
+   "txt": "Farjana Easmin to Trisana Bishwokarma, no run",
+   "bat": "Trisana Bishwokarma",
+   "bowl": "Farjana Easmin",
+   "tags": [],
+   "ts": 1797239399127
+  },
+  {
+   "k": "1-0.4",
+   "innings": 1,
+   "over": 0.4,
+   "txt": "Farjana Easmin to Trisana Bishwokarma, no run",
+   "bat": "Trisana Bishwokarma",
+   "bowl": "Farjana Easmin",
+   "tags": [],
+   "ts": 1797239398123
+  },
+  {
+   "k": "1-0.3",
+   "innings": 1,
+   "over": 0.3,
+   "txt": "Farjana Easmin to Trisana Bishwokarma, no run",
+   "bat": "Trisana Bishwokarma",
+   "bowl": "Farjana Easmin",
+   "tags": [],
+   "ts": 1797239397818
+  },
+  {
+   "k": "1-0.2",
+   "innings": 1,
+   "over": 0.2,
+   "txt": "Farjana Easmin to Trisana Bishwokarma, 2 runs",
+   "bat": "Trisana Bishwokarma",
+   "bowl": "Farjana Easmin",
+   "tags": [],
+   "ts": 1797239396282
   }
  ],
  "posts": []

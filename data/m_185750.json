@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-14T14:35:06+05:30",
- "generated_ist": "14 Dec, 02:35 PM IST",
+ "generated": "2026-12-14T14:46:05+05:30",
+ "generated_ist": "14 Dec, 02:46 PM IST",
  "match": {
   "id": "185750",
   "label": "CBD vs IDN",
@@ -8,14 +8,14 @@
   "series": "Cambodia tour of Indonesia, 2026",
   "venue": "Udayana Cricket Ground",
   "city": "Bali",
-  "state": "Preview",
-  "status": "Match starts at Dec 14, 01:30 GMT",
+  "state": "In Progress",
+  "status": "Indonesia opt to bowl",
   "start": "7:00 AM",
   "day": "2026-12-14",
   "toss": {
-   "tossWinnerId": 0,
-   "tossWinnerName": "",
-   "decision": ""
+   "tossWinnerId": 566,
+   "tossWinnerName": "Indonesia",
+   "decision": "Bowling"
   },
   "result": "",
   "team1": "Indonesia",
@@ -37,26 +37,257 @@
  },
  "balls": [
   {
-   "k": "t-1797156248504",
+   "k": "t-1797239696270",
    "innings": 1,
    "over": 0.0,
-   "txt": "Indonesia Squad: Gede Priandana, Dharma Kesuma(w), Kadek Gamantika, Sahil Karkera, Gede Arta(c), Ketut Artawan, Danilson Hawoe, Anjar Tadarus, Gede Prastama, Dewa Wiswi, Andreas Hawoe, Sampath Kharvi, Divit Nanda, Gede Wiguna, Ida Bagus Nara, Putu Eka Tanaya, Kadek Aditya Satria, Mazhar Abbas",
-   "bat": "",
-   "bowl": "",
+   "txt": "Gede Wiguna to Etienne Beukes, THATS OUT!! Caught!!",
+   "bat": "Ajay Praveen Kumar",
+   "bowl": "Gede Wiguna",
    "tags": [],
    "kind": "text",
-   "ts": 1797156248504
+   "ts": 1797239696270
   },
   {
-   "k": "t-1797156141382",
+   "k": "t-1797239689866",
    "innings": 1,
    "over": 0.0,
-   "txt": "Cambodia Squad: Shah Abrar Hussain, Marcelle Hanekom, Luqman Butt(c), Etienne Beukes, Osama, Nived Gireesh, Phon Bunthean(w), Pel Vannak, Nirmaljit Singh, Mongdara Sok, Codi Meyers, Vignewaran Kumarasamy, Ajay Praveen Kumar, Srinivas Kadali, Farhan Abbas",
+   "txt": "Gede Wiguna [3.0-0-17-1] is back into the attack",
+   "bat": "Etienne Beukes",
+   "bowl": "Gede Wiguna",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797239689866
+  },
+  {
+   "k": "t-1797239626059",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Danilson Hawoe to Etienne Beukes, THATS OUT!! Run Out!!",
+   "bat": "Etienne Beukes",
+   "bowl": "Danilson Hawoe",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797239626059
+  },
+  {
+   "k": "ov-19",
+   "innings": 1,
+   "over": 19.99,
+   "txt": "Over 19 — 4 1 W1 1 0 4",
    "bat": "",
    "bowl": "",
    "tags": [],
-   "kind": "text",
-   "ts": 1797156141382
+   "kind": "over",
+   "runs": 11,
+   "ts": 1797239664878
+  },
+  {
+   "k": "1-19.1",
+   "innings": 1,
+   "over": 19.1,
+   "txt": "Gede Wiguna to Etienne Beukes, out Caught by Sampath Kharvi!! Etienne Beukes c Sampath Kharvi b Gede Wiguna 50(18) [4s-1 6s-7]",
+   "bat": "Etienne Beukes",
+   "bowl": "Gede Wiguna",
+   "tags": [
+    "W"
+   ],
+   "ts": 1797239697215
+  },
+  {
+   "k": "ov-18",
+   "innings": 1,
+   "over": 18.99,
+   "txt": "Over 18 — 0 1 6 L1 L1 6",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 15,
+   "ts": 1797239569696
+  },
+  {
+   "k": "1-18.6",
+   "innings": 1,
+   "over": 18.6,
+   "txt": "Danilson Hawoe to Nived Gireesh, FOUR",
+   "bat": "Nived Gireesh",
+   "bowl": "Danilson Hawoe",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797239664876
+  },
+  {
+   "k": "1-18.5",
+   "innings": 1,
+   "over": 18.5,
+   "txt": "Danilson Hawoe to Nived Gireesh, no run",
+   "bat": "Nived Gireesh",
+   "bowl": "Danilson Hawoe",
+   "tags": [],
+   "ts": 1797239661857
+  },
+  {
+   "k": "1-18.4",
+   "innings": 1,
+   "over": 18.4,
+   "txt": "Danilson Hawoe to Etienne Beukes, 1 run",
+   "bat": "Etienne Beukes",
+   "bowl": "Danilson Hawoe",
+   "tags": [],
+   "ts": 1797239660355
+  },
+  {
+   "k": "1-18.3",
+   "innings": 1,
+   "over": 18.3,
+   "txt": "Danilson Hawoe to Etienne Beukes, out Osama Run Out!! 1 run completed Osama run out (Gede Priandana/Danilson Hawoe) 36(42) [4s-2 6s-1]",
+   "bat": "Etienne Beukes",
+   "bowl": "Danilson Hawoe",
+   "tags": [
+    "W"
+   ],
+   "ts": 1797239627452
+  },
+  {
+   "k": "1-18.2",
+   "innings": 1,
+   "over": 18.2,
+   "txt": "Danilson Hawoe to Osama, 1 run",
+   "bat": "Osama",
+   "bowl": "Danilson Hawoe",
+   "tags": [],
+   "ts": 1797239589081
+  },
+  {
+   "k": "1-18.1",
+   "innings": 1,
+   "over": 18.1,
+   "txt": "Danilson Hawoe to Osama, FOUR",
+   "bat": "Osama",
+   "bowl": "Danilson Hawoe",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797239586908
+  },
+  {
+   "k": "ov-17",
+   "innings": 1,
+   "over": 17.99,
+   "txt": "Over 17 — 1 0 6 1 1 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 9,
+   "ts": 1797239549384
+  },
+  {
+   "k": "1-17.6",
+   "innings": 1,
+   "over": 17.6,
+   "txt": "Sampath Kharvi to Etienne Beukes, SIX",
+   "bat": "Etienne Beukes",
+   "bowl": "Sampath Kharvi",
+   "tags": [
+    "6"
+   ],
+   "ts": 1797239569694
+  },
+  {
+   "k": "1-17.5",
+   "innings": 1,
+   "over": 17.5,
+   "txt": "Sampath Kharvi to Osama, leg byes, 1 run",
+   "bat": "Osama",
+   "bowl": "Sampath Kharvi",
+   "tags": [],
+   "ts": 1797239565896
+  },
+  {
+   "k": "1-17.4",
+   "innings": 1,
+   "over": 17.4,
+   "txt": "Sampath Kharvi to Etienne Beukes, leg byes, 1 run",
+   "bat": "Etienne Beukes",
+   "bowl": "Sampath Kharvi",
+   "tags": [],
+   "ts": 1797239563926
+  },
+  {
+   "k": "1-17.3",
+   "innings": 1,
+   "over": 17.3,
+   "txt": "Sampath Kharvi to Etienne Beukes, SIX, the partnership between Etienne Beukes and Osama is now",
+   "bat": "Etienne Beukes",
+   "bowl": "Sampath Kharvi",
+   "tags": [
+    "6"
+   ],
+   "ts": 1797239560797
+  },
+  {
+   "k": "1-17.2",
+   "innings": 1,
+   "over": 17.2,
+   "txt": "Sampath Kharvi to Osama, 1 run",
+   "bat": "Osama",
+   "bowl": "Sampath Kharvi",
+   "tags": [],
+   "ts": 1797239558112
+  },
+  {
+   "k": "1-17.1",
+   "innings": 1,
+   "over": 17.1,
+   "txt": "Sampath Kharvi to Osama, no run",
+   "bat": "Osama",
+   "bowl": "Sampath Kharvi",
+   "tags": [],
+   "ts": 1797239551781
+  },
+  {
+   "k": "1-16.6",
+   "innings": 1,
+   "over": 16.6,
+   "txt": "Danilson Hawoe to Etienne Beukes, no run",
+   "bat": "Etienne Beukes",
+   "bowl": "Danilson Hawoe",
+   "tags": [],
+   "ts": 1797239549382
+  },
+  {
+   "k": "1-16.5",
+   "innings": 1,
+   "over": 16.5,
+   "txt": "Danilson Hawoe to Osama, 1 run",
+   "bat": "Osama",
+   "bowl": "Danilson Hawoe",
+   "tags": [],
+   "ts": 1797239546145
+  },
+  {
+   "k": "1-16.4",
+   "innings": 1,
+   "over": 16.4,
+   "txt": "Danilson Hawoe to Etienne Beukes, 1 run",
+   "bat": "Etienne Beukes",
+   "bowl": "Danilson Hawoe",
+   "tags": [],
+   "ts": 1797239541259
+  },
+  {
+   "k": "1-16.3",
+   "innings": 1,
+   "over": 16.3,
+   "txt": "Danilson Hawoe to Etienne Beukes, SIX",
+   "bat": "Etienne Beukes",
+   "bowl": "Danilson Hawoe",
+   "tags": [
+    "6"
+   ],
+   "ts": 1797239538812
   }
  ],
  "posts": []
