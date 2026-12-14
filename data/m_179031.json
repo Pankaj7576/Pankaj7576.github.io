@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-14T15:57:02+05:30",
- "generated_ist": "14 Dec, 03:57 PM IST",
+ "generated": "2026-12-14T16:08:03+05:30",
+ "generated_ist": "14 Dec, 04:08 PM IST",
  "match": {
   "id": "179031",
   "label": "CGC vs VIDK",
@@ -8,8 +8,8 @@
   "series": "Indian Softball Cricket League 2026",
   "venue": "Acharya Stadium",
   "city": "Bengaluru",
-  "state": "Innings Break",
-  "status": "Innings Break",
+  "state": "In Progress",
+  "status": "Vidarbha Kesari need 69 runs in 48 balls",
   "start": "3:00 PM",
   "day": "2026-12-14",
   "toss": {
@@ -17,7 +17,7 @@
    "tossWinnerName": "Vidarbha Kesari",
    "decision": "Bowling"
   },
-  "result": "Innings Break",
+  "result": "",
   "team1": "Vidarbha Kesari",
   "team2": "Chhattisgarh Cheetahs",
   "team1s": "VIDK",
@@ -36,6 +36,28 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1797244271936",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Abhishek Chavan and Nadeem Sheikh are at the crease. Abhishek Chavan is on strike. Somen Majumdar will open the attack",
+   "bat": "VIDK",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797244271936
+  },
+  {
+   "k": "t-1797244188706",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Innings Break: Chhattisgarh Cheetahs - 90/5 (9)",
+   "bat": "CGC",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797244188706
+  },
   {
    "k": "t-1797243544617",
    "innings": 1,
@@ -103,15 +125,84 @@
    "ts": 1797243296364
   },
   {
-   "k": "t-1797243176949",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Nihal Ramesh Chetnani [1.0-0-14-1] is back into the attack",
-   "bat": "Nilesh Kumar Mishra",
-   "bowl": "Nihal Chetnani",
+   "k": "ov-1",
+   "innings": 2,
+   "over": 1.99,
+   "txt": "Over 1 — 6 6 0 0 6 4",
+   "bat": "",
+   "bowl": "",
    "tags": [],
-   "kind": "text",
-   "ts": 1797243176949
+   "kind": "over",
+   "runs": 22,
+   "ts": 1797244498965
+  },
+  {
+   "k": "2-0.6",
+   "innings": 2,
+   "over": 0.6,
+   "txt": "Somen Majumdar to Abhishek Chavan, FOUR",
+   "bat": "Abhishek Sunil Chavan",
+   "bowl": "Somen Majumdar",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797244498963
+  },
+  {
+   "k": "2-0.5",
+   "innings": 2,
+   "over": 0.5,
+   "txt": "Somen Majumdar to Abhishek Chavan, SIX",
+   "bat": "Abhishek Sunil Chavan",
+   "bowl": "Somen Majumdar",
+   "tags": [
+    "6"
+   ],
+   "ts": 1797244494543
+  },
+  {
+   "k": "2-0.4",
+   "innings": 2,
+   "over": 0.4,
+   "txt": "Somen Majumdar to Abhishek Chavan, no run",
+   "bat": "Abhishek Sunil Chavan",
+   "bowl": "Somen Majumdar",
+   "tags": [],
+   "ts": 1797244492565
+  },
+  {
+   "k": "2-0.3",
+   "innings": 2,
+   "over": 0.3,
+   "txt": "Somen Majumdar to Abhishek Chavan, no run",
+   "bat": "Abhishek Sunil Chavan",
+   "bowl": "Somen Majumdar",
+   "tags": [],
+   "ts": 1797244492013
+  },
+  {
+   "k": "2-0.2",
+   "innings": 2,
+   "over": 0.2,
+   "txt": "Somen Majumdar to Abhishek Chavan, SIX",
+   "bat": "Abhishek Sunil Chavan",
+   "bowl": "Somen Majumdar",
+   "tags": [
+    "6"
+   ],
+   "ts": 1797244276111
+  },
+  {
+   "k": "2-0.1",
+   "innings": 2,
+   "over": 0.1,
+   "txt": "Somen Majumdar to Abhishek Chavan, SIX",
+   "bat": "Abhishek Sunil Chavan",
+   "bowl": "Somen Majumdar",
+   "tags": [
+    "6"
+   ],
+   "ts": 1797244274651
   },
   {
    "k": "ov-9",
@@ -124,18 +215,6 @@
    "kind": "over",
    "runs": 3,
    "ts": 1797243553702
-  },
-  {
-   "k": "ov-8",
-   "innings": 1,
-   "over": 8.99,
-   "txt": "Over 8 — Wd 1 4 6 0 4 2",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 18,
-   "ts": 1797243107355
   },
   {
    "k": "1-8.6",
@@ -202,72 +281,6 @@
     "W"
    ],
    "ts": 1797243297198
-  },
-  {
-   "k": "1-7.6",
-   "innings": 1,
-   "over": 7.6,
-   "txt": "Aadesh Tiwari to Balchand Rajwade, 2 runs",
-   "bat": "Balchand Rajwade",
-   "bowl": "Aadesh Tiwari",
-   "tags": [],
-   "ts": 1797243107353
-  },
-  {
-   "k": "1-7.5",
-   "innings": 1,
-   "over": 7.5,
-   "txt": "Aadesh Tiwari to Balchand Rajwade, FOUR",
-   "bat": "Balchand Rajwade",
-   "bowl": "Aadesh Tiwari",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797243087435
-  },
-  {
-   "k": "1-7.4",
-   "innings": 1,
-   "over": 7.4,
-   "txt": "Aadesh Tiwari to Balchand Rajwade, no run",
-   "bat": "Balchand Rajwade",
-   "bowl": "Aadesh Tiwari",
-   "tags": [],
-   "ts": 1797243033008
-  },
-  {
-   "k": "1-7.3",
-   "innings": 1,
-   "over": 7.3,
-   "txt": "Aadesh Tiwari to Balchand Rajwade, SIX",
-   "bat": "Balchand Rajwade",
-   "bowl": "Aadesh Tiwari",
-   "tags": [
-    "6"
-   ],
-   "ts": 1797242998022
-  },
-  {
-   "k": "1-7.2",
-   "innings": 1,
-   "over": 7.2,
-   "txt": "Aadesh Tiwari to Balchand Rajwade, FOUR",
-   "bat": "Balchand Rajwade",
-   "bowl": "Aadesh Tiwari",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797242967245
-  },
-  {
-   "k": "1-7.1",
-   "innings": 1,
-   "over": 7.1,
-   "txt": "Aadesh Tiwari to Nilesh Kumar Mishra, 1 run",
-   "bat": "Nilesh Kumar Mishra",
-   "bowl": "Aadesh Tiwari",
-   "tags": [],
-   "ts": 1797242965496
   }
  ],
  "posts": []

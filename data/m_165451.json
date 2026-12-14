@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-14T16:02:07+05:30",
- "generated_ist": "14 Dec, 04:02 PM IST",
+ "generated": "2026-12-14T16:09:04+05:30",
+ "generated_ist": "14 Dec, 04:09 PM IST",
  "match": {
   "id": "165451",
   "label": "VID vs BRD",
@@ -8,8 +8,8 @@
   "series": "Vijay Hazare Trophy Elite 2026-27",
   "venue": "Niranjan Shah Stadium, Khandheri",
   "city": "Rajkot",
-  "state": "In Progress",
-  "status": "Baroda need 194 runs in 85 balls",
+  "state": "Complete",
+  "status": "Vidarbha won by 193 runs",
   "start": "9:00 AM",
   "day": "2026-12-14",
   "toss": {
@@ -17,7 +17,7 @@
    "tossWinnerName": "Baroda",
    "decision": "Bowling"
   },
-  "result": "",
+  "result": "Vidarbha won by 193 runs",
   "team1": "Baroda",
   "team2": "Vidarbha",
   "team1s": "BRD",
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1797244502514",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Darshan Nalkande to Parikshit Patidar, THATS OUT!! Caught!!",
+   "bat": "Parikshit Patidar",
+   "bowl": "Darshan Nalkande",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797244502514
+  },
   {
    "k": "t-1797244191172",
    "innings": 2,
@@ -59,15 +70,16 @@
    "ts": 1797244187150
   },
   {
-   "k": "t-1797243655885",
+   "k": "ov-36",
    "innings": 2,
-   "over": 0.0,
-   "txt": "Darshan Nalkande [5.0-0-46-1] is back into the attack",
-   "bat": "Rasikh Salam Dar",
-   "bowl": "Darshan Nalkande",
+   "over": 36.99,
+   "txt": "Over 36 — 1 0 0 B1 0 W",
+   "bat": "",
+   "bowl": "",
    "tags": [],
-   "kind": "text",
-   "ts": 1797243655885
+   "kind": "over",
+   "runs": 2,
+   "ts": 1797244504126
   },
   {
    "k": "ov-35",
@@ -80,6 +92,18 @@
    "kind": "over",
    "runs": 7,
    "ts": 1797244189601
+  },
+  {
+   "k": "2-35.6",
+   "innings": 2,
+   "over": 35.6,
+   "txt": "Darshan Nalkande to Parikshit Patidar, out Caught by Harsh Dubey!! Parikshit Patidar c Harsh Dubey b Darshan Nalkande 26(31) [4s-2 6s-1]",
+   "bat": "Parikshit Patidar",
+   "bowl": "Darshan Nalkande",
+   "tags": [
+    "W"
+   ],
+   "ts": 1797244504124
   },
   {
    "k": "2-35.5",
@@ -256,16 +280,6 @@
    "bowl": "Darshan Nalkande",
    "tags": [],
    "ts": 1797243664858
-  },
-  {
-   "k": "2-33.1",
-   "innings": 2,
-   "over": 33.1,
-   "txt": "Darshan Nalkande to Rasikh Salam Dar, 1 run",
-   "bat": "Rasikh Salam Dar",
-   "bowl": "Darshan Nalkande",
-   "tags": [],
-   "ts": 1797243664116
   }
  ],
  "posts": []
