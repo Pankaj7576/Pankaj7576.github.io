@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-14T15:18:22+05:30",
- "generated_ist": "14 Dec, 03:18 PM IST",
+ "generated": "2026-12-14T15:29:19+05:30",
+ "generated_ist": "14 Dec, 03:29 PM IST",
  "match": {
   "id": "165501",
   "label": "GUJ vs JK",
@@ -9,7 +9,7 @@
   "venue": "KSCA Cricket Ground",
   "city": "Alur",
   "state": "In Progress",
-  "status": "Jammu and Kashmir need 285 runs",
+  "status": "Jammu and Kashmir need 223 runs",
   "start": "9:00 AM",
   "day": "2026-12-14",
   "toss": {
@@ -37,238 +37,251 @@
  },
  "balls": [
   {
-   "k": "t-1797239926197",
+   "k": "t-1797241858684",
    "innings": 2,
    "over": 0.0,
-   "txt": "Vivrant Sharma, left handed bat, comes to the crease",
+   "txt": "Nagwaswalla to Yawer Hassan, THATS OUT!! Bowled!!",
    "bat": "Yawer Hassan",
-   "bowl": "Axar Patel",
+   "bowl": "Nagwaswalla",
    "tags": [],
    "kind": "text",
-   "ts": 1797239926197
+   "ts": 1797241858684
   },
   {
-   "k": "t-1797239918041",
+   "k": "t-1797241827742",
    "innings": 2,
    "over": 0.0,
-   "txt": "Ravi Bishnoi to Shubham Khajuria, THATS OUT!! Caught!!",
-   "bat": "Shubham Khajuria",
-   "bowl": "Ravi Bishnoi",
+   "txt": "Arzan Nagwaswalla [4.0-0-25-1] is back into the attack",
+   "bat": "Vivrant Sharma",
+   "bowl": "Nagwaswalla",
    "tags": [],
    "kind": "text",
-   "ts": 1797239918041
+   "ts": 1797241827742
   },
   {
-   "k": "ov-21",
+   "k": "t-1797241804739",
    "innings": 2,
-   "over": 21.99,
-   "txt": "Over 21 — 0 6 1 0 1 1",
+   "over": 0.0,
+   "txt": "Vishal Jayswal, Left arm orthodox, comes into the attack",
+   "bat": "Vivrant Sharma",
+   "bowl": "Vishal Jayswal",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797241804739
+  },
+  {
+   "k": "ov-29",
+   "innings": 2,
+   "over": 29.99,
+   "txt": "Over 29 — 0 0 4 0 1 W",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 5,
+   "ts": 1797241859587
+  },
+  {
+   "k": "ov-28",
+   "innings": 2,
+   "over": 28.99,
+   "txt": "Over 28 — 4 0 4 0 0 1",
    "bat": "",
    "bowl": "",
    "tags": [],
    "kind": "over",
    "runs": 9,
-   "ts": 1797241679653
+   "ts": 1797241816255
   },
   {
-   "k": "2-21.4",
+   "k": "2-28.6",
    "innings": 2,
-   "over": 21.4,
-   "txt": "Axar Patel to Vivrant Sharma, no run",
+   "over": 28.6,
+   "txt": "Nagwaswalla to Yawer Hassan, out Bowled!! Yawer Hassan b Nagwaswalla 88(72) [4s-13 6s-2]",
+   "bat": "Yawer Hassan",
+   "bowl": "Arzan Nagwaswalla",
+   "tags": [
+    "W"
+   ],
+   "ts": 1797241859585
+  },
+  {
+   "k": "2-28.5",
+   "innings": 2,
+   "over": 28.5,
+   "txt": "Nagwaswalla to Vivrant Sharma, 1 run",
    "bat": "Vivrant Sharma",
-   "bowl": "Axar Patel",
+   "bowl": "Arzan Nagwaswalla",
    "tags": [],
-   "ts": 1797241690885
+   "ts": 1797241835142
   },
   {
-   "k": "2-21.3",
+   "k": "2-28.4",
    "innings": 2,
-   "over": 21.3,
-   "txt": "Axar Patel to Yawer Hassan, 1 run",
-   "bat": "Yawer Hassan",
-   "bowl": "Axar Patel",
+   "over": 28.4,
+   "txt": "Nagwaswalla to Vivrant Sharma, no run",
+   "bat": "Vivrant Sharma",
+   "bowl": "Arzan Nagwaswalla",
    "tags": [],
-   "ts": 1797241690025
+   "ts": 1797241832601
   },
   {
-   "k": "2-21.2",
+   "k": "2-28.3",
    "innings": 2,
-   "over": 21.2,
-   "txt": "Axar Patel to Yawer Hassan, no run",
-   "bat": "Yawer Hassan",
-   "bowl": "Axar Patel",
-   "tags": [],
-   "ts": 1797241688126
-  },
-  {
-   "k": "2-21.1",
-   "innings": 2,
-   "over": 21.1,
-   "txt": "Axar Patel to Yawer Hassan, FOUR",
-   "bat": "Yawer Hassan",
-   "bowl": "Axar Patel",
+   "over": 28.3,
+   "txt": "Nagwaswalla to Vivrant Sharma, FOUR",
+   "bat": "Vivrant Sharma",
+   "bowl": "Arzan Nagwaswalla",
    "tags": [
     "4"
    ],
-   "ts": 1797241687156
+   "ts": 1797241831361
   },
   {
-   "k": "ov-20",
+   "k": "2-28.2",
    "innings": 2,
-   "over": 20.99,
-   "txt": "Over 20 — 1 0 0 Wd 0 0 0",
+   "over": 28.2,
+   "txt": "Nagwaswalla to Vivrant Sharma, no run",
+   "bat": "Vivrant Sharma",
+   "bowl": "Arzan Nagwaswalla",
+   "tags": [],
+   "ts": 1797241829371
+  },
+  {
+   "k": "2-28.1",
+   "innings": 2,
+   "over": 28.1,
+   "txt": "Nagwaswalla to Vivrant Sharma, no run",
+   "bat": "Vivrant Sharma",
+   "bowl": "Arzan Nagwaswalla",
+   "tags": [],
+   "ts": 1797241828835
+  },
+  {
+   "k": "ov-27",
+   "innings": 2,
+   "over": 27.99,
+   "txt": "Over 27 — 4 0 0 2 1 1",
    "bat": "",
    "bowl": "",
    "tags": [],
    "kind": "over",
-   "runs": 2,
-   "ts": 1797239947901
+   "runs": 8,
+   "ts": 1797241796953
   },
   {
-   "k": "2-20.6",
+   "k": "2-27.6",
    "innings": 2,
-   "over": 20.6,
-   "txt": "Ravi Bishnoi to Yawer Hassan, 1 run",
-   "bat": "Yawer Hassan",
-   "bowl": "Ravi Bishnoi",
+   "over": 27.6,
+   "txt": "Vishal Jayswal to Vivrant Sharma, 1 run",
+   "bat": "Vivrant Sharma",
+   "bowl": "Vishal Jayswal",
    "tags": [],
-   "ts": 1797241679651
+   "ts": 1797241816253
   },
   {
-   "k": "2-20.5",
+   "k": "2-27.5",
    "innings": 2,
-   "over": 20.5,
+   "over": 27.5,
+   "txt": "Vishal Jayswal to Vivrant Sharma, no run",
+   "bat": "Vivrant Sharma",
+   "bowl": "Vishal Jayswal",
+   "tags": [],
+   "ts": 1797241813254
+  },
+  {
+   "k": "2-27.4",
+   "innings": 2,
+   "over": 27.4,
+   "txt": "Vishal Jayswal to Vivrant Sharma, no run",
+   "bat": "Vivrant Sharma",
+   "bowl": "Vishal Jayswal",
+   "tags": [],
+   "ts": 1797241812003
+  },
+  {
+   "k": "2-27.3",
+   "innings": 2,
+   "over": 27.3,
+   "txt": "Vishal Jayswal to Vivrant Sharma, FOUR",
+   "bat": "Vivrant Sharma",
+   "bowl": "Vishal Jayswal",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797241811040
+  },
+  {
+   "k": "2-27.2",
+   "innings": 2,
+   "over": 27.2,
+   "txt": "Vishal Jayswal to Vivrant Sharma, no run",
+   "bat": "Vivrant Sharma",
+   "bowl": "Vishal Jayswal",
+   "tags": [],
+   "ts": 1797241809334
+  },
+  {
+   "k": "2-27.1",
+   "innings": 2,
+   "over": 27.1,
+   "txt": "Vishal Jayswal to Vivrant Sharma, FOUR",
+   "bat": "Vivrant Sharma",
+   "bowl": "Vishal Jayswal",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797241808502
+  },
+  {
+   "k": "2-26.6",
+   "innings": 2,
+   "over": 26.6,
    "txt": "Ravi Bishnoi to Vivrant Sharma, 1 run",
    "bat": "Vivrant Sharma",
    "bowl": "Ravi Bishnoi",
    "tags": [],
-   "ts": 1797241675281
+   "ts": 1797241796951
   },
   {
-   "k": "2-20.4",
+   "k": "2-26.5",
    "innings": 2,
-   "over": 20.4,
-   "txt": "Ravi Bishnoi to Vivrant Sharma, no run",
-   "bat": "Vivrant Sharma",
-   "bowl": "Ravi Bishnoi",
-   "tags": [],
-   "ts": 1797241672489
-  },
-  {
-   "k": "2-20.3",
-   "innings": 2,
-   "over": 20.3,
+   "over": 26.5,
    "txt": "Ravi Bishnoi to Yawer Hassan, 1 run",
    "bat": "Yawer Hassan",
    "bowl": "Ravi Bishnoi",
    "tags": [],
-   "ts": 1797241671304
+   "ts": 1797241793619
   },
   {
-   "k": "2-20.2",
+   "k": "2-26.4",
    "innings": 2,
-   "over": 20.2,
-   "txt": "Ravi Bishnoi to Yawer Hassan, SIX",
+   "over": 26.4,
+   "txt": "Ravi Bishnoi to Yawer Hassan, 2 runs",
    "bat": "Yawer Hassan",
    "bowl": "Ravi Bishnoi",
-   "tags": [
-    "6"
-   ],
-   "ts": 1797241669175
+   "tags": [],
+   "ts": 1797241791338
   },
   {
-   "k": "2-20.1",
+   "k": "2-26.3",
    "innings": 2,
-   "over": 20.1,
+   "over": 26.3,
    "txt": "Ravi Bishnoi to Yawer Hassan, no run",
    "bat": "Yawer Hassan",
    "bowl": "Ravi Bishnoi",
    "tags": [],
-   "ts": 1797241667191
+   "ts": 1797241789548
   },
   {
-   "k": "ov-19",
+   "k": "2-26.2",
    "innings": 2,
-   "over": 19.99,
-   "txt": "Over 19 — Wd 0 0 2 0 1 W",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 4,
-   "ts": 1797239918992
-  },
-  {
-   "k": "2-19.6",
-   "innings": 2,
-   "over": 19.6,
-   "txt": "Axar Patel to Vivrant Sharma, no run",
-   "bat": "Vivrant Sharma",
-   "bowl": "Axar Patel",
-   "tags": [],
-   "ts": 1797239947899
-  },
-  {
-   "k": "2-19.5",
-   "innings": 2,
-   "over": 19.5,
-   "txt": "Axar Patel to Vivrant Sharma, no run",
-   "bat": "Vivrant Sharma",
-   "bowl": "Axar Patel",
-   "tags": [],
-   "ts": 1797239944519
-  },
-  {
-   "k": "2-19.4",
-   "innings": 2,
-   "over": 19.4,
-   "txt": "Axar Patel to Vivrant Sharma, no run",
-   "bat": "Vivrant Sharma",
-   "bowl": "Axar Patel",
-   "tags": [],
-   "ts": 1797239941132
-  },
-  {
-   "k": "2-19.3",
-   "innings": 2,
-   "over": 19.3,
-   "txt": "Axar Patel to Vivrant Sharma, no run",
-   "bat": "Vivrant Sharma",
-   "bowl": "Axar Patel",
-   "tags": [],
-   "ts": 1797239938762
-  },
-  {
-   "k": "2-19.2",
-   "innings": 2,
-   "over": 19.2,
-   "txt": "Axar Patel to Vivrant Sharma, no run",
-   "bat": "Vivrant Sharma",
-   "bowl": "Axar Patel",
-   "tags": [],
-   "ts": 1797239938153
-  },
-  {
-   "k": "2-19.1",
-   "innings": 2,
-   "over": 19.1,
-   "txt": "Axar Patel to Yawer Hassan, 1 run",
+   "over": 26.2,
+   "txt": "Ravi Bishnoi to Yawer Hassan, no run",
    "bat": "Yawer Hassan",
-   "bowl": "Axar Patel",
-   "tags": [],
-   "ts": 1797239937321
-  },
-  {
-   "k": "2-18.6",
-   "innings": 2,
-   "over": 18.6,
-   "txt": "Ravi Bishnoi to Shubham Khajuria, out Caught by Urvil Patel!! Shubham Khajuria c Urvil Patel b Ravi Bishnoi 69(64) [4s-5 6s-5]",
-   "bat": "Shubham Khajuria",
    "bowl": "Ravi Bishnoi",
-   "tags": [
-    "W"
-   ],
-   "ts": 1797239918990
+   "tags": [],
+   "ts": 1797241788716
   }
  ],
  "posts": []

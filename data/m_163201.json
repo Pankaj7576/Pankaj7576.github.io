@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-14T15:18:28+05:30",
- "generated_ist": "14 Dec, 03:18 PM IST",
+ "generated": "2026-12-14T15:29:32+05:30",
+ "generated_ist": "14 Dec, 03:29 PM IST",
  "match": {
   "id": "163201",
   "label": "MGLY vs NGL",
@@ -9,7 +9,7 @@
   "venue": "Emerald High School Ground",
   "city": "Indore",
   "state": "In Progress",
-  "status": "Nagaland need 173 runs",
+  "status": "Nagaland need 149 runs",
   "start": "9:00 AM",
   "day": "2026-12-14",
   "toss": {
@@ -37,247 +37,252 @@
  },
  "balls": [
   {
-   "k": "t-1797240526023",
+   "k": "t-1797242317722",
    "innings": 2,
    "over": 0.0,
-   "txt": "Chetan Bist, right handed bat, comes to the crease",
+   "txt": "Manish Sharma [5.0-2-12-1] is back into the attack",
+   "bat": "Chetan Bist",
+   "bowl": "Manish Sharma",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797242317722
+  },
+  {
+   "k": "t-1797242312763",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Nagaho Chishi, right handed bat, comes to the crease",
    "bat": "Chetan Bist",
    "bowl": "Agreas Sangma",
    "tags": [],
    "kind": "text",
-   "ts": 1797240526023
+   "ts": 1797242312763
   },
   {
-   "k": "t-1797240520684",
+   "k": "t-1797242303190",
    "innings": 2,
    "over": 0.0,
-   "txt": "Agreas Sangma to Zhimomi, THATS OUT!! Bowled!!",
-   "bat": "H Zhimomi",
-   "bowl": "Agreas Sangma",
-   "tags": [],
-   "kind": "text",
-   "ts": 1797240520684
-  },
-  {
-   "k": "t-1797240495463",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Raj Biswa, right-arm medium, comes into the attack",
-   "bat": "H Zhimomi",
+   "txt": "Raj Biswa to Imliwati Lemtur, THATS OUT!! Caught!!",
+   "bat": "Imliwati Lemtur",
    "bowl": "Raj Biswa",
    "tags": [],
    "kind": "text",
-   "ts": 1797240495463
+   "ts": 1797242303190
   },
   {
-   "k": "ov-26",
+   "k": "t-1797242294589",
    "innings": 2,
-   "over": 26.99,
-   "txt": "Over 26 — 6 1 1 0 1 0",
+   "over": 0.0,
+   "txt": "Imliwati Lemtur, left handed bat, comes to the crease",
+   "bat": "Imliwati Lemtur",
+   "bowl": "Raj Biswa",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797242294589
+  },
+  {
+   "k": "ov-32",
+   "innings": 2,
+   "over": 32.99,
+   "txt": "Over 32 — 1 0 4 0 0 1",
    "bat": "",
    "bowl": "",
    "tags": [],
    "kind": "over",
-   "runs": 9,
-   "ts": 1797240509795
+   "runs": 6,
+   "ts": 1797242338371
   },
   {
-   "k": "2-26.1",
+   "k": "ov-31",
    "innings": 2,
-   "over": 26.1,
-   "txt": "Agreas Sangma to Zhimomi, out Bowled!! Zhimomi b Agreas Sangma 10(17) [6s-1]",
-   "bat": "Hokaito Zhimomi",
-   "bowl": "Agreas Cham Cham Sangma",
+   "over": 31.99,
+   "txt": "Over 31 — 0 0 0 4 1 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 5,
+   "ts": 1797242327694
+  },
+  {
+   "k": "2-31.6",
+   "innings": 2,
+   "over": 31.6,
+   "txt": "Raj Biswa to Nagaho Chishi, 1 run",
+   "bat": "Nagaho Chishi",
+   "bowl": "Raj Biswa",
+   "tags": [],
+   "ts": 1797242338369
+  },
+  {
+   "k": "2-31.5",
+   "innings": 2,
+   "over": 31.5,
+   "txt": "Raj Biswa to Nagaho Chishi, no run",
+   "bat": "Nagaho Chishi",
+   "bowl": "Raj Biswa",
+   "tags": [],
+   "ts": 1797242334616
+  },
+  {
+   "k": "2-31.4",
+   "innings": 2,
+   "over": 31.4,
+   "txt": "Raj Biswa to Nagaho Chishi, no run",
+   "bat": "Nagaho Chishi",
+   "bowl": "Raj Biswa",
+   "tags": [],
+   "ts": 1797242333579
+  },
+  {
+   "k": "2-31.3",
+   "innings": 2,
+   "over": 31.3,
+   "txt": "Raj Biswa to Nagaho Chishi, FOUR",
+   "bat": "Nagaho Chishi",
+   "bowl": "Raj Biswa",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797242332878
+  },
+  {
+   "k": "2-31.2",
+   "innings": 2,
+   "over": 31.2,
+   "txt": "Raj Biswa to Nagaho Chishi, no run",
+   "bat": "Nagaho Chishi",
+   "bowl": "Raj Biswa",
+   "tags": [],
+   "ts": 1797242331186
+  },
+  {
+   "k": "2-31.1",
+   "innings": 2,
+   "over": 31.1,
+   "txt": "Raj Biswa to Chetan Bist, 1 run",
+   "bat": "Chetan Bist",
+   "bowl": "Raj Biswa",
+   "tags": [],
+   "ts": 1797242330542
+  },
+  {
+   "k": "ov-30",
+   "innings": 2,
+   "over": 30.99,
+   "txt": "Over 30 — 2 1 W 0 0 W",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 3,
+   "ts": 1797242303976
+  },
+  {
+   "k": "2-30.6",
+   "innings": 2,
+   "over": 30.6,
+   "txt": "Manish Sharma to Nagaho Chishi, no run",
+   "bat": "Nagaho Chishi",
+   "bowl": "Manish Sharma",
+   "tags": [],
+   "ts": 1797242327692
+  },
+  {
+   "k": "2-30.5",
+   "innings": 2,
+   "over": 30.5,
+   "txt": "Manish Sharma to Chetan Bist, 1 run",
+   "bat": "Chetan Bist",
+   "bowl": "Manish Sharma",
+   "tags": [],
+   "ts": 1797242324986
+  },
+  {
+   "k": "2-30.4",
+   "innings": 2,
+   "over": 30.4,
+   "txt": "Manish Sharma to Chetan Bist, FOUR",
+   "bat": "Chetan Bist",
+   "bowl": "Manish Sharma",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797242322285
+  },
+  {
+   "k": "2-30.3",
+   "innings": 2,
+   "over": 30.3,
+   "txt": "Manish Sharma to Chetan Bist, no run",
+   "bat": "Chetan Bist",
+   "bowl": "Manish Sharma",
+   "tags": [],
+   "ts": 1797242320262
+  },
+  {
+   "k": "2-30.2",
+   "innings": 2,
+   "over": 30.2,
+   "txt": "Manish Sharma to Chetan Bist, no run",
+   "bat": "Chetan Bist",
+   "bowl": "Manish Sharma",
+   "tags": [],
+   "ts": 1797242319698
+  },
+  {
+   "k": "2-30.1",
+   "innings": 2,
+   "over": 30.1,
+   "txt": "Manish Sharma to Chetan Bist, no run",
+   "bat": "Chetan Bist",
+   "bowl": "Manish Sharma",
+   "tags": [],
+   "ts": 1797242318831
+  },
+  {
+   "k": "2-29.6",
+   "innings": 2,
+   "over": 29.6,
+   "txt": "Raj Biswa to Imliwati Lemtur, out Caught by Sharath!! Imliwati Lemtur c Sharath b Raj Biswa 0(3)",
+   "bat": "Imliwati Lemtur",
+   "bowl": "Raj Biswa",
    "tags": [
     "W"
    ],
-   "ts": 1797240521490
+   "ts": 1797242303974
   },
   {
-   "k": "ov-25",
+   "k": "2-29.5",
    "innings": 2,
-   "over": 25.99,
-   "txt": "Over 25 — 0 0 1 0 0 1",
-   "bat": "",
-   "bowl": "",
+   "over": 29.5,
+   "txt": "Raj Biswa to Imliwati Lemtur, no run",
+   "bat": "Imliwati Lemtur",
+   "bowl": "Raj Biswa",
    "tags": [],
-   "kind": "over",
-   "runs": 2,
-   "ts": 1797240488191
+   "ts": 1797242296644
   },
   {
-   "k": "2-25.6",
+   "k": "2-29.4",
    "innings": 2,
-   "over": 25.6,
-   "txt": "Raj Biswa to Hem Chetri, no run",
+   "over": 29.4,
+   "txt": "Raj Biswa to Imliwati Lemtur, no run",
+   "bat": "Imliwati Lemtur",
+   "bowl": "Raj Biswa",
+   "tags": [],
+   "ts": 1797242295998
+  },
+  {
+   "k": "2-29.3",
+   "innings": 2,
+   "over": 29.3,
+   "txt": "Raj Biswa to Hem Chetri, out Caught by Manish Sharma!! Hem Chetri c Manish Sharma b Raj Biswa 6(19)",
    "bat": "Hem Chetri",
-   "bowl": "Raj Biswa",
-   "tags": [],
-   "ts": 1797240509793
-  },
-  {
-   "k": "2-25.5",
-   "innings": 2,
-   "over": 25.5,
-   "txt": "Raj Biswa to Zhimomi, 1 run",
-   "bat": "Hokaito Zhimomi",
-   "bowl": "Raj Biswa",
-   "tags": [],
-   "ts": 1797240506076
-  },
-  {
-   "k": "2-25.4",
-   "innings": 2,
-   "over": 25.4,
-   "txt": "Raj Biswa to Zhimomi, no run",
-   "bat": "Hokaito Zhimomi",
-   "bowl": "Raj Biswa",
-   "tags": [],
-   "ts": 1797240503419
-  },
-  {
-   "k": "2-25.3",
-   "innings": 2,
-   "over": 25.3,
-   "txt": "Raj Biswa to Hem Chetri, 1 run",
-   "bat": "Hem Chetri",
-   "bowl": "Raj Biswa",
-   "tags": [],
-   "ts": 1797240502572
-  },
-  {
-   "k": "2-25.2",
-   "innings": 2,
-   "over": 25.2,
-   "txt": "Raj Biswa to Zhimomi, 1 run",
-   "bat": "Hokaito Zhimomi",
-   "bowl": "Raj Biswa",
-   "tags": [],
-   "ts": 1797240500376
-  },
-  {
-   "k": "2-25.1",
-   "innings": 2,
-   "over": 25.1,
-   "txt": "Raj Biswa to Zhimomi, SIX",
-   "bat": "Hokaito Zhimomi",
    "bowl": "Raj Biswa",
    "tags": [
-    "6"
+    "W"
    ],
-   "ts": 1797240498334
-  },
-  {
-   "k": "ov-24",
-   "innings": 2,
-   "over": 24.99,
-   "txt": "Over 24 — 0 0 0 0 0 0",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 0,
-   "ts": 1797240472973
-  },
-  {
-   "k": "2-24.6",
-   "innings": 2,
-   "over": 24.6,
-   "txt": "Agreas Sangma to Zhimomi, 1 run",
-   "bat": "Hokaito Zhimomi",
-   "bowl": "Agreas Cham Cham Sangma",
-   "tags": [],
-   "ts": 1797240488189
-  },
-  {
-   "k": "2-24.5",
-   "innings": 2,
-   "over": 24.5,
-   "txt": "Agreas Sangma to Zhimomi, no run",
-   "bat": "Hokaito Zhimomi",
-   "bowl": "Agreas Cham Cham Sangma",
-   "tags": [],
-   "ts": 1797240485209
-  },
-  {
-   "k": "2-24.4",
-   "innings": 2,
-   "over": 24.4,
-   "txt": "Agreas Sangma to Zhimomi, no run",
-   "bat": "Hokaito Zhimomi",
-   "bowl": "Agreas Cham Cham Sangma",
-   "tags": [],
-   "ts": 1797240483620
-  },
-  {
-   "k": "2-24.3",
-   "innings": 2,
-   "over": 24.3,
-   "txt": "Agreas Sangma to Hem Chetri, 1 run",
-   "bat": "Hem Chetri",
-   "bowl": "Agreas Cham Cham Sangma",
-   "tags": [],
-   "ts": 1797240482330
-  },
-  {
-   "k": "2-24.2",
-   "innings": 2,
-   "over": 24.2,
-   "txt": "Agreas Sangma to Hem Chetri, no run",
-   "bat": "Hem Chetri",
-   "bowl": "Agreas Cham Cham Sangma",
-   "tags": [],
-   "ts": 1797240480473
-  },
-  {
-   "k": "2-24.1",
-   "innings": 2,
-   "over": 24.1,
-   "txt": "Agreas Sangma to Hem Chetri, no run",
-   "bat": "Hem Chetri",
-   "bowl": "Agreas Cham Cham Sangma",
-   "tags": [],
-   "ts": 1797240479959
-  },
-  {
-   "k": "2-23.6",
-   "innings": 2,
-   "over": 23.6,
-   "txt": "Manish Sharma to Zhimomi, no run",
-   "bat": "Hokaito Zhimomi",
-   "bowl": "Manish Sharma",
-   "tags": [],
-   "ts": 1797240472971
-  },
-  {
-   "k": "2-23.5",
-   "innings": 2,
-   "over": 23.5,
-   "txt": "Manish Sharma to Zhimomi, no run",
-   "bat": "Hokaito Zhimomi",
-   "bowl": "Manish Sharma",
-   "tags": [],
-   "ts": 1797240470083
-  },
-  {
-   "k": "2-23.4",
-   "innings": 2,
-   "over": 23.4,
-   "txt": "Manish Sharma to Zhimomi, no run",
-   "bat": "Hokaito Zhimomi",
-   "bowl": "Manish Sharma",
-   "tags": [],
-   "ts": 1797240468537
-  },
-  {
-   "k": "2-23.3",
-   "innings": 2,
-   "over": 23.3,
-   "txt": "Manish Sharma to Zhimomi, no run",
-   "bat": "Hokaito Zhimomi",
-   "bowl": "Manish Sharma",
-   "tags": [],
-   "ts": 1797240467947
+   "ts": 1797242286677
   }
  ],
  "posts": []

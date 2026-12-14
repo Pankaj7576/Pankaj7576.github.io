@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-14T15:18:07+05:30",
- "generated_ist": "14 Dec, 03:18 PM IST",
+ "generated": "2026-12-14T15:29:08+05:30",
+ "generated_ist": "14 Dec, 03:29 PM IST",
  "match": {
   "id": "165561",
   "label": "TRI vs KAR",
@@ -9,7 +9,7 @@
   "venue": "JSCA Oval Ground",
   "city": "Ranchi",
   "state": "In Progress",
-  "status": "Karnataka need 152 runs",
+  "status": "Karnataka need 124 runs",
   "start": "8:45 AM",
   "day": "2026-12-14",
   "toss": {
@@ -37,246 +37,252 @@
  },
  "balls": [
   {
-   "k": "t-1797241183630",
+   "k": "t-1797241719744",
    "innings": 2,
    "over": 0.0,
-   "txt": "Viki Saha, right-arm off break, comes into the attack",
-   "bat": "Nikin Jose",
-   "bowl": "Viki Saha",
+   "txt": "Smaran Ravichandran, left handed bat, comes to the crease",
+   "bat": "Smaran Ravichandran",
+   "bowl": "Bikramjit Debnath",
    "tags": [],
    "kind": "text",
-   "ts": 1797241183630
+   "ts": 1797241719744
   },
   {
-   "k": "t-1797240928894",
+   "k": "t-1797241713597",
    "innings": 2,
    "over": 0.0,
-   "txt": "Bikramjit Debnath [6.0-0-20-0] is back into the attack",
+   "txt": "Bikramjit Debnath to KV Aneesh, THATS OUT!! Bowled!!",
    "bat": "KV Aneesh",
    "bowl": "Bikramjit Debnath",
    "tags": [],
    "kind": "text",
-   "ts": 1797240928894
+   "ts": 1797241713597
   },
   {
-   "k": "ov-27",
+   "k": "ov-31",
    "innings": 2,
-   "over": 27.99,
-   "txt": "Over 27 — 1 1 2 1 0 1",
+   "over": 31.99,
+   "txt": "Over 31 — 0 1 1 1 1 4",
    "bat": "",
    "bowl": "",
    "tags": [],
    "kind": "over",
-   "runs": 6,
-   "ts": 1797241174130
+   "runs": 8,
+   "ts": 1797242092743
   },
   {
-   "k": "ov-26",
+   "k": "ov-30",
    "innings": 2,
-   "over": 26.99,
-   "txt": "Over 26 — 4 1 0 1 0 6",
+   "over": 30.99,
+   "txt": "Over 30 — 4 1 B1 1 0 1",
    "bat": "",
    "bowl": "",
    "tags": [],
    "kind": "over",
-   "runs": 12,
-   "ts": 1797240920020
+   "runs": 8,
+   "ts": 1797241855303
   },
   {
-   "k": "2-26.6",
+   "k": "2-30.6",
    "innings": 2,
-   "over": 26.6,
+   "over": 30.6,
+   "txt": "Bikramjit Debnath to Smaran Ravichandran, FOUR",
+   "bat": "Smaran Ravichandran",
+   "bowl": "Bikramjit Debnath",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797242092741
+  },
+  {
+   "k": "2-30.5",
+   "innings": 2,
+   "over": 30.5,
    "txt": "Bikramjit Debnath to Nikin Jose, 1 run",
    "bat": "Nikin Jose",
    "bowl": "Bikramjit Debnath",
    "tags": [],
-   "ts": 1797241174128
+   "ts": 1797242090769
   },
   {
-   "k": "2-26.5",
+   "k": "2-30.4",
    "innings": 2,
-   "over": 26.5,
+   "over": 30.4,
+   "txt": "Bikramjit Debnath to Smaran Ravichandran, 1 run",
+   "bat": "Smaran Ravichandran",
+   "bowl": "Bikramjit Debnath",
+   "tags": [],
+   "ts": 1797242088226
+  },
+  {
+   "k": "2-30.3",
+   "innings": 2,
+   "over": 30.3,
+   "txt": "Bikramjit Debnath to Nikin Jose, 1 run",
+   "bat": "Nikin Jose",
+   "bowl": "Bikramjit Debnath",
+   "tags": [],
+   "ts": 1797242086026
+  },
+  {
+   "k": "2-30.2",
+   "innings": 2,
+   "over": 30.2,
+   "txt": "Bikramjit Debnath to Smaran Ravichandran, 1 run",
+   "bat": "Smaran Ravichandran",
+   "bowl": "Bikramjit Debnath",
+   "tags": [],
+   "ts": 1797242083944
+  },
+  {
+   "k": "2-30.1",
+   "innings": 2,
+   "over": 30.1,
+   "txt": "Bikramjit Debnath to Smaran Ravichandran, no run",
+   "bat": "Smaran Ravichandran",
+   "bowl": "Bikramjit Debnath",
+   "tags": [],
+   "ts": 1797242082163
+  },
+  {
+   "k": "ov-29",
+   "innings": 2,
+   "over": 29.99,
+   "txt": "Over 29 — 0 1 4 4 W 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 9,
+   "ts": 1797241727032
+  },
+  {
+   "k": "2-29.6",
+   "innings": 2,
+   "over": 29.6,
+   "txt": "Viki Saha to Smaran Ravichandran, 1 run",
+   "bat": "Smaran Ravichandran",
+   "bowl": "Viki Saha",
+   "tags": [],
+   "ts": 1797241855301
+  },
+  {
+   "k": "2-29.5",
+   "innings": 2,
+   "over": 29.5,
+   "txt": "Viki Saha to Smaran Ravichandran, no run",
+   "bat": "Smaran Ravichandran",
+   "bowl": "Viki Saha",
+   "tags": [],
+   "ts": 1797241852576
+  },
+  {
+   "k": "2-29.4",
+   "innings": 2,
+   "over": 29.4,
+   "txt": "Viki Saha to Nikin Jose, 1 run",
+   "bat": "Nikin Jose",
+   "bowl": "Viki Saha",
+   "tags": [],
+   "ts": 1797241851978
+  },
+  {
+   "k": "2-29.3",
+   "innings": 2,
+   "over": 29.3,
+   "txt": "Viki Saha to Smaran Ravichandran, byes, 1 run",
+   "bat": "Smaran Ravichandran",
+   "bowl": "Viki Saha",
+   "tags": [],
+   "ts": 1797241848530
+  },
+  {
+   "k": "2-29.2",
+   "innings": 2,
+   "over": 29.2,
+   "txt": "Viki Saha to Nikin Jose, 1 run",
+   "bat": "Nikin Jose",
+   "bowl": "Viki Saha",
+   "tags": [],
+   "ts": 1797241843504
+  },
+  {
+   "k": "2-29.1",
+   "innings": 2,
+   "over": 29.1,
+   "txt": "Viki Saha to Nikin Jose, FOUR",
+   "bat": "Nikin Jose",
+   "bowl": "Viki Saha",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797241841674
+  },
+  {
+   "k": "2-28.6",
+   "innings": 2,
+   "over": 28.6,
+   "txt": "Bikramjit Debnath to Smaran Ravichandran, no run",
+   "bat": "Smaran Ravichandran",
+   "bowl": "Bikramjit Debnath",
+   "tags": [],
+   "ts": 1797241727030
+  },
+  {
+   "k": "2-28.5",
+   "innings": 2,
+   "over": 28.5,
+   "txt": "Bikramjit Debnath to KV Aneesh, out Bowled!! KV Aneesh b Bikramjit Debnath 63(73) [4s-7]",
+   "bat": "KV Aneesh",
+   "bowl": "Bikramjit Debnath",
+   "tags": [
+    "W"
+   ],
+   "ts": 1797241714769
+  },
+  {
+   "k": "2-28.4",
+   "innings": 2,
+   "over": 28.4,
+   "txt": "Bikramjit Debnath to KV Aneesh, FOUR",
+   "bat": "KV Aneesh",
+   "bowl": "Bikramjit Debnath",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797241703736
+  },
+  {
+   "k": "2-28.3",
+   "innings": 2,
+   "over": 28.3,
+   "txt": "Bikramjit Debnath to KV Aneesh, FOUR, the partnership between KV Aneesh and Nikin Jose is now",
+   "bat": "KV Aneesh",
+   "bowl": "Bikramjit Debnath",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797241701899
+  },
+  {
+   "k": "2-28.2",
+   "innings": 2,
+   "over": 28.2,
+   "txt": "Bikramjit Debnath to Nikin Jose, 1 run",
+   "bat": "Nikin Jose",
+   "bowl": "Bikramjit Debnath",
+   "tags": [],
+   "ts": 1797241700294
+  },
+  {
+   "k": "2-28.1",
+   "innings": 2,
+   "over": 28.1,
    "txt": "Bikramjit Debnath to Nikin Jose, no run",
    "bat": "Nikin Jose",
    "bowl": "Bikramjit Debnath",
    "tags": [],
-   "ts": 1797241171588
-  },
-  {
-   "k": "2-26.4",
-   "innings": 2,
-   "over": 26.4,
-   "txt": "Bikramjit Debnath to KV Aneesh, 1 run",
-   "bat": "KV Aneesh",
-   "bowl": "Bikramjit Debnath",
-   "tags": [],
-   "ts": 1797241170852
-  },
-  {
-   "k": "2-26.3",
-   "innings": 2,
-   "over": 26.3,
-   "txt": "Bikramjit Debnath to KV Aneesh, 2 runs",
-   "bat": "KV Aneesh",
-   "bowl": "Bikramjit Debnath",
-   "tags": [],
-   "ts": 1797241168874
-  },
-  {
-   "k": "2-26.2",
-   "innings": 2,
-   "over": 26.2,
-   "txt": "Bikramjit Debnath to Nikin Jose, 1 run",
-   "bat": "Nikin Jose",
-   "bowl": "Bikramjit Debnath",
-   "tags": [],
-   "ts": 1797241166721
-  },
-  {
-   "k": "2-26.1",
-   "innings": 2,
-   "over": 26.1,
-   "txt": "Bikramjit Debnath to KV Aneesh, 1 run",
-   "bat": "KV Aneesh",
-   "bowl": "Bikramjit Debnath",
-   "tags": [],
-   "ts": 1797241164969
-  },
-  {
-   "k": "ov-25",
-   "innings": 2,
-   "over": 25.99,
-   "txt": "Over 25 — 1 0 0 1 1 1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 4,
-   "ts": 1797240905500
-  },
-  {
-   "k": "2-25.6",
-   "innings": 2,
-   "over": 25.6,
-   "txt": "Chiranjit Paul to Nikin Jose, SIX",
-   "bat": "Nikin Jose",
-   "bowl": "Chiranjit Paul",
-   "tags": [
-    "6"
-   ],
-   "ts": 1797240920018
-  },
-  {
-   "k": "2-25.5",
-   "innings": 2,
-   "over": 25.5,
-   "txt": "Chiranjit Paul to Nikin Jose, no run",
-   "bat": "Nikin Jose",
-   "bowl": "Chiranjit Paul",
-   "tags": [],
-   "ts": 1797240918035
-  },
-  {
-   "k": "2-25.4",
-   "innings": 2,
-   "over": 25.4,
-   "txt": "Chiranjit Paul to KV Aneesh, 1 run",
-   "bat": "KV Aneesh",
-   "bowl": "Chiranjit Paul",
-   "tags": [],
-   "ts": 1797240917426
-  },
-  {
-   "k": "2-25.3",
-   "innings": 2,
-   "over": 25.3,
-   "txt": "Chiranjit Paul to KV Aneesh, no run",
-   "bat": "KV Aneesh",
-   "bowl": "Chiranjit Paul",
-   "tags": [],
-   "ts": 1797240915280
-  },
-  {
-   "k": "2-25.2",
-   "innings": 2,
-   "over": 25.2,
-   "txt": "Chiranjit Paul to Nikin Jose, 1 run",
-   "bat": "Nikin Jose",
-   "bowl": "Chiranjit Paul",
-   "tags": [],
-   "ts": 1797240914659
-  },
-  {
-   "k": "2-25.1",
-   "innings": 2,
-   "over": 25.1,
-   "txt": "Chiranjit Paul to Nikin Jose, FOUR",
-   "bat": "Nikin Jose",
-   "bowl": "Chiranjit Paul",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797240912354
-  },
-  {
-   "k": "2-24.6",
-   "innings": 2,
-   "over": 24.6,
-   "txt": "A S Sarkar to Nikin Jose, 1 run",
-   "bat": "Nikin Jose",
-   "bowl": "Ajay Sarkar",
-   "tags": [],
-   "ts": 1797240905498
-  },
-  {
-   "k": "2-24.5",
-   "innings": 2,
-   "over": 24.5,
-   "txt": "A S Sarkar to KV Aneesh, 1 run",
-   "bat": "KV Aneesh",
-   "bowl": "Ajay Sarkar",
-   "tags": [],
-   "ts": 1797240903242
-  },
-  {
-   "k": "2-24.4",
-   "innings": 2,
-   "over": 24.4,
-   "txt": "A S Sarkar to Nikin Jose, 1 run",
-   "bat": "Nikin Jose",
-   "bowl": "Ajay Sarkar",
-   "tags": [],
-   "ts": 1797240901603
-  },
-  {
-   "k": "2-24.3",
-   "innings": 2,
-   "over": 24.3,
-   "txt": "A S Sarkar to Nikin Jose, no run",
-   "bat": "Nikin Jose",
-   "bowl": "Ajay Sarkar",
-   "tags": [],
-   "ts": 1797240899706
-  },
-  {
-   "k": "2-24.2",
-   "innings": 2,
-   "over": 24.2,
-   "txt": "A S Sarkar to Nikin Jose, no run",
-   "bat": "Nikin Jose",
-   "bowl": "Ajay Sarkar",
-   "tags": [],
-   "ts": 1797240899141
-  },
-  {
-   "k": "2-24.1",
-   "innings": 2,
-   "over": 24.1,
-   "txt": "A S Sarkar to KV Aneesh, 1 run",
-   "bat": "KV Aneesh",
-   "bowl": "Ajay Sarkar",
-   "tags": [],
-   "ts": 1797240898646
+   "ts": 1797241698663
   }
  ],
  "posts": []
