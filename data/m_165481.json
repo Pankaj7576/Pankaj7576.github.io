@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-14T13:52:10+05:30",
- "generated_ist": "14 Dec, 01:52 PM IST",
+ "generated": "2026-12-14T14:03:16+05:30",
+ "generated_ist": "14 Dec, 02:03 PM IST",
  "match": {
   "id": "165481",
   "label": "MP vs AP",
@@ -9,7 +9,7 @@
   "venue": "Sanosara Cricket Ground B",
   "city": "Rajkot",
   "state": "In Progress",
-  "status": "Andhra need 252 runs",
+  "status": "Andhra need 246 runs",
   "start": "9:00 AM",
   "day": "2026-12-14",
   "toss": {
@@ -48,15 +48,16 @@
    "ts": 1797236468585
   },
   {
-   "k": "t-1797236430895",
+   "k": "ov-4",
    "innings": 2,
-   "over": 0.0,
-   "txt": "CR Gnaneshwar and Maramreddy Hemanth Reddy are at the crease. CR Gnaneshwar is on strike. Ravi Kiran will open the attack",
-   "bat": "AP",
+   "over": 4.99,
+   "txt": "Over 4 — 0 0 4 0 1 1",
+   "bat": "",
    "bowl": "",
    "tags": [],
-   "kind": "text",
-   "ts": 1797236430895
+   "kind": "over",
+   "runs": 6,
+   "ts": 1797236692203
   },
   {
    "k": "ov-3",
@@ -69,6 +70,68 @@
    "kind": "over",
    "runs": 3,
    "ts": 1797236494819
+  },
+  {
+   "k": "2-3.6",
+   "innings": 2,
+   "over": 3.6,
+   "txt": "Avesh Khan to CR Gnaneshwar, 1 run",
+   "bat": "CR Gnaneshwar",
+   "bowl": "Avesh Khan",
+   "tags": [],
+   "ts": 1797236692201
+  },
+  {
+   "k": "2-3.5",
+   "innings": 2,
+   "over": 3.5,
+   "txt": "Avesh Khan to Maramreddy Hemanth Reddy, 1 run",
+   "bat": "Maramreddy Hemanth Reddy",
+   "bowl": "Avesh Khan",
+   "tags": [],
+   "ts": 1797236688638
+  },
+  {
+   "k": "2-3.4",
+   "innings": 2,
+   "over": 3.4,
+   "txt": "Avesh Khan to Maramreddy Hemanth Reddy, no run",
+   "bat": "Maramreddy Hemanth Reddy",
+   "bowl": "Avesh Khan",
+   "tags": [],
+   "ts": 1797236686465
+  },
+  {
+   "k": "2-3.3",
+   "innings": 2,
+   "over": 3.3,
+   "txt": "Avesh Khan to Maramreddy Hemanth Reddy, FOUR",
+   "bat": "Maramreddy Hemanth Reddy",
+   "bowl": "Avesh Khan",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797236685669
+  },
+  {
+   "k": "2-3.2",
+   "innings": 2,
+   "over": 3.2,
+   "txt": "Avesh Khan to Maramreddy Hemanth Reddy, no run",
+   "bat": "Maramreddy Hemanth Reddy",
+   "bowl": "Avesh Khan",
+   "tags": [],
+   "ts": 1797236684063
+  },
+  {
+   "k": "2-3.1",
+   "innings": 2,
+   "over": 3.1,
+   "txt": "Avesh Khan to Maramreddy Hemanth Reddy, no run",
+   "bat": "Maramreddy Hemanth Reddy",
+   "bowl": "Avesh Khan",
+   "tags": [],
+   "ts": 1797236683414
   },
   {
    "k": "ov-2",
@@ -225,56 +288,6 @@
    "bowl": "Ravi Kiran",
    "tags": [],
    "ts": 1797236462696
-  },
-  {
-   "k": "2-0.5",
-   "innings": 2,
-   "over": 0.5,
-   "txt": "Ravi Kiran to Maramreddy Hemanth Reddy, no run",
-   "bat": "Maramreddy Hemanth Reddy",
-   "bowl": "Ravi Kiran",
-   "tags": [],
-   "ts": 1797236459507
-  },
-  {
-   "k": "2-0.4",
-   "innings": 2,
-   "over": 0.4,
-   "txt": "Ravi Kiran to Maramreddy Hemanth Reddy, no run",
-   "bat": "Maramreddy Hemanth Reddy",
-   "bowl": "Ravi Kiran",
-   "tags": [],
-   "ts": 1797236457239
-  },
-  {
-   "k": "2-0.3",
-   "innings": 2,
-   "over": 0.3,
-   "txt": "Ravi Kiran to CR Gnaneshwar, 1 run",
-   "bat": "CR Gnaneshwar",
-   "bowl": "Ravi Kiran",
-   "tags": [],
-   "ts": 1797236455566
-  },
-  {
-   "k": "2-0.2",
-   "innings": 2,
-   "over": 0.2,
-   "txt": "Ravi Kiran to CR Gnaneshwar, no run",
-   "bat": "CR Gnaneshwar",
-   "bowl": "Ravi Kiran",
-   "tags": [],
-   "ts": 1797236452445
-  },
-  {
-   "k": "2-0.1",
-   "innings": 2,
-   "over": 0.1,
-   "txt": "Ravi Kiran to CR Gnaneshwar, no run",
-   "bat": "CR Gnaneshwar",
-   "bowl": "Ravi Kiran",
-   "tags": [],
-   "ts": 1797236451389
   }
  ],
  "posts": []

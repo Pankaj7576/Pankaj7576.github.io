@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-14T13:52:13+05:30",
- "generated_ist": "14 Dec, 01:52 PM IST",
+ "generated": "2026-12-14T14:03:19+05:30",
+ "generated_ist": "14 Dec, 02:03 PM IST",
  "match": {
   "id": "165501",
   "label": "GUJ vs JK",
@@ -9,7 +9,7 @@
   "venue": "KSCA Cricket Ground",
   "city": "Alur",
   "state": "In Progress",
-  "status": "Jammu and Kashmir need 376 runs",
+  "status": "Jammu and Kashmir need 375 runs",
   "start": "9:00 AM",
   "day": "2026-12-14",
   "toss": {
@@ -37,6 +37,18 @@
  },
  "balls": [
   {
+   "k": "ov-7",
+   "innings": 2,
+   "over": 7.99,
+   "txt": "Over 7 — 0 6 0 0 4 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 11,
+   "ts": 1797236701341
+  },
+  {
    "k": "ov-6",
    "innings": 2,
    "over": 6.99,
@@ -47,6 +59,16 @@
    "kind": "over",
    "runs": 3,
    "ts": 1797236377129
+  },
+  {
+   "k": "2-6.6",
+   "innings": 2,
+   "over": 6.6,
+   "txt": "Nagwaswalla to Shubham Khajuria, 1 run",
+   "bat": "Shubham Khajuria",
+   "bowl": "Arzan Nagwaswalla",
+   "tags": [],
+   "ts": 1797236701339
   },
   {
    "k": "2-6.5",
@@ -267,18 +289,6 @@
    "bowl": "Chintan Gaja",
    "tags": [],
    "ts": 1797235689280
-  },
-  {
-   "k": "2-3.4",
-   "innings": 2,
-   "over": 3.4,
-   "txt": "Chintan Gaja to Shubham Khajuria, SIX",
-   "bat": "Shubham Khajuria",
-   "bowl": "Chintan Gaja",
-   "tags": [
-    "6"
-   ],
-   "ts": 1797235688020
   }
  ],
  "posts": []

@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-14T13:52:20+05:30",
- "generated_ist": "14 Dec, 01:52 PM IST",
+ "generated": "2026-12-14T14:03:22+05:30",
+ "generated_ist": "14 Dec, 02:03 PM IST",
  "match": {
   "id": "165521",
   "label": "CG vs MAH",
@@ -9,7 +9,7 @@
   "venue": "Narendra Modi Stadium B Ground",
   "city": "Ahmedabad",
   "state": "In Progress",
-  "status": "Maharashtra need 306 runs",
+  "status": "Maharashtra need 301 runs",
   "start": "9:00 AM",
   "day": "2026-12-14",
   "toss": {
@@ -37,6 +37,18 @@
  },
  "balls": [
   {
+   "k": "ov-5",
+   "innings": 2,
+   "over": 5.99,
+   "txt": "Over 5 — 4 0 0 4 4 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 13,
+   "ts": 1797236673405
+  },
+  {
    "k": "ov-4",
    "innings": 2,
    "over": 4.99,
@@ -47,6 +59,28 @@
    "kind": "over",
    "runs": 4,
    "ts": 1797236325255
+  },
+  {
+   "k": "2-4.6",
+   "innings": 2,
+   "over": 4.6,
+   "txt": "Sourabh Majumdar to Sahil Parakh, 1 run",
+   "bat": "Sahil Parakh",
+   "bowl": "Sourabh Majumdar",
+   "tags": [],
+   "ts": 1797236673403
+  },
+  {
+   "k": "2-4.5",
+   "innings": 2,
+   "over": 4.5,
+   "txt": "Sourabh Majumdar to Sahil Parakh, FOUR",
+   "bat": "Sahil Parakh",
+   "bowl": "Sourabh Majumdar",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797236669532
   },
   {
    "k": "2-4.4",
@@ -221,16 +255,6 @@
    "bowl": "Sourabh Majumdar",
    "tags": [],
    "ts": 1797236287271
-  },
-  {
-   "k": "2-2.1",
-   "innings": 2,
-   "over": 2.1,
-   "txt": "Sourabh Majumdar to Sahil Parakh, no run",
-   "bat": "Sahil Parakh",
-   "bowl": "Sourabh Majumdar",
-   "tags": [],
-   "ts": 1797236284378
   }
  ],
  "posts": []

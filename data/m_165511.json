@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-14T13:52:19+05:30",
- "generated_ist": "14 Dec, 01:52 PM IST",
+ "generated": "2026-12-14T14:03:21+05:30",
+ "generated_ist": "14 Dec, 02:03 PM IST",
  "match": {
   "id": "165511",
   "label": "MUM vs SER",
@@ -9,7 +9,7 @@
   "venue": "KSCA Cricket (3) Ground",
   "city": "Alur",
   "state": "In Progress",
-  "status": "Services need 361 runs",
+  "status": "Services need 346 runs",
   "start": "9:00 AM",
   "day": "2026-12-14",
   "toss": {
@@ -37,6 +37,90 @@
  },
  "balls": [
   {
+   "k": "ov-7",
+   "innings": 2,
+   "over": 7.99,
+   "txt": "Over 7 — 0 0 1 1 1 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 3,
+   "ts": 1797236960633
+  },
+  {
+   "k": "ov-6",
+   "innings": 2,
+   "over": 6.99,
+   "txt": "Over 6 — L2 Wd 0 4 0 0 Wd 4",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 12,
+   "ts": 1797236680209
+  },
+  {
+   "k": "2-6.6",
+   "innings": 2,
+   "over": 6.6,
+   "txt": "Shardul Thakur to Rohilla, no run",
+   "bat": "Shubham Rohilla",
+   "bowl": "Shardul Thakur",
+   "tags": [],
+   "ts": 1797236960631
+  },
+  {
+   "k": "2-6.5",
+   "innings": 2,
+   "over": 6.5,
+   "txt": "Shardul Thakur to Shivam Tiwari, 1 run",
+   "bat": "Shivam Tiwari",
+   "bowl": "Shardul Thakur",
+   "tags": [],
+   "ts": 1797236953189
+  },
+  {
+   "k": "2-6.4",
+   "innings": 2,
+   "over": 6.4,
+   "txt": "Shardul Thakur to Rohilla, 1 run",
+   "bat": "Shubham Rohilla",
+   "bowl": "Shardul Thakur",
+   "tags": [],
+   "ts": 1797236948685
+  },
+  {
+   "k": "2-6.3",
+   "innings": 2,
+   "over": 6.3,
+   "txt": "Shardul Thakur to Shivam Tiwari, 1 run",
+   "bat": "Shivam Tiwari",
+   "bowl": "Shardul Thakur",
+   "tags": [],
+   "ts": 1797236944522
+  },
+  {
+   "k": "2-6.2",
+   "innings": 2,
+   "over": 6.2,
+   "txt": "Shardul Thakur to Shivam Tiwari, no run",
+   "bat": "Shivam Tiwari",
+   "bowl": "Shardul Thakur",
+   "tags": [],
+   "ts": 1797236937506
+  },
+  {
+   "k": "2-6.1",
+   "innings": 2,
+   "over": 6.1,
+   "txt": "Shardul Thakur to Shivam Tiwari, no run",
+   "bat": "Shivam Tiwari",
+   "bowl": "Shardul Thakur",
+   "tags": [],
+   "ts": 1797236934084
+  },
+  {
    "k": "ov-5",
    "innings": 2,
    "over": 5.99,
@@ -49,16 +133,68 @@
    "ts": 1797236434649
   },
   {
-   "k": "ov-4",
+   "k": "2-5.6",
    "innings": 2,
-   "over": 4.99,
-   "txt": "Over 4 — 0 0 4 0 4 0",
-   "bat": "",
-   "bowl": "",
+   "over": 5.6,
+   "txt": "Tushar Deshpande to Rohilla, FOUR",
+   "bat": "Shubham Rohilla",
+   "bowl": "Tushar Deshpande",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797236680207
+  },
+  {
+   "k": "2-5.5",
+   "innings": 2,
+   "over": 5.5,
+   "txt": "Tushar Deshpande to Rohilla, no run",
+   "bat": "Shubham Rohilla",
+   "bowl": "Tushar Deshpande",
    "tags": [],
-   "kind": "over",
-   "runs": 8,
-   "ts": 1797236157156
+   "ts": 1797236670523
+  },
+  {
+   "k": "2-5.4",
+   "innings": 2,
+   "over": 5.4,
+   "txt": "Tushar Deshpande to Rohilla, no run",
+   "bat": "Shubham Rohilla",
+   "bowl": "Tushar Deshpande",
+   "tags": [],
+   "ts": 1797236660383
+  },
+  {
+   "k": "2-5.3",
+   "innings": 2,
+   "over": 5.3,
+   "txt": "Tushar Deshpande to Rohilla, FOUR",
+   "bat": "Shubham Rohilla",
+   "bowl": "Tushar Deshpande",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797236653195
+  },
+  {
+   "k": "2-5.2",
+   "innings": 2,
+   "over": 5.2,
+   "txt": "Tushar Deshpande to Rohilla, no run",
+   "bat": "Shubham Rohilla",
+   "bowl": "Tushar Deshpande",
+   "tags": [],
+   "ts": 1797236648370
+  },
+  {
+   "k": "2-5.1",
+   "innings": 2,
+   "over": 5.1,
+   "txt": "Tushar Deshpande to Rohilla, leg byes, 2 runs",
+   "bat": "Shubham Rohilla",
+   "bowl": "Tushar Deshpande",
+   "tags": [],
+   "ts": 1797236633407
   },
   {
    "k": "2-4.6",
@@ -119,164 +255,6 @@
    "bowl": "Shardul Thakur",
    "tags": [],
    "ts": 1797236402978
-  },
-  {
-   "k": "ov-3",
-   "innings": 2,
-   "over": 3.99,
-   "txt": "Over 3 — 0 0 1 0 0 Wd 1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 3,
-   "ts": 1797235898087
-  },
-  {
-   "k": "2-3.6",
-   "innings": 2,
-   "over": 3.6,
-   "txt": "Tushar Deshpande to Rohilla, no run",
-   "bat": "Shubham Rohilla",
-   "bowl": "Tushar Deshpande",
-   "tags": [],
-   "ts": 1797236157154
-  },
-  {
-   "k": "2-3.5",
-   "innings": 2,
-   "over": 3.5,
-   "txt": "Tushar Deshpande to Rohilla, FOUR",
-   "bat": "Shubham Rohilla",
-   "bowl": "Tushar Deshpande",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797236153614
-  },
-  {
-   "k": "2-3.4",
-   "innings": 2,
-   "over": 3.4,
-   "txt": "Tushar Deshpande to Rohilla, no run",
-   "bat": "Shubham Rohilla",
-   "bowl": "Tushar Deshpande",
-   "tags": [],
-   "ts": 1797236148772
-  },
-  {
-   "k": "2-3.3",
-   "innings": 2,
-   "over": 3.3,
-   "txt": "Tushar Deshpande to Rohilla, FOUR",
-   "bat": "Shubham Rohilla",
-   "bowl": "Tushar Deshpande",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797236144267
-  },
-  {
-   "k": "2-3.2",
-   "innings": 2,
-   "over": 3.2,
-   "txt": "Tushar Deshpande to Rohilla, no run",
-   "bat": "Shubham Rohilla",
-   "bowl": "Tushar Deshpande",
-   "tags": [],
-   "ts": 1797236140431
-  },
-  {
-   "k": "2-3.1",
-   "innings": 2,
-   "over": 3.1,
-   "txt": "Tushar Deshpande to Rohilla, no run",
-   "bat": "Shubham Rohilla",
-   "bowl": "Tushar Deshpande",
-   "tags": [],
-   "ts": 1797236136131
-  },
-  {
-   "k": "ov-2",
-   "innings": 2,
-   "over": 2.99,
-   "txt": "Over 2 — L1 4 0 0 0 1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 6,
-   "ts": 1797235599210
-  },
-  {
-   "k": "2-2.6",
-   "innings": 2,
-   "over": 2.6,
-   "txt": "Shardul Thakur to Rohilla, 1 run",
-   "bat": "Shubham Rohilla",
-   "bowl": "Shardul Thakur",
-   "tags": [],
-   "ts": 1797235898085
-  },
-  {
-   "k": "2-2.5",
-   "innings": 2,
-   "over": 2.5,
-   "txt": "Shardul Thakur to Rohilla, no run",
-   "bat": "Shubham Rohilla",
-   "bowl": "Shardul Thakur",
-   "tags": [],
-   "ts": 1797235884574
-  },
-  {
-   "k": "2-2.4",
-   "innings": 2,
-   "over": 2.4,
-   "txt": "Shardul Thakur to Rohilla, no run",
-   "bat": "Shubham Rohilla",
-   "bowl": "Shardul Thakur",
-   "tags": [],
-   "ts": 1797235876995
-  },
-  {
-   "k": "2-2.3",
-   "innings": 2,
-   "over": 2.3,
-   "txt": "Shardul Thakur to Shivam Tiwari, 1 run",
-   "bat": "Shivam Tiwari",
-   "bowl": "Shardul Thakur",
-   "tags": [],
-   "ts": 1797235863090
-  },
-  {
-   "k": "2-2.2",
-   "innings": 2,
-   "over": 2.2,
-   "txt": "Shardul Thakur to Shivam Tiwari, no run",
-   "bat": "Shivam Tiwari",
-   "bowl": "Shardul Thakur",
-   "tags": [],
-   "ts": 1797235857589
-  },
-  {
-   "k": "2-2.1",
-   "innings": 2,
-   "over": 2.1,
-   "txt": "Shardul Thakur to Shivam Tiwari, no run",
-   "bat": "Shivam Tiwari",
-   "bowl": "Shardul Thakur",
-   "tags": [],
-   "ts": 1797235843651
-  },
-  {
-   "k": "2-1.6",
-   "innings": 2,
-   "over": 1.6,
-   "txt": "Tushar Deshpande to Shivam Tiwari, 1 run",
-   "bat": "Shivam Tiwari",
-   "bowl": "Tushar Deshpande",
-   "tags": [],
-   "ts": 1797235599208
   }
  ],
  "posts": []
