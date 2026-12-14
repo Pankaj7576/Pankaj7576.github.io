@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-14T16:35:17+05:30",
- "generated_ist": "14 Dec, 04:35 PM IST",
+ "generated": "2026-12-14T16:42:04+05:30",
+ "generated_ist": "14 Dec, 04:42 PM IST",
  "match": {
   "id": "165531",
   "label": "HP vs PUN",
@@ -8,8 +8,8 @@
   "series": "Vijay Hazare Trophy Elite 2026-27",
   "venue": "Gujarat College Ground",
   "city": "Ahmedabad",
-  "state": "In Progress",
-  "status": "Punjab need 59 runs in 45 balls",
+  "state": "Complete",
+  "status": "Himachal Pradesh won by 58 runs",
   "start": "9:00 AM",
   "day": "2026-12-14",
   "toss": {
@@ -17,7 +17,7 @@
    "tossWinnerName": "Punjab",
    "decision": "Bowling"
   },
-  "result": "",
+  "result": "Himachal Pradesh won by 58 runs",
   "team1": "Punjab",
   "team2": "Himachal Pradesh",
   "team1s": "PUN",
@@ -36,6 +36,28 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1797246583901",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "16:39 Local Time, 11:09 GMT, 16:39 IST: Result- Himachal Pradesh won by 58 runs",
+   "bat": "PUN",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797246583901
+  },
+  {
+   "k": "t-1797246581172",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Arpit Guleria to Ashwani Kumar, THATS OUT!! Caught!!",
+   "bat": "Ashwani Kumar",
+   "bowl": "Arpit Guleria",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797246581172
+  },
   {
    "k": "t-1797246156533",
    "innings": 2,
@@ -91,6 +113,18 @@
    "kind": "over",
    "runs": 2,
    "ts": 1797246136670
+  },
+  {
+   "k": "2-42.4",
+   "innings": 2,
+   "over": 42.4,
+   "txt": "Arpit Guleria to Ashwani Kumar, out Caught by Shubham Arora!! Ashwani Kumar c Shubham Arora b Arpit Guleria 0(2)",
+   "bat": "Ashwani Kumar",
+   "bowl": "Arpit Guleria",
+   "tags": [
+    "W"
+   ],
+   "ts": 1797246581863
   },
   {
    "k": "2-42.3",
@@ -227,36 +261,6 @@
    "bowl": "Arpit Guleria",
    "tags": [],
    "ts": 1797246106728
-  },
-  {
-   "k": "2-40.3",
-   "innings": 2,
-   "over": 40.3,
-   "txt": "Arpit Guleria to Harpreet Brar, no run",
-   "bat": "Harpreet Brar",
-   "bowl": "Arpit Guleria",
-   "tags": [],
-   "ts": 1797246105362
-  },
-  {
-   "k": "2-40.2",
-   "innings": 2,
-   "over": 40.2,
-   "txt": "Arpit Guleria to Sanvir Singh, 1 run",
-   "bat": "Sanvir Singh",
-   "bowl": "Arpit Guleria",
-   "tags": [],
-   "ts": 1797246104936
-  },
-  {
-   "k": "2-40.1",
-   "innings": 2,
-   "over": 40.1,
-   "txt": "Arpit Guleria to Sanvir Singh, 2 runs",
-   "bat": "Sanvir Singh",
-   "bowl": "Arpit Guleria",
-   "tags": [],
-   "ts": 1797246103579
   }
  ],
  "posts": []

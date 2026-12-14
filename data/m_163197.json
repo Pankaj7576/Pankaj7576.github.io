@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-14T16:35:21+05:30",
- "generated_ist": "14 Dec, 04:35 PM IST",
+ "generated": "2026-12-14T16:42:06+05:30",
+ "generated_ist": "14 Dec, 04:42 PM IST",
  "match": {
   "id": "163197",
   "label": "SKM vs MIZ",
@@ -8,8 +8,8 @@
   "series": "Vijay Hazare Trophy Plate 2026",
   "venue": "Holkar Stadium",
   "city": "Indore",
-  "state": "In Progress",
-  "status": "Mizoram need 94 runs in 30 balls",
+  "state": "Complete",
+  "status": "Sikkim won by 93 runs",
   "start": "9:00 AM",
   "day": "2026-12-14",
   "toss": {
@@ -17,7 +17,7 @@
    "tossWinnerName": "Mizoram",
    "decision": "Bowling"
   },
-  "result": "",
+  "result": "Sikkim won by 93 runs",
   "team1": "Sikkim",
   "team2": "Mizoram",
   "team1s": "SKM",
@@ -37,15 +37,48 @@
  },
  "balls": [
   {
-   "k": "t-1797245323998",
+   "k": "t-1797246450807",
    "innings": 2,
    "over": 0.0,
-   "txt": "Kuldip Yadav, left handed bat, comes to the crease",
-   "bat": "Kuldip Yadav",
-   "bowl": "Palzor Tamang",
+   "txt": "16:37 Local Time, 11:07 GMT, 16:37 IST: Result- Sikkim won by 93 runs",
+   "bat": "MIZ",
+   "bowl": "",
    "tags": [],
    "kind": "text",
-   "ts": 1797245323998
+   "ts": 1797246450807
+  },
+  {
+   "k": "t-1797246445330",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Kranthi Kumar to Remruatdika Ralte, THATS OUT!! Bowled!!",
+   "bat": "Remruatdika Ralte",
+   "bowl": "Kranthi Kumar",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797246445330
+  },
+  {
+   "k": "t-1797246443568",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Remruatdika Ralte, right handed bat, comes to the crease",
+   "bat": "Remruatdika Ralte",
+   "bowl": "Kranthi Kumar",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797246443568
+  },
+  {
+   "k": "t-1797246439965",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Kranthi Kumar to Kuldip Yadav, THATS OUT!! Caught!!",
+   "bat": "Kuldip Yadav",
+   "bowl": "Kranthi Kumar",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797246439965
   },
   {
    "k": "ov-45",
@@ -58,6 +91,30 @@
    "kind": "over",
    "runs": 14,
    "ts": 1797246091929
+  },
+  {
+   "k": "2-45.2",
+   "innings": 2,
+   "over": 45.2,
+   "txt": "Kranthi Kumar to Remruatdika Ralte, out Bowled!! Remruatdika Ralte b Kranthi Kumar 0(1)",
+   "bat": "Remruatdika Ralte",
+   "bowl": "Kranthi Kumar",
+   "tags": [
+    "W"
+   ],
+   "ts": 1797246445998
+  },
+  {
+   "k": "2-45.1",
+   "innings": 2,
+   "over": 45.1,
+   "txt": "Kranthi Kumar to Kuldip Yadav, out Caught by Nilesh Lamichaney!! Kuldip Yadav c Nilesh Lamichaney b Kranthi Kumar 19(12) [4s-1 6s-2]",
+   "bat": "Kuldip Yadav",
+   "bowl": "Kranthi Kumar",
+   "tags": [
+    "W"
+   ],
+   "ts": 1797246442072
   },
   {
    "k": "ov-44",
@@ -228,50 +285,6 @@
    "bowl": "Palzor Tamang",
    "tags": [],
    "ts": 1797245330700
-  },
-  {
-   "k": "2-42.4",
-   "innings": 2,
-   "over": 42.4,
-   "txt": "Palzor Tamang to Kuldip Yadav, 1 run",
-   "bat": "Kuldip Yadav",
-   "bowl": "Palzor Tamang",
-   "tags": [],
-   "ts": 1797245330362
-  },
-  {
-   "k": "2-42.3",
-   "innings": 2,
-   "over": 42.3,
-   "txt": "Palzor Tamang to Kuldip Yadav, FOUR",
-   "bat": "Kuldip Yadav",
-   "bowl": "Palzor Tamang",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797245328822
-  },
-  {
-   "k": "2-42.2",
-   "innings": 2,
-   "over": 42.2,
-   "txt": "Palzor Tamang to Kuldip Yadav, no run",
-   "bat": "Kuldip Yadav",
-   "bowl": "Palzor Tamang",
-   "tags": [],
-   "ts": 1797245326552
-  },
-  {
-   "k": "2-42.1",
-   "innings": 2,
-   "over": 42.1,
-   "txt": "Palzor Tamang to B Lalnunfela, out Bowled!! B Lalnunfela b Palzor Tamang 9(11) [4s-1]",
-   "bat": "B Lalnunfela",
-   "bowl": "Palzor Tamang",
-   "tags": [
-    "W"
-   ],
-   "ts": 1797245322794
   }
  ],
  "posts": []

@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-14T16:35:11+05:30",
- "generated_ist": "14 Dec, 04:35 PM IST",
+ "generated": "2026-12-14T16:42:04+05:30",
+ "generated_ist": "14 Dec, 04:42 PM IST",
  "match": {
   "id": "165501",
   "label": "GUJ vs JK",
@@ -8,8 +8,8 @@
   "series": "Vijay Hazare Trophy Elite 2026-27",
   "venue": "KSCA Cricket Ground",
   "city": "Alur",
-  "state": "In Progress",
-  "status": "Jammu and Kashmir need 135 runs in 36 balls",
+  "state": "Complete",
+  "status": "Gujarat won by 124 runs",
   "start": "9:00 AM",
   "day": "2026-12-14",
   "toss": {
@@ -17,7 +17,7 @@
    "tossWinnerName": "Jammu and Kashmir",
    "decision": "Bowling"
   },
-  "result": "",
+  "result": "Gujarat won by 124 runs",
   "team1": "Jammu and Kashmir",
   "team2": "Gujarat",
   "team1s": "JK",
@@ -37,256 +37,233 @@
  },
  "balls": [
   {
-   "k": "t-1797245466831",
+   "k": "t-1797246431067",
    "innings": 2,
    "over": 0.0,
-   "txt": "Vanshaj Sharma, right handed bat, comes to the crease",
-   "bat": "Vanshaj Sharma",
-   "bowl": "Ravi Bishnoi",
+   "txt": "16:37 Local Time, 11:07 GMT, 16:37 IST: Result: Gujarat won by 124 runs",
+   "bat": "JK",
+   "bowl": "",
    "tags": [],
    "kind": "text",
-   "ts": 1797245466831
+   "ts": 1797246431067
   },
   {
-   "k": "t-1797245455482",
+   "k": "t-1797246422992",
    "innings": 2,
    "over": 0.0,
-   "txt": "Ravi Bishnoi to Auqib Nabi, THATS OUT!! Lbw!!",
-   "bat": "Auqib Nabi",
-   "bowl": "Ravi Bishnoi",
+   "txt": "Chintan Gaja to Sunil Kumar, THATS OUT!! Bowled!!",
+   "bat": "Sunil Kumar",
+   "bowl": "Chintan Gaja",
    "tags": [],
    "kind": "text",
-   "ts": 1797245455482
+   "ts": 1797246422992
   },
   {
-   "k": "ov-44",
+   "k": "t-1797246407274",
    "innings": 2,
-   "over": 44.99,
-   "txt": "Over 44 — 4 0 4 0 0 0",
+   "over": 0.0,
+   "txt": "Chintan Gaja [5.0-1-39-0] is back into the attack",
+   "bat": "Umran Malik",
+   "bowl": "Chintan Gaja",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797246407274
+  },
+  {
+   "k": "t-1797246391408",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Sunil Kumar, right handed bat, comes to the crease",
+   "bat": "Sunil Kumar",
+   "bowl": "Vishal Jayswal",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797246391408
+  },
+  {
+   "k": "t-1797246389139",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Vishal Jayswal to Vanshaj Sharma, THATS OUT!! Caught!!",
+   "bat": "Vanshaj Sharma",
+   "bowl": "Vishal Jayswal",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797246389139
+  },
+  {
+   "k": "t-1797246369290",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Umran Malik, right handed bat, comes to the crease",
+   "bat": "Vanshaj Sharma",
+   "bowl": "Vishal Jayswal",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797246369290
+  },
+  {
+   "k": "t-1797246345088",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Ravi Bishnoi to Sahil Lotra, THATS OUT!! Lbw!!",
+   "bat": "Vanshaj Sharma",
+   "bowl": "Vishal Jayswal",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797246345088
+  },
+  {
+   "k": "ov-46",
+   "innings": 2,
+   "over": 46.99,
+   "txt": "Over 46 — 0 0 W 0 0 0",
    "bat": "",
    "bowl": "",
    "tags": [],
    "kind": "over",
-   "runs": 8,
-   "ts": 1797245492923
+   "runs": 0,
+   "ts": 1797246400850
   },
   {
-   "k": "ov-43",
+   "k": "2-46.5",
    "innings": 2,
-   "over": 43.99,
-   "txt": "Over 43 — 0 4 W 0 4 0",
+   "over": 46.5,
+   "txt": "Chintan Gaja to Sunil Kumar, out Bowled!! Sunil Kumar b Chintan Gaja 0(5)",
+   "bat": "Sunil Kumar",
+   "bowl": "Chintan Gaja",
+   "tags": [
+    "W"
+   ],
+   "ts": 1797246423813
+  },
+  {
+   "k": "2-46.4",
+   "innings": 2,
+   "over": 46.4,
+   "txt": "Chintan Gaja to Sunil Kumar, no run",
+   "bat": "Sunil Kumar",
+   "bowl": "Chintan Gaja",
+   "tags": [],
+   "ts": 1797246416086
+  },
+  {
+   "k": "2-46.3",
+   "innings": 2,
+   "over": 46.3,
+   "txt": "Chintan Gaja to Umran Malik, 1 run",
+   "bat": "Umran Malik",
+   "bowl": "Chintan Gaja",
+   "tags": [],
+   "ts": 1797246415151
+  },
+  {
+   "k": "2-46.2",
+   "innings": 2,
+   "over": 46.2,
+   "txt": "Chintan Gaja to Umran Malik, FOUR",
+   "bat": "Umran Malik",
+   "bowl": "Chintan Gaja",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797246412183
+  },
+  {
+   "k": "2-46.1",
+   "innings": 2,
+   "over": 46.1,
+   "txt": "Chintan Gaja to Umran Malik, 2 runs",
+   "bat": "Umran Malik",
+   "bowl": "Chintan Gaja",
+   "tags": [],
+   "ts": 1797246409427
+  },
+  {
+   "k": "ov-45",
+   "innings": 2,
+   "over": 45.99,
+   "txt": "Over 45 — Wd 0 0 0 1 0 W",
    "bat": "",
    "bowl": "",
    "tags": [],
    "kind": "over",
-   "runs": 8,
-   "ts": 1797245472795
+   "runs": 2,
+   "ts": 1797246346180
   },
   {
-   "k": "2-43.6",
+   "k": "2-45.6",
    "innings": 2,
-   "over": 43.6,
-   "txt": "Vishal Jayswal to Sahil Lotra, no run",
-   "bat": "Sahil Lotra",
+   "over": 45.6,
+   "txt": "Vishal Jayswal to Sunil Kumar, no run",
+   "bat": "Sunil Kumar",
    "bowl": "Vishal Jayswal",
    "tags": [],
-   "ts": 1797245492921
+   "ts": 1797246400848
   },
   {
-   "k": "2-43.5",
+   "k": "2-45.5",
    "innings": 2,
-   "over": 43.5,
-   "txt": "Vishal Jayswal to Sahil Lotra, no run",
-   "bat": "Sahil Lotra",
+   "over": 45.5,
+   "txt": "Vishal Jayswal to Sunil Kumar, no run",
+   "bat": "Sunil Kumar",
    "bowl": "Vishal Jayswal",
    "tags": [],
-   "ts": 1797245483193
+   "ts": 1797246397182
   },
   {
-   "k": "2-43.4",
+   "k": "2-45.4",
    "innings": 2,
-   "over": 43.4,
-   "txt": "Vishal Jayswal to Sahil Lotra, no run",
-   "bat": "Sahil Lotra",
+   "over": 45.4,
+   "txt": "Vishal Jayswal to Sunil Kumar, no run",
+   "bat": "Sunil Kumar",
    "bowl": "Vishal Jayswal",
    "tags": [],
-   "ts": 1797245480408
+   "ts": 1797246396051
   },
   {
-   "k": "2-43.3",
+   "k": "2-45.3",
    "innings": 2,
-   "over": 43.3,
-   "txt": "Vishal Jayswal to Sahil Lotra, FOUR",
-   "bat": "Sahil Lotra",
+   "over": 45.3,
+   "txt": "Vishal Jayswal to Vanshaj Sharma, out Caught by Aarya Desai!! Vanshaj Sharma c Aarya Desai b Vishal Jayswal 5(10) [4s-1]",
+   "bat": "Vanshaj Sharma",
    "bowl": "Vishal Jayswal",
    "tags": [
-    "4"
+    "W"
    ],
-   "ts": 1797245479606
+   "ts": 1797246390217
   },
   {
-   "k": "2-43.2",
+   "k": "2-45.2",
    "innings": 2,
-   "over": 43.2,
-   "txt": "Vishal Jayswal to Sahil Lotra, no run",
-   "bat": "Sahil Lotra",
+   "over": 45.2,
+   "txt": "Vishal Jayswal to Vanshaj Sharma, no run",
+   "bat": "Vanshaj Sharma",
    "bowl": "Vishal Jayswal",
    "tags": [],
-   "ts": 1797245478029
+   "ts": 1797246377587
   },
   {
-   "k": "2-43.1",
+   "k": "2-45.1",
    "innings": 2,
-   "over": 43.1,
-   "txt": "Vishal Jayswal to Sahil Lotra, FOUR",
-   "bat": "Sahil Lotra",
+   "over": 45.1,
+   "txt": "Vishal Jayswal to Vanshaj Sharma, no run",
+   "bat": "Vanshaj Sharma",
    "bowl": "Vishal Jayswal",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797245477060
-  },
-  {
-   "k": "ov-42",
-   "innings": 2,
-   "over": 42.99,
-   "txt": "Over 42 — 1 1 1 0 4 4",
-   "bat": "",
-   "bowl": "",
    "tags": [],
-   "kind": "over",
-   "runs": 11,
-   "ts": 1797245444551
+   "ts": 1797246376234
   },
   {
-   "k": "2-42.6",
+   "k": "2-44.6",
    "innings": 2,
-   "over": 42.6,
-   "txt": "Ravi Bishnoi to Vanshaj Sharma, no run",
-   "bat": "Vanshaj Sharma",
-   "bowl": "Ravi Bishnoi",
-   "tags": [],
-   "ts": 1797245472793
-  },
-  {
-   "k": "2-42.5",
-   "innings": 2,
-   "over": 42.5,
-   "txt": "Ravi Bishnoi to Vanshaj Sharma, FOUR",
-   "bat": "Vanshaj Sharma",
-   "bowl": "Ravi Bishnoi",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797245469864
-  },
-  {
-   "k": "2-42.4",
-   "innings": 2,
-   "over": 42.4,
-   "txt": "Ravi Bishnoi to Vanshaj Sharma, no run",
-   "bat": "Vanshaj Sharma",
-   "bowl": "Ravi Bishnoi",
-   "tags": [],
-   "ts": 1797245468100
-  },
-  {
-   "k": "2-42.3",
-   "innings": 2,
-   "over": 42.3,
-   "txt": "Ravi Bishnoi to Auqib Nabi, out Lbw!! Auqib Nabi lbw b Ravi Bishnoi 24(30) [4s-2 6s-1]",
-   "bat": "Auqib Nabi",
+   "over": 44.6,
+   "txt": "Ravi Bishnoi to Sahil Lotra, out Lbw!! Sahil Lotra lbw b Ravi Bishnoi 33(30) [4s-5]",
+   "bat": "Sahil Lotra",
    "bowl": "Ravi Bishnoi",
    "tags": [
     "W"
    ],
-   "ts": 1797245456164
-  },
-  {
-   "k": "2-42.2",
-   "innings": 2,
-   "over": 42.2,
-   "txt": "Ravi Bishnoi to Auqib Nabi, FOUR",
-   "bat": "Auqib Nabi",
-   "bowl": "Ravi Bishnoi",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797245448534
-  },
-  {
-   "k": "2-42.1",
-   "innings": 2,
-   "over": 42.1,
-   "txt": "Ravi Bishnoi to Auqib Nabi, no run",
-   "bat": "Auqib Nabi",
-   "bowl": "Ravi Bishnoi",
-   "tags": [],
-   "ts": 1797245447073
-  },
-  {
-   "k": "2-41.6",
-   "innings": 2,
-   "over": 41.6,
-   "txt": "Vishal Jayswal to Sahil Lotra, FOUR",
-   "bat": "Sahil Lotra",
-   "bowl": "Vishal Jayswal",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797245444549
-  },
-  {
-   "k": "2-41.5",
-   "innings": 2,
-   "over": 41.5,
-   "txt": "Vishal Jayswal to Sahil Lotra, FOUR",
-   "bat": "Sahil Lotra",
-   "bowl": "Vishal Jayswal",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797245440875
-  },
-  {
-   "k": "2-41.4",
-   "innings": 2,
-   "over": 41.4,
-   "txt": "Vishal Jayswal to Sahil Lotra, no run",
-   "bat": "Sahil Lotra",
-   "bowl": "Vishal Jayswal",
-   "tags": [],
-   "ts": 1797245439251
-  },
-  {
-   "k": "2-41.3",
-   "innings": 2,
-   "over": 41.3,
-   "txt": "Vishal Jayswal to Auqib Nabi, 1 run",
-   "bat": "Auqib Nabi",
-   "bowl": "Vishal Jayswal",
-   "tags": [],
-   "ts": 1797245438402
-  },
-  {
-   "k": "2-41.2",
-   "innings": 2,
-   "over": 41.2,
-   "txt": "Vishal Jayswal to Sahil Lotra, 1 run",
-   "bat": "Sahil Lotra",
-   "bowl": "Vishal Jayswal",
-   "tags": [],
-   "ts": 1797245436334
-  },
-  {
-   "k": "2-41.1",
-   "innings": 2,
-   "over": 41.1,
-   "txt": "Vishal Jayswal to Auqib Nabi, 1 run",
-   "bat": "Auqib Nabi",
-   "bowl": "Vishal Jayswal",
-   "tags": [],
-   "ts": 1797245433186
+   "ts": 1797246346178
   }
  ],
  "posts": []
