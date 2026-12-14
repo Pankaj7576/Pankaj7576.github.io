@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-14T16:35:14+05:30",
- "generated_ist": "14 Dec, 04:35 PM IST",
+ "generated": "2026-12-14T16:46:17+05:30",
+ "generated_ist": "14 Dec, 04:46 PM IST",
  "match": {
   "id": "165511",
   "label": "MUM vs SER",
@@ -9,7 +9,7 @@
   "venue": "KSCA Cricket (3) Ground",
   "city": "Alur",
   "state": "In Progress",
-  "status": "Services need 132 runs in 40 balls",
+  "status": "Services need 126 runs in 24 balls",
   "start": "9:00 AM",
   "day": "2026-12-14",
   "toss": {
@@ -37,232 +37,248 @@
  },
  "balls": [
   {
-   "k": "t-1797246101423",
+   "k": "t-1797246740959",
    "innings": 2,
    "over": 0.0,
-   "txt": "Shams Mulani [6.0-0-48-0] is back into the attack",
+   "txt": "Poonam Poonia, right handed bat, comes to the crease",
+   "bat": "Poonia",
+   "bowl": "Shivam Dube",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797246740959
+  },
+  {
+   "k": "t-1797246731491",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Shivam Dube to Pulkit Narang, THATS OUT!! Caught!!",
+   "bat": "Pulkit Narang",
+   "bowl": "Shivam Dube",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797246731491
+  },
+  {
+   "k": "t-1797246701198",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Shivam Dube [5.0-0-17-0] is back into the attack",
    "bat": "Suraj Vashisht",
+   "bowl": "Shivam Dube",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797246701198
+  },
+  {
+   "k": "t-1797246673711",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Pulkit Narang, right handed bat, comes to the crease",
+   "bat": "Pulkit Narang",
    "bowl": "Shams Mulani",
    "tags": [],
    "kind": "text",
-   "ts": 1797246101423
+   "ts": 1797246673711
   },
   {
-   "k": "t-1797245910685",
+   "k": "ov-46",
    "innings": 2,
-   "over": 0.0,
-   "txt": "Tushar Deshpande [6.0-0-44-0] is back into the attack",
-   "bat": "Arjun Sharma",
-   "bowl": "Tushar Deshpande",
-   "tags": [],
-   "kind": "text",
-   "ts": 1797245910685
-  },
-  {
-   "k": "ov-43",
-   "innings": 2,
-   "over": 43.99,
-   "txt": "Over 43 — 1 0 2 1 1 1",
+   "over": 46.99,
+   "txt": "Over 46 — 1 0 0 1 0 0",
    "bat": "",
    "bowl": "",
    "tags": [],
    "kind": "over",
-   "runs": 6,
-   "ts": 1797246090270
+   "runs": 2,
+   "ts": 1797246941442
   },
   {
-   "k": "2-43.2",
+   "k": "ov-45",
    "innings": 2,
-   "over": 43.2,
-   "txt": "Shams Mulani to Arjun Sharma, 2 runs",
-   "bat": "Arjun Sharma",
+   "over": 45.99,
+   "txt": "Over 45 — 1 1 1 W 0 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 4,
+   "ts": 1797246751280
+  },
+  {
+   "k": "2-45.6",
+   "innings": 2,
+   "over": 45.6,
+   "txt": "Shams Mulani to Poonia, no run",
+   "bat": "Poonam Poonia",
    "bowl": "Shams Mulani",
    "tags": [],
-   "ts": 1797246262955
+   "ts": 1797246941440
   },
   {
-   "k": "2-43.1",
+   "k": "2-45.5",
    "innings": 2,
-   "over": 43.1,
+   "over": 45.5,
+   "txt": "Shams Mulani to Poonia, no run",
+   "bat": "Poonam Poonia",
+   "bowl": "Shams Mulani",
+   "tags": [],
+   "ts": 1797246939223
+  },
+  {
+   "k": "2-45.4",
+   "innings": 2,
+   "over": 45.4,
    "txt": "Shams Mulani to Suraj Vashisht, 1 run",
    "bat": "Suraj Vashisht",
    "bowl": "Shams Mulani",
    "tags": [],
-   "ts": 1797246255231
+   "ts": 1797246935719
   },
   {
-   "k": "ov-42",
+   "k": "2-45.3",
    "innings": 2,
-   "over": 42.99,
-   "txt": "Over 42 — 1 1 0 1 1 1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 5,
-   "ts": 1797245878690
-  },
-  {
-   "k": "2-42.6",
-   "innings": 2,
-   "over": 42.6,
-   "txt": "Tushar Deshpande to Suraj Vashisht, 1 run",
+   "over": 45.3,
+   "txt": "Shams Mulani to Suraj Vashisht, no run",
    "bat": "Suraj Vashisht",
-   "bowl": "Tushar Deshpande",
+   "bowl": "Shams Mulani",
    "tags": [],
-   "ts": 1797246090268
+   "ts": 1797246930601
   },
   {
-   "k": "2-42.5",
+   "k": "2-45.2",
    "innings": 2,
-   "over": 42.5,
-   "txt": "Tushar Deshpande to Arjun Sharma, 1 run",
-   "bat": "Arjun Sharma",
-   "bowl": "Tushar Deshpande",
-   "tags": [],
-   "ts": 1797246087193
-  },
-  {
-   "k": "2-42.4",
-   "innings": 2,
-   "over": 42.4,
-   "txt": "Tushar Deshpande to Suraj Vashisht, 1 run",
+   "over": 45.2,
+   "txt": "Shams Mulani to Suraj Vashisht, no run",
    "bat": "Suraj Vashisht",
-   "bowl": "Tushar Deshpande",
+   "bowl": "Shams Mulani",
    "tags": [],
-   "ts": 1797246084235
+   "ts": 1797246925502
   },
   {
-   "k": "2-42.3",
+   "k": "2-45.1",
    "innings": 2,
-   "over": 42.3,
-   "txt": "Tushar Deshpande to Suraj Vashisht, 2 runs",
-   "bat": "Suraj Vashisht",
-   "bowl": "Tushar Deshpande",
+   "over": 45.1,
+   "txt": "Shams Mulani to Poonia, 1 run",
+   "bat": "Poonam Poonia",
+   "bowl": "Shams Mulani",
    "tags": [],
-   "ts": 1797246080139
+   "ts": 1797246921199
   },
   {
-   "k": "2-42.2",
+   "k": "ov-44",
    "innings": 2,
-   "over": 42.2,
-   "txt": "Tushar Deshpande to Suraj Vashisht, no run",
-   "bat": "Suraj Vashisht",
-   "bowl": "Tushar Deshpande",
-   "tags": [],
-   "ts": 1797246063121
-  },
-  {
-   "k": "2-42.1",
-   "innings": 2,
-   "over": 42.1,
-   "txt": "Tushar Deshpande to Arjun Sharma, 1 run",
-   "bat": "Arjun Sharma",
-   "bowl": "Tushar Deshpande",
-   "tags": [],
-   "ts": 1797246059994
-  },
-  {
-   "k": "ov-41",
-   "innings": 2,
-   "over": 41.99,
-   "txt": "Over 41 — 1 W 0 0 1 Wd 0",
+   "over": 44.99,
+   "txt": "Over 44 — 1 2 W 0 0 0",
    "bat": "",
    "bowl": "",
    "tags": [],
    "kind": "over",
    "runs": 3,
-   "ts": 1797245634809
+   "ts": 1797246689803
   },
   {
-   "k": "2-41.6",
+   "k": "2-44.6",
    "innings": 2,
-   "over": 41.6,
-   "txt": "Musheer Khan to Arjun Sharma, 1 run",
-   "bat": "Arjun Sharma",
-   "bowl": "Musheer Khan",
+   "over": 44.6,
+   "txt": "Shivam Dube to Poonia, 1 run",
+   "bat": "Poonam Poonia",
+   "bowl": "Shivam Dube",
    "tags": [],
-   "ts": 1797245878688
+   "ts": 1797246751278
   },
   {
-   "k": "2-41.5",
+   "k": "2-44.5",
    "innings": 2,
-   "over": 41.5,
-   "txt": "Musheer Khan to Suraj Vashisht, 1 run",
+   "over": 44.5,
+   "txt": "Shivam Dube to Poonia, no run",
+   "bat": "Poonam Poonia",
+   "bowl": "Shivam Dube",
+   "tags": [],
+   "ts": 1797246746937
+  },
+  {
+   "k": "2-44.4",
+   "innings": 2,
+   "over": 44.4,
+   "txt": "Shivam Dube to Pulkit Narang, out Caught by Akash Anand!! Pulkit Narang c Akash Anand b Shivam Dube 1(5)",
+   "bat": "Pulkit Narang",
+   "bowl": "Shivam Dube",
+   "tags": [
+    "W"
+   ],
+   "ts": 1797246735383
+  },
+  {
+   "k": "2-44.3",
+   "innings": 2,
+   "over": 44.3,
+   "txt": "Shivam Dube to Suraj Vashisht, 1 run",
    "bat": "Suraj Vashisht",
-   "bowl": "Musheer Khan",
+   "bowl": "Shivam Dube",
    "tags": [],
-   "ts": 1797245875127
+   "ts": 1797246714800
   },
   {
-   "k": "2-41.4",
+   "k": "2-44.2",
    "innings": 2,
-   "over": 41.4,
-   "txt": "Musheer Khan to Arjun Sharma, 1 run",
-   "bat": "Arjun Sharma",
-   "bowl": "Musheer Khan",
+   "over": 44.2,
+   "txt": "Shivam Dube to Pulkit Narang, 1 run",
+   "bat": "Pulkit Narang",
+   "bowl": "Shivam Dube",
    "tags": [],
-   "ts": 1797245872661
+   "ts": 1797246711759
   },
   {
-   "k": "2-41.3",
+   "k": "2-44.1",
    "innings": 2,
-   "over": 41.3,
-   "txt": "Musheer Khan to Arjun Sharma, no run",
-   "bat": "Arjun Sharma",
-   "bowl": "Musheer Khan",
-   "tags": [],
-   "ts": 1797245867116
-  },
-  {
-   "k": "2-41.2",
-   "innings": 2,
-   "over": 41.2,
-   "txt": "Musheer Khan to Suraj Vashisht, 1 run",
+   "over": 44.1,
+   "txt": "Shivam Dube to Suraj Vashisht, 1 run",
    "bat": "Suraj Vashisht",
-   "bowl": "Musheer Khan",
+   "bowl": "Shivam Dube",
    "tags": [],
-   "ts": 1797245856523
+   "ts": 1797246709306
   },
   {
-   "k": "2-41.1",
+   "k": "2-43.6",
    "innings": 2,
-   "over": 41.1,
-   "txt": "Musheer Khan to Arjun Sharma, 1 run",
+   "over": 43.6,
+   "txt": "Shams Mulani to Pulkit Narang, no run",
+   "bat": "Pulkit Narang",
+   "bowl": "Shams Mulani",
+   "tags": [],
+   "ts": 1797246689801
+  },
+  {
+   "k": "2-43.5",
+   "innings": 2,
+   "over": 43.5,
+   "txt": "Shams Mulani to Pulkit Narang, no run",
+   "bat": "Pulkit Narang",
+   "bowl": "Shams Mulani",
+   "tags": [],
+   "ts": 1797246687324
+  },
+  {
+   "k": "2-43.4",
+   "innings": 2,
+   "over": 43.4,
+   "txt": "Shams Mulani to Pulkit Narang, no run",
+   "bat": "Pulkit Narang",
+   "bowl": "Shams Mulani",
+   "tags": [],
+   "ts": 1797246684548
+  },
+  {
+   "k": "2-43.3",
+   "innings": 2,
+   "over": 43.3,
+   "txt": "Shams Mulani to Arjun Sharma, out Caught by (sub)Divyaansh Saxena!! Arjun Sharma c (sub)Divyaansh Saxena b Shams Mulani 8(11)",
    "bat": "Arjun Sharma",
-   "bowl": "Musheer Khan",
-   "tags": [],
-   "ts": 1797245853158
-  },
-  {
-   "k": "2-40.6",
-   "innings": 2,
-   "over": 40.6,
-   "txt": "Shardul Thakur to Suraj Vashisht, no run",
-   "bat": "Suraj Vashisht",
-   "bowl": "Shardul Thakur",
-   "tags": [],
-   "ts": 1797245634807
-  },
-  {
-   "k": "2-40.5",
-   "innings": 2,
-   "over": 40.5,
-   "txt": "Shardul Thakur to Arjun Sharma, 1 run",
-   "bat": "Arjun Sharma",
-   "bowl": "Shardul Thakur",
-   "tags": [],
-   "ts": 1797245615999
-  },
-  {
-   "k": "2-40.4",
-   "innings": 2,
-   "over": 40.4,
-   "txt": "Shardul Thakur to Arjun Sharma, no run",
-   "bat": "Arjun Sharma",
-   "bowl": "Shardul Thakur",
-   "tags": [],
-   "ts": 1797245608995
+   "bowl": "Shams Mulani",
+   "tags": [
+    "W"
+   ],
+   "ts": 1797246670688
   }
  ],
  "posts": []
