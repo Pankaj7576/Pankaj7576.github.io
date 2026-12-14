@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-14T20:30:03+05:30",
- "generated_ist": "14 Dec, 08:30 PM IST",
+ "generated": "2026-12-14T20:35:03+05:30",
+ "generated_ist": "14 Dec, 08:35 PM IST",
  "match": {
   "id": "155706",
   "label": "INDWA vs ENGAW",
@@ -8,8 +8,8 @@
   "series": "England A Women tour of India 2026",
   "venue": "Wankhede Stadium",
   "city": "Mumbai",
-  "state": "In Progress",
-  "status": "England A Women need 223 runs",
+  "state": "Complete",
+  "status": "India A Women won by 221 runs",
   "start": "2:00 PM",
   "day": "2026-12-14",
   "toss": {
@@ -17,7 +17,7 @@
    "tossWinnerName": "India A Women",
    "decision": "Batting"
   },
-  "result": "",
+  "result": "India A Women won by 221 runs",
   "team1": "India A Women",
   "team2": "England A Women",
   "team1s": "INDWA",
@@ -37,6 +37,50 @@
  },
  "balls": [
   {
+   "k": "t-1797260427186",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "20:29 Local Time, 14:59 GMT, 20:29 IST: Result - India A Women won by 221 runs",
+   "bat": "ENGAW",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797260427186
+  },
+  {
+   "k": "t-1797260422265",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Saima Thakor to Grace Ballinger, THATS OUT!! Caught&Bowled!!",
+   "bat": "Grace Ballinger",
+   "bowl": "Saima Thakor",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797260422265
+  },
+  {
+   "k": "t-1797260403428",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Grace Ballinger, left handed bat, comes to the crease",
+   "bat": "Grace Ballinger",
+   "bowl": "Saima Thakor",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797260403428
+  },
+  {
+   "k": "t-1797260398177",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Saima Thakor to Tilly Corteen-Coleman, THATS OUT!! Run Out!!",
+   "bat": "Tilly Corteen-Coleman",
+   "bowl": "Saima Thakor",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797260398177
+  },
+  {
    "k": "t-1797259881076",
    "innings": 2,
    "over": 0.0,
@@ -46,17 +90,6 @@
    "tags": [],
    "kind": "text",
    "ts": 1797259881076
-  },
-  {
-   "k": "t-1797259629632",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Saima Thakor [4.0-0-21-0] is back into the attack",
-   "bat": "Ryana MacDonald-Gay",
-   "bowl": "Saima Thakor",
-   "tags": [],
-   "kind": "text",
-   "ts": 1797259629632
   },
   {
    "k": "ov-34",
@@ -69,6 +102,40 @@
    "kind": "over",
    "runs": 4,
    "ts": 1797259890383
+  },
+  {
+   "k": "2-34.3",
+   "innings": 2,
+   "over": 34.3,
+   "txt": "Saima Thakor to Grace Ballinger, out Caught&Bowled!! Grace Ballinger c and b Saima Thakor 0(1)",
+   "bat": "Grace Ballinger",
+   "bowl": "Saima Thakor",
+   "tags": [
+    "W"
+   ],
+   "ts": 1797260423053
+  },
+  {
+   "k": "2-34.2",
+   "innings": 2,
+   "over": 34.2,
+   "txt": "Saima Thakor to Ryana MacDonald-Gay, 1 run",
+   "bat": "Ryana MacDonald-Gay",
+   "bowl": "Saima Thakor",
+   "tags": [],
+   "ts": 1797260414734
+  },
+  {
+   "k": "2-34.1",
+   "innings": 2,
+   "over": 34.1,
+   "txt": "Saima Thakor to Tilly Corteen-Coleman, out Tilly Corteen-Coleman Run Out!! Tilly Corteen-Coleman run out (Minnu Mani) 26(32) [4s-1 6s-2]",
+   "bat": "Tilly Corteen-Coleman",
+   "bowl": "Saima Thakor",
+   "tags": [
+    "W"
+   ],
+   "ts": 1797260398867
   },
   {
    "k": "ov-33",
@@ -143,18 +210,6 @@
    "ts": 1797259883611
   },
   {
-   "k": "ov-32",
-   "innings": 2,
-   "over": 32.99,
-   "txt": "Over 32 — 0 0 2 0 0 1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 3,
-   "ts": 1797259393756
-  },
-  {
    "k": "2-32.6",
    "innings": 2,
    "over": 32.6,
@@ -215,66 +270,6 @@
    "bowl": "Saima Thakor",
    "tags": [],
    "ts": 1797259637410
-  },
-  {
-   "k": "2-31.6",
-   "innings": 2,
-   "over": 31.6,
-   "txt": "Kashvee Gautam to Ryana MacDonald-Gay, 1 run",
-   "bat": "Ryana MacDonald-Gay",
-   "bowl": "Kashvee Gautam",
-   "tags": [],
-   "ts": 1797259393754
-  },
-  {
-   "k": "2-31.5",
-   "innings": 2,
-   "over": 31.5,
-   "txt": "Kashvee Gautam to Ryana MacDonald-Gay, no run",
-   "bat": "Ryana MacDonald-Gay",
-   "bowl": "Kashvee Gautam",
-   "tags": [],
-   "ts": 1797259377327
-  },
-  {
-   "k": "2-31.4",
-   "innings": 2,
-   "over": 31.4,
-   "txt": "Kashvee Gautam to Ryana MacDonald-Gay, no run",
-   "bat": "Ryana MacDonald-Gay",
-   "bowl": "Kashvee Gautam",
-   "tags": [],
-   "ts": 1797259377062
-  },
-  {
-   "k": "2-31.3",
-   "innings": 2,
-   "over": 31.3,
-   "txt": "Kashvee Gautam to Ryana MacDonald-Gay, 2 runs",
-   "bat": "Ryana MacDonald-Gay",
-   "bowl": "Kashvee Gautam",
-   "tags": [],
-   "ts": 1797259376059
-  },
-  {
-   "k": "2-31.2",
-   "innings": 2,
-   "over": 31.2,
-   "txt": "Kashvee Gautam to Ryana MacDonald-Gay, no run",
-   "bat": "Ryana MacDonald-Gay",
-   "bowl": "Kashvee Gautam",
-   "tags": [],
-   "ts": 1797259372540
-  },
-  {
-   "k": "2-31.1",
-   "innings": 2,
-   "over": 31.1,
-   "txt": "Kashvee Gautam to Ryana MacDonald-Gay, no run",
-   "bat": "Ryana MacDonald-Gay",
-   "bowl": "Kashvee Gautam",
-   "tags": [],
-   "ts": 1797259372264
   }
  ],
  "posts": []
