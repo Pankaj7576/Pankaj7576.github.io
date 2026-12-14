@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-14T16:17:02+05:30",
- "generated_ist": "14 Dec, 04:17 PM IST",
+ "generated": "2026-12-14T16:27:03+05:30",
+ "generated_ist": "14 Dec, 04:27 PM IST",
  "match": {
   "id": "155706",
   "label": "INDWA vs ENGAW",
@@ -37,6 +37,17 @@
  },
  "balls": [
   {
+   "k": "t-1797245212709",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Tejal Hasabnis, right handed bat, comes to the crease",
+   "bat": "Tejal Hasabnis",
+   "bowl": "Grace Scrivens",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797245212709
+  },
+  {
    "k": "t-1797245202325",
    "innings": 1,
    "over": 0.0,
@@ -48,49 +59,196 @@
    "ts": 1797245202325
   },
   {
-   "k": "t-1797245182170",
+   "k": "ov-34",
    "innings": 1,
-   "over": 0.0,
-   "txt": "Grace Scrivens [3.0-0-24-0] is back into the attack",
-   "bat": "Anushka Sharma",
-   "bowl": "Grace Scrivens",
-   "tags": [],
-   "kind": "text",
-   "ts": 1797245182170
-  },
-  {
-   "k": "t-1797245160809",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Grace Ballinger [4.0-1-20-0] is back into the attack",
-   "bat": "Anushka Sharma",
-   "bowl": "Grace Ballinger",
-   "tags": [],
-   "kind": "text",
-   "ts": 1797245160809
-  },
-  {
-   "k": "t-1797245145152",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Hannah Baker [5.0-0-34-0] is back into the attack",
-   "bat": "Tanisha Singh",
-   "bowl": "Hannah Baker",
-   "tags": [],
-   "kind": "text",
-   "ts": 1797245145152
-  },
-  {
-   "k": "ov-31",
-   "innings": 1,
-   "over": 31.99,
-   "txt": "Over 31 — 4 1 1 4 1 4",
+   "over": 34.99,
+   "txt": "Over 34 — 1 4 4 1 2 1",
    "bat": "",
    "bowl": "",
    "tags": [],
    "kind": "over",
-   "runs": 15,
-   "ts": 1797245172927
+   "runs": 13,
+   "ts": 1797245421869
+  },
+  {
+   "k": "ov-33",
+   "innings": 1,
+   "over": 33.99,
+   "txt": "Over 33 — 0 1 1 0 1 4",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 7,
+   "ts": 1797245231321
+  },
+  {
+   "k": "1-33.6",
+   "innings": 1,
+   "over": 33.6,
+   "txt": "Grace Scrivens to Tejal Hasabnis, 1 run",
+   "bat": "Tejal Hasabnis",
+   "bowl": "Grace Scrivens",
+   "tags": [],
+   "ts": 1797245421867
+  },
+  {
+   "k": "1-33.5",
+   "innings": 1,
+   "over": 33.5,
+   "txt": "Grace Scrivens to Tejal Hasabnis, 2 runs",
+   "bat": "Tejal Hasabnis",
+   "bowl": "Grace Scrivens",
+   "tags": [],
+   "ts": 1797245419829
+  },
+  {
+   "k": "1-33.4",
+   "innings": 1,
+   "over": 33.4,
+   "txt": "Grace Scrivens to Tanisha Singh, 1 run",
+   "bat": "Tanisha Singh",
+   "bowl": "Grace Scrivens",
+   "tags": [],
+   "ts": 1797245418521
+  },
+  {
+   "k": "1-33.3",
+   "innings": 1,
+   "over": 33.3,
+   "txt": "Grace Scrivens to Tanisha Singh, FOUR",
+   "bat": "Tanisha Singh",
+   "bowl": "Grace Scrivens",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797245416403
+  },
+  {
+   "k": "1-33.2",
+   "innings": 1,
+   "over": 33.2,
+   "txt": "Grace Scrivens to Tanisha Singh, FOUR",
+   "bat": "Tanisha Singh",
+   "bowl": "Grace Scrivens",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797245415249
+  },
+  {
+   "k": "1-33.1",
+   "innings": 1,
+   "over": 33.1,
+   "txt": "Grace Scrivens to Tejal Hasabnis, 1 run",
+   "bat": "Tejal Hasabnis",
+   "bowl": "Grace Scrivens",
+   "tags": [],
+   "ts": 1797245413796
+  },
+  {
+   "k": "ov-32",
+   "innings": 1,
+   "over": 32.99,
+   "txt": "Over 32 — 0 0 W 0 2 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 3,
+   "ts": 1797245218752
+  },
+  {
+   "k": "1-32.6",
+   "innings": 1,
+   "over": 32.6,
+   "txt": "Grace Ballinger to Tanisha Singh, FOUR",
+   "bat": "Tanisha Singh",
+   "bowl": "Grace Ballinger",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797245231319
+  },
+  {
+   "k": "1-32.5",
+   "innings": 1,
+   "over": 32.5,
+   "txt": "Grace Ballinger to Tejal Hasabnis, 1 run",
+   "bat": "Tejal Hasabnis",
+   "bowl": "Grace Ballinger",
+   "tags": [],
+   "ts": 1797245229017
+  },
+  {
+   "k": "1-32.4",
+   "innings": 1,
+   "over": 32.4,
+   "txt": "Grace Ballinger to Tejal Hasabnis, no run",
+   "bat": "Tejal Hasabnis",
+   "bowl": "Grace Ballinger",
+   "tags": [],
+   "ts": 1797245227598
+  },
+  {
+   "k": "1-32.3",
+   "innings": 1,
+   "over": 32.3,
+   "txt": "Grace Ballinger to Tanisha Singh, 1 run",
+   "bat": "Tanisha Singh",
+   "bowl": "Grace Ballinger",
+   "tags": [],
+   "ts": 1797245226582
+  },
+  {
+   "k": "1-32.2",
+   "innings": 1,
+   "over": 32.2,
+   "txt": "Grace Ballinger to Tejal Hasabnis, 1 run",
+   "bat": "Tejal Hasabnis",
+   "bowl": "Grace Ballinger",
+   "tags": [],
+   "ts": 1797245224241
+  },
+  {
+   "k": "1-32.1",
+   "innings": 1,
+   "over": 32.1,
+   "txt": "Grace Ballinger to Tejal Hasabnis, no run",
+   "bat": "Tejal Hasabnis",
+   "bowl": "Grace Ballinger",
+   "tags": [],
+   "ts": 1797245222883
+  },
+  {
+   "k": "1-31.6",
+   "innings": 1,
+   "over": 31.6,
+   "txt": "Grace Scrivens to Tejal Hasabnis, 1 run",
+   "bat": "Tejal Hasabnis",
+   "bowl": "Grace Scrivens",
+   "tags": [],
+   "ts": 1797245218750
+  },
+  {
+   "k": "1-31.5",
+   "innings": 1,
+   "over": 31.5,
+   "txt": "Grace Scrivens to Tejal Hasabnis, 2 runs",
+   "bat": "Tejal Hasabnis",
+   "bowl": "Grace Scrivens",
+   "tags": [],
+   "ts": 1797245216357
+  },
+  {
+   "k": "1-31.4",
+   "innings": 1,
+   "over": 31.4,
+   "txt": "Grace Scrivens to Tejal Hasabnis, no run",
+   "bat": "Tejal Hasabnis",
+   "bowl": "Grace Scrivens",
+   "tags": [],
+   "ts": 1797245214948
   },
   {
    "k": "1-31.3",
@@ -123,172 +281,6 @@
    "bowl": "Grace Scrivens",
    "tags": [],
    "ts": 1797245184340
-  },
-  {
-   "k": "ov-30",
-   "innings": 1,
-   "over": 30.99,
-   "txt": "Over 30 — 4 4 1 1 0 4",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 14,
-   "ts": 1797245154783
-  },
-  {
-   "k": "1-30.6",
-   "innings": 1,
-   "over": 30.6,
-   "txt": "Grace Ballinger to Tanisha Singh, FOUR",
-   "bat": "Tanisha Singh",
-   "bowl": "Grace Ballinger",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797245172925
-  },
-  {
-   "k": "1-30.5",
-   "innings": 1,
-   "over": 30.5,
-   "txt": "Grace Ballinger to Anushka Sharma, 1 run",
-   "bat": "Anushka Sharma",
-   "bowl": "Grace Ballinger",
-   "tags": [],
-   "ts": 1797245170798
-  },
-  {
-   "k": "1-30.4",
-   "innings": 1,
-   "over": 30.4,
-   "txt": "Grace Ballinger to Anushka Sharma, FOUR",
-   "bat": "Anushka Sharma",
-   "bowl": "Grace Ballinger",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797245169541
-  },
-  {
-   "k": "1-30.3",
-   "innings": 1,
-   "over": 30.3,
-   "txt": "Grace Ballinger to Tanisha Singh, 1 run",
-   "bat": "Tanisha Singh",
-   "bowl": "Grace Ballinger",
-   "tags": [],
-   "ts": 1797245167355
-  },
-  {
-   "k": "1-30.2",
-   "innings": 1,
-   "over": 30.2,
-   "txt": "Grace Ballinger to Anushka Sharma, 1 run",
-   "bat": "Anushka Sharma",
-   "bowl": "Grace Ballinger",
-   "tags": [],
-   "ts": 1797245166051
-  },
-  {
-   "k": "1-30.1",
-   "innings": 1,
-   "over": 30.1,
-   "txt": "Grace Ballinger to Anushka Sharma, FOUR",
-   "bat": "Anushka Sharma",
-   "bowl": "Grace Ballinger",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797245164113
-  },
-  {
-   "k": "ov-29",
-   "innings": 1,
-   "over": 29.99,
-   "txt": "Over 29 — 1 0 4 Wd 4 0 1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 11,
-   "ts": 1797244018981
-  },
-  {
-   "k": "1-29.6",
-   "innings": 1,
-   "over": 29.6,
-   "txt": "Hannah Baker to Tanisha Singh, FOUR",
-   "bat": "Tanisha Singh",
-   "bowl": "Hannah Baker",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797245154781
-  },
-  {
-   "k": "1-29.5",
-   "innings": 1,
-   "over": 29.5,
-   "txt": "Hannah Baker to Tanisha Singh, no run",
-   "bat": "Tanisha Singh",
-   "bowl": "Hannah Baker",
-   "tags": [],
-   "ts": 1797245153440
-  },
-  {
-   "k": "1-29.4",
-   "innings": 1,
-   "over": 29.4,
-   "txt": "Hannah Baker to Anushka Sharma, 1 run",
-   "bat": "Anushka Sharma",
-   "bowl": "Hannah Baker",
-   "tags": [],
-   "ts": 1797245152429
-  },
-  {
-   "k": "1-29.3",
-   "innings": 1,
-   "over": 29.3,
-   "txt": "Hannah Baker to Tanisha Singh, 1 run",
-   "bat": "Tanisha Singh",
-   "bowl": "Hannah Baker",
-   "tags": [],
-   "ts": 1797245151161
-  },
-  {
-   "k": "1-29.2",
-   "innings": 1,
-   "over": 29.2,
-   "txt": "Hannah Baker to Tanisha Singh, FOUR",
-   "bat": "Tanisha Singh",
-   "bowl": "Hannah Baker",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797245148758
-  },
-  {
-   "k": "1-29.1",
-   "innings": 1,
-   "over": 29.1,
-   "txt": "Hannah Baker to Tanisha Singh, FOUR",
-   "bat": "Tanisha Singh",
-   "bowl": "Hannah Baker",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797245147629
-  },
-  {
-   "k": "1-28.6",
-   "innings": 1,
-   "over": 28.6,
-   "txt": "Charis Pavely to Tanisha Singh, 1 run",
-   "bat": "Tanisha Singh",
-   "bowl": "Charis Pavely",
-   "tags": [],
-   "ts": 1797244018979
   }
  ],
  "posts": []

@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-14T16:24:05+05:30",
- "generated_ist": "14 Dec, 04:24 PM IST",
+ "generated": "2026-12-14T16:27:06+05:30",
+ "generated_ist": "14 Dec, 04:27 PM IST",
  "match": {
   "id": "165561",
   "label": "TRI vs KAR",
@@ -8,8 +8,8 @@
   "series": "Vijay Hazare Trophy Elite 2026-27",
   "venue": "JSCA Oval Ground",
   "city": "Ranchi",
-  "state": "In Progress",
-  "status": "Karnataka need 6 runs in 45 balls",
+  "state": "Complete",
+  "status": "Karnataka won by 6 wkts",
   "start": "8:45 AM",
   "day": "2026-12-14",
   "toss": {
@@ -17,7 +17,7 @@
    "tossWinnerName": "Karnataka",
    "decision": "Bowling"
   },
-  "result": "",
+  "result": "Karnataka won by 6 wkts",
   "team1": "Karnataka",
   "team2": "Tripura",
   "team1s": "KAR",
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1797245759948",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "16:26 Local Time, 10:56 GMT: Karnataka won by 6 wickets",
+   "bat": "KAR",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797245759948
+  },
   {
    "k": "t-1797245450157",
    "innings": 2,
@@ -81,6 +92,40 @@
    "ts": 1797245367122
   },
   {
+   "k": "ov-43",
+   "innings": 2,
+   "over": 43.99,
+   "txt": "Over 43 — 0 4 1 0 0 Wd 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 7,
+   "ts": 1797245737765
+  },
+  {
+   "k": "2-43.2",
+   "innings": 2,
+   "over": 43.2,
+   "txt": "A S Sarkar to Nikin Jose, FOUR",
+   "bat": "Nikin Jose",
+   "bowl": "Ajay Sarkar",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797245747674
+  },
+  {
+   "k": "2-43.1",
+   "innings": 2,
+   "over": 43.1,
+   "txt": "A S Sarkar to Manvanth Kumar L, 1 run",
+   "bat": "Manvanth Kumar L",
+   "bowl": "Ajay Sarkar",
+   "tags": [],
+   "ts": 1797245743860
+  },
+  {
    "k": "ov-42",
    "innings": 2,
    "over": 42.99,
@@ -91,6 +136,36 @@
    "kind": "over",
    "runs": 13,
    "ts": 1797245397638
+  },
+  {
+   "k": "2-42.6",
+   "innings": 2,
+   "over": 42.6,
+   "txt": "Murasingh to Manvanth Kumar L, 1 run",
+   "bat": "Manvanth Kumar L",
+   "bowl": "Manisankar Murasingh",
+   "tags": [],
+   "ts": 1797245737763
+  },
+  {
+   "k": "2-42.5",
+   "innings": 2,
+   "over": 42.5,
+   "txt": "Murasingh to Manvanth Kumar L, no run",
+   "bat": "Manvanth Kumar L",
+   "bowl": "Manisankar Murasingh",
+   "tags": [],
+   "ts": 1797245730249
+  },
+  {
+   "k": "2-42.4",
+   "innings": 2,
+   "over": 42.4,
+   "txt": "Murasingh to Manvanth Kumar L, no run",
+   "bat": "Manvanth Kumar L",
+   "bowl": "Manisankar Murasingh",
+   "tags": [],
+   "ts": 1797245728960
   },
   {
    "k": "2-42.3",
@@ -123,18 +198,6 @@
    "bowl": "Manisankar Murasingh",
    "tags": [],
    "ts": 1797245452522
-  },
-  {
-   "k": "ov-41",
-   "innings": 2,
-   "over": 41.99,
-   "txt": "Over 41 — 0 1 1 1 4 0",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 7,
-   "ts": 1797245077007
   },
   {
    "k": "2-41.6",
@@ -203,92 +266,6 @@
    "bowl": "Ajay Sarkar",
    "tags": [],
    "ts": 1797245370181
-  },
-  {
-   "k": "ov-40",
-   "innings": 2,
-   "over": 40.99,
-   "txt": "Over 40 — 4 2 6 6 6 6",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 30,
-   "ts": 1797244692818
-  },
-  {
-   "k": "2-40.6",
-   "innings": 2,
-   "over": 40.6,
-   "txt": "Abhijit K Sarkar to Smaran Ravichandran, no run",
-   "bat": "Smaran Ravichandran",
-   "bowl": "Abhijit K Sarkar",
-   "tags": [],
-   "ts": 1797245077005
-  },
-  {
-   "k": "2-40.5",
-   "innings": 2,
-   "over": 40.5,
-   "txt": "Abhijit K Sarkar to Smaran Ravichandran, FOUR",
-   "bat": "Smaran Ravichandran",
-   "bowl": "Abhijit K Sarkar",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797245075157
-  },
-  {
-   "k": "2-40.4",
-   "innings": 2,
-   "over": 40.4,
-   "txt": "Abhijit K Sarkar to Nikin Jose, 1 run",
-   "bat": "Nikin Jose",
-   "bowl": "Abhijit K Sarkar",
-   "tags": [],
-   "ts": 1797245072440
-  },
-  {
-   "k": "2-40.3",
-   "innings": 2,
-   "over": 40.3,
-   "txt": "Abhijit K Sarkar to Smaran Ravichandran, 1 run",
-   "bat": "Smaran Ravichandran",
-   "bowl": "Abhijit K Sarkar",
-   "tags": [],
-   "ts": 1797245070240
-  },
-  {
-   "k": "2-40.2",
-   "innings": 2,
-   "over": 40.2,
-   "txt": "Abhijit K Sarkar to Nikin Jose, 1 run",
-   "bat": "Nikin Jose",
-   "bowl": "Abhijit K Sarkar",
-   "tags": [],
-   "ts": 1797245067735
-  },
-  {
-   "k": "2-40.1",
-   "innings": 2,
-   "over": 40.1,
-   "txt": "Abhijit K Sarkar to Nikin Jose, no run",
-   "bat": "Nikin Jose",
-   "bowl": "Abhijit K Sarkar",
-   "tags": [],
-   "ts": 1797245065673
-  },
-  {
-   "k": "2-39.6",
-   "innings": 2,
-   "over": 39.6,
-   "txt": "Viki Saha to Smaran Ravichandran, SIX",
-   "bat": "Smaran Ravichandran",
-   "bowl": "Viki Saha",
-   "tags": [
-    "6"
-   ],
-   "ts": 1797244692816
   }
  ],
  "posts": []
