@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-14T14:35:07+05:30",
- "generated_ist": "14 Dec, 02:35 PM IST",
+ "generated": "2026-12-14T14:44:02+05:30",
+ "generated_ist": "14 Dec, 02:44 PM IST",
  "match": {
   "id": "178333",
   "label": "JER vs NAM",
@@ -8,8 +8,8 @@
   "series": "ICC Cricket World Cup Qualifier Play-off 2026",
   "venue": "Mulpani Cricket Ground",
   "city": "Kathmandu",
-  "state": "In Progress",
-  "status": "Namibia need 17 runs",
+  "state": "Complete",
+  "status": "Namibia won by 6 wkts",
   "start": "8:45 AM",
   "day": "2026-12-14",
   "toss": {
@@ -17,7 +17,7 @@
    "tossWinnerName": "Namibia",
    "decision": "Bowling"
   },
-  "result": "",
+  "result": "Namibia won by 6 wkts",
   "team1": "Jersey",
   "team2": "Namibia",
   "team1s": "JER",
@@ -37,244 +37,246 @@
  },
  "balls": [
   {
-   "k": "t-1797235516725",
+   "k": "t-1797239518046",
    "innings": 2,
    "over": 0.0,
-   "txt": "Zane Green, left handed bat, comes to the crease",
-   "bat": "Zane Green",
-   "bowl": "Julius Sumerauer",
+   "txt": "Result - Namibia won by 6 wkts",
+   "bat": "NAM",
+   "bowl": "",
    "tags": [],
    "kind": "text",
-   "ts": 1797235516725
+   "ts": 1797239518046
   },
   {
-   "k": "t-1797235509734",
+   "k": "t-1797239468306",
    "innings": 2,
    "over": 0.0,
-   "txt": "Julius Sumerauer to Louren Steenkamp, THATS OUT!! Caught!!",
-   "bat": "Louren Steenkamp",
-   "bowl": "Julius Sumerauer",
+   "txt": "Harrison Carlyon [3.0-0-22-0] is back into the attack",
+   "bat": "Gerhard Erasmus",
+   "bowl": "Harrison Carlyon",
    "tags": [],
    "kind": "text",
-   "ts": 1797235509734
+   "ts": 1797239468306
   },
   {
-   "k": "ov-22",
+   "k": "ov-27",
    "innings": 2,
-   "over": 22.99,
-   "txt": "Over 22 — 0 0 L1 0 2 1",
+   "over": 27.99,
+   "txt": "Over 27 — 0 2 L1 1 4 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 8,
+   "ts": 1797239462283
+  },
+  {
+   "k": "2-27.1",
+   "innings": 2,
+   "over": 27.1,
+   "txt": "Harrison Carlyon to Gerhard Erasmus, FOUR",
+   "bat": "Gerhard Erasmus",
+   "bowl": "Harrison Carlyon",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797239470860
+  },
+  {
+   "k": "ov-26",
+   "innings": 2,
+   "over": 26.99,
+   "txt": "Over 26 — 0 0 3 1 0 0",
    "bat": "",
    "bowl": "",
    "tags": [],
    "kind": "over",
    "runs": 4,
-   "ts": 1797235897420
+   "ts": 1797239443583
   },
   {
-   "k": "ov-21",
+   "k": "2-26.6",
    "innings": 2,
-   "over": 21.99,
-   "txt": "Over 21 — 0 0 0 2 1 0",
-   "bat": "",
-   "bowl": "",
+   "over": 26.6,
+   "txt": "Benjamin Ward to Malan Kruger, no run",
+   "bat": "Malan Kruger",
+   "bowl": "Benjamin Ward",
    "tags": [],
-   "kind": "over",
-   "runs": 3,
-   "ts": 1797235880165
+   "ts": 1797239462281
   },
   {
-   "k": "2-21.6",
+   "k": "2-26.5",
    "innings": 2,
-   "over": 21.6,
-   "txt": "Julius Sumerauer to Zane Green, 1 run",
-   "bat": "Zane Green",
-   "bowl": "Julius Sumerauer",
-   "tags": [],
-   "ts": 1797235897418
-  },
-  {
-   "k": "2-21.5",
-   "innings": 2,
-   "over": 21.5,
-   "txt": "Julius Sumerauer to Zane Green, 2 runs",
-   "bat": "Zane Green",
-   "bowl": "Julius Sumerauer",
-   "tags": [],
-   "ts": 1797235893808
-  },
-  {
-   "k": "2-21.4",
-   "innings": 2,
-   "over": 21.4,
-   "txt": "Julius Sumerauer to Zane Green, no run",
-   "bat": "Zane Green",
-   "bowl": "Julius Sumerauer",
-   "tags": [],
-   "ts": 1797235891574
-  },
-  {
-   "k": "2-21.3",
-   "innings": 2,
-   "over": 21.3,
-   "txt": "Julius Sumerauer to Gerhard Erasmus, leg byes, 1 run",
-   "bat": "Gerhard Erasmus",
-   "bowl": "Julius Sumerauer",
-   "tags": [],
-   "ts": 1797235889531
-  },
-  {
-   "k": "2-21.2",
-   "innings": 2,
-   "over": 21.2,
-   "txt": "Julius Sumerauer to Gerhard Erasmus, no run",
-   "bat": "Gerhard Erasmus",
-   "bowl": "Julius Sumerauer",
-   "tags": [],
-   "ts": 1797235886519
-  },
-  {
-   "k": "2-21.1",
-   "innings": 2,
-   "over": 21.1,
-   "txt": "Julius Sumerauer to Gerhard Erasmus, no run",
-   "bat": "Gerhard Erasmus",
-   "bowl": "Julius Sumerauer",
-   "tags": [],
-   "ts": 1797235884264
-  },
-  {
-   "k": "ov-20",
-   "innings": 2,
-   "over": 20.99,
-   "txt": "Over 20 — 0 2 W 0 0 0",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 2,
-   "ts": 1797235522440
-  },
-  {
-   "k": "2-20.6",
-   "innings": 2,
-   "over": 20.6,
-   "txt": "Josh Lawrenson to Zane Green, no run",
-   "bat": "Zane Green",
-   "bowl": "Josh Lawrenson",
-   "tags": [],
-   "ts": 1797235880163
-  },
-  {
-   "k": "2-20.5",
-   "innings": 2,
-   "over": 20.5,
-   "txt": "Josh Lawrenson to Gerhard Erasmus, 1 run",
-   "bat": "Gerhard Erasmus",
-   "bowl": "Josh Lawrenson",
-   "tags": [],
-   "ts": 1797235877519
-  },
-  {
-   "k": "2-20.4",
-   "innings": 2,
-   "over": 20.4,
-   "txt": "Josh Lawrenson to Gerhard Erasmus, 2 runs",
-   "bat": "Gerhard Erasmus",
-   "bowl": "Josh Lawrenson",
-   "tags": [],
-   "ts": 1797235875029
-  },
-  {
-   "k": "2-20.3",
-   "innings": 2,
-   "over": 20.3,
-   "txt": "Josh Lawrenson to Gerhard Erasmus, no run",
-   "bat": "Gerhard Erasmus",
-   "bowl": "Josh Lawrenson",
-   "tags": [],
-   "ts": 1797235871831
-  },
-  {
-   "k": "2-20.2",
-   "innings": 2,
-   "over": 20.2,
-   "txt": "Josh Lawrenson to Gerhard Erasmus, no run",
-   "bat": "Gerhard Erasmus",
-   "bowl": "Josh Lawrenson",
-   "tags": [],
-   "ts": 1797235869518
-  },
-  {
-   "k": "2-20.1",
-   "innings": 2,
-   "over": 20.1,
-   "txt": "Josh Lawrenson to Gerhard Erasmus, no run",
-   "bat": "Gerhard Erasmus",
-   "bowl": "Josh Lawrenson",
-   "tags": [],
-   "ts": 1797235867761
-  },
-  {
-   "k": "2-19.6",
-   "innings": 2,
-   "over": 19.6,
-   "txt": "Julius Sumerauer to Zane Green, no run",
-   "bat": "Zane Green",
-   "bowl": "Julius Sumerauer",
-   "tags": [],
-   "ts": 1797235522438
-  },
-  {
-   "k": "2-19.5",
-   "innings": 2,
-   "over": 19.5,
-   "txt": "Julius Sumerauer to Zane Green, no run",
-   "bat": "Zane Green",
-   "bowl": "Julius Sumerauer",
-   "tags": [],
-   "ts": 1797235519970
-  },
-  {
-   "k": "2-19.4",
-   "innings": 2,
-   "over": 19.4,
-   "txt": "Julius Sumerauer to Zane Green, no run",
-   "bat": "Zane Green",
-   "bowl": "Julius Sumerauer",
-   "tags": [],
-   "ts": 1797235517786
-  },
-  {
-   "k": "2-19.3",
-   "innings": 2,
-   "over": 19.3,
-   "txt": "Julius Sumerauer to Louren Steenkamp, out Caught by Josh Lawrenson!! Louren Steenkamp c Josh Lawrenson b Julius Sumerauer 94(69) [4s-8 6s-5]",
-   "bat": "Louren Steenkamp",
-   "bowl": "Julius Sumerauer",
+   "over": 26.5,
+   "txt": "Benjamin Ward to Malan Kruger, FOUR",
+   "bat": "Malan Kruger",
+   "bowl": "Benjamin Ward",
    "tags": [
-    "W"
+    "4"
    ],
-   "ts": 1797235510787
+   "ts": 1797239459134
   },
   {
-   "k": "2-19.2",
+   "k": "2-26.4",
    "innings": 2,
-   "over": 19.2,
-   "txt": "Julius Sumerauer to Louren Steenkamp, 2 runs",
-   "bat": "Louren Steenkamp",
-   "bowl": "Julius Sumerauer",
+   "over": 26.4,
+   "txt": "Benjamin Ward to Gerhard Erasmus, 1 run",
+   "bat": "Gerhard Erasmus",
+   "bowl": "Benjamin Ward",
    "tags": [],
-   "ts": 1797235504378
+   "ts": 1797239454140
   },
   {
-   "k": "2-19.1",
+   "k": "2-26.3",
    "innings": 2,
-   "over": 19.1,
-   "txt": "Julius Sumerauer to Louren Steenkamp, no run",
-   "bat": "Louren Steenkamp",
+   "over": 26.3,
+   "txt": "Benjamin Ward to Malan Kruger, leg byes, 1 run",
+   "bat": "Malan Kruger",
+   "bowl": "Benjamin Ward",
+   "tags": [],
+   "ts": 1797239451932
+  },
+  {
+   "k": "2-26.2",
+   "innings": 2,
+   "over": 26.2,
+   "txt": "Benjamin Ward to Malan Kruger, 2 runs",
+   "bat": "Malan Kruger",
+   "bowl": "Benjamin Ward",
+   "tags": [],
+   "ts": 1797239449505
+  },
+  {
+   "k": "2-26.1",
+   "innings": 2,
+   "over": 26.1,
+   "txt": "Benjamin Ward to Malan Kruger, no run",
+   "bat": "Malan Kruger",
+   "bowl": "Benjamin Ward",
+   "tags": [],
+   "ts": 1797239446610
+  },
+  {
+   "k": "ov-25",
+   "innings": 2,
+   "over": 25.99,
+   "txt": "Over 25 — 0 0 0 0 0 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 0,
+   "ts": 1797239427785
+  },
+  {
+   "k": "2-25.6",
+   "innings": 2,
+   "over": 25.6,
+   "txt": "Julius Sumerauer to Gerhard Erasmus, no run",
+   "bat": "Gerhard Erasmus",
    "bowl": "Julius Sumerauer",
    "tags": [],
-   "ts": 1797235502558
+   "ts": 1797239443581
+  },
+  {
+   "k": "2-25.5",
+   "innings": 2,
+   "over": 25.5,
+   "txt": "Julius Sumerauer to Gerhard Erasmus, no run",
+   "bat": "Gerhard Erasmus",
+   "bowl": "Julius Sumerauer",
+   "tags": [],
+   "ts": 1797239440537
+  },
+  {
+   "k": "2-25.4",
+   "innings": 2,
+   "over": 25.4,
+   "txt": "Julius Sumerauer to Malan Kruger, 1 run",
+   "bat": "Malan Kruger",
+   "bowl": "Julius Sumerauer",
+   "tags": [],
+   "ts": 1797239438464
+  },
+  {
+   "k": "2-25.3",
+   "innings": 2,
+   "over": 25.3,
+   "txt": "Julius Sumerauer to Gerhard Erasmus, 3 runs",
+   "bat": "Gerhard Erasmus",
+   "bowl": "Julius Sumerauer",
+   "tags": [],
+   "ts": 1797239435433
+  },
+  {
+   "k": "2-25.2",
+   "innings": 2,
+   "over": 25.2,
+   "txt": "Julius Sumerauer to Gerhard Erasmus, no run",
+   "bat": "Gerhard Erasmus",
+   "bowl": "Julius Sumerauer",
+   "tags": [],
+   "ts": 1797239433033
+  },
+  {
+   "k": "2-25.1",
+   "innings": 2,
+   "over": 25.1,
+   "txt": "Julius Sumerauer to Gerhard Erasmus, no run",
+   "bat": "Gerhard Erasmus",
+   "bowl": "Julius Sumerauer",
+   "tags": [],
+   "ts": 1797239430891
+  },
+  {
+   "k": "2-24.6",
+   "innings": 2,
+   "over": 24.6,
+   "txt": "Benjamin Ward to Malan Kruger, no run",
+   "bat": "Malan Kruger",
+   "bowl": "Benjamin Ward",
+   "tags": [],
+   "ts": 1797239427783
+  },
+  {
+   "k": "2-24.5",
+   "innings": 2,
+   "over": 24.5,
+   "txt": "Benjamin Ward to Malan Kruger, no run",
+   "bat": "Malan Kruger",
+   "bowl": "Benjamin Ward",
+   "tags": [],
+   "ts": 1797239424017
+  },
+  {
+   "k": "2-24.4",
+   "innings": 2,
+   "over": 24.4,
+   "txt": "Benjamin Ward to Malan Kruger, no run",
+   "bat": "Malan Kruger",
+   "bowl": "Benjamin Ward",
+   "tags": [],
+   "ts": 1797239422236
+  },
+  {
+   "k": "2-24.3",
+   "innings": 2,
+   "over": 24.3,
+   "txt": "Benjamin Ward to Malan Kruger, no run",
+   "bat": "Malan Kruger",
+   "bowl": "Benjamin Ward",
+   "tags": [],
+   "ts": 1797239420171
+  },
+  {
+   "k": "2-24.2",
+   "innings": 2,
+   "over": 24.2,
+   "txt": "Benjamin Ward to Malan Kruger, no run",
+   "bat": "Malan Kruger",
+   "bowl": "Benjamin Ward",
+   "tags": [],
+   "ts": 1797239418271
   }
  ],
  "posts": []
