@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-15T16:52:08+05:30",
- "generated_ist": "15 Dec, 04:52 PM IST",
+ "generated": "2026-12-15T16:56:05+05:30",
+ "generated_ist": "15 Dec, 04:56 PM IST",
  "match": {
   "id": "179061",
   "label": "UTR vs KGP",
@@ -8,8 +8,8 @@
   "series": "Indian Softball Cricket League 2026",
   "venue": "Acharya Stadium",
   "city": "Bengaluru",
-  "state": "In Progress",
-  "status": "Karunada Gaja Pade need 18 runs in 3 balls",
+  "state": "Complete",
+  "status": "Uttara Raptors won by 14 runs",
   "start": "3:00 PM",
   "day": "2026-12-15",
   "toss": {
@@ -17,7 +17,7 @@
    "tossWinnerName": "Uttara Raptors",
    "decision": "Batting"
   },
-  "result": "",
+  "result": "Uttara Raptors won by 14 runs",
   "team1": "Karunada Gaja Pade",
   "team2": "Uttara Raptors",
   "team1s": "KGP",
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1797333808804",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Result - Uttara Raptors won by 14 runs",
+   "bat": "KGP",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797333808804
+  },
   {
    "k": "t-1797333593466",
    "innings": 2,
@@ -92,6 +103,18 @@
    "ts": 1797333297926
   },
   {
+   "k": "ov-9",
+   "innings": 2,
+   "over": 9.99,
+   "txt": "Over 9 — 0 1 0 1 1 N 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 4,
+   "ts": 1797333785766
+  },
+  {
    "k": "ov-8",
    "innings": 2,
    "over": 8.99,
@@ -102,6 +125,36 @@
    "kind": "over",
    "runs": 3,
    "ts": 1797333548936
+  },
+  {
+   "k": "2-8.6",
+   "innings": 2,
+   "over": 8.6,
+   "txt": "Vajahad Ali to Santosh, no run",
+   "bat": "Santosh",
+   "bowl": "Vajahad Ali",
+   "tags": [],
+   "ts": 1797333785764
+  },
+  {
+   "k": "2-8.5",
+   "innings": 2,
+   "over": 8.5,
+   "txt": "Vajahad Ali to Mithun, 1 run",
+   "bat": "Mithun",
+   "bowl": "Vajahad Ali",
+   "tags": [],
+   "ts": 1797333723096
+  },
+  {
+   "k": "2-8.4",
+   "innings": 2,
+   "over": 8.4,
+   "txt": "Vajahad Ali to Santosh, 1 run",
+   "bat": "Santosh",
+   "bowl": "Vajahad Ali",
+   "tags": [],
+   "ts": 1797333702957
   },
   {
    "k": "2-8.3",
@@ -132,18 +185,6 @@
    "bowl": "Vajahad Ali",
    "tags": [],
    "ts": 1797333605434
-  },
-  {
-   "k": "ov-7",
-   "innings": 2,
-   "over": 7.99,
-   "txt": "Over 7 — 2 1 0 L1 0 1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 5,
-   "ts": 1797333219360
   },
   {
    "k": "2-7.6",
@@ -208,56 +249,6 @@
    "bowl": "Manthan Mishra",
    "tags": [],
    "ts": 1797333300321
-  },
-  {
-   "k": "2-6.6",
-   "innings": 2,
-   "over": 6.6,
-   "txt": "Vajahad Ali to Adarsh Hiremat, 1 run",
-   "bat": "Adarsh Hiremat",
-   "bowl": "Vajahad Ali",
-   "tags": [],
-   "ts": 1797333219358
-  },
-  {
-   "k": "2-6.5",
-   "innings": 2,
-   "over": 6.5,
-   "txt": "Vajahad Ali to Adarsh Hiremat, no run",
-   "bat": "Adarsh Hiremat",
-   "bowl": "Vajahad Ali",
-   "tags": [],
-   "ts": 1797333204795
-  },
-  {
-   "k": "2-6.4",
-   "innings": 2,
-   "over": 6.4,
-   "txt": "Vajahad Ali to Mithun, leg byes, 1 run",
-   "bat": "Mithun",
-   "bowl": "Vajahad Ali",
-   "tags": [],
-   "ts": 1797333181276
-  },
-  {
-   "k": "2-6.3",
-   "innings": 2,
-   "over": 6.3,
-   "txt": "Vajahad Ali to Mithun, no run",
-   "bat": "Mithun",
-   "bowl": "Vajahad Ali",
-   "tags": [],
-   "ts": 1797333127469
-  },
-  {
-   "k": "2-6.2",
-   "innings": 2,
-   "over": 6.2,
-   "txt": "Vajahad Ali to Adarsh Hiremat, 1 run",
-   "bat": "Adarsh Hiremat",
-   "bowl": "Vajahad Ali",
-   "tags": [],
-   "ts": 1797333125418
   }
  ],
  "posts": []
