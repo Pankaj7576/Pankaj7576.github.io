@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-15T17:02:08+05:30",
- "generated_ist": "15 Dec, 05:02 PM IST",
+ "generated": "2026-12-15T17:10:06+05:30",
+ "generated_ist": "15 Dec, 05:10 PM IST",
  "match": {
   "id": "167431",
   "label": "SYS vs BRH",
@@ -8,8 +8,8 @@
   "series": "Big Bash League 2026-27",
   "venue": "The Gabba",
   "city": "Brisbane",
-  "state": "In Progress",
-  "status": "Brisbane Heat need 68 runs in 18 balls",
+  "state": "Complete",
+  "status": "Sydney Sixers won by 56 runs",
   "start": "1:45 PM",
   "day": "2026-12-15",
   "toss": {
@@ -17,7 +17,7 @@
    "tossWinnerName": "Brisbane Heat",
    "decision": "Bowling"
   },
-  "result": "",
+  "result": "Sydney Sixers won by 56 runs",
   "team1": "Brisbane Heat",
   "team2": "Sydney Sixers",
   "team1s": "BRH",
@@ -36,6 +36,28 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1797334662466",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Jack Edwards to Callum Vidler, THATS OUT!! Bowled!!",
+   "bat": "Callum Vidler",
+   "bowl": "Jack Edwards",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797334662466
+  },
+  {
+   "k": "t-1797334527329",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Jack Edwards [3.0-0-26-2] is back into the attack",
+   "bat": "Spencer Johnson",
+   "bowl": "Jack Edwards",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797334527329
+  },
   {
    "k": "t-1797334293601",
    "innings": 2,
@@ -81,37 +103,61 @@
    "ts": 1797334139168
   },
   {
-   "k": "t-1797333946783",
+   "k": "ov-18",
    "innings": 2,
-   "over": 0.0,
-   "txt": "Hayden Kerr [3.0-0-30-1] is back into the attack",
-   "bat": "Max Bryant",
-   "bowl": "Hayden Kerr",
+   "over": 18.99,
+   "txt": "Over 18 — 0 0 0 0 6 0",
+   "bat": "",
+   "bowl": "",
    "tags": [],
-   "kind": "text",
-   "ts": 1797333946783
+   "kind": "over",
+   "runs": 6,
+   "ts": 1797334504025
   },
   {
-   "k": "t-1797333941140",
+   "k": "2-18.4",
    "innings": 2,
-   "over": 0.0,
-   "txt": "Spencer Johnson, left handed bat, comes to the crease",
-   "bat": "Max Bryant",
+   "over": 18.4,
+   "txt": "Jack Edwards to Callum Vidler, out Bowled!! Who else but Jack Edwards to put the finishing touches on this one! He nails the yorker, tailing into the batter, and disturbs the leg stump as Callum Vidler fails to dig it out and is bowled. The Sixers wrap up a comprehensive 56-run victory and kick off their campaign in emphatic fashion. Callum Vidler b Jack Edwards 6(7) [6s-1]",
+   "bat": "Callum Vidler",
+   "bowl": "Jack Edwards",
+   "tags": [
+    "W",
+    "6"
+   ],
+   "ts": 1797334663835
+  },
+  {
+   "k": "2-18.3",
+   "innings": 2,
+   "over": 18.3,
+   "txt": "Jack Edwards to Spencer Johnson, 1 run, slower and fuller on the pads, Spencer Johnson works it behind square for a single",
+   "bat": "Spencer Johnson",
    "bowl": "Jack Edwards",
    "tags": [],
-   "kind": "text",
-   "ts": 1797333941140
+   "ts": 1797334626830
   },
   {
-   "k": "t-1797333891769",
+   "k": "2-18.2",
    "innings": 2,
-   "over": 0.0,
-   "txt": "Ben Dwarshuis to Gurinder Sandhu, THATS OUT!! Caught!!",
-   "bat": "Gurinder Sandhu",
-   "bowl": "Ben Dwarshuis",
+   "over": 18.2,
+   "txt": "Jack Edwards to Spencer Johnson, FOUR, shortish into the body, Spencer Johnson swivels for the pull and gets a top edge that flies over the keeper for a boundary",
+   "bat": "Spencer Johnson",
+   "bowl": "Jack Edwards",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797334591544
+  },
+  {
+   "k": "2-18.1",
+   "innings": 2,
+   "over": 18.1,
+   "txt": "Jack Edwards to Spencer Johnson, no run, hip height, as the left-hander turns it to his right but can't find a single",
+   "bat": "Spencer Johnson",
+   "bowl": "Jack Edwards",
    "tags": [],
-   "kind": "text",
-   "ts": 1797333891769
+   "ts": 1797334562415
   },
   {
    "k": "ov-17",
@@ -126,22 +172,72 @@
    "ts": 1797334277472
   },
   {
-   "k": "ov-16",
+   "k": "2-17.6",
    "innings": 2,
-   "over": 16.99,
-   "txt": "Over 16 — 4 0 2 6 Wd 1 W",
-   "bat": "",
-   "bowl": "",
+   "over": 17.6,
+   "txt": "Ben Dwarshuis to Callum Vidler, no run, Ben Dwarshuis responds with a sharp bumper and Callum Vidler does well to get out of the way",
+   "bat": "Callum Vidler",
+   "bowl": "Ben Dwarshuis",
    "tags": [],
-   "kind": "over",
-   "runs": 14,
-   "ts": 1797333892621
+   "ts": 1797334504023
+  },
+  {
+   "k": "2-17.5",
+   "innings": 2,
+   "over": 17.5,
+   "txt": "Ben Dwarshuis to Callum Vidler, SIX, alright, he's absolutely smoked that one over long-on for six! Callum Vidler can bowl at serious pace, and he can certainly send them a long way with the bat too. Picks the slower delivery early and launches it high and handsome over long-on",
+   "bat": "Callum Vidler",
+   "bowl": "Ben Dwarshuis",
+   "tags": [
+    "6"
+   ],
+   "ts": 1797334469263
+  },
+  {
+   "k": "2-17.4",
+   "innings": 2,
+   "over": 17.4,
+   "txt": "Ben Dwarshuis to Callum Vidler, no run, the left-armer pulls his length back, Callum Vidler attempts a cut after backing away, but misses once again",
+   "bat": "Callum Vidler",
+   "bowl": "Ben Dwarshuis",
+   "tags": [],
+   "ts": 1797334438631
+  },
+  {
+   "k": "2-17.3",
+   "innings": 2,
+   "over": 17.3,
+   "txt": "Ben Dwarshuis to Callum Vidler, no run, fullish and angling away, Callum Vidler swings at it hard only to meet with nothing but thin air",
+   "bat": "Callum Vidler",
+   "bowl": "Ben Dwarshuis",
+   "tags": [],
+   "ts": 1797334401656
+  },
+  {
+   "k": "2-17.2",
+   "innings": 2,
+   "over": 17.2,
+   "txt": "Ben Dwarshuis to Callum Vidler, no run, brings out the bumper on the leg, Callum Vidler is happy to duck under it",
+   "bat": "Callum Vidler",
+   "bowl": "Ben Dwarshuis",
+   "tags": [],
+   "ts": 1797334376044
+  },
+  {
+   "k": "2-17.1",
+   "innings": 2,
+   "over": 17.1,
+   "txt": "Ben Dwarshuis to Callum Vidler, no run, back of a length as Callum Vidler drops it to the right of the stumps",
+   "bat": "Callum Vidler",
+   "bowl": "Ben Dwarshuis",
+   "tags": [],
+   "ts": 1797334347981
   },
   {
    "k": "2-16.6",
    "innings": 2,
    "over": 16.6,
-   "txt": "Hayden Kerr to Thomas Balkin, out Thomas Balkin Run Out!! Thomas Balkin run out (Ben Dwarshuis) 0(2)",
+   "txt": "Hayden Kerr to Thomas Balkin, out Thomas Balkin Run Out!! Direct hit at the non-striker's end, and Balkin is gone! He's already walking back. Fullish on leg stump, the right-hander mistimes it towards mid-on and sets off for a quick single, but the fielder is quick to get to the ball and hits the bullseye. Balkin is well short of his crease. Just one more wicket to go! Thomas Balkin run out (Sean Abbott) 0(2)",
    "bat": "Thomas Balkin",
    "bowl": "Hayden Kerr",
    "tags": [
@@ -182,80 +278,6 @@
     "6"
    ],
    "ts": 1797334086239
-  },
-  {
-   "k": "2-16.2",
-   "innings": 2,
-   "over": 16.2,
-   "txt": "Hayden Kerr to Max Bryant, no run, Max Bryant misses out on a full on the pads as he tries to flick",
-   "bat": "Max Bryant",
-   "bowl": "Hayden Kerr",
-   "tags": [],
-   "ts": 1797334044725
-  },
-  {
-   "k": "2-16.1",
-   "innings": 2,
-   "over": 16.1,
-   "txt": "Hayden Kerr to Max Bryant, no run, very full on the pads, and Bryant looks to whip it away but doesn't seem to get any bat on it. The ball brushes the pad and rolls towards fine leg, but he opts not to take the single",
-   "bat": "Max Bryant",
-   "bowl": "Hayden Kerr",
-   "tags": [],
-   "ts": 1797333976970
-  },
-  {
-   "k": "2-15.6",
-   "innings": 2,
-   "over": 15.6,
-   "txt": "Ben Dwarshuis to Gurinder Sandhu, out Caught by Jake Scott!! Not sure he has timed that one well, and Sandhu has been caught at deep mid-wicket. Pace off on a shortish length, Sandhu swings towards deep mid-wicket but miscues it. The fielder takes a neat reverse-cup catch and does well to keep his balance just inside the ropes. Gurinder Sandhu c Jake Scott b Ben Dwarshuis 4(3) [4s-1]",
-   "bat": "Gurinder Sandhu",
-   "bowl": "Ben Dwarshuis",
-   "tags": [
-    "W"
-   ],
-   "ts": 1797333892619
-  },
-  {
-   "k": "2-15.5",
-   "innings": 2,
-   "over": 15.5,
-   "txt": "Ben Dwarshuis to Max Bryant, 1 run, much better from the left-arm seamer! Cutter on the fullish length on the pads, Max Bryant nudges it through mid-wicket for a single",
-   "bat": "Max Bryant",
-   "bowl": "Ben Dwarshuis",
-   "tags": [],
-   "ts": 1797333819759
-  },
-  {
-   "k": "2-15.4",
-   "innings": 2,
-   "over": 15.4,
-   "txt": "Ben Dwarshuis to Max Bryant, SIX, shot! Short and angling away, and Bryant gets underneath it and carves it over third man for six. Opens the bat face and gets enough on it to clear the fence",
-   "bat": "Max Bryant",
-   "bowl": "Ben Dwarshuis",
-   "tags": [
-    "6"
-   ],
-   "ts": 1797333740116
-  },
-  {
-   "k": "2-15.3",
-   "innings": 2,
-   "over": 15.3,
-   "txt": "Ben Dwarshuis to Max Bryant, 2 runs, once again into the pads, Max Bryant works it to the left of short fine leg and has ample time to return back for two",
-   "bat": "Max Bryant",
-   "bowl": "Ben Dwarshuis",
-   "tags": [],
-   "ts": 1797333692955
-  },
-  {
-   "k": "2-15.2",
-   "innings": 2,
-   "over": 15.2,
-   "txt": "Ben Dwarshuis to Max Bryant, no run, low full toss on the middle and leg, Max Bryant makes room and then drives it to mid-off along the ground",
-   "bat": "Max Bryant",
-   "bowl": "Ben Dwarshuis",
-   "tags": [],
-   "ts": 1797333647164
   }
  ],
  "posts": []
