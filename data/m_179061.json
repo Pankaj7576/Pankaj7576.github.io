@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-15T15:26:05+05:30",
- "generated_ist": "15 Dec, 03:26 PM IST",
+ "generated": "2026-12-15T15:37:03+05:30",
+ "generated_ist": "15 Dec, 03:37 PM IST",
  "match": {
   "id": "179061",
   "label": "UTR vs KGP",
@@ -37,6 +37,39 @@
  },
  "balls": [
   {
+   "k": "t-1797328945583",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Muttu Naik [1.0-0-5-0] is back into the attack",
+   "bat": "Mejar Ansari",
+   "bowl": "Muttu Naik",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797328945583
+  },
+  {
+   "k": "t-1797328802059",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Ankit Rawat, right handed bat, comes to the crease",
+   "bat": "Ankit Rawat",
+   "bowl": "Adarsh Hiremat",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797328802059
+  },
+  {
+   "k": "t-1797328747769",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Adarsh Hiremat to Sourav Chand, THATS OUT!! Caught!!",
+   "bat": "Sourav Chand",
+   "bowl": "Adarsh Hiremat",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797328747769
+  },
+  {
    "k": "t-1797328363816",
    "innings": 1,
    "over": 0.0,
@@ -70,37 +103,58 @@
    "ts": 1797328196682
   },
   {
-   "k": "t-1797328039181",
+   "k": "ov-5",
    "innings": 1,
-   "over": 0.0,
-   "txt": "Santosh [1.0-0-11-0] is back into the attack",
-   "bat": "Muhammad Kaif",
-   "bowl": "Santosh",
+   "over": 5.99,
+   "txt": "Over 5 — 0 0 1 4 W 0",
+   "bat": "",
+   "bowl": "",
    "tags": [],
-   "kind": "text",
-   "ts": 1797328039181
+   "kind": "over",
+   "runs": 5,
+   "ts": 1797328832770
   },
   {
-   "k": "t-1797327798058",
+   "k": "1-5.4",
    "innings": 1,
-   "over": 0.0,
-   "txt": "Muhammad Kaif, right handed bat, comes to the crease",
-   "bat": "Muhammad Kaif",
+   "over": 5.4,
+   "txt": "Muttu Naik to Ankit Rawat, 1 run",
+   "bat": "Ankit Rawat",
    "bowl": "Muttu Naik",
    "tags": [],
-   "kind": "text",
-   "ts": 1797327798058
+   "ts": 1797329141379
   },
   {
-   "k": "t-1797327788111",
+   "k": "1-5.3",
    "innings": 1,
-   "over": 0.0,
-   "txt": "Muttu Naik to Yash Singh, THATS OUT!! Run Out!!",
-   "bat": "Yash Singh",
+   "over": 5.3,
+   "txt": "Muttu Naik to Ankit Rawat, SIX",
+   "bat": "Ankit Rawat",
+   "bowl": "Muttu Naik",
+   "tags": [
+    "6"
+   ],
+   "ts": 1797329105717
+  },
+  {
+   "k": "1-5.2",
+   "innings": 1,
+   "over": 5.2,
+   "txt": "Muttu Naik to Mejar Ansari, 1 run",
+   "bat": "Mejar Ansari",
    "bowl": "Muttu Naik",
    "tags": [],
-   "kind": "text",
-   "ts": 1797327788111
+   "ts": 1797329028801
+  },
+  {
+   "k": "1-5.1",
+   "innings": 1,
+   "over": 5.1,
+   "txt": "Muttu Naik to Mejar Ansari, 2 runs",
+   "bat": "Mejar Ansari",
+   "bowl": "Muttu Naik",
+   "tags": [],
+   "ts": 1797328982319
   },
   {
    "k": "ov-4",
@@ -113,6 +167,40 @@
    "kind": "over",
    "runs": 4,
    "ts": 1797328280499
+  },
+  {
+   "k": "1-4.6",
+   "innings": 1,
+   "over": 4.6,
+   "txt": "Adarsh Hiremat to Ankit Rawat, no run",
+   "bat": "Ankit Rawat",
+   "bowl": "Adarsh Hiremat",
+   "tags": [],
+   "ts": 1797328832768
+  },
+  {
+   "k": "1-4.5",
+   "innings": 1,
+   "over": 4.5,
+   "txt": "Adarsh Hiremat to Sourav Chand, out Caught by Ashok Mendis!! Sourav Chand c Ashok Mendis b Adarsh Hiremat 4(4) [4s-1]",
+   "bat": "Sourav Chand",
+   "bowl": "Adarsh Hiremat",
+   "tags": [
+    "W"
+   ],
+   "ts": 1797328749109
+  },
+  {
+   "k": "1-4.4",
+   "innings": 1,
+   "over": 4.4,
+   "txt": "Adarsh Hiremat to Sourav Chand, FOUR",
+   "bat": "Sourav Chand",
+   "bowl": "Adarsh Hiremat",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797328571449
   },
   {
    "k": "1-4.3",
@@ -145,18 +233,6 @@
    "ts": 1797328377831
   },
   {
-   "k": "ov-3",
-   "innings": 1,
-   "over": 3.99,
-   "txt": "Over 3 — 1 W 0 0 4 0",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 5,
-   "ts": 1797327939322
-  },
-  {
    "k": "1-3.6",
    "innings": 1,
    "over": 3.6,
@@ -187,92 +263,6 @@
     "W"
    ],
    "ts": 1797328198177
-  },
-  {
-   "k": "1-3.3",
-   "innings": 1,
-   "over": 3.3,
-   "txt": "Santosh to Muhammad Kaif, no run",
-   "bat": "Muhammad Kaif",
-   "bowl": "Santosh",
-   "tags": [],
-   "ts": 1797328098001
-  },
-  {
-   "k": "1-3.2",
-   "innings": 1,
-   "over": 3.2,
-   "txt": "Santosh to Muhammad Kaif, FOUR",
-   "bat": "Muhammad Kaif",
-   "bowl": "Santosh",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797328064704
-  },
-  {
-   "k": "1-3.1",
-   "innings": 1,
-   "over": 3.1,
-   "txt": "Santosh to Muhammad Kaif, no run",
-   "bat": "Muhammad Kaif",
-   "bowl": "Santosh",
-   "tags": [],
-   "ts": 1797328042150
-  },
-  {
-   "k": "1-2.6",
-   "innings": 1,
-   "over": 2.6,
-   "txt": "Muttu Naik to Mejar Ansari, no run",
-   "bat": "Mejar Ansari",
-   "bowl": "Muttu Naik",
-   "tags": [],
-   "ts": 1797327939320
-  },
-  {
-   "k": "1-2.5",
-   "innings": 1,
-   "over": 2.5,
-   "txt": "Muttu Naik to Mejar Ansari, FOUR",
-   "bat": "Mejar Ansari",
-   "bowl": "Muttu Naik",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797327914047
-  },
-  {
-   "k": "1-2.4",
-   "innings": 1,
-   "over": 2.4,
-   "txt": "Muttu Naik to Mejar Ansari, no run",
-   "bat": "Mejar Ansari",
-   "bowl": "Muttu Naik",
-   "tags": [],
-   "ts": 1797327881793
-  },
-  {
-   "k": "1-2.3",
-   "innings": 1,
-   "over": 2.3,
-   "txt": "Muttu Naik to Mejar Ansari, no run",
-   "bat": "Mejar Ansari",
-   "bowl": "Muttu Naik",
-   "tags": [],
-   "ts": 1797327878742
-  },
-  {
-   "k": "1-2.2",
-   "innings": 1,
-   "over": 2.2,
-   "txt": "Muttu Naik to Yash Singh, out Yash Singh Run Out!! Yash Singh run out (Sonu Kumar Yogashree) 0(1)",
-   "bat": "Yash Singh",
-   "bowl": "Muttu Naik",
-   "tags": [
-    "W"
-   ],
-   "ts": 1797327789348
   }
  ],
  "posts": []
