@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-15T15:09:04+05:30",
- "generated_ist": "15 Dec, 03:09 PM IST",
+ "generated": "2026-12-15T15:20:04+05:30",
+ "generated_ist": "15 Dec, 03:20 PM IST",
  "match": {
   "id": "180810",
   "label": "PAKWU19 vs IDNWU19",
@@ -37,37 +37,79 @@
  },
  "balls": [
   {
-   "k": "t-1797327245668",
+   "k": "t-1797327710847",
    "innings": 1,
    "over": 0.0,
-   "txt": "Intan Berlian, right-arm fast medium, comes into the attack",
-   "bat": "Ravail Farhan",
-   "bowl": "Intan Berlian",
+   "txt": "Sofia Velic, right-arm leg break, comes into the attack",
+   "bat": "Zoofishan Ayyaz",
+   "bowl": "Sofia Velic",
    "tags": [],
    "kind": "text",
-   "ts": 1797327245668
+   "ts": 1797327710847
   },
   {
-   "k": "t-1797327237592",
+   "k": "ov-10",
    "innings": 1,
-   "over": 0.0,
-   "txt": "Zoofishan Ayyaz, right handed bat, comes to the crease",
-   "bat": "Ravail Farhan",
-   "bowl": "Ni Komang Sukma",
+   "over": 10.99,
+   "txt": "Over 10 — 0 4 1 0 4 0",
+   "bat": "",
+   "bowl": "",
    "tags": [],
-   "kind": "text",
-   "ts": 1797327237592
+   "kind": "over",
+   "runs": 9,
+   "ts": 1797327721437
   },
   {
-   "k": "t-1797327228110",
+   "k": "1-10.5",
    "innings": 1,
-   "over": 0.0,
-   "txt": "Isabella Sirs to Malaika Suhani, THATS OUT!! Lbw!!",
-   "bat": "Malaika Suhani",
+   "over": 10.5,
+   "txt": "Isabella Sirs to Ravail Farhan, no run",
+   "bat": "Ravail Farhan",
    "bowl": "Isabella Sirs",
    "tags": [],
-   "kind": "text",
-   "ts": 1797327228110
+   "ts": 1797328106618
+  },
+  {
+   "k": "1-10.4",
+   "innings": 1,
+   "over": 10.4,
+   "txt": "Isabella Sirs to Zoofishan Ayyaz, 1 run",
+   "bat": "Zoofishan Ayyaz",
+   "bowl": "Isabella Sirs",
+   "tags": [],
+   "ts": 1797328105019
+  },
+  {
+   "k": "1-10.3",
+   "innings": 1,
+   "over": 10.3,
+   "txt": "Isabella Sirs to Zoofishan Ayyaz, FOUR",
+   "bat": "Zoofishan Ayyaz",
+   "bowl": "Isabella Sirs",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797328103114
+  },
+  {
+   "k": "1-10.2",
+   "innings": 1,
+   "over": 10.2,
+   "txt": "Isabella Sirs to Ravail Farhan, 1 run",
+   "bat": "Ravail Farhan",
+   "bowl": "Isabella Sirs",
+   "tags": [],
+   "ts": 1797328097302
+  },
+  {
+   "k": "1-10.1",
+   "innings": 1,
+   "over": 10.1,
+   "txt": "Isabella Sirs to Zoofishan Ayyaz, 1 run",
+   "bat": "Zoofishan Ayyaz",
+   "bowl": "Isabella Sirs",
+   "tags": [],
+   "ts": 1797328093088
   },
   {
    "k": "ov-9",
@@ -82,16 +124,68 @@
    "ts": 1797327439684
   },
   {
-   "k": "ov-8",
+   "k": "1-9.6",
    "innings": 1,
-   "over": 8.99,
-   "txt": "Over 8 — 2 1 0 0 0 Wd 0",
-   "bat": "",
-   "bowl": "",
+   "over": 9.6,
+   "txt": "Sofia Velic to Ravail Farhan, no run",
+   "bat": "Ravail Farhan",
+   "bowl": "Sofia Velic",
    "tags": [],
-   "kind": "over",
-   "runs": 4,
-   "ts": 1797327256287
+   "ts": 1797327721435
+  },
+  {
+   "k": "1-9.5",
+   "innings": 1,
+   "over": 9.5,
+   "txt": "Sofia Velic to Ravail Farhan, FOUR",
+   "bat": "Ravail Farhan",
+   "bowl": "Sofia Velic",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797327720352
+  },
+  {
+   "k": "1-9.4",
+   "innings": 1,
+   "over": 9.4,
+   "txt": "Sofia Velic to Ravail Farhan, no run",
+   "bat": "Ravail Farhan",
+   "bowl": "Sofia Velic",
+   "tags": [],
+   "ts": 1797327717557
+  },
+  {
+   "k": "1-9.3",
+   "innings": 1,
+   "over": 9.3,
+   "txt": "Sofia Velic to Zoofishan Ayyaz, 1 run",
+   "bat": "Zoofishan Ayyaz",
+   "bowl": "Sofia Velic",
+   "tags": [],
+   "ts": 1797327716820
+  },
+  {
+   "k": "1-9.2",
+   "innings": 1,
+   "over": 9.2,
+   "txt": "Sofia Velic to Zoofishan Ayyaz, FOUR",
+   "bat": "Zoofishan Ayyaz",
+   "bowl": "Sofia Velic",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797327713732
+  },
+  {
+   "k": "1-9.1",
+   "innings": 1,
+   "over": 9.1,
+   "txt": "Sofia Velic to Zoofishan Ayyaz, no run",
+   "bat": "Zoofishan Ayyaz",
+   "bowl": "Sofia Velic",
+   "tags": [],
+   "ts": 1797327712033
   },
   {
    "k": "1-8.6",
@@ -154,120 +248,6 @@
     "4"
    ],
    "ts": 1797327427531
-  },
-  {
-   "k": "ov-7",
-   "innings": 1,
-   "over": 7.99,
-   "txt": "Over 7 — 0 0 1 0 1 W",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 2,
-   "ts": 1797327229505
-  },
-  {
-   "k": "1-7.6",
-   "innings": 1,
-   "over": 7.6,
-   "txt": "Intan Berlian to Zoofishan Ayyaz, no run",
-   "bat": "Zoofishan Ayyaz",
-   "bowl": "Intan Berlian",
-   "tags": [],
-   "ts": 1797327256285
-  },
-  {
-   "k": "1-7.5",
-   "innings": 1,
-   "over": 7.5,
-   "txt": "Intan Berlian to Zoofishan Ayyaz, no run",
-   "bat": "Zoofishan Ayyaz",
-   "bowl": "Intan Berlian",
-   "tags": [],
-   "ts": 1797327252750
-  },
-  {
-   "k": "1-7.4",
-   "innings": 1,
-   "over": 7.4,
-   "txt": "Intan Berlian to Zoofishan Ayyaz, no run",
-   "bat": "Zoofishan Ayyaz",
-   "bowl": "Intan Berlian",
-   "tags": [],
-   "ts": 1797327252379
-  },
-  {
-   "k": "1-7.3",
-   "innings": 1,
-   "over": 7.3,
-   "txt": "Intan Berlian to Zoofishan Ayyaz, no run",
-   "bat": "Zoofishan Ayyaz",
-   "bowl": "Intan Berlian",
-   "tags": [],
-   "ts": 1797327251939
-  },
-  {
-   "k": "1-7.2",
-   "innings": 1,
-   "over": 7.2,
-   "txt": "Intan Berlian to Ravail Farhan, 1 run",
-   "bat": "Ravail Farhan",
-   "bowl": "Intan Berlian",
-   "tags": [],
-   "ts": 1797327250013
-  },
-  {
-   "k": "1-7.1",
-   "innings": 1,
-   "over": 7.1,
-   "txt": "Intan Berlian to Ravail Farhan, 2 runs",
-   "bat": "Ravail Farhan",
-   "bowl": "Intan Berlian",
-   "tags": [],
-   "ts": 1797327248027
-  },
-  {
-   "k": "1-6.6",
-   "innings": 1,
-   "over": 6.6,
-   "txt": "Isabella Sirs to Malaika Suhani, out Lbw!! Malaika Suhani lbw b Isabella Sirs 4(13)",
-   "bat": "Malaika Suhani",
-   "bowl": "Isabella Sirs",
-   "tags": [
-    "W"
-   ],
-   "ts": 1797327229503
-  },
-  {
-   "k": "1-6.5",
-   "innings": 1,
-   "over": 6.5,
-   "txt": "Isabella Sirs to Ravail Farhan, 1 run",
-   "bat": "Ravail Farhan",
-   "bowl": "Isabella Sirs",
-   "tags": [],
-   "ts": 1797327225941
-  },
-  {
-   "k": "1-6.4",
-   "innings": 1,
-   "over": 6.4,
-   "txt": "Isabella Sirs to Ravail Farhan, no run",
-   "bat": "Ravail Farhan",
-   "bowl": "Isabella Sirs",
-   "tags": [],
-   "ts": 1797327222968
-  },
-  {
-   "k": "1-6.3",
-   "innings": 1,
-   "over": 6.3,
-   "txt": "Isabella Sirs to Malaika Suhani, 1 run",
-   "bat": "Malaika Suhani",
-   "bowl": "Isabella Sirs",
-   "tags": [],
-   "ts": 1797327222362
   }
  ],
  "posts": []
