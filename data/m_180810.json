@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-15T17:43:03+05:30",
- "generated_ist": "15 Dec, 05:43 PM IST",
+ "generated": "2026-12-15T17:54:05+05:30",
+ "generated_ist": "15 Dec, 05:54 PM IST",
  "match": {
   "id": "180810",
   "label": "PAKWU19 vs IDNWU19",
@@ -8,8 +8,8 @@
   "series": "ACC Women's U19 Asia Cup 2026",
   "venue": "ICC Academy Ground No 2",
   "city": "Dubai",
-  "state": "In Progress",
-  "status": "Indonesia Women U19 need 56 runs in 6 balls",
+  "state": "Complete",
+  "status": "Pakistan Women U19 won by 54 runs",
   "start": "2:30 PM",
   "day": "2026-12-15",
   "toss": {
@@ -17,7 +17,7 @@
    "tossWinnerName": "Pakistan Women U19",
    "decision": "Batting"
   },
-  "result": "",
+  "result": "Pakistan Women U19 won by 54 runs",
   "team1": "Pakistan Women U19",
   "team2": "Indonesia Women U19",
   "team1s": "PAKWU19",
@@ -37,15 +37,48 @@
  },
  "balls": [
   {
-   "k": "t-1797336417318",
+   "k": "t-1797337331528",
    "innings": 2,
    "over": 0.0,
-   "txt": "Shahar Bano [3.0-0-11-3] is back into the attack",
-   "bat": "Gusti Ayu Agung Maia",
-   "bowl": "Shahar Bano",
+   "txt": "Match Result : Pakistan Women U19 won by 54 runs",
+   "bat": "IDNWU19",
+   "bowl": "",
    "tags": [],
    "kind": "text",
-   "ts": 1797336417318
+   "ts": 1797337331528
+  },
+  {
+   "k": "t-1797337268351",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Riska Agustina retired out",
+   "bat": "IDNWU19",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797337268351
+  },
+  {
+   "k": "t-1797337064939",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Memoona Khalid to Isabella Sirs, THATS OUT!! Caught!!",
+   "bat": "Isabella Sirs",
+   "bowl": "Memoona Khalid",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797337064939
+  },
+  {
+   "k": "t-1797337047320",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Memoona Khalid [2.0-0-7-0] is back into the attack",
+   "bat": "Gusti Ayu Agung Maia",
+   "bowl": "Memoona Khalid",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797337047320
   },
   {
    "k": "t-1797336377753",
@@ -59,17 +92,6 @@
    "ts": 1797336377753
   },
   {
-   "k": "t-1797336272677",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Mahnoor Zeb to Intan Berlian, THATS OUT!! Bowled!!",
-   "bat": "Intan Berlian",
-   "bowl": "Mahnoor Zeb",
-   "tags": [],
-   "kind": "text",
-   "ts": 1797336272677
-  },
-  {
    "k": "ov-19",
    "innings": 2,
    "over": 19.99,
@@ -79,7 +101,29 @@
    "tags": [],
    "kind": "over",
    "runs": 3,
-   "ts": 1797336671063
+   "ts": 1797337033874
+  },
+  {
+   "k": "2-19.2",
+   "innings": 2,
+   "over": 19.2,
+   "txt": "Memoona Khalid to Isabella Sirs, out Caught by Shahar Bano!! Isabella Sirs c Shahar Bano b Memoona Khalid 8(16)",
+   "bat": "Isabella Sirs",
+   "bowl": "Memoona Khalid",
+   "tags": [
+    "W"
+   ],
+   "ts": 1797337066165
+  },
+  {
+   "k": "2-19.1",
+   "innings": 2,
+   "over": 19.1,
+   "txt": "Memoona Khalid to Gusti Ayu Agung Maia, 1 run",
+   "bat": "Gusti Ayu Agung Maia",
+   "bowl": "Memoona Khalid",
+   "tags": [],
+   "ts": 1797337053206
   },
   {
    "k": "ov-18",
@@ -101,7 +145,7 @@
    "bat": "Gusti Ayu Agung Maia",
    "bowl": "Shahar Bano",
    "tags": [],
-   "ts": 1797336671061
+   "ts": 1797337033872
   },
   {
    "k": "2-18.5",
@@ -111,7 +155,7 @@
    "bat": "Gusti Ayu Agung Maia",
    "bowl": "Shahar Bano",
    "tags": [],
-   "ts": 1797336667160
+   "ts": 1797337030181
   },
   {
    "k": "2-18.4",
@@ -121,7 +165,7 @@
    "bat": "Isabella Sirs",
    "bowl": "Shahar Bano",
    "tags": [],
-   "ts": 1797336549660
+   "ts": 1797337026976
   },
   {
    "k": "2-18.3",
@@ -131,7 +175,7 @@
    "bat": "Gusti Ayu Agung Maia",
    "bowl": "Shahar Bano",
    "tags": [],
-   "ts": 1797336509039
+   "ts": 1797337023660
   },
   {
    "k": "2-18.2",
@@ -141,7 +185,7 @@
    "bat": "Gusti Ayu Agung Maia",
    "bowl": "Shahar Bano",
    "tags": [],
-   "ts": 1797336506594
+   "ts": 1797337021159
   },
   {
    "k": "2-18.1",
@@ -151,7 +195,7 @@
    "bat": "Gusti Ayu Agung Maia",
    "bowl": "Shahar Bano",
    "tags": [],
-   "ts": 1797336506158
+   "ts": 1797337020092
   },
   {
    "k": "ov-17",
@@ -236,36 +280,6 @@
     "W"
    ],
    "ts": 1797336273851
-  },
-  {
-   "k": "2-16.5",
-   "innings": 2,
-   "over": 16.5,
-   "txt": "Mahnoor Zeb to Intan Berlian, no run",
-   "bat": "Intan Berlian",
-   "bowl": "Mahnoor Zeb",
-   "tags": [],
-   "ts": 1797336267878
-  },
-  {
-   "k": "2-16.4",
-   "innings": 2,
-   "over": 16.4,
-   "txt": "Mahnoor Zeb to Intan Berlian, no run",
-   "bat": "Intan Berlian",
-   "bowl": "Mahnoor Zeb",
-   "tags": [],
-   "ts": 1797336265353
-  },
-  {
-   "k": "2-16.3",
-   "innings": 2,
-   "over": 16.3,
-   "txt": "Mahnoor Zeb to Intan Berlian, no run",
-   "bat": "Intan Berlian",
-   "bowl": "Mahnoor Zeb",
-   "tags": [],
-   "ts": 1797336262084
   }
  ],
  "posts": []
