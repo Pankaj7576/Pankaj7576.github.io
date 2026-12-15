@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-15T14:50:16+05:30",
- "generated_ist": "15 Dec, 02:50 PM IST",
+ "generated": "2026-12-15T15:01:16+05:30",
+ "generated_ist": "15 Dec, 03:01 PM IST",
  "match": {
   "id": "167431",
   "label": "SYS vs BRH",
@@ -37,6 +37,50 @@
  },
  "balls": [
   {
+   "k": "t-1797327030038",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Gurinder Sandhu [2.0-0-12-0] is back into the attack",
+   "bat": "Jack Edwards",
+   "bowl": "Gurinder Sandhu",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797327030038
+  },
+  {
+   "k": "t-1797326690659",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Jack Edwards, right handed bat, comes to the crease",
+   "bat": "Jack Edwards",
+   "bowl": "Spencer Johnson",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797326690659
+  },
+  {
+   "k": "t-1797326671873",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Spencer Johnson to Lachlan Shaw, THATS OUT!! Lbw!!",
+   "bat": "Lachlan Shaw",
+   "bowl": "Spencer Johnson",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797326671873
+  },
+  {
+   "k": "t-1797326425032",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Spencer Johnson [2.0-0-18-0] is back into the attack",
+   "bat": "Josh Philippe",
+   "bowl": "Spencer Johnson",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797326425032
+  },
+  {
    "k": "t-1797326387359",
    "innings": 1,
    "over": 0.0,
@@ -48,15 +92,16 @@
    "ts": 1797326387359
   },
   {
-   "k": "t-1797325974860",
+   "k": "ov-15",
    "innings": 1,
-   "over": 0.0,
-   "txt": "Thomas Balkin [2.0-0-15-1] is back into the attack",
-   "bat": "Josh Philippe",
-   "bowl": "Thomas Balkin",
+   "over": 15.99,
+   "txt": "Over 15 — Wd Wd Wd 1 4 W 4 Wd N 6 1",
+   "bat": "",
+   "bowl": "",
    "tags": [],
-   "kind": "text",
-   "ts": 1797325974860
+   "kind": "over",
+   "runs": 21,
+   "ts": 1797326972579
   },
   {
    "k": "ov-14",
@@ -71,16 +116,72 @@
    "ts": 1797326355809
   },
   {
-   "k": "ov-13",
+   "k": "1-14.6",
    "innings": 1,
-   "over": 13.99,
-   "txt": "Over 13 — 4 4 4 1 0 2",
-   "bat": "",
-   "bowl": "",
+   "over": 14.6,
+   "txt": "Spencer Johnson to Jack Edwards, 1 run, this was once again on the fuller side, but Jack Edwards can only inside half it to mid-on for a single",
+   "bat": "Jack Edwards",
+   "bowl": "Spencer Johnson",
    "tags": [],
-   "kind": "over",
-   "runs": 15,
-   "ts": 1797326181145
+   "ts": 1797326972577
+  },
+  {
+   "k": "1-14.5",
+   "innings": 1,
+   "over": 14.5,
+   "txt": "Spencer Johnson to Jack Edwards, SIX, free hit, and Jack Edwards makes the most of it! This is right in the arc, angling away and Jack Edwards stands tall and smokes it over long-off for half a dozen",
+   "bat": "Jack Edwards",
+   "bowl": "Spencer Johnson",
+   "tags": [
+    "6"
+   ],
+   "ts": 1797326933412
+  },
+  {
+   "k": "1-14.4",
+   "innings": 1,
+   "over": 14.4,
+   "txt": "Spencer Johnson to Jack Edwards, FOUR, that's a gift to start with! A full toss on the pads, and Jack Edwards clips it away to deep square leg to get off the mark with a boundary",
+   "bat": "Jack Edwards",
+   "bowl": "Spencer Johnson",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797326739513
+  },
+  {
+   "k": "1-14.3",
+   "innings": 1,
+   "over": 14.3,
+   "txt": "Spencer Johnson to Lachlan Shaw, out Lbw!! That's as plumb as it gets, and Shaw will have to walk back. Lachlan Shaw shuffles across and looks to swing across the line, but Johnson keeps it on length and straight. The right-hander misses completely, and is struck on the pads, right in front of the stumps. Lachlan Shaw lbw b Spencer Johnson 15(10) [4s-2]",
+   "bat": "Lachlan Shaw",
+   "bowl": "Spencer Johnson",
+   "tags": [
+    "W"
+   ],
+   "ts": 1797326672682
+  },
+  {
+   "k": "1-14.2",
+   "innings": 1,
+   "over": 14.2,
+   "txt": "Spencer Johnson to Lachlan Shaw, FOUR, takes the pace off, but the length is full. Shaw spots it early and tonks it over mid-off for a boundary. That was bowled at less than 119kph",
+   "bat": "Lachlan Shaw",
+   "bowl": "Spencer Johnson",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797326607588
+  },
+  {
+   "k": "1-14.1",
+   "innings": 1,
+   "over": 14.1,
+   "txt": "Spencer Johnson to Josh Philippe, 1 run, almost a yorker length angling away on off, Josh Philippe jams it to the wide mid-off for a single",
+   "bat": "Josh Philippe",
+   "bowl": "Spencer Johnson",
+   "tags": [],
+   "ts": 1797326569689
   },
   {
    "k": "1-13.6",
@@ -121,169 +222,6 @@
    "bowl": "Marnus Labuschagne",
    "tags": [],
    "ts": 1797326286157
-  },
-  {
-   "k": "1-13.2",
-   "innings": 1,
-   "over": 13.2,
-   "txt": "Marnus Labuschagne to Lachlan Shaw, no run, a bit of turn and bounce from the fullish length around off, Lachlan Shaw misses the reverse sweep",
-   "bat": "Lachlan Shaw",
-   "bowl": "Marnus Labuschagne",
-   "tags": [],
-   "ts": 1797326263570
-  },
-  {
-   "k": "1-13.1",
-   "innings": 1,
-   "over": 13.1,
-   "txt": "Marnus Labuschagne to Josh Philippe, 1 run, bowls this one slow as Josh Philippe runs down the track and mistimes the heave to long-on",
-   "bat": "Josh Philippe",
-   "bowl": "Marnus Labuschagne",
-   "tags": [],
-   "ts": 1797326245322
-  },
-  {
-   "k": "ov-12",
-   "innings": 1,
-   "over": 12.99,
-   "txt": "Over 12 — 1 2 1 6 1 4",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 15,
-   "ts": 1797325901469
-  },
-  {
-   "k": "1-12.6",
-   "innings": 1,
-   "over": 12.6,
-   "txt": "Thomas Balkin to Lachlan Shaw, 2 runs, short outside off, Lachlan Shaw moves across and controls the oull through backward square leg for a brace",
-   "bat": "Lachlan Shaw",
-   "bowl": "Thomas Balkin",
-   "tags": [],
-   "ts": 1797326181143
-  },
-  {
-   "k": "1-12.5",
-   "innings": 1,
-   "over": 12.5,
-   "txt": "Thomas Balkin to Lachlan Shaw, no run, heavy length around off, Shaw dabs it towards backward point and Thomas Balkin receives a warning for running through the danger area in his follow-through",
-   "bat": "Lachlan Shaw",
-   "bowl": "Thomas Balkin",
-   "tags": [],
-   "ts": 1797326139468
-  },
-  {
-   "k": "1-12.4",
-   "innings": 1,
-   "over": 12.4,
-   "txt": "Thomas Balkin to Josh Philippe, 1 run, smart from Thomas Balkin as he takes the pace off and Josh Philippe drills it to the right of mid-on, but can't beat him",
-   "bat": "Josh Philippe",
-   "bowl": "Thomas Balkin",
-   "tags": [],
-   "ts": 1797326106088
-  },
-  {
-   "k": "1-12.3",
-   "innings": 1,
-   "over": 12.3,
-   "txt": "Thomas Balkin to Josh Philippe, FOUR, there is no stopping Josh Philippe as he picks the length early and flat-bats it over mid-on for the third boundary of the over",
-   "bat": "Josh Philippe",
-   "bowl": "Thomas Balkin",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797326059546
-  },
-  {
-   "k": "1-12.2",
-   "innings": 1,
-   "over": 12.2,
-   "txt": "Thomas Balkin to Josh Philippe, FOUR, three fours in a row for the Sixers! Philippe simply extends his arms and times this length delivery beautifully between extra cover and mid-off for another boundary",
-   "bat": "Josh Philippe",
-   "bowl": "Thomas Balkin",
-   "tags": [
-    "6",
-    "4"
-   ],
-   "ts": 1797326013955
-  },
-  {
-   "k": "1-12.1",
-   "innings": 1,
-   "over": 12.1,
-   "txt": "Thomas Balkin to Josh Philippe, FOUR, thumped, and that's a fifty for Josh Philippe! Short, sits up nicely for Philippe, who hammers the pull to the right of deep mid-wicket",
-   "bat": "Josh Philippe",
-   "bowl": "Thomas Balkin",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797325977308
-  },
-  {
-   "k": "1-11.6",
-   "innings": 1,
-   "over": 11.6,
-   "txt": "Marnus Labuschagne to Lachlan Shaw, FOUR, a misfield from Robinson at deep mid-wicket, and Lachlan Shaw gets his first boundary. Short in length, Shaw slaps it towards deep mid-wicket, where Robinson runs to his left and dives but gets his knee stuck in the ground, allowing the ball to race away for four",
-   "bat": "Lachlan Shaw",
-   "bowl": "Marnus Labuschagne",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797325901467
-  },
-  {
-   "k": "1-11.5",
-   "innings": 1,
-   "over": 11.5,
-   "txt": "Marnus Labuschagne to Josh Philippe, 1 run, Josh Philippe is down the wicket and drills the drive to deep extra cover to move to 49",
-   "bat": "Josh Philippe",
-   "bowl": "Marnus Labuschagne",
-   "tags": [],
-   "ts": 1797325877483
-  },
-  {
-   "k": "1-11.4",
-   "innings": 1,
-   "over": 11.4,
-   "txt": "Marnus Labuschagne to Josh Philippe, SIX, the fielder at long-on puts in an extravagant dive, but gets nowhere near it. The right-hander comes down the track and launches it over long-on, clearing the fielder comfortably",
-   "bat": "Josh Philippe",
-   "bowl": "Marnus Labuschagne",
-   "tags": [
-    "6"
-   ],
-   "ts": 1797325843728
-  },
-  {
-   "k": "1-11.3",
-   "innings": 1,
-   "over": 11.3,
-   "txt": "Marnus Labuschagne to Lachlan Shaw, 1 run, fullish on the off with a hint of turn, Lachlan Shaw eases it to long-on",
-   "bat": "Lachlan Shaw",
-   "bowl": "Marnus Labuschagne",
-   "tags": [],
-   "ts": 1797325820770
-  },
-  {
-   "k": "1-11.2",
-   "innings": 1,
-   "over": 11.2,
-   "txt": "Marnus Labuschagne to Lachlan Shaw, 2 runs, keeps it full on the stumps, and Lachlan Shaw plays the premeditated paddle towards deep fine leg and comes back for two",
-   "bat": "Lachlan Shaw",
-   "bowl": "Marnus Labuschagne",
-   "tags": [],
-   "ts": 1797325794793
-  },
-  {
-   "k": "1-11.1",
-   "innings": 1,
-   "over": 11.1,
-   "txt": "Marnus Labuschagne to Josh Philippe, 1 run, slower and shorter, Josh Philippe rocks back and slaps it to deep mid-wicket",
-   "bat": "Josh Philippe",
-   "bowl": "Marnus Labuschagne",
-   "tags": [],
-   "ts": 1797325757907
   }
  ],
  "posts": []
