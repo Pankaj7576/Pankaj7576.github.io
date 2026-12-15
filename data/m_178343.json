@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-15T13:55:12+05:30",
- "generated_ist": "15 Dec, 01:55 PM IST",
+ "generated": "2026-12-15T14:06:12+05:30",
+ "generated_ist": "15 Dec, 02:06 PM IST",
  "match": {
   "id": "178343",
   "label": "UAE vs KUW",
@@ -9,7 +9,7 @@
   "venue": "Mulpani Cricket Ground",
   "city": "Kathmandu",
   "state": "In Progress",
-  "status": "Kuwait need 164 runs",
+  "status": "Kuwait need 147 runs",
   "start": "8:45 AM",
   "day": "2026-12-15",
   "toss": {
@@ -37,6 +37,17 @@
  },
  "balls": [
   {
+   "k": "t-1797323718906",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Junaid Siddique, right-arm fast medium, comes into the attack",
+   "bat": "Clinto Anto",
+   "bowl": "Junaid Siddique",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797323718906
+  },
+  {
    "k": "t-1797322375354",
    "innings": 2,
    "over": 0.0,
@@ -59,15 +70,90 @@
    "ts": 1797322369072
   },
   {
-   "k": "t-1797322360126",
+   "k": "ov-13",
    "innings": 2,
-   "over": 0.0,
-   "txt": "Ali Naseer, right-arm medium, comes into the attack",
-   "bat": "Ravija Sandaruwan",
+   "over": 13.99,
+   "txt": "Over 13 — 4 0 1 0 0 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 6,
+   "ts": 1797323741062
+  },
+  {
+   "k": "ov-12",
+   "innings": 2,
+   "over": 12.99,
+   "txt": "Over 12 — 4 6 0 L1 0 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 11,
+   "ts": 1797323729072
+  },
+  {
+   "k": "2-12.6",
+   "innings": 2,
+   "over": 12.6,
+   "txt": "Ali Naseer to Ali Zaheer, 1 run",
+   "bat": "Ali Zaheer",
    "bowl": "Ali Naseer",
    "tags": [],
-   "kind": "text",
-   "ts": 1797322360126
+   "ts": 1797323741060
+  },
+  {
+   "k": "2-12.5",
+   "innings": 2,
+   "over": 12.5,
+   "txt": "Ali Naseer to Ali Zaheer, no run",
+   "bat": "Ali Zaheer",
+   "bowl": "Ali Naseer",
+   "tags": [],
+   "ts": 1797323739755
+  },
+  {
+   "k": "2-12.4",
+   "innings": 2,
+   "over": 12.4,
+   "txt": "Ali Naseer to Ali Zaheer, no run",
+   "bat": "Ali Zaheer",
+   "bowl": "Ali Naseer",
+   "tags": [],
+   "ts": 1797323739451
+  },
+  {
+   "k": "2-12.3",
+   "innings": 2,
+   "over": 12.3,
+   "txt": "Ali Naseer to Clinto Anto, 1 run",
+   "bat": "Clinto Anto",
+   "bowl": "Ali Naseer",
+   "tags": [],
+   "ts": 1797323736742
+  },
+  {
+   "k": "2-12.2",
+   "innings": 2,
+   "over": 12.2,
+   "txt": "Ali Naseer to Clinto Anto, no run",
+   "bat": "Clinto Anto",
+   "bowl": "Ali Naseer",
+   "tags": [],
+   "ts": 1797323734695
+  },
+  {
+   "k": "2-12.1",
+   "innings": 2,
+   "over": 12.1,
+   "txt": "Ali Naseer to Clinto Anto, FOUR",
+   "bat": "Clinto Anto",
+   "bowl": "Ali Naseer",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797323733621
   },
   {
    "k": "ov-11",
@@ -82,16 +168,68 @@
    "ts": 1797322378003
   },
   {
-   "k": "ov-10",
+   "k": "2-11.6",
    "innings": 2,
-   "over": 10.99,
-   "txt": "Over 10 — 0 0 0 1 0 0",
-   "bat": "",
-   "bowl": "",
+   "over": 11.6,
+   "txt": "Junaid Siddique to Ali Zaheer, no run",
+   "bat": "Ali Zaheer",
+   "bowl": "Junaid Siddique",
    "tags": [],
-   "kind": "over",
-   "runs": 1,
-   "ts": 1797322352924
+   "ts": 1797323729070
+  },
+  {
+   "k": "2-11.5",
+   "innings": 2,
+   "over": 11.5,
+   "txt": "Junaid Siddique to Ali Zaheer, no run",
+   "bat": "Ali Zaheer",
+   "bowl": "Junaid Siddique",
+   "tags": [],
+   "ts": 1797323728805
+  },
+  {
+   "k": "2-11.4",
+   "innings": 2,
+   "over": 11.4,
+   "txt": "Junaid Siddique to Clinto Anto, leg byes, 1 run",
+   "bat": "Clinto Anto",
+   "bowl": "Junaid Siddique",
+   "tags": [],
+   "ts": 1797323727650
+  },
+  {
+   "k": "2-11.3",
+   "innings": 2,
+   "over": 11.3,
+   "txt": "Junaid Siddique to Clinto Anto, no run",
+   "bat": "Clinto Anto",
+   "bowl": "Junaid Siddique",
+   "tags": [],
+   "ts": 1797323724626
+  },
+  {
+   "k": "2-11.2",
+   "innings": 2,
+   "over": 11.2,
+   "txt": "Junaid Siddique to Clinto Anto, SIX",
+   "bat": "Clinto Anto",
+   "bowl": "Junaid Siddique",
+   "tags": [
+    "6"
+   ],
+   "ts": 1797323722619
+  },
+  {
+   "k": "2-11.1",
+   "innings": 2,
+   "over": 11.1,
+   "txt": "Junaid Siddique to Clinto Anto, FOUR",
+   "bat": "Clinto Anto",
+   "bowl": "Junaid Siddique",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797323721405
   },
   {
    "k": "2-10.6",
@@ -144,128 +282,6 @@
    "bowl": "Ali Naseer",
    "tags": [],
    "ts": 1797322362352
-  },
-  {
-   "k": "2-10.1",
-   "innings": 2,
-   "over": 10.1,
-   "txt": "Ali Naseer to Ravija Sandaruwan, no run",
-   "bat": "Ravija Sandaruwan",
-   "bowl": "Ali Naseer",
-   "tags": [],
-   "ts": 1797322362054
-  },
-  {
-   "k": "ov-9",
-   "innings": 2,
-   "over": 9.99,
-   "txt": "Over 9 — 4 0 N4 0 0 0 Wd 0",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 10,
-   "ts": 1797321687913
-  },
-  {
-   "k": "2-9.6",
-   "innings": 2,
-   "over": 9.6,
-   "txt": "Aayan Khan to Clinto Anto, no run",
-   "bat": "Clinto Anto",
-   "bowl": "Aayan Afzal Khan",
-   "tags": [],
-   "ts": 1797322352922
-  },
-  {
-   "k": "2-9.5",
-   "innings": 2,
-   "over": 9.5,
-   "txt": "Aayan Khan to Clinto Anto, no run",
-   "bat": "Clinto Anto",
-   "bowl": "Aayan Afzal Khan",
-   "tags": [],
-   "ts": 1797322352641
-  },
-  {
-   "k": "2-9.4",
-   "innings": 2,
-   "over": 9.4,
-   "txt": "Aayan Khan to Ravija Sandaruwan, 1 run",
-   "bat": "Ravija Sandaruwan",
-   "bowl": "Aayan Afzal Khan",
-   "tags": [],
-   "ts": 1797322351380
-  },
-  {
-   "k": "2-9.3",
-   "innings": 2,
-   "over": 9.3,
-   "txt": "Aayan Khan to Ravija Sandaruwan, no run",
-   "bat": "Ravija Sandaruwan",
-   "bowl": "Aayan Afzal Khan",
-   "tags": [],
-   "ts": 1797322349340
-  },
-  {
-   "k": "2-9.2",
-   "innings": 2,
-   "over": 9.2,
-   "txt": "Aayan Khan to Ravija Sandaruwan, no run",
-   "bat": "Ravija Sandaruwan",
-   "bowl": "Aayan Afzal Khan",
-   "tags": [],
-   "ts": 1797322349080
-  },
-  {
-   "k": "2-9.1",
-   "innings": 2,
-   "over": 9.1,
-   "txt": "Aayan Khan to Ravija Sandaruwan, no run",
-   "bat": "Ravija Sandaruwan",
-   "bowl": "Aayan Afzal Khan",
-   "tags": [],
-   "ts": 1797322348811
-  },
-  {
-   "k": "2-8.6",
-   "innings": 2,
-   "over": 8.6,
-   "txt": "Khuzaima Tanveer to Clinto Anto, no run",
-   "bat": "Clinto Anto",
-   "bowl": "Khuzaima Tanveer",
-   "tags": [],
-   "ts": 1797321687911
-  },
-  {
-   "k": "2-8.5",
-   "innings": 2,
-   "over": 8.5,
-   "txt": "Khuzaima Tanveer to Clinto Anto, no run",
-   "bat": "Clinto Anto",
-   "bowl": "Khuzaima Tanveer",
-   "tags": [],
-   "ts": 1797321684127
-  },
-  {
-   "k": "2-8.4",
-   "innings": 2,
-   "over": 8.4,
-   "txt": "Khuzaima Tanveer to Clinto Anto, no run",
-   "bat": "Clinto Anto",
-   "bowl": "Khuzaima Tanveer",
-   "tags": [],
-   "ts": 1797321682217
-  },
-  {
-   "k": "2-8.3",
-   "innings": 2,
-   "over": 8.3,
-   "txt": "Khuzaima Tanveer to Clinto Anto, no run",
-   "bat": "Clinto Anto",
-   "bowl": "Khuzaima Tanveer",
-   "tags": [],
-   "ts": 1797321681925
   }
  ],
  "posts": []
