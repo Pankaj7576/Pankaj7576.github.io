@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-15T16:07:16+05:30",
- "generated_ist": "15 Dec, 04:07 PM IST",
+ "generated": "2026-12-15T16:18:15+05:30",
+ "generated_ist": "15 Dec, 04:18 PM IST",
  "match": {
   "id": "167431",
   "label": "SYS vs BRH",
@@ -9,7 +9,7 @@
   "venue": "The Gabba",
   "city": "Brisbane",
   "state": "In Progress",
-  "status": "Brisbane Heat need 166 runs in 83 balls",
+  "status": "Brisbane Heat need 136 runs in 68 balls",
   "start": "1:45 PM",
   "day": "2026-12-15",
   "toss": {
@@ -37,6 +37,39 @@
  },
  "balls": [
   {
+   "k": "t-1797331512833",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Sean Abbott [1.0-0-16-0] is back into the attack",
+   "bat": "Tim Robinson",
+   "bowl": "Sean Abbott",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797331512833
+  },
+  {
+   "k": "t-1797331305173",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Marnus Labuschagne, right handed bat, comes to the crease",
+   "bat": "Marnus Labuschagne",
+   "bowl": "Jafer Chohan",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797331305173
+  },
+  {
+   "k": "t-1797331252977",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Jafer Chohan to Nathan McSweeney, THATS OUT!! Bowled!!",
+   "bat": "Nathan McSweeney",
+   "bowl": "Jafer Chohan",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797331252977
+  },
+  {
    "k": "t-1797331000977",
    "innings": 2,
    "over": 0.0,
@@ -48,232 +81,198 @@
    "ts": 1797331000977
   },
   {
-   "k": "t-1797330817295",
+   "k": "ov-8",
    "innings": 2,
-   "over": 0.0,
-   "txt": "Jafer Chohan, right-arm leg break, comes into the attack",
-   "bat": "Nathan McSweeney",
-   "bowl": "Jafer Chohan",
+   "over": 8.99,
+   "txt": "Over 8 — W 1 1 1 1 4",
+   "bat": "",
+   "bowl": "",
    "tags": [],
-   "kind": "text",
-   "ts": 1797330817295
+   "kind": "over",
+   "runs": 8,
+   "ts": 1797331456569
   },
   {
-   "k": "t-1797330613620",
+   "k": "2-8.4",
    "innings": 2,
-   "over": 0.0,
-   "txt": "Nathan McSweeney, right handed bat, comes to the crease",
-   "bat": "Nathan McSweeney",
-   "bowl": "Ben Dwarshuis",
-   "tags": [],
-   "kind": "text",
-   "ts": 1797330613620
+   "over": 8.4,
+   "txt": "Sean Abbott to Marnus Labuschagne, SIX, wow! That was struck so well by Marnus Labuschagne. It was nothing more than a flick of the wrists.",
+   "bat": "Marnus Labuschagne",
+   "bowl": "Sean Abbott",
+   "tags": [
+    "6"
+   ],
+   "ts": 1797331645316
   },
   {
-   "k": "t-1797330593153",
+   "k": "2-8.3",
    "innings": 2,
-   "over": 0.0,
-   "txt": "Ben Dwarshuis to Hugh Weibgen, THATS OUT!! Caught!!",
-   "bat": "Hugh Weibgen",
-   "bowl": "Ben Dwarshuis",
-   "tags": [],
-   "kind": "text",
-   "ts": 1797330593153
-  },
-  {
-   "k": "t-1797330467629",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Ben Dwarshuis [1.0-0-7-0] is back into the attack",
+   "over": 8.3,
+   "txt": "Sean Abbott to Tim Robinson, 1 run, good batting by Tim Robinson. Knocks the length delivery and gets across for a single after hitting two boundaries",
    "bat": "Tim Robinson",
-   "bowl": "Ben Dwarshuis",
+   "bowl": "Sean Abbott",
    "tags": [],
-   "kind": "text",
-   "ts": 1797330467629
+   "ts": 1797331603851
   },
   {
-   "k": "ov-6",
+   "k": "2-8.2",
    "innings": 2,
-   "over": 6.99,
-   "txt": "Over 6 — 0 1 2 1 1 1",
+   "over": 8.2,
+   "txt": "Sean Abbott to Tim Robinson, SIX, that is massive. The sound of the bat was something that everyone would love to hear. Crunched off the middle. Was short and outside off, Tim Robinson stands tall and powers the pull to second tier",
+   "bat": "Tim Robinson",
+   "bowl": "Sean Abbott",
+   "tags": [
+    "6"
+   ],
+   "ts": 1797331556301
+  },
+  {
+   "k": "2-8.1",
+   "innings": 2,
+   "over": 8.1,
+   "txt": "Sean Abbott to Tim Robinson, FOUR, over the top and four. Was full and on middle and leg. Tim Robinson clears his front foot and tonks it over mid-on. The ball dribbles down to the fence",
+   "bat": "Tim Robinson",
+   "bowl": "Sean Abbott",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797331522252
+  },
+  {
+   "k": "ov-7",
+   "innings": 2,
+   "over": 7.99,
+   "txt": "Over 7 — 1 1 1 1 1 1",
    "bat": "",
    "bowl": "",
    "tags": [],
    "kind": "over",
    "runs": 6,
-   "ts": 1797330945780
+   "ts": 1797331193755
+  },
+  {
+   "k": "2-7.6",
+   "innings": 2,
+   "over": 7.6,
+   "txt": "Jafer Chohan to Marnus Labuschagne, FOUR, much needed boundary for Heat. Marnus Labuschagne goes for the reverse, just like how his skipper tried a few deliveries ago. Marnus Labuschagne keeps his eye on the ball and reverse scoops it over the short third man. Nearly went all the way",
+   "bat": "Marnus Labuschagne",
+   "bowl": "Jafer Chohan",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797331456567
+  },
+  {
+   "k": "2-7.5",
+   "innings": 2,
+   "over": 7.5,
+   "txt": "Jafer Chohan to Tim Robinson, 1 run, flipper that is full on middle, Tim Robinson mistimes the drive to long-on",
+   "bat": "Tim Robinson",
+   "bowl": "Jafer Chohan",
+   "tags": [],
+   "ts": 1797331429505
+  },
+  {
+   "k": "2-7.4",
+   "innings": 2,
+   "over": 7.4,
+   "txt": "Jafer Chohan to Marnus Labuschagne, 1 run, pushed through outside off, Marnus Labuschagne taps it wide of point",
+   "bat": "Marnus Labuschagne",
+   "bowl": "Jafer Chohan",
+   "tags": [],
+   "ts": 1797331406831
+  },
+  {
+   "k": "2-7.3",
+   "innings": 2,
+   "over": 7.3,
+   "txt": "Jafer Chohan to Tim Robinson, 1 run, driven along the ground to sweeper cover",
+   "bat": "Tim Robinson",
+   "bowl": "Jafer Chohan",
+   "tags": [],
+   "ts": 1797331377235
+  },
+  {
+   "k": "2-7.2",
+   "innings": 2,
+   "over": 7.2,
+   "txt": "Jafer Chohan to Marnus Labuschagne, 1 run, leg-break on middle, pulled to the on-side",
+   "bat": "Marnus Labuschagne",
+   "bowl": "Jafer Chohan",
+   "tags": [],
+   "ts": 1797331348314
+  },
+  {
+   "k": "2-7.1",
+   "innings": 2,
+   "over": 7.1,
+   "txt": "Jafer Chohan to Nathan McSweeney, out Bowled!! Nathan McSweeney's scratchy innings comes to an end. He was desperate for a boundary as runs had dired up. He tries to innovate a reverse sweep to a leg-break on leg-stump. Gets a thick inside edge as he loses balance and knocks it back onto his stumps. He got too low and the ball bounced a tad extra, which made it hard for him to be in any control of the shot. Nathan McSweeney b Jafer Chohan 7(10)",
+   "bat": "Nathan McSweeney",
+   "bowl": "Jafer Chohan",
+   "tags": [
+    "W"
+   ],
+   "ts": 1797331253923
+  },
+  {
+   "k": "2-6.6",
+   "innings": 2,
+   "over": 6.6,
+   "txt": "Hayden Kerr to Nathan McSweeney, 1 run, full and down the leg-side. Nathan McSweeney helps it down to fine leg",
+   "bat": "Nathan McSweeney",
+   "bowl": "Hayden Kerr",
+   "tags": [],
+   "ts": 1797331193753
+  },
+  {
+   "k": "2-6.5",
+   "innings": 2,
+   "over": 6.5,
+   "txt": "Hayden Kerr to Tim Robinson, 1 run, too full and Tim Robinson can't put it away. Wrists it wide of mid-on for a single",
+   "bat": "Tim Robinson",
+   "bowl": "Hayden Kerr",
+   "tags": [],
+   "ts": 1797331146612
+  },
+  {
+   "k": "2-6.4",
+   "innings": 2,
+   "over": 6.4,
+   "txt": "Hayden Kerr to Nathan McSweeney, 1 run, fuller across the right-hander. Driven to sweeper cover",
+   "bat": "Nathan McSweeney",
+   "bowl": "Hayden Kerr",
+   "tags": [],
+   "ts": 1797331108049
+  },
+  {
+   "k": "2-6.3",
+   "innings": 2,
+   "over": 6.3,
+   "txt": "Hayden Kerr to Tim Robinson, 1 run, short delivery that sits up nicely for Tim Robinson to pull. He can't get any timing on it through. Controls the pull to deep mid-wicket",
+   "bat": "Tim Robinson",
+   "bowl": "Hayden Kerr",
+   "tags": [],
+   "ts": 1797331070168
+  },
+  {
+   "k": "2-6.2",
+   "innings": 2,
+   "over": 6.2,
+   "txt": "Hayden Kerr to Nathan McSweeney, 1 run, fuller on middle, Nathan McSweeney is down the pitch and swipes across the line. Gets a thick inside edge behind square on the on-side",
+   "bat": "Nathan McSweeney",
+   "bowl": "Hayden Kerr",
+   "tags": [],
+   "ts": 1797331036157
   },
   {
    "k": "2-6.1",
    "innings": 2,
    "over": 6.1,
-   "txt": "Hayden Kerr to Tim Robinson, 1 run, to deep mid-wicket",
+   "txt": "Hayden Kerr to Tim Robinson, 1 run, short of length delivery on the pads, Tim Robinson whips it to deep mid-wicket. Goes on the bounce to the fielder",
    "bat": "Tim Robinson",
    "bowl": "Hayden Kerr",
    "tags": [],
    "ts": 1797331003200
-  },
-  {
-   "k": "ov-5",
-   "innings": 2,
-   "over": 5.99,
-   "txt": "Over 5 — Wd 1 W 1 1 0 1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 5,
-   "ts": 1797330750700
-  },
-  {
-   "k": "2-5.6",
-   "innings": 2,
-   "over": 5.6,
-   "txt": "Jafer Chohan to Tim Robinson, 1 run, dragged down from Jafer Chohan. He gets away with it again as Tim Robinson mistimes the pull to deep mid-wicket. Just six runs coming off his first over despite bowling multiple short deliveries",
-   "bat": "Tim Robinson",
-   "bowl": "Jafer Chohan",
-   "tags": [
-    "6"
-   ],
-   "ts": 1797330945778
-  },
-  {
-   "k": "2-5.5",
-   "innings": 2,
-   "over": 5.5,
-   "txt": "Jafer Chohan to Nathan McSweeney, 1 run, wrong'un on the stumps. Nathan McSweeney turns it to vacant mid-wicket region",
-   "bat": "Nathan McSweeney",
-   "bowl": "Jafer Chohan",
-   "tags": [],
-   "ts": 1797330923601
-  },
-  {
-   "k": "2-5.4",
-   "innings": 2,
-   "over": 5.4,
-   "txt": "Jafer Chohan to Tim Robinson, 1 run, leg-break on leg-stump. Tim Robinson makes room and punches it down to long-off",
-   "bat": "Tim Robinson",
-   "bowl": "Jafer Chohan",
-   "tags": [],
-   "ts": 1797330900464
-  },
-  {
-   "k": "2-5.3",
-   "innings": 2,
-   "over": 5.3,
-   "txt": "Jafer Chohan to Tim Robinson, 2 runs, slower through the air and the short delivery dies as it reaches the batter. Tim Robinson had to adjust and pull the ball to the on-side. Two more to the total",
-   "bat": "Tim Robinson",
-   "bowl": "Jafer Chohan",
-   "tags": [],
-   "ts": 1797330870648
-  },
-  {
-   "k": "2-5.2",
-   "innings": 2,
-   "over": 5.2,
-   "txt": "Jafer Chohan to Nathan McSweeney, 1 run, short delivery on off-stump. Nathan McSweeney watches it all the way and pulls it to deep mid-wicket",
-   "bat": "Nathan McSweeney",
-   "bowl": "Jafer Chohan",
-   "tags": [],
-   "ts": 1797330844806
-  },
-  {
-   "k": "2-5.1",
-   "innings": 2,
-   "over": 5.1,
-   "txt": "Jafer Chohan to Nathan McSweeney, no run, leg-break outside off, Nathan McSweeney goes on the back foot and blocks it to covers",
-   "bat": "Nathan McSweeney",
-   "bowl": "Jafer Chohan",
-   "tags": [],
-   "ts": 1797330820632
-  },
-  {
-   "k": "ov-4",
-   "innings": 2,
-   "over": 4.99,
-   "txt": "Over 4 — W 1 6 4 0 4",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 15,
-   "ts": 1797330406329
-  },
-  {
-   "k": "2-4.6",
-   "innings": 2,
-   "over": 4.6,
-   "txt": "Ben Dwarshuis to Nathan McSweeney, 1 run, pitched-up outside off. Nathan McSweeney leans onto the front foot and drives it to sweeper cover",
-   "bat": "Nathan McSweeney",
-   "bowl": "Ben Dwarshuis",
-   "tags": [],
-   "ts": 1797330750698
-  },
-  {
-   "k": "2-4.5",
-   "innings": 2,
-   "over": 4.5,
-   "txt": "Ben Dwarshuis to Nathan McSweeney, no run, good length delivery on middle, Nathan McSweeney turns it to mid-wicket",
-   "bat": "Nathan McSweeney",
-   "bowl": "Ben Dwarshuis",
-   "tags": [],
-   "ts": 1797330713303
-  },
-  {
-   "k": "2-4.4",
-   "innings": 2,
-   "over": 4.4,
-   "txt": "Ben Dwarshuis to Tim Robinson, 1 run, tucked off the pads to the on-side for a single",
-   "bat": "Tim Robinson",
-   "bowl": "Ben Dwarshuis",
-   "tags": [],
-   "ts": 1797330682116
-  },
-  {
-   "k": "2-4.3",
-   "innings": 2,
-   "over": 4.3,
-   "txt": "Ben Dwarshuis to Nathan McSweeney, 1 run, short and wide outside off, Nathan McSweeney cuts it past point. Was uppish, but wide of the fielder",
-   "bat": "Nathan McSweeney",
-   "bowl": "Ben Dwarshuis",
-   "tags": [],
-   "ts": 1797330647480
-  },
-  {
-   "k": "2-4.2",
-   "innings": 2,
-   "over": 4.2,
-   "txt": "Ben Dwarshuis to Hugh Weibgen, out Caught by Joel Davies!! Sixers have got both the openers back in the hut. Ben Dwarshuis bowls a short delivery across the right and asks Hugh Weibgen to fetch from outside off. He gets under the ball to pull and only manages to hit it up in the air towards deep mid-wicket. He was taking on three fielders deep on the leg-side and picks one of them. Joel Davies, runs forward and settles under a skier to take a well judged catch. Wasn't easy under the lights as the ball went way too high. Hugh Weibgen c Joel Davies b Ben Dwarshuis 29(15) [4s-4 6s-2]",
-   "bat": "Hugh Weibgen",
-   "bowl": "Ben Dwarshuis",
-   "tags": [
-    "W",
-    "6"
-   ],
-   "ts": 1797330596398
-  },
-  {
-   "k": "2-4.1",
-   "innings": 2,
-   "over": 4.1,
-   "txt": "Ben Dwarshuis to Tim Robinson, 1 run, short and wide outside off, Tim Robinson cuts it hard and picks backward point, who fails to stop it cleanly. The duo sneak in a quick single",
-   "bat": "Tim Robinson",
-   "bowl": "Ben Dwarshuis",
-   "tags": [],
-   "ts": 1797330524804
-  },
-  {
-   "k": "2-3.6",
-   "innings": 2,
-   "over": 3.6,
-   "txt": "Hayden Kerr to Hugh Weibgen, FOUR, cheeky from Hugh Weibgen. He is playing with the bowler by moving both sides of the stumps. This ball he moves inside the line of the ball and scoops it fine. The ball nearly went all the way for six",
-   "bat": "Hugh Weibgen",
-   "bowl": "Hayden Kerr",
-   "tags": [
-    "6",
-    "4"
-   ],
-   "ts": 1797330406327
   }
  ],
  "posts": []

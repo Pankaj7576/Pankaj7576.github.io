@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-15T16:07:12+05:30",
- "generated_ist": "15 Dec, 04:07 PM IST",
+ "generated": "2026-12-15T16:18:11+05:30",
+ "generated_ist": "15 Dec, 04:18 PM IST",
  "match": {
   "id": "178471",
   "label": "SLW vs AUSW",
@@ -9,7 +9,7 @@
   "venue": "Rangiri Dambulla International Stadium",
   "city": "Dambulla",
   "state": "In Progress",
-  "status": "Australia Women need 54 runs - Match reduced to 45 overs due to rain",
+  "status": "Australia Women need 45 runs - Match reduced to 45 overs due to rain",
   "start": "10:00 AM",
   "day": "2026-12-15",
   "toss": {
@@ -37,26 +37,101 @@
  },
  "balls": [
   {
-   "k": "t-1797330677628",
+   "k": "t-1797331219378",
    "innings": 2,
    "over": 0.0,
-   "txt": "Tahlia McGrath, right handed bat, comes to the crease",
+   "txt": "Nimasha Meepage [5.0-0-19-1] is back into the attack",
+   "bat": "Ellyse Perry",
+   "bowl": "Nimasha Meepage",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797331219378
+  },
+  {
+   "k": "ov-23",
+   "innings": 2,
+   "over": 23.99,
+   "txt": "Over 23 — 0 0 0 1 1 4",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 6,
+   "ts": 1797331387091
+  },
+  {
+   "k": "ov-22",
+   "innings": 2,
+   "over": 22.99,
+   "txt": "Over 22 — 0 1 1 0 1 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 3,
+   "ts": 1797331233502
+  },
+  {
+   "k": "2-22.6",
+   "innings": 2,
+   "over": 22.6,
+   "txt": "Kavisha Dilhari to Ellyse Perry, FOUR",
+   "bat": "Ellyse Perry",
+   "bowl": "Kavisha Dilhari",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797331387089
+  },
+  {
+   "k": "2-22.5",
+   "innings": 2,
+   "over": 22.5,
+   "txt": "Kavisha Dilhari to Tahlia McGrath, 1 run",
    "bat": "Tahlia McGrath",
    "bowl": "Kavisha Dilhari",
    "tags": [],
-   "kind": "text",
-   "ts": 1797330677628
+   "ts": 1797331384934
   },
   {
-   "k": "t-1797330624404",
+   "k": "2-22.4",
    "innings": 2,
-   "over": 0.0,
-   "txt": "Kavisha Dilhari to Ashleigh Gardner, THATS OUT!! Caught!!",
-   "bat": "Ashleigh Gardner",
+   "over": 22.4,
+   "txt": "Kavisha Dilhari to Ellyse Perry, 1 run",
+   "bat": "Ellyse Perry",
    "bowl": "Kavisha Dilhari",
    "tags": [],
-   "kind": "text",
-   "ts": 1797330624404
+   "ts": 1797331382874
+  },
+  {
+   "k": "2-22.3",
+   "innings": 2,
+   "over": 22.3,
+   "txt": "Kavisha Dilhari to Ellyse Perry, no run",
+   "bat": "Ellyse Perry",
+   "bowl": "Kavisha Dilhari",
+   "tags": [],
+   "ts": 1797331379895
+  },
+  {
+   "k": "2-22.2",
+   "innings": 2,
+   "over": 22.2,
+   "txt": "Kavisha Dilhari to Ellyse Perry, no run",
+   "bat": "Ellyse Perry",
+   "bowl": "Kavisha Dilhari",
+   "tags": [],
+   "ts": 1797331379496
+  },
+  {
+   "k": "2-22.1",
+   "innings": 2,
+   "over": 22.1,
+   "txt": "Kavisha Dilhari to Ellyse Perry, no run",
+   "bat": "Ellyse Perry",
+   "bowl": "Kavisha Dilhari",
+   "tags": [],
+   "ts": 1797331379066
   },
   {
    "k": "ov-21",
@@ -69,6 +144,66 @@
    "kind": "over",
    "runs": 1,
    "ts": 1797331017250
+  },
+  {
+   "k": "2-21.6",
+   "innings": 2,
+   "over": 21.6,
+   "txt": "Nimasha Meepage to Tahlia McGrath, no run",
+   "bat": "Tahlia McGrath",
+   "bowl": "Nimasha Meepage",
+   "tags": [],
+   "ts": 1797331233500
+  },
+  {
+   "k": "2-21.5",
+   "innings": 2,
+   "over": 21.5,
+   "txt": "Nimasha Meepage to Ellyse Perry, 1 run",
+   "bat": "Ellyse Perry",
+   "bowl": "Nimasha Meepage",
+   "tags": [],
+   "ts": 1797331233010
+  },
+  {
+   "k": "2-21.4",
+   "innings": 2,
+   "over": 21.4,
+   "txt": "Nimasha Meepage to Ellyse Perry, no run",
+   "bat": "Ellyse Perry",
+   "bowl": "Nimasha Meepage",
+   "tags": [],
+   "ts": 1797331230067
+  },
+  {
+   "k": "2-21.3",
+   "innings": 2,
+   "over": 21.3,
+   "txt": "Nimasha Meepage to Tahlia McGrath, 1 run",
+   "bat": "Tahlia McGrath",
+   "bowl": "Nimasha Meepage",
+   "tags": [],
+   "ts": 1797331229669
+  },
+  {
+   "k": "2-21.2",
+   "innings": 2,
+   "over": 21.2,
+   "txt": "Nimasha Meepage to Ellyse Perry, 1 run",
+   "bat": "Ellyse Perry",
+   "bowl": "Nimasha Meepage",
+   "tags": [],
+   "ts": 1797331227442
+  },
+  {
+   "k": "2-21.1",
+   "innings": 2,
+   "over": 21.1,
+   "txt": "Nimasha Meepage to Ellyse Perry, no run",
+   "bat": "Ellyse Perry",
+   "bowl": "Nimasha Meepage",
+   "tags": [],
+   "ts": 1797331224347
   },
   {
    "k": "ov-20",
@@ -143,18 +278,6 @@
    "ts": 1797331011647
   },
   {
-   "k": "ov-19",
-   "innings": 2,
-   "over": 19.99,
-   "txt": "Over 19 — 1 0 1 W 0 0",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 2,
-   "ts": 1797330721770
-  },
-  {
    "k": "2-19.6",
    "innings": 2,
    "over": 19.6,
@@ -163,118 +286,6 @@
    "bowl": "Sugandika Kumari",
    "tags": [],
    "ts": 1797331007367
-  },
-  {
-   "k": "2-19.5",
-   "innings": 2,
-   "over": 19.5,
-   "txt": "Sugandika Kumari to Ellyse Perry, no run",
-   "bat": "Ellyse Perry",
-   "bowl": "Sugandika Kumari",
-   "tags": [],
-   "ts": 1797331003624
-  },
-  {
-   "k": "2-19.4",
-   "innings": 2,
-   "over": 19.4,
-   "txt": "Sugandika Kumari to Ellyse Perry, no run",
-   "bat": "Ellyse Perry",
-   "bowl": "Sugandika Kumari",
-   "tags": [],
-   "ts": 1797331003257
-  },
-  {
-   "k": "2-19.3",
-   "innings": 2,
-   "over": 19.3,
-   "txt": "Sugandika Kumari to Ellyse Perry, no run",
-   "bat": "Ellyse Perry",
-   "bowl": "Sugandika Kumari",
-   "tags": [],
-   "ts": 1797331002858
-  },
-  {
-   "k": "2-19.2",
-   "innings": 2,
-   "over": 19.2,
-   "txt": "Sugandika Kumari to Tahlia McGrath, leg byes, 1 run",
-   "bat": "Tahlia McGrath",
-   "bowl": "Sugandika Kumari",
-   "tags": [],
-   "ts": 1797331002366
-  },
-  {
-   "k": "2-19.1",
-   "innings": 2,
-   "over": 19.1,
-   "txt": "Sugandika Kumari to Ellyse Perry, 1 run",
-   "bat": "Ellyse Perry",
-   "bowl": "Sugandika Kumari",
-   "tags": [],
-   "ts": 1797330999296
-  },
-  {
-   "k": "2-18.6",
-   "innings": 2,
-   "over": 18.6,
-   "txt": "Kavisha Dilhari to Tahlia McGrath, no run",
-   "bat": "Tahlia McGrath",
-   "bowl": "Kavisha Dilhari",
-   "tags": [],
-   "ts": 1797330721768
-  },
-  {
-   "k": "2-18.5",
-   "innings": 2,
-   "over": 18.5,
-   "txt": "Kavisha Dilhari to Tahlia McGrath, no run",
-   "bat": "Tahlia McGrath",
-   "bowl": "Kavisha Dilhari",
-   "tags": [],
-   "ts": 1797330680856
-  },
-  {
-   "k": "2-18.4",
-   "innings": 2,
-   "over": 18.4,
-   "txt": "Kavisha Dilhari to Ashleigh Gardner, out Caught by Vishmi Gunaratne!! Ashleigh Gardner c Vishmi Gunaratne b Kavisha Dilhari 12(9) [4s-2]",
-   "bat": "Ashleigh Gardner",
-   "bowl": "Kavisha Dilhari",
-   "tags": [
-    "W"
-   ],
-   "ts": 1797330625601
-  },
-  {
-   "k": "2-18.3",
-   "innings": 2,
-   "over": 18.3,
-   "txt": "Kavisha Dilhari to Ellyse Perry, 1 run",
-   "bat": "Ellyse Perry",
-   "bowl": "Kavisha Dilhari",
-   "tags": [],
-   "ts": 1797330616189
-  },
-  {
-   "k": "2-18.2",
-   "innings": 2,
-   "over": 18.2,
-   "txt": "Kavisha Dilhari to Ellyse Perry, no run",
-   "bat": "Ellyse Perry",
-   "bowl": "Kavisha Dilhari",
-   "tags": [],
-   "ts": 1797330613483
-  },
-  {
-   "k": "2-18.1",
-   "innings": 2,
-   "over": 18.1,
-   "txt": "Kavisha Dilhari to Ashleigh Gardner, 1 run",
-   "bat": "Ashleigh Gardner",
-   "bowl": "Kavisha Dilhari",
-   "tags": [],
-   "ts": 1797330613096
   }
  ],
  "posts": []

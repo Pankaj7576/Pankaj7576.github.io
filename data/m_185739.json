@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-15T16:07:14+05:30",
- "generated_ist": "15 Dec, 04:07 PM IST",
+ "generated": "2026-12-15T16:18:13+05:30",
+ "generated_ist": "15 Dec, 04:18 PM IST",
  "match": {
   "id": "185739",
   "label": "BHR vs BTN",
@@ -8,7 +8,7 @@
   "series": "Bhutan T20I Tri-Series, 2026",
   "venue": "Gelephu International Cricket Ground",
   "city": "Gelephu",
-  "state": "Toss",
+  "state": "In Progress",
   "status": "Bahrain opt to bat",
   "start": "1:00 PM",
   "day": "2026-12-15",
@@ -37,6 +37,50 @@
  },
  "balls": [
   {
+   "k": "t-1797331650892",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Gakul Ghalley, comes into the attack",
+   "bat": "Prashant Kurup",
+   "bowl": "Gakul Ghalley",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797331650892
+  },
+  {
+   "k": "t-1797331626530",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Asif Ali and Prashant Kurup are at the crease. Asif Ali is on strike. Tashi Phuntsho will open the attack",
+   "bat": "BHR",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797331626530
+  },
+  {
+   "k": "t-1797331503344",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Bahrain (Playing XI): Asif Ali(c), Prashant Kurup, Sohail Ahmed, Ahmer Bin Nasir, Asif Javed Basher Ahmed, Imran Anwar, Asif Mohammad Ibrahim Shaikh, Imran Khan, Amaish Rana, Usman Saleem(w), Abdullah Mohd Yousuf",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797331503344
+  },
+  {
+   "k": "t-1797331492252",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Bhutan (Playing XI): Namgay Thinley, Rohit Ramesh Limbu, Tshering Tashi(w), Ranjung Mikyo Dorji(c), Tenjin Rabgey, Namgang Chejay, Gakul Ghalley, Tashi Phuntsho, Ugyen Dorji, Sonam Yeshey, Tashi Chopel",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797331492252
+  },
+  {
    "k": "t-1797324998067",
    "innings": 1,
    "over": 0.0,
@@ -59,15 +103,152 @@
    "ts": 1797256924743
   },
   {
-   "k": "t-1797256872968",
+   "k": "ov-2",
    "innings": 1,
-   "over": 0.0,
-   "txt": "Bhutan Squad: Namgay Thinley, Namgang Chejay, Gakul Ghalley, Ranjung Mikyo Dorji(c), Sonam Chophel(w), Anand Mongar, Tashi Phuntsho, Tenjin Rabgey, Sonam Yeshey, Karma Dorji, Tashi Chopel, Tashi Dorji",
+   "over": 2.99,
+   "txt": "Over 2 — 4 0 0 1 0 6",
    "bat": "",
    "bowl": "",
    "tags": [],
-   "kind": "text",
-   "ts": 1797256872968
+   "kind": "over",
+   "runs": 11,
+   "ts": 1797331672593
+  },
+  {
+   "k": "ov-1",
+   "innings": 1,
+   "over": 1.99,
+   "txt": "Over 1 — 0 0 0 1 1 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 2,
+   "ts": 1797331640475
+  },
+  {
+   "k": "1-1.6",
+   "innings": 1,
+   "over": 1.6,
+   "txt": "Ghalley to Asif Ali, SIX",
+   "bat": "Asif Ali",
+   "bowl": "Gakul Ghalley",
+   "tags": [
+    "6"
+   ],
+   "ts": 1797331672591
+  },
+  {
+   "k": "1-1.5",
+   "innings": 1,
+   "over": 1.5,
+   "txt": "Ghalley to Asif Ali, no run",
+   "bat": "Asif Ali",
+   "bowl": "Gakul Ghalley",
+   "tags": [],
+   "ts": 1797331670257
+  },
+  {
+   "k": "1-1.4",
+   "innings": 1,
+   "over": 1.4,
+   "txt": "Ghalley to Prashant Kurup, 1 run",
+   "bat": "Prashant Kurup",
+   "bowl": "Gakul Ghalley",
+   "tags": [],
+   "ts": 1797331667828
+  },
+  {
+   "k": "1-1.3",
+   "innings": 1,
+   "over": 1.3,
+   "txt": "Ghalley to Prashant Kurup, no run",
+   "bat": "Prashant Kurup",
+   "bowl": "Gakul Ghalley",
+   "tags": [],
+   "ts": 1797331665031
+  },
+  {
+   "k": "1-1.2",
+   "innings": 1,
+   "over": 1.2,
+   "txt": "Ghalley to Prashant Kurup, no run",
+   "bat": "Prashant Kurup",
+   "bowl": "Gakul Ghalley",
+   "tags": [],
+   "ts": 1797331663270
+  },
+  {
+   "k": "1-1.1",
+   "innings": 1,
+   "over": 1.1,
+   "txt": "Ghalley to Prashant Kurup, FOUR",
+   "bat": "Prashant Kurup",
+   "bowl": "Gakul Ghalley",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797331661520
+  },
+  {
+   "k": "1-0.6",
+   "innings": 1,
+   "over": 0.6,
+   "txt": "Tashi Phuntsho to Asif Ali, no run",
+   "bat": "Asif Ali",
+   "bowl": "Tashi Phuntsho",
+   "tags": [],
+   "ts": 1797331640473
+  },
+  {
+   "k": "1-0.5",
+   "innings": 1,
+   "over": 0.5,
+   "txt": "Tashi Phuntsho to Prashant Kurup, 1 run",
+   "bat": "Prashant Kurup",
+   "bowl": "Tashi Phuntsho",
+   "tags": [],
+   "ts": 1797331637466
+  },
+  {
+   "k": "1-0.4",
+   "innings": 1,
+   "over": 0.4,
+   "txt": "Tashi Phuntsho to Asif Ali, 1 run",
+   "bat": "Asif Ali",
+   "bowl": "Tashi Phuntsho",
+   "tags": [],
+   "ts": 1797331634867
+  },
+  {
+   "k": "1-0.3",
+   "innings": 1,
+   "over": 0.3,
+   "txt": "Tashi Phuntsho to Asif Ali, no run",
+   "bat": "Asif Ali",
+   "bowl": "Tashi Phuntsho",
+   "tags": [],
+   "ts": 1797331632684
+  },
+  {
+   "k": "1-0.2",
+   "innings": 1,
+   "over": 0.2,
+   "txt": "Tashi Phuntsho to Asif Ali, no run",
+   "bat": "Asif Ali",
+   "bowl": "Tashi Phuntsho",
+   "tags": [],
+   "ts": 1797331630054
+  },
+  {
+   "k": "1-0.1",
+   "innings": 1,
+   "over": 0.1,
+   "txt": "Tashi Phuntsho to Asif Ali, no run",
+   "bat": "Asif Ali",
+   "bowl": "Tashi Phuntsho",
+   "tags": [],
+   "ts": 1797331628815
   }
  ],
  "posts": []
