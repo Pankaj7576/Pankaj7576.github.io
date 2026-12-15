@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-15T14:02:05+05:30",
- "generated_ist": "15 Dec, 02:02 PM IST",
+ "generated": "2026-12-15T14:13:03+05:30",
+ "generated_ist": "15 Dec, 02:13 PM IST",
  "match": {
   "id": "185738",
   "label": "MDV vs BTN",
@@ -8,8 +8,8 @@
   "series": "Bhutan T20I Tri-Series, 2026",
   "venue": "Gelephu International Cricket Ground",
   "city": "Gelephu",
-  "state": "Toss",
-  "status": "Bhutan opt to bowl",
+  "state": "Innings Break",
+  "status": "Innings Break",
   "start": "9:00 AM",
   "day": "2026-12-15",
   "toss": {
@@ -17,7 +17,7 @@
    "tossWinnerName": "Bhutan",
    "decision": "Bowling"
   },
-  "result": "",
+  "result": "Innings Break",
   "team1": "Bhutan",
   "team2": "Maldives",
   "team1s": "BTN",
@@ -37,59 +37,203 @@
  },
  "balls": [
   {
-   "k": "t-1797323462955",
+   "k": "t-1797324024885",
    "innings": 1,
    "over": 0.0,
-   "txt": "Bhutan (Playing XI): Namgay Thinley, Sonam Chophel(w), Ranjung Mikyo Dorji(c), Tenjin Rabgey, Tashi Dorji, Namgang Chejay, Gakul Ghalley, Tashi Phuntsho, Karma Dorji, Sonam Yeshey, Tashi Chopel",
-   "bat": "",
-   "bowl": "",
+   "txt": "Prageeth Gunathilake, right handed bat, comes to the crease",
+   "bat": "Prageeth Gunathilake",
+   "bowl": "Tashi Chopel",
    "tags": [],
    "kind": "text",
-   "ts": 1797323462955
+   "ts": 1797324024885
   },
   {
-   "k": "t-1797323395841",
+   "k": "ov-20",
    "innings": 1,
-   "over": 0.0,
-   "txt": "Maldives (Playing XI): Ismail Ali, Oshen Theekshana, Sheraz Iqbal, Sampath Dinesh, Shaof Hassan(w), Abdulla Ibrahim Mabsar, Umar Adam(c), Ibrahim Rizan, Prageeth Gunathilake, Leem Shafeeq, Wedage Malinda",
+   "over": 20.99,
+   "txt": "Over 20 — 0 0 1 2 Wd 1 Wd 2",
    "bat": "",
    "bowl": "",
    "tags": [],
-   "kind": "text",
-   "ts": 1797323395841
+   "kind": "over",
+   "runs": 8,
+   "ts": 1797324072853
   },
   {
-   "k": "t-1797323333608",
+   "k": "ov-19",
    "innings": 1,
-   "over": 0.0,
-   "txt": "Bhutan have won the toss and have opted to field",
+   "over": 19.99,
+   "txt": "Over 19 — Wd 1 0 B1 2 4 1",
    "bat": "",
    "bowl": "",
    "tags": [],
-   "kind": "text",
-   "ts": 1797323333608
+   "kind": "over",
+   "runs": 10,
+   "ts": 1797324052993
   },
   {
-   "k": "t-1797256728524",
+   "k": "1-19.6",
    "innings": 1,
-   "over": 0.0,
-   "txt": "Maldives Squad: Umar Adam(c), Ahmed Ameel Mauroof, Wedage Malinda, Sampath Dinesh(w), Ibrahim Rizan, Ali Imman, Shaof Hassan, Ismail Ali, Sheraz Iqbal, Abdulla Ibrahim Mabsar, Leem Shafeeq, Nifraz Nazme, Oshen Theekshana, Prageeth Gunathilake",
-   "bat": "",
-   "bowl": "",
+   "over": 19.6,
+   "txt": "Tashi Chopel to Ibrahim Rizan, 2 runs",
+   "bat": "Ibrahim Rizan",
+   "bowl": "Tashi Chopel",
    "tags": [],
-   "kind": "text",
-   "ts": 1797256728524
+   "ts": 1797324072851
   },
   {
-   "k": "t-1797256696031",
+   "k": "1-19.5",
    "innings": 1,
-   "over": 0.0,
-   "txt": "Bhutan Squad: Namgay Thinley, Namgang Chejay, Gakul Ghalley, Ranjung Mikyo Dorji(c), Sonam Chophel(w), Anand Mongar, Tashi Phuntsho, Tenjin Rabgey, Sonam Yeshey, Karma Dorji, Tashi Chopel, Tashi Dorji",
+   "over": 19.5,
+   "txt": "Tashi Chopel to Prageeth Gunathilake, 1 run",
+   "bat": "Prageeth Gunathilake",
+   "bowl": "Tashi Chopel",
+   "tags": [],
+   "ts": 1797324068572
+  },
+  {
+   "k": "1-19.4",
+   "innings": 1,
+   "over": 19.4,
+   "txt": "Tashi Chopel to Prageeth Gunathilake, 2 runs",
+   "bat": "Prageeth Gunathilake",
+   "bowl": "Tashi Chopel",
+   "tags": [],
+   "ts": 1797324064888
+  },
+  {
+   "k": "1-19.3",
+   "innings": 1,
+   "over": 19.3,
+   "txt": "Tashi Chopel to Ibrahim Rizan, 1 run",
+   "bat": "Ibrahim Rizan",
+   "bowl": "Tashi Chopel",
+   "tags": [],
+   "ts": 1797324062441
+  },
+  {
+   "k": "1-19.2",
+   "innings": 1,
+   "over": 19.2,
+   "txt": "Tashi Chopel to Ibrahim Rizan, no run",
+   "bat": "Ibrahim Rizan",
+   "bowl": "Tashi Chopel",
+   "tags": [],
+   "ts": 1797324060665
+  },
+  {
+   "k": "1-19.1",
+   "innings": 1,
+   "over": 19.1,
+   "txt": "Tashi Chopel to Ibrahim Rizan, no run",
+   "bat": "Ibrahim Rizan",
+   "bowl": "Tashi Chopel",
+   "tags": [],
+   "ts": 1797324058939
+  },
+  {
+   "k": "ov-18",
+   "innings": 1,
+   "over": 18.99,
+   "txt": "Over 18 — Wd Wd 0 1 W 1 1 0",
    "bat": "",
    "bowl": "",
    "tags": [],
-   "kind": "text",
-   "ts": 1797256696031
+   "kind": "over",
+   "runs": 5,
+   "ts": 1797324033628
+  },
+  {
+   "k": "1-18.6",
+   "innings": 1,
+   "over": 18.6,
+   "txt": "Ghalley to Ibrahim Rizan, 1 run",
+   "bat": "Ibrahim Rizan",
+   "bowl": "Gakul Ghalley",
+   "tags": [],
+   "ts": 1797324052991
+  },
+  {
+   "k": "1-18.5",
+   "innings": 1,
+   "over": 18.5,
+   "txt": "Ghalley to Ibrahim Rizan, FOUR",
+   "bat": "Ibrahim Rizan",
+   "bowl": "Gakul Ghalley",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797324050514
+  },
+  {
+   "k": "1-18.4",
+   "innings": 1,
+   "over": 18.4,
+   "txt": "Ghalley to Ibrahim Rizan, 2 runs",
+   "bat": "Ibrahim Rizan",
+   "bowl": "Gakul Ghalley",
+   "tags": [],
+   "ts": 1797324048377
+  },
+  {
+   "k": "1-18.3",
+   "innings": 1,
+   "over": 18.3,
+   "txt": "Ghalley to Prageeth Gunathilake, byes, 1 run",
+   "bat": "Prageeth Gunathilake",
+   "bowl": "Gakul Ghalley",
+   "tags": [],
+   "ts": 1797324045677
+  },
+  {
+   "k": "1-18.2",
+   "innings": 1,
+   "over": 18.2,
+   "txt": "Ghalley to Prageeth Gunathilake, no run",
+   "bat": "Prageeth Gunathilake",
+   "bowl": "Gakul Ghalley",
+   "tags": [],
+   "ts": 1797324042519
+  },
+  {
+   "k": "1-18.1",
+   "innings": 1,
+   "over": 18.1,
+   "txt": "Ghalley to Ibrahim Rizan, 1 run",
+   "bat": "Ibrahim Rizan",
+   "bowl": "Gakul Ghalley",
+   "tags": [],
+   "ts": 1797324040239
+  },
+  {
+   "k": "1-17.6",
+   "innings": 1,
+   "over": 17.6,
+   "txt": "Tashi Chopel to Prageeth Gunathilake, no run",
+   "bat": "Prageeth Gunathilake",
+   "bowl": "Tashi Chopel",
+   "tags": [],
+   "ts": 1797324033626
+  },
+  {
+   "k": "1-17.5",
+   "innings": 1,
+   "over": 17.5,
+   "txt": "Tashi Chopel to Ibrahim Rizan, 1 run",
+   "bat": "Ibrahim Rizan",
+   "bowl": "Tashi Chopel",
+   "tags": [],
+   "ts": 1797324030843
+  },
+  {
+   "k": "1-17.4",
+   "innings": 1,
+   "over": 17.4,
+   "txt": "Tashi Chopel to Prageeth Gunathilake, 1 run",
+   "bat": "Prageeth Gunathilake",
+   "bowl": "Tashi Chopel",
+   "tags": [],
+   "ts": 1797324027897
   }
  ],
  "posts": []
