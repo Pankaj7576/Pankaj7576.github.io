@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-15T19:17:03+05:30",
- "generated_ist": "15 Dec, 07:17 PM IST",
+ "generated": "2026-12-16T00:20:04+05:30",
+ "generated_ist": "16 Dec, 12:20 AM IST",
  "match": {
   "id": "177913",
   "label": "MALI vs GM",
@@ -8,8 +8,8 @@
   "series": "Mali tour of Gambia, 2026",
   "venue": "MRC Cricket Oval",
   "city": "Serrekunda",
-  "state": "Toss",
-  "status": "Mali opt to bat",
+  "state": "Complete",
+  "status": "Mali won by 3 runs",
   "start": "6:30 PM",
   "day": "2026-12-15",
   "toss": {
@@ -17,7 +17,7 @@
    "tossWinnerName": "Mali",
    "decision": "Batting"
   },
-  "result": "",
+  "result": "Mali won by 3 runs",
   "team1": "Gambia",
   "team2": "Mali",
   "team1s": "GM",
@@ -37,37 +37,242 @@
  },
  "balls": [
   {
-   "k": "t-1797342217403",
-   "innings": 1,
+   "k": "t-1797354615485",
+   "innings": 2,
    "over": 0.0,
-   "txt": "Mali have won the toss and have opted to bat",
-   "bat": "",
+   "txt": "17:10 Local Time, 17:10 GMT, 22:40 IST: I - Mali won by 3 runs",
+   "bat": "GM",
    "bowl": "",
    "tags": [],
    "kind": "text",
-   "ts": 1797342217403
+   "ts": 1797354615485
   },
   {
-   "k": "t-1797257549158",
-   "innings": 1,
+   "k": "t-1797354521736",
+   "innings": 2,
    "over": 0.0,
-   "txt": "Mali Squad: Theodore Macalou, Vamshi Reddy, Babjee Botcha, Akshaykumar Prajapati, Shetty Shailesh, Lamissa Sanogo(c), Rashi Mukesh Shellani, Sanze Kamate, Sekou Diaby, Zakaria Makadji(w), Cheick Keita, Lassina Berthe, Mohamed Coulibaly, Moustapha Diakite",
-   "bat": "",
-   "bowl": "",
+   "txt": "Alieu Gibba, right handed bat, comes to the crease",
+   "bat": "Alieu Gibba",
+   "bowl": "Vamshi Reddy",
    "tags": [],
    "kind": "text",
-   "ts": 1797257549158
+   "ts": 1797354521736
   },
   {
-   "k": "t-1797257476440",
-   "innings": 1,
+   "k": "t-1797354437048",
+   "innings": 2,
    "over": 0.0,
-   "txt": "Gambia Squad: Mustapha Suwareh, Michael Demba(w), Abubacarr Kuyateh(c), David Demba, Ismaila Tamba, Modou Bojang, Malang Touray, Musa Jobarteh, Baboucarr Jaye, Alieu Gibba, Muhammed Barrow, Badi, Mansa, Pa Assan Faye, Muhammed Manga, Frank Campbell",
+   "txt": "Vamshi Reddy to Pa Assan Faye, THATS OUT!! Caught!!",
+   "bat": "Pa Assan Faye",
+   "bowl": "Vamshi Reddy",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797354437048
+  },
+  {
+   "k": "t-1797354312947",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Vamshi Reddy [3.0-0-10-0] is back into the attack",
+   "bat": "Pa Assan Faye",
+   "bowl": "Vamshi Reddy",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797354312947
+  },
+  {
+   "k": "t-1797354286486",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Sekou Diaby [3.0-0-14-2] is back into the attack",
+   "bat": "Ismaila Tamba",
+   "bowl": "Sekou Diaby",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797354286486
+  },
+  {
+   "k": "t-1797354260295",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Pa Assan Faye, right handed bat, comes to the crease",
+   "bat": "Ismaila Tamba",
+   "bowl": "Vamshi Reddy",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797354260295
+  },
+  {
+   "k": "ov-20",
+   "innings": 2,
+   "over": 20.99,
+   "txt": "Over 20 — 0 6 W 0 1 0",
    "bat": "",
    "bowl": "",
    "tags": [],
-   "kind": "text",
-   "ts": 1797257476440
+   "kind": "over",
+   "runs": 7,
+   "ts": 1797354581615
+  },
+  {
+   "k": "ov-19",
+   "innings": 2,
+   "over": 19.99,
+   "txt": "Over 19 — 0 2 Wd 0 0 0 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 3,
+   "ts": 1797354295184
+  },
+  {
+   "k": "2-19.6",
+   "innings": 2,
+   "over": 19.6,
+   "txt": "Vamshi Reddy to Ismaila Tamba, no run",
+   "bat": "Ismaila Tamba",
+   "bowl": "Vamshi Reddy",
+   "tags": [],
+   "ts": 1797354581613
+  },
+  {
+   "k": "2-19.5",
+   "innings": 2,
+   "over": 19.5,
+   "txt": "Vamshi Reddy to Alieu Gibba, 1 run",
+   "bat": "Alieu Gibba",
+   "bowl": "Vamshi Reddy",
+   "tags": [],
+   "ts": 1797354528826
+  },
+  {
+   "k": "2-19.4",
+   "innings": 2,
+   "over": 19.4,
+   "txt": "Vamshi Reddy to Alieu Gibba, no run",
+   "bat": "Alieu Gibba",
+   "bowl": "Vamshi Reddy",
+   "tags": [],
+   "ts": 1797354527273
+  },
+  {
+   "k": "2-19.3",
+   "innings": 2,
+   "over": 19.3,
+   "txt": "Vamshi Reddy to Pa Assan Faye, out Caught by Zakaria Makadji!! Pa Assan Faye c Zakaria Makadji b Vamshi Reddy 6(3) [6s-1]",
+   "bat": "Pa Assan Faye",
+   "bowl": "Vamshi Reddy",
+   "tags": [
+    "W"
+   ],
+   "ts": 1797354437864
+  },
+  {
+   "k": "2-19.2",
+   "innings": 2,
+   "over": 19.2,
+   "txt": "Vamshi Reddy to Pa Assan Faye, SIX",
+   "bat": "Pa Assan Faye",
+   "bowl": "Vamshi Reddy",
+   "tags": [
+    "6"
+   ],
+   "ts": 1797354316142
+  },
+  {
+   "k": "2-19.1",
+   "innings": 2,
+   "over": 19.1,
+   "txt": "Vamshi Reddy to Pa Assan Faye, no run",
+   "bat": "Pa Assan Faye",
+   "bowl": "Vamshi Reddy",
+   "tags": [],
+   "ts": 1797354314095
+  },
+  {
+   "k": "ov-18",
+   "innings": 2,
+   "over": 18.99,
+   "txt": "Over 18 — 1 4 4 L1 0 W",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 10,
+   "ts": 1797354121917
+  },
+  {
+   "k": "2-18.6",
+   "innings": 2,
+   "over": 18.6,
+   "txt": "Sekou Diaby to Ismaila Tamba, no run",
+   "bat": "Ismaila Tamba",
+   "bowl": "Sekou Diaby",
+   "tags": [],
+   "ts": 1797354295182
+  },
+  {
+   "k": "2-18.5",
+   "innings": 2,
+   "over": 18.5,
+   "txt": "Sekou Diaby to Ismaila Tamba, no run",
+   "bat": "Ismaila Tamba",
+   "bowl": "Sekou Diaby",
+   "tags": [],
+   "ts": 1797354293908
+  },
+  {
+   "k": "2-18.4",
+   "innings": 2,
+   "over": 18.4,
+   "txt": "Sekou Diaby to Ismaila Tamba, no run",
+   "bat": "Ismaila Tamba",
+   "bowl": "Sekou Diaby",
+   "tags": [],
+   "ts": 1797354293210
+  },
+  {
+   "k": "2-18.3",
+   "innings": 2,
+   "over": 18.3,
+   "txt": "Sekou Diaby to Ismaila Tamba, no run",
+   "bat": "Ismaila Tamba",
+   "bowl": "Sekou Diaby",
+   "tags": [],
+   "ts": 1797354292594
+  },
+  {
+   "k": "2-18.2",
+   "innings": 2,
+   "over": 18.2,
+   "txt": "Sekou Diaby to Ismaila Tamba, 2 runs",
+   "bat": "Ismaila Tamba",
+   "bowl": "Sekou Diaby",
+   "tags": [],
+   "ts": 1797354290329
+  },
+  {
+   "k": "2-18.1",
+   "innings": 2,
+   "over": 18.1,
+   "txt": "Sekou Diaby to Ismaila Tamba, no run",
+   "bat": "Ismaila Tamba",
+   "bowl": "Sekou Diaby",
+   "tags": [],
+   "ts": 1797354288429
+  },
+  {
+   "k": "2-17.6",
+   "innings": 2,
+   "over": 17.6,
+   "txt": "Shetty Shailesh to Musa Jobarteh, out Caught by Theodore Macalou!! Musa Jobarteh c Theodore Macalou b Shetty Shailesh 5(6)",
+   "bat": "Musa Jobarteh",
+   "bowl": "Shetty Shailesh",
+   "tags": [
+    "W"
+   ],
+   "ts": 1797354121915
   }
  ],
  "posts": []
