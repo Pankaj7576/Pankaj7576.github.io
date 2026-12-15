@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-16T00:47:49+05:30",
- "generated_ist": "16 Dec, 12:47 AM IST",
+ "generated": "2026-12-16T01:04:09+05:30",
+ "generated_ist": "16 Dec, 01:04 AM IST",
  "match": {
   "id": "151613",
   "label": "IND vs SL",
@@ -329,5 +329,397 @@
    "link": "posted",
    "img": "images/hit_151613_s1797176322360.jpg"
   }
- ]
+ ],
+ "innings": [
+  {
+   "team": "India",
+   "short": "IND",
+   "runs": 340,
+   "wickets": 10,
+   "overs": 49.5,
+   "rr": 6.82,
+   "batting": [
+    {
+     "name": "Rohit Sharma",
+     "out": "b Dilshan Madushanka",
+     "runs": 116,
+     "balls": 108,
+     "fours": 13,
+     "sixes": 4,
+     "sr": 107.41
+    },
+    {
+     "name": "Shubman Gill",
+     "out": "c Kusal Mendis b Dilshan Madushanka",
+     "runs": 2,
+     "balls": 7,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 28.57
+    },
+    {
+     "name": "Virat Kohli",
+     "out": "c Asitha Fernando b Dunith Wellalage",
+     "runs": 136,
+     "balls": 96,
+     "fours": 14,
+     "sixes": 6,
+     "sr": 141.67
+    },
+    {
+     "name": "Ishan Kishan",
+     "out": "c Avishka Fernando b Asitha Fernando",
+     "runs": 26,
+     "balls": 27,
+     "fours": 2,
+     "sixes": 0,
+     "sr": 96.3
+    },
+    {
+     "name": "KL Rahul",
+     "out": "b Wanindu Hasaranga",
+     "runs": 14,
+     "balls": 16,
+     "fours": 1,
+     "sixes": 0,
+     "sr": 87.5
+    },
+    {
+     "name": "Ravindra Jadeja",
+     "out": "c Pathum Nissanka b Asitha Fernando",
+     "runs": 25,
+     "balls": 28,
+     "fours": 1,
+     "sixes": 0,
+     "sr": 89.29
+    },
+    {
+     "name": "Nitish Kumar Reddy",
+     "out": "c and b Dushmantha Chameera",
+     "runs": 2,
+     "balls": 4,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 50
+    },
+    {
+     "name": "Gurnoor Brar",
+     "out": "c Kusal Mendis b Dushmantha Chameera",
+     "runs": 11,
+     "balls": 6,
+     "fours": 1,
+     "sixes": 1,
+     "sr": 183.33
+    },
+    {
+     "name": "Arshdeep Singh",
+     "out": "c and b Asitha Fernando",
+     "runs": 0,
+     "balls": 6,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 0
+    },
+    {
+     "name": "Kuldeep Yadav",
+     "out": "not out",
+     "runs": 1,
+     "balls": 1,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 100
+    },
+    {
+     "name": "Jasprit Bumrah",
+     "out": "c and b Asitha Fernando",
+     "runs": 0,
+     "balls": 1,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Asitha Fernando",
+     "overs": 9.5,
+     "maidens": 0,
+     "runs": 72,
+     "wickets": 4,
+     "econ": 7.3
+    },
+    {
+     "name": "Dilshan Madushanka",
+     "overs": 10,
+     "maidens": 0,
+     "runs": 74,
+     "wickets": 2,
+     "econ": 7.4
+    },
+    {
+     "name": "Dushmantha Chameera",
+     "overs": 8,
+     "maidens": 0,
+     "runs": 61,
+     "wickets": 2,
+     "econ": 7.6
+    },
+    {
+     "name": "Dunith Wellalage",
+     "overs": 10,
+     "maidens": 0,
+     "runs": 64,
+     "wickets": 1,
+     "econ": 6.4
+    },
+    {
+     "name": "Wanindu Hasaranga",
+     "overs": 10,
+     "maidens": 0,
+     "runs": 58,
+     "wickets": 1,
+     "econ": 5.8
+    },
+    {
+     "name": "Dasun Shanaka",
+     "overs": 2,
+     "maidens": 0,
+     "runs": 7,
+     "wickets": 0,
+     "econ": 3.5
+    }
+   ],
+   "fow": [
+    {
+     "name": "Shubman Gill",
+     "over": 1.4,
+     "runs": 4,
+     "n": 1
+    },
+    {
+     "name": "Virat Kohli",
+     "over": 31.5,
+     "runs": 234,
+     "n": 2
+    },
+    {
+     "name": "Rohit Sharma",
+     "over": 38.2,
+     "runs": 276,
+     "n": 3
+    },
+    {
+     "name": "KL Rahul",
+     "over": 43.2,
+     "runs": 302,
+     "n": 4
+    },
+    {
+     "name": "Ishan Kishan",
+     "over": 45.3,
+     "runs": 318,
+     "n": 5
+    },
+    {
+     "name": "Nitish Kumar Reddy",
+     "over": 46.4,
+     "runs": 323,
+     "n": 6
+    },
+    {
+     "name": "Gurnoor Brar",
+     "over": 48.2,
+     "runs": 339,
+     "n": 7
+    },
+    {
+     "name": "Ravindra Jadeja",
+     "over": 49.1,
+     "runs": 339,
+     "n": 8
+    },
+    {
+     "name": "Arshdeep Singh",
+     "over": 49.4,
+     "runs": 340,
+     "n": 9
+    },
+    {
+     "name": "Jasprit Bumrah",
+     "over": 49.5,
+     "runs": 340,
+     "n": 10
+    }
+   ],
+   "extras": {
+    "byes": 0,
+    "legByes": 4,
+    "noBalls": 1,
+    "penalty": 0,
+    "total": 7,
+    "wides": 2
+   },
+   "batting_team": false,
+   "id": 2
+  },
+  {
+   "team": "Sri Lanka",
+   "short": "SL",
+   "runs": 345,
+   "wickets": 4,
+   "overs": 42.1,
+   "rr": 8.18,
+   "batting": [
+    {
+     "name": "Pathum Nissanka",
+     "out": "c KL Rahul b Gurnoor Brar",
+     "runs": 9,
+     "balls": 14,
+     "fours": 2,
+     "sixes": 0,
+     "sr": 64.29
+    },
+    {
+     "name": "Avishka Fernando",
+     "out": "b Gurnoor Brar",
+     "runs": 39,
+     "balls": 26,
+     "fours": 7,
+     "sixes": 0,
+     "sr": 150
+    },
+    {
+     "name": "Kusal Mendis",
+     "out": "run out (Nitish Reddy/KL Rahul)",
+     "runs": 123,
+     "balls": 95,
+     "fours": 17,
+     "sixes": 4,
+     "sr": 129.47
+    },
+    {
+     "name": "Pavan Rathnayake",
+     "out": "c Arshdeep Singh b Jasprit Bumrah",
+     "runs": 119,
+     "balls": 87,
+     "fours": 17,
+     "sixes": 1,
+     "sr": 136.78
+    },
+    {
+     "name": "Janith Liyanage",
+     "out": "not out",
+     "runs": 23,
+     "balls": 18,
+     "fours": 2,
+     "sixes": 1,
+     "sr": 127.78
+    },
+    {
+     "name": "Dasun Shanaka",
+     "out": "not out",
+     "runs": 26,
+     "balls": 13,
+     "fours": 2,
+     "sixes": 2,
+     "sr": 200
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Jasprit Bumrah",
+     "overs": 9,
+     "maidens": 0,
+     "runs": 49,
+     "wickets": 1,
+     "econ": 5.4
+    },
+    {
+     "name": "Arshdeep Singh",
+     "overs": 7,
+     "maidens": 0,
+     "runs": 65,
+     "wickets": 0,
+     "econ": 9.3
+    },
+    {
+     "name": "Gurnoor Brar",
+     "overs": 8,
+     "maidens": 0,
+     "runs": 80,
+     "wickets": 2,
+     "econ": 10
+    },
+    {
+     "name": "Kuldeep Yadav",
+     "overs": 10,
+     "maidens": 1,
+     "runs": 79,
+     "wickets": 0,
+     "econ": 7.9
+    },
+    {
+     "name": "Ravindra Jadeja",
+     "overs": 6,
+     "maidens": 0,
+     "runs": 37,
+     "wickets": 0,
+     "econ": 6.2
+    },
+    {
+     "name": "Nitish Kumar Reddy",
+     "overs": 2.1,
+     "maidens": 0,
+     "runs": 34,
+     "wickets": 0,
+     "econ": 15.7
+    }
+   ],
+   "fow": [
+    {
+     "name": "Pathum Nissanka",
+     "over": 5.5,
+     "runs": 44,
+     "n": 1
+    },
+    {
+     "name": "Avishka Fernando",
+     "over": 7.2,
+     "runs": 51,
+     "n": 2
+    },
+    {
+     "name": "Pavan Rathnayake",
+     "over": 36.2,
+     "runs": 294,
+     "n": 3
+    },
+    {
+     "name": "Kusal Mendis",
+     "over": 37.4,
+     "runs": 298,
+     "n": 4
+    }
+   ],
+   "extras": {
+    "byes": 0,
+    "legByes": 1,
+    "noBalls": 0,
+    "penalty": 0,
+    "total": 6,
+    "wides": 5
+   },
+   "batting_team": true,
+   "id": 5
+  }
+ ],
+ "snap": {
+  "striker": null,
+  "nonstriker": null,
+  "bowler": null,
+  "crr": null,
+  "rrr": null,
+  "target": null,
+  "partnership": null
+ }
 }
