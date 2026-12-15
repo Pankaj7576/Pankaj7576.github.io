@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-15T15:34:16+05:30",
- "generated_ist": "15 Dec, 03:34 PM IST",
+ "generated": "2026-12-15T15:45:20+05:30",
+ "generated_ist": "15 Dec, 03:45 PM IST",
  "match": {
   "id": "167431",
   "label": "SYS vs BRH",
@@ -8,8 +8,8 @@
   "series": "Big Bash League 2026-27",
   "venue": "The Gabba",
   "city": "Brisbane",
-  "state": "Innings Break",
-  "status": "Innings Break",
+  "state": "In Progress",
+  "status": "Brisbane Heat need 213 runs",
   "start": "1:45 PM",
   "day": "2026-12-15",
   "toss": {
@@ -17,7 +17,7 @@
    "tossWinnerName": "Brisbane Heat",
    "decision": "Bowling"
   },
-  "result": "Innings Break",
+  "result": "",
   "team1": "Brisbane Heat",
   "team2": "Sydney Sixers",
   "team1s": "BRH",
@@ -37,48 +37,133 @@
  },
  "balls": [
   {
-   "k": "t-1797328506819",
+   "k": "t-1797329616931",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Sean Abbott, right-arm fast medium, comes into the attack",
+   "bat": "Usman Khawaja",
+   "bowl": "Sean Abbott",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797329616931
+  },
+  {
+   "k": "t-1797329387022",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Hugh Weibgen and Usman Khawaja are at the crease. Hugh Weibgen is on strike. Ben Dwarshuis will open the attack",
+   "bat": "BRH",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797329387022
+  },
+  {
+   "k": "t-1797329114436",
    "innings": 1,
    "over": 0.0,
-   "txt": "19:55 Local Time, 09:55 GMT, 15:25 IST: The Sixers have managed to put a massive score on the board, and it won't be an easy chase for Brisbane Heat. Spencer Johnson, Thomas Balkin and Callum Vidler bowled with good pace and bounce with the new ball and didn't allow the Sixers to get off to a quick start. Tim Seifert was dismissed early, and then it looked like Josh Philippe had been caught brilliantly behind the stumps, only for him to survive as the ball dropped inches in front of the diving keeper. From there on, Philippe took over and played a phenomenal knock. The Sixers were 125/2 at the end of 12 overs before managing to plunder 42 runs in the two overs of the Power Surge, with Jack Edwards in particular playing a blinder. He smashed the second-fastest fifty in BBL history, scoring 55 off just 18 deliveries. The Sixers collected 135 runs in the last nine overs, with Philippe finishing the innings with three consecutive boundaries to remain unbeaten on 94.",
+   "txt": "We are back. A massive run chase ahead of us. Ben Dwarshuis has the new ball in hand as the count down begins. Wide slip in place.",
    "bat": "SYS",
    "bowl": "",
    "tags": [],
    "kind": "text",
-   "ts": 1797328506819
+   "ts": 1797329114436
   },
   {
-   "k": "t-1797328180264",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Gurinder Sandhu [3.0-0-33-0] is back into the attack",
-   "bat": "Josh Philippe",
-   "bowl": "Gurinder Sandhu",
+   "k": "ov-1",
+   "innings": 2,
+   "over": 1.99,
+   "txt": "Over 1 — Wd 1 0 1 4 0 0",
+   "bat": "",
+   "bowl": "",
    "tags": [],
-   "kind": "text",
-   "ts": 1797328180264
+   "kind": "over",
+   "runs": 7,
+   "ts": 1797329572370
   },
   {
-   "k": "t-1797327906763",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Spencer Johnson [3.0-0-39-1] is back into the attack",
-   "bat": "Josh Philippe",
-   "bowl": "Spencer Johnson",
-   "tags": [],
-   "kind": "text",
-   "ts": 1797327906763
+   "k": "2-1.2",
+   "innings": 2,
+   "over": 1.2,
+   "txt": "Sean Abbott to Usman Khawaja, SIX, good shot. Usman Khawaja walks across his stumps and goes up and over the keeper.",
+   "bat": "Usman Khawaja",
+   "bowl": "Sean Abbott",
+   "tags": [
+    "6"
+   ],
+   "ts": 1797329668010
   },
   {
-   "k": "t-1797327771212",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Ben Dwarshuis, left handed bat, comes to the crease",
-   "bat": "Ben Dwarshuis",
-   "bowl": "Thomas Balkin",
+   "k": "2-1.1",
+   "innings": 2,
+   "over": 1.1,
+   "txt": "Sean Abbott to Usman Khawaja, no run, length delivery across the left-hander. Usman Khawaja slogs across the line and misses",
+   "bat": "Usman Khawaja",
+   "bowl": "Sean Abbott",
    "tags": [],
-   "kind": "text",
-   "ts": 1797327771212
+   "ts": 1797329631155
+  },
+  {
+   "k": "2-0.6",
+   "innings": 2,
+   "over": 0.6,
+   "txt": "Ben Dwarshuis to Hugh Weibgen, no run, not a bad first over from Ben Dwarshuis. He cuts Hugh Weibgen in half as he makes room to access the off-side. The ball swings in and beats the inside edge of the bat and goes through to the keeper",
+   "bat": "Hugh Weibgen",
+   "bowl": "Ben Dwarshuis",
+   "tags": [],
+   "ts": 1797329572368
+  },
+  {
+   "k": "2-0.5",
+   "innings": 2,
+   "over": 0.5,
+   "txt": "Ben Dwarshuis to Hugh Weibgen, no run, swings in from middle and leg. Hugh Weibgen misses the tuck and the ball hits Hugh Weibgen high on the front pad",
+   "bat": "Hugh Weibgen",
+   "bowl": "Ben Dwarshuis",
+   "tags": [],
+   "ts": 1797329531120
+  },
+  {
+   "k": "2-0.4",
+   "innings": 2,
+   "over": 0.4,
+   "txt": "Ben Dwarshuis to Hugh Weibgen, FOUR, Hugh Weibgen shuffles across and lines himself for a big hit. He picks the length early and goes through the line to hit a one bounce four down to long-off",
+   "bat": "Hugh Weibgen",
+   "bowl": "Ben Dwarshuis",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797329506138
+  },
+  {
+   "k": "2-0.3",
+   "innings": 2,
+   "over": 0.3,
+   "txt": "Ben Dwarshuis to Usman Khawaja, 1 run, swings away from the left-hander. Usman Khawaja steers it down to third man",
+   "bat": "Usman Khawaja",
+   "bowl": "Ben Dwarshuis",
+   "tags": [],
+   "ts": 1797329465992
+  },
+  {
+   "k": "2-0.2",
+   "innings": 2,
+   "over": 0.2,
+   "txt": "Ben Dwarshuis to Usman Khawaja, no run, short delivery outside off, Usman Khawaja pulls it to mid-wicket",
+   "bat": "Usman Khawaja",
+   "bowl": "Ben Dwarshuis",
+   "tags": [],
+   "ts": 1797329432268
+  },
+  {
+   "k": "2-0.1",
+   "innings": 2,
+   "over": 0.1,
+   "txt": "Ben Dwarshuis to Hugh Weibgen, 1 run, good length delivery across the right-hander, Hugh Weibgen dabs it down to third man and gets off the mark",
+   "bat": "Hugh Weibgen",
+   "bowl": "Ben Dwarshuis",
+   "tags": [],
+   "ts": 1797329396722
   },
   {
    "k": "ov-20",
@@ -91,18 +176,6 @@
    "kind": "over",
    "runs": 19,
    "ts": 1797328418405
-  },
-  {
-   "k": "ov-19",
-   "innings": 1,
-   "over": 19.99,
-   "txt": "Over 19 — 2 1 0 1 4 1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 9,
-   "ts": 1797328118848
   },
   {
    "k": "1-19.6",
@@ -170,116 +243,6 @@
    "bowl": "Gurinder Sandhu",
    "tags": [],
    "ts": 1797328186354
-  },
-  {
-   "k": "ov-18",
-   "innings": 1,
-   "over": 18.99,
-   "txt": "Over 18 — 1 0 Wd 4 W 0 4",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 10,
-   "ts": 1797327843964
-  },
-  {
-   "k": "1-18.6",
-   "innings": 1,
-   "over": 18.6,
-   "txt": "Spencer Johnson to Josh Philippe, 1 run, low full toss tailing away with the angle outside off, Josh Philippe slices it to deep backward point and retains the strike",
-   "bat": "Josh Philippe",
-   "bowl": "Spencer Johnson",
-   "tags": [],
-   "ts": 1797328118846
-  },
-  {
-   "k": "1-18.5",
-   "innings": 1,
-   "over": 18.5,
-   "txt": "Spencer Johnson to Josh Philippe, FOUR, short, and Philippe flat-bats it over mid-on. One bounce and into the boundary",
-   "bat": "Josh Philippe",
-   "bowl": "Spencer Johnson",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797328089968
-  },
-  {
-   "k": "1-18.4",
-   "innings": 1,
-   "over": 18.4,
-   "txt": "Spencer Johnson to Ben Dwarshuis, 1 run, not sure the fielder picked that up in the lights at deep fine leg. Short and into the body, the left-hander gets a top edge on the pull. The ball goes to the right and in front of the fine-leg fielder, who fails to get across despite having enough time",
-   "bat": "Ben Dwarshuis",
-   "bowl": "Spencer Johnson",
-   "tags": [],
-   "ts": 1797328053362
-  },
-  {
-   "k": "1-18.3",
-   "innings": 1,
-   "over": 18.3,
-   "txt": "Spencer Johnson to Ben Dwarshuis, no run, comes round the wicket and drops it short, Ben Dwarshuis backs away to play the cut but misses",
-   "bat": "Ben Dwarshuis",
-   "bowl": "Spencer Johnson",
-   "tags": [],
-   "ts": 1797328016708
-  },
-  {
-   "k": "1-18.2",
-   "innings": 1,
-   "over": 18.2,
-   "txt": "Spencer Johnson to Josh Philippe, 1 run, swings and inside halves it to mid-on for a quick single - 200 up for the Sixers",
-   "bat": "Josh Philippe",
-   "bowl": "Spencer Johnson",
-   "tags": [
-    "6"
-   ],
-   "ts": 1797327953134
-  },
-  {
-   "k": "1-18.1",
-   "innings": 1,
-   "over": 18.1,
-   "txt": "Spencer Johnson to Josh Philippe, 2 runs, full toss outside off, Philippe reaches out and opens the bat face but fails to connect cleanly. The ball drops in front of deep backward point, allowing the batters to come back for two",
-   "bat": "Josh Philippe",
-   "bowl": "Spencer Johnson",
-   "tags": [],
-   "ts": 1797327916930
-  },
-  {
-   "k": "1-17.6",
-   "innings": 1,
-   "over": 17.6,
-   "txt": "Thomas Balkin to Ben Dwarshuis, FOUR, Marnus is the man at mid-on, but he can't get there. Pace off, shortish and angling away, and the left-hander flat-bats it down the ground. Not much timing, but he gets it straight enough to beat the diving fielder and the ball races away for four",
-   "bat": "Ben Dwarshuis",
-   "bowl": "Thomas Balkin",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797327843962
-  },
-  {
-   "k": "1-17.5",
-   "innings": 1,
-   "over": 17.5,
-   "txt": "Thomas Balkin to Ben Dwarshuis, no run, hard length angling away, Ben Dwarshuis swings and misses",
-   "bat": "Ben Dwarshuis",
-   "bowl": "Thomas Balkin",
-   "tags": [],
-   "ts": 1797327801678
-  },
-  {
-   "k": "1-17.4",
-   "innings": 1,
-   "over": 17.4,
-   "txt": "Thomas Balkin to Jack Edwards, out Caught by Hugh Weibgen!! That's another poor delivery, but it has paid off, and the Heat won't mind one bit as they get the big wicket of Edwards. It's a change-up, but the line is well outside leg. Edwards looks to heave it away but fails to connect cleanly, and the fielder at deep backward square leg moves to his right to take the catch. What a knock this was from the new skipper! Jack Edwards c Hugh Weibgen b Thomas Balkin 55(18) [4s-4 6s-6]",
-   "bat": "Jack Edwards",
-   "bowl": "Thomas Balkin",
-   "tags": [
-    "W"
-   ],
-   "ts": 1797327740211
   }
  ],
  "posts": []
