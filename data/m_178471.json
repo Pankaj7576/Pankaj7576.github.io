@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-15T14:06:15+05:30",
- "generated_ist": "15 Dec, 02:06 PM IST",
+ "generated": "2026-12-15T14:17:13+05:30",
+ "generated_ist": "15 Dec, 02:17 PM IST",
  "match": {
   "id": "178471",
   "label": "SLW vs AUSW",
@@ -37,6 +37,28 @@
  },
  "balls": [
   {
+   "k": "t-1797324251501",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Nimasha Meepage, right handed bat, comes to the crease",
+   "bat": "Nimasha Meepage",
+   "bowl": "Tahlia McGrath",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797324251501
+  },
+  {
+   "k": "t-1797324231923",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Tahlia McGrath to Sugandika Kumari, THATS OUT!! Caught!!",
+   "bat": "Sugandika Kumari",
+   "bowl": "Tahlia McGrath",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797324231923
+  },
+  {
    "k": "t-1797323717213",
    "innings": 1,
    "over": 0.0,
@@ -70,17 +92,6 @@
    "ts": 1797323672316
   },
   {
-   "k": "t-1797323651569",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Tahlia McGrath to Kaushani Nuthyangana, THATS OUT!! Caught!!",
-   "bat": "Kaushani Nuthyangana",
-   "bowl": "Tahlia McGrath",
-   "tags": [],
-   "kind": "text",
-   "ts": 1797323651569
-  },
-  {
    "k": "ov-43",
    "innings": 1,
    "over": 43.99,
@@ -91,6 +102,48 @@
    "kind": "over",
    "runs": 7,
    "ts": 1797323730954
+  },
+  {
+   "k": "1-43.4",
+   "innings": 1,
+   "over": 43.4,
+   "txt": "Tahlia McGrath to Nimasha Meepage, 1 run",
+   "bat": "Nimasha Meepage",
+   "bowl": "Tahlia McGrath",
+   "tags": [],
+   "ts": 1797324263785
+  },
+  {
+   "k": "1-43.3",
+   "innings": 1,
+   "over": 43.3,
+   "txt": "Tahlia McGrath to Nimasha Meepage, no run",
+   "bat": "Nimasha Meepage",
+   "bowl": "Tahlia McGrath",
+   "tags": [],
+   "ts": 1797324260826
+  },
+  {
+   "k": "1-43.2",
+   "innings": 1,
+   "over": 43.2,
+   "txt": "Tahlia McGrath to Nimasha Meepage, no run",
+   "bat": "Nimasha Meepage",
+   "bowl": "Tahlia McGrath",
+   "tags": [],
+   "ts": 1797324260464
+  },
+  {
+   "k": "1-43.1",
+   "innings": 1,
+   "over": 43.1,
+   "txt": "Tahlia McGrath to Sugandika Kumari, out Caught by Alana King!! Sugandika Kumari c Alana King b Tahlia McGrath 8(8) [4s-1]",
+   "bat": "Sugandika Kumari",
+   "bowl": "Tahlia McGrath",
+   "tags": [
+    "W"
+   ],
+   "ts": 1797324232759
   },
   {
    "k": "ov-42",
@@ -167,18 +220,6 @@
    "ts": 1797323720966
   },
   {
-   "k": "ov-41",
-   "innings": 1,
-   "over": 41.99,
-   "txt": "Over 41 — 0 4 1 0 0 1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 6,
-   "ts": 1797323297188
-  },
-  {
    "k": "1-41.6",
    "innings": 1,
    "over": 41.6,
@@ -231,56 +272,6 @@
     "W"
    ],
    "ts": 1797323652648
-  },
-  {
-   "k": "1-41.1",
-   "innings": 1,
-   "over": 41.1,
-   "txt": "Tahlia McGrath to Kawya Kavindi, 1 run",
-   "bat": "Kawya Kavindi",
-   "bowl": "Tahlia McGrath",
-   "tags": [],
-   "ts": 1797323644774
-  },
-  {
-   "k": "1-40.6",
-   "innings": 1,
-   "over": 40.6,
-   "txt": "Georgia Wareham to Kawya Kavindi, 1 run",
-   "bat": "Kawya Kavindi",
-   "bowl": "Georgia Wareham",
-   "tags": [],
-   "ts": 1797323297186
-  },
-  {
-   "k": "1-40.5",
-   "innings": 1,
-   "over": 40.5,
-   "txt": "Georgia Wareham to Kawya Kavindi, no run",
-   "bat": "Kawya Kavindi",
-   "bowl": "Georgia Wareham",
-   "tags": [],
-   "ts": 1797323293579
-  },
-  {
-   "k": "1-40.4",
-   "innings": 1,
-   "over": 40.4,
-   "txt": "Georgia Wareham to Kawya Kavindi, no run",
-   "bat": "Kawya Kavindi",
-   "bowl": "Georgia Wareham",
-   "tags": [],
-   "ts": 1797323293193
-  },
-  {
-   "k": "1-40.3",
-   "innings": 1,
-   "over": 40.3,
-   "txt": "Georgia Wareham to Kaushani Nuthyangana, 1 run",
-   "bat": "Kaushani Nuthyangana",
-   "bowl": "Georgia Wareham",
-   "tags": [],
-   "ts": 1797323292766
   }
  ],
  "posts": []
