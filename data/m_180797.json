@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-15T13:22:14+05:30",
- "generated_ist": "15 Dec, 01:22 PM IST",
+ "generated": "2026-12-15T13:33:14+05:30",
+ "generated_ist": "15 Dec, 01:33 PM IST",
  "match": {
   "id": "180797",
   "label": "INDWU19 vs TWU19",
@@ -9,7 +9,7 @@
   "venue": "ICC Academy Ground No 2",
   "city": "Dubai",
   "state": "In Progress",
-  "status": "Thailand Women U19 need 137 runs in 47 balls",
+  "status": "Thailand Women U19 need 130 runs in 32 balls",
   "start": "10:30 AM",
   "day": "2026-12-15",
   "toss": {
@@ -37,49 +37,228 @@
  },
  "balls": [
   {
-   "k": "t-1797321076238",
+   "k": "t-1797321764080",
    "innings": 2,
    "over": 0.0,
-   "txt": "Kumari Palak, right-arm medium, comes into the attack",
+   "txt": "Kumari Palak to Kanlaya Khongpanapra, THATS OUT!! Bowled!!",
+   "bat": "Kanlaya Khongpanapra",
+   "bowl": "Kumari Palak",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797321764080
+  },
+  {
+   "k": "t-1797321629515",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Kanlaya Khongpanapra, right handed bat, comes to the crease",
    "bat": "Koranit Suwanchonrathi",
    "bowl": "Kumari Palak",
    "tags": [],
    "kind": "text",
-   "ts": 1797321076238
+   "ts": 1797321629515
   },
   {
-   "k": "t-1797320903593",
+   "k": "t-1797321471304",
    "innings": 2,
    "over": 0.0,
-   "txt": "Nidhi Mahto [1.0-1-0-0] is back into the attack",
-   "bat": "Koranit Suwanchonrathi",
-   "bowl": "Nidhi Mahto",
+   "txt": "Uma Kashvi to Naomi Hamilton, THATS OUT!! Caught&Bowled!!",
+   "bat": "Naomi Hamilton",
+   "bowl": "Uma Kashvi",
    "tags": [],
    "kind": "text",
-   "ts": 1797320903593
+   "ts": 1797321471304
   },
   {
-   "k": "t-1797320737791",
+   "k": "t-1797321462105",
    "innings": 2,
    "over": 0.0,
-   "txt": "Achsah Parmar, right-arm leg break, comes into the attack",
+   "txt": "Uma Kashvi [2.0-0-4-1] is back into the attack",
    "bat": "Koranit Suwanchonrathi",
-   "bowl": "Achsah Parmar",
+   "bowl": "Uma Kashvi",
    "tags": [],
    "kind": "text",
-   "ts": 1797320737791
+   "ts": 1797321462105
   },
   {
-   "k": "ov-12",
+   "k": "ov-14",
    "innings": 2,
-   "over": 12.99,
-   "txt": "Over 12 — 0 0 4 0 0 1",
+   "over": 14.99,
+   "txt": "Over 14 — 0 1 0 0 0 W",
    "bat": "",
    "bowl": "",
    "tags": [],
    "kind": "over",
-   "runs": 5,
-   "ts": 1797321012789
+   "runs": 1,
+   "ts": 1797321472236
+  },
+  {
+   "k": "2-14.4",
+   "innings": 2,
+   "over": 14.4,
+   "txt": "Kumari Palak to Kanlaya Khongpanapra, out Bowled!! Kanlaya Khongpanapra b Kumari Palak 4(2) [4s-1]",
+   "bat": "Kanlaya Khongpanapra",
+   "bowl": "Kumari Palak",
+   "tags": [
+    "W"
+   ],
+   "ts": 1797321765201
+  },
+  {
+   "k": "2-14.3",
+   "innings": 2,
+   "over": 14.3,
+   "txt": "Kumari Palak to Kanlaya Khongpanapra, FOUR",
+   "bat": "Kanlaya Khongpanapra",
+   "bowl": "Kumari Palak",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797321755215
+  },
+  {
+   "k": "2-14.2",
+   "innings": 2,
+   "over": 14.2,
+   "txt": "Kumari Palak to Koranit Suwanchonrathi, 1 run",
+   "bat": "Koranit Suwanchonrathi",
+   "bowl": "Kumari Palak",
+   "tags": [],
+   "ts": 1797321653753
+  },
+  {
+   "k": "2-14.1",
+   "innings": 2,
+   "over": 14.1,
+   "txt": "Kumari Palak to Koranit Suwanchonrathi, no run",
+   "bat": "Koranit Suwanchonrathi",
+   "bowl": "Kumari Palak",
+   "tags": [],
+   "ts": 1797321639170
+  },
+  {
+   "k": "ov-13",
+   "innings": 2,
+   "over": 13.99,
+   "txt": "Over 13 — 0 0 0 B1 0 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 1,
+   "ts": 1797321257858
+  },
+  {
+   "k": "2-13.6",
+   "innings": 2,
+   "over": 13.6,
+   "txt": "Uma Kashvi to Naomi Hamilton, out Caught&Bowled!! Naomi Hamilton c and b Uma Kashvi 8(24) [4s-1]",
+   "bat": "Naomi Hamilton",
+   "bowl": "Uma Kashvi",
+   "tags": [
+    "W"
+   ],
+   "ts": 1797321472234
+  },
+  {
+   "k": "2-13.5",
+   "innings": 2,
+   "over": 13.5,
+   "txt": "Uma Kashvi to Naomi Hamilton, no run",
+   "bat": "Naomi Hamilton",
+   "bowl": "Uma Kashvi",
+   "tags": [],
+   "ts": 1797321466364
+  },
+  {
+   "k": "2-13.4",
+   "innings": 2,
+   "over": 13.4,
+   "txt": "Uma Kashvi to Naomi Hamilton, no run",
+   "bat": "Naomi Hamilton",
+   "bowl": "Uma Kashvi",
+   "tags": [],
+   "ts": 1797321466057
+  },
+  {
+   "k": "2-13.3",
+   "innings": 2,
+   "over": 13.3,
+   "txt": "Uma Kashvi to Naomi Hamilton, no run",
+   "bat": "Naomi Hamilton",
+   "bowl": "Uma Kashvi",
+   "tags": [],
+   "ts": 1797321465700
+  },
+  {
+   "k": "2-13.2",
+   "innings": 2,
+   "over": 13.2,
+   "txt": "Uma Kashvi to Koranit Suwanchonrathi, 1 run",
+   "bat": "Koranit Suwanchonrathi",
+   "bowl": "Uma Kashvi",
+   "tags": [],
+   "ts": 1797321465338
+  },
+  {
+   "k": "2-13.1",
+   "innings": 2,
+   "over": 13.1,
+   "txt": "Uma Kashvi to Koranit Suwanchonrathi, no run",
+   "bat": "Koranit Suwanchonrathi",
+   "bowl": "Uma Kashvi",
+   "tags": [],
+   "ts": 1797321463319
+  },
+  {
+   "k": "2-12.6",
+   "innings": 2,
+   "over": 12.6,
+   "txt": "Kumari Palak to Naomi Hamilton, no run",
+   "bat": "Naomi Hamilton",
+   "bowl": "Kumari Palak",
+   "tags": [],
+   "ts": 1797321257856
+  },
+  {
+   "k": "2-12.5",
+   "innings": 2,
+   "over": 12.5,
+   "txt": "Kumari Palak to Naomi Hamilton, no run",
+   "bat": "Naomi Hamilton",
+   "bowl": "Kumari Palak",
+   "tags": [],
+   "ts": 1797321242390
+  },
+  {
+   "k": "2-12.4",
+   "innings": 2,
+   "over": 12.4,
+   "txt": "Kumari Palak to Koranit Suwanchonrathi, byes, 1 run",
+   "bat": "Koranit Suwanchonrathi",
+   "bowl": "Kumari Palak",
+   "tags": [],
+   "ts": 1797321202713
+  },
+  {
+   "k": "2-12.3",
+   "innings": 2,
+   "over": 12.3,
+   "txt": "Kumari Palak to Koranit Suwanchonrathi, no run",
+   "bat": "Koranit Suwanchonrathi",
+   "bowl": "Kumari Palak",
+   "tags": [],
+   "ts": 1797321159107
+  },
+  {
+   "k": "2-12.2",
+   "innings": 2,
+   "over": 12.2,
+   "txt": "Kumari Palak to Koranit Suwanchonrathi, no run",
+   "bat": "Koranit Suwanchonrathi",
+   "bowl": "Kumari Palak",
+   "tags": [],
+   "ts": 1797321136970
   },
   {
    "k": "2-12.1",
@@ -90,194 +269,6 @@
    "bowl": "Kumari Palak",
    "tags": [],
    "ts": 1797321083621
-  },
-  {
-   "k": "ov-11",
-   "innings": 2,
-   "over": 11.99,
-   "txt": "Over 11 — 0 0 2 0 1 4",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 7,
-   "ts": 1797320811106
-  },
-  {
-   "k": "2-11.6",
-   "innings": 2,
-   "over": 11.6,
-   "txt": "Nidhi Mahto to Koranit Suwanchonrathi, 1 run",
-   "bat": "Koranit Suwanchonrathi",
-   "bowl": "Nidhi Mahto",
-   "tags": [],
-   "ts": 1797321012787
-  },
-  {
-   "k": "2-11.5",
-   "innings": 2,
-   "over": 11.5,
-   "txt": "Nidhi Mahto to Koranit Suwanchonrathi, no run",
-   "bat": "Koranit Suwanchonrathi",
-   "bowl": "Nidhi Mahto",
-   "tags": [],
-   "ts": 1797320988062
-  },
-  {
-   "k": "2-11.4",
-   "innings": 2,
-   "over": 11.4,
-   "txt": "Nidhi Mahto to Koranit Suwanchonrathi, no run",
-   "bat": "Koranit Suwanchonrathi",
-   "bowl": "Nidhi Mahto",
-   "tags": [],
-   "ts": 1797320964293
-  },
-  {
-   "k": "2-11.3",
-   "innings": 2,
-   "over": 11.3,
-   "txt": "Nidhi Mahto to Koranit Suwanchonrathi, FOUR",
-   "bat": "Koranit Suwanchonrathi",
-   "bowl": "Nidhi Mahto",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797320928464
-  },
-  {
-   "k": "2-11.2",
-   "innings": 2,
-   "over": 11.2,
-   "txt": "Nidhi Mahto to Koranit Suwanchonrathi, no run",
-   "bat": "Koranit Suwanchonrathi",
-   "bowl": "Nidhi Mahto",
-   "tags": [],
-   "ts": 1797320905718
-  },
-  {
-   "k": "2-11.1",
-   "innings": 2,
-   "over": 11.1,
-   "txt": "Nidhi Mahto to Koranit Suwanchonrathi, no run",
-   "bat": "Koranit Suwanchonrathi",
-   "bowl": "Nidhi Mahto",
-   "tags": [],
-   "ts": 1797320904886
-  },
-  {
-   "k": "ov-10",
-   "innings": 2,
-   "over": 10.99,
-   "txt": "Over 10 — 1 1 1 0 0 0",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 3,
-   "ts": 1797320473659
-  },
-  {
-   "k": "2-10.6",
-   "innings": 2,
-   "over": 10.6,
-   "txt": "Achsah Parmar to Naomi Hamilton, FOUR",
-   "bat": "Naomi Hamilton",
-   "bowl": "Achsah Parmar",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797320811104
-  },
-  {
-   "k": "2-10.5",
-   "innings": 2,
-   "over": 10.5,
-   "txt": "Achsah Parmar to Koranit Suwanchonrathi, 1 run",
-   "bat": "Koranit Suwanchonrathi",
-   "bowl": "Achsah Parmar",
-   "tags": [],
-   "ts": 1797320788862
-  },
-  {
-   "k": "2-10.4",
-   "innings": 2,
-   "over": 10.4,
-   "txt": "Achsah Parmar to Koranit Suwanchonrathi, no run",
-   "bat": "Koranit Suwanchonrathi",
-   "bowl": "Achsah Parmar",
-   "tags": [],
-   "ts": 1797320785778
-  },
-  {
-   "k": "2-10.3",
-   "innings": 2,
-   "over": 10.3,
-   "txt": "Achsah Parmar to Koranit Suwanchonrathi, 2 runs",
-   "bat": "Koranit Suwanchonrathi",
-   "bowl": "Achsah Parmar",
-   "tags": [],
-   "ts": 1797320742954
-  },
-  {
-   "k": "2-10.2",
-   "innings": 2,
-   "over": 10.2,
-   "txt": "Achsah Parmar to Koranit Suwanchonrathi, no run",
-   "bat": "Koranit Suwanchonrathi",
-   "bowl": "Achsah Parmar",
-   "tags": [],
-   "ts": 1797320739830
-  },
-  {
-   "k": "2-10.1",
-   "innings": 2,
-   "over": 10.1,
-   "txt": "Achsah Parmar to Koranit Suwanchonrathi, no run",
-   "bat": "Koranit Suwanchonrathi",
-   "bowl": "Achsah Parmar",
-   "tags": [],
-   "ts": 1797320739402
-  },
-  {
-   "k": "2-9.6",
-   "innings": 2,
-   "over": 9.6,
-   "txt": "Maitri Maniar to Naomi Hamilton, no run",
-   "bat": "Naomi Hamilton",
-   "bowl": "Maitri Maniar",
-   "tags": [],
-   "ts": 1797320473657
-  },
-  {
-   "k": "2-9.5",
-   "innings": 2,
-   "over": 9.5,
-   "txt": "Maitri Maniar to Naomi Hamilton, no run",
-   "bat": "Naomi Hamilton",
-   "bowl": "Maitri Maniar",
-   "tags": [],
-   "ts": 1797320444656
-  },
-  {
-   "k": "2-9.4",
-   "innings": 2,
-   "over": 9.4,
-   "txt": "Maitri Maniar to Naomi Hamilton, no run",
-   "bat": "Naomi Hamilton",
-   "bowl": "Maitri Maniar",
-   "tags": [],
-   "ts": 1797320428028
-  },
-  {
-   "k": "2-9.3",
-   "innings": 2,
-   "over": 9.3,
-   "txt": "Maitri Maniar to Koranit Suwanchonrathi, 1 run",
-   "bat": "Koranit Suwanchonrathi",
-   "bowl": "Maitri Maniar",
-   "tags": [],
-   "ts": 1797320411935
   }
  ],
  "posts": []
