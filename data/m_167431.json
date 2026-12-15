@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-15T16:40:12+05:30",
- "generated_ist": "15 Dec, 04:40 PM IST",
+ "generated": "2026-12-15T16:51:08+05:30",
+ "generated_ist": "15 Dec, 04:51 PM IST",
  "match": {
   "id": "167431",
   "label": "SYS vs BRH",
@@ -9,7 +9,7 @@
   "venue": "The Gabba",
   "city": "Brisbane",
   "state": "In Progress",
-  "status": "Brisbane Heat need 103 runs in 42 balls",
+  "status": "Brisbane Heat need 85 runs in 28 balls",
   "start": "1:45 PM",
   "day": "2026-12-15",
   "toss": {
@@ -37,243 +37,245 @@
  },
  "balls": [
   {
-   "k": "t-1797332900444",
+   "k": "t-1797333609689",
    "innings": 2,
    "over": 0.0,
-   "txt": "Bevon Jacobs, right handed bat, comes to the crease",
+   "txt": "Ben Dwarshuis [2.0-0-12-1] is back into the attack",
+   "bat": "Max Bryant",
+   "bowl": "Ben Dwarshuis",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797333609689
+  },
+  {
+   "k": "t-1797333472953",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Gurinder Sandhu, left handed bat, comes to the crease",
+   "bat": "Gurinder Sandhu",
+   "bowl": "Jack Edwards",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797333472953
+  },
+  {
+   "k": "t-1797333407395",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Jack Edwards to Bevon Jacobs, THATS OUT!! Caught!!",
    "bat": "Bevon Jacobs",
-   "bowl": "Hayden Kerr",
+   "bowl": "Jack Edwards",
    "tags": [],
    "kind": "text",
-   "ts": 1797332900444
+   "ts": 1797333407395
   },
   {
-   "k": "t-1797332824796",
+   "k": "t-1797333328922",
    "innings": 2,
    "over": 0.0,
-   "txt": "Hayden Kerr to Marnus Labuschagne, THATS OUT!! Run Out!!",
-   "bat": "Marnus Labuschagne",
-   "bowl": "Hayden Kerr",
+   "txt": "Max Bryant, right handed bat, comes to the crease",
+   "bat": "Max Bryant",
+   "bowl": "Jack Edwards",
    "tags": [],
    "kind": "text",
-   "ts": 1797332824796
+   "ts": 1797333328922
   },
   {
-   "k": "t-1797332594944",
+   "k": "t-1797333259788",
    "innings": 2,
    "over": 0.0,
-   "txt": "Hayden Kerr [2.0-0-21-1] is back into the attack",
-   "bat": "Marnus Labuschagne",
-   "bowl": "Hayden Kerr",
-   "tags": [],
-   "kind": "text",
-   "ts": 1797332594944
-  },
-  {
-   "k": "t-1797332352754",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Jafer Chohan [2.0-0-14-1] is back into the attack",
+   "txt": "Jack Edwards to Tim Robinson, THATS OUT!! Bowled!!",
    "bat": "Tim Robinson",
-   "bowl": "Jafer Chohan",
+   "bowl": "Jack Edwards",
    "tags": [],
    "kind": "text",
-   "ts": 1797332352754
+   "ts": 1797333259788
   },
   {
-   "k": "t-1797332330505",
+   "k": "t-1797333222920",
    "innings": 2,
    "over": 0.0,
-   "txt": "The Heat are ahead of where the Sixers were at this stage, but the visitors managed to pile on 135 runs in their final nine overs. This game is very much alive, with the Power Surge still to come.",
+   "txt": "Jack Edwards [2.0-0-15-0] is back into the attack",
+   "bat": "Tim Robinson",
+   "bowl": "Jack Edwards",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797333222920
+  },
+  {
+   "k": "t-1797333188682",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "They have taken the Power Surge, and need 100 off 36 deliveries. It's now or never for the Heat",
    "bat": "BRH",
    "bowl": "",
    "tags": [],
    "kind": "text",
-   "ts": 1797332330505
+   "ts": 1797333188682
   },
   {
-   "k": "ov-13",
+   "k": "ov-15",
    "innings": 2,
-   "over": 13.99,
-   "txt": "Over 13 — 6 1 Wd 1 W 0 0",
+   "over": 15.99,
+   "txt": "Over 15 — 6 W 1 W 4 0",
    "bat": "",
    "bowl": "",
    "tags": [],
    "kind": "over",
-   "runs": 9,
-   "ts": 1797332971117
+   "runs": 11,
+   "ts": 1797333546761
   },
   {
-   "k": "ov-12",
+   "k": "2-15.2",
    "innings": 2,
-   "over": 12.99,
-   "txt": "Over 12 — 1 1 4 2 4 0",
+   "over": 15.2,
+   "txt": "Ben Dwarshuis to Max Bryant, no run",
+   "bat": "Max Bryant",
+   "bowl": "Ben Dwarshuis",
+   "tags": [],
+   "ts": 1797333647164
+  },
+  {
+   "k": "2-15.1",
+   "innings": 2,
+   "over": 15.1,
+   "txt": "Ben Dwarshuis to Max Bryant, FOUR, shortish and around the hips, Bryant stands firm and helps it over fine leg for a boundary",
+   "bat": "Max Bryant",
+   "bowl": "Ben Dwarshuis",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797333611795
+  },
+  {
+   "k": "ov-14",
+   "innings": 2,
+   "over": 14.99,
+   "txt": "Over 14 — 0 1 1 1 0 0",
    "bat": "",
    "bowl": "",
    "tags": [],
    "kind": "over",
-   "runs": 12,
-   "ts": 1797332521304
+   "runs": 3,
+   "ts": 1797333147677
   },
   {
-   "k": "2-12.6",
+   "k": "2-14.6",
    "innings": 2,
-   "over": 12.6,
-   "txt": "Hayden Kerr to Bevon Jacobs, no run, very full on the stumps at 128.3kph, Bevon Jacobs drives it straight to cover with an opened bat face",
-   "bat": "Bevon Jacobs",
-   "bowl": "Hayden Kerr",
+   "over": 14.6,
+   "txt": "Jack Edwards to Gurinder Sandhu, no run, follows Gurinder Sandhu with a slower bumper as he fails to connect the pull. Was really into the shot early, completely deceived by the lack of pace",
+   "bat": "Gurinder Sandhu",
+   "bowl": "Jack Edwards",
    "tags": [],
-   "ts": 1797332971115
+   "ts": 1797333546759
   },
   {
-   "k": "2-12.5",
+   "k": "2-14.5",
    "innings": 2,
-   "over": 12.5,
-   "txt": "Hayden Kerr to Bevon Jacobs, no run, drops it short and generates good bounce, slanting across as well as Bevon Jacobs sways away from it",
+   "over": 14.5,
+   "txt": "Jack Edwards to Gurinder Sandhu, FOUR, low full toss on middle and off, and the tall left-hander squeezes it through the gap between mid-off and extra cover to get off the mark with a boundary",
+   "bat": "Gurinder Sandhu",
+   "bowl": "Jack Edwards",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797333506462
+  },
+  {
+   "k": "2-14.4",
+   "innings": 2,
+   "over": 14.4,
+   "txt": "Jack Edwards to Bevon Jacobs, out Caught by Josh Philippe!! Bevon Jacobs never looked comfortable during his stay in the middle, and Edwards gets his second wicket of the over! Extra pace and bounce, and Jacobs goes for the swipe but only manages a top edge. The ball goes high in the air, the keeper comes forward, settles underneath it and takes a comfortable catch. This game is all but over! Bevon Jacobs c Josh Philippe b Jack Edwards 1(6)",
    "bat": "Bevon Jacobs",
-   "bowl": "Hayden Kerr",
-   "tags": [],
-   "ts": 1797332933773
-  },
-  {
-   "k": "2-12.4",
-   "innings": 2,
-   "over": 12.4,
-   "txt": "Hayden Kerr to Marnus Labuschagne, out Marnus Labuschagne Run Out!! Marnus might be in trouble here! The right-hander attempts another one of his reverse scoops after moving across, but Kerr nails the yorker and pins him on the boot as he fails to get underneath it. Marnus then tries to steal a single, but Kerr is quick to get to the ball on his follow-through and underarms it onto the stumps. Bullseye! Despite the dive, Marnus is caught short and will have to walk back. Marnus Labuschagne run out (Hayden Kerr) 25(14) [4s-1 6s-2]",
-   "bat": "Marnus Labuschagne",
-   "bowl": "Hayden Kerr",
+   "bowl": "Jack Edwards",
    "tags": [
     "W"
    ],
-   "ts": 1797332826019
+   "ts": 1797333408335
   },
   {
-   "k": "2-12.3",
+   "k": "2-14.3",
    "innings": 2,
-   "over": 12.3,
-   "txt": "Hayden Kerr to Tim Robinson, 1 run, fullish outside off, Tim Robinson leans forward and drives it to deep extra cover only for a single. Meanwhile, Marnus wants a bat change",
+   "over": 14.3,
+   "txt": "Jack Edwards to Max Bryant, 1 run, low full toss drifting into the pads, Max Bryant eases it through mid-wicket for a single",
+   "bat": "Max Bryant",
+   "bowl": "Jack Edwards",
+   "tags": [],
+   "ts": 1797333370361
+  },
+  {
+   "k": "2-14.2",
+   "innings": 2,
+   "over": 14.2,
+   "txt": "Jack Edwards to Tim Robinson, out Bowled!! Jack Edwards continues to rule the Power Surge and gets his revenge off the second delivery! Pushes this one quicker and fuller as Robinson, flat-footed, looks to swing across the line. The ball goes past the inside edge, and crashes into the leg stump. Edwards is pumped up! Tim Robinson b Jack Edwards 50(33) [4s-3 6s-2]",
    "bat": "Tim Robinson",
-   "bowl": "Hayden Kerr",
-   "tags": [],
-   "ts": 1797332732238
+   "bowl": "Jack Edwards",
+   "tags": [
+    "W"
+   ],
+   "ts": 1797333260686
   },
   {
-   "k": "2-12.2",
+   "k": "2-14.1",
    "innings": 2,
-   "over": 12.2,
-   "txt": "Hayden Kerr to Marnus Labuschagne, 1 run, nails the yorker outside off, Marnus Labuschagne jams it to the right of cover for a single",
-   "bat": "Marnus Labuschagne",
-   "bowl": "Hayden Kerr",
-   "tags": [],
-   "ts": 1797332654031
-  },
-  {
-   "k": "2-12.1",
-   "innings": 2,
-   "over": 12.1,
-   "txt": "Hayden Kerr to Marnus Labuschagne, SIX, dropped, and he's palmed it over the cushion! Not a great delivery, on length and down leg, and the right-hander sits down and picks it up towards fine leg. The fielder is a couple of steps inside the boundary, leaps and goes for the reverse cup but palms it over the fence for six",
-   "bat": "Marnus Labuschagne",
-   "bowl": "Hayden Kerr",
+   "over": 14.1,
+   "txt": "Jack Edwards to Tim Robinson, SIX, there you go! Edwards makes the mistake of going full, and Robinson launches it cleanly over long-on for six to bring up his half-century. No big celebrations, just a raise of the bat and a thumbs-up",
+   "bat": "Tim Robinson",
+   "bowl": "Jack Edwards",
    "tags": [
     "6"
    ],
-   "ts": 1797332602055
+   "ts": 1797333228397
   },
   {
-   "k": "ov-11",
+   "k": "2-13.6",
    "innings": 2,
-   "over": 11.99,
-   "txt": "Over 11 — 1 1 1 1 0 1",
-   "bat": "",
-   "bowl": "",
+   "over": 13.6,
+   "txt": "Joel Davies to Bevon Jacobs, no run, flat and angling in, Jacobs swings across the line but misses. The ball hits him on the front pad and rolls away towards short fine leg",
+   "bat": "Bevon Jacobs",
+   "bowl": "Joel Davies",
    "tags": [],
-   "kind": "over",
-   "runs": 5,
-   "ts": 1797332296220
+   "ts": 1797333147675
   },
   {
-   "k": "2-11.6",
+   "k": "2-13.5",
    "innings": 2,
-   "over": 11.6,
-   "txt": "Jafer Chohan to Tim Robinson, no run, flat with his wrong'un, Tim Robinson knocks it to cover and can't find a single",
-   "bat": "Tim Robinson",
-   "bowl": "Jafer Chohan",
+   "over": 13.5,
+   "txt": "Joel Davies to Bevon Jacobs, no run, not going full at all - punched to cover",
+   "bat": "Bevon Jacobs",
+   "bowl": "Joel Davies",
    "tags": [],
-   "ts": 1797332521302
+   "ts": 1797333132324
   },
   {
-   "k": "2-11.5",
+   "k": "2-13.4",
    "innings": 2,
-   "over": 11.5,
-   "txt": "Jafer Chohan to Tim Robinson, FOUR, crunched! It's full on the stumps, and Tim Robinson gives himself some room to smoke it down the ground for a boundary",
+   "over": 13.4,
+   "txt": "Joel Davies to Tim Robinson, 1 run, drops it short and bowls it quicker, Tim Robinson slashes it to sweeper cover",
    "bat": "Tim Robinson",
-   "bowl": "Jafer Chohan",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797332495794
-  },
-  {
-   "k": "2-11.4",
-   "innings": 2,
-   "over": 11.4,
-   "txt": "Jafer Chohan to Tim Robinson, 2 runs, bowls it flat on the stumps, Tim Robinson backs away and carves it to the right of point for a couple of runs",
-   "bat": "Tim Robinson",
-   "bowl": "Jafer Chohan",
+   "bowl": "Joel Davies",
    "tags": [],
-   "ts": 1797332466938
+   "ts": 1797333111768
   },
   {
-   "k": "2-11.3",
+   "k": "2-13.3",
    "innings": 2,
-   "over": 11.3,
-   "txt": "Jafer Chohan to Tim Robinson, FOUR, now that's poor from Jafer Chohan! Way too short and Tim Robinson rocks back and hammers it to deep mid-wicket for a boundary. The two fielders in the deep had no chance",
-   "bat": "Tim Robinson",
-   "bowl": "Jafer Chohan",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797332428259
-  },
-  {
-   "k": "2-11.2",
-   "innings": 2,
-   "over": 11.2,
-   "txt": "Jafer Chohan to Marnus Labuschagne, 1 run, now slows this one and gets some dip on it, Marnus Labuschagne makes room and slices it to deep point on the bounce",
-   "bat": "Marnus Labuschagne",
-   "bowl": "Jafer Chohan",
+   "over": 13.3,
+   "txt": "Joel Davies to Bevon Jacobs, 1 run, driven to long-off off the front foot",
+   "bat": "Bevon Jacobs",
+   "bowl": "Joel Davies",
    "tags": [],
-   "ts": 1797332402685
+   "ts": 1797333088923
   },
   {
-   "k": "2-11.1",
+   "k": "2-13.2",
    "innings": 2,
-   "over": 11.1,
-   "txt": "Jafer Chohan to Tim Robinson, 1 run, comes in with the angle as it's flat, Tim Robinson moves to the leg side and punches it to long-off for a single",
+   "over": 13.2,
+   "txt": "Joel Davies to Tim Robinson, 1 run, darted in as Tim Robinson wants to work it to the on side but the leading edge takes it to backward point",
    "bat": "Tim Robinson",
-   "bowl": "Jafer Chohan",
+   "bowl": "Joel Davies",
    "tags": [],
-   "ts": 1797332364770
-  },
-  {
-   "k": "2-10.6",
-   "innings": 2,
-   "over": 10.6,
-   "txt": "Jack Edwards to Tim Robinson, 1 run, Tim Robinson is deep inside the crease, Jack Edwards goes very full on the stumps as the right-hander works it to deep backward square leg for a single",
-   "bat": "Tim Robinson",
-   "bowl": "Jack Edwards",
-   "tags": [],
-   "ts": 1797332296218
-  },
-  {
-   "k": "2-10.5",
-   "innings": 2,
-   "over": 10.5,
-   "txt": "Jack Edwards to Tim Robinson, no run, short outside off, Tim Robinson was shaping for a pull but the line is outside off and he ends up checking it to cover",
-   "bat": "Tim Robinson",
-   "bowl": "Jack Edwards",
-   "tags": [],
-   "ts": 1797332259728
+   "ts": 1797333051532
   }
  ],
  "posts": []

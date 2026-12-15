@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-15T16:40:07+05:30",
- "generated_ist": "15 Dec, 04:40 PM IST",
+ "generated": "2026-12-15T16:51:12+05:30",
+ "generated_ist": "15 Dec, 04:51 PM IST",
  "match": {
   "id": "178471",
   "label": "SLW vs AUSW",
@@ -8,8 +8,8 @@
   "series": "Australia Women tour of Sri Lanka, 2026",
   "venue": "Rangiri Dambulla International Stadium",
   "city": "Dambulla",
-  "state": "In Progress",
-  "status": "Australia Women need 3 runs in 90 balls - Match reduced to 45 overs due to rain",
+  "state": "Complete",
+  "status": "Australia Women won by 5 wkts (45 overs game due to rain)",
   "start": "10:00 AM",
   "day": "2026-12-15",
   "toss": {
@@ -17,7 +17,7 @@
    "tossWinnerName": "Australia Women",
    "decision": "Bowling"
   },
-  "result": "",
+  "result": "Australia Women won by 5 wkts (45 overs game due to rain)",
   "team1": "Sri Lanka Women",
   "team2": "Australia Women",
   "team1s": "SLW",
@@ -37,6 +37,39 @@
  },
  "balls": [
   {
+   "k": "t-1797333324287",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Sophie Molineux, left handed bat, comes to the crease",
+   "bat": "Sophie Molineux",
+   "bowl": "Nimasha Meepage",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797333324287
+  },
+  {
+   "k": "t-1797333321954",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Nimasha Meepage to Tahlia McGrath, THATS OUT!! Bowled!!",
+   "bat": "Tahlia McGrath",
+   "bowl": "Nimasha Meepage",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797333321954
+  },
+  {
+   "k": "t-1797333298539",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Kavisha Dilhari [6.0-0-38-1] is back into the attack",
+   "bat": "Ellyse Perry",
+   "bowl": "Kavisha Dilhari",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797333298539
+  },
+  {
    "k": "t-1797332703374",
    "innings": 2,
    "over": 0.0,
@@ -48,17 +81,6 @@
    "ts": 1797332703374
   },
   {
-   "k": "t-1797332368707",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Kawya Kavindi, right-arm medium, comes into the attack",
-   "bat": "Ellyse Perry",
-   "bowl": "Kawya Kavindi",
-   "tags": [],
-   "kind": "text",
-   "ts": 1797332368707
-  },
-  {
    "k": "ov-30",
    "innings": 2,
    "over": 30.99,
@@ -68,7 +90,41 @@
    "tags": [],
    "kind": "over",
    "runs": 7,
-   "ts": 1797332858980
+   "ts": 1797333312130
+  },
+  {
+   "k": "2-30.3",
+   "innings": 2,
+   "over": 30.3,
+   "txt": "Nimasha Meepage to Sophie Molineux, FOUR",
+   "bat": "Sophie Molineux",
+   "bowl": "Chamari Athapaththu",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797333327951
+  },
+  {
+   "k": "2-30.2",
+   "innings": 2,
+   "over": 30.2,
+   "txt": "Nimasha Meepage to Tahlia McGrath, out Bowled!! Tahlia McGrath b Nimasha Meepage 30(38) [4s-5]",
+   "bat": "Tahlia McGrath",
+   "bowl": "Chamari Athapaththu",
+   "tags": [
+    "W"
+   ],
+   "ts": 1797333322732
+  },
+  {
+   "k": "2-30.1",
+   "innings": 2,
+   "over": 30.1,
+   "txt": "Nimasha Meepage to Ellyse Perry, 1 run",
+   "bat": "Ellyse Perry",
+   "bowl": "Chamari Athapaththu",
+   "tags": [],
+   "ts": 1797333320800
   },
   {
    "k": "ov-29",
@@ -86,63 +142,63 @@
    "k": "2-29.6",
    "innings": 2,
    "over": 29.6,
-   "txt": "Kawya Kavindi to Ellyse Perry, 1 run",
+   "txt": "Kavisha Dilhari to Ellyse Perry, 1 run",
    "bat": "Ellyse Perry",
-   "bowl": "Kawya Kavindi",
+   "bowl": "Kavisha Dilhari",
    "tags": [],
-   "ts": 1797332858978
+   "ts": 1797333312128
   },
   {
    "k": "2-29.5",
    "innings": 2,
    "over": 29.5,
-   "txt": "Kawya Kavindi to Tahlia McGrath, 1 run",
+   "txt": "Kavisha Dilhari to Tahlia McGrath, 1 run",
    "bat": "Tahlia McGrath",
-   "bowl": "Kawya Kavindi",
+   "bowl": "Kavisha Dilhari",
    "tags": [],
-   "ts": 1797332769186
+   "ts": 1797333310284
   },
   {
    "k": "2-29.4",
    "innings": 2,
    "over": 29.4,
-   "txt": "Kawya Kavindi to Tahlia McGrath, FOUR",
+   "txt": "Kavisha Dilhari to Tahlia McGrath, FOUR",
    "bat": "Tahlia McGrath",
-   "bowl": "Kawya Kavindi",
+   "bowl": "Kavisha Dilhari",
    "tags": [
     "4"
    ],
-   "ts": 1797332745655
+   "ts": 1797333307876
   },
   {
    "k": "2-29.3",
    "innings": 2,
    "over": 29.3,
-   "txt": "Kawya Kavindi to Tahlia McGrath, no run",
+   "txt": "Kavisha Dilhari to Tahlia McGrath, no run",
    "bat": "Tahlia McGrath",
-   "bowl": "Kawya Kavindi",
+   "bowl": "Kavisha Dilhari",
    "tags": [],
-   "ts": 1797332743823
+   "ts": 1797333303942
   },
   {
    "k": "2-29.2",
    "innings": 2,
    "over": 29.2,
-   "txt": "Kawya Kavindi to Tahlia McGrath, no run",
+   "txt": "Kavisha Dilhari to Tahlia McGrath, no run",
    "bat": "Tahlia McGrath",
-   "bowl": "Kawya Kavindi",
+   "bowl": "Kavisha Dilhari",
    "tags": [],
-   "ts": 1797332743461
+   "ts": 1797333303435
   },
   {
    "k": "2-29.1",
    "innings": 2,
    "over": 29.1,
-   "txt": "Kawya Kavindi to Ellyse Perry, 1 run",
+   "txt": "Kavisha Dilhari to Ellyse Perry, 1 run",
    "bat": "Ellyse Perry",
-   "bowl": "Kawya Kavindi",
+   "bowl": "Kavisha Dilhari",
    "tags": [],
-   "ts": 1797332743081
+   "ts": 1797333301389
   },
   {
    "k": "ov-28",
@@ -227,56 +283,6 @@
     "4"
    ],
    "ts": 1797332377669
-  },
-  {
-   "k": "2-27.5",
-   "innings": 2,
-   "over": 27.5,
-   "txt": "Kawya Kavindi to Ellyse Perry, no run",
-   "bat": "Ellyse Perry",
-   "bowl": "Kawya Kavindi",
-   "tags": [],
-   "ts": 1797332375601
-  },
-  {
-   "k": "2-27.4",
-   "innings": 2,
-   "over": 27.4,
-   "txt": "Kawya Kavindi to Ellyse Perry, no run",
-   "bat": "Ellyse Perry",
-   "bowl": "Kawya Kavindi",
-   "tags": [],
-   "ts": 1797332374516
-  },
-  {
-   "k": "2-27.3",
-   "innings": 2,
-   "over": 27.3,
-   "txt": "Kawya Kavindi to Tahlia McGrath, 1 run",
-   "bat": "Tahlia McGrath",
-   "bowl": "Kawya Kavindi",
-   "tags": [],
-   "ts": 1797332374055
-  },
-  {
-   "k": "2-27.2",
-   "innings": 2,
-   "over": 27.2,
-   "txt": "Kawya Kavindi to Tahlia McGrath, no run",
-   "bat": "Tahlia McGrath",
-   "bowl": "Kawya Kavindi",
-   "tags": [],
-   "ts": 1797332372226
-  },
-  {
-   "k": "2-27.1",
-   "innings": 2,
-   "over": 27.1,
-   "txt": "Kawya Kavindi to Ellyse Perry, 1 run",
-   "bat": "Ellyse Perry",
-   "bowl": "Kawya Kavindi",
-   "tags": [],
-   "ts": 1797332371767
   }
  ],
  "posts": []
