@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-15T15:12:13+05:30",
- "generated_ist": "15 Dec, 03:12 PM IST",
+ "generated": "2026-12-15T15:24:04+05:30",
+ "generated_ist": "15 Dec, 03:24 PM IST",
  "match": {
   "id": "178343",
   "label": "UAE vs KUW",
@@ -8,8 +8,8 @@
   "series": "ICC Cricket World Cup Qualifier Play-off 2026",
   "venue": "Mulpani Cricket Ground",
   "city": "Kathmandu",
-  "state": "In Progress",
-  "status": "Kuwait need 19 runs",
+  "state": "Complete",
+  "status": "Kuwait won by 7 wkts",
   "start": "8:45 AM",
   "day": "2026-12-15",
   "toss": {
@@ -17,7 +17,7 @@
    "tossWinnerName": "Kuwait",
    "decision": "Bowling"
   },
-  "result": "",
+  "result": "Kuwait won by 7 wkts",
   "team1": "United Arab Emirates",
   "team2": "Kuwait",
   "team1s": "UAE",
@@ -37,15 +37,96 @@
  },
  "balls": [
   {
-   "k": "t-1797327437031",
+   "k": "t-1797328187922",
    "innings": 2,
    "over": 0.0,
-   "txt": "Ali Naseer [4.0-1-19-1] is back into the attack",
-   "bat": "Clinto Anto",
-   "bowl": "Ali Naseer",
+   "txt": "15:31 Local Time, 09:46 GMT, 15:16 IST: Result - Kuwait won by 7 wkts",
+   "bat": "KUW",
+   "bowl": "",
    "tags": [],
    "kind": "text",
-   "ts": 1797327437031
+   "ts": 1797328187922
+  },
+  {
+   "k": "t-1797328159079",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Bilal Tahir, left handed bat, comes to the crease",
+   "bat": "Bilal Tahir",
+   "bowl": "Junaid Siddique",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797328159079
+  },
+  {
+   "k": "t-1797328154563",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Junaid Siddique to Clinto Anto, THATS OUT!! Caught!!",
+   "bat": "Clinto Anto",
+   "bowl": "Junaid Siddique",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797328154563
+  },
+  {
+   "k": "t-1797328144300",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Junaid Siddique [3.0-0-27-0] is back into the attack",
+   "bat": "Clinto Anto",
+   "bowl": "Junaid Siddique",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797328144300
+  },
+  {
+   "k": "ov-29",
+   "innings": 2,
+   "over": 29.99,
+   "txt": "Over 29 — 4",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 4,
+   "ts": 1797328167673
+  },
+  {
+   "k": "2-29.3",
+   "innings": 2,
+   "over": 29.3,
+   "txt": "Khuzaima Tanveer to Bilal Tahir, SIX",
+   "bat": "Bilal Tahir",
+   "bowl": "Khuzaima Tanveer",
+   "tags": [
+    "6"
+   ],
+   "ts": 1797328185922
+  },
+  {
+   "k": "2-29.2",
+   "innings": 2,
+   "over": 29.2,
+   "txt": "Khuzaima Tanveer to Meet Bhavsar, SIX",
+   "bat": "Meet Bhavsar",
+   "bowl": "Khuzaima Tanveer",
+   "tags": [
+    "6"
+   ],
+   "ts": 1797328180499
+  },
+  {
+   "k": "2-29.1",
+   "innings": 2,
+   "over": 29.1,
+   "txt": "Khuzaima Tanveer to Meet Bhavsar, FOUR",
+   "bat": "Meet Bhavsar",
+   "bowl": "Khuzaima Tanveer",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797328172454
   },
   {
    "k": "ov-28",
@@ -60,16 +141,66 @@
    "ts": 1797327458795
   },
   {
-   "k": "ov-27",
+   "k": "2-28.6",
    "innings": 2,
-   "over": 27.99,
-   "txt": "Over 27 — 4 4 0 N 6 4 0",
-   "bat": "",
-   "bowl": "",
+   "over": 28.6,
+   "txt": "Junaid Siddique to Meet Bhavsar, 1 run",
+   "bat": "Meet Bhavsar",
+   "bowl": "Junaid Siddique",
    "tags": [],
-   "kind": "over",
-   "runs": 19,
-   "ts": 1797327448289
+   "ts": 1797328167671
+  },
+  {
+   "k": "2-28.5",
+   "innings": 2,
+   "over": 28.5,
+   "txt": "Junaid Siddique to Bilal Tahir, 1 run",
+   "bat": "Bilal Tahir",
+   "bowl": "Junaid Siddique",
+   "tags": [],
+   "ts": 1797328165060
+  },
+  {
+   "k": "2-28.4",
+   "innings": 2,
+   "over": 28.4,
+   "txt": "Junaid Siddique to Bilal Tahir, no run",
+   "bat": "Bilal Tahir",
+   "bowl": "Junaid Siddique",
+   "tags": [],
+   "ts": 1797328162513
+  },
+  {
+   "k": "2-28.3",
+   "innings": 2,
+   "over": 28.3,
+   "txt": "Junaid Siddique to Bilal Tahir, no run",
+   "bat": "Bilal Tahir",
+   "bowl": "Junaid Siddique",
+   "tags": [],
+   "ts": 1797328162259
+  },
+  {
+   "k": "2-28.2",
+   "innings": 2,
+   "over": 28.2,
+   "txt": "Junaid Siddique to Bilal Tahir, no run",
+   "bat": "Bilal Tahir",
+   "bowl": "Junaid Siddique",
+   "tags": [],
+   "ts": 1797328161955
+  },
+  {
+   "k": "2-28.1",
+   "innings": 2,
+   "over": 28.1,
+   "txt": "Junaid Siddique to Clinto Anto, out Caught by Khuzaima Tanveer!! Clinto Anto c Khuzaima Tanveer b Junaid Siddique 126(101) [4s-20 6s-4]",
+   "bat": "Clinto Anto",
+   "bowl": "Junaid Siddique",
+   "tags": [
+    "W"
+   ],
+   "ts": 1797328155198
   },
   {
    "k": "2-27.6",
@@ -120,158 +251,6 @@
    "bowl": "Aayan Afzal Khan",
    "tags": [],
    "ts": 1797327454629
-  },
-  {
-   "k": "2-27.1",
-   "innings": 2,
-   "over": 27.1,
-   "txt": "Aayan Khan to Meet Bhavsar, 1 run",
-   "bat": "Meet Bhavsar",
-   "bowl": "Aayan Afzal Khan",
-   "tags": [],
-   "ts": 1797327453512
-  },
-  {
-   "k": "ov-26",
-   "innings": 2,
-   "over": 26.99,
-   "txt": "Over 26 — 1 0 0 4 0 1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 6,
-   "ts": 1797326916956
-  },
-  {
-   "k": "2-26.6",
-   "innings": 2,
-   "over": 26.6,
-   "txt": "Ali Naseer to Clinto Anto, no run",
-   "bat": "Clinto Anto",
-   "bowl": "Ali Naseer",
-   "tags": [],
-   "ts": 1797327448287
-  },
-  {
-   "k": "2-26.5",
-   "innings": 2,
-   "over": 26.5,
-   "txt": "Ali Naseer to Clinto Anto, FOUR",
-   "bat": "Clinto Anto",
-   "bowl": "Ali Naseer",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797327447372
-  },
-  {
-   "k": "2-26.4",
-   "innings": 2,
-   "over": 26.4,
-   "txt": "Ali Naseer to Clinto Anto, SIX, the partnership between Clinto Anto and Meet Bhavsar is now",
-   "bat": "Clinto Anto",
-   "bowl": "Ali Naseer",
-   "tags": [
-    "6"
-   ],
-   "ts": 1797327445966
-  },
-  {
-   "k": "2-26.3",
-   "innings": 2,
-   "over": 26.3,
-   "txt": "Ali Naseer to Clinto Anto, no run",
-   "bat": "Clinto Anto",
-   "bowl": "Ali Naseer",
-   "tags": [],
-   "ts": 1797327441807
-  },
-  {
-   "k": "2-26.2",
-   "innings": 2,
-   "over": 26.2,
-   "txt": "Ali Naseer to Clinto Anto, FOUR",
-   "bat": "Clinto Anto",
-   "bowl": "Ali Naseer",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797327440541
-  },
-  {
-   "k": "2-26.1",
-   "innings": 2,
-   "over": 26.1,
-   "txt": "Ali Naseer to Clinto Anto, FOUR",
-   "bat": "Clinto Anto",
-   "bowl": "Ali Naseer",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797327439354
-  },
-  {
-   "k": "2-25.6",
-   "innings": 2,
-   "over": 25.6,
-   "txt": "Aayan Khan to Clinto Anto, 1 run",
-   "bat": "Clinto Anto",
-   "bowl": "Aayan Afzal Khan",
-   "tags": [],
-   "ts": 1797326916954
-  },
-  {
-   "k": "2-25.5",
-   "innings": 2,
-   "over": 25.5,
-   "txt": "Aayan Khan to Clinto Anto, no run",
-   "bat": "Clinto Anto",
-   "bowl": "Aayan Afzal Khan",
-   "tags": [],
-   "ts": 1797326915712
-  },
-  {
-   "k": "2-25.4",
-   "innings": 2,
-   "over": 25.4,
-   "txt": "Aayan Khan to Clinto Anto, FOUR",
-   "bat": "Clinto Anto",
-   "bowl": "Aayan Afzal Khan",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797326914316
-  },
-  {
-   "k": "2-25.3",
-   "innings": 2,
-   "over": 25.3,
-   "txt": "Aayan Khan to Clinto Anto, no run",
-   "bat": "Clinto Anto",
-   "bowl": "Aayan Afzal Khan",
-   "tags": [],
-   "ts": 1797326912270
-  },
-  {
-   "k": "2-25.2",
-   "innings": 2,
-   "over": 25.2,
-   "txt": "Aayan Khan to Clinto Anto, no run",
-   "bat": "Clinto Anto",
-   "bowl": "Aayan Afzal Khan",
-   "tags": [],
-   "ts": 1797326912036
-  },
-  {
-   "k": "2-25.1",
-   "innings": 2,
-   "over": 25.1,
-   "txt": "Aayan Khan to Meet Bhavsar, 1 run",
-   "bat": "Meet Bhavsar",
-   "bowl": "Aayan Afzal Khan",
-   "tags": [],
-   "ts": 1797326911053
   }
  ],
  "posts": []

@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-15T15:12:15+05:30",
- "generated_ist": "15 Dec, 03:12 PM IST",
+ "generated": "2026-12-15T15:23:13+05:30",
+ "generated_ist": "15 Dec, 03:23 PM IST",
  "match": {
   "id": "178471",
   "label": "SLW vs AUSW",
@@ -9,7 +9,7 @@
   "venue": "Rangiri Dambulla International Stadium",
   "city": "Dambulla",
   "state": "In Progress",
-  "status": "Australia Women need 130 runs - Match reduced to 45 overs due to rain",
+  "status": "Australia Women need 117 runs - Match reduced to 45 overs due to rain",
   "start": "10:00 AM",
   "day": "2026-12-15",
   "toss": {
@@ -37,6 +37,17 @@
  },
  "balls": [
   {
+   "k": "t-1797328071020",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Chamari Athapaththu, right-arm off break, comes into the attack",
+   "bat": "Georgia Voll",
+   "bowl": "Chamari Athapaththu",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797328071020
+  },
+  {
    "k": "t-1797327691771",
    "innings": 2,
    "over": 0.0,
@@ -48,15 +59,88 @@
    "ts": 1797327691771
   },
   {
-   "k": "t-1797327464869",
+   "k": "ov-9",
    "innings": 2,
-   "over": 0.0,
-   "txt": "Kavisha Dilhari, right-arm off break, comes into the attack",
-   "bat": "Georgia Voll",
-   "bowl": "Kavisha Dilhari",
+   "over": 9.99,
+   "txt": "Over 9 — 1 1 1 0 1 1",
+   "bat": "",
+   "bowl": "",
    "tags": [],
-   "kind": "text",
-   "ts": 1797327464869
+   "kind": "over",
+   "runs": 5,
+   "ts": 1797328062712
+  },
+  {
+   "k": "ov-8",
+   "innings": 2,
+   "over": 8.99,
+   "txt": "Over 8 — 1 0 0 0 1 6",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 8,
+   "ts": 1797328044524
+  },
+  {
+   "k": "2-8.6",
+   "innings": 2,
+   "over": 8.6,
+   "txt": "Nimasha Meepage to Georgia Voll, 1 run",
+   "bat": "Georgia Voll",
+   "bowl": "Nimasha Meepage",
+   "tags": [],
+   "ts": 1797328062710
+  },
+  {
+   "k": "2-8.5",
+   "innings": 2,
+   "over": 8.5,
+   "txt": "Nimasha Meepage to Phoebe Litchfield, 1 run",
+   "bat": "Phoebe Litchfield",
+   "bowl": "Nimasha Meepage",
+   "tags": [],
+   "ts": 1797328060296
+  },
+  {
+   "k": "2-8.4",
+   "innings": 2,
+   "over": 8.4,
+   "txt": "Nimasha Meepage to Phoebe Litchfield, no run",
+   "bat": "Phoebe Litchfield",
+   "bowl": "Nimasha Meepage",
+   "tags": [],
+   "ts": 1797328058131
+  },
+  {
+   "k": "2-8.3",
+   "innings": 2,
+   "over": 8.3,
+   "txt": "Nimasha Meepage to Georgia Voll, 1 run",
+   "bat": "Georgia Voll",
+   "bowl": "Nimasha Meepage",
+   "tags": [],
+   "ts": 1797328056423
+  },
+  {
+   "k": "2-8.2",
+   "innings": 2,
+   "over": 8.2,
+   "txt": "Nimasha Meepage to Phoebe Litchfield, 1 run",
+   "bat": "Phoebe Litchfield",
+   "bowl": "Nimasha Meepage",
+   "tags": [],
+   "ts": 1797328053935
+  },
+  {
+   "k": "2-8.1",
+   "innings": 2,
+   "over": 8.1,
+   "txt": "Nimasha Meepage to Georgia Voll, 1 run",
+   "bat": "Georgia Voll",
+   "bowl": "Nimasha Meepage",
+   "tags": [],
+   "ts": 1797328051671
   },
   {
    "k": "ov-7",
@@ -71,16 +155,66 @@
    "ts": 1797327699024
   },
   {
-   "k": "ov-6",
+   "k": "2-7.6",
    "innings": 2,
-   "over": 6.99,
-   "txt": "Over 6 — Wd2 0 0 Wd 4 0 4 0",
-   "bat": "",
-   "bowl": "",
+   "over": 7.6,
+   "txt": "Kavisha Dilhari to Phoebe Litchfield, SIX",
+   "bat": "Phoebe Litchfield",
+   "bowl": "Kavisha Dilhari",
+   "tags": [
+    "6"
+   ],
+   "ts": 1797328044522
+  },
+  {
+   "k": "2-7.5",
+   "innings": 2,
+   "over": 7.5,
+   "txt": "Kavisha Dilhari to Georgia Voll, 1 run",
+   "bat": "Georgia Voll",
+   "bowl": "Kavisha Dilhari",
    "tags": [],
-   "kind": "over",
-   "runs": 11,
-   "ts": 1797327479989
+   "ts": 1797328042371
+  },
+  {
+   "k": "2-7.4",
+   "innings": 2,
+   "over": 7.4,
+   "txt": "Kavisha Dilhari to Georgia Voll, no run",
+   "bat": "Georgia Voll",
+   "bowl": "Kavisha Dilhari",
+   "tags": [],
+   "ts": 1797328039484
+  },
+  {
+   "k": "2-7.3",
+   "innings": 2,
+   "over": 7.3,
+   "txt": "Kavisha Dilhari to Georgia Voll, no run",
+   "bat": "Georgia Voll",
+   "bowl": "Kavisha Dilhari",
+   "tags": [],
+   "ts": 1797328035316
+  },
+  {
+   "k": "2-7.2",
+   "innings": 2,
+   "over": 7.2,
+   "txt": "Kavisha Dilhari to Georgia Voll, no run",
+   "bat": "Georgia Voll",
+   "bowl": "Kavisha Dilhari",
+   "tags": [],
+   "ts": 1797328034881
+  },
+  {
+   "k": "2-7.1",
+   "innings": 2,
+   "over": 7.1,
+   "txt": "Kavisha Dilhari to Phoebe Litchfield, 1 run",
+   "bat": "Phoebe Litchfield",
+   "bowl": "Kavisha Dilhari",
+   "tags": [],
+   "ts": 1797328034451
   },
   {
    "k": "2-6.6",
@@ -141,114 +275,6 @@
    "bowl": "Nimasha Meepage",
    "tags": [],
    "ts": 1797327694303
-  },
-  {
-   "k": "ov-5",
-   "innings": 2,
-   "over": 5.99,
-   "txt": "Over 5 — 0 1 4 Wd 4 1 1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 12,
-   "ts": 1797327088034
-  },
-  {
-   "k": "2-5.6",
-   "innings": 2,
-   "over": 5.6,
-   "txt": "Kavisha Dilhari to Phoebe Litchfield, no run",
-   "bat": "Phoebe Litchfield",
-   "bowl": "Kavisha Dilhari",
-   "tags": [],
-   "ts": 1797327479987
-  },
-  {
-   "k": "2-5.5",
-   "innings": 2,
-   "over": 5.5,
-   "txt": "Kavisha Dilhari to Phoebe Litchfield, FOUR",
-   "bat": "Phoebe Litchfield",
-   "bowl": "Kavisha Dilhari",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797327479143
-  },
-  {
-   "k": "2-5.4",
-   "innings": 2,
-   "over": 5.4,
-   "txt": "Kavisha Dilhari to Phoebe Litchfield, no run",
-   "bat": "Phoebe Litchfield",
-   "bowl": "Kavisha Dilhari",
-   "tags": [],
-   "ts": 1797327476534
-  },
-  {
-   "k": "2-5.3",
-   "innings": 2,
-   "over": 5.3,
-   "txt": "Kavisha Dilhari to Phoebe Litchfield, FOUR",
-   "bat": "Phoebe Litchfield",
-   "bowl": "Kavisha Dilhari",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797327475759
-  },
-  {
-   "k": "2-5.2",
-   "innings": 2,
-   "over": 5.2,
-   "txt": "Kavisha Dilhari to Phoebe Litchfield, no run",
-   "bat": "Phoebe Litchfield",
-   "bowl": "Kavisha Dilhari",
-   "tags": [],
-   "ts": 1797327470738
-  },
-  {
-   "k": "2-5.1",
-   "innings": 2,
-   "over": 5.1,
-   "txt": "Kavisha Dilhari to Phoebe Litchfield, no run",
-   "bat": "Phoebe Litchfield",
-   "bowl": "Kavisha Dilhari",
-   "tags": [],
-   "ts": 1797327470279
-  },
-  {
-   "k": "2-4.6",
-   "innings": 2,
-   "over": 4.6,
-   "txt": "Chethana Vimukthi to Georgia Voll, 1 run",
-   "bat": "Georgia Voll",
-   "bowl": "Chethana Vimukthi",
-   "tags": [],
-   "ts": 1797327088032
-  },
-  {
-   "k": "2-4.5",
-   "innings": 2,
-   "over": 4.5,
-   "txt": "Chethana Vimukthi to Phoebe Litchfield, 1 run",
-   "bat": "Phoebe Litchfield",
-   "bowl": "Chethana Vimukthi",
-   "tags": [],
-   "ts": 1797327085276
-  },
-  {
-   "k": "2-4.4",
-   "innings": 2,
-   "over": 4.4,
-   "txt": "Chethana Vimukthi to Phoebe Litchfield, FOUR",
-   "bat": "Phoebe Litchfield",
-   "bowl": "Chethana Vimukthi",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797327082152
   }
  ],
  "posts": []
