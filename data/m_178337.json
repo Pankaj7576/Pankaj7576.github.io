@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-15T14:39:10+05:30",
- "generated_ist": "15 Dec, 02:39 PM IST",
+ "generated": "2026-12-15T14:50:10+05:30",
+ "generated_ist": "15 Dec, 02:50 PM IST",
  "match": {
   "id": "178337",
   "label": "UGA vs ITA",
@@ -9,7 +9,7 @@
   "venue": "Tribhuvan University International Cricket Ground",
   "city": "Kirtipur",
   "state": "In Progress",
-  "status": "Italy need 143 runs",
+  "status": "Italy need 128 runs",
   "start": "8:45 AM",
   "day": "2026-12-15",
   "toss": {
@@ -37,6 +37,17 @@
  },
  "balls": [
   {
+   "k": "t-1797325792553",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Alpesh Ramjani [5.0-0-13-0] is back into the attack",
+   "bat": "Akash Senaratna",
+   "bowl": "Alpesh Ramjani",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797325792553
+  },
+  {
    "k": "t-1797325591190",
    "innings": 2,
    "over": 0.0,
@@ -46,6 +57,92 @@
    "tags": [],
    "kind": "text",
    "ts": 1797325591190
+  },
+  {
+   "k": "ov-33",
+   "innings": 2,
+   "over": 33.99,
+   "txt": "Over 33 — 4 0 0 1 1 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 6,
+   "ts": 1797326168313
+  },
+  {
+   "k": "ov-32",
+   "innings": 2,
+   "over": 32.99,
+   "txt": "Over 32 — 1 1 0 0 6 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 9,
+   "ts": 1797325803699
+  },
+  {
+   "k": "2-32.6",
+   "innings": 2,
+   "over": 32.6,
+   "txt": "Dinesh Nakrani to Akash Senaratna, no run",
+   "bat": "Akash Senaratna",
+   "bowl": "Dinesh Nakrani",
+   "tags": [],
+   "ts": 1797326168311
+  },
+  {
+   "k": "2-32.5",
+   "innings": 2,
+   "over": 32.5,
+   "txt": "Dinesh Nakrani to Harry Manenti, 1 run",
+   "bat": "Harry Manenti",
+   "bowl": "Dinesh Nakrani",
+   "tags": [],
+   "ts": 1797326167239
+  },
+  {
+   "k": "2-32.4",
+   "innings": 2,
+   "over": 32.4,
+   "txt": "Dinesh Nakrani to Akash Senaratna, 1 run",
+   "bat": "Akash Senaratna",
+   "bowl": "Dinesh Nakrani",
+   "tags": [],
+   "ts": 1797326164772
+  },
+  {
+   "k": "2-32.3",
+   "innings": 2,
+   "over": 32.3,
+   "txt": "Dinesh Nakrani to Akash Senaratna, no run",
+   "bat": "Akash Senaratna",
+   "bowl": "Dinesh Nakrani",
+   "tags": [],
+   "ts": 1797326163395
+  },
+  {
+   "k": "2-32.2",
+   "innings": 2,
+   "over": 32.2,
+   "txt": "Dinesh Nakrani to Akash Senaratna, no run",
+   "bat": "Akash Senaratna",
+   "bowl": "Dinesh Nakrani",
+   "tags": [],
+   "ts": 1797326163123
+  },
+  {
+   "k": "2-32.1",
+   "innings": 2,
+   "over": 32.1,
+   "txt": "Dinesh Nakrani to Akash Senaratna, FOUR, the partnership between Akash Senaratna and Harry Manenti is now",
+   "bat": "Akash Senaratna",
+   "bowl": "Dinesh Nakrani",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797326161883
   },
   {
    "k": "ov-31",
@@ -60,16 +157,66 @@
    "ts": 1797325601815
   },
   {
-   "k": "ov-30",
+   "k": "2-31.6",
    "innings": 2,
-   "over": 30.99,
-   "txt": "Over 30 — 0 0 1 0 2 1",
-   "bat": "",
-   "bowl": "",
+   "over": 31.6,
+   "txt": "Alpesh Ramjani to Akash Senaratna, 1 run",
+   "bat": "Akash Senaratna",
+   "bowl": "Alpesh Ramjani",
    "tags": [],
-   "kind": "over",
-   "runs": 4,
-   "ts": 1797325585673
+   "ts": 1797325803697
+  },
+  {
+   "k": "2-31.5",
+   "innings": 2,
+   "over": 31.5,
+   "txt": "Alpesh Ramjani to Akash Senaratna, SIX",
+   "bat": "Akash Senaratna",
+   "bowl": "Alpesh Ramjani",
+   "tags": [
+    "6"
+   ],
+   "ts": 1797325801505
+  },
+  {
+   "k": "2-31.4",
+   "innings": 2,
+   "over": 31.4,
+   "txt": "Alpesh Ramjani to Akash Senaratna, no run",
+   "bat": "Akash Senaratna",
+   "bowl": "Alpesh Ramjani",
+   "tags": [],
+   "ts": 1797325797350
+  },
+  {
+   "k": "2-31.3",
+   "innings": 2,
+   "over": 31.3,
+   "txt": "Alpesh Ramjani to Akash Senaratna, no run",
+   "bat": "Akash Senaratna",
+   "bowl": "Alpesh Ramjani",
+   "tags": [],
+   "ts": 1797325797119
+  },
+  {
+   "k": "2-31.2",
+   "innings": 2,
+   "over": 31.2,
+   "txt": "Alpesh Ramjani to Harry Manenti, 1 run",
+   "bat": "Harry Manenti",
+   "bowl": "Alpesh Ramjani",
+   "tags": [],
+   "ts": 1797325795998
+  },
+  {
+   "k": "2-31.1",
+   "innings": 2,
+   "over": 31.1,
+   "txt": "Alpesh Ramjani to Akash Senaratna, 1 run",
+   "bat": "Akash Senaratna",
+   "bowl": "Alpesh Ramjani",
+   "tags": [],
+   "ts": 1797325794867
   },
   {
    "k": "2-30.6",
@@ -130,164 +277,6 @@
    "bowl": "Dinesh Nakrani",
    "tags": [],
    "ts": 1797325594923
-  },
-  {
-   "k": "ov-29",
-   "innings": 2,
-   "over": 29.99,
-   "txt": "Over 29 — 4 1 0 0 1 4",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 10,
-   "ts": 1797325194352
-  },
-  {
-   "k": "2-29.6",
-   "innings": 2,
-   "over": 29.6,
-   "txt": "Joseph Baguma to Akash Senaratna, 1 run",
-   "bat": "Akash Senaratna",
-   "bowl": "Joseph Baguma",
-   "tags": [],
-   "ts": 1797325585671
-  },
-  {
-   "k": "2-29.5",
-   "innings": 2,
-   "over": 29.5,
-   "txt": "Joseph Baguma to Akash Senaratna, 2 runs",
-   "bat": "Akash Senaratna",
-   "bowl": "Joseph Baguma",
-   "tags": [],
-   "ts": 1797325583965
-  },
-  {
-   "k": "2-29.4",
-   "innings": 2,
-   "over": 29.4,
-   "txt": "Joseph Baguma to Akash Senaratna, no run",
-   "bat": "Akash Senaratna",
-   "bowl": "Joseph Baguma",
-   "tags": [],
-   "ts": 1797325581735
-  },
-  {
-   "k": "2-29.3",
-   "innings": 2,
-   "over": 29.3,
-   "txt": "Joseph Baguma to Harry Manenti, 1 run",
-   "bat": "Harry Manenti",
-   "bowl": "Joseph Baguma",
-   "tags": [],
-   "ts": 1797325581447
-  },
-  {
-   "k": "2-29.2",
-   "innings": 2,
-   "over": 29.2,
-   "txt": "Joseph Baguma to Harry Manenti, no run",
-   "bat": "Harry Manenti",
-   "bowl": "Joseph Baguma",
-   "tags": [],
-   "ts": 1797325524683
-  },
-  {
-   "k": "2-29.1",
-   "innings": 2,
-   "over": 29.1,
-   "txt": "Joseph Baguma to Harry Manenti, no run",
-   "bat": "Harry Manenti",
-   "bowl": "Joseph Baguma",
-   "tags": [],
-   "ts": 1797325524038
-  },
-  {
-   "k": "ov-28",
-   "innings": 2,
-   "over": 28.99,
-   "txt": "Over 28 — 0 0 0 1 1 1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 3,
-   "ts": 1797325166095
-  },
-  {
-   "k": "2-28.6",
-   "innings": 2,
-   "over": 28.6,
-   "txt": "Matthew Musinguzi to Akash Senaratna, FOUR",
-   "bat": "Akash Senaratna",
-   "bowl": "Matthew Musinguzi",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797325194350
-  },
-  {
-   "k": "2-28.5",
-   "innings": 2,
-   "over": 28.5,
-   "txt": "Matthew Musinguzi to Harry Manenti, 1 run",
-   "bat": "Harry Manenti",
-   "bowl": "Matthew Musinguzi",
-   "tags": [],
-   "ts": 1797325193240
-  },
-  {
-   "k": "2-28.4",
-   "innings": 2,
-   "over": 28.4,
-   "txt": "Matthew Musinguzi to Harry Manenti, no run",
-   "bat": "Harry Manenti",
-   "bowl": "Matthew Musinguzi",
-   "tags": [],
-   "ts": 1797325191167
-  },
-  {
-   "k": "2-28.3",
-   "innings": 2,
-   "over": 28.3,
-   "txt": "Matthew Musinguzi to Harry Manenti, no run",
-   "bat": "Harry Manenti",
-   "bowl": "Matthew Musinguzi",
-   "tags": [],
-   "ts": 1797325190946
-  },
-  {
-   "k": "2-28.2",
-   "innings": 2,
-   "over": 28.2,
-   "txt": "Matthew Musinguzi to Akash Senaratna, 1 run",
-   "bat": "Akash Senaratna",
-   "bowl": "Matthew Musinguzi",
-   "tags": [],
-   "ts": 1797325189971
-  },
-  {
-   "k": "2-28.1",
-   "innings": 2,
-   "over": 28.1,
-   "txt": "Matthew Musinguzi to Akash Senaratna, FOUR",
-   "bat": "Akash Senaratna",
-   "bowl": "Matthew Musinguzi",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797325187627
-  },
-  {
-   "k": "2-27.6",
-   "innings": 2,
-   "over": 27.6,
-   "txt": "Joseph Baguma to Akash Senaratna, 1 run",
-   "bat": "Akash Senaratna",
-   "bowl": "Joseph Baguma",
-   "tags": [],
-   "ts": 1797325166093
   }
  ],
  "posts": []
