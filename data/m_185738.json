@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-15T14:13:03+05:30",
- "generated_ist": "15 Dec, 02:13 PM IST",
+ "generated": "2026-12-15T14:24:05+05:30",
+ "generated_ist": "15 Dec, 02:24 PM IST",
  "match": {
   "id": "185738",
   "label": "MDV vs BTN",
@@ -8,8 +8,8 @@
   "series": "Bhutan T20I Tri-Series, 2026",
   "venue": "Gelephu International Cricket Ground",
   "city": "Gelephu",
-  "state": "Innings Break",
-  "status": "Innings Break",
+  "state": "Complete",
+  "status": "Maldives won by 24 runs",
   "start": "9:00 AM",
   "day": "2026-12-15",
   "toss": {
@@ -17,7 +17,7 @@
    "tossWinnerName": "Bhutan",
    "decision": "Bowling"
   },
-  "result": "Innings Break",
+  "result": "Maldives won by 24 runs",
   "team1": "Bhutan",
   "team2": "Maldives",
   "team1s": "BTN",
@@ -37,203 +37,218 @@
  },
  "balls": [
   {
-   "k": "t-1797324024885",
-   "innings": 1,
+   "k": "t-1797324684876",
+   "innings": 2,
    "over": 0.0,
-   "txt": "Prageeth Gunathilake, right handed bat, comes to the crease",
-   "bat": "Prageeth Gunathilake",
-   "bowl": "Tashi Chopel",
-   "tags": [],
-   "kind": "text",
-   "ts": 1797324024885
-  },
-  {
-   "k": "ov-20",
-   "innings": 1,
-   "over": 20.99,
-   "txt": "Over 20 — 0 0 1 2 Wd 1 Wd 2",
-   "bat": "",
+   "txt": "Result - Maldives won by 24 runs",
+   "bat": "BTN",
    "bowl": "",
    "tags": [],
-   "kind": "over",
-   "runs": 8,
-   "ts": 1797324072853
+   "kind": "text",
+   "ts": 1797324684876
+  },
+  {
+   "k": "t-1797324638467",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Sheraz Iqbal to Tashi Phuntsho, THATS OUT!! Bowled!!",
+   "bat": "BTN",
+   "bowl": "Sheraz Iqbal",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797324638467
+  },
+  {
+   "k": "t-1797324611630",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Tashi Chopel, right handed bat, comes to the crease",
+   "bat": "Tashi Phuntsho",
+   "bowl": "Leem Shafeeq",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797324611630
+  },
+  {
+   "k": "t-1797324609126",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Sheraz Iqbal to Sonam Yeshey, THATS OUT!! Bowled!!",
+   "bat": "Sonam Yeshey",
+   "bowl": "Sheraz Iqbal",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797324609126
   },
   {
    "k": "ov-19",
-   "innings": 1,
+   "innings": 2,
    "over": 19.99,
-   "txt": "Over 19 — Wd 1 0 B1 2 4 1",
+   "txt": "Over 19 — 0 Wd 4 0 2 0 Wd5 1",
    "bat": "",
    "bowl": "",
    "tags": [],
    "kind": "over",
-   "runs": 10,
-   "ts": 1797324052993
+   "runs": 13,
+   "ts": 1797324633772
   },
   {
-   "k": "1-19.6",
-   "innings": 1,
-   "over": 19.6,
-   "txt": "Tashi Chopel to Ibrahim Rizan, 2 runs",
-   "bat": "Ibrahim Rizan",
-   "bowl": "Tashi Chopel",
-   "tags": [],
-   "ts": 1797324072851
-  },
-  {
-   "k": "1-19.5",
-   "innings": 1,
-   "over": 19.5,
-   "txt": "Tashi Chopel to Prageeth Gunathilake, 1 run",
-   "bat": "Prageeth Gunathilake",
-   "bowl": "Tashi Chopel",
-   "tags": [],
-   "ts": 1797324068572
-  },
-  {
-   "k": "1-19.4",
-   "innings": 1,
-   "over": 19.4,
-   "txt": "Tashi Chopel to Prageeth Gunathilake, 2 runs",
-   "bat": "Prageeth Gunathilake",
-   "bowl": "Tashi Chopel",
-   "tags": [],
-   "ts": 1797324064888
-  },
-  {
-   "k": "1-19.3",
-   "innings": 1,
-   "over": 19.3,
-   "txt": "Tashi Chopel to Ibrahim Rizan, 1 run",
-   "bat": "Ibrahim Rizan",
-   "bowl": "Tashi Chopel",
-   "tags": [],
-   "ts": 1797324062441
-  },
-  {
-   "k": "1-19.2",
-   "innings": 1,
+   "k": "2-19.2",
+   "innings": 2,
    "over": 19.2,
-   "txt": "Tashi Chopel to Ibrahim Rizan, no run",
-   "bat": "Ibrahim Rizan",
-   "bowl": "Tashi Chopel",
-   "tags": [],
-   "ts": 1797324060665
+   "txt": "Sheraz Iqbal to Tashi Phuntsho, out Bowled!! Tashi Phuntsho b Sheraz Iqbal 15(16) [4s-1]",
+   "bat": "Tashi Phuntsho",
+   "bowl": "Sheraz Iqbal",
+   "tags": [
+    "W"
+   ],
+   "ts": 1797324639375
   },
   {
-   "k": "1-19.1",
-   "innings": 1,
+   "k": "2-19.1",
+   "innings": 2,
    "over": 19.1,
-   "txt": "Tashi Chopel to Ibrahim Rizan, no run",
-   "bat": "Ibrahim Rizan",
-   "bowl": "Tashi Chopel",
+   "txt": "Sheraz Iqbal to Tashi Phuntsho, no run",
+   "bat": "Tashi Phuntsho",
+   "bowl": "Sheraz Iqbal",
    "tags": [],
-   "ts": 1797324058939
+   "ts": 1797324637123
   },
   {
    "k": "ov-18",
-   "innings": 1,
+   "innings": 2,
    "over": 18.99,
-   "txt": "Over 18 — Wd Wd 0 1 W 1 1 0",
+   "txt": "Over 18 — 0 1 0 1 W 0",
    "bat": "",
    "bowl": "",
    "tags": [],
    "kind": "over",
-   "runs": 5,
-   "ts": 1797324033628
+   "runs": 2,
+   "ts": 1797324612810
   },
   {
-   "k": "1-18.6",
-   "innings": 1,
+   "k": "2-18.6",
+   "innings": 2,
    "over": 18.6,
-   "txt": "Ghalley to Ibrahim Rizan, 1 run",
-   "bat": "Ibrahim Rizan",
-   "bowl": "Gakul Ghalley",
+   "txt": "Leem Shafeeq to Tashi Phuntsho, 1 run",
+   "bat": "Tashi Phuntsho",
+   "bowl": "Leem Shafeeq",
    "tags": [],
-   "ts": 1797324052991
+   "ts": 1797324633770
   },
   {
-   "k": "1-18.5",
-   "innings": 1,
+   "k": "2-18.5",
+   "innings": 2,
    "over": 18.5,
-   "txt": "Ghalley to Ibrahim Rizan, FOUR",
-   "bat": "Ibrahim Rizan",
-   "bowl": "Gakul Ghalley",
+   "txt": "Leem Shafeeq to Tashi Phuntsho, no run",
+   "bat": "Tashi Phuntsho",
+   "bowl": "Leem Shafeeq",
+   "tags": [],
+   "ts": 1797324627327
+  },
+  {
+   "k": "2-18.4",
+   "innings": 2,
+   "over": 18.4,
+   "txt": "Leem Shafeeq to Tashi Phuntsho, 2 runs",
+   "bat": "Tashi Phuntsho",
+   "bowl": "Leem Shafeeq",
+   "tags": [],
+   "ts": 1797324625122
+  },
+  {
+   "k": "2-18.3",
+   "innings": 2,
+   "over": 18.3,
+   "txt": "Leem Shafeeq to Tashi Phuntsho, no run",
+   "bat": "Tashi Phuntsho",
+   "bowl": "Leem Shafeeq",
+   "tags": [],
+   "ts": 1797324622664
+  },
+  {
+   "k": "2-18.2",
+   "innings": 2,
+   "over": 18.2,
+   "txt": "Leem Shafeeq to Tashi Phuntsho, FOUR",
+   "bat": "Tashi Phuntsho",
+   "bowl": "Leem Shafeeq",
    "tags": [
     "4"
    ],
-   "ts": 1797324050514
+   "ts": 1797324620730
   },
   {
-   "k": "1-18.4",
-   "innings": 1,
-   "over": 18.4,
-   "txt": "Ghalley to Ibrahim Rizan, 2 runs",
-   "bat": "Ibrahim Rizan",
-   "bowl": "Gakul Ghalley",
-   "tags": [],
-   "ts": 1797324048377
-  },
-  {
-   "k": "1-18.3",
-   "innings": 1,
-   "over": 18.3,
-   "txt": "Ghalley to Prageeth Gunathilake, byes, 1 run",
-   "bat": "Prageeth Gunathilake",
-   "bowl": "Gakul Ghalley",
-   "tags": [],
-   "ts": 1797324045677
-  },
-  {
-   "k": "1-18.2",
-   "innings": 1,
-   "over": 18.2,
-   "txt": "Ghalley to Prageeth Gunathilake, no run",
-   "bat": "Prageeth Gunathilake",
-   "bowl": "Gakul Ghalley",
-   "tags": [],
-   "ts": 1797324042519
-  },
-  {
-   "k": "1-18.1",
-   "innings": 1,
+   "k": "2-18.1",
+   "innings": 2,
    "over": 18.1,
-   "txt": "Ghalley to Ibrahim Rizan, 1 run",
-   "bat": "Ibrahim Rizan",
-   "bowl": "Gakul Ghalley",
+   "txt": "Leem Shafeeq to Tashi Phuntsho, no run",
+   "bat": "Tashi Phuntsho",
+   "bowl": "Leem Shafeeq",
    "tags": [],
-   "ts": 1797324040239
+   "ts": 1797324617040
   },
   {
-   "k": "1-17.6",
-   "innings": 1,
+   "k": "2-17.6",
+   "innings": 2,
    "over": 17.6,
-   "txt": "Tashi Chopel to Prageeth Gunathilake, no run",
-   "bat": "Prageeth Gunathilake",
-   "bowl": "Tashi Chopel",
+   "txt": "Sheraz Iqbal to Tashi Chopel, no run",
+   "bat": "Tashi Chopel",
+   "bowl": "Sheraz Iqbal",
    "tags": [],
-   "ts": 1797324033626
+   "ts": 1797324612808
   },
   {
-   "k": "1-17.5",
-   "innings": 1,
+   "k": "2-17.5",
+   "innings": 2,
    "over": 17.5,
-   "txt": "Tashi Chopel to Ibrahim Rizan, 1 run",
-   "bat": "Ibrahim Rizan",
-   "bowl": "Tashi Chopel",
-   "tags": [],
-   "ts": 1797324030843
+   "txt": "Sheraz Iqbal to Sonam Yeshey, out Bowled!! Sonam Yeshey b Sheraz Iqbal 2(4)",
+   "bat": "Sonam Yeshey",
+   "bowl": "Sheraz Iqbal",
+   "tags": [
+    "W"
+   ],
+   "ts": 1797324610061
   },
   {
-   "k": "1-17.4",
-   "innings": 1,
+   "k": "2-17.4",
+   "innings": 2,
    "over": 17.4,
-   "txt": "Tashi Chopel to Prageeth Gunathilake, 1 run",
-   "bat": "Prageeth Gunathilake",
-   "bowl": "Tashi Chopel",
+   "txt": "Sheraz Iqbal to Tashi Phuntsho, 1 run",
+   "bat": "Tashi Phuntsho",
+   "bowl": "Sheraz Iqbal",
    "tags": [],
-   "ts": 1797324027897
+   "ts": 1797324597423
+  },
+  {
+   "k": "2-17.3",
+   "innings": 2,
+   "over": 17.3,
+   "txt": "Sheraz Iqbal to Tashi Phuntsho, no run",
+   "bat": "Tashi Phuntsho",
+   "bowl": "Sheraz Iqbal",
+   "tags": [],
+   "ts": 1797324595329
+  },
+  {
+   "k": "2-17.2",
+   "innings": 2,
+   "over": 17.2,
+   "txt": "Sheraz Iqbal to Sonam Yeshey, 1 run",
+   "bat": "Sonam Yeshey",
+   "bowl": "Sheraz Iqbal",
+   "tags": [],
+   "ts": 1797324593128
+  },
+  {
+   "k": "2-17.1",
+   "innings": 2,
+   "over": 17.1,
+   "txt": "Sheraz Iqbal to Sonam Yeshey, no run",
+   "bat": "Sonam Yeshey",
+   "bowl": "Sheraz Iqbal",
+   "tags": [],
+   "ts": 1797324591201
   }
  ],
  "posts": []
