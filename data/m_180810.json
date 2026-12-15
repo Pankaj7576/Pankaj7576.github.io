@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-15T15:53:03+05:30",
- "generated_ist": "15 Dec, 03:53 PM IST",
+ "generated": "2026-12-15T16:04:04+05:30",
+ "generated_ist": "15 Dec, 04:04 PM IST",
  "match": {
   "id": "180810",
   "label": "PAKWU19 vs IDNWU19",
@@ -37,6 +37,28 @@
  },
  "balls": [
   {
+   "k": "t-1797330554244",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Memoona Khalid, right handed bat, comes to the crease",
+   "bat": "Memoona Khalid",
+   "bowl": "Anace Yaung",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797330554244
+  },
+  {
+   "k": "t-1797330550231",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Anace Yaung to Aqsa Habib, THATS OUT!! Caught!!",
+   "bat": "Aqsa Habib",
+   "bowl": "Anace Yaung",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797330550231
+  },
+  {
    "k": "t-1797330097264",
    "innings": 1,
    "over": 0.0,
@@ -59,26 +81,46 @@
    "ts": 1797330040314
   },
   {
-   "k": "t-1797330000352",
+   "k": "ov-19",
    "innings": 1,
-   "over": 0.0,
-   "txt": "Ni Kadek Ayu Risni [1.0-0-1-0] is back into the attack",
-   "bat": "Ravail Farhan",
-   "bowl": "Ni Kadek Ayu Risni",
+   "over": 19.99,
+   "txt": "Over 19 — 2 2 W 1 1 1",
+   "bat": "",
+   "bowl": "",
    "tags": [],
-   "kind": "text",
-   "ts": 1797330000352
+   "kind": "over",
+   "runs": 7,
+   "ts": 1797330561891
   },
   {
-   "k": "t-1797329874702",
+   "k": "1-19.3",
    "innings": 1,
-   "over": 0.0,
-   "txt": "Anace Yaung [2.0-0-13-1] is back into the attack",
-   "bat": "Ravail Farhan",
-   "bowl": "Anace Yaung",
+   "over": 19.3,
+   "txt": "Ni Kadek Ayu Risni to Memoona Khalid, leg byes, 2 runs",
+   "bat": "Memoona Khalid",
+   "bowl": "Ni Kadek Ayu Risni",
    "tags": [],
-   "kind": "text",
-   "ts": 1797329874702
+   "ts": 1797330577346
+  },
+  {
+   "k": "1-19.2",
+   "innings": 1,
+   "over": 19.2,
+   "txt": "Ni Kadek Ayu Risni to Alzoha Hammad, 1 run",
+   "bat": "Alzoha Hammad",
+   "bowl": "Ni Kadek Ayu Risni",
+   "tags": [],
+   "ts": 1797330573933
+  },
+  {
+   "k": "1-19.1",
+   "innings": 1,
+   "over": 19.1,
+   "txt": "Ni Kadek Ayu Risni to Memoona Khalid, 1 run",
+   "bat": "Memoona Khalid",
+   "bowl": "Ni Kadek Ayu Risni",
+   "tags": [],
+   "ts": 1797330570312
   },
   {
    "k": "ov-18",
@@ -93,16 +135,66 @@
    "ts": 1797330134210
   },
   {
-   "k": "ov-17",
+   "k": "1-18.6",
    "innings": 1,
-   "over": 17.99,
-   "txt": "Over 17 — 0 1 1 1 0 4",
-   "bat": "",
-   "bowl": "",
+   "over": 18.6,
+   "txt": "Anace Yaung to Memoona Khalid, 1 run",
+   "bat": "Memoona Khalid",
+   "bowl": "Anace Yaung",
    "tags": [],
-   "kind": "over",
-   "runs": 7,
-   "ts": 1797329900904
+   "ts": 1797330561889
+  },
+  {
+   "k": "1-18.5",
+   "innings": 1,
+   "over": 18.5,
+   "txt": "Anace Yaung to Alzoha Hammad, 1 run",
+   "bat": "Alzoha Hammad",
+   "bowl": "Anace Yaung",
+   "tags": [],
+   "ts": 1797330560002
+  },
+  {
+   "k": "1-18.4",
+   "innings": 1,
+   "over": 18.4,
+   "txt": "Anace Yaung to Memoona Khalid, 1 run",
+   "bat": "Memoona Khalid",
+   "bowl": "Anace Yaung",
+   "tags": [],
+   "ts": 1797330558254
+  },
+  {
+   "k": "1-18.3",
+   "innings": 1,
+   "over": 18.3,
+   "txt": "Anace Yaung to Aqsa Habib, out Caught by Constance Worle!! Aqsa Habib c Constance Worle b Anace Yaung 19(12) [4s-3]",
+   "bat": "Aqsa Habib",
+   "bowl": "Anace Yaung",
+   "tags": [
+    "W"
+   ],
+   "ts": 1797330551609
+  },
+  {
+   "k": "1-18.2",
+   "innings": 1,
+   "over": 18.2,
+   "txt": "Anace Yaung to Aqsa Habib, 2 runs",
+   "bat": "Aqsa Habib",
+   "bowl": "Anace Yaung",
+   "tags": [],
+   "ts": 1797330542861
+  },
+  {
+   "k": "1-18.1",
+   "innings": 1,
+   "over": 18.1,
+   "txt": "Anace Yaung to Aqsa Habib, 2 runs",
+   "bat": "Aqsa Habib",
+   "bowl": "Anace Yaung",
+   "tags": [],
+   "ts": 1797330540740
   },
   {
    "k": "1-17.6",
@@ -169,110 +261,6 @@
     "W"
    ],
    "ts": 1797330041925
-  },
-  {
-   "k": "ov-16",
-   "innings": 1,
-   "over": 16.99,
-   "txt": "Over 16 — 0 1 1 2 1 0",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 5,
-   "ts": 1797329818920
-  },
-  {
-   "k": "1-16.6",
-   "innings": 1,
-   "over": 16.6,
-   "txt": "Anace Yaung to Aqsa Habib, FOUR",
-   "bat": "Aqsa Habib",
-   "bowl": "Anace Yaung",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797329900902
-  },
-  {
-   "k": "1-16.5",
-   "innings": 1,
-   "over": 16.5,
-   "txt": "Anace Yaung to Aqsa Habib, no run",
-   "bat": "Aqsa Habib",
-   "bowl": "Anace Yaung",
-   "tags": [],
-   "ts": 1797329897431
-  },
-  {
-   "k": "1-16.4",
-   "innings": 1,
-   "over": 16.4,
-   "txt": "Anace Yaung to Ravail Farhan, 1 run",
-   "bat": "Ravail Farhan",
-   "bowl": "Anace Yaung",
-   "tags": [],
-   "ts": 1797329896633
-  },
-  {
-   "k": "1-16.3",
-   "innings": 1,
-   "over": 16.3,
-   "txt": "Anace Yaung to Aqsa Habib, 1 run",
-   "bat": "Aqsa Habib",
-   "bowl": "Anace Yaung",
-   "tags": [],
-   "ts": 1797329893620
-  },
-  {
-   "k": "1-16.2",
-   "innings": 1,
-   "over": 16.2,
-   "txt": "Anace Yaung to Ravail Farhan, 1 run",
-   "bat": "Ravail Farhan",
-   "bowl": "Anace Yaung",
-   "tags": [],
-   "ts": 1797329890534
-  },
-  {
-   "k": "1-16.1",
-   "innings": 1,
-   "over": 16.1,
-   "txt": "Anace Yaung to Ravail Farhan, no run",
-   "bat": "Ravail Farhan",
-   "bowl": "Anace Yaung",
-   "tags": [],
-   "ts": 1797329886760
-  },
-  {
-   "k": "1-15.6",
-   "innings": 1,
-   "over": 15.6,
-   "txt": "Sofia Velic to Aqsa Habib, no run",
-   "bat": "Aqsa Habib",
-   "bowl": "Sofia Velic",
-   "tags": [],
-   "ts": 1797329818918
-  },
-  {
-   "k": "1-15.5",
-   "innings": 1,
-   "over": 15.5,
-   "txt": "Sofia Velic to Ravail Farhan, 1 run",
-   "bat": "Ravail Farhan",
-   "bowl": "Sofia Velic",
-   "tags": [],
-   "ts": 1797329815450
-  },
-  {
-   "k": "1-15.4",
-   "innings": 1,
-   "over": 15.4,
-   "txt": "Sofia Velic to Ravail Farhan, 2 runs",
-   "bat": "Ravail Farhan",
-   "bowl": "Sofia Velic",
-   "tags": [],
-   "ts": 1797329811771
   }
  ],
  "posts": []

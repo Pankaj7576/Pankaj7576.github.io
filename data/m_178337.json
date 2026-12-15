@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-15T15:56:11+05:30",
- "generated_ist": "15 Dec, 03:56 PM IST",
+ "generated": "2026-12-15T16:05:06+05:30",
+ "generated_ist": "15 Dec, 04:05 PM IST",
  "match": {
   "id": "178337",
   "label": "UGA vs ITA",
@@ -8,8 +8,8 @@
   "series": "ICC Cricket World Cup Qualifier Play-off 2026",
   "venue": "Tribhuvan University International Cricket Ground",
   "city": "Kirtipur",
-  "state": "In Progress",
-  "status": "Italy need 6 runs in 13 balls",
+  "state": "Complete",
+  "status": "Italy won by 4 wkts",
   "start": "8:45 AM",
   "day": "2026-12-15",
   "toss": {
@@ -17,7 +17,7 @@
    "tossWinnerName": "Italy",
    "decision": "Bowling"
   },
-  "result": "",
+  "result": "Italy won by 4 wkts",
   "team1": "Uganda",
   "team2": "Italy",
   "team1s": "UGA",
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1797330715495",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "16:16 Local Time, 10:31 GMT, 16:01 IST: Result - Italy won by 4 wkts",
+   "bat": "ITA",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797330715495
+  },
   {
    "k": "t-1797330172327",
    "innings": 2,
@@ -92,6 +103,30 @@
    "ts": 1797329818514
   },
   {
+   "k": "ov-48",
+   "innings": 2,
+   "over": 48.99,
+   "txt": "Over 48 — 0 1 L1 0 Wd 6 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 10,
+   "ts": 1797330704834
+  },
+  {
+   "k": "2-48.1",
+   "innings": 2,
+   "over": 48.1,
+   "txt": "Alpesh Ramjani to Gian-Piero Meade, SIX",
+   "bat": "Gian-Piero Meade",
+   "bowl": "Alpesh Ramjani",
+   "tags": [
+    "6"
+   ],
+   "ts": 1797330712378
+  },
+  {
    "k": "ov-47",
    "innings": 2,
    "over": 47.99,
@@ -102,6 +137,16 @@
    "kind": "over",
    "runs": 2,
    "ts": 1797329853379
+  },
+  {
+   "k": "2-47.6",
+   "innings": 2,
+   "over": 47.6,
+   "txt": "Juma Miyagi to Gian-Piero Meade, 1 run",
+   "bat": "Gian-Piero Meade",
+   "bowl": "Juma Miyagi",
+   "tags": [],
+   "ts": 1797330704832
   },
   {
    "k": "2-47.5",
@@ -154,18 +199,6 @@
    "bowl": "Juma Miyagi",
    "tags": [],
    "ts": 1797330174196
-  },
-  {
-   "k": "ov-46",
-   "innings": 2,
-   "over": 46.99,
-   "txt": "Over 46 — 4 1 Wd 1 1 1 6",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 15,
-   "ts": 1797329809964
   },
   {
    "k": "2-46.6",
@@ -230,38 +263,6 @@
    "bowl": "Alpesh Ramjani",
    "tags": [],
    "ts": 1797329814774
-  },
-  {
-   "k": "2-45.6",
-   "innings": 2,
-   "over": 45.6,
-   "txt": "Dinesh Nakrani to Marcus Campopiano, SIX",
-   "bat": "Marcus Campopiano",
-   "bowl": "Dinesh Nakrani",
-   "tags": [
-    "6"
-   ],
-   "ts": 1797329809962
-  },
-  {
-   "k": "2-45.5",
-   "innings": 2,
-   "over": 45.5,
-   "txt": "Dinesh Nakrani to Harry Manenti, 1 run",
-   "bat": "Harry Manenti",
-   "bowl": "Dinesh Nakrani",
-   "tags": [],
-   "ts": 1797329807937
-  },
-  {
-   "k": "2-45.4",
-   "innings": 2,
-   "over": 45.4,
-   "txt": "Dinesh Nakrani to Marcus Campopiano, 1 run",
-   "bat": "Marcus Campopiano",
-   "bowl": "Dinesh Nakrani",
-   "tags": [],
-   "ts": 1797329805880
   }
  ],
  "posts": []
