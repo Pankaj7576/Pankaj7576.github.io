@@ -426,7 +426,10 @@ footer a{color:#79b8ff}
     box.value=c.getAttribute('data-q'); run(box.value);
     box.focus(); box.scrollIntoView({behavior:'smooth',block:'center'});
   });
-  if(location.hash.length>1&&box){box.value=decodeURIComponent(location.hash.slice(1));run(box.value)}
+  var q0='';
+  try{q0=new URLSearchParams(location.search).get('q')||''}catch(e){}
+  if(!q0&&location.hash.length>1)q0=decodeURIComponent(location.hash.slice(1));
+  if(q0&&box){box.value=q0;run(q0)}
 })();
 </script>
 <footer><div class='fbrand'><img src='../assets/logo.jpg' alt=''><b>CricketBuzz</b> — News &amp; More</div><div>Live data: CricketBuzz · Player photos: CricketBuzz · Stadium &amp; fielding photos: Wikimedia Commons (CC).</div><div><a href='../index.html'>Live match</a> &nbsp;·&nbsp; <a href='https://www.facebook.com/806962179177907' target='_blank' rel='noopener'>Facebook page</a> &nbsp;·&nbsp; <a href='../news/'>News</a> &nbsp;·&nbsp; <a href='../privacy/'>Privacy Policy</a></div></footer>
