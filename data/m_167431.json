@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-15T14:17:16+05:30",
- "generated_ist": "15 Dec, 02:17 PM IST",
+ "generated": "2026-12-15T14:28:17+05:30",
+ "generated_ist": "15 Dec, 02:28 PM IST",
  "match": {
   "id": "167431",
   "label": "SYS vs BRH",
@@ -37,44 +37,214 @@
  },
  "balls": [
   {
-   "k": "t-1797324159579",
+   "k": "t-1797324861907",
    "innings": 1,
    "over": 0.0,
-   "txt": "Marnus Labuschagne, right-arm leg break, comes into the attack",
-   "bat": "Josh Philippe",
-   "bowl": "Marnus Labuschagne",
-   "tags": [],
-   "kind": "text",
-   "ts": 1797324159579
-  },
-  {
-   "k": "t-1797323843805",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Callum Vidler, right-arm medium, comes into the attack",
+   "txt": "Spencer Johnson [1.0-0-7-0] is back into the attack",
    "bat": "Oliver Davies",
-   "bowl": "Callum Vidler",
+   "bowl": "Spencer Johnson",
    "tags": [],
    "kind": "text",
-   "ts": 1797323843805
+   "ts": 1797324861907
   },
   {
-   "k": "ov-6",
+   "k": "t-1797324604927",
    "innings": 1,
-   "over": 6.99,
-   "txt": "Over 6 — 4 2 1 0 2 1",
+   "over": 0.0,
+   "txt": "Thomas Balkin [1.0-0-8-1] is back into the attack",
+   "bat": "Josh Philippe",
+   "bowl": "Thomas Balkin",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797324604927
+  },
+  {
+   "k": "ov-8",
+   "innings": 1,
+   "over": 8.99,
+   "txt": "Over 8 — L1 1 0 1 1 4",
    "bat": "",
    "bowl": "",
    "tags": [],
    "kind": "over",
-   "runs": 10,
-   "ts": 1797324283394
+   "runs": 8,
+   "ts": 1797324799482
+  },
+  {
+   "k": "1-8.6",
+   "innings": 1,
+   "over": 8.6,
+   "txt": "Spencer Johnson to Oliver Davies, wide",
+   "bat": "Oliver Davies",
+   "bowl": "Spencer Johnson",
+   "tags": [],
+   "ts": 1797325061726
+  },
+  {
+   "k": "1-8.5",
+   "innings": 1,
+   "over": 8.5,
+   "txt": "Spencer Johnson to Oliver Davies, SIX, Oliver Davies lines himself up and clubs it way over mid-wicket. Was a back of a length delivery across the right-hander. Oliver Davies comes down the track and extends his arms to heave it for a six",
+   "bat": "Oliver Davies",
+   "bowl": "Spencer Johnson",
+   "tags": [
+    "6"
+   ],
+   "ts": 1797325015322
+  },
+  {
+   "k": "1-8.4",
+   "innings": 1,
+   "over": 8.4,
+   "txt": "Spencer Johnson to Oliver Davies, no run, short and well across the right-hander. Oliver Davies pulls and misses. Wasn't anywhere near the balll as it bounces more than what he expected",
+   "bat": "Oliver Davies",
+   "bowl": "Spencer Johnson",
+   "tags": [],
+   "ts": 1797324977693
+  },
+  {
+   "k": "1-8.3",
+   "innings": 1,
+   "over": 8.3,
+   "txt": "Spencer Johnson to Josh Philippe, 1 run, off-cutter across the right-hander. Josh Philippe can't get any timing on the pull shot. Deep mid-wicket fielder runs forward and stops it",
+   "bat": "Josh Philippe",
+   "bowl": "Spencer Johnson",
+   "tags": [],
+   "ts": 1797324946710
+  },
+  {
+   "k": "1-8.2",
+   "innings": 1,
+   "over": 8.2,
+   "txt": "Spencer Johnson to Oliver Davies, 1 run, very full from Spencer Johnson. Oliver Davies makes room and jams it to mid-off",
+   "bat": "Oliver Davies",
+   "bowl": "Spencer Johnson",
+   "tags": [],
+   "ts": 1797324901483
+  },
+  {
+   "k": "1-8.1",
+   "innings": 1,
+   "over": 8.1,
+   "txt": "Spencer Johnson to Oliver Davies, no run, yorker across the right-hander. Oliver Davies is late to bring his bat down. Goes under the bat and through to the keeper",
+   "bat": "Oliver Davies",
+   "bowl": "Spencer Johnson",
+   "tags": [],
+   "ts": 1797324864274
+  },
+  {
+   "k": "ov-7",
+   "innings": 1,
+   "over": 7.99,
+   "txt": "Over 7 — 1 1 4 B2 6 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 14,
+   "ts": 1797324543473
+  },
+  {
+   "k": "1-7.6",
+   "innings": 1,
+   "over": 7.6,
+   "txt": "Thomas Balkin to Josh Philippe, FOUR, just about clears mid-on. Was full and in the slot. Josh Philippe presents the full face of the bat and chips it over the fielder, who tries to get to the ball with a leap. Can't get a hand and the ball runs down to long-on",
+   "bat": "Josh Philippe",
+   "bowl": "Thomas Balkin",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797324799480
+  },
+  {
+   "k": "1-7.5",
+   "innings": 1,
+   "over": 7.5,
+   "txt": "Thomas Balkin to Oliver Davies, 1 run, another short delivery that is mistimed by Sixers' batter. Oliver Davies gets an inside edge on the pull wide of mid-wicket",
+   "bat": "Oliver Davies",
+   "bowl": "Thomas Balkin",
+   "tags": [
+    "6"
+   ],
+   "ts": 1797324757110
+  },
+  {
+   "k": "1-7.4",
+   "innings": 1,
+   "over": 7.4,
+   "txt": "Thomas Balkin to Josh Philippe, 1 run, short delivery outside off, Josh Philippe waits for the ball and controls the pull to deep mid-wicket",
+   "bat": "Josh Philippe",
+   "bowl": "Thomas Balkin",
+   "tags": [],
+   "ts": 1797324718811
+  },
+  {
+   "k": "1-7.3",
+   "innings": 1,
+   "over": 7.3,
+   "txt": "Thomas Balkin to Josh Philippe, no run, Thomas Balkin attacks the batter with a stump-to-stump line. Josh Philippe can't get any timing on the pull shot",
+   "bat": "Josh Philippe",
+   "bowl": "Thomas Balkin",
+   "tags": [],
+   "ts": 1797324679705
+  },
+  {
+   "k": "1-7.2",
+   "innings": 1,
+   "over": 7.2,
+   "txt": "Thomas Balkin to Oliver Davies, 1 run, good length delivery on leg-stump. Oliver Davies moves a long way away and mistimes it wide of covers",
+   "bat": "Oliver Davies",
+   "bowl": "Thomas Balkin",
+   "tags": [],
+   "ts": 1797324642130
+  },
+  {
+   "k": "1-7.1",
+   "innings": 1,
+   "over": 7.1,
+   "txt": "Thomas Balkin to Josh Philippe, leg byes, 1 run, length delivery into the pads, Josh Philippe can't get bat on the flick. The ball rolls down to square leg for leg-byes",
+   "bat": "Josh Philippe",
+   "bowl": "Thomas Balkin",
+   "tags": [],
+   "ts": 1797324619053
+  },
+  {
+   "k": "1-6.6",
+   "innings": 1,
+   "over": 6.6,
+   "txt": "Callum Vidler to Oliver Davies, no run, good length delivery outside off, Oliver Davies blocks it to the off-side",
+   "bat": "Oliver Davies",
+   "bowl": "Callum Vidler",
+   "tags": [],
+   "ts": 1797324543471
+  },
+  {
+   "k": "1-6.5",
+   "innings": 1,
+   "over": 6.5,
+   "txt": "Callum Vidler to Oliver Davies, SIX, short delivery from Callum Vidler. The pace on the ball takes it all the way for six. Davies swings across the line and gets a top-edge that flies all the way for six over the keeper",
+   "bat": "Oliver Davies",
+   "bowl": "Callum Vidler",
+   "tags": [
+    "6"
+   ],
+   "ts": 1797324507512
+  },
+  {
+   "k": "1-6.4",
+   "innings": 1,
+   "over": 6.4,
+   "txt": "Callum Vidler to Oliver Davies, byes, 2 runs, this was quick from Callum Vidler. Bowled it at 149.1ks. Was full and tailing into the right-hander. Oliver Davies misses and the ball goes through bat-pad. The keeper dives to his left and only manages to glove it down to fine leg",
+   "bat": "Oliver Davies",
+   "bowl": "Callum Vidler",
+   "tags": [],
+   "ts": 1797324485095
   },
   {
    "k": "1-6.3",
    "innings": 1,
    "over": 6.3,
-   "txt": "Callum Vidler to Oliver Davies, FOUR, to third man",
+   "txt": "Callum Vidler to Oliver Davies, FOUR, short delivery outside off, Oliver Davies swings hard and gets a top-edge that flies over the keeper. Few bounces and down to third man fence",
    "bat": "Oliver Davies",
    "bowl": "Callum Vidler",
    "tags": [
@@ -101,174 +271,6 @@
    "bowl": "Callum Vidler",
    "tags": [],
    "ts": 1797324341552
-  },
-  {
-   "k": "ov-5",
-   "innings": 1,
-   "over": 5.99,
-   "txt": "Over 5 — 0 0 1 1 1 Wd 1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 5,
-   "ts": 1797324096536
-  },
-  {
-   "k": "1-5.6",
-   "innings": 1,
-   "over": 5.6,
-   "txt": "Marnus Labuschagne to Oliver Davies, 1 run, flighted delivery on middle and leg, Oliver Davies clips it to the on-side",
-   "bat": "Oliver Davies",
-   "bowl": "Marnus Labuschagne",
-   "tags": [],
-   "ts": 1797324283392
-  },
-  {
-   "k": "1-5.5",
-   "innings": 1,
-   "over": 5.5,
-   "txt": "Marnus Labuschagne to Oliver Davies, 2 runs, shortish again from Labuschagne. Oliver Davies drags the pull to the on-side. Two more to he total",
-   "bat": "Oliver Davies",
-   "bowl": "Marnus Labuschagne",
-   "tags": [],
-   "ts": 1797324258774
-  },
-  {
-   "k": "1-5.4",
-   "innings": 1,
-   "over": 5.4,
-   "txt": "Marnus Labuschagne to Oliver Davies, no run, Oliver Davies goes for the reverse sweep. He misses a full delivery outside off",
-   "bat": "Oliver Davies",
-   "bowl": "Marnus Labuschagne",
-   "tags": [],
-   "ts": 1797324237822
-  },
-  {
-   "k": "1-5.3",
-   "innings": 1,
-   "over": 5.3,
-   "txt": "Marnus Labuschagne to Josh Philippe, 1 run, Marnus Labuschagne drags it short on middle. Josh Philippe rocks on the back foot and pulls it to mid-wicket",
-   "bat": "Josh Philippe",
-   "bowl": "Marnus Labuschagne",
-   "tags": [],
-   "ts": 1797324215508
-  },
-  {
-   "k": "1-5.2",
-   "innings": 1,
-   "over": 5.2,
-   "txt": "Marnus Labuschagne to Josh Philippe, 2 runs, Josh Philippe skips down the track again and picks it up on the full as he whips it wide of mid-wicket for a brace",
-   "bat": "Josh Philippe",
-   "bowl": "Marnus Labuschagne",
-   "tags": [],
-   "ts": 1797324200603
-  },
-  {
-   "k": "1-5.1",
-   "innings": 1,
-   "over": 5.1,
-   "txt": "Marnus Labuschagne to Josh Philippe, FOUR, Marnus Labuschagne has been greeted with a boundary. Josh Philippe comes down the track and makes it into a half-volley to drill it straight back over the bowler's head. Wasn't far from the umpire too as the ball raced away for four",
-   "bat": "Josh Philippe",
-   "bowl": "Marnus Labuschagne",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797324170928
-  },
-  {
-   "k": "ov-4",
-   "innings": 1,
-   "over": 4.99,
-   "txt": "Over 4 — 1 1 1 0 4 0",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 7,
-   "ts": 1797323790309
-  },
-  {
-   "k": "1-4.6",
-   "innings": 1,
-   "over": 4.6,
-   "txt": "Callum Vidler to Josh Philippe, 1 run, good length delivery on middle, tucked to the on-side",
-   "bat": "Josh Philippe",
-   "bowl": "Callum Vidler",
-   "tags": [],
-   "ts": 1797324096534
-  },
-  {
-   "k": "1-4.5",
-   "innings": 1,
-   "over": 4.5,
-   "txt": "Callum Vidler to Oliver Davies, 1 run, length delivery on the pads, Davies swings through the line and gets a thick inside edge down to deep backward square leg",
-   "bat": "Oliver Davies",
-   "bowl": "Callum Vidler",
-   "tags": [],
-   "ts": 1797324016448
-  },
-  {
-   "k": "1-4.4",
-   "innings": 1,
-   "over": 4.4,
-   "txt": "Callum Vidler to Josh Philippe, 1 run, tucked off the pads to a length delivery on off-stump",
-   "bat": "Josh Philippe",
-   "bowl": "Callum Vidler",
-   "tags": [],
-   "ts": 1797323973843
-  },
-  {
-   "k": "1-4.3",
-   "innings": 1,
-   "over": 4.3,
-   "txt": "Callum Vidler to Oliver Davies, 1 run, shortish in length into the body, Oliver Davies stays low and pulls it to the left of deep mid-wicket. Settles for a single as the fielder got to the ball sonner than he expected",
-   "bat": "Oliver Davies",
-   "bowl": "Callum Vidler",
-   "tags": [],
-   "ts": 1797323935633
-  },
-  {
-   "k": "1-4.2",
-   "innings": 1,
-   "over": 4.2,
-   "txt": "Callum Vidler to Oliver Davies, no run, Callum Vidler hits the deck hard on a good length outside off. Oliver Davies swipes across the line and mishits to mid-wicket",
-   "bat": "Oliver Davies",
-   "bowl": "Callum Vidler",
-   "tags": [],
-   "ts": 1797323890514
-  },
-  {
-   "k": "1-4.1",
-   "innings": 1,
-   "over": 4.1,
-   "txt": "Callum Vidler to Oliver Davies, no run, yorker near the tramline. Oliver Davies was making room and he missed out on making a connection",
-   "bat": "Oliver Davies",
-   "bowl": "Callum Vidler",
-   "tags": [],
-   "ts": 1797323854259
-  },
-  {
-   "k": "1-3.6",
-   "innings": 1,
-   "over": 3.6,
-   "txt": "Gurinder Sandhu to Josh Philippe, no run, good length delivery outside off, Josh Philippe blocks it to covers",
-   "bat": "Josh Philippe",
-   "bowl": "Gurinder Sandhu",
-   "tags": [],
-   "ts": 1797323790307
-  },
-  {
-   "k": "1-3.5",
-   "innings": 1,
-   "over": 3.5,
-   "txt": "Gurinder Sandhu to Josh Philippe, FOUR, well played. Josh Philippe moves across his stumps in time and scoops the length delivery fine. Short fine leg fielder watches the ball sail over him and hit the ad boards on the bounce",
-   "bat": "Josh Philippe",
-   "bowl": "Gurinder Sandhu",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797323749073
   }
  ],
  "posts": []
