@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-15T13:44:14+05:30",
- "generated_ist": "15 Dec, 01:44 PM IST",
+ "generated": "2026-12-15T13:55:15+05:30",
+ "generated_ist": "15 Dec, 01:55 PM IST",
  "match": {
   "id": "180797",
   "label": "INDWU19 vs TWU19",
@@ -9,7 +9,7 @@
   "venue": "ICC Academy Ground No 2",
   "city": "Dubai",
   "state": "In Progress",
-  "status": "Thailand Women U19 need 128 runs in 20 balls",
+  "status": "Thailand Women U19 need 120 runs in 15 balls",
   "start": "10:30 AM",
   "day": "2026-12-15",
   "toss": {
@@ -37,6 +37,39 @@
  },
  "balls": [
   {
+   "k": "t-1797323086127",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Nidhi Mahto [2.0-1-5-0] is back into the attack",
+   "bat": "Kesinee Kaewjumphol",
+   "bowl": "Nidhi Mahto",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797323086127
+  },
+  {
+   "k": "t-1797322554971",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Kesinee Kaewjumphol, right handed bat, comes to the crease",
+   "bat": "Kesinee Kaewjumphol",
+   "bowl": "Ira Jadhav",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797322554971
+  },
+  {
+   "k": "t-1797322499095",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Ira Jadhav to Chanoknan Phanao, THATS OUT!! Caught!!",
+   "bat": "Chanoknan Phanao",
+   "bowl": "Ira Jadhav",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797322499095
+  },
+  {
    "k": "t-1797322214781",
    "innings": 2,
    "over": 0.0,
@@ -48,37 +81,48 @@
    "ts": 1797322214781
   },
   {
-   "k": "t-1797321995841",
+   "k": "ov-17",
    "innings": 2,
-   "over": 0.0,
-   "txt": "Maitri Maniar [2.0-0-8-0] is back into the attack",
-   "bat": "Koranit Suwanchonrathi",
-   "bowl": "Maitri Maniar",
+   "over": 17.99,
+   "txt": "Over 17 — 1 0 0 0 W 1",
+   "bat": "",
+   "bowl": "",
    "tags": [],
-   "kind": "text",
-   "ts": 1797321995841
+   "kind": "over",
+   "runs": 2,
+   "ts": 1797322561347
   },
   {
-   "k": "t-1797321859157",
+   "k": "2-17.3",
    "innings": 2,
-   "over": 0.0,
-   "txt": "Chanoknan Phanao, right handed bat, comes to the crease",
-   "bat": "Chanoknan Phanao",
-   "bowl": "Kumari Palak",
+   "over": 17.3,
+   "txt": "Nidhi Mahto to Kesinee Kaewjumphol, no run",
+   "bat": "Kesinee Kaewjumphol",
+   "bowl": "Nidhi Mahto",
    "tags": [],
-   "kind": "text",
-   "ts": 1797321859157
+   "ts": 1797323094971
   },
   {
-   "k": "t-1797321764080",
+   "k": "2-17.2",
    "innings": 2,
-   "over": 0.0,
-   "txt": "Kumari Palak to Kanlaya Khongpanapra, THATS OUT!! Bowled!!",
-   "bat": "Kanlaya Khongpanapra",
-   "bowl": "Kumari Palak",
+   "over": 17.2,
+   "txt": "Nidhi Mahto to Kesinee Kaewjumphol, 2 runs",
+   "bat": "Kesinee Kaewjumphol",
+   "bowl": "Nidhi Mahto",
    "tags": [],
-   "kind": "text",
-   "ts": 1797321764080
+   "ts": 1797323094500
+  },
+  {
+   "k": "2-17.1",
+   "innings": 2,
+   "over": 17.1,
+   "txt": "Nidhi Mahto to Kesinee Kaewjumphol, FOUR",
+   "bat": "Kesinee Kaewjumphol",
+   "bowl": "Nidhi Mahto",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797323090369
   },
   {
    "k": "ov-16",
@@ -91,6 +135,28 @@
    "kind": "over",
    "runs": 1,
    "ts": 1797322094601
+  },
+  {
+   "k": "2-16.6",
+   "innings": 2,
+   "over": 16.6,
+   "txt": "Ira Jadhav to Kesinee Kaewjumphol, 1 run",
+   "bat": "Kesinee Kaewjumphol",
+   "bowl": "Ira Jadhav",
+   "tags": [],
+   "ts": 1797322561345
+  },
+  {
+   "k": "2-16.5",
+   "innings": 2,
+   "over": 16.5,
+   "txt": "Ira Jadhav to Chanoknan Phanao, out Caught by Kumari Palak!! Chanoknan Phanao c Kumari Palak b Ira Jadhav 0(9)",
+   "bat": "Chanoknan Phanao",
+   "bowl": "Ira Jadhav",
+   "tags": [
+    "W"
+   ],
+   "ts": 1797322500330
   },
   {
    "k": "2-16.4",
@@ -131,18 +197,6 @@
    "bowl": "Ira Jadhav",
    "tags": [],
    "ts": 1797322217184
-  },
-  {
-   "k": "ov-15",
-   "innings": 2,
-   "over": 15.99,
-   "txt": "Over 15 — 0 1 4 W 0 0",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 5,
-   "ts": 1797321911947
   },
   {
    "k": "2-15.6",
@@ -203,70 +257,6 @@
    "bowl": "Maitri Maniar",
    "tags": [],
    "ts": 1797322044327
-  },
-  {
-   "k": "2-14.6",
-   "innings": 2,
-   "over": 14.6,
-   "txt": "Kumari Palak to Chanoknan Phanao, no run",
-   "bat": "Chanoknan Phanao",
-   "bowl": "Kumari Palak",
-   "tags": [],
-   "ts": 1797321911945
-  },
-  {
-   "k": "2-14.5",
-   "innings": 2,
-   "over": 14.5,
-   "txt": "Kumari Palak to Chanoknan Phanao, no run",
-   "bat": "Chanoknan Phanao",
-   "bowl": "Kumari Palak",
-   "tags": [],
-   "ts": 1797321906812
-  },
-  {
-   "k": "2-14.4",
-   "innings": 2,
-   "over": 14.4,
-   "txt": "Kumari Palak to Kanlaya Khongpanapra, out Bowled!! Kanlaya Khongpanapra b Kumari Palak 4(2) [4s-1]",
-   "bat": "Kanlaya Khongpanapra",
-   "bowl": "Kumari Palak",
-   "tags": [
-    "W"
-   ],
-   "ts": 1797321765201
-  },
-  {
-   "k": "2-14.3",
-   "innings": 2,
-   "over": 14.3,
-   "txt": "Kumari Palak to Kanlaya Khongpanapra, FOUR",
-   "bat": "Kanlaya Khongpanapra",
-   "bowl": "Kumari Palak",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797321755215
-  },
-  {
-   "k": "2-14.2",
-   "innings": 2,
-   "over": 14.2,
-   "txt": "Kumari Palak to Koranit Suwanchonrathi, 1 run",
-   "bat": "Koranit Suwanchonrathi",
-   "bowl": "Kumari Palak",
-   "tags": [],
-   "ts": 1797321653753
-  },
-  {
-   "k": "2-14.1",
-   "innings": 2,
-   "over": 14.1,
-   "txt": "Kumari Palak to Koranit Suwanchonrathi, no run",
-   "bat": "Koranit Suwanchonrathi",
-   "bowl": "Kumari Palak",
-   "tags": [],
-   "ts": 1797321639170
   }
  ],
  "posts": []
