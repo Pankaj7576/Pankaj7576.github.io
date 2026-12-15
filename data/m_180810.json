@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-15T16:04:04+05:30",
- "generated_ist": "15 Dec, 04:04 PM IST",
+ "generated": "2026-12-15T16:15:03+05:30",
+ "generated_ist": "15 Dec, 04:15 PM IST",
  "match": {
   "id": "180810",
   "label": "PAKWU19 vs IDNWU19",
@@ -8,8 +8,8 @@
   "series": "ACC Women's U19 Asia Cup 2026",
   "venue": "ICC Academy Ground No 2",
   "city": "Dubai",
-  "state": "In Progress",
-  "status": "Pakistan Women U19 opt to bat",
+  "state": "Innings Break",
+  "status": "Innings Break",
   "start": "2:30 PM",
   "day": "2026-12-15",
   "toss": {
@@ -17,7 +17,7 @@
    "tossWinnerName": "Pakistan Women U19",
    "decision": "Batting"
   },
-  "result": "",
+  "result": "Innings Break",
   "team1": "Pakistan Women U19",
   "team2": "Indonesia Women U19",
   "team1s": "PAKWU19",
@@ -36,6 +36,50 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1797331112458",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Innings Break : Pakistan Women U19 - 131-8(20)",
+   "bat": "PAKWU19",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797331112458
+  },
+  {
+   "k": "t-1797331062459",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Ni Kadek Ayu Risni to Alzoha Hammad, THATS OUT!! Run Out!!",
+   "bat": "Alzoha Hammad",
+   "bowl": "Ni Kadek Ayu Risni",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797331062459
+  },
+  {
+   "k": "t-1797330841844",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Mahnoor Zeb, left handed bat, comes to the crease",
+   "bat": "Mahnoor Zeb",
+   "bowl": "Ni Kadek Ayu Risni",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797330841844
+  },
+  {
+   "k": "t-1797330835041",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Ni Kadek Ayu Risni to Memoona Khalid, THATS OUT!! Lbw!!",
+   "bat": "Memoona Khalid",
+   "bowl": "Ni Kadek Ayu Risni",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797330835041
+  },
   {
    "k": "t-1797330554244",
    "innings": 1,
@@ -59,26 +103,16 @@
    "ts": 1797330550231
   },
   {
-   "k": "t-1797330097264",
+   "k": "ov-20",
    "innings": 1,
-   "over": 0.0,
-   "txt": "Alzoha Hammad, right handed bat, comes to the crease",
-   "bat": "Alzoha Hammad",
-   "bowl": "Ni Kadek Ayu Risni",
+   "over": 20.99,
+   "txt": "Over 20 — 1 1 L2 W 1 W1",
+   "bat": "",
+   "bowl": "",
    "tags": [],
-   "kind": "text",
-   "ts": 1797330097264
-  },
-  {
-   "k": "t-1797330040314",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Ni Kadek Ayu Risni to Ravail Farhan, THATS OUT!! Run Out!!",
-   "bat": "Ravail Farhan",
-   "bowl": "Ni Kadek Ayu Risni",
-   "tags": [],
-   "kind": "text",
-   "ts": 1797330040314
+   "kind": "over",
+   "runs": 6,
+   "ts": 1797331065518
   },
   {
    "k": "ov-19",
@@ -91,6 +125,40 @@
    "kind": "over",
    "runs": 7,
    "ts": 1797330561891
+  },
+  {
+   "k": "1-19.6",
+   "innings": 1,
+   "over": 19.6,
+   "txt": "Ni Kadek Ayu Risni to Alzoha Hammad, out Alzoha Hammad Run Out!! 1 run completed Alzoha Hammad run out (Gusti Ayu Agung Maia/Ni Putu Elyn Novi) 3(4)",
+   "bat": "Alzoha Hammad",
+   "bowl": "Ni Kadek Ayu Risni",
+   "tags": [
+    "W"
+   ],
+   "ts": 1797331065516
+  },
+  {
+   "k": "1-19.5",
+   "innings": 1,
+   "over": 19.5,
+   "txt": "Ni Kadek Ayu Risni to Mahnoor Zeb, 1 run",
+   "bat": "Mahnoor Zeb",
+   "bowl": "Ni Kadek Ayu Risni",
+   "tags": [],
+   "ts": 1797330844889
+  },
+  {
+   "k": "1-19.4",
+   "innings": 1,
+   "over": 19.4,
+   "txt": "Ni Kadek Ayu Risni to Memoona Khalid, out Lbw!! Memoona Khalid lbw b Ni Kadek Ayu Risni 3(5)",
+   "bat": "Memoona Khalid",
+   "bowl": "Ni Kadek Ayu Risni",
+   "tags": [
+    "W"
+   ],
+   "ts": 1797330836423
   },
   {
    "k": "1-19.3",
@@ -215,52 +283,6 @@
    "bowl": "Ni Kadek Ayu Risni",
    "tags": [],
    "ts": 1797330133416
-  },
-  {
-   "k": "1-17.4",
-   "innings": 1,
-   "over": 17.4,
-   "txt": "Ni Kadek Ayu Risni to Aqsa Habib, FOUR",
-   "bat": "Aqsa Habib",
-   "bowl": "Ni Kadek Ayu Risni",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797330126508
-  },
-  {
-   "k": "1-17.3",
-   "innings": 1,
-   "over": 17.3,
-   "txt": "Ni Kadek Ayu Risni to Aqsa Habib, FOUR",
-   "bat": "Aqsa Habib",
-   "bowl": "Ni Kadek Ayu Risni",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797330120686
-  },
-  {
-   "k": "1-17.2",
-   "innings": 1,
-   "over": 17.2,
-   "txt": "Ni Kadek Ayu Risni to Aqsa Habib, no run",
-   "bat": "Aqsa Habib",
-   "bowl": "Ni Kadek Ayu Risni",
-   "tags": [],
-   "ts": 1797330117254
-  },
-  {
-   "k": "1-17.1",
-   "innings": 1,
-   "over": 17.1,
-   "txt": "Ni Kadek Ayu Risni to Ravail Farhan, out Ravail Farhan Run Out!! Ravail Farhan run out (Anace Yaung) 49(51) [4s-5]",
-   "bat": "Ravail Farhan",
-   "bowl": "Ni Kadek Ayu Risni",
-   "tags": [
-    "W"
-   ],
-   "ts": 1797330041925
   }
  ],
  "posts": []
