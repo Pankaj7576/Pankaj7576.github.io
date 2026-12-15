@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-15T14:28:15+05:30",
- "generated_ist": "15 Dec, 02:28 PM IST",
+ "generated": "2026-12-15T14:33:04+05:30",
+ "generated_ist": "15 Dec, 02:33 PM IST",
  "match": {
   "id": "180797",
   "label": "INDWU19 vs TWU19",
@@ -8,8 +8,8 @@
   "series": "ACC Women's U19 Asia Cup 2026",
   "venue": "ICC Academy Ground No 2",
   "city": "Dubai",
-  "state": "In Progress",
-  "status": "Thailand Women U19 need 109 runs in 6 balls",
+  "state": "Complete",
+  "status": "India Women U19 won by 104 runs",
   "start": "10:30 AM",
   "day": "2026-12-15",
   "toss": {
@@ -17,7 +17,7 @@
    "tossWinnerName": "Thailand Women U19",
    "decision": "Bowling"
   },
-  "result": "",
+  "result": "India Women U19 won by 104 runs",
   "team1": "India Women U19",
   "team2": "Thailand Women U19",
   "team1s": "INDWU19",
@@ -37,6 +37,50 @@
  },
  "balls": [
   {
+   "k": "t-1797325328327",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Kewarin Saechao, right handed bat, comes to the crease",
+   "bat": "Kewarin Saechao",
+   "bowl": "Uma Kashvi",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797325328327
+  },
+  {
+   "k": "t-1797325311957",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Uma Kashvi to Phonphimon Khongdee, THATS OUT!! Run Out!!",
+   "bat": "Phonphimon Khongdee",
+   "bowl": "Uma Kashvi",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797325311957
+  },
+  {
+   "k": "t-1797325291923",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Phonphimon Khongdee, right handed bat, comes to the crease",
+   "bat": "Phonphimon Khongdee",
+   "bowl": "Uma Kashvi",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797325291923
+  },
+  {
+   "k": "t-1797325280498",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Uma Kashvi to Pattamawadee Suriya, THATS OUT!! Bowled!!",
+   "bat": "Pattamawadee Suriya",
+   "bowl": "Uma Kashvi",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797325280498
+  },
+  {
    "k": "t-1797324713766",
    "innings": 2,
    "over": 0.0,
@@ -48,26 +92,16 @@
    "ts": 1797324713766
   },
   {
-   "k": "t-1797323086127",
+   "k": "ov-20",
    "innings": 2,
-   "over": 0.0,
-   "txt": "Nidhi Mahto [2.0-1-5-0] is back into the attack",
-   "bat": "Kesinee Kaewjumphol",
-   "bowl": "Nidhi Mahto",
+   "over": 20.99,
+   "txt": "Over 20 — 2 0 1 W W 1",
+   "bat": "",
+   "bowl": "",
    "tags": [],
-   "kind": "text",
-   "ts": 1797323086127
-  },
-  {
-   "k": "t-1797322554971",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Kesinee Kaewjumphol, right handed bat, comes to the crease",
-   "bat": "Kesinee Kaewjumphol",
-   "bowl": "Ira Jadhav",
-   "tags": [],
-   "kind": "text",
-   "ts": 1797322554971
+   "kind": "over",
+   "runs": 4,
+   "ts": 1797325340684
   },
   {
    "k": "ov-19",
@@ -80,6 +114,70 @@
    "kind": "over",
    "runs": 8,
    "ts": 1797324715711
+  },
+  {
+   "k": "2-19.6",
+   "innings": 2,
+   "over": 19.6,
+   "txt": "Uma Kashvi to Koranit Suwanchonrathi, 1 run",
+   "bat": "Koranit Suwanchonrathi",
+   "bowl": "Uma Kashvi",
+   "tags": [],
+   "ts": 1797325340682
+  },
+  {
+   "k": "2-19.5",
+   "innings": 2,
+   "over": 19.5,
+   "txt": "Uma Kashvi to Phonphimon Khongdee, out Phonphimon Khongdee Run Out!! Phonphimon Khongdee run out (Ira Jadhav/Bhavika Ahire) 0(1)",
+   "bat": "Phonphimon Khongdee",
+   "bowl": "Uma Kashvi",
+   "tags": [
+    "W"
+   ],
+   "ts": 1797325313144
+  },
+  {
+   "k": "2-19.4",
+   "innings": 2,
+   "over": 19.4,
+   "txt": "Uma Kashvi to Pattamawadee Suriya, out Bowled!! Pattamawadee Suriya b Uma Kashvi 0(1)",
+   "bat": "Pattamawadee Suriya",
+   "bowl": "Uma Kashvi",
+   "tags": [
+    "W"
+   ],
+   "ts": 1797325282124
+  },
+  {
+   "k": "2-19.3",
+   "innings": 2,
+   "over": 19.3,
+   "txt": "Uma Kashvi to Koranit Suwanchonrathi, 1 run",
+   "bat": "Koranit Suwanchonrathi",
+   "bowl": "Uma Kashvi",
+   "tags": [],
+   "ts": 1797325274411
+  },
+  {
+   "k": "2-19.2",
+   "innings": 2,
+   "over": 19.2,
+   "txt": "Uma Kashvi to Koranit Suwanchonrathi, no run",
+   "bat": "Koranit Suwanchonrathi",
+   "bowl": "Uma Kashvi",
+   "tags": [],
+   "ts": 1797325271383
+  },
+  {
+   "k": "2-19.1",
+   "innings": 2,
+   "over": 19.1,
+   "txt": "Uma Kashvi to Koranit Suwanchonrathi, 2 runs",
+   "bat": "Koranit Suwanchonrathi",
+   "bowl": "Uma Kashvi",
+   "tags": [],
+   "ts": 1797325270385
   },
   {
    "k": "ov-18",
@@ -158,18 +256,6 @@
    "ts": 1797324695492
   },
   {
-   "k": "ov-17",
-   "innings": 2,
-   "over": 17.99,
-   "txt": "Over 17 — 1 0 0 0 W 1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 2,
-   "ts": 1797322561347
-  },
-  {
    "k": "2-17.6",
    "innings": 2,
    "over": 17.6,
@@ -178,80 +264,6 @@
    "bowl": "Nidhi Mahto",
    "tags": [],
    "ts": 1797323228585
-  },
-  {
-   "k": "2-17.5",
-   "innings": 2,
-   "over": 17.5,
-   "txt": "Nidhi Mahto to Kesinee Kaewjumphol, 1 run",
-   "bat": "Kesinee Kaewjumphol",
-   "bowl": "Nidhi Mahto",
-   "tags": [],
-   "ts": 1797323100144
-  },
-  {
-   "k": "2-17.4",
-   "innings": 2,
-   "over": 17.4,
-   "txt": "Nidhi Mahto to Kesinee Kaewjumphol, no run",
-   "bat": "Kesinee Kaewjumphol",
-   "bowl": "Nidhi Mahto",
-   "tags": [],
-   "ts": 1797323096779
-  },
-  {
-   "k": "2-17.3",
-   "innings": 2,
-   "over": 17.3,
-   "txt": "Nidhi Mahto to Kesinee Kaewjumphol, no run",
-   "bat": "Kesinee Kaewjumphol",
-   "bowl": "Nidhi Mahto",
-   "tags": [],
-   "ts": 1797323094971
-  },
-  {
-   "k": "2-17.2",
-   "innings": 2,
-   "over": 17.2,
-   "txt": "Nidhi Mahto to Kesinee Kaewjumphol, 2 runs",
-   "bat": "Kesinee Kaewjumphol",
-   "bowl": "Nidhi Mahto",
-   "tags": [],
-   "ts": 1797323094500
-  },
-  {
-   "k": "2-17.1",
-   "innings": 2,
-   "over": 17.1,
-   "txt": "Nidhi Mahto to Kesinee Kaewjumphol, FOUR",
-   "bat": "Kesinee Kaewjumphol",
-   "bowl": "Nidhi Mahto",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797323090369
-  },
-  {
-   "k": "2-16.6",
-   "innings": 2,
-   "over": 16.6,
-   "txt": "Ira Jadhav to Kesinee Kaewjumphol, 1 run",
-   "bat": "Kesinee Kaewjumphol",
-   "bowl": "Ira Jadhav",
-   "tags": [],
-   "ts": 1797322561345
-  },
-  {
-   "k": "2-16.5",
-   "innings": 2,
-   "over": 16.5,
-   "txt": "Ira Jadhav to Chanoknan Phanao, out Caught by Kumari Palak!! Chanoknan Phanao c Kumari Palak b Ira Jadhav 0(9)",
-   "bat": "Chanoknan Phanao",
-   "bowl": "Ira Jadhav",
-   "tags": [
-    "W"
-   ],
-   "ts": 1797322500330
   }
  ],
  "posts": []
