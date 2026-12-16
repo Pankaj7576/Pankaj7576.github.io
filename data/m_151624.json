@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-16T19:12:12+05:30",
- "generated_ist": "16 Dec, 07:12 PM IST",
+ "generated": "2026-12-16T19:15:11+05:30",
+ "generated_ist": "16 Dec, 07:15 PM IST",
  "match": {
   "id": "151624",
   "label": "IND vs SL",
@@ -103,6 +103,18 @@
    "ts": 1797426553820
   },
   {
+   "k": "ov-8",
+   "innings": 2,
+   "over": 8.99,
+   "txt": "Over 8 — 0 4 W 0 1 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 5,
+   "ts": 1797428573710
+  },
+  {
    "k": "ov-7",
    "innings": 2,
    "over": 7.99,
@@ -113,6 +125,26 @@
    "kind": "over",
    "runs": 2,
    "ts": 1797428202934
+  },
+  {
+   "k": "2-7.6",
+   "innings": 2,
+   "over": 7.6,
+   "txt": "Mohammed Siraj to Pathum Nissanka, no run",
+   "bat": "Pathum Nissanka",
+   "bowl": "Mohammed Siraj",
+   "tags": [],
+   "ts": 1797428573708
+  },
+  {
+   "k": "2-7.5",
+   "innings": 2,
+   "over": 7.5,
+   "txt": "Mohammed Siraj to Kusal Mendis, 1 run, to mid-on",
+   "bat": "Kusal Mendis",
+   "bowl": "Mohammed Siraj",
+   "tags": [],
+   "ts": 1797428529387
   },
   {
    "k": "2-7.4",
@@ -593,6 +625,14 @@
  ],
  "posts": [
   {
+   "file": "live_151624_1912.jpg",
+   "label": "Over 7 • Ishan Kishan",
+   "kind": "LIVE",
+   "ts": "2026-12-16T19:12",
+   "link": "posted",
+   "img": "images/live_151624_1912.jpg"
+  },
+  {
    "file": "hit_151624_s1797427929755.jpg",
    "label": "Big hit",
    "kind": "HIT",
@@ -679,14 +719,6 @@
    "ts": "2026-12-16T16:39",
    "link": "posted",
    "img": "images/hit_151624_s1797419187347.jpg"
-  },
-  {
-   "file": "hit_151624_s1797419062914.jpg",
-   "label": "Big hit",
-   "kind": "HIT",
-   "ts": "2026-12-16T16:36",
-   "link": "posted",
-   "img": "images/hit_151624_s1797419062914.jpg"
   }
  ],
  "innings": [
@@ -903,19 +935,19 @@
   {
    "team": "Sri Lanka",
    "short": "SL",
-   "runs": 49,
+   "runs": 50,
    "wickets": 1,
-   "overs": 7.3,
-   "rr": 6.53,
+   "overs": 8.1,
+   "rr": 6.12,
    "batting": [
     {
      "name": "Pathum Nissanka",
      "out": "batting",
      "runs": 21,
-     "balls": 23,
+     "balls": 24,
      "fours": 2,
      "sixes": 1,
-     "sr": 91.3
+     "sr": 87.5
     },
     {
      "name": "Avishka Fernando",
@@ -929,11 +961,11 @@
     {
      "name": "Kusal Mendis",
      "out": "batting",
-     "runs": 0,
-     "balls": 0,
+     "runs": 1,
+     "balls": 3,
      "fours": 0,
      "sixes": 0,
-     "sr": 0
+     "sr": 33.33
     }
    ],
    "bowling": [
@@ -947,11 +979,19 @@
     },
     {
      "name": "Mohammed Siraj",
-     "overs": 3.3,
+     "overs": 4,
      "maidens": 0,
-     "runs": 25,
+     "runs": 26,
      "wickets": 1,
-     "econ": 7.1
+     "econ": 6.5
+    },
+    {
+     "name": "Gurnoor Brar",
+     "overs": 0.1,
+     "maidens": 0,
+     "runs": 0,
+     "wickets": 0,
+     "econ": 0
     }
    ],
    "fow": [
