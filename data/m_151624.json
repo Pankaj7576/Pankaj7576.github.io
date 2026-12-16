@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-16T15:15:06+05:30",
- "generated_ist": "16 Dec, 03:15 PM IST",
+ "generated": "2026-12-16T15:18:04+05:30",
+ "generated_ist": "16 Dec, 03:18 PM IST",
  "match": {
   "id": "151624",
   "label": "IND vs SL",
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1797414378852",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "FYI, Kusal Mendis is up to the stumps",
+   "bat": "IND",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797414378852
+  },
   {
    "k": "t-1797414097039",
    "innings": 1,
@@ -366,6 +377,38 @@
    "kind": "over",
    "runs": 9,
    "ts": 1797414068658
+  },
+  {
+   "k": "1-16.3",
+   "innings": 1,
+   "over": 16.3,
+   "txt": "Dasun Shanaka to Rohit Sharma, 1 run, to deep square leg",
+   "bat": "Rohit Sharma",
+   "bowl": "Dasun Shanaka",
+   "tags": [],
+   "ts": 1797414399946
+  },
+  {
+   "k": "1-16.2",
+   "innings": 1,
+   "over": 16.2,
+   "txt": "Dasun Shanaka to Shubman Gill, 1 run, good length ball, angling in and Gill knocks it past a diving mid-wicket, single to long-on",
+   "bat": "Shubman Gill",
+   "bowl": "Dasun Shanaka",
+   "tags": [],
+   "ts": 1797414352668
+  },
+  {
+   "k": "1-16.1",
+   "innings": 1,
+   "over": 16.1,
+   "txt": "Dasun Shanaka to Shubman Gill, no run, full pitcher outside off, Gill creams the drive straight to cover. Either side and that would have been four",
+   "bat": "Shubman Gill",
+   "bowl": "Dasun Shanaka",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797414321456
   },
   {
    "k": "ov-15",
@@ -852,50 +895,6 @@
    "bowl": "Dunith Wellalage",
    "tags": [],
    "ts": 1797412433266
-  },
-  {
-   "k": "1-9.3",
-   "innings": 1,
-   "over": 9.3,
-   "txt": "Dunith Wellalage to Shubman Gill, no run",
-   "bat": "Shubman Gill",
-   "bowl": "Dunith Wellalage",
-   "tags": [],
-   "ts": 1797412412820
-  },
-  {
-   "k": "1-9.2",
-   "innings": 1,
-   "over": 9.2,
-   "txt": "Dunith Wellalage to Shubman Gill, no run, pushed through quicker around off-stump. Driven to covers",
-   "bat": "Shubman Gill",
-   "bowl": "Dunith Wellalage",
-   "tags": [],
-   "ts": 1797412395429
-  },
-  {
-   "k": "1-9.1",
-   "innings": 1,
-   "over": 9.1,
-   "txt": "Dunith Wellalage to Shubman Gill, SIX, to deep mid-wicket",
-   "bat": "Shubman Gill",
-   "bowl": "Dunith Wellalage",
-   "tags": [
-    "6"
-   ],
-   "ts": 1797412344049
-  },
-  {
-   "k": "ov-8",
-   "innings": 1,
-   "over": 8.99,
-   "txt": "Over 8 — 1 0 2 1 1 0",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 5,
-   "ts": 1797411986642
   }
  ],
  "posts": [
@@ -984,28 +983,28 @@
   {
    "team": "India",
    "short": "IND",
-   "runs": 112,
+   "runs": 114,
    "wickets": 0,
-   "overs": 16,
-   "rr": 7,
+   "overs": 16.3,
+   "rr": 6.91,
    "batting": [
     {
      "name": "Rohit Sharma",
      "out": "batting",
-     "runs": 69,
-     "balls": 55,
+     "runs": 70,
+     "balls": 56,
      "fours": 6,
      "sixes": 4,
-     "sr": 125.45
+     "sr": 125
     },
     {
      "name": "Shubman Gill",
      "out": "batting",
-     "runs": 42,
-     "balls": 41,
+     "runs": 43,
+     "balls": 43,
      "fours": 5,
      "sixes": 1,
-     "sr": 102.44
+     "sr": 100
     }
    ],
    "bowling": [
@@ -1051,11 +1050,11 @@
     },
     {
      "name": "Dasun Shanaka",
-     "overs": 1,
+     "overs": 1.3,
      "maidens": 0,
-     "runs": 7,
+     "runs": 9,
      "wickets": 0,
-     "econ": 7
+     "econ": 6
     }
    ],
    "fow": [],
