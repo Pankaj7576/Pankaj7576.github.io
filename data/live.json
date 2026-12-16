@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-16T20:48:06+05:30",
- "generated_ist": "16 Dec, 08:48 PM IST",
+ "generated": "2026-12-16T20:51:10+05:30",
+ "generated_ist": "16 Dec, 08:51 PM IST",
  "match": {
   "id": "151624",
   "label": "IND vs SL",
@@ -9,7 +9,7 @@
   "venue": "M. Chinnaswamy Stadium",
   "city": "Bengaluru",
   "state": "In Progress",
-  "status": "Sri Lanka need 201 runs",
+  "status": "Sri Lanka need 185 runs",
   "start": "2:00 PM",
   "day": "2026-12-16",
   "toss": {
@@ -36,6 +36,39 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1797434425070",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Jasprit Bumrah [6.0-0-28-1] is back into the attack",
+   "bat": "Dunith Wellalage",
+   "bowl": "Jasprit Bumrah",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797434425070
+  },
+  {
+   "k": "t-1797434175803",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Washington Sundar, right-arm off break, comes into the attack",
+   "bat": "Wanindu Hasaranga",
+   "bowl": "Washington Sundar",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797434175803
+  },
+  {
+   "k": "t-1797434103175",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Fastest ODI 50s for SL vs IND (by balls faced)24 - Kumar Sangakkara, Rajkot, 200926 - Dunith Wellalage, Bengaluru, 202631 - Kumar Sangakkara, Bristol, 200231 - Tillakaratne Dilshan, Nagpur, 2009",
+   "bat": "SL",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797434103175
+  },
   {
    "k": "t-1797433357654",
    "innings": 2,
@@ -389,6 +422,28 @@
    "ts": 1797426553820
   },
   {
+   "k": "ov-29",
+   "innings": 2,
+   "over": 29.99,
+   "txt": "Over 29 — 0 1 1 6 4 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 12,
+   "ts": 1797434341742
+  },
+  {
+   "k": "2-29.1",
+   "innings": 2,
+   "over": 29.1,
+   "txt": "Jasprit Bumrah to Dunith Wellalage, no run",
+   "bat": "Dunith Wellalage",
+   "bowl": "Jasprit Bumrah",
+   "tags": [],
+   "ts": 1797434427106
+  },
+  {
    "k": "ov-28",
    "innings": 2,
    "over": 28.99,
@@ -399,6 +454,70 @@
    "kind": "over",
    "runs": 14,
    "ts": 1797434101177
+  },
+  {
+   "k": "2-28.6",
+   "innings": 2,
+   "over": 28.6,
+   "txt": "Washington Sundar to Wanindu Hasaranga, no run",
+   "bat": "Wanindu Hasaranga",
+   "bowl": "Washington Sundar",
+   "tags": [],
+   "ts": 1797434341740
+  },
+  {
+   "k": "2-28.5",
+   "innings": 2,
+   "over": 28.5,
+   "txt": "Washington Sundar to Wanindu Hasaranga, FOUR, it is Hasaranga's turn to take on the bowling. This is short and ample width on offer, he flays it in front of square and there's no sweeper in place to stop that",
+   "bat": "Wanindu Hasaranga",
+   "bowl": "Washington Sundar",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797434316130
+  },
+  {
+   "k": "2-28.4",
+   "innings": 2,
+   "over": 28.4,
+   "txt": "Washington Sundar to Wanindu Hasaranga, SIX, this seemed like a mishit but this is Chinnaswamy, the ball more often than not clears the rope. Hasaranga sits down and gets more of a top-edge on the slog sweep, the ball goes high and sails over long-on",
+   "bat": "Wanindu Hasaranga",
+   "bowl": "Washington Sundar",
+   "tags": [
+    "6"
+   ],
+   "ts": 1797434277864
+  },
+  {
+   "k": "2-28.3",
+   "innings": 2,
+   "over": 28.3,
+   "txt": "Washington Sundar to Dunith Wellalage, 1 run, 90.7ks sliding in from round the wicket, Wellalage nurdles it behind square on the leg-side",
+   "bat": "Dunith Wellalage",
+   "bowl": "Washington Sundar",
+   "tags": [],
+   "ts": 1797434249661
+  },
+  {
+   "k": "2-28.2",
+   "innings": 2,
+   "over": 28.2,
+   "txt": "Washington Sundar to Wanindu Hasaranga, 1 run, to deep mid-wicket",
+   "bat": "Wanindu Hasaranga",
+   "bowl": "Washington Sundar",
+   "tags": [],
+   "ts": 1797434209351
+  },
+  {
+   "k": "2-28.1",
+   "innings": 2,
+   "over": 28.1,
+   "txt": "Washington Sundar to Wanindu Hasaranga, no run, short and skidding across, Hasaranga attempts to cut and is beaten on the outside edge",
+   "bat": "Wanindu Hasaranga",
+   "bowl": "Washington Sundar",
+   "tags": [],
+   "ts": 1797434187513
   },
   {
    "k": "ov-27",
@@ -789,124 +908,25 @@
    "kind": "over",
    "runs": 2,
    "ts": 1797432319175
-  },
-  {
-   "k": "2-22.6",
-   "innings": 2,
-   "over": 22.6,
-   "txt": "Ravindra Jadeja to Dunith Wellalage, 1 run, 95ks drifting across from round the wicket, Wellalage defends into the off-side and retains strike",
-   "bat": "Dunith Wellalage",
-   "bowl": "Ravindra Jadeja",
-   "tags": [],
-   "ts": 1797432598323
-  },
-  {
-   "k": "2-22.5",
-   "innings": 2,
-   "over": 22.5,
-   "txt": "Ravindra Jadeja to Wanindu Hasaranga, 1 run, 93.8ks attacks the stumps, Hasaranga eases it to long-off",
-   "bat": "Wanindu Hasaranga",
-   "bowl": "Ravindra Jadeja",
-   "tags": [],
-   "ts": 1797432579316
-  },
-  {
-   "k": "2-22.4",
-   "innings": 2,
-   "over": 22.4,
-   "txt": "Ravindra Jadeja to Dunith Wellalage, 1 run, darted into the pads, Wellalage works it backward of square leg",
-   "bat": "Dunith Wellalage",
-   "bowl": "Ravindra Jadeja",
-   "tags": [],
-   "ts": 1797432537103
-  },
-  {
-   "k": "2-22.3",
-   "innings": 2,
-   "over": 22.3,
-   "txt": "Ravindra Jadeja to Dasun Shanaka, out Caught by Ishan Kishan!! The wheels are coming off. Both set batters depart in successive overs. Jadeja strikes and has a big smile on his face. Shanaka was struggling against Jadeja though he hit him for a six in the previous over, Dasun Shanaka c Ishan Kishan b Ravindra Jadeja 20(28) [4s-1 6s-1]",
-   "bat": "Dasun Shanaka",
-   "bowl": "Ravindra Jadeja",
-   "tags": [
-    "W",
-    "6"
-   ],
-   "ts": 1797432418814
-  },
-  {
-   "k": "2-22.2",
-   "innings": 2,
-   "over": 22.2,
-   "txt": "Ravindra Jadeja to Dasun Shanaka, 2 runs, short of length around off, Shanaka rides the bounce and punches it in front of square, easy couple",
-   "bat": "Dasun Shanaka",
-   "bowl": "Ravindra Jadeja",
-   "tags": [],
-   "ts": 1797432387637
-  },
-  {
-   "k": "2-22.1",
-   "innings": 2,
-   "over": 22.1,
-   "txt": "Ravindra Jadeja to Dasun Shanaka, no run, quicker and sliding in, Shanaka knocks it back to Jadeja",
-   "bat": "Dasun Shanaka",
-   "bowl": "Ravindra Jadeja",
-   "tags": [],
-   "ts": 1797432368623
-  },
-  {
-   "k": "ov-21",
-   "innings": 2,
-   "over": 21.99,
-   "txt": "Over 21 — 6 0 0 0 0 0",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 6,
-   "ts": 1797431986851
-  },
-  {
-   "k": "2-21.6",
-   "innings": 2,
-   "over": 21.6,
-   "txt": "Jasprit Bumrah to Wanindu Hasaranga, no run, 131.9ks short of length delivery, Hasaranga rides the bounce and drops it down into the off-side",
-   "bat": "Wanindu Hasaranga",
-   "bowl": "Jasprit Bumrah",
-   "tags": [],
-   "ts": 1797432319173
-  },
-  {
-   "k": "2-21.5",
-   "innings": 2,
-   "over": 21.5,
-   "txt": "Jasprit Bumrah to Wanindu Hasaranga, no run, bouncer that is slanted in, Hasaranga ducks and allows it to sail over him",
-   "bat": "Wanindu Hasaranga",
-   "bowl": "Jasprit Bumrah",
-   "tags": [],
-   "ts": 1797432277723
-  },
-  {
-   "k": "2-21.4",
-   "innings": 2,
-   "over": 21.4,
-   "txt": "Jasprit Bumrah to Dasun Shanaka, 1 run, 135.2ks on a length and angling in, holds its line again and Shanaka is squared up, the outside edge flies wide of slip and down to third man",
-   "bat": "Dasun Shanaka",
-   "bowl": "Jasprit Bumrah",
-   "tags": [],
-   "ts": 1797432240180
-  },
-  {
-   "k": "2-21.3",
-   "innings": 2,
-   "over": 21.3,
-   "txt": "Jasprit Bumrah to Wanindu Hasaranga, 1 run, bit of hesitation but no harm done. 134.1ks back of a length delivery",
-   "bat": "Wanindu Hasaranga",
-   "bowl": "Jasprit Bumrah",
-   "tags": [],
-   "ts": 1797432205744
   }
  ],
  "posts": [
+  {
+   "file": "mile_151624_p14251_50.jpg",
+   "label": "Milestone",
+   "kind": "MILESTONE",
+   "ts": "2026-12-16T20:48",
+   "link": "posted",
+   "img": "images/mile_151624_p14251_50.jpg"
+  },
+  {
+   "file": "hit_151624_s1797434035652.jpg",
+   "label": "Big hit",
+   "kind": "HIT",
+   "ts": "2026-12-16T20:48",
+   "link": "posted",
+   "img": "images/hit_151624_s1797434035652.jpg"
+  },
   {
    "file": "hit_151624_s1797433698945.jpg",
    "label": "Big hit",
@@ -986,22 +1006,6 @@
    "ts": "2026-12-16T19:36",
    "link": "posted",
    "img": "images/live_151624_1936.jpg"
-  },
-  {
-   "file": "live_151624_1930.jpg",
-   "label": "Over 11 • Ravindra Jadeja",
-   "kind": "LIVE",
-   "ts": "2026-12-16T19:30",
-   "link": "posted",
-   "img": "images/live_151624_1930.jpg"
-  },
-  {
-   "file": "hit_151624_s1797429140829.jpg",
-   "label": "Big hit",
-   "kind": "HIT",
-   "ts": "2026-12-16T19:27",
-   "link": "posted",
-   "img": "images/hit_151624_s1797429140829.jpg"
   }
  ],
  "innings": [
@@ -1218,10 +1222,10 @@
   {
    "team": "Sri Lanka",
    "short": "SL",
-   "runs": 202,
+   "runs": 213,
    "wickets": 6,
-   "overs": 28.2,
-   "rr": 7.13,
+   "overs": 29.1,
+   "rr": 7.3,
    "batting": [
     {
      "name": "Pathum Nissanka",
@@ -1280,30 +1284,30 @@
     {
      "name": "Wanindu Hasaranga",
      "out": "batting",
-     "runs": 7,
-     "balls": 13,
-     "fours": 0,
-     "sixes": 0,
-     "sr": 53.85
+     "runs": 17,
+     "balls": 16,
+     "fours": 1,
+     "sixes": 1,
+     "sr": 106.25
     },
     {
      "name": "Dunith Wellalage",
      "out": "batting",
-     "runs": 54,
-     "balls": 27,
+     "runs": 55,
+     "balls": 29,
      "fours": 3,
      "sixes": 6,
-     "sr": 200
+     "sr": 189.66
     }
    ],
    "bowling": [
     {
      "name": "Jasprit Bumrah",
-     "overs": 6,
+     "overs": 6.1,
      "maidens": 0,
      "runs": 28,
      "wickets": 1,
-     "econ": 4.7
+     "econ": 4.5
     },
     {
      "name": "Mohammed Siraj",
@@ -1339,11 +1343,11 @@
     },
     {
      "name": "Washington Sundar",
-     "overs": 0.2,
+     "overs": 1,
      "maidens": 0,
-     "runs": 1,
+     "runs": 12,
      "wickets": 0,
-     "econ": 3
+     "econ": 12
     }
    ],
    "fow": [
