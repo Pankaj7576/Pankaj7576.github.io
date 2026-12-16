@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-16T15:27:08+05:30",
- "generated_ist": "16 Dec, 03:27 PM IST",
+ "generated": "2026-12-16T15:30:07+05:30",
+ "generated_ist": "16 Dec, 03:30 PM IST",
  "match": {
   "id": "151624",
   "label": "IND vs SL",
@@ -37,6 +37,39 @@
  },
  "balls": [
   {
+   "k": "t-1797415131982",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Virat Kohli, right handed bat, comes to the crease",
+   "bat": "Virat Kohli",
+   "bowl": "Dunith Wellalage",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797415131982
+  },
+  {
+   "k": "t-1797415095023",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Dunith Wellalage to Shubman Gill, THATS OUT!! Caught!!",
+   "bat": "Shubman Gill",
+   "bowl": "Dunith Wellalage",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797415095023
+  },
+  {
+   "k": "t-1797415086765",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Dunith Wellalage [2.0-0-15-0] is back into the attack",
+   "bat": "Shubman Gill",
+   "bowl": "Dunith Wellalage",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797415086765
+  },
+  {
    "k": "t-1797414378852",
    "innings": 1,
    "over": 0.0,
@@ -70,6 +103,30 @@
    "ts": 1797413622657
   },
   {
+   "k": "ov-19",
+   "innings": 1,
+   "over": 19.99,
+   "txt": "Over 19 — 4 1 4 1 1 4",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 15,
+   "ts": 1797415015140
+  },
+  {
+   "k": "1-19.1",
+   "innings": 1,
+   "over": 19.1,
+   "txt": "Dunith Wellalage to Shubman Gill, out Caught by Wanindu Hasaranga!! Fifty and out! Wellalage comes back in and breaks the 143-run opening stand. Much needed breakthrough for Sri Lanka. Shubman Gill c Wanindu Hasaranga b Dunith Wellalage 52(50) [4s-6 6s-1]",
+   "bat": "Shubman Gill",
+   "bowl": "Dunith Wellalage",
+   "tags": [
+    "W"
+   ],
+   "ts": 1797415096718
+  },
+  {
    "k": "ov-18",
    "innings": 1,
    "over": 18.99,
@@ -80,6 +137,38 @@
    "kind": "over",
    "runs": 13,
    "ts": 1797414741754
+  },
+  {
+   "k": "1-18.6",
+   "innings": 1,
+   "over": 18.6,
+   "txt": "Dasun Shanaka to Rohit Sharma, FOUR, mid-off was brought in for Rohit and he takes advantage. The fielder was back for Gill but came in for Rohit just before this ball. Shanaka dishes out a full pitcher and Rohit just had to clear the inner ring, which he manages to do with ease and moves into the 90s",
+   "bat": "Rohit Sharma",
+   "bowl": "Dasun Shanaka",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797415015138
+  },
+  {
+   "k": "1-18.5",
+   "innings": 1,
+   "over": 18.5,
+   "txt": "Dasun Shanaka to Shubman Gill, 1 run, to long-off",
+   "bat": "Shubman Gill",
+   "bowl": "Dasun Shanaka",
+   "tags": [],
+   "ts": 1797414974814
+  },
+  {
+   "k": "1-18.4",
+   "innings": 1,
+   "over": 18.4,
+   "txt": "Dasun Shanaka to Rohit Sharma, 1 run, 122ks back of a length delivery, Rohit tucks it through the vacant mid-wicket region",
+   "bat": "Rohit Sharma",
+   "bowl": "Dasun Shanaka",
+   "tags": [],
+   "ts": 1797414937234
   },
   {
    "k": "1-18.3",
@@ -406,6 +495,22 @@
  ],
  "posts": [
   {
+   "file": "mile_151624_p11808_50.jpg",
+   "label": "Milestone",
+   "kind": "MILESTONE",
+   "ts": "2026-12-16T15:27",
+   "link": "posted",
+   "img": "images/mile_151624_p11808_50.jpg"
+  },
+  {
+   "file": "hit_151624_s1797414630338.jpg",
+   "label": "Big hit",
+   "kind": "HIT",
+   "ts": "2026-12-16T15:27",
+   "link": "posted",
+   "img": "images/hit_151624_s1797414630338.jpg"
+  },
+  {
    "file": "live_151624_1512.jpg",
    "label": "Over 15 • Rohit Sharma",
    "kind": "LIVE",
@@ -490,28 +595,37 @@
   {
    "team": "India",
    "short": "IND",
-   "runs": 132,
-   "wickets": 0,
-   "overs": 18.1,
-   "rr": 7.27,
+   "runs": 143,
+   "wickets": 1,
+   "overs": 19.1,
+   "rr": 7.46,
    "batting": [
     {
      "name": "Rohit Sharma",
      "out": "batting",
-     "runs": 81,
-     "balls": 62,
-     "fours": 7,
+     "runs": 90,
+     "balls": 65,
+     "fours": 9,
      "sixes": 5,
-     "sr": 130.65
+     "sr": 138.46
     },
     {
      "name": "Shubman Gill",
-     "out": "batting",
-     "runs": 50,
-     "balls": 47,
+     "out": "c Wanindu Hasaranga b Dunith Wellalage",
+     "runs": 52,
+     "balls": 50,
      "fours": 6,
      "sixes": 1,
-     "sr": 106.38
+     "sr": 104
+    },
+    {
+     "name": "Virat Kohli",
+     "out": "batting",
+     "runs": 0,
+     "balls": 0,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 0
     }
    ],
    "bowling": [
@@ -533,11 +647,11 @@
     },
     {
      "name": "Dunith Wellalage",
-     "overs": 2,
+     "overs": 2.1,
      "maidens": 0,
      "runs": 15,
-     "wickets": 0,
-     "econ": 7.5
+     "wickets": 1,
+     "econ": 6.9
     },
     {
      "name": "Dushmantha Chameera",
@@ -557,14 +671,21 @@
     },
     {
      "name": "Dasun Shanaka",
-     "overs": 2.1,
+     "overs": 3,
      "maidens": 0,
-     "runs": 14,
+     "runs": 25,
      "wickets": 0,
-     "econ": 6.5
+     "econ": 8.3
     }
    ],
-   "fow": [],
+   "fow": [
+    {
+     "name": "Shubman Gill",
+     "over": 19.1,
+     "runs": 143,
+     "n": 1
+    }
+   ],
    "extras": {
     "byes": 0,
     "legByes": 0,
