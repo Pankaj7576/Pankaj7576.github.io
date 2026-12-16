@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-16T18:02:13+05:30",
- "generated_ist": "16 Dec, 06:02 PM IST",
+ "generated": "2026-12-16T18:08:07+05:30",
+ "generated_ist": "16 Dec, 06:08 PM IST",
  "match": {
   "id": "185741",
   "label": "BTN vs BHR",
@@ -8,8 +8,8 @@
   "series": "Bhutan T20I Tri-Series, 2026",
   "venue": "Gelephu International Cricket Ground",
   "city": "Gelephu",
-  "state": "In Progress",
-  "status": "Bahrain need 71 runs in 78 balls",
+  "state": "Complete",
+  "status": "Bahrain won by 3 wkts",
   "start": "1:00 PM",
   "day": "2026-12-16",
   "toss": {
@@ -17,7 +17,7 @@
    "tossWinnerName": "Bhutan",
    "decision": "Batting"
   },
-  "result": "",
+  "result": "Bahrain won by 3 wkts",
   "team1": "Bahrain",
   "team2": "Bhutan",
   "team1s": "BHR",
@@ -37,238 +37,250 @@
  },
  "balls": [
   {
-   "k": "t-1797424119212",
+   "k": "t-1797424417512",
    "innings": 2,
    "over": 0.0,
-   "txt": "Namgay Thinley, Left arm orthodox, comes into the attack",
+   "txt": "Result - Bahrain won by 3 wkts",
+   "bat": "BHR",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797424417512
+  },
+  {
+   "k": "t-1797424406803",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Asif Mohammad Ibrahim Shaikh, right handed bat, comes to the crease",
+   "bat": "Imran Anwar",
+   "bowl": "Ugyen Dorji",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797424406803
+  },
+  {
+   "k": "t-1797424397044",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Tashi Chopel to Ahmer Bin Nasir, THATS OUT!! Caught!!",
+   "bat": "Imran Anwar",
+   "bowl": "Ugyen Dorji",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797424397044
+  },
+  {
+   "k": "t-1797424363549",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Ugyen Dorji, right-arm medium, comes into the attack",
    "bat": "Ahmer Bin Nasir",
-   "bowl": "Namgay Thinley",
+   "bowl": "Ugyen Dorji",
    "tags": [],
    "kind": "text",
-   "ts": 1797424119212
+   "ts": 1797424363549
   },
   {
-   "k": "t-1797424109297",
+   "k": "ov-19",
    "innings": 2,
-   "over": 0.0,
-   "txt": "Ahmer Bin Nasir, right handed bat, comes to the crease",
-   "bat": "Ahmer Bin Nasir",
-   "bowl": "Gakul Ghalley",
-   "tags": [],
-   "kind": "text",
-   "ts": 1797424109297
-  },
-  {
-   "k": "t-1797424106419",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Tashi Phuntsho to Usman Saleem, THATS OUT!! Caught&Bowled!!",
-   "bat": "Usman Saleem",
-   "bowl": "Tashi Phuntsho",
-   "tags": [],
-   "kind": "text",
-   "ts": 1797424106419
-  },
-  {
-   "k": "t-1797423704650",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Usman Saleem, right handed bat, comes to the crease",
-   "bat": "Usman Saleem",
-   "bowl": "Tashi Phuntsho",
-   "tags": [],
-   "kind": "text",
-   "ts": 1797423704650
-  },
-  {
-   "k": "ov-7",
-   "innings": 2,
-   "over": 7.99,
-   "txt": "Over 7 — Wd 0 1 2 1 W 1",
+   "over": 19.99,
+   "txt": "Over 19 — 0 1 1 0 4 W",
    "bat": "",
    "bowl": "",
    "tags": [],
    "kind": "over",
    "runs": 6,
-   "ts": 1797424111236
+   "ts": 1797424397800
   },
   {
-   "k": "ov-6",
+   "k": "2-19.1",
    "innings": 2,
-   "over": 6.99,
-   "txt": "Over 6 — 0 0 0 0 4 0",
+   "over": 19.1,
+   "txt": "Ugyen Dorji to Imran Anwar, SIX",
+   "bat": "Imran Anwar",
+   "bowl": "Ugyen Dorji",
+   "tags": [
+    "6"
+   ],
+   "ts": 1797424410919
+  },
+  {
+   "k": "ov-18",
+   "innings": 2,
+   "over": 18.99,
+   "txt": "Over 18 — 1 0 1 0 2 1",
    "bat": "",
    "bowl": "",
    "tags": [],
    "kind": "over",
-   "runs": 4,
-   "ts": 1797423725030
+   "runs": 5,
+   "ts": 1797424376918
   },
   {
-   "k": "2-6.6",
+   "k": "2-18.6",
    "innings": 2,
-   "over": 6.6,
-   "txt": "Tashi Phuntsho to Ahmer Bin Nasir, 1 run",
+   "over": 18.6,
+   "txt": "Tashi Chopel to Ahmer Bin Nasir, out Caught by Sonam Chophel!! Ahmer Bin Nasir c Sonam Chophel b Tashi Chopel 34(42) [4s-3]",
    "bat": "Ahmer Bin Nasir",
-   "bowl": "Tashi Phuntsho",
-   "tags": [],
-   "ts": 1797424111234
-  },
-  {
-   "k": "2-6.5",
-   "innings": 2,
-   "over": 6.5,
-   "txt": "Tashi Phuntsho to Usman Saleem, out Caught&Bowled!! Usman Saleem c and b Tashi Phuntsho 1(6)",
-   "bat": "Usman Saleem",
-   "bowl": "Tashi Phuntsho",
+   "bowl": "Tashi Chopel",
    "tags": [
     "W"
    ],
-   "ts": 1797424107211
+   "ts": 1797424397798
   },
   {
-   "k": "2-6.4",
+   "k": "2-18.5",
    "innings": 2,
-   "over": 6.4,
-   "txt": "Tashi Phuntsho to Asif Ali, 1 run",
-   "bat": "Asif Ali",
-   "bowl": "Tashi Phuntsho",
+   "over": 18.5,
+   "txt": "Tashi Chopel to Ahmer Bin Nasir, FOUR",
+   "bat": "Ahmer Bin Nasir",
+   "bowl": "Tashi Chopel",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797424390592
+  },
+  {
+   "k": "2-18.4",
+   "innings": 2,
+   "over": 18.4,
+   "txt": "Tashi Chopel to Ahmer Bin Nasir, no run",
+   "bat": "Ahmer Bin Nasir",
+   "bowl": "Tashi Chopel",
    "tags": [],
-   "ts": 1797424104983
+   "ts": 1797424388053
   },
   {
-   "k": "2-6.3",
+   "k": "2-18.3",
    "innings": 2,
-   "over": 6.3,
-   "txt": "Tashi Phuntsho to Asif Ali, 2 runs",
-   "bat": "Asif Ali",
-   "bowl": "Tashi Phuntsho",
+   "over": 18.3,
+   "txt": "Tashi Chopel to Imran Anwar, 1 run",
+   "bat": "Imran Anwar",
+   "bowl": "Tashi Chopel",
    "tags": [],
-   "ts": 1797424103158
+   "ts": 1797424385832
   },
   {
-   "k": "2-6.2",
+   "k": "2-18.2",
    "innings": 2,
-   "over": 6.2,
-   "txt": "Tashi Phuntsho to Usman Saleem, 1 run",
-   "bat": "Usman Saleem",
-   "bowl": "Tashi Phuntsho",
+   "over": 18.2,
+   "txt": "Tashi Chopel to Ahmer Bin Nasir, 1 run",
+   "bat": "Ahmer Bin Nasir",
+   "bowl": "Tashi Chopel",
    "tags": [],
-   "ts": 1797424100818
+   "ts": 1797424383679
   },
   {
-   "k": "2-6.1",
+   "k": "2-18.1",
    "innings": 2,
-   "over": 6.1,
-   "txt": "Tashi Phuntsho to Usman Saleem, no run",
-   "bat": "Usman Saleem",
-   "bowl": "Tashi Phuntsho",
+   "over": 18.1,
+   "txt": "Tashi Chopel to Ahmer Bin Nasir, no run",
+   "bat": "Ahmer Bin Nasir",
+   "bowl": "Tashi Chopel",
    "tags": [],
-   "ts": 1797424098878
+   "ts": 1797424381419
   },
   {
-   "k": "ov-5",
+   "k": "ov-17",
    "innings": 2,
-   "over": 5.99,
-   "txt": "Over 5 — 0",
+   "over": 17.99,
+   "txt": "Over 17 — 1 1 1 1 0 1",
    "bat": "",
    "bowl": "",
    "tags": [],
    "kind": "over",
-   "runs": 0,
-   "ts": 1797423710376
+   "runs": 5,
+   "ts": 1797424359500
   },
   {
-   "k": "2-5.6",
+   "k": "2-17.6",
    "innings": 2,
-   "over": 5.6,
-   "txt": "Ghalley to Asif Ali, no run",
-   "bat": "Asif Ali",
-   "bowl": "Gakul Ghalley",
+   "over": 17.6,
+   "txt": "Ugyen Dorji to Ahmer Bin Nasir, 1 run",
+   "bat": "Ahmer Bin Nasir",
+   "bowl": "Ugyen Dorji",
    "tags": [],
-   "ts": 1797423725028
+   "ts": 1797424376916
   },
   {
-   "k": "2-5.5",
+   "k": "2-17.5",
    "innings": 2,
-   "over": 5.5,
-   "txt": "Ghalley to Asif Ali, FOUR",
-   "bat": "Asif Ali",
-   "bowl": "Gakul Ghalley",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797423722235
-  },
-  {
-   "k": "2-5.4",
-   "innings": 2,
-   "over": 5.4,
-   "txt": "Ghalley to Asif Ali, no run",
-   "bat": "Asif Ali",
-   "bowl": "Gakul Ghalley",
+   "over": 17.5,
+   "txt": "Ugyen Dorji to Ahmer Bin Nasir, 2 runs",
+   "bat": "Ahmer Bin Nasir",
+   "bowl": "Ugyen Dorji",
    "tags": [],
-   "ts": 1797423720431
+   "ts": 1797424374169
   },
   {
-   "k": "2-5.3",
+   "k": "2-17.4",
    "innings": 2,
-   "over": 5.3,
-   "txt": "Ghalley to Asif Ali, no run",
-   "bat": "Asif Ali",
-   "bowl": "Gakul Ghalley",
+   "over": 17.4,
+   "txt": "Ugyen Dorji to Ahmer Bin Nasir, no run",
+   "bat": "Ahmer Bin Nasir",
+   "bowl": "Ugyen Dorji",
    "tags": [],
-   "ts": 1797423718334
+   "ts": 1797424372262
   },
   {
-   "k": "2-5.2",
+   "k": "2-17.3",
    "innings": 2,
-   "over": 5.2,
-   "txt": "Ghalley to Asif Ali, no run",
-   "bat": "Asif Ali",
-   "bowl": "Gakul Ghalley",
+   "over": 17.3,
+   "txt": "Ugyen Dorji to Imran Anwar, 1 run",
+   "bat": "Imran Anwar",
+   "bowl": "Ugyen Dorji",
    "tags": [],
-   "ts": 1797423716229
+   "ts": 1797424370367
   },
   {
-   "k": "2-5.1",
+   "k": "2-17.2",
    "innings": 2,
-   "over": 5.1,
-   "txt": "Ghalley to Asif Ali, no run",
-   "bat": "Asif Ali",
-   "bowl": "Gakul Ghalley",
+   "over": 17.2,
+   "txt": "Ugyen Dorji to Imran Anwar, no run",
+   "bat": "Imran Anwar",
+   "bowl": "Ugyen Dorji",
    "tags": [],
-   "ts": 1797423714451
+   "ts": 1797424368226
   },
   {
-   "k": "2-4.6",
+   "k": "2-17.1",
    "innings": 2,
-   "over": 4.6,
-   "txt": "Tashi Phuntsho to Usman Saleem, no run",
-   "bat": "Usman Saleem",
-   "bowl": "Tashi Phuntsho",
+   "over": 17.1,
+   "txt": "Ugyen Dorji to Ahmer Bin Nasir, 1 run",
+   "bat": "Ahmer Bin Nasir",
+   "bowl": "Ugyen Dorji",
    "tags": [],
-   "ts": 1797423710374
+   "ts": 1797424366175
   },
   {
-   "k": "2-4.5",
+   "k": "2-16.6",
    "innings": 2,
-   "over": 4.5,
-   "txt": "Tashi Phuntsho to Usman Saleem, no run",
-   "bat": "Usman Saleem",
-   "bowl": "Tashi Phuntsho",
+   "over": 16.6,
+   "txt": "Tashi Chopel to Ahmer Bin Nasir, 1 run",
+   "bat": "Ahmer Bin Nasir",
+   "bowl": "Tashi Chopel",
    "tags": [],
-   "ts": 1797423707882
+   "ts": 1797424359498
   },
   {
-   "k": "2-4.4",
+   "k": "2-16.5",
    "innings": 2,
-   "over": 4.4,
-   "txt": "Tashi Phuntsho to Usman Saleem, no run",
-   "bat": "Usman Saleem",
-   "bowl": "Tashi Phuntsho",
+   "over": 16.5,
+   "txt": "Tashi Chopel to Ahmer Bin Nasir, no run",
+   "bat": "Ahmer Bin Nasir",
+   "bowl": "Tashi Chopel",
    "tags": [],
-   "ts": 1797423705822
+   "ts": 1797424356922
+  },
+  {
+   "k": "2-16.4",
+   "innings": 2,
+   "over": 16.4,
+   "txt": "Tashi Chopel to Imran Anwar, 1 run",
+   "bat": "Imran Anwar",
+   "bowl": "Tashi Chopel",
+   "tags": [],
+   "ts": 1797424354540
   }
  ],
  "posts": []

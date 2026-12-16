@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-16T18:06:06+05:30",
- "generated_ist": "16 Dec, 06:06 PM IST",
+ "generated": "2026-12-16T18:09:04+05:30",
+ "generated_ist": "16 Dec, 06:09 PM IST",
  "match": {
   "id": "151624",
   "label": "IND vs SL",
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1797424562662",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Following Rohit's dismissal, Ishan Kishan took charge and made an impact with a half-century. There was a brief lull between the 42nd and 46th overs, with boundaries hard to come by. However, KL Rahul and Nitish Reddy broke the shackles in the 47th, taking Dushmantha Chameera for 14 runs. Rahul tired to get a little cheeky in the following over, but the gamble didn't pay off as Asitha Fernando sent him back to the pavilion.",
+   "bat": "IND",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797424562662
+  },
   {
    "k": "t-1797424516265",
    "innings": 1,
@@ -897,19 +908,17 @@
     "4"
    ],
    "ts": 1797423145179
-  },
-  {
-   "k": "1-46.2",
-   "innings": 1,
-   "over": 46.2,
-   "txt": "Dushmantha Chameera to Nitish Reddy, 1 run, to deep mid-wicket",
-   "bat": "Nitish Kumar Reddy",
-   "bowl": "Dushmantha Chameera",
-   "tags": [],
-   "ts": 1797423104799
   }
  ],
  "posts": [
+  {
+   "file": "live_151624_1806.jpg",
+   "label": "Over 50 • Dasun Shanaka",
+   "kind": "LIVE",
+   "ts": "2026-12-16T18:06",
+   "link": "posted",
+   "img": "images/live_151624_1806.jpg"
+  },
   {
    "file": "hit_151624_s1797423234130.jpg",
    "label": "Big hit",
@@ -997,24 +1006,16 @@
    "ts": "2026-12-16T16:33",
    "link": "posted",
    "img": "images/mile_151624_p576_150.jpg"
-  },
-  {
-   "file": "live_151624_1621.jpg",
-   "label": "Over 30 • Ishan Kishan",
-   "kind": "LIVE",
-   "ts": "2026-12-16T16:21",
-   "link": "posted",
-   "img": "images/live_151624_1621.jpg"
   }
  ],
  "innings": [
   {
    "team": "India",
    "short": "IND",
-   "runs": 396,
+   "runs": 397,
    "wickets": 8,
-   "overs": 49.5,
-   "rr": 7.95,
+   "overs": 50,
+   "rr": 7.94,
    "batting": [
     {
      "name": "Rohit Sharma",
@@ -1081,7 +1082,7 @@
     },
     {
      "name": "Ravindra Jadeja",
-     "out": "batting",
+     "out": "not out",
      "runs": 6,
      "balls": 6,
      "fours": 0,
@@ -1093,6 +1094,15 @@
      "out": "b Dasun Shanaka",
      "runs": 0,
      "balls": 3,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 0
+    },
+    {
+     "name": "Mohammed Siraj",
+     "out": "not out",
+     "runs": 0,
+     "balls": 1,
      "fours": 0,
      "sixes": 0,
      "sr": 0
@@ -1141,11 +1151,11 @@
     },
     {
      "name": "Dasun Shanaka",
-     "overs": 5.5,
-     "maidens": 0,
+     "overs": 6,
+     "maidens": 1,
      "runs": 41,
      "wickets": 2,
-     "econ": 7
+     "econ": 6.8
     }
    ],
    "fow": [
@@ -1200,10 +1210,10 @@
    ],
    "extras": {
     "byes": 0,
-    "legByes": 1,
+    "legByes": 2,
     "noBalls": 0,
     "penalty": 0,
-    "total": 9,
+    "total": 10,
     "wides": 8
    },
    "batting_team": true,
