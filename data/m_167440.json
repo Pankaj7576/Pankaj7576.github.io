@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-16T15:48:19+05:30",
- "generated_ist": "16 Dec, 03:48 PM IST",
+ "generated": "2026-12-16T15:59:07+05:30",
+ "generated_ist": "16 Dec, 03:59 PM IST",
  "match": {
   "id": "167440",
   "label": "ADS vs SYT",
@@ -9,7 +9,7 @@
   "venue": "Manuka Oval",
   "city": "Canberra",
   "state": "In Progress",
-  "status": "Sydney Thunder need 167 runs in 93 balls",
+  "status": "Sydney Thunder need 147 runs in 78 balls",
   "start": "1:45 PM",
   "day": "2026-12-16",
   "toss": {
@@ -37,197 +37,239 @@
  },
  "balls": [
   {
-   "k": "t-1797415886725",
+   "k": "t-1797416719671",
    "innings": 2,
    "over": 0.0,
-   "txt": "Haris Rauf, right-arm fast, comes into the attack",
-   "bat": "Sam Konstas",
-   "bowl": "Haris Rauf",
+   "txt": "Cameron Bancroft, right handed bat, comes to the crease",
+   "bat": "David Warner",
+   "bowl": "Matthew Short",
    "tags": [],
    "kind": "text",
-   "ts": 1797415886725
+   "ts": 1797416719671
   },
   {
-   "k": "ov-4",
+   "k": "t-1797416622126",
    "innings": 2,
-   "over": 4.99,
-   "txt": "Over 4 — Wd 4 1 1 0 4 1",
+   "over": 0.0,
+   "txt": "Lloyd Pope to Sam Konstas, THATS OUT!! Bowled!!",
+   "bat": "Sam Konstas",
+   "bowl": "Lloyd Pope",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797416622126
+  },
+  {
+   "k": "t-1797416411103",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Lloyd Pope, right-arm leg break, comes into the attack",
+   "bat": "David Warner",
+   "bowl": "Lloyd Pope",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797416411103
+  },
+  {
+   "k": "ov-7",
+   "innings": 2,
+   "over": 7.99,
+   "txt": "Over 7 — 4 Wd3 1 1 4 0 1",
    "bat": "",
    "bowl": "",
    "tags": [],
    "kind": "over",
-   "runs": 12,
-   "ts": 1797416130937
+   "runs": 14,
+   "ts": 1797416913477
+  },
+  {
+   "k": "ov-6",
+   "innings": 2,
+   "over": 6.99,
+   "txt": "Over 6 — 0 1 0 B1 1 W",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 3,
+   "ts": 1797416623199
+  },
+  {
+   "k": "2-6.6",
+   "innings": 2,
+   "over": 6.6,
+   "txt": "Matthew Short to David Warner, 1 run, to deep backward point",
+   "bat": "David Warner",
+   "bowl": "Matthew Short",
+   "tags": [],
+   "ts": 1797416913475
+  },
+  {
+   "k": "2-6.5",
+   "innings": 2,
+   "over": 6.5,
+   "txt": "Matthew Short to David Warner, no run",
+   "bat": "David Warner",
+   "bowl": "Matthew Short",
+   "tags": [],
+   "ts": 1797416894113
+  },
+  {
+   "k": "2-6.4",
+   "innings": 2,
+   "over": 6.4,
+   "txt": "Matthew Short to David Warner, FOUR, fifty for David Warner! He's leading the Thunder's run chase and brings up his half-century in style. Plenty of width on offer, and Warner hammers it through the off side, giving the inner-circle fielders no chance",
+   "bat": "David Warner",
+   "bowl": "Matthew Short",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797416852724
+  },
+  {
+   "k": "2-6.3",
+   "innings": 2,
+   "over": 6.3,
+   "txt": "Matthew Short to Bancroft, 1 run, Cameron Bancroft plays the reverse sweep to backward point to get off the mark",
+   "bat": "Cameron Bancroft",
+   "bowl": "Matthew Short",
+   "tags": [],
+   "ts": 1797416824312
+  },
+  {
+   "k": "2-6.2",
+   "innings": 2,
+   "over": 6.2,
+   "txt": "Matthew Short to David Warner, 1 run, on a length outside off, and Warner slaps it towards cover. The fielder fumbles, allowing them to take a single",
+   "bat": "David Warner",
+   "bowl": "Matthew Short",
+   "tags": [],
+   "ts": 1797416781057
+  },
+  {
+   "k": "2-6.1",
+   "innings": 2,
+   "over": 6.1,
+   "txt": "Matthew Short to David Warner, FOUR, short and wide, giving Warner enough room to get back and slap it over extra cover for a boundary",
+   "bat": "David Warner",
+   "bowl": "Matthew Short",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797416727568
+  },
+  {
+   "k": "ov-5",
+   "innings": 2,
+   "over": 5.99,
+   "txt": "Over 5 — Wd2 0 2 0 1 1 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 7,
+   "ts": 1797416350559
+  },
+  {
+   "k": "2-5.6",
+   "innings": 2,
+   "over": 5.6,
+   "txt": "Lloyd Pope to Sam Konstas, out Bowled!! The spinners are doing the job for the Strikers in the Powerplay, and Pope gets the big wicket of Konstas! Spots the batter charging down the track and cleverly takes pace off the wrong'un. Konstas is completely beaten, the ball sneaks past the inside edge and crashes into the off stump. He has to walk back! Sam Konstas b Lloyd Pope 14(14) [4s-2]",
+   "bat": "Sam Konstas",
+   "bowl": "Lloyd Pope",
+   "tags": [
+    "W"
+   ],
+   "ts": 1797416623197
+  },
+  {
+   "k": "2-5.5",
+   "innings": 2,
+   "over": 5.5,
+   "txt": "Lloyd Pope to David Warner, 1 run, full on the pads, David Warner works it to the on side for a single",
+   "bat": "David Warner",
+   "bowl": "Lloyd Pope",
+   "tags": [],
+   "ts": 1797416603457
+  },
+  {
+   "k": "2-5.4",
+   "innings": 2,
+   "over": 5.4,
+   "txt": "Lloyd Pope to Sam Konstas, byes, 1 run, almost a yorker, around off and bowled at close to 91kph. He's certainly bowling with pace! Konstas looks to launch it down the ground but misses. The ball deflects off the keeper's pads, and they sneak a bye",
+   "bat": "Sam Konstas",
+   "bowl": "Lloyd Pope",
+   "tags": [],
+   "ts": 1797416581856
+  },
+  {
+   "k": "2-5.3",
+   "innings": 2,
+   "over": 5.3,
+   "txt": "Lloyd Pope to Sam Konstas, no run, the Strikers decide to send this upstairs, with Pope confident that he's got his man LBW. We have the replays now. It's bowled flat, coming in with the angle, as Konstas gets down for a massive slog sweep but fails to connect. The UltraEdge confirms there's no bat involved, and the ball has struck him on the back pad. However, ball-tracking shows it sliding down leg, so the Strikers lose their review",
+   "bat": "Sam Konstas",
+   "bowl": "Lloyd Pope",
+   "tags": [],
+   "ts": 1797416549337
+  },
+  {
+   "k": "2-5.2",
+   "innings": 2,
+   "over": 5.2,
+   "txt": "Lloyd Pope to David Warner, 1 run, angling away from the length, David Warner chops it to cover point",
+   "bat": "David Warner",
+   "bowl": "Lloyd Pope",
+   "tags": [],
+   "ts": 1797416445975
+  },
+  {
+   "k": "2-5.1",
+   "innings": 2,
+   "over": 5.1,
+   "txt": "Lloyd Pope to David Warner, no run, goes for the reverse sweep straightaway, but the leggie fires it very full with plenty of drift. Warner misses the shot and is struck on the pads",
+   "bat": "David Warner",
+   "bowl": "Lloyd Pope",
+   "tags": [],
+   "ts": 1797416430397
+  },
+  {
+   "k": "2-4.6",
+   "innings": 2,
+   "over": 4.6,
+   "txt": "Matthew Short to David Warner, 1 run, short is the length once again, David Warner moves on the back foot and flat bats it to long-on. Just 7 from this over",
+   "bat": "David Warner",
+   "bowl": "Matthew Short",
+   "tags": [],
+   "ts": 1797416350557
+  },
+  {
+   "k": "2-4.5",
+   "innings": 2,
+   "over": 4.5,
+   "txt": "Matthew Short to Sam Konstas, 1 run, Sam Konstas comes down the track and deflects this pad-lined delivery to deep mid-wicket",
+   "bat": "Sam Konstas",
+   "bowl": "Matthew Short",
+   "tags": [],
+   "ts": 1797416324547
+  },
+  {
+   "k": "2-4.4",
+   "innings": 2,
+   "over": 4.4,
+   "txt": "Matthew Short to David Warner, 1 run, flat and outside off, Warner goes back and cuts it towards cover-point, where the fielder misfields, but they can only take a single",
+   "bat": "David Warner",
+   "bowl": "Matthew Short",
+   "tags": [],
+   "ts": 1797416300876
   },
   {
    "k": "2-4.3",
    "innings": 2,
    "over": 4.3,
-   "txt": "Matthew Short to David Warner, no run",
+   "txt": "Matthew Short to David Warner, no run, keeps it away from that arc, David Warner can only find the fielder at cover on the cut",
    "bat": "David Warner",
    "bowl": "Matthew Short",
    "tags": [],
    "ts": 1797416276365
-  },
-  {
-   "k": "2-4.2",
-   "innings": 2,
-   "over": 4.2,
-   "txt": "Matthew Short to David Warner, 2 runs, short and wide, David Warner reaches out and lofts it to the right of wide mid-off for a couple of runs",
-   "bat": "David Warner",
-   "bowl": "Matthew Short",
-   "tags": [],
-   "ts": 1797416254229
-  },
-  {
-   "k": "2-4.1",
-   "innings": 2,
-   "over": 4.1,
-   "txt": "Matthew Short to David Warner, no run, shortish from round the wicket, on the off stump as David Warner slaps it straight to cover",
-   "bat": "David Warner",
-   "bowl": "Matthew Short",
-   "tags": [],
-   "ts": 1797416230697
-  },
-  {
-   "k": "ov-3",
-   "innings": 2,
-   "over": 3.99,
-   "txt": "Over 3 — Wd N 1 6 0 6 1 1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 17,
-   "ts": 1797415832931
-  },
-  {
-   "k": "2-3.6",
-   "innings": 2,
-   "over": 3.6,
-   "txt": "Haris Rauf to Sam Konstas, 1 run, tailing into the stumps, Sam Konstas inside halves it to square leg and retains the strike",
-   "bat": "Sam Konstas",
-   "bowl": "Haris Rauf",
-   "tags": [],
-   "ts": 1797416130935
-  },
-  {
-   "k": "2-3.5",
-   "innings": 2,
-   "over": 3.5,
-   "txt": "Haris Rauf to Sam Konstas, FOUR, 50-run stand! Another pace-off delivery, but this one's a touch fuller than the previous one. Konstas plants his knee, reaches out and swings it over mid-on for a boundary",
-   "bat": "Sam Konstas",
-   "bowl": "Haris Rauf",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797416081669
-  },
-  {
-   "k": "2-3.4",
-   "innings": 2,
-   "over": 3.4,
-   "txt": "Haris Rauf to Sam Konstas, no run, clever change-up, short and outside off. Konstas is early into the cut shot and misses",
-   "bat": "Sam Konstas",
-   "bowl": "Haris Rauf",
-   "tags": [],
-   "ts": 1797416038792
-  },
-  {
-   "k": "2-3.3",
-   "innings": 2,
-   "over": 3.3,
-   "txt": "Haris Rauf to David Warner, 1 run, good stop by the fielder at mid-wicket! Full on the stumps, and Warner looks to swing across the line but gets it off the inside half of the bat. The fielder is quick to his left and dives to cut it off, keeping them down to a single",
-   "bat": "David Warner",
-   "bowl": "Haris Rauf",
-   "tags": [],
-   "ts": 1797416006025
-  },
-  {
-   "k": "2-3.2",
-   "innings": 2,
-   "over": 3.2,
-   "txt": "Haris Rauf to Sam Konstas, 1 run, hard length slanting into the pads, Sam Konstas deflects it to mid-wicket for a single",
-   "bat": "Sam Konstas",
-   "bowl": "Haris Rauf",
-   "tags": [],
-   "ts": 1797415957987
-  },
-  {
-   "k": "2-3.1",
-   "innings": 2,
-   "over": 3.1,
-   "txt": "Haris Rauf to Sam Konstas, FOUR, hammered! Overpitched outside off with plenty of pace, and Konstas isn't going to miss out. He belts the drive through extra cover, and the ball races away to the boundary",
-   "bat": "Sam Konstas",
-   "bowl": "Haris Rauf",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797415923601
-  },
-  {
-   "k": "2-2.6",
-   "innings": 2,
-   "over": 2.6,
-   "txt": "Thornton to Sam Konstas, 1 run, a hip-high short delivery down leg, and Konstas simply helps it on its way to fine leg for a single. 17 off the over",
-   "bat": "Sam Konstas",
-   "bowl": "Henry Thornton",
-   "tags": [],
-   "ts": 1797415832929
-  },
-  {
-   "k": "2-2.5",
-   "innings": 2,
-   "over": 2.5,
-   "txt": "Thornton to David Warner, 1 run, heavy length on the stumps, David Warner heaves it to deep square leg off the inside part of the blade",
-   "bat": "David Warner",
-   "bowl": "Henry Thornton",
-   "tags": [],
-   "ts": 1797415793886
-  },
-  {
-   "k": "2-2.4",
-   "innings": 2,
-   "over": 2.4,
-   "txt": "Thornton to David Warner, SIX, belted! Short and into the body, and the left-hander rocks back in the crease before launching into the pull. High and handsome over deep square leg for a massive six",
-   "bat": "David Warner",
-   "bowl": "Henry Thornton",
-   "tags": [
-    "6"
-   ],
-   "ts": 1797415730942
-  },
-  {
-   "k": "2-2.3",
-   "innings": 2,
-   "over": 2.3,
-   "txt": "Thornton to David Warner, no run, lifter angling away around off, David Warner checks the pull and taps it to cover",
-   "bat": "David Warner",
-   "bowl": "Henry Thornton",
-   "tags": [],
-   "ts": 1797415697314
-  },
-  {
-   "k": "2-2.2",
-   "innings": 2,
-   "over": 2.2,
-   "txt": "Thornton to David Warner, SIX, David Warner at his absolute best! Overpitched on middle, and the left-hander simply picks it up and sends it over deep mid-wicket. All timing, never trying to overhit it",
-   "bat": "David Warner",
-   "bowl": "Henry Thornton",
-   "tags": [
-    "6"
-   ],
-   "ts": 1797415659623
-  },
-  {
-   "k": "2-2.1",
-   "innings": 2,
-   "over": 2.1,
-   "txt": "Thornton to Sam Konstas, 1 run, back of a length, Sam Konstas inside halves it to deep backward square leg",
-   "bat": "Sam Konstas",
-   "bowl": "Henry Thornton",
-   "tags": [],
-   "ts": 1797415628888
   }
  ],
  "posts": []

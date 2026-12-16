@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-16T15:57:24+05:30",
- "generated_ist": "16 Dec, 03:57 PM IST",
+ "generated": "2026-12-16T16:00:06+05:30",
+ "generated_ist": "16 Dec, 04:00 PM IST",
  "match": {
   "id": "151624",
   "label": "IND vs SL",
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1797416788383",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Dasun Shanaka [3.0-0-25-0] is back into the attack",
+   "bat": "Rohit Sharma",
+   "bowl": "Dasun Shanaka",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797416788383
+  },
   {
    "k": "t-1797416700038",
    "innings": 1,
@@ -190,6 +201,56 @@
    "kind": "over",
    "runs": 9,
    "ts": 1797416714427
+  },
+  {
+   "k": "1-25.5",
+   "innings": 1,
+   "over": 25.5,
+   "txt": "Dasun Shanaka to Rohit Sharma, 1 run, wicket to wicket stuff from Shanaka, Rohit sits back and works it through mid-wicket",
+   "bat": "Rohit Sharma",
+   "bowl": "Dasun Shanaka",
+   "tags": [],
+   "ts": 1797416951119
+  },
+  {
+   "k": "1-25.4",
+   "innings": 1,
+   "over": 25.4,
+   "txt": "Dasun Shanaka to Ishan Kishan, 1 run, tight single. 125.1ks back of a length, Ishan knocks it in front of mid-on and calls, but Rohit was a bit late to respond. They eventually get the single with ease",
+   "bat": "Ishan Kishan",
+   "bowl": "Dasun Shanaka",
+   "tags": [],
+   "ts": 1797416901248
+  },
+  {
+   "k": "1-25.3",
+   "innings": 1,
+   "over": 25.3,
+   "txt": "Dasun Shanaka to Ishan Kishan, no run, back of a length delivery, Ishan gets behind the line and defends to mid-off",
+   "bat": "Ishan Kishan",
+   "bowl": "Dasun Shanaka",
+   "tags": [],
+   "ts": 1797416867660
+  },
+  {
+   "k": "1-25.2",
+   "innings": 1,
+   "over": 25.2,
+   "txt": "Dasun Shanaka to Ishan Kishan, no run, angled across the left-hander, Ishan tries to run it down to third man and is beaten on the outside edge",
+   "bat": "Ishan Kishan",
+   "bowl": "Dasun Shanaka",
+   "tags": [],
+   "ts": 1797416835769
+  },
+  {
+   "k": "1-25.1",
+   "innings": 1,
+   "over": 25.1,
+   "txt": "Dasun Shanaka to Rohit Sharma, 1 run, back of a length around off, Rohit rides the bounce and punches to sweeper cover",
+   "bat": "Rohit Sharma",
+   "bowl": "Dasun Shanaka",
+   "tags": [],
+   "ts": 1797416790779
   },
   {
    "k": "ov-24",
@@ -836,70 +897,6 @@
    "bowl": "Dasun Shanaka",
    "tags": [],
    "ts": 1797414440324
-  },
-  {
-   "k": "1-16.3",
-   "innings": 1,
-   "over": 16.3,
-   "txt": "Dasun Shanaka to Rohit Sharma, 1 run, 107.4ks slanting into the pads, Rohit clips it to deep square leg",
-   "bat": "Rohit Sharma",
-   "bowl": "Dasun Shanaka",
-   "tags": [],
-   "ts": 1797414399946
-  },
-  {
-   "k": "1-16.2",
-   "innings": 1,
-   "over": 16.2,
-   "txt": "Dasun Shanaka to Shubman Gill, 1 run, good length ball, angling in and Gill knocks it past a diving mid-wicket, single to long-on",
-   "bat": "Shubman Gill",
-   "bowl": "Dasun Shanaka",
-   "tags": [],
-   "ts": 1797414352668
-  },
-  {
-   "k": "1-16.1",
-   "innings": 1,
-   "over": 16.1,
-   "txt": "Dasun Shanaka to Shubman Gill, no run, full pitcher outside off, Gill creams the drive straight to cover. Either side and that would have been four",
-   "bat": "Shubman Gill",
-   "bowl": "Dasun Shanaka",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797414321456
-  },
-  {
-   "k": "ov-15",
-   "innings": 1,
-   "over": 15.99,
-   "txt": "Over 15 — 0 1 1 0 4 1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 7,
-   "ts": 1797413844533
-  },
-  {
-   "k": "1-15.6",
-   "innings": 1,
-   "over": 15.6,
-   "txt": "Wanindu Hasaranga to Rohit Sharma, no run, slower through the air on middle, Rohit Sharma defends it back on the pitch",
-   "bat": "Rohit Sharma",
-   "bowl": "Wanindu Hasaranga",
-   "tags": [],
-   "ts": 1797414068656
-  },
-  {
-   "k": "1-15.5",
-   "innings": 1,
-   "over": 15.5,
-   "txt": "Wanindu Hasaranga to Rohit Sharma, no run, leg-break well outside off, Rohit Sharma reaches out for the ball and dabs it to short third man",
-   "bat": "Rohit Sharma",
-   "bowl": "Wanindu Hasaranga",
-   "tags": [],
-   "ts": 1797414028954
   }
  ],
  "posts": [
@@ -1004,19 +1001,19 @@
   {
    "team": "India",
    "short": "IND",
-   "runs": 187,
+   "runs": 190,
    "wickets": 2,
-   "overs": 24.5,
-   "rr": 7.53,
+   "overs": 25.2,
+   "rr": 7.5,
    "batting": [
     {
      "name": "Rohit Sharma",
      "out": "batting",
-     "runs": 122,
-     "balls": 87,
+     "runs": 123,
+     "balls": 88,
      "fours": 14,
      "sixes": 6,
-     "sr": 140.23
+     "sr": 139.77
     },
     {
      "name": "Shubman Gill",
@@ -1039,11 +1036,11 @@
     {
      "name": "Ishan Kishan",
      "out": "batting",
-     "runs": 0,
-     "balls": 0,
+     "runs": 2,
+     "balls": 2,
      "fours": 0,
      "sixes": 0,
-     "sr": 0
+     "sr": 100
     }
    ],
    "bowling": [
@@ -1057,11 +1054,11 @@
     },
     {
      "name": "Dilshan Madushanka",
-     "overs": 5.5,
+     "overs": 6,
      "maidens": 0,
-     "runs": 46,
+     "runs": 48,
      "wickets": 1,
-     "econ": 7.9
+     "econ": 8
     },
     {
      "name": "Dunith Wellalage",
@@ -1089,11 +1086,11 @@
     },
     {
      "name": "Dasun Shanaka",
-     "overs": 3,
+     "overs": 3.2,
      "maidens": 0,
-     "runs": 25,
+     "runs": 26,
      "wickets": 0,
-     "econ": 8.3
+     "econ": 7.8
     }
    ],
    "fow": [
