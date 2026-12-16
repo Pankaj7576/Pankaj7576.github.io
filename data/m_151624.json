@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-16T16:24:07+05:30",
- "generated_ist": "16 Dec, 04:24 PM IST",
+ "generated": "2026-12-16T16:27:06+05:30",
+ "generated_ist": "16 Dec, 04:27 PM IST",
  "match": {
   "id": "151624",
   "label": "IND vs SL",
@@ -36,6 +36,28 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1797418399429",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Drinks are on the field. India were in a similar sort of position in the first ODI as well before throwing it away. Can they capitalise on the start today? Rohit is nearing his 150 but looks tired. Ishan has gotten himself in and needs to take over. Sri Lanka will be waiting for the 34th over where only one ball will be used, and they will hope for some reverse like the previous game.",
+   "bat": "IND",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797418399429
+  },
+  {
+   "k": "t-1797418329626",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Kusal Mendis is up to the stumps",
+   "bat": "IND",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797418329626
+  },
   {
    "k": "t-1797418133426",
    "innings": 1,
@@ -235,6 +257,18 @@
    "ts": 1797413622657
   },
   {
+   "k": "ov-31",
+   "innings": 1,
+   "over": 31.99,
+   "txt": "Over 31 — 0 0 4 1 1 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 7,
+   "ts": 1797418378972
+  },
+  {
    "k": "ov-30",
    "innings": 1,
    "over": 30.99,
@@ -245,6 +279,26 @@
    "kind": "over",
    "runs": 8,
    "ts": 1797418043008
+  },
+  {
+   "k": "1-30.6",
+   "innings": 1,
+   "over": 30.6,
+   "txt": "Asitha Fernando to Ishan Kishan, 1 run, 131.2ks on a length and angled across, Ishan punches to sweeper cover",
+   "bat": "Ishan Kishan",
+   "bowl": "Asitha Fernando",
+   "tags": [],
+   "ts": 1797418378970
+  },
+  {
+   "k": "1-30.5",
+   "innings": 1,
+   "over": 30.5,
+   "txt": "Asitha Fernando to Rohit Sharma, 1 run, 132.4ks full and at the stumps, Rohit flicks it wide of mid-wicket",
+   "bat": "Rohit Sharma",
+   "bowl": "Asitha Fernando",
+   "tags": [],
+   "ts": 1797418335642
   },
   {
    "k": "1-30.4",
@@ -837,60 +891,6 @@
    "bowl": "Dilshan Madushanka",
    "tags": [],
    "ts": 1797416137988
-  },
-  {
-   "k": "1-22.4",
-   "innings": 1,
-   "over": 22.4,
-   "txt": "Dilshan Madushanka to Rohit Sharma, FOUR, to backward square leg",
-   "bat": "Rohit Sharma",
-   "bowl": "Dilshan Madushanka",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797415965407
-  },
-  {
-   "k": "1-22.3",
-   "innings": 1,
-   "over": 22.3,
-   "txt": "Dilshan Madushanka to Rohit Sharma, no run, another off-pace delivery, Rohit goes hard on the drive and mistimes it to mid-off",
-   "bat": "Rohit Sharma",
-   "bowl": "Dilshan Madushanka",
-   "tags": [],
-   "ts": 1797415924543
-  },
-  {
-   "k": "1-22.2",
-   "innings": 1,
-   "over": 22.2,
-   "txt": "Dilshan Madushanka to Rohit Sharma, no run, slower ball around off, Rohit had to check his shot and he pushes it to cover",
-   "bat": "Rohit Sharma",
-   "bowl": "Dilshan Madushanka",
-   "tags": [],
-   "ts": 1797415888886
-  },
-  {
-   "k": "1-22.1",
-   "innings": 1,
-   "over": 22.1,
-   "txt": "Dilshan Madushanka to Virat Kohli, 1 run, 135.1ks fullish delivery on off, Kohli slices the drive to sweeper cover",
-   "bat": "Virat Kohli",
-   "bowl": "Dilshan Madushanka",
-   "tags": [],
-   "ts": 1797415854775
-  },
-  {
-   "k": "ov-21",
-   "innings": 1,
-   "over": 21.99,
-   "txt": "Over 21 — 1 4 1 1 0 1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 8,
-   "ts": 1797415604207
   }
  ],
  "posts": [
@@ -995,19 +995,19 @@
   {
    "team": "India",
    "short": "IND",
-   "runs": 236,
+   "runs": 239,
    "wickets": 2,
-   "overs": 30.3,
-   "rr": 7.74,
+   "overs": 31,
+   "rr": 7.71,
    "batting": [
     {
      "name": "Rohit Sharma",
      "out": "batting",
-     "runs": 147,
-     "balls": 104,
+     "runs": 148,
+     "balls": 105,
      "fours": 16,
      "sixes": 7,
-     "sr": 141.35
+     "sr": 140.95
     },
     {
      "name": "Shubman Gill",
@@ -1030,21 +1030,21 @@
     {
      "name": "Ishan Kishan",
      "out": "batting",
-     "runs": 19,
-     "balls": 17,
+     "runs": 21,
+     "balls": 19,
      "fours": 3,
      "sixes": 0,
-     "sr": 111.76
+     "sr": 110.53
     }
    ],
    "bowling": [
     {
      "name": "Asitha Fernando",
-     "overs": 6.3,
+     "overs": 7,
      "maidens": 0,
-     "runs": 49,
+     "runs": 52,
      "wickets": 0,
-     "econ": 7.5
+     "econ": 7.4
     },
     {
      "name": "Dilshan Madushanka",
