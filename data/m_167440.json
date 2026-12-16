@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-16T16:41:10+05:30",
- "generated_ist": "16 Dec, 04:41 PM IST",
+ "generated": "2026-12-16T16:52:08+05:30",
+ "generated_ist": "16 Dec, 04:52 PM IST",
  "match": {
   "id": "167440",
   "label": "ADS vs SYT",
@@ -9,7 +9,7 @@
   "venue": "Manuka Oval",
   "city": "Canberra",
   "state": "In Progress",
-  "status": "Sydney Thunder need 55 runs in 23 balls",
+  "status": "Sydney Thunder need 29 runs in 8 balls",
   "start": "1:45 PM",
   "day": "2026-12-16",
   "toss": {
@@ -37,6 +37,39 @@
  },
  "balls": [
   {
+   "k": "t-1797419996436",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Ben Stokes [2.0-0-19-0] is back into the attack",
+   "bat": "Matthew Gilkes",
+   "bowl": "Stokes",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797419996436
+  },
+  {
+   "k": "t-1797419727974",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Chris Green, right handed bat, comes to the crease",
+   "bat": "Matthew Gilkes",
+   "bowl": "Lachlan Bangs",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797419727974
+  },
+  {
+   "k": "t-1797419654352",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Haris Rauf to Nic Maddinson, THATS OUT!! Caught!!",
+   "bat": "Nic Maddinson",
+   "bowl": "Haris Rauf",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797419654352
+  },
+  {
    "k": "t-1797419452258",
    "innings": 2,
    "over": 0.0,
@@ -48,230 +81,200 @@
    "ts": 1797419452258
   },
   {
-   "k": "t-1797419400634",
+   "k": "ov-18",
    "innings": 2,
-   "over": 0.0,
-   "txt": "Haris Rauf to Sam Billings, THATS OUT!! Caught!!",
-   "bat": "Sam Billings",
-   "bowl": "Haris Rauf",
-   "tags": [],
-   "kind": "text",
-   "ts": 1797419400634
-  },
-  {
-   "k": "t-1797419378604",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Haris Rauf [2.0-0-23-0] is back into the attack",
-   "bat": "Sam Billings",
-   "bowl": "Haris Rauf",
-   "tags": [],
-   "kind": "text",
-   "ts": 1797419378604
-  },
-  {
-   "k": "t-1797419123156",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Sam Billings, right handed bat, comes to the crease",
-   "bat": "Sam Billings",
-   "bowl": "Lachlan Bangs",
-   "tags": [],
-   "kind": "text",
-   "ts": 1797419123156
-  },
-  {
-   "k": "t-1797419048082",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Lachlan Bangs to Bancroft, THATS OUT!! Caught!!",
-   "bat": "Bancroft",
-   "bowl": "Lachlan Bangs",
-   "tags": [],
-   "kind": "text",
-   "ts": 1797419048082
-  },
-  {
-   "k": "t-1797419034772",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Lachlan Bangs [2.0-0-24-0] is back into the attack",
-   "bat": "Bancroft",
-   "bowl": "Lachlan Bangs",
-   "tags": [],
-   "kind": "text",
-   "ts": 1797419034772
-  },
-  {
-   "k": "t-1797418782251",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Ben Stokes [1.0-0-11-0] is back into the attack",
-   "bat": "Matthew Gilkes",
-   "bowl": "Stokes",
-   "tags": [],
-   "kind": "text",
-   "ts": 1797418782251
-  },
-  {
-   "k": "ov-16",
-   "innings": 2,
-   "over": 16.99,
-   "txt": "Over 16 — W 1 1 2 1 2",
+   "over": 18.99,
+   "txt": "Over 18 — 0 1 6 4 0 2",
    "bat": "",
    "bowl": "",
    "tags": [],
    "kind": "over",
-   "runs": 7,
-   "ts": 1797419313917
+   "runs": 13,
+   "ts": 1797419936261
+  },
+  {
+   "k": "2-18.4",
+   "innings": 2,
+   "over": 18.4,
+   "txt": "Stokes to Chris Green, FOUR, to deep extra cover",
+   "bat": "Chris Green",
+   "bowl": "Ben Stokes",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797420107274
+  },
+  {
+   "k": "2-18.3",
+   "innings": 2,
+   "over": 18.3,
+   "txt": "Stokes to Chris Green, no run, very well bowled, the yorker again on the leg stump, Green backs away and missed it completely",
+   "bat": "Chris Green",
+   "bowl": "Ben Stokes",
+   "tags": [],
+   "ts": 1797420075627
+  },
+  {
+   "k": "2-18.2",
+   "innings": 2,
+   "over": 18.2,
+   "txt": "Stokes to Matthew Gilkes, 1 run, nails the yorker, Gilkes digs it down to long-on",
+   "bat": "Matthew Gilkes",
+   "bowl": "Ben Stokes",
+   "tags": [],
+   "ts": 1797420039577
+  },
+  {
+   "k": "2-18.1",
+   "innings": 2,
+   "over": 18.1,
+   "txt": "Stokes to Matthew Gilkes, SIX, he's flat-batted that! Slower short delivery, Gilkes picked it early and absolutely swats it across the line over deep square leg",
+   "bat": "Matthew Gilkes",
+   "bowl": "Ben Stokes",
+   "tags": [
+    "6"
+   ],
+   "ts": 1797420003519
+  },
+  {
+   "k": "ov-17",
+   "innings": 2,
+   "over": 17.99,
+   "txt": "Over 17 — W 1 0 1 0 W",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 2,
+   "ts": 1797419655795
+  },
+  {
+   "k": "2-17.6",
+   "innings": 2,
+   "over": 17.6,
+   "txt": "Lachlan Bangs to Chris Green, 2 runs, direct hit would have been close at the bowler's end, full and on off, Green drills it past the bowler to long-on, they take on the fielder for the second and makes it in the end",
+   "bat": "Chris Green",
+   "bowl": "Lachlan Bangs",
+   "tags": [],
+   "ts": 1797419936259
+  },
+  {
+   "k": "2-17.5",
+   "innings": 2,
+   "over": 17.5,
+   "txt": "Lachlan Bangs to Chris Green, no run, yorker length delivery just outside off, Green fails to dig it out",
+   "bat": "Chris Green",
+   "bowl": "Lachlan Bangs",
+   "tags": [],
+   "ts": 1797419897481
+  },
+  {
+   "k": "2-17.4",
+   "innings": 2,
+   "over": 17.4,
+   "txt": "Lachlan Bangs to Chris Green, FOUR, sliced away! nails the full delivery, Green goes hard at it and squeezes it past the fielder to third man",
+   "bat": "Chris Green",
+   "bowl": "Lachlan Bangs",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797419861313
+  },
+  {
+   "k": "2-17.3",
+   "innings": 2,
+   "over": 17.3,
+   "txt": "Lachlan Bangs to Chris Green, SIX, how did it manage to cross the ropes? Slower short delivery, Green swats it in the air over long-off, initially it looked like it will carry to the fielder, but sailed into the stands",
+   "bat": "Chris Green",
+   "bowl": "Lachlan Bangs",
+   "tags": [
+    "6"
+   ],
+   "ts": 1797419823080
+  },
+  {
+   "k": "2-17.2",
+   "innings": 2,
+   "over": 17.2,
+   "txt": "Lachlan Bangs to Matthew Gilkes, 1 run, full again on off, Gilkes drives it down to long-on",
+   "bat": "Matthew Gilkes",
+   "bowl": "Lachlan Bangs",
+   "tags": [],
+   "ts": 1797419771731
+  },
+  {
+   "k": "2-17.1",
+   "innings": 2,
+   "over": 17.1,
+   "txt": "Lachlan Bangs to Matthew Gilkes, no run, excellent stop from Bangs, fuller and slower, Gilkes absolutely drilled it down the track, Bangs puts his left foot forward and stop it",
+   "bat": "Matthew Gilkes",
+   "bowl": "Lachlan Bangs",
+   "tags": [],
+   "ts": 1797419742479
+  },
+  {
+   "k": "2-16.6",
+   "innings": 2,
+   "over": 16.6,
+   "txt": "Haris Rauf to Nic Maddinson, out Caught by Mackenzie Harvey!! Rauf strikes again, banged in short into the pitch, it hurried onto him, but Maddinson goes through with the pull shot and got it off the higher part of the bat. Harvey at deep mid-wicket doesn't miss those. Nic Maddinson c Mackenzie Harvey b Haris Rauf 1(3)",
+   "bat": "Nic Maddinson",
+   "bowl": "Haris Rauf",
+   "tags": [
+    "W"
+   ],
+   "ts": 1797419655793
+  },
+  {
+   "k": "2-16.5",
+   "innings": 2,
+   "over": 16.5,
+   "txt": "Haris Rauf to Nic Maddinson, no run, back of a length and on the stumps, Maddinson mistimes the pull, back to the bowler",
+   "bat": "Nic Maddinson",
+   "bowl": "Haris Rauf",
+   "tags": [],
+   "ts": 1797419605413
+  },
+  {
+   "k": "2-16.4",
+   "innings": 2,
+   "over": 16.4,
+   "txt": "Haris Rauf to Matthew Gilkes, 1 run, fraction short outside off, Gilkes cuts it square of the wicket on the off-side",
+   "bat": "Matthew Gilkes",
+   "bowl": "Haris Rauf",
+   "tags": [],
+   "ts": 1797419566385
+  },
+  {
+   "k": "2-16.3",
+   "innings": 2,
+   "over": 16.3,
+   "txt": "Haris Rauf to Matthew Gilkes, no run, pacy length delivery closer to the off stump and moves away a bit, Gilkes slashes hard and misses it",
+   "bat": "Matthew Gilkes",
+   "bowl": "Haris Rauf",
+   "tags": [],
+   "ts": 1797419524689
+  },
+  {
+   "k": "2-16.2",
+   "innings": 2,
+   "over": 16.2,
+   "txt": "Haris Rauf to Nic Maddinson, 1 run, length delivery outside off, Maddinson runs it down to deep backward point",
+   "bat": "Nic Maddinson",
+   "bowl": "Haris Rauf",
+   "tags": [],
+   "ts": 1797419485785
   },
   {
    "k": "2-16.1",
    "innings": 2,
    "over": 16.1,
-   "txt": "Haris Rauf to Sam Billings, out Caught by Stokes at straight down the ground!! Sam Billings c Stokes b Haris Rauf 4(4)",
+   "txt": "Haris Rauf to Sam Billings, out Caught by Stokes at straight down the ground!! Rauf strikes, slower delivery on a length, Billings had backed away and goes through with the lofted shot over the bowler's head, no timing on that and it came off the higher part of the bat. Stokes runs in from long-on and takes a well judged catch. Sam Billings c Stokes b Haris Rauf 4(4)",
    "bat": "Sam Billings",
    "bowl": "Haris Rauf",
    "tags": [
     "W"
    ],
    "ts": 1797419401509
-  },
-  {
-   "k": "ov-15",
-   "innings": 2,
-   "over": 15.99,
-   "txt": "Over 15 — 4 1 1 1 0 1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 8,
-   "ts": 1797418975032
-  },
-  {
-   "k": "2-15.6",
-   "innings": 2,
-   "over": 15.6,
-   "txt": "Lachlan Bangs to Matthew Gilkes, 2 runs, slower delivery on a length, Gilkes slices it in the air to deep extra cover, luckily it landed safely",
-   "bat": "Matthew Gilkes",
-   "bowl": "Lachlan Bangs",
-   "tags": [],
-   "ts": 1797419313915
-  },
-  {
-   "k": "2-15.5",
-   "innings": 2,
-   "over": 15.5,
-   "txt": "Lachlan Bangs to Sam Billings, 1 run, fraction short, Billings hammers the pull to backward square leg, the fielder in the deep does well to stop it, he fumbled it initially, but does well to recover and pull it back with out touching the ropes. The third umpire had a look at it",
-   "bat": "Sam Billings",
-   "bowl": "Lachlan Bangs",
-   "tags": [],
-   "ts": 1797419250306
-  },
-  {
-   "k": "2-15.4",
-   "innings": 2,
-   "over": 15.4,
-   "txt": "Lachlan Bangs to Sam Billings, 2 runs, full and on middle, Billings moves across to the off side and laps it round the corner to fine leg",
-   "bat": "Sam Billings",
-   "bowl": "Lachlan Bangs",
-   "tags": [],
-   "ts": 1797419209101
-  },
-  {
-   "k": "2-15.3",
-   "innings": 2,
-   "over": 15.3,
-   "txt": "Lachlan Bangs to Matthew Gilkes, 1 run, full and wide outside off, Gilkes squeezes it to sweeper cover",
-   "bat": "Matthew Gilkes",
-   "bowl": "Lachlan Bangs",
-   "tags": [],
-   "ts": 1797419172773
-  },
-  {
-   "k": "2-15.2",
-   "innings": 2,
-   "over": 15.2,
-   "txt": "Lachlan Bangs to Sam Billings, 1 run, the slower delivery, Billings cuts it to short third man, well stopped by the fielder",
-   "bat": "Sam Billings",
-   "bowl": "Lachlan Bangs",
-   "tags": [],
-   "ts": 1797419143159
-  },
-  {
-   "k": "2-15.1",
-   "innings": 2,
-   "over": 15.1,
-   "txt": "Lachlan Bangs to Bancroft, out Caught by Jerrssis Wadia!! He's holed out in the deep, slower length delivery on middle, Bancroft was looking to clear deep mid-wicket, but not much timing on that, skies it in the air and Wadia takes a sharp catch just near the ropes. Bancroft c Jerrssis Wadia b Lachlan Bangs 54(29) [4s-4 6s-3]",
-   "bat": "Cameron Bancroft",
-   "bowl": "Lachlan Bangs",
-   "tags": [
-    "W"
-   ],
-   "ts": 1797419049449
-  },
-  {
-   "k": "2-14.6",
-   "innings": 2,
-   "over": 14.6,
-   "txt": "Stokes to Bancroft, 1 run, speared in full on off, Bancroft flicks it away to deep mid-wicket",
-   "bat": "Cameron Bancroft",
-   "bowl": "Ben Stokes",
-   "tags": [],
-   "ts": 1797418975030
-  },
-  {
-   "k": "2-14.5",
-   "innings": 2,
-   "over": 14.5,
-   "txt": "Stokes to Bancroft, no run, well bowled, fuller length delivery just outside off, Bancroft attempts the reverse paddle and misses it",
-   "bat": "Cameron Bancroft",
-   "bowl": "Ben Stokes",
-   "tags": [],
-   "ts": 1797418935851
-  },
-  {
-   "k": "2-14.4",
-   "innings": 2,
-   "over": 14.4,
-   "txt": "Stokes to Matthew Gilkes, 1 run, nails the yorker, Gilkes mistimes it to long-on, Stokes dived in vain to his left, but what an effort",
-   "bat": "Matthew Gilkes",
-   "bowl": "Ben Stokes",
-   "tags": [],
-   "ts": 1797418894751
-  },
-  {
-   "k": "2-14.3",
-   "innings": 2,
-   "over": 14.3,
-   "txt": "Stokes to Bancroft, 1 run, full and on the pads, Bancroft clips it away to deep mid-wicket",
-   "bat": "Cameron Bancroft",
-   "bowl": "Ben Stokes",
-   "tags": [],
-   "ts": 1797418863869
-  },
-  {
-   "k": "2-14.2",
-   "innings": 2,
-   "over": 14.2,
-   "txt": "Stokes to Matthew Gilkes, 1 run, the back of the hand slower delivery, Gilkes pulls it away to backward square leg",
-   "bat": "Matthew Gilkes",
-   "bowl": "Ben Stokes",
-   "tags": [],
-   "ts": 1797418826179
-  },
-  {
-   "k": "2-14.1",
-   "innings": 2,
-   "over": 14.1,
-   "txt": "Stokes to Matthew Gilkes, FOUR, he's got that away beautifully, the slower short delivery down the leg side, Gilkes just helps it round the corner past the fielder to fine leg",
-   "bat": "Matthew Gilkes",
-   "bowl": "Ben Stokes",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797418791151
   }
  ],
  "posts": []

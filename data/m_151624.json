@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-16T16:51:06+05:30",
- "generated_ist": "16 Dec, 04:51 PM IST",
+ "generated": "2026-12-16T16:54:06+05:30",
+ "generated_ist": "16 Dec, 04:54 PM IST",
  "match": {
   "id": "151624",
   "label": "IND vs SL",
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1797420051496",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Dushmantha Chameera to Rohit Sharma, THATS OUT!! Caught!!",
+   "bat": "Rohit Sharma",
+   "bowl": "Dushmantha Chameera",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797420051496
+  },
   {
    "k": "t-1797419709712",
    "innings": 1,
@@ -355,6 +366,28 @@
    "kind": "over",
    "runs": 9,
    "ts": 1797419784061
+  },
+  {
+   "k": "1-35.4",
+   "innings": 1,
+   "over": 35.4,
+   "txt": "Dushmantha Chameera to Rohit Sharma, out Caught by Pavan Rathnayake at !! Rohit Sharma c Pavan Rathnayake b Dushmantha Chameera 179(122) [4s-16 6s-11]",
+   "bat": "Rohit Sharma",
+   "bowl": "Dushmantha Chameera",
+   "tags": [
+    "W"
+   ],
+   "ts": 1797420052222
+  },
+  {
+   "k": "1-35.3",
+   "innings": 1,
+   "over": 35.3,
+   "txt": "Dushmantha Chameera to Ishan Kishan, 1 run, the partnership between Ishan Kishan and Rohit Sharma is now 100!",
+   "bat": "Ishan Kishan",
+   "bowl": "Dushmantha Chameera",
+   "tags": [],
+   "ts": 1797419970912
   },
   {
    "k": "1-35.2",
@@ -867,36 +900,6 @@
    "bowl": "Asitha Fernando",
    "tags": [],
    "ts": 1797417766688
-  },
-  {
-   "k": "1-28.3",
-   "innings": 1,
-   "over": 28.3,
-   "txt": "Asitha Fernando to Ishan Kishan, 1 run, 130.2ks angled across the left-hander, Ishan drives in front of square and Rohit is happy with a single. There was a chance of a second but Rohit is tiring",
-   "bat": "Ishan Kishan",
-   "bowl": "Asitha Fernando",
-   "tags": [],
-   "ts": 1797417724127
-  },
-  {
-   "k": "1-28.2",
-   "innings": 1,
-   "over": 28.2,
-   "txt": "Asitha Fernando to Rohit Sharma, 1 run, 136.6ks low full toss around off, Rohit flicks towards mid-wicket and it needed a diving stop",
-   "bat": "Rohit Sharma",
-   "bowl": "Asitha Fernando",
-   "tags": [],
-   "ts": 1797417680845
-  },
-  {
-   "k": "1-28.1",
-   "innings": 1,
-   "over": 28.1,
-   "txt": "Asitha Fernando to Rohit Sharma, 5 wides, some bonus runs for India. Knuckle ball from Asitha",
-   "bat": "Rohit Sharma",
-   "bowl": "Asitha Fernando",
-   "tags": [],
-   "ts": 1797417588216
   }
  ],
  "posts": [
@@ -1001,19 +1004,19 @@
   {
    "team": "India",
    "short": "IND",
-   "runs": 282,
-   "wickets": 2,
-   "overs": 35.1,
-   "rr": 8.02,
+   "runs": 288,
+   "wickets": 3,
+   "overs": 36,
+   "rr": 8,
    "batting": [
     {
      "name": "Rohit Sharma",
-     "out": "batting",
+     "out": "c Pavan Rathnayake b Dushmantha Chameera",
      "runs": 179,
-     "balls": 121,
+     "balls": 122,
      "fours": 16,
      "sixes": 11,
-     "sr": 147.93
+     "sr": 146.72
     },
     {
      "name": "Shubman Gill",
@@ -1036,11 +1039,20 @@
     {
      "name": "Ishan Kishan",
      "out": "batting",
-     "runs": 31,
-     "balls": 28,
-     "fours": 4,
+     "runs": 36,
+     "balls": 30,
+     "fours": 5,
      "sixes": 0,
-     "sr": 110.71
+     "sr": 120
+    },
+    {
+     "name": "KL Rahul",
+     "out": "batting",
+     "runs": 1,
+     "balls": 2,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 50
     }
    ],
    "bowling": [
@@ -1070,10 +1082,10 @@
     },
     {
      "name": "Dushmantha Chameera",
-     "overs": 5.1,
+     "overs": 6,
      "maidens": 0,
-     "runs": 40,
-     "wickets": 0,
+     "runs": 46,
+     "wickets": 1,
      "econ": 7.7
     },
     {
@@ -1105,6 +1117,12 @@
      "over": 24.5,
      "runs": 187,
      "n": 2
+    },
+    {
+     "name": "Rohit Sharma",
+     "over": 35.4,
+     "runs": 287,
+     "n": 3
     }
    ],
    "extras": {
