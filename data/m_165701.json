@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-16T16:05:24+05:30",
- "generated_ist": "16 Dec, 04:05 PM IST",
+ "generated": "2026-12-16T16:16:21+05:30",
+ "generated_ist": "16 Dec, 04:16 PM IST",
  "match": {
   "id": "165701",
   "label": "UP vs KER",
@@ -9,7 +9,7 @@
   "venue": "Usha Martin Ground",
   "city": "Ranchi",
   "state": "In Progress",
-  "status": "Kerala need 27 runs in 42 balls",
+  "status": "Kerala need 23 runs in 30 balls",
   "start": "8:45 AM",
   "day": "2026-12-16",
   "toss": {
@@ -37,6 +37,17 @@
  },
  "balls": [
   {
+   "k": "t-1797417779231",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Bhuvneshwar Kumar to Nikhil Muraleedharan, THATS OUT!! Bowled!!",
+   "bat": "Nikhil Muraleedharan",
+   "bowl": "Bhuvneshwar Kumar",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797417779231
+  },
+  {
    "k": "t-1797417274285",
    "innings": 2,
    "over": 0.0,
@@ -48,26 +59,90 @@
    "ts": 1797417274285
   },
   {
-   "k": "t-1797417260417",
+   "k": "ov-45",
    "innings": 2,
-   "over": 0.0,
-   "txt": "Bhuvneshwar Kumar to Krishna Devan, THATS OUT!! Caught!!",
-   "bat": "Krishna Devan",
-   "bowl": "Bhuvneshwar Kumar",
+   "over": 45.99,
+   "txt": "Over 45 — 0 0 0 0 1 W",
+   "bat": "",
+   "bowl": "",
    "tags": [],
-   "kind": "text",
-   "ts": 1797417260417
+   "kind": "over",
+   "runs": 1,
+   "ts": 1797417780028
   },
   {
-   "k": "t-1797417154945",
+   "k": "ov-44",
    "innings": 2,
-   "over": 0.0,
-   "txt": "Vipraj Nigam [5.0-0-18-1] is back into the attack",
-   "bat": "Krishna Devan",
-   "bowl": "Vipraj Nigam",
+   "over": 44.99,
+   "txt": "Over 44 — 0 2 0 0 1 0",
+   "bat": "",
+   "bowl": "",
    "tags": [],
-   "kind": "text",
-   "ts": 1797417154945
+   "kind": "over",
+   "runs": 3,
+   "ts": 1797417411745
+  },
+  {
+   "k": "2-44.6",
+   "innings": 2,
+   "over": 44.6,
+   "txt": "Bhuvneshwar Kumar to Nikhil Muraleedharan, out Bowled!! Nikhil Muraleedharan b Bhuvneshwar Kumar 0(6)",
+   "bat": "Nikhil Muraleedharan",
+   "bowl": "Bhuvneshwar Kumar",
+   "tags": [
+    "W"
+   ],
+   "ts": 1797417780026
+  },
+  {
+   "k": "2-44.5",
+   "innings": 2,
+   "over": 44.5,
+   "txt": "Bhuvneshwar Kumar to Salman Nizar, 1 run",
+   "bat": "Salman Nizar",
+   "bowl": "Bhuvneshwar Kumar",
+   "tags": [],
+   "ts": 1797417769645
+  },
+  {
+   "k": "2-44.4",
+   "innings": 2,
+   "over": 44.4,
+   "txt": "Bhuvneshwar Kumar to Salman Nizar, no run",
+   "bat": "Salman Nizar",
+   "bowl": "Bhuvneshwar Kumar",
+   "tags": [],
+   "ts": 1797417766102
+  },
+  {
+   "k": "2-44.3",
+   "innings": 2,
+   "over": 44.3,
+   "txt": "Bhuvneshwar Kumar to Salman Nizar, no run",
+   "bat": "Salman Nizar",
+   "bowl": "Bhuvneshwar Kumar",
+   "tags": [],
+   "ts": 1797417765729
+  },
+  {
+   "k": "2-44.2",
+   "innings": 2,
+   "over": 44.2,
+   "txt": "Bhuvneshwar Kumar to Salman Nizar, no run",
+   "bat": "Salman Nizar",
+   "bowl": "Bhuvneshwar Kumar",
+   "tags": [],
+   "ts": 1797417530220
+  },
+  {
+   "k": "2-44.1",
+   "innings": 2,
+   "over": 44.1,
+   "txt": "Bhuvneshwar Kumar to Salman Nizar, no run",
+   "bat": "Salman Nizar",
+   "bowl": "Bhuvneshwar Kumar",
+   "tags": [],
+   "ts": 1797417529868
   },
   {
    "k": "ov-43",
@@ -82,16 +157,64 @@
    "ts": 1797417281914
   },
   {
-   "k": "ov-42",
+   "k": "2-43.6",
    "innings": 2,
-   "over": 42.99,
-   "txt": "Over 42 — 1 1 0 0 0 0",
-   "bat": "",
-   "bowl": "",
+   "over": 43.6,
+   "txt": "Vipraj Nigam to Nikhil Muraleedharan, no run",
+   "bat": "Nikhil Muraleedharan",
+   "bowl": "Vipraj Nigam",
    "tags": [],
-   "kind": "over",
-   "runs": 2,
-   "ts": 1797417168880
+   "ts": 1797417411743
+  },
+  {
+   "k": "2-43.5",
+   "innings": 2,
+   "over": 43.5,
+   "txt": "Vipraj Nigam to Salman Nizar, 1 run",
+   "bat": "Salman Nizar",
+   "bowl": "Vipraj Nigam",
+   "tags": [],
+   "ts": 1797417411371
+  },
+  {
+   "k": "2-43.4",
+   "innings": 2,
+   "over": 43.4,
+   "txt": "Vipraj Nigam to Salman Nizar, no run",
+   "bat": "Salman Nizar",
+   "bowl": "Vipraj Nigam",
+   "tags": [],
+   "ts": 1797417409055
+  },
+  {
+   "k": "2-43.3",
+   "innings": 2,
+   "over": 43.3,
+   "txt": "Vipraj Nigam to Salman Nizar, no run",
+   "bat": "Salman Nizar",
+   "bowl": "Vipraj Nigam",
+   "tags": [],
+   "ts": 1797417408704
+  },
+  {
+   "k": "2-43.2",
+   "innings": 2,
+   "over": 43.2,
+   "txt": "Vipraj Nigam to Salman Nizar, 2 runs",
+   "bat": "Salman Nizar",
+   "bowl": "Vipraj Nigam",
+   "tags": [],
+   "ts": 1797417408339
+  },
+  {
+   "k": "2-43.1",
+   "innings": 2,
+   "over": 43.1,
+   "txt": "Vipraj Nigam to Salman Nizar, no run",
+   "bat": "Salman Nizar",
+   "bowl": "Vipraj Nigam",
+   "tags": [],
+   "ts": 1797417405873
   },
   {
    "k": "2-42.6",
@@ -144,128 +267,6 @@
     "W"
    ],
    "ts": 1797417261131
-  },
-  {
-   "k": "2-42.1",
-   "innings": 2,
-   "over": 42.1,
-   "txt": "Bhuvneshwar Kumar to Salman Nizar, 1 run",
-   "bat": "Salman Nizar",
-   "bowl": "Bhuvneshwar Kumar",
-   "tags": [],
-   "ts": 1797417251038
-  },
-  {
-   "k": "ov-41",
-   "innings": 2,
-   "over": 41.99,
-   "txt": "Over 41 — 0 1 2 0 1 0",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 4,
-   "ts": 1797417139796
-  },
-  {
-   "k": "2-41.6",
-   "innings": 2,
-   "over": 41.6,
-   "txt": "Vipraj Nigam to Krishna Devan, no run",
-   "bat": "Krishna Devan",
-   "bowl": "Vipraj Nigam",
-   "tags": [],
-   "ts": 1797417168878
-  },
-  {
-   "k": "2-41.5",
-   "innings": 2,
-   "over": 41.5,
-   "txt": "Vipraj Nigam to Krishna Devan, no run",
-   "bat": "Krishna Devan",
-   "bowl": "Vipraj Nigam",
-   "tags": [],
-   "ts": 1797417168421
-  },
-  {
-   "k": "2-41.4",
-   "innings": 2,
-   "over": 41.4,
-   "txt": "Vipraj Nigam to Krishna Devan, no run",
-   "bat": "Krishna Devan",
-   "bowl": "Vipraj Nigam",
-   "tags": [],
-   "ts": 1797417167964
-  },
-  {
-   "k": "2-41.3",
-   "innings": 2,
-   "over": 41.3,
-   "txt": "Vipraj Nigam to Krishna Devan, no run",
-   "bat": "Krishna Devan",
-   "bowl": "Vipraj Nigam",
-   "tags": [],
-   "ts": 1797417167488
-  },
-  {
-   "k": "2-41.2",
-   "innings": 2,
-   "over": 41.2,
-   "txt": "Vipraj Nigam to Salman Nizar, 1 run",
-   "bat": "Salman Nizar",
-   "bowl": "Vipraj Nigam",
-   "tags": [],
-   "ts": 1797417166094
-  },
-  {
-   "k": "2-41.1",
-   "innings": 2,
-   "over": 41.1,
-   "txt": "Vipraj Nigam to Krishna Devan, 1 run",
-   "bat": "Krishna Devan",
-   "bowl": "Vipraj Nigam",
-   "tags": [],
-   "ts": 1797417164419
-  },
-  {
-   "k": "2-40.6",
-   "innings": 2,
-   "over": 40.6,
-   "txt": "Bhuvneshwar Kumar to Salman Nizar, no run",
-   "bat": "Salman Nizar",
-   "bowl": "Bhuvneshwar Kumar",
-   "tags": [],
-   "ts": 1797417139794
-  },
-  {
-   "k": "2-40.5",
-   "innings": 2,
-   "over": 40.5,
-   "txt": "Bhuvneshwar Kumar to Krishna Devan, 1 run",
-   "bat": "Krishna Devan",
-   "bowl": "Bhuvneshwar Kumar",
-   "tags": [],
-   "ts": 1797417139433
-  },
-  {
-   "k": "2-40.4",
-   "innings": 2,
-   "over": 40.4,
-   "txt": "Bhuvneshwar Kumar to Krishna Devan, no run",
-   "bat": "Krishna Devan",
-   "bowl": "Bhuvneshwar Kumar",
-   "tags": [],
-   "ts": 1797417137226
-  },
-  {
-   "k": "2-40.3",
-   "innings": 2,
-   "over": 40.3,
-   "txt": "Bhuvneshwar Kumar to Krishna Devan, 2 runs",
-   "bat": "Krishna Devan",
-   "bowl": "Bhuvneshwar Kumar",
-   "tags": [],
-   "ts": 1797417136880
   }
  ],
  "posts": []

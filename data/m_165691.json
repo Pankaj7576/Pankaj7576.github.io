@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-16T16:05:22+05:30",
- "generated_ist": "16 Dec, 04:05 PM IST",
+ "generated": "2026-12-16T16:16:19+05:30",
+ "generated_ist": "16 Dec, 04:16 PM IST",
  "match": {
   "id": "165691",
   "label": "TRI vs PDC",
@@ -9,7 +9,7 @@
   "venue": "JSCA Oval Ground",
   "city": "Ranchi",
   "state": "In Progress",
-  "status": "Puducherry need 92 runs in 84 balls",
+  "status": "Puducherry need 57 runs in 69 balls",
   "start": "8:45 AM",
   "day": "2026-12-16",
   "toss": {
@@ -37,6 +37,17 @@
  },
  "balls": [
   {
+   "k": "t-1797417503647",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Bikramjit Debnath [6.0-0-28-1] is back into the attack",
+   "bat": "Aman Khan",
+   "bowl": "Bikramjit Debnath",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797417503647
+  },
+  {
    "k": "t-1797417242303",
    "innings": 2,
    "over": 0.0,
@@ -48,15 +59,126 @@
    "ts": 1797417242303
   },
   {
-   "k": "t-1797417218755",
+   "k": "ov-38",
    "innings": 2,
-   "over": 0.0,
-   "txt": "Chiranjit Paul [7.0-0-37-1] is back into the attack",
-   "bat": "Mohit Kale",
-   "bowl": "Chiranjit Paul",
+   "over": 38.99,
+   "txt": "Over 38 — 6 1 1 1 1 6",
+   "bat": "",
+   "bowl": "",
    "tags": [],
-   "kind": "text",
-   "ts": 1797417218755
+   "kind": "over",
+   "runs": 16,
+   "ts": 1797417757137
+  },
+  {
+   "k": "2-38.3",
+   "innings": 2,
+   "over": 38.3,
+   "txt": "A S Sarkar to Aman Khan, SIX",
+   "bat": "Aman Khan",
+   "bowl": "Ajay Sarkar",
+   "tags": [
+    "6"
+   ],
+   "ts": 1797417954549
+  },
+  {
+   "k": "2-38.2",
+   "innings": 2,
+   "over": 38.2,
+   "txt": "A S Sarkar to Mohit Kale, 1 run",
+   "bat": "Mohit Kale",
+   "bowl": "Ajay Sarkar",
+   "tags": [],
+   "ts": 1797417952632
+  },
+  {
+   "k": "2-38.1",
+   "innings": 2,
+   "over": 38.1,
+   "txt": "A S Sarkar to Mohit Kale, FOUR",
+   "bat": "Mohit Kale",
+   "bowl": "Ajay Sarkar",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797417949787
+  },
+  {
+   "k": "ov-37",
+   "innings": 2,
+   "over": 37.99,
+   "txt": "Over 37 — 1 0 4 1 1 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 8,
+   "ts": 1797417391899
+  },
+  {
+   "k": "2-37.6",
+   "innings": 2,
+   "over": 37.6,
+   "txt": "Bikramjit Debnath to Aman Khan, SIX",
+   "bat": "Aman Khan",
+   "bowl": "Bikramjit Debnath",
+   "tags": [
+    "6"
+   ],
+   "ts": 1797417757135
+  },
+  {
+   "k": "2-37.5",
+   "innings": 2,
+   "over": 37.5,
+   "txt": "Bikramjit Debnath to Mohit Kale, 1 run",
+   "bat": "Mohit Kale",
+   "bowl": "Bikramjit Debnath",
+   "tags": [],
+   "ts": 1797417754724
+  },
+  {
+   "k": "2-37.4",
+   "innings": 2,
+   "over": 37.4,
+   "txt": "Bikramjit Debnath to Aman Khan, 1 run",
+   "bat": "Aman Khan",
+   "bowl": "Bikramjit Debnath",
+   "tags": [],
+   "ts": 1797417753110
+  },
+  {
+   "k": "2-37.3",
+   "innings": 2,
+   "over": 37.3,
+   "txt": "Bikramjit Debnath to Mohit Kale, 1 run",
+   "bat": "Mohit Kale",
+   "bowl": "Bikramjit Debnath",
+   "tags": [],
+   "ts": 1797417512438
+  },
+  {
+   "k": "2-37.2",
+   "innings": 2,
+   "over": 37.2,
+   "txt": "Bikramjit Debnath to Aman Khan, 1 run",
+   "bat": "Aman Khan",
+   "bowl": "Bikramjit Debnath",
+   "tags": [],
+   "ts": 1797417509951
+  },
+  {
+   "k": "2-37.1",
+   "innings": 2,
+   "over": 37.1,
+   "txt": "Bikramjit Debnath to Aman Khan, SIX",
+   "bat": "Aman Khan",
+   "bowl": "Bikramjit Debnath",
+   "tags": [
+    "6"
+   ],
+   "ts": 1797417507572
   },
   {
    "k": "ov-36",
@@ -71,16 +193,66 @@
    "ts": 1797417231559
   },
   {
-   "k": "ov-35",
+   "k": "2-36.6",
    "innings": 2,
-   "over": 35.99,
-   "txt": "Over 35 — 2 4 4 4 L1 1",
-   "bat": "",
-   "bowl": "",
+   "over": 36.6,
+   "txt": "A S Sarkar to Aman Khan, 1 run",
+   "bat": "Aman Khan",
+   "bowl": "Ajay Sarkar",
    "tags": [],
-   "kind": "over",
-   "runs": 16,
-   "ts": 1797417112930
+   "ts": 1797417391897
+  },
+  {
+   "k": "2-36.5",
+   "innings": 2,
+   "over": 36.5,
+   "txt": "A S Sarkar to Mohit Kale, 1 run",
+   "bat": "Mohit Kale",
+   "bowl": "Ajay Sarkar",
+   "tags": [],
+   "ts": 1797417390498
+  },
+  {
+   "k": "2-36.4",
+   "innings": 2,
+   "over": 36.4,
+   "txt": "A S Sarkar to Aman Khan, 1 run",
+   "bat": "Aman Khan",
+   "bowl": "Ajay Sarkar",
+   "tags": [],
+   "ts": 1797417389045
+  },
+  {
+   "k": "2-36.3",
+   "innings": 2,
+   "over": 36.3,
+   "txt": "A S Sarkar to Aman Khan, FOUR",
+   "bat": "Aman Khan",
+   "bowl": "Ajay Sarkar",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797417383484
+  },
+  {
+   "k": "2-36.2",
+   "innings": 2,
+   "over": 36.2,
+   "txt": "A S Sarkar to Aman Khan, no run",
+   "bat": "Aman Khan",
+   "bowl": "Ajay Sarkar",
+   "tags": [],
+   "ts": 1797417381027
+  },
+  {
+   "k": "2-36.1",
+   "innings": 2,
+   "over": 36.1,
+   "txt": "A S Sarkar to Mohit Kale, 1 run",
+   "bat": "Mohit Kale",
+   "bowl": "Ajay Sarkar",
+   "tags": [],
+   "ts": 1797417380660
   },
   {
    "k": "2-35.6",
@@ -117,178 +289,6 @@
     "4"
    ],
    "ts": 1797417227662
-  },
-  {
-   "k": "2-35.3",
-   "innings": 2,
-   "over": 35.3,
-   "txt": "Chiranjit Paul to Mohit Kale, 1 run",
-   "bat": "Mohit Kale",
-   "bowl": "Chiranjit Paul",
-   "tags": [],
-   "ts": 1797417224675
-  },
-  {
-   "k": "2-35.2",
-   "innings": 2,
-   "over": 35.2,
-   "txt": "Chiranjit Paul to Aman Khan, 1 run",
-   "bat": "Aman Khan",
-   "bowl": "Chiranjit Paul",
-   "tags": [],
-   "ts": 1797417223259
-  },
-  {
-   "k": "2-35.1",
-   "innings": 2,
-   "over": 35.1,
-   "txt": "Chiranjit Paul to Mohit Kale, 1 run",
-   "bat": "Mohit Kale",
-   "bowl": "Chiranjit Paul",
-   "tags": [],
-   "ts": 1797417221670
-  },
-  {
-   "k": "ov-34",
-   "innings": 2,
-   "over": 34.99,
-   "txt": "Over 34 — 0 4 0 0 4 0",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 8,
-   "ts": 1797416923488
-  },
-  {
-   "k": "2-34.6",
-   "innings": 2,
-   "over": 34.6,
-   "txt": "Abhijit K Sarkar to Mohit Kale, 1 run",
-   "bat": "Mohit Kale",
-   "bowl": "Abhijit K Sarkar",
-   "tags": [],
-   "ts": 1797417112928
-  },
-  {
-   "k": "2-34.5",
-   "innings": 2,
-   "over": 34.5,
-   "txt": "Abhijit K Sarkar to Aman Khan, leg byes, 1 run",
-   "bat": "Aman Khan",
-   "bowl": "Abhijit K Sarkar",
-   "tags": [],
-   "ts": 1797417110581
-  },
-  {
-   "k": "2-34.4",
-   "innings": 2,
-   "over": 34.4,
-   "txt": "Abhijit K Sarkar to Aman Khan, FOUR",
-   "bat": "Aman Khan",
-   "bowl": "Abhijit K Sarkar",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797417107747
-  },
-  {
-   "k": "2-34.3",
-   "innings": 2,
-   "over": 34.3,
-   "txt": "Abhijit K Sarkar to Aman Khan, FOUR",
-   "bat": "Aman Khan",
-   "bowl": "Abhijit K Sarkar",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797417106430
-  },
-  {
-   "k": "2-34.2",
-   "innings": 2,
-   "over": 34.2,
-   "txt": "Abhijit K Sarkar to Aman Khan, FOUR",
-   "bat": "Aman Khan",
-   "bowl": "Abhijit K Sarkar",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797417104963
-  },
-  {
-   "k": "2-34.1",
-   "innings": 2,
-   "over": 34.1,
-   "txt": "Abhijit K Sarkar to Aman Khan, 2 runs",
-   "bat": "Aman Khan",
-   "bowl": "Abhijit K Sarkar",
-   "tags": [],
-   "ts": 1797417102375
-  },
-  {
-   "k": "2-33.6",
-   "innings": 2,
-   "over": 33.6,
-   "txt": "Murasingh to Mohit Kale, no run",
-   "bat": "Mohit Kale",
-   "bowl": "Manisankar Murasingh",
-   "tags": [],
-   "ts": 1797416923486
-  },
-  {
-   "k": "2-33.5",
-   "innings": 2,
-   "over": 33.5,
-   "txt": "Murasingh to Mohit Kale, FOUR",
-   "bat": "Mohit Kale",
-   "bowl": "Manisankar Murasingh",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797416922664
-  },
-  {
-   "k": "2-33.4",
-   "innings": 2,
-   "over": 33.4,
-   "txt": "Murasingh to Mohit Kale, no run",
-   "bat": "Mohit Kale",
-   "bowl": "Manisankar Murasingh",
-   "tags": [],
-   "ts": 1797416920207
-  },
-  {
-   "k": "2-33.3",
-   "innings": 2,
-   "over": 33.3,
-   "txt": "Murasingh to Mohit Kale, no run",
-   "bat": "Mohit Kale",
-   "bowl": "Manisankar Murasingh",
-   "tags": [],
-   "ts": 1797416919856
-  },
-  {
-   "k": "2-33.2",
-   "innings": 2,
-   "over": 33.2,
-   "txt": "Murasingh to Mohit Kale, FOUR",
-   "bat": "Mohit Kale",
-   "bowl": "Manisankar Murasingh",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797416918801
-  },
-  {
-   "k": "2-33.1",
-   "innings": 2,
-   "over": 33.1,
-   "txt": "Murasingh to Mohit Kale, no run",
-   "bat": "Mohit Kale",
-   "bowl": "Manisankar Murasingh",
-   "tags": [],
-   "ts": 1797416916130
   }
  ],
  "posts": []

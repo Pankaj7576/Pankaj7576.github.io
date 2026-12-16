@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-16T16:05:37+05:30",
- "generated_ist": "16 Dec, 04:05 PM IST",
+ "generated": "2026-12-16T16:16:41+05:30",
+ "generated_ist": "16 Dec, 04:16 PM IST",
  "match": {
   "id": "165651",
   "label": "HP vs CDG",
@@ -9,7 +9,7 @@
   "venue": "Gujarat College Ground",
   "city": "Ahmedabad",
   "state": "In Progress",
-  "status": "Chandigarh need 56 runs in 90 balls",
+  "status": "Chandigarh need 50 runs in 87 balls",
   "start": "9:00 AM",
   "day": "2026-12-16",
   "toss": {
@@ -37,6 +37,17 @@
  },
  "balls": [
   {
+   "k": "t-1797417370567",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Vipin Sharma [4.0-0-30-0] is back into the attack",
+   "bat": "Sanyam Saini",
+   "bowl": "Vipin Sharma",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797417370567
+  },
+  {
    "k": "t-1797416919100",
    "innings": 2,
    "over": 0.0,
@@ -58,6 +69,38 @@
    "kind": "over",
    "runs": 2,
    "ts": 1797416928125
+  },
+  {
+   "k": "2-35.3",
+   "innings": 2,
+   "over": 35.3,
+   "txt": "Vipin Sharma to Sanyam Saini, FOUR",
+   "bat": "Sanyam Saini",
+   "bowl": "Vipin Sharma",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797417375863
+  },
+  {
+   "k": "2-35.2",
+   "innings": 2,
+   "over": 35.2,
+   "txt": "Vipin Sharma to Raj Bawa, 1 run",
+   "bat": "Raj Bawa",
+   "bowl": "Vipin Sharma",
+   "tags": [],
+   "ts": 1797417373570
+  },
+  {
+   "k": "2-35.1",
+   "innings": 2,
+   "over": 35.1,
+   "txt": "Vipin Sharma to Sanyam Saini, 1 run",
+   "bat": "Sanyam Saini",
+   "bowl": "Vipin Sharma",
+   "tags": [],
+   "ts": 1797417372330
   },
   {
    "k": "ov-34",
@@ -206,18 +249,6 @@
    "ts": 1797416907554
   },
   {
-   "k": "ov-32",
-   "innings": 2,
-   "over": 32.99,
-   "txt": "Over 32 — W Wd 0 1 0 4 1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 7,
-   "ts": 1797415899546
-  },
-  {
    "k": "2-32.6",
    "innings": 2,
    "over": 32.6,
@@ -246,46 +277,6 @@
    "bowl": "Aryaman Singh Dhaliwal",
    "tags": [],
    "ts": 1797416902175
-  },
-  {
-   "k": "2-32.3",
-   "innings": 2,
-   "over": 32.3,
-   "txt": "Aryaman Singh Dhaliwal to Sanyam Saini, no run",
-   "bat": "Sanyam Saini",
-   "bowl": "Aryaman Singh Dhaliwal",
-   "tags": [],
-   "ts": 1797416900440
-  },
-  {
-   "k": "2-32.2",
-   "innings": 2,
-   "over": 32.2,
-   "txt": "Aryaman Singh Dhaliwal to Raj Bawa, 1 run",
-   "bat": "Raj Bawa",
-   "bowl": "Aryaman Singh Dhaliwal",
-   "tags": [],
-   "ts": 1797416899752
-  },
-  {
-   "k": "2-32.1",
-   "innings": 2,
-   "over": 32.1,
-   "txt": "Aryaman Singh Dhaliwal to Raj Bawa, no run",
-   "bat": "Raj Bawa",
-   "bowl": "Aryaman Singh Dhaliwal",
-   "tags": [],
-   "ts": 1797416897835
-  },
-  {
-   "k": "2-31.6",
-   "innings": 2,
-   "over": 31.6,
-   "txt": "Rohit Kumar to Raj Bawa, 1 run",
-   "bat": "Raj Bawa",
-   "bowl": "Rohit Kumar",
-   "tags": [],
-   "ts": 1797415899544
   }
  ],
  "posts": []
