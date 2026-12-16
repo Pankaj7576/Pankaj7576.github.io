@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-16T20:18:53+05:30",
- "generated_ist": "16 Dec, 08:18 PM IST",
+ "generated": "2026-12-16T20:29:15+05:30",
+ "generated_ist": "16 Dec, 08:29 PM IST",
  "match": {
   "id": "179093",
   "label": "UTR vs CGC",
@@ -8,8 +8,8 @@
   "series": "Indian Softball Cricket League 2026",
   "venue": "Acharya Stadium",
   "city": "Bengaluru",
-  "state": "In Progress",
-  "status": "Chhattisgarh Cheetahs opt to bowl",
+  "state": "Innings Break",
+  "status": "Innings Break",
   "start": "7:00 PM",
   "day": "2026-12-16",
   "toss": {
@@ -17,7 +17,7 @@
    "tossWinnerName": "Chhattisgarh Cheetahs",
    "decision": "Bowling"
   },
-  "result": "",
+  "result": "Innings Break",
   "team1": "Chhattisgarh Cheetahs",
   "team2": "Uttara Raptors",
   "team1s": "CGC",
@@ -36,6 +36,39 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1797432756550",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "20:22 Local Time, 14:52 GMT, 20:22 IST: Innings Break- Uttara Raptors 120-7(9)",
+   "bat": "UTR",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797432756550
+  },
+  {
+   "k": "t-1797432656177",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Muhammad Kaif, right handed bat, comes to the crease",
+   "bat": "Vajahad Ali",
+   "bowl": "Ishu Verma",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797432656177
+  },
+  {
+   "k": "t-1797432608577",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Ishu Verma to Vajahad Ali, THATS OUT!! Run Out!!",
+   "bat": "Vajahad Ali",
+   "bowl": "Ishu Verma",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797432608577
+  },
   {
    "k": "t-1797432480239",
    "innings": 1,
@@ -81,26 +114,16 @@
    "ts": 1797432231775
   },
   {
-   "k": "t-1797432192044",
+   "k": "ov-9",
    "innings": 1,
-   "over": 0.0,
-   "txt": "M Ganesh Rao to Jay Singh, THATS OUT!! Caught!!",
-   "bat": "Jay Singh",
-   "bowl": "M Ganesh Rao",
+   "over": 9.99,
+   "txt": "Over 9 — 6 6 1 WWd Wd 6 6 6",
+   "bat": "",
+   "bowl": "",
    "tags": [],
-   "kind": "text",
-   "ts": 1797432192044
-  },
-  {
-   "k": "t-1797432181983",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "M Ganesh Rao, right-arm medium, comes into the attack",
-   "bat": "Jay Singh",
-   "bowl": "M Ganesh Rao",
-   "tags": [],
-   "kind": "text",
-   "ts": 1797432181983
+   "kind": "over",
+   "runs": 33,
+   "ts": 1797432754834
   },
   {
    "k": "ov-8",
@@ -113,6 +136,52 @@
    "kind": "over",
    "runs": 8,
    "ts": 1797432394078
+  },
+  {
+   "k": "1-8.6",
+   "innings": 1,
+   "over": 8.6,
+   "txt": "Ishu Verma to Muhammad Kaif, SIX",
+   "bat": "Muhammad Kaif",
+   "bowl": "Ishu Verma",
+   "tags": [
+    "6"
+   ],
+   "ts": 1797432754832
+  },
+  {
+   "k": "1-8.5",
+   "innings": 1,
+   "over": 8.5,
+   "txt": "Ishu Verma to Muhammad Kaif, SIX",
+   "bat": "Muhammad Kaif",
+   "bowl": "Ishu Verma",
+   "tags": [
+    "6"
+   ],
+   "ts": 1797432732797
+  },
+  {
+   "k": "1-8.4",
+   "innings": 1,
+   "over": 8.4,
+   "txt": "Ishu Verma to Muhammad Kaif, SIX",
+   "bat": "Muhammad Kaif",
+   "bowl": "Ishu Verma",
+   "tags": [
+    "6"
+   ],
+   "ts": 1797432727801
+  },
+  {
+   "k": "1-8.3",
+   "innings": 1,
+   "over": 8.3,
+   "txt": "Ishu Verma to Yash Singh, 1 run",
+   "bat": "Yash Singh",
+   "bowl": "Ishu Verma",
+   "tags": [],
+   "ts": 1797432522052
   },
   {
    "k": "1-8.2",
@@ -137,18 +206,6 @@
     "6"
    ],
    "ts": 1797432482353
-  },
-  {
-   "k": "ov-7",
-   "innings": 1,
-   "over": 7.99,
-   "txt": "Over 7 — 6 Wd Wd 1 1 1 1 1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 13,
-   "ts": 1797432110655
   },
   {
    "k": "1-7.6",
@@ -203,68 +260,6 @@
    "bowl": "M Ganesh Rao",
    "tags": [],
    "ts": 1797432251707
-  },
-  {
-   "k": "1-7.1",
-   "innings": 1,
-   "over": 7.1,
-   "txt": "M Ganesh Rao to Jay Singh, out Caught by Ishu Verma!! Jay Singh c Ishu Verma b M Ganesh Rao 52(26) [4s-6 6s-3]",
-   "bat": "Jay Singh",
-   "bowl": "M Ganesh Rao",
-   "tags": [
-    "W"
-   ],
-   "ts": 1797432193156
-  },
-  {
-   "k": "1-6.6",
-   "innings": 1,
-   "over": 6.6,
-   "txt": "Gopi Patel to Jay Singh, 1 run",
-   "bat": "Jay Singh",
-   "bowl": "Gopi Patel",
-   "tags": [],
-   "ts": 1797432110653
-  },
-  {
-   "k": "1-6.5",
-   "innings": 1,
-   "over": 6.5,
-   "txt": "Gopi Patel to Yash Singh, 1 run",
-   "bat": "Yash Singh",
-   "bowl": "Gopi Patel",
-   "tags": [],
-   "ts": 1797432062922
-  },
-  {
-   "k": "1-6.4",
-   "innings": 1,
-   "over": 6.4,
-   "txt": "Gopi Patel to Jay Singh, 1 run",
-   "bat": "Jay Singh",
-   "bowl": "Gopi Patel",
-   "tags": [],
-   "ts": 1797432028128
-  },
-  {
-   "k": "1-6.3",
-   "innings": 1,
-   "over": 6.3,
-   "txt": "Gopi Patel to Yash Singh, 1 run",
-   "bat": "Yash Singh",
-   "bowl": "Gopi Patel",
-   "tags": [],
-   "ts": 1797432018073
-  },
-  {
-   "k": "1-6.2",
-   "innings": 1,
-   "over": 6.2,
-   "txt": "Gopi Patel to Jay Singh, 1 run",
-   "bat": "Jay Singh",
-   "bowl": "Gopi Patel",
-   "tags": [],
-   "ts": 1797431948744
   }
  ],
  "posts": []
