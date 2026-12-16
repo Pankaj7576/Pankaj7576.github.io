@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-16T15:33:07+05:30",
- "generated_ist": "16 Dec, 03:33 PM IST",
+ "generated": "2026-12-16T15:36:06+05:30",
+ "generated_ist": "16 Dec, 03:36 PM IST",
  "match": {
   "id": "151624",
   "label": "IND vs SL",
@@ -36,6 +36,28 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1797415387786",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Dilshan Madushanka [3.0-0-25-0] is back into the attack",
+   "bat": "Virat Kohli",
+   "bowl": "Dilshan Madushanka",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797415387786
+  },
+  {
+   "k": "t-1797415317835",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Gill vs Wellalage in ODIs: 57(62), three dismissals, Avg: 19, SR: 91.93",
+   "bat": "IND",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797415317835
+  },
   {
    "k": "t-1797415131982",
    "innings": 1,
@@ -113,6 +135,38 @@
    "kind": "over",
    "runs": 5,
    "ts": 1797415315837
+  },
+  {
+   "k": "1-20.3",
+   "innings": 1,
+   "over": 20.3,
+   "txt": "Dilshan Madushanka to Rohit Sharma, 1 run, square of the wicket",
+   "bat": "Rohit Sharma",
+   "bowl": "Dilshan Madushanka",
+   "tags": [],
+   "ts": 1797415482431
+  },
+  {
+   "k": "1-20.2",
+   "innings": 1,
+   "over": 20.2,
+   "txt": "Dilshan Madushanka to Rohit Sharma, FOUR, he's very good with this shot. Madushanka sticks to round the wicket - bowls it full but the angle was getting it into the right-hander, Rohit sits down inside the line and sweeps it over short fine, just bounces inside the rope. He moves to 98",
+   "bat": "Rohit Sharma",
+   "bowl": "Dilshan Madushanka",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797415441307
+  },
+  {
+   "k": "1-20.1",
+   "innings": 1,
+   "over": 20.1,
+   "txt": "Dilshan Madushanka to Virat Kohli, 1 run, short of length and angling in from round the wicket, Kohli rides the bounce and tucks it backward of square",
+   "bat": "Virat Kohli",
+   "bowl": "Dilshan Madushanka",
+   "tags": [],
+   "ts": 1797415400376
   },
   {
    "k": "ov-19",
@@ -559,6 +613,14 @@
  ],
  "posts": [
   {
+   "file": "live_151624_1533.jpg",
+   "label": "Over 20 • Rohit Sharma",
+   "kind": "LIVE",
+   "ts": "2026-12-16T15:33",
+   "link": "posted",
+   "img": "images/live_151624_1533.jpg"
+  },
+  {
    "file": "mile_151624_p11808_50.jpg",
    "label": "Milestone",
    "kind": "MILESTONE",
@@ -645,51 +707,34 @@
    "ts": "2026-12-16T13:33",
    "link": "posted",
    "img": "images/toss_151624.jpg"
-  },
-  {
-   "file": "preview_151624.jpg",
-   "label": "Preview",
-   "kind": "PREVIEW",
-   "ts": "2026-12-16T13:00",
-   "link": "posted",
-   "img": "images/preview_151624.jpg"
   }
  ],
  "innings": [
   {
    "team": "India",
    "short": "IND",
-   "runs": 148,
-   "wickets": 1,
-   "overs": 20,
-   "rr": 7.4,
+   "runs": 137,
+   "wickets": 0,
+   "overs": 18.3,
+   "rr": 7.41,
    "batting": [
     {
      "name": "Rohit Sharma",
      "out": "batting",
-     "runs": 94,
-     "balls": 68,
-     "fours": 10,
+     "runs": 85,
+     "balls": 63,
+     "fours": 8,
      "sixes": 5,
-     "sr": 138.24
+     "sr": 134.92
     },
     {
      "name": "Shubman Gill",
-     "out": "c Wanindu Hasaranga b Dunith Wellalage",
-     "runs": 52,
-     "balls": 50,
+     "out": "batting",
+     "runs": 51,
+     "balls": 48,
      "fours": 6,
      "sixes": 1,
-     "sr": 104
-    },
-    {
-     "name": "Virat Kohli",
-     "out": "batting",
-     "runs": 1,
-     "balls": 2,
-     "fours": 0,
-     "sixes": 0,
-     "sr": 50
+     "sr": 106.25
     }
    ],
    "bowling": [
@@ -711,11 +756,11 @@
     },
     {
      "name": "Dunith Wellalage",
-     "overs": 3,
+     "overs": 2,
      "maidens": 0,
-     "runs": 20,
-     "wickets": 1,
-     "econ": 6.7
+     "runs": 15,
+     "wickets": 0,
+     "econ": 7.5
     },
     {
      "name": "Dushmantha Chameera",
@@ -735,21 +780,14 @@
     },
     {
      "name": "Dasun Shanaka",
-     "overs": 3,
+     "overs": 2.3,
      "maidens": 0,
-     "runs": 25,
+     "runs": 19,
      "wickets": 0,
-     "econ": 8.3
+     "econ": 7.6
     }
    ],
-   "fow": [
-    {
-     "name": "Shubman Gill",
-     "over": 19.1,
-     "runs": 143,
-     "n": 1
-    }
-   ],
+   "fow": [],
    "extras": {
     "byes": 0,
     "legByes": 0,
