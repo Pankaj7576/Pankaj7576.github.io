@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-16T16:03:07+05:30",
- "generated_ist": "16 Dec, 04:03 PM IST",
+ "generated": "2026-12-16T16:06:06+05:30",
+ "generated_ist": "16 Dec, 04:06 PM IST",
  "match": {
   "id": "151624",
   "label": "IND vs SL",
@@ -213,6 +213,18 @@
    "ts": 1797413622657
   },
   {
+   "k": "ov-27",
+   "innings": 1,
+   "over": 27.99,
+   "txt": "Over 27 — 1 1 1 1 0 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 5,
+   "ts": 1797417274573
+  },
+  {
    "k": "ov-26",
    "innings": 1,
    "over": 26.99,
@@ -223,6 +235,46 @@
    "kind": "over",
    "runs": 7,
    "ts": 1797416986800
+  },
+  {
+   "k": "1-26.6",
+   "innings": 1,
+   "over": 26.6,
+   "txt": "Asitha Fernando to Rohit Sharma, 1 run, to long-on",
+   "bat": "Rohit Sharma",
+   "bowl": "Asitha Fernando",
+   "tags": [],
+   "ts": 1797417274571
+  },
+  {
+   "k": "1-26.5",
+   "innings": 1,
+   "over": 26.5,
+   "txt": "Asitha Fernando to Rohit Sharma, no run, 115.7ks off-pace delivery, sticks to the surface and Rohit checks his shot, chips it to mid-wicket but lands well in front of the fielder",
+   "bat": "Rohit Sharma",
+   "bowl": "Asitha Fernando",
+   "tags": [],
+   "ts": 1797417235369
+  },
+  {
+   "k": "1-26.4",
+   "innings": 1,
+   "over": 26.4,
+   "txt": "Asitha Fernando to Ishan Kishan, 1 run, back of a length around off, Ishan stands tall and punches square of the wicket",
+   "bat": "Ishan Kishan",
+   "bowl": "Asitha Fernando",
+   "tags": [],
+   "ts": 1797417193817
+  },
+  {
+   "k": "1-26.3",
+   "innings": 1,
+   "over": 26.3,
+   "txt": "Asitha Fernando to Rohit Sharma, 1 run, 130.6ks drifting down leg, Rohit flicks it on the bounce to fine leg",
+   "bat": "Rohit Sharma",
+   "bowl": "Asitha Fernando",
+   "tags": [],
+   "ts": 1797417152677
   },
   {
    "k": "1-26.2",
@@ -845,62 +897,6 @@
     "4"
    ],
    "ts": 1797414798526
-  },
-  {
-   "k": "ov-17",
-   "innings": 1,
-   "over": 17.99,
-   "txt": "Over 17 — 0 1 1 1 0 0",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 3,
-   "ts": 1797414510402
-  },
-  {
-   "k": "1-17.6",
-   "innings": 1,
-   "over": 17.6,
-   "txt": "Wanindu Hasaranga to Rohit Sharma, FOUR, Hasaranga is leaking runs here. Rohit has taken a particular liking towards him. He tries to keep it away from Rohit's sweep and offers width in the process, the cut is placed square on the off-side and sweeper has no chance of getting across to stop it",
-   "bat": "Rohit Sharma",
-   "bowl": "Wanindu Hasaranga",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797414741752
-  },
-  {
-   "k": "1-17.5",
-   "innings": 1,
-   "over": 17.5,
-   "txt": "Wanindu Hasaranga to Rohit Sharma, no run",
-   "bat": "Rohit Sharma",
-   "bowl": "Wanindu Hasaranga",
-   "tags": [],
-   "ts": 1797414720147
-  },
-  {
-   "k": "1-17.4",
-   "innings": 1,
-   "over": 17.4,
-   "txt": "Wanindu Hasaranga to Rohit Sharma, SIX, huge! Flighted delivery, but it is the length which allows Rohit to unleash the slog sweep, he sits down and launches it into the crowd at deep mid-wicket. It was the conventional leg-break and Rohit picked the bones out of that",
-   "bat": "Rohit Sharma",
-   "bowl": "Wanindu Hasaranga",
-   "tags": [
-    "6"
-   ],
-   "ts": 1797414630338
-  },
-  {
-   "k": "1-17.3",
-   "innings": 1,
-   "over": 17.3,
-   "txt": "Wanindu Hasaranga to Shubman Gill, 1 run, 83.8ks tossed up around off, Gill eases it down to long-off",
-   "bat": "Shubman Gill",
-   "bowl": "Wanindu Hasaranga",
-   "tags": [],
-   "ts": 1797414608460
   }
  ],
  "posts": [
@@ -1005,19 +1001,19 @@
   {
    "team": "India",
    "short": "IND",
-   "runs": 190,
+   "runs": 200,
    "wickets": 2,
-   "overs": 25.3,
+   "overs": 26.5,
    "rr": 7.45,
    "batting": [
     {
      "name": "Rohit Sharma",
      "out": "batting",
-     "runs": 123,
-     "balls": 88,
+     "runs": 126,
+     "balls": 92,
      "fours": 14,
      "sixes": 6,
-     "sr": 139.77
+     "sr": 136.96
     },
     {
      "name": "Shubman Gill",
@@ -1040,21 +1036,21 @@
     {
      "name": "Ishan Kishan",
      "out": "batting",
-     "runs": 2,
-     "balls": 3,
-     "fours": 0,
+     "runs": 9,
+     "balls": 7,
+     "fours": 1,
      "sixes": 0,
-     "sr": 66.67
+     "sr": 128.57
     }
    ],
    "bowling": [
     {
      "name": "Asitha Fernando",
-     "overs": 4,
+     "overs": 4.5,
      "maidens": 0,
-     "runs": 26,
+     "runs": 30,
      "wickets": 0,
-     "econ": 6.5
+     "econ": 6.2
     },
     {
      "name": "Dilshan Madushanka",
@@ -1090,11 +1086,11 @@
     },
     {
      "name": "Dasun Shanaka",
-     "overs": 3.3,
+     "overs": 4,
      "maidens": 0,
-     "runs": 26,
+     "runs": 32,
      "wickets": 0,
-     "econ": 7.4
+     "econ": 8
     }
    ],
    "fow": [
