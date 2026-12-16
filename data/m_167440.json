@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-16T14:22:06+05:30",
- "generated_ist": "16 Dec, 02:22 PM IST",
+ "generated": "2026-12-16T14:32:09+05:30",
+ "generated_ist": "16 Dec, 02:32 PM IST",
  "match": {
   "id": "167440",
   "label": "ADS vs SYT",
@@ -37,33 +37,215 @@
  },
  "balls": [
   {
-   "k": "t-1797410515024",
+   "k": "t-1797411601100",
    "innings": 1,
    "over": 0.0,
-   "txt": "Chris Green [1.0-0-2-0] is back into the attack",
+   "txt": "Lockie Ferguson [1.0-0-22-0] is back into the attack",
+   "bat": "Matthew Short",
+   "bowl": "Lockie Ferguson",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797411601100
+  },
+  {
+   "k": "t-1797411597224",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Mackenzie Harvey, left handed bat, comes to the crease",
    "bat": "Matthew Short",
    "bowl": "Chris Green",
    "tags": [],
    "kind": "text",
-   "ts": 1797410515024
+   "ts": 1797411597224
   },
   {
-   "k": "ov-8",
+   "k": "t-1797411543253",
    "innings": 1,
-   "over": 8.99,
-   "txt": "Over 8 — 6 6 0 4 0 6",
+   "over": 0.0,
+   "txt": "Drinks! The Thunder have finally broken the opening stand, but Matthew Short remains at the crease and is scoring at almost 200. The Strikers will be looking to push on further and get to at least 230 from here.",
+   "bat": "ADS",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797411543253
+  },
+  {
+   "k": "t-1797411473194",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Daniel Sams to Stokes, THATS OUT!! Caught!!",
+   "bat": "Stokes",
+   "bowl": "Daniel Sams",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797411473194
+  },
+  {
+   "k": "t-1797411244556",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Daniel Sams [1.0-0-9-0] is back into the attack",
+   "bat": "Matthew Short",
+   "bowl": "Daniel Sams",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797411244556
+  },
+  {
+   "k": "ov-10",
+   "innings": 1,
+   "over": 10.99,
+   "txt": "Over 10 — 1 1 4 1 2 W",
    "bat": "",
    "bowl": "",
    "tags": [],
    "kind": "over",
-   "runs": 22,
-   "ts": 1797410939298
+   "runs": 9,
+   "ts": 1797411474436
+  },
+  {
+   "k": "1-10.3",
+   "innings": 1,
+   "over": 10.3,
+   "txt": "Lockie Ferguson to Matthew Short, 1 run, back of a length and outside off, Short carves it to sweeper cover",
+   "bat": "Matthew Short",
+   "bowl": "Lockie Ferguson",
+   "tags": [],
+   "ts": 1797411670275
+  },
+  {
+   "k": "1-10.2",
+   "innings": 1,
+   "over": 10.2,
+   "txt": "Lockie Ferguson to Matthew Short, SIX, that has gone over the ropes! Slower back of a length delivery outside off, Short moves across to the off side and reverse scoops it over the fielder to third man, it just crossed over the ropes",
+   "bat": "Matthew Short",
+   "bowl": "Lockie Ferguson",
+   "tags": [
+    "6"
+   ],
+   "ts": 1797411636059
+  },
+  {
+   "k": "1-10.1",
+   "innings": 1,
+   "over": 10.1,
+   "txt": "Lockie Ferguson to Matthew Short, 2 runs, full and sliding into the pads, Short clips it away in the gap at deep mid-wicket for a couple",
+   "bat": "Matthew Short",
+   "bowl": "Lockie Ferguson",
+   "tags": [],
+   "ts": 1797411607890
+  },
+  {
+   "k": "ov-9",
+   "innings": 1,
+   "over": 9.99,
+   "txt": "Over 9 — 1 1 Wd 0 1 1 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 5,
+   "ts": 1797411174376
+  },
+  {
+   "k": "1-9.6",
+   "innings": 1,
+   "over": 9.6,
+   "txt": "Daniel Sams to Stokes, out Caught by Lockie Ferguson!! A soft dismissal, and it's the reverse lap that brings about Ben Stokes' downfall. The left-hander is already into position before the ball is delivered, but Sams cleverly takes pace off and keeps it on the stumps. Stokes opens the face of the bat and looks to guide it to the left of short third, but ends up hitting it straight into the fielder's hands. Not a bad knock from the England superstar on his BBL comeback! Stokes c Lockie Ferguson b Daniel Sams 38(26) [4s-6]",
+   "bat": "Ben Stokes",
+   "bowl": "Daniel Sams",
+   "tags": [
+    "W"
+   ],
+   "ts": 1797411474434
+  },
+  {
+   "k": "1-9.5",
+   "innings": 1,
+   "over": 9.5,
+   "txt": "Daniel Sams to Stokes, 2 runs, Stokes comes down the track, but the bowler sees him coming, takes pace off and digs it into the pitch. Stokes adjusts well and pulls it between long-on and deep mid-wicket to pick up a couple",
+   "bat": "Ben Stokes",
+   "bowl": "Daniel Sams",
+   "tags": [],
+   "ts": 1797411396189
+  },
+  {
+   "k": "1-9.4",
+   "innings": 1,
+   "over": 9.4,
+   "txt": "Daniel Sams to Matthew Short, 1 run, fullish outside off and going away with the angle, Matthew Short drills it to long-off",
+   "bat": "Matthew Short",
+   "bowl": "Daniel Sams",
+   "tags": [],
+   "ts": 1797411357733
+  },
+  {
+   "k": "1-9.3",
+   "innings": 1,
+   "over": 9.3,
+   "txt": "Daniel Sams to Matthew Short, FOUR, quality from Short! It's shortish and angling away, with the bowler taking pace off. Short waits for it and slaps it to the right of sweeper cover. The fielder puts in a desperate dive but can't get there",
+   "bat": "Matthew Short",
+   "bowl": "Daniel Sams",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797411321746
+  },
+  {
+   "k": "1-9.2",
+   "innings": 1,
+   "over": 9.2,
+   "txt": "Daniel Sams to Stokes, 1 run, Ben Stokes backs away for this slower delivery and eases it to long-on",
+   "bat": "Ben Stokes",
+   "bowl": "Daniel Sams",
+   "tags": [],
+   "ts": 1797411283727
+  },
+  {
+   "k": "1-9.1",
+   "innings": 1,
+   "over": 9.1,
+   "txt": "Daniel Sams to Matthew Short, 1 run, drops it on the heavy length, Matthew Short slams it to deep mid-wicket",
+   "bat": "Matthew Short",
+   "bowl": "Daniel Sams",
+   "tags": [],
+   "ts": 1797411247961
+  },
+  {
+   "k": "1-8.6",
+   "innings": 1,
+   "over": 8.6,
+   "txt": "Chris Green to Stokes, no run, almost hits it straight to the man at cover - goes to him on the bounce",
+   "bat": "Ben Stokes",
+   "bowl": "Chris Green",
+   "tags": [],
+   "ts": 1797411174374
+  },
+  {
+   "k": "1-8.5",
+   "innings": 1,
+   "over": 8.5,
+   "txt": "Chris Green to Matthew Short, 1 run, drills it to cover after backing away and the fielder doesn't make a clean stop, allowing them to take one",
+   "bat": "Matthew Short",
+   "bowl": "Chris Green",
+   "tags": [],
+   "ts": 1797411141854
+  },
+  {
+   "k": "1-8.4",
+   "innings": 1,
+   "over": 8.4,
+   "txt": "Chris Green to Stokes, 1 run, drifts in as Ben Stokes slashes it past the point fielder for a single",
+   "bat": "Ben Stokes",
+   "bowl": "Chris Green",
+   "tags": [],
+   "ts": 1797411117315
   },
   {
    "k": "1-8.3",
    "innings": 1,
    "over": 8.3,
-   "txt": "Chris Green to Stokes, no run",
+   "txt": "Chris Green to Stokes, no run, Ben Stokes looks to cut it but ends up under-edging it behind the stumps",
    "bat": "Ben Stokes",
    "bowl": "Chris Green",
    "tags": [],
@@ -73,207 +255,11 @@
    "k": "1-8.2",
    "innings": 1,
    "over": 8.2,
-   "txt": "Chris Green to Matthew Short, 1 run, to deep square leg, the partnership between Matthew Short and Stokes is now",
+   "txt": "Chris Green to Matthew Short, 1 run, 100-run stand between Matthew Short and Stokes! Matthew Short works this into the leg side for a single",
    "bat": "Matthew Short",
    "bowl": "Chris Green",
    "tags": [],
    "ts": 1797411040437
-  },
-  {
-   "k": "1-8.1",
-   "innings": 1,
-   "over": 8.1,
-   "txt": "Chris Green to Stokes, 1 run, Ben Stokes mistimes the sweep to deep square leg for a single",
-   "bat": "Ben Stokes",
-   "bowl": "Chris Green",
-   "tags": [],
-   "ts": 1797411019755
-  },
-  {
-   "k": "ov-7",
-   "innings": 1,
-   "over": 7.99,
-   "txt": "Over 7 — 4 1 1 6 2 1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 15,
-   "ts": 1797410745161
-  },
-  {
-   "k": "1-7.6",
-   "innings": 1,
-   "over": 7.6,
-   "txt": "Tanveer Sangha to Matthew Short, SIX, another slog sweep, and he's connected this one nicely! Goes over the shorter square boundary and just clears the leaping fielder at deep mid-wicket for six - 22 from this over",
-   "bat": "Matthew Short",
-   "bowl": "Tanveer Sangha",
-   "tags": [
-    "6"
-   ],
-   "ts": 1797410939296
-  },
-  {
-   "k": "1-7.5",
-   "innings": 1,
-   "over": 7.5,
-   "txt": "Tanveer Sangha to Matthew Short, no run, Matthew Short pushes it back to Tanveer Sangha",
-   "bat": "Matthew Short",
-   "bowl": "Tanveer Sangha",
-   "tags": [],
-   "ts": 1797410919997
-  },
-  {
-   "k": "1-7.4",
-   "innings": 1,
-   "over": 7.4,
-   "txt": "Tanveer Sangha to Matthew Short, FOUR, not sure he has connected the sweep perfectly, but gets enough on it to beat the fielder at deep square leg to his left",
-   "bat": "Matthew Short",
-   "bowl": "Tanveer Sangha",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797410890210
-  },
-  {
-   "k": "1-7.3",
-   "innings": 1,
-   "over": 7.3,
-   "txt": "Tanveer Sangha to Matthew Short, no run, drills it straight back to the bowler and Stokes had to dive to get back inside the crease",
-   "bat": "Matthew Short",
-   "bowl": "Tanveer Sangha",
-   "tags": [],
-   "ts": 1797410870202
-  },
-  {
-   "k": "1-7.2",
-   "innings": 1,
-   "over": 7.2,
-   "txt": "Tanveer Sangha to Matthew Short, SIX, that's been muscled, and it's gone all the way once again! Gets down on one knee and plays the premeditated slog sweep, executing it to perfection over deep mid-wicket for six. That brings up his fifty in style",
-   "bat": "Matthew Short",
-   "bowl": "Tanveer Sangha",
-   "tags": [
-    "6"
-   ],
-   "ts": 1797410833635
-  },
-  {
-   "k": "1-7.1",
-   "innings": 1,
-   "over": 7.1,
-   "txt": "Tanveer Sangha to Matthew Short, SIX, that should be taken! Wait a second, it's gone all the way! A googly, but way too short. The right-hander rocks back for the pull, loses one hand off the handle but still manages to get enough on it to clear the deep mid-wicket fence for six",
-   "bat": "Matthew Short",
-   "bowl": "Tanveer Sangha",
-   "tags": [
-    "6"
-   ],
-   "ts": 1797410806763
-  },
-  {
-   "k": "ov-6",
-   "innings": 1,
-   "over": 6.99,
-   "txt": "Over 6 — Wd 1 1 2 1 1 1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 8,
-   "ts": 1797410481384
-  },
-  {
-   "k": "1-6.6",
-   "innings": 1,
-   "over": 6.6,
-   "txt": "Chris Green to Matthew Short, 1 run, wee bit on the slower side but on the pads once again, Matthew Short eases it through mid-wicket for a single - 15 off this over",
-   "bat": "Matthew Short",
-   "bowl": "Chris Green",
-   "tags": [],
-   "ts": 1797410745159
-  },
-  {
-   "k": "1-6.5",
-   "innings": 1,
-   "over": 6.5,
-   "txt": "Chris Green to Matthew Short, 2 runs, darted into the stumps, Matthew Short knocks it to the right and in front of long-on and does really well to come back for two",
-   "bat": "Matthew Short",
-   "bowl": "Chris Green",
-   "tags": [],
-   "ts": 1797410713032
-  },
-  {
-   "k": "1-6.4",
-   "innings": 1,
-   "over": 6.4,
-   "txt": "Chris Green to Matthew Short, SIX, wow, what a shot from Short! He backs away to make room for this length delivery on leg stump, stays back in the crease and absolutely punches it over deep extra cover. It sails all the way for six! What a strike!",
-   "bat": "Matthew Short",
-   "bowl": "Chris Green",
-   "tags": [
-    "6"
-   ],
-   "ts": 1797410660443
-  },
-  {
-   "k": "1-6.3",
-   "innings": 1,
-   "over": 6.3,
-   "txt": "Chris Green to Stokes, 1 run, shortish once again, Ben Stokes is on the back foot as he pulls it to deep mid-wicket",
-   "bat": "Ben Stokes",
-   "bowl": "Chris Green",
-   "tags": [],
-   "ts": 1797410629094
-  },
-  {
-   "k": "1-6.2",
-   "innings": 1,
-   "over": 6.2,
-   "txt": "Chris Green to Matthew Short, 1 run, short and flat, and Short looks to swipe it away but gets it off the bottom of the bat. It drops safely behind the bowler",
-   "bat": "Matthew Short",
-   "bowl": "Chris Green",
-   "tags": [],
-   "ts": 1797410593948
-  },
-  {
-   "k": "1-6.1",
-   "innings": 1,
-   "over": 6.1,
-   "txt": "Chris Green to Matthew Short, FOUR, sees Short lining up the reverse sweep and takes pace off, dropping it shorter. But the batter waits for it to arrive and gently guides it past short third. The fielder gives chase but can't get there in time",
-   "bat": "Matthew Short",
-   "bowl": "Chris Green",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797410553752
-  },
-  {
-   "k": "1-5.6",
-   "innings": 1,
-   "over": 5.6,
-   "txt": "Tanveer Sangha to Matthew Short, 1 run, very full on the stumps, Matthew Short whips it to long-on along the carpet",
-   "bat": "Matthew Short",
-   "bowl": "Tanveer Sangha",
-   "tags": [],
-   "ts": 1797410481382
-  },
-  {
-   "k": "1-5.5",
-   "innings": 1,
-   "over": 5.5,
-   "txt": "Tanveer Sangha to Stokes, 1 run, looks like a googly, Ben Stokes rocks back and slaps it to sweeper cover",
-   "bat": "Ben Stokes",
-   "bowl": "Tanveer Sangha",
-   "tags": [],
-   "ts": 1797410457528
-  },
-  {
-   "k": "1-5.4",
-   "innings": 1,
-   "over": 5.4,
-   "txt": "Tanveer Sangha to Matthew Short, 1 run, drives this full delivery to long-off and moves to the other end",
-   "bat": "Matthew Short",
-   "bowl": "Tanveer Sangha",
-   "tags": [],
-   "ts": 1797410431853
   }
  ],
  "posts": []

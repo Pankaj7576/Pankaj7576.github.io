@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-16T14:30:04+05:30",
- "generated_ist": "16 Dec, 02:30 PM IST",
+ "generated": "2026-12-16T14:33:08+05:30",
+ "generated_ist": "16 Dec, 02:33 PM IST",
  "match": {
   "id": "151624",
   "label": "IND vs SL",
@@ -246,6 +246,18 @@
    "ts": 1797323738588
   },
   {
+   "k": "ov-7",
+   "innings": 1,
+   "over": 7.99,
+   "txt": "Over 7 — 0 1 6 0 4 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 11,
+   "ts": 1797411759477
+  },
+  {
    "k": "ov-6",
    "innings": 1,
    "over": 6.99,
@@ -256,6 +268,70 @@
    "kind": "over",
    "runs": 10,
    "ts": 1797411473982
+  },
+  {
+   "k": "1-6.6",
+   "innings": 1,
+   "over": 6.6,
+   "txt": "Asitha Fernando to Rohit Sharma, no run",
+   "bat": "Rohit Sharma",
+   "bowl": "Asitha Fernando",
+   "tags": [],
+   "ts": 1797411759475
+  },
+  {
+   "k": "1-6.5",
+   "innings": 1,
+   "over": 6.5,
+   "txt": "Asitha Fernando to Rohit Sharma, FOUR, 50 comes up for India with that beautiful shot down the ground. Was full and right in the slot. Rohit Sharma gets under the ball and smashes it down the ground. Beats mid-off and raced away for another boundary",
+   "bat": "Rohit Sharma",
+   "bowl": "Asitha Fernando",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797411714980
+  },
+  {
+   "k": "1-6.4",
+   "innings": 1,
+   "over": 6.4,
+   "txt": "Asitha Fernando to Rohit Sharma, no run, good length delivery around leg-stump. Rohit Sharma walks down the track and turns it to mid-on",
+   "bat": "Rohit Sharma",
+   "bowl": "Asitha Fernando",
+   "tags": [],
+   "ts": 1797411669111
+  },
+  {
+   "k": "1-6.3",
+   "innings": 1,
+   "over": 6.3,
+   "txt": "Asitha Fernando to Rohit Sharma, SIX, Rohit Sharma is now taking on the bowler. You cannot bowl there at that pace. He will hit you for a six all day long. Was a gentle short delivery around his hips and Rohit Sharma shuffles across to pull it over deep mid-wicket",
+   "bat": "Rohit Sharma",
+   "bowl": "Asitha Fernando",
+   "tags": [
+    "6"
+   ],
+   "ts": 1797411624802
+  },
+  {
+   "k": "1-6.2",
+   "innings": 1,
+   "over": 6.2,
+   "txt": "Asitha Fernando to Shubman Gill, 1 run, loud and clear call from Shubman Gill as they sprint across for a quick single.",
+   "bat": "Shubman Gill",
+   "bowl": "Asitha Fernando",
+   "tags": [],
+   "ts": 1797411579033
+  },
+  {
+   "k": "1-6.1",
+   "innings": 1,
+   "over": 6.1,
+   "txt": "Asitha Fernando to Shubman Gill, no run",
+   "bat": "Shubman Gill",
+   "bowl": "Asitha Fernando",
+   "tags": [],
+   "ts": 1797411533368
   },
   {
    "k": "ov-5",
@@ -692,6 +768,14 @@
  ],
  "posts": [
   {
+   "file": "hit_151624_s1797411381471.jpg",
+   "label": "Big hit",
+   "kind": "HIT",
+   "ts": "2026-12-16T14:30",
+   "link": "posted",
+   "img": "images/hit_151624_s1797411381471.jpg"
+  },
+  {
    "file": "live_151624_1427.jpg",
    "label": "Over 5 • Rohit Sharma",
    "kind": "LIVE",
@@ -720,46 +804,46 @@
   {
    "team": "India",
    "short": "IND",
-   "runs": 22,
+   "runs": 47,
    "wickets": 0,
-   "overs": 4.2,
-   "rr": 5.08,
+   "overs": 6.3,
+   "rr": 7.23,
    "batting": [
     {
      "name": "Rohit Sharma",
      "out": "batting",
-     "runs": 14,
-     "balls": 18,
+     "runs": 30,
+     "balls": 25,
      "fours": 2,
-     "sixes": 0,
-     "sr": 77.78
+     "sixes": 2,
+     "sr": 120
     },
     {
      "name": "Shubman Gill",
      "out": "batting",
-     "runs": 7,
-     "balls": 8,
-     "fours": 1,
+     "runs": 16,
+     "balls": 14,
+     "fours": 3,
      "sixes": 0,
-     "sr": 87.5
+     "sr": 114.29
     }
    ],
    "bowling": [
     {
      "name": "Asitha Fernando",
-     "overs": 2.2,
+     "overs": 3.3,
      "maidens": 0,
-     "runs": 7,
+     "runs": 22,
      "wickets": 0,
-     "econ": 3
+     "econ": 6.3
     },
     {
      "name": "Dilshan Madushanka",
-     "overs": 2,
+     "overs": 3,
      "maidens": 0,
-     "runs": 15,
+     "runs": 25,
      "wickets": 0,
-     "econ": 7.5
+     "econ": 8.3
     }
    ],
    "fow": [],
