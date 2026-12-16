@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-16T14:24:06+05:30",
- "generated_ist": "16 Dec, 02:24 PM IST",
+ "generated": "2026-12-16T14:27:07+05:30",
+ "generated_ist": "16 Dec, 02:27 PM IST",
  "match": {
   "id": "151624",
   "label": "IND vs SL",
@@ -246,6 +246,38 @@
    "ts": 1797323738588
   },
   {
+   "k": "ov-5",
+   "innings": 1,
+   "over": 5.99,
+   "txt": "Over 5 — 0 0 0 4 0 4",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 8,
+   "ts": 1797411203790
+  },
+  {
+   "k": "1-5.2",
+   "innings": 1,
+   "over": 5.2,
+   "txt": "Dilshan Madushanka to Rohit Sharma, no run",
+   "bat": "Rohit Sharma",
+   "bowl": "Dilshan Madushanka",
+   "tags": [],
+   "ts": 1797411297658
+  },
+  {
+   "k": "1-5.1",
+   "innings": 1,
+   "over": 5.1,
+   "txt": "Dilshan Madushanka to Rohit Sharma, no run, good length delivery across the right-hander. Defended to covers",
+   "bat": "Rohit Sharma",
+   "bowl": "Dilshan Madushanka",
+   "tags": [],
+   "ts": 1797411259998
+  },
+  {
    "k": "ov-4",
    "innings": 1,
    "over": 4.99,
@@ -256,6 +288,28 @@
    "kind": "over",
    "runs": 10,
    "ts": 1797410935437
+  },
+  {
+   "k": "1-4.6",
+   "innings": 1,
+   "over": 4.6,
+   "txt": "Asitha Fernando to Shubman Gill, FOUR, what a shot from Shubman Gill. So pleasing to the eye. Full and tailing into the pads, Shubman Gill flicks it in front of square and threads the gap between mid-wicket and mid-on",
+   "bat": "Shubman Gill",
+   "bowl": "Asitha Fernando",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797411203788
+  },
+  {
+   "k": "1-4.5",
+   "innings": 1,
+   "over": 4.5,
+   "txt": "Asitha Fernando to Shubman Gill, no run, hint of swing away outside off, Shubman Gill defends it to covers",
+   "bat": "Shubman Gill",
+   "bowl": "Asitha Fernando",
+   "tags": [],
+   "ts": 1797411160183
   },
   {
    "k": "1-4.4",
@@ -606,8 +660,8 @@
    "short": "IND",
    "runs": 22,
    "wickets": 0,
-   "overs": 4.3,
-   "rr": 4.89,
+   "overs": 4,
+   "rr": 5.5,
    "batting": [
     {
      "name": "Rohit Sharma",
@@ -622,20 +676,20 @@
      "name": "Shubman Gill",
      "out": "batting",
      "runs": 7,
-     "balls": 9,
+     "balls": 6,
      "fours": 1,
      "sixes": 0,
-     "sr": 77.78
+     "sr": 116.67
     }
    ],
    "bowling": [
     {
      "name": "Asitha Fernando",
-     "overs": 2.3,
+     "overs": 2,
      "maidens": 0,
      "runs": 7,
      "wickets": 0,
-     "econ": 2.8
+     "econ": 3.5
     },
     {
      "name": "Dilshan Madushanka",
