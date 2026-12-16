@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-16T17:06:07+05:30",
- "generated_ist": "16 Dec, 05:06 PM IST",
+ "generated": "2026-12-16T17:09:05+05:30",
+ "generated_ist": "16 Dec, 05:09 PM IST",
  "match": {
   "id": "151624",
   "label": "IND vs SL",
@@ -410,6 +410,16 @@
    "kind": "over",
    "runs": 16,
    "ts": 1797420918509
+  },
+  {
+   "k": "1-39.1",
+   "innings": 1,
+   "over": 39.1,
+   "txt": "Dilshan Madushanka to Rahul, no run, on a length around off, keeps a touch low, blocked by KL Rahul",
+   "bat": "KL Rahul",
+   "bowl": "Dilshan Madushanka",
+   "tags": [],
+   "ts": 1797421001374
   },
   {
    "k": "ov-38",
@@ -896,21 +906,25 @@
    "bowl": "Wanindu Hasaranga",
    "tags": [],
    "ts": 1797419096951
-  },
-  {
-   "k": "1-32.4",
-   "innings": 1,
-   "over": 32.4,
-   "txt": "Wanindu Hasaranga to Rohit Sharma, SIX, just over Dunith. This was not there for the slog sweep. Rohit sits down and goes through with the slog sweep",
-   "bat": "Rohit Sharma",
-   "bowl": "Wanindu Hasaranga",
-   "tags": [
-    "6"
-   ],
-   "ts": 1797419062914
   }
  ],
  "posts": [
+  {
+   "file": "mile_151624_p10276_50.jpg",
+   "label": "Ishan Kishan 50",
+   "kind": "MILESTONE",
+   "ts": "2026-12-16T17:06",
+   "link": "posted",
+   "img": "images/mile_151624_p10276_50.jpg"
+  },
+  {
+   "file": "hit_151624_s1797420839016.jpg",
+   "label": "Big hit",
+   "kind": "HIT",
+   "ts": "2026-12-16T17:06",
+   "link": "posted",
+   "img": "images/hit_151624_s1797420839016.jpg"
+  },
   {
    "file": "live_151624_1648.jpg",
    "label": "Over 35 • Ishan Kishan",
@@ -990,32 +1004,16 @@
    "ts": "2026-12-16T15:51",
    "link": "posted",
    "img": "images/hit_151624_s1797416229507.jpg"
-  },
-  {
-   "file": "mile_151624_p576_100.jpg",
-   "label": "Rohit Sharma 100",
-   "kind": "MILESTONE",
-   "ts": "2026-12-16T15:42",
-   "link": "posted",
-   "img": "images/mile_151624_p576_100.jpg"
-  },
-  {
-   "file": "live_151624_1533.jpg",
-   "label": "Over 20 • Rohit Sharma",
-   "kind": "LIVE",
-   "ts": "2026-12-16T15:33",
-   "link": "posted",
-   "img": "images/live_151624_1533.jpg"
   }
  ],
  "innings": [
   {
    "team": "India",
    "short": "IND",
-   "runs": 319,
+   "runs": 303,
    "wickets": 3,
-   "overs": 39,
-   "rr": 8.18,
+   "overs": 38,
+   "rr": 7.97,
    "batting": [
     {
      "name": "Rohit Sharma",
@@ -1047,11 +1045,11 @@
     {
      "name": "Ishan Kishan",
      "out": "batting",
-     "runs": 64,
-     "balls": 45,
-     "fours": 8,
-     "sixes": 2,
-     "sr": 142.22
+     "runs": 48,
+     "balls": 39,
+     "fours": 7,
+     "sixes": 0,
+     "sr": 123.08
     },
     {
      "name": "KL Rahul",
@@ -1098,11 +1096,11 @@
     },
     {
      "name": "Wanindu Hasaranga",
-     "overs": 8,
+     "overs": 7,
      "maidens": 0,
-     "runs": 74,
+     "runs": 58,
      "wickets": 0,
-     "econ": 9.2
+     "econ": 8.3
     },
     {
      "name": "Dasun Shanaka",
