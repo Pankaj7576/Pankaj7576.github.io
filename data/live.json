@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-16T16:36:06+05:30",
- "generated_ist": "16 Dec, 04:36 PM IST",
+ "generated": "2026-12-16T16:39:06+05:30",
+ "generated_ist": "16 Dec, 04:39 PM IST",
  "match": {
   "id": "151624",
   "label": "IND vs SL",
@@ -301,6 +301,40 @@
    "ts": 1797413622657
   },
   {
+   "k": "ov-33",
+   "innings": 1,
+   "over": 33.99,
+   "txt": "Over 33 — 1 0 1 6 1 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 9,
+   "ts": 1797419121496
+  },
+  {
+   "k": "1-33.2",
+   "innings": 1,
+   "over": 33.2,
+   "txt": "Dushmantha Chameera to Rohit Sharma, no run",
+   "bat": "Rohit Sharma",
+   "bowl": "Dushmantha Chameera",
+   "tags": [],
+   "ts": 1797419234977
+  },
+  {
+   "k": "1-33.1",
+   "innings": 1,
+   "over": 33.1,
+   "txt": "Dushmantha Chameera to Rohit Sharma, SIX, slower one goes the distance! Pitched up by the pacer as he rolled his fingers.",
+   "bat": "Rohit Sharma",
+   "bowl": "Dushmantha Chameera",
+   "tags": [
+    "6"
+   ],
+   "ts": 1797419187347
+  },
+  {
    "k": "ov-32",
    "innings": 1,
    "over": 32.99,
@@ -311,6 +345,16 @@
    "kind": "over",
    "runs": 10,
    "ts": 1797418915362
+  },
+  {
+   "k": "1-32.6",
+   "innings": 1,
+   "over": 32.6,
+   "txt": "Wanindu Hasaranga to Ishan Kishan, no run, 82.4ks flatter and leg-lined, Ishan glances it straight to short fine",
+   "bat": "Ishan Kishan",
+   "bowl": "Wanindu Hasaranga",
+   "tags": [],
+   "ts": 1797419121494
   },
   {
    "k": "1-32.5",
@@ -849,51 +893,17 @@
    "bowl": "Dasun Shanaka",
    "tags": [],
    "ts": 1797416901248
-  },
-  {
-   "k": "1-25.3",
-   "innings": 1,
-   "over": 25.3,
-   "txt": "Dasun Shanaka to Ishan Kishan, no run, back of a length delivery, Ishan gets behind the line and defends to mid-off",
-   "bat": "Ishan Kishan",
-   "bowl": "Dasun Shanaka",
-   "tags": [],
-   "ts": 1797416867660
-  },
-  {
-   "k": "1-25.2",
-   "innings": 1,
-   "over": 25.2,
-   "txt": "Dasun Shanaka to Ishan Kishan, no run, angled across the left-hander, Ishan tries to run it down to third man and is beaten on the outside edge",
-   "bat": "Ishan Kishan",
-   "bowl": "Dasun Shanaka",
-   "tags": [],
-   "ts": 1797416835769
-  },
-  {
-   "k": "1-25.1",
-   "innings": 1,
-   "over": 25.1,
-   "txt": "Dasun Shanaka to Rohit Sharma, 1 run, back of a length around off, Rohit rides the bounce and punches to sweeper cover",
-   "bat": "Rohit Sharma",
-   "bowl": "Dasun Shanaka",
-   "tags": [],
-   "ts": 1797416790779
-  },
-  {
-   "k": "ov-24",
-   "innings": 1,
-   "over": 24.99,
-   "txt": "Over 24 — 0 6 0 1 1 0",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 8,
-   "ts": 1797416336734
   }
  ],
  "posts": [
+  {
+   "file": "hit_151624_s1797419062914.jpg",
+   "label": "Big hit",
+   "kind": "HIT",
+   "ts": "2026-12-16T16:36",
+   "link": "posted",
+   "img": "images/hit_151624_s1797419062914.jpg"
+  },
   {
    "file": "hit_151624_s1797418823415.jpg",
    "label": "Reel",
@@ -981,33 +991,25 @@
    "ts": "2026-12-16T15:12",
    "link": "posted",
    "img": "images/live_151624_1512.jpg"
-  },
-  {
-   "file": "mile_151624_p576_50.jpg",
-   "label": "Milestone",
-   "kind": "MILESTONE",
-   "ts": "2026-12-16T14:54",
-   "link": "posted",
-   "img": "images/mile_151624_p576_50.jpg"
   }
  ],
  "innings": [
   {
    "team": "India",
    "short": "IND",
-   "runs": 250,
+   "runs": 264,
    "wickets": 2,
-   "overs": 32.1,
-   "rr": 7.77,
+   "overs": 33.3,
+   "rr": 7.88,
    "batting": [
     {
      "name": "Rohit Sharma",
      "out": "batting",
-     "runs": 157,
-     "balls": 110,
+     "runs": 170,
+     "balls": 115,
      "fours": 16,
-     "sixes": 8,
-     "sr": 142.73
+     "sixes": 10,
+     "sr": 147.83
     },
     {
      "name": "Shubman Gill",
@@ -1030,11 +1032,11 @@
     {
      "name": "Ishan Kishan",
      "out": "batting",
-     "runs": 23,
-     "balls": 21,
+     "runs": 24,
+     "balls": 24,
      "fours": 3,
      "sixes": 0,
-     "sr": 109.52
+     "sr": 100
     }
    ],
    "bowling": [
@@ -1064,19 +1066,19 @@
     },
     {
      "name": "Dushmantha Chameera",
-     "overs": 4,
+     "overs": 4.3,
      "maidens": 0,
-     "runs": 26,
+     "runs": 32,
      "wickets": 0,
-     "econ": 6.5
+     "econ": 7.1
     },
     {
      "name": "Wanindu Hasaranga",
-     "overs": 5.1,
+     "overs": 6,
      "maidens": 0,
-     "runs": 45,
+     "runs": 53,
      "wickets": 0,
-     "econ": 8.7
+     "econ": 8.8
     },
     {
      "name": "Dasun Shanaka",

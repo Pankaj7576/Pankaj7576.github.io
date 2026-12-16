@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-16T16:27:25+05:30",
- "generated_ist": "16 Dec, 04:27 PM IST",
+ "generated": "2026-12-16T16:38:23+05:30",
+ "generated_ist": "16 Dec, 04:38 PM IST",
  "match": {
   "id": "165711",
   "label": "ODSA vs ASM",
@@ -9,7 +9,7 @@
   "venue": "Taurian World School Ground",
   "city": "Ranchi",
   "state": "In Progress",
-  "status": "Assam need 46 runs in 36 balls",
+  "status": "Assam need 26 runs in 22 balls",
   "start": "8:45 AM",
   "day": "2026-12-16",
   "toss": {
@@ -37,6 +37,28 @@
  },
  "balls": [
   {
+   "k": "t-1797418891017",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Nibir Deka, right handed bat, comes to the crease",
+   "bat": "Nibir Deka",
+   "bowl": "Debabrata Pradhan",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797418891017
+  },
+  {
+   "k": "t-1797418861724",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Debabrata Pradhan to Saahil Jain, THATS OUT!! Caught!!",
+   "bat": "Saahil Jain",
+   "bowl": "Debabrata Pradhan",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797418861724
+  },
+  {
    "k": "t-1797418354762",
    "innings": 2,
    "over": 0.0,
@@ -48,37 +70,124 @@
    "ts": 1797418354762
   },
   {
-   "k": "t-1797418331883",
+   "k": "ov-46",
    "innings": 2,
-   "over": 0.0,
-   "txt": "Akash Sengupta, right handed bat, comes to the crease",
+   "over": 46.99,
+   "txt": "Over 46 — 1 1 1 1 W 4",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 8,
+   "ts": 1797418902689
+  },
+  {
+   "k": "2-46.3",
+   "innings": 2,
+   "over": 46.3,
+   "txt": "Rajesh Mohanty to Nibir Deka, wide",
+   "bat": "Nibir Deka",
+   "bowl": "Rajesh Mohanty",
+   "tags": [],
+   "ts": 1797419070013
+  },
+  {
+   "k": "2-46.2",
+   "innings": 2,
+   "over": 46.2,
+   "txt": "Rajesh Mohanty to Nibir Deka, FOUR",
+   "bat": "Nibir Deka",
+   "bowl": "Rajesh Mohanty",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797418987648
+  },
+  {
+   "k": "2-46.1",
+   "innings": 2,
+   "over": 46.1,
+   "txt": "Rajesh Mohanty to Akash Sengupta, 1 run",
+   "bat": "Akash Sengupta",
+   "bowl": "Rajesh Mohanty",
+   "tags": [],
+   "ts": 1797418968208
+  },
+  {
+   "k": "ov-45",
+   "innings": 2,
+   "over": 45.99,
+   "txt": "Over 45 — 1 1 1 1 1 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 6,
+   "ts": 1797418812955
+  },
+  {
+   "k": "2-45.6",
+   "innings": 2,
+   "over": 45.6,
+   "txt": "Debabrata Pradhan to Nibir Deka, FOUR",
+   "bat": "Nibir Deka",
+   "bowl": "Debabrata Pradhan",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797418902687
+  },
+  {
+   "k": "2-45.5",
+   "innings": 2,
+   "over": 45.5,
+   "txt": "Debabrata Pradhan to Saahil Jain, out Caught by Kartik Biswal!! Saahil Jain c Kartik Biswal b Debabrata Pradhan 13(14) [4s-1]",
+   "bat": "Saahil Jain",
+   "bowl": "Debabrata Pradhan",
+   "tags": [
+    "W"
+   ],
+   "ts": 1797418864148
+  },
+  {
+   "k": "2-45.4",
+   "innings": 2,
+   "over": 45.4,
+   "txt": "Debabrata Pradhan to Akash Sengupta, 1 run",
    "bat": "Akash Sengupta",
    "bowl": "Debabrata Pradhan",
    "tags": [],
-   "kind": "text",
-   "ts": 1797418331883
+   "ts": 1797418839320
   },
   {
-   "k": "t-1797418321915",
+   "k": "2-45.3",
    "innings": 2,
-   "over": 0.0,
-   "txt": "Debabrata Pradhan to Denish Das, THATS OUT!! Caught!!",
-   "bat": "Denish Das",
-   "bowl": "Debabrata Pradhan",
-   "tags": [],
-   "kind": "text",
-   "ts": 1797418321915
-  },
-  {
-   "k": "t-1797418112714",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Saahil Jain, right handed bat, comes to the crease",
+   "over": 45.3,
+   "txt": "Debabrata Pradhan to Saahil Jain, 1 run",
    "bat": "Saahil Jain",
    "bowl": "Debabrata Pradhan",
    "tags": [],
-   "kind": "text",
-   "ts": 1797418112714
+   "ts": 1797418835532
+  },
+  {
+   "k": "2-45.2",
+   "innings": 2,
+   "over": 45.2,
+   "txt": "Debabrata Pradhan to Akash Sengupta, 1 run",
+   "bat": "Akash Sengupta",
+   "bowl": "Debabrata Pradhan",
+   "tags": [],
+   "ts": 1797418831681
+  },
+  {
+   "k": "2-45.1",
+   "innings": 2,
+   "over": 45.1,
+   "txt": "Debabrata Pradhan to Saahil Jain, 1 run",
+   "bat": "Saahil Jain",
+   "bowl": "Debabrata Pradhan",
+   "tags": [],
+   "ts": 1797418828266
   },
   {
    "k": "ov-44",
@@ -93,16 +202,64 @@
    "ts": 1797418342035
   },
   {
-   "k": "ov-43",
+   "k": "2-44.6",
    "innings": 2,
-   "over": 43.99,
-   "txt": "Over 43 — 0 1 1 4 1 1",
-   "bat": "",
-   "bowl": "",
+   "over": 44.6,
+   "txt": "Rajesh Mohanty to Saahil Jain, 1 run",
+   "bat": "Saahil Jain",
+   "bowl": "Rajesh Mohanty",
    "tags": [],
-   "kind": "over",
-   "runs": 8,
-   "ts": 1797418190052
+   "ts": 1797418812953
+  },
+  {
+   "k": "2-44.5",
+   "innings": 2,
+   "over": 44.5,
+   "txt": "Rajesh Mohanty to Akash Sengupta, 1 run",
+   "bat": "Akash Sengupta",
+   "bowl": "Rajesh Mohanty",
+   "tags": [],
+   "ts": 1797418809982
+  },
+  {
+   "k": "2-44.4",
+   "innings": 2,
+   "over": 44.4,
+   "txt": "Rajesh Mohanty to Saahil Jain, 1 run",
+   "bat": "Saahil Jain",
+   "bowl": "Rajesh Mohanty",
+   "tags": [],
+   "ts": 1797418806782
+  },
+  {
+   "k": "2-44.3",
+   "innings": 2,
+   "over": 44.3,
+   "txt": "Rajesh Mohanty to Akash Sengupta, 1 run",
+   "bat": "Akash Sengupta",
+   "bowl": "Rajesh Mohanty",
+   "tags": [],
+   "ts": 1797418800820
+  },
+  {
+   "k": "2-44.2",
+   "innings": 2,
+   "over": 44.2,
+   "txt": "Rajesh Mohanty to Saahil Jain, 1 run",
+   "bat": "Saahil Jain",
+   "bowl": "Rajesh Mohanty",
+   "tags": [],
+   "ts": 1797418796712
+  },
+  {
+   "k": "2-44.1",
+   "innings": 2,
+   "over": 44.1,
+   "txt": "Rajesh Mohanty to Akash Sengupta, 1 run",
+   "bat": "Akash Sengupta",
+   "bowl": "Rajesh Mohanty",
+   "tags": [],
+   "ts": 1797418791383
   },
   {
    "k": "2-43.6",
@@ -123,166 +280,6 @@
    "bowl": "Debabrata Pradhan",
    "tags": [],
    "ts": 1797418337901
-  },
-  {
-   "k": "2-43.4",
-   "innings": 2,
-   "over": 43.4,
-   "txt": "Debabrata Pradhan to Denish Das, out Caught by Kartik Biswal!! Denish Das c Kartik Biswal b Debabrata Pradhan 101(91) [4s-7 6s-4]",
-   "bat": "Denish Das",
-   "bowl": "Debabrata Pradhan",
-   "tags": [
-    "W"
-   ],
-   "ts": 1797418323942
-  },
-  {
-   "k": "2-43.3",
-   "innings": 2,
-   "over": 43.3,
-   "txt": "Debabrata Pradhan to Denish Das, no run",
-   "bat": "Denish Das",
-   "bowl": "Debabrata Pradhan",
-   "tags": [],
-   "ts": 1797418291944
-  },
-  {
-   "k": "2-43.2",
-   "innings": 2,
-   "over": 43.2,
-   "txt": "Debabrata Pradhan to Saahil Jain, 1 run",
-   "bat": "Saahil Jain",
-   "bowl": "Debabrata Pradhan",
-   "tags": [],
-   "ts": 1797418283378
-  },
-  {
-   "k": "2-43.1",
-   "innings": 2,
-   "over": 43.1,
-   "txt": "Debabrata Pradhan to Denish Das, 1 run",
-   "bat": "Denish Das",
-   "bowl": "Debabrata Pradhan",
-   "tags": [],
-   "ts": 1797418278312
-  },
-  {
-   "k": "ov-42",
-   "innings": 2,
-   "over": 42.99,
-   "txt": "Over 42 — 1 W 0 1 4 4",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 10,
-   "ts": 1797418144869
-  },
-  {
-   "k": "2-42.6",
-   "innings": 2,
-   "over": 42.6,
-   "txt": "Om T Munde to Denish Das, 1 run",
-   "bat": "Denish Das",
-   "bowl": "Om T Munde",
-   "tags": [],
-   "ts": 1797418190050
-  },
-  {
-   "k": "2-42.5",
-   "innings": 2,
-   "over": 42.5,
-   "txt": "Om T Munde to Saahil Jain, 1 run",
-   "bat": "Saahil Jain",
-   "bowl": "Om T Munde",
-   "tags": [],
-   "ts": 1797418186762
-  },
-  {
-   "k": "2-42.4",
-   "innings": 2,
-   "over": 42.4,
-   "txt": "Om T Munde to Saahil Jain, FOUR",
-   "bat": "Saahil Jain",
-   "bowl": "Om T Munde",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797418178370
-  },
-  {
-   "k": "2-42.3",
-   "innings": 2,
-   "over": 42.3,
-   "txt": "Om T Munde to Denish Das, 1 run",
-   "bat": "Denish Das",
-   "bowl": "Om T Munde",
-   "tags": [],
-   "ts": 1797418173356
-  },
-  {
-   "k": "2-42.2",
-   "innings": 2,
-   "over": 42.2,
-   "txt": "Om T Munde to Saahil Jain, 1 run",
-   "bat": "Saahil Jain",
-   "bowl": "Om T Munde",
-   "tags": [],
-   "ts": 1797418165516
-  },
-  {
-   "k": "2-42.1",
-   "innings": 2,
-   "over": 42.1,
-   "txt": "Om T Munde to Saahil Jain, no run",
-   "bat": "Saahil Jain",
-   "bowl": "Om T Munde",
-   "tags": [],
-   "ts": 1797418160622
-  },
-  {
-   "k": "2-41.6",
-   "innings": 2,
-   "over": 41.6,
-   "txt": "Debabrata Pradhan to Denish Das, FOUR",
-   "bat": "Denish Das",
-   "bowl": "Debabrata Pradhan",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797418144867
-  },
-  {
-   "k": "2-41.5",
-   "innings": 2,
-   "over": 41.5,
-   "txt": "Debabrata Pradhan to Denish Das, FOUR",
-   "bat": "Denish Das",
-   "bowl": "Debabrata Pradhan",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797418137691
-  },
-  {
-   "k": "2-41.4",
-   "innings": 2,
-   "over": 41.4,
-   "txt": "Debabrata Pradhan to Saahil Jain, 1 run",
-   "bat": "Saahil Jain",
-   "bowl": "Debabrata Pradhan",
-   "tags": [],
-   "ts": 1797418123131
-  },
-  {
-   "k": "2-41.3",
-   "innings": 2,
-   "over": 41.3,
-   "txt": "Debabrata Pradhan to Saahil Jain, no run",
-   "bat": "Saahil Jain",
-   "bowl": "Debabrata Pradhan",
-   "tags": [],
-   "ts": 1797418118559
   }
  ],
  "posts": []
