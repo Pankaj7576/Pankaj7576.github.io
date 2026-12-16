@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-16T14:28:57+05:30",
- "generated_ist": "16 Dec, 02:28 PM IST",
+ "generated": "2026-12-16T14:40:20+05:30",
+ "generated_ist": "16 Dec, 02:40 PM IST",
  "match": {
   "id": "165651",
   "label": "HP vs CDG",
@@ -9,7 +9,7 @@
   "venue": "Gujarat College Ground",
   "city": "Ahmedabad",
   "state": "In Progress",
-  "status": "Chandigarh need 166 runs",
+  "status": "Chandigarh need 164 runs",
   "start": "9:00 AM",
   "day": "2026-12-16",
   "toss": {
@@ -37,6 +37,18 @@
  },
  "balls": [
   {
+   "k": "ov-15",
+   "innings": 2,
+   "over": 15.99,
+   "txt": "Over 15 — 1 0 0 0 1 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 3,
+   "ts": 1797411503220
+  },
+  {
    "k": "ov-14",
    "innings": 2,
    "over": 14.99,
@@ -47,6 +59,36 @@
    "kind": "over",
    "runs": 6,
    "ts": 1797411489863
+  },
+  {
+   "k": "2-14.6",
+   "innings": 2,
+   "over": 14.6,
+   "txt": "Aryaman Singh Dhaliwal to Devang Kaushik, 1 run",
+   "bat": "Devang Kaushik",
+   "bowl": "Aryaman Singh Dhaliwal",
+   "tags": [],
+   "ts": 1797411503218
+  },
+  {
+   "k": "2-14.5",
+   "innings": 2,
+   "over": 14.5,
+   "txt": "Aryaman Singh Dhaliwal to Manan Vohra, 1 run",
+   "bat": "Manan Vohra",
+   "bowl": "Aryaman Singh Dhaliwal",
+   "tags": [],
+   "ts": 1797411500247
+  },
+  {
+   "k": "2-14.4",
+   "innings": 2,
+   "over": 14.4,
+   "txt": "Aryaman Singh Dhaliwal to Manan Vohra, no run",
+   "bat": "Manan Vohra",
+   "bowl": "Aryaman Singh Dhaliwal",
+   "tags": [],
+   "ts": 1797411498258
   },
   {
    "k": "2-14.3",
@@ -243,36 +285,6 @@
    "bowl": "Mukul Negi",
    "tags": [],
    "ts": 1797411412036
-  },
-  {
-   "k": "2-11.4",
-   "innings": 2,
-   "over": 11.4,
-   "txt": "Mukul Negi to Manan Vohra, no run",
-   "bat": "Manan Vohra",
-   "bowl": "Mukul Negi",
-   "tags": [],
-   "ts": 1797411410993
-  },
-  {
-   "k": "2-11.3",
-   "innings": 2,
-   "over": 11.3,
-   "txt": "Mukul Negi to Devang Kaushik, 1 run",
-   "bat": "Devang Kaushik",
-   "bowl": "Mukul Negi",
-   "tags": [],
-   "ts": 1797411410101
-  },
-  {
-   "k": "2-11.2",
-   "innings": 2,
-   "over": 11.2,
-   "txt": "Mukul Negi to Devang Kaushik, no run",
-   "bat": "Devang Kaushik",
-   "bowl": "Mukul Negi",
-   "tags": [],
-   "ts": 1797411398476
   }
  ],
  "posts": []

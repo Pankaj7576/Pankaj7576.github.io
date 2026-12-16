@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-16T14:28:42+05:30",
- "generated_ist": "16 Dec, 02:28 PM IST",
+ "generated": "2026-12-16T14:40:07+05:30",
+ "generated_ist": "16 Dec, 02:40 PM IST",
  "match": {
   "id": "165603",
   "label": "BIH vs BRD",
@@ -9,7 +9,7 @@
   "venue": "Sanosara Cricket Ground B",
   "city": "Rajkot",
   "state": "In Progress",
-  "status": "Baroda need 6 runs",
+  "status": "Baroda won by 6 wkts",
   "start": "9:00 AM",
   "day": "2026-12-16",
   "toss": {
@@ -37,6 +37,17 @@
  },
  "balls": [
   {
+   "k": "t-1797411999212",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Suraj Kashyap [3.0-0-40-0] is back into the attack",
+   "bat": "Priyanshu Moliya",
+   "bowl": "Suraj Kashyap",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797411999212
+  },
+  {
    "k": "t-1797411137597",
    "innings": 2,
    "over": 0.0,
@@ -46,17 +57,6 @@
    "tags": [],
    "kind": "text",
    "ts": 1797411137597
-  },
-  {
-   "k": "t-1797411110612",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Bhanu Pania, right handed bat, comes to the crease",
-   "bat": "Bhanu Pania",
-   "bowl": "Himanshu Singh",
-   "tags": [],
-   "kind": "text",
-   "ts": 1797411110612
   },
   {
    "k": "ov-23",
@@ -69,6 +69,40 @@
    "kind": "over",
    "runs": 8,
    "ts": 1797411164458
+  },
+  {
+   "k": "2-23.3",
+   "innings": 2,
+   "over": 23.3,
+   "txt": "Suraj Kashyap to Priyanshu Moliya, FOUR",
+   "bat": "Priyanshu Moliya",
+   "bowl": "Suraj Kashyap",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797412191396
+  },
+  {
+   "k": "2-23.2",
+   "innings": 2,
+   "over": 23.2,
+   "txt": "Suraj Kashyap to Priyanshu Moliya, no run",
+   "bat": "Priyanshu Moliya",
+   "bowl": "Suraj Kashyap",
+   "tags": [],
+   "ts": 1797412189207
+  },
+  {
+   "k": "2-23.1",
+   "innings": 2,
+   "over": 23.1,
+   "txt": "Suraj Kashyap to Priyanshu Moliya, FOUR",
+   "bat": "Priyanshu Moliya",
+   "bowl": "Suraj Kashyap",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797412188884
   },
   {
    "k": "ov-22",
@@ -237,36 +271,6 @@
    "bowl": "Himanshu Singh",
    "tags": [],
    "ts": 1797411126721
-  },
-  {
-   "k": "2-20.4",
-   "innings": 2,
-   "over": 20.4,
-   "txt": "Himanshu Singh to Bhanu Pania, no run",
-   "bat": "Bhanu Pania",
-   "bowl": "Himanshu Singh",
-   "tags": [],
-   "ts": 1797411123718
-  },
-  {
-   "k": "2-20.3",
-   "innings": 2,
-   "over": 20.3,
-   "txt": "Himanshu Singh to Bhanu Pania, no run",
-   "bat": "Bhanu Pania",
-   "bowl": "Himanshu Singh",
-   "tags": [],
-   "ts": 1797411123384
-  },
-  {
-   "k": "2-20.2",
-   "innings": 2,
-   "over": 20.2,
-   "txt": "Himanshu Singh to Bhanu Pania, no run",
-   "bat": "Bhanu Pania",
-   "bowl": "Himanshu Singh",
-   "tags": [],
-   "ts": 1797411123013
   }
  ],
  "posts": []

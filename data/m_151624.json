@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-16T14:36:16+05:30",
- "generated_ist": "16 Dec, 02:36 PM IST",
+ "generated": "2026-12-16T14:40:03+05:30",
+ "generated_ist": "16 Dec, 02:40 PM IST",
  "match": {
   "id": "151624",
   "label": "IND vs SL",
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1797412033763",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Dushmantha Chameera, right-arm fast, comes into the attack",
+   "bat": "Shubman Gill",
+   "bowl": "Dushmantha Chameera",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797412033763
+  },
   {
    "k": "t-1797411862193",
    "innings": 1,
@@ -268,6 +279,48 @@
    "ts": 1797323738588
   },
   {
+   "k": "ov-8",
+   "innings": 1,
+   "over": 8.99,
+   "txt": "Over 8 — 1 0 2 1 1 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 5,
+   "ts": 1797411986642
+  },
+  {
+   "k": "1-8.3",
+   "innings": 1,
+   "over": 8.3,
+   "txt": "Dushmantha Chameera to Shubman Gill, 1 run, to cover",
+   "bat": "Shubman Gill",
+   "bowl": "Dushmantha Chameera",
+   "tags": [],
+   "ts": 1797412162184
+  },
+  {
+   "k": "1-8.2",
+   "innings": 1,
+   "over": 8.2,
+   "txt": "Dushmantha Chameera to Shubman Gill, no run, back of a length delivery outside off, Shubman Gill gets a thick outside edge on the backfoot defence",
+   "bat": "Shubman Gill",
+   "bowl": "Dushmantha Chameera",
+   "tags": [],
+   "ts": 1797412111495
+  },
+  {
+   "k": "1-8.1",
+   "innings": 1,
+   "over": 8.1,
+   "txt": "Dushmantha Chameera to Shubman Gill, no run, pitched-up on off-stump. Driven straight back to Dushmantha Chameera",
+   "bat": "Shubman Gill",
+   "bowl": "Dushmantha Chameera",
+   "tags": [],
+   "ts": 1797412065827
+  },
+  {
    "k": "ov-7",
    "innings": 1,
    "over": 7.99,
@@ -278,6 +331,26 @@
    "kind": "over",
    "runs": 11,
    "ts": 1797411759477
+  },
+  {
+   "k": "1-7.6",
+   "innings": 1,
+   "over": 7.6,
+   "txt": "Dunith Wellalage to Rohit Sharma, no run, pushed through on off-stump. Rohit Sharma makes room and cuts it to point",
+   "bat": "Rohit Sharma",
+   "bowl": "Dunith Wellalage",
+   "tags": [],
+   "ts": 1797411986640
+  },
+  {
+   "k": "1-7.5",
+   "innings": 1,
+   "over": 7.5,
+   "txt": "Dunith Wellalage to Shubman Gill, 1 run, tossed up on off-stump, Shubman Gill dances down the ground and taps it to long-off",
+   "bat": "Shubman Gill",
+   "bowl": "Dunith Wellalage",
+   "tags": [],
+   "ts": 1797411964815
   },
   {
    "k": "1-7.4",
@@ -816,16 +889,6 @@
    "bowl": "Asitha Fernando",
    "tags": [],
    "ts": 1797409902089
-  },
-  {
-   "k": "1-0.1",
-   "innings": 1,
-   "over": 0.1,
-   "txt": "Asitha Fernando to Rohit Sharma, 2 runs, runs straightaway for India. Was short and just outside off. Rohit Sharma couldn't extend his arm on the pull. Mistimes it past square leg and the fielder in the deep at backward square leg sprints across to keep it down to a brace",
-   "bat": "Rohit Sharma",
-   "bowl": "Asitha Fernando",
-   "tags": [],
-   "ts": 1797409877072
   }
  ],
  "posts": [
@@ -874,28 +937,28 @@
   {
    "team": "India",
    "short": "IND",
-   "runs": 51,
+   "runs": 57,
    "wickets": 0,
-   "overs": 7,
-   "rr": 7.29,
+   "overs": 8.3,
+   "rr": 6.71,
    "batting": [
     {
      "name": "Rohit Sharma",
      "out": "batting",
-     "runs": 34,
-     "balls": 28,
+     "runs": 37,
+     "balls": 32,
      "fours": 3,
      "sixes": 2,
-     "sr": 121.43
+     "sr": 115.62
     },
     {
      "name": "Shubman Gill",
      "out": "batting",
-     "runs": 16,
-     "balls": 14,
+     "runs": 19,
+     "balls": 19,
      "fours": 3,
      "sixes": 0,
-     "sr": 114.29
+     "sr": 100
     }
    ],
    "bowling": [
@@ -914,6 +977,22 @@
      "runs": 25,
      "wickets": 0,
      "econ": 8.3
+    },
+    {
+     "name": "Dunith Wellalage",
+     "overs": 1,
+     "maidens": 0,
+     "runs": 5,
+     "wickets": 0,
+     "econ": 5
+    },
+    {
+     "name": "Dushmantha Chameera",
+     "overs": 0.3,
+     "maidens": 0,
+     "runs": 1,
+     "wickets": 0,
+     "econ": 2
     }
    ],
    "fow": [],
