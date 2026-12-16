@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-16T18:03:07+05:30",
- "generated_ist": "16 Dec, 06:03 PM IST",
+ "generated": "2026-12-16T18:06:06+05:30",
+ "generated_ist": "16 Dec, 06:06 PM IST",
  "match": {
   "id": "151624",
   "label": "IND vs SL",
@@ -8,8 +8,8 @@
   "series": "Sri Lanka tour of India, 2026",
   "venue": "M. Chinnaswamy Stadium",
   "city": "Bengaluru",
-  "state": "In Progress",
-  "status": "Sri Lanka opt to bowl",
+  "state": "Innings Break",
+  "status": "Innings Break",
   "start": "2:00 PM",
   "day": "2026-12-16",
   "toss": {
@@ -17,7 +17,7 @@
    "tossWinnerName": "Sri Lanka",
    "decision": "Bowling"
   },
-  "result": "",
+  "result": "Innings Break",
   "team1": "India",
   "team2": "Sri Lanka",
   "team1s": "IND",
@@ -36,6 +36,39 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1797424516265",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "18:05 Local Time, 12:35 GMT, 18:05 IST: That's a better batting performance by India as compared to their previous outing. They got off to a flying start in the previous ODI as well, but Sri Lanka's pacers pulled things back brilliantly after the Rohit-Kohli partnership in that game. This time, India have done a much better job of maintaining the momentum and capitalising on that strong start. Rohit Sharma looked a little scratchy in the previous ODI despite scoring a century, but today, he was in complete control from the very first ball. His intent, timing and shot selection were on point right from the outset. You could tell he was in the zone. Some of the shots he played today were simply breathtaking and at one stage, a double century looked almost inevitable. However, Dushmantha Chameera had other plans, dismissing him in the 36th over with a cleverly disguised slower delivery.",
+   "bat": "IND",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797424516265
+  },
+  {
+   "k": "t-1797424360061",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Mohammed Siraj, right handed bat, comes to the crease",
+   "bat": "Mohammed Siraj",
+   "bowl": "Dasun Shanaka",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797424360061
+  },
+  {
+   "k": "t-1797424299533",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Dasun Shanaka to Gurnoor Brar, THATS OUT!! Bowled!!",
+   "bat": "Gurnoor Brar",
+   "bowl": "Dasun Shanaka",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797424299533
+  },
   {
    "k": "t-1797424205048",
    "innings": 1,
@@ -576,6 +609,18 @@
    "ts": 1797413622657
   },
   {
+   "k": "ov-50",
+   "innings": 1,
+   "over": 50.99,
+   "txt": "Over 50 — 0 W 0 0 W L1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 1,
+   "ts": 1797424410549
+  },
+  {
    "k": "ov-49",
    "innings": 1,
    "over": 49.99,
@@ -586,6 +631,48 @@
    "kind": "over",
    "runs": 7,
    "ts": 1797424020041
+  },
+  {
+   "k": "1-49.6",
+   "innings": 1,
+   "over": 49.6,
+   "txt": "Dasun Shanaka to Mohammed Siraj, leg byes, 1 run, India end with 397/8! A yorker length delivery on leg and it clips Siraj's pads and rolls next to the pitch. Just one run in the 50th over. Dasun Shanaka has a smile on his face as the Lankans start heading back to the dressing room. Only 73 runs in the last 10 overs",
+   "bat": "Mohammed Siraj",
+   "bowl": "Dasun Shanaka",
+   "tags": [],
+   "ts": 1797424410547
+  },
+  {
+   "k": "1-49.5",
+   "innings": 1,
+   "over": 49.5,
+   "txt": "Dasun Shanaka to Gurnoor Brar, out Bowled!! Gurnoor Brar b Dasun Shanaka 0(3)",
+   "bat": "Gurnoor Brar",
+   "bowl": "Dasun Shanaka",
+   "tags": [
+    "W"
+   ],
+   "ts": 1797424300200
+  },
+  {
+   "k": "1-49.4",
+   "innings": 1,
+   "over": 49.4,
+   "txt": "Dasun Shanaka to Gurnoor Brar, no run, low full toss around off, Gurnoor Brar swings across the line and gets an outside edge to the keeper",
+   "bat": "Gurnoor Brar",
+   "bowl": "Dasun Shanaka",
+   "tags": [],
+   "ts": 1797424266512
+  },
+  {
+   "k": "1-49.3",
+   "innings": 1,
+   "over": 49.3,
+   "txt": "Dasun Shanaka to Gurnoor Brar, no run, proving to be an excellent final over. Pitched up by the bowler, another yorker that has been squeezed back to the bowler",
+   "bat": "Gurnoor Brar",
+   "bowl": "Dasun Shanaka",
+   "tags": [],
+   "ts": 1797424229440
   },
   {
    "k": "1-49.2",
@@ -820,88 +907,6 @@
    "bowl": "Dushmantha Chameera",
    "tags": [],
    "ts": 1797423104799
-  },
-  {
-   "k": "1-46.1",
-   "innings": 1,
-   "over": 46.1,
-   "txt": "Dushmantha Chameera to Rahul, 1 run, slower length delivery around off, knocked towards cover for a single",
-   "bat": "KL Rahul",
-   "bowl": "Dushmantha Chameera",
-   "tags": [],
-   "ts": 1797423067276
-  },
-  {
-   "k": "ov-45",
-   "innings": 1,
-   "over": 45.99,
-   "txt": "Over 45 — 1 1 1 0 1 2",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 6,
-   "ts": 1797422722221
-  },
-  {
-   "k": "1-45.6",
-   "innings": 1,
-   "over": 45.6,
-   "txt": "Asitha Fernando to Nitish Reddy, 2 runs, this time a full toss and Reddy drives it to wide long-off for a couple of runs. Sri Lankan pacers nailing their yorkers just like the previous game. This is where they dragged back the game in the previous match",
-   "bat": "Nitish Kumar Reddy",
-   "bowl": "Asitha Fernando",
-   "tags": [],
-   "ts": 1797423003705
-  },
-  {
-   "k": "1-45.5",
-   "innings": 1,
-   "over": 45.5,
-   "txt": "Asitha Fernando to Rahul, 1 run, another one in the blockhole",
-   "bat": "KL Rahul",
-   "bowl": "Asitha Fernando",
-   "tags": [],
-   "ts": 1797422963840
-  },
-  {
-   "k": "1-45.4",
-   "innings": 1,
-   "over": 45.4,
-   "txt": "Asitha Fernando to Nitish Reddy, 1 run, no boundaries since 20 deliveries. This was a low full toss around off, Nitish drills it towards wide long-off for a single",
-   "bat": "Nitish Kumar Reddy",
-   "bowl": "Asitha Fernando",
-   "tags": [],
-   "ts": 1797422921691
-  },
-  {
-   "k": "1-45.3",
-   "innings": 1,
-   "over": 45.3,
-   "txt": "Asitha Fernando to Rahul, 1 run, swiped through the on-side for a single",
-   "bat": "KL Rahul",
-   "bowl": "Asitha Fernando",
-   "tags": [],
-   "ts": 1797422877567
-  },
-  {
-   "k": "1-45.2",
-   "innings": 1,
-   "over": 45.2,
-   "txt": "Asitha Fernando to Rahul, 2 runs, full and quick on middle and leg, KL Rahul whips it through the leg-side for a couple of runs. Played that in the gap as a couple of fielders had to converge in order to gather it",
-   "bat": "KL Rahul",
-   "bowl": "Asitha Fernando",
-   "tags": [],
-   "ts": 1797422838065
-  },
-  {
-   "k": "1-45.1",
-   "innings": 1,
-   "over": 45.1,
-   "txt": "Asitha Fernando to Rahul, no run, yorker length ball at the stumps, KL Rahul digs it out",
-   "bat": "KL Rahul",
-   "bowl": "Asitha Fernando",
-   "tags": [],
-   "ts": 1797422790304
   }
  ],
  "posts": [
@@ -1088,15 +1093,6 @@
      "out": "b Dasun Shanaka",
      "runs": 0,
      "balls": 3,
-     "fours": 0,
-     "sixes": 0,
-     "sr": 0
-    },
-    {
-     "name": "Mohammed Siraj",
-     "out": "batting",
-     "runs": 0,
-     "balls": 0,
      "fours": 0,
      "sixes": 0,
      "sr": 0
