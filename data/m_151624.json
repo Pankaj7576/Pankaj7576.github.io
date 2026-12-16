@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-16T18:48:03+05:30",
- "generated_ist": "16 Dec, 06:48 PM IST",
+ "generated": "2026-12-16T18:51:11+05:30",
+ "generated_ist": "16 Dec, 06:51 PM IST",
  "match": {
   "id": "151624",
   "label": "IND vs SL",
@@ -9,7 +9,7 @@
   "venue": "M. Chinnaswamy Stadium",
   "city": "Bengaluru",
   "state": "In Progress",
-  "status": "Sri Lanka need 387 runs",
+  "status": "Sri Lanka need 380 runs",
   "start": "2:00 PM",
   "day": "2026-12-16",
   "toss": {
@@ -686,6 +686,38 @@
    "ts": 1797413622657
   },
   {
+   "k": "ov-3",
+   "innings": 2,
+   "over": 3.99,
+   "txt": "Over 3 — 0 4 6 1 0 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 11,
+   "ts": 1797427050056
+  },
+  {
+   "k": "2-3.2",
+   "innings": 2,
+   "over": 3.2,
+   "txt": "Mohammed Siraj to Pathum Nissanka, no run",
+   "bat": "Pathum Nissanka",
+   "bowl": "Mohammed Siraj",
+   "tags": [],
+   "ts": 1797427141256
+  },
+  {
+   "k": "2-3.1",
+   "innings": 2,
+   "over": 3.1,
+   "txt": "Mohammed Siraj to Pathum Nissanka, no run, off-cutter from Siraj. Pathum Nissanka slashes uppishly and nearly hit it straight to the fielder at backward point. Nissanka would have had his heart in his mouth. The ball bounces just in front of the fielder",
+   "bat": "Pathum Nissanka",
+   "bowl": "Mohammed Siraj",
+   "tags": [],
+   "ts": 1797427107152
+  },
+  {
    "k": "ov-2",
    "innings": 2,
    "over": 2.99,
@@ -696,6 +728,16 @@
    "kind": "over",
    "runs": 2,
    "ts": 1797426777817
+  },
+  {
+   "k": "2-2.6",
+   "innings": 2,
+   "over": 2.6,
+   "txt": "Jasprit Bumrah to Avishka Fernando, no run, hint of swing into the right-hander at 133.5ks. Avishka Fernando mistimes the push to the right of Bumrah. Mid-on gets across and stops it",
+   "bat": "Avishka Fernando",
+   "bowl": "Jasprit Bumrah",
+   "tags": [],
+   "ts": 1797427050054
   },
   {
    "k": "2-2.5",
@@ -862,50 +904,6 @@
    "bowl": "Jasprit Bumrah",
    "tags": [],
    "ts": 1797426341813
-  },
-  {
-   "k": "2-0.2",
-   "innings": 2,
-   "over": 0.2,
-   "txt": "Jasprit Bumrah to Pathum Nissanka, no run, good length delivery just outside off. Not much of swing on offer for Bumrah yet. Pathum Nissanka covers his stumps and shoulders arms",
-   "bat": "Pathum Nissanka",
-   "bowl": "Jasprit Bumrah",
-   "tags": [],
-   "ts": 1797426295783
-  },
-  {
-   "k": "2-0.1",
-   "innings": 2,
-   "over": 0.1,
-   "txt": "Jasprit Bumrah to Pathum Nissanka, no run, gentle half-volley to start from Bumrah. Pathum Nissanka drives it back to Bumrah, who leaps and stops it to his right",
-   "bat": "Pathum Nissanka",
-   "bowl": "Jasprit Bumrah",
-   "tags": [],
-   "ts": 1797426272610
-  },
-  {
-   "k": "ov-50",
-   "innings": 1,
-   "over": 50.99,
-   "txt": "Over 50 — 0 W 0 0 W L1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 1,
-   "ts": 1797424410549
-  },
-  {
-   "k": "ov-49",
-   "innings": 1,
-   "over": 49.99,
-   "txt": "Over 49 — 1 2 0 1 2 1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 7,
-   "ts": 1797424020041
   }
  ],
  "posts": [
@@ -1220,46 +1218,46 @@
   {
    "team": "Sri Lanka",
    "short": "SL",
-   "runs": 11,
+   "runs": 19,
    "wickets": 0,
-   "overs": 2.2,
-   "rr": 4.71,
+   "overs": 3.4,
+   "rr": 5.18,
    "batting": [
     {
      "name": "Pathum Nissanka",
      "out": "batting",
-     "runs": 4,
-     "balls": 8,
+     "runs": 12,
+     "balls": 14,
      "fours": 1,
-     "sixes": 0,
-     "sr": 50
+     "sixes": 1,
+     "sr": 85.71
     },
     {
      "name": "Avishka Fernando",
      "out": "batting",
      "runs": 2,
-     "balls": 6,
+     "balls": 8,
      "fours": 0,
      "sixes": 0,
-     "sr": 33.33
+     "sr": 25
     }
    ],
    "bowling": [
     {
      "name": "Jasprit Bumrah",
-     "overs": 1.2,
+     "overs": 2,
      "maidens": 0,
-     "runs": 9,
+     "runs": 16,
      "wickets": 0,
-     "econ": 6.8
+     "econ": 8
     },
     {
      "name": "Mohammed Siraj",
-     "overs": 1,
+     "overs": 1.4,
      "maidens": 0,
-     "runs": 2,
+     "runs": 3,
      "wickets": 0,
-     "econ": 2
+     "econ": 1.8
     }
    ],
    "fow": [],
