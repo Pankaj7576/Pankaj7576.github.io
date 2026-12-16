@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-16T14:40:07+05:30",
- "generated_ist": "16 Dec, 02:40 PM IST",
+ "generated": "2026-12-16T14:46:10+05:30",
+ "generated_ist": "16 Dec, 02:46 PM IST",
  "match": {
   "id": "165603",
   "label": "BIH vs BRD",
@@ -8,7 +8,7 @@
   "series": "Vijay Hazare Trophy Elite 2026-27",
   "venue": "Sanosara Cricket Ground B",
   "city": "Rajkot",
-  "state": "In Progress",
+  "state": "Complete",
   "status": "Baroda won by 6 wkts",
   "start": "9:00 AM",
   "day": "2026-12-16",
@@ -17,7 +17,7 @@
    "tossWinnerName": "Baroda",
    "decision": "Bowling"
   },
-  "result": "",
+  "result": "Baroda won by 6 wkts",
   "team1": "Baroda",
   "team2": "Bihar",
   "team1s": "BRD",
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1797412311749",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Match Result : Baroda won by 6 wkts",
+   "bat": "BRD",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797412311749
+  },
   {
    "k": "t-1797411999212",
    "innings": 2,
@@ -261,16 +272,6 @@
    "bowl": "Himanshu Singh",
    "tags": [],
    "ts": 1797411127159
-  },
-  {
-   "k": "2-20.5",
-   "innings": 2,
-   "over": 20.5,
-   "txt": "Himanshu Singh to Bhanu Pania, 1 run",
-   "bat": "Bhanu Pania",
-   "bowl": "Himanshu Singh",
-   "tags": [],
-   "ts": 1797411126721
   }
  ],
  "posts": []
