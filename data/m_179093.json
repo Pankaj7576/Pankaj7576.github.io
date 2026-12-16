@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-16T19:35:08+05:30",
- "generated_ist": "16 Dec, 07:35 PM IST",
+ "generated": "2026-12-16T19:46:07+05:30",
+ "generated_ist": "16 Dec, 07:46 PM IST",
  "match": {
   "id": "179093",
   "label": "UTR vs CGC",
@@ -8,7 +8,7 @@
   "series": "Indian Softball Cricket League 2026",
   "venue": "Acharya Stadium",
   "city": "Bengaluru",
-  "state": "Toss",
+  "state": "In Progress",
   "status": "Chhattisgarh Cheetahs opt to bowl",
   "start": "7:00 PM",
   "day": "2026-12-16",
@@ -36,6 +36,28 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1797430304959",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Ishu Verma, right-arm medium, comes into the attack",
+   "bat": "Jay Singh",
+   "bowl": "Ishu Verma",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797430304959
+  },
+  {
+   "k": "t-1797430020269",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Jay Singh and Mejar Ansari are at the crease. Jay Singh is on strike. Faiz Siddiqui will open the attack",
+   "bat": "UTR",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797430020269
+  },
   {
    "k": "t-1797426949425",
    "innings": 1,
@@ -81,26 +103,164 @@
    "ts": 1797418531959
   },
   {
-   "k": "t-1797418452986",
+   "k": "ov-2",
    "innings": 1,
-   "over": 0.0,
-   "txt": "Uttara Raptors Squad: Jay Singh(c), Mejar Ansari, Yash Singh, Muhammad Kaif, Sourav Chand, Ankit Rawat, Abhishek(w), Saurav Rawat, Vajahad Ali, Manthan Mishra, Aajam, Firoj, Ankit Singh Negi, Umesh Kumar",
+   "over": 2.99,
+   "txt": "Over 2 — 4 4 0 4 6 1",
    "bat": "",
    "bowl": "",
    "tags": [],
-   "kind": "text",
-   "ts": 1797418452986
+   "kind": "over",
+   "runs": 19,
+   "ts": 1797430483638
   },
   {
-   "k": "t-1797418344325",
+   "k": "ov-1",
    "innings": 1,
-   "over": 0.0,
-   "txt": "Chhattisgarh Cheetahs Squad: Balchand Rajwade, Abhishek Yadav, Rajesh Kumar Pandit, Nilesh Kumar Mishra, Gopi Patel(w/c), Raghuveer Baghel, Faiz Siddiqui, Jayant Jagat, M Ganesh Rao, Ishu Verma, Somen Majumdar, Jagdish Tandon, Kaushal Verma, Rohit Bajaj, Karthik S Pillai, Roshan Sonu, Ali Hussain, Nihal Sarthi, Neeraj Singh, Lokesh Kumar, Nagesh Singh, Charanjeet Singh",
+   "over": 1.99,
+   "txt": "Over 1 — 0 4 1 4 Wd 6 4",
    "bat": "",
    "bowl": "",
    "tags": [],
-   "kind": "text",
-   "ts": 1797418344325
+   "kind": "over",
+   "runs": 20,
+   "ts": 1797430238742
+  },
+  {
+   "k": "1-1.6",
+   "innings": 1,
+   "over": 1.6,
+   "txt": "Ishu Verma to Jay Singh, 1 run",
+   "bat": "Jay Singh",
+   "bowl": "Ishu Verma",
+   "tags": [],
+   "ts": 1797430483636
+  },
+  {
+   "k": "1-1.5",
+   "innings": 1,
+   "over": 1.5,
+   "txt": "Ishu Verma to Jay Singh, SIX",
+   "bat": "Jay Singh",
+   "bowl": "Ishu Verma",
+   "tags": [
+    "6"
+   ],
+   "ts": 1797430442290
+  },
+  {
+   "k": "1-1.4",
+   "innings": 1,
+   "over": 1.4,
+   "txt": "Ishu Verma to Jay Singh, FOUR",
+   "bat": "Jay Singh",
+   "bowl": "Ishu Verma",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797430410377
+  },
+  {
+   "k": "1-1.3",
+   "innings": 1,
+   "over": 1.3,
+   "txt": "Ishu Verma to Jay Singh, no run",
+   "bat": "Jay Singh",
+   "bowl": "Ishu Verma",
+   "tags": [],
+   "ts": 1797430388678
+  },
+  {
+   "k": "1-1.2",
+   "innings": 1,
+   "over": 1.2,
+   "txt": "Ishu Verma to Jay Singh, FOUR",
+   "bat": "Jay Singh",
+   "bowl": "Ishu Verma",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797430355955
+  },
+  {
+   "k": "1-1.1",
+   "innings": 1,
+   "over": 1.1,
+   "txt": "Ishu Verma to Jay Singh, FOUR",
+   "bat": "Jay Singh",
+   "bowl": "Ishu Verma",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797430320757
+  },
+  {
+   "k": "1-0.6",
+   "innings": 1,
+   "over": 0.6,
+   "txt": "Faiz Siddiqui to Mejar Ansari, FOUR",
+   "bat": "Mejar Ansari",
+   "bowl": "Faiz Siddiqui",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797430238740
+  },
+  {
+   "k": "1-0.5",
+   "innings": 1,
+   "over": 0.5,
+   "txt": "Faiz Siddiqui to Mejar Ansari, SIX",
+   "bat": "Mejar Ansari",
+   "bowl": "Faiz Siddiqui",
+   "tags": [
+    "6"
+   ],
+   "ts": 1797430181402
+  },
+  {
+   "k": "1-0.4",
+   "innings": 1,
+   "over": 0.4,
+   "txt": "Faiz Siddiqui to Mejar Ansari, FOUR",
+   "bat": "Mejar Ansari",
+   "bowl": "Faiz Siddiqui",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797430124205
+  },
+  {
+   "k": "1-0.3",
+   "innings": 1,
+   "over": 0.3,
+   "txt": "Faiz Siddiqui to Jay Singh, 1 run",
+   "bat": "Jay Singh",
+   "bowl": "Faiz Siddiqui",
+   "tags": [],
+   "ts": 1797430071892
+  },
+  {
+   "k": "1-0.2",
+   "innings": 1,
+   "over": 0.2,
+   "txt": "Faiz Siddiqui to Jay Singh, FOUR",
+   "bat": "Jay Singh",
+   "bowl": "Faiz Siddiqui",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797430049518
+  },
+  {
+   "k": "1-0.1",
+   "innings": 1,
+   "over": 0.1,
+   "txt": "Faiz Siddiqui to Jay Singh, no run",
+   "bat": "Jay Singh",
+   "bowl": "Faiz Siddiqui",
+   "tags": [],
+   "ts": 1797430027468
   }
  ],
  "posts": []

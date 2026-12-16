@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-16T19:45:06+05:30",
- "generated_ist": "16 Dec, 07:45 PM IST",
+ "generated": "2026-12-16T19:48:08+05:30",
+ "generated_ist": "16 Dec, 07:48 PM IST",
  "match": {
   "id": "151624",
   "label": "IND vs SL",
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1797430432367",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Dasun Shanaka, right handed bat, comes to the crease",
+   "bat": "Janith Liyanage",
+   "bowl": "Gurnoor Brar",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797430432367
+  },
   {
    "k": "t-1797430329317",
    "innings": 2,
@@ -886,19 +897,17 @@
    "bowl": "Mohammed Siraj",
    "tags": [],
    "ts": 1797427772433
-  },
-  {
-   "k": "2-5.2",
-   "innings": 2,
-   "over": 5.2,
-   "txt": "Mohammed Siraj to Avishka Fernando, no run, length delivery around off-stump. Avishka Fernando looks to drive on the up and checks his shot. The ball was in the air for a moment as Siraj dives to his left and attempts the catch. He can't get near it",
-   "bat": "Avishka Fernando",
-   "bowl": "Mohammed Siraj",
-   "tags": [],
-   "ts": 1797427728356
   }
  ],
  "posts": [
+  {
+   "file": "live_151624_1945.jpg",
+   "label": "Over 14 • Rahul",
+   "kind": "LIVE",
+   "ts": "2026-12-16T19:45",
+   "link": "posted",
+   "img": "images/live_151624_1945.jpg"
+  },
   {
    "file": "live_151624_1936.jpg",
    "label": "Over 12 • Gurnoor Brar",
@@ -986,14 +995,6 @@
    "ts": "2026-12-16T17:15",
    "link": "posted",
    "img": "images/live_151624_1715.jpg"
-  },
-  {
-   "file": "mile_151624_p10276_50.jpg",
-   "label": "Ishan Kishan 50",
-   "kind": "MILESTONE",
-   "ts": "2026-12-16T17:06",
-   "link": "posted",
-   "img": "images/mile_151624_p10276_50.jpg"
   }
  ],
  "innings": [
@@ -1210,10 +1211,10 @@
   {
    "team": "Sri Lanka",
    "short": "SL",
-   "runs": 93,
+   "runs": 95,
    "wickets": 4,
-   "overs": 14,
-   "rr": 6.64,
+   "overs": 14.3,
+   "rr": 6.55,
    "batting": [
     {
      "name": "Pathum Nissanka",
@@ -1254,20 +1255,20 @@
     {
      "name": "Janith Liyanage",
      "out": "batting",
-     "runs": 3,
-     "balls": 4,
+     "runs": 4,
+     "balls": 6,
      "fours": 0,
      "sixes": 0,
-     "sr": 75
+     "sr": 66.67
     },
     {
      "name": "Dasun Shanaka",
      "out": "batting",
-     "runs": 0,
-     "balls": 0,
+     "runs": 1,
+     "balls": 1,
      "fours": 0,
      "sixes": 0,
-     "sr": 0
+     "sr": 100
     }
    ],
    "bowling": [
@@ -1289,11 +1290,11 @@
     },
     {
      "name": "Gurnoor Brar",
-     "overs": 3,
+     "overs": 3.3,
      "maidens": 0,
-     "runs": 30,
+     "runs": 32,
      "wickets": 2,
-     "econ": 10
+     "econ": 9.1
     },
     {
      "name": "Ravindra Jadeja",
