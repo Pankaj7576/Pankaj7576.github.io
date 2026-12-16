@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-16T19:18:42+05:30",
- "generated_ist": "16 Dec, 07:18 PM IST",
+ "generated": "2026-12-16T19:21:10+05:30",
+ "generated_ist": "16 Dec, 07:21 PM IST",
  "match": {
   "id": "151624",
   "label": "IND vs SL",
@@ -9,7 +9,7 @@
   "venue": "M. Chinnaswamy Stadium",
   "city": "Bengaluru",
   "state": "In Progress",
-  "status": "Sri Lanka need 337 runs",
+  "status": "Sri Lanka need 332 runs",
   "start": "2:00 PM",
   "day": "2026-12-16",
   "toss": {
@@ -36,6 +36,28 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1797428933374",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Ravindra Jadeja, Left arm orthodox, comes into the attack",
+   "bat": "Kusal Mendis",
+   "bowl": "Ravindra Jadeja",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797428933374
+  },
+  {
+   "k": "t-1797428866172",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Avishka Fernando vs Siraj in ODIs: 85(71), 5 dismissals, Avg: 17, SR: 119.71",
+   "bat": "SL",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797428866172
+  },
   {
    "k": "t-1797428635097",
    "innings": 2,
@@ -124,6 +146,16 @@
    "kind": "over",
    "runs": 15,
    "ts": 1797428864174
+  },
+  {
+   "k": "2-9.1",
+   "innings": 2,
+   "over": 9.1,
+   "txt": "Ravindra Jadeja to Kusal Mendis, 1 run, to long-off",
+   "bat": "Kusal Mendis",
+   "bowl": "Ravindra Jadeja",
+   "tags": [],
+   "ts": 1797428935829
   },
   {
    "k": "ov-8",
@@ -1024,19 +1056,19 @@
   {
    "team": "Sri Lanka",
    "short": "SL",
-   "runs": 65,
+   "runs": 66,
    "wickets": 1,
-   "overs": 9,
-   "rr": 7.22,
+   "overs": 9.3,
+   "rr": 6.95,
    "batting": [
     {
      "name": "Pathum Nissanka",
      "out": "batting",
      "runs": 35,
-     "balls": 28,
+     "balls": 30,
      "fours": 4,
      "sixes": 2,
-     "sr": 125
+     "sr": 116.67
     },
     {
      "name": "Avishka Fernando",
@@ -1050,11 +1082,11 @@
     {
      "name": "Kusal Mendis",
      "out": "batting",
-     "runs": 2,
-     "balls": 4,
+     "runs": 3,
+     "balls": 5,
      "fours": 0,
      "sixes": 0,
-     "sr": 50
+     "sr": 60
     }
    ],
    "bowling": [
@@ -1081,6 +1113,14 @@
      "runs": 15,
      "wickets": 0,
      "econ": 15
+    },
+    {
+     "name": "Ravindra Jadeja",
+     "overs": 0.3,
+     "maidens": 0,
+     "runs": 1,
+     "wickets": 0,
+     "econ": 2
     }
    ],
    "fow": [
