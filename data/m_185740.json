@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-16T17:34:21+05:30",
- "generated_ist": "16 Dec, 05:34 PM IST",
+ "generated": "2026-12-16T17:45:10+05:30",
+ "generated_ist": "16 Dec, 05:45 PM IST",
  "match": {
   "id": "185740",
   "label": "BHR vs MDV",
@@ -8,8 +8,8 @@
   "series": "Bhutan T20I Tri-Series, 2026",
   "venue": "Gelephu International Cricket Ground",
   "city": "Gelephu",
-  "state": "Innings Break",
-  "status": "Innings Break",
+  "state": "In Progress",
+  "status": "Maldives need 144 runs",
   "start": "9:00 AM",
   "day": "2026-12-16",
   "toss": {
@@ -17,7 +17,7 @@
    "tossWinnerName": "Maldives",
    "decision": "Bowling"
   },
-  "result": "Innings Break",
+  "result": "",
   "team1": "Bahrain",
   "team2": "Maldives",
   "team1s": "BHR",
@@ -37,262 +37,235 @@
  },
  "balls": [
   {
-   "k": "t-1797420889979",
-   "innings": 1,
+   "k": "t-1797423247258",
+   "innings": 2,
    "over": 0.0,
-   "txt": "Sheraz Iqbal [3.0-0-33-0] is back into the attack",
-   "bat": "Sohail Ahmed",
-   "bowl": "Sheraz Iqbal",
+   "txt": "Imran Anwar, comes into the attack",
+   "bat": "Shaof Hassan",
+   "bowl": "Imran Anwar",
    "tags": [],
    "kind": "text",
-   "ts": 1797420889979
+   "ts": 1797423247258
   },
   {
-   "k": "t-1797420852709",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Imran Anwar, right handed bat, comes to the crease",
-   "bat": "Imran Anwar",
-   "bowl": "Leem Shafeeq",
-   "tags": [],
-   "kind": "text",
-   "ts": 1797420852709
-  },
-  {
-   "k": "t-1797420841801",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Leem Shafeeq to Asif Javed Basher Ahmed, THATS OUT!! Bowled!!",
-   "bat": "Asif Javed Basher Ahmed",
-   "bowl": "Leem Shafeeq",
-   "tags": [],
-   "kind": "text",
-   "ts": 1797420841801
-  },
-  {
-   "k": "t-1797420826702",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Leem Shafeeq [3.0-0-16-0] is back into the attack",
-   "bat": "Asif Javed Basher Ahmed",
-   "bowl": "Leem Shafeeq",
-   "tags": [],
-   "kind": "text",
-   "ts": 1797420826702
-  },
-  {
-   "k": "ov-20",
-   "innings": 1,
-   "over": 20.99,
-   "txt": "Over 20 — 4 6 1 0 4 B2",
+   "k": "ov-4",
+   "innings": 2,
+   "over": 4.99,
+   "txt": "Over 4 — 0 4 Wd 0 4 2 4",
    "bat": "",
    "bowl": "",
    "tags": [],
    "kind": "over",
-   "runs": 17,
-   "ts": 1797420901938
+   "runs": 15,
+   "ts": 1797423193945
   },
   {
-   "k": "ov-19",
-   "innings": 1,
-   "over": 19.99,
-   "txt": "Over 19 — W 0 6 0 6 2",
+   "k": "ov-3",
+   "innings": 2,
+   "over": 3.99,
+   "txt": "Over 3 — 0 4 4 Wd 1 0 0",
    "bat": "",
    "bowl": "",
    "tags": [],
    "kind": "over",
-   "runs": 14,
-   "ts": 1797420883495
+   "runs": 10,
+   "ts": 1797423166600
   },
   {
-   "k": "1-19.6",
-   "innings": 1,
-   "over": 19.6,
-   "txt": "Sheraz Iqbal to Imran Anwar, byes, 2 runs",
-   "bat": "Imran Anwar",
-   "bowl": "Sheraz Iqbal",
-   "tags": [],
-   "ts": 1797420901936
-  },
-  {
-   "k": "1-19.5",
-   "innings": 1,
-   "over": 19.5,
-   "txt": "Sheraz Iqbal to Imran Anwar, FOUR",
-   "bat": "Imran Anwar",
-   "bowl": "Sheraz Iqbal",
+   "k": "2-3.6",
+   "innings": 2,
+   "over": 3.6,
+   "txt": "Amaish Rana to Ismail Ali, FOUR",
+   "bat": "Ismail Ali",
+   "bowl": "Amaish Rana",
    "tags": [
     "4"
    ],
-   "ts": 1797420899278
+   "ts": 1797423193943
   },
   {
-   "k": "1-19.4",
-   "innings": 1,
-   "over": 19.4,
-   "txt": "Sheraz Iqbal to Imran Anwar, no run",
-   "bat": "Imran Anwar",
-   "bowl": "Sheraz Iqbal",
+   "k": "2-3.5",
+   "innings": 2,
+   "over": 3.5,
+   "txt": "Amaish Rana to Ismail Ali, 2 runs",
+   "bat": "Ismail Ali",
+   "bowl": "Amaish Rana",
    "tags": [],
-   "ts": 1797420896933
+   "ts": 1797423192511
   },
   {
-   "k": "1-19.3",
-   "innings": 1,
-   "over": 19.3,
-   "txt": "Sheraz Iqbal to Sohail Ahmed, 1 run",
-   "bat": "Sohail Ahmed",
-   "bowl": "Sheraz Iqbal",
-   "tags": [],
-   "ts": 1797420896603
-  },
-  {
-   "k": "1-19.2",
-   "innings": 1,
-   "over": 19.2,
-   "txt": "Sheraz Iqbal to Sohail Ahmed, SIX",
-   "bat": "Sohail Ahmed",
-   "bowl": "Sheraz Iqbal",
-   "tags": [
-    "6"
-   ],
-   "ts": 1797420894669
-  },
-  {
-   "k": "1-19.1",
-   "innings": 1,
-   "over": 19.1,
-   "txt": "Sheraz Iqbal to Sohail Ahmed, FOUR",
-   "bat": "Sohail Ahmed",
-   "bowl": "Sheraz Iqbal",
+   "k": "2-3.4",
+   "innings": 2,
+   "over": 3.4,
+   "txt": "Amaish Rana to Ismail Ali, FOUR",
+   "bat": "Ismail Ali",
+   "bowl": "Amaish Rana",
    "tags": [
     "4"
    ],
-   "ts": 1797420892678
+   "ts": 1797423189963
   },
   {
-   "k": "ov-18",
-   "innings": 1,
-   "over": 18.99,
-   "txt": "Over 18 — 1 0 1 6 4 6",
+   "k": "2-3.3",
+   "innings": 2,
+   "over": 3.3,
+   "txt": "Amaish Rana to Ismail Ali, no run",
+   "bat": "Ismail Ali",
+   "bowl": "Amaish Rana",
+   "tags": [],
+   "ts": 1797423186701
+  },
+  {
+   "k": "2-3.2",
+   "innings": 2,
+   "over": 3.2,
+   "txt": "Amaish Rana to Ismail Ali, FOUR",
+   "bat": "Ismail Ali",
+   "bowl": "Amaish Rana",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797423182114
+  },
+  {
+   "k": "2-3.1",
+   "innings": 2,
+   "over": 3.1,
+   "txt": "Amaish Rana to Ismail Ali, no run",
+   "bat": "Ismail Ali",
+   "bowl": "Amaish Rana",
+   "tags": [],
+   "ts": 1797423179833
+  },
+  {
+   "k": "ov-2",
+   "innings": 2,
+   "over": 2.99,
+   "txt": "Over 2 — 0 0 0 6 0 4",
    "bat": "",
    "bowl": "",
    "tags": [],
    "kind": "over",
-   "runs": 18,
-   "ts": 1797420821155
+   "runs": 10,
+   "ts": 1797423032852
   },
   {
-   "k": "1-18.6",
-   "innings": 1,
-   "over": 18.6,
-   "txt": "Leem Shafeeq to Imran Anwar, 2 runs",
-   "bat": "Imran Anwar",
-   "bowl": "Leem Shafeeq",
+   "k": "2-2.6",
+   "innings": 2,
+   "over": 2.6,
+   "txt": "Imran Khan to Shaof Hassan, no run",
+   "bat": "Shaof Hassan",
+   "bowl": "Imran Khan",
    "tags": [],
-   "ts": 1797420883493
+   "ts": 1797423166598
   },
   {
-   "k": "1-18.5",
-   "innings": 1,
-   "over": 18.5,
-   "txt": "Leem Shafeeq to Imran Anwar, SIX",
-   "bat": "Imran Anwar",
-   "bowl": "Leem Shafeeq",
-   "tags": [
-    "6"
-   ],
-   "ts": 1797420882015
-  },
-  {
-   "k": "1-18.4",
-   "innings": 1,
-   "over": 18.4,
-   "txt": "Leem Shafeeq to Imran Anwar, no run",
-   "bat": "Imran Anwar",
-   "bowl": "Leem Shafeeq",
+   "k": "2-2.5",
+   "innings": 2,
+   "over": 2.5,
+   "txt": "Imran Khan to Shaof Hassan, no run",
+   "bat": "Shaof Hassan",
+   "bowl": "Imran Khan",
    "tags": [],
-   "ts": 1797420879822
+   "ts": 1797423166302
   },
   {
-   "k": "1-18.3",
-   "innings": 1,
-   "over": 18.3,
-   "txt": "Leem Shafeeq to Imran Anwar, SIX",
-   "bat": "Imran Anwar",
-   "bowl": "Leem Shafeeq",
-   "tags": [
-    "6"
-   ],
-   "ts": 1797420856768
-  },
-  {
-   "k": "1-18.2",
-   "innings": 1,
-   "over": 18.2,
-   "txt": "Leem Shafeeq to Imran Anwar, no run",
-   "bat": "Imran Anwar",
-   "bowl": "Leem Shafeeq",
+   "k": "2-2.4",
+   "innings": 2,
+   "over": 2.4,
+   "txt": "Imran Khan to Ismail Ali, 1 run",
+   "bat": "Ismail Ali",
+   "bowl": "Imran Khan",
    "tags": [],
-   "ts": 1797420855339
+   "ts": 1797423164268
   },
   {
-   "k": "1-18.1",
-   "innings": 1,
-   "over": 18.1,
-   "txt": "Leem Shafeeq to Asif Javed Basher Ahmed, out Bowled!! Asif Javed Basher Ahmed b Leem Shafeeq 24(20) [4s-1 6s-2]",
-   "bat": "Asif Javed Basher Ahmed",
-   "bowl": "Leem Shafeeq",
-   "tags": [
-    "W"
-   ],
-   "ts": 1797420842708
-  },
-  {
-   "k": "1-17.6",
-   "innings": 1,
-   "over": 17.6,
-   "txt": "Abdulla Ibrahim Mabsar to Sohail Ahmed, SIX, the partnership between Sohail Ahmed and Asif Javed Basher Ahmed is now",
-   "bat": "Sohail Ahmed",
-   "bowl": "Abdulla Ibrahim Mabsar",
-   "tags": [
-    "6"
-   ],
-   "ts": 1797420821153
-  },
-  {
-   "k": "1-17.5",
-   "innings": 1,
-   "over": 17.5,
-   "txt": "Abdulla Ibrahim Mabsar to Sohail Ahmed, FOUR",
-   "bat": "Sohail Ahmed",
-   "bowl": "Abdulla Ibrahim Mabsar",
+   "k": "2-2.3",
+   "innings": 2,
+   "over": 2.3,
+   "txt": "Imran Khan to Ismail Ali, FOUR",
+   "bat": "Ismail Ali",
+   "bowl": "Imran Khan",
    "tags": [
     "4"
    ],
-   "ts": 1797420818932
+   "ts": 1797423153151
   },
   {
-   "k": "1-17.4",
-   "innings": 1,
-   "over": 17.4,
-   "txt": "Abdulla Ibrahim Mabsar to Sohail Ahmed, SIX",
-   "bat": "Sohail Ahmed",
-   "bowl": "Abdulla Ibrahim Mabsar",
+   "k": "2-2.2",
+   "innings": 2,
+   "over": 2.2,
+   "txt": "Imran Khan to Ismail Ali, FOUR",
+   "bat": "Ismail Ali",
+   "bowl": "Imran Khan",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797423152056
+  },
+  {
+   "k": "2-2.1",
+   "innings": 2,
+   "over": 2.1,
+   "txt": "Imran Khan to Ismail Ali, no run",
+   "bat": "Ismail Ali",
+   "bowl": "Imran Khan",
+   "tags": [],
+   "ts": 1797423149748
+  },
+  {
+   "k": "2-1.6",
+   "innings": 2,
+   "over": 1.6,
+   "txt": "Amaish Rana to Shaof Hassan, FOUR",
+   "bat": "Shaof Hassan",
+   "bowl": "Amaish Rana",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797423032850
+  },
+  {
+   "k": "2-1.5",
+   "innings": 2,
+   "over": 1.5,
+   "txt": "Amaish Rana to Shaof Hassan, no run",
+   "bat": "Shaof Hassan",
+   "bowl": "Amaish Rana",
+   "tags": [],
+   "ts": 1797423029977
+  },
+  {
+   "k": "2-1.4",
+   "innings": 2,
+   "over": 1.4,
+   "txt": "Amaish Rana to Shaof Hassan, SIX",
+   "bat": "Shaof Hassan",
+   "bowl": "Amaish Rana",
    "tags": [
     "6"
    ],
-   "ts": 1797420817877
+   "ts": 1797423028221
   },
   {
-   "k": "1-17.3",
-   "innings": 1,
-   "over": 17.3,
-   "txt": "Abdulla Ibrahim Mabsar to Asif Javed Basher Ahmed, 1 run",
-   "bat": "Asif Javed Basher Ahmed",
-   "bowl": "Abdulla Ibrahim Mabsar",
+   "k": "2-1.3",
+   "innings": 2,
+   "over": 1.3,
+   "txt": "Amaish Rana to Shaof Hassan, no run",
+   "bat": "Shaof Hassan",
+   "bowl": "Amaish Rana",
    "tags": [],
-   "ts": 1797420815662
+   "ts": 1797423026145
+  },
+  {
+   "k": "2-1.2",
+   "innings": 2,
+   "over": 1.2,
+   "txt": "Amaish Rana to Shaof Hassan, no run",
+   "bat": "Shaof Hassan",
+   "bowl": "Amaish Rana",
+   "tags": [],
+   "ts": 1797423025882
   }
  ],
  "posts": []

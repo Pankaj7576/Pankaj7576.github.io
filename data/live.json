@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-16T17:42:09+05:30",
- "generated_ist": "16 Dec, 05:42 PM IST",
+ "generated": "2026-12-16T17:45:06+05:30",
+ "generated_ist": "16 Dec, 05:45 PM IST",
  "match": {
   "id": "151624",
   "label": "IND vs SL",
@@ -510,6 +510,18 @@
    "ts": 1797413622657
   },
   {
+   "k": "ov-47",
+   "innings": 1,
+   "over": 47.99,
+   "txt": "Over 47 — 1 1 4 1 6 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 14,
+   "ts": 1797423296062
+  },
+  {
    "k": "ov-46",
    "innings": 1,
    "over": 46.99,
@@ -520,6 +532,50 @@
    "kind": "over",
    "runs": 7,
    "ts": 1797423003707
+  },
+  {
+   "k": "1-46.6",
+   "innings": 1,
+   "over": 46.6,
+   "txt": "Dushmantha Chameera to Nitish Reddy, 1 run, to deep mid-wicket",
+   "bat": "Nitish Kumar Reddy",
+   "bowl": "Dushmantha Chameera",
+   "tags": [],
+   "ts": 1797423296060
+  },
+  {
+   "k": "1-46.5",
+   "innings": 1,
+   "over": 46.5,
+   "txt": "Dushmantha Chameera to Nitish Reddy, SIX, short and punished! Was a slower delivery by Dushmantha Chameera, Nitish picks the length early, goes deep back in the crease and pummels it over deep square leg for a towering six. Just the kind of over India were looking for",
+   "bat": "Nitish Kumar Reddy",
+   "bowl": "Dushmantha Chameera",
+   "tags": [
+    "6"
+   ],
+   "ts": 1797423234130
+  },
+  {
+   "k": "1-46.4",
+   "innings": 1,
+   "over": 46.4,
+   "txt": "Dushmantha Chameera to Rahul, 1 run, yorker length ball on middle and leg, squeezed to long-on for a single",
+   "bat": "KL Rahul",
+   "bowl": "Dushmantha Chameera",
+   "tags": [],
+   "ts": 1797423191345
+  },
+  {
+   "k": "1-46.3",
+   "innings": 1,
+   "over": 46.3,
+   "txt": "Dushmantha Chameera to Rahul, FOUR, boundary after 25 balls. Finally. A low full toss on the pads and KL Rahul puts it away to the fine leg fence",
+   "bat": "KL Rahul",
+   "bowl": "Dushmantha Chameera",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797423145179
   },
   {
    "k": "1-46.2",
@@ -842,58 +898,6 @@
    "kind": "over",
    "runs": 8,
    "ts": 1797421564010
-  },
-  {
-   "k": "1-41.6",
-   "innings": 1,
-   "over": 41.6,
-   "txt": "Asitha Fernando to Nitish Reddy, 1 run, pitched up by the bowler around middle and leg, driven down the ground for a single",
-   "bat": "Nitish Kumar Reddy",
-   "bowl": "Asitha Fernando",
-   "tags": [],
-   "ts": 1797421953956
-  },
-  {
-   "k": "1-41.5",
-   "innings": 1,
-   "over": 41.5,
-   "txt": "Asitha Fernando to Washington Sundar, out Caught by Pathum Nissanka!! Washington Sundar c Pathum Nissanka b Asitha Fernando 12(9) [4s-2]",
-   "bat": "Washington Sundar",
-   "bowl": "Asitha Fernando",
-   "tags": [
-    "W"
-   ],
-   "ts": 1797421839182
-  },
-  {
-   "k": "1-41.4",
-   "innings": 1,
-   "over": 41.4,
-   "txt": "Asitha Fernando to Rahul, 1 run, to deep mid-wicket",
-   "bat": "KL Rahul",
-   "bowl": "Asitha Fernando",
-   "tags": [],
-   "ts": 1797421790241
-  },
-  {
-   "k": "1-41.3",
-   "innings": 1,
-   "over": 41.3,
-   "txt": "Asitha Fernando to Washington Sundar, 1 run, squeezed to long-off as the bowler goes full. Almost a yorker in fact",
-   "bat": "Washington Sundar",
-   "bowl": "Asitha Fernando",
-   "tags": [],
-   "ts": 1797421741782
-  },
-  {
-   "k": "1-41.2",
-   "innings": 1,
-   "over": 41.2,
-   "txt": "Asitha Fernando to Washington Sundar, 2 runs, 134.5ks full delivery on leg, Washington clips it in front of square and calls for two straightaway, he gets it with ease",
-   "bat": "Washington Sundar",
-   "bowl": "Asitha Fernando",
-   "tags": [],
-   "ts": 1797421698602
   }
  ],
  "posts": [
@@ -998,10 +1002,10 @@
   {
    "team": "India",
    "short": "IND",
-   "runs": 368,
+   "runs": 384,
    "wickets": 5,
-   "overs": 45.5,
-   "rr": 8.03,
+   "overs": 47,
+   "rr": 8.17,
    "batting": [
     {
      "name": "Rohit Sharma",
@@ -1042,11 +1046,11 @@
     {
      "name": "KL Rahul",
      "out": "batting",
-     "runs": 28,
-     "balls": 23,
-     "fours": 1,
+     "runs": 34,
+     "balls": 26,
+     "fours": 2,
      "sixes": 1,
-     "sr": 121.74
+     "sr": 130.77
     },
     {
      "name": "Washington Sundar",
@@ -1060,21 +1064,21 @@
     {
      "name": "Nitish Kumar Reddy",
      "out": "batting",
-     "runs": 13,
-     "balls": 13,
+     "runs": 23,
+     "balls": 17,
      "fours": 0,
-     "sixes": 0,
-     "sr": 100
+     "sixes": 1,
+     "sr": 135.29
     }
    ],
    "bowling": [
     {
      "name": "Asitha Fernando",
-     "overs": 8.5,
+     "overs": 9,
      "maidens": 0,
-     "runs": 66,
+     "runs": 68,
      "wickets": 1,
-     "econ": 7.5
+     "econ": 7.6
     },
     {
      "name": "Dilshan Madushanka",
@@ -1094,11 +1098,11 @@
     },
     {
      "name": "Dushmantha Chameera",
-     "overs": 8,
+     "overs": 9,
      "maidens": 0,
-     "runs": 65,
+     "runs": 79,
      "wickets": 1,
-     "econ": 8.1
+     "econ": 8.8
     },
     {
      "name": "Wanindu Hasaranga",
