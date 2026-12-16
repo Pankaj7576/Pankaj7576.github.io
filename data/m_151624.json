@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-16T16:27:06+05:30",
- "generated_ist": "16 Dec, 04:27 PM IST",
+ "generated": "2026-12-16T16:30:06+05:30",
+ "generated_ist": "16 Dec, 04:30 PM IST",
  "match": {
   "id": "151624",
   "label": "IND vs SL",
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1797418632412",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Dushmantha Chameera [3.0-0-16-0] is back into the attack",
+   "bat": "Ishan Kishan",
+   "bowl": "Dushmantha Chameera",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797418632412
+  },
   {
    "k": "t-1797418399429",
    "innings": 1,
@@ -267,6 +278,26 @@
    "kind": "over",
    "runs": 7,
    "ts": 1797418378972
+  },
+  {
+   "k": "1-31.2",
+   "innings": 1,
+   "over": 31.2,
+   "txt": "Dushmantha Chameera to Rohit Sharma, 1 run, to backward square leg",
+   "bat": "Rohit Sharma",
+   "bowl": "Dushmantha Chameera",
+   "tags": [],
+   "ts": 1797418734165
+  },
+  {
+   "k": "1-31.1",
+   "innings": 1,
+   "over": 31.1,
+   "txt": "Dushmantha Chameera to Ishan Kishan, 1 run, to mid-wicket",
+   "bat": "Ishan Kishan",
+   "bowl": "Dushmantha Chameera",
+   "tags": [],
+   "ts": 1797418687930
   },
   {
    "k": "ov-30",
@@ -859,38 +890,6 @@
    "bowl": "Dunith Wellalage",
    "tags": [],
    "ts": 1797416213370
-  },
-  {
-   "k": "ov-22",
-   "innings": 1,
-   "over": 22.99,
-   "txt": "Over 22 — 0 1 0 1 4 4",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 10,
-   "ts": 1797415794913
-  },
-  {
-   "k": "1-22.6",
-   "innings": 1,
-   "over": 22.6,
-   "txt": "Dilshan Madushanka to Rohit Sharma, 1 run, to long-on",
-   "bat": "Rohit Sharma",
-   "bowl": "Dilshan Madushanka",
-   "tags": [],
-   "ts": 1797416151126
-  },
-  {
-   "k": "1-22.5",
-   "innings": 1,
-   "over": 22.5,
-   "txt": "Dilshan Madushanka to Rohit Sharma, no run, 135.1ks back of a length delivery, Rohit shimmies down and looks to loft through the line, misses and is beaten on the outside edge",
-   "bat": "Rohit Sharma",
-   "bowl": "Dilshan Madushanka",
-   "tags": [],
-   "ts": 1797416137988
   }
  ],
  "posts": [
@@ -995,19 +994,19 @@
   {
    "team": "India",
    "short": "IND",
-   "runs": 239,
+   "runs": 241,
    "wickets": 2,
-   "overs": 31,
-   "rr": 7.71,
+   "overs": 31.2,
+   "rr": 7.69,
    "batting": [
     {
      "name": "Rohit Sharma",
      "out": "batting",
-     "runs": 148,
-     "balls": 105,
+     "runs": 149,
+     "balls": 106,
      "fours": 16,
      "sixes": 7,
-     "sr": 140.95
+     "sr": 140.57
     },
     {
      "name": "Shubman Gill",
@@ -1030,11 +1029,11 @@
     {
      "name": "Ishan Kishan",
      "out": "batting",
-     "runs": 21,
-     "balls": 19,
+     "runs": 22,
+     "balls": 20,
      "fours": 3,
      "sixes": 0,
-     "sr": 110.53
+     "sr": 110
     }
    ],
    "bowling": [
@@ -1064,11 +1063,11 @@
     },
     {
      "name": "Dushmantha Chameera",
-     "overs": 3,
+     "overs": 3.2,
      "maidens": 0,
-     "runs": 16,
+     "runs": 18,
      "wickets": 0,
-     "econ": 5.3
+     "econ": 5.4
     },
     {
      "name": "Wanindu Hasaranga",
