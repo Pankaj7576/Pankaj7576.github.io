@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-16T15:42:10+05:30",
- "generated_ist": "16 Dec, 03:42 PM IST",
+ "generated": "2026-12-16T15:45:08+05:30",
+ "generated_ist": "16 Dec, 03:45 PM IST",
  "match": {
   "id": "151624",
   "label": "IND vs SL",
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1797415824843",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Fastest ODI hundreds for IND vs SL66 - Virender Sehwag, Rajkot, 200971 - Shikhar Dhawan, Dambulla, 201772 - Rohit Sharma, Bengaluru, 202675 - Virender Sehwag, Colombo RPS, 200976 - Virat Kohli, Hobart, 201276 - Virat Kohli, Colombo RPS, 2017",
+   "bat": "IND",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797415824843
+  },
   {
    "k": "t-1797415606205",
    "innings": 1,
@@ -146,6 +157,48 @@
    "kind": "over",
    "runs": 10,
    "ts": 1797415794913
+  },
+  {
+   "k": "1-22.4",
+   "innings": 1,
+   "over": 22.4,
+   "txt": "Dilshan Madushanka to Rohit Sharma, FOUR, to backward square leg",
+   "bat": "Rohit Sharma",
+   "bowl": "Dilshan Madushanka",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797415965407
+  },
+  {
+   "k": "1-22.3",
+   "innings": 1,
+   "over": 22.3,
+   "txt": "Dilshan Madushanka to Rohit Sharma, no run, another off-pace delivery, Rohit goes hard on the drive and mistimes it to mid-off",
+   "bat": "Rohit Sharma",
+   "bowl": "Dilshan Madushanka",
+   "tags": [],
+   "ts": 1797415924543
+  },
+  {
+   "k": "1-22.2",
+   "innings": 1,
+   "over": 22.2,
+   "txt": "Dilshan Madushanka to Rohit Sharma, no run, slower ball around off, Rohit had to check his shot and he pushes it to cover",
+   "bat": "Rohit Sharma",
+   "bowl": "Dilshan Madushanka",
+   "tags": [],
+   "ts": 1797415888886
+  },
+  {
+   "k": "1-22.1",
+   "innings": 1,
+   "over": 22.1,
+   "txt": "Dilshan Madushanka to Virat Kohli, 1 run, 135.1ks fullish delivery on off, Kohli slices the drive to sweeper cover",
+   "bat": "Virat Kohli",
+   "bowl": "Dilshan Madushanka",
+   "tags": [],
+   "ts": 1797415854775
   },
   {
    "k": "ov-21",
@@ -742,6 +795,14 @@
  ],
  "posts": [
   {
+   "file": "mile_151624_p576_100.jpg",
+   "label": "Rohit Sharma 100",
+   "kind": "MILESTONE",
+   "ts": "2026-12-16T15:42",
+   "link": "posted",
+   "img": "images/mile_151624_p576_100.jpg"
+  },
+  {
    "file": "live_151624_1533.jpg",
    "label": "Over 20 • Rohit Sharma",
    "kind": "LIVE",
@@ -828,33 +889,25 @@
    "ts": "2026-12-16T14:27",
    "link": "posted",
    "img": "images/live_151624_1427.jpg"
-  },
-  {
-   "file": "toss_151624.jpg",
-   "label": "Toss",
-   "kind": "TOSS",
-   "ts": "2026-12-16T13:33",
-   "link": "posted",
-   "img": "images/toss_151624.jpg"
   }
  ],
  "innings": [
   {
    "team": "India",
    "short": "IND",
-   "runs": 166,
+   "runs": 171,
    "wickets": 1,
-   "overs": 22,
-   "rr": 7.55,
+   "overs": 22.4,
+   "rr": 7.54,
    "batting": [
     {
      "name": "Rohit Sharma",
      "out": "batting",
-     "runs": 109,
-     "balls": 76,
-     "fours": 13,
+     "runs": 113,
+     "balls": 79,
+     "fours": 14,
      "sixes": 5,
-     "sr": 143.42
+     "sr": 143.04
     },
     {
      "name": "Shubman Gill",
@@ -868,11 +921,11 @@
     {
      "name": "Virat Kohli",
      "out": "batting",
-     "runs": 4,
-     "balls": 6,
+     "runs": 5,
+     "balls": 7,
      "fours": 0,
      "sixes": 0,
-     "sr": 66.67
+     "sr": 71.43
     }
    ],
    "bowling": [
@@ -886,11 +939,11 @@
     },
     {
      "name": "Dilshan Madushanka",
-     "overs": 4,
+     "overs": 4.4,
      "maidens": 0,
-     "runs": 33,
+     "runs": 38,
      "wickets": 0,
-     "econ": 8.2
+     "econ": 8.1
     },
     {
      "name": "Dunith Wellalage",

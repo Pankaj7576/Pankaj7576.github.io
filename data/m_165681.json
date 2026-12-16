@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-16T15:33:23+05:30",
- "generated_ist": "16 Dec, 03:33 PM IST",
+ "generated": "2026-12-16T15:44:20+05:30",
+ "generated_ist": "16 Dec, 03:44 PM IST",
  "match": {
   "id": "165681",
   "label": "BEN vs KAR",
@@ -9,7 +9,7 @@
   "venue": "JSCA International Stadium Complex",
   "city": "Ranchi",
   "state": "In Progress",
-  "status": "Karnataka need 170 runs",
+  "status": "Karnataka need 156 runs",
   "start": "8:45 AM",
   "day": "2026-12-16",
   "toss": {
@@ -37,15 +37,80 @@
  },
  "balls": [
   {
-   "k": "t-1797414509880",
+   "k": "t-1797415707671",
    "innings": 2,
    "over": 0.0,
-   "txt": "Shahbaz Ahmed [7.0-0-39-0] is back into the attack",
-   "bat": "Smaran Ravichandran",
-   "bowl": "Shahbaz Ahmed",
+   "txt": "Aamir Gani [6.0-0-35-1] is back into the attack",
+   "bat": "KV Aneesh",
+   "bowl": "A Gani",
    "tags": [],
    "kind": "text",
-   "ts": 1797414509880
+   "ts": 1797415707671
+  },
+  {
+   "k": "t-1797415479520",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Mukesh Kumar [5.0-0-19-1] is back into the attack",
+   "bat": "Smaran Ravichandran",
+   "bowl": "Mukesh Kumar",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797415479520
+  },
+  {
+   "k": "ov-33",
+   "innings": 2,
+   "over": 33.99,
+   "txt": "Over 33 — 0 0 1 0 Wd 4 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 7,
+   "ts": 1797415629953
+  },
+  {
+   "k": "2-33.4",
+   "innings": 2,
+   "over": 33.4,
+   "txt": "Aamir Gani to KV Aneesh, 1 run",
+   "bat": "KV Aneesh",
+   "bowl": "Aamir Gani",
+   "tags": [],
+   "ts": 1797415798502
+  },
+  {
+   "k": "2-33.3",
+   "innings": 2,
+   "over": 33.3,
+   "txt": "Aamir Gani to Smaran Ravichandran, 1 run",
+   "bat": "Smaran Ravichandran",
+   "bowl": "Aamir Gani",
+   "tags": [],
+   "ts": 1797415796598
+  },
+  {
+   "k": "2-33.2",
+   "innings": 2,
+   "over": 33.2,
+   "txt": "Aamir Gani to KV Aneesh, 1 run",
+   "bat": "KV Aneesh",
+   "bowl": "Aamir Gani",
+   "tags": [],
+   "ts": 1797415714945
+  },
+  {
+   "k": "2-33.1",
+   "innings": 2,
+   "over": 33.1,
+   "txt": "Aamir Gani to KV Aneesh, FOUR",
+   "bat": "KV Aneesh",
+   "bowl": "Aamir Gani",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797415711878
   },
   {
    "k": "ov-32",
@@ -58,6 +123,68 @@
    "kind": "over",
    "runs": 10,
    "ts": 1797415260643
+  },
+  {
+   "k": "2-32.6",
+   "innings": 2,
+   "over": 32.6,
+   "txt": "Mukesh Kumar to KV Aneesh, 1 run",
+   "bat": "KV Aneesh",
+   "bowl": "Mukesh Kumar",
+   "tags": [],
+   "ts": 1797415629951
+  },
+  {
+   "k": "2-32.5",
+   "innings": 2,
+   "over": 32.5,
+   "txt": "Mukesh Kumar to KV Aneesh, FOUR",
+   "bat": "KV Aneesh",
+   "bowl": "Mukesh Kumar",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797415627789
+  },
+  {
+   "k": "2-32.4",
+   "innings": 2,
+   "over": 32.4,
+   "txt": "Mukesh Kumar to KV Aneesh, no run",
+   "bat": "KV Aneesh",
+   "bowl": "Mukesh Kumar",
+   "tags": [],
+   "ts": 1797415485646
+  },
+  {
+   "k": "2-32.3",
+   "innings": 2,
+   "over": 32.3,
+   "txt": "Mukesh Kumar to Smaran Ravichandran, 1 run",
+   "bat": "Smaran Ravichandran",
+   "bowl": "Mukesh Kumar",
+   "tags": [],
+   "ts": 1797415485293
+  },
+  {
+   "k": "2-32.2",
+   "innings": 2,
+   "over": 32.2,
+   "txt": "Mukesh Kumar to Smaran Ravichandran, no run",
+   "bat": "Smaran Ravichandran",
+   "bowl": "Mukesh Kumar",
+   "tags": [],
+   "ts": 1797415482990
+  },
+  {
+   "k": "2-32.1",
+   "innings": 2,
+   "over": 32.1,
+   "txt": "Mukesh Kumar to Smaran Ravichandran, no run",
+   "bat": "Smaran Ravichandran",
+   "bowl": "Mukesh Kumar",
+   "tags": [],
+   "ts": 1797415482632
   },
   {
    "k": "ov-31",
@@ -134,18 +261,6 @@
    "ts": 1797415252792
   },
   {
-   "k": "ov-30",
-   "innings": 2,
-   "over": 30.99,
-   "txt": "Over 30 — 6 1 1 2 2 1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 13,
-   "ts": 1797414631238
-  },
-  {
    "k": "2-30.6",
    "innings": 2,
    "over": 30.6,
@@ -154,142 +269,6 @@
    "bowl": "Aamir Gani",
    "tags": [],
    "ts": 1797415242613
-  },
-  {
-   "k": "2-30.5",
-   "innings": 2,
-   "over": 30.5,
-   "txt": "Aamir Gani to Smaran Ravichandran, 1 run",
-   "bat": "Smaran Ravichandran",
-   "bowl": "Aamir Gani",
-   "tags": [],
-   "ts": 1797415240915
-  },
-  {
-   "k": "2-30.4",
-   "innings": 2,
-   "over": 30.4,
-   "txt": "Aamir Gani to KV Aneesh, 1 run",
-   "bat": "KV Aneesh",
-   "bowl": "Aamir Gani",
-   "tags": [],
-   "ts": 1797415239211
-  },
-  {
-   "k": "2-30.3",
-   "innings": 2,
-   "over": 30.3,
-   "txt": "Aamir Gani to KV Aneesh, SIX",
-   "bat": "KV Aneesh",
-   "bowl": "Aamir Gani",
-   "tags": [
-    "6"
-   ],
-   "ts": 1797415236460
-  },
-  {
-   "k": "2-30.2",
-   "innings": 2,
-   "over": 30.2,
-   "txt": "Aamir Gani to KV Aneesh, no run",
-   "bat": "KV Aneesh",
-   "bowl": "Aamir Gani",
-   "tags": [],
-   "ts": 1797415233956
-  },
-  {
-   "k": "2-30.1",
-   "innings": 2,
-   "over": 30.1,
-   "txt": "Aamir Gani to Smaran Ravichandran, 1 run",
-   "bat": "Smaran Ravichandran",
-   "bowl": "Aamir Gani",
-   "tags": [],
-   "ts": 1797414638431
-  },
-  {
-   "k": "ov-29",
-   "innings": 2,
-   "over": 29.99,
-   "txt": "Over 29 — 1 1 0 1 2 0",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 5,
-   "ts": 1797414356047
-  },
-  {
-   "k": "2-29.6",
-   "innings": 2,
-   "over": 29.6,
-   "txt": "Shahbaz Ahmed to Smaran Ravichandran, 1 run",
-   "bat": "Smaran Ravichandran",
-   "bowl": "Shahbaz Ahmed",
-   "tags": [],
-   "ts": 1797414631236
-  },
-  {
-   "k": "2-29.5",
-   "innings": 2,
-   "over": 29.5,
-   "txt": "Shahbaz Ahmed to Smaran Ravichandran, 2 runs",
-   "bat": "Smaran Ravichandran",
-   "bowl": "Shahbaz Ahmed",
-   "tags": [],
-   "ts": 1797414628446
-  },
-  {
-   "k": "2-29.4",
-   "innings": 2,
-   "over": 29.4,
-   "txt": "Shahbaz Ahmed to Smaran Ravichandran, 2 runs",
-   "bat": "Smaran Ravichandran",
-   "bowl": "Shahbaz Ahmed",
-   "tags": [],
-   "ts": 1797414518384
-  },
-  {
-   "k": "2-29.3",
-   "innings": 2,
-   "over": 29.3,
-   "txt": "Shahbaz Ahmed to KV Aneesh, 1 run",
-   "bat": "KV Aneesh",
-   "bowl": "Shahbaz Ahmed",
-   "tags": [],
-   "ts": 1797414517027
-  },
-  {
-   "k": "2-29.2",
-   "innings": 2,
-   "over": 29.2,
-   "txt": "Shahbaz Ahmed to Smaran Ravichandran, 1 run",
-   "bat": "Smaran Ravichandran",
-   "bowl": "Shahbaz Ahmed",
-   "tags": [],
-   "ts": 1797414515710
-  },
-  {
-   "k": "2-29.1",
-   "innings": 2,
-   "over": 29.1,
-   "txt": "Shahbaz Ahmed to Smaran Ravichandran, SIX",
-   "bat": "Smaran Ravichandran",
-   "bowl": "Shahbaz Ahmed",
-   "tags": [
-    "6"
-   ],
-   "ts": 1797414514414
-  },
-  {
-   "k": "2-28.6",
-   "innings": 2,
-   "over": 28.6,
-   "txt": "Aamir Gani to KV Aneesh, no run",
-   "bat": "KV Aneesh",
-   "bowl": "Aamir Gani",
-   "tags": [],
-   "ts": 1797414356045
   }
  ],
  "posts": []

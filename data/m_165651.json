@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-16T15:33:49+05:30",
- "generated_ist": "16 Dec, 03:33 PM IST",
+ "generated": "2026-12-16T15:44:48+05:30",
+ "generated_ist": "16 Dec, 03:44 PM IST",
  "match": {
   "id": "165651",
   "label": "HP vs CDG",
@@ -9,7 +9,7 @@
   "venue": "Gujarat College Ground",
   "city": "Ahmedabad",
   "state": "In Progress",
-  "status": "Chandigarh need 82 runs",
+  "status": "Chandigarh need 66 runs",
   "start": "9:00 AM",
   "day": "2026-12-16",
   "toss": {
@@ -37,249 +37,240 @@
  },
  "balls": [
   {
-   "k": "t-1797415099530",
+   "k": "t-1797415880646",
    "innings": 2,
    "over": 0.0,
-   "txt": "Akshit Rana, right handed bat, comes to the crease",
+   "txt": "Sanyam Saini, right handed bat, comes to the crease",
+   "bat": "Sanyam Saini",
+   "bowl": "Rohit Kumar",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797415880646
+  },
+  {
+   "k": "t-1797415873067",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Rohit Kumar to Akshit Rana, THATS OUT!! Caught!!",
    "bat": "Akshit Rana",
-   "bowl": "Aryaman Singh Dhaliwal",
+   "bowl": "Rohit Kumar",
    "tags": [],
    "kind": "text",
-   "ts": 1797415099530
+   "ts": 1797415873067
   },
   {
-   "k": "t-1797415085596",
+   "k": "ov-32",
    "innings": 2,
-   "over": 0.0,
-   "txt": "Aryaman Singh Dhaliwal to Manan Vohra, THATS OUT!! Caught!!",
-   "bat": "Manan Vohra",
-   "bowl": "Aryaman Singh Dhaliwal",
-   "tags": [],
-   "kind": "text",
-   "ts": 1797415085596
-  },
-  {
-   "k": "t-1797415069624",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Aryaman Singh Dhaliwal [2.0-0-8-0] is back into the attack",
-   "bat": "Manan Vohra",
-   "bowl": "Aryaman Singh Dhaliwal",
-   "tags": [],
-   "kind": "text",
-   "ts": 1797415069624
-  },
-  {
-   "k": "ov-29",
-   "innings": 2,
-   "over": 29.99,
-   "txt": "Over 29 — 6 W 0 0 2 0",
+   "over": 32.99,
+   "txt": "Over 32 — W Wd 0 1 0 4 1",
    "bat": "",
    "bowl": "",
    "tags": [],
    "kind": "over",
-   "runs": 8,
-   "ts": 1797415107411
+   "runs": 7,
+   "ts": 1797415899546
   },
   {
-   "k": "ov-28",
+   "k": "ov-31",
    "innings": 2,
-   "over": 28.99,
-   "txt": "Over 28 — 1 1 0 0 0 B1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 3,
-   "ts": 1797415065442
-  },
-  {
-   "k": "2-28.6",
-   "innings": 2,
-   "over": 28.6,
-   "txt": "Aryaman Singh Dhaliwal to Akshit Rana, no run",
-   "bat": "Akshit Rana",
-   "bowl": "Aryaman Singh Dhaliwal",
-   "tags": [],
-   "ts": 1797415107409
-  },
-  {
-   "k": "2-28.5",
-   "innings": 2,
-   "over": 28.5,
-   "txt": "Aryaman Singh Dhaliwal to Akshit Rana, 2 runs",
-   "bat": "Akshit Rana",
-   "bowl": "Aryaman Singh Dhaliwal",
-   "tags": [],
-   "ts": 1797415104944
-  },
-  {
-   "k": "2-28.4",
-   "innings": 2,
-   "over": 28.4,
-   "txt": "Aryaman Singh Dhaliwal to Akshit Rana, no run",
-   "bat": "Akshit Rana",
-   "bowl": "Aryaman Singh Dhaliwal",
-   "tags": [],
-   "ts": 1797415103312
-  },
-  {
-   "k": "2-28.3",
-   "innings": 2,
-   "over": 28.3,
-   "txt": "Aryaman Singh Dhaliwal to Akshit Rana, no run",
-   "bat": "Akshit Rana",
-   "bowl": "Aryaman Singh Dhaliwal",
-   "tags": [],
-   "ts": 1797415102563
-  },
-  {
-   "k": "2-28.2",
-   "innings": 2,
-   "over": 28.2,
-   "txt": "Aryaman Singh Dhaliwal to Manan Vohra, out Caught by (sub)Vaibhav Kalta!! Manan Vohra c (sub)Vaibhav Kalta b Aryaman Singh Dhaliwal 90(98) [4s-12 6s-2]",
-   "bat": "Manan Vohra",
-   "bowl": "Aryaman Singh Dhaliwal",
-   "tags": [
-    "W"
-   ],
-   "ts": 1797415086392
-  },
-  {
-   "k": "2-28.1",
-   "innings": 2,
-   "over": 28.1,
-   "txt": "Aryaman Singh Dhaliwal to Manan Vohra, SIX",
-   "bat": "Manan Vohra",
-   "bowl": "Aryaman Singh Dhaliwal",
-   "tags": [
-    "6"
-   ],
-   "ts": 1797415072053
-  },
-  {
-   "k": "ov-27",
-   "innings": 2,
-   "over": 27.99,
-   "txt": "Over 27 — 0 0 0 0 4 1",
+   "over": 31.99,
+   "txt": "Over 31 — 0 4 0 0 1 0",
    "bat": "",
    "bowl": "",
    "tags": [],
    "kind": "over",
    "runs": 5,
-   "ts": 1797415052746
+   "ts": 1797415829873
   },
   {
-   "k": "2-27.6",
+   "k": "2-31.6",
    "innings": 2,
-   "over": 27.6,
-   "txt": "Mukul Negi to Manan Vohra, byes, 1 run",
-   "bat": "Manan Vohra",
-   "bowl": "Mukul Negi",
-   "tags": [],
-   "ts": 1797415065440
-  },
-  {
-   "k": "2-27.5",
-   "innings": 2,
-   "over": 27.5,
-   "txt": "Mukul Negi to Manan Vohra, no run",
-   "bat": "Manan Vohra",
-   "bowl": "Mukul Negi",
-   "tags": [],
-   "ts": 1797415062060
-  },
-  {
-   "k": "2-27.4",
-   "innings": 2,
-   "over": 27.4,
-   "txt": "Mukul Negi to Manan Vohra, no run",
-   "bat": "Manan Vohra",
-   "bowl": "Mukul Negi",
-   "tags": [],
-   "ts": 1797415060636
-  },
-  {
-   "k": "2-27.3",
-   "innings": 2,
-   "over": 27.3,
-   "txt": "Mukul Negi to Manan Vohra, no run",
-   "bat": "Manan Vohra",
-   "bowl": "Mukul Negi",
-   "tags": [],
-   "ts": 1797415060012
-  },
-  {
-   "k": "2-27.2",
-   "innings": 2,
-   "over": 27.2,
-   "txt": "Mukul Negi to Raj Bawa, 1 run",
+   "over": 31.6,
+   "txt": "Rohit Kumar to Raj Bawa, 1 run",
    "bat": "Raj Bawa",
-   "bowl": "Mukul Negi",
+   "bowl": "Rohit Kumar",
    "tags": [],
-   "ts": 1797415059525
+   "ts": 1797415899544
   },
   {
-   "k": "2-27.1",
+   "k": "2-31.5",
    "innings": 2,
-   "over": 27.1,
-   "txt": "Mukul Negi to Manan Vohra, 1 run",
-   "bat": "Manan Vohra",
-   "bowl": "Mukul Negi",
-   "tags": [],
-   "ts": 1797415057989
-  },
-  {
-   "k": "2-26.6",
-   "innings": 2,
-   "over": 26.6,
-   "txt": "Akash Vasisht to Manan Vohra, 1 run",
-   "bat": "Manan Vohra",
-   "bowl": "Akash Vasisht",
-   "tags": [],
-   "ts": 1797415052744
-  },
-  {
-   "k": "2-26.5",
-   "innings": 2,
-   "over": 26.5,
-   "txt": "Akash Vasisht to Manan Vohra, FOUR",
-   "bat": "Manan Vohra",
-   "bowl": "Akash Vasisht",
+   "over": 31.5,
+   "txt": "Rohit Kumar to Raj Bawa, FOUR",
+   "bat": "Raj Bawa",
+   "bowl": "Rohit Kumar",
    "tags": [
     "4"
    ],
-   "ts": 1797415049854
+   "ts": 1797415892310
   },
   {
-   "k": "2-26.4",
+   "k": "2-31.4",
    "innings": 2,
-   "over": 26.4,
-   "txt": "Akash Vasisht to Manan Vohra, no run",
-   "bat": "Manan Vohra",
-   "bowl": "Akash Vasisht",
+   "over": 31.4,
+   "txt": "Rohit Kumar to Raj Bawa, no run",
+   "bat": "Raj Bawa",
+   "bowl": "Rohit Kumar",
    "tags": [],
-   "ts": 1797415048227
+   "ts": 1797415885295
   },
   {
-   "k": "2-26.3",
+   "k": "2-31.3",
    "innings": 2,
-   "over": 26.3,
-   "txt": "Akash Vasisht to Manan Vohra, no run",
-   "bat": "Manan Vohra",
-   "bowl": "Akash Vasisht",
+   "over": 31.3,
+   "txt": "Rohit Kumar to Sanyam Saini, 1 run",
+   "bat": "Sanyam Saini",
+   "bowl": "Rohit Kumar",
    "tags": [],
-   "ts": 1797415047439
+   "ts": 1797415884659
   },
   {
-   "k": "2-26.2",
+   "k": "2-31.2",
    "innings": 2,
-   "over": 26.2,
-   "txt": "Akash Vasisht to Manan Vohra, no run",
-   "bat": "Manan Vohra",
-   "bowl": "Akash Vasisht",
+   "over": 31.2,
+   "txt": "Rohit Kumar to Sanyam Saini, no run",
+   "bat": "Sanyam Saini",
+   "bowl": "Rohit Kumar",
    "tags": [],
-   "ts": 1797415046934
+   "ts": 1797415883211
+  },
+  {
+   "k": "2-31.1",
+   "innings": 2,
+   "over": 31.1,
+   "txt": "Rohit Kumar to Akshit Rana, out Caught by Aryaman Singh Dhaliwal!! Akshit Rana c Aryaman Singh Dhaliwal b Rohit Kumar 7(10) [4s-1]",
+   "bat": "Akshit Rana",
+   "bowl": "Rohit Kumar",
+   "tags": [
+    "W"
+   ],
+   "ts": 1797415873810
+  },
+  {
+   "k": "ov-30",
+   "innings": 2,
+   "over": 30.99,
+   "txt": "Over 30 — 0 0 4 0 0 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 4,
+   "ts": 1797415820801
+  },
+  {
+   "k": "2-30.6",
+   "innings": 2,
+   "over": 30.6,
+   "txt": "Aryaman Singh Dhaliwal to Raj Bawa, no run",
+   "bat": "Raj Bawa",
+   "bowl": "Aryaman Singh Dhaliwal",
+   "tags": [],
+   "ts": 1797415829871
+  },
+  {
+   "k": "2-30.5",
+   "innings": 2,
+   "over": 30.5,
+   "txt": "Aryaman Singh Dhaliwal to Akshit Rana, 1 run",
+   "bat": "Akshit Rana",
+   "bowl": "Aryaman Singh Dhaliwal",
+   "tags": [],
+   "ts": 1797415826926
+  },
+  {
+   "k": "2-30.4",
+   "innings": 2,
+   "over": 30.4,
+   "txt": "Aryaman Singh Dhaliwal to Akshit Rana, no run",
+   "bat": "Akshit Rana",
+   "bowl": "Aryaman Singh Dhaliwal",
+   "tags": [],
+   "ts": 1797415825645
+  },
+  {
+   "k": "2-30.3",
+   "innings": 2,
+   "over": 30.3,
+   "txt": "Aryaman Singh Dhaliwal to Akshit Rana, no run",
+   "bat": "Akshit Rana",
+   "bowl": "Aryaman Singh Dhaliwal",
+   "tags": [],
+   "ts": 1797415824489
+  },
+  {
+   "k": "2-30.2",
+   "innings": 2,
+   "over": 30.2,
+   "txt": "Aryaman Singh Dhaliwal to Akshit Rana, FOUR",
+   "bat": "Akshit Rana",
+   "bowl": "Aryaman Singh Dhaliwal",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797415823972
+  },
+  {
+   "k": "2-30.1",
+   "innings": 2,
+   "over": 30.1,
+   "txt": "Aryaman Singh Dhaliwal to Akshit Rana, no run",
+   "bat": "Akshit Rana",
+   "bowl": "Aryaman Singh Dhaliwal",
+   "tags": [],
+   "ts": 1797415822382
+  },
+  {
+   "k": "2-29.6",
+   "innings": 2,
+   "over": 29.6,
+   "txt": "Mukul Negi to Raj Bawa, no run",
+   "bat": "Raj Bawa",
+   "bowl": "Mukul Negi",
+   "tags": [],
+   "ts": 1797415820799
+  },
+  {
+   "k": "2-29.5",
+   "innings": 2,
+   "over": 29.5,
+   "txt": "Mukul Negi to Raj Bawa, no run",
+   "bat": "Raj Bawa",
+   "bowl": "Mukul Negi",
+   "tags": [],
+   "ts": 1797415818147
+  },
+  {
+   "k": "2-29.4",
+   "innings": 2,
+   "over": 29.4,
+   "txt": "Mukul Negi to Raj Bawa, no run",
+   "bat": "Raj Bawa",
+   "bowl": "Mukul Negi",
+   "tags": [],
+   "ts": 1797415817422
+  },
+  {
+   "k": "2-29.3",
+   "innings": 2,
+   "over": 29.3,
+   "txt": "Mukul Negi to Raj Bawa, FOUR",
+   "bat": "Raj Bawa",
+   "bowl": "Mukul Negi",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797415816831
+  },
+  {
+   "k": "2-29.2",
+   "innings": 2,
+   "over": 29.2,
+   "txt": "Mukul Negi to Raj Bawa, no run",
+   "bat": "Raj Bawa",
+   "bowl": "Mukul Negi",
+   "tags": [],
+   "ts": 1797415815426
   }
  ],
  "posts": []
