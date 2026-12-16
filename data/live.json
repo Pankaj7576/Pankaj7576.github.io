@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-16T20:36:06+05:30",
- "generated_ist": "16 Dec, 08:36 PM IST",
+ "generated": "2026-12-16T20:39:08+05:30",
+ "generated_ist": "16 Dec, 08:39 PM IST",
  "match": {
   "id": "151624",
   "label": "IND vs SL",
@@ -9,7 +9,7 @@
   "venue": "M. Chinnaswamy Stadium",
   "city": "Bengaluru",
   "state": "In Progress",
-  "status": "Sri Lanka need 222 runs",
+  "status": "Sri Lanka need 238 runs",
   "start": "2:00 PM",
   "day": "2026-12-16",
   "toss": {
@@ -399,6 +399,38 @@
    "kind": "over",
    "runs": 17,
    "ts": 1797433442320
+  },
+  {
+   "k": "2-26.3",
+   "innings": 2,
+   "over": 26.3,
+   "txt": "Mohammed Siraj to Dunith Wellalage, FOUR, this is such smart batting.",
+   "bat": "Dunith Wellalage",
+   "bowl": "Mohammed Siraj",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797433607552
+  },
+  {
+   "k": "2-26.2",
+   "innings": 2,
+   "over": 26.2,
+   "txt": "Mohammed Siraj to Dunith Wellalage, no run",
+   "bat": "Dunith Wellalage",
+   "bowl": "Mohammed Siraj",
+   "tags": [],
+   "ts": 1797433558881
+  },
+  {
+   "k": "2-26.1",
+   "innings": 2,
+   "over": 26.1,
+   "txt": "Mohammed Siraj to Wanindu Hasaranga, 1 run, direct hit and Hasaranga was a goner. Full toss around off, Hasaranga knocks it to mid-on and had to hurry. Ishan swoops in and has a shy at the non-striker's end, misses and Hasaranga survives",
+   "bat": "Wanindu Hasaranga",
+   "bowl": "Mohammed Siraj",
+   "tags": [],
+   "ts": 1797433505818
   },
   {
    "k": "ov-25",
@@ -874,39 +906,17 @@
     "4"
    ],
    "ts": 1797431833451
-  },
-  {
-   "k": "2-19.5",
-   "innings": 2,
-   "over": 19.5,
-   "txt": "Nitish Reddy to Janith Liyanage, no run, 132.7ks full and attacking the stumps, Liyanage blocks it back to Reddy",
-   "bat": "Janith Liyanage",
-   "bowl": "Nitish Kumar Reddy",
-   "tags": [],
-   "ts": 1797431794240
-  },
-  {
-   "k": "2-19.4",
-   "innings": 2,
-   "over": 19.4,
-   "txt": "Nitish Reddy to Janith Liyanage, no run, 135.7ks very full delivery, Liyanage digs it out towards mid-wicket",
-   "bat": "Janith Liyanage",
-   "bowl": "Nitish Kumar Reddy",
-   "tags": [],
-   "ts": 1797431762451
-  },
-  {
-   "k": "2-19.3",
-   "innings": 2,
-   "over": 19.3,
-   "txt": "Nitish Reddy to Janith Liyanage, no run, 133.3ks aiming for the top of off, Liyanage defends to the right of Reddy",
-   "bat": "Janith Liyanage",
-   "bowl": "Nitish Kumar Reddy",
-   "tags": [],
-   "ts": 1797431726160
   }
  ],
  "posts": [
+  {
+   "file": "hit_151624_s1797433442318.jpg",
+   "label": "Big hit",
+   "kind": "HIT",
+   "ts": "2026-12-16T20:36",
+   "link": "posted",
+   "img": "images/hit_151624_s1797433442318.jpg"
+  },
   {
    "file": "hit_151624_s1797433192975.jpg",
    "label": "Big hit",
@@ -994,14 +1004,6 @@
    "ts": "2026-12-16T19:21",
    "link": "posted",
    "img": "images/hit_151624_s1797428803417.jpg"
-  },
-  {
-   "file": "live_151624_1912.jpg",
-   "label": "Over 7 • Ishan Kishan",
-   "kind": "LIVE",
-   "ts": "2026-12-16T19:12",
-   "link": "posted",
-   "img": "images/live_151624_1912.jpg"
   }
  ],
  "innings": [
@@ -1218,10 +1220,10 @@
   {
    "team": "Sri Lanka",
    "short": "SL",
-   "runs": 153,
+   "runs": 181,
    "wickets": 6,
-   "overs": 24.5,
-   "rr": 6.16,
+   "overs": 26.4,
+   "rr": 6.79,
    "batting": [
     {
      "name": "Pathum Nissanka",
@@ -1280,20 +1282,20 @@
     {
      "name": "Wanindu Hasaranga",
      "out": "batting",
-     "runs": 2,
-     "balls": 6,
+     "runs": 4,
+     "balls": 9,
      "fours": 0,
      "sixes": 0,
-     "sr": 33.33
+     "sr": 44.44
     },
     {
      "name": "Dunith Wellalage",
      "out": "batting",
-     "runs": 11,
-     "balls": 12,
-     "fours": 0,
-     "sixes": 1,
-     "sr": 91.67
+     "runs": 37,
+     "balls": 20,
+     "fours": 2,
+     "sixes": 4,
+     "sr": 185
     }
    ],
    "bowling": [
@@ -1307,19 +1309,19 @@
     },
     {
      "name": "Mohammed Siraj",
-     "overs": 4.5,
+     "overs": 5.4,
      "maidens": 0,
-     "runs": 34,
+     "runs": 45,
      "wickets": 1,
-     "econ": 7
+     "econ": 7.9
     },
     {
      "name": "Gurnoor Brar",
-     "overs": 4,
+     "overs": 5,
      "maidens": 0,
-     "runs": 34,
+     "runs": 51,
      "wickets": 2,
-     "econ": 8.5
+     "econ": 10.2
     },
     {
      "name": "Ravindra Jadeja",
