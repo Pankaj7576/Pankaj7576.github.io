@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-16T16:38:29+05:30",
- "generated_ist": "16 Dec, 04:38 PM IST",
+ "generated": "2026-12-16T16:44:09+05:30",
+ "generated_ist": "16 Dec, 04:44 PM IST",
  "match": {
   "id": "165600",
   "label": "VID vs MP",
@@ -8,7 +8,7 @@
   "series": "Vijay Hazare Trophy Elite 2026-27",
   "venue": "Sanosara Cricket Ground A",
   "city": "Rajkot",
-  "state": "In Progress",
+  "state": "Complete",
   "status": "Vidarbha won by 77 runs",
   "start": "9:00 AM",
   "day": "2026-12-16",
@@ -17,7 +17,7 @@
    "tossWinnerName": "Madhya Pradesh",
    "decision": "Bowling"
   },
-  "result": "",
+  "result": "Vidarbha won by 77 runs",
   "team1": "Madhya Pradesh",
   "team2": "Vidarbha",
   "team1s": "MP",
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1797419558118",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Match Result : Vidarbha won by 77 runs",
+   "bat": "MP",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797419558118
+  },
   {
    "k": "t-1797418974442",
    "innings": 2,
@@ -274,16 +285,6 @@
    "bowl": "Darshan Nalkande",
    "tags": [],
    "ts": 1797418894116
-  },
-  {
-   "k": "2-39.2",
-   "innings": 2,
-   "over": 39.2,
-   "txt": "Darshan Nalkande to Kartikeya, no run",
-   "bat": "Kumar Kartikeya",
-   "bowl": "Darshan Nalkande",
-   "tags": [],
-   "ts": 1797418891441
   }
  ],
  "posts": []

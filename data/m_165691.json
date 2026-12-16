@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-16T16:38:22+05:30",
- "generated_ist": "16 Dec, 04:38 PM IST",
+ "generated": "2026-12-16T16:44:11+05:30",
+ "generated_ist": "16 Dec, 04:44 PM IST",
  "match": {
   "id": "165691",
   "label": "TRI vs PDC",
@@ -8,8 +8,8 @@
   "series": "Vijay Hazare Trophy Elite 2026-27",
   "venue": "JSCA Oval Ground",
   "city": "Ranchi",
-  "state": "In Progress",
-  "status": "Puducherry need 3 runs in 44 balls",
+  "state": "Complete",
+  "status": "Puducherry won by 5 wkts",
   "start": "8:45 AM",
   "day": "2026-12-16",
   "toss": {
@@ -17,7 +17,7 @@
    "tossWinnerName": "Puducherry",
    "decision": "Bowling"
   },
-  "result": "",
+  "result": "Puducherry won by 5 wkts",
   "team1": "Tripura",
   "team2": "Puducherry",
   "team1s": "TRI",
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1797419380560",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "16:39 Local Time, 11:09 GMT, Result: Puducherry won by 5 wkts",
+   "bat": "PDC",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797419380560
+  },
   {
    "k": "t-1797419007504",
    "innings": 2,
@@ -81,6 +92,30 @@
    "ts": 1797418791306
   },
   {
+   "k": "ov-43",
+   "innings": 2,
+   "over": 43.99,
+   "txt": "Over 43 — 1 4 6 Wd 6 1 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 19,
+   "ts": 1797419367721
+  },
+  {
+   "k": "2-43.1",
+   "innings": 2,
+   "over": 43.1,
+   "txt": "Chiranjit Paul to Aman Khan, SIX",
+   "bat": "Aman Khan",
+   "bowl": "Chiranjit Paul",
+   "tags": [
+    "6"
+   ],
+   "ts": 1797419378407
+  },
+  {
    "k": "ov-42",
    "innings": 2,
    "over": 42.99,
@@ -91,6 +126,26 @@
    "kind": "over",
    "runs": 5,
    "ts": 1797418977962
+  },
+  {
+   "k": "2-42.6",
+   "innings": 2,
+   "over": 42.6,
+   "txt": "Murasingh to Shashank Singh, no run",
+   "bat": "Shashank Singh",
+   "bowl": "Manisankar Murasingh",
+   "tags": [],
+   "ts": 1797419367719
+  },
+  {
+   "k": "2-42.5",
+   "innings": 2,
+   "over": 42.5,
+   "txt": "Murasingh to Aman Khan, 1 run",
+   "bat": "Aman Khan",
+   "bowl": "Manisankar Murasingh",
+   "tags": [],
+   "ts": 1797419367319
   },
   {
    "k": "2-42.4",
@@ -225,50 +280,6 @@
     "6"
    ],
    "ts": 1797418715210
-  },
-  {
-   "k": "2-40.5",
-   "innings": 2,
-   "over": 40.5,
-   "txt": "A S Sarkar to Aman Khan, no run",
-   "bat": "Aman Khan",
-   "bowl": "Ajay Sarkar",
-   "tags": [],
-   "ts": 1797418633711
-  },
-  {
-   "k": "2-40.4",
-   "innings": 2,
-   "over": 40.4,
-   "txt": "A S Sarkar to Aman Khan, FOUR",
-   "bat": "Aman Khan",
-   "bowl": "Ajay Sarkar",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797418632450
-  },
-  {
-   "k": "2-40.3",
-   "innings": 2,
-   "over": 40.3,
-   "txt": "A S Sarkar to Aman Khan, FOUR",
-   "bat": "Aman Khan",
-   "bowl": "Ajay Sarkar",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797418571914
-  },
-  {
-   "k": "2-40.2",
-   "innings": 2,
-   "over": 40.2,
-   "txt": "A S Sarkar to Mohit Kale, 1 run",
-   "bat": "Mohit Kale",
-   "bowl": "Ajay Sarkar",
-   "tags": [],
-   "ts": 1797418569505
   }
  ],
  "posts": []

@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-16T16:42:06+05:30",
- "generated_ist": "16 Dec, 04:42 PM IST",
+ "generated": "2026-12-16T16:45:04+05:30",
+ "generated_ist": "16 Dec, 04:45 PM IST",
  "match": {
   "id": "151624",
   "label": "IND vs SL",
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1797419548056",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Dilshan Madushanka [6.0-0-48-1] is back into the attack",
+   "bat": "Ishan Kishan",
+   "bowl": "Dilshan Madushanka",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797419548056
+  },
   {
    "k": "t-1797419328862",
    "innings": 1,
@@ -333,6 +344,18 @@
    "kind": "over",
    "runs": 14,
    "ts": 1797419466146
+  },
+  {
+   "k": "1-34.1",
+   "innings": 1,
+   "over": 34.1,
+   "txt": "Dilshan Madushanka to Ishan Kishan, FOUR, to deep extra cover",
+   "bat": "Ishan Kishan",
+   "bowl": "Dilshan Madushanka",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797419552878
   },
   {
    "k": "ov-33",
@@ -877,29 +900,17 @@
    "bowl": "Asitha Fernando",
    "tags": [],
    "ts": 1797417274571
-  },
-  {
-   "k": "1-26.5",
-   "innings": 1,
-   "over": 26.5,
-   "txt": "Asitha Fernando to Rohit Sharma, no run, 115.7ks off-pace delivery, sticks to the surface and Rohit checks his shot, chips it to mid-wicket but lands well in front of the fielder",
-   "bat": "Rohit Sharma",
-   "bowl": "Asitha Fernando",
-   "tags": [],
-   "ts": 1797417235369
-  },
-  {
-   "k": "1-26.4",
-   "innings": 1,
-   "over": 26.4,
-   "txt": "Asitha Fernando to Ishan Kishan, 1 run, back of a length around off, Ishan stands tall and punches square of the wicket",
-   "bat": "Ishan Kishan",
-   "bowl": "Asitha Fernando",
-   "tags": [],
-   "ts": 1797417193817
   }
  ],
  "posts": [
+  {
+   "file": "hit_151624_s1797419466144.jpg",
+   "label": "Big hit",
+   "kind": "HIT",
+   "ts": "2026-12-16T16:42",
+   "link": "posted",
+   "img": "images/hit_151624_s1797419466144.jpg"
+  },
   {
    "file": "hit_151624_s1797419187347.jpg",
    "label": "Big hit",
@@ -987,33 +998,25 @@
    "ts": "2026-12-16T15:27",
    "link": "posted",
    "img": "images/mile_151624_p11808_50.jpg"
-  },
-  {
-   "file": "hit_151624_s1797414630338.jpg",
-   "label": "Big hit",
-   "kind": "HIT",
-   "ts": "2026-12-16T15:27",
-   "link": "posted",
-   "img": "images/hit_151624_s1797414630338.jpg"
   }
  ],
  "innings": [
   {
    "team": "India",
    "short": "IND",
-   "runs": 264,
+   "runs": 278,
    "wickets": 2,
-   "overs": 33.1,
-   "rr": 7.96,
+   "overs": 34.4,
+   "rr": 8.02,
    "batting": [
     {
      "name": "Rohit Sharma",
      "out": "batting",
-     "runs": 170,
-     "balls": 113,
+     "runs": 177,
+     "balls": 119,
      "fours": 16,
-     "sixes": 10,
-     "sr": 150.44
+     "sixes": 11,
+     "sr": 148.74
     },
     {
      "name": "Shubman Gill",
@@ -1036,11 +1039,11 @@
     {
      "name": "Ishan Kishan",
      "out": "batting",
-     "runs": 24,
-     "balls": 24,
-     "fours": 3,
+     "runs": 30,
+     "balls": 27,
+     "fours": 4,
      "sixes": 0,
-     "sr": 100
+     "sr": 111.11
     }
    ],
    "bowling": [
@@ -1054,11 +1057,11 @@
     },
     {
      "name": "Dilshan Madushanka",
-     "overs": 6,
+     "overs": 6.4,
      "maidens": 0,
-     "runs": 48,
+     "runs": 54,
      "wickets": 1,
-     "econ": 8
+     "econ": 8.1
     },
     {
      "name": "Dunith Wellalage",
@@ -1070,11 +1073,11 @@
     },
     {
      "name": "Dushmantha Chameera",
-     "overs": 4.1,
+     "overs": 5,
      "maidens": 0,
-     "runs": 32,
+     "runs": 39,
      "wickets": 0,
-     "econ": 7.7
+     "econ": 7.8
     },
     {
      "name": "Wanindu Hasaranga",
@@ -1109,10 +1112,10 @@
    ],
    "extras": {
     "byes": 0,
-    "legByes": 0,
+    "legByes": 1,
     "noBalls": 0,
     "penalty": 0,
-    "total": 7,
+    "total": 8,
     "wides": 7
    },
    "batting_team": true,
