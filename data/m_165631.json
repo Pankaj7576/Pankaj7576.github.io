@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-16T16:05:33+05:30",
- "generated_ist": "16 Dec, 04:05 PM IST",
+ "generated": "2026-12-16T16:08:09+05:30",
+ "generated_ist": "16 Dec, 04:08 PM IST",
  "match": {
   "id": "165631",
   "label": "HAR vs JHKD",
@@ -8,8 +8,8 @@
   "series": "Vijay Hazare Trophy Elite 2026-27",
   "venue": "KSCA Cricket (3) Ground",
   "city": "Alur",
-  "state": "In Progress",
-  "status": "Jharkhand need 4 runs in 72 balls",
+  "state": "Complete",
+  "status": "Jharkhand won by 6 wkts",
   "start": "9:00 AM",
   "day": "2026-12-16",
   "toss": {
@@ -17,7 +17,7 @@
    "tossWinnerName": "Jharkhand",
    "decision": "Bowling"
   },
-  "result": "",
+  "result": "Jharkhand won by 6 wkts",
   "team1": "Haryana",
   "team2": "Jharkhand",
   "team1s": "HAR",
@@ -37,15 +37,15 @@
  },
  "balls": [
   {
-   "k": "t-1797416960482",
+   "k": "t-1797417413363",
    "innings": 2,
    "over": 0.0,
-   "txt": "Sumit Kumar [4.0-0-25-1] is back into the attack",
-   "bat": "Sharandeep Singh",
-   "bowl": "Sumit Kumar",
+   "txt": "16:06 Local Time, 10:36 GMT, 16:06 IST: Result: Jharkhand won by 6 wkts",
+   "bat": "JHKD",
+   "bowl": "",
    "tags": [],
    "kind": "text",
-   "ts": 1797416960482
+   "ts": 1797417413363
   },
   {
    "k": "ov-38",
@@ -58,6 +58,38 @@
    "kind": "over",
    "runs": 9,
    "ts": 1797417278608
+  },
+  {
+   "k": "2-38.3",
+   "innings": 2,
+   "over": 38.3,
+   "txt": "Ganesh Suthar to Sharandeep Singh, FOUR",
+   "bat": "Sharandeep Singh",
+   "bowl": "Ganesh Suthar",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797417406655
+  },
+  {
+   "k": "2-38.2",
+   "innings": 2,
+   "over": 38.2,
+   "txt": "Ganesh Suthar to Sharandeep Singh, no run",
+   "bat": "Sharandeep Singh",
+   "bowl": "Ganesh Suthar",
+   "tags": [],
+   "ts": 1797417404271
+  },
+  {
+   "k": "2-38.1",
+   "innings": 2,
+   "over": 38.1,
+   "txt": "Ganesh Suthar to Anukul Roy, 1 run",
+   "bat": "Anukul Roy",
+   "bowl": "Ganesh Suthar",
+   "tags": [],
+   "ts": 1797417403543
   },
   {
    "k": "ov-37",
@@ -210,18 +242,6 @@
    "ts": 1797416972676
   },
   {
-   "k": "ov-35",
-   "innings": 2,
-   "over": 35.99,
-   "txt": "Over 35 — 1 0 1 0 0 0",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 2,
-   "ts": 1797416956366
-  },
-  {
    "k": "2-35.6",
    "innings": 2,
    "over": 35.6,
@@ -260,36 +280,6 @@
    "bowl": "Sumit Kumar",
    "tags": [],
    "ts": 1797416964196
-  },
-  {
-   "k": "2-35.2",
-   "innings": 2,
-   "over": 35.2,
-   "txt": "Sumit Kumar to Anukul Roy, 1 run",
-   "bat": "Anukul Roy",
-   "bowl": "Sumit Kumar",
-   "tags": [],
-   "ts": 1797416963663
-  },
-  {
-   "k": "2-35.1",
-   "innings": 2,
-   "over": 35.1,
-   "txt": "Sumit Kumar to Sharandeep Singh, 1 run",
-   "bat": "Sharandeep Singh",
-   "bowl": "Sumit Kumar",
-   "tags": [],
-   "ts": 1797416962287
-  },
-  {
-   "k": "2-34.6",
-   "innings": 2,
-   "over": 34.6,
-   "txt": "Ganesh Suthar to Anukul Roy, no run",
-   "bat": "Anukul Roy",
-   "bowl": "Ganesh Suthar",
-   "tags": [],
-   "ts": 1797416956364
   }
  ],
  "posts": []

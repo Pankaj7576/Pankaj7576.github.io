@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-16T16:06:06+05:30",
- "generated_ist": "16 Dec, 04:06 PM IST",
+ "generated": "2026-12-16T16:09:08+05:30",
+ "generated_ist": "16 Dec, 04:09 PM IST",
  "match": {
   "id": "151624",
   "label": "IND vs SL",
@@ -223,6 +223,38 @@
    "kind": "over",
    "runs": 5,
    "ts": 1797417274573
+  },
+  {
+   "k": "1-27.3",
+   "innings": 1,
+   "over": 27.3,
+   "txt": "Dasun Shanaka to Rohit Sharma, no run, 97.3ks off-pace outside off, Rohit slices the slash and picks out short third",
+   "bat": "Rohit Sharma",
+   "bowl": "Dasun Shanaka",
+   "tags": [],
+   "ts": 1797417402324
+  },
+  {
+   "k": "1-27.2",
+   "innings": 1,
+   "over": 27.2,
+   "txt": "Dasun Shanaka to Rohit Sharma, no run, short of length delivery, Rohit rides the bounce and knocks it with soft hands to the left of Shanaka",
+   "bat": "Rohit Sharma",
+   "bowl": "Dasun Shanaka",
+   "tags": [],
+   "ts": 1797417369949
+  },
+  {
+   "k": "1-27.1",
+   "innings": 1,
+   "over": 27.1,
+   "txt": "Dasun Shanaka to Rohit Sharma, FOUR, 96.7s slower ball outside off, Rohit had the width and he cashes in, opens the bat face and slices the drive square on the off-side. No chance for the sweeper..",
+   "bat": "Rohit Sharma",
+   "bowl": "Dasun Shanaka",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797417337132
   },
   {
    "k": "ov-26",
@@ -863,40 +895,6 @@
    "bowl": "Dasun Shanaka",
    "tags": [],
    "ts": 1797414937234
-  },
-  {
-   "k": "1-18.3",
-   "innings": 1,
-   "over": 18.3,
-   "txt": "Dasun Shanaka to Rohit Sharma, FOUR, that's easy pickings. Shanaka strays down leg, Rohit shuffles across and sits down, laps it to fine leg and though the shot was not middled, the ball has enough to trickle into the rope",
-   "bat": "Rohit Sharma",
-   "bowl": "Dasun Shanaka",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797414881486
-  },
-  {
-   "k": "1-18.2",
-   "innings": 1,
-   "over": 18.2,
-   "txt": "Dasun Shanaka to Shubman Gill, 1 run, to sweeper cover",
-   "bat": "Shubman Gill",
-   "bowl": "Dasun Shanaka",
-   "tags": [],
-   "ts": 1797414847079
-  },
-  {
-   "k": "1-18.1",
-   "innings": 1,
-   "over": 18.1,
-   "txt": "Dasun Shanaka to Shubman Gill, FOUR, fifty for Gill. It has been a subdued knock though it has come in 47 balls. He has been playing second fiddle to Rohit but it might be time to step the ante. Full pitcher on off",
-   "bat": "Shubman Gill",
-   "bowl": "Dasun Shanaka",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797414798526
   }
  ],
  "posts": [
@@ -1001,19 +999,19 @@
   {
    "team": "India",
    "short": "IND",
-   "runs": 200,
+   "runs": 196,
    "wickets": 2,
-   "overs": 26.5,
-   "rr": 7.45,
+   "overs": 26,
+   "rr": 7.54,
    "batting": [
     {
      "name": "Rohit Sharma",
      "out": "batting",
-     "runs": 126,
-     "balls": 92,
+     "runs": 124,
+     "balls": 89,
      "fours": 14,
      "sixes": 6,
-     "sr": 136.96
+     "sr": 139.33
     },
     {
      "name": "Shubman Gill",
@@ -1036,21 +1034,21 @@
     {
      "name": "Ishan Kishan",
      "out": "batting",
-     "runs": 9,
-     "balls": 7,
+     "runs": 7,
+     "balls": 5,
      "fours": 1,
      "sixes": 0,
-     "sr": 128.57
+     "sr": 140
     }
    ],
    "bowling": [
     {
      "name": "Asitha Fernando",
-     "overs": 4.5,
+     "overs": 4,
      "maidens": 0,
-     "runs": 30,
+     "runs": 26,
      "wickets": 0,
-     "econ": 6.2
+     "econ": 6.5
     },
     {
      "name": "Dilshan Madushanka",
