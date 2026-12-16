@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-16T15:39:10+05:30",
- "generated_ist": "16 Dec, 03:39 PM IST",
+ "generated": "2026-12-16T15:42:10+05:30",
+ "generated_ist": "16 Dec, 03:42 PM IST",
  "match": {
   "id": "151624",
   "label": "IND vs SL",
@@ -136,6 +136,18 @@
    "ts": 1797413622657
   },
   {
+   "k": "ov-22",
+   "innings": 1,
+   "over": 22.99,
+   "txt": "Over 22 — 0 1 0 1 4 4",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 10,
+   "ts": 1797415794913
+  },
+  {
    "k": "ov-21",
    "innings": 1,
    "over": 21.99,
@@ -146,6 +158,60 @@
    "kind": "over",
    "runs": 8,
    "ts": 1797415604207
+  },
+  {
+   "k": "1-21.6",
+   "innings": 1,
+   "over": 21.6,
+   "txt": "Dunith Wellalage to Rohit Sharma, FOUR, to backward square leg",
+   "bat": "Rohit Sharma",
+   "bowl": "Dunith Wellalage",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797415794911
+  },
+  {
+   "k": "1-21.5",
+   "innings": 1,
+   "over": 21.5,
+   "txt": "Dunith Wellalage to Rohit Sharma, FOUR, that's a safe shot. Floated up and the ball lands in the slit, Rohit kneels down and slog sweeps it to deep mid-wicket.",
+   "bat": "Rohit Sharma",
+   "bowl": "Dunith Wellalage",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797415755878
+  },
+  {
+   "k": "1-21.4",
+   "innings": 1,
+   "over": 21.4,
+   "txt": "Dunith Wellalage to Virat Kohli, 1 run, short and outside off, Kohli cracks it in front of square and picks out the sweeper",
+   "bat": "Virat Kohli",
+   "bowl": "Dunith Wellalage",
+   "tags": [],
+   "ts": 1797415727646
+  },
+  {
+   "k": "1-21.3",
+   "innings": 1,
+   "over": 21.3,
+   "txt": "Dunith Wellalage to Virat Kohli, no run, flighted close to off, Kohli pushes it straight to cover",
+   "bat": "Virat Kohli",
+   "bowl": "Dunith Wellalage",
+   "tags": [],
+   "ts": 1797415709523
+  },
+  {
+   "k": "1-21.2",
+   "innings": 1,
+   "over": 21.2,
+   "txt": "Dunith Wellalage to Rohit Sharma, 1 run, flatter delivery, sliding in and Rohit makes room, cuts it to sweeper cover",
+   "bat": "Rohit Sharma",
+   "bowl": "Dunith Wellalage",
+   "tags": [],
+   "ts": 1797415684617
   },
   {
    "k": "1-21.1",
@@ -776,19 +842,19 @@
   {
    "team": "India",
    "short": "IND",
-   "runs": 158,
+   "runs": 166,
    "wickets": 1,
-   "overs": 21.4,
-   "rr": 7.29,
+   "overs": 22,
+   "rr": 7.55,
    "batting": [
     {
      "name": "Rohit Sharma",
      "out": "batting",
-     "runs": 101,
-     "balls": 74,
-     "fours": 11,
+     "runs": 109,
+     "balls": 76,
+     "fours": 13,
      "sixes": 5,
-     "sr": 136.49
+     "sr": 143.42
     },
     {
      "name": "Shubman Gill",
@@ -828,11 +894,11 @@
     },
     {
      "name": "Dunith Wellalage",
-     "overs": 3.4,
+     "overs": 4,
      "maidens": 0,
-     "runs": 22,
+     "runs": 30,
      "wickets": 1,
-     "econ": 6
+     "econ": 7.5
     },
     {
      "name": "Dushmantha Chameera",
