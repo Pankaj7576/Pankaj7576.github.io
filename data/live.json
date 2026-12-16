@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-16T18:51:11+05:30",
- "generated_ist": "16 Dec, 06:51 PM IST",
+ "generated": "2026-12-16T18:54:04+05:30",
+ "generated_ist": "16 Dec, 06:54 PM IST",
  "match": {
   "id": "151624",
   "label": "IND vs SL",
@@ -9,7 +9,7 @@
   "venue": "M. Chinnaswamy Stadium",
   "city": "Bengaluru",
   "state": "In Progress",
-  "status": "Sri Lanka need 380 runs",
+  "status": "Sri Lanka need 371 runs",
   "start": "2:00 PM",
   "day": "2026-12-16",
   "toss": {
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1797427163669",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Slip now moves to extra cover.",
+   "bat": "SL",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797427163669
+  },
   {
    "k": "t-1797426622131",
    "innings": 2,
@@ -686,6 +697,18 @@
    "ts": 1797413622657
   },
   {
+   "k": "ov-4",
+   "innings": 2,
+   "over": 4.99,
+   "txt": "Over 4 — 0 0 0 1 4 4",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 9,
+   "ts": 1797427343181
+  },
+  {
    "k": "ov-3",
    "innings": 2,
    "over": 3.99,
@@ -696,6 +719,50 @@
    "kind": "over",
    "runs": 11,
    "ts": 1797427050056
+  },
+  {
+   "k": "2-3.6",
+   "innings": 2,
+   "over": 3.6,
+   "txt": "Mohammed Siraj to Avishka Fernando, FOUR, back-to-back fours for Avishka Fernando.",
+   "bat": "Avishka Fernando",
+   "bowl": "Mohammed Siraj",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797427343179
+  },
+  {
+   "k": "2-3.5",
+   "innings": 2,
+   "over": 3.5,
+   "txt": "Mohammed Siraj to Avishka Fernando, FOUR, another chop on that misses the stumps and goes down to fine leg fence. Was a back of a length delivery outside off, Avishka Fernando looks to cut and gets a thick inside edge. The ball trickles down to fine leg as KL Rahul's chase goes down the drain",
+   "bat": "Avishka Fernando",
+   "bowl": "Mohammed Siraj",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797427296227
+  },
+  {
+   "k": "2-3.4",
+   "innings": 2,
+   "over": 3.4,
+   "txt": "Mohammed Siraj to Pathum Nissanka, 1 run, to third man",
+   "bat": "Pathum Nissanka",
+   "bowl": "Mohammed Siraj",
+   "tags": [],
+   "ts": 1797427248611
+  },
+  {
+   "k": "2-3.3",
+   "innings": 2,
+   "over": 3.3,
+   "txt": "Mohammed Siraj to Pathum Nissanka, no run, 139.6ks fuller length delivery wider of off. Siraj sees Nissanka coming down the track and bowled it wider. Nissanka drags it of the toe-end to mid-on",
+   "bat": "Pathum Nissanka",
+   "bowl": "Mohammed Siraj",
+   "tags": [],
+   "ts": 1797427186081
   },
   {
    "k": "2-3.2",
@@ -844,69 +911,17 @@
    "bowl": "Mohammed Siraj",
    "tags": [],
    "ts": 1797426667014
-  },
-  {
-   "k": "2-1.2",
-   "innings": 2,
-   "over": 1.2,
-   "txt": "Mohammed Siraj to Avishka Fernando, no run, not much swing on offer for Siraj too. Avishka Fernando gets behind the line of the ball and blocks it back to the bowler",
-   "bat": "Avishka Fernando",
-   "bowl": "Mohammed Siraj",
-   "tags": [],
-   "ts": 1797426626649
-  },
-  {
-   "k": "2-1.1",
-   "innings": 2,
-   "over": 1.1,
-   "txt": "Mohammed Siraj to Avishka Fernando, no run",
-   "bat": "Avishka Fernando",
-   "bowl": "Mohammed Siraj",
-   "tags": [],
-   "ts": 1797426586860
-  },
-  {
-   "k": "2-0.6",
-   "innings": 2,
-   "over": 0.6,
-   "txt": "Jasprit Bumrah to Pathum Nissanka, no run, in the channel outside off, Pathum Nissanka taps it to the off-side",
-   "bat": "Pathum Nissanka",
-   "bowl": "Jasprit Bumrah",
-   "tags": [],
-   "ts": 1797426519067
-  },
-  {
-   "k": "2-0.5",
-   "innings": 2,
-   "over": 0.5,
-   "txt": "Jasprit Bumrah to Pathum Nissanka, no run, angled into the pads, Pathum Nissanka hops across and taps it to mid-on",
-   "bat": "Pathum Nissanka",
-   "bowl": "Jasprit Bumrah",
-   "tags": [],
-   "ts": 1797426481470
-  },
-  {
-   "k": "2-0.4",
-   "innings": 2,
-   "over": 0.4,
-   "txt": "Jasprit Bumrah to Pathum Nissanka, no run, another solid drive from Nissanka. He leans onto the front foot and drives the length delivery to the left of mid-off",
-   "bat": "Pathum Nissanka",
-   "bowl": "Jasprit Bumrah",
-   "tags": [],
-   "ts": 1797426443325
-  },
-  {
-   "k": "2-0.3",
-   "innings": 2,
-   "over": 0.3,
-   "txt": "Jasprit Bumrah to Pathum Nissanka, 5 wides",
-   "bat": "Pathum Nissanka",
-   "bowl": "Jasprit Bumrah",
-   "tags": [],
-   "ts": 1797426341813
   }
  ],
  "posts": [
+  {
+   "file": "hit_151624_s1797426927592.jpg",
+   "label": "Big hit",
+   "kind": "HIT",
+   "ts": "2026-12-16T18:51",
+   "link": "posted",
+   "img": "images/hit_151624_s1797426927592.jpg"
+  },
   {
    "file": "live_151624_1806.jpg",
    "label": "Over 50 • Dasun Shanaka",
@@ -994,14 +1009,6 @@
    "ts": "2026-12-16T16:34",
    "link": "posted",
    "img": "images/hit_151624_s1797418823415.jpg"
-  },
-  {
-   "file": "mile_151624_p576_150.jpg",
-   "label": "Milestone",
-   "kind": "MILESTONE",
-   "ts": "2026-12-16T16:33",
-   "link": "posted",
-   "img": "images/mile_151624_p576_150.jpg"
   }
  ],
  "innings": [
@@ -1218,19 +1225,19 @@
   {
    "team": "Sri Lanka",
    "short": "SL",
-   "runs": 19,
+   "runs": 18,
    "wickets": 0,
-   "overs": 3.4,
-   "rr": 5.18,
+   "overs": 3.2,
+   "rr": 5.4,
    "batting": [
     {
      "name": "Pathum Nissanka",
      "out": "batting",
-     "runs": 12,
-     "balls": 14,
+     "runs": 11,
+     "balls": 12,
      "fours": 1,
      "sixes": 1,
-     "sr": 85.71
+     "sr": 91.67
     },
     {
      "name": "Avishka Fernando",
@@ -1253,11 +1260,11 @@
     },
     {
      "name": "Mohammed Siraj",
-     "overs": 1.4,
+     "overs": 1.2,
      "maidens": 0,
-     "runs": 3,
+     "runs": 2,
      "wickets": 0,
-     "econ": 1.8
+     "econ": 1.5
     }
    ],
    "fow": [],
