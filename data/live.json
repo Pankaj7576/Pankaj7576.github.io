@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-16T14:15:07+05:30",
- "generated_ist": "16 Dec, 02:15 PM IST",
+ "generated": "2026-12-16T14:18:05+05:30",
+ "generated_ist": "16 Dec, 02:18 PM IST",
  "match": {
   "id": "151624",
   "label": "IND vs SL",
@@ -246,6 +246,30 @@
    "ts": 1797323738588
   },
   {
+   "k": "ov-3",
+   "innings": 1,
+   "over": 3.99,
+   "txt": "Over 3 — 0 4 0 0 0 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 4,
+   "ts": 1797410613195
+  },
+  {
+   "k": "1-3.1",
+   "innings": 1,
+   "over": 3.1,
+   "txt": "Dilshan Madushanka to Shubman Gill, FOUR, elegance from Shubman Gill. This was nothing more than a push.",
+   "bat": "Shubman Gill",
+   "bowl": "Dilshan Madushanka",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797410717904
+  },
+  {
    "k": "ov-2",
    "innings": 1,
    "over": 2.99,
@@ -256,6 +280,16 @@
    "kind": "over",
    "runs": 5,
    "ts": 1797410333913
+  },
+  {
+   "k": "1-2.6",
+   "innings": 1,
+   "over": 2.6,
+   "txt": "Asitha Fernando to Rohit Sharma, no run, just short of the diving fielder at mid-on. Was in the air for a long time as Rohit Sharma tries to go over the top. He couldn't get under the full ball and ends up chipping it towards mid-on. The fielder moves forward and dives, but couldn't get anywhere near the pitch of the ball",
+   "bat": "Rohit Sharma",
+   "bowl": "Asitha Fernando",
+   "tags": [],
+   "ts": 1797410613193
   },
   {
    "k": "1-2.5",
@@ -466,46 +500,46 @@
   {
    "team": "India",
    "short": "IND",
-   "runs": 12,
+   "runs": 20,
    "wickets": 0,
-   "overs": 2.5,
-   "rr": 4.24,
+   "overs": 3.4,
+   "rr": 5.45,
    "batting": [
     {
      "name": "Rohit Sharma",
      "out": "batting",
      "runs": 12,
-     "balls": 15,
+     "balls": 16,
      "fours": 2,
      "sixes": 0,
-     "sr": 80
+     "sr": 75
     },
     {
      "name": "Shubman Gill",
      "out": "batting",
-     "runs": 0,
-     "balls": 2,
-     "fours": 0,
+     "runs": 7,
+     "balls": 6,
+     "fours": 1,
      "sixes": 0,
-     "sr": 0
+     "sr": 116.67
     }
    ],
    "bowling": [
     {
      "name": "Asitha Fernando",
-     "overs": 1.5,
+     "overs": 2,
      "maidens": 0,
      "runs": 7,
      "wickets": 0,
-     "econ": 3.8
+     "econ": 3.5
     },
     {
      "name": "Dilshan Madushanka",
-     "overs": 1,
+     "overs": 1.4,
      "maidens": 0,
-     "runs": 5,
+     "runs": 13,
      "wickets": 0,
-     "econ": 5
+     "econ": 7.8
     }
    ],
    "fow": [],
@@ -514,8 +548,8 @@
     "legByes": 0,
     "noBalls": 0,
     "penalty": 0,
-    "total": 0,
-    "wides": 0
+    "total": 1,
+    "wides": 1
    },
    "batting_team": true,
    "id": 2

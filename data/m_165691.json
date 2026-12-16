@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-16T14:06:19+05:30",
- "generated_ist": "16 Dec, 02:06 PM IST",
+ "generated": "2026-12-16T14:17:17+05:30",
+ "generated_ist": "16 Dec, 02:17 PM IST",
  "match": {
   "id": "165691",
   "label": "TRI vs PDC",
@@ -37,6 +37,17 @@
  },
  "balls": [
   {
+   "k": "t-1797410355856",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "A S Sarkar to Prasad Pawar, THATS OUT!! Lbw!!",
+   "bat": "Prasad Pawar",
+   "bowl": "Ajay Sarkar",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797410355856
+  },
+  {
    "k": "t-1797410035985",
    "innings": 2,
    "over": 0.0,
@@ -69,6 +80,28 @@
    "kind": "over",
    "runs": 10,
    "ts": 1797410142593
+  },
+  {
+   "k": "2-12.2",
+   "innings": 2,
+   "over": 12.2,
+   "txt": "A S Sarkar to Prasad Pawar, out Lbw!! Prasad Pawar lbw b A S Sarkar 23(24) [4s-4]",
+   "bat": "Prasad Pawar",
+   "bowl": "Ajay Sarkar",
+   "tags": [
+    "W"
+   ],
+   "ts": 1797410356593
+  },
+  {
+   "k": "2-12.1",
+   "innings": 2,
+   "over": 12.1,
+   "txt": "A S Sarkar to Prasad Pawar, no run",
+   "bat": "Prasad Pawar",
+   "bowl": "Ajay Sarkar",
+   "tags": [],
+   "ts": 1797410348607
   },
   {
    "k": "ov-11",
@@ -249,40 +282,6 @@
    "bowl": "Manisankar Murasingh",
    "tags": [],
    "ts": 1797410001063
-  },
-  {
-   "k": "2-9.3",
-   "innings": 2,
-   "over": 9.3,
-   "txt": "Murasingh to Mohit Kale, 1 run",
-   "bat": "Mohit Kale",
-   "bowl": "Manisankar Murasingh",
-   "tags": [],
-   "ts": 1797409999736
-  },
-  {
-   "k": "2-9.2",
-   "innings": 2,
-   "over": 9.2,
-   "txt": "Murasingh to Mohit Kale, FOUR",
-   "bat": "Mohit Kale",
-   "bowl": "Manisankar Murasingh",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797409998251
-  },
-  {
-   "k": "2-9.1",
-   "innings": 2,
-   "over": 9.1,
-   "txt": "Murasingh to Mohit Kale, SIX",
-   "bat": "Mohit Kale",
-   "bowl": "Manisankar Murasingh",
-   "tags": [
-    "6"
-   ],
-   "ts": 1797409395794
   }
  ],
  "posts": []

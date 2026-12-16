@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-16T14:06:40+05:30",
- "generated_ist": "16 Dec, 02:06 PM IST",
+ "generated": "2026-12-16T14:17:35+05:30",
+ "generated_ist": "16 Dec, 02:17 PM IST",
  "match": {
   "id": "165621",
   "label": "HYD vs SER",
@@ -9,7 +9,7 @@
   "venue": "KSCA Cricket (2) Ground",
   "city": "Alur",
   "state": "In Progress",
-  "status": "Services need 327 runs",
+  "status": "Services need 320 runs",
   "start": "9:00 AM",
   "day": "2026-12-16",
   "toss": {
@@ -37,37 +37,121 @@
  },
  "balls": [
   {
-   "k": "t-1797409874458",
+   "k": "t-1797410333691",
    "innings": 2,
    "over": 0.0,
-   "txt": "Saranu Nishanth, right-arm fast medium, comes into the attack",
+   "txt": "Anikethreddy, Left arm orthodox, comes into the attack",
+   "bat": "Shivam Tiwari",
+   "bowl": "Anikethreddy",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797410333691
+  },
+  {
+   "k": "t-1797410319160",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Vineet Dhankhar, right handed bat, comes to the crease",
    "bat": "Shivam Tiwari",
    "bowl": "Saranu Nishanth",
    "tags": [],
    "kind": "text",
-   "ts": 1797409874458
+   "ts": 1797410319160
   },
   {
-   "k": "t-1797409851383",
+   "k": "t-1797410311232",
    "innings": 2,
    "over": 0.0,
-   "txt": "Shivam Tiwari, right handed bat, comes to the crease",
+   "txt": "Rakshan Readdi to Rohilla, THATS OUT!! Caught!!",
+   "bat": "Rohilla",
+   "bowl": "Chinntla Rakshan Readdi",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797410311232
+  },
+  {
+   "k": "ov-10",
+   "innings": 2,
+   "over": 10.99,
+   "txt": "Over 10 — 1 0 0 1 0 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 2,
+   "ts": 1797410342737
+  },
+  {
+   "k": "ov-9",
+   "innings": 2,
+   "over": 9.99,
+   "txt": "Over 9 — 2 0 1 0 2 W",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 5,
+   "ts": 1797410312074
+  },
+  {
+   "k": "2-9.6",
+   "innings": 2,
+   "over": 9.6,
+   "txt": "Anikethreddy to Shivam Tiwari, no run",
    "bat": "Shivam Tiwari",
-   "bowl": "Chinntla Rakshan Readdi",
+   "bowl": "Anikethreddy",
    "tags": [],
-   "kind": "text",
-   "ts": 1797409851383
+   "ts": 1797410342735
   },
   {
-   "k": "t-1797409844614",
+   "k": "2-9.5",
    "innings": 2,
-   "over": 0.0,
-   "txt": "Rakshan Readdi to Suraj Vashisht, THATS OUT!! Caught!!",
-   "bat": "Suraj Vashisht",
-   "bowl": "Chinntla Rakshan Readdi",
+   "over": 9.5,
+   "txt": "Anikethreddy to Shivam Tiwari, no run",
+   "bat": "Shivam Tiwari",
+   "bowl": "Anikethreddy",
    "tags": [],
-   "kind": "text",
-   "ts": 1797409844614
+   "ts": 1797410342289
+  },
+  {
+   "k": "2-9.4",
+   "innings": 2,
+   "over": 9.4,
+   "txt": "Anikethreddy to Vineet Dhankhar, 1 run",
+   "bat": "Vineet Dhankhar",
+   "bowl": "Anikethreddy",
+   "tags": [],
+   "ts": 1797410341849
+  },
+  {
+   "k": "2-9.3",
+   "innings": 2,
+   "over": 9.3,
+   "txt": "Anikethreddy to Vineet Dhankhar, no run",
+   "bat": "Vineet Dhankhar",
+   "bowl": "Anikethreddy",
+   "tags": [],
+   "ts": 1797410339594
+  },
+  {
+   "k": "2-9.2",
+   "innings": 2,
+   "over": 9.2,
+   "txt": "Anikethreddy to Vineet Dhankhar, no run",
+   "bat": "Vineet Dhankhar",
+   "bowl": "Anikethreddy",
+   "tags": [],
+   "ts": 1797410339213
+  },
+  {
+   "k": "2-9.1",
+   "innings": 2,
+   "over": 9.1,
+   "txt": "Anikethreddy to Shivam Tiwari, 1 run",
+   "bat": "Shivam Tiwari",
+   "bowl": "Anikethreddy",
+   "tags": [],
+   "ts": 1797410338754
   },
   {
    "k": "ov-8",
@@ -82,16 +166,66 @@
    "ts": 1797409889809
   },
   {
-   "k": "ov-7",
+   "k": "2-8.6",
    "innings": 2,
-   "over": 7.99,
-   "txt": "Over 7 — 4 W 0 0 1 0",
-   "bat": "",
-   "bowl": "",
+   "over": 8.6,
+   "txt": "Rakshan Readdi to Rohilla, out Caught by Patkuri Nitish Reddy!! Rohilla c Patkuri Nitish Reddy b Rakshan Readdi 26(27) [4s-2 6s-2]",
+   "bat": "Shubham Rohilla",
+   "bowl": "Chinntla Rakshan Readdi",
+   "tags": [
+    "W"
+   ],
+   "ts": 1797410312072
+  },
+  {
+   "k": "2-8.5",
+   "innings": 2,
+   "over": 8.5,
+   "txt": "Rakshan Readdi to Rohilla, 2 runs",
+   "bat": "Shubham Rohilla",
+   "bowl": "Chinntla Rakshan Readdi",
    "tags": [],
-   "kind": "over",
-   "runs": 5,
-   "ts": 1797409866572
+   "ts": 1797410300564
+  },
+  {
+   "k": "2-8.4",
+   "innings": 2,
+   "over": 8.4,
+   "txt": "Rakshan Readdi to Rohilla, no run",
+   "bat": "Shubham Rohilla",
+   "bowl": "Chinntla Rakshan Readdi",
+   "tags": [],
+   "ts": 1797410297397
+  },
+  {
+   "k": "2-8.3",
+   "innings": 2,
+   "over": 8.3,
+   "txt": "Rakshan Readdi to Shivam Tiwari, 1 run",
+   "bat": "Shivam Tiwari",
+   "bowl": "Chinntla Rakshan Readdi",
+   "tags": [],
+   "ts": 1797410296994
+  },
+  {
+   "k": "2-8.2",
+   "innings": 2,
+   "over": 8.2,
+   "txt": "Rakshan Readdi to Shivam Tiwari, no run",
+   "bat": "Shivam Tiwari",
+   "bowl": "Chinntla Rakshan Readdi",
+   "tags": [],
+   "ts": 1797410295030
+  },
+  {
+   "k": "2-8.1",
+   "innings": 2,
+   "over": 8.1,
+   "txt": "Rakshan Readdi to Shivam Tiwari, 2 runs",
+   "bat": "Shivam Tiwari",
+   "bowl": "Chinntla Rakshan Readdi",
+   "tags": [],
+   "ts": 1797410294693
   },
   {
    "k": "2-7.6",
@@ -148,142 +282,6 @@
     "4"
    ],
    "ts": 1797409883779
-  },
-  {
-   "k": "2-7.1",
-   "innings": 2,
-   "over": 7.1,
-   "txt": "Saranu Nishanth to Shivam Tiwari, 1 run",
-   "bat": "Shivam Tiwari",
-   "bowl": "Saranu Nishanth",
-   "tags": [],
-   "ts": 1797409881479
-  },
-  {
-   "k": "ov-6",
-   "innings": 2,
-   "over": 6.99,
-   "txt": "Over 6 — 0 1 0 0 0 1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 2,
-   "ts": 1797409825175
-  },
-  {
-   "k": "2-6.6",
-   "innings": 2,
-   "over": 6.6,
-   "txt": "Rakshan Readdi to Rohilla, no run",
-   "bat": "Shubham Rohilla",
-   "bowl": "Chinntla Rakshan Readdi",
-   "tags": [],
-   "ts": 1797409866570
-  },
-  {
-   "k": "2-6.5",
-   "innings": 2,
-   "over": 6.5,
-   "txt": "Rakshan Readdi to Shivam Tiwari, 1 run",
-   "bat": "Shivam Tiwari",
-   "bowl": "Chinntla Rakshan Readdi",
-   "tags": [],
-   "ts": 1797409866046
-  },
-  {
-   "k": "2-6.4",
-   "innings": 2,
-   "over": 6.4,
-   "txt": "Rakshan Readdi to Shivam Tiwari, no run",
-   "bat": "Shivam Tiwari",
-   "bowl": "Chinntla Rakshan Readdi",
-   "tags": [],
-   "ts": 1797409863819
-  },
-  {
-   "k": "2-6.3",
-   "innings": 2,
-   "over": 6.3,
-   "txt": "Rakshan Readdi to Shivam Tiwari, no run",
-   "bat": "Shivam Tiwari",
-   "bowl": "Chinntla Rakshan Readdi",
-   "tags": [],
-   "ts": 1797409862769
-  },
-  {
-   "k": "2-6.2",
-   "innings": 2,
-   "over": 6.2,
-   "txt": "Rakshan Readdi to Suraj Vashisht, out Caught by Saranu Nishanth!! Suraj Vashisht c Saranu Nishanth b Rakshan Readdi 6(20) [4s-1]",
-   "bat": "Suraj Vashisht",
-   "bowl": "Chinntla Rakshan Readdi",
-   "tags": [
-    "W"
-   ],
-   "ts": 1797409845321
-  },
-  {
-   "k": "2-6.1",
-   "innings": 2,
-   "over": 6.1,
-   "txt": "Rakshan Readdi to Suraj Vashisht, FOUR",
-   "bat": "Suraj Vashisht",
-   "bowl": "Chinntla Rakshan Readdi",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797409829356
-  },
-  {
-   "k": "2-5.6",
-   "innings": 2,
-   "over": 5.6,
-   "txt": "Ajay Dev Goud to Suraj Vashisht, 1 run",
-   "bat": "Suraj Vashisht",
-   "bowl": "Ajay Dev Goud",
-   "tags": [],
-   "ts": 1797409825173
-  },
-  {
-   "k": "2-5.5",
-   "innings": 2,
-   "over": 5.5,
-   "txt": "Ajay Dev Goud to Suraj Vashisht, no run",
-   "bat": "Suraj Vashisht",
-   "bowl": "Ajay Dev Goud",
-   "tags": [],
-   "ts": 1797409821757
-  },
-  {
-   "k": "2-5.4",
-   "innings": 2,
-   "over": 5.4,
-   "txt": "Ajay Dev Goud to Suraj Vashisht, no run",
-   "bat": "Suraj Vashisht",
-   "bowl": "Ajay Dev Goud",
-   "tags": [],
-   "ts": 1797409821398
-  },
-  {
-   "k": "2-5.3",
-   "innings": 2,
-   "over": 5.3,
-   "txt": "Ajay Dev Goud to Suraj Vashisht, no run",
-   "bat": "Suraj Vashisht",
-   "bowl": "Ajay Dev Goud",
-   "tags": [],
-   "ts": 1797409821121
-  },
-  {
-   "k": "2-5.2",
-   "innings": 2,
-   "over": 5.2,
-   "txt": "Ajay Dev Goud to Rohilla, 1 run",
-   "bat": "Shubham Rohilla",
-   "bowl": "Ajay Dev Goud",
-   "tags": [],
-   "ts": 1797409820747
   }
  ],
  "posts": []
