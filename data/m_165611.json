@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-16T15:01:37+05:30",
- "generated_ist": "16 Dec, 03:01 PM IST",
+ "generated": "2026-12-16T15:12:35+05:30",
+ "generated_ist": "16 Dec, 03:12 PM IST",
  "match": {
   "id": "165611",
   "label": "SAUR vs GUJ",
@@ -9,7 +9,7 @@
   "venue": "KSCA Cricket Ground",
   "city": "Alur",
   "state": "In Progress",
-  "status": "Gujarat need 174 runs",
+  "status": "Gujarat need 156 runs",
   "start": "9:00 AM",
   "day": "2026-12-16",
   "toss": {
@@ -37,27 +37,229 @@
  },
  "balls": [
   {
-   "k": "t-1797413190202",
+   "k": "t-1797413960187",
    "innings": 2,
    "over": 0.0,
-   "txt": "Prerak Mankad, right-arm medium, comes into the attack",
-   "bat": "Jaymeet Patel",
-   "bowl": "Prerak Mankad",
+   "txt": "Axar Patel, left handed bat, comes to the crease",
+   "bat": "Axar Patel",
+   "bowl": "Ankur Panwar",
    "tags": [],
    "kind": "text",
-   "ts": 1797413190202
+   "ts": 1797413960187
   },
   {
-   "k": "ov-20",
+   "k": "t-1797413681976",
    "innings": 2,
-   "over": 20.99,
-   "txt": "Over 20 — 1 0 0 4 2 0",
+   "over": 0.0,
+   "txt": "Ankur Panwar to Aarya Desai, THATS OUT!! Caught!!",
+   "bat": "Aarya Desai",
+   "bowl": "Ankur Panwar",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797413681976
+  },
+  {
+   "k": "t-1797413665338",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Ankur Panwar [4.0-0-17-1] is back into the attack",
+   "bat": "Aarya Desai",
+   "bowl": "Ankur Panwar",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797413665338
+  },
+  {
+   "k": "ov-23",
+   "innings": 2,
+   "over": 23.99,
+   "txt": "Over 23 — 6 W 0 4 0 1",
    "bat": "",
    "bowl": "",
    "tags": [],
    "kind": "over",
-   "runs": 7,
-   "ts": 1797413199311
+   "runs": 11,
+   "ts": 1797413966271
+  },
+  {
+   "k": "ov-22",
+   "innings": 2,
+   "over": 22.99,
+   "txt": "Over 22 — 0 0 1 1 1 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 4,
+   "ts": 1797413539033
+  },
+  {
+   "k": "2-22.6",
+   "innings": 2,
+   "over": 22.6,
+   "txt": "Ankur Panwar to Axar Patel, 1 run",
+   "bat": "Axar Patel",
+   "bowl": "Ankur Panwar",
+   "tags": [],
+   "ts": 1797413966269
+  },
+  {
+   "k": "2-22.5",
+   "innings": 2,
+   "over": 22.5,
+   "txt": "Ankur Panwar to Axar Patel, no run",
+   "bat": "Axar Patel",
+   "bowl": "Ankur Panwar",
+   "tags": [],
+   "ts": 1797413964335
+  },
+  {
+   "k": "2-22.4",
+   "innings": 2,
+   "over": 22.4,
+   "txt": "Ankur Panwar to Axar Patel, FOUR",
+   "bat": "Axar Patel",
+   "bowl": "Ankur Panwar",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797413963910
+  },
+  {
+   "k": "2-22.3",
+   "innings": 2,
+   "over": 22.3,
+   "txt": "Ankur Panwar to Axar Patel, no run",
+   "bat": "Axar Patel",
+   "bowl": "Ankur Panwar",
+   "tags": [],
+   "ts": 1797413961187
+  },
+  {
+   "k": "2-22.2",
+   "innings": 2,
+   "over": 22.2,
+   "txt": "Ankur Panwar to Aarya Desai, out Caught by Vishvaraj Jadeja!! Aarya Desai c Vishvaraj Jadeja b Ankur Panwar 69(62) [4s-8 6s-3]",
+   "bat": "Aarya Desai",
+   "bowl": "Ankur Panwar",
+   "tags": [
+    "W"
+   ],
+   "ts": 1797413682687
+  },
+  {
+   "k": "2-22.1",
+   "innings": 2,
+   "over": 22.1,
+   "txt": "Ankur Panwar to Aarya Desai, SIX",
+   "bat": "Aarya Desai",
+   "bowl": "Ankur Panwar",
+   "tags": [
+    "6"
+   ],
+   "ts": 1797413667799
+  },
+  {
+   "k": "ov-21",
+   "innings": 2,
+   "over": 21.99,
+   "txt": "Over 21 — 1 6 1 1 1 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 11,
+   "ts": 1797413524176
+  },
+  {
+   "k": "2-21.6",
+   "innings": 2,
+   "over": 21.6,
+   "txt": "Prerak Mankad to Aarya Desai, 1 run",
+   "bat": "Aarya Desai",
+   "bowl": "Prerak Mankad",
+   "tags": [],
+   "ts": 1797413539031
+  },
+  {
+   "k": "2-21.5",
+   "innings": 2,
+   "over": 21.5,
+   "txt": "Prerak Mankad to Jaymeet Patel, 1 run",
+   "bat": "Jaymeet Patel",
+   "bowl": "Prerak Mankad",
+   "tags": [],
+   "ts": 1797413537578
+  },
+  {
+   "k": "2-21.4",
+   "innings": 2,
+   "over": 21.4,
+   "txt": "Prerak Mankad to Aarya Desai, 1 run",
+   "bat": "Aarya Desai",
+   "bowl": "Prerak Mankad",
+   "tags": [],
+   "ts": 1797413536060
+  },
+  {
+   "k": "2-21.3",
+   "innings": 2,
+   "over": 21.3,
+   "txt": "Prerak Mankad to Jaymeet Patel, 1 run",
+   "bat": "Jaymeet Patel",
+   "bowl": "Prerak Mankad",
+   "tags": [],
+   "ts": 1797413534540
+  },
+  {
+   "k": "2-21.2",
+   "innings": 2,
+   "over": 21.2,
+   "txt": "Prerak Mankad to Jaymeet Patel, no run",
+   "bat": "Jaymeet Patel",
+   "bowl": "Prerak Mankad",
+   "tags": [],
+   "ts": 1797413531685
+  },
+  {
+   "k": "2-21.1",
+   "innings": 2,
+   "over": 21.1,
+   "txt": "Prerak Mankad to Jaymeet Patel, no run",
+   "bat": "Jaymeet Patel",
+   "bowl": "Prerak Mankad",
+   "tags": [],
+   "ts": 1797413531271
+  },
+  {
+   "k": "2-20.6",
+   "innings": 2,
+   "over": 20.6,
+   "txt": "Pranav Karia to Jaymeet Patel, 1 run",
+   "bat": "Jaymeet Patel",
+   "bowl": "Pranav Karia",
+   "tags": [],
+   "ts": 1797413524174
+  },
+  {
+   "k": "2-20.5",
+   "innings": 2,
+   "over": 20.5,
+   "txt": "Pranav Karia to Aarya Desai, 1 run",
+   "bat": "Aarya Desai",
+   "bowl": "Pranav Karia",
+   "tags": [],
+   "ts": 1797413522819
+  },
+  {
+   "k": "2-20.4",
+   "innings": 2,
+   "over": 20.4,
+   "txt": "Pranav Karia to Jaymeet Patel, 1 run",
+   "bat": "Jaymeet Patel",
+   "bowl": "Pranav Karia",
+   "tags": [],
+   "ts": 1797413521487
   },
   {
    "k": "2-20.3",
@@ -80,204 +282,6 @@
     "6"
    ],
    "ts": 1797413209813
-  },
-  {
-   "k": "2-20.1",
-   "innings": 2,
-   "over": 20.1,
-   "txt": "Pranav Karia to Jaymeet Patel, 1 run",
-   "bat": "Jaymeet Patel",
-   "bowl": "Pranav Karia",
-   "tags": [],
-   "ts": 1797413208342
-  },
-  {
-   "k": "ov-19",
-   "innings": 2,
-   "over": 19.99,
-   "txt": "Over 19 — 0 1 1 1 1 0",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 4,
-   "ts": 1797412894310
-  },
-  {
-   "k": "2-19.6",
-   "innings": 2,
-   "over": 19.6,
-   "txt": "Prerak Mankad to Aarya Desai, no run",
-   "bat": "Aarya Desai",
-   "bowl": "Prerak Mankad",
-   "tags": [],
-   "ts": 1797413199309
-  },
-  {
-   "k": "2-19.5",
-   "innings": 2,
-   "over": 19.5,
-   "txt": "Prerak Mankad to Aarya Desai, 2 runs",
-   "bat": "Aarya Desai",
-   "bowl": "Prerak Mankad",
-   "tags": [],
-   "ts": 1797413198150
-  },
-  {
-   "k": "2-19.4",
-   "innings": 2,
-   "over": 19.4,
-   "txt": "Prerak Mankad to Aarya Desai, FOUR",
-   "bat": "Aarya Desai",
-   "bowl": "Prerak Mankad",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797413196656
-  },
-  {
-   "k": "2-19.3",
-   "innings": 2,
-   "over": 19.3,
-   "txt": "Prerak Mankad to Aarya Desai, no run",
-   "bat": "Aarya Desai",
-   "bowl": "Prerak Mankad",
-   "tags": [],
-   "ts": 1797413194232
-  },
-  {
-   "k": "2-19.2",
-   "innings": 2,
-   "over": 19.2,
-   "txt": "Prerak Mankad to Aarya Desai, no run",
-   "bat": "Aarya Desai",
-   "bowl": "Prerak Mankad",
-   "tags": [],
-   "ts": 1797413193872
-  },
-  {
-   "k": "2-19.1",
-   "innings": 2,
-   "over": 19.1,
-   "txt": "Prerak Mankad to Jaymeet Patel, 1 run",
-   "bat": "Jaymeet Patel",
-   "bowl": "Prerak Mankad",
-   "tags": [],
-   "ts": 1797413193454
-  },
-  {
-   "k": "ov-18",
-   "innings": 2,
-   "over": 18.99,
-   "txt": "Over 18 — 1 1 0 4 0 0",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 6,
-   "ts": 1797412803260
-  },
-  {
-   "k": "2-18.6",
-   "innings": 2,
-   "over": 18.6,
-   "txt": "Pranav Karia to Aarya Desai, no run",
-   "bat": "Aarya Desai",
-   "bowl": "Pranav Karia",
-   "tags": [],
-   "ts": 1797412894308
-  },
-  {
-   "k": "2-18.5",
-   "innings": 2,
-   "over": 18.5,
-   "txt": "Pranav Karia to Jaymeet Patel, 1 run",
-   "bat": "Jaymeet Patel",
-   "bowl": "Pranav Karia",
-   "tags": [],
-   "ts": 1797412821881
-  },
-  {
-   "k": "2-18.4",
-   "innings": 2,
-   "over": 18.4,
-   "txt": "Pranav Karia to Aarya Desai, 1 run",
-   "bat": "Aarya Desai",
-   "bowl": "Pranav Karia",
-   "tags": [],
-   "ts": 1797412820160
-  },
-  {
-   "k": "2-18.3",
-   "innings": 2,
-   "over": 18.3,
-   "txt": "Pranav Karia to Jaymeet Patel, 1 run",
-   "bat": "Jaymeet Patel",
-   "bowl": "Pranav Karia",
-   "tags": [],
-   "ts": 1797412817619
-  },
-  {
-   "k": "2-18.2",
-   "innings": 2,
-   "over": 18.2,
-   "txt": "Pranav Karia to Aarya Desai, 1 run",
-   "bat": "Aarya Desai",
-   "bowl": "Pranav Karia",
-   "tags": [],
-   "ts": 1797412816152
-  },
-  {
-   "k": "2-18.1",
-   "innings": 2,
-   "over": 18.1,
-   "txt": "Pranav Karia to Aarya Desai, no run",
-   "bat": "Aarya Desai",
-   "bowl": "Pranav Karia",
-   "tags": [],
-   "ts": 1797412813367
-  },
-  {
-   "k": "2-17.6",
-   "innings": 2,
-   "over": 17.6,
-   "txt": "Chirag Jani to Jaymeet Patel, no run",
-   "bat": "Jaymeet Patel",
-   "bowl": "Chirag Jani",
-   "tags": [],
-   "ts": 1797412803258
-  },
-  {
-   "k": "2-17.5",
-   "innings": 2,
-   "over": 17.5,
-   "txt": "Chirag Jani to Jaymeet Patel, no run",
-   "bat": "Jaymeet Patel",
-   "bowl": "Chirag Jani",
-   "tags": [],
-   "ts": 1797412802876
-  },
-  {
-   "k": "2-17.4",
-   "innings": 2,
-   "over": 17.4,
-   "txt": "Chirag Jani to Jaymeet Patel, FOUR",
-   "bat": "Jaymeet Patel",
-   "bowl": "Chirag Jani",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797412801782
-  },
-  {
-   "k": "2-17.3",
-   "innings": 2,
-   "over": 17.3,
-   "txt": "Chirag Jani to Jaymeet Patel, no run",
-   "bat": "Jaymeet Patel",
-   "bowl": "Chirag Jani",
-   "tags": [],
-   "ts": 1797412798899
   }
  ],
  "posts": []
