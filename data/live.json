@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-16T15:36:06+05:30",
- "generated_ist": "16 Dec, 03:36 PM IST",
+ "generated": "2026-12-16T15:39:10+05:30",
+ "generated_ist": "16 Dec, 03:39 PM IST",
  "match": {
   "id": "151624",
   "label": "IND vs SL",
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1797415606205",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Most 100s in List A cricket 61 - Virat Kohli (345 innings)60 - Sachin Tendulkar (538 innings)44 - Graham Gooch (601 innings)41 - Rohit Sharma (358 innings)40 - Graeme Hick (630 innings)39 - Kumar Sangakkara (501 innings)",
+   "bat": "IND",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797415606205
+  },
   {
    "k": "t-1797415387786",
    "innings": 1,
@@ -125,6 +136,28 @@
    "ts": 1797413622657
   },
   {
+   "k": "ov-21",
+   "innings": 1,
+   "over": 21.99,
+   "txt": "Over 21 — 1 4 1 1 0 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 8,
+   "ts": 1797415604207
+  },
+  {
+   "k": "1-21.1",
+   "innings": 1,
+   "over": 21.1,
+   "txt": "Dunith Wellalage to Rohit Sharma, no run",
+   "bat": "Rohit Sharma",
+   "bowl": "Dunith Wellalage",
+   "tags": [],
+   "ts": 1797415662940
+  },
+  {
    "k": "ov-20",
    "innings": 1,
    "over": 20.99,
@@ -135,6 +168,36 @@
    "kind": "over",
    "runs": 5,
    "ts": 1797415315837
+  },
+  {
+   "k": "1-20.6",
+   "innings": 1,
+   "over": 20.6,
+   "txt": "Dilshan Madushanka to Rohit Sharma, 1 run, to backward point",
+   "bat": "Rohit Sharma",
+   "bowl": "Dilshan Madushanka",
+   "tags": [],
+   "ts": 1797415604205
+  },
+  {
+   "k": "1-20.5",
+   "innings": 1,
+   "over": 20.5,
+   "txt": "Dilshan Madushanka to Rohit Sharma, no run, well-directed bouncer. 131.1ks angled in, Rohit spotted it a little but managed to sway out of the way",
+   "bat": "Rohit Sharma",
+   "bowl": "Dilshan Madushanka",
+   "tags": [],
+   "ts": 1797415564142
+  },
+  {
+   "k": "1-20.4",
+   "innings": 1,
+   "over": 20.4,
+   "txt": "Dilshan Madushanka to Virat Kohli, 1 run, 127.4ks short and banged in, Kohli swivels nicely and pulls along the ground to deep mid-wicket",
+   "bat": "Virat Kohli",
+   "bowl": "Dilshan Madushanka",
+   "tags": [],
+   "ts": 1797415522268
   },
   {
    "k": "1-20.3",
@@ -713,28 +776,37 @@
   {
    "team": "India",
    "short": "IND",
-   "runs": 137,
-   "wickets": 0,
-   "overs": 18.3,
-   "rr": 7.41,
+   "runs": 158,
+   "wickets": 1,
+   "overs": 21.4,
+   "rr": 7.29,
    "batting": [
     {
      "name": "Rohit Sharma",
      "out": "batting",
-     "runs": 85,
-     "balls": 63,
-     "fours": 8,
+     "runs": 101,
+     "balls": 74,
+     "fours": 11,
      "sixes": 5,
-     "sr": 134.92
+     "sr": 136.49
     },
     {
      "name": "Shubman Gill",
-     "out": "batting",
-     "runs": 51,
-     "balls": 48,
+     "out": "c Wanindu Hasaranga b Dunith Wellalage",
+     "runs": 52,
+     "balls": 50,
      "fours": 6,
      "sixes": 1,
-     "sr": 106.25
+     "sr": 104
+    },
+    {
+     "name": "Virat Kohli",
+     "out": "batting",
+     "runs": 4,
+     "balls": 6,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 66.67
     }
    ],
    "bowling": [
@@ -748,19 +820,19 @@
     },
     {
      "name": "Dilshan Madushanka",
-     "overs": 3,
+     "overs": 4,
      "maidens": 0,
-     "runs": 25,
+     "runs": 33,
      "wickets": 0,
-     "econ": 8.3
+     "econ": 8.2
     },
     {
      "name": "Dunith Wellalage",
-     "overs": 2,
+     "overs": 3.4,
      "maidens": 0,
-     "runs": 15,
-     "wickets": 0,
-     "econ": 7.5
+     "runs": 22,
+     "wickets": 1,
+     "econ": 6
     },
     {
      "name": "Dushmantha Chameera",
@@ -780,14 +852,21 @@
     },
     {
      "name": "Dasun Shanaka",
-     "overs": 2.3,
+     "overs": 3,
      "maidens": 0,
-     "runs": 19,
+     "runs": 25,
      "wickets": 0,
-     "econ": 7.6
+     "econ": 8.3
     }
    ],
-   "fow": [],
+   "fow": [
+    {
+     "name": "Shubman Gill",
+     "over": 19.1,
+     "runs": 143,
+     "n": 1
+    }
+   ],
    "extras": {
     "byes": 0,
     "legByes": 0,

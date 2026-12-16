@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-16T15:27:11+05:30",
- "generated_ist": "16 Dec, 03:27 PM IST",
+ "generated": "2026-12-16T15:38:10+05:30",
+ "generated_ist": "16 Dec, 03:38 PM IST",
  "match": {
   "id": "167440",
   "label": "ADS vs SYT",
@@ -8,8 +8,8 @@
   "series": "Big Bash League 2026-27",
   "venue": "Manuka Oval",
   "city": "Canberra",
-  "state": "Innings Break",
-  "status": "Innings Break",
+  "state": "In Progress",
+  "status": "Sydney Thunder need 191 runs",
   "start": "1:45 PM",
   "day": "2026-12-16",
   "toss": {
@@ -17,7 +17,7 @@
    "tossWinnerName": "Sydney Thunder",
    "decision": "Bowling"
   },
-  "result": "Innings Break",
+  "result": "",
   "team1": "Sydney Thunder",
   "team2": "Adelaide Strikers",
   "team1s": "SYT",
@@ -37,256 +37,211 @@
  },
  "balls": [
   {
-   "k": "t-1797414895807",
-   "innings": 1,
+   "k": "t-1797415518501",
+   "innings": 2,
    "over": 0.0,
-   "txt": "Right then, the Strikers have posted a formidable total, and the Thunder have a mountain to climb. The players and officials are making their way out to the middle, and we're all set to get the second innings underway..",
-   "bat": "ADS",
+   "txt": "Henry Thornton, right-arm fast, comes into the attack",
+   "bat": "Sam Konstas",
+   "bowl": "Thornton",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797415518501
+  },
+  {
+   "k": "t-1797415219769",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Ben Stokes, right-arm fast medium, comes into the attack",
+   "bat": "Sam Konstas",
+   "bowl": "Stokes",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797415219769
+  },
+  {
+   "k": "t-1797415037620",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "David Warner and Sam Konstas are at the crease. David Warner is on strike. Jerrssis Wadia will open the attack",
+   "bat": "SYT",
    "bowl": "",
    "tags": [],
    "kind": "text",
-   "ts": 1797414895807
+   "ts": 1797415037620
   },
   {
-   "k": "t-1797414182481",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "20:43 Local Time, 09:43 GMT, 15:13 IST: That is an excellent finish by the Strikers as they post 223/3 - the highest BBL total at this ground. They got a flying start with Matt Short and Ben Stokes putting together a 100-plus opening stand. Short was at his aggressive best, smashing five sixes on his way to 78. They lost quick wickets in the middle, before Mark Chapman and Liam Scott combined in a 67-run stand to propel them past 200 and on to 223. The pitch looks good for batting, but it is still a tricky chase as slower short deliveries dug into the surface are difficult to score off. Join us back for the chase shortly.",
-   "bat": "ADS",
-   "bowl": "",
-   "tags": [],
-   "kind": "text",
-   "ts": 1797414182481
-  },
-  {
-   "k": "t-1797413882417",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Daniel Sams [3.0-0-38-1] is back into the attack",
-   "bat": "Liam Scott",
-   "bowl": "Daniel Sams",
-   "tags": [],
-   "kind": "text",
-   "ts": 1797413882417
-  },
-  {
-   "k": "t-1797413612837",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Trent Boult [3.0-0-26-1] is back into the attack",
-   "bat": "Liam Scott",
-   "bowl": "Trent Boult",
-   "tags": [],
-   "kind": "text",
-   "ts": 1797413612837
-  },
-  {
-   "k": "ov-20",
-   "innings": 1,
-   "over": 20.99,
-   "txt": "Over 20 — 0 1 0 6 2 3",
+   "k": "ov-2",
+   "innings": 2,
+   "over": 2.99,
+   "txt": "Over 2 — 1 2 4 N2 0 1 1",
    "bat": "",
    "bowl": "",
    "tags": [],
    "kind": "over",
    "runs": 12,
-   "ts": 1797414112025
+   "ts": 1797415458744
   },
   {
-   "k": "ov-19",
-   "innings": 1,
-   "over": 19.99,
-   "txt": "Over 19 — 6 1 1 4 1 4",
+   "k": "2-2.2",
+   "innings": 2,
+   "over": 2.2,
+   "txt": "Thornton to David Warner, SIX, to deep mid-wicket",
+   "bat": "David Warner",
+   "bowl": "Henry Thornton",
+   "tags": [
+    "6"
+   ],
+   "ts": 1797415659623
+  },
+  {
+   "k": "2-2.1",
+   "innings": 2,
+   "over": 2.1,
+   "txt": "Thornton to Sam Konstas, 1 run, to backward square leg",
+   "bat": "Sam Konstas",
+   "bowl": "Henry Thornton",
+   "tags": [],
+   "ts": 1797415628888
+  },
+  {
+   "k": "ov-1",
+   "innings": 2,
+   "over": 1.99,
+   "txt": "Over 1 — 0 4 4 4 0 0",
    "bat": "",
    "bowl": "",
    "tags": [],
    "kind": "over",
-   "runs": 17,
-   "ts": 1797413823487
+   "runs": 12,
+   "ts": 1797415158229
   },
   {
-   "k": "1-19.6",
-   "innings": 1,
-   "over": 19.6,
-   "txt": "Daniel Sams to Mark Chapman, 3 runs, they finish well in the end, Chapman smashes it straight down the ground and runs well for the third. The fielder in the deep was bit slow to the ball and the throw also was weak",
-   "bat": "Mark Chapman",
-   "bowl": "Daniel Sams",
+   "k": "2-1.6",
+   "innings": 2,
+   "over": 1.6,
+   "txt": "Stokes to Sam Konstas, 1 run, tails into the pads, and Konstas gets an inside edge onto it. The ball rolls away towards fine leg",
+   "bat": "Sam Konstas",
+   "bowl": "Ben Stokes",
    "tags": [],
-   "ts": 1797414112023
+   "ts": 1797415458742
   },
   {
-   "k": "1-19.5",
-   "innings": 1,
-   "over": 19.5,
-   "txt": "Daniel Sams to Mark Chapman, 2 runs, excellent stop by Maddison in the deep, Chapman gives him the charge and lofts it to deep mid-wicket, Maddison runs in and pushes the ball back into the ground",
-   "bat": "Mark Chapman",
-   "bowl": "Daniel Sams",
+   "k": "2-1.5",
+   "innings": 2,
+   "over": 1.5,
+   "txt": "Stokes to David Warner, 1 run, very full on the toes, David Warner works it to deep square leg for a single",
+   "bat": "David Warner",
+   "bowl": "Ben Stokes",
    "tags": [],
-   "ts": 1797414059314
+   "ts": 1797415421615
   },
   {
-   "k": "1-19.4",
-   "innings": 1,
-   "over": 19.4,
-   "txt": "Daniel Sams to Mark Chapman, SIX, he's picked it and sends it packing right into the stands. The slower short delivery, Chapman was camping back and hammers the pull and clears the ropes towards deep mid-wicket",
-   "bat": "Mark Chapman",
-   "bowl": "Daniel Sams",
-   "tags": [
-    "6"
-   ],
-   "ts": 1797414007359
-  },
-  {
-   "k": "1-19.3",
-   "innings": 1,
-   "over": 19.3,
-   "txt": "Daniel Sams to Mark Chapman, no run, full and on the pads, Chapman misses out on that as it brushes the pads. Sam Billings dives to his right and stops it",
-   "bat": "Mark Chapman",
-   "bowl": "Daniel Sams",
+   "k": "2-1.4",
+   "innings": 2,
+   "over": 1.4,
+   "txt": "Stokes to David Warner, no run, free hit and it's a half-volley outside off, David Warner drives it neatly to cover",
+   "bat": "David Warner",
+   "bowl": "Ben Stokes",
    "tags": [],
-   "ts": 1797413970462
+   "ts": 1797415391612
   },
   {
-   "k": "1-19.2",
-   "innings": 1,
-   "over": 19.2,
-   "txt": "Daniel Sams to Liam Scott, 1 run, slower and wider outside off, Scott reaches out and drags it in the air to long-on",
-   "bat": "Liam Scott",
-   "bowl": "Daniel Sams",
-   "tags": [],
-   "ts": 1797413925861
-  },
-  {
-   "k": "1-19.1",
-   "innings": 1,
-   "over": 19.1,
-   "txt": "Daniel Sams to Liam Scott, no run, well bowled, slower length delivery, Scott moves across to the off side and misses out on the scoop shot",
-   "bat": "Liam Scott",
-   "bowl": "Daniel Sams",
-   "tags": [],
-   "ts": 1797413891482
-  },
-  {
-   "k": "ov-18",
-   "innings": 1,
-   "over": 18.99,
-   "txt": "Over 18 — Wd N 0 1 4 1 1 4",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 13,
-   "ts": 1797413552650
-  },
-  {
-   "k": "1-18.6",
-   "innings": 1,
-   "over": 18.6,
-   "txt": "Trent Boult to Mark Chapman, FOUR, brilliant innovation, low full-toss just outside off, Chapman switches gears and reverse paddle it past the fielder to third man",
-   "bat": "Mark Chapman",
-   "bowl": "Trent Boult",
+   "k": "2-1.3",
+   "innings": 2,
+   "over": 1.3,
+   "txt": "Stokes to David Warner, FOUR, errs in length as Ben Stokes drops it full and David Warner is not going to miss out, launching it over mid-off for a boundary. And does it after clearing his front leg",
+   "bat": "David Warner",
+   "bowl": "Ben Stokes",
    "tags": [
     "4"
    ],
-   "ts": 1797413823485
+   "ts": 1797415299285
   },
   {
-   "k": "1-18.5",
-   "innings": 1,
-   "over": 18.5,
-   "txt": "Trent Boult to Liam Scott, 1 run, nails the yorker, Scott goes hard at it and edges it onto the pads, the ball rolls away to cover",
-   "bat": "Liam Scott",
-   "bowl": "Trent Boult",
+   "k": "2-1.2",
+   "innings": 2,
+   "over": 1.2,
+   "txt": "Stokes to David Warner, 2 runs, slants away off the length once again. The left-hander looks to go down the ground but doesn't quite get hold of it. Gets just enough on it to clear mid-on and comes back for two",
+   "bat": "David Warner",
+   "bowl": "Ben Stokes",
    "tags": [],
-   "ts": 1797413799166
+   "ts": 1797415269768
   },
   {
-   "k": "1-18.4",
-   "innings": 1,
-   "over": 18.4,
-   "txt": "Trent Boult to Liam Scott, FOUR, the slower short delivery, it took ages to come and Scott waits for it and pulls it right in the gap to deep square leg, the partnership between Liam Scott and Mark Chapman is now 50",
-   "bat": "Liam Scott",
-   "bowl": "Trent Boult",
+   "k": "2-1.1",
+   "innings": 2,
+   "over": 1.1,
+   "txt": "Stokes to Sam Konstas, 1 run, wow, that almost sneaks through! Comes back in sharply off a length, and Konstas is caught flat-footed. Somehow manages to get an inside edge on it, and the ball dribbles away towards deep fine leg",
+   "bat": "Sam Konstas",
+   "bowl": "Ben Stokes",
+   "tags": [],
+   "ts": 1797415228264
+  },
+  {
+   "k": "2-0.6",
+   "innings": 2,
+   "over": 0.6,
+   "txt": "Jerrssis Wadia to David Warner, no run, shapes away off the fullish length, David Warner backs away and drives to cover",
+   "bat": "David Warner",
+   "bowl": "Jerrssis Wadia",
+   "tags": [],
+   "ts": 1797415158227
+  },
+  {
+   "k": "2-0.5",
+   "innings": 2,
+   "over": 0.5,
+   "txt": "Jerrssis Wadia to David Warner, no run, knocks this flat delivery back to Jerrssis Wadia",
+   "bat": "David Warner",
+   "bowl": "Jerrssis Wadia",
+   "tags": [],
+   "ts": 1797415138588
+  },
+  {
+   "k": "2-0.4",
+   "innings": 2,
+   "over": 0.4,
+   "txt": "Jerrssis Wadia to David Warner, FOUR, stays on the fuller side, but the line is just outside off. The left-hander gets an inside half of the bat on the slog sweep, sending it towards the same region for another boundary",
+   "bat": "David Warner",
+   "bowl": "Jerrssis Wadia",
    "tags": [
     "4"
    ],
-   "ts": 1797413752008
+   "ts": 1797415108776
   },
   {
-   "k": "1-18.3",
-   "innings": 1,
-   "over": 18.3,
-   "txt": "Trent Boult to Mark Chapman, 1 run, full and wide outside off, Chapman slices it to point, well stopped by the fielder, saved a certain boundary",
-   "bat": "Mark Chapman",
-   "bowl": "Trent Boult",
-   "tags": [],
-   "ts": 1797413721180
-  },
-  {
-   "k": "1-18.2",
-   "innings": 1,
-   "over": 18.2,
-   "txt": "Trent Boult to Liam Scott, 1 run, nails the yorker, Scott goes hard at it and luckily gets some inside edge onto it",
-   "bat": "Liam Scott",
-   "bowl": "Trent Boult",
-   "tags": [],
-   "ts": 1797413713340
-  },
-  {
-   "k": "1-18.1",
-   "innings": 1,
-   "over": 18.1,
-   "txt": "Trent Boult to Liam Scott, SIX, it went just over the leaping fielder in the deep, it was full and on the pads, Chapman clips it in the air towards backward square-leg, Sangha in the deep leaps in the air, but it just eludes him and went over the ropes",
-   "bat": "Liam Scott",
-   "bowl": "Trent Boult",
-   "tags": [
-    "6"
-   ],
-   "ts": 1797413641931
-  },
-  {
-   "k": "1-17.6",
-   "innings": 1,
-   "over": 17.6,
-   "txt": "Lockie Ferguson to Mark Chapman, FOUR, he's got it away, poor length delivery on the pads, Chapman swivels and pulls it all along the ground past short fine. 14 off the over and Ferguson has been wayward and expensive today",
-   "bat": "Mark Chapman",
-   "bowl": "Lockie Ferguson",
+   "k": "2-0.3",
+   "innings": 2,
+   "over": 0.3,
+   "txt": "Jerrssis Wadia to David Warner, FOUR, back-to-back boundaries for David Warner! Fired in very full, but Warner gets down on one knee and slog-sweeps it away to deep mid-wicket for four runs",
+   "bat": "David Warner",
+   "bowl": "Jerrssis Wadia",
    "tags": [
     "4"
    ],
-   "ts": 1797413552648
+   "ts": 1797415075709
   },
   {
-   "k": "1-17.5",
-   "innings": 1,
-   "over": 17.5,
-   "txt": "Lockie Ferguson to Liam Scott, 1 run, nails the yorker, Scott just manages to dig it out and edges it onto the boots. They scamper for a quick single",
-   "bat": "Liam Scott",
-   "bowl": "Lockie Ferguson",
-   "tags": [],
-   "ts": 1797413508347
-  },
-  {
-   "k": "1-17.4",
-   "innings": 1,
-   "over": 17.4,
-   "txt": "Lockie Ferguson to Mark Chapman, 1 run, full and slow, Chapman had backed away to the leg side and mistimes a loft to long-on, luckily it landed safely in front of the fielder",
-   "bat": "Mark Chapman",
-   "bowl": "Lockie Ferguson",
-   "tags": [],
-   "ts": 1797413468644
-  },
-  {
-   "k": "1-17.3",
-   "innings": 1,
-   "over": 17.3,
-   "txt": "Lockie Ferguson to Mark Chapman, FOUR, that is a nice shot, full and tailing in from round the wicket, Chapman picks it and lofts it right over the bowler's head straight down the ground, one bounce over the ropes",
-   "bat": "Mark Chapman",
-   "bowl": "Lockie Ferguson",
+   "k": "2-0.2",
+   "innings": 2,
+   "over": 0.2,
+   "txt": "Jerrssis Wadia to David Warner, FOUR, David Warner finds the gap this time! Gets a bit of shape away, and the left-hander drives it neatly between cover-point and extra cover",
+   "bat": "David Warner",
+   "bowl": "Jerrssis Wadia",
    "tags": [
     "4"
    ],
-   "ts": 1797413436380
+   "ts": 1797415046802
+  },
+  {
+   "k": "2-0.1",
+   "innings": 2,
+   "over": 0.1,
+   "txt": "Jerrssis Wadia to David Warner, no run, starting with the left-arm spinner, and Jerrssis Wadia bowls it flat outside off, drifting away slightly. Warner cuts it firmly towards cover-point",
+   "bat": "David Warner",
+   "bowl": "Jerrssis Wadia",
+   "tags": [],
+   "ts": 1797415039878
   }
  ],
  "posts": []
