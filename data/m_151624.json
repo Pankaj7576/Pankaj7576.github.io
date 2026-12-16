@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-16T16:12:04+05:30",
- "generated_ist": "16 Dec, 04:12 PM IST",
+ "generated": "2026-12-16T16:15:06+05:30",
+ "generated_ist": "16 Dec, 04:15 PM IST",
  "match": {
   "id": "151624",
   "label": "IND vs SL",
@@ -223,6 +223,46 @@
    "kind": "over",
    "runs": 9,
    "ts": 1797417519316
+  },
+  {
+   "k": "1-28.5",
+   "innings": 1,
+   "over": 28.5,
+   "txt": "Asitha Fernando to Rohit Sharma, 1 run, full toss on middle and leg, Rohit flicks it over square leg and picks out Nissanka",
+   "bat": "Rohit Sharma",
+   "bowl": "Asitha Fernando",
+   "tags": [],
+   "ts": 1797417809626
+  },
+  {
+   "k": "1-28.4",
+   "innings": 1,
+   "over": 28.4,
+   "txt": "Asitha Fernando to Rohit Sharma, no run, 133.7ks slanting down, Rohit shuffles across and misses the lap.",
+   "bat": "Rohit Sharma",
+   "bowl": "Asitha Fernando",
+   "tags": [],
+   "ts": 1797417766688
+  },
+  {
+   "k": "1-28.3",
+   "innings": 1,
+   "over": 28.3,
+   "txt": "Asitha Fernando to Ishan Kishan, 1 run, 130.2ks angled across the left-hander, Ishan drives in front of square and Rohit is happy with a single. There was a chance of a second but Rohit is tiring",
+   "bat": "Ishan Kishan",
+   "bowl": "Asitha Fernando",
+   "tags": [],
+   "ts": 1797417724127
+  },
+  {
+   "k": "1-28.2",
+   "innings": 1,
+   "over": 28.2,
+   "txt": "Asitha Fernando to Rohit Sharma, 1 run, 136.6ks low full toss around off, Rohit flicks towards mid-wicket and it needed a diving stop",
+   "bat": "Rohit Sharma",
+   "bowl": "Asitha Fernando",
+   "tags": [],
+   "ts": 1797417680845
   },
   {
    "k": "1-28.1",
@@ -851,51 +891,17 @@
    "bowl": "Dunith Wellalage",
    "tags": [],
    "ts": 1797415315835
-  },
-  {
-   "k": "1-19.5",
-   "innings": 1,
-   "over": 19.5,
-   "txt": "Dunith Wellalage to Rohit Sharma, FOUR, smashed! 95ks darted it full and outside off",
-   "bat": "Rohit Sharma",
-   "bowl": "Dunith Wellalage",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797415278954
-  },
-  {
-   "k": "1-19.4",
-   "innings": 1,
-   "over": 19.4,
-   "txt": "Dunith Wellalage to Rohit Sharma, no run, flighted on off, Rohit leans and blocks with the head on top of the ball",
-   "bat": "Rohit Sharma",
-   "bowl": "Dunith Wellalage",
-   "tags": [],
-   "ts": 1797415261497
-  },
-  {
-   "k": "1-19.3",
-   "innings": 1,
-   "over": 19.3,
-   "txt": "Dunith Wellalage to Virat Kohli, 1 run, shortens the length around off, Kohli rides the bounce and knocks it wide of cover",
-   "bat": "Virat Kohli",
-   "bowl": "Dunith Wellalage",
-   "tags": [],
-   "ts": 1797415238334
-  },
-  {
-   "k": "1-19.2",
-   "innings": 1,
-   "over": 19.2,
-   "txt": "Dunith Wellalage to Virat Kohli, no run",
-   "bat": "Virat Kohli",
-   "bowl": "Dunith Wellalage",
-   "tags": [],
-   "ts": 1797415218925
   }
  ],
  "posts": [
+  {
+   "file": "hit_151624_s1797417631172.jpg",
+   "label": "Big hit",
+   "kind": "HIT",
+   "ts": "2026-12-16T16:12",
+   "link": "posted",
+   "img": "images/hit_151624_s1797417631172.jpg"
+  },
   {
    "file": "live_151624_1600.jpg",
    "label": "Over 25 • Dunith Wellalage",
@@ -983,33 +989,25 @@
    "ts": "2026-12-16T14:46",
    "link": "posted",
    "img": "images/hit_151624_s1797412344049.jpg"
-  },
-  {
-   "file": "hit_151624_s1797411624802.jpg",
-   "label": "Reel",
-   "kind": "REEL",
-   "ts": "2026-12-16T14:34",
-   "link": "posted",
-   "img": "images/hit_151624_s1797411624802.jpg"
   }
  ],
  "innings": [
   {
    "team": "India",
    "short": "IND",
-   "runs": 221,
+   "runs": 224,
    "wickets": 2,
-   "overs": 28.1,
-   "rr": 7.85,
+   "overs": 28.5,
+   "rr": 7.77,
    "batting": [
     {
      "name": "Rohit Sharma",
      "out": "batting",
-     "runs": 142,
-     "balls": 99,
+     "runs": 144,
+     "balls": 102,
      "fours": 16,
      "sixes": 7,
-     "sr": 143.43
+     "sr": 141.18
     },
     {
      "name": "Shubman Gill",
@@ -1032,21 +1030,21 @@
     {
      "name": "Ishan Kishan",
      "out": "batting",
-     "runs": 9,
-     "balls": 8,
+     "runs": 10,
+     "balls": 9,
      "fours": 1,
      "sixes": 0,
-     "sr": 112.5
+     "sr": 111.11
     }
    ],
    "bowling": [
     {
      "name": "Asitha Fernando",
-     "overs": 5.1,
+     "overs": 5.5,
      "maidens": 0,
-     "runs": 42,
+     "runs": 45,
      "wickets": 0,
-     "econ": 8.1
+     "econ": 7.7
     },
     {
      "name": "Dilshan Madushanka",
