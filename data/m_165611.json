@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-16T13:22:34+05:30",
- "generated_ist": "16 Dec, 01:22 PM IST",
+ "generated": "2026-12-16T13:33:33+05:30",
+ "generated_ist": "16 Dec, 01:33 PM IST",
  "match": {
   "id": "165611",
   "label": "SAUR vs GUJ",
@@ -8,8 +8,8 @@
   "series": "Vijay Hazare Trophy Elite 2026-27",
   "venue": "KSCA Cricket Ground",
   "city": "Alur",
-  "state": "Innings Break",
-  "status": "Innings Break",
+  "state": "In Progress",
+  "status": "Gujarat need 278 runs",
   "start": "9:00 AM",
   "day": "2026-12-16",
   "toss": {
@@ -17,7 +17,7 @@
    "tossWinnerName": "Gujarat",
    "decision": "Bowling"
   },
-  "result": "Innings Break",
+  "result": "",
   "team1": "Gujarat",
   "team2": "Saurashtra",
   "team1s": "GUJ",
@@ -37,255 +37,244 @@
  },
  "balls": [
   {
-   "k": "t-1797405027061",
-   "innings": 1,
+   "k": "t-1797407600152",
+   "innings": 2,
    "over": 0.0,
-   "txt": "12:39 Local Time, 07:09 GMT: Innings Break",
-   "bat": "SAUR",
+   "txt": "Chirag Jani, right-arm medium, comes into the attack",
+   "bat": "Smit Patel",
+   "bowl": "Chirag Jani",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797407600152
+  },
+  {
+   "k": "t-1797407577218",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Smit Sanjay Patel and Aarya Desai are at the crease. Smit Sanjay Patel is on strike. Sakariya will open the attack",
+   "bat": "GUJ",
    "bowl": "",
    "tags": [],
    "kind": "text",
-   "ts": 1797405027061
+   "ts": 1797407577218
   },
   {
-   "k": "t-1797405011135",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Ravi Bishnoi to Hetvik Kotak, THATS OUT!! Caught!!",
-   "bat": "Hetvik Kotak",
-   "bowl": "Ravi Bishnoi",
-   "tags": [],
-   "kind": "text",
-   "ts": 1797405011135
-  },
-  {
-   "k": "t-1797404717344",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Pranav Karia, right handed bat, comes to the crease",
-   "bat": "Hetvik Kotak",
-   "bowl": "Ravi Bishnoi",
-   "tags": [],
-   "kind": "text",
-   "ts": 1797404717344
-  },
-  {
-   "k": "t-1797404710979",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Nagwaswalla to Sakariya, THATS OUT!! Caught!!",
-   "bat": "Chetan Sakariya",
-   "bowl": "Nagwaswalla",
-   "tags": [],
-   "kind": "text",
-   "ts": 1797404710979
-  },
-  {
-   "k": "t-1797404704236",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Chetan Sakariya, left handed bat, comes to the crease",
-   "bat": "Chetan Sakariya",
-   "bowl": "Nagwaswalla",
-   "tags": [],
-   "kind": "text",
-   "ts": 1797404704236
-  },
-  {
-   "k": "t-1797404692851",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Nagwaswalla to Parth Bhut, THATS OUT!! Caught!!",
-   "bat": "Parth Bhut",
-   "bowl": "Nagwaswalla",
-   "tags": [],
-   "kind": "text",
-   "ts": 1797404692851
-  },
-  {
-   "k": "t-1797404439128",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Arzan Nagwaswalla [8.0-1-45-1] is back into the attack",
-   "bat": "Hetvik Kotak",
-   "bowl": "Nagwaswalla",
-   "tags": [],
-   "kind": "text",
-   "ts": 1797404439128
-  },
-  {
-   "k": "ov-50",
-   "innings": 1,
-   "over": 50.99,
-   "txt": "Over 50 — 1 1 1 0 L1 W",
+   "k": "ov-3",
+   "innings": 2,
+   "over": 3.99,
+   "txt": "Over 3 — 0 0 0 L1 0 1",
    "bat": "",
    "bowl": "",
    "tags": [],
    "kind": "over",
-   "runs": 4,
-   "ts": 1797405025357
+   "runs": 2,
+   "ts": 1797408148000
   },
   {
-   "k": "ov-49",
-   "innings": 1,
-   "over": 49.99,
-   "txt": "Over 49 — 1 4 1 L1 W W",
+   "k": "ov-2",
+   "innings": 2,
+   "over": 2.99,
+   "txt": "Over 2 — 0 0 2 0 0 4",
    "bat": "",
    "bowl": "",
    "tags": [],
    "kind": "over",
-   "runs": 7,
-   "ts": 1797404711905
+   "runs": 6,
+   "ts": 1797407827612
   },
   {
-   "k": "1-49.6",
-   "innings": 1,
-   "over": 49.6,
-   "txt": "Ravi Bishnoi to Hetvik Kotak, out Caught by Vishal Jayswal!! Hetvik Kotak c Vishal Jayswal b Ravi Bishnoi 19(15) [4s-1 6s-1]",
-   "bat": "Hetvik Kotak",
-   "bowl": "Ravi Bishnoi",
-   "tags": [
-    "W"
-   ],
-   "ts": 1797405025355
-  },
-  {
-   "k": "1-49.5",
-   "innings": 1,
-   "over": 49.5,
-   "txt": "Ravi Bishnoi to Pranav Karia, leg byes, 1 run",
-   "bat": "Pranav Karia",
-   "bowl": "Ravi Bishnoi",
+   "k": "2-2.6",
+   "innings": 2,
+   "over": 2.6,
+   "txt": "Sakariya to Smit Sanjay Patel, 1 run",
+   "bat": "Smit Patel",
+   "bowl": "Chetan Sakariya",
    "tags": [],
-   "ts": 1797404993551
+   "ts": 1797408147998
   },
   {
-   "k": "1-49.4",
-   "innings": 1,
-   "over": 49.4,
-   "txt": "Ravi Bishnoi to Pranav Karia, no run",
-   "bat": "Pranav Karia",
-   "bowl": "Ravi Bishnoi",
+   "k": "2-2.5",
+   "innings": 2,
+   "over": 2.5,
+   "txt": "Sakariya to Smit Sanjay Patel, no run",
+   "bat": "Smit Patel",
+   "bowl": "Chetan Sakariya",
    "tags": [],
-   "ts": 1797404991337
+   "ts": 1797408144522
   },
   {
-   "k": "1-49.3",
-   "innings": 1,
-   "over": 49.3,
-   "txt": "Ravi Bishnoi to Hetvik Kotak, 1 run",
-   "bat": "Hetvik Kotak",
-   "bowl": "Ravi Bishnoi",
+   "k": "2-2.4",
+   "innings": 2,
+   "over": 2.4,
+   "txt": "Sakariya to Aarya Desai, leg byes, 1 run",
+   "bat": "Aarya Desai",
+   "bowl": "Chetan Sakariya",
    "tags": [],
-   "ts": 1797404742541
+   "ts": 1797407986102
   },
   {
-   "k": "1-49.2",
-   "innings": 1,
-   "over": 49.2,
-   "txt": "Ravi Bishnoi to Pranav Karia, 1 run",
-   "bat": "Pranav Karia",
-   "bowl": "Ravi Bishnoi",
+   "k": "2-2.3",
+   "innings": 2,
+   "over": 2.3,
+   "txt": "Sakariya to Aarya Desai, no run",
+   "bat": "Aarya Desai",
+   "bowl": "Chetan Sakariya",
    "tags": [],
-   "ts": 1797404739106
+   "ts": 1797407982713
   },
   {
-   "k": "1-49.1",
-   "innings": 1,
-   "over": 49.1,
-   "txt": "Ravi Bishnoi to Hetvik Kotak, 1 run",
-   "bat": "Hetvik Kotak",
-   "bowl": "Ravi Bishnoi",
+   "k": "2-2.2",
+   "innings": 2,
+   "over": 2.2,
+   "txt": "Sakariya to Aarya Desai, no run",
+   "bat": "Aarya Desai",
+   "bowl": "Chetan Sakariya",
    "tags": [],
-   "ts": 1797404737319
+   "ts": 1797407982213
   },
   {
-   "k": "ov-48",
-   "innings": 1,
-   "over": 48.99,
-   "txt": "Over 48 — 1 1 1 W L4 0",
+   "k": "2-2.1",
+   "innings": 2,
+   "over": 2.1,
+   "txt": "Sakariya to Aarya Desai, no run",
+   "bat": "Aarya Desai",
+   "bowl": "Chetan Sakariya",
+   "tags": [],
+   "ts": 1797407981704
+  },
+  {
+   "k": "ov-1",
+   "innings": 2,
+   "over": 1.99,
+   "txt": "Over 1 — 0 0 0 1 0 0",
    "bat": "",
    "bowl": "",
    "tags": [],
    "kind": "over",
-   "runs": 7,
-   "ts": 1797404305131
+   "runs": 1,
+   "ts": 1797407593929
   },
   {
-   "k": "1-48.6",
-   "innings": 1,
-   "over": 48.6,
-   "txt": "Nagwaswalla to Sakariya, out Caught by Ravi Bishnoi!! Sakariya c Ravi Bishnoi b Nagwaswalla 0(1)",
-   "bat": "Chetan Sakariya",
-   "bowl": "Arzan Nagwaswalla",
-   "tags": [
-    "W"
-   ],
-   "ts": 1797404711903
-  },
-  {
-   "k": "1-48.5",
-   "innings": 1,
-   "over": 48.5,
-   "txt": "Nagwaswalla to Parth Bhut, out Caught by Jaymeet Patel!! Parth Bhut c Jaymeet Patel b Nagwaswalla 5(5) [4s-1]",
-   "bat": "Parth Bhut",
-   "bowl": "Arzan Nagwaswalla",
-   "tags": [
-    "W"
-   ],
-   "ts": 1797404693565
-  },
-  {
-   "k": "1-48.4",
-   "innings": 1,
-   "over": 48.4,
-   "txt": "Nagwaswalla to Hetvik Kotak, leg byes, 1 run",
-   "bat": "Hetvik Kotak",
-   "bowl": "Arzan Nagwaswalla",
-   "tags": [],
-   "ts": 1797404679243
-  },
-  {
-   "k": "1-48.3",
-   "innings": 1,
-   "over": 48.3,
-   "txt": "Nagwaswalla to Parth Bhut, 1 run",
-   "bat": "Parth Bhut",
-   "bowl": "Arzan Nagwaswalla",
-   "tags": [],
-   "ts": 1797404677250
-  },
-  {
-   "k": "1-48.2",
-   "innings": 1,
-   "over": 48.2,
-   "txt": "Nagwaswalla to Parth Bhut, FOUR",
-   "bat": "Parth Bhut",
-   "bowl": "Arzan Nagwaswalla",
+   "k": "2-1.6",
+   "innings": 2,
+   "over": 1.6,
+   "txt": "Chirag Jani to Smit Sanjay Patel, FOUR",
+   "bat": "Smit Patel",
+   "bowl": "Chirag Jani",
    "tags": [
     "4"
    ],
-   "ts": 1797404445400
+   "ts": 1797407827610
   },
   {
-   "k": "1-48.1",
-   "innings": 1,
-   "over": 48.1,
-   "txt": "Nagwaswalla to Hetvik Kotak, 1 run",
-   "bat": "Hetvik Kotak",
-   "bowl": "Arzan Nagwaswalla",
+   "k": "2-1.5",
+   "innings": 2,
+   "over": 1.5,
+   "txt": "Chirag Jani to Smit Sanjay Patel, no run",
+   "bat": "Smit Patel",
+   "bowl": "Chirag Jani",
    "tags": [],
-   "ts": 1797404443682
+   "ts": 1797407809915
   },
   {
-   "k": "1-47.6",
-   "innings": 1,
-   "over": 47.6,
-   "txt": "Ravi Bishnoi to Parth Bhut, no run",
-   "bat": "Parth Bhut",
-   "bowl": "Ravi Bishnoi",
+   "k": "2-1.4",
+   "innings": 2,
+   "over": 1.4,
+   "txt": "Chirag Jani to Smit Sanjay Patel, no run",
+   "bat": "Smit Patel",
+   "bowl": "Chirag Jani",
    "tags": [],
-   "ts": 1797404305129
+   "ts": 1797407809516
+  },
+  {
+   "k": "2-1.3",
+   "innings": 2,
+   "over": 1.3,
+   "txt": "Chirag Jani to Smit Sanjay Patel, 2 runs",
+   "bat": "Smit Patel",
+   "bowl": "Chirag Jani",
+   "tags": [],
+   "ts": 1797407809040
+  },
+  {
+   "k": "2-1.2",
+   "innings": 2,
+   "over": 1.2,
+   "txt": "Chirag Jani to Smit Sanjay Patel, no run",
+   "bat": "Smit Patel",
+   "bowl": "Chirag Jani",
+   "tags": [],
+   "ts": 1797407806385
+  },
+  {
+   "k": "2-1.1",
+   "innings": 2,
+   "over": 1.1,
+   "txt": "Chirag Jani to Smit Sanjay Patel, no run",
+   "bat": "Smit Patel",
+   "bowl": "Chirag Jani",
+   "tags": [],
+   "ts": 1797407806007
+  },
+  {
+   "k": "2-0.6",
+   "innings": 2,
+   "over": 0.6,
+   "txt": "Sakariya to Aarya Desai, no run",
+   "bat": "Aarya Desai",
+   "bowl": "Chetan Sakariya",
+   "tags": [],
+   "ts": 1797407593927
+  },
+  {
+   "k": "2-0.5",
+   "innings": 2,
+   "over": 0.5,
+   "txt": "Sakariya to Aarya Desai, no run",
+   "bat": "Aarya Desai",
+   "bowl": "Chetan Sakariya",
+   "tags": [],
+   "ts": 1797407593527
+  },
+  {
+   "k": "2-0.4",
+   "innings": 2,
+   "over": 0.4,
+   "txt": "Sakariya to Smit Sanjay Patel, 1 run",
+   "bat": "Smit Patel",
+   "bowl": "Chetan Sakariya",
+   "tags": [],
+   "ts": 1797407592306
+  },
+  {
+   "k": "2-0.3",
+   "innings": 2,
+   "over": 0.3,
+   "txt": "Sakariya to Smit Sanjay Patel, no run",
+   "bat": "Smit Patel",
+   "bowl": "Chetan Sakariya",
+   "tags": [],
+   "ts": 1797407589774
+  },
+  {
+   "k": "2-0.2",
+   "innings": 2,
+   "over": 0.2,
+   "txt": "Sakariya to Smit Sanjay Patel, no run",
+   "bat": "Smit Patel",
+   "bowl": "Chetan Sakariya",
+   "tags": [],
+   "ts": 1797407589284
+  },
+  {
+   "k": "2-0.1",
+   "innings": 2,
+   "over": 0.1,
+   "txt": "Sakariya to Smit Sanjay Patel, no run",
+   "bat": "Smit Patel",
+   "bowl": "Chetan Sakariya",
+   "tags": [],
+   "ts": 1797407588623
   }
  ],
  "posts": []

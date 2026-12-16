@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-16T13:22:27+05:30",
- "generated_ist": "16 Dec, 01:22 PM IST",
+ "generated": "2026-12-16T13:33:25+05:30",
+ "generated_ist": "16 Dec, 01:33 PM IST",
  "match": {
   "id": "165590",
   "label": "TN vs UTK",
@@ -8,8 +8,8 @@
   "series": "Vijay Hazare Trophy Elite 2026-27",
   "venue": "Niranjan Shah Stadium C",
   "city": "Rajkot",
-  "state": "Innings Break",
-  "status": "Innings Break",
+  "state": "In Progress",
+  "status": "Uttarakhand need 324 runs",
   "start": "9:00 AM",
   "day": "2026-12-16",
   "toss": {
@@ -17,7 +17,7 @@
    "tossWinnerName": "Uttarakhand",
    "decision": "Bowling"
   },
-  "result": "Innings Break",
+  "result": "",
   "team1": "Uttarakhand",
   "team2": "Tamil Nadu",
   "team1s": "UTK",
@@ -36,6 +36,50 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1797407871355",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Kunal Chandela, right handed bat, comes to the crease",
+   "bat": "Kunal Chandela",
+   "bowl": "Sonu Yadav",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797407871355
+  },
+  {
+   "k": "t-1797407863031",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Sonu Yadav to Lakshya Raichandani, THATS OUT!! Bowled!!",
+   "bat": "Lakshya Raichandani",
+   "bowl": "Sonu Yadav",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797407863031
+  },
+  {
+   "k": "t-1797407853660",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Sonu Yadav, right-arm fast medium, comes into the attack",
+   "bat": "Lakshya Raichandani",
+   "bowl": "Sonu Yadav",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797407853660
+  },
+  {
+   "k": "t-1797407839642",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Lakshya Raichandani and Yuvraj Chaudhary are at the crease. Lakshya Raichandani is on strike. Gurjapneet Singh will open the attack",
+   "bat": "UTK",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797407839642
+  },
   {
    "k": "t-1797406546068",
    "innings": 1,
@@ -59,37 +103,154 @@
    "ts": 1797405505907
   },
   {
-   "k": "t-1797405498758",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Abhay Negi to Andre Siddarth C, THATS OUT!! Caught!!",
-   "bat": "Andre Siddarth C",
-   "bowl": "Abhay Negi",
+   "k": "ov-2",
+   "innings": 2,
+   "over": 2.99,
+   "txt": "Over 2 — 0 0 4 W 0 0",
+   "bat": "",
+   "bowl": "",
    "tags": [],
-   "kind": "text",
-   "ts": 1797405498758
+   "kind": "over",
+   "runs": 4,
+   "ts": 1797407872748
   },
   {
-   "k": "t-1797404520681",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Janmejay Joshi [8.0-0-47-2] is back into the attack",
-   "bat": "Sai Kishore",
-   "bowl": "Janmejay Joshi",
+   "k": "ov-1",
+   "innings": 2,
+   "over": 1.99,
+   "txt": "Over 1 — 0 0 1 0 4 0",
+   "bat": "",
+   "bowl": "",
    "tags": [],
-   "kind": "text",
-   "ts": 1797404520681
+   "kind": "over",
+   "runs": 5,
+   "ts": 1797407847077
   },
   {
-   "k": "t-1797404502225",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Ravisrinivasan Sai Kishore, left handed bat, comes to the crease",
-   "bat": "Sai Kishore",
-   "bowl": "Abhay Negi",
+   "k": "2-1.6",
+   "innings": 2,
+   "over": 1.6,
+   "txt": "Sonu Yadav to Kunal Chandela, no run",
+   "bat": "Kunal Chandela",
+   "bowl": "Sonu Yadav",
    "tags": [],
-   "kind": "text",
-   "ts": 1797404502225
+   "ts": 1797407872746
+  },
+  {
+   "k": "2-1.5",
+   "innings": 2,
+   "over": 1.5,
+   "txt": "Sonu Yadav to Kunal Chandela, no run",
+   "bat": "Kunal Chandela",
+   "bowl": "Sonu Yadav",
+   "tags": [],
+   "ts": 1797407872398
+  },
+  {
+   "k": "2-1.4",
+   "innings": 2,
+   "over": 1.4,
+   "txt": "Sonu Yadav to Lakshya Raichandani, out Bowled!! Lakshya Raichandani b Sonu Yadav 5(7) [4s-1]",
+   "bat": "Lakshya Rajesh Raichandani",
+   "bowl": "Sonu Yadav",
+   "tags": [
+    "W"
+   ],
+   "ts": 1797407864046
+  },
+  {
+   "k": "2-1.3",
+   "innings": 2,
+   "over": 1.3,
+   "txt": "Sonu Yadav to Lakshya Raichandani, FOUR",
+   "bat": "Lakshya Rajesh Raichandani",
+   "bowl": "Sonu Yadav",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797407858319
+  },
+  {
+   "k": "2-1.2",
+   "innings": 2,
+   "over": 1.2,
+   "txt": "Sonu Yadav to Lakshya Raichandani, no run",
+   "bat": "Lakshya Rajesh Raichandani",
+   "bowl": "Sonu Yadav",
+   "tags": [],
+   "ts": 1797407856646
+  },
+  {
+   "k": "2-1.1",
+   "innings": 2,
+   "over": 1.1,
+   "txt": "Sonu Yadav to Lakshya Raichandani, no run",
+   "bat": "Lakshya Rajesh Raichandani",
+   "bowl": "Sonu Yadav",
+   "tags": [],
+   "ts": 1797407856289
+  },
+  {
+   "k": "2-0.6",
+   "innings": 2,
+   "over": 0.6,
+   "txt": "Gurjapneet Singh to Yuvraj Chaudhary, no run",
+   "bat": "Yuvraj Chaudhary",
+   "bowl": "Gurjapneet Singh",
+   "tags": [],
+   "ts": 1797407847075
+  },
+  {
+   "k": "2-0.5",
+   "innings": 2,
+   "over": 0.5,
+   "txt": "Gurjapneet Singh to Yuvraj Chaudhary, FOUR",
+   "bat": "Yuvraj Chaudhary",
+   "bowl": "Gurjapneet Singh",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797407846677
+  },
+  {
+   "k": "2-0.4",
+   "innings": 2,
+   "over": 0.4,
+   "txt": "Gurjapneet Singh to Yuvraj Chaudhary, no run",
+   "bat": "Yuvraj Chaudhary",
+   "bowl": "Gurjapneet Singh",
+   "tags": [],
+   "ts": 1797407844489
+  },
+  {
+   "k": "2-0.3",
+   "innings": 2,
+   "over": 0.3,
+   "txt": "Gurjapneet Singh to Lakshya Raichandani, 1 run",
+   "bat": "Lakshya Rajesh Raichandani",
+   "bowl": "Gurjapneet Singh",
+   "tags": [],
+   "ts": 1797407844017
+  },
+  {
+   "k": "2-0.2",
+   "innings": 2,
+   "over": 0.2,
+   "txt": "Gurjapneet Singh to Lakshya Raichandani, no run",
+   "bat": "Lakshya Rajesh Raichandani",
+   "bowl": "Gurjapneet Singh",
+   "tags": [],
+   "ts": 1797407841996
+  },
+  {
+   "k": "2-0.1",
+   "innings": 2,
+   "over": 0.1,
+   "txt": "Gurjapneet Singh to Lakshya Raichandani, no run",
+   "bat": "Lakshya Rajesh Raichandani",
+   "bowl": "Gurjapneet Singh",
+   "tags": [],
+   "ts": 1797407841670
   },
   {
    "k": "ov-50",
@@ -102,18 +263,6 @@
    "kind": "over",
    "runs": 5,
    "ts": 1797405516730
-  },
-  {
-   "k": "ov-49",
-   "innings": 1,
-   "over": 49.99,
-   "txt": "Over 49 — 2 6 4 4 2 1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 19,
-   "ts": 1797404605194
   },
   {
    "k": "1-49.6",
@@ -134,158 +283,6 @@
    "bowl": "Abhay Negi",
    "tags": [],
    "ts": 1797405514141
-  },
-  {
-   "k": "1-49.4",
-   "innings": 1,
-   "over": 49.4,
-   "txt": "Abhay Negi to Andre Siddarth C, out Caught by Saurabh Rawat!! Andre Siddarth C c Saurabh Rawat b Abhay Negi 28(30) [4s-2]",
-   "bat": "Andre Siddarth C",
-   "bowl": "Abhay Negi",
-   "tags": [
-    "W"
-   ],
-   "ts": 1797405499472
-  },
-  {
-   "k": "1-49.3",
-   "innings": 1,
-   "over": 49.3,
-   "txt": "Abhay Negi to Andre Siddarth C, 2 runs",
-   "bat": "Andre Siddarth C",
-   "bowl": "Abhay Negi",
-   "tags": [],
-   "ts": 1797405486946
-  },
-  {
-   "k": "1-49.2",
-   "innings": 1,
-   "over": 49.2,
-   "txt": "Abhay Negi to Sai Kishore, 1 run",
-   "bat": "Ravisrinivasan Sai Kishore",
-   "bowl": "Abhay Negi",
-   "tags": [],
-   "ts": 1797405484541
-  },
-  {
-   "k": "1-49.1",
-   "innings": 1,
-   "over": 49.1,
-   "txt": "Abhay Negi to Sai Kishore, no run",
-   "bat": "Ravisrinivasan Sai Kishore",
-   "bowl": "Abhay Negi",
-   "tags": [],
-   "ts": 1797405482116
-  },
-  {
-   "k": "ov-48",
-   "innings": 1,
-   "over": 48.99,
-   "txt": "Over 48 — 1 1 0 W 1 2",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 5,
-   "ts": 1797404513958
-  },
-  {
-   "k": "1-48.6",
-   "innings": 1,
-   "over": 48.6,
-   "txt": "Janmejay Joshi to Sai Kishore, 1 run",
-   "bat": "Ravisrinivasan Sai Kishore",
-   "bowl": "Janmejay Joshi",
-   "tags": [],
-   "ts": 1797404605192
-  },
-  {
-   "k": "1-48.5",
-   "innings": 1,
-   "over": 48.5,
-   "txt": "Janmejay Joshi to Sai Kishore, 2 runs",
-   "bat": "Ravisrinivasan Sai Kishore",
-   "bowl": "Janmejay Joshi",
-   "tags": [],
-   "ts": 1797404602507
-  },
-  {
-   "k": "1-48.4",
-   "innings": 1,
-   "over": 48.4,
-   "txt": "Janmejay Joshi to Sai Kishore, FOUR",
-   "bat": "Ravisrinivasan Sai Kishore",
-   "bowl": "Janmejay Joshi",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797404598877
-  },
-  {
-   "k": "1-48.3",
-   "innings": 1,
-   "over": 48.3,
-   "txt": "Janmejay Joshi to Sai Kishore, FOUR",
-   "bat": "Ravisrinivasan Sai Kishore",
-   "bowl": "Janmejay Joshi",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797404596964
-  },
-  {
-   "k": "1-48.2",
-   "innings": 1,
-   "over": 48.2,
-   "txt": "Janmejay Joshi to Sai Kishore, SIX",
-   "bat": "Ravisrinivasan Sai Kishore",
-   "bowl": "Janmejay Joshi",
-   "tags": [
-    "6"
-   ],
-   "ts": 1797404594860
-  },
-  {
-   "k": "1-48.1",
-   "innings": 1,
-   "over": 48.1,
-   "txt": "Janmejay Joshi to Sai Kishore, 2 runs",
-   "bat": "Ravisrinivasan Sai Kishore",
-   "bowl": "Janmejay Joshi",
-   "tags": [],
-   "ts": 1797404592695
-  },
-  {
-   "k": "1-47.6",
-   "innings": 1,
-   "over": 47.6,
-   "txt": "Abhay Negi to Andre Siddarth C, 2 runs",
-   "bat": "Andre Siddarth C",
-   "bowl": "Abhay Negi",
-   "tags": [],
-   "ts": 1797404513956
-  },
-  {
-   "k": "1-47.5",
-   "innings": 1,
-   "over": 47.5,
-   "txt": "Abhay Negi to Sai Kishore, 1 run",
-   "bat": "Ravisrinivasan Sai Kishore",
-   "bowl": "Abhay Negi",
-   "tags": [],
-   "ts": 1797404510927
-  },
-  {
-   "k": "1-47.4",
-   "innings": 1,
-   "over": 47.4,
-   "txt": "Abhay Negi to Sonu Yadav, out Bowled!! Sonu Yadav b Abhay Negi 2(4)",
-   "bat": "Sonu Yadav",
-   "bowl": "Abhay Negi",
-   "tags": [
-    "W"
-   ],
-   "ts": 1797404500013
   }
  ],
  "posts": []

@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-16T13:22:29+05:30",
- "generated_ist": "16 Dec, 01:22 PM IST",
+ "generated": "2026-12-16T13:33:26+05:30",
+ "generated_ist": "16 Dec, 01:33 PM IST",
  "match": {
   "id": "165600",
   "label": "VID vs MP",
@@ -8,8 +8,8 @@
   "series": "Vijay Hazare Trophy Elite 2026-27",
   "venue": "Sanosara Cricket Ground A",
   "city": "Rajkot",
-  "state": "Innings Break",
-  "status": "Innings Break",
+  "state": "In Progress",
+  "status": "Madhya Pradesh need 270 runs",
   "start": "9:00 AM",
   "day": "2026-12-16",
   "toss": {
@@ -17,7 +17,7 @@
    "tossWinnerName": "Madhya Pradesh",
    "decision": "Bowling"
   },
-  "result": "Innings Break",
+  "result": "",
   "team1": "Madhya Pradesh",
   "team2": "Vidarbha",
   "team1s": "MP",
@@ -36,6 +36,28 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1797407958803",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Yash Thakur, right-arm fast medium, comes into the attack",
+   "bat": "Harsh Prakas Gawli",
+   "bowl": "Yash Thakur",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797407958803
+  },
+  {
+   "k": "t-1797407903148",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Harsh Prakas Gawli and Saksham Purohit are at the crease. Harsh Prakas Gawli is on strike. Nachiket Bhute will open the attack",
+   "bat": "MP",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797407903148
+  },
   {
    "k": "t-1797406582786",
    "innings": 1,
@@ -59,37 +81,150 @@
    "ts": 1797405668421
   },
   {
-   "k": "t-1797405664619",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Avesh Khan to Darshan Nalkande, THATS OUT!! Bowled!!",
-   "bat": "Darshan Nalkande",
-   "bowl": "Avesh Khan",
+   "k": "ov-2",
+   "innings": 2,
+   "over": 2.99,
+   "txt": "Over 2 — 0 0 L4 1 1 1",
+   "bat": "",
+   "bowl": "",
    "tags": [],
-   "kind": "text",
-   "ts": 1797405664619
+   "kind": "over",
+   "runs": 7,
+   "ts": 1797407969537
   },
   {
-   "k": "t-1797405651184",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Darshan Nalkande, right handed bat, comes to the crease",
-   "bat": "Darshan Nalkande",
-   "bowl": "Avesh Khan",
+   "k": "ov-1",
+   "innings": 2,
+   "over": 1.99,
+   "txt": "Over 1 — 0 0 1 0 0 0",
+   "bat": "",
+   "bowl": "",
    "tags": [],
-   "kind": "text",
-   "ts": 1797405651184
+   "kind": "over",
+   "runs": 1,
+   "ts": 1797407909124
   },
   {
-   "k": "t-1797405638062",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Avesh Khan to Yash Kadam, THATS OUT!! Caught!!",
-   "bat": "Yash Kadam",
-   "bowl": "Avesh Khan",
+   "k": "2-1.6",
+   "innings": 2,
+   "over": 1.6,
+   "txt": "Yash Thakur to Harsh Prakas Gawli, 1 run",
+   "bat": "Harsh Prakas Gawli",
+   "bowl": "Yash Thakur",
    "tags": [],
-   "kind": "text",
-   "ts": 1797405638062
+   "ts": 1797407969535
+  },
+  {
+   "k": "2-1.5",
+   "innings": 2,
+   "over": 1.5,
+   "txt": "Yash Thakur to Saksham Purohit, 1 run",
+   "bat": "Saksham Purohit",
+   "bowl": "Yash Thakur",
+   "tags": [],
+   "ts": 1797407967816
+  },
+  {
+   "k": "2-1.4",
+   "innings": 2,
+   "over": 1.4,
+   "txt": "Yash Thakur to Harsh Prakas Gawli, 1 run",
+   "bat": "Harsh Prakas Gawli",
+   "bowl": "Yash Thakur",
+   "tags": [],
+   "ts": 1797407964720
+  },
+  {
+   "k": "2-1.3",
+   "innings": 2,
+   "over": 1.3,
+   "txt": "Yash Thakur to Harsh Prakas Gawli, leg byes, FOUR",
+   "bat": "Harsh Prakas Gawli",
+   "bowl": "Yash Thakur",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797407962608
+  },
+  {
+   "k": "2-1.2",
+   "innings": 2,
+   "over": 1.2,
+   "txt": "Yash Thakur to Harsh Prakas Gawli, no run",
+   "bat": "Harsh Prakas Gawli",
+   "bowl": "Yash Thakur",
+   "tags": [],
+   "ts": 1797407960369
+  },
+  {
+   "k": "2-1.1",
+   "innings": 2,
+   "over": 1.1,
+   "txt": "Yash Thakur to Harsh Prakas Gawli, no run",
+   "bat": "Harsh Prakas Gawli",
+   "bowl": "Yash Thakur",
+   "tags": [],
+   "ts": 1797407960038
+  },
+  {
+   "k": "2-0.6",
+   "innings": 2,
+   "over": 0.6,
+   "txt": "Nachiket Bhute to Saksham Purohit, no run",
+   "bat": "Saksham Purohit",
+   "bowl": "Nachiket Bhute",
+   "tags": [],
+   "ts": 1797407909122
+  },
+  {
+   "k": "2-0.5",
+   "innings": 2,
+   "over": 0.5,
+   "txt": "Nachiket Bhute to Saksham Purohit, no run",
+   "bat": "Saksham Purohit",
+   "bowl": "Nachiket Bhute",
+   "tags": [],
+   "ts": 1797407908759
+  },
+  {
+   "k": "2-0.4",
+   "innings": 2,
+   "over": 0.4,
+   "txt": "Nachiket Bhute to Saksham Purohit, no run",
+   "bat": "Saksham Purohit",
+   "bowl": "Nachiket Bhute",
+   "tags": [],
+   "ts": 1797407908439
+  },
+  {
+   "k": "2-0.3",
+   "innings": 2,
+   "over": 0.3,
+   "txt": "Nachiket Bhute to Harsh Prakas Gawli, 1 run",
+   "bat": "Harsh Prakas Gawli",
+   "bowl": "Nachiket Bhute",
+   "tags": [],
+   "ts": 1797407908046
+  },
+  {
+   "k": "2-0.2",
+   "innings": 2,
+   "over": 0.2,
+   "txt": "Nachiket Bhute to Harsh Prakas Gawli, no run",
+   "bat": "Harsh Prakas Gawli",
+   "bowl": "Nachiket Bhute",
+   "tags": [],
+   "ts": 1797407906227
+  },
+  {
+   "k": "2-0.1",
+   "innings": 2,
+   "over": 0.1,
+   "txt": "Nachiket Bhute to Harsh Prakas Gawli, no run",
+   "bat": "Harsh Prakas Gawli",
+   "bowl": "Nachiket Bhute",
+   "tags": [],
+   "ts": 1797407905324
   },
   {
    "k": "ov-50",
@@ -102,18 +237,6 @@
    "kind": "over",
    "runs": 7,
    "ts": 1797405680933
-  },
-  {
-   "k": "ov-49",
-   "innings": 1,
-   "over": 49.99,
-   "txt": "Over 49 — 1 1 1 1 1 0",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 5,
-   "ts": 1797405610676
   },
   {
    "k": "1-49.6",
@@ -156,136 +279,6 @@
     "W"
    ],
    "ts": 1797405667189
-  },
-  {
-   "k": "1-49.2",
-   "innings": 1,
-   "over": 49.2,
-   "txt": "Avesh Khan to Yash Kadam, out Caught by Shivang Kumar!! Yash Kadam c Shivang Kumar b Avesh Khan 18(9) [4s-2 6s-1]",
-   "bat": "Yash Kadam",
-   "bowl": "Avesh Khan",
-   "tags": [
-    "W"
-   ],
-   "ts": 1797405638771
-  },
-  {
-   "k": "1-49.1",
-   "innings": 1,
-   "over": 49.1,
-   "txt": "Avesh Khan to Yash Kadam, FOUR",
-   "bat": "Yash Kadam",
-   "bowl": "Avesh Khan",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797405616934
-  },
-  {
-   "k": "ov-48",
-   "innings": 1,
-   "over": 48.99,
-   "txt": "Over 48 — W 1 0 6 4 1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 12,
-   "ts": 1797404730219
-  },
-  {
-   "k": "1-48.6",
-   "innings": 1,
-   "over": 48.6,
-   "txt": "Arshad Khan to Harsh Dubey, no run",
-   "bat": "Harsh Dubey",
-   "bowl": "Arshad Khan",
-   "tags": [],
-   "ts": 1797405610674
-  },
-  {
-   "k": "1-48.5",
-   "innings": 1,
-   "over": 48.5,
-   "txt": "Arshad Khan to Yash Kadam, 1 run",
-   "bat": "Yash Kadam",
-   "bowl": "Arshad Khan",
-   "tags": [],
-   "ts": 1797405610040
-  },
-  {
-   "k": "1-48.4",
-   "innings": 1,
-   "over": 48.4,
-   "txt": "Arshad Khan to Harsh Dubey, 1 run",
-   "bat": "Harsh Dubey",
-   "bowl": "Arshad Khan",
-   "tags": [],
-   "ts": 1797405606943
-  },
-  {
-   "k": "1-48.3",
-   "innings": 1,
-   "over": 48.3,
-   "txt": "Arshad Khan to Yash Kadam, 1 run",
-   "bat": "Yash Kadam",
-   "bowl": "Arshad Khan",
-   "tags": [],
-   "ts": 1797405605069
-  },
-  {
-   "k": "1-48.2",
-   "innings": 1,
-   "over": 48.2,
-   "txt": "Arshad Khan to Harsh Dubey, 1 run",
-   "bat": "Harsh Dubey",
-   "bowl": "Arshad Khan",
-   "tags": [],
-   "ts": 1797405602871
-  },
-  {
-   "k": "1-48.1",
-   "innings": 1,
-   "over": 48.1,
-   "txt": "Arshad Khan to Yash Kadam, 1 run",
-   "bat": "Yash Kadam",
-   "bowl": "Arshad Khan",
-   "tags": [],
-   "ts": 1797405601047
-  },
-  {
-   "k": "1-47.6",
-   "innings": 1,
-   "over": 47.6,
-   "txt": "Avesh Khan to Yash Kadam, 1 run",
-   "bat": "Yash Kadam",
-   "bowl": "Avesh Khan",
-   "tags": [],
-   "ts": 1797404730217
-  },
-  {
-   "k": "1-47.5",
-   "innings": 1,
-   "over": 47.5,
-   "txt": "Avesh Khan to Yash Kadam, FOUR",
-   "bat": "Yash Kadam",
-   "bowl": "Avesh Khan",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797404727062
-  },
-  {
-   "k": "1-47.4",
-   "innings": 1,
-   "over": 47.4,
-   "txt": "Avesh Khan to Yash Kadam, SIX",
-   "bat": "Yash Kadam",
-   "bowl": "Avesh Khan",
-   "tags": [
-    "6"
-   ],
-   "ts": 1797404725221
   }
  ],
  "posts": []

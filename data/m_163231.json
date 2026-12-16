@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-16T13:22:46+05:30",
- "generated_ist": "16 Dec, 01:22 PM IST",
+ "generated": "2026-12-16T13:33:48+05:30",
+ "generated_ist": "16 Dec, 01:33 PM IST",
  "match": {
   "id": "163231",
   "label": "MIZ vs MGLY",
@@ -8,8 +8,8 @@
   "series": "Vijay Hazare Trophy Plate 2026",
   "venue": "Emerald High School Ground",
   "city": "Indore",
-  "state": "Innings Break",
-  "status": "Innings Break",
+  "state": "In Progress",
+  "status": "Meghalaya need 236 runs",
   "start": "9:00 AM",
   "day": "2026-12-16",
   "toss": {
@@ -17,7 +17,7 @@
    "tossWinnerName": "Mizoram",
    "decision": "Batting"
   },
-  "result": "Innings Break",
+  "result": "",
   "team1": "Meghalaya",
   "team2": "Mizoram",
   "team1s": "MGLY",
@@ -37,15 +37,170 @@
  },
  "balls": [
   {
-   "k": "t-1797404626348",
-   "innings": 1,
+   "k": "t-1797407976176",
+   "innings": 2,
    "over": 0.0,
-   "txt": "Raj Biswa [3.0-0-7-1] is back into the attack",
-   "bat": "Khiangte Vanrotlinga",
-   "bowl": "Raj Biswa",
+   "txt": "Remruatdika Ralte, right-arm fast medium, comes into the attack",
+   "bat": "Nishanta Chakraborty",
+   "bowl": "Remruatdika Ralte",
    "tags": [],
    "kind": "text",
-   "ts": 1797404626348
+   "ts": 1797407976176
+  },
+  {
+   "k": "t-1797407956520",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Raj Biswa and Nishanta Chakraborty are at the crease. Raj Biswa is on strike. Kuldip Yadav will open the attack",
+   "bat": "MGLY",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797407956520
+  },
+  {
+   "k": "ov-2",
+   "innings": 2,
+   "over": 2.99,
+   "txt": "Over 2 — 0 N 0 0 0 1 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 2,
+   "ts": 1797407983776
+  },
+  {
+   "k": "ov-1",
+   "innings": 2,
+   "over": 1.99,
+   "txt": "Over 1 — 0 0 0 0 0 N 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 1,
+   "ts": 1797407971332
+  },
+  {
+   "k": "2-1.6",
+   "innings": 2,
+   "over": 1.6,
+   "txt": "Remruatdika Ralte to Raj Biswa, no run",
+   "bat": "Raj Biswa",
+   "bowl": "Remruatdika Ralte",
+   "tags": [],
+   "ts": 1797407983774
+  },
+  {
+   "k": "2-1.5",
+   "innings": 2,
+   "over": 1.5,
+   "txt": "Remruatdika Ralte to Nishanta Chakraborty, 1 run",
+   "bat": "Nishanta Chakraborty",
+   "bowl": "Remruatdika Ralte",
+   "tags": [],
+   "ts": 1797407982937
+  },
+  {
+   "k": "2-1.4",
+   "innings": 2,
+   "over": 1.4,
+   "txt": "Remruatdika Ralte to Nishanta Chakraborty, no run",
+   "bat": "Nishanta Chakraborty",
+   "bowl": "Remruatdika Ralte",
+   "tags": [],
+   "ts": 1797407981158
+  },
+  {
+   "k": "2-1.3",
+   "innings": 2,
+   "over": 1.3,
+   "txt": "Remruatdika Ralte to Nishanta Chakraborty, no run",
+   "bat": "Nishanta Chakraborty",
+   "bowl": "Remruatdika Ralte",
+   "tags": [],
+   "ts": 1797407980200
+  },
+  {
+   "k": "2-1.2",
+   "innings": 2,
+   "over": 1.2,
+   "txt": "Remruatdika Ralte to Nishanta Chakraborty, no run",
+   "bat": "Nishanta Chakraborty",
+   "bowl": "Remruatdika Ralte",
+   "tags": [],
+   "ts": 1797407979603
+  },
+  {
+   "k": "2-1.1",
+   "innings": 2,
+   "over": 1.1,
+   "txt": "Remruatdika Ralte to Nishanta Chakraborty, no run",
+   "bat": "Nishanta Chakraborty",
+   "bowl": "Remruatdika Ralte",
+   "tags": [],
+   "ts": 1797407977807
+  },
+  {
+   "k": "2-0.6",
+   "innings": 2,
+   "over": 0.6,
+   "txt": "Kuldip Yadav to Raj Biswa, no run",
+   "bat": "Raj Biswa",
+   "bowl": "Kuldip Yadav",
+   "tags": [],
+   "ts": 1797407971330
+  },
+  {
+   "k": "2-0.5",
+   "innings": 2,
+   "over": 0.5,
+   "txt": "Kuldip Yadav to Raj Biswa, no run",
+   "bat": "Raj Biswa",
+   "bowl": "Kuldip Yadav",
+   "tags": [],
+   "ts": 1797407969020
+  },
+  {
+   "k": "2-0.4",
+   "innings": 2,
+   "over": 0.4,
+   "txt": "Kuldip Yadav to Raj Biswa, no run",
+   "bat": "Raj Biswa",
+   "bowl": "Kuldip Yadav",
+   "tags": [],
+   "ts": 1797407968294
+  },
+  {
+   "k": "2-0.3",
+   "innings": 2,
+   "over": 0.3,
+   "txt": "Kuldip Yadav to Raj Biswa, no run",
+   "bat": "Raj Biswa",
+   "bowl": "Kuldip Yadav",
+   "tags": [],
+   "ts": 1797407967784
+  },
+  {
+   "k": "2-0.2",
+   "innings": 2,
+   "over": 0.2,
+   "txt": "Kuldip Yadav to Raj Biswa, no run",
+   "bat": "Raj Biswa",
+   "bowl": "Kuldip Yadav",
+   "tags": [],
+   "ts": 1797407967227
+  },
+  {
+   "k": "2-0.1",
+   "innings": 2,
+   "over": 0.1,
+   "txt": "Kuldip Yadav to Raj Biswa, no run",
+   "bat": "Raj Biswa",
+   "bowl": "Kuldip Yadav",
+   "tags": [],
+   "ts": 1797407966595
   },
   {
    "k": "ov-50",
@@ -58,18 +213,6 @@
    "kind": "over",
    "runs": 9,
    "ts": 1797404639913
-  },
-  {
-   "k": "ov-49",
-   "innings": 1,
-   "over": 49.99,
-   "txt": "Over 49 — Wd 0 0 2 4 1 0",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 8,
-   "ts": 1797404617560
   },
   {
    "k": "1-49.6",
@@ -102,164 +245,6 @@
    "bowl": "Raj Biswa",
    "tags": [],
    "ts": 1797404633690
-  },
-  {
-   "k": "1-49.3",
-   "innings": 1,
-   "over": 49.3,
-   "txt": "Raj Biswa to Khiangte Vanrotlinga, no run",
-   "bat": "Khiangte Vanrotlinga",
-   "bowl": "Raj Biswa",
-   "tags": [],
-   "ts": 1797404633154
-  },
-  {
-   "k": "1-49.2",
-   "innings": 1,
-   "over": 49.2,
-   "txt": "Raj Biswa to Khiangte Vanrotlinga, no run",
-   "bat": "Khiangte Vanrotlinga",
-   "bowl": "Raj Biswa",
-   "tags": [],
-   "ts": 1797404631565
-  },
-  {
-   "k": "1-49.1",
-   "innings": 1,
-   "over": 49.1,
-   "txt": "Raj Biswa to Khiangte Vanrotlinga, FOUR",
-   "bat": "Khiangte Vanrotlinga",
-   "bowl": "Raj Biswa",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797404631048
-  },
-  {
-   "k": "ov-48",
-   "innings": 1,
-   "over": 48.99,
-   "txt": "Over 48 — 0 2 0 4 0 1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 7,
-   "ts": 1797404238909
-  },
-  {
-   "k": "1-48.6",
-   "innings": 1,
-   "over": 48.6,
-   "txt": "Chengkam Sangma to Omoma, no run",
-   "bat": "Omoma",
-   "bowl": "Chengkam Sangma",
-   "tags": [],
-   "ts": 1797404617558
-  },
-  {
-   "k": "1-48.5",
-   "innings": 1,
-   "over": 48.5,
-   "txt": "Chengkam Sangma to Khiangte Vanrotlinga, 1 run",
-   "bat": "Khiangte Vanrotlinga",
-   "bowl": "Chengkam Sangma",
-   "tags": [],
-   "ts": 1797404464305
-  },
-  {
-   "k": "1-48.4",
-   "innings": 1,
-   "over": 48.4,
-   "txt": "Chengkam Sangma to Khiangte Vanrotlinga, FOUR",
-   "bat": "Khiangte Vanrotlinga",
-   "bowl": "Chengkam Sangma",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797404458357
-  },
-  {
-   "k": "1-48.3",
-   "innings": 1,
-   "over": 48.3,
-   "txt": "Chengkam Sangma to Khiangte Vanrotlinga, 2 runs",
-   "bat": "Khiangte Vanrotlinga",
-   "bowl": "Chengkam Sangma",
-   "tags": [],
-   "ts": 1797404455678
-  },
-  {
-   "k": "1-48.2",
-   "innings": 1,
-   "over": 48.2,
-   "txt": "Chengkam Sangma to Khiangte Vanrotlinga, no run",
-   "bat": "Khiangte Vanrotlinga",
-   "bowl": "Chengkam Sangma",
-   "tags": [],
-   "ts": 1797404246032
-  },
-  {
-   "k": "1-48.1",
-   "innings": 1,
-   "over": 48.1,
-   "txt": "Chengkam Sangma to Khiangte Vanrotlinga, no run",
-   "bat": "Khiangte Vanrotlinga",
-   "bowl": "Chengkam Sangma",
-   "tags": [],
-   "ts": 1797404244584
-  },
-  {
-   "k": "1-47.6",
-   "innings": 1,
-   "over": 47.6,
-   "txt": "Akash Choudhary to Khiangte Vanrotlinga, 1 run",
-   "bat": "Khiangte Vanrotlinga",
-   "bowl": "Akash Choudhary",
-   "tags": [],
-   "ts": 1797404238907
-  },
-  {
-   "k": "1-47.5",
-   "innings": 1,
-   "over": 47.5,
-   "txt": "Akash Choudhary to Khiangte Vanrotlinga, no run",
-   "bat": "Khiangte Vanrotlinga",
-   "bowl": "Akash Choudhary",
-   "tags": [],
-   "ts": 1797404237396
-  },
-  {
-   "k": "1-47.4",
-   "innings": 1,
-   "over": 47.4,
-   "txt": "Akash Choudhary to Khiangte Vanrotlinga, FOUR",
-   "bat": "Khiangte Vanrotlinga",
-   "bowl": "Akash Choudhary",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797404236528
-  },
-  {
-   "k": "1-47.3",
-   "innings": 1,
-   "over": 47.3,
-   "txt": "Akash Choudhary to Khiangte Vanrotlinga, no run",
-   "bat": "Khiangte Vanrotlinga",
-   "bowl": "Akash Choudhary",
-   "tags": [],
-   "ts": 1797404234595
-  },
-  {
-   "k": "1-47.2",
-   "innings": 1,
-   "over": 47.2,
-   "txt": "Akash Choudhary to Khiangte Vanrotlinga, 2 runs",
-   "bat": "Khiangte Vanrotlinga",
-   "bowl": "Akash Choudhary",
-   "tags": [],
-   "ts": 1797404233825
   }
  ],
  "posts": []

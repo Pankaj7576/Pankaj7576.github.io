@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-16T13:22:30+05:30",
- "generated_ist": "16 Dec, 01:22 PM IST",
+ "generated": "2026-12-16T13:33:28+05:30",
+ "generated_ist": "16 Dec, 01:33 PM IST",
  "match": {
   "id": "165603",
   "label": "BIH vs BRD",
@@ -9,7 +9,7 @@
   "venue": "Sanosara Cricket Ground B",
   "city": "Rajkot",
   "state": "In Progress",
-  "status": "Baroda need 143 runs",
+  "status": "Baroda need 126 runs",
   "start": "9:00 AM",
   "day": "2026-12-16",
   "toss": {
@@ -37,26 +37,125 @@
  },
  "balls": [
   {
-   "k": "t-1797404772794",
+   "k": "t-1797408026399",
    "innings": 2,
    "over": 0.0,
-   "txt": "Priyanshu Moliya, right handed bat, comes to the crease",
+   "txt": "Vishnu Solanki, right handed bat, comes to the crease",
+   "bat": "V Solanki",
+   "bowl": "Sakib Hussain",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797408026399
+  },
+  {
+   "k": "t-1797408019271",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Sakib Hussain to Shivalik Sharma, THATS OUT!! Caught!!",
+   "bat": "Shivalik Sharma",
+   "bowl": "Sakib Hussain",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797408019271
+  },
+  {
+   "k": "t-1797407987581",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Suraj Kashyap, right-arm off break, comes into the attack",
+   "bat": "Priyanshu Moliya",
+   "bowl": "Suraj Kashyap",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797407987581
+  },
+  {
+   "k": "ov-8",
+   "innings": 2,
+   "over": 8.99,
+   "txt": "Over 8 — L1 4 W 0 0 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 6,
+   "ts": 1797408038690
+  },
+  {
+   "k": "ov-7",
+   "innings": 2,
+   "over": 7.99,
+   "txt": "Over 7 — 1 1 1 4 4 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 11,
+   "ts": 1797407997953
+  },
+  {
+   "k": "2-7.6",
+   "innings": 2,
+   "over": 7.6,
+   "txt": "Sakib Hussain to Vishnu Solanki, 1 run",
+   "bat": "Vishnu Solanki",
+   "bowl": "Sakib Hussain",
+   "tags": [],
+   "ts": 1797408038688
+  },
+  {
+   "k": "2-7.5",
+   "innings": 2,
+   "over": 7.5,
+   "txt": "Sakib Hussain to Vishnu Solanki, no run",
+   "bat": "Vishnu Solanki",
+   "bowl": "Sakib Hussain",
+   "tags": [],
+   "ts": 1797408035442
+  },
+  {
+   "k": "2-7.4",
+   "innings": 2,
+   "over": 7.4,
+   "txt": "Sakib Hussain to Vishnu Solanki, no run",
+   "bat": "Vishnu Solanki",
+   "bowl": "Sakib Hussain",
+   "tags": [],
+   "ts": 1797408035089
+  },
+  {
+   "k": "2-7.3",
+   "innings": 2,
+   "over": 7.3,
+   "txt": "Sakib Hussain to Shivalik Sharma, out Caught by Altamish Ashraf!! Shivalik Sharma c Altamish Ashraf b Sakib Hussain 31(19) [4s-5 6s-1]",
+   "bat": "Shivalik Sharma",
+   "bowl": "Sakib Hussain",
+   "tags": [
+    "W"
+   ],
+   "ts": 1797408020446
+  },
+  {
+   "k": "2-7.2",
+   "innings": 2,
+   "over": 7.2,
+   "txt": "Sakib Hussain to Shivalik Sharma, FOUR",
+   "bat": "Shivalik Sharma",
+   "bowl": "Sakib Hussain",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797408005990
+  },
+  {
+   "k": "2-7.1",
+   "innings": 2,
+   "over": 7.1,
+   "txt": "Sakib Hussain to Priyanshu Moliya, leg byes, 1 run",
    "bat": "Priyanshu Moliya",
    "bowl": "Sakib Hussain",
    "tags": [],
-   "kind": "text",
-   "ts": 1797404772794
-  },
-  {
-   "k": "t-1797404769477",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Sakib Hussain to Shashwat Rawat, THATS OUT!! Bowled!!",
-   "bat": "Shashwat Rawat",
-   "bowl": "Sakib Hussain",
-   "tags": [],
-   "kind": "text",
-   "ts": 1797404769477
+   "ts": 1797408004043
   },
   {
    "k": "ov-6",
@@ -71,16 +170,68 @@
    "ts": 1797404820813
   },
   {
-   "k": "ov-5",
+   "k": "2-6.6",
    "innings": 2,
-   "over": 5.99,
-   "txt": "Over 5 — 4 0 0 6 1 1",
-   "bat": "",
-   "bowl": "",
+   "over": 6.6,
+   "txt": "Suraj Kashyap to Shivalik Sharma, no run",
+   "bat": "Shivalik Sharma",
+   "bowl": "Suraj Kashyap",
    "tags": [],
-   "kind": "over",
-   "runs": 12,
-   "ts": 1797404807337
+   "ts": 1797407997951
+  },
+  {
+   "k": "2-6.5",
+   "innings": 2,
+   "over": 6.5,
+   "txt": "Suraj Kashyap to Shivalik Sharma, FOUR",
+   "bat": "Shivalik Sharma",
+   "bowl": "Suraj Kashyap",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797407997176
+  },
+  {
+   "k": "2-6.4",
+   "innings": 2,
+   "over": 6.4,
+   "txt": "Suraj Kashyap to Shivalik Sharma, FOUR",
+   "bat": "Shivalik Sharma",
+   "bowl": "Suraj Kashyap",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797407994804
+  },
+  {
+   "k": "2-6.3",
+   "innings": 2,
+   "over": 6.3,
+   "txt": "Suraj Kashyap to Priyanshu Moliya, 1 run",
+   "bat": "Priyanshu Moliya",
+   "bowl": "Suraj Kashyap",
+   "tags": [],
+   "ts": 1797407993215
+  },
+  {
+   "k": "2-6.2",
+   "innings": 2,
+   "over": 6.2,
+   "txt": "Suraj Kashyap to Shivalik Sharma, 1 run",
+   "bat": "Shivalik Sharma",
+   "bowl": "Suraj Kashyap",
+   "tags": [],
+   "ts": 1797407991259
+  },
+  {
+   "k": "2-6.1",
+   "innings": 2,
+   "over": 6.1,
+   "txt": "Suraj Kashyap to Priyanshu Moliya, 1 run",
+   "bat": "Priyanshu Moliya",
+   "bowl": "Suraj Kashyap",
+   "tags": [],
+   "ts": 1797407989951
   },
   {
    "k": "2-5.6",
@@ -133,158 +284,6 @@
     "4"
    ],
    "ts": 1797404815663
-  },
-  {
-   "k": "2-5.1",
-   "innings": 2,
-   "over": 5.1,
-   "txt": "Sakib Hussain to Priyanshu Moliya, no run",
-   "bat": "Priyanshu Moliya",
-   "bowl": "Sakib Hussain",
-   "tags": [],
-   "ts": 1797404813064
-  },
-  {
-   "k": "ov-4",
-   "innings": 2,
-   "over": 4.99,
-   "txt": "Over 4 — 0 W 0 4 0 4",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 8,
-   "ts": 1797404792264
-  },
-  {
-   "k": "2-4.6",
-   "innings": 2,
-   "over": 4.6,
-   "txt": "Prashant Singh to Priyanshu Moliya, 1 run",
-   "bat": "Priyanshu Moliya",
-   "bowl": "Prashant Singh",
-   "tags": [],
-   "ts": 1797404807335
-  },
-  {
-   "k": "2-4.5",
-   "innings": 2,
-   "over": 4.5,
-   "txt": "Prashant Singh to Shivalik Sharma, 1 run",
-   "bat": "Shivalik Sharma",
-   "bowl": "Prashant Singh",
-   "tags": [],
-   "ts": 1797404805122
-  },
-  {
-   "k": "2-4.4",
-   "innings": 2,
-   "over": 4.4,
-   "txt": "Prashant Singh to Shivalik Sharma, SIX",
-   "bat": "Shivalik Sharma",
-   "bowl": "Prashant Singh",
-   "tags": [
-    "6"
-   ],
-   "ts": 1797404803236
-  },
-  {
-   "k": "2-4.3",
-   "innings": 2,
-   "over": 4.3,
-   "txt": "Prashant Singh to Shivalik Sharma, no run",
-   "bat": "Shivalik Sharma",
-   "bowl": "Prashant Singh",
-   "tags": [],
-   "ts": 1797404800227
-  },
-  {
-   "k": "2-4.2",
-   "innings": 2,
-   "over": 4.2,
-   "txt": "Prashant Singh to Shivalik Sharma, no run",
-   "bat": "Shivalik Sharma",
-   "bowl": "Prashant Singh",
-   "tags": [],
-   "ts": 1797404799803
-  },
-  {
-   "k": "2-4.1",
-   "innings": 2,
-   "over": 4.1,
-   "txt": "Prashant Singh to Shivalik Sharma, FOUR",
-   "bat": "Shivalik Sharma",
-   "bowl": "Prashant Singh",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797404799370
-  },
-  {
-   "k": "2-3.6",
-   "innings": 2,
-   "over": 3.6,
-   "txt": "Sakib Hussain to Priyanshu Moliya, FOUR",
-   "bat": "Priyanshu Moliya",
-   "bowl": "Sakib Hussain",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797404792262
-  },
-  {
-   "k": "2-3.5",
-   "innings": 2,
-   "over": 3.5,
-   "txt": "Sakib Hussain to Priyanshu Moliya, no run",
-   "bat": "Priyanshu Moliya",
-   "bowl": "Sakib Hussain",
-   "tags": [],
-   "ts": 1797404789261
-  },
-  {
-   "k": "2-3.4",
-   "innings": 2,
-   "over": 3.4,
-   "txt": "Sakib Hussain to Priyanshu Moliya, FOUR",
-   "bat": "Priyanshu Moliya",
-   "bowl": "Sakib Hussain",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797404788799
-  },
-  {
-   "k": "2-3.3",
-   "innings": 2,
-   "over": 3.3,
-   "txt": "Sakib Hussain to Priyanshu Moliya, no run",
-   "bat": "Priyanshu Moliya",
-   "bowl": "Sakib Hussain",
-   "tags": [],
-   "ts": 1797404782272
-  },
-  {
-   "k": "2-3.2",
-   "innings": 2,
-   "over": 3.2,
-   "txt": "Sakib Hussain to Shashwat Rawat, out Bowled!! Shashwat Rawat b Sakib Hussain 8(15) [6s-1]",
-   "bat": "Shashwat Rawat",
-   "bowl": "Sakib Hussain",
-   "tags": [
-    "W"
-   ],
-   "ts": 1797404770526
-  },
-  {
-   "k": "2-3.1",
-   "innings": 2,
-   "over": 3.1,
-   "txt": "Sakib Hussain to Shashwat Rawat, no run",
-   "bat": "Shashwat Rawat",
-   "bowl": "Sakib Hussain",
-   "tags": [],
-   "ts": 1797404750462
   }
  ],
  "posts": []

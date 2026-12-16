@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-16T13:22:40+05:30",
- "generated_ist": "16 Dec, 01:22 PM IST",
+ "generated": "2026-12-16T13:33:38+05:30",
+ "generated_ist": "16 Dec, 01:33 PM IST",
  "match": {
   "id": "165641",
   "label": "DEL vs PUN",
@@ -8,8 +8,8 @@
   "series": "Vijay Hazare Trophy Elite 2026-27",
   "venue": "Narendra Modi Stadium B Ground",
   "city": "Ahmedabad",
-  "state": "Innings Break",
-  "status": "Innings Break",
+  "state": "In Progress",
+  "status": "Punjab need 310 runs",
   "start": "9:00 AM",
   "day": "2026-12-16",
   "toss": {
@@ -17,7 +17,7 @@
    "tossWinnerName": "Punjab",
    "decision": "Bowling"
   },
-  "result": "Innings Break",
+  "result": "",
   "team1": "Punjab",
   "team2": "Delhi",
   "team1s": "PUN",
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1797408087184",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Prabhsimran Singh and Abhishek Sharma are at the crease. Prabhsimran Singh is on strike. Money Grewal will open the attack",
+   "bat": "PUN",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797408087184
+  },
   {
    "k": "t-1797406627360",
    "innings": 1,
@@ -70,37 +81,60 @@
    "ts": 1797405762193
   },
   {
-   "k": "t-1797405428064",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Digvesh Singh Rathi, right handed bat, comes to the crease",
-   "bat": "Digvesh Singh Rathi",
-   "bowl": "Sanvir Singh",
-   "tags": [],
-   "kind": "text",
-   "ts": 1797405428064
+   "k": "2-0.5",
+   "innings": 2,
+   "over": 0.5,
+   "txt": "Money Grewal to Prabhsimran Singh, FOUR",
+   "bat": "Prabhsimran Singh",
+   "bowl": "Money Grewal",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797408106968
   },
   {
-   "k": "t-1797405420210",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Sanvir Singh to Money Grewal, THATS OUT!! Bowled!!",
-   "bat": "Money Grewal",
-   "bowl": "Sanvir Singh",
-   "tags": [],
-   "kind": "text",
-   "ts": 1797405420210
+   "k": "2-0.4",
+   "innings": 2,
+   "over": 0.4,
+   "txt": "Money Grewal to Prabhsimran Singh, FOUR",
+   "bat": "Prabhsimran Singh",
+   "bowl": "Money Grewal",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797408103336
   },
   {
-   "k": "t-1797405110685",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Money Grewal, right handed bat, comes to the crease",
-   "bat": "Money Grewal",
-   "bowl": "Gursimran Singh",
+   "k": "2-0.3",
+   "innings": 2,
+   "over": 0.3,
+   "txt": "Money Grewal to Abhishek Sharma, 1 run",
+   "bat": "Abhishek Sharma",
+   "bowl": "Money Grewal",
    "tags": [],
-   "kind": "text",
-   "ts": 1797405110685
+   "ts": 1797408096114
+  },
+  {
+   "k": "2-0.2",
+   "innings": 2,
+   "over": 0.2,
+   "txt": "Money Grewal to Prabhsimran Singh, 1 run",
+   "bat": "Prabhsimran Singh",
+   "bowl": "Money Grewal",
+   "tags": [],
+   "ts": 1797408093929
+  },
+  {
+   "k": "2-0.1",
+   "innings": 2,
+   "over": 0.1,
+   "txt": "Money Grewal to Prabhsimran Singh, FOUR",
+   "bat": "Prabhsimran Singh",
+   "bowl": "Money Grewal",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797408090627
   },
   {
    "k": "ov-50",
@@ -189,18 +223,6 @@
    "ts": 1797405783043
   },
   {
-   "k": "ov-48",
-   "innings": 1,
-   "over": 48.99,
-   "txt": "Over 48 — 2 2 0 W 1 1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 6,
-   "ts": 1797405402320
-  },
-  {
    "k": "1-48.6",
    "innings": 1,
    "over": 48.6,
@@ -231,58 +253,6 @@
    "bowl": "Sanvir Singh",
    "tags": [],
    "ts": 1797405437591
-  },
-  {
-   "k": "1-48.3",
-   "innings": 1,
-   "over": 48.3,
-   "txt": "Sanvir Singh to Digvesh Singh Rathi, 1 run",
-   "bat": "Digvesh Singh Rathi",
-   "bowl": "Sanvir Singh",
-   "tags": [],
-   "ts": 1797405436625
-  },
-  {
-   "k": "1-48.2",
-   "innings": 1,
-   "over": 48.2,
-   "txt": "Sanvir Singh to Money Grewal, out Bowled!! Money Grewal b Sanvir Singh 1(2)",
-   "bat": "Money Grewal",
-   "bowl": "Sanvir Singh",
-   "tags": [
-    "W"
-   ],
-   "ts": 1797405421410
-  },
-  {
-   "k": "1-48.1",
-   "innings": 1,
-   "over": 48.1,
-   "txt": "Sanvir Singh to Harsh Tyagi, 1 run",
-   "bat": "Harsh Tyagi",
-   "bowl": "Sanvir Singh",
-   "tags": [],
-   "ts": 1797405410040
-  },
-  {
-   "k": "1-47.6",
-   "innings": 1,
-   "over": 47.6,
-   "txt": "Gursimran Singh to Harsh Tyagi, 1 run",
-   "bat": "Harsh Tyagi",
-   "bowl": "Gursimran Singh",
-   "tags": [],
-   "ts": 1797405402318
-  },
-  {
-   "k": "1-47.5",
-   "innings": 1,
-   "over": 47.5,
-   "txt": "Gursimran Singh to Money Grewal, 1 run",
-   "bat": "Money Grewal",
-   "bowl": "Gursimran Singh",
-   "tags": [],
-   "ts": 1797405114214
   }
  ],
  "posts": []

@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-16T13:22:45+05:30",
- "generated_ist": "16 Dec, 01:22 PM IST",
+ "generated": "2026-12-16T13:33:45+05:30",
+ "generated_ist": "16 Dec, 01:33 PM IST",
  "match": {
   "id": "165671",
   "label": "MAH vs RAJ",
@@ -8,8 +8,8 @@
   "series": "Vijay Hazare Trophy Elite 2026-27",
   "venue": "Gokulbhai Somabhai Patel Stadium",
   "city": "Nadiad",
-  "state": "Innings Break",
-  "status": "Innings Break",
+  "state": "In Progress",
+  "status": "Rajasthan need 325 runs",
   "start": "9:00 AM",
   "day": "2026-12-16",
   "toss": {
@@ -17,7 +17,7 @@
    "tossWinnerName": "Maharashtra",
    "decision": "Batting"
   },
-  "result": "Innings Break",
+  "result": "",
   "team1": "Maharashtra",
   "team2": "Rajasthan",
   "team1s": "MAH",
@@ -37,6 +37,28 @@
  },
  "balls": [
   {
+   "k": "t-1797407863373",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Pradeep Dadhe, right-arm medium, comes into the attack",
+   "bat": "Sachin Yadav",
+   "bowl": "Pradeep Dadhe",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797407863373
+  },
+  {
+   "k": "t-1797407717598",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Sachin Yadav and Abhijeet Tomar are at the crease. Sachin Yadav is on strike. Mukesh Choudhary will open the attack",
+   "bat": "RAJ",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797407717598
+  },
+  {
    "k": "t-1797405241838",
    "innings": 1,
    "over": 0.0,
@@ -48,15 +70,182 @@
    "ts": 1797405241838
   },
   {
-   "k": "t-1797404912284",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Sahil Dhiwan [9.0-0-62-1] is back into the attack",
-   "bat": "Shamshuzama Kazi",
-   "bowl": "Sahil Dhiwan",
+   "k": "ov-2",
+   "innings": 2,
+   "over": 2.99,
+   "txt": "Over 2 — B1 1 0 2 Wd 0 0",
+   "bat": "",
+   "bowl": "",
    "tags": [],
-   "kind": "text",
-   "ts": 1797404912284
+   "kind": "over",
+   "runs": 5,
+   "ts": 1797407914888
+  },
+  {
+   "k": "2-2.3",
+   "innings": 2,
+   "over": 2.3,
+   "txt": "Mukesh Choudhary to Abhijeet Tomar, no run",
+   "bat": "Abhijeet Tomar",
+   "bowl": "Mukesh Choudhary",
+   "tags": [],
+   "ts": 1797408009391
+  },
+  {
+   "k": "2-2.2",
+   "innings": 2,
+   "over": 2.2,
+   "txt": "Mukesh Choudhary to Abhijeet Tomar, no run",
+   "bat": "Abhijeet Tomar",
+   "bowl": "Mukesh Choudhary",
+   "tags": [],
+   "ts": 1797408007758
+  },
+  {
+   "k": "2-2.1",
+   "innings": 2,
+   "over": 2.1,
+   "txt": "Mukesh Choudhary to Abhijeet Tomar, FOUR",
+   "bat": "Abhijeet Tomar",
+   "bowl": "Mukesh Choudhary",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797408002555
+  },
+  {
+   "k": "ov-1",
+   "innings": 2,
+   "over": 1.99,
+   "txt": "Over 1 — 0 0 4 0 0 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 5,
+   "ts": 1797407754849
+  },
+  {
+   "k": "2-1.6",
+   "innings": 2,
+   "over": 1.6,
+   "txt": "Pradeep Dadhe to Sachin Yadav, no run",
+   "bat": "Sachin Yadav",
+   "bowl": "Pradeep Dadhe",
+   "tags": [],
+   "ts": 1797407914886
+  },
+  {
+   "k": "2-1.5",
+   "innings": 2,
+   "over": 1.5,
+   "txt": "Pradeep Dadhe to Sachin Yadav, no run",
+   "bat": "Sachin Yadav",
+   "bowl": "Pradeep Dadhe",
+   "tags": [],
+   "ts": 1797407912856
+  },
+  {
+   "k": "2-1.4",
+   "innings": 2,
+   "over": 1.4,
+   "txt": "Pradeep Dadhe to Sachin Yadav, 2 runs",
+   "bat": "Sachin Yadav",
+   "bowl": "Pradeep Dadhe",
+   "tags": [],
+   "ts": 1797407894310
+  },
+  {
+   "k": "2-1.3",
+   "innings": 2,
+   "over": 1.3,
+   "txt": "Pradeep Dadhe to Sachin Yadav, no run",
+   "bat": "Sachin Yadav",
+   "bowl": "Pradeep Dadhe",
+   "tags": [],
+   "ts": 1797407888839
+  },
+  {
+   "k": "2-1.2",
+   "innings": 2,
+   "over": 1.2,
+   "txt": "Pradeep Dadhe to Abhijeet Tomar, 1 run",
+   "bat": "Abhijeet Tomar",
+   "bowl": "Pradeep Dadhe",
+   "tags": [],
+   "ts": 1797407885259
+  },
+  {
+   "k": "2-1.1",
+   "innings": 2,
+   "over": 1.1,
+   "txt": "Pradeep Dadhe to Sachin Yadav, byes, 1 run",
+   "bat": "Sachin Yadav",
+   "bowl": "Pradeep Dadhe",
+   "tags": [],
+   "ts": 1797407879818
+  },
+  {
+   "k": "2-0.6",
+   "innings": 2,
+   "over": 0.6,
+   "txt": "Mukesh Choudhary to Sachin Yadav, 1 run",
+   "bat": "Sachin Yadav",
+   "bowl": "Mukesh Choudhary",
+   "tags": [],
+   "ts": 1797407754847
+  },
+  {
+   "k": "2-0.5",
+   "innings": 2,
+   "over": 0.5,
+   "txt": "Mukesh Choudhary to Sachin Yadav, no run",
+   "bat": "Sachin Yadav",
+   "bowl": "Mukesh Choudhary",
+   "tags": [],
+   "ts": 1797407749610
+  },
+  {
+   "k": "2-0.4",
+   "innings": 2,
+   "over": 0.4,
+   "txt": "Mukesh Choudhary to Sachin Yadav, no run",
+   "bat": "Sachin Yadav",
+   "bowl": "Mukesh Choudhary",
+   "tags": [],
+   "ts": 1797407747611
+  },
+  {
+   "k": "2-0.3",
+   "innings": 2,
+   "over": 0.3,
+   "txt": "Mukesh Choudhary to Sachin Yadav, FOUR",
+   "bat": "Sachin Yadav",
+   "bowl": "Mukesh Choudhary",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797407743003
+  },
+  {
+   "k": "2-0.2",
+   "innings": 2,
+   "over": 0.2,
+   "txt": "Mukesh Choudhary to Sachin Yadav, no run",
+   "bat": "Sachin Yadav",
+   "bowl": "Mukesh Choudhary",
+   "tags": [],
+   "ts": 1797407737371
+  },
+  {
+   "k": "2-0.1",
+   "innings": 2,
+   "over": 0.1,
+   "txt": "Mukesh Choudhary to Sachin Yadav, no run",
+   "bat": "Sachin Yadav",
+   "bowl": "Mukesh Choudhary",
+   "tags": [],
+   "ts": 1797407735746
   },
   {
    "k": "ov-50",
@@ -71,18 +260,6 @@
    "ts": 1797405225351
   },
   {
-   "k": "ov-49",
-   "innings": 1,
-   "over": 49.99,
-   "txt": "Over 49 — 6 1 6 4 4 4",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 25,
-   "ts": 1797404965440
-  },
-  {
    "k": "1-49.6",
    "innings": 1,
    "over": 49.6,
@@ -91,190 +268,6 @@
    "bowl": "Arafat Khan",
    "tags": [],
    "ts": 1797405225349
-  },
-  {
-   "k": "1-49.5",
-   "innings": 1,
-   "over": 49.5,
-   "txt": "Arafat Khan to Ankit Bawne, 2 runs",
-   "bat": "Ankit Bawne",
-   "bowl": "Arafat Khan",
-   "tags": [],
-   "ts": 1797405214763
-  },
-  {
-   "k": "1-49.4",
-   "innings": 1,
-   "over": 49.4,
-   "txt": "Arafat Khan to Ankit Bawne, SIX",
-   "bat": "Ankit Bawne",
-   "bowl": "Arafat Khan",
-   "tags": [
-    "6"
-   ],
-   "ts": 1797405180119
-  },
-  {
-   "k": "1-49.3",
-   "innings": 1,
-   "over": 49.3,
-   "txt": "Arafat Khan to Ankit Bawne, 2 runs",
-   "bat": "Ankit Bawne",
-   "bowl": "Arafat Khan",
-   "tags": [],
-   "ts": 1797405102134
-  },
-  {
-   "k": "1-49.2",
-   "innings": 1,
-   "over": 49.2,
-   "txt": "Arafat Khan to Ankit Bawne, no run",
-   "bat": "Ankit Bawne",
-   "bowl": "Arafat Khan",
-   "tags": [],
-   "ts": 1797405085287
-  },
-  {
-   "k": "1-49.1",
-   "innings": 1,
-   "over": 49.1,
-   "txt": "Arafat Khan to Shamshuzama Kazi, 1 run",
-   "bat": "Shamshuzama Kazi",
-   "bowl": "Arafat Khan",
-   "tags": [],
-   "ts": 1797404990906
-  },
-  {
-   "k": "ov-48",
-   "innings": 1,
-   "over": 48.99,
-   "txt": "Over 48 — W 0 0 1 1 1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 3,
-   "ts": 1797404895981
-  },
-  {
-   "k": "1-48.6",
-   "innings": 1,
-   "over": 48.6,
-   "txt": "Sahil Dhiwan to Ankit Bawne, FOUR",
-   "bat": "Ankit Bawne",
-   "bowl": "Sahil Dhiwan",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797404965438
-  },
-  {
-   "k": "1-48.5",
-   "innings": 1,
-   "over": 48.5,
-   "txt": "Sahil Dhiwan to Ankit Bawne, FOUR",
-   "bat": "Ankit Bawne",
-   "bowl": "Sahil Dhiwan",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797404961435
-  },
-  {
-   "k": "1-48.4",
-   "innings": 1,
-   "over": 48.4,
-   "txt": "Sahil Dhiwan to Ankit Bawne, FOUR",
-   "bat": "Ankit Bawne",
-   "bowl": "Sahil Dhiwan",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797404957978
-  },
-  {
-   "k": "1-48.3",
-   "innings": 1,
-   "over": 48.3,
-   "txt": "Sahil Dhiwan to Ankit Bawne, SIX",
-   "bat": "Ankit Bawne",
-   "bowl": "Sahil Dhiwan",
-   "tags": [
-    "6"
-   ],
-   "ts": 1797404932914
-  },
-  {
-   "k": "1-48.2",
-   "innings": 1,
-   "over": 48.2,
-   "txt": "Sahil Dhiwan to Shamshuzama Kazi, 1 run",
-   "bat": "Shamshuzama Kazi",
-   "bowl": "Sahil Dhiwan",
-   "tags": [],
-   "ts": 1797404926811
-  },
-  {
-   "k": "1-48.1",
-   "innings": 1,
-   "over": 48.1,
-   "txt": "Sahil Dhiwan to Shamshuzama Kazi, SIX",
-   "bat": "Shamshuzama Kazi",
-   "bowl": "Sahil Dhiwan",
-   "tags": [
-    "6"
-   ],
-   "ts": 1797404921519
-  },
-  {
-   "k": "1-47.6",
-   "innings": 1,
-   "over": 47.6,
-   "txt": "Arafat Khan to Shamshuzama Kazi, 1 run",
-   "bat": "Shamshuzama Kazi",
-   "bowl": "Arafat Khan",
-   "tags": [],
-   "ts": 1797404895979
-  },
-  {
-   "k": "1-47.5",
-   "innings": 1,
-   "over": 47.5,
-   "txt": "Arafat Khan to Ankit Bawne, 1 run",
-   "bat": "Ankit Bawne",
-   "bowl": "Arafat Khan",
-   "tags": [],
-   "ts": 1797404875303
-  },
-  {
-   "k": "1-47.4",
-   "innings": 1,
-   "over": 47.4,
-   "txt": "Arafat Khan to Shamshuzama Kazi, 1 run",
-   "bat": "Shamshuzama Kazi",
-   "bowl": "Arafat Khan",
-   "tags": [],
-   "ts": 1797404866351
-  },
-  {
-   "k": "1-47.3",
-   "innings": 1,
-   "over": 47.3,
-   "txt": "Arafat Khan to Shamshuzama Kazi, no run",
-   "bat": "Shamshuzama Kazi",
-   "bowl": "Arafat Khan",
-   "tags": [],
-   "ts": 1797404859159
-  },
-  {
-   "k": "1-47.2",
-   "innings": 1,
-   "over": 47.2,
-   "txt": "Arafat Khan to Shamshuzama Kazi, no run",
-   "bat": "Shamshuzama Kazi",
-   "bowl": "Arafat Khan",
-   "tags": [],
-   "ts": 1797404857580
   }
  ],
  "posts": []

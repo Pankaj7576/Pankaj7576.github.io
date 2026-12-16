@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-16T13:22:25+05:30",
- "generated_ist": "16 Dec, 01:22 PM IST",
+ "generated": "2026-12-16T13:33:22+05:30",
+ "generated_ist": "16 Dec, 01:33 PM IST",
  "match": {
   "id": "165583",
   "label": "RLYS vs AP",
@@ -8,8 +8,8 @@
   "series": "Vijay Hazare Trophy Elite 2026-27",
   "venue": "Niranjan Shah Stadium, Khandheri",
   "city": "Rajkot",
-  "state": "Innings Break",
-  "status": "Innings Break",
+  "state": "In Progress",
+  "status": "Andhra need 283 runs",
   "start": "9:00 AM",
   "day": "2026-12-16",
   "toss": {
@@ -17,7 +17,7 @@
    "tossWinnerName": "Andhra",
    "decision": "Bowling"
   },
-  "result": "Innings Break",
+  "result": "",
   "team1": "Railways",
   "team2": "Andhra",
   "team1s": "RLYS",
@@ -37,6 +37,17 @@
  },
  "balls": [
   {
+   "k": "t-1797407765027",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "CR Gnaneshwar and Maramreddy Hemanth Reddy are at the crease. CR Gnaneshwar is on strike. Rahul Sharma will open the attack",
+   "bat": "AP",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797407765027
+  },
+  {
    "k": "t-1797405734454",
    "innings": 1,
    "over": 0.0,
@@ -46,6 +57,56 @@
    "tags": [],
    "kind": "text",
    "ts": 1797405734454
+  },
+  {
+   "k": "2-0.5",
+   "innings": 2,
+   "over": 0.5,
+   "txt": "Rahul Sharma to CR Gnaneshwar, no run",
+   "bat": "CR Gnaneshwar",
+   "bowl": "Rahul Sharma",
+   "tags": [],
+   "ts": 1797407777647
+  },
+  {
+   "k": "2-0.4",
+   "innings": 2,
+   "over": 0.4,
+   "txt": "Rahul Sharma to CR Gnaneshwar, no run",
+   "bat": "CR Gnaneshwar",
+   "bowl": "Rahul Sharma",
+   "tags": [],
+   "ts": 1797407776000
+  },
+  {
+   "k": "2-0.3",
+   "innings": 2,
+   "over": 0.3,
+   "txt": "Rahul Sharma to CR Gnaneshwar, no run",
+   "bat": "CR Gnaneshwar",
+   "bowl": "Rahul Sharma",
+   "tags": [],
+   "ts": 1797407774733
+  },
+  {
+   "k": "2-0.2",
+   "innings": 2,
+   "over": 0.2,
+   "txt": "Rahul Sharma to CR Gnaneshwar, no run",
+   "bat": "CR Gnaneshwar",
+   "bowl": "Rahul Sharma",
+   "tags": [],
+   "ts": 1797407773061
+  },
+  {
+   "k": "2-0.1",
+   "innings": 2,
+   "over": 0.1,
+   "txt": "Rahul Sharma to CR Gnaneshwar, no run",
+   "bat": "CR Gnaneshwar",
+   "bowl": "Rahul Sharma",
+   "tags": [],
+   "ts": 1797407771858
   },
   {
    "k": "ov-50",
@@ -222,46 +283,6 @@
    "bowl": "Satyanarayana Raju",
    "tags": [],
    "ts": 1797405672791
-  },
-  {
-   "k": "1-47.5",
-   "innings": 1,
-   "over": 47.5,
-   "txt": "Satyanarayana Raju to Mohit Raut, 1 run",
-   "bat": "Mohit Raut",
-   "bowl": "Satyanarayana Raju",
-   "tags": [],
-   "ts": 1797405670076
-  },
-  {
-   "k": "1-47.4",
-   "innings": 1,
-   "over": 47.4,
-   "txt": "Satyanarayana Raju to Rahul Sharma, 1 run",
-   "bat": "Rahul Sharma",
-   "bowl": "Satyanarayana Raju",
-   "tags": [],
-   "ts": 1797405666020
-  },
-  {
-   "k": "1-47.3",
-   "innings": 1,
-   "over": 47.3,
-   "txt": "Satyanarayana Raju to Rahul Sharma, no run",
-   "bat": "Rahul Sharma",
-   "bowl": "Satyanarayana Raju",
-   "tags": [],
-   "ts": 1797405663515
-  },
-  {
-   "k": "1-47.2",
-   "innings": 1,
-   "over": 47.2,
-   "txt": "Satyanarayana Raju to Rahul Sharma, no run",
-   "bat": "Rahul Sharma",
-   "bowl": "Satyanarayana Raju",
-   "tags": [],
-   "ts": 1797405662540
   }
  ],
  "posts": []

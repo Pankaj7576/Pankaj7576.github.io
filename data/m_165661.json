@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-16T13:22:43+05:30",
- "generated_ist": "16 Dec, 01:22 PM IST",
+ "generated": "2026-12-16T13:33:43+05:30",
+ "generated_ist": "16 Dec, 01:33 PM IST",
  "match": {
   "id": "165661",
   "label": "CG vs GOA",
@@ -8,8 +8,8 @@
   "series": "Vijay Hazare Trophy Elite 2026-27",
   "venue": "ADSA Railways Cricket Ground",
   "city": "Ahmedabad",
-  "state": "Innings Break",
-  "status": "Innings Break",
+  "state": "In Progress",
+  "status": "Goa need 226 runs",
   "start": "9:00 AM",
   "day": "2026-12-16",
   "toss": {
@@ -17,7 +17,7 @@
    "tossWinnerName": "Chhattisgarh",
    "decision": "Batting"
   },
-  "result": "Innings Break",
+  "result": "",
   "team1": "Goa",
   "team2": "Chhattisgarh",
   "team1s": "GOA",
@@ -37,239 +37,228 @@
  },
  "balls": [
   {
-   "k": "t-1797406032148",
-   "innings": 1,
+   "k": "t-1797407544533",
+   "innings": 2,
    "over": 0.0,
-   "txt": "12:57 Local Time, 07:27 GMT, 12:57 IST: Innings Break: Chhattisgarh 247(47.3)",
-   "bat": "CG",
-   "bowl": "",
+   "txt": "Manthan Khutkar, right handed bat, comes to the crease",
+   "bat": "Manthan Khutkar",
+   "bowl": "Sourabh Majumdar",
    "tags": [],
    "kind": "text",
-   "ts": 1797406032148
+   "ts": 1797407544533
   },
   {
-   "k": "t-1797406025418",
-   "innings": 1,
+   "k": "t-1797407536088",
+   "innings": 2,
    "over": 0.0,
-   "txt": "V Koushik to Vijay Yadav, THATS OUT!! Run Out!!",
-   "bat": "Vijay Yadav",
-   "bowl": "V Koushik",
+   "txt": "Sourabh Majumdar to Abhinav Tejrana, THATS OUT!! Bowled!!",
+   "bat": "Abhinav Tejrana",
+   "bowl": "Sourabh Majumdar",
    "tags": [],
    "kind": "text",
-   "ts": 1797406025418
+   "ts": 1797407536088
   },
   {
-   "k": "t-1797405986462",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Sourabh Majumdar, right handed bat, comes to the crease",
-   "bat": "Sourabh Majumdar",
-   "bowl": "V Koushik",
-   "tags": [],
-   "kind": "text",
-   "ts": 1797405986462
-  },
-  {
-   "k": "t-1797405984456",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "V Koushik to Jayant Yadav, THATS OUT!! Lbw!!",
-   "bat": "Jayant Yadav",
-   "bowl": "V Koushik",
-   "tags": [],
-   "kind": "text",
-   "ts": 1797405984456
-  },
-  {
-   "k": "t-1797405973146",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Vasuki Koushik [7.0-0-32-0] is back into the attack",
-   "bat": "Jayant Yadav",
-   "bowl": "V Koushik",
-   "tags": [],
-   "kind": "text",
-   "ts": 1797405973146
-  },
-  {
-   "k": "ov-47",
-   "innings": 1,
-   "over": 47.99,
-   "txt": "Over 47 — 4 0 1 0 0 0",
+   "k": "ov-4",
+   "innings": 2,
+   "over": 4.99,
+   "txt": "Over 4 — 0 Wd 4 1 0 Wd5 4 0",
    "bat": "",
    "bowl": "",
    "tags": [],
    "kind": "over",
-   "runs": 5,
-   "ts": 1797405998320
+   "runs": 15,
+   "ts": 1797408184110
   },
   {
-   "k": "1-47.3",
-   "innings": 1,
-   "over": 47.3,
-   "txt": "V Koushik to Vijay Yadav, out Sourabh Majumdar Run Out!! 1 run completed Sourabh Majumdar run out (Deepraj Gaonkar) 0(5)",
-   "bat": "Vijay Yadav",
-   "bowl": "Vasuki Koushik",
-   "tags": [
-    "W"
-   ],
-   "ts": 1797406026124
-  },
-  {
-   "k": "1-47.2",
-   "innings": 1,
-   "over": 47.2,
-   "txt": "V Koushik to Vijay Yadav, no run",
-   "bat": "Vijay Yadav",
-   "bowl": "Vasuki Koushik",
-   "tags": [],
-   "ts": 1797406000686
-  },
-  {
-   "k": "1-47.1",
-   "innings": 1,
-   "over": 47.1,
-   "txt": "V Koushik to Vijay Yadav, no run",
-   "bat": "Vijay Yadav",
-   "bowl": "Vasuki Koushik",
-   "tags": [],
-   "ts": 1797406000240
-  },
-  {
-   "k": "ov-46",
-   "innings": 1,
-   "over": 46.99,
-   "txt": "Over 46 — 0 1 L1 W 0 0",
+   "k": "ov-3",
+   "innings": 2,
+   "over": 3.99,
+   "txt": "Over 3 — 1 1 0 1 1 0",
    "bat": "",
    "bowl": "",
    "tags": [],
    "kind": "over",
-   "runs": 2,
-   "ts": 1797405989101
+   "runs": 4,
+   "ts": 1797407827572
   },
   {
-   "k": "1-46.6",
-   "innings": 1,
-   "over": 46.6,
-   "txt": "Ruthvik Naik to Sourabh Majumdar, no run",
-   "bat": "Sourabh Majumdar",
-   "bowl": "Ruthvik Naik",
+   "k": "2-3.6",
+   "innings": 2,
+   "over": 3.6,
+   "txt": "Sourabh Majumdar to Snehal Kauthankar, no run",
+   "bat": "Snehal Kauthankar",
+   "bowl": "Sourabh Majumdar",
    "tags": [],
-   "ts": 1797405998318
+   "ts": 1797408184108
   },
   {
-   "k": "1-46.5",
-   "innings": 1,
-   "over": 46.5,
-   "txt": "Ruthvik Naik to Sourabh Majumdar, no run",
-   "bat": "Sourabh Majumdar",
-   "bowl": "Ruthvik Naik",
-   "tags": [],
-   "ts": 1797405995841
-  },
-  {
-   "k": "1-46.4",
-   "innings": 1,
-   "over": 46.4,
-   "txt": "Ruthvik Naik to Sourabh Majumdar, no run",
-   "bat": "Sourabh Majumdar",
-   "bowl": "Ruthvik Naik",
-   "tags": [],
-   "ts": 1797405994699
-  },
-  {
-   "k": "1-46.3",
-   "innings": 1,
-   "over": 46.3,
-   "txt": "Ruthvik Naik to Vijay Yadav, 1 run",
-   "bat": "Vijay Yadav",
-   "bowl": "Ruthvik Naik",
-   "tags": [],
-   "ts": 1797405994029
-  },
-  {
-   "k": "1-46.2",
-   "innings": 1,
-   "over": 46.2,
-   "txt": "Ruthvik Naik to Vijay Yadav, no run",
-   "bat": "Vijay Yadav",
-   "bowl": "Ruthvik Naik",
-   "tags": [],
-   "ts": 1797405992138
-  },
-  {
-   "k": "1-46.1",
-   "innings": 1,
-   "over": 46.1,
-   "txt": "Ruthvik Naik to Vijay Yadav, FOUR",
-   "bat": "Vijay Yadav",
-   "bowl": "Ruthvik Naik",
+   "k": "2-3.5",
+   "innings": 2,
+   "over": 3.5,
+   "txt": "Sourabh Majumdar to Snehal Kauthankar, FOUR",
+   "bat": "Snehal Kauthankar",
+   "bowl": "Sourabh Majumdar",
    "tags": [
     "4"
    ],
-   "ts": 1797405991624
+   "ts": 1797408042597
   },
   {
-   "k": "1-45.6",
-   "innings": 1,
-   "over": 45.6,
-   "txt": "V Koushik to Sourabh Majumdar, no run",
-   "bat": "Sourabh Majumdar",
-   "bowl": "Vasuki Koushik",
+   "k": "2-3.4",
+   "innings": 2,
+   "over": 3.4,
+   "txt": "Sourabh Majumdar to Snehal Kauthankar, no run",
+   "bat": "Snehal Kauthankar",
+   "bowl": "Sourabh Majumdar",
    "tags": [],
-   "ts": 1797405989099
+   "ts": 1797408035812
   },
   {
-   "k": "1-45.5",
-   "innings": 1,
-   "over": 45.5,
-   "txt": "V Koushik to Sourabh Majumdar, no run",
-   "bat": "Sourabh Majumdar",
-   "bowl": "Vasuki Koushik",
+   "k": "2-3.3",
+   "innings": 2,
+   "over": 3.3,
+   "txt": "Sourabh Majumdar to Manthan Khutkar, 1 run",
+   "bat": "Manthan Khutkar",
+   "bowl": "Sourabh Majumdar",
    "tags": [],
-   "ts": 1797405987085
+   "ts": 1797408033515
   },
   {
-   "k": "1-45.4",
-   "innings": 1,
-   "over": 45.4,
-   "txt": "V Koushik to Jayant Yadav, out Lbw!! Jayant Yadav lbw b V Koushik 25(34) [4s-3]",
-   "bat": "Jayant Yadav",
-   "bowl": "Vasuki Koushik",
+   "k": "2-3.2",
+   "innings": 2,
+   "over": 3.2,
+   "txt": "Sourabh Majumdar to Manthan Khutkar, FOUR",
+   "bat": "Manthan Khutkar",
+   "bowl": "Sourabh Majumdar",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797408031551
+  },
+  {
+   "k": "2-3.1",
+   "innings": 2,
+   "over": 3.1,
+   "txt": "Sourabh Majumdar to Manthan Khutkar, no run",
+   "bat": "Manthan Khutkar",
+   "bowl": "Sourabh Majumdar",
+   "tags": [],
+   "ts": 1797408027893
+  },
+  {
+   "k": "ov-2",
+   "innings": 2,
+   "over": 2.99,
+   "txt": "Over 2 — 1 0 W 0 0 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 1,
+   "ts": 1797407549445
+  },
+  {
+   "k": "2-2.6",
+   "innings": 2,
+   "over": 2.6,
+   "txt": "Jayant Yadav to Snehal Kauthankar, no run",
+   "bat": "Snehal Kauthankar",
+   "bowl": "Jayant Yadav",
+   "tags": [],
+   "ts": 1797407827570
+  },
+  {
+   "k": "2-2.5",
+   "innings": 2,
+   "over": 2.5,
+   "txt": "Jayant Yadav to Manthan Khutkar, 1 run",
+   "bat": "Manthan Khutkar",
+   "bowl": "Jayant Yadav",
+   "tags": [],
+   "ts": 1797407824782
+  },
+  {
+   "k": "2-2.4",
+   "innings": 2,
+   "over": 2.4,
+   "txt": "Jayant Yadav to Snehal Kauthankar, 1 run",
+   "bat": "Snehal Kauthankar",
+   "bowl": "Jayant Yadav",
+   "tags": [],
+   "ts": 1797407822539
+  },
+  {
+   "k": "2-2.3",
+   "innings": 2,
+   "over": 2.3,
+   "txt": "Jayant Yadav to Snehal Kauthankar, no run",
+   "bat": "Snehal Kauthankar",
+   "bowl": "Jayant Yadav",
+   "tags": [],
+   "ts": 1797407820867
+  },
+  {
+   "k": "2-2.2",
+   "innings": 2,
+   "over": 2.2,
+   "txt": "Jayant Yadav to Manthan Khutkar, 1 run",
+   "bat": "Manthan Khutkar",
+   "bowl": "Jayant Yadav",
+   "tags": [],
+   "ts": 1797407819953
+  },
+  {
+   "k": "2-2.1",
+   "innings": 2,
+   "over": 2.1,
+   "txt": "Jayant Yadav to Snehal Kauthankar, 1 run",
+   "bat": "Snehal Kauthankar",
+   "bowl": "Jayant Yadav",
+   "tags": [],
+   "ts": 1797407818431
+  },
+  {
+   "k": "2-1.6",
+   "innings": 2,
+   "over": 1.6,
+   "txt": "Sourabh Majumdar to Manthan Khutkar, no run",
+   "bat": "Manthan Khutkar",
+   "bowl": "Sourabh Majumdar",
+   "tags": [],
+   "ts": 1797407549443
+  },
+  {
+   "k": "2-1.5",
+   "innings": 2,
+   "over": 1.5,
+   "txt": "Sourabh Majumdar to Manthan Khutkar, no run",
+   "bat": "Manthan Khutkar",
+   "bowl": "Sourabh Majumdar",
+   "tags": [],
+   "ts": 1797407546800
+  },
+  {
+   "k": "2-1.4",
+   "innings": 2,
+   "over": 1.4,
+   "txt": "Sourabh Majumdar to Manthan Khutkar, no run",
+   "bat": "Manthan Khutkar",
+   "bowl": "Sourabh Majumdar",
+   "tags": [],
+   "ts": 1797407545567
+  },
+  {
+   "k": "2-1.3",
+   "innings": 2,
+   "over": 1.3,
+   "txt": "Sourabh Majumdar to Abhinav Tejrana, out Bowled!! Abhinav Tejrana b Sourabh Majumdar 1(7)",
+   "bat": "Abhinav Tejrana",
+   "bowl": "Sourabh Majumdar",
    "tags": [
     "W"
    ],
-   "ts": 1797405985145
-  },
-  {
-   "k": "1-45.3",
-   "innings": 1,
-   "over": 45.3,
-   "txt": "V Koushik to Vijay Yadav, leg byes, 1 run",
-   "bat": "Vijay Yadav",
-   "bowl": "Vasuki Koushik",
-   "tags": [],
-   "ts": 1797405978114
-  },
-  {
-   "k": "1-45.2",
-   "innings": 1,
-   "over": 45.2,
-   "txt": "V Koushik to Jayant Yadav, 1 run",
-   "bat": "Jayant Yadav",
-   "bowl": "Vasuki Koushik",
-   "tags": [],
-   "ts": 1797405975357
-  },
-  {
-   "k": "1-45.1",
-   "innings": 1,
-   "over": 45.1,
-   "txt": "V Koushik to Jayant Yadav, no run",
-   "bat": "Jayant Yadav",
-   "bowl": "Vasuki Koushik",
-   "tags": [],
-   "ts": 1797405974110
+   "ts": 1797407536936
   }
  ],
  "posts": []
