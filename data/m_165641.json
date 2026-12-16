@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-16T17:11:24+05:30",
- "generated_ist": "16 Dec, 05:11 PM IST",
+ "generated": "2026-12-16T17:24:13+05:30",
+ "generated_ist": "16 Dec, 05:24 PM IST",
  "match": {
   "id": "165641",
   "label": "DEL vs PUN",
@@ -8,8 +8,8 @@
   "series": "Vijay Hazare Trophy Elite 2026-27",
   "venue": "Narendra Modi Stadium B Ground",
   "city": "Ahmedabad",
-  "state": "In Progress",
-  "status": "Punjab need 19 runs in 17 balls",
+  "state": "Complete",
+  "status": "Punjab won by 5 wkts",
   "start": "9:00 AM",
   "day": "2026-12-16",
   "toss": {
@@ -17,7 +17,7 @@
    "tossWinnerName": "Punjab",
    "decision": "Bowling"
   },
-  "result": "",
+  "result": "Punjab won by 5 wkts",
   "team1": "Punjab",
   "team2": "Delhi",
   "team1s": "PUN",
@@ -37,15 +37,71 @@
  },
  "balls": [
   {
-   "k": "t-1797420806850",
+   "k": "t-1797421310214",
    "innings": 2,
    "over": 0.0,
-   "txt": "Prince Yadav [8.0-0-72-1] is back into the attack",
+   "txt": "Money Grewal [7.0-1-48-2] is back into the attack",
    "bat": "Ramandeep Singh",
-   "bowl": "Prince Yadav",
+   "bowl": "Money Grewal",
    "tags": [],
    "kind": "text",
-   "ts": 1797420806850
+   "ts": 1797421310214
+  },
+  {
+   "k": "ov-48",
+   "innings": 2,
+   "over": 48.99,
+   "txt": "Over 48 — 4 L1 1 1 1 4",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 12,
+   "ts": 1797421301552
+  },
+  {
+   "k": "2-48.4",
+   "innings": 2,
+   "over": 48.4,
+   "txt": "Money Grewal to Ramandeep Singh, SIX",
+   "bat": "Ramandeep Singh",
+   "bowl": "Money Grewal",
+   "tags": [
+    "6"
+   ],
+   "ts": 1797421322831
+  },
+  {
+   "k": "2-48.3",
+   "innings": 2,
+   "over": 48.3,
+   "txt": "Money Grewal to Sanvir Singh, 1 run",
+   "bat": "Sanvir Singh",
+   "bowl": "Money Grewal",
+   "tags": [],
+   "ts": 1797421320187
+  },
+  {
+   "k": "2-48.2",
+   "innings": 2,
+   "over": 48.2,
+   "txt": "Money Grewal to Sanvir Singh, SIX",
+   "bat": "Sanvir Singh",
+   "bowl": "Money Grewal",
+   "tags": [
+    "6"
+   ],
+   "ts": 1797421316556
+  },
+  {
+   "k": "2-48.1",
+   "innings": 2,
+   "over": 48.1,
+   "txt": "Money Grewal to Ramandeep Singh, 1 run",
+   "bat": "Ramandeep Singh",
+   "bowl": "Money Grewal",
+   "tags": [],
+   "ts": 1797421313262
   },
   {
    "k": "ov-47",
@@ -58,6 +114,58 @@
    "kind": "over",
    "runs": 10,
    "ts": 1797420872413
+  },
+  {
+   "k": "2-47.6",
+   "innings": 2,
+   "over": 47.6,
+   "txt": "Prince Yadav to Sanvir Singh, FOUR",
+   "bat": "Sanvir Singh",
+   "bowl": "Prince Yadav",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797421301550
+  },
+  {
+   "k": "2-47.5",
+   "innings": 2,
+   "over": 47.5,
+   "txt": "Prince Yadav to Ramandeep Singh, 1 run",
+   "bat": "Ramandeep Singh",
+   "bowl": "Prince Yadav",
+   "tags": [],
+   "ts": 1797421298703
+  },
+  {
+   "k": "2-47.4",
+   "innings": 2,
+   "over": 47.4,
+   "txt": "Prince Yadav to Sanvir Singh, 1 run",
+   "bat": "Sanvir Singh",
+   "bowl": "Prince Yadav",
+   "tags": [],
+   "ts": 1797421295671
+  },
+  {
+   "k": "2-47.3",
+   "innings": 2,
+   "over": 47.3,
+   "txt": "Prince Yadav to Ramandeep Singh, 1 run",
+   "bat": "Ramandeep Singh",
+   "bowl": "Prince Yadav",
+   "tags": [],
+   "ts": 1797421293544
+  },
+  {
+   "k": "2-47.2",
+   "innings": 2,
+   "over": 47.2,
+   "txt": "Prince Yadav to Sanvir Singh, leg byes, 1 run",
+   "bat": "Sanvir Singh",
+   "bowl": "Prince Yadav",
+   "tags": [],
+   "ts": 1797421291625
   },
   {
    "k": "2-47.1",
@@ -146,18 +254,6 @@
    "ts": 1797420860114
   },
   {
-   "k": "ov-45",
-   "innings": 2,
-   "over": 45.99,
-   "txt": "Over 45 — 1 0 1 0 1 1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 4,
-   "ts": 1797420796293
-  },
-  {
    "k": "2-45.6",
    "innings": 2,
    "over": 45.6,
@@ -186,98 +282,6 @@
    "bowl": "Prince Yadav",
    "tags": [],
    "ts": 1797420845497
-  },
-  {
-   "k": "2-45.3",
-   "innings": 2,
-   "over": 45.3,
-   "txt": "Prince Yadav to Ramandeep Singh, FOUR",
-   "bat": "Ramandeep Singh",
-   "bowl": "Prince Yadav",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797420843617
-  },
-  {
-   "k": "2-45.2",
-   "innings": 2,
-   "over": 45.2,
-   "txt": "Prince Yadav to Sanvir Singh, 1 run",
-   "bat": "Sanvir Singh",
-   "bowl": "Prince Yadav",
-   "tags": [],
-   "ts": 1797420824337
-  },
-  {
-   "k": "2-45.1",
-   "innings": 2,
-   "over": 45.1,
-   "txt": "Prince Yadav to Ramandeep Singh, 1 run",
-   "bat": "Ramandeep Singh",
-   "bowl": "Prince Yadav",
-   "tags": [],
-   "ts": 1797420822304
-  },
-  {
-   "k": "2-44.6",
-   "innings": 2,
-   "over": 44.6,
-   "txt": "Navdeep Saini to Ramandeep Singh, 1 run",
-   "bat": "Ramandeep Singh",
-   "bowl": "Navdeep Saini",
-   "tags": [],
-   "ts": 1797420796291
-  },
-  {
-   "k": "2-44.5",
-   "innings": 2,
-   "over": 44.5,
-   "txt": "Navdeep Saini to Sanvir Singh, 1 run",
-   "bat": "Sanvir Singh",
-   "bowl": "Navdeep Saini",
-   "tags": [],
-   "ts": 1797420792730
-  },
-  {
-   "k": "2-44.4",
-   "innings": 2,
-   "over": 44.4,
-   "txt": "Navdeep Saini to Sanvir Singh, no run",
-   "bat": "Sanvir Singh",
-   "bowl": "Navdeep Saini",
-   "tags": [],
-   "ts": 1797420789677
-  },
-  {
-   "k": "2-44.3",
-   "innings": 2,
-   "over": 44.3,
-   "txt": "Navdeep Saini to Ramandeep Singh, 1 run",
-   "bat": "Ramandeep Singh",
-   "bowl": "Navdeep Saini",
-   "tags": [],
-   "ts": 1797420789197
-  },
-  {
-   "k": "2-44.2",
-   "innings": 2,
-   "over": 44.2,
-   "txt": "Navdeep Saini to Ramandeep Singh, no run",
-   "bat": "Ramandeep Singh",
-   "bowl": "Navdeep Saini",
-   "tags": [],
-   "ts": 1797420786087
-  },
-  {
-   "k": "2-44.1",
-   "innings": 2,
-   "over": 44.1,
-   "txt": "Navdeep Saini to Sanvir Singh, 1 run",
-   "bat": "Sanvir Singh",
-   "bowl": "Navdeep Saini",
-   "tags": [],
-   "ts": 1797420785569
   }
  ],
  "posts": []
