@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-16T20:39:08+05:30",
- "generated_ist": "16 Dec, 08:39 PM IST",
+ "generated": "2026-12-16T20:42:06+05:30",
+ "generated_ist": "16 Dec, 08:42 PM IST",
  "match": {
   "id": "151624",
   "label": "IND vs SL",
@@ -9,7 +9,7 @@
   "venue": "M. Chinnaswamy Stadium",
   "city": "Bengaluru",
   "state": "In Progress",
-  "status": "Sri Lanka need 238 runs",
+  "status": "Sri Lanka need 211 runs",
   "start": "2:00 PM",
   "day": "2026-12-16",
   "toss": {
@@ -399,6 +399,28 @@
    "kind": "over",
    "runs": 17,
    "ts": 1797433442320
+  },
+  {
+   "k": "2-26.5",
+   "innings": 2,
+   "over": 26.5,
+   "txt": "Mohammed Siraj to Dunith Wellalage, SIX, this time he does take on the short ball and connects beautifully.",
+   "bat": "Dunith Wellalage",
+   "bowl": "Mohammed Siraj",
+   "tags": [
+    "6"
+   ],
+   "ts": 1797433698945
+  },
+  {
+   "k": "2-26.4",
+   "innings": 2,
+   "over": 26.4,
+   "txt": "Mohammed Siraj to Dunith Wellalage, no run, short ball slanted across, Wellalage thought about the pull but aborted from the shot",
+   "bat": "Dunith Wellalage",
+   "bowl": "Mohammed Siraj",
+   "tags": [],
+   "ts": 1797433646867
   },
   {
    "k": "2-26.3",
@@ -882,30 +904,6 @@
     "6"
    ],
    "ts": 1797431887878
-  },
-  {
-   "k": "ov-19",
-   "innings": 2,
-   "over": 19.99,
-   "txt": "Over 19 — 0 0 0 0 1 2",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 3,
-   "ts": 1797431577738
-  },
-  {
-   "k": "2-19.6",
-   "innings": 2,
-   "over": 19.6,
-   "txt": "Nitish Reddy to Janith Liyanage, FOUR, edged and four! Back of a length delivery",
-   "bat": "Janith Liyanage",
-   "bowl": "Nitish Kumar Reddy",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797431833451
   }
  ],
  "posts": [
@@ -1220,10 +1218,10 @@
   {
    "team": "Sri Lanka",
    "short": "SL",
-   "runs": 181,
+   "runs": 187,
    "wickets": 6,
-   "overs": 26.4,
-   "rr": 6.79,
+   "overs": 27,
+   "rr": 6.93,
    "batting": [
     {
      "name": "Pathum Nissanka",
@@ -1291,11 +1289,11 @@
     {
      "name": "Dunith Wellalage",
      "out": "batting",
-     "runs": 37,
-     "balls": 20,
+     "runs": 43,
+     "balls": 22,
      "fours": 2,
-     "sixes": 4,
-     "sr": 185
+     "sixes": 5,
+     "sr": 195.45
     }
    ],
    "bowling": [
@@ -1309,11 +1307,11 @@
     },
     {
      "name": "Mohammed Siraj",
-     "overs": 5.4,
+     "overs": 6,
      "maidens": 0,
-     "runs": 45,
+     "runs": 51,
      "wickets": 1,
-     "econ": 7.9
+     "econ": 8.5
     },
     {
      "name": "Gurnoor Brar",
