@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-16T19:00:05+05:30",
- "generated_ist": "16 Dec, 07:00 PM IST",
+ "generated": "2026-12-16T19:03:08+05:30",
+ "generated_ist": "16 Dec, 07:03 PM IST",
  "match": {
   "id": "151624",
   "label": "IND vs SL",
@@ -9,7 +9,7 @@
   "venue": "M. Chinnaswamy Stadium",
   "city": "Bengaluru",
   "state": "In Progress",
-  "status": "Sri Lanka need 375 runs",
+  "status": "Sri Lanka need 355 runs",
   "start": "2:00 PM",
   "day": "2026-12-16",
   "toss": {
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1797427719063",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "India have a packed field on the off-side for Siraj.",
+   "bat": "SL",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797427719063
+  },
   {
    "k": "t-1797427163669",
    "innings": 2,
@@ -70,6 +81,18 @@
    "ts": 1797426553820
   },
   {
+   "k": "ov-6",
+   "innings": 2,
+   "over": 6.99,
+   "txt": "Over 6 — 0 0 1 2 1 6",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 10,
+   "ts": 1797427929757
+  },
+  {
    "k": "ov-5",
    "innings": 2,
    "over": 5.99,
@@ -80,6 +103,68 @@
    "kind": "over",
    "runs": 6,
    "ts": 1797427621897
+  },
+  {
+   "k": "2-5.6",
+   "innings": 2,
+   "over": 5.6,
+   "txt": "Mohammed Siraj to Avishka Fernando, SIX, 140.6ks delivery from Siraj.",
+   "bat": "Avishka Fernando",
+   "bowl": "Mohammed Siraj",
+   "tags": [
+    "6"
+   ],
+   "ts": 1797427929755
+  },
+  {
+   "k": "2-5.5",
+   "innings": 2,
+   "over": 5.5,
+   "txt": "Mohammed Siraj to Pathum Nissanka, 1 run, shortish delivery outside off, Pathum Nissanka stands tall and short arm jabs it wide of Gurnoor for an easy single",
+   "bat": "Pathum Nissanka",
+   "bowl": "Mohammed Siraj",
+   "tags": [],
+   "ts": 1797427880177
+  },
+  {
+   "k": "2-5.4",
+   "innings": 2,
+   "over": 5.4,
+   "txt": "Mohammed Siraj to Pathum Nissanka, 2 runs, to backward square leg",
+   "bat": "Pathum Nissanka",
+   "bowl": "Mohammed Siraj",
+   "tags": [],
+   "ts": 1797427830417
+  },
+  {
+   "k": "2-5.3",
+   "innings": 2,
+   "over": 5.3,
+   "txt": "Mohammed Siraj to Avishka Fernando, 1 run, angled in on middle, Avishka Fernando wrists it in front of mid-on for a quick single. Gurnoor was slow to get to the ball and allows a single",
+   "bat": "Avishka Fernando",
+   "bowl": "Mohammed Siraj",
+   "tags": [],
+   "ts": 1797427772433
+  },
+  {
+   "k": "2-5.2",
+   "innings": 2,
+   "over": 5.2,
+   "txt": "Mohammed Siraj to Avishka Fernando, no run, length delivery around off-stump. Avishka Fernando looks to drive on the up and checks his shot. The ball was in the air for a moment as Siraj dives to his left and attempts the catch. He can't get near it",
+   "bat": "Avishka Fernando",
+   "bowl": "Mohammed Siraj",
+   "tags": [],
+   "ts": 1797427728356
+  },
+  {
+   "k": "2-5.1",
+   "innings": 2,
+   "over": 5.1,
+   "txt": "Mohammed Siraj to Avishka Fernando, no run, pitched up outside off. Avishka Fernando drives it to covers",
+   "bat": "Avishka Fernando",
+   "bowl": "Mohammed Siraj",
+   "tags": [],
+   "ts": 1797427694640
   },
   {
    "k": "ov-4",
@@ -680,46 +765,46 @@
   {
    "team": "Sri Lanka",
    "short": "SL",
-   "runs": 33,
+   "runs": 34,
    "wickets": 0,
-   "overs": 4.5,
-   "rr": 6.83,
+   "overs": 5.3,
+   "rr": 6.18,
    "batting": [
     {
      "name": "Pathum Nissanka",
      "out": "batting",
      "runs": 17,
-     "balls": 17,
+     "balls": 18,
      "fours": 2,
      "sixes": 1,
-     "sr": 100
+     "sr": 94.44
     },
     {
      "name": "Avishka Fernando",
      "out": "batting",
-     "runs": 11,
-     "balls": 12,
+     "runs": 12,
+     "balls": 15,
      "fours": 2,
      "sixes": 0,
-     "sr": 91.67
+     "sr": 80
     }
    ],
    "bowling": [
     {
      "name": "Jasprit Bumrah",
-     "overs": 2.5,
+     "overs": 3,
      "maidens": 0,
      "runs": 22,
      "wickets": 0,
-     "econ": 7.8
+     "econ": 7.3
     },
     {
      "name": "Mohammed Siraj",
-     "overs": 2,
+     "overs": 2.3,
      "maidens": 0,
-     "runs": 11,
+     "runs": 12,
      "wickets": 0,
-     "econ": 5.5
+     "econ": 4.8
     }
    ],
    "fow": [],
