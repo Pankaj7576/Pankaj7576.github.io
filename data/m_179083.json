@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-16T18:54:05+05:30",
- "generated_ist": "16 Dec, 06:54 PM IST",
+ "generated": "2026-12-16T19:05:11+05:30",
+ "generated_ist": "16 Dec, 07:05 PM IST",
  "match": {
   "id": "179083",
   "label": "KGP vs VIDK",
@@ -9,7 +9,7 @@
   "venue": "Acharya Stadium",
   "city": "Bengaluru",
   "state": "In Progress",
-  "status": "Vidarbha Kesari need 112 runs in 42 balls",
+  "status": "Vidarbha Kesari need 90 runs in 32 balls",
   "start": "5:00 PM",
   "day": "2026-12-16",
   "toss": {
@@ -37,70 +37,126 @@
  },
  "balls": [
   {
-   "k": "t-1797427205994",
+   "k": "t-1797427917308",
    "innings": 2,
    "over": 0.0,
-   "txt": "Md Sahil Alfai Ansari, right handed bat, comes to the crease",
+   "txt": "Adarsh Hiremat, right-arm medium, comes into the attack",
+   "bat": "Tejas Bondre",
+   "bowl": "Adarsh Hiremat",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797427917308
+  },
+  {
+   "k": "t-1797427757377",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Tejas Tulsidas Bondre, right handed bat, comes to the crease",
+   "bat": "Tejas Bondre",
+   "bowl": "Sohil Gadag",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797427757377
+  },
+  {
+   "k": "t-1797427734512",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Sohil Gadag to Usama Ashar, THATS OUT!! Caught!!",
+   "bat": "Usama Ashar",
+   "bowl": "Sohil Gadag",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797427734512
+  },
+  {
+   "k": "t-1797427570549",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Md Usama Ashar Avaz, right handed bat, comes to the crease",
+   "bat": "Usama Ashar",
+   "bowl": "Sohil Gadag",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797427570549
+  },
+  {
+   "k": "t-1797427548176",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Sohil Gadag to Md Sahil Ansari, THATS OUT!! Caught!!",
    "bat": "Md Sahil Ansari",
-   "bowl": "Muttu Naik",
+   "bowl": "Sohil Gadag",
    "tags": [],
    "kind": "text",
-   "ts": 1797427205994
+   "ts": 1797427548176
   },
   {
-   "k": "t-1797427193302",
+   "k": "t-1797427492033",
    "innings": 2,
    "over": 0.0,
-   "txt": "Muttu Naik to Abhishek Chavan, THATS OUT!! Caught!!",
-   "bat": "Abhishek Chavan",
-   "bowl": "Muttu Naik",
+   "txt": "Sohil Gadag, right-arm medium, comes into the attack",
+   "bat": "Md Sahil Ansari",
+   "bowl": "Sohil Gadag",
    "tags": [],
    "kind": "text",
-   "ts": 1797427193302
+   "ts": 1797427492033
   },
   {
-   "k": "t-1797427150992",
+   "k": "ov-3",
    "innings": 2,
-   "over": 0.0,
-   "txt": "Muttu Naik, right-arm medium, comes into the attack",
-   "bat": "Abhishek Chavan",
-   "bowl": "Muttu Naik",
-   "tags": [],
-   "kind": "text",
-   "ts": 1797427150992
-  },
-  {
-   "k": "t-1797426914521",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Abhishek Chavan and Nadeem Sheikh are at the crease. Abhishek Chavan is on strike. Santosh will open the attack",
-   "bat": "VIDK",
+   "over": 3.99,
+   "txt": "Over 3 — W 0 Wd 0 W Wd 1 6",
+   "bat": "",
    "bowl": "",
    "tags": [],
-   "kind": "text",
-   "ts": 1797426914521
+   "kind": "over",
+   "runs": 9,
+   "ts": 1797427826140
   },
   {
-   "k": "t-1797426406609",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "18:36 Local Time, 13:06 GMT, 18:36 IST: Innings Break - Karunada Gaja Pade - 129/6 (9)",
-   "bat": "KGP",
-   "bowl": "",
+   "k": "2-3.4",
+   "innings": 2,
+   "over": 3.4,
+   "txt": "Adarsh Hiremat to Nadeem Sheikh, 1 run",
+   "bat": "Nadeem Yusuf Sheikh",
+   "bowl": "Adarsh Hiremat",
    "tags": [],
-   "kind": "text",
-   "ts": 1797426406609
+   "ts": 1797428082125
   },
   {
-   "k": "t-1797426404026",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Raees Shaikh Waseemuddin to Mithun, THATS OUT!! Run Out!!",
-   "bat": "Mithun",
-   "bowl": "Raees Shaikh Waseemuddin",
+   "k": "2-3.3",
+   "innings": 2,
+   "over": 3.3,
+   "txt": "Adarsh Hiremat to Nadeem Sheikh, SIX",
+   "bat": "Nadeem Yusuf Sheikh",
+   "bowl": "Adarsh Hiremat",
+   "tags": [
+    "6"
+   ],
+   "ts": 1797428039941
+  },
+  {
+   "k": "2-3.2",
+   "innings": 2,
+   "over": 3.2,
+   "txt": "Adarsh Hiremat to Nadeem Sheikh, FOUR",
+   "bat": "Nadeem Yusuf Sheikh",
+   "bowl": "Adarsh Hiremat",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797427972847
+  },
+  {
+   "k": "2-3.1",
+   "innings": 2,
+   "over": 3.1,
+   "txt": "Adarsh Hiremat to Tejas Bondre, 1 run",
+   "bat": "Tejas Tulsidas Bondre",
+   "bowl": "Adarsh Hiremat",
    "tags": [],
-   "kind": "text",
-   "ts": 1797426404026
+   "ts": 1797427942733
   },
   {
    "k": "ov-2",
@@ -115,16 +171,70 @@
    "ts": 1797427419138
   },
   {
-   "k": "ov-1",
+   "k": "2-2.6",
    "innings": 2,
-   "over": 1.99,
-   "txt": "Over 1 — 6 0 0 1 6 4",
-   "bat": "",
-   "bowl": "",
+   "over": 2.6,
+   "txt": "Sohil Gadag to Nadeem Sheikh, SIX",
+   "bat": "Nadeem Yusuf Sheikh",
+   "bowl": "Sohil Gadag",
+   "tags": [
+    "6"
+   ],
+   "ts": 1797427826138
+  },
+  {
+   "k": "2-2.5",
+   "innings": 2,
+   "over": 2.5,
+   "txt": "Sohil Gadag to Tejas Bondre, 1 run",
+   "bat": "Tejas Tulsidas Bondre",
+   "bowl": "Sohil Gadag",
    "tags": [],
-   "kind": "over",
-   "runs": 17,
-   "ts": 1797427057853
+   "ts": 1797427794815
+  },
+  {
+   "k": "2-2.4",
+   "innings": 2,
+   "over": 2.4,
+   "txt": "Sohil Gadag to Usama Ashar, out Caught by Adarsh Hiremat!! Usama Ashar c Adarsh Hiremat b Sohil Gadag 0(3)",
+   "bat": "Md Usama Ashar Avaz",
+   "bowl": "Sohil Gadag",
+   "tags": [
+    "W"
+   ],
+   "ts": 1797427736321
+  },
+  {
+   "k": "2-2.3",
+   "innings": 2,
+   "over": 2.3,
+   "txt": "Sohil Gadag to Usama Ashar, no run",
+   "bat": "Md Usama Ashar Avaz",
+   "bowl": "Sohil Gadag",
+   "tags": [],
+   "ts": 1797427652117
+  },
+  {
+   "k": "2-2.2",
+   "innings": 2,
+   "over": 2.2,
+   "txt": "Sohil Gadag to Usama Ashar, no run",
+   "bat": "Md Usama Ashar Avaz",
+   "bowl": "Sohil Gadag",
+   "tags": [],
+   "ts": 1797427611538
+  },
+  {
+   "k": "2-2.1",
+   "innings": 2,
+   "over": 2.1,
+   "txt": "Sohil Gadag to Md Sahil Ansari, out Caught by Shivu Madar!! Md Sahil Ansari c Shivu Madar b Sohil Gadag 1(3)",
+   "bat": "Md Sahil Alfai Ansari",
+   "bowl": "Sohil Gadag",
+   "tags": [
+    "W"
+   ],
+   "ts": 1797427551082
   },
   {
    "k": "2-1.6",
@@ -135,160 +245,6 @@
    "bowl": "Muttu Naik",
    "tags": [],
    "ts": 1797427419136
-  },
-  {
-   "k": "2-1.5",
-   "innings": 2,
-   "over": 1.5,
-   "txt": "Muttu Naik to Nadeem Sheikh, no run",
-   "bat": "Nadeem Yusuf Sheikh",
-   "bowl": "Muttu Naik",
-   "tags": [],
-   "ts": 1797427377138
-  },
-  {
-   "k": "2-1.4",
-   "innings": 2,
-   "over": 1.4,
-   "txt": "Muttu Naik to Nadeem Sheikh, no run",
-   "bat": "Nadeem Yusuf Sheikh",
-   "bowl": "Muttu Naik",
-   "tags": [],
-   "ts": 1797427375599
-  },
-  {
-   "k": "2-1.3",
-   "innings": 2,
-   "over": 1.3,
-   "txt": "Muttu Naik to Md Sahil Ansari, 1 run",
-   "bat": "Md Sahil Alfai Ansari",
-   "bowl": "Muttu Naik",
-   "tags": [],
-   "ts": 1797427283026
-  },
-  {
-   "k": "2-1.2",
-   "innings": 2,
-   "over": 1.2,
-   "txt": "Muttu Naik to Md Sahil Ansari, no run",
-   "bat": "Md Sahil Alfai Ansari",
-   "bowl": "Muttu Naik",
-   "tags": [],
-   "ts": 1797427242157
-  },
-  {
-   "k": "2-1.1",
-   "innings": 2,
-   "over": 1.1,
-   "txt": "Muttu Naik to Abhishek Chavan, out Caught by Sonu Kumar Yogashree!! Abhishek Chavan c Sonu Kumar Yogashree b Muttu Naik 7(5) [6s-1]",
-   "bat": "Abhishek Sunil Chavan",
-   "bowl": "Muttu Naik",
-   "tags": [
-    "W"
-   ],
-   "ts": 1797427194281
-  },
-  {
-   "k": "2-0.6",
-   "innings": 2,
-   "over": 0.6,
-   "txt": "Santosh to Nadeem Sheikh, FOUR",
-   "bat": "Nadeem Yusuf Sheikh",
-   "bowl": "Santosh",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797427057851
-  },
-  {
-   "k": "2-0.5",
-   "innings": 2,
-   "over": 0.5,
-   "txt": "Santosh to Nadeem Sheikh, SIX",
-   "bat": "Nadeem Yusuf Sheikh",
-   "bowl": "Santosh",
-   "tags": [
-    "6"
-   ],
-   "ts": 1797427012697
-  },
-  {
-   "k": "2-0.4",
-   "innings": 2,
-   "over": 0.4,
-   "txt": "Santosh to Abhishek Chavan, 1 run",
-   "bat": "Abhishek Sunil Chavan",
-   "bowl": "Santosh",
-   "tags": [],
-   "ts": 1797426970830
-  },
-  {
-   "k": "2-0.3",
-   "innings": 2,
-   "over": 0.3,
-   "txt": "Santosh to Abhishek Chavan, no run",
-   "bat": "Abhishek Sunil Chavan",
-   "bowl": "Santosh",
-   "tags": [],
-   "ts": 1797426941924
-  },
-  {
-   "k": "2-0.2",
-   "innings": 2,
-   "over": 0.2,
-   "txt": "Santosh to Abhishek Chavan, no run",
-   "bat": "Abhishek Sunil Chavan",
-   "bowl": "Santosh",
-   "tags": [],
-   "ts": 1797426922535
-  },
-  {
-   "k": "2-0.1",
-   "innings": 2,
-   "over": 0.1,
-   "txt": "Santosh to Abhishek Chavan, SIX",
-   "bat": "Abhishek Sunil Chavan",
-   "bowl": "Santosh",
-   "tags": [
-    "6"
-   ],
-   "ts": 1797426921741
-  },
-  {
-   "k": "ov-9",
-   "innings": 1,
-   "over": 9.99,
-   "txt": "Over 9 — 4 W 0 W 6 W1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 11,
-   "ts": 1797426405502
-  },
-  {
-   "k": "1-8.6",
-   "innings": 1,
-   "over": 8.6,
-   "txt": "Raees Shaikh Waseemuddin to Mithun, out Adarsh Hiremat Run Out!! 1 run completed Adarsh Hiremat run out (Nishant U Katariya) 9(5) [6s-1]",
-   "bat": "Mithun",
-   "bowl": "Raees Shaikh Waseemuddin",
-   "tags": [
-    "W"
-   ],
-   "ts": 1797426405500
-  },
-  {
-   "k": "1-8.5",
-   "innings": 1,
-   "over": 8.5,
-   "txt": "Raees Shaikh Waseemuddin to Mithun, SIX",
-   "bat": "Mithun",
-   "bowl": "Raees Shaikh Waseemuddin",
-   "tags": [
-    "6"
-   ],
-   "ts": 1797426296308
   }
  ],
  "posts": []

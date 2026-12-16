@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-16T19:03:08+05:30",
- "generated_ist": "16 Dec, 07:03 PM IST",
+ "generated": "2026-12-16T19:06:05+05:30",
+ "generated_ist": "16 Dec, 07:06 PM IST",
  "match": {
   "id": "151624",
   "label": "IND vs SL",
@@ -9,7 +9,7 @@
   "venue": "M. Chinnaswamy Stadium",
   "city": "Bengaluru",
   "state": "In Progress",
-  "status": "Sri Lanka need 355 runs",
+  "status": "Sri Lanka need 354 runs",
   "start": "2:00 PM",
   "day": "2026-12-16",
   "toss": {
@@ -91,6 +91,46 @@
    "kind": "over",
    "runs": 10,
    "ts": 1797427929757
+  },
+  {
+   "k": "2-6.4",
+   "innings": 2,
+   "over": 6.4,
+   "txt": "Jasprit Bumrah to Avishka Fernando, no run, good length delivery outside off, Avishka Fernando defends it to cover-point",
+   "bat": "Avishka Fernando",
+   "bowl": "Jasprit Bumrah",
+   "tags": [],
+   "ts": 1797428127692
+  },
+  {
+   "k": "2-6.3",
+   "innings": 2,
+   "over": 6.3,
+   "txt": "Jasprit Bumrah to Pathum Nissanka, 1 run, tight line and length from Bumrah.",
+   "bat": "Pathum Nissanka",
+   "bowl": "Jasprit Bumrah",
+   "tags": [],
+   "ts": 1797428072172
+  },
+  {
+   "k": "2-6.2",
+   "innings": 2,
+   "over": 6.2,
+   "txt": "Jasprit Bumrah to Pathum Nissanka, no run, in the channel outside off, Pathum Nissanka drops it to the left of point",
+   "bat": "Pathum Nissanka",
+   "bowl": "Jasprit Bumrah",
+   "tags": [],
+   "ts": 1797428030281
+  },
+  {
+   "k": "2-6.1",
+   "innings": 2,
+   "over": 6.1,
+   "txt": "Jasprit Bumrah to Pathum Nissanka, no run, good length delivery outside off, Pathum Nissanka taps it to the off-side",
+   "bat": "Pathum Nissanka",
+   "bowl": "Jasprit Bumrah",
+   "tags": [],
+   "ts": 1797427996753
   },
   {
    "k": "ov-5",
@@ -455,6 +495,14 @@
  ],
  "posts": [
   {
+   "file": "hit_151624_s1797427929755.jpg",
+   "label": "Big hit",
+   "kind": "HIT",
+   "ts": "2026-12-16T19:03",
+   "link": "posted",
+   "img": "images/hit_151624_s1797427929755.jpg"
+  },
+  {
    "file": "hit_151624_s1797426927592.jpg",
    "label": "Big hit",
    "kind": "HIT",
@@ -541,14 +589,6 @@
    "ts": "2026-12-16T16:36",
    "link": "posted",
    "img": "images/hit_151624_s1797419062914.jpg"
-  },
-  {
-   "file": "hit_151624_s1797418823415.jpg",
-   "label": "Reel",
-   "kind": "REEL",
-   "ts": "2026-12-16T16:34",
-   "link": "posted",
-   "img": "images/hit_151624_s1797418823415.jpg"
   }
  ],
  "innings": [
@@ -765,46 +805,46 @@
   {
    "team": "Sri Lanka",
    "short": "SL",
-   "runs": 34,
+   "runs": 44,
    "wickets": 0,
-   "overs": 5.3,
-   "rr": 6.18,
+   "overs": 6.3,
+   "rr": 6.77,
    "batting": [
     {
      "name": "Pathum Nissanka",
      "out": "batting",
-     "runs": 17,
-     "balls": 18,
+     "runs": 21,
+     "balls": 23,
      "fours": 2,
      "sixes": 1,
-     "sr": 94.44
+     "sr": 91.3
     },
     {
      "name": "Avishka Fernando",
      "out": "batting",
-     "runs": 12,
-     "balls": 15,
+     "runs": 18,
+     "balls": 16,
      "fours": 2,
-     "sixes": 0,
-     "sr": 80
+     "sixes": 1,
+     "sr": 112.5
     }
    ],
    "bowling": [
     {
      "name": "Jasprit Bumrah",
-     "overs": 3,
+     "overs": 3.3,
      "maidens": 0,
-     "runs": 22,
+     "runs": 23,
      "wickets": 0,
-     "econ": 7.3
+     "econ": 6.6
     },
     {
      "name": "Mohammed Siraj",
-     "overs": 2.3,
+     "overs": 3,
      "maidens": 0,
-     "runs": 12,
+     "runs": 21,
      "wickets": 0,
-     "econ": 4.8
+     "econ": 7
     }
    ],
    "fow": [],
