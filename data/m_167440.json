@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-16T13:38:06+05:30",
- "generated_ist": "16 Dec, 01:38 PM IST",
+ "generated": "2026-12-16T13:49:04+05:30",
+ "generated_ist": "16 Dec, 01:49 PM IST",
  "match": {
   "id": "167440",
   "label": "ADS vs SYT",
@@ -8,7 +8,7 @@
   "series": "Big Bash League 2026-27",
   "venue": "Manuka Oval",
   "city": "Canberra",
-  "state": "Toss",
+  "state": "In Progress",
   "status": "Sydney Thunder opt to bowl",
   "start": "1:45 PM",
   "day": "2026-12-16",
@@ -36,6 +36,28 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1797408940302",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Matthew Short and Stokes are at the crease. Matthew Short is on strike. Chris Green will open the attack",
+   "bat": "ADS",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797408940302
+  },
+  {
+   "k": "t-1797408818078",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "And we're all set for action! Strikers openers Matthew Short and Ben Stokes make their way out to the middle. The Thunder break their huddle and take their positions as well. Chris Green will get things underway with his off-spin..",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797408818078
+  },
   {
    "k": "t-1797406915971",
    "innings": 1,
@@ -134,6 +156,78 @@
    "tags": [],
    "kind": "text",
    "ts": 1797333103597
+  },
+  {
+   "k": "ov-1",
+   "innings": 1,
+   "over": 1.99,
+   "txt": "Over 1 — 1 0 0 0 1 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 2,
+   "ts": 1797409085593
+  },
+  {
+   "k": "1-0.6",
+   "innings": 1,
+   "over": 0.6,
+   "txt": "Chris Green to Matthew Short, no run, fires it on length on the stumps, Matthew Short defends with hard hands to the left of mid-wicket",
+   "bat": "Matthew Short",
+   "bowl": "Chris Green",
+   "tags": [],
+   "ts": 1797409085591
+  },
+  {
+   "k": "1-0.5",
+   "innings": 1,
+   "over": 0.5,
+   "txt": "Chris Green to Stokes, 1 run, slanting in with the angle, it's full enough fior Ben Stokes to ease it to long-on to get off the mark",
+   "bat": "Ben Stokes",
+   "bowl": "Chris Green",
+   "tags": [],
+   "ts": 1797409051232
+  },
+  {
+   "k": "1-0.4",
+   "innings": 1,
+   "over": 0.4,
+   "txt": "Chris Green to Stokes, no run, Ben Stokes makes room on this occasion and slaps this shortish delivery to extra cover",
+   "bat": "Ben Stokes",
+   "bowl": "Chris Green",
+   "tags": [],
+   "ts": 1797409028132
+  },
+  {
+   "k": "1-0.3",
+   "innings": 1,
+   "over": 0.3,
+   "txt": "Chris Green to Stokes, no run, almost a replica of the previous delivery, Ben Stokes once again fails to connect and is hit on the pads - sliding down",
+   "bat": "Ben Stokes",
+   "bowl": "Chris Green",
+   "tags": [],
+   "ts": 1797409003529
+  },
+  {
+   "k": "1-0.2",
+   "innings": 1,
+   "over": 0.2,
+   "txt": "Chris Green to Stokes, no run, comes round the wicket, and this one angles in. Stokes is stuck in his crease as he looks to work it towards the leg side but gets an inside edge onto the pads",
+   "bat": "Ben Stokes",
+   "bowl": "Chris Green",
+   "tags": [],
+   "ts": 1797408979545
+  },
+  {
+   "k": "1-0.1",
+   "innings": 1,
+   "over": 0.1,
+   "txt": "Chris Green to Matthew Short, 1 run, starts with a flat one on the pads, and Short tucks it away to deep mid-wicket for a single",
+   "bat": "Matthew Short",
+   "bowl": "Chris Green",
+   "tags": [],
+   "ts": 1797408943933
   }
  ],
  "posts": []
