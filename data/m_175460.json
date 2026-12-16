@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-16T19:57:11+05:30",
- "generated_ist": "16 Dec, 07:57 PM IST",
+ "generated": "2026-12-16T20:07:35+05:30",
+ "generated_ist": "16 Dec, 08:07 PM IST",
  "match": {
   "id": "175460",
   "label": "ADKR vs GG",
@@ -8,7 +8,7 @@
   "series": "International League T20 2026",
   "venue": "Zayed Cricket Stadium",
   "city": "Abu Dhabi",
-  "state": "Toss",
+  "state": "In Progress",
   "status": "Gulf Giants opt to bowl",
   "start": "8:00 PM",
   "day": "2026-12-16",
@@ -36,6 +36,39 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1797431740055",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Wahidullah Zadran, right-arm off break, comes into the attack",
+   "bat": "Andre Fletcher",
+   "bowl": "Wahidullah Zadran",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797431740055
+  },
+  {
+   "k": "t-1797431488703",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Andre Fletcher and Finn Allen are at the crease. Andre Fletcher is on strike. Azmatullah Omarzai will open the attack",
+   "bat": "ADKR",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797431488703
+  },
+  {
+   "k": "t-1797431462378",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "The countdown is done and we are good to go. One slip in place for Azmatullah...",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797431462378
+  },
   {
    "k": "t-1797430594303",
    "innings": 1,
@@ -92,37 +125,110 @@
    "ts": 1797428566430
   },
   {
-   "k": "t-1797428404452",
+   "k": "ov-1",
    "innings": 1,
-   "over": 0.0,
-   "txt": "17:40 local, 13:40 GMT, 19:10 IST: The team that finished at the top of the table have lost their last two games, while the side that finished second are riding a two-match winning streak. Peaking at the right time, they say, and there’s certainly no room for any slip-ups as we enter the playoff stage of the competition. Hello and a warm welcome to Qualifier 1, where the Gulf Giants take on the Abu Dhabi Knight Riders. These two sides have met twice in the league stage, with the honours shared one apiece. Interestingly, both those games were won by the chasing side, with the Giants coming out on top in Abu Dhabi and the Knight Riders prevailing in Dubai.",
+   "over": 1.99,
+   "txt": "Over 1 — 1 1 B4 1 1 1",
    "bat": "",
    "bowl": "",
    "tags": [],
-   "kind": "text",
-   "ts": 1797428404452
+   "kind": "over",
+   "runs": 9,
+   "ts": 1797431674060
   },
   {
-   "k": "t-1797345417194",
+   "k": "1-1.3",
    "innings": 1,
-   "over": 0.0,
-   "txt": "Abu Dhabi Knight Riders Squad: Andre Fletcher(w), Finn Allen, Colin Munro, Moeen Ali, Matthew Tromp, Andre Russell, Jason Holder(c), Gulbadin Naib, Sunil Narine, Qais Ahmad, Ibrar Ahmad, Tahir Zaman, Usman Tariq, Alishan Sharafu, Abdullah Tarakhail, Falak Noor, Amshi de Silva, Arab Gul Momand, Michael Pepper, Lorcan Tucker, Ravija Sandaruwan, Abdul Manan Ali, Muhammad Rohid Khan, Khalil Gurbaz, Ajay Kumar, Jakeem Pollard",
-   "bat": "",
-   "bowl": "",
+   "over": 1.3,
+   "txt": "Wahidullah Zadran to Andre Fletcher, no run, quicker and skids on like an inswinger, Fletcher hurries back and blocks it into the off-side",
+   "bat": "Andre Fletcher",
+   "bowl": "Wahidullah Zadran",
    "tags": [],
-   "kind": "text",
-   "ts": 1797345417194
+   "ts": 1797431814816
   },
   {
-   "k": "t-1797345297031",
+   "k": "1-1.2",
    "innings": 1,
-   "over": 0.0,
-   "txt": "Gulf Giants Squad: Imran Mir, Ibrahim Zadran, Sagar Kalyan(w), Heinrich Klaasen(c), David Miller, Liam Livingstone, Shubham Ranjane, Curtis Campher, Akeal Hosein, Alzarri Joseph, Haider Razzaq, Wahidullah Zadran, Muhammad Aftab Alam, Sandaruwan Chinthaka, Rahmanullah Gurbaz, Alick Athanaze, Jayden Seales, Blessing Muzarabani, Tabraiz Shamsi, Azmatullah Omarzai, Meet Bhavsar, Awais Ahmed, Dhruv Parashar, Matiullah Khan",
-   "bat": "",
-   "bowl": "",
+   "over": 1.2,
+   "txt": "Wahidullah Zadran to Andre Fletcher, SIX, too full and in the slot for Andre Fletcher who lofts it handsomely down the ground for a mighty maximum. When the length is that full it does not matter which way the ball is spinning you'd think",
+   "bat": "Andre Fletcher",
+   "bowl": "Wahidullah Zadran",
+   "tags": [
+    "6"
+   ],
+   "ts": 1797431782461
+  },
+  {
+   "k": "1-1.1",
+   "innings": 1,
+   "over": 1.1,
+   "txt": "Wahidullah Zadran to Andre Fletcher, no run, tossed up outside off, Fletcher strides across and taps it into the off-side",
+   "bat": "Andre Fletcher",
+   "bowl": "Wahidullah Zadran",
    "tags": [],
-   "kind": "text",
-   "ts": 1797345297031
+   "ts": 1797431753113
+  },
+  {
+   "k": "1-0.6",
+   "innings": 1,
+   "over": 0.6,
+   "txt": "Azmatullah Omarzai to Andre Fletcher, 1 run, shorter and wider of off, Fletcher knocks it to the left of cover for a strike-retaining single",
+   "bat": "Andre Fletcher",
+   "bowl": "Azmatullah Omarzai",
+   "tags": [],
+   "ts": 1797431674058
+  },
+  {
+   "k": "1-0.5",
+   "innings": 1,
+   "over": 0.5,
+   "txt": "Azmatullah Omarzai to Finn Allen, 1 run, 129ks back of a length outside off, Allen cuts it to the right of backward point for a quick single",
+   "bat": "Finn Allen",
+   "bowl": "Azmatullah Omarzai",
+   "tags": [],
+   "ts": 1797431634807
+  },
+  {
+   "k": "1-0.4",
+   "innings": 1,
+   "over": 0.4,
+   "txt": "Azmatullah Omarzai to Andre Fletcher, 1 run, short of length outside off, stabbed away to the left of backward point",
+   "bat": "Andre Fletcher",
+   "bowl": "Azmatullah Omarzai",
+   "tags": [],
+   "ts": 1797431602105
+  },
+  {
+   "k": "1-0.3",
+   "innings": 1,
+   "over": 0.3,
+   "txt": "Azmatullah Omarzai to Andre Fletcher, byes, FOUR, uh-oh! Fletcher shuffled across, tried to play the no-look flick off the pads, but the ball swung past leg peg and raced past the keeper to his left for four extra runs",
+   "bat": "Andre Fletcher",
+   "bowl": "Azmatullah Omarzai",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797431580478
+  },
+  {
+   "k": "1-0.2",
+   "innings": 1,
+   "over": 0.2,
+   "txt": "Azmatullah Omarzai to Finn Allen, 1 run, short and wide of off stump, Allen plays it late and steers to the left of third man",
+   "bat": "Finn Allen",
+   "bowl": "Azmatullah Omarzai",
+   "tags": [],
+   "ts": 1797431524605
+  },
+  {
+   "k": "1-0.1",
+   "innings": 1,
+   "over": 0.1,
+   "txt": "Azmatullah Omarzai to Andre Fletcher, 1 run, on a good length swinging in just outside off, Fletcher opens the bat face and dabs it wide of backward point",
+   "bat": "Andre Fletcher",
+   "bowl": "Azmatullah Omarzai",
+   "tags": [],
+   "ts": 1797431496275
   }
  ],
  "posts": []
