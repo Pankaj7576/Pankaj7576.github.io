@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-16T13:00:22+05:30",
- "generated_ist": "16 Dec, 01:00 PM IST",
+ "generated": "2026-12-16T13:11:19+05:30",
+ "generated_ist": "16 Dec, 01:11 PM IST",
  "match": {
   "id": "165701",
   "label": "UP vs KER",
@@ -8,8 +8,8 @@
   "series": "Vijay Hazare Trophy Elite 2026-27",
   "venue": "Usha Martin Ground",
   "city": "Ranchi",
-  "state": "Innings Break",
-  "status": "Innings Break",
+  "state": "In Progress",
+  "status": "Kerala need 170 runs",
   "start": "8:45 AM",
   "day": "2026-12-16",
   "toss": {
@@ -17,7 +17,7 @@
    "tossWinnerName": "Uttar Pradesh",
    "decision": "Batting"
   },
-  "result": "Innings Break",
+  "result": "",
   "team1": "Uttar Pradesh",
   "team2": "Kerala",
   "team1s": "UP",
@@ -36,6 +36,28 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1797406512327",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Karan Choudhary, right-arm medium, comes into the attack",
+   "bat": "Mohammed Azharuddeen",
+   "bowl": "Karan Choudhary",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797406512327
+  },
+  {
+   "k": "t-1797406478284",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Krishna Prasad and Mohammed Azharuddeen are at the crease. Krishna Prasad is on strike. Bhuvneshwar Kumar will open the attack",
+   "bat": "KER",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797406478284
+  },
   {
    "k": "t-1797403041332",
    "innings": 1,
@@ -81,15 +103,76 @@
    "ts": 1797402306715
   },
   {
-   "k": "t-1797402074585",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Sijomon Joseph [5.0-0-30-1] is back into the attack",
-   "bat": "Sameer Rizvi",
-   "bowl": "Sijomon Joseph",
+   "k": "ov-1",
+   "innings": 2,
+   "over": 1.99,
+   "txt": "Over 1 — 2 0 0 0 0 0",
+   "bat": "",
+   "bowl": "",
    "tags": [],
-   "kind": "text",
-   "ts": 1797402074585
+   "kind": "over",
+   "runs": 2,
+   "ts": 1797406500368
+  },
+  {
+   "k": "2-0.6",
+   "innings": 2,
+   "over": 0.6,
+   "txt": "Bhuvneshwar Kumar to Krishna Prasad, no run",
+   "bat": "Krishna Prasad",
+   "bowl": "Bhuvneshwar Kumar",
+   "tags": [],
+   "ts": 1797406500366
+  },
+  {
+   "k": "2-0.5",
+   "innings": 2,
+   "over": 0.5,
+   "txt": "Bhuvneshwar Kumar to Krishna Prasad, no run",
+   "bat": "Krishna Prasad",
+   "bowl": "Bhuvneshwar Kumar",
+   "tags": [],
+   "ts": 1797406499776
+  },
+  {
+   "k": "2-0.4",
+   "innings": 2,
+   "over": 0.4,
+   "txt": "Bhuvneshwar Kumar to Krishna Prasad, no run",
+   "bat": "Krishna Prasad",
+   "bowl": "Bhuvneshwar Kumar",
+   "tags": [],
+   "ts": 1797406499260
+  },
+  {
+   "k": "2-0.3",
+   "innings": 2,
+   "over": 0.3,
+   "txt": "Bhuvneshwar Kumar to Krishna Prasad, no run",
+   "bat": "Krishna Prasad",
+   "bowl": "Bhuvneshwar Kumar",
+   "tags": [],
+   "ts": 1797406498761
+  },
+  {
+   "k": "2-0.2",
+   "innings": 2,
+   "over": 0.2,
+   "txt": "Bhuvneshwar Kumar to Krishna Prasad, no run",
+   "bat": "Krishna Prasad",
+   "bowl": "Bhuvneshwar Kumar",
+   "tags": [],
+   "ts": 1797406498163
+  },
+  {
+   "k": "2-0.1",
+   "innings": 2,
+   "over": 0.1,
+   "txt": "Bhuvneshwar Kumar to Krishna Prasad, 2 runs",
+   "bat": "Krishna Prasad",
+   "bowl": "Bhuvneshwar Kumar",
+   "tags": [],
+   "ts": 1797406495897
   },
   {
    "k": "ov-40",
@@ -126,18 +209,6 @@
     "W"
    ],
    "ts": 1797402307345
-  },
-  {
-   "k": "ov-39",
-   "innings": 1,
-   "over": 39.99,
-   "txt": "Over 39 — 0 6 0 1 0 0",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 7,
-   "ts": 1797402084425
   },
   {
    "k": "1-39.6",
@@ -200,90 +271,6 @@
    "bowl": "Karthik B Nair",
    "tags": [],
    "ts": 1797402091826
-  },
-  {
-   "k": "ov-38",
-   "innings": 1,
-   "over": 38.99,
-   "txt": "Over 38 — 0 0 2 1 0 0",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 3,
-   "ts": 1797401679033
-  },
-  {
-   "k": "1-38.6",
-   "innings": 1,
-   "over": 38.6,
-   "txt": "Sijomon Joseph to Kartik Tyagi, no run",
-   "bat": "Kartik Tyagi",
-   "bowl": "Sijomon Joseph",
-   "tags": [],
-   "ts": 1797402084423
-  },
-  {
-   "k": "1-38.5",
-   "innings": 1,
-   "over": 38.5,
-   "txt": "Sijomon Joseph to Kartik Tyagi, no run",
-   "bat": "Kartik Tyagi",
-   "bowl": "Sijomon Joseph",
-   "tags": [],
-   "ts": 1797402084053
-  },
-  {
-   "k": "1-38.4",
-   "innings": 1,
-   "over": 38.4,
-   "txt": "Sijomon Joseph to Sameer Rizvi, 1 run",
-   "bat": "Sameer Rizvi",
-   "bowl": "Sijomon Joseph",
-   "tags": [],
-   "ts": 1797402082896
-  },
-  {
-   "k": "1-38.3",
-   "innings": 1,
-   "over": 38.3,
-   "txt": "Sijomon Joseph to Sameer Rizvi, no run",
-   "bat": "Sameer Rizvi",
-   "bowl": "Sijomon Joseph",
-   "tags": [],
-   "ts": 1797402081321
-  },
-  {
-   "k": "1-38.2",
-   "innings": 1,
-   "over": 38.2,
-   "txt": "Sijomon Joseph to Sameer Rizvi, SIX",
-   "bat": "Sameer Rizvi",
-   "bowl": "Sijomon Joseph",
-   "tags": [
-    "6"
-   ],
-   "ts": 1797402080966
-  },
-  {
-   "k": "1-38.1",
-   "innings": 1,
-   "over": 38.1,
-   "txt": "Sijomon Joseph to Sameer Rizvi, no run",
-   "bat": "Sameer Rizvi",
-   "bowl": "Sijomon Joseph",
-   "tags": [],
-   "ts": 1797402078356
-  },
-  {
-   "k": "1-37.6",
-   "innings": 1,
-   "over": 37.6,
-   "txt": "Karthik B Nair to Kartik Tyagi, no run",
-   "bat": "Kartik Tyagi",
-   "bowl": "Karthik B Nair",
-   "tags": [],
-   "ts": 1797401679031
   }
  ],
  "posts": []

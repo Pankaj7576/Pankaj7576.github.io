@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-16T13:00:40+05:30",
- "generated_ist": "16 Dec, 01:00 PM IST",
+ "generated": "2026-12-16T13:11:34+05:30",
+ "generated_ist": "16 Dec, 01:11 PM IST",
  "match": {
   "id": "165641",
   "label": "DEL vs PUN",
@@ -8,8 +8,8 @@
   "series": "Vijay Hazare Trophy Elite 2026-27",
   "venue": "Narendra Modi Stadium B Ground",
   "city": "Ahmedabad",
-  "state": "In Progress",
-  "status": "Punjab opt to bowl",
+  "state": "Innings Break",
+  "status": "Innings Break",
   "start": "9:00 AM",
   "day": "2026-12-16",
   "toss": {
@@ -17,7 +17,7 @@
    "tossWinnerName": "Punjab",
    "decision": "Bowling"
   },
-  "result": "",
+  "result": "Innings Break",
   "team1": "Punjab",
   "team2": "Delhi",
   "team1s": "PUN",
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1797406627360",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Innings Break : Delhi - 325-9(50)",
+   "bat": "DEL",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797406627360
+  },
   {
    "k": "t-1797405766320",
    "innings": 1,
@@ -272,18 +283,6 @@
    "bowl": "Gursimran Singh",
    "tags": [],
    "ts": 1797405114214
-  },
-  {
-   "k": "1-47.4",
-   "innings": 1,
-   "over": 47.4,
-   "txt": "Gursimran Singh to Navdeep Saini, out Bowled!! Navdeep Saini b Gursimran Singh 14(17)",
-   "bat": "Navdeep Saini",
-   "bowl": "Gursimran Singh",
-   "tags": [
-    "W"
-   ],
-   "ts": 1797405093980
   }
  ],
  "posts": []

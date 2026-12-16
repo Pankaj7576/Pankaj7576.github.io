@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-16T13:00:47+05:30",
- "generated_ist": "16 Dec, 01:00 PM IST",
+ "generated": "2026-12-16T13:11:42+05:30",
+ "generated_ist": "16 Dec, 01:11 PM IST",
  "match": {
   "id": "163223",
   "label": "ARNP vs NGL",
@@ -8,8 +8,8 @@
   "series": "Vijay Hazare Trophy Plate 2026",
   "venue": "Holkar Stadium",
   "city": "Indore",
-  "state": "Innings Break",
-  "status": "Innings Break",
+  "state": "In Progress",
+  "status": "Nagaland need 216 runs",
   "start": "9:00 AM",
   "day": "2026-12-16",
   "toss": {
@@ -17,7 +17,7 @@
    "tossWinnerName": "Arunachal Pradesh",
    "decision": "Batting"
   },
-  "result": "Innings Break",
+  "result": "",
   "team1": "Nagaland",
   "team2": "Arunachal Pradesh",
   "team1s": "NGL",
@@ -37,6 +37,28 @@
  },
  "balls": [
   {
+   "k": "t-1797406624864",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Mibom Mosu, right-arm medium, comes into the attack",
+   "bat": "Joshua Ozukum",
+   "bowl": "Mibom Mosu",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797406624864
+  },
+  {
+   "k": "t-1797406597807",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Joshua Ozukum and Zhimomi are at the crease. Joshua Ozukum is on strike. Darge Bagra will open the attack",
+   "bat": "NGL",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797406597807
+  },
+  {
    "k": "t-1797403490210",
    "innings": 1,
    "over": 0.0,
@@ -48,48 +70,148 @@
    "ts": 1797403490210
   },
   {
-   "k": "t-1797403181304",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Darge Bagra, left handed bat, comes to the crease",
-   "bat": "Darge Bagra",
-   "bowl": "Anil Gupta",
+   "k": "ov-2",
+   "innings": 2,
+   "over": 2.99,
+   "txt": "Over 2 — 1 1 0 Wd 0 0 Wd 1",
+   "bat": "",
+   "bowl": "",
    "tags": [],
-   "kind": "text",
-   "ts": 1797403181304
+   "kind": "over",
+   "runs": 5,
+   "ts": 1797406757631
   },
   {
-   "k": "t-1797403177721",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Anil Gupta to Salil Malhotra, THATS OUT!! Caught!!",
-   "bat": "Salil Malhotra",
-   "bowl": "Anil Gupta",
+   "k": "ov-1",
+   "innings": 2,
+   "over": 1.99,
+   "txt": "Over 1 — 0 0 0 0 0 L1",
+   "bat": "",
+   "bowl": "",
    "tags": [],
-   "kind": "text",
-   "ts": 1797403177721
+   "kind": "over",
+   "runs": 1,
+   "ts": 1797406620419
   },
   {
-   "k": "t-1797402827333",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Chandan Kumar Singh, right handed bat, comes to the crease",
-   "bat": "Chandan Kumar Singh",
-   "bowl": "Imliwati Lemtur",
+   "k": "2-1.6",
+   "innings": 2,
+   "over": 1.6,
+   "txt": "Mibom Mosu to Joshua Ozukum, 1 run",
+   "bat": "Joshua Ozukum",
+   "bowl": "Mibom Mosu",
    "tags": [],
-   "kind": "text",
-   "ts": 1797402827333
+   "ts": 1797406757629
   },
   {
-   "k": "t-1797402822303",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Imliwati Lemtur to Shuhel Ansari, THATS OUT!! Bowled!!",
-   "bat": "Shuhel Ansari",
-   "bowl": "Imliwati Lemtur",
+   "k": "2-1.5",
+   "innings": 2,
+   "over": 1.5,
+   "txt": "Mibom Mosu to Joshua Ozukum, no run",
+   "bat": "Joshua Ozukum",
+   "bowl": "Mibom Mosu",
    "tags": [],
-   "kind": "text",
-   "ts": 1797402822303
+   "ts": 1797406754558
+  },
+  {
+   "k": "2-1.4",
+   "innings": 2,
+   "over": 1.4,
+   "txt": "Mibom Mosu to Joshua Ozukum, no run",
+   "bat": "Joshua Ozukum",
+   "bowl": "Mibom Mosu",
+   "tags": [],
+   "ts": 1797406753011
+  },
+  {
+   "k": "2-1.3",
+   "innings": 2,
+   "over": 1.3,
+   "txt": "Mibom Mosu to Joshua Ozukum, no run",
+   "bat": "Joshua Ozukum",
+   "bowl": "Mibom Mosu",
+   "tags": [],
+   "ts": 1797406630651
+  },
+  {
+   "k": "2-1.2",
+   "innings": 2,
+   "over": 1.2,
+   "txt": "Mibom Mosu to Zhimomi, 1 run",
+   "bat": "Hokaito Zhimomi",
+   "bowl": "Mibom Mosu",
+   "tags": [],
+   "ts": 1797406629637
+  },
+  {
+   "k": "2-1.1",
+   "innings": 2,
+   "over": 1.1,
+   "txt": "Mibom Mosu to Joshua Ozukum, 1 run",
+   "bat": "Joshua Ozukum",
+   "bowl": "Mibom Mosu",
+   "tags": [],
+   "ts": 1797406627504
+  },
+  {
+   "k": "2-0.6",
+   "innings": 2,
+   "over": 0.6,
+   "txt": "Darge Bagra to Joshua Ozukum, leg byes, 1 run",
+   "bat": "Joshua Ozukum",
+   "bowl": "Darge Bagra",
+   "tags": [],
+   "ts": 1797406620417
+  },
+  {
+   "k": "2-0.5",
+   "innings": 2,
+   "over": 0.5,
+   "txt": "Darge Bagra to Joshua Ozukum, no run",
+   "bat": "Joshua Ozukum",
+   "bowl": "Darge Bagra",
+   "tags": [],
+   "ts": 1797406617948
+  },
+  {
+   "k": "2-0.4",
+   "innings": 2,
+   "over": 0.4,
+   "txt": "Darge Bagra to Joshua Ozukum, no run",
+   "bat": "Joshua Ozukum",
+   "bowl": "Darge Bagra",
+   "tags": [],
+   "ts": 1797406617301
+  },
+  {
+   "k": "2-0.3",
+   "innings": 2,
+   "over": 0.3,
+   "txt": "Darge Bagra to Joshua Ozukum, no run",
+   "bat": "Joshua Ozukum",
+   "bowl": "Darge Bagra",
+   "tags": [],
+   "ts": 1797406616078
+  },
+  {
+   "k": "2-0.2",
+   "innings": 2,
+   "over": 0.2,
+   "txt": "Darge Bagra to Joshua Ozukum, no run",
+   "bat": "Joshua Ozukum",
+   "bowl": "Darge Bagra",
+   "tags": [],
+   "ts": 1797406615487
+  },
+  {
+   "k": "2-0.1",
+   "innings": 2,
+   "over": 0.1,
+   "txt": "Darge Bagra to Joshua Ozukum, no run",
+   "bat": "Joshua Ozukum",
+   "bowl": "Darge Bagra",
+   "tags": [],
+   "ts": 1797406614026
   },
   {
    "k": "ov-49",
@@ -102,18 +224,6 @@
    "kind": "over",
    "runs": 5,
    "ts": 1797403490955
-  },
-  {
-   "k": "ov-48",
-   "innings": 1,
-   "over": 48.99,
-   "txt": "Over 48 — W 1 0 0 1 2",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 4,
-   "ts": 1797403213839
   },
   {
    "k": "1-48.6",
@@ -136,142 +246,6 @@
    "bowl": "Imliwati Lemtur",
    "tags": [],
    "ts": 1797403483172
-  },
-  {
-   "k": "1-48.4",
-   "innings": 1,
-   "over": 48.4,
-   "txt": "Imliwati Lemtur to Chandan Kumar Singh, no run",
-   "bat": "Chandan Kumar Singh",
-   "bowl": "Imliwati Lemtur",
-   "tags": [],
-   "ts": 1797403481093
-  },
-  {
-   "k": "1-48.3",
-   "innings": 1,
-   "over": 48.3,
-   "txt": "Imliwati Lemtur to Darge Bagra, 1 run",
-   "bat": "Darge Bagra",
-   "bowl": "Imliwati Lemtur",
-   "tags": [],
-   "ts": 1797403480334
-  },
-  {
-   "k": "1-48.2",
-   "innings": 1,
-   "over": 48.2,
-   "txt": "Imliwati Lemtur to Chandan Kumar Singh, 1 run",
-   "bat": "Chandan Kumar Singh",
-   "bowl": "Imliwati Lemtur",
-   "tags": [],
-   "ts": 1797403478932
-  },
-  {
-   "k": "1-48.1",
-   "innings": 1,
-   "over": 48.1,
-   "txt": "Imliwati Lemtur to Chandan Kumar Singh, no run",
-   "bat": "Chandan Kumar Singh",
-   "bowl": "Imliwati Lemtur",
-   "tags": [],
-   "ts": 1797403477452
-  },
-  {
-   "k": "ov-47",
-   "innings": 1,
-   "over": 47.99,
-   "txt": "Over 47 — 1 6 1 0 W 0",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 8,
-   "ts": 1797402833339
-  },
-  {
-   "k": "1-47.6",
-   "innings": 1,
-   "over": 47.6,
-   "txt": "Anil Gupta to Darge Bagra, 2 runs",
-   "bat": "Darge Bagra",
-   "bowl": "Anil Gupta",
-   "tags": [],
-   "ts": 1797403213837
-  },
-  {
-   "k": "1-47.5",
-   "innings": 1,
-   "over": 47.5,
-   "txt": "Anil Gupta to Chandan Kumar Singh, 1 run",
-   "bat": "Chandan Kumar Singh",
-   "bowl": "Anil Gupta",
-   "tags": [],
-   "ts": 1797403212066
-  },
-  {
-   "k": "1-47.4",
-   "innings": 1,
-   "over": 47.4,
-   "txt": "Anil Gupta to Chandan Kumar Singh, no run",
-   "bat": "Chandan Kumar Singh",
-   "bowl": "Anil Gupta",
-   "tags": [],
-   "ts": 1797403210055
-  },
-  {
-   "k": "1-47.3",
-   "innings": 1,
-   "over": 47.3,
-   "txt": "Anil Gupta to Chandan Kumar Singh, no run",
-   "bat": "Chandan Kumar Singh",
-   "bowl": "Anil Gupta",
-   "tags": [],
-   "ts": 1797403209181
-  },
-  {
-   "k": "1-47.2",
-   "innings": 1,
-   "over": 47.2,
-   "txt": "Anil Gupta to Darge Bagra, 1 run",
-   "bat": "Darge Bagra",
-   "bowl": "Anil Gupta",
-   "tags": [],
-   "ts": 1797403208513
-  },
-  {
-   "k": "1-47.1",
-   "innings": 1,
-   "over": 47.1,
-   "txt": "Anil Gupta to Salil Malhotra, out Caught by Joshua Ozukum!! Salil Malhotra c Joshua Ozukum b Anil Gupta 105(123) [4s-9 6s-1]",
-   "bat": "Salil Malhotra",
-   "bowl": "Anil Gupta",
-   "tags": [
-    "W"
-   ],
-   "ts": 1797403179028
-  },
-  {
-   "k": "1-46.6",
-   "innings": 1,
-   "over": 46.6,
-   "txt": "Imliwati Lemtur to Chandan Kumar Singh, no run",
-   "bat": "Chandan Kumar Singh",
-   "bowl": "Imliwati Lemtur",
-   "tags": [],
-   "ts": 1797402833337
-  },
-  {
-   "k": "1-46.5",
-   "innings": 1,
-   "over": 46.5,
-   "txt": "Imliwati Lemtur to Shuhel Ansari, out Bowled!! Shuhel Ansari b Imliwati Lemtur 2(4)",
-   "bat": "Shuhel Ansari",
-   "bowl": "Imliwati Lemtur",
-   "tags": [
-    "W"
-   ],
-   "ts": 1797402823186
   }
  ],
  "posts": []
