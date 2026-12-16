@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-16T18:36:06+05:30",
- "generated_ist": "16 Dec, 06:36 PM IST",
+ "generated": "2026-12-16T18:39:04+05:30",
+ "generated_ist": "16 Dec, 06:39 PM IST",
  "match": {
   "id": "151624",
   "label": "IND vs SL",
@@ -8,8 +8,8 @@
   "series": "Sri Lanka tour of India, 2026",
   "venue": "M. Chinnaswamy Stadium",
   "city": "Bengaluru",
-  "state": "Innings Break",
-  "status": "Innings Break",
+  "state": "In Progress",
+  "status": "Sri Lanka need 393 runs",
   "start": "2:00 PM",
   "day": "2026-12-16",
   "toss": {
@@ -17,7 +17,7 @@
    "tossWinnerName": "Sri Lanka",
    "decision": "Bowling"
   },
-  "result": "Innings Break",
+  "result": "",
   "team1": "India",
   "team2": "Sri Lanka",
   "team1s": "IND",
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1797426260854",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Pathum Nissanka and Avishka Fernando are at the crease. Pathum Nissanka is on strike. Jasprit Bumrah will open the attack",
+   "bat": "SL",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797426260854
+  },
   {
    "k": "t-1797426120132",
    "innings": 1,
@@ -642,6 +653,56 @@
    "ts": 1797413622657
   },
   {
+   "k": "2-0.5",
+   "innings": 2,
+   "over": 0.5,
+   "txt": "Jasprit Bumrah to Pathum Nissanka, no run, angled into the pads, Pathum Nissanka hops across and taps it to mid-on",
+   "bat": "Pathum Nissanka",
+   "bowl": "Jasprit Bumrah",
+   "tags": [],
+   "ts": 1797426481470
+  },
+  {
+   "k": "2-0.4",
+   "innings": 2,
+   "over": 0.4,
+   "txt": "Jasprit Bumrah to Pathum Nissanka, no run, another solid drive from Nissanka. He leans onto the front foot and drives the length delivery to the left of mid-off",
+   "bat": "Pathum Nissanka",
+   "bowl": "Jasprit Bumrah",
+   "tags": [],
+   "ts": 1797426443325
+  },
+  {
+   "k": "2-0.3",
+   "innings": 2,
+   "over": 0.3,
+   "txt": "Jasprit Bumrah to Pathum Nissanka, 5 wides",
+   "bat": "Pathum Nissanka",
+   "bowl": "Jasprit Bumrah",
+   "tags": [],
+   "ts": 1797426341813
+  },
+  {
+   "k": "2-0.2",
+   "innings": 2,
+   "over": 0.2,
+   "txt": "Jasprit Bumrah to Pathum Nissanka, no run, good length delivery just outside off. Not much of swing on offer for Bumrah yet. Pathum Nissanka covers his stumps and shoulders arms",
+   "bat": "Pathum Nissanka",
+   "bowl": "Jasprit Bumrah",
+   "tags": [],
+   "ts": 1797426295783
+  },
+  {
+   "k": "2-0.1",
+   "innings": 2,
+   "over": 0.1,
+   "txt": "Jasprit Bumrah to Pathum Nissanka, no run, gentle half-volley to start from Bumrah. Pathum Nissanka drives it back to Bumrah, who leaps and stops it to his right",
+   "bat": "Pathum Nissanka",
+   "bowl": "Jasprit Bumrah",
+   "tags": [],
+   "ts": 1797426272610
+  },
+  {
    "k": "ov-50",
    "innings": 1,
    "over": 50.99,
@@ -842,72 +903,6 @@
    "bowl": "Asitha Fernando",
    "tags": [],
    "ts": 1797423530709
-  },
-  {
-   "k": "1-47.3",
-   "innings": 1,
-   "over": 47.3,
-   "txt": "Asitha Fernando to Ravindra Jadeja, 1 run, driven to long-off for a single by Ravindra Jadeja. Was a full toss on off",
-   "bat": "Ravindra Jadeja",
-   "bowl": "Asitha Fernando",
-   "tags": [],
-   "ts": 1797423491116
-  },
-  {
-   "k": "1-47.2",
-   "innings": 1,
-   "over": 47.2,
-   "txt": "Asitha Fernando to Rahul, out Bowled!! Rahul b Asitha Fernando 34(27) [4s-2 6s-1]",
-   "bat": "KL Rahul",
-   "bowl": "Asitha Fernando",
-   "tags": [
-    "W"
-   ],
-   "ts": 1797423403533
-  },
-  {
-   "k": "1-47.1",
-   "innings": 1,
-   "over": 47.1,
-   "txt": "Asitha Fernando to Nitish Reddy, 1 run, low full toss by Asitha Fernando and the batsman drives it to long-off. Reddy was keen for the second, but Rahul wasn't. Sends him back",
-   "bat": "Nitish Kumar Reddy",
-   "bowl": "Asitha Fernando",
-   "tags": [],
-   "ts": 1797423377286
-  },
-  {
-   "k": "ov-46",
-   "innings": 1,
-   "over": 46.99,
-   "txt": "Over 46 — 0 2 1 1 1 2",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 7,
-   "ts": 1797423003707
-  },
-  {
-   "k": "1-46.6",
-   "innings": 1,
-   "over": 46.6,
-   "txt": "Dushmantha Chameera to Nitish Reddy, 1 run, to deep mid-wicket",
-   "bat": "Nitish Kumar Reddy",
-   "bowl": "Dushmantha Chameera",
-   "tags": [],
-   "ts": 1797423296060
-  },
-  {
-   "k": "1-46.5",
-   "innings": 1,
-   "over": 46.5,
-   "txt": "Dushmantha Chameera to Nitish Reddy, SIX, short and punished! Was a slower delivery by Dushmantha Chameera, Nitish picks the length early, goes deep back in the crease and pummels it over deep square leg for a towering six. Just the kind of over India were looking for",
-   "bat": "Nitish Kumar Reddy",
-   "bowl": "Dushmantha Chameera",
-   "tags": [
-    "6"
-   ],
-   "ts": 1797423234130
   }
  ],
  "posts": [
@@ -1216,8 +1211,57 @@
     "total": 10,
     "wides": 8
    },
-   "batting_team": true,
+   "batting_team": false,
    "id": 2
+  },
+  {
+   "team": "Sri Lanka",
+   "short": "SL",
+   "runs": 5,
+   "wickets": 0,
+   "overs": 1,
+   "rr": 5,
+   "batting": [
+    {
+     "name": "Pathum Nissanka",
+     "out": "batting",
+     "runs": 0,
+     "balls": 6,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 0
+    },
+    {
+     "name": "Avishka Fernando",
+     "out": "batting",
+     "runs": 0,
+     "balls": 0,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Jasprit Bumrah",
+     "overs": 1,
+     "maidens": 0,
+     "runs": 5,
+     "wickets": 0,
+     "econ": 5
+    }
+   ],
+   "fow": [],
+   "extras": {
+    "byes": 0,
+    "legByes": 0,
+    "noBalls": 0,
+    "penalty": 0,
+    "total": 5,
+    "wides": 5
+   },
+   "batting_team": true,
+   "id": 5
   }
  ],
  "snap": {
