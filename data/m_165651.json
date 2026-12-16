@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-16T13:44:40+05:30",
- "generated_ist": "16 Dec, 01:44 PM IST",
+ "generated": "2026-12-16T13:55:47+05:30",
+ "generated_ist": "16 Dec, 01:55 PM IST",
  "match": {
   "id": "165651",
   "label": "HP vs CDG",
@@ -9,7 +9,7 @@
   "venue": "Gujarat College Ground",
   "city": "Ahmedabad",
   "state": "In Progress",
-  "status": "Chandigarh need 212 runs",
+  "status": "Chandigarh need 206 runs",
   "start": "9:00 AM",
   "day": "2026-12-16",
   "toss": {
@@ -37,6 +37,95 @@
  },
  "balls": [
   {
+   "k": "t-1797409093678",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Rohit Kumar to Shivam Bhambri, THATS OUT!! Bowled!!",
+   "bat": "Shivam Bhambri",
+   "bowl": "Rohit Kumar",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797409093678
+  },
+  {
+   "k": "t-1797409086792",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Shivam Bhambri, right handed bat, comes to the crease",
+   "bat": "Shivam Bhambri",
+   "bowl": "Rohit Kumar",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797409086792
+  },
+  {
+   "k": "t-1797409079767",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Rohit Kumar to Arjun Azad, THATS OUT!! Bowled!!",
+   "bat": "Arjun Azad",
+   "bowl": "Rohit Kumar",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797409079767
+  },
+  {
+   "k": "ov-5",
+   "innings": 2,
+   "over": 5.99,
+   "txt": "Over 5 — 1 0 0 4 0 4",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 9,
+   "ts": 1797408868183
+  },
+  {
+   "k": "2-5.4",
+   "innings": 2,
+   "over": 5.4,
+   "txt": "Rohit Kumar to Shivam Bhambri, out Bowled!! Shivam Bhambri b Rohit Kumar 0(2)",
+   "bat": "Shivam Bhambri",
+   "bowl": "Rohit Kumar",
+   "tags": [
+    "W"
+   ],
+   "ts": 1797409094383
+  },
+  {
+   "k": "2-5.3",
+   "innings": 2,
+   "over": 5.3,
+   "txt": "Rohit Kumar to Shivam Bhambri, no run",
+   "bat": "Shivam Bhambri",
+   "bowl": "Rohit Kumar",
+   "tags": [],
+   "ts": 1797409089143
+  },
+  {
+   "k": "2-5.2",
+   "innings": 2,
+   "over": 5.2,
+   "txt": "Rohit Kumar to Arjun Azad, out Bowled!! Arjun Azad b Rohit Kumar 5(4) [4s-1]",
+   "bat": "Arjun Azad",
+   "bowl": "Rohit Kumar",
+   "tags": [
+    "W"
+   ],
+   "ts": 1797409080480
+  },
+  {
+   "k": "2-5.1",
+   "innings": 2,
+   "over": 5.1,
+   "txt": "Rohit Kumar to Arjun Azad, no run",
+   "bat": "Arjun Azad",
+   "bowl": "Rohit Kumar",
+   "tags": [],
+   "ts": 1797409074228
+  },
+  {
    "k": "ov-4",
    "innings": 2,
    "over": 4.99,
@@ -47,6 +136,18 @@
    "kind": "over",
    "runs": 8,
    "ts": 1797408526918
+  },
+  {
+   "k": "2-4.6",
+   "innings": 2,
+   "over": 4.6,
+   "txt": "Vipin Sharma to Manan Vohra, FOUR",
+   "bat": "Manan Vohra",
+   "bowl": "Vipin Sharma",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797408868181
   },
   {
    "k": "2-4.5",
@@ -101,18 +202,6 @@
    "ts": 1797408860192
   },
   {
-   "k": "ov-3",
-   "innings": 2,
-   "over": 3.99,
-   "txt": "Over 3 — 0 0 6 4 0 1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 11,
-   "ts": 1797408513924
-  },
-  {
    "k": "2-3.6",
    "innings": 2,
    "over": 3.6,
@@ -165,122 +254,6 @@
    "bowl": "Rohit Kumar",
    "tags": [],
    "ts": 1797408516380
-  },
-  {
-   "k": "2-3.1",
-   "innings": 2,
-   "over": 3.1,
-   "txt": "Rohit Kumar to Manan Vohra, no run",
-   "bat": "Manan Vohra",
-   "bowl": "Rohit Kumar",
-   "tags": [],
-   "ts": 1797408515753
-  },
-  {
-   "k": "ov-2",
-   "innings": 2,
-   "over": 2.99,
-   "txt": "Over 2 — 0 0 0 0 0 1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 1,
-   "ts": 1797408064013
-  },
-  {
-   "k": "2-2.6",
-   "innings": 2,
-   "over": 2.6,
-   "txt": "Vipin Sharma to Manan Vohra, 1 run",
-   "bat": "Manan Vohra",
-   "bowl": "Vipin Sharma",
-   "tags": [],
-   "ts": 1797408513922
-  },
-  {
-   "k": "2-2.5",
-   "innings": 2,
-   "over": 2.5,
-   "txt": "Vipin Sharma to Manan Vohra, no run",
-   "bat": "Manan Vohra",
-   "bowl": "Vipin Sharma",
-   "tags": [],
-   "ts": 1797408200634
-  },
-  {
-   "k": "2-2.4",
-   "innings": 2,
-   "over": 2.4,
-   "txt": "Vipin Sharma to Manan Vohra, FOUR",
-   "bat": "Manan Vohra",
-   "bowl": "Vipin Sharma",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797408199362
-  },
-  {
-   "k": "2-2.3",
-   "innings": 2,
-   "over": 2.3,
-   "txt": "Vipin Sharma to Manan Vohra, SIX",
-   "bat": "Manan Vohra",
-   "bowl": "Vipin Sharma",
-   "tags": [
-    "6"
-   ],
-   "ts": 1797408197709
-  },
-  {
-   "k": "2-2.2",
-   "innings": 2,
-   "over": 2.2,
-   "txt": "Vipin Sharma to Manan Vohra, no run",
-   "bat": "Manan Vohra",
-   "bowl": "Vipin Sharma",
-   "tags": [],
-   "ts": 1797408196192
-  },
-  {
-   "k": "2-2.1",
-   "innings": 2,
-   "over": 2.1,
-   "txt": "Vipin Sharma to Manan Vohra, no run",
-   "bat": "Manan Vohra",
-   "bowl": "Vipin Sharma",
-   "tags": [],
-   "ts": 1797408194705
-  },
-  {
-   "k": "2-1.6",
-   "innings": 2,
-   "over": 1.6,
-   "txt": "Rohit Kumar to Manan Vohra, 1 run",
-   "bat": "Manan Vohra",
-   "bowl": "Rohit Kumar",
-   "tags": [],
-   "ts": 1797408064011
-  },
-  {
-   "k": "2-1.5",
-   "innings": 2,
-   "over": 1.5,
-   "txt": "Rohit Kumar to Manan Vohra, no run",
-   "bat": "Manan Vohra",
-   "bowl": "Rohit Kumar",
-   "tags": [],
-   "ts": 1797407798857
-  },
-  {
-   "k": "2-1.4",
-   "innings": 2,
-   "over": 1.4,
-   "txt": "Rohit Kumar to Manan Vohra, no run",
-   "bat": "Manan Vohra",
-   "bowl": "Rohit Kumar",
-   "tags": [],
-   "ts": 1797407797451
   }
  ],
  "posts": []
