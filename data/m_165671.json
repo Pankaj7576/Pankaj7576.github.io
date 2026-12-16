@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-16T16:49:36+05:30",
- "generated_ist": "16 Dec, 04:49 PM IST",
+ "generated": "2026-12-16T17:00:31+05:30",
+ "generated_ist": "16 Dec, 05:00 PM IST",
  "match": {
   "id": "165671",
   "label": "MAH vs RAJ",
@@ -8,8 +8,8 @@
   "series": "Vijay Hazare Trophy Elite 2026-27",
   "venue": "Gokulbhai Somabhai Patel Stadium",
   "city": "Nadiad",
-  "state": "In Progress",
-  "status": "Rajasthan need 82 runs in 9 balls",
+  "state": "Complete",
+  "status": "Maharashtra won by 81 runs",
   "start": "9:00 AM",
   "day": "2026-12-16",
   "toss": {
@@ -17,7 +17,7 @@
    "tossWinnerName": "Maharashtra",
    "decision": "Batting"
   },
-  "result": "",
+  "result": "Maharashtra won by 81 runs",
   "team1": "Maharashtra",
   "team2": "Rajasthan",
   "team1s": "MAH",
@@ -36,6 +36,28 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1797420466987",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Result: Maharashtra won by 81 runs",
+   "bat": "RAJ",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797420466987
+  },
+  {
+   "k": "t-1797420412720",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Tanay Sanghvi to Kukna Ajay Singh, THATS OUT!! Caught!!",
+   "bat": "Kukna Ajay Singh",
+   "bowl": "Tanay Sanghvi",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797420412720
+  },
   {
    "k": "t-1797419624194",
    "innings": 2,
@@ -81,17 +103,6 @@
    "ts": 1797419233613
   },
   {
-   "k": "t-1797419171056",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Arafat Khan, right handed bat, comes to the crease",
-   "bat": "Arafat Khan",
-   "bowl": "Shamshuzama Kazi",
-   "tags": [],
-   "kind": "text",
-   "ts": 1797419171056
-  },
-  {
    "k": "ov-48",
    "innings": 2,
    "over": 48.99,
@@ -102,6 +113,18 @@
    "kind": "over",
    "runs": 5,
    "ts": 1797419426273
+  },
+  {
+   "k": "2-48.4",
+   "innings": 2,
+   "over": 48.4,
+   "txt": "Tanay Sanghvi to Kukna Ajay Singh, out Caught by Tanay Sanghvi!! Kukna Ajay Singh c Tanay Sanghvi b Tanay Sanghvi 45(50) [4s-4 6s-2]",
+   "bat": "Kukna Ajay Singh",
+   "bowl": "Tanay Sanghvi",
+   "tags": [
+    "W"
+   ],
+   "ts": 1797420416581
   },
   {
    "k": "2-48.3",
@@ -242,26 +265,6 @@
    "bowl": "Shamshuzama Kazi",
    "tags": [],
    "ts": 1797419213800
-  },
-  {
-   "k": "2-46.3",
-   "innings": 2,
-   "over": 46.3,
-   "txt": "Shamshuzama Kazi to Kukna Ajay Singh, 1 run",
-   "bat": "Kukna Ajay Singh",
-   "bowl": "Shamshuzama Kazi",
-   "tags": [],
-   "ts": 1797419208956
-  },
-  {
-   "k": "2-46.2",
-   "innings": 2,
-   "over": 46.2,
-   "txt": "Shamshuzama Kazi to Arafat Khan, 1 run",
-   "bat": "Arafat Khan",
-   "bowl": "Shamshuzama Kazi",
-   "tags": [],
-   "ts": 1797419204128
   }
  ],
  "posts": []

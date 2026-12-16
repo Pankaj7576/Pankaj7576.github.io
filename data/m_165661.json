@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-16T16:49:34+05:30",
- "generated_ist": "16 Dec, 04:49 PM IST",
+ "generated": "2026-12-16T17:00:29+05:30",
+ "generated_ist": "16 Dec, 05:00 PM IST",
  "match": {
   "id": "165661",
   "label": "CG vs GOA",
@@ -8,8 +8,8 @@
   "series": "Vijay Hazare Trophy Elite 2026-27",
   "venue": "ADSA Railways Cricket Ground",
   "city": "Ahmedabad",
-  "state": "In Progress",
-  "status": "Goa need 35 runs in 10 balls",
+  "state": "Complete",
+  "status": "Chhattisgarh won by 27 runs",
   "start": "9:00 AM",
   "day": "2026-12-16",
   "toss": {
@@ -17,7 +17,7 @@
    "tossWinnerName": "Chhattisgarh",
    "decision": "Batting"
   },
-  "result": "",
+  "result": "Chhattisgarh won by 27 runs",
   "team1": "Goa",
   "team2": "Chhattisgarh",
   "team1s": "GOA",
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1797420590662",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Sourabh Majumdar to Deepraj Gaonkar, THATS OUT!! Lbw!!",
+   "bat": "Deepraj Gaonkar",
+   "bowl": "Sourabh Majumdar",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797420590662
+  },
   {
    "k": "t-1797419510898",
    "innings": 2,
@@ -59,6 +70,40 @@
    "ts": 1797419508696
   },
   {
+   "k": "ov-49",
+   "innings": 2,
+   "over": 49.99,
+   "txt": "Over 49 — 0 Wd 0 Wd 0 0 0 6",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 8,
+   "ts": 1797420580979
+  },
+  {
+   "k": "2-49.2",
+   "innings": 2,
+   "over": 49.2,
+   "txt": "Sourabh Majumdar to Deepraj Gaonkar, out Lbw!! Deepraj Gaonkar lbw b Sourabh Majumdar 43(57) [4s-1 6s-2]",
+   "bat": "Deepraj Gaonkar",
+   "bowl": "Sourabh Majumdar",
+   "tags": [
+    "W"
+   ],
+   "ts": 1797420591299
+  },
+  {
+   "k": "2-49.1",
+   "innings": 2,
+   "over": 49.1,
+   "txt": "Sourabh Majumdar to V Koushik, 1 run",
+   "bat": "Vasuki Koushik",
+   "bowl": "Sourabh Majumdar",
+   "tags": [],
+   "ts": 1797420584130
+  },
+  {
    "k": "ov-48",
    "innings": 2,
    "over": 48.99,
@@ -71,14 +116,46 @@
    "ts": 1797419615489
   },
   {
-   "k": "2-48.3",
+   "k": "2-48.6",
    "innings": 2,
-   "over": 48.3,
-   "txt": "Vijay Yadav to Deepraj Gaonkar, wide",
+   "over": 48.6,
+   "txt": "Vijay Yadav to Deepraj Gaonkar, SIX",
+   "bat": "Deepraj Gaonkar",
+   "bowl": "Vijay Yadav",
+   "tags": [
+    "6"
+   ],
+   "ts": 1797420580977
+  },
+  {
+   "k": "2-48.5",
+   "innings": 2,
+   "over": 48.5,
+   "txt": "Vijay Yadav to Deepraj Gaonkar, no run",
    "bat": "Deepraj Gaonkar",
    "bowl": "Vijay Yadav",
    "tags": [],
-   "ts": 1797419742300
+   "ts": 1797420578153
+  },
+  {
+   "k": "2-48.4",
+   "innings": 2,
+   "over": 48.4,
+   "txt": "Vijay Yadav to Deepraj Gaonkar, no run",
+   "bat": "Deepraj Gaonkar",
+   "bowl": "Vijay Yadav",
+   "tags": [],
+   "ts": 1797420577509
+  },
+  {
+   "k": "2-48.3",
+   "innings": 2,
+   "over": 48.3,
+   "txt": "Vijay Yadav to Deepraj Gaonkar, no run",
+   "bat": "Deepraj Gaonkar",
+   "bowl": "Vijay Yadav",
+   "tags": [],
+   "ts": 1797420577056
   },
   {
    "k": "2-48.2",
@@ -175,18 +252,6 @@
    "ts": 1797419520881
   },
   {
-   "k": "ov-46",
-   "innings": 2,
-   "over": 46.99,
-   "txt": "Over 46 — 1 1 1 0 B1 1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 5,
-   "ts": 1797418968615
-  },
-  {
    "k": "2-46.6",
    "innings": 2,
    "over": 46.6,
@@ -197,66 +262,6 @@
     "W"
    ],
    "ts": 1797419509497
-  },
-  {
-   "k": "2-46.5",
-   "innings": 2,
-   "over": 46.5,
-   "txt": "Vijay Yadav to Deepraj Gaonkar, 1 run",
-   "bat": "Deepraj Gaonkar",
-   "bowl": "Vijay Yadav",
-   "tags": [],
-   "ts": 1797419497771
-  },
-  {
-   "k": "2-46.4",
-   "innings": 2,
-   "over": 46.4,
-   "txt": "Vijay Yadav to Amulya Pandrekar, 1 run",
-   "bat": "Amulya Pandrekar",
-   "bowl": "Vijay Yadav",
-   "tags": [],
-   "ts": 1797419494742
-  },
-  {
-   "k": "2-46.3",
-   "innings": 2,
-   "over": 46.3,
-   "txt": "Vijay Yadav to Deepraj Gaonkar, 1 run",
-   "bat": "Deepraj Gaonkar",
-   "bowl": "Vijay Yadav",
-   "tags": [],
-   "ts": 1797419493193
-  },
-  {
-   "k": "2-46.2",
-   "innings": 2,
-   "over": 46.2,
-   "txt": "Vijay Yadav to Amulya Pandrekar, 1 run",
-   "bat": "Amulya Pandrekar",
-   "bowl": "Vijay Yadav",
-   "tags": [],
-   "ts": 1797419491741
-  },
-  {
-   "k": "2-46.1",
-   "innings": 2,
-   "over": 46.1,
-   "txt": "Vijay Yadav to Deepraj Gaonkar, 1 run",
-   "bat": "Deepraj Gaonkar",
-   "bowl": "Vijay Yadav",
-   "tags": [],
-   "ts": 1797419489936
-  },
-  {
-   "k": "2-45.6",
-   "innings": 2,
-   "over": 45.6,
-   "txt": "Sourabh Majumdar to Deepraj Gaonkar, 1 run",
-   "bat": "Deepraj Gaonkar",
-   "bowl": "Sourabh Majumdar",
-   "tags": [],
-   "ts": 1797418968613
   }
  ],
  "posts": []
