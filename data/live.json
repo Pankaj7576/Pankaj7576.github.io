@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-16T14:54:16+05:30",
- "generated_ist": "16 Dec, 02:54 PM IST",
+ "generated": "2026-12-16T14:57:05+05:30",
+ "generated_ist": "16 Dec, 02:57 PM IST",
  "match": {
   "id": "151624",
   "label": "IND vs SL",
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1797413040961",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Most 50-plus scores in ODIs145 - Sachin Tendulkar136 - Virat Kohli118 - Kumar Sangakkara112 - Ricky Ponting103 - Jacques Kallis100* - Rohit Sharma96 - Sanath Jayasuriya96 - Mahela Jayawardene",
+   "bat": "IND",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797413040961
+  },
   {
    "k": "t-1797412823584",
    "innings": 1,
@@ -322,6 +333,36 @@
    "kind": "over",
    "runs": 9,
    "ts": 1797413001173
+  },
+  {
+   "k": "1-12.3",
+   "innings": 1,
+   "over": 12.3,
+   "txt": "Dushmantha Chameera to Shubman Gill, no run, yorker on middle. Shubman Gill jams it out back to Dushmantha Chameera",
+   "bat": "Shubman Gill",
+   "bowl": "Dushmantha Chameera",
+   "tags": [],
+   "ts": 1797413174913
+  },
+  {
+   "k": "1-12.2",
+   "innings": 1,
+   "over": 12.2,
+   "txt": "Dushmantha Chameera to Rohit Sharma, 1 run, leg-cutter from Dushmantha Chameera. Rohit Sharma gets a thick inside edge as he forces the shot to the off-side. The ball runs away to deep mid-wicket",
+   "bat": "Rohit Sharma",
+   "bowl": "Dushmantha Chameera",
+   "tags": [],
+   "ts": 1797413129754
+  },
+  {
+   "k": "1-12.1",
+   "innings": 1,
+   "over": 12.1,
+   "txt": "Dushmantha Chameera to Rohit Sharma, no run, angled into the hips, Rohit Sharma's bottom hand comes off the bat as he tucks it to the on-side",
+   "bat": "Rohit Sharma",
+   "bowl": "Dushmantha Chameera",
+   "tags": [],
+   "ts": 1797413080751
   },
   {
    "k": "ov-11",
@@ -852,50 +893,6 @@
    "kind": "over",
    "runs": 10,
    "ts": 1797410935437
-  },
-  {
-   "k": "1-4.6",
-   "innings": 1,
-   "over": 4.6,
-   "txt": "Asitha Fernando to Shubman Gill, FOUR, what a shot from Shubman Gill. So pleasing to the eye. Full and tailing into the pads, Shubman Gill flicks it in front of square and threads the gap between mid-wicket and mid-on",
-   "bat": "Shubman Gill",
-   "bowl": "Asitha Fernando",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797411203788
-  },
-  {
-   "k": "1-4.5",
-   "innings": 1,
-   "over": 4.5,
-   "txt": "Asitha Fernando to Shubman Gill, no run, hint of swing away outside off, Shubman Gill defends it to covers",
-   "bat": "Shubman Gill",
-   "bowl": "Asitha Fernando",
-   "tags": [],
-   "ts": 1797411160183
-  },
-  {
-   "k": "1-4.4",
-   "innings": 1,
-   "over": 4.4,
-   "txt": "Asitha Fernando to Shubman Gill, FOUR, to deep square leg",
-   "bat": "Shubman Gill",
-   "bowl": "Asitha Fernando",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797411116995
-  },
-  {
-   "k": "1-4.3",
-   "innings": 1,
-   "over": 4.3,
-   "txt": "Asitha Fernando to Shubman Gill, no run, good length delivery around fifth stump line. Defended off the back foot to cover",
-   "bat": "Shubman Gill",
-   "bowl": "Asitha Fernando",
-   "tags": [],
-   "ts": 1797411073866
   }
  ],
  "posts": [
@@ -906,6 +903,14 @@
    "ts": "2026-12-16T14:54",
    "link": "posted",
    "img": "images/mile_151624_p576_50.jpg"
+  },
+  {
+   "file": "hit_151624_s1797412905914.jpg",
+   "label": "Big hit",
+   "kind": "HIT",
+   "ts": "2026-12-16T14:54",
+   "link": "posted",
+   "img": "images/hit_151624_s1797412905914.jpg"
   },
   {
    "file": "live_151624_1448.jpg",
@@ -968,28 +973,28 @@
   {
    "team": "India",
    "short": "IND",
-   "runs": 84,
+   "runs": 86,
    "wickets": 0,
-   "overs": 11.4,
-   "rr": 7.2,
+   "overs": 12.3,
+   "rr": 6.88,
    "batting": [
     {
      "name": "Rohit Sharma",
      "out": "batting",
-     "runs": 51,
-     "balls": 39,
+     "runs": 53,
+     "balls": 43,
      "fours": 3,
      "sixes": 4,
-     "sr": 130.77
+     "sr": 123.26
     },
     {
      "name": "Shubman Gill",
      "out": "batting",
      "runs": 32,
-     "balls": 31,
+     "balls": 32,
      "fours": 4,
      "sixes": 1,
-     "sr": 103.23
+     "sr": 100
     }
    ],
    "bowling": [
@@ -1019,19 +1024,19 @@
     },
     {
      "name": "Dushmantha Chameera",
-     "overs": 2,
+     "overs": 2.3,
      "maidens": 0,
-     "runs": 10,
+     "runs": 11,
      "wickets": 0,
-     "econ": 5
+     "econ": 4.4
     },
     {
      "name": "Wanindu Hasaranga",
-     "overs": 0.4,
+     "overs": 1,
      "maidens": 0,
-     "runs": 8,
+     "runs": 9,
      "wickets": 0,
-     "econ": 12
+     "econ": 9
     }
    ],
    "fow": [],
