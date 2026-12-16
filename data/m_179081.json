@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-16T16:30:12+05:30",
- "generated_ist": "16 Dec, 04:30 PM IST",
+ "generated": "2026-12-16T16:41:13+05:30",
+ "generated_ist": "16 Dec, 04:41 PM IST",
  "match": {
   "id": "179081",
   "label": "KKG vs MUMR",
@@ -8,8 +8,8 @@
   "series": "Indian Softball Cricket League 2026",
   "venue": "Acharya Stadium",
   "city": "Bengaluru",
-  "state": "Innings Break",
-  "status": "Innings Break",
+  "state": "In Progress",
+  "status": "Mumbai Royals need 89 runs in 48 balls",
   "start": "3:00 PM",
   "day": "2026-12-16",
   "toss": {
@@ -17,7 +17,7 @@
    "tossWinnerName": "Mumbai Royals",
    "decision": "Bowling"
   },
-  "result": "Innings Break",
+  "result": "",
   "team1": "Mumbai Royals",
   "team2": "Kadhamba Kings Goa",
   "team1s": "MUMR",
@@ -36,6 +36,28 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1797419457518",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Sahil Vaigankar, right-arm off break, comes into the attack",
+   "bat": "Krishna Satpute",
+   "bowl": "Sahil Vaigankar",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797419457518
+  },
+  {
+   "k": "t-1797419395213",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Karan Dhule and Krishna Satpute are at the crease. Karan Dhule is on strike. Pranal Sawant will open the attack",
+   "bat": "MUMR",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797419395213
+  },
   {
    "k": "t-1797418522401",
    "innings": 1,
@@ -92,26 +114,80 @@
    "ts": 1797418253223
   },
   {
-   "k": "t-1797418170966",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Harshad Matonkar, right handed bat, comes to the crease",
-   "bat": "Harshad Matonkar",
-   "bowl": "Prem Bhoir",
+   "k": "ov-1",
+   "innings": 2,
+   "over": 1.99,
+   "txt": "Over 1 — 1 0 N 1 6 4 0",
+   "bat": "",
+   "bowl": "",
    "tags": [],
-   "kind": "text",
-   "ts": 1797418170966
+   "kind": "over",
+   "runs": 13,
+   "ts": 1797419434988
   },
   {
-   "k": "t-1797418118665",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Prem Bhoir to Guraprasad Araskar, THATS OUT!! Caught!!",
-   "bat": "Guraprasad Araskar",
-   "bowl": "Prem Bhoir",
+   "k": "2-0.6",
+   "innings": 2,
+   "over": 0.6,
+   "txt": "Pranal Sawant to Karan Dhule, no run",
+   "bat": "Karan Dhule",
+   "bowl": "Pranal Sawant",
    "tags": [],
-   "kind": "text",
-   "ts": 1797418118665
+   "ts": 1797419434986
+  },
+  {
+   "k": "2-0.5",
+   "innings": 2,
+   "over": 0.5,
+   "txt": "Pranal Sawant to Karan Dhule, FOUR",
+   "bat": "Karan Dhule",
+   "bowl": "Pranal Sawant",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797419428100
+  },
+  {
+   "k": "2-0.4",
+   "innings": 2,
+   "over": 0.4,
+   "txt": "Pranal Sawant to Karan Dhule, SIX",
+   "bat": "Karan Dhule",
+   "bowl": "Pranal Sawant",
+   "tags": [
+    "6"
+   ],
+   "ts": 1797419412260
+  },
+  {
+   "k": "2-0.3",
+   "innings": 2,
+   "over": 0.3,
+   "txt": "Pranal Sawant to Krishna Satpute, 1 run",
+   "bat": "Krishna Satpute",
+   "bowl": "Pranal Sawant",
+   "tags": [],
+   "ts": 1797419409446
+  },
+  {
+   "k": "2-0.2",
+   "innings": 2,
+   "over": 0.2,
+   "txt": "Pranal Sawant to Krishna Satpute, no run",
+   "bat": "Krishna Satpute",
+   "bowl": "Pranal Sawant",
+   "tags": [],
+   "ts": 1797419400841
+  },
+  {
+   "k": "2-0.1",
+   "innings": 2,
+   "over": 0.1,
+   "txt": "Pranal Sawant to Karan Dhule, 1 run",
+   "bat": "Karan Dhule",
+   "bowl": "Pranal Sawant",
+   "tags": [],
+   "ts": 1797419399338
   },
   {
    "k": "ov-9",
@@ -124,18 +200,6 @@
    "kind": "over",
    "runs": 7,
    "ts": 1797418513010
-  },
-  {
-   "k": "ov-8",
-   "innings": 1,
-   "over": 8.99,
-   "txt": "Over 8 — Wd 0 0 1 1 W 4",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 7,
-   "ts": 1797418186475
   },
   {
    "k": "1-8.6",
@@ -202,70 +266,6 @@
     "4"
    ],
    "ts": 1797418275781
-  },
-  {
-   "k": "1-7.6",
-   "innings": 1,
-   "over": 7.6,
-   "txt": "Prem Bhoir to Harshad Matonkar, FOUR",
-   "bat": "Harshad Matonkar",
-   "bowl": "Prem Bhoir",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797418186473
-  },
-  {
-   "k": "1-7.5",
-   "innings": 1,
-   "over": 7.5,
-   "txt": "Prem Bhoir to Guraprasad Araskar, out Caught by Sohail Shaikh!! Guraprasad Araskar c Sohail Shaikh b Prem Bhoir 48(26) [4s-2 6s-5]",
-   "bat": "Guraprasad Araskar",
-   "bowl": "Prem Bhoir",
-   "tags": [
-    "W"
-   ],
-   "ts": 1797418119617
-  },
-  {
-   "k": "1-7.4",
-   "innings": 1,
-   "over": 7.4,
-   "txt": "Prem Bhoir to Mohit Goankar, 1 run",
-   "bat": "Mohit Goankar",
-   "bowl": "Prem Bhoir",
-   "tags": [],
-   "ts": 1797418006653
-  },
-  {
-   "k": "1-7.3",
-   "innings": 1,
-   "over": 7.3,
-   "txt": "Prem Bhoir to Guraprasad Araskar, 1 run",
-   "bat": "Guraprasad Araskar",
-   "bowl": "Prem Bhoir",
-   "tags": [],
-   "ts": 1797417999168
-  },
-  {
-   "k": "1-7.2",
-   "innings": 1,
-   "over": 7.2,
-   "txt": "Prem Bhoir to Guraprasad Araskar, no run",
-   "bat": "Guraprasad Araskar",
-   "bowl": "Prem Bhoir",
-   "tags": [],
-   "ts": 1797417997217
-  },
-  {
-   "k": "1-7.1",
-   "innings": 1,
-   "over": 7.1,
-   "txt": "Prem Bhoir to Guraprasad Araskar, no run",
-   "bat": "Guraprasad Araskar",
-   "bowl": "Prem Bhoir",
-   "tags": [],
-   "ts": 1797417982808
   }
  ],
  "posts": []
