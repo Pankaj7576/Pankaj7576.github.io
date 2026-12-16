@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-16T17:27:06+05:30",
- "generated_ist": "16 Dec, 05:27 PM IST",
+ "generated": "2026-12-16T17:30:10+05:30",
+ "generated_ist": "16 Dec, 05:30 PM IST",
  "match": {
   "id": "151624",
   "label": "IND vs SL",
@@ -466,6 +466,18 @@
    "ts": 1797413622657
   },
   {
+   "k": "ov-43",
+   "innings": 1,
+   "over": 43.99,
+   "txt": "Over 43 — 1 6 1 1 1 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 11,
+   "ts": 1797422274050
+  },
+  {
    "k": "ov-42",
    "innings": 1,
    "over": 42.99,
@@ -476,6 +488,26 @@
    "kind": "over",
    "runs": 9,
    "ts": 1797421953958
+  },
+  {
+   "k": "1-42.6",
+   "innings": 1,
+   "over": 42.6,
+   "txt": "Dushmantha Chameera to Nitish Reddy, 1 run, pulled through mid-wicket as the bowler goes short",
+   "bat": "Nitish Kumar Reddy",
+   "bowl": "Dushmantha Chameera",
+   "tags": [],
+   "ts": 1797422274048
+  },
+  {
+   "k": "1-42.5",
+   "innings": 1,
+   "over": 42.5,
+   "txt": "Dushmantha Chameera to Rahul, 1 run, back of a length delivery outside off, KL Rahul punches it through the off-side for a single",
+   "bat": "KL Rahul",
+   "bowl": "Dushmantha Chameera",
+   "tags": [],
+   "ts": 1797422232101
   },
   {
    "k": "1-42.4",
@@ -876,43 +908,17 @@
    "bowl": "Dilshan Madushanka",
    "tags": [],
    "ts": 1797420592714
-  },
-  {
-   "k": "1-37.2",
-   "innings": 1,
-   "over": 37.2,
-   "txt": "Dilshan Madushanka to Ishan Kishan, FOUR, to deep mid-wicket",
-   "bat": "Ishan Kishan",
-   "bowl": "Dilshan Madushanka",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797420554391
-  },
-  {
-   "k": "1-37.1",
-   "innings": 1,
-   "over": 37.1,
-   "txt": "Dilshan Madushanka to Rahul, 1 run, on the shorter side outside off, Rahul plays it on the rise, steering it to third man",
-   "bat": "KL Rahul",
-   "bowl": "Dilshan Madushanka",
-   "tags": [],
-   "ts": 1797420493989
-  },
-  {
-   "k": "ov-36",
-   "innings": 1,
-   "over": 36.99,
-   "txt": "Over 36 — 1 4 1 W 0 1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 7,
-   "ts": 1797420229450
   }
  ],
  "posts": [
+  {
+   "file": "hit_151624_s1797422078747.jpg",
+   "label": "Big hit",
+   "kind": "HIT",
+   "ts": "2026-12-16T17:27",
+   "link": "posted",
+   "img": "images/hit_151624_s1797422078747.jpg"
+  },
   {
    "file": "live_151624_1715.jpg",
    "label": "Over 40 • Washington Sundar",
@@ -1000,24 +1006,16 @@
    "ts": "2026-12-16T16:12",
    "link": "posted",
    "img": "images/hit_151624_s1797417631172.jpg"
-  },
-  {
-   "file": "live_151624_1600.jpg",
-   "label": "Over 25 • Dunith Wellalage",
-   "kind": "LIVE",
-   "ts": "2026-12-16T16:00",
-   "link": "posted",
-   "img": "images/live_151624_1600.jpg"
   }
  ],
  "innings": [
   {
    "team": "India",
    "short": "IND",
-   "runs": 350,
+   "runs": 354,
    "wickets": 5,
-   "overs": 42.4,
-   "rr": 8.2,
+   "overs": 43.3,
+   "rr": 8.14,
    "batting": [
     {
      "name": "Rohit Sharma",
@@ -1058,11 +1056,11 @@
     {
      "name": "KL Rahul",
      "out": "batting",
-     "runs": 20,
-     "balls": 14,
+     "runs": 22,
+     "balls": 16,
      "fours": 1,
      "sixes": 1,
-     "sr": 142.86
+     "sr": 137.5
     },
     {
      "name": "Washington Sundar",
@@ -1076,11 +1074,11 @@
     {
      "name": "Nitish Kumar Reddy",
      "out": "batting",
-     "runs": 3,
-     "balls": 3,
+     "runs": 5,
+     "balls": 6,
      "fours": 0,
      "sixes": 0,
-     "sr": 100
+     "sr": 83.33
     }
    ],
    "bowling": [
@@ -1110,19 +1108,19 @@
     },
     {
      "name": "Dushmantha Chameera",
-     "overs": 7.4,
+     "overs": 8,
      "maidens": 0,
-     "runs": 63,
+     "runs": 65,
      "wickets": 1,
-     "econ": 8.2
+     "econ": 8.1
     },
     {
      "name": "Wanindu Hasaranga",
-     "overs": 8,
+     "overs": 8.3,
      "maidens": 0,
-     "runs": 74,
+     "runs": 76,
      "wickets": 0,
-     "econ": 9.2
+     "econ": 8.9
     },
     {
      "name": "Dasun Shanaka",
