@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-16T17:48:11+05:30",
- "generated_ist": "16 Dec, 05:48 PM IST",
+ "generated": "2026-12-16T17:51:05+05:30",
+ "generated_ist": "16 Dec, 05:51 PM IST",
  "match": {
   "id": "151624",
   "label": "IND vs SL",
@@ -544,6 +544,26 @@
    "ts": 1797423296062
   },
   {
+   "k": "1-47.4",
+   "innings": 1,
+   "over": 47.4,
+   "txt": "Asitha Fernando to Nitish Reddy, 1 run, full and quick on middle and leg, drilled to long-on for a single",
+   "bat": "Nitish Kumar Reddy",
+   "bowl": "Asitha Fernando",
+   "tags": [],
+   "ts": 1797423530709
+  },
+  {
+   "k": "1-47.3",
+   "innings": 1,
+   "over": 47.3,
+   "txt": "Asitha Fernando to Ravindra Jadeja, 1 run, driven to long-off for a single by Ravindra Jadeja. Was a full toss on off",
+   "bat": "Ravindra Jadeja",
+   "bowl": "Asitha Fernando",
+   "tags": [],
+   "ts": 1797423491116
+  },
+  {
    "k": "1-47.2",
    "innings": 1,
    "over": 47.2,
@@ -878,26 +898,6 @@
    "bowl": "Dushmantha Chameera",
    "tags": [],
    "ts": 1797422274048
-  },
-  {
-   "k": "1-42.5",
-   "innings": 1,
-   "over": 42.5,
-   "txt": "Dushmantha Chameera to Rahul, 1 run, back of a length delivery outside off, KL Rahul punches it through the off-side for a single",
-   "bat": "KL Rahul",
-   "bowl": "Dushmantha Chameera",
-   "tags": [],
-   "ts": 1797422232101
-  },
-  {
-   "k": "1-42.4",
-   "innings": 1,
-   "over": 42.4,
-   "txt": "Dushmantha Chameera to Nitish Reddy, 1 run, 350 up for India! On a length around off, Nitish Kumar Reddy punches it to wide mid-off whre the fielder stops it with a slide",
-   "bat": "Nitish Kumar Reddy",
-   "bowl": "Dushmantha Chameera",
-   "tags": [],
-   "ts": 1797422189885
   }
  ],
  "posts": [
@@ -1002,10 +1002,10 @@
   {
    "team": "India",
    "short": "IND",
-   "runs": 385,
+   "runs": 387,
    "wickets": 6,
-   "overs": 47.2,
-   "rr": 8.13,
+   "overs": 47.5,
+   "rr": 8.09,
    "batting": [
     {
      "name": "Rohit Sharma",
@@ -1064,21 +1064,30 @@
     {
      "name": "Nitish Kumar Reddy",
      "out": "batting",
-     "runs": 24,
-     "balls": 18,
+     "runs": 25,
+     "balls": 19,
      "fours": 0,
      "sixes": 1,
-     "sr": 133.33
+     "sr": 131.58
+    },
+    {
+     "name": "Ravindra Jadeja",
+     "out": "batting",
+     "runs": 1,
+     "balls": 2,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 50
     }
    ],
    "bowling": [
     {
      "name": "Asitha Fernando",
-     "overs": 9.2,
+     "overs": 9.5,
      "maidens": 0,
-     "runs": 69,
+     "runs": 71,
      "wickets": 2,
-     "econ": 7.4
+     "econ": 7.2
     },
     {
      "name": "Dilshan Madushanka",

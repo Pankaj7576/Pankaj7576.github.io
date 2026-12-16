@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-16T17:39:07+05:30",
- "generated_ist": "16 Dec, 05:39 PM IST",
+ "generated": "2026-12-16T17:50:10+05:30",
+ "generated_ist": "16 Dec, 05:50 PM IST",
  "match": {
   "id": "179083",
   "label": "KGP vs VIDK",
@@ -8,7 +8,7 @@
   "series": "Indian Softball Cricket League 2026",
   "venue": "Acharya Stadium",
   "city": "Bengaluru",
-  "state": "Toss",
+  "state": "In Progress",
   "status": "Karunada Gaja Pade opt to bat",
   "start": "5:00 PM",
   "day": "2026-12-16",
@@ -36,6 +36,50 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1797423501590",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Aadesh Tiwari, right-arm medium, comes into the attack",
+   "bat": "Imtiyaz Qureshi",
+   "bowl": "Aadesh Tiwari",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797423501590
+  },
+  {
+   "k": "t-1797423215219",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Imtiyaz Qureshi, right handed bat, comes to the crease",
+   "bat": "Imtiyaz Qureshi",
+   "bowl": "Raees Shaikh Waseemuddin",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797423215219
+  },
+  {
+   "k": "t-1797423199228",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Raees Shaikh Waseemuddin to M Mansoor, THATS OUT!! Caught!!",
+   "bat": "M Mansoor",
+   "bowl": "Raees Shaikh Waseemuddin",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797423199228
+  },
+  {
+   "k": "t-1797423192524",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "M Mansoor and Ashok Mendis are at the crease. M Mansoor is on strike. Raees Shaikh Waseemuddin will open the attack",
+   "bat": "KGP",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797423192524
+  },
   {
    "k": "t-1797419787035",
    "innings": 1,
@@ -92,15 +136,114 @@
    "ts": 1797338070803
   },
   {
-   "k": "t-1797338008414",
+   "k": "ov-1",
    "innings": 1,
-   "over": 0.0,
-   "txt": "Karunada Gaja Pade Squad: M Mansoor, Ashok Mendis(w/c), Prakash Gadag, Shivu Madar, Muttu Naik, Adarsh Hiremat, Mithun, Sonu Kumar Yogashree, Santosh, Dhanush, Sohil Gadag, Siddiq Ahmed, Vinod, Sagar Bhandary, Gouse Shaikh Pal, Imtiyaz Qureshi",
+   "over": 1.99,
+   "txt": "Over 1 — W 0 2 1 6 6",
    "bat": "",
    "bowl": "",
    "tags": [],
-   "kind": "text",
-   "ts": 1797338008414
+   "kind": "over",
+   "runs": 15,
+   "ts": 1797423419649
+  },
+  {
+   "k": "1-1.3",
+   "innings": 1,
+   "over": 1.3,
+   "txt": "Aadesh Tiwari to Ashok Mendis, FOUR",
+   "bat": "Ashok Mendis",
+   "bowl": "Aadesh Tiwari",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797423564474
+  },
+  {
+   "k": "1-1.2",
+   "innings": 1,
+   "over": 1.2,
+   "txt": "Aadesh Tiwari to Ashok Mendis, no run",
+   "bat": "Ashok Mendis",
+   "bowl": "Aadesh Tiwari",
+   "tags": [],
+   "ts": 1797423551063
+  },
+  {
+   "k": "1-1.1",
+   "innings": 1,
+   "over": 1.1,
+   "txt": "Aadesh Tiwari to Imtiyaz Qureshi, 1 run",
+   "bat": "Imtiyaz Qureshi",
+   "bowl": "Aadesh Tiwari",
+   "tags": [],
+   "ts": 1797423505707
+  },
+  {
+   "k": "1-0.6",
+   "innings": 1,
+   "over": 0.6,
+   "txt": "Raees Shaikh Waseemuddin to Ashok Mendis, SIX",
+   "bat": "Ashok Mendis",
+   "bowl": "Raees Shaikh Waseemuddin",
+   "tags": [
+    "6"
+   ],
+   "ts": 1797423419647
+  },
+  {
+   "k": "1-0.5",
+   "innings": 1,
+   "over": 0.5,
+   "txt": "Raees Shaikh Waseemuddin to Ashok Mendis, SIX",
+   "bat": "Ashok Mendis",
+   "bowl": "Raees Shaikh Waseemuddin",
+   "tags": [
+    "6"
+   ],
+   "ts": 1797423391305
+  },
+  {
+   "k": "1-0.4",
+   "innings": 1,
+   "over": 0.4,
+   "txt": "Raees Shaikh Waseemuddin to Imtiyaz Qureshi, 1 run",
+   "bat": "Imtiyaz Qureshi",
+   "bowl": "Raees Shaikh Waseemuddin",
+   "tags": [],
+   "ts": 1797423335818
+  },
+  {
+   "k": "1-0.3",
+   "innings": 1,
+   "over": 0.3,
+   "txt": "Raees Shaikh Waseemuddin to Imtiyaz Qureshi, 2 runs",
+   "bat": "Imtiyaz Qureshi",
+   "bowl": "Raees Shaikh Waseemuddin",
+   "tags": [],
+   "ts": 1797423311218
+  },
+  {
+   "k": "1-0.2",
+   "innings": 1,
+   "over": 0.2,
+   "txt": "Raees Shaikh Waseemuddin to Imtiyaz Qureshi, no run",
+   "bat": "Imtiyaz Qureshi",
+   "bowl": "Raees Shaikh Waseemuddin",
+   "tags": [],
+   "ts": 1797423262292
+  },
+  {
+   "k": "1-0.1",
+   "innings": 1,
+   "over": 0.1,
+   "txt": "Raees Shaikh Waseemuddin to M Mansoor, out Caught by Usama Ashar!! M Mansoor c Usama Ashar b Raees Shaikh Waseemuddin 0(1)",
+   "bat": "M Mansoor",
+   "bowl": "Raees Shaikh Waseemuddin",
+   "tags": [
+    "W"
+   ],
+   "ts": 1797423200050
   }
  ],
  "posts": []
