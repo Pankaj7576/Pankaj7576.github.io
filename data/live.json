@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-16T15:54:11+05:30",
- "generated_ist": "16 Dec, 03:54 PM IST",
+ "generated": "2026-12-16T15:57:24+05:30",
+ "generated_ist": "16 Dec, 03:57 PM IST",
  "match": {
   "id": "151624",
   "label": "IND vs SL",
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1797416700038",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Ishan Kishan, left handed bat, comes to the crease",
+   "bat": "Ishan Kishan",
+   "bowl": "Dilshan Madushanka",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797416700038
+  },
   {
    "k": "t-1797416614492",
    "innings": 1,
@@ -169,6 +180,18 @@
    "ts": 1797413622657
   },
   {
+   "k": "ov-25",
+   "innings": 1,
+   "over": 25.99,
+   "txt": "Over 25 — 0 Wd 1 1 4 W 2",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 9,
+   "ts": 1797416714427
+  },
+  {
    "k": "ov-24",
    "innings": 1,
    "over": 24.99,
@@ -179,6 +202,16 @@
    "kind": "over",
    "runs": 8,
    "ts": 1797416336734
+  },
+  {
+   "k": "1-24.6",
+   "innings": 1,
+   "over": 24.6,
+   "txt": "Dilshan Madushanka to Ishan Kishan, 2 runs, to deep mid-wicket",
+   "bat": "Ishan Kishan",
+   "bowl": "Dilshan Madushanka",
+   "tags": [],
+   "ts": 1797416714425
   },
   {
    "k": "1-24.5",
@@ -867,40 +900,6 @@
    "bowl": "Wanindu Hasaranga",
    "tags": [],
    "ts": 1797414028954
-  },
-  {
-   "k": "1-15.4",
-   "innings": 1,
-   "over": 15.4,
-   "txt": "Wanindu Hasaranga to Rohit Sharma, FOUR, full and wide of off. Rohit Sharma slashes it hard and mistimes it over backward point. The ball lobs just over the fielder and runs away to deep point",
-   "bat": "Rohit Sharma",
-   "bowl": "Wanindu Hasaranga",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797413992267
-  },
-  {
-   "k": "1-15.3",
-   "innings": 1,
-   "over": 15.3,
-   "txt": "Wanindu Hasaranga to Rohit Sharma, no run, tossed up delivery outside off, pushed to the off-side",
-   "bat": "Rohit Sharma",
-   "bowl": "Wanindu Hasaranga",
-   "tags": [],
-   "ts": 1797413971814
-  },
-  {
-   "k": "1-15.2",
-   "innings": 1,
-   "over": 15.2,
-   "txt": "Wanindu Hasaranga to Rohit Sharma, FOUR, slightly short and that's enough for Rohit Sharma to capitalize on that. He gives himself room to free his arms and splits the gap on the off-side with a cut shot. Raced away for four",
-   "bat": "Rohit Sharma",
-   "bowl": "Wanindu Hasaranga",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797413943232
   }
  ],
  "posts": [
@@ -1005,19 +1004,19 @@
   {
    "team": "India",
    "short": "IND",
-   "runs": 181,
-   "wickets": 1,
-   "overs": 24.1,
-   "rr": 7.49,
+   "runs": 187,
+   "wickets": 2,
+   "overs": 24.5,
+   "rr": 7.53,
    "batting": [
     {
      "name": "Rohit Sharma",
      "out": "batting",
-     "runs": 121,
-     "balls": 86,
+     "runs": 122,
+     "balls": 87,
      "fours": 14,
      "sixes": 6,
-     "sr": 140.7
+     "sr": 140.23
     },
     {
      "name": "Shubman Gill",
@@ -1030,12 +1029,21 @@
     },
     {
      "name": "Virat Kohli",
+     "out": "c Dunith Wellalage b Dilshan Madushanka",
+     "runs": 11,
+     "balls": 12,
+     "fours": 1,
+     "sixes": 0,
+     "sr": 91.67
+    },
+    {
+     "name": "Ishan Kishan",
      "out": "batting",
-     "runs": 6,
-     "balls": 9,
+     "runs": 0,
+     "balls": 0,
      "fours": 0,
      "sixes": 0,
-     "sr": 66.67
+     "sr": 0
     }
    ],
    "bowling": [
@@ -1049,11 +1057,11 @@
     },
     {
      "name": "Dilshan Madushanka",
-     "overs": 5.1,
+     "overs": 5.5,
      "maidens": 0,
-     "runs": 40,
-     "wickets": 0,
-     "econ": 7.7
+     "runs": 46,
+     "wickets": 1,
+     "econ": 7.9
     },
     {
      "name": "Dunith Wellalage",
@@ -1094,6 +1102,12 @@
      "over": 19.1,
      "runs": 143,
      "n": 1
+    },
+    {
+     "name": "Virat Kohli",
+     "over": 24.5,
+     "runs": 187,
+     "n": 2
     }
    ],
    "extras": {
