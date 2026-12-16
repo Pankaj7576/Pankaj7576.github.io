@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-16T20:45:08+05:30",
- "generated_ist": "16 Dec, 08:45 PM IST",
+ "generated": "2026-12-16T20:48:06+05:30",
+ "generated_ist": "16 Dec, 08:48 PM IST",
  "match": {
   "id": "151624",
   "label": "IND vs SL",
@@ -9,7 +9,7 @@
   "venue": "M. Chinnaswamy Stadium",
   "city": "Bengaluru",
   "state": "In Progress",
-  "status": "Sri Lanka need 211 runs",
+  "status": "Sri Lanka need 201 runs",
   "start": "2:00 PM",
   "day": "2026-12-16",
   "toss": {
@@ -389,6 +389,18 @@
    "ts": 1797426553820
   },
   {
+   "k": "ov-28",
+   "innings": 2,
+   "over": 28.99,
+   "txt": "Over 28 — 1 1 1 0 N 6 4",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 14,
+   "ts": 1797434101177
+  },
+  {
    "k": "ov-27",
    "innings": 2,
    "over": 27.99,
@@ -399,6 +411,50 @@
    "kind": "over",
    "runs": 11,
    "ts": 1797433794212
+  },
+  {
+   "k": "2-27.6",
+   "innings": 2,
+   "over": 27.6,
+   "txt": "Gurnoor Brar to Dunith Wellalage, FOUR, another expensive over from Brar. He just can't bowl a tidy over and has gone for 65 in his 6 overs.",
+   "bat": "Dunith Wellalage",
+   "bowl": "Gurnoor Brar",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797434101175
+  },
+  {
+   "k": "2-27.5",
+   "innings": 2,
+   "over": 27.5,
+   "txt": "Gurnoor Brar to Dunith Wellalage, SIX, to deep backward point",
+   "bat": "Dunith Wellalage",
+   "bowl": "Gurnoor Brar",
+   "tags": [
+    "6"
+   ],
+   "ts": 1797434035652
+  },
+  {
+   "k": "2-27.4",
+   "innings": 2,
+   "over": 27.4,
+   "txt": "Gurnoor Brar to Dunith Wellalage, no run, 144.6ks good length ball angled across, Wellalage swings to the leg-side and misses",
+   "bat": "Dunith Wellalage",
+   "bowl": "Gurnoor Brar",
+   "tags": [],
+   "ts": 1797433961145
+  },
+  {
+   "k": "2-27.3",
+   "innings": 2,
+   "over": 27.3,
+   "txt": "Gurnoor Brar to Wanindu Hasaranga, 1 run, another tight single. Again he pushes it to mid-on and sets off. Bumrah is the fielder this time, he collects the ball cleanly and has a go at the non-striker's end. A direct hit and Hasaranga was struggling..",
+   "bat": "Wanindu Hasaranga",
+   "bowl": "Gurnoor Brar",
+   "tags": [],
+   "ts": 1797433924328
   },
   {
    "k": "2-27.2",
@@ -848,62 +904,6 @@
    "bowl": "Jasprit Bumrah",
    "tags": [],
    "ts": 1797432205744
-  },
-  {
-   "k": "2-21.2",
-   "innings": 2,
-   "over": 21.2,
-   "txt": "Jasprit Bumrah to Wanindu Hasaranga, no run, back of a length delivery, Hasaranga guides it with an open bat face to backward point",
-   "bat": "Wanindu Hasaranga",
-   "bowl": "Jasprit Bumrah",
-   "tags": [],
-   "ts": 1797432162095
-  },
-  {
-   "k": "2-21.1",
-   "innings": 2,
-   "over": 21.1,
-   "txt": "Jasprit Bumrah to Janith Liyanage, out Caught by Rahul!! The partnership has been broken. Janith Liyanage c Rahul b Jasprit Bumrah 29(23) [4s-3 6s-1]",
-   "bat": "Janith Liyanage",
-   "bowl": "Jasprit Bumrah",
-   "tags": [
-    "W"
-   ],
-   "ts": 1797432044400
-  },
-  {
-   "k": "ov-20",
-   "innings": 2,
-   "over": 20.99,
-   "txt": "Over 20 — 0 1 0 0 0 4",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 5,
-   "ts": 1797431833453
-  },
-  {
-   "k": "2-20.6",
-   "innings": 2,
-   "over": 20.6,
-   "txt": "Ravindra Jadeja to Dasun Shanaka, no run, that's an excellent response after being hit for a six first ball. Flatter delivery, Shanaka opens the bat face and guides it to backward point",
-   "bat": "Dasun Shanaka",
-   "bowl": "Ravindra Jadeja",
-   "tags": [
-    "6"
-   ],
-   "ts": 1797431986849
-  },
-  {
-   "k": "2-20.5",
-   "innings": 2,
-   "over": 20.5,
-   "txt": "Ravindra Jadeja to Dasun Shanaka, no run, now sits down inside the line and sweeps, straight to short fine",
-   "bat": "Dasun Shanaka",
-   "bowl": "Ravindra Jadeja",
-   "tags": [],
-   "ts": 1797431969523
   }
  ],
  "posts": [
@@ -1218,10 +1218,10 @@
   {
    "team": "Sri Lanka",
    "short": "SL",
-   "runs": 197,
+   "runs": 202,
    "wickets": 6,
-   "overs": 27.5,
-   "rr": 7.08,
+   "overs": 28.2,
+   "rr": 7.13,
    "batting": [
     {
      "name": "Pathum Nissanka",
@@ -1280,20 +1280,20 @@
     {
      "name": "Wanindu Hasaranga",
      "out": "batting",
-     "runs": 6,
-     "balls": 11,
+     "runs": 7,
+     "balls": 13,
      "fours": 0,
      "sixes": 0,
-     "sr": 54.55
+     "sr": 53.85
     },
     {
      "name": "Dunith Wellalage",
      "out": "batting",
-     "runs": 50,
-     "balls": 26,
-     "fours": 2,
+     "runs": 54,
+     "balls": 27,
+     "fours": 3,
      "sixes": 6,
-     "sr": 192.31
+     "sr": 200
     }
    ],
    "bowling": [
@@ -1315,11 +1315,11 @@
     },
     {
      "name": "Gurnoor Brar",
-     "overs": 5.5,
+     "overs": 6,
      "maidens": 0,
-     "runs": 61,
+     "runs": 65,
      "wickets": 2,
-     "econ": 10.5
+     "econ": 10.8
     },
     {
      "name": "Ravindra Jadeja",
@@ -1336,6 +1336,14 @@
      "runs": 24,
      "wickets": 1,
      "econ": 6
+    },
+    {
+     "name": "Washington Sundar",
+     "overs": 0.2,
+     "maidens": 0,
+     "runs": 1,
+     "wickets": 0,
+     "econ": 3
     }
    ],
    "fow": [
