@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-16T16:21:07+05:30",
- "generated_ist": "16 Dec, 04:21 PM IST",
+ "generated": "2026-12-16T16:24:07+05:30",
+ "generated_ist": "16 Dec, 04:24 PM IST",
  "match": {
   "id": "151624",
   "label": "IND vs SL",
@@ -245,6 +245,28 @@
    "kind": "over",
    "runs": 8,
    "ts": 1797418043008
+  },
+  {
+   "k": "1-30.4",
+   "innings": 1,
+   "over": 30.4,
+   "txt": "Asitha Fernando to Ishan Kishan, 1 run, back of a length delivery, Ishan tucks it backward of square leg",
+   "bat": "Ishan Kishan",
+   "bowl": "Asitha Fernando",
+   "tags": [],
+   "ts": 1797418284580
+  },
+  {
+   "k": "1-30.3",
+   "innings": 1,
+   "over": 30.3,
+   "txt": "Asitha Fernando to Ishan Kishan, FOUR, shot!",
+   "bat": "Ishan Kishan",
+   "bowl": "Asitha Fernando",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797418242824
   },
   {
    "k": "1-30.2",
@@ -869,33 +891,17 @@
    "kind": "over",
    "runs": 8,
    "ts": 1797415604207
-  },
-  {
-   "k": "1-21.6",
-   "innings": 1,
-   "over": 21.6,
-   "txt": "Dunith Wellalage to Rohit Sharma, FOUR, to backward square leg",
-   "bat": "Rohit Sharma",
-   "bowl": "Dunith Wellalage",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797415794911
-  },
-  {
-   "k": "1-21.5",
-   "innings": 1,
-   "over": 21.5,
-   "txt": "Dunith Wellalage to Rohit Sharma, FOUR, that's a safe shot. Floated up and the ball lands in the slit, Rohit kneels down and slog sweeps it to deep mid-wicket.",
-   "bat": "Rohit Sharma",
-   "bowl": "Dunith Wellalage",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797415755878
   }
  ],
  "posts": [
+  {
+   "file": "live_151624_1621.jpg",
+   "label": "Over 30 • Ishan Kishan",
+   "kind": "LIVE",
+   "ts": "2026-12-16T16:21",
+   "link": "posted",
+   "img": "images/live_151624_1621.jpg"
+  },
   {
    "file": "hit_151624_s1797417631172.jpg",
    "label": "Big hit",
@@ -983,24 +989,16 @@
    "ts": "2026-12-16T14:48",
    "link": "posted",
    "img": "images/live_151624_1448.jpg"
-  },
-  {
-   "file": "hit_151624_s1797412344049.jpg",
-   "label": "Big hit",
-   "kind": "HIT",
-   "ts": "2026-12-16T14:46",
-   "link": "posted",
-   "img": "images/hit_151624_s1797412344049.jpg"
   }
  ],
  "innings": [
   {
    "team": "India",
    "short": "IND",
-   "runs": 232,
+   "runs": 236,
    "wickets": 2,
-   "overs": 30.1,
-   "rr": 7.69,
+   "overs": 30.3,
+   "rr": 7.74,
    "batting": [
     {
      "name": "Rohit Sharma",
@@ -1032,21 +1030,21 @@
     {
      "name": "Ishan Kishan",
      "out": "batting",
-     "runs": 15,
-     "balls": 15,
-     "fours": 2,
+     "runs": 19,
+     "balls": 17,
+     "fours": 3,
      "sixes": 0,
-     "sr": 100
+     "sr": 111.76
     }
    ],
    "bowling": [
     {
      "name": "Asitha Fernando",
-     "overs": 6.1,
+     "overs": 6.3,
      "maidens": 0,
-     "runs": 45,
+     "runs": 49,
      "wickets": 0,
-     "econ": 7.3
+     "econ": 7.5
     },
     {
      "name": "Dilshan Madushanka",
