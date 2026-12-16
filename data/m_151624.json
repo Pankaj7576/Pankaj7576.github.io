@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-16T14:46:05+05:30",
- "generated_ist": "16 Dec, 02:46 PM IST",
+ "generated": "2026-12-16T14:48:06+05:30",
+ "generated_ist": "16 Dec, 02:48 PM IST",
  "match": {
   "id": "151624",
   "label": "IND vs SL",
@@ -290,6 +290,28 @@
    "ts": 1797323738588
   },
   {
+   "k": "ov-10",
+   "innings": 1,
+   "over": 10.99,
+   "txt": "Over 10 — 6 0 0 0 0 4",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 10,
+   "ts": 1797412472187
+  },
+  {
+   "k": "1-10.1",
+   "innings": 1,
+   "over": 10.1,
+   "txt": "Dushmantha Chameera to Rohit Sharma, 1 run, to sweeper cover",
+   "bat": "Rohit Sharma",
+   "bowl": "Dushmantha Chameera",
+   "tags": [],
+   "ts": 1797412539597
+  },
+  {
    "k": "ov-9",
    "innings": 1,
    "over": 9.99,
@@ -300,6 +322,28 @@
    "kind": "over",
    "runs": 7,
    "ts": 1797412284004
+  },
+  {
+   "k": "1-9.6",
+   "innings": 1,
+   "over": 9.6,
+   "txt": "Dunith Wellalage to Shubman Gill, FOUR, to deep extra cover",
+   "bat": "Shubman Gill",
+   "bowl": "Dunith Wellalage",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797412472185
+  },
+  {
+   "k": "1-9.5",
+   "innings": 1,
+   "over": 9.5,
+   "txt": "Dunith Wellalage to Shubman Gill, no run, shortish on off-stump. Shubman Gill makes room and cuts it to point",
+   "bat": "Shubman Gill",
+   "bowl": "Dunith Wellalage",
+   "tags": [],
+   "ts": 1797412449501
   },
   {
    "k": "1-9.4",
@@ -852,51 +896,17 @@
     "4"
    ],
    "ts": 1797410436418
-  },
-  {
-   "k": "1-2.1",
-   "innings": 1,
-   "over": 2.1,
-   "txt": "Asitha Fernando to Rohit Sharma, no run",
-   "bat": "Rohit Sharma",
-   "bowl": "Asitha Fernando",
-   "tags": [],
-   "ts": 1797410392851
-  },
-  {
-   "k": "ov-1",
-   "innings": 1,
-   "over": 1.99,
-   "txt": "Over 1 — 2 0 0 1 0 0",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 3,
-   "ts": 1797410069352
-  },
-  {
-   "k": "1-1.6",
-   "innings": 1,
-   "over": 1.6,
-   "txt": "Dilshan Madushanka to Rohit Sharma, 1 run, back of a length delivery well outside off at 130.3ks. Rohit Sharma allows the ball to come onto the bat and steers it down to third man",
-   "bat": "Rohit Sharma",
-   "bowl": "Dilshan Madushanka",
-   "tags": [],
-   "ts": 1797410333911
-  },
-  {
-   "k": "1-1.5",
-   "innings": 1,
-   "over": 1.5,
-   "txt": "Dilshan Madushanka to Rohit Sharma, no run, this is much better line and length from Dilshan Madushanka. Bowls it across the right-hander, Rohit Sharma stands tall and blocks it to point",
-   "bat": "Rohit Sharma",
-   "bowl": "Dilshan Madushanka",
-   "tags": [],
-   "ts": 1797410295247
   }
  ],
  "posts": [
+  {
+   "file": "hit_151624_s1797412344049.jpg",
+   "label": "Big hit",
+   "kind": "HIT",
+   "ts": "2026-12-16T14:46",
+   "link": "posted",
+   "img": "images/hit_151624_s1797412344049.jpg"
+  },
   {
    "file": "hit_151624_s1797411624802.jpg",
    "label": "Reel",
@@ -942,28 +952,28 @@
   {
    "team": "India",
    "short": "IND",
-   "runs": 55,
+   "runs": 74,
    "wickets": 0,
-   "overs": 7.4,
-   "rr": 7.17,
+   "overs": 10.2,
+   "rr": 7.16,
    "batting": [
     {
      "name": "Rohit Sharma",
      "out": "batting",
-     "runs": 37,
-     "balls": 31,
+     "runs": 44,
+     "balls": 36,
      "fours": 3,
-     "sixes": 2,
-     "sr": 119.35
+     "sixes": 3,
+     "sr": 122.22
     },
     {
      "name": "Shubman Gill",
      "out": "batting",
-     "runs": 17,
-     "balls": 15,
-     "fours": 3,
-     "sixes": 0,
-     "sr": 113.33
+     "runs": 29,
+     "balls": 26,
+     "fours": 4,
+     "sixes": 1,
+     "sr": 111.54
     }
    ],
    "bowling": [
@@ -985,9 +995,17 @@
     },
     {
      "name": "Dunith Wellalage",
-     "overs": 0.4,
+     "overs": 2,
      "maidens": 0,
-     "runs": 4,
+     "runs": 15,
+     "wickets": 0,
+     "econ": 7.5
+    },
+    {
+     "name": "Dushmantha Chameera",
+     "overs": 1.2,
+     "maidens": 0,
+     "runs": 8,
      "wickets": 0,
      "econ": 6
     }
