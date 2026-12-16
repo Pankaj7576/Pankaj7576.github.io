@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-16T16:38:45+05:30",
- "generated_ist": "16 Dec, 04:38 PM IST",
+ "generated": "2026-12-16T16:48:09+05:30",
+ "generated_ist": "16 Dec, 04:48 PM IST",
  "match": {
   "id": "163231",
   "label": "MIZ vs MGLY",
@@ -8,8 +8,8 @@
   "series": "Vijay Hazare Trophy Plate 2026",
   "venue": "Emerald High School Ground",
   "city": "Indore",
-  "state": "In Progress",
-  "status": "Meghalaya need 9 runs in 33 balls",
+  "state": "Complete",
+  "status": "Meghalaya won by 4 wkts",
   "start": "9:00 AM",
   "day": "2026-12-16",
   "toss": {
@@ -17,7 +17,7 @@
    "tossWinnerName": "Mizoram",
    "decision": "Batting"
   },
-  "result": "",
+  "result": "Meghalaya won by 4 wkts",
   "team1": "Meghalaya",
   "team2": "Mizoram",
   "team1s": "MGLY",
@@ -37,6 +37,39 @@
  },
  "balls": [
   {
+   "k": "t-1797419783990",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Khiangte Vanrotlinga [9.0-0-38-2] is back into the attack",
+   "bat": "Akash Choudhary",
+   "bowl": "Khiangte Vanrotlinga",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797419783990
+  },
+  {
+   "k": "t-1797419610405",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Akash Choudhary, right handed bat, comes to the crease",
+   "bat": "Akash Choudhary",
+   "bowl": "Remruatdika Ralte",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797419610405
+  },
+  {
+   "k": "t-1797419603611",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Remruatdika Ralte to Amiangshu Sen, THATS OUT!! Caught!!",
+   "bat": "Amiangshu Sen",
+   "bowl": "Remruatdika Ralte",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797419603611
+  },
+  {
    "k": "t-1797419167861",
    "innings": 2,
    "over": 0.0,
@@ -48,38 +81,160 @@
    "ts": 1797419167861
   },
   {
-   "k": "t-1797418983239",
+   "k": "ov-46",
    "innings": 2,
-   "over": 0.0,
-   "txt": "Remruatdika Ralte [7.0-1-35-1] is back into the attack",
-   "bat": "Swarajeet Das",
-   "bowl": "Remruatdika Ralte",
-   "tags": [],
-   "kind": "text",
-   "ts": 1797418983239
-  },
-  {
-   "k": "t-1797418788175",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Sahil Reza [4.0-0-25-1] is back into the attack",
-   "bat": "Amiangshu Sen",
-   "bowl": "Sahil Reza",
-   "tags": [],
-   "kind": "text",
-   "ts": 1797418788175
-  },
-  {
-   "k": "ov-44",
-   "innings": 2,
-   "over": 44.99,
-   "txt": "Over 44 — 1 0 4 1 1 1",
+   "over": 46.99,
+   "txt": "Over 46 — 0 1 1 0 W 1",
    "bat": "",
    "bowl": "",
    "tags": [],
    "kind": "over",
-   "runs": 8,
-   "ts": 1797419163467
+   "runs": 3,
+   "ts": 1797419619500
+  },
+  {
+   "k": "2-46.4",
+   "innings": 2,
+   "over": 46.4,
+   "txt": "Khiangte Vanrotlinga to Akash Choudhary, 1 run",
+   "bat": "Akash Choudhary",
+   "bowl": "Khiangte Vanrotlinga",
+   "tags": [],
+   "ts": 1797419799971
+  },
+  {
+   "k": "2-46.3",
+   "innings": 2,
+   "over": 46.3,
+   "txt": "Khiangte Vanrotlinga to Swarajeet Das, 1 run",
+   "bat": "Swarajeet Das",
+   "bowl": "Khiangte Vanrotlinga",
+   "tags": [],
+   "ts": 1797419794045
+  },
+  {
+   "k": "2-46.2",
+   "innings": 2,
+   "over": 46.2,
+   "txt": "Khiangte Vanrotlinga to Akash Choudhary, 1 run",
+   "bat": "Akash Choudhary",
+   "bowl": "Khiangte Vanrotlinga",
+   "tags": [],
+   "ts": 1797419790797
+  },
+  {
+   "k": "2-46.1",
+   "innings": 2,
+   "over": 46.1,
+   "txt": "Khiangte Vanrotlinga to Akash Choudhary, no run",
+   "bat": "Akash Choudhary",
+   "bowl": "Khiangte Vanrotlinga",
+   "tags": [],
+   "ts": 1797419787941
+  },
+  {
+   "k": "ov-45",
+   "innings": 2,
+   "over": 45.99,
+   "txt": "Over 45 — 1 1 0 1 1 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 5,
+   "ts": 1797419368710
+  },
+  {
+   "k": "2-45.6",
+   "innings": 2,
+   "over": 45.6,
+   "txt": "Remruatdika Ralte to Akash Choudhary, 1 run",
+   "bat": "Akash Choudhary",
+   "bowl": "Remruatdika Ralte",
+   "tags": [],
+   "ts": 1797419619498
+  },
+  {
+   "k": "2-45.5",
+   "innings": 2,
+   "over": 45.5,
+   "txt": "Remruatdika Ralte to Amiangshu Sen, out Caught by Joseph Lalthankhuma!! Amiangshu Sen c Joseph Lalthankhuma b Remruatdika Ralte 27(39) [4s-1]",
+   "bat": "Amiangshu Sen",
+   "bowl": "Remruatdika Ralte",
+   "tags": [
+    "W"
+   ],
+   "ts": 1797419606569
+  },
+  {
+   "k": "2-45.4",
+   "innings": 2,
+   "over": 45.4,
+   "txt": "Remruatdika Ralte to Amiangshu Sen, no run",
+   "bat": "Amiangshu Sen",
+   "bowl": "Remruatdika Ralte",
+   "tags": [],
+   "ts": 1797419527126
+  },
+  {
+   "k": "2-45.3",
+   "innings": 2,
+   "over": 45.3,
+   "txt": "Remruatdika Ralte to Swarajeet Das, 1 run",
+   "bat": "Swarajeet Das",
+   "bowl": "Remruatdika Ralte",
+   "tags": [],
+   "ts": 1797419526538
+  },
+  {
+   "k": "2-45.2",
+   "innings": 2,
+   "over": 45.2,
+   "txt": "Remruatdika Ralte to Amiangshu Sen, 1 run",
+   "bat": "Amiangshu Sen",
+   "bowl": "Remruatdika Ralte",
+   "tags": [],
+   "ts": 1797419412374
+  },
+  {
+   "k": "2-45.1",
+   "innings": 2,
+   "over": 45.1,
+   "txt": "Remruatdika Ralte to Amiangshu Sen, no run",
+   "bat": "Amiangshu Sen",
+   "bowl": "Remruatdika Ralte",
+   "tags": [],
+   "ts": 1797419370210
+  },
+  {
+   "k": "2-44.6",
+   "innings": 2,
+   "over": 44.6,
+   "txt": "Omoma to Amiangshu Sen, 1 run",
+   "bat": "Amiangshu Sen",
+   "bowl": "Omoma",
+   "tags": [],
+   "ts": 1797419368708
+  },
+  {
+   "k": "2-44.5",
+   "innings": 2,
+   "over": 44.5,
+   "txt": "Omoma to Swarajeet Das, 1 run",
+   "bat": "Swarajeet Das",
+   "bowl": "Omoma",
+   "tags": [],
+   "ts": 1797419366707
+  },
+  {
+   "k": "2-44.4",
+   "innings": 2,
+   "over": 44.4,
+   "txt": "Omoma to Amiangshu Sen, 1 run",
+   "bat": "Amiangshu Sen",
+   "bowl": "Omoma",
+   "tags": [],
+   "ts": 1797419365258
   },
   {
    "k": "2-44.3",
@@ -110,178 +265,6 @@
    "bowl": "Omoma",
    "tags": [],
    "ts": 1797419169544
-  },
-  {
-   "k": "ov-43",
-   "innings": 2,
-   "over": 43.99,
-   "txt": "Over 43 — 1 6 4 1 0 0",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 12,
-   "ts": 1797418797172
-  },
-  {
-   "k": "2-43.6",
-   "innings": 2,
-   "over": 43.6,
-   "txt": "Remruatdika Ralte to Amiangshu Sen, 1 run",
-   "bat": "Amiangshu Sen",
-   "bowl": "Remruatdika Ralte",
-   "tags": [],
-   "ts": 1797419163465
-  },
-  {
-   "k": "2-43.5",
-   "innings": 2,
-   "over": 43.5,
-   "txt": "Remruatdika Ralte to Swarajeet Das, 1 run",
-   "bat": "Swarajeet Das",
-   "bowl": "Remruatdika Ralte",
-   "tags": [],
-   "ts": 1797419161258
-  },
-  {
-   "k": "2-43.4",
-   "innings": 2,
-   "over": 43.4,
-   "txt": "Remruatdika Ralte to Amiangshu Sen, 1 run",
-   "bat": "Amiangshu Sen",
-   "bowl": "Remruatdika Ralte",
-   "tags": [],
-   "ts": 1797419159739
-  },
-  {
-   "k": "2-43.3",
-   "innings": 2,
-   "over": 43.3,
-   "txt": "Remruatdika Ralte to Amiangshu Sen, FOUR",
-   "bat": "Amiangshu Sen",
-   "bowl": "Remruatdika Ralte",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797418993257
-  },
-  {
-   "k": "2-43.2",
-   "innings": 2,
-   "over": 43.2,
-   "txt": "Remruatdika Ralte to Amiangshu Sen, no run",
-   "bat": "Amiangshu Sen",
-   "bowl": "Remruatdika Ralte",
-   "tags": [],
-   "ts": 1797418989360
-  },
-  {
-   "k": "2-43.1",
-   "innings": 2,
-   "over": 43.1,
-   "txt": "Remruatdika Ralte to Swarajeet Das, 1 run",
-   "bat": "Swarajeet Das",
-   "bowl": "Remruatdika Ralte",
-   "tags": [],
-   "ts": 1797418988619
-  },
-  {
-   "k": "ov-42",
-   "innings": 2,
-   "over": 42.99,
-   "txt": "Over 42 — 0 0 0 1 6 0",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 7,
-   "ts": 1797418607685
-  },
-  {
-   "k": "2-42.6",
-   "innings": 2,
-   "over": 42.6,
-   "txt": "Sahil Reza to Amiangshu Sen, no run",
-   "bat": "Amiangshu Sen",
-   "bowl": "Sahil Reza",
-   "tags": [],
-   "ts": 1797418797170
-  },
-  {
-   "k": "2-42.5",
-   "innings": 2,
-   "over": 42.5,
-   "txt": "Sahil Reza to Amiangshu Sen, no run",
-   "bat": "Amiangshu Sen",
-   "bowl": "Sahil Reza",
-   "tags": [],
-   "ts": 1797418796498
-  },
-  {
-   "k": "2-42.4",
-   "innings": 2,
-   "over": 42.4,
-   "txt": "Sahil Reza to Swarajeet Das, 1 run",
-   "bat": "Swarajeet Das",
-   "bowl": "Sahil Reza",
-   "tags": [],
-   "ts": 1797418795455
-  },
-  {
-   "k": "2-42.3",
-   "innings": 2,
-   "over": 42.3,
-   "txt": "Sahil Reza to Swarajeet Das, FOUR",
-   "bat": "Swarajeet Das",
-   "bowl": "Sahil Reza",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797418793951
-  },
-  {
-   "k": "2-42.2",
-   "innings": 2,
-   "over": 42.2,
-   "txt": "Sahil Reza to Swarajeet Das, SIX",
-   "bat": "Swarajeet Das",
-   "bowl": "Sahil Reza",
-   "tags": [
-    "6"
-   ],
-   "ts": 1797418792593
-  },
-  {
-   "k": "2-42.1",
-   "innings": 2,
-   "over": 42.1,
-   "txt": "Sahil Reza to Amiangshu Sen, 1 run",
-   "bat": "Amiangshu Sen",
-   "bowl": "Sahil Reza",
-   "tags": [],
-   "ts": 1797418790424
-  },
-  {
-   "k": "2-41.6",
-   "innings": 2,
-   "over": 41.6,
-   "txt": "Johan Lalbiakkima to Swarajeet Das, no run",
-   "bat": "Swarajeet Das",
-   "bowl": "Johan Lalbiakkima",
-   "tags": [],
-   "ts": 1797418607683
-  },
-  {
-   "k": "2-41.5",
-   "innings": 2,
-   "over": 41.5,
-   "txt": "Johan Lalbiakkima to Swarajeet Das, SIX",
-   "bat": "Swarajeet Das",
-   "bowl": "Johan Lalbiakkima",
-   "tags": [
-    "6"
-   ],
-   "ts": 1797418606644
   }
  ],
  "posts": []
