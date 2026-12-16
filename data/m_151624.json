@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-16T17:00:06+05:30",
- "generated_ist": "16 Dec, 05:00 PM IST",
+ "generated": "2026-12-16T17:03:05+05:30",
+ "generated_ist": "16 Dec, 05:03 PM IST",
  "match": {
   "id": "151624",
   "label": "IND vs SL",
@@ -389,6 +389,18 @@
    "ts": 1797413622657
   },
   {
+   "k": "ov-38",
+   "innings": 1,
+   "over": 38.99,
+   "txt": "Over 38 — 1 4 0 4 0 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 10,
+   "ts": 1797420708852
+  },
+  {
    "k": "ov-37",
    "innings": 1,
    "over": 37.99,
@@ -399,6 +411,48 @@
    "kind": "over",
    "runs": 5,
    "ts": 1797420424778
+  },
+  {
+   "k": "1-37.6",
+   "innings": 1,
+   "over": 37.6,
+   "txt": "Dilshan Madushanka to Ishan Kishan, 1 run, to long-on",
+   "bat": "Ishan Kishan",
+   "bowl": "Dilshan Madushanka",
+   "tags": [],
+   "ts": 1797420708850
+  },
+  {
+   "k": "1-37.5",
+   "innings": 1,
+   "over": 37.5,
+   "txt": "Dilshan Madushanka to Ishan Kishan, no run, Ishan Kishan grunts it frustration as he fails to connect this short one. Was trying to carve it away, however, got beaten due to the steep bounce",
+   "bat": "Ishan Kishan",
+   "bowl": "Dilshan Madushanka",
+   "tags": [],
+   "ts": 1797420670959
+  },
+  {
+   "k": "1-37.4",
+   "innings": 1,
+   "over": 37.4,
+   "txt": "Dilshan Madushanka to Ishan Kishan, FOUR, 300 up for India! Short and wide outside off, Ishan Kishan throws the kitchen sink at it, slapping it away to the deep extra cover boundary. Rahul walks up to Kishan and gives him a fist bump",
+   "bat": "Ishan Kishan",
+   "bowl": "Dilshan Madushanka",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797420629921
+  },
+  {
+   "k": "1-37.3",
+   "innings": 1,
+   "over": 37.3,
+   "txt": "Dilshan Madushanka to Ishan Kishan, no run, full and quick on leg, Ishan Kishan drills it towards mid-off",
+   "bat": "Ishan Kishan",
+   "bowl": "Dilshan Madushanka",
+   "tags": [],
+   "ts": 1797420592714
   },
   {
    "k": "1-37.2",
@@ -849,58 +903,6 @@
    "bowl": "Dushmantha Chameera",
    "tags": [],
    "ts": 1797418777636
-  },
-  {
-   "k": "1-31.2",
-   "innings": 1,
-   "over": 31.2,
-   "txt": "Dushmantha Chameera to Rohit Sharma, 1 run, to backward square leg",
-   "bat": "Rohit Sharma",
-   "bowl": "Dushmantha Chameera",
-   "tags": [],
-   "ts": 1797418734165
-  },
-  {
-   "k": "1-31.1",
-   "innings": 1,
-   "over": 31.1,
-   "txt": "Dushmantha Chameera to Ishan Kishan, 1 run, to mid-wicket",
-   "bat": "Ishan Kishan",
-   "bowl": "Dushmantha Chameera",
-   "tags": [],
-   "ts": 1797418687930
-  },
-  {
-   "k": "ov-30",
-   "innings": 1,
-   "over": 30.99,
-   "txt": "Over 30 — 2 1 0 4 0 1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 8,
-   "ts": 1797418043008
-  },
-  {
-   "k": "1-30.6",
-   "innings": 1,
-   "over": 30.6,
-   "txt": "Asitha Fernando to Ishan Kishan, 1 run, 131.2ks on a length and angled across, Ishan punches to sweeper cover",
-   "bat": "Ishan Kishan",
-   "bowl": "Asitha Fernando",
-   "tags": [],
-   "ts": 1797418378970
-  },
-  {
-   "k": "1-30.5",
-   "innings": 1,
-   "over": 30.5,
-   "txt": "Asitha Fernando to Rohit Sharma, 1 run, 132.4ks full and at the stumps, Rohit flicks it wide of mid-wicket",
-   "bat": "Rohit Sharma",
-   "bowl": "Asitha Fernando",
-   "tags": [],
-   "ts": 1797418335642
   }
  ],
  "posts": [
@@ -1005,10 +1007,10 @@
   {
    "team": "India",
    "short": "IND",
-   "runs": 288,
+   "runs": 302,
    "wickets": 3,
-   "overs": 36,
-   "rr": 8,
+   "overs": 37.4,
+   "rr": 8.02,
    "batting": [
     {
      "name": "Rohit Sharma",
@@ -1040,20 +1042,20 @@
     {
      "name": "Ishan Kishan",
      "out": "batting",
-     "runs": 36,
-     "balls": 30,
-     "fours": 5,
+     "runs": 47,
+     "balls": 37,
+     "fours": 7,
      "sixes": 0,
-     "sr": 120
+     "sr": 127.03
     },
     {
      "name": "KL Rahul",
      "out": "batting",
-     "runs": 1,
-     "balls": 2,
+     "runs": 4,
+     "balls": 5,
      "fours": 0,
      "sixes": 0,
-     "sr": 50
+     "sr": 80
     }
    ],
    "bowling": [
@@ -1067,11 +1069,11 @@
     },
     {
      "name": "Dilshan Madushanka",
-     "overs": 7,
+     "overs": 7.4,
      "maidens": 0,
-     "runs": 57,
+     "runs": 66,
      "wickets": 1,
-     "econ": 8.1
+     "econ": 8.6
     },
     {
      "name": "Dunith Wellalage",
@@ -1091,11 +1093,11 @@
     },
     {
      "name": "Wanindu Hasaranga",
-     "overs": 6,
+     "overs": 7,
      "maidens": 0,
-     "runs": 53,
+     "runs": 58,
      "wickets": 0,
-     "econ": 8.8
+     "econ": 8.3
     },
     {
      "name": "Dasun Shanaka",
