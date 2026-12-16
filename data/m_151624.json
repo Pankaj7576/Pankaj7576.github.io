@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-16T20:42:06+05:30",
- "generated_ist": "16 Dec, 08:42 PM IST",
+ "generated": "2026-12-16T20:45:08+05:30",
+ "generated_ist": "16 Dec, 08:45 PM IST",
  "match": {
   "id": "151624",
   "label": "IND vs SL",
@@ -389,6 +389,38 @@
    "ts": 1797426553820
   },
   {
+   "k": "ov-27",
+   "innings": 2,
+   "over": 27.99,
+   "txt": "Over 27 — 1 0 4 0 6 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 11,
+   "ts": 1797433794212
+  },
+  {
+   "k": "2-27.2",
+   "innings": 2,
+   "over": 27.2,
+   "txt": "Gurnoor Brar to Dunith Wellalage, 1 run, 143.2ks back of a length delivery, Wellalage stays leg-side and guides it to third man",
+   "bat": "Dunith Wellalage",
+   "bowl": "Gurnoor Brar",
+   "tags": [],
+   "ts": 1797433888991
+  },
+  {
+   "k": "2-27.1",
+   "innings": 2,
+   "over": 27.1,
+   "txt": "Gurnoor Brar to Wanindu Hasaranga, 1 run, 142.2ks on a length and around off, Hasaranga eases it to sweeper cover",
+   "bat": "Wanindu Hasaranga",
+   "bowl": "Gurnoor Brar",
+   "tags": [],
+   "ts": 1797433849627
+  },
+  {
    "k": "ov-26",
    "innings": 2,
    "over": 26.99,
@@ -399,6 +431,16 @@
    "kind": "over",
    "runs": 17,
    "ts": 1797433442320
+  },
+  {
+   "k": "2-26.6",
+   "innings": 2,
+   "over": 26.6,
+   "txt": "Mohammed Siraj to Dunith Wellalage, no run, yorker around leg, Wellalage digs it out to mid-wicket",
+   "bat": "Dunith Wellalage",
+   "bowl": "Mohammed Siraj",
+   "tags": [],
+   "ts": 1797433794210
   },
   {
    "k": "2-26.5",
@@ -862,51 +904,17 @@
    "bowl": "Ravindra Jadeja",
    "tags": [],
    "ts": 1797431969523
-  },
-  {
-   "k": "2-20.4",
-   "innings": 2,
-   "over": 20.4,
-   "txt": "Ravindra Jadeja to Dasun Shanaka, no run, once more quicker and fuller, Shanaka eases it straight back",
-   "bat": "Dasun Shanaka",
-   "bowl": "Ravindra Jadeja",
-   "tags": [],
-   "ts": 1797431955967
-  },
-  {
-   "k": "2-20.3",
-   "innings": 2,
-   "over": 20.3,
-   "txt": "Ravindra Jadeja to Dasun Shanaka, no run, darted it full and at the stumps, Shanaka pushes it off the inner half back to Jadeja",
-   "bat": "Dasun Shanaka",
-   "bowl": "Ravindra Jadeja",
-   "tags": [],
-   "ts": 1797431941829
-  },
-  {
-   "k": "2-20.2",
-   "innings": 2,
-   "over": 20.2,
-   "txt": "Ravindra Jadeja to Dasun Shanaka, no run, turn and bounce. That took everyone by surpirse. Jadeja shortens the length and gets it to rip away, Shanaka was shaping to cut but the ball spins and goes over his top-edge. Good take by Rahul",
-   "bat": "Dasun Shanaka",
-   "bowl": "Ravindra Jadeja",
-   "tags": [],
-   "ts": 1797431925661
-  },
-  {
-   "k": "2-20.1",
-   "innings": 2,
-   "over": 20.1,
-   "txt": "Ravindra Jadeja to Dasun Shanaka, SIX, shot! Jadeja bowled a quiet previous over, so Shanaka decides to attack him first ball. He shimmies down, stays leg-side and has the space outside off to go inside out, strikes it cleanly and the ball sails over the deep extra cover fence",
-   "bat": "Dasun Shanaka",
-   "bowl": "Ravindra Jadeja",
-   "tags": [
-    "6"
-   ],
-   "ts": 1797431887878
   }
  ],
  "posts": [
+  {
+   "file": "hit_151624_s1797433698945.jpg",
+   "label": "Big hit",
+   "kind": "HIT",
+   "ts": "2026-12-16T20:42",
+   "link": "posted",
+   "img": "images/hit_151624_s1797433698945.jpg"
+  },
   {
    "file": "hit_151624_s1797433442318.jpg",
    "label": "Big hit",
@@ -994,14 +1002,6 @@
    "ts": "2026-12-16T19:27",
    "link": "posted",
    "img": "images/hit_151624_s1797429140829.jpg"
-  },
-  {
-   "file": "hit_151624_s1797428803417.jpg",
-   "label": "Big hit",
-   "kind": "HIT",
-   "ts": "2026-12-16T19:21",
-   "link": "posted",
-   "img": "images/hit_151624_s1797428803417.jpg"
   }
  ],
  "innings": [
@@ -1218,10 +1218,10 @@
   {
    "team": "Sri Lanka",
    "short": "SL",
-   "runs": 187,
+   "runs": 197,
    "wickets": 6,
-   "overs": 27,
-   "rr": 6.93,
+   "overs": 27.5,
+   "rr": 7.08,
    "batting": [
     {
      "name": "Pathum Nissanka",
@@ -1280,20 +1280,20 @@
     {
      "name": "Wanindu Hasaranga",
      "out": "batting",
-     "runs": 4,
-     "balls": 9,
+     "runs": 6,
+     "balls": 11,
      "fours": 0,
      "sixes": 0,
-     "sr": 44.44
+     "sr": 54.55
     },
     {
      "name": "Dunith Wellalage",
      "out": "batting",
-     "runs": 43,
-     "balls": 22,
+     "runs": 50,
+     "balls": 26,
      "fours": 2,
-     "sixes": 5,
-     "sr": 195.45
+     "sixes": 6,
+     "sr": 192.31
     }
    ],
    "bowling": [
@@ -1315,11 +1315,11 @@
     },
     {
      "name": "Gurnoor Brar",
-     "overs": 5,
+     "overs": 5.5,
      "maidens": 0,
-     "runs": 51,
+     "runs": 61,
      "wickets": 2,
-     "econ": 10.2
+     "econ": 10.5
     },
     {
      "name": "Ravindra Jadeja",
@@ -1379,9 +1379,9 @@
    "extras": {
     "byes": 0,
     "legByes": 0,
-    "noBalls": 0,
+    "noBalls": 1,
     "penalty": 0,
-    "total": 7,
+    "total": 8,
     "wides": 7
    },
    "batting_team": true,
