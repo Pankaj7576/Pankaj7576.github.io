@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-16T16:18:06+05:30",
- "generated_ist": "16 Dec, 04:18 PM IST",
+ "generated": "2026-12-16T16:21:07+05:30",
+ "generated_ist": "16 Dec, 04:21 PM IST",
  "match": {
   "id": "151624",
   "label": "IND vs SL",
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1797418133426",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Change of bat for Rohit. Kuldeep and Arshdeep had walked out with five bats, Rohit checked each of them before selecting one.",
+   "bat": "IND",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797418133426
+  },
   {
    "k": "t-1797417907617",
    "innings": 1,
@@ -224,6 +235,38 @@
    "ts": 1797413622657
   },
   {
+   "k": "ov-30",
+   "innings": 1,
+   "over": 30.99,
+   "txt": "Over 30 — 2 1 0 4 0 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 8,
+   "ts": 1797418043008
+  },
+  {
+   "k": "1-30.2",
+   "innings": 1,
+   "over": 30.2,
+   "txt": "Asitha Fernando to Ishan Kishan, no run",
+   "bat": "Ishan Kishan",
+   "bowl": "Asitha Fernando",
+   "tags": [],
+   "ts": 1797418200354
+  },
+  {
+   "k": "1-30.1",
+   "innings": 1,
+   "over": 30.1,
+   "txt": "Asitha Fernando to Ishan Kishan, no run, 130.6ks bouncer around off, Ishan sways out of the line and evades it easily",
+   "bat": "Ishan Kishan",
+   "bowl": "Asitha Fernando",
+   "tags": [],
+   "ts": 1797418159036
+  },
+  {
    "k": "ov-29",
    "innings": 1,
    "over": 29.99,
@@ -234,6 +277,26 @@
    "kind": "over",
    "runs": 14,
    "ts": 1797417850135
+  },
+  {
+   "k": "1-29.6",
+   "innings": 1,
+   "over": 29.6,
+   "txt": "Wanindu Hasaranga to Ishan Kishan, 1 run, floated up around leg, Ishan comes down the track and whips it to long-on",
+   "bat": "Ishan Kishan",
+   "bowl": "Wanindu Hasaranga",
+   "tags": [],
+   "ts": 1797418043006
+  },
+  {
+   "k": "1-29.5",
+   "innings": 1,
+   "over": 29.5,
+   "txt": "Wanindu Hasaranga to Ishan Kishan, no run, 83.8ks flatter delivery, Ishan knocks it towards mid-wicket and Pavan makes a fine diving stop",
+   "bat": "Ishan Kishan",
+   "bowl": "Wanindu Hasaranga",
+   "tags": [],
+   "ts": 1797418023945
   },
   {
    "k": "1-29.4",
@@ -830,68 +893,6 @@
     "4"
    ],
    "ts": 1797415755878
-  },
-  {
-   "k": "1-21.4",
-   "innings": 1,
-   "over": 21.4,
-   "txt": "Dunith Wellalage to Virat Kohli, 1 run, short and outside off, Kohli cracks it in front of square and picks out the sweeper",
-   "bat": "Virat Kohli",
-   "bowl": "Dunith Wellalage",
-   "tags": [],
-   "ts": 1797415727646
-  },
-  {
-   "k": "1-21.3",
-   "innings": 1,
-   "over": 21.3,
-   "txt": "Dunith Wellalage to Virat Kohli, no run, flighted close to off, Kohli pushes it straight to cover",
-   "bat": "Virat Kohli",
-   "bowl": "Dunith Wellalage",
-   "tags": [],
-   "ts": 1797415709523
-  },
-  {
-   "k": "1-21.2",
-   "innings": 1,
-   "over": 21.2,
-   "txt": "Dunith Wellalage to Rohit Sharma, 1 run, flatter delivery, sliding in and Rohit makes room, cuts it to sweeper cover",
-   "bat": "Rohit Sharma",
-   "bowl": "Dunith Wellalage",
-   "tags": [],
-   "ts": 1797415684617
-  },
-  {
-   "k": "1-21.1",
-   "innings": 1,
-   "over": 21.1,
-   "txt": "Dunith Wellalage to Rohit Sharma, no run",
-   "bat": "Rohit Sharma",
-   "bowl": "Dunith Wellalage",
-   "tags": [],
-   "ts": 1797415662940
-  },
-  {
-   "k": "ov-20",
-   "innings": 1,
-   "over": 20.99,
-   "txt": "Over 20 — W 0 1 0 4 0",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 5,
-   "ts": 1797415315837
-  },
-  {
-   "k": "1-20.6",
-   "innings": 1,
-   "over": 20.6,
-   "txt": "Dilshan Madushanka to Rohit Sharma, 1 run, to backward point",
-   "bat": "Rohit Sharma",
-   "bowl": "Dilshan Madushanka",
-   "tags": [],
-   "ts": 1797415604205
   }
  ],
  "posts": [
@@ -996,10 +997,10 @@
   {
    "team": "India",
    "short": "IND",
-   "runs": 227,
+   "runs": 232,
    "wickets": 2,
-   "overs": 29.2,
-   "rr": 7.74,
+   "overs": 30.1,
+   "rr": 7.69,
    "batting": [
     {
      "name": "Rohit Sharma",
@@ -1031,9 +1032,9 @@
     {
      "name": "Ishan Kishan",
      "out": "batting",
-     "runs": 10,
-     "balls": 10,
-     "fours": 1,
+     "runs": 15,
+     "balls": 15,
+     "fours": 2,
      "sixes": 0,
      "sr": 100
     }
@@ -1041,11 +1042,11 @@
    "bowling": [
     {
      "name": "Asitha Fernando",
-     "overs": 6,
+     "overs": 6.1,
      "maidens": 0,
      "runs": 45,
      "wickets": 0,
-     "econ": 7.5
+     "econ": 7.3
     },
     {
      "name": "Dilshan Madushanka",
@@ -1073,11 +1074,11 @@
     },
     {
      "name": "Wanindu Hasaranga",
-     "overs": 4.2,
+     "overs": 5,
      "maidens": 0,
-     "runs": 39,
+     "runs": 44,
      "wickets": 0,
-     "econ": 9
+     "econ": 8.8
     },
     {
      "name": "Dasun Shanaka",

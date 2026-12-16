@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-16T16:16:50+05:30",
- "generated_ist": "16 Dec, 04:16 PM IST",
+ "generated": "2026-12-16T16:21:11+05:30",
+ "generated_ist": "16 Dec, 04:21 PM IST",
  "match": {
   "id": "163237",
   "label": "MNP vs SKM",
@@ -8,8 +8,8 @@
   "series": "Vijay Hazare Trophy Plate 2026",
   "venue": "Neena Vinod Agarwal Sports Academy",
   "city": "Indore",
-  "state": "In Progress",
-  "status": "Sikkim need 6 runs in 28 balls",
+  "state": "Complete",
+  "status": "Sikkim won by 6 wkts",
   "start": "9:00 AM",
   "day": "2026-12-16",
   "toss": {
@@ -17,7 +17,7 @@
    "tossWinnerName": "Sikkim",
    "decision": "Bowling"
   },
-  "result": "",
+  "result": "Sikkim won by 6 wkts",
   "team1": "Sikkim",
   "team2": "Manipur",
   "team1s": "SKM",
@@ -37,6 +37,17 @@
  },
  "balls": [
   {
+   "k": "t-1797418092849",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Result: Sikkim won by 6 wkts",
+   "bat": "SKM",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797418092849
+  },
+  {
    "k": "ov-45",
    "innings": 2,
    "over": 45.99,
@@ -47,6 +58,38 @@
    "kind": "over",
    "runs": 2,
    "ts": 1797417854626
+  },
+  {
+   "k": "2-45.5",
+   "innings": 2,
+   "over": 45.5,
+   "txt": "Pheiroijam Jotin to Gurinder Singh, SIX",
+   "bat": "Gurinder Singh",
+   "bowl": "Pheiroijam Jotin",
+   "tags": [
+    "6"
+   ],
+   "ts": 1797418085209
+  },
+  {
+   "k": "2-45.4",
+   "innings": 2,
+   "over": 45.4,
+   "txt": "Pheiroijam Jotin to Gurinder Singh, no run",
+   "bat": "Gurinder Singh",
+   "bowl": "Pheiroijam Jotin",
+   "tags": [],
+   "ts": 1797418072889
+  },
+  {
+   "k": "2-45.3",
+   "innings": 2,
+   "over": 45.3,
+   "txt": "Pheiroijam Jotin to Gurinder Singh, no run",
+   "bat": "Gurinder Singh",
+   "bowl": "Pheiroijam Jotin",
+   "tags": [],
+   "ts": 1797418071915
   },
   {
    "k": "2-45.2",
@@ -225,56 +268,6 @@
    "bowl": "Yumnam Chingkhei Nganba",
    "tags": [],
    "ts": 1797417307653
-  },
-  {
-   "k": "2-42.5",
-   "innings": 2,
-   "over": 42.5,
-   "txt": "Yumnam Chingkhei to Gurinder Singh, no run",
-   "bat": "Gurinder Singh",
-   "bowl": "Yumnam Chingkhei Nganba",
-   "tags": [],
-   "ts": 1797417307014
-  },
-  {
-   "k": "2-42.4",
-   "innings": 2,
-   "over": 42.4,
-   "txt": "Yumnam Chingkhei to Gurinder Singh, no run",
-   "bat": "Gurinder Singh",
-   "bowl": "Yumnam Chingkhei Nganba",
-   "tags": [],
-   "ts": 1797417215574
-  },
-  {
-   "k": "2-42.3",
-   "innings": 2,
-   "over": 42.3,
-   "txt": "Yumnam Chingkhei to Gurinder Singh, 2 runs",
-   "bat": "Gurinder Singh",
-   "bowl": "Yumnam Chingkhei Nganba",
-   "tags": [],
-   "ts": 1797417199528
-  },
-  {
-   "k": "2-42.2",
-   "innings": 2,
-   "over": 42.2,
-   "txt": "Yumnam Chingkhei to Gurinder Singh, no run",
-   "bat": "Gurinder Singh",
-   "bowl": "Yumnam Chingkhei Nganba",
-   "tags": [],
-   "ts": 1797417197210
-  },
-  {
-   "k": "2-42.1",
-   "innings": 2,
-   "over": 42.1,
-   "txt": "Yumnam Chingkhei to Gurinder Singh, no run",
-   "bat": "Gurinder Singh",
-   "bowl": "Yumnam Chingkhei Nganba",
-   "tags": [],
-   "ts": 1797417196453
   }
  ],
  "posts": []
