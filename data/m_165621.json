@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-16T17:11:22+05:30",
- "generated_ist": "16 Dec, 05:11 PM IST",
+ "generated": "2026-12-16T17:20:04+05:30",
+ "generated_ist": "16 Dec, 05:20 PM IST",
  "match": {
   "id": "165621",
   "label": "HYD vs SER",
@@ -8,7 +8,7 @@
   "series": "Vijay Hazare Trophy Elite 2026-27",
   "venue": "KSCA Cricket (2) Ground",
   "city": "Alur",
-  "state": "In Progress",
+  "state": "Complete",
   "status": "Hyderabad won by 148 runs",
   "start": "9:00 AM",
   "day": "2026-12-16",
@@ -17,7 +17,7 @@
    "tossWinnerName": "Services",
    "decision": "Bowling"
   },
-  "result": "",
+  "result": "Hyderabad won by 148 runs",
   "team1": "Services",
   "team2": "Hyderabad",
   "team1s": "SER",
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1797421615445",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Match Result : Hyderabad won by 148 runs",
+   "bat": "SER",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797421615445
+  },
   {
    "k": "t-1797420923320",
    "innings": 2,
@@ -250,18 +261,6 @@
    "bowl": "Nitin Sai Yadav",
    "tags": [],
    "ts": 1797419732874
-  },
-  {
-   "k": "2-46.4",
-   "innings": 2,
-   "over": 46.4,
-   "txt": "Nitin Sai Yadav to Mohit Kumar, out Caught by Patkuri Nitish Reddy!! Mohit Kumar c Patkuri Nitish Reddy b Nitin Sai Yadav 7(5) [4s-1]",
-   "bat": "Mohit Kumar",
-   "bowl": "Nitin Sai Yadav",
-   "tags": [
-    "W"
-   ],
-   "ts": 1797419721695
   }
  ],
  "posts": []

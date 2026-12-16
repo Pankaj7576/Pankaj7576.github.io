@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-16T17:18:04+05:30",
- "generated_ist": "16 Dec, 05:18 PM IST",
+ "generated": "2026-12-16T17:21:10+05:30",
+ "generated_ist": "16 Dec, 05:21 PM IST",
  "match": {
   "id": "151624",
   "label": "IND vs SL",
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1797421637446",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Asitha Fernando [7.0-0-52-0] is back into the attack",
+   "bat": "Washington Sundar",
+   "bowl": "Asitha Fernando",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797421637446
+  },
   {
    "k": "t-1797421327732",
    "innings": 1,
@@ -445,6 +456,48 @@
    "ts": 1797421564010
   },
   {
+   "k": "1-41.4",
+   "innings": 1,
+   "over": 41.4,
+   "txt": "Asitha Fernando to Rahul, 1 run, to deep mid-wicket",
+   "bat": "KL Rahul",
+   "bowl": "Asitha Fernando",
+   "tags": [],
+   "ts": 1797421790241
+  },
+  {
+   "k": "1-41.3",
+   "innings": 1,
+   "over": 41.3,
+   "txt": "Asitha Fernando to Washington Sundar, 1 run, squeezed to long-off as the bowler goes full. Almost a yorker in fact",
+   "bat": "Washington Sundar",
+   "bowl": "Asitha Fernando",
+   "tags": [],
+   "ts": 1797421741782
+  },
+  {
+   "k": "1-41.2",
+   "innings": 1,
+   "over": 41.2,
+   "txt": "Asitha Fernando to Washington Sundar, 2 runs, 134.5ks full delivery on leg, Washington clips it in front of square and calls for two straightaway, he gets it with ease",
+   "bat": "Washington Sundar",
+   "bowl": "Asitha Fernando",
+   "tags": [],
+   "ts": 1797421698602
+  },
+  {
+   "k": "1-41.1",
+   "innings": 1,
+   "over": 41.1,
+   "txt": "Asitha Fernando to Washington Sundar, FOUR, nicely done! India need Washington to score quickly. There's still Jadeja and Nitish to come, so he can take chances. Fullish delivery at the stumps, Washington sits down and scoops it over short fine, just lands in front of the rope",
+   "bat": "Washington Sundar",
+   "bowl": "Asitha Fernando",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797421644450
+  },
+  {
    "k": "ov-40",
    "innings": 1,
    "over": 40.99,
@@ -851,62 +904,6 @@
    "bowl": "Dushmantha Chameera",
    "tags": [],
    "ts": 1797420182632
-  },
-  {
-   "k": "1-35.4",
-   "innings": 1,
-   "over": 35.4,
-   "txt": "Dushmantha Chameera to Rohit Sharma, out Caught by Pavan Rathnayake at !! Rohit Sharma c Pavan Rathnayake b Dushmantha Chameera 179(122) [4s-16 6s-11]",
-   "bat": "Rohit Sharma",
-   "bowl": "Dushmantha Chameera",
-   "tags": [
-    "W"
-   ],
-   "ts": 1797420052222
-  },
-  {
-   "k": "1-35.3",
-   "innings": 1,
-   "over": 35.3,
-   "txt": "Dushmantha Chameera to Ishan Kishan, 1 run, the partnership between Ishan Kishan and Rohit Sharma is now 100!",
-   "bat": "Ishan Kishan",
-   "bowl": "Dushmantha Chameera",
-   "tags": [],
-   "ts": 1797419970912
-  },
-  {
-   "k": "1-35.2",
-   "innings": 1,
-   "over": 35.2,
-   "txt": "Dushmantha Chameera to Ishan Kishan, FOUR, to deep backward point",
-   "bat": "Ishan Kishan",
-   "bowl": "Dushmantha Chameera",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797419924097
-  },
-  {
-   "k": "1-35.1",
-   "innings": 1,
-   "over": 35.1,
-   "txt": "Dushmantha Chameera to Rohit Sharma, 1 run, short and wide outside off, Rohit Sharma throws his hands at it, slapping it through the off-side",
-   "bat": "Rohit Sharma",
-   "bowl": "Dushmantha Chameera",
-   "tags": [],
-   "ts": 1797419873737
-  },
-  {
-   "k": "ov-34",
-   "innings": 1,
-   "over": 34.99,
-   "txt": "Over 34 — 6 0 0 L1 1 6",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 14,
-   "ts": 1797419466146
   }
  ],
  "posts": [
@@ -1011,10 +1008,10 @@
   {
    "team": "India",
    "short": "IND",
-   "runs": 326,
+   "runs": 332,
    "wickets": 4,
-   "overs": 40.3,
-   "rr": 8.05,
+   "overs": 40.5,
+   "rr": 8.13,
    "batting": [
     {
      "name": "Rohit Sharma",
@@ -1055,11 +1052,11 @@
     {
      "name": "KL Rahul",
      "out": "batting",
-     "runs": 6,
-     "balls": 8,
-     "fours": 0,
+     "runs": 12,
+     "balls": 10,
+     "fours": 1,
      "sixes": 0,
-     "sr": 75
+     "sr": 120
     },
     {
      "name": "Washington Sundar",
@@ -1098,11 +1095,11 @@
     },
     {
      "name": "Dushmantha Chameera",
-     "overs": 6.3,
+     "overs": 6.5,
      "maidens": 0,
-     "runs": 48,
+     "runs": 54,
      "wickets": 1,
-     "econ": 7.4
+     "econ": 7.9
     },
     {
      "name": "Wanindu Hasaranga",
