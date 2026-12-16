@@ -116,6 +116,10 @@ section{padding-top:34px}
 .card{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:20px}
 
 /* ---------- scorecard */
+.ovgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px}
+.ovitem{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:11px 13px}
+.ovitem .k{font-size:11px;color:var(--muted);font-weight:800;text-transform:uppercase;letter-spacing:.6px}
+.ovitem .v{font-size:14.5px;font-weight:700;margin-top:4px;line-height:1.35}
 .innings{margin-bottom:18px;overflow:hidden}
 .ihead{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:6px}
 .ihead .it{font-size:19px;font-weight:900;letter-spacing:-.3px}
@@ -301,7 +305,6 @@ footer a{color:#79b8ff}
   th{font-size:10px;padding:8px 3px}
   td{padding:8px 3px}
   td .d{font-size:11px}
-  .s-only{display:none}
   .ballsfeed{max-height:none}
   .sechead h2{font-size:18px}
   .card{padding:14px;border-radius:14px}
@@ -423,32 +426,33 @@ footer a{color:#79b8ff}
 <div class='tabp on' id='tab-view-live'>
 <div class='boardwrap'><div class='board'>
 <div class='left'>
-<div class='bhead'><div class='st'>South Africa Women need 175 runs</div><span class='tag'>LIVE</span></div>
+<div class='bhead'><div class='st'>South Africa Women need 165 runs</div><span class='tag'>LIVE</span></div>
 <div class='trow'><span class='tbadge'>INDW</span><div class='tn'>India Women</div><div><span class='ts'>286</span><span class='to'>(48.2 ov)</span></div></div>
-<div class='trow on'><span class='tbadge'>RSAW</span><div class='tn'>South Africa Women</div><div><span class='ts'>111/6</span><span class='to'>(22.4 ov)</span></div></div>
+<div class='trow on'><span class='tbadge'>RSAW</span><div class='tn'>South Africa Women</div><div><span class='ts'>121/7</span><span class='to'>(25.5 ov)</span></div></div>
 <div class='bowl' style='margin-top:auto'><div><div class='blabel' style='margin:0 0 3px'>Top scorer</div><b>Anneke Bosch</b></div><div class='fig'>42 (45)</div></div>
 </div>
 <div class='right'>
 <div class='blabel'>At the crease</div>
-<div class='batline'><div class='bn'>Sune Luus<small>*</small></div><div class='bs'>22</div><div class='bb'>(27)</div></div>
-<div class='bowl'><div><div class='blabel' style='margin:0 0 3px'>Bowling</div><b>Prema Rawat</b></div><div class='fig'>2-0-7-1</div></div>
-<div class='chips'><span class='chip g'>CRR 4.87</span><span class='chip'>RRR 6.48</span><span class='chip'>Target 287</span><span class='chip'>Partnership 9 (8)</span><span class='chip'>Last 10 overs: 41/5</span><span class='chip'>Last 5 overs: 25/3</span></div>
+<div class='batline'><div class='bn'>Caitlin Wyngaard<small>*</small></div><div class='bs'>6</div><div class='bb'>(11)</div></div>
+<div class='batline'><div class='bn'>Sune Luus</div><div class='bs'>26</div><div class='bb'>(34)</div></div>
+<div class='bowl'><div><div class='blabel' style='margin:0 0 3px'>Bowling</div><b>Sayali Satghare</b></div><div class='fig'>8-0-43-3</div></div>
+<div class='chips'><span class='chip g'>CRR 4.69</span><span class='chip'>RRR 6.88</span><span class='chip'>Target 287</span><span class='chip'>Partnership 10 (18)</span><span class='chip'>Last 10 overs: 45/4</span><span class='chip'>Last 5 overs: 20/2</span></div>
 <div style='margin-top:12px;padding-top:10px;border-top:1px solid rgba(255,255,255,.06);font-size:12px;color:var(--muted)'>Last wicket: <b style='color:#ffd9dd'>Nadine de Klerk   b Sayali Satghare 4(4)  - 112/7 in 22.6 ov.</b></div>
 </div></div></div>
-<div class='overbox'><span class='lb'>This over · 22</span><div class='balls'>
-<span class='bl' title='Sayali Satghare to Nadine de Klerk, 1 run, very full, outside off, driven down to deep cover for a single. Was hit hard'>•</span>
-<span class='bl' title='Sayali Satghare to Sune Luus, no run, stays her crease and pats the ball down to cover'>•</span>
-<span class='bl' title='Sayali Satghare to Sune Luus, no run, length delivery, outside off, patted down to cover'>•</span>
-<span class='bl four' title='Sayali Satghare to Sune Luus, FOUR, boundary!'>4</span>
-<span class='bl' title='Sayali Satghare to Sune Luus, 1 run, to backward square leg'>•</span>
-<span class='bl w' title='Sayali Satghare to Nadine de Klerk, out Bowled!! Nadine de Klerk b Sayali Satghare 4(4)'>W</span>
+<div class='overbox'><span class='lb'>This over · 25</span><div class='balls'>
+<span class='bl' title='Prema Rawat to Caitlin Wyngaard, no run, tossed up outside off, turns away and beats Wyngaard on the drive'>•</span>
+<span class='bl' title='Prema Rawat to Caitlin Wyngaard, no run, rooted to the crease to a flighted legbreak, manages to defend in front of off'>•</span>
+<span class='bl' title='Prema Rawat to Caitlin Wyngaard, no run, turning away off a length, punched back to the bowler'>•</span>
+<span class='bl' title='Prema Rawat to Caitlin Wyngaard, no run, tossed up on a length outside off, Wyngaard hangs back and defends'>•</span>
+<span class='bl' title='Prema Rawat to Caitlin Wyngaard, no run, floated up on middle and leg, Wyngaard clears the front leg for a big drive but'>•</span>
+<span class='bl' title='Prema Rawat to Caitlin Wyngaard, 1 run, googly on the pads, it&#x27;s on the shorter side and Wyngaard tucks it behind square'>•</span>
 </div></div>
 <div class='sharebar'><span class='sharelb'>Share karo</span><a class='shbtn wa' href='https://wa.me/?text=INDW%20vs%20RSAW%20LIVE%20score%20%E2%80%94%20CricketBuzz%20par%20har%20ball%20update%3A%20https%3A%2F%2Fpankaj7576.github.io%2Fmatch%2F169750%2F' target='_blank' rel='noopener'>WhatsApp</a><a class='shbtn fb' href='https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fpankaj7576.github.io%2Fmatch%2F169750%2F' target='_blank' rel='noopener'>Facebook</a><a class='shbtn x' href='https://twitter.com/intent/tweet?text=INDW%20vs%20RSAW%20LIVE%20score%20%E2%80%94%20CricketBuzz%20par%20har%20ball%20update%3A&url=https%3A%2F%2Fpankaj7576.github.io%2Fmatch%2F169750%2F' target='_blank' rel='noopener'>X (Twitter)</a><button class='shbtn cp' type='button' data-url='https://pankaj7576.github.io/match/169750/' onclick='copyLink(this)'>Copy link</button></div>
 </div>
 <div class='tabp' id='tab-view-scorecard'>
 <div class='tabgroup'><div class='tabs ib'>
 <button class='tab' data-tab='inn-97'> INDW 286 <em style='font-style:normal;color:var(--muted);font-weight:700'>(48.2)</em></button>
-<button class='tab on' data-tab='inn-260'> RSAW 111/6 <em style='font-style:normal;color:var(--muted);font-weight:700'>(22.4)</em></button>
+<button class='tab on' data-tab='inn-260'> RSAW 121/7 <em style='font-style:normal;color:var(--muted);font-weight:700'>(25.5)</em></button>
 </div>
 <div class='tabp' id='tab-inn-97'><div class='card inningscard'>
 <div class='ihead'><div class='it'> India Women</div><div class='is'>286 in 48.2 ov &nbsp;·&nbsp; RR 5.92</div></div>
@@ -470,20 +474,21 @@ footer a{color:#79b8ff}
 <div class='fow'><b>FOW:</b> Pratika Rawal 0-1 &nbsp; Shafali Verma 69-2 &nbsp; Smriti Mandhana 75-3 &nbsp; Jemimah Rodrigues 149-4 &nbsp; Deepti Sharma 227-5 &nbsp; Richa Ghosh 251-6 &nbsp; Prema Rawat 254-7 &nbsp; Sayali Satghare 270-8 &nbsp; Shree Charani 275-9 &nbsp; Harmanpreet Kaur 286-10</div>
 </div></div>
 <div class='tabp on' id='tab-inn-260'><div class='card inningscard'>
-<div class='ihead'><div class='it'> South Africa Women</div><div class='is'>111/6 in 22.4 ov &nbsp;·&nbsp; RR 4.9</div></div>
+<div class='ihead'><div class='it'> South Africa Women</div><div class='is'>121/7 in 25.5 ov &nbsp;·&nbsp; RR 4.68</div></div>
 <table><thead><tr><th class='l'>Batter</th><th>R</th><th>B</th><th class='s-only'>4s</th><th class='s-only'>6s</th><th>SR</th></tr></thead><tbody>
 <tr><td class='l'>Laura Wolvaardt<span class='d'>b Sayali Satghare</span></td><td><b>8</b></td><td>6</td><td class='s-only'>2</td><td class='s-only'>0</td><td>133.33</td></tr>
 <tr><td class='l'>Tazmin Brits<span class='d'>lbw b Shree Charani</span></td><td><b>15</b></td><td>28</td><td class='s-only'>2</td><td class='s-only'>0</td><td>53.57</td></tr>
 <tr><td class='l'>Anneke Bosch<span class='d'>lbw b Shree Charani</span></td><td><b>42</b></td><td>45</td><td class='s-only'>5</td><td class='s-only'>2</td><td>93.33</td></tr>
-<tr><td class='l'>Sune Luus<span class='d'>batting</span></td><td><b>21</b></td><td>26</td><td class='s-only'>3</td><td class='s-only'>0</td><td>80.77</td></tr>
+<tr><td class='l'>Sune Luus<span class='d'>batting</span></td><td><b>26</b></td><td>34</td><td class='s-only'>3</td><td class='s-only'>0</td><td>76.47</td></tr>
 <tr><td class='l'>Marizanne Kapp<span class='d'>c (sub)Harleen Deol b Kranti Gaud</span></td><td><b>7</b></td><td>8</td><td class='s-only'>0</td><td class='s-only'>1</td><td>87.5</td></tr>
 <tr><td class='l'>Sinalo Jafta<span class='d'>c Harmanpreet Kaur b Sayali Satghare</span></td><td><b>9</b></td><td>17</td><td class='s-only'>1</td><td class='s-only'>0</td><td>52.94</td></tr>
 <tr><td class='l'>Annerie Dercksen<span class='d'>c (sub)Harleen Deol b Prema Rawat</span></td><td><b>0</b></td><td>3</td><td class='s-only'>0</td><td class='s-only'>0</td><td>0</td></tr>
-<tr><td class='l'>Nadine de Klerk<span class='d'>batting</span></td><td><b>4</b></td><td>3</td><td class='s-only'>0</td><td class='s-only'>0</td><td>133.33</td></tr>
+<tr><td class='l'>Nadine de Klerk<span class='d'>b Sayali Satghare</span></td><td><b>4</b></td><td>4</td><td class='s-only'>0</td><td class='s-only'>0</td><td>100</td></tr>
+<tr><td class='l'>Caitlin Wyngaard<span class='d'>batting</span></td><td><b>5</b></td><td>10</td><td class='s-only'>1</td><td class='s-only'>0</td><td>50</td></tr>
 <tr><td class='l' style='color:var(--muted)'>Extras</td><td colspan='5' style='color:var(--muted);text-align:left'>5</td></tr>
-<tr><td class='l' style='font-weight:900'>Total</td><td colspan='5' style='text-align:left;font-weight:900'>111/6 (22.4 ov)</td></tr>
+<tr><td class='l' style='font-weight:900'>Total</td><td colspan='5' style='text-align:left;font-weight:900'>121/7 (25.5 ov)</td></tr>
 </tbody></table>
-<div class='fow'><b>FOW:</b> Laura Wolvaardt 8-1 &nbsp; Tazmin Brits 57-2 &nbsp; Anneke Bosch 76-3 &nbsp; Marizanne Kapp 83-4 &nbsp; Sinalo Jafta 102-5 &nbsp; Annerie Dercksen 103-6</div>
+<div class='fow'><b>FOW:</b> Laura Wolvaardt 8-1 &nbsp; Tazmin Brits 57-2 &nbsp; Anneke Bosch 76-3 &nbsp; Marizanne Kapp 83-4 &nbsp; Sinalo Jafta 102-5 &nbsp; Annerie Dercksen 103-6 &nbsp; Nadine de Klerk 112-7</div>
 </div></div>
 </div>
 <section id='scorecard'><div class='sechead'><div><div class='kicker'>Match centre</div><h2>Full scorecard</h2></div><div class='hint'>Batting • Bowling • Fall of wickets</div></div>
@@ -526,24 +531,25 @@ footer a{color:#79b8ff}
 </div>
 </div>
 <div class='card innings'>
-<div class='ihead'><div class='it'>South Africa Women</div><div class='is'>111/6 in 22.4 ov • RR 4.9</div></div>
+<div class='ihead'><div class='it'>South Africa Women</div><div class='is'>121/7 in 25.5 ov • RR 4.68</div></div>
 <table><thead><tr><th class='l'>Batter</th><th>R</th><th>B</th><th class='s-only'>4s</th><th class='s-only'>6s</th><th>SR</th></tr></thead><tbody>
 <tr class=''><td class='l'>Laura Wolvaardt<span class='d'>b Sayali Satghare</span></td><td>8</td><td>6</td><td class='s-only'>2</td><td class='s-only'>0</td><td>133.33</td></tr>
 <tr class=''><td class='l'>Tazmin Brits<span class='d'>lbw b Shree Charani</span></td><td>15</td><td>28</td><td class='s-only'>2</td><td class='s-only'>0</td><td>53.57</td></tr>
 <tr class=''><td class='l'>Anneke Bosch<span class='d'>lbw b Shree Charani</span></td><td>42</td><td>45</td><td class='s-only'>5</td><td class='s-only'>2</td><td>93.33</td></tr>
-<tr class='strike'><td class='l'>Sune Luus *<span class='d'>batting</span></td><td>21</td><td>26</td><td class='s-only'>3</td><td class='s-only'>0</td><td>80.77</td></tr>
+<tr class=''><td class='l'>Sune Luus<span class='d'>batting</span></td><td>26</td><td>34</td><td class='s-only'>3</td><td class='s-only'>0</td><td>76.47</td></tr>
 <tr class=''><td class='l'>Marizanne Kapp<span class='d'>c (sub)Harleen Deol b Kranti Gaud</span></td><td>7</td><td>8</td><td class='s-only'>0</td><td class='s-only'>1</td><td>87.5</td></tr>
 <tr class=''><td class='l'>Sinalo Jafta<span class='d'>c Harmanpreet Kaur b Sayali Satghare</span></td><td>9</td><td>17</td><td class='s-only'>1</td><td class='s-only'>0</td><td>52.94</td></tr>
 <tr class=''><td class='l'>Annerie Dercksen<span class='d'>c (sub)Harleen Deol b Prema Rawat</span></td><td>0</td><td>3</td><td class='s-only'>0</td><td class='s-only'>0</td><td>0</td></tr>
-<tr class=''><td class='l'>Nadine de Klerk<span class='d'>batting</span></td><td>4</td><td>3</td><td class='s-only'>0</td><td class='s-only'>0</td><td>133.33</td></tr>
+<tr class=''><td class='l'>Nadine de Klerk<span class='d'>b Sayali Satghare</span></td><td>4</td><td>4</td><td class='s-only'>0</td><td class='s-only'>0</td><td>100</td></tr>
+<tr class='strike'><td class='l'>Caitlin Wyngaard *<span class='d'>batting</span></td><td>5</td><td>10</td><td class='s-only'>1</td><td class='s-only'>0</td><td>50</td></tr>
 <tr><td class='l' style='color:var(--muted)'>Extras<span class='d'>b 0, lb 1, w 4, nb 0</span></td><td colspan='5' style='color:var(--muted)'>5</td></tr>
 </tbody></table>
 <table style='margin-top:14px'><thead><tr><th class='l'>Bowler</th><th>O</th><th>M</th><th>R</th><th>W</th><th>Econ</th></tr></thead><tbody>
-<tr><td class='l'>Sayali Satghare</td><td>6.4</td><td>0</td><td>34</td><td>2</td><td>5.1</td></tr>
+<tr><td class='l'>Sayali Satghare</td><td>8</td><td>0</td><td>43</td><td>3</td><td>5.4</td></tr>
 <tr><td class='l'>Kranti Gaud</td><td>7</td><td>0</td><td>38</td><td>1</td><td>5.4</td></tr>
 <tr><td class='l'>Shree Charani</td><td>5</td><td>1</td><td>14</td><td>2</td><td>2.8</td></tr>
 <tr><td class='l'>Deepti Sharma</td><td>2</td><td>0</td><td>17</td><td>0</td><td>8.5</td></tr>
-<tr><td class='l'>Prema Rawat</td><td>2</td><td>0</td><td>7</td><td>1</td><td>3.5</td></tr>
+<tr><td class='l'>Prema Rawat</td><td>3.5</td><td>0</td><td>8</td><td>1</td><td>2.1</td></tr>
 </tbody></table>
 <div class='fow'>
 <span>8/1 <b>Laura Wolvaardt</b> (0.6)</span>
@@ -552,39 +558,56 @@ footer a{color:#79b8ff}
 <span>83/4 <b>Marizanne Kapp</b> (16.4)</span>
 <span>102/5 <b>Sinalo Jafta</b> (20.6)</span>
 <span>103/6 <b>Annerie Dercksen</b> (21.4)</span>
+<span>112/7 <b>Nadine de Klerk</b> (22.6)</span>
 </div>
 </div>
 </section>
+<section id='overview'><div class='sechead'><div><div class='kicker'>Match summary</div><h2>Overview</h2></div><div class='hint'>Toss, venue, players — sab ek jagah</div></div><div class='ovgrid'>
+<div class='ovitem'><div class='k'>📍 Venue</div><div class='v'>Boland Park, Paarl</div></div>
+<div class='ovitem'><div class='k'>🕒 Start</div><div class='v'>1:30 PM IST</div></div>
+<div class='ovitem'><div class='k'>🎯 Toss</div><div class='v'>India Women ne toss jeeta — Batting</div></div>
+<div class='ovitem'><div class='k'>🏆 Result</div><div class='v'>South Africa Women need 165 runs</div></div>
+<div class='ovitem'><div class='k'>📅 Series</div><div class='v'>India Women tour of South Africa, 2026</div></div>
+<div class='ovitem'><div class='k'>⭐ Top scorer</div><div class='v'>Anneke Bosch — 42 (45)</div></div>
+<div class='ovitem'><div class='k'>🏏 On crease</div><div class='v'>Caitlin Wyngaard <b>6</b> (11 ball) &nbsp;·&nbsp; Sune Luus <b>26</b> (34 ball)</div></div>
+<div class='ovitem'><div class='k'>🎯 Bowling</div><div class='v'>Sayali Satghare — 8-0-43-3</div></div>
+<div class='ovitem'><div class='k'>⚡ CRR</div><div class='v'>4.69</div></div>
+<div class='ovitem'><div class='k'>🎯 RRR</div><div class='v'>6.88</div></div>
+<div class='ovitem'><div class='k'>🏁 Target</div><div class='v'>287</div></div>
+<div class='ovitem'><div class='k'>🤝 Partnership</div><div class='v'>10 (18 ball)</div></div>
+<div class='ovitem'><div class='k'>💥 Last wicket</div><div class='v'>Nadine de Klerk   b Sayali Satghare 4(4)  - 112/7 in 22.6 ov.</div></div>
+</div></section>
 </div>
 <div class='tabp' id='tab-view-commentary'>
 <section id='commentary'><div class='sechead'><div><div class='kicker'>Live commentary</div><h2>Ball by ball</h2></div><div class='hint'>Har ball ka update, 4 · 6 · W ke saath</div></div><div class='card'><div class='ballsfeed'>
-<div class='ball'><div class='ov'>⏰</div><div><div class='who'>Nadine de Klerk <span>07:06 PM</span></div><p>Sayali Satghare to Nadine de Klerk, THATS OUT!! Bowled!!</p></div><div class='badge'>•</div></div>
-<div class='ball'><div class='ov'>⏰</div><div><div class='who'>Nadine de Klerk <span>07:02 PM</span></div><p>Nadine de Klerk, right handed bat, comes to the crease</p></div><div class='badge'>•</div></div>
-<div class='ball'><div class='ov'>⏰</div><div><div class='who'>Annerie Dercksen <span>07:01 PM</span></div><p>Prema Rawat to Annerie Dercksen, THATS OUT!! Caught!!</p></div><div class='badge'>•</div></div>
-<div class='ball'><div class='ov'>⏰</div><div><div class='who'>Sune Luus <span>06:58 PM</span></div><p>Annerie Dercksen, right handed bat, comes to the crease</p></div><div class='badge'>•</div></div>
-<div class='ball'><div class='ov'>⏰</div><div><div class='who'>Sinalo Jafta <span>06:57 PM</span></div><p>Sayali Satghare to Sinalo Jafta, THATS OUT!! Caught!!</p></div><div class='badge'>•</div></div>
+<div class='ball'><div class='ov'>⏰</div><div><div class='who'>Sune Luus <span>07:07 PM</span></div><p>Caitlin Wyngaard, right handed bat, comes to the crease</p></div><div class='badge'>•</div></div>
+<div class='ovsep'><span>OVER 26</span><b>1 runs</b><em>0 0 0 0 0 1</em></div>
+<div class='ovsep'><span>OVER 25</span><b>8 runs</b><em>0 1 4 1 2 0</em></div>
+<div class='ball'><div class='ov'>25.6</div><div><div class='who'>Caitlin Wyngaard <span>vs Prema Rawat</span></div><p>Prema Rawat to Caitlin Wyngaard, 1 run, googly on the pads, it&#x27;s on the shorter side and Wyngaard tucks it behind square</p></div><div class='badge'>•</div></div>
+<div class='ball'><div class='ov'>25.5</div><div><div class='who'>Caitlin Wyngaard <span>vs Prema Rawat</span></div><p>Prema Rawat to Caitlin Wyngaard, no run, floated up on middle and leg, Wyngaard clears the front leg for a big drive but mistimes it down the pitch</p></div><div class='badge'>•</div></div>
+<div class='ball'><div class='ov'>25.4</div><div><div class='who'>Caitlin Wyngaard <span>vs Prema Rawat</span></div><p>Prema Rawat to Caitlin Wyngaard, no run, tossed up on a length outside off, Wyngaard hangs back and defends</p></div><div class='badge'>•</div></div>
+<div class='ball'><div class='ov'>25.3</div><div><div class='who'>Caitlin Wyngaard <span>vs Prema Rawat</span></div><p>Prema Rawat to Caitlin Wyngaard, no run, turning away off a length, punched back to the bowler</p></div><div class='badge'>•</div></div>
+<div class='ball'><div class='ov'>25.2</div><div><div class='who'>Caitlin Wyngaard <span>vs Prema Rawat</span></div><p>Prema Rawat to Caitlin Wyngaard, no run, rooted to the crease to a flighted legbreak, manages to defend in front of off</p></div><div class='badge'>•</div></div>
+<div class='ball'><div class='ov'>25.1</div><div><div class='who'>Caitlin Wyngaard <span>vs Prema Rawat</span></div><p>Prema Rawat to Caitlin Wyngaard, no run, tossed up outside off, turns away and beats Wyngaard on the drive</p></div><div class='badge'>•</div></div>
+<div class='ovsep'><span>OVER 24</span><b>1 runs</b><em>0 0 1 0 0 0</em></div>
+<div class='ball'><div class='ov'>24.6</div><div><div class='who'>Sune Luus <span>vs Sayali Satghare</span></div><p>Sayali Satghare to Sune Luus, no run, very full, angled in, clipped down to mid-on</p></div><div class='badge'>•</div></div>
+<div class='ball'><div class='ov'>24.5</div><div><div class='who'>Sune Luus <span>vs Sayali Satghare</span></div><p>Sayali Satghare to Sune Luus, 2 runs, chops that wide of cover and before deep cover could pull it back, they get a brace</p></div><div class='badge'>•</div></div>
+<div class='ball'><div class='ov'>24.4</div><div><div class='who'>Caitlin Wyngaard <span>vs Sayali Satghare</span></div><p>Sayali Satghare to Caitlin Wyngaard, 1 run, angled in, on a length, nudged behind square for a single</p></div><div class='badge'>•</div></div>
+<div class='ball'><div class='ov'>24.3</div><div><div class='who'>Caitlin Wyngaard <span>vs Sayali Satghare</span></div><p>Sayali Satghare to Caitlin Wyngaard, FOUR, four this time. Just a meek punch and the ball has sped away past the bowler and the mid-off fielder for a four</p></div><div class='badge four'>4</div></div>
+<div class='ball'><div class='ov'>24.2</div><div><div class='who'>Sune Luus <span>vs Sayali Satghare</span></div><p>Sayali Satghare to Sune Luus, 1 run, very full, angled in, clipped down to deep mid for a single</p></div><div class='badge'>•</div></div>
+<div class='ball'><div class='ov'>24.1</div><div><div class='who'>Sune Luus <span>vs Sayali Satghare</span></div><p>Sayali Satghare to Sune Luus, no run, angled in, nudged down to mid-wicket</p></div><div class='badge'>•</div></div>
 <div class='ovsep'><span>OVER 23</span><b>6 runs</b><em>1 0 0 4 1 W</em></div>
-<div class='ovsep'><span>OVER 22</span><b>4 runs</b><em>1 0 0 W 2 1</em></div>
-<div class='ball'><div class='ov'>22.6</div><div><div class='who'>Nadine de Klerk <span>vs Sayali Satghare</span></div><p>Sayali Satghare to Nadine de Klerk, out Bowled!! Nadine de Klerk b Sayali Satghare 4(4)</p></div><div class='badge w'>W</div></div>
-<div class='ball'><div class='ov'>22.5</div><div><div class='who'>Sune Luus <span>vs Sayali Satghare</span></div><p>Sayali Satghare to Sune Luus, 1 run, to backward square leg</p></div><div class='badge'>•</div></div>
-<div class='ball'><div class='ov'>22.4</div><div><div class='who'>Sune Luus <span>vs Sayali Satghare</span></div><p>Sayali Satghare to Sune Luus, FOUR, boundary!</p></div><div class='badge four'>4</div></div>
-<div class='ball'><div class='ov'>22.3</div><div><div class='who'>Sune Luus <span>vs Sayali Satghare</span></div><p>Sayali Satghare to Sune Luus, no run, length delivery, outside off, patted down to cover</p></div><div class='badge'>•</div></div>
-<div class='ball'><div class='ov'>22.2</div><div><div class='who'>Sune Luus <span>vs Sayali Satghare</span></div><p>Sayali Satghare to Sune Luus, no run, stays her crease and pats the ball down to cover</p></div><div class='badge'>•</div></div>
-<div class='ball'><div class='ov'>22.1</div><div><div class='who'>Nadine de Klerk <span>vs Sayali Satghare</span></div><p>Sayali Satghare to Nadine de Klerk, 1 run, very full, outside off, driven down to deep cover for a single. Was hit hard</p></div><div class='badge'>•</div></div>
-<div class='ovsep'><span>OVER 21</span><b>6 runs</b><em>0 1 Wd 0 4 0 W</em></div>
-<div class='ball'><div class='ov'>21.6</div><div><div class='who'>Nadine de Klerk <span>vs Prema Rawat</span></div><p>Prema Rawat to Nadine de Klerk, 1 run, pushed out into the off-side for a single</p></div><div class='badge'>•</div></div>
-<div class='ball'><div class='ov'>21.5</div><div><div class='who'>Nadine de Klerk <span>vs Prema Rawat</span></div><p>Prema Rawat to Nadine de Klerk, 2 runs, gets forward and pushes at it. The ball dribbles past the slip fielder for a couple of runs</p></div><div class='badge'>•</div></div>
-<div class='ball'><div class='ov'>21.4</div><div><div class='who'>Annerie Dercksen <span>vs Prema Rawat</span></div><p>Prema Rawat to Annerie Dercksen, out Caught by (sub)Harleen Deol!! Taken at point. That was a tossed up delivery, outside off, Annerie Dercksen looked to drive it and gets it off the edge. Taken at point. Loose shot. That was well outside off, Annerie Dercksen really wanted to clobber that. But never got too much wood on it. SA in tatters. Annerie Dercksen c (sub)Harleen Deol b Prema Rawat 0(3)</p></div><div class='badge w'>W</div></div>
-<div class='ball'><div class='ov'>21.3</div><div><div class='who'>Annerie Dercksen <span>vs Prema Rawat</span></div><p>Prema Rawat to Annerie Dercksen, no run, tossed up delivery, Annerie Dercksen pushed back to the bowler</p></div><div class='badge'>•</div></div>
-<div class='ball'><div class='ov'>21.2</div><div><div class='who'>Annerie Dercksen <span>vs Prema Rawat</span></div><p>Prema Rawat to Annerie Dercksen, no run, tossed up delivery, pushed down to cover</p></div><div class='badge'>•</div></div>
-<div class='ball'><div class='ov'>21.1</div><div><div class='who'>Sune Luus <span>vs Prema Rawat</span></div><p>Prema Rawat to Sune Luus, 1 run, chopped down to deep cover off the back foot for a single</p></div><div class='badge'>•</div></div>
-<div class='ball'><div class='ov'>20.6</div><div><div class='who'>Sinalo Jafta <span>vs Sayali Satghare</span></div><p>Sayali Satghare to Sinalo Jafta, out Caught by Harmanpreet Kaur!! Short ball, outside off, Sinalo Jafta looks to pull and finds mid-on. Was a poor shot. Not that short and Sinalo Jafta mistimed the shot. She was peeved. Easiest of takes for Kaur. India keep chipping away with the wickets. Half the side is back in the hut now. Sinalo Jafta c Harmanpreet Kaur b Sayali Satghare 9(17) [4s-1]</p></div><div class='badge w'>W</div></div>
-<div class='ball'><div class='ov'>20.5</div><div><div class='who'>Sinalo Jafta <span>vs Sayali Satghare</span></div><p>Sayali Satghare to Sinalo Jafta, no run, slower one, on the sticks, Sinalo Jafta defends it off the front foot</p></div><div class='badge'>•</div></div>
-<div class='ball'><div class='ov'>20.4</div><div><div class='who'>Sinalo Jafta <span>vs Sayali Satghare</span></div><p>Sayali Satghare to Sinalo Jafta, FOUR, and a four! That was hit well and into the gap. Fuller length delivery, outside off, Sinalo Jafta leant forward and drilled it wide of cover. 100 up for the SA team</p></div><div class='badge four'>4</div></div>
+<div class='ball'><div class='ov'>23.6</div><div><div class='who'>Caitlin Wyngaard <span>vs Prema Rawat</span></div><p>Prema Rawat to Caitlin Wyngaard, no run, tossed up delivery, outside off, Caitlin Wyngaard looks to drive and misses. That beat the bat not by much</p></div><div class='badge'>•</div></div>
+<div class='ball'><div class='ov'>23.5</div><div><div class='who'>Caitlin Wyngaard <span>vs Prema Rawat</span></div><p>Prema Rawat to Caitlin Wyngaard, no run, on the sticks, nudged down to mid-wicket</p></div><div class='badge'>•</div></div>
+<div class='ball'><div class='ov'>23.4</div><div><div class='who'>Caitlin Wyngaard <span>vs Prema Rawat</span></div><p>Prema Rawat to Caitlin Wyngaard, no run, flatter one, outside off, Caitlin Wyngaard pats it down to cover</p></div><div class='badge'>•</div></div>
+<div class='ball'><div class='ov'>23.3</div><div><div class='who'>Sune Luus <span>vs Prema Rawat</span></div><p>Prema Rawat to Sune Luus, 1 run, short ball, chopped down to deep cover for a single</p></div><div class='badge'>•</div></div>
+<div class='ball'><div class='ov'>23.2</div><div><div class='who'>Sune Luus <span>vs Prema Rawat</span></div><p>Prema Rawat to Sune Luus, no run, goes back and defends it down into the off-side</p></div><div class='badge'>•</div></div>
+<div class='ball'><div class='ov'>23.1</div><div><div class='who'>Sune Luus <span>vs Prema Rawat</span></div><p>Prema Rawat to Sune Luus, no run, tossed up delivery, pushed down to cover</p></div><div class='badge'>•</div></div>
+<div class='ball'><div class='ov'>22.6</div><div><div class='who'>Nadine de Klerk <span>vs Sayali Satghare</span></div><p>Sayali Satghare to Nadine de Klerk, out Bowled!! Nadine de Klerk plays for the angle and misses the line. The ball didn&#x27;t come back in much and the ball straightened a little to hit the off-pole. India get number 7. SA continue going down like a lead balloon. They have been appalling in the chase so far. Nadine de Klerk was stuck in her crease and tried to push it and missed the ball on the outer-edge. Nadine de Klerk b Sayali Satghare 4(4)</p></div><div class='badge w'>W</div></div>
 </div></div></section>
 </div>
 <div class='tabp' id='tab-view-photos'>
-<section id='photos'><div class='sechead'><div><div class='kicker'>CricketBuzz page</div><h2>Latest posts</h2></div><div class='hint' id='updated'>Updated 16 Dec, 07:07 PM IST • auto-refresh 20s</div></div><div class='gallery'>
+<section id='photos'><div class='sechead'><div><div class='kicker'>CricketBuzz page</div><h2>Latest posts</h2></div><div class='hint' id='updated'>Updated 16 Dec, 07:18 PM IST • auto-refresh 20s</div></div><div class='gallery'>
 <div class='card empty'>Abhi koi post nahi.</div>
 </div></section>
 </div></div>
@@ -599,9 +622,9 @@ footer a{color:#79b8ff}
 <a class='mrow' data-cat='domestic' href='../../match/171367/'><div class='mrl'><div class='mrs'>Plunket Shield 2026-27 · 10th Match</div><div class='mrt'><b>AKL</b> <span class='mrsco'>147 (47.4) &amp; 261 (83.1)</span> <i>vs</i> <b>CD</b> <span class='mrsco'>127 (36.5)</span></div><div class='mrst'>Day 2: Stumps - Auckland lead by 281 runs</div></div><div class='mrr'><span class='mrp live'>LIVE</span><div><span class='mrcat domestic'>Domestic</span></div><div class='mrtime'>15 Dec, 03:00 AM</div><div class='mrven'>McLean Park</div></div></a>
 <a class='mrow' data-cat='domestic' href='../../match/171370/'><div class='mrl'><div class='mrs'>Plunket Shield 2026-27 · 11th Match</div><div class='mrt'><b>WEL</b> <span class='mrsco'>235 (70.2) &amp; 15 (10.6)</span> <i>vs</i> <b>CNTBRY</b> <span class='mrsco'>303 (102.3)</span></div><div class='mrst'>Day 2: Stumps - Wellington trail by 53 runs</div></div><div class='mrr'><span class='mrp live'>LIVE</span><div><span class='mrcat domestic'>Domestic</span></div><div class='mrtime'>15 Dec, 03:00 AM</div><div class='mrven'>Hagley Oval</div></div></a>
 <a class='mrow' data-cat='domestic' href='../../match/171380/'><div class='mrl'><div class='mrs'>Plunket Shield 2026-27 · 12h Match</div><div class='mrt'><b>OTG</b> <span class='mrsco'>291 (84.2) &amp; 10/2 (7.6)</span> <i>vs</i> <b>ND</b> <span class='mrsco'>411 (94.4)</span></div><div class='mrst'>Day 2: Stumps - Otago trail by 110 runs</div></div><div class='mrr'><span class='mrp live'>LIVE</span><div><span class='mrcat domestic'>Domestic</span></div><div class='mrtime'>15 Dec, 03:00 AM</div><div class='mrven'>University Oval</div></div></a>
-<a class='mrow' data-cat='women' href='../../match/169750/'><div class='mrl'><div class='mrs'>India Women tour of South Africa, 2026 · 1st ODI</div><div class='mrt'><b>INDW</b> <span class='mrsco'>286 (48.2)</span> <i>vs</i> <b>RSAW</b> <span class='mrsco'>121/7 (24.5)</span></div><div class='mrst'>South Africa Women need 166 runs</div></div><div class='mrr'><span class='mrp live'>LIVE</span><div><span class='mrcat women'>Women</span></div><div class='mrtime'>16 Dec, 01:30 PM</div><div class='mrven'>Boland Park</div></div></a>
-<a class='mrow' data-cat='international' href='../../match/151624/'><div class='mrl'><div class='mrs'>India v Sri Lanka · 2nd ODI</div><div class='mrt'><b>IND</b> <span class='mrsco'>397/8 (49.6)</span> <i>vs</i> <b>SL</b> <span class='mrsco'>50/1 (7.6)</span></div><div class='mrst'>Sri Lanka need 348 runs</div></div><div class='mrr'><span class='mrp live'>LIVE</span><div><span class='mrcat international'>International</span></div><div class='mrtime'>16 Dec, 02:00 PM</div><div class='mrven'>M. Chinnaswamy Stadium</div></div></a>
-<a class='mrow' data-cat='domestic' href='../../match/179083/'><div class='mrl'><div class='mrs'>Indian Softball Cricket League 2026 · 83rd Match, Group A</div><div class='mrt'><b>KGP</b> <span class='mrsco'>129/6 (8.6)</span> <i>vs</i> <b>VIDK</b> <span class='mrsco'>48/4 (4.6)</span></div><div class='mrst'>Vidarbha Kesari need 82 runs in 24 balls</div></div><div class='mrr'><span class='mrp live'>LIVE</span><div><span class='mrcat domestic'>Domestic</span></div><div class='mrtime'>16 Dec, 05:00 PM</div><div class='mrven'>Acharya Stadium</div></div></a>
+<a class='mrow' data-cat='women' href='../../match/169750/'><div class='mrl'><div class='mrs'>India Women tour of South Africa, 2026 · 1st ODI</div><div class='mrt'><b>INDW</b> <span class='mrsco'>286 (48.2)</span> <i>vs</i> <b>RSAW</b> <span class='mrsco'>122/7 (25.6)</span></div><div class='mrst'>South Africa Women need 165 runs</div></div><div class='mrr'><span class='mrp live'>LIVE</span><div><span class='mrcat women'>Women</span></div><div class='mrtime'>16 Dec, 01:30 PM</div><div class='mrven'>Boland Park</div></div></a>
+<a class='mrow' data-cat='international' href='../../match/151624/'><div class='mrl'><div class='mrs'>India v Sri Lanka · 2nd ODI</div><div class='mrt'><b>IND</b> <span class='mrsco'>397/8 (49.6)</span> <i>vs</i> <b>SL</b> <span class='mrsco'>61/1 (8.5)</span></div><div class='mrst'>Sri Lanka need 337 runs</div></div><div class='mrr'><span class='mrp live'>LIVE</span><div><span class='mrcat international'>International</span></div><div class='mrtime'>16 Dec, 02:00 PM</div><div class='mrven'>M. Chinnaswamy Stadium</div></div></a>
+<a class='mrow' data-cat='domestic' href='../../match/179083/'><div class='mrl'><div class='mrs'>Indian Softball Cricket League 2026 · 83rd Match, Group A</div><div class='mrt'><b>KGP</b> <span class='mrsco'>129/6 (8.6)</span> <i>vs</i> <b>VIDK</b> <span class='mrsco'>49/6 (5.3)</span></div><div class='mrst'>Vidarbha Kesari need 81 runs in 21 balls</div></div><div class='mrr'><span class='mrp live'>LIVE</span><div><span class='mrcat domestic'>Domestic</span></div><div class='mrtime'>16 Dec, 05:00 PM</div><div class='mrven'>Acharya Stadium</div></div></a>
 <div class='empty catempty' style='display:none'>Is section me abhi koi match nahi — Overall me sabhi matches dikhenge.</div>
 </div>
 <div class='tabp' id='tab-up'>
@@ -627,11 +650,11 @@ footer a{color:#79b8ff}
 </div></section>
 <section id='news-section'><div class='sechead'><div><div class='kicker'>Match news</div><h2>News</h2></div><a class='hint' href='../../news/' style='color:#8dffc9;font-weight:700'>Poori news →</a></div>
 <div class='ntgrid'>
-<article class='ntcard'><div class='ntk'>Live khabar</div><h3>INDW vs RSAW LIVE: South Africa Women need 175 runs</h3><p>South Africa Women need 175 runs Score: INDW 286 (48.2 ov) • RSAW 111/6 (22.4 ov). Crease par Sune Luus* 22 (27) batting par hai. Gendbazi Prema Rawat: 2-0-7-1. CRR 4.87 • RRR 6.48 • Target 287 • Partnership 9 (8).</p><div class='nttime'>16 Dec, 07:07 PM IST • CricketBuzz</div></article>
-<article class='ntcard'><div class='ntk'>Top performance</div><h3>Harmanpreet Kaur — 110 (103)</h3><p>India Women ke liye 9 chauke aur 2 chhakke lagaye. Innings score: INDW 286 (48.2 ov).</p><div class='nttime'>16 Dec, 07:07 PM IST • CricketBuzz</div></article>
-<article class='ntcard'><div class='ntk'>Best bowling</div><h3>Marizanne Kapp — 3/46</h3><p>Marizanne Kapp ki gendbazi: 10 over, 2 maiden, 46 run dekar 3 wicket liye.</p><div class='nttime'>16 Dec, 07:07 PM IST • CricketBuzz</div></article>
-<article class='ntcard'><div class='ntk'>Aakhri ball</div><h3>Maidan se taaza: Nadine de Klerk vs Sayali Satghare (Over 0.0)</h3><p>Sayali Satghare to Nadine de Klerk, THATS OUT!! Bowled!!  |  Is match me ab tak 2 chauke, 0 chhakke aur 3 wicket gire hain.</p><div class='nttime'>16 Dec, 07:07 PM IST • CricketBuzz</div></article>
-<article class='ntcard'><div class='ntk'>Agla match</div><h3>IND vs SL — 2nd ODI, Bengaluru, 14:00 IST</h3><p>Agla match Wed, 16 Dec ko hai. Jaise hi match shuru hoga, yahan uski khabar, live score aur ball-by-ball commentary aati rahegi.</p><div class='nttime'>16 Dec, 07:07 PM IST • CricketBuzz</div></article>
+<article class='ntcard'><div class='ntk'>Live khabar</div><h3>INDW vs RSAW LIVE: South Africa Women need 165 runs</h3><p>South Africa Women need 165 runs Score: INDW 286 (48.2 ov) • RSAW 121/7 (25.5 ov). Crease par Caitlin Wyngaard* 6 (11) aur Sune Luus 26 (34) batting par hain. Gendbazi Sayali Satghare: 8-0-43-3. CRR 4.69 • RRR 6.88 • Target 287 • Partnership 10 (18).</p><div class='nttime'>16 Dec, 07:18 PM IST • CricketBuzz</div></article>
+<article class='ntcard'><div class='ntk'>Top performance</div><h3>Harmanpreet Kaur — 110 (103)</h3><p>India Women ke liye 9 chauke aur 2 chhakke lagaye. Innings score: INDW 286 (48.2 ov).</p><div class='nttime'>16 Dec, 07:18 PM IST • CricketBuzz</div></article>
+<article class='ntcard'><div class='ntk'>Best bowling</div><h3>Sayali Satghare — 3/43</h3><p>Sayali Satghare ki gendbazi: 8 over, 0 maiden, 43 run dekar 3 wicket liye.</p><div class='nttime'>16 Dec, 07:18 PM IST • CricketBuzz</div></article>
+<article class='ntcard'><div class='ntk'>Aakhri ball</div><h3>Maidan se taaza: Sune Luus vs Prema Rawat (Over 0.0)</h3><p>Caitlin Wyngaard, right handed bat, comes to the crease  |  Is match me ab tak 1 chauke, 0 chhakke aur 1 wicket gire hain.</p><div class='nttime'>16 Dec, 07:18 PM IST • CricketBuzz</div></article>
+<article class='ntcard'><div class='ntk'>Agla match</div><h3>IND vs SL — 2nd ODI, Bengaluru, 14:00 IST</h3><p>Agla match Wed, 16 Dec ko hai. Jaise hi match shuru hoga, yahan uski khabar, live score aur ball-by-ball commentary aati rahegi.</p><div class='nttime'>16 Dec, 07:18 PM IST • CricketBuzz</div></article>
 </div></section>
 <section id='about'><div class='sechead'><div><div class='kicker'>About</div><h2>CricketBuzz — live cricket, har ball</h2></div></div>
 <div class='card about'>
@@ -651,7 +674,7 @@ footer a{color:#79b8ff}
 <footer>
 <div class='fbrand'><img src='../../assets/logo.jpg' alt='CricketBuzz'><b>CricketBuzz</b> — News &amp; More</div>
 <div>Har over, har ball update. Live data: CricketBuzz. Player photos: CricketBuzz. Stadium & fielding photos: Wikimedia Commons (CC).</div>
-<div>Yeh page automatic update hota hai — last generated 16 Dec, 07:07 PM IST.</div>
+<div>Yeh page automatic update hota hai — last generated 16 Dec, 07:18 PM IST.</div>
 <div>Facebook: <a href='https://www.facebook.com/806962179177907' target='_blank' rel='noopener'>Cricket and other news</a> &nbsp;·&nbsp; Website: <a href='https://pankaj7576.github.io/'>CricketBuzz</a> &nbsp;·&nbsp; <a href='../../news/'>News</a> &nbsp;·&nbsp; <a href='../../privacy/'>Privacy Policy</a></div>
 </footer>
 </main>

@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-16T19:15:11+05:30",
- "generated_ist": "16 Dec, 07:15 PM IST",
+ "generated": "2026-12-16T19:18:09+05:30",
+ "generated_ist": "16 Dec, 07:18 PM IST",
  "match": {
   "id": "151624",
   "label": "IND vs SL",
@@ -9,7 +9,7 @@
   "venue": "M. Chinnaswamy Stadium",
   "city": "Bengaluru",
   "state": "In Progress",
-  "status": "Sri Lanka need 349 runs",
+  "status": "Sri Lanka need 348 runs",
   "start": "2:00 PM",
   "day": "2026-12-16",
   "toss": {
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1797428635097",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Gurnoor Brar, right-arm fast, comes into the attack",
+   "bat": "Kusal Mendis",
+   "bowl": "Gurnoor Brar",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797428635097
+  },
   {
    "k": "t-1797428435171",
    "innings": 2,
@@ -113,6 +124,36 @@
    "kind": "over",
    "runs": 5,
    "ts": 1797428573710
+  },
+  {
+   "k": "2-8.3",
+   "innings": 2,
+   "over": 8.3,
+   "txt": "Gurnoor Brar to Pathum Nissanka, no run, good length delivery on middle, Pathum Nissanka blocks it back to Gurnoor Brar",
+   "bat": "Pathum Nissanka",
+   "bowl": "Gurnoor Brar",
+   "tags": [],
+   "ts": 1797428732433
+  },
+  {
+   "k": "2-8.2",
+   "innings": 2,
+   "over": 8.2,
+   "txt": "Gurnoor Brar to Kusal Mendis, 1 run, fuller in length outside off, driven hard to the right of mid-off. Gill dives to his right and keeps it down to a single",
+   "bat": "Kusal Mendis",
+   "bowl": "Gurnoor Brar",
+   "tags": [],
+   "ts": 1797428678281
+  },
+  {
+   "k": "2-8.1",
+   "innings": 2,
+   "over": 8.1,
+   "txt": "Gurnoor Brar to Kusal Mendis, no run, two sounds as Kusal Mendis gets a thick inside edge on the flick. Was full and on middle, Kusal Mendis can't get it away",
+   "bat": "Kusal Mendis",
+   "bowl": "Gurnoor Brar",
+   "tags": [],
+   "ts": 1797428638368
   },
   {
    "k": "ov-7",
@@ -935,19 +976,19 @@
   {
    "team": "Sri Lanka",
    "short": "SL",
-   "runs": 50,
+   "runs": 49,
    "wickets": 1,
-   "overs": 8.1,
-   "rr": 6.12,
+   "overs": 7.3,
+   "rr": 6.53,
    "batting": [
     {
      "name": "Pathum Nissanka",
      "out": "batting",
      "runs": 21,
-     "balls": 24,
+     "balls": 23,
      "fours": 2,
      "sixes": 1,
-     "sr": 87.5
+     "sr": 91.3
     },
     {
      "name": "Avishka Fernando",
@@ -961,11 +1002,11 @@
     {
      "name": "Kusal Mendis",
      "out": "batting",
-     "runs": 1,
-     "balls": 3,
+     "runs": 0,
+     "balls": 0,
      "fours": 0,
      "sixes": 0,
-     "sr": 33.33
+     "sr": 0
     }
    ],
    "bowling": [
@@ -979,19 +1020,11 @@
     },
     {
      "name": "Mohammed Siraj",
-     "overs": 4,
+     "overs": 3.3,
      "maidens": 0,
-     "runs": 26,
+     "runs": 25,
      "wickets": 1,
-     "econ": 6.5
-    },
-    {
-     "name": "Gurnoor Brar",
-     "overs": 0.1,
-     "maidens": 0,
-     "runs": 0,
-     "wickets": 0,
-     "econ": 0
+     "econ": 7.1
     }
    ],
    "fow": [
