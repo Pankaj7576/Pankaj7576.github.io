@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-16T20:21:07+05:30",
- "generated_ist": "16 Dec, 08:21 PM IST",
+ "generated": "2026-12-16T20:24:06+05:30",
+ "generated_ist": "16 Dec, 08:24 PM IST",
  "match": {
   "id": "151624",
   "label": "IND vs SL",
@@ -9,7 +9,7 @@
   "venue": "M. Chinnaswamy Stadium",
   "city": "Bengaluru",
   "state": "In Progress",
-  "status": "Sri Lanka need 255 runs",
+  "status": "Sri Lanka need 254 runs",
   "start": "2:00 PM",
   "day": "2026-12-16",
   "toss": {
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1797432671250",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "He's coming from round the wicket. There's a slip in place",
+   "bat": "SL",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797432671250
+  },
   {
    "k": "t-1797432482346",
    "innings": 2,
@@ -333,6 +344,26 @@
    "kind": "over",
    "runs": 5,
    "ts": 1797432598325
+  },
+  {
+   "k": "2-23.2",
+   "innings": 2,
+   "over": 23.2,
+   "txt": "Jasprit Bumrah to Dunith Wellalage, no run, 134.5ks good length ball close to off, Wellalage blocks it to the off-side",
+   "bat": "Dunith Wellalage",
+   "bowl": "Jasprit Bumrah",
+   "tags": [],
+   "ts": 1797432727934
+  },
+  {
+   "k": "2-23.1",
+   "innings": 2,
+   "over": 23.1,
+   "txt": "Jasprit Bumrah to Dunith Wellalage, no run",
+   "bat": "Dunith Wellalage",
+   "bowl": "Jasprit Bumrah",
+   "tags": [],
+   "ts": 1797432657927
   },
   {
    "k": "ov-22",
@@ -868,39 +899,17 @@
    "kind": "over",
    "runs": 4,
    "ts": 1797430768401
-  },
-  {
-   "k": "2-15.6",
-   "innings": 2,
-   "over": 15.6,
-   "txt": "Nitish Reddy to Dasun Shanaka, no run, end of a good over. Just two coming off it. Pitched up outside off, Dasun Shanaka drives it straight to covers",
-   "bat": "Dasun Shanaka",
-   "bowl": "Nitish Kumar Reddy",
-   "tags": [],
-   "ts": 1797431013523
-  },
-  {
-   "k": "2-15.5",
-   "innings": 2,
-   "over": 15.5,
-   "txt": "Nitish Reddy to Dasun Shanaka, no run",
-   "bat": "Dasun Shanaka",
-   "bowl": "Nitish Kumar Reddy",
-   "tags": [],
-   "ts": 1797430973350
-  },
-  {
-   "k": "2-15.4",
-   "innings": 2,
-   "over": 15.4,
-   "txt": "Nitish Reddy to Dasun Shanaka, no run, full and outside off, driven straight to mid-off",
-   "bat": "Dasun Shanaka",
-   "bowl": "Nitish Kumar Reddy",
-   "tags": [],
-   "ts": 1797430939235
   }
  ],
  "posts": [
+  {
+   "file": "live_151624_2021.jpg",
+   "label": "Over 23 • Ishan Kishan",
+   "kind": "LIVE",
+   "ts": "2026-12-16T20:21",
+   "link": "posted",
+   "img": "images/live_151624_2021.jpg"
+  },
   {
    "file": "hit_151624_s1797431887878.jpg",
    "label": "Big hit",
@@ -988,14 +997,6 @@
    "ts": "2026-12-16T18:51",
    "link": "posted",
    "img": "images/hit_151624_s1797426927592.jpg"
-  },
-  {
-   "file": "live_151624_1806.jpg",
-   "label": "Over 50 • Dasun Shanaka",
-   "kind": "LIVE",
-   "ts": "2026-12-16T18:06",
-   "link": "posted",
-   "img": "images/live_151624_1806.jpg"
   }
  ],
  "innings": [
@@ -1212,9 +1213,9 @@
   {
    "team": "Sri Lanka",
    "short": "SL",
-   "runs": 140,
+   "runs": 141,
    "wickets": 6,
-   "overs": 22.3,
+   "overs": 22.4,
    "rr": 6.22,
    "batting": [
     {
@@ -1279,6 +1280,15 @@
      "fours": 0,
      "sixes": 0,
      "sr": 25
+    },
+    {
+     "name": "Dunith Wellalage",
+     "out": "batting",
+     "runs": 1,
+     "balls": 1,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 100
     }
    ],
    "bowling": [
@@ -1308,9 +1318,9 @@
     },
     {
      "name": "Ravindra Jadeja",
-     "overs": 5.3,
+     "overs": 5.4,
      "maidens": 0,
-     "runs": 30,
+     "runs": 31,
      "wickets": 1,
      "econ": 5.5
     },
