@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-16T20:01:19+05:30",
- "generated_ist": "16 Dec, 08:01 PM IST",
+ "generated": "2026-12-16T20:12:24+05:30",
+ "generated_ist": "16 Dec, 08:12 PM IST",
  "match": {
   "id": "169750",
   "label": "INDW vs RSAW",
@@ -9,7 +9,7 @@
   "venue": "Boland Park",
   "city": "Paarl",
   "state": "In Progress",
-  "status": "South Africa Women need 108 runs in 73 balls",
+  "status": "South Africa Women need 93 runs in 56 balls",
   "start": "1:30 PM",
   "day": "2026-12-16",
   "toss": {
@@ -37,246 +37,250 @@
  },
  "balls": [
   {
-   "k": "t-1797431426958",
+   "k": "t-1797431956921",
    "innings": 2,
    "over": 0.0,
-   "txt": "Shafali Verma to Sune Luus, THATS OUT!! Caught!!",
-   "bat": "Sune Luus",
+   "txt": "Sayali Satghare [8.0-0-43-3] is back into the attack",
+   "bat": "Ayabonga Khaka",
+   "bowl": "Sayali Satghare",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797431956921
+  },
+  {
+   "k": "t-1797431488402",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Ayabonga Khaka, right handed bat, comes to the crease",
+   "bat": "Ayabonga Khaka",
    "bowl": "Shafali Verma",
    "tags": [],
    "kind": "text",
-   "ts": 1797431426958
+   "ts": 1797431488402
   },
   {
-   "k": "t-1797430966886",
+   "k": "ov-40",
    "innings": 2,
-   "over": 0.0,
-   "txt": "Shafali Verma, right-arm off break, comes into the attack",
-   "bat": "Sune Luus",
-   "bowl": "Shafali Verma",
-   "tags": [],
-   "kind": "text",
-   "ts": 1797430966886
-  },
-  {
-   "k": "ov-37",
-   "innings": 2,
-   "over": 37.99,
-   "txt": "Over 37 — 1 1 2 0 1 1",
+   "over": 40.99,
+   "txt": "Over 40 — 1 1 0 0 4 0",
    "bat": "",
    "bowl": "",
    "tags": [],
    "kind": "over",
    "runs": 6,
-   "ts": 1797431292774
+   "ts": 1797431906047
+  },
+  {
+   "k": "2-40.4",
+   "innings": 2,
+   "over": 40.4,
+   "txt": "Sayali Satghare to Ayabonga Khaka, no run",
+   "bat": "Ayabonga Khaka",
+   "bowl": "Sayali Satghare",
+   "tags": [],
+   "ts": 1797432064402
+  },
+  {
+   "k": "2-40.3",
+   "innings": 2,
+   "over": 40.3,
+   "txt": "Sayali Satghare to Ayabonga Khaka, no run, slow on a length around off, defended",
+   "bat": "Ayabonga Khaka",
+   "bowl": "Sayali Satghare",
+   "tags": [],
+   "ts": 1797432031628
+  },
+  {
+   "k": "2-40.2",
+   "innings": 2,
+   "over": 40.2,
+   "txt": "Sayali Satghare to Ayabonga Khaka, no run, very full outside off, Khaka swings hard and drags it off the inside half onto the foot",
+   "bat": "Ayabonga Khaka",
+   "bowl": "Sayali Satghare",
+   "tags": [],
+   "ts": 1797431996991
+  },
+  {
+   "k": "2-40.1",
+   "innings": 2,
+   "over": 40.1,
+   "txt": "Sayali Satghare to Ayabonga Khaka, FOUR, short and wide, real loosener that sits up and Khaka slaps it through the off-side ring. No one in the deep there",
+   "bat": "Ayabonga Khaka",
+   "bowl": "Sayali Satghare",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797431965465
+  },
+  {
+   "k": "ov-39",
+   "innings": 2,
+   "over": 39.99,
+   "txt": "Over 39 — 0 4 1 0 0 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 5,
+   "ts": 1797431719436
+  },
+  {
+   "k": "2-39.6",
+   "innings": 2,
+   "over": 39.6,
+   "txt": "Shafali Verma to Caitlin Wyngaard, no run, full on off, driven down the pitch",
+   "bat": "Caitlin Wyngaard",
+   "bowl": "Shafali Verma",
+   "tags": [],
+   "ts": 1797431906045
+  },
+  {
+   "k": "2-39.5",
+   "innings": 2,
+   "over": 39.5,
+   "txt": "Shafali Verma to Caitlin Wyngaard, FOUR, over the wicket, floated up close to off and Wyngaard lofts it wide of long-on. \"Keep it on the stumps, she'll get out\" was the advice from Richa before this delivery",
+   "bat": "Caitlin Wyngaard",
+   "bowl": "Shafali Verma",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797431874494
+  },
+  {
+   "k": "2-39.4",
+   "innings": 2,
+   "over": 39.4,
+   "txt": "Shafali Verma to Caitlin Wyngaard, no run, \"let her hit\" was the message from Richa and Shafali responds with a very slow delivery at 68kph. It's drifting away wide of off and Wyngaard leaves",
+   "bat": "Caitlin Wyngaard",
+   "bowl": "Shafali Verma",
+   "tags": [],
+   "ts": 1797431849365
+  },
+  {
+   "k": "2-39.3",
+   "innings": 2,
+   "over": 39.3,
+   "txt": "Shafali Verma to Caitlin Wyngaard, no run, round the wicket, length ball on middle, blocked",
+   "bat": "Caitlin Wyngaard",
+   "bowl": "Shafali Verma",
+   "tags": [],
+   "ts": 1797431833565
+  },
+  {
+   "k": "2-39.2",
+   "innings": 2,
+   "over": 39.2,
+   "txt": "Shafali Verma to Ayabonga Khaka, 1 run, 95kph, back of a length on middle and leg, probably seam-up, and it's whipped to deep square leg",
+   "bat": "Ayabonga Khaka",
+   "bowl": "Shafali Verma",
+   "tags": [],
+   "ts": 1797431807607
+  },
+  {
+   "k": "2-39.1",
+   "innings": 2,
+   "over": 39.1,
+   "txt": "Shafali Verma to Caitlin Wyngaard, 1 run, length ball sliding away outside off, driven to long-off",
+   "bat": "Caitlin Wyngaard",
+   "bowl": "Shafali Verma",
+   "tags": [],
+   "ts": 1797431769900
+  },
+  {
+   "k": "ov-38",
+   "innings": 2,
+   "over": 38.99,
+   "txt": "Over 38 — 0 1 0 1 W 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 2,
+   "ts": 1797431538422
+  },
+  {
+   "k": "2-38.6",
+   "innings": 2,
+   "over": 38.6,
+   "txt": "Prema Rawat to Ayabonga Khaka, no run, overpitched outside off, driven firmly and Shafali does really well with a one-handed diving stop at mid-off. She was standing fairly close and had to bring out the dive",
+   "bat": "Ayabonga Khaka",
+   "bowl": "Prema Rawat",
+   "tags": [],
+   "ts": 1797431719434
+  },
+  {
+   "k": "2-38.5",
+   "innings": 2,
+   "over": 38.5,
+   "txt": "Prema Rawat to Ayabonga Khaka, no run, some width outside off, Khaka goes back and cuts to backward point",
+   "bat": "Ayabonga Khaka",
+   "bowl": "Prema Rawat",
+   "tags": [],
+   "ts": 1797431697419
+  },
+  {
+   "k": "2-38.4",
+   "innings": 2,
+   "over": 38.4,
+   "txt": "Prema Rawat to Ayabonga Khaka, no run, full at the stumps, defended forward",
+   "bat": "Ayabonga Khaka",
+   "bowl": "Prema Rawat",
+   "tags": [],
+   "ts": 1797431677112
+  },
+  {
+   "k": "2-38.3",
+   "innings": 2,
+   "over": 38.3,
+   "txt": "Prema Rawat to Caitlin Wyngaard, 1 run, driven to long-off who is now pushed back",
+   "bat": "Caitlin Wyngaard",
+   "bowl": "Prema Rawat",
+   "tags": [],
+   "ts": 1797431645329
+  },
+  {
+   "k": "2-38.2",
+   "innings": 2,
+   "over": 38.2,
+   "txt": "Prema Rawat to Caitlin Wyngaard, FOUR, lofted over mid-off! Tossed up outside off, Wyngaard doesn't get it off the middle as she looks to loft down the ground, but she gets enough, slicing it off the outside half over the fielder",
+   "bat": "Caitlin Wyngaard",
+   "bowl": "Prema Rawat",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797431609402
+  },
+  {
+   "k": "2-38.1",
+   "innings": 2,
+   "over": 38.1,
+   "txt": "Prema Rawat to Caitlin Wyngaard, no run, tossed up and drifting in on middle, defended",
+   "bat": "Caitlin Wyngaard",
+   "bowl": "Prema Rawat",
+   "tags": [],
+   "ts": 1797431587866
+  },
+  {
+   "k": "2-37.6",
+   "innings": 2,
+   "over": 37.6,
+   "txt": "Shafali Verma to Ayabonga Khaka, no run, length ball on the pads at 82kph, Khaka blocks from the crease",
+   "bat": "Ayabonga Khaka",
+   "bowl": "Shafali Verma",
+   "tags": [],
+   "ts": 1797431538420
   },
   {
    "k": "2-37.5",
    "innings": 2,
    "over": 37.5,
-   "txt": "Shafali Verma to Sune Luus, out Caught by Kranti Gaud!! Finally the partnership is broken as Luus holes out! Tossed up from round the wicket, she steps out for a lofted shot but doesn't get enough on it.Sune Luus c Kranti Gaud b Shafali Verma 55(62) [4s-4 6s-1]",
+   "txt": "Shafali Verma to Sune Luus, out Caught by Kranti Gaud!! Finally the partnership is broken as Luus holes out! Tossed up from round the wicket, she steps out for a lofted shot but doesn't get enough on it. Taken nicely at the long-on boundary with the reverse-cup. Gaud had to move across to her left and she judged it well. Sune Luus c Kranti Gaud b Shafali Verma 55(62) [4s-4 6s-1]",
    "bat": "Sune Luus",
    "bowl": "Shafali Verma",
    "tags": [
     "W"
    ],
    "ts": 1797431427678
-  },
-  {
-   "k": "2-37.4",
-   "innings": 2,
-   "over": 37.4,
-   "txt": "Shafali Verma to Caitlin Wyngaard, 1 run, slow and loopy outside off, driven to long-on",
-   "bat": "Caitlin Wyngaard",
-   "bowl": "Shafali Verma",
-   "tags": [],
-   "ts": 1797431399788
-  },
-  {
-   "k": "2-37.3",
-   "innings": 2,
-   "over": 37.3,
-   "txt": "Shafali Verma to Caitlin Wyngaard, no run, floated up on off, driven back to Shafali",
-   "bat": "Caitlin Wyngaard",
-   "bowl": "Shafali Verma",
-   "tags": [],
-   "ts": 1797431381059
-  },
-  {
-   "k": "2-37.2",
-   "innings": 2,
-   "over": 37.2,
-   "txt": "Shafali Verma to Sune Luus, 1 run, slightly short, pulled to deep midwicket",
-   "bat": "Sune Luus",
-   "bowl": "Shafali Verma",
-   "tags": [],
-   "ts": 1797431358334
-  },
-  {
-   "k": "2-37.1",
-   "innings": 2,
-   "over": 37.1,
-   "txt": "Shafali Verma to Sune Luus, no run, width outside off, Luus cuts to short third",
-   "bat": "Sune Luus",
-   "bowl": "Shafali Verma",
-   "tags": [],
-   "ts": 1797431335961
-  },
-  {
-   "k": "ov-36",
-   "innings": 2,
-   "over": 36.99,
-   "txt": "Over 36 — 1 4 0 0 0 1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 6,
-   "ts": 1797431120143
-  },
-  {
-   "k": "2-36.6",
-   "innings": 2,
-   "over": 36.6,
-   "txt": "Prema Rawat to Sune Luus, 1 run, floated up full, driven to long-on",
-   "bat": "Sune Luus",
-   "bowl": "Prema Rawat",
-   "tags": [],
-   "ts": 1797431292772
-  },
-  {
-   "k": "2-36.5",
-   "innings": 2,
-   "over": 36.5,
-   "txt": "Prema Rawat to Caitlin Wyngaard, 1 run, tucked off the pads through midwicket",
-   "bat": "Caitlin Wyngaard",
-   "bowl": "Prema Rawat",
-   "tags": [],
-   "ts": 1797431269517
-  },
-  {
-   "k": "2-36.4",
-   "innings": 2,
-   "over": 36.4,
-   "txt": "Prema Rawat to Caitlin Wyngaard, no run, slightly short, blocked from the crease",
-   "bat": "Caitlin Wyngaard",
-   "bowl": "Prema Rawat",
-   "tags": [],
-   "ts": 1797431248618
-  },
-  {
-   "k": "2-36.3",
-   "innings": 2,
-   "over": 36.3,
-   "txt": "Prema Rawat to Caitlin Wyngaard, 2 runs, did that carry? Tossed up wide of off, Wyngaard goes chasing for a drive and it balloons off a thick edge in front of short third. Was always dying on the fielder but she seemed to get there with a dive",
-   "bat": "Caitlin Wyngaard",
-   "bowl": "Prema Rawat",
-   "tags": [],
-   "ts": 1797431229682
-  },
-  {
-   "k": "2-36.2",
-   "innings": 2,
-   "over": 36.2,
-   "txt": "Prema Rawat to Sune Luus, 1 run, good length outside off, Luus cuts to sweeper",
-   "bat": "Sune Luus",
-   "bowl": "Prema Rawat",
-   "tags": [],
-   "ts": 1797431201376
-  },
-  {
-   "k": "2-36.1",
-   "innings": 2,
-   "over": 36.1,
-   "txt": "Prema Rawat to Caitlin Wyngaard, 1 run, floated up full, driven to long-on",
-   "bat": "Caitlin Wyngaard",
-   "bowl": "Prema Rawat",
-   "tags": [],
-   "ts": 1797431173993
-  },
-  {
-   "k": "ov-35",
-   "innings": 2,
-   "over": 35.99,
-   "txt": "Over 35 — 4 0 0 0 0 0",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 4,
-   "ts": 1797430907036
-  },
-  {
-   "k": "2-35.6",
-   "innings": 2,
-   "over": 35.6,
-   "txt": "Shafali Verma to Caitlin Wyngaard, 1 run, sloppy from the captain as she goes for a lazy one-handed pick-up. Tossed up on a length, Wyngaard drags the pull to the right of short midwicket and Mandhana fumbles",
-   "bat": "Caitlin Wyngaard",
-   "bowl": "Shafali Verma",
-   "tags": [],
-   "ts": 1797431120141
-  },
-  {
-   "k": "2-35.5",
-   "innings": 2,
-   "over": 35.5,
-   "txt": "Shafali Verma to Caitlin Wyngaard, no run, 77kph, length ball sliding away, punched to short extra",
-   "bat": "Caitlin Wyngaard",
-   "bowl": "Shafali Verma",
-   "tags": [],
-   "ts": 1797431088291
-  },
-  {
-   "k": "2-35.4",
-   "innings": 2,
-   "over": 35.4,
-   "txt": "Shafali Verma to Caitlin Wyngaard, no run, length ball sliding away outside off, punched to point",
-   "bat": "Caitlin Wyngaard",
-   "bowl": "Shafali Verma",
-   "tags": [],
-   "ts": 1797431067481
-  },
-  {
-   "k": "2-35.3",
-   "innings": 2,
-   "over": 35.3,
-   "txt": "Shafali Verma to Caitlin Wyngaard, no run, round the wicket now, very full outside off and Wyngaard squeezes it out",
-   "bat": "Caitlin Wyngaard",
-   "bowl": "Shafali Verma",
-   "tags": [],
-   "ts": 1797431052870
-  },
-  {
-   "k": "2-35.2",
-   "innings": 2,
-   "over": 35.2,
-   "txt": "Shafali Verma to Caitlin Wyngaard, FOUR, nicely driven down the ground, beats mid-off and runs away. Was floated up outside off and Wyngaard timed the drive really well",
-   "bat": "Caitlin Wyngaard",
-   "bowl": "Shafali Verma",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797431020731
-  },
-  {
-   "k": "2-35.1",
-   "innings": 2,
-   "over": 35.1,
-   "txt": "Shafali Verma to Sune Luus, 1 run, tossed up on a length outside off, Luus cuts to the right of deep point",
-   "bat": "Sune Luus",
-   "bowl": "Shafali Verma",
-   "tags": [],
-   "ts": 1797430993351
-  },
-  {
-   "k": "2-34.6",
-   "innings": 2,
-   "over": 34.6,
-   "txt": "Prema Rawat to Caitlin Wyngaard, no run, 75kph, length ball turning away outside off, pushed to mid-off",
-   "bat": "Caitlin Wyngaard",
-   "bowl": "Prema Rawat",
-   "tags": [],
-   "ts": 1797430907034
   }
  ],
  "posts": []
