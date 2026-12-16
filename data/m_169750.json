@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-16T20:23:07+05:30",
- "generated_ist": "16 Dec, 08:23 PM IST",
+ "generated": "2026-12-16T20:34:05+05:30",
+ "generated_ist": "16 Dec, 08:34 PM IST",
  "match": {
   "id": "169750",
   "label": "INDW vs RSAW",
@@ -8,8 +8,8 @@
   "series": "India Women tour of South Africa, 2026",
   "venue": "Boland Park",
   "city": "Paarl",
-  "state": "In Progress",
-  "status": "South Africa Women need 86 runs in 39 balls",
+  "state": "Complete",
+  "status": "India Women won by 80 runs",
   "start": "1:30 PM",
   "day": "2026-12-16",
   "toss": {
@@ -17,7 +17,7 @@
    "tossWinnerName": "India Women",
    "decision": "Batting"
   },
-  "result": "",
+  "result": "India Women won by 80 runs",
   "team1": "South Africa Women",
   "team2": "India Women",
   "team1s": "RSAW",
@@ -37,6 +37,72 @@
  },
  "balls": [
   {
+   "k": "t-1797433210500",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "17:00 Local Time, 15:00 GMT, 20:30 IST: A comprehensive win for the visitors in this first ODI. The pitch was on the slower side and it favoured their slower bowlers who enjoy bowling on such surfaces. After Harmanpreet's hundred set things up with the bat, Shree Charani dominated with the ball returning with figures of 3/27. Sayali Satghare also used her cutters to good effect, picking up a 3-fer as well.",
+   "bat": "RSAW",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797433210500
+  },
+  {
+   "k": "t-1797433110304",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Prema Rawat to Nonkululeko Mlaba, THATS OUT!! Run Out!!",
+   "bat": "Nonkululeko Mlaba",
+   "bowl": "Prema Rawat",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797433110304
+  },
+  {
+   "k": "t-1797433037730",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Run out check sent upstairs.",
+   "bat": "RSAW",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797433037730
+  },
+  {
+   "k": "t-1797432975147",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "\"She'll get out if you flight the ball\" says Richa",
+   "bat": "RSAW",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797432975147
+  },
+  {
+   "k": "t-1797432914922",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Prema Rawat [8.0-0-29-1] is back into the attack",
+   "bat": "Ayabonga Khaka",
+   "bowl": "Prema Rawat",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797432914922
+  },
+  {
+   "k": "t-1797432780275",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Nonkululeko Mlaba, right handed bat, comes to the crease",
+   "bat": "Nonkululeko Mlaba",
+   "bowl": "Shree Charani",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797432780275
+  },
+  {
    "k": "t-1797432685689",
    "innings": 2,
    "over": 0.0,
@@ -48,15 +114,68 @@
    "ts": 1797432685689
   },
   {
-   "k": "t-1797432198003",
+   "k": "ov-44",
    "innings": 2,
-   "over": 0.0,
-   "txt": "Shree Charani [7.0-2-21-2] is back into the attack",
-   "bat": "Ayabonga Khaka",
-   "bowl": "Shree Charani",
+   "over": 44.99,
+   "txt": "Over 44 — 0 0 W 0 0 4",
+   "bat": "",
+   "bowl": "",
    "tags": [],
-   "kind": "text",
-   "ts": 1797432198003
+   "kind": "over",
+   "runs": 4,
+   "ts": 1797432849140
+  },
+  {
+   "k": "2-44.5",
+   "innings": 2,
+   "over": 44.5,
+   "txt": "Prema Rawat to Nonkululeko Mlaba, out Nonkululeko Mlaba Run Out!! Run out check sent upstairs. Tossed up and dipping on Mlaba as she steps out for a lofted shot. It turns away, takes a thick edge and drops short of backward point. Mlaba wanted the run, only to be sent back and she's in trouble here. Yes, she's out of her ground despite a dive. That's the game for India. Nonkululeko Mlaba run out (Sayali Satghare/Richa Ghosh) 4(7) [4s-1]",
+   "bat": "Nonkululeko Mlaba",
+   "bowl": "Prema Rawat",
+   "tags": [
+    "W"
+   ],
+   "ts": 1797433111060
+  },
+  {
+   "k": "2-44.4",
+   "innings": 2,
+   "over": 44.4,
+   "txt": "Prema Rawat to Nonkululeko Mlaba, no run, plenty of air on this, Mlaba swings across the line and misses. It somehow bounces over the top of the stumps",
+   "bat": "Nonkululeko Mlaba",
+   "bowl": "Prema Rawat",
+   "tags": [],
+   "ts": 1797432983231
+  },
+  {
+   "k": "2-44.3",
+   "innings": 2,
+   "over": 44.3,
+   "txt": "Prema Rawat to Nonkululeko Mlaba, no run, tossed up and turning away, left alone",
+   "bat": "Nonkululeko Mlaba",
+   "bowl": "Prema Rawat",
+   "tags": [],
+   "ts": 1797432963712
+  },
+  {
+   "k": "2-44.2",
+   "innings": 2,
+   "over": 44.2,
+   "txt": "Prema Rawat to Nonkululeko Mlaba, no run, length ball turning away, defended back",
+   "bat": "Nonkululeko Mlaba",
+   "bowl": "Prema Rawat",
+   "tags": [],
+   "ts": 1797432946522
+  },
+  {
+   "k": "2-44.1",
+   "innings": 2,
+   "over": 44.1,
+   "txt": "Prema Rawat to Ayabonga Khaka, 1 run, tossed up full, Khaka lofts it down the ground and it lands right between mid-off and mid-on. Kranti chases it down and flicks it back",
+   "bat": "Ayabonga Khaka",
+   "bowl": "Prema Rawat",
+   "tags": [],
+   "ts": 1797432925587
   },
   {
    "k": "ov-43",
@@ -69,6 +188,38 @@
    "kind": "over",
    "runs": 4,
    "ts": 1797432569123
+  },
+  {
+   "k": "2-43.6",
+   "innings": 2,
+   "over": 43.6,
+   "txt": "Shree Charani to Nonkululeko Mlaba, FOUR, \"catch\" is the cry but it's over the top of mid-on! Floated up in the slot, Mlaba doesn't hold back and lofts it over the infield",
+   "bat": "Nonkululeko Mlaba",
+   "bowl": "Shree Charani",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797432849138
+  },
+  {
+   "k": "2-43.5",
+   "innings": 2,
+   "over": 43.5,
+   "txt": "Shree Charani to Nonkululeko Mlaba, no run, tossed up on off, turns away and beats the bat",
+   "bat": "Nonkululeko Mlaba",
+   "bowl": "Shree Charani",
+   "tags": [],
+   "ts": 1797432822137
+  },
+  {
+   "k": "2-43.4",
+   "innings": 2,
+   "over": 43.4,
+   "txt": "Shree Charani to Nonkululeko Mlaba, no run, drifting down leg, Mlaba misses the slog and is hit on the pad. Clearly missing leg",
+   "bat": "Nonkululeko Mlaba",
+   "bowl": "Shree Charani",
+   "tags": [],
+   "ts": 1797432798893
   },
   {
    "k": "2-43.3",
@@ -103,18 +254,6 @@
    "ts": 1797432631904
   },
   {
-   "k": "ov-42",
-   "innings": 2,
-   "over": 42.99,
-   "txt": "Over 42 — 2 0 0 0 0 0",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 2,
-   "ts": 1797432305660
-  },
-  {
    "k": "2-42.6",
    "innings": 2,
    "over": 42.6,
@@ -133,138 +272,6 @@
    "bowl": "Sayali Satghare",
    "tags": [],
    "ts": 1797432538172
-  },
-  {
-   "k": "2-42.4",
-   "innings": 2,
-   "over": 42.4,
-   "txt": "Sayali Satghare to Caitlin Wyngaard, 1 run, full outside off, driven to long-off",
-   "bat": "Caitlin Wyngaard",
-   "bowl": "Sayali Satghare",
-   "tags": [],
-   "ts": 1797432511134
-  },
-  {
-   "k": "2-42.3",
-   "innings": 2,
-   "over": 42.3,
-   "txt": "Sayali Satghare to Ayabonga Khaka, 1 run, nicely cut away to sweeper cover",
-   "bat": "Ayabonga Khaka",
-   "bowl": "Sayali Satghare",
-   "tags": [],
-   "ts": 1797432441989
-  },
-  {
-   "k": "2-42.2",
-   "innings": 2,
-   "over": 42.2,
-   "txt": "Sayali Satghare to Caitlin Wyngaard, 1 run, slower length ball on middle, Wyngaard bunts it through midwicket",
-   "bat": "Caitlin Wyngaard",
-   "bowl": "Sayali Satghare",
-   "tags": [],
-   "ts": 1797432405761
-  },
-  {
-   "k": "2-42.1",
-   "innings": 2,
-   "over": 42.1,
-   "txt": "Sayali Satghare to Caitlin Wyngaard, no run, good length on middle and leg, slower one, Wyngaard defends",
-   "bat": "Caitlin Wyngaard",
-   "bowl": "Sayali Satghare",
-   "tags": [],
-   "ts": 1797432369042
-  },
-  {
-   "k": "ov-41",
-   "innings": 2,
-   "over": 41.99,
-   "txt": "Over 41 — 4 0 0 0 0 1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 5,
-   "ts": 1797432133135
-  },
-  {
-   "k": "2-41.6",
-   "innings": 2,
-   "over": 41.6,
-   "txt": "Shree Charani to Ayabonga Khaka, no run, full on off, pushed back to Charani",
-   "bat": "Ayabonga Khaka",
-   "bowl": "Shree Charani",
-   "tags": [],
-   "ts": 1797432305658
-  },
-  {
-   "k": "2-41.5",
-   "innings": 2,
-   "over": 41.5,
-   "txt": "Shree Charani to Ayabonga Khaka, no run, short outside off, Khaka cuts to point",
-   "bat": "Ayabonga Khaka",
-   "bowl": "Shree Charani",
-   "tags": [],
-   "ts": 1797432284893
-  },
-  {
-   "k": "2-41.4",
-   "innings": 2,
-   "over": 41.4,
-   "txt": "Shree Charani to Ayabonga Khaka, no run, full on off, defended forward",
-   "bat": "Ayabonga Khaka",
-   "bowl": "Shree Charani",
-   "tags": [],
-   "ts": 1797432260699
-  },
-  {
-   "k": "2-41.3",
-   "innings": 2,
-   "over": 41.3,
-   "txt": "Shree Charani to Ayabonga Khaka, no run, tossed up and drifting in on middle, pushed down the pitch",
-   "bat": "Ayabonga Khaka",
-   "bowl": "Shree Charani",
-   "tags": [],
-   "ts": 1797432242059
-  },
-  {
-   "k": "2-41.2",
-   "innings": 2,
-   "over": 41.2,
-   "txt": "Shree Charani to Ayabonga Khaka, no run, drifting into the pads, defended to short midwicket",
-   "bat": "Ayabonga Khaka",
-   "bowl": "Shree Charani",
-   "tags": [],
-   "ts": 1797432225219
-  },
-  {
-   "k": "2-41.1",
-   "innings": 2,
-   "over": 41.1,
-   "txt": "Shree Charani to Ayabonga Khaka, 2 runs, drifting down leg, Khaka goes back and clips it behind square, easy two",
-   "bat": "Ayabonga Khaka",
-   "bowl": "Shree Charani",
-   "tags": [],
-   "ts": 1797432208518
-  },
-  {
-   "k": "2-40.6",
-   "innings": 2,
-   "over": 40.6,
-   "txt": "Sayali Satghare to Ayabonga Khaka, 1 run, dipping full toss down leg, Khaka swings it down to fine leg",
-   "bat": "Ayabonga Khaka",
-   "bowl": "Sayali Satghare",
-   "tags": [],
-   "ts": 1797432133133
-  },
-  {
-   "k": "2-40.5",
-   "innings": 2,
-   "over": 40.5,
-   "txt": "Sayali Satghare to Ayabonga Khaka, no run, back of a length outside off, punched off the back foot to short extra",
-   "bat": "Ayabonga Khaka",
-   "bowl": "Sayali Satghare",
-   "tags": [],
-   "ts": 1797432098717
   }
  ],
  "posts": []
