@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-16T14:33:08+05:30",
- "generated_ist": "16 Dec, 02:33 PM IST",
+ "generated": "2026-12-16T14:36:16+05:30",
+ "generated_ist": "16 Dec, 02:36 PM IST",
  "match": {
   "id": "151624",
   "label": "IND vs SL",
@@ -36,6 +36,28 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1797411862193",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "One slip in place for Dunith Wellalage.",
+   "bat": "IND",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797411862193
+  },
+  {
+   "k": "t-1797411843588",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Dunith Wellalage, Left arm orthodox, comes into the attack",
+   "bat": "Shubman Gill",
+   "bowl": "Dunith Wellalage",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797411843588
+  },
   {
    "k": "t-1797410146683",
    "innings": 1,
@@ -256,6 +278,46 @@
    "kind": "over",
    "runs": 11,
    "ts": 1797411759477
+  },
+  {
+   "k": "1-7.4",
+   "innings": 1,
+   "over": 7.4,
+   "txt": "Dunith Wellalage to Rohit Sharma, 1 run, to deep backward point",
+   "bat": "Rohit Sharma",
+   "bowl": "Dunith Wellalage",
+   "tags": [],
+   "ts": 1797411939996
+  },
+  {
+   "k": "1-7.3",
+   "innings": 1,
+   "over": 7.3,
+   "txt": "Dunith Wellalage to Rohit Sharma, 2 runs, quicker delivery on the pads, Rohit Sharma skips down the track and chips it to deep mid-wicket",
+   "bat": "Rohit Sharma",
+   "bowl": "Dunith Wellalage",
+   "tags": [],
+   "ts": 1797411910718
+  },
+  {
+   "k": "1-7.2",
+   "innings": 1,
+   "over": 7.2,
+   "txt": "Dunith Wellalage to Rohit Sharma, no run, flighted delivery just outside off, Rohit Sharma presses forward and blocks it to covers",
+   "bat": "Rohit Sharma",
+   "bowl": "Dunith Wellalage",
+   "tags": [],
+   "ts": 1797411884337
+  },
+  {
+   "k": "1-7.1",
+   "innings": 1,
+   "over": 7.1,
+   "txt": "Dunith Wellalage to Shubman Gill, 1 run, tossed up delivery on off-stump, driven down to long-off",
+   "bat": "Shubman Gill",
+   "bowl": "Dunith Wellalage",
+   "tags": [],
+   "ts": 1797411854317
   },
   {
    "k": "ov-6",
@@ -768,6 +830,14 @@
  ],
  "posts": [
   {
+   "file": "hit_151624_s1797411624802.jpg",
+   "label": "Reel",
+   "kind": "REEL",
+   "ts": "2026-12-16T14:34",
+   "link": "posted",
+   "img": "images/hit_151624_s1797411624802.jpg"
+  },
+  {
    "file": "hit_151624_s1797411381471.jpg",
    "label": "Big hit",
    "kind": "HIT",
@@ -804,19 +874,19 @@
   {
    "team": "India",
    "short": "IND",
-   "runs": 47,
+   "runs": 51,
    "wickets": 0,
-   "overs": 6.3,
-   "rr": 7.23,
+   "overs": 7,
+   "rr": 7.29,
    "batting": [
     {
      "name": "Rohit Sharma",
      "out": "batting",
-     "runs": 30,
-     "balls": 25,
-     "fours": 2,
+     "runs": 34,
+     "balls": 28,
+     "fours": 3,
      "sixes": 2,
-     "sr": 120
+     "sr": 121.43
     },
     {
      "name": "Shubman Gill",
@@ -831,11 +901,11 @@
    "bowling": [
     {
      "name": "Asitha Fernando",
-     "overs": 3.3,
+     "overs": 4,
      "maidens": 0,
-     "runs": 22,
+     "runs": 26,
      "wickets": 0,
-     "econ": 6.3
+     "econ": 6.5
     },
     {
      "name": "Dilshan Madushanka",
