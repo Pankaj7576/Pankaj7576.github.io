@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-16T16:28:05+05:30",
- "generated_ist": "16 Dec, 04:28 PM IST",
+ "generated": "2026-12-16T16:35:12+05:30",
+ "generated_ist": "16 Dec, 04:35 PM IST",
  "match": {
   "id": "165701",
   "label": "UP vs KER",
@@ -8,8 +8,8 @@
   "series": "Vijay Hazare Trophy Elite 2026-27",
   "venue": "Usha Martin Ground",
   "city": "Ranchi",
-  "state": "In Progress",
-  "status": "Kerala need 5 runs in 9 balls",
+  "state": "Complete",
+  "status": "Kerala won by 2 wkts",
   "start": "8:45 AM",
   "day": "2026-12-16",
   "toss": {
@@ -17,7 +17,7 @@
    "tossWinnerName": "Uttar Pradesh",
    "decision": "Batting"
   },
-  "result": "",
+  "result": "Kerala won by 2 wkts",
   "team1": "Uttar Pradesh",
   "team2": "Kerala",
   "team1s": "UP",
@@ -37,6 +37,28 @@
  },
  "balls": [
   {
+   "k": "t-1797419030571",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "16:33 Local Time, 11:03 GMT, Result: Kerala won by 2 wkts",
+   "bat": "KER",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797419030571
+  },
+  {
+   "k": "t-1797419020850",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Kartik Tyagi [7.0-1-27-1] is back into the attack",
+   "bat": "Salman Nizar",
+   "bowl": "Kartik Tyagi",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797419020850
+  },
+  {
    "k": "t-1797418346008",
    "innings": 2,
    "over": 0.0,
@@ -46,6 +68,50 @@
    "tags": [],
    "kind": "text",
    "ts": 1797418346008
+  },
+  {
+   "k": "ov-49",
+   "innings": 2,
+   "over": 49.99,
+   "txt": "Over 49 — 0 0 4 1 1 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 6,
+   "ts": 1797418830807
+  },
+  {
+   "k": "2-49.3",
+   "innings": 2,
+   "over": 49.3,
+   "txt": "Kartik Tyagi to Salman Nizar, FOUR",
+   "bat": "Salman Nizar",
+   "bowl": "Kartik Tyagi",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797419029594
+  },
+  {
+   "k": "2-49.2",
+   "innings": 2,
+   "over": 49.2,
+   "txt": "Kartik Tyagi to Karthik B Nair, leg byes, 1 run",
+   "bat": "Karthik B Nair",
+   "bowl": "Kartik Tyagi",
+   "tags": [],
+   "ts": 1797419026713
+  },
+  {
+   "k": "2-49.1",
+   "innings": 2,
+   "over": 49.1,
+   "txt": "Kartik Tyagi to Salman Nizar, 1 run",
+   "bat": "Salman Nizar",
+   "bowl": "Kartik Tyagi",
+   "tags": [],
+   "ts": 1797419023724
   },
   {
    "k": "ov-48",
@@ -58,6 +124,36 @@
    "kind": "over",
    "runs": 0,
    "ts": 1797418421077
+  },
+  {
+   "k": "2-48.6",
+   "innings": 2,
+   "over": 48.6,
+   "txt": "Bhuvneshwar Kumar to Karthik B Nair, no run",
+   "bat": "Karthik B Nair",
+   "bowl": "Bhuvneshwar Kumar",
+   "tags": [],
+   "ts": 1797418830805
+  },
+  {
+   "k": "2-48.5",
+   "innings": 2,
+   "over": 48.5,
+   "txt": "Bhuvneshwar Kumar to Salman Nizar, 1 run",
+   "bat": "Salman Nizar",
+   "bowl": "Bhuvneshwar Kumar",
+   "tags": [],
+   "ts": 1797418727310
+  },
+  {
+   "k": "2-48.4",
+   "innings": 2,
+   "over": 48.4,
+   "txt": "Bhuvneshwar Kumar to Karthik B Nair, 1 run",
+   "bat": "Karthik B Nair",
+   "bowl": "Bhuvneshwar Kumar",
+   "tags": [],
+   "ts": 1797418725567
   },
   {
    "k": "2-48.3",
@@ -164,18 +260,6 @@
    "ts": 1797418351957
   },
   {
-   "k": "ov-46",
-   "innings": 2,
-   "over": 46.99,
-   "txt": "Over 46 — 0 6 0 6 1 0",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 13,
-   "ts": 1797417984361
-  },
-  {
    "k": "2-46.6",
    "innings": 2,
    "over": 46.6,
@@ -194,88 +278,6 @@
    "bowl": "Bhuvneshwar Kumar",
    "tags": [],
    "ts": 1797418335643
-  },
-  {
-   "k": "2-46.4",
-   "innings": 2,
-   "over": 46.4,
-   "txt": "Bhuvneshwar Kumar to Salman Nizar, 1 run",
-   "bat": "Salman Nizar",
-   "bowl": "Bhuvneshwar Kumar",
-   "tags": [],
-   "ts": 1797418335274
-  },
-  {
-   "k": "2-46.3",
-   "innings": 2,
-   "over": 46.3,
-   "txt": "Bhuvneshwar Kumar to Salman Nizar, no run",
-   "bat": "Salman Nizar",
-   "bowl": "Bhuvneshwar Kumar",
-   "tags": [],
-   "ts": 1797418332835
-  },
-  {
-   "k": "2-46.2",
-   "innings": 2,
-   "over": 46.2,
-   "txt": "Bhuvneshwar Kumar to Salman Nizar, no run",
-   "bat": "Salman Nizar",
-   "bowl": "Bhuvneshwar Kumar",
-   "tags": [],
-   "ts": 1797418332490
-  },
-  {
-   "k": "2-46.1",
-   "innings": 2,
-   "over": 46.1,
-   "txt": "Bhuvneshwar Kumar to Salman Nizar, no run",
-   "bat": "Salman Nizar",
-   "bowl": "Bhuvneshwar Kumar",
-   "tags": [],
-   "ts": 1797418099458
-  },
-  {
-   "k": "2-45.6",
-   "innings": 2,
-   "over": 45.6,
-   "txt": "Vipraj Nigam to Karthik B Nair, no run",
-   "bat": "Karthik B Nair",
-   "bowl": "Vipraj Nigam",
-   "tags": [],
-   "ts": 1797417984359
-  },
-  {
-   "k": "2-45.5",
-   "innings": 2,
-   "over": 45.5,
-   "txt": "Vipraj Nigam to Salman Nizar, 1 run",
-   "bat": "Salman Nizar",
-   "bowl": "Vipraj Nigam",
-   "tags": [],
-   "ts": 1797417983920
-  },
-  {
-   "k": "2-45.4",
-   "innings": 2,
-   "over": 45.4,
-   "txt": "Vipraj Nigam to Salman Nizar, SIX",
-   "bat": "Salman Nizar",
-   "bowl": "Vipraj Nigam",
-   "tags": [
-    "6"
-   ],
-   "ts": 1797417981601
-  },
-  {
-   "k": "2-45.3",
-   "innings": 2,
-   "over": 45.3,
-   "txt": "Vipraj Nigam to Salman Nizar, no run",
-   "bat": "Salman Nizar",
-   "bowl": "Vipraj Nigam",
-   "tags": [],
-   "ts": 1797417979260
   }
  ],
  "posts": []
