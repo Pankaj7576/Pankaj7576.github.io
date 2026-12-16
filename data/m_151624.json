@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-16T15:51:09+05:30",
- "generated_ist": "16 Dec, 03:51 PM IST",
+ "generated": "2026-12-16T15:54:11+05:30",
+ "generated_ist": "16 Dec, 03:54 PM IST",
  "match": {
   "id": "151624",
   "label": "IND vs SL",
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1797416614492",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Dilshan Madushanka to Virat Kohli, THATS OUT!! Caught!!",
+   "bat": "Virat Kohli",
+   "bowl": "Dilshan Madushanka",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797416614492
+  },
   {
    "k": "t-1797415944975",
    "innings": 1,
@@ -168,6 +179,40 @@
    "kind": "over",
    "runs": 8,
    "ts": 1797416336734
+  },
+  {
+   "k": "1-24.5",
+   "innings": 1,
+   "over": 24.5,
+   "txt": "Dilshan Madushanka to Virat Kohli, out Caught by Dunith Wellalage!! Silence at the Chinnaswamy. Virat Kohli c Dunith Wellalage b Dilshan Madushanka 11(12) [4s-1]",
+   "bat": "Virat Kohli",
+   "bowl": "Dilshan Madushanka",
+   "tags": [
+    "W"
+   ],
+   "ts": 1797416615096
+  },
+  {
+   "k": "1-24.4",
+   "innings": 1,
+   "over": 24.4,
+   "txt": "Dilshan Madushanka to Virat Kohli, FOUR, just wide of Kusal Mendis. That was streaky and Kohli gets away with it. Short ball angled in and Kohli takes it on, the top-edge lobs to the left of the keeper and beats Mendis' dive",
+   "bat": "Virat Kohli",
+   "bowl": "Dilshan Madushanka",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797416542748
+  },
+  {
+   "k": "1-24.3",
+   "innings": 1,
+   "over": 24.3,
+   "txt": "Dilshan Madushanka to Rohit Sharma, 1 run, to backward square leg",
+   "bat": "Rohit Sharma",
+   "bowl": "Dilshan Madushanka",
+   "tags": [],
+   "ts": 1797416501774
   },
   {
    "k": "1-24.2",
@@ -856,51 +901,17 @@
     "4"
    ],
    "ts": 1797413943232
-  },
-  {
-   "k": "1-15.1",
-   "innings": 1,
-   "over": 15.1,
-   "txt": "Wanindu Hasaranga to Shubman Gill, 1 run, shortish on middle, punched off the back foot to long-on",
-   "bat": "Shubman Gill",
-   "bowl": "Wanindu Hasaranga",
-   "tags": [],
-   "ts": 1797413903571
-  },
-  {
-   "k": "1-14.6",
-   "innings": 1,
-   "over": 14.6,
-   "txt": "Dasun Shanaka to Shubman Gill, 1 run, length delivery outside off, driven wide of mid-off. Keeps the strike with a single",
-   "bat": "Shubman Gill",
-   "bowl": "Dasun Shanaka",
-   "tags": [],
-   "ts": 1797413844531
-  },
-  {
-   "k": "1-14.5",
-   "innings": 1,
-   "over": 14.5,
-   "txt": "Dasun Shanaka to Shubman Gill, FOUR, 100-run stand comes up with that boundary. Was full and on the pads, Shubman Gill times it so well that the ball kept picking up pace as it left the bat and beats the long-on fielder's dive for four",
-   "bat": "Shubman Gill",
-   "bowl": "Dasun Shanaka",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797413793041
-  },
-  {
-   "k": "1-14.4",
-   "innings": 1,
-   "over": 14.4,
-   "txt": "Dasun Shanaka to Shubman Gill, no run, touch shortish in length from Shanaka. Shubman Gill stands tall and blocks it to the on-side",
-   "bat": "Shubman Gill",
-   "bowl": "Dasun Shanaka",
-   "tags": [],
-   "ts": 1797413751643
   }
  ],
  "posts": [
+  {
+   "file": "hit_151624_s1797416229507.jpg",
+   "label": "Big hit",
+   "kind": "HIT",
+   "ts": "2026-12-16T15:51",
+   "link": "posted",
+   "img": "images/hit_151624_s1797416229507.jpg"
+  },
   {
    "file": "mile_151624_p576_100.jpg",
    "label": "Rohit Sharma 100",
@@ -988,33 +999,25 @@
    "ts": "2026-12-16T14:30",
    "link": "posted",
    "img": "images/hit_151624_s1797411381471.jpg"
-  },
-  {
-   "file": "live_151624_1427.jpg",
-   "label": "Over 5 • Rohit Sharma",
-   "kind": "LIVE",
-   "ts": "2026-12-16T14:27",
-   "link": "posted",
-   "img": "images/live_151624_1427.jpg"
   }
  ],
  "innings": [
   {
    "team": "India",
    "short": "IND",
-   "runs": 178,
+   "runs": 181,
    "wickets": 1,
-   "overs": 23.3,
-   "rr": 7.57,
+   "overs": 24.1,
+   "rr": 7.49,
    "batting": [
     {
      "name": "Rohit Sharma",
      "out": "batting",
-     "runs": 120,
-     "balls": 84,
+     "runs": 121,
+     "balls": 86,
      "fours": 14,
      "sixes": 6,
-     "sr": 142.86
+     "sr": 140.7
     },
     {
      "name": "Shubman Gill",
@@ -1028,11 +1031,11 @@
     {
      "name": "Virat Kohli",
      "out": "batting",
-     "runs": 5,
-     "balls": 7,
+     "runs": 6,
+     "balls": 9,
      "fours": 0,
      "sixes": 0,
-     "sr": 71.43
+     "sr": 66.67
     }
    ],
    "bowling": [
@@ -1046,19 +1049,19 @@
     },
     {
      "name": "Dilshan Madushanka",
-     "overs": 5,
+     "overs": 5.1,
      "maidens": 0,
-     "runs": 39,
+     "runs": 40,
      "wickets": 0,
-     "econ": 7.8
+     "econ": 7.7
     },
     {
      "name": "Dunith Wellalage",
-     "overs": 4.3,
+     "overs": 5,
      "maidens": 0,
-     "runs": 36,
+     "runs": 38,
      "wickets": 1,
-     "econ": 8
+     "econ": 7.6
     },
     {
      "name": "Dushmantha Chameera",
@@ -1098,8 +1101,8 @@
     "legByes": 0,
     "noBalls": 0,
     "penalty": 0,
-    "total": 1,
-    "wides": 1
+    "total": 2,
+    "wides": 2
    },
    "batting_team": true,
    "id": 2
