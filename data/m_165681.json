@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-16T17:00:17+05:30",
- "generated_ist": "16 Dec, 05:00 PM IST",
+ "generated": "2026-12-16T17:11:17+05:30",
+ "generated_ist": "16 Dec, 05:11 PM IST",
  "match": {
   "id": "165681",
   "label": "BEN vs KAR",
@@ -9,7 +9,7 @@
   "venue": "JSCA International Stadium Complex",
   "city": "Ranchi",
   "state": "In Progress",
-  "status": "Karnataka need 16 runs in 12 balls",
+  "status": "Karnataka need 8 runs in 6 balls",
   "start": "8:45 AM",
   "day": "2026-12-16",
   "toss": {
@@ -36,6 +36,28 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1797420821297",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Prasidh Krishna, right handed bat, comes to the crease",
+   "bat": "Prasidh Krishna",
+   "bowl": "Mukesh Kumar",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797420821297
+  },
+  {
+   "k": "t-1797420738109",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Mukesh Kumar to Shreesha Achar, THATS OUT!! Caught!!",
+   "bat": "Shreesha Achar",
+   "bowl": "Mukesh Kumar",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797420738109
+  },
   {
    "k": "t-1797420245973",
    "innings": 2,
@@ -81,15 +103,16 @@
    "ts": 1797420122878
   },
   {
-   "k": "t-1797419731429",
+   "k": "ov-49",
    "innings": 2,
-   "over": 0.0,
-   "txt": "Mukesh Kumar [8.0-0-51-1] is back into the attack",
-   "bat": "Smaran Ravichandran",
-   "bowl": "Mukesh Kumar",
+   "over": 49.99,
+   "txt": "Over 49 — L1 1 1 W 4 1",
+   "bat": "",
+   "bowl": "",
    "tags": [],
-   "kind": "text",
-   "ts": 1797419731429
+   "kind": "over",
+   "runs": 8,
+   "ts": 1797420826670
   },
   {
    "k": "ov-48",
@@ -102,6 +125,70 @@
    "kind": "over",
    "runs": 2,
    "ts": 1797420439927
+  },
+  {
+   "k": "2-48.6",
+   "innings": 2,
+   "over": 48.6,
+   "txt": "Mukesh Kumar to Prasidh Krishna, 1 run",
+   "bat": "Prasidh Krishna",
+   "bowl": "Mukesh Kumar",
+   "tags": [],
+   "ts": 1797420826668
+  },
+  {
+   "k": "2-48.5",
+   "innings": 2,
+   "over": 48.5,
+   "txt": "Mukesh Kumar to Prasidh Krishna, FOUR",
+   "bat": "Prasidh Krishna",
+   "bowl": "Mukesh Kumar",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797420825206
+  },
+  {
+   "k": "2-48.4",
+   "innings": 2,
+   "over": 48.4,
+   "txt": "Mukesh Kumar to Shreesha Achar, out Caught by Akash Deep!! Shreesha Achar c Akash Deep b Mukesh Kumar 2(6)",
+   "bat": "Shreesha Achar",
+   "bowl": "Mukesh Kumar",
+   "tags": [
+    "W"
+   ],
+   "ts": 1797420738734
+  },
+  {
+   "k": "2-48.3",
+   "innings": 2,
+   "over": 48.3,
+   "txt": "Mukesh Kumar to Shreyas Gopal, 1 run",
+   "bat": "Shreyas Gopal",
+   "bowl": "Mukesh Kumar",
+   "tags": [],
+   "ts": 1797420728284
+  },
+  {
+   "k": "2-48.2",
+   "innings": 2,
+   "over": 48.2,
+   "txt": "Mukesh Kumar to Shreesha Achar, 1 run",
+   "bat": "Shreesha Achar",
+   "bowl": "Mukesh Kumar",
+   "tags": [],
+   "ts": 1797420727131
+  },
+  {
+   "k": "2-48.1",
+   "innings": 2,
+   "over": 48.1,
+   "txt": "Mukesh Kumar to Shreyas Gopal, leg byes, 1 run",
+   "bat": "Shreyas Gopal",
+   "bowl": "Mukesh Kumar",
+   "tags": [],
+   "ts": 1797420724965
   },
   {
    "k": "ov-47",
@@ -178,18 +265,6 @@
    "ts": 1797420198588
   },
   {
-   "k": "ov-46",
-   "innings": 2,
-   "over": 46.99,
-   "txt": "Over 46 — 1 1 1 1 1 1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 6,
-   "ts": 1797419717970
-  },
-  {
    "k": "2-46.6",
    "innings": 2,
    "over": 46.6,
@@ -210,78 +285,6 @@
     "W"
    ],
    "ts": 1797420123627
-  },
-  {
-   "k": "2-46.4",
-   "innings": 2,
-   "over": 46.4,
-   "txt": "Mukesh Kumar to Shreyas Gopal, 1 run",
-   "bat": "Shreyas Gopal",
-   "bowl": "Mukesh Kumar",
-   "tags": [],
-   "ts": 1797420068597
-  },
-  {
-   "k": "2-46.3",
-   "innings": 2,
-   "over": 46.3,
-   "txt": "Mukesh Kumar to Shreyas Gopal, 2 runs",
-   "bat": "Shreyas Gopal",
-   "bowl": "Mukesh Kumar",
-   "tags": [],
-   "ts": 1797420066913
-  },
-  {
-   "k": "2-46.2",
-   "innings": 2,
-   "over": 46.2,
-   "txt": "Mukesh Kumar to Shreyas Gopal, FOUR",
-   "bat": "Shreyas Gopal",
-   "bowl": "Mukesh Kumar",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797420064187
-  },
-  {
-   "k": "2-46.1",
-   "innings": 2,
-   "over": 46.1,
-   "txt": "Mukesh Kumar to Smaran Ravichandran, 1 run",
-   "bat": "Smaran Ravichandran",
-   "bowl": "Mukesh Kumar",
-   "tags": [],
-   "ts": 1797420062762
-  },
-  {
-   "k": "2-45.6",
-   "innings": 2,
-   "over": 45.6,
-   "txt": "Mohammed Shami to Smaran Ravichandran, 1 run",
-   "bat": "Smaran Ravichandran",
-   "bowl": "Mohammed Shami",
-   "tags": [],
-   "ts": 1797419717968
-  },
-  {
-   "k": "2-45.5",
-   "innings": 2,
-   "over": 45.5,
-   "txt": "Mohammed Shami to Shreyas Gopal, 1 run",
-   "bat": "Shreyas Gopal",
-   "bowl": "Mohammed Shami",
-   "tags": [],
-   "ts": 1797419716766
-  },
-  {
-   "k": "2-45.4",
-   "innings": 2,
-   "over": 45.4,
-   "txt": "Mohammed Shami to Smaran Ravichandran, 1 run",
-   "bat": "Smaran Ravichandran",
-   "bowl": "Mohammed Shami",
-   "tags": [],
-   "ts": 1797419715576
   }
  ],
  "posts": []
