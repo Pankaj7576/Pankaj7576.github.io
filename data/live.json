@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-16T20:00:30+05:30",
- "generated_ist": "16 Dec, 08:00 PM IST",
+ "generated": "2026-12-16T20:03:06+05:30",
+ "generated_ist": "16 Dec, 08:03 PM IST",
  "match": {
   "id": "151624",
   "label": "IND vs SL",
@@ -268,6 +268,18 @@
    "ts": 1797426553820
   },
   {
+   "k": "ov-18",
+   "innings": 2,
+   "over": 18.99,
+   "txt": "Over 18 — 1 4 1 4 0 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 10,
+   "ts": 1797431438805
+  },
+  {
    "k": "ov-17",
    "innings": 2,
    "over": 17.99,
@@ -278,6 +290,16 @@
    "kind": "over",
    "runs": 13,
    "ts": 1797431206770
+  },
+  {
+   "k": "2-17.6",
+   "innings": 2,
+   "over": 17.6,
+   "txt": "Nitish Reddy to Janith Liyanage, no run, 131.3ks back of a length delivery, Liyanage turns it gently to mid-wicket",
+   "bat": "Janith Liyanage",
+   "bowl": "Nitish Kumar Reddy",
+   "tags": [],
+   "ts": 1797431438803
   },
   {
    "k": "2-17.5",
@@ -874,26 +896,6 @@
    "bowl": "Ravindra Jadeja",
    "tags": [],
    "ts": 1797429041057
-  },
-  {
-   "k": "2-9.5",
-   "innings": 2,
-   "over": 9.5,
-   "txt": "Ravindra Jadeja to Kusal Mendis, no run",
-   "bat": "Kusal Mendis",
-   "bowl": "Ravindra Jadeja",
-   "tags": [],
-   "ts": 1797429020548
-  },
-  {
-   "k": "2-9.4",
-   "innings": 2,
-   "over": 9.4,
-   "txt": "Ravindra Jadeja to Pathum Nissanka, 1 run, loopy delivery outside off, Pathum Nissanka drives it straight to covers and takes on the arm of Gill, who was sitting deep on the circle. Nissanka makes it home safely",
-   "bat": "Pathum Nissanka",
-   "bowl": "Ravindra Jadeja",
-   "tags": [],
-   "ts": 1797428999737
   }
  ],
  "posts": [
@@ -1208,10 +1210,10 @@
   {
    "team": "Sri Lanka",
    "short": "SL",
-   "runs": 97,
+   "runs": 112,
    "wickets": 4,
-   "overs": 15,
-   "rr": 6.47,
+   "overs": 17,
+   "rr": 6.59,
    "batting": [
     {
      "name": "Pathum Nissanka",
@@ -1252,20 +1254,20 @@
     {
      "name": "Janith Liyanage",
      "out": "batting",
-     "runs": 5,
-     "balls": 7,
-     "fours": 0,
-     "sixes": 0,
-     "sr": 71.43
+     "runs": 18,
+     "balls": 13,
+     "fours": 1,
+     "sixes": 1,
+     "sr": 138.46
     },
     {
      "name": "Dasun Shanaka",
      "out": "batting",
-     "runs": 2,
-     "balls": 3,
+     "runs": 4,
+     "balls": 9,
      "fours": 0,
      "sixes": 0,
-     "sr": 66.67
+     "sr": 44.44
     }
    ],
    "bowling": [
@@ -1295,19 +1297,19 @@
     },
     {
      "name": "Ravindra Jadeja",
-     "overs": 2,
+     "overs": 3,
      "maidens": 0,
-     "runs": 6,
+     "runs": 19,
      "wickets": 0,
-     "econ": 3
+     "econ": 6.3
     },
     {
      "name": "Nitish Kumar Reddy",
-     "overs": 1,
+     "overs": 2,
      "maidens": 0,
-     "runs": 7,
+     "runs": 9,
      "wickets": 1,
-     "econ": 7
+     "econ": 4.5
     }
    ],
    "fow": [
