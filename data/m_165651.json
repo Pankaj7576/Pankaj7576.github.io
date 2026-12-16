@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-16T18:42:16+05:30",
- "generated_ist": "16 Dec, 06:42 PM IST",
+ "generated": "2026-12-16T18:47:22+05:30",
+ "generated_ist": "16 Dec, 06:47 PM IST",
  "match": {
   "id": "165651",
   "label": "HP vs CDG",
@@ -8,8 +8,8 @@
   "series": "Vijay Hazare Trophy Elite 2026-27",
   "venue": "Gujarat College Ground",
   "city": "Ahmedabad",
-  "state": "In Progress",
-  "status": "Chandigarh need 39 runs",
+  "state": "Complete",
+  "status": "Chandigarh won by 5 wkts",
   "start": "9:00 AM",
   "day": "2026-12-16",
   "toss": {
@@ -17,7 +17,7 @@
    "tossWinnerName": "Himachal Pradesh",
    "decision": "Batting"
   },
-  "result": "",
+  "result": "Chandigarh won by 5 wkts",
   "team1": "Himachal Pradesh",
   "team2": "Chandigarh",
   "team1s": "HP",
@@ -37,255 +37,248 @@
  },
  "balls": [
   {
-   "k": "t-1797420169436",
+   "k": "t-1797426838305",
    "innings": 2,
    "over": 0.0,
-   "txt": "Aryaman Singh Dhaliwal [5.0-0-23-1] is back into the attack",
-   "bat": "Sanyam Saini",
+   "txt": "16:55 Local Time, 11:25 GMT, 16:55 IST: Result: Himachal Pradesh won by 4 runs",
+   "bat": "CDG",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797426838305
+  },
+  {
+   "k": "t-1797426797555",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Aryaman Singh Dhaliwal [6.0-0-29-1] is back into the attack",
+   "bat": "Raj Bawa",
    "bowl": "Aryaman Singh Dhaliwal",
    "tags": [],
    "kind": "text",
-   "ts": 1797420169436
+   "ts": 1797426797555
   },
   {
-   "k": "ov-38",
+   "k": "ov-43",
    "innings": 2,
-   "over": 38.99,
-   "txt": "Over 38 — 0 1 2 1 1 1",
+   "over": 43.99,
+   "txt": "Over 43 — 0 1 1 0 0 6",
    "bat": "",
    "bowl": "",
    "tags": [],
    "kind": "over",
-   "runs": 6,
-   "ts": 1797419566206
+   "runs": 8,
+   "ts": 1797426825205
   },
   {
-   "k": "ov-37",
+   "k": "ov-42",
    "innings": 2,
-   "over": 37.99,
-   "txt": "Over 37 — 1 1 0 0 0 2",
+   "over": 42.99,
+   "txt": "Over 42 — 1 1 1 6 1 0",
    "bat": "",
    "bowl": "",
    "tags": [],
    "kind": "over",
-   "runs": 4,
-   "ts": 1797419553606
+   "runs": 10,
+   "ts": 1797426809582
   },
   {
-   "k": "2-37.6",
+   "k": "2-42.6",
    "innings": 2,
-   "over": 37.6,
-   "txt": "Vipin Sharma to Sanyam Saini, 1 run",
+   "over": 42.6,
+   "txt": "Akash Vasisht to Sanyam Saini, SIX",
    "bat": "Sanyam Saini",
-   "bowl": "Vipin Sharma",
-   "tags": [],
-   "ts": 1797419566204
-  },
-  {
-   "k": "2-37.5",
-   "innings": 2,
-   "over": 37.5,
-   "txt": "Vipin Sharma to Raj Bawa, 1 run",
-   "bat": "Raj Bawa",
-   "bowl": "Vipin Sharma",
-   "tags": [],
-   "ts": 1797419562451
-  },
-  {
-   "k": "2-37.4",
-   "innings": 2,
-   "over": 37.4,
-   "txt": "Vipin Sharma to Sanyam Saini, 1 run",
-   "bat": "Sanyam Saini",
-   "bowl": "Vipin Sharma",
-   "tags": [],
-   "ts": 1797419560512
-  },
-  {
-   "k": "2-37.3",
-   "innings": 2,
-   "over": 37.3,
-   "txt": "Vipin Sharma to Sanyam Saini, 2 runs",
-   "bat": "Sanyam Saini",
-   "bowl": "Vipin Sharma",
-   "tags": [],
-   "ts": 1797419558872
-  },
-  {
-   "k": "2-37.2",
-   "innings": 2,
-   "over": 37.2,
-   "txt": "Vipin Sharma to Raj Bawa, 1 run",
-   "bat": "Raj Bawa",
-   "bowl": "Vipin Sharma",
-   "tags": [],
-   "ts": 1797419557616
-  },
-  {
-   "k": "2-37.1",
-   "innings": 2,
-   "over": 37.1,
-   "txt": "Vipin Sharma to Raj Bawa, no run",
-   "bat": "Raj Bawa",
-   "bowl": "Vipin Sharma",
-   "tags": [],
-   "ts": 1797419555414
-  },
-  {
-   "k": "ov-36",
-   "innings": 2,
-   "over": 36.99,
-   "txt": "Over 36 — 1 1 4 0 1 0",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 7,
-   "ts": 1797419542942
-  },
-  {
-   "k": "2-36.6",
-   "innings": 2,
-   "over": 36.6,
-   "txt": "Mukul Negi to Sanyam Saini, 2 runs",
-   "bat": "Sanyam Saini",
-   "bowl": "Mukul Negi",
-   "tags": [],
-   "ts": 1797419553604
-  },
-  {
-   "k": "2-36.5",
-   "innings": 2,
-   "over": 36.5,
-   "txt": "Mukul Negi to Sanyam Saini, no run",
-   "bat": "Sanyam Saini",
-   "bowl": "Mukul Negi",
-   "tags": [],
-   "ts": 1797419550163
-  },
-  {
-   "k": "2-36.4",
-   "innings": 2,
-   "over": 36.4,
-   "txt": "Mukul Negi to Sanyam Saini, no run",
-   "bat": "Sanyam Saini",
-   "bowl": "Mukul Negi",
-   "tags": [],
-   "ts": 1797419549296
-  },
-  {
-   "k": "2-36.3",
-   "innings": 2,
-   "over": 36.3,
-   "txt": "Mukul Negi to Sanyam Saini, no run",
-   "bat": "Sanyam Saini",
-   "bowl": "Mukul Negi",
-   "tags": [],
-   "ts": 1797419548482
-  },
-  {
-   "k": "2-36.2",
-   "innings": 2,
-   "over": 36.2,
-   "txt": "Mukul Negi to Raj Bawa, 1 run",
-   "bat": "Raj Bawa",
-   "bowl": "Mukul Negi",
-   "tags": [],
-   "ts": 1797419547791
-  },
-  {
-   "k": "2-36.1",
-   "innings": 2,
-   "over": 36.1,
-   "txt": "Mukul Negi to Sanyam Saini, 1 run",
-   "bat": "Sanyam Saini",
-   "bowl": "Mukul Negi",
-   "tags": [],
-   "ts": 1797419545891
-  },
-  {
-   "k": "ov-35",
-   "innings": 2,
-   "over": 35.99,
-   "txt": "Over 35 — L1 0 0 1 0 0",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 2,
-   "ts": 1797416928125
-  },
-  {
-   "k": "2-35.6",
-   "innings": 2,
-   "over": 35.6,
-   "txt": "Vipin Sharma to Raj Bawa, no run",
-   "bat": "Raj Bawa",
-   "bowl": "Vipin Sharma",
-   "tags": [],
-   "ts": 1797419542940
-  },
-  {
-   "k": "2-35.5",
-   "innings": 2,
-   "over": 35.5,
-   "txt": "Vipin Sharma to Sanyam Saini, 1 run",
-   "bat": "Sanyam Saini",
-   "bowl": "Vipin Sharma",
-   "tags": [],
-   "ts": 1797419540015
-  },
-  {
-   "k": "2-35.4",
-   "innings": 2,
-   "over": 35.4,
-   "txt": "Vipin Sharma to Sanyam Saini, no run",
-   "bat": "Sanyam Saini",
-   "bowl": "Vipin Sharma",
-   "tags": [],
-   "ts": 1797419538334
-  },
-  {
-   "k": "2-35.3",
-   "innings": 2,
-   "over": 35.3,
-   "txt": "Vipin Sharma to Sanyam Saini, FOUR",
-   "bat": "Sanyam Saini",
-   "bowl": "Vipin Sharma",
+   "bowl": "Akash Vasisht",
    "tags": [
-    "4"
+    "6"
    ],
-   "ts": 1797418303568
+   "ts": 1797426825203
   },
   {
-   "k": "2-35.2",
+   "k": "2-42.5",
    "innings": 2,
-   "over": 35.2,
-   "txt": "Vipin Sharma to Raj Bawa, 1 run",
-   "bat": "Raj Bawa",
-   "bowl": "Vipin Sharma",
-   "tags": [],
-   "ts": 1797418301070
-  },
-  {
-   "k": "2-35.1",
-   "innings": 2,
-   "over": 35.1,
-   "txt": "Vipin Sharma to Sanyam Saini, 1 run",
+   "over": 42.5,
+   "txt": "Akash Vasisht to Sanyam Saini, no run",
    "bat": "Sanyam Saini",
-   "bowl": "Vipin Sharma",
+   "bowl": "Akash Vasisht",
    "tags": [],
-   "ts": 1797418299578
+   "ts": 1797426820315
   },
   {
-   "k": "2-34.6",
+   "k": "2-42.4",
    "innings": 2,
-   "over": 34.6,
-   "txt": "Mukul Negi to Raj Bawa, no run",
-   "bat": "Raj Bawa",
-   "bowl": "Mukul Negi",
+   "over": 42.4,
+   "txt": "Akash Vasisht to Sanyam Saini, no run",
+   "bat": "Sanyam Saini",
+   "bowl": "Akash Vasisht",
    "tags": [],
-   "ts": 1797416928123
+   "ts": 1797426818762
+  },
+  {
+   "k": "2-42.3",
+   "innings": 2,
+   "over": 42.3,
+   "txt": "Akash Vasisht to Raj Bawa, 1 run",
+   "bat": "Raj Bawa",
+   "bowl": "Akash Vasisht",
+   "tags": [],
+   "ts": 1797426817797
+  },
+  {
+   "k": "2-42.2",
+   "innings": 2,
+   "over": 42.2,
+   "txt": "Akash Vasisht to Sanyam Saini, 1 run",
+   "bat": "Sanyam Saini",
+   "bowl": "Akash Vasisht",
+   "tags": [],
+   "ts": 1797426815768
+  },
+  {
+   "k": "2-42.1",
+   "innings": 2,
+   "over": 42.1,
+   "txt": "Akash Vasisht to Sanyam Saini, no run",
+   "bat": "Sanyam Saini",
+   "bowl": "Akash Vasisht",
+   "tags": [],
+   "ts": 1797426814063
+  },
+  {
+   "k": "ov-41",
+   "innings": 2,
+   "over": 41.99,
+   "txt": "Over 41 — 0 1 1 0 6 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 9,
+   "ts": 1797426785757
+  },
+  {
+   "k": "2-41.6",
+   "innings": 2,
+   "over": 41.6,
+   "txt": "Aryaman Singh Dhaliwal to Raj Bawa, no run",
+   "bat": "Raj Bawa",
+   "bowl": "Aryaman Singh Dhaliwal",
+   "tags": [],
+   "ts": 1797426809580
+  },
+  {
+   "k": "2-41.5",
+   "innings": 2,
+   "over": 41.5,
+   "txt": "Aryaman Singh Dhaliwal to Sanyam Saini, 1 run",
+   "bat": "Sanyam Saini",
+   "bowl": "Aryaman Singh Dhaliwal",
+   "tags": [],
+   "ts": 1797426807071
+  },
+  {
+   "k": "2-41.4",
+   "innings": 2,
+   "over": 41.4,
+   "txt": "Aryaman Singh Dhaliwal to Sanyam Saini, SIX",
+   "bat": "Sanyam Saini",
+   "bowl": "Aryaman Singh Dhaliwal",
+   "tags": [
+    "6"
+   ],
+   "ts": 1797426804642
+  },
+  {
+   "k": "2-41.3",
+   "innings": 2,
+   "over": 41.3,
+   "txt": "Aryaman Singh Dhaliwal to Raj Bawa, 1 run",
+   "bat": "Raj Bawa",
+   "bowl": "Aryaman Singh Dhaliwal",
+   "tags": [],
+   "ts": 1797426802563
+  },
+  {
+   "k": "2-41.2",
+   "innings": 2,
+   "over": 41.2,
+   "txt": "Aryaman Singh Dhaliwal to Sanyam Saini, 1 run",
+   "bat": "Sanyam Saini",
+   "bowl": "Aryaman Singh Dhaliwal",
+   "tags": [],
+   "ts": 1797426801053
+  },
+  {
+   "k": "2-41.1",
+   "innings": 2,
+   "over": 41.1,
+   "txt": "Aryaman Singh Dhaliwal to Raj Bawa, 1 run",
+   "bat": "Raj Bawa",
+   "bowl": "Aryaman Singh Dhaliwal",
+   "tags": [],
+   "ts": 1797426799482
+  },
+  {
+   "k": "2-40.6",
+   "innings": 2,
+   "over": 40.6,
+   "txt": "Akash Vasisht to Raj Bawa, 1 run",
+   "bat": "Raj Bawa",
+   "bowl": "Akash Vasisht",
+   "tags": [],
+   "ts": 1797426785755
+  },
+  {
+   "k": "2-40.5",
+   "innings": 2,
+   "over": 40.5,
+   "txt": "Akash Vasisht to Raj Bawa, SIX",
+   "bat": "Raj Bawa",
+   "bowl": "Akash Vasisht",
+   "tags": [
+    "6"
+   ],
+   "ts": 1797426783139
+  },
+  {
+   "k": "2-40.4",
+   "innings": 2,
+   "over": 40.4,
+   "txt": "Akash Vasisht to Raj Bawa, no run",
+   "bat": "Raj Bawa",
+   "bowl": "Akash Vasisht",
+   "tags": [],
+   "ts": 1797426780293
+  },
+  {
+   "k": "2-40.3",
+   "innings": 2,
+   "over": 40.3,
+   "txt": "Akash Vasisht to Sanyam Saini, 1 run",
+   "bat": "Sanyam Saini",
+   "bowl": "Akash Vasisht",
+   "tags": [],
+   "ts": 1797426779106
+  },
+  {
+   "k": "2-40.2",
+   "innings": 2,
+   "over": 40.2,
+   "txt": "Akash Vasisht to Raj Bawa, 1 run",
+   "bat": "Raj Bawa",
+   "bowl": "Akash Vasisht",
+   "tags": [],
+   "ts": 1797426776431
+  },
+  {
+   "k": "2-40.1",
+   "innings": 2,
+   "over": 40.1,
+   "txt": "Akash Vasisht to Raj Bawa, no run",
+   "bat": "Raj Bawa",
+   "bowl": "Akash Vasisht",
+   "tags": [],
+   "ts": 1797426773750
   }
  ],
  "posts": []
