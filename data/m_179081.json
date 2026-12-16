@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-16T17:24:10+05:30",
- "generated_ist": "16 Dec, 05:24 PM IST",
+ "generated": "2026-12-16T17:32:38+05:30",
+ "generated_ist": "16 Dec, 05:32 PM IST",
  "match": {
   "id": "179081",
   "label": "KKG vs MUMR",
@@ -8,8 +8,8 @@
   "series": "Indian Softball Cricket League 2026",
   "venue": "Acharya Stadium",
   "city": "Bengaluru",
-  "state": "In Progress",
-  "status": "Mumbai Royals need 18 runs in 8 balls",
+  "state": "Complete",
+  "status": "Kadhamba Kings Goa won by 5 runs",
   "start": "3:00 PM",
   "day": "2026-12-16",
   "toss": {
@@ -17,7 +17,7 @@
    "tossWinnerName": "Mumbai Royals",
    "decision": "Bowling"
   },
-  "result": "",
+  "result": "Kadhamba Kings Goa won by 5 runs",
   "team1": "Mumbai Royals",
   "team2": "Kadhamba Kings Goa",
   "team1s": "MUMR",
@@ -37,6 +37,50 @@
  },
  "balls": [
   {
+   "k": "t-1797422484445",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "DISCLAIMER: The Indian Softball Cricket League (ISCL) is organised by the Indian Softball Cricket Foundation (ISCF) independently of the BCCI and state cricket associations. ISCF is responsible for obtaining any required approvals and ensuring the tournament complies with applicable Indian law. Cricbuzz provides scores and updates for information only, and its coverage does not imply endorsement of the tournament.",
+   "bat": "MUMR",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797422484445
+  },
+  {
+   "k": "t-1797422439351",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "17:30 Local Time, 12:00 GMT, 17:30 IST: Result - Kadhamba Kings Goa won by 5 runs",
+   "bat": "MUMR",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797422439351
+  },
+  {
+   "k": "t-1797422262186",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Dhananjay Naik, right handed bat, comes to the crease",
+   "bat": "Dhananjay Naik",
+   "bowl": "Apali Kalangutkar",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797422262186
+  },
+  {
+   "k": "t-1797422252925",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Apali Kalangutkar to Amey Agashe, THATS OUT!! Caught!!",
+   "bat": "Amey Agashe",
+   "bowl": "Apali Kalangutkar",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797422252925
+  },
+  {
    "k": "t-1797421817585",
    "innings": 2,
    "over": 0.0,
@@ -48,37 +92,90 @@
    "ts": 1797421817585
   },
   {
-   "k": "t-1797421527506",
+   "k": "ov-9",
    "innings": 2,
-   "over": 0.0,
-   "txt": "Apali Kalangutkar, right-arm medium, comes into the attack",
+   "over": 9.99,
+   "txt": "Over 9 — L1 W 2 1 0 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 4,
+   "ts": 1797422421668
+  },
+  {
+   "k": "ov-8",
+   "innings": 2,
+   "over": 8.99,
+   "txt": "Over 8 — 6 0 6 6 6 Wd 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 26,
+   "ts": 1797422164571
+  },
+  {
+   "k": "2-8.6",
+   "innings": 2,
+   "over": 8.6,
+   "txt": "Apali Kalangutkar to Pranav Bhoir, no run",
    "bat": "Pranav Bhoir",
    "bowl": "Apali Kalangutkar",
    "tags": [],
-   "kind": "text",
-   "ts": 1797421527506
+   "ts": 1797422421666
   },
   {
-   "k": "t-1797421342973",
+   "k": "2-8.5",
    "innings": 2,
-   "over": 0.0,
-   "txt": "Amey Agashe, right handed bat, comes to the crease",
+   "over": 8.5,
+   "txt": "Apali Kalangutkar to Pranav Bhoir, no run",
+   "bat": "Pranav Bhoir",
+   "bowl": "Apali Kalangutkar",
+   "tags": [],
+   "ts": 1797422371907
+  },
+  {
+   "k": "2-8.4",
+   "innings": 2,
+   "over": 8.4,
+   "txt": "Apali Kalangutkar to Dhananjay Naik, 1 run",
+   "bat": "Dhananjay Naik",
+   "bowl": "Apali Kalangutkar",
+   "tags": [],
+   "ts": 1797422332126
+  },
+  {
+   "k": "2-8.3",
+   "innings": 2,
+   "over": 8.3,
+   "txt": "Apali Kalangutkar to Dhananjay Naik, 2 runs",
+   "bat": "Dhananjay Naik",
+   "bowl": "Apali Kalangutkar",
+   "tags": [],
+   "ts": 1797422329911
+  },
+  {
+   "k": "2-8.2",
+   "innings": 2,
+   "over": 8.2,
+   "txt": "Apali Kalangutkar to Amey Agashe, out Caught by Sahil Vaigankar!! Amey Agashe c Sahil Vaigankar b Apali Kalangutkar 12(7) [4s-1 6s-1]",
    "bat": "Amey Agashe",
-   "bowl": "Sahil Vaigankar",
-   "tags": [],
-   "kind": "text",
-   "ts": 1797421342973
+   "bowl": "Apali Kalangutkar",
+   "tags": [
+    "W"
+   ],
+   "ts": 1797422253736
   },
   {
-   "k": "t-1797421249371",
+   "k": "2-8.1",
    "innings": 2,
-   "over": 0.0,
-   "txt": "Sahil Vaigankar to Amit Patil, THATS OUT!! Caught!!",
-   "bat": "Amit Patil",
-   "bowl": "Sahil Vaigankar",
+   "over": 8.1,
+   "txt": "Apali Kalangutkar to Pranav Bhoir, leg byes, 1 run",
+   "bat": "Pranav Bhoir",
+   "bowl": "Apali Kalangutkar",
    "tags": [],
-   "kind": "text",
-   "ts": 1797421249371
+   "ts": 1797422216531
   },
   {
    "k": "ov-7",
@@ -91,6 +188,28 @@
    "kind": "over",
    "runs": 13,
    "ts": 1797421715403
+  },
+  {
+   "k": "2-7.6",
+   "innings": 2,
+   "over": 7.6,
+   "txt": "Harshad Matonkar to Pranav Bhoir, 1 run",
+   "bat": "Pranav Bhoir",
+   "bowl": "Harshad Matonkar",
+   "tags": [],
+   "ts": 1797422164569
+  },
+  {
+   "k": "2-7.5",
+   "innings": 2,
+   "over": 7.5,
+   "txt": "Harshad Matonkar to Pranav Bhoir, SIX",
+   "bat": "Pranav Bhoir",
+   "bowl": "Harshad Matonkar",
+   "tags": [
+    "6"
+   ],
+   "ts": 1797422027248
   },
   {
    "k": "2-7.4",
@@ -139,18 +258,6 @@
    "ts": 1797421826746
   },
   {
-   "k": "ov-6",
-   "innings": 2,
-   "over": 6.99,
-   "txt": "Over 6 — 0 W 1 6 1 0",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 8,
-   "ts": 1797421445750
-  },
-  {
    "k": "2-6.6",
    "innings": 2,
    "over": 6.6,
@@ -169,114 +276,6 @@
    "bowl": "Apali Kalangutkar",
    "tags": [],
    "ts": 1797421712627
-  },
-  {
-   "k": "2-6.4",
-   "innings": 2,
-   "over": 6.4,
-   "txt": "Apali Kalangutkar to Amey Agashe, SIX",
-   "bat": "Amey Agashe",
-   "bowl": "Apali Kalangutkar",
-   "tags": [
-    "6"
-   ],
-   "ts": 1797421634661
-  },
-  {
-   "k": "2-6.3",
-   "innings": 2,
-   "over": 6.3,
-   "txt": "Apali Kalangutkar to Amey Agashe, FOUR",
-   "bat": "Amey Agashe",
-   "bowl": "Apali Kalangutkar",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797421631045
-  },
-  {
-   "k": "2-6.2",
-   "innings": 2,
-   "over": 6.2,
-   "txt": "Apali Kalangutkar to Amey Agashe, no run",
-   "bat": "Amey Agashe",
-   "bowl": "Apali Kalangutkar",
-   "tags": [],
-   "ts": 1797421573163
-  },
-  {
-   "k": "2-6.1",
-   "innings": 2,
-   "over": 6.1,
-   "txt": "Apali Kalangutkar to Pranav Bhoir, 1 run",
-   "bat": "Pranav Bhoir",
-   "bowl": "Apali Kalangutkar",
-   "tags": [],
-   "ts": 1797421552844
-  },
-  {
-   "k": "2-5.6",
-   "innings": 2,
-   "over": 5.6,
-   "txt": "Sahil Vaigankar to Amey Agashe, no run",
-   "bat": "Amey Agashe",
-   "bowl": "Sahil Vaigankar",
-   "tags": [],
-   "ts": 1797421445748
-  },
-  {
-   "k": "2-5.5",
-   "innings": 2,
-   "over": 5.5,
-   "txt": "Sahil Vaigankar to Pranav Bhoir, 1 run",
-   "bat": "Pranav Bhoir",
-   "bowl": "Sahil Vaigankar",
-   "tags": [],
-   "ts": 1797421440730
-  },
-  {
-   "k": "2-5.4",
-   "innings": 2,
-   "over": 5.4,
-   "txt": "Sahil Vaigankar to Pranav Bhoir, SIX",
-   "bat": "Pranav Bhoir",
-   "bowl": "Sahil Vaigankar",
-   "tags": [
-    "6"
-   ],
-   "ts": 1797421359411
-  },
-  {
-   "k": "2-5.3",
-   "innings": 2,
-   "over": 5.3,
-   "txt": "Sahil Vaigankar to Amey Agashe, 1 run",
-   "bat": "Amey Agashe",
-   "bowl": "Sahil Vaigankar",
-   "tags": [],
-   "ts": 1797421353344
-  },
-  {
-   "k": "2-5.2",
-   "innings": 2,
-   "over": 5.2,
-   "txt": "Sahil Vaigankar to Amit Patil, out Caught by Rajdeep Kudalkar!! Amit Patil c Rajdeep Kudalkar b Sahil Vaigankar 6(7) [4s-1]",
-   "bat": "Amit Patil",
-   "bowl": "Sahil Vaigankar",
-   "tags": [
-    "W"
-   ],
-   "ts": 1797421250367
-  },
-  {
-   "k": "2-5.1",
-   "innings": 2,
-   "over": 5.1,
-   "txt": "Sahil Vaigankar to Amit Patil, no run",
-   "bat": "Amit Patil",
-   "bowl": "Sahil Vaigankar",
-   "tags": [],
-   "ts": 1797421216504
   }
  ],
  "posts": []
