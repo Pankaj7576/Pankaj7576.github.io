@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-16T20:24:06+05:30",
- "generated_ist": "16 Dec, 08:24 PM IST",
+ "generated": "2026-12-16T20:27:10+05:30",
+ "generated_ist": "16 Dec, 08:27 PM IST",
  "match": {
   "id": "151624",
   "label": "IND vs SL",
@@ -46,6 +46,17 @@
    "tags": [],
    "kind": "text",
    "ts": 1797432671250
+  },
+  {
+   "k": "t-1797432628125",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "India seamers in Overs 1-20Full: 0/14, 21 balls, ER: 4Good: 2/33, 44 balls, ER: 4.5Short: 2/55, 31 balls, ER: 10.64",
+   "bat": "SL",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797432628125
   },
   {
    "k": "t-1797432482346",
@@ -334,6 +345,18 @@
    "ts": 1797426553820
   },
   {
+   "k": "ov-24",
+   "innings": 2,
+   "over": 24.99,
+   "txt": "Over 24 — 0 Wd 0 0 0 1 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 2,
+   "ts": 1797432899298
+  },
+  {
    "k": "ov-23",
    "innings": 2,
    "over": 23.99,
@@ -344,6 +367,46 @@
    "kind": "over",
    "runs": 5,
    "ts": 1797432598325
+  },
+  {
+   "k": "2-23.6",
+   "innings": 2,
+   "over": 23.6,
+   "txt": "Jasprit Bumrah to Wanindu Hasaranga, no run",
+   "bat": "Wanindu Hasaranga",
+   "bowl": "Jasprit Bumrah",
+   "tags": [],
+   "ts": 1797432899296
+  },
+  {
+   "k": "2-23.5",
+   "innings": 2,
+   "over": 23.5,
+   "txt": "Jasprit Bumrah to Dunith Wellalage, 1 run, 136ks good length ball outside off, Wellalage reaches for the ball and the outside edge flies wide of the slip fielder. It would have been wide of second slip as well",
+   "bat": "Dunith Wellalage",
+   "bowl": "Jasprit Bumrah",
+   "tags": [],
+   "ts": 1797432859616
+  },
+  {
+   "k": "2-23.4",
+   "innings": 2,
+   "over": 23.4,
+   "txt": "Jasprit Bumrah to Dunith Wellalage, no run, 140.3ks on a length and around off, Wellalage blocks it to point",
+   "bat": "Dunith Wellalage",
+   "bowl": "Jasprit Bumrah",
+   "tags": [],
+   "ts": 1797432820818
+  },
+  {
+   "k": "2-23.3",
+   "innings": 2,
+   "over": 23.3,
+   "txt": "Jasprit Bumrah to Dunith Wellalage, no run, 140.5ks low full toss on leg, Wellalage jams it out to mid-wicket",
+   "bat": "Dunith Wellalage",
+   "bowl": "Jasprit Bumrah",
+   "tags": [],
+   "ts": 1797432782686
   },
   {
    "k": "2-23.2",
@@ -833,72 +896,6 @@
    "bowl": "Ravindra Jadeja",
    "tags": [],
    "ts": 1797431206768
-  },
-  {
-   "k": "2-16.5",
-   "innings": 2,
-   "over": 16.5,
-   "txt": "Ravindra Jadeja to Janith Liyanage, FOUR, pressure on Jadeja. 87.5ks slows it up but offers width, Liyanage hangs back and forces it in front of square",
-   "bat": "Janith Liyanage",
-   "bowl": "Ravindra Jadeja",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797431173516
-  },
-  {
-   "k": "2-16.4",
-   "innings": 2,
-   "over": 16.4,
-   "txt": "Ravindra Jadeja to Dasun Shanaka, 1 run, fraction short, Shanaka chops it wide of point and crosses over",
-   "bat": "Dasun Shanaka",
-   "bowl": "Ravindra Jadeja",
-   "tags": [],
-   "ts": 1797431148107
-  },
-  {
-   "k": "2-16.3",
-   "innings": 2,
-   "over": 16.3,
-   "txt": "Ravindra Jadeja to Janith Liyanage, 1 run, 89ks short of length around off, Liyanage rides the bounce and directs it square on the off-side",
-   "bat": "Janith Liyanage",
-   "bowl": "Ravindra Jadeja",
-   "tags": [],
-   "ts": 1797431128285
-  },
-  {
-   "k": "2-16.2",
-   "innings": 2,
-   "over": 16.2,
-   "txt": "Ravindra Jadeja to Janith Liyanage, no run, shortens the length, Liyanage sits back and knocks it to Jadeja",
-   "bat": "Janith Liyanage",
-   "bowl": "Ravindra Jadeja",
-   "tags": [],
-   "ts": 1797431113809
-  },
-  {
-   "k": "2-16.1",
-   "innings": 2,
-   "over": 16.1,
-   "txt": "Ravindra Jadeja to Janith Liyanage, SIX, welcomed back with a six. Liyanage wastes no time to take on Jadeja. He shimmies down the wicket, the ball drifts in nicely into his arc and he swings it over long-on. Another huge six at this ground..",
-   "bat": "Janith Liyanage",
-   "bowl": "Ravindra Jadeja",
-   "tags": [
-    "6"
-   ],
-   "ts": 1797431077679
-  },
-  {
-   "k": "ov-15",
-   "innings": 2,
-   "over": 15.99,
-   "txt": "Over 15 — 1 1 0 1 0 1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 4,
-   "ts": 1797430768401
   }
  ],
  "posts": [
@@ -1213,10 +1210,10 @@
   {
    "team": "Sri Lanka",
    "short": "SL",
-   "runs": 141,
+   "runs": 143,
    "wickets": 6,
-   "overs": 22.4,
-   "rr": 6.22,
+   "overs": 23.1,
+   "rr": 6.17,
    "batting": [
     {
      "name": "Pathum Nissanka",
@@ -1275,30 +1272,30 @@
     {
      "name": "Wanindu Hasaranga",
      "out": "batting",
-     "runs": 1,
-     "balls": 4,
+     "runs": 2,
+     "balls": 5,
      "fours": 0,
      "sixes": 0,
-     "sr": 25
+     "sr": 40
     },
     {
      "name": "Dunith Wellalage",
      "out": "batting",
-     "runs": 1,
-     "balls": 1,
+     "runs": 2,
+     "balls": 3,
      "fours": 0,
      "sixes": 0,
-     "sr": 100
+     "sr": 66.67
     }
    ],
    "bowling": [
     {
      "name": "Jasprit Bumrah",
-     "overs": 5,
+     "overs": 5.1,
      "maidens": 0,
      "runs": 26,
      "wickets": 1,
-     "econ": 5.2
+     "econ": 5
     },
     {
      "name": "Mohammed Siraj",
@@ -1318,9 +1315,9 @@
     },
     {
      "name": "Ravindra Jadeja",
-     "overs": 5.4,
+     "overs": 6,
      "maidens": 0,
-     "runs": 31,
+     "runs": 33,
      "wickets": 1,
      "econ": 5.5
     },
