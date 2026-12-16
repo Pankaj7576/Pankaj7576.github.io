@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-16T15:24:08+05:30",
- "generated_ist": "16 Dec, 03:24 PM IST",
+ "generated": "2026-12-16T15:27:08+05:30",
+ "generated_ist": "16 Dec, 03:27 PM IST",
  "match": {
   "id": "151624",
   "label": "IND vs SL",
@@ -70,6 +70,52 @@
    "ts": 1797413622657
   },
   {
+   "k": "ov-18",
+   "innings": 1,
+   "over": 18.99,
+   "txt": "Over 18 — 1 1 1 6 0 4",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 13,
+   "ts": 1797414741754
+  },
+  {
+   "k": "1-18.3",
+   "innings": 1,
+   "over": 18.3,
+   "txt": "Dasun Shanaka to Rohit Sharma, FOUR, that's easy pickings. Shanaka strays down leg, Rohit shuffles across and sits down, laps it to fine leg and though the shot was not middled, the ball has enough to trickle into the rope",
+   "bat": "Rohit Sharma",
+   "bowl": "Dasun Shanaka",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797414881486
+  },
+  {
+   "k": "1-18.2",
+   "innings": 1,
+   "over": 18.2,
+   "txt": "Dasun Shanaka to Shubman Gill, 1 run, to sweeper cover",
+   "bat": "Shubman Gill",
+   "bowl": "Dasun Shanaka",
+   "tags": [],
+   "ts": 1797414847079
+  },
+  {
+   "k": "1-18.1",
+   "innings": 1,
+   "over": 18.1,
+   "txt": "Dasun Shanaka to Shubman Gill, FOUR, fifty for Gill. It has been a subdued knock though it has come in 47 balls. He has been playing second fiddle to Rohit but it might be time to step the ante. Full pitcher on off",
+   "bat": "Shubman Gill",
+   "bowl": "Dasun Shanaka",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797414798526
+  },
+  {
    "k": "ov-17",
    "innings": 1,
    "over": 17.99,
@@ -80,6 +126,18 @@
    "kind": "over",
    "runs": 3,
    "ts": 1797414510402
+  },
+  {
+   "k": "1-17.6",
+   "innings": 1,
+   "over": 17.6,
+   "txt": "Wanindu Hasaranga to Rohit Sharma, FOUR, Hasaranga is leaking runs here. Rohit has taken a particular liking towards him. He tries to keep it away from Rohit's sweep and offers width in the process, the cut is placed square on the off-side and sweeper has no chance of getting across to stop it",
+   "bat": "Rohit Sharma",
+   "bowl": "Wanindu Hasaranga",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797414741752
   },
   {
    "k": "1-17.5",
@@ -432,28 +490,28 @@
   {
    "team": "India",
    "short": "IND",
-   "runs": 124,
+   "runs": 132,
    "wickets": 0,
-   "overs": 17.4,
-   "rr": 7.02,
+   "overs": 18.1,
+   "rr": 7.27,
    "batting": [
     {
      "name": "Rohit Sharma",
      "out": "batting",
-     "runs": 77,
-     "balls": 60,
-     "fours": 6,
+     "runs": 81,
+     "balls": 62,
+     "fours": 7,
      "sixes": 5,
-     "sr": 128.33
+     "sr": 130.65
     },
     {
      "name": "Shubman Gill",
      "out": "batting",
-     "runs": 46,
-     "balls": 46,
-     "fours": 5,
+     "runs": 50,
+     "balls": 47,
+     "fours": 6,
      "sixes": 1,
-     "sr": 100
+     "sr": 106.38
     }
    ],
    "bowling": [
@@ -491,19 +549,19 @@
     },
     {
      "name": "Wanindu Hasaranga",
-     "overs": 3.4,
+     "overs": 4,
      "maidens": 0,
-     "runs": 32,
+     "runs": 36,
      "wickets": 0,
-     "econ": 8.7
+     "econ": 9
     },
     {
      "name": "Dasun Shanaka",
-     "overs": 2,
+     "overs": 2.1,
      "maidens": 0,
-     "runs": 10,
+     "runs": 14,
      "wickets": 0,
-     "econ": 5
+     "econ": 6.5
     }
    ],
    "fow": [],
