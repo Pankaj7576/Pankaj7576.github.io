@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-16T15:48:16+05:30",
- "generated_ist": "16 Dec, 03:48 PM IST",
+ "generated": "2026-12-16T15:51:09+05:30",
+ "generated_ist": "16 Dec, 03:51 PM IST",
  "match": {
   "id": "151624",
   "label": "IND vs SL",
@@ -158,6 +158,38 @@
    "ts": 1797413622657
   },
   {
+   "k": "ov-24",
+   "innings": 1,
+   "over": 24.99,
+   "txt": "Over 24 — 0 6 0 1 1 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 8,
+   "ts": 1797416336734
+  },
+  {
+   "k": "1-24.2",
+   "innings": 1,
+   "over": 24.2,
+   "txt": "Dilshan Madushanka to Virat Kohli, 1 run, to point",
+   "bat": "Virat Kohli",
+   "bowl": "Dilshan Madushanka",
+   "tags": [],
+   "ts": 1797416463818
+  },
+  {
+   "k": "1-24.1",
+   "innings": 1,
+   "over": 24.1,
+   "txt": "Dilshan Madushanka to Virat Kohli, no run, 136.1ks good length ball close to off, Kohli defends in front of backward point",
+   "bat": "Virat Kohli",
+   "bowl": "Dilshan Madushanka",
+   "tags": [],
+   "ts": 1797416390705
+  },
+  {
    "k": "ov-23",
    "innings": 1,
    "over": 23.99,
@@ -168,6 +200,68 @@
    "kind": "over",
    "runs": 6,
    "ts": 1797416151128
+  },
+  {
+   "k": "1-23.6",
+   "innings": 1,
+   "over": 23.6,
+   "txt": "Dunith Wellalage to Rohit Sharma, no run",
+   "bat": "Rohit Sharma",
+   "bowl": "Dunith Wellalage",
+   "tags": [],
+   "ts": 1797416336732
+  },
+  {
+   "k": "1-23.5",
+   "innings": 1,
+   "over": 23.5,
+   "txt": "Dunith Wellalage to Virat Kohli, 1 run, to long-on",
+   "bat": "Virat Kohli",
+   "bowl": "Dunith Wellalage",
+   "tags": [],
+   "ts": 1797416314095
+  },
+  {
+   "k": "1-23.4",
+   "innings": 1,
+   "over": 23.4,
+   "txt": "Dunith Wellalage to Rohit Sharma, 1 run, shortens the length outside off, Rohit cracks it to wide of long-off",
+   "bat": "Rohit Sharma",
+   "bowl": "Dunith Wellalage",
+   "tags": [],
+   "ts": 1797416289388
+  },
+  {
+   "k": "1-23.3",
+   "innings": 1,
+   "over": 23.3,
+   "txt": "Dunith Wellalage to Rohit Sharma, no run",
+   "bat": "Rohit Sharma",
+   "bowl": "Dunith Wellalage",
+   "tags": [],
+   "ts": 1797416269005
+  },
+  {
+   "k": "1-23.2",
+   "innings": 1,
+   "over": 23.2,
+   "txt": "Dunith Wellalage to Rohit Sharma, SIX, monstrous hit! Rohit comes down the track, doesn't quite get to the pitch but goes through with the loft.",
+   "bat": "Rohit Sharma",
+   "bowl": "Dunith Wellalage",
+   "tags": [
+    "6"
+   ],
+   "ts": 1797416229507
+  },
+  {
+   "k": "1-23.1",
+   "innings": 1,
+   "over": 23.1,
+   "txt": "Dunith Wellalage to Rohit Sharma, no run, short of length on off, Rohit rides the bounce and punches it towards extra cover",
+   "bat": "Rohit Sharma",
+   "bowl": "Dunith Wellalage",
+   "tags": [],
+   "ts": 1797416213370
   },
   {
    "k": "ov-22",
@@ -804,36 +898,6 @@
    "bowl": "Dasun Shanaka",
    "tags": [],
    "ts": 1797413751643
-  },
-  {
-   "k": "1-14.3",
-   "innings": 1,
-   "over": 14.3,
-   "txt": "Dasun Shanaka to Rohit Sharma, 1 run, full on middle and leg, Rohit Sharma knocks it to long-on",
-   "bat": "Rohit Sharma",
-   "bowl": "Dasun Shanaka",
-   "tags": [],
-   "ts": 1797413706748
-  },
-  {
-   "k": "1-14.2",
-   "innings": 1,
-   "over": 14.2,
-   "txt": "Dasun Shanaka to Shubman Gill, 1 run, width on offer outside off, Shubman Gill stays low and cuts it behind square. Third man gets across and keeps it down to a single",
-   "bat": "Shubman Gill",
-   "bowl": "Dasun Shanaka",
-   "tags": [],
-   "ts": 1797413669871
-  },
-  {
-   "k": "1-14.1",
-   "innings": 1,
-   "over": 14.1,
-   "txt": "Dasun Shanaka to Shubman Gill, no run, good length delivery outside off, driven straight to covers",
-   "bat": "Shubman Gill",
-   "bowl": "Dasun Shanaka",
-   "tags": [],
-   "ts": 1797413633698
   }
  ],
  "posts": [
@@ -938,19 +1002,19 @@
   {
    "team": "India",
    "short": "IND",
-   "runs": 171,
+   "runs": 178,
    "wickets": 1,
-   "overs": 22.4,
-   "rr": 7.54,
+   "overs": 23.3,
+   "rr": 7.57,
    "batting": [
     {
      "name": "Rohit Sharma",
      "out": "batting",
-     "runs": 113,
-     "balls": 79,
+     "runs": 120,
+     "balls": 84,
      "fours": 14,
-     "sixes": 5,
-     "sr": 143.04
+     "sixes": 6,
+     "sr": 142.86
     },
     {
      "name": "Shubman Gill",
@@ -982,19 +1046,19 @@
     },
     {
      "name": "Dilshan Madushanka",
-     "overs": 4.4,
+     "overs": 5,
      "maidens": 0,
-     "runs": 38,
+     "runs": 39,
      "wickets": 0,
-     "econ": 8.1
+     "econ": 7.8
     },
     {
      "name": "Dunith Wellalage",
-     "overs": 4,
+     "overs": 4.3,
      "maidens": 0,
-     "runs": 30,
+     "runs": 36,
      "wickets": 1,
-     "econ": 7.5
+     "econ": 8
     },
     {
      "name": "Dushmantha Chameera",
