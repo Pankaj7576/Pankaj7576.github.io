@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-16T17:57:36+05:30",
- "generated_ist": "16 Dec, 05:57 PM IST",
+ "generated": "2026-12-16T18:00:11+05:30",
+ "generated_ist": "16 Dec, 06:00 PM IST",
  "match": {
   "id": "151624",
   "label": "IND vs SL",
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1797424072937",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Dasun Shanaka [5.0-0-41-0] is back into the attack",
+   "bat": "Nitish Reddy",
+   "bowl": "Dasun Shanaka",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797424072937
+  },
   {
    "k": "t-1797423645655",
    "innings": 1,
@@ -555,6 +566,16 @@
    "ts": 1797424020041
   },
   {
+   "k": "1-49.1",
+   "innings": 1,
+   "over": 49.1,
+   "txt": "Dasun Shanaka to Nitish Reddy, no run",
+   "bat": "Nitish Kumar Reddy",
+   "bowl": "Dasun Shanaka",
+   "tags": [],
+   "ts": 1797424095282
+  },
+  {
    "k": "ov-48",
    "innings": 1,
    "over": 48.99,
@@ -879,26 +900,6 @@
    "bowl": "Dilshan Madushanka",
    "tags": [],
    "ts": 1797422685231
-  },
-  {
-   "k": "1-44.4",
-   "innings": 1,
-   "over": 44.4,
-   "txt": "Dilshan Madushanka to Rahul, no run",
-   "bat": "KL Rahul",
-   "bowl": "Dilshan Madushanka",
-   "tags": [],
-   "ts": 1797422645918
-  },
-  {
-   "k": "1-44.3",
-   "innings": 1,
-   "over": 44.3,
-   "txt": "Dilshan Madushanka to Nitish Reddy, 1 run, pitched up by the bowler around off, Nitish Reddy drills it straight to long-off",
-   "bat": "Nitish Kumar Reddy",
-   "bowl": "Dilshan Madushanka",
-   "tags": [],
-   "ts": 1797422611791
   }
  ],
  "posts": [
@@ -1003,10 +1004,10 @@
   {
    "team": "India",
    "short": "IND",
-   "runs": 390,
+   "runs": 396,
    "wickets": 6,
-   "overs": 48.1,
-   "rr": 8.1,
+   "overs": 49,
+   "rr": 8.08,
    "batting": [
     {
      "name": "Rohit Sharma",
@@ -1065,17 +1066,17 @@
     {
      "name": "Nitish Kumar Reddy",
      "out": "batting",
-     "runs": 26,
-     "balls": 20,
+     "runs": 29,
+     "balls": 22,
      "fours": 0,
      "sixes": 1,
-     "sr": 130
+     "sr": 131.82
     },
     {
      "name": "Ravindra Jadeja",
      "out": "batting",
-     "runs": 3,
-     "balls": 3,
+     "runs": 6,
+     "balls": 6,
      "fours": 0,
      "sixes": 0,
      "sr": 100
@@ -1108,11 +1109,11 @@
     },
     {
      "name": "Dushmantha Chameera",
-     "overs": 9.1,
+     "overs": 10,
      "maidens": 0,
-     "runs": 80,
+     "runs": 86,
      "wickets": 1,
-     "econ": 8.7
+     "econ": 8.6
     },
     {
      "name": "Wanindu Hasaranga",
