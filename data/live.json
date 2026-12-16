@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-16T19:39:06+05:30",
- "generated_ist": "16 Dec, 07:39 PM IST",
+ "generated": "2026-12-16T19:42:10+05:30",
+ "generated_ist": "16 Dec, 07:42 PM IST",
  "match": {
   "id": "151624",
   "label": "IND vs SL",
@@ -9,7 +9,7 @@
   "venue": "M. Chinnaswamy Stadium",
   "city": "Bengaluru",
   "state": "In Progress",
-  "status": "Sri Lanka need 312 runs",
+  "status": "Sri Lanka need 314 runs",
   "start": "2:00 PM",
   "day": "2026-12-16",
   "toss": {
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1797430069157",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Nitish Kumar Reddy, right-arm fast medium, comes into the attack",
+   "bat": "Janith Liyanage",
+   "bowl": "Nitish Reddy",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797430069157
+  },
   {
    "k": "t-1797429970924",
    "innings": 2,
@@ -201,6 +212,26 @@
    "kind": "over",
    "runs": 7,
    "ts": 1797430008118
+  },
+  {
+   "k": "2-13.2",
+   "innings": 2,
+   "over": 13.2,
+   "txt": "Nitish Reddy to Janith Liyanage, 1 run, to deep square leg",
+   "bat": "Janith Liyanage",
+   "bowl": "Nitish Kumar Reddy",
+   "tags": [],
+   "ts": 1797430110514
+  },
+  {
+   "k": "2-13.1",
+   "innings": 2,
+   "over": 13.1,
+   "txt": "Nitish Reddy to Janith Liyanage, no run",
+   "bat": "Janith Liyanage",
+   "bowl": "Nitish Kumar Reddy",
+   "tags": [],
+   "ts": 1797430070382
   },
   {
    "k": "ov-12",
@@ -859,42 +890,6 @@
    "bowl": "Jasprit Bumrah",
    "tags": [],
    "ts": 1797427462268
-  },
-  {
-   "k": "2-4.1",
-   "innings": 2,
-   "over": 4.1,
-   "txt": "Jasprit Bumrah to Pathum Nissanka, FOUR, short delivery that sat up nicely for Pathum Nissanka to hit. He goes on the back foot and pulls it over mid-wicket. Few bounces and over the ropes",
-   "bat": "Pathum Nissanka",
-   "bowl": "Jasprit Bumrah",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797427408809
-  },
-  {
-   "k": "ov-3",
-   "innings": 2,
-   "over": 3.99,
-   "txt": "Over 3 — 0 4 6 1 0 0",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 11,
-   "ts": 1797427050056
-  },
-  {
-   "k": "2-3.6",
-   "innings": 2,
-   "over": 3.6,
-   "txt": "Mohammed Siraj to Avishka Fernando, FOUR, back-to-back fours for Avishka. He shuffles across his stumps and pulls it behind the stumps. The fielder was in front of the stumps on the on-side and the ball raced away",
-   "bat": "Avishka Fernando",
-   "bowl": "Mohammed Siraj",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797427343179
   }
  ],
  "posts": [
@@ -1209,10 +1204,10 @@
   {
    "team": "Sri Lanka",
    "short": "SL",
-   "runs": 84,
+   "runs": 93,
    "wickets": 3,
-   "overs": 12.5,
-   "rr": 6.55,
+   "overs": 13.5,
+   "rr": 6.72,
    "batting": [
     {
      "name": "Pathum Nissanka",
@@ -1244,6 +1239,15 @@
     {
      "name": "Pavan Rathnayake",
      "out": "batting",
+     "runs": 8,
+     "balls": 6,
+     "fours": 1,
+     "sixes": 0,
+     "sr": 133.33
+    },
+    {
+     "name": "Janith Liyanage",
+     "out": "batting",
      "runs": 3,
      "balls": 4,
      "fours": 0,
@@ -1270,11 +1274,11 @@
     },
     {
      "name": "Gurnoor Brar",
-     "overs": 2.5,
+     "overs": 3,
      "maidens": 0,
-     "runs": 28,
+     "runs": 30,
      "wickets": 2,
-     "econ": 9.9
+     "econ": 10
     },
     {
      "name": "Ravindra Jadeja",
@@ -1283,6 +1287,14 @@
      "runs": 6,
      "wickets": 0,
      "econ": 3
+    },
+    {
+     "name": "Nitish Kumar Reddy",
+     "overs": 0.5,
+     "maidens": 0,
+     "runs": 7,
+     "wickets": 0,
+     "econ": 8.4
     }
    ],
    "fow": [
@@ -1310,8 +1322,8 @@
     "legByes": 0,
     "noBalls": 0,
     "penalty": 0,
-    "total": 5,
-    "wides": 5
+    "total": 6,
+    "wides": 6
    },
    "batting_team": true,
    "id": 5
