@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-16T19:09:09+05:30",
- "generated_ist": "16 Dec, 07:09 PM IST",
+ "generated": "2026-12-16T19:12:12+05:30",
+ "generated_ist": "16 Dec, 07:12 PM IST",
  "match": {
   "id": "151624",
   "label": "IND vs SL",
@@ -9,7 +9,7 @@
   "venue": "M. Chinnaswamy Stadium",
   "city": "Bengaluru",
   "state": "In Progress",
-  "status": "Sri Lanka need 353 runs",
+  "status": "Sri Lanka need 349 runs",
   "start": "2:00 PM",
   "day": "2026-12-16",
   "toss": {
@@ -36,6 +36,28 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1797428435171",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Kusal Mendis, right handed bat, comes to the crease",
+   "bat": "Kusal Mendis",
+   "bowl": "Mohammed Siraj",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797428435171
+  },
+  {
+   "k": "t-1797428354260",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Mohammed Siraj to Avishka Fernando, THATS OUT!! Caught!!",
+   "bat": "Avishka Fernando",
+   "bowl": "Mohammed Siraj",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797428354260
+  },
   {
    "k": "t-1797427719063",
    "innings": 2,
@@ -91,6 +113,40 @@
    "kind": "over",
    "runs": 2,
    "ts": 1797428202934
+  },
+  {
+   "k": "2-7.4",
+   "innings": 2,
+   "over": 7.4,
+   "txt": "Mohammed Siraj to Kusal Mendis, no run",
+   "bat": "Kusal Mendis",
+   "bowl": "Mohammed Siraj",
+   "tags": [],
+   "ts": 1797428486470
+  },
+  {
+   "k": "2-7.3",
+   "innings": 2,
+   "over": 7.3,
+   "txt": "Mohammed Siraj to Avishka Fernando, out Caught by Ishan Kishan!! What a sensational catch from Ishan Kishan. He covered more than 20 yards and dived full length to his left to snap it in the air before hitting the ground. Was a length delivery from Siraj again and looked like Avishka Fernando had timed the pick up shot well. Avishka Fernando c Ishan Kishan b Mohammed Siraj 23(22) [4s-3 6s-1]",
+   "bat": "Avishka Fernando",
+   "bowl": "Mohammed Siraj",
+   "tags": [
+    "W"
+   ],
+   "ts": 1797428354998
+  },
+  {
+   "k": "2-7.2",
+   "innings": 2,
+   "over": 7.2,
+   "txt": "Mohammed Siraj to Avishka Fernando, FOUR, Avishka Fernando times it so well and the ball keeps picking up pace after it beats the in-field.",
+   "bat": "Avishka Fernando",
+   "bowl": "Mohammed Siraj",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797428302685
   },
   {
    "k": "2-7.1",
@@ -848,9 +904,9 @@
    "team": "Sri Lanka",
    "short": "SL",
    "runs": 49,
-   "wickets": 0,
-   "overs": 7.2,
-   "rr": 6.68,
+   "wickets": 1,
+   "overs": 7.3,
+   "rr": 6.53,
    "batting": [
     {
      "name": "Pathum Nissanka",
@@ -863,12 +919,21 @@
     },
     {
      "name": "Avishka Fernando",
-     "out": "batting",
+     "out": "c Ishan Kishan b Mohammed Siraj",
      "runs": 23,
-     "balls": 21,
+     "balls": 22,
      "fours": 3,
      "sixes": 1,
-     "sr": 109.52
+     "sr": 104.55
+    },
+    {
+     "name": "Kusal Mendis",
+     "out": "batting",
+     "runs": 0,
+     "balls": 0,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 0
     }
    ],
    "bowling": [
@@ -882,14 +947,21 @@
     },
     {
      "name": "Mohammed Siraj",
-     "overs": 3.2,
+     "overs": 3.3,
      "maidens": 0,
      "runs": 25,
-     "wickets": 0,
-     "econ": 7.5
+     "wickets": 1,
+     "econ": 7.1
     }
    ],
-   "fow": [],
+   "fow": [
+    {
+     "name": "Avishka Fernando",
+     "over": 7.3,
+     "runs": 49,
+     "n": 1
+    }
+   ],
    "extras": {
     "byes": 0,
     "legByes": 0,
