@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-16T19:24:10+05:30",
- "generated_ist": "16 Dec, 07:24 PM IST",
+ "generated": "2026-12-16T19:27:06+05:30",
+ "generated_ist": "16 Dec, 07:27 PM IST",
  "match": {
   "id": "151624",
   "label": "IND vs SL",
@@ -9,7 +9,7 @@
   "venue": "M. Chinnaswamy Stadium",
   "city": "Bengaluru",
   "state": "In Progress",
-  "status": "Sri Lanka need 331 runs",
+  "status": "Sri Lanka need 325 runs",
   "start": "2:00 PM",
   "day": "2026-12-16",
   "toss": {
@@ -146,6 +146,18 @@
    "kind": "over",
    "runs": 2,
    "ts": 1797429041059
+  },
+  {
+   "k": "2-10.2",
+   "innings": 2,
+   "over": 10.2,
+   "txt": "Gurnoor Brar to Pathum Nissanka, SIX, 134.1ks short delivery into the hips. Pathum Nissanka swivels and pulls it high and handsome over to deep backward square leg. He had no intention of keeping it down and the ball lands over the roof of Chinnaswamy for a 96meter long six",
+   "bat": "Pathum Nissanka",
+   "bowl": "Gurnoor Brar",
+   "tags": [
+    "6"
+   ],
+   "ts": 1797429140829
   },
   {
    "k": "2-10.1",
@@ -1128,19 +1140,19 @@
   {
    "team": "Sri Lanka",
    "short": "SL",
-   "runs": 67,
+   "runs": 73,
    "wickets": 1,
-   "overs": 10,
-   "rr": 6.7,
+   "overs": 10.2,
+   "rr": 7.06,
    "batting": [
     {
      "name": "Pathum Nissanka",
      "out": "batting",
-     "runs": 36,
-     "balls": 31,
+     "runs": 42,
+     "balls": 33,
      "fours": 4,
-     "sixes": 2,
-     "sr": 116.13
+     "sixes": 3,
+     "sr": 127.27
     },
     {
      "name": "Avishka Fernando",
@@ -1180,11 +1192,11 @@
     },
     {
      "name": "Gurnoor Brar",
-     "overs": 1,
+     "overs": 1.2,
      "maidens": 0,
-     "runs": 15,
+     "runs": 21,
      "wickets": 0,
-     "econ": 15
+     "econ": 15.8
     },
     {
      "name": "Ravindra Jadeja",
