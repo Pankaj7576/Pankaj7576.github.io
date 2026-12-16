@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-16T20:07:33+05:30",
- "generated_ist": "16 Dec, 08:07 PM IST",
+ "generated": "2026-12-16T20:18:53+05:30",
+ "generated_ist": "16 Dec, 08:18 PM IST",
  "match": {
   "id": "179093",
   "label": "UTR vs CGC",
@@ -37,236 +37,234 @@
  },
  "balls": [
   {
-   "k": "t-1797431828222",
+   "k": "t-1797432480239",
    "innings": 1,
    "over": 0.0,
-   "txt": "Yash Singh, right handed bat, comes to the crease",
+   "txt": "Ishu Verma [1.0-0-19-0] is back into the attack",
+   "bat": "Yash Singh",
+   "bowl": "Ishu Verma",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797432480239
+  },
+  {
+   "k": "t-1797432463052",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Vajahad Ali, right handed bat, comes to the crease",
+   "bat": "Yash Singh",
+   "bowl": "Gopi Patel",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797432463052
+  },
+  {
+   "k": "t-1797432392624",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "M Ganesh Rao to Ankit Rawat, THATS OUT!! Caught!!",
+   "bat": "Ankit Rawat",
+   "bowl": "M Ganesh Rao",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797432392624
+  },
+  {
+   "k": "t-1797432231775",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Ankit Rawat, right handed bat, comes to the crease",
+   "bat": "Ankit Rawat",
+   "bowl": "M Ganesh Rao",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797432231775
+  },
+  {
+   "k": "t-1797432192044",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "M Ganesh Rao to Jay Singh, THATS OUT!! Caught!!",
    "bat": "Jay Singh",
-   "bowl": "Gopi Patel",
+   "bowl": "M Ganesh Rao",
    "tags": [],
    "kind": "text",
-   "ts": 1797431828222
+   "ts": 1797432192044
   },
   {
-   "k": "t-1797431759930",
+   "k": "t-1797432181983",
    "innings": 1,
    "over": 0.0,
-   "txt": "Rohit Bajaj to Sourav Chand, THATS OUT!! Caught!!",
-   "bat": "Sourav Chand",
-   "bowl": "Rohit Bajaj",
+   "txt": "M Ganesh Rao, right-arm medium, comes into the attack",
+   "bat": "Jay Singh",
+   "bowl": "M Ganesh Rao",
    "tags": [],
    "kind": "text",
-   "ts": 1797431759930
+   "ts": 1797432181983
   },
   {
-   "k": "t-1797431586463",
+   "k": "ov-8",
    "innings": 1,
-   "over": 0.0,
-   "txt": "Sourav Chand, right handed bat, comes to the crease",
-   "bat": "Sourav Chand",
-   "bowl": "Rohit Bajaj",
-   "tags": [],
-   "kind": "text",
-   "ts": 1797431586463
-  },
-  {
-   "k": "t-1797431549050",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Rohit Bajaj to Saurav Rawat, THATS OUT!! Caught!!",
-   "bat": "Saurav Rawat",
-   "bowl": "Rohit Bajaj",
-   "tags": [],
-   "kind": "text",
-   "ts": 1797431549050
-  },
-  {
-   "k": "t-1797431382582",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Saurav Rawat, right handed bat, comes to the crease",
-   "bat": "Saurav Rawat",
-   "bowl": "Gopi Patel",
-   "tags": [],
-   "kind": "text",
-   "ts": 1797431382582
-  },
-  {
-   "k": "t-1797431340875",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Gopi Patel to Firoj, THATS OUT!! Caught!!",
-   "bat": "Firoj",
-   "bowl": "Gopi Patel",
-   "tags": [],
-   "kind": "text",
-   "ts": 1797431340875
-  },
-  {
-   "k": "t-1797431249287",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Firoj, right handed bat, comes to the crease",
-   "bat": "Firoj",
-   "bowl": "Gopi Patel",
-   "tags": [],
-   "kind": "text",
-   "ts": 1797431249287
-  },
-  {
-   "k": "t-1797431187585",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Gopi Patel to Mejar Ansari, THATS OUT!! Caught!!",
-   "bat": "Mejar Ansari",
-   "bowl": "Gopi Patel",
-   "tags": [],
-   "kind": "text",
-   "ts": 1797431187585
-  },
-  {
-   "k": "ov-6",
-   "innings": 1,
-   "over": 6.99,
-   "txt": "Over 6 — W 0 1 1 0 W",
+   "over": 8.99,
+   "txt": "Over 8 — W 2 0 6 0 W",
    "bat": "",
    "bowl": "",
    "tags": [],
    "kind": "over",
-   "runs": 2,
-   "ts": 1797431761260
+   "runs": 8,
+   "ts": 1797432394078
   },
   {
-   "k": "ov-5",
+   "k": "1-8.2",
    "innings": 1,
-   "over": 5.99,
-   "txt": "Over 5 — 1 4 W Wd W 1 0",
+   "over": 8.2,
+   "txt": "Ishu Verma to Yash Singh, SIX",
+   "bat": "Yash Singh",
+   "bowl": "Ishu Verma",
+   "tags": [
+    "6"
+   ],
+   "ts": 1797432492149
+  },
+  {
+   "k": "1-8.1",
+   "innings": 1,
+   "over": 8.1,
+   "txt": "Ishu Verma to Yash Singh, SIX",
+   "bat": "Yash Singh",
+   "bowl": "Ishu Verma",
+   "tags": [
+    "6"
+   ],
+   "ts": 1797432482353
+  },
+  {
+   "k": "ov-7",
+   "innings": 1,
+   "over": 7.99,
+   "txt": "Over 7 — 6 Wd Wd 1 1 1 1 1",
    "bat": "",
    "bowl": "",
    "tags": [],
    "kind": "over",
-   "runs": 7,
-   "ts": 1797431496252
+   "runs": 13,
+   "ts": 1797432110655
   },
   {
-   "k": "1-5.6",
+   "k": "1-7.6",
    "innings": 1,
-   "over": 5.6,
-   "txt": "Rohit Bajaj to Sourav Chand, out Caught by Abhishek Yadav!! Sourav Chand c Abhishek Yadav b Rohit Bajaj 1(4)",
-   "bat": "Sourav Chand",
-   "bowl": "Rohit Bajaj",
+   "over": 7.6,
+   "txt": "M Ganesh Rao to Ankit Rawat, out Caught by Abhishek Yadav!! Ankit Rawat c Abhishek Yadav b M Ganesh Rao 8(5) [6s-1]",
+   "bat": "Ankit Rawat",
+   "bowl": "M Ganesh Rao",
    "tags": [
     "W"
    ],
-   "ts": 1797431761258
+   "ts": 1797432394076
   },
   {
-   "k": "1-5.5",
+   "k": "1-7.5",
    "innings": 1,
-   "over": 5.5,
-   "txt": "Rohit Bajaj to Sourav Chand, no run",
-   "bat": "Sourav Chand",
-   "bowl": "Rohit Bajaj",
+   "over": 7.5,
+   "txt": "M Ganesh Rao to Ankit Rawat, no run",
+   "bat": "Ankit Rawat",
+   "bowl": "M Ganesh Rao",
    "tags": [],
-   "ts": 1797431726245
+   "ts": 1797432344007
   },
   {
-   "k": "1-5.4",
+   "k": "1-7.4",
    "innings": 1,
-   "over": 5.4,
-   "txt": "Rohit Bajaj to Jay Singh, 1 run",
+   "over": 7.4,
+   "txt": "M Ganesh Rao to Ankit Rawat, SIX",
+   "bat": "Ankit Rawat",
+   "bowl": "M Ganesh Rao",
+   "tags": [
+    "6"
+   ],
+   "ts": 1797432314275
+  },
+  {
+   "k": "1-7.3",
+   "innings": 1,
+   "over": 7.3,
+   "txt": "M Ganesh Rao to Ankit Rawat, no run",
+   "bat": "Ankit Rawat",
+   "bowl": "M Ganesh Rao",
+   "tags": [],
+   "ts": 1797432276373
+  },
+  {
+   "k": "1-7.2",
+   "innings": 1,
+   "over": 7.2,
+   "txt": "M Ganesh Rao to Ankit Rawat, 2 runs",
+   "bat": "Ankit Rawat",
+   "bowl": "M Ganesh Rao",
+   "tags": [],
+   "ts": 1797432251707
+  },
+  {
+   "k": "1-7.1",
+   "innings": 1,
+   "over": 7.1,
+   "txt": "M Ganesh Rao to Jay Singh, out Caught by Ishu Verma!! Jay Singh c Ishu Verma b M Ganesh Rao 52(26) [4s-6 6s-3]",
    "bat": "Jay Singh",
-   "bowl": "Rohit Bajaj",
-   "tags": [],
-   "ts": 1797431725218
-  },
-  {
-   "k": "1-5.3",
-   "innings": 1,
-   "over": 5.3,
-   "txt": "Rohit Bajaj to Sourav Chand, 1 run",
-   "bat": "Sourav Chand",
-   "bowl": "Rohit Bajaj",
-   "tags": [],
-   "ts": 1797431646539
-  },
-  {
-   "k": "1-5.2",
-   "innings": 1,
-   "over": 5.2,
-   "txt": "Rohit Bajaj to Sourav Chand, no run",
-   "bat": "Sourav Chand",
-   "bowl": "Rohit Bajaj",
-   "tags": [],
-   "ts": 1797431622516
-  },
-  {
-   "k": "1-5.1",
-   "innings": 1,
-   "over": 5.1,
-   "txt": "Rohit Bajaj to Saurav Rawat, out Caught by Raghuveer Baghel!! Saurav Rawat c Raghuveer Baghel b Rohit Bajaj 1(2)",
-   "bat": "Saurav Rawat",
-   "bowl": "Rohit Bajaj",
+   "bowl": "M Ganesh Rao",
    "tags": [
     "W"
    ],
-   "ts": 1797431550157
+   "ts": 1797432193156
   },
   {
-   "k": "1-4.6",
+   "k": "1-6.6",
    "innings": 1,
-   "over": 4.6,
-   "txt": "Gopi Patel to Jay Singh, no run",
+   "over": 6.6,
+   "txt": "Gopi Patel to Jay Singh, 1 run",
    "bat": "Jay Singh",
    "bowl": "Gopi Patel",
    "tags": [],
-   "ts": 1797431496250
+   "ts": 1797432110653
   },
   {
-   "k": "1-4.5",
+   "k": "1-6.5",
    "innings": 1,
-   "over": 4.5,
-   "txt": "Gopi Patel to Saurav Rawat, 1 run",
-   "bat": "Saurav Rawat",
+   "over": 6.5,
+   "txt": "Gopi Patel to Yash Singh, 1 run",
+   "bat": "Yash Singh",
    "bowl": "Gopi Patel",
    "tags": [],
-   "ts": 1797431397728
+   "ts": 1797432062922
   },
   {
-   "k": "1-4.4",
+   "k": "1-6.4",
    "innings": 1,
-   "over": 4.4,
-   "txt": "Gopi Patel to Firoj, out Caught by Kaushal Verma!! Firoj c Kaushal Verma b Gopi Patel 0(1)",
-   "bat": "Firoj",
+   "over": 6.4,
+   "txt": "Gopi Patel to Jay Singh, 1 run",
+   "bat": "Jay Singh",
    "bowl": "Gopi Patel",
-   "tags": [
-    "W"
-   ],
-   "ts": 1797431342392
+   "tags": [],
+   "ts": 1797432028128
   },
   {
-   "k": "1-4.3",
+   "k": "1-6.3",
    "innings": 1,
-   "over": 4.3,
-   "txt": "Gopi Patel to Mejar Ansari, out Caught by Gopi Patel!! Mejar Ansari c Gopi Patel b Gopi Patel 19(8) [4s-3 6s-1]",
-   "bat": "Mejar Ansari",
+   "over": 6.3,
+   "txt": "Gopi Patel to Yash Singh, 1 run",
+   "bat": "Yash Singh",
    "bowl": "Gopi Patel",
-   "tags": [
-    "W"
-   ],
-   "ts": 1797431189084
+   "tags": [],
+   "ts": 1797432018073
   },
   {
-   "k": "1-4.2",
+   "k": "1-6.2",
    "innings": 1,
-   "over": 4.2,
-   "txt": "Gopi Patel to Mejar Ansari, FOUR",
-   "bat": "Mejar Ansari",
+   "over": 6.2,
+   "txt": "Gopi Patel to Jay Singh, 1 run",
+   "bat": "Jay Singh",
    "bowl": "Gopi Patel",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797431143452
+   "tags": [],
+   "ts": 1797431948744
   }
  ],
  "posts": []
