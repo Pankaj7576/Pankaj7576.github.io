@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-16T13:55:55+05:30",
- "generated_ist": "16 Dec, 01:55 PM IST",
+ "generated": "2026-12-16T14:06:55+05:30",
+ "generated_ist": "16 Dec, 02:06 PM IST",
  "match": {
   "id": "163231",
   "label": "MIZ vs MGLY",
@@ -9,7 +9,7 @@
   "venue": "Emerald High School Ground",
   "city": "Indore",
   "state": "In Progress",
-  "status": "Meghalaya need 212 runs",
+  "status": "Meghalaya need 211 runs",
   "start": "9:00 AM",
   "day": "2026-12-16",
   "toss": {
@@ -37,6 +37,40 @@
  },
  "balls": [
   {
+   "k": "t-1797409699774",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Jiwanjot Singh, right handed bat, comes to the crease",
+   "bat": "J Singh",
+   "bowl": "Remruatdika Ralte",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797409699774
+  },
+  {
+   "k": "t-1797409696149",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Remruatdika Ralte to Raj Biswa, THATS OUT!! Caught!!",
+   "bat": "Raj Biswa",
+   "bowl": "Remruatdika Ralte",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797409696149
+  },
+  {
+   "k": "ov-8",
+   "innings": 2,
+   "over": 8.99,
+   "txt": "Over 8 — 4 0 0 0 W 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 5,
+   "ts": 1797409705225
+  },
+  {
    "k": "ov-7",
    "innings": 2,
    "over": 7.99,
@@ -47,6 +81,38 @@
    "kind": "over",
    "runs": 2,
    "ts": 1797409323567
+  },
+  {
+   "k": "2-7.6",
+   "innings": 2,
+   "over": 7.6,
+   "txt": "Remruatdika Ralte to Jiwanjot Singh, 1 run",
+   "bat": "Jiwanjot Singh",
+   "bowl": "Remruatdika Ralte",
+   "tags": [],
+   "ts": 1797409705223
+  },
+  {
+   "k": "2-7.5",
+   "innings": 2,
+   "over": 7.5,
+   "txt": "Remruatdika Ralte to Raj Biswa, out Caught by Manender Singh!! Raj Biswa c Manender Singh b Remruatdika Ralte 15(25) [4s-3]",
+   "bat": "Raj Biswa",
+   "bowl": "Remruatdika Ralte",
+   "tags": [
+    "W"
+   ],
+   "ts": 1797409697764
+  },
+  {
+   "k": "2-7.4",
+   "innings": 2,
+   "over": 7.4,
+   "txt": "Remruatdika Ralte to Raj Biswa, no run",
+   "bat": "Raj Biswa",
+   "bowl": "Remruatdika Ralte",
+   "tags": [],
+   "ts": 1797409687330
   },
   {
    "k": "2-7.3",
@@ -153,18 +219,6 @@
    "ts": 1797409314678
   },
   {
-   "k": "ov-5",
-   "innings": 2,
-   "over": 5.99,
-   "txt": "Over 5 — 0 4 0 0 N 2 0",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 7,
-   "ts": 1797408716752
-  },
-  {
    "k": "2-5.6",
    "innings": 2,
    "over": 5.6,
@@ -227,36 +281,6 @@
     "4"
    ],
    "ts": 1797409304321
-  },
-  {
-   "k": "2-4.6",
-   "innings": 2,
-   "over": 4.6,
-   "txt": "Kuldip Yadav to Raj Biswa, no run",
-   "bat": "Raj Biswa",
-   "bowl": "Kuldip Yadav",
-   "tags": [],
-   "ts": 1797408716750
-  },
-  {
-   "k": "2-4.5",
-   "innings": 2,
-   "over": 4.5,
-   "txt": "Kuldip Yadav to Raj Biswa, 2 runs",
-   "bat": "Raj Biswa",
-   "bowl": "Kuldip Yadav",
-   "tags": [],
-   "ts": 1797408660975
-  },
-  {
-   "k": "2-4.4",
-   "innings": 2,
-   "over": 4.4,
-   "txt": "Kuldip Yadav to Raj Biswa, no run",
-   "bat": "Raj Biswa",
-   "bowl": "Kuldip Yadav",
-   "tags": [],
-   "ts": 1797408500393
   }
  ],
  "posts": []

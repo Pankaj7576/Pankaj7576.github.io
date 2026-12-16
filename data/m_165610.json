@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-16T13:55:35+05:30",
- "generated_ist": "16 Dec, 01:55 PM IST",
+ "generated": "2026-12-16T14:06:35+05:30",
+ "generated_ist": "16 Dec, 02:06 PM IST",
  "match": {
   "id": "165610",
   "label": "JK vs MUM",
@@ -9,7 +9,7 @@
   "venue": "BCCI Centre of Excellence Ground 1",
   "city": "Bengaluru",
   "state": "In Progress",
-  "status": "Mumbai need 136 runs",
+  "status": "Mumbai need 124 runs",
   "start": "9:00 AM",
   "day": "2026-12-16",
   "toss": {
@@ -37,15 +37,81 @@
  },
  "balls": [
   {
-   "k": "t-1797409480549",
+   "k": "t-1797410070397",
    "innings": 2,
    "over": 0.0,
-   "txt": "Umran Malik, right-arm fast, comes into the attack",
+   "txt": "Vanshaj Sharma, comes into the attack",
    "bat": "Angkrish Raghuvanshi",
+   "bowl": "Vanshaj Sharma",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797410070397
+  },
+  {
+   "k": "t-1797410055056",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Musheer Khan, right handed bat, comes to the crease",
+   "bat": "Musheer Khan",
    "bowl": "Umran Malik",
    "tags": [],
    "kind": "text",
-   "ts": 1797409480549
+   "ts": 1797410055056
+  },
+  {
+   "k": "t-1797410052561",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Umran Malik to Akash Anand, THATS OUT!! Caught!!",
+   "bat": "Akash Anand",
+   "bowl": "Umran Malik",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797410052561
+  },
+  {
+   "k": "ov-11",
+   "innings": 2,
+   "over": 11.99,
+   "txt": "Over 11 — 4 Wd W 1 0 0 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 7,
+   "ts": 1797410065545
+  },
+  {
+   "k": "2-11.3",
+   "innings": 2,
+   "over": 11.3,
+   "txt": "Vanshaj Sharma to Musheer Khan, no run",
+   "bat": "Musheer Khan",
+   "bowl": "Vanshaj Sharma",
+   "tags": [],
+   "ts": 1797410076784
+  },
+  {
+   "k": "2-11.2",
+   "innings": 2,
+   "over": 11.2,
+   "txt": "Vanshaj Sharma to Angkrish Raghuvanshi, 1 run",
+   "bat": "Angkrish Raghuvanshi",
+   "bowl": "Vanshaj Sharma",
+   "tags": [],
+   "ts": 1797410076155
+  },
+  {
+   "k": "2-11.1",
+   "innings": 2,
+   "over": 11.1,
+   "txt": "Vanshaj Sharma to Angkrish Raghuvanshi, FOUR",
+   "bat": "Angkrish Raghuvanshi",
+   "bowl": "Vanshaj Sharma",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797410074443
   },
   {
    "k": "ov-10",
@@ -58,6 +124,70 @@
    "kind": "over",
    "runs": 5,
    "ts": 1797409497378
+  },
+  {
+   "k": "2-10.6",
+   "innings": 2,
+   "over": 10.6,
+   "txt": "Umran Malik to Angkrish Raghuvanshi, 1 run",
+   "bat": "Angkrish Raghuvanshi",
+   "bowl": "Umran Malik",
+   "tags": [],
+   "ts": 1797410065543
+  },
+  {
+   "k": "2-10.5",
+   "innings": 2,
+   "over": 10.5,
+   "txt": "Umran Malik to Angkrish Raghuvanshi, no run",
+   "bat": "Angkrish Raghuvanshi",
+   "bowl": "Umran Malik",
+   "tags": [],
+   "ts": 1797410063750
+  },
+  {
+   "k": "2-10.4",
+   "innings": 2,
+   "over": 10.4,
+   "txt": "Umran Malik to Angkrish Raghuvanshi, no run",
+   "bat": "Angkrish Raghuvanshi",
+   "bowl": "Umran Malik",
+   "tags": [],
+   "ts": 1797410062937
+  },
+  {
+   "k": "2-10.3",
+   "innings": 2,
+   "over": 10.3,
+   "txt": "Umran Malik to Musheer Khan, 1 run",
+   "bat": "Musheer Khan",
+   "bowl": "Umran Malik",
+   "tags": [],
+   "ts": 1797410062334
+  },
+  {
+   "k": "2-10.2",
+   "innings": 2,
+   "over": 10.2,
+   "txt": "Umran Malik to Akash Anand, out Caught by Qamran Iqbal!! Akash Anand c Qamran Iqbal b Umran Malik 24(28) [4s-5]",
+   "bat": "Akash Anand",
+   "bowl": "Umran Malik",
+   "tags": [
+    "W"
+   ],
+   "ts": 1797410054043
+  },
+  {
+   "k": "2-10.1",
+   "innings": 2,
+   "over": 10.1,
+   "txt": "Umran Malik to Akash Anand, FOUR",
+   "bat": "Akash Anand",
+   "bowl": "Umran Malik",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797410044512
   },
   {
    "k": "ov-9",
@@ -134,18 +264,6 @@
    "ts": 1797409492124
   },
   {
-   "k": "ov-8",
-   "innings": 2,
-   "over": 8.99,
-   "txt": "Over 8 — 0 1 0 Wd 4 0 0",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 6,
-   "ts": 1797409476661
-  },
-  {
    "k": "2-8.6",
    "innings": 2,
    "over": 8.6,
@@ -154,122 +272,6 @@
    "bowl": "Umran Malik",
    "tags": [],
    "ts": 1797409489464
-  },
-  {
-   "k": "2-8.5",
-   "innings": 2,
-   "over": 8.5,
-   "txt": "Umran Malik to Angkrish Raghuvanshi, FOUR",
-   "bat": "Angkrish Raghuvanshi",
-   "bowl": "Umran Malik",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797409488525
-  },
-  {
-   "k": "2-8.4",
-   "innings": 2,
-   "over": 8.4,
-   "txt": "Umran Malik to Angkrish Raghuvanshi, 2 runs",
-   "bat": "Angkrish Raghuvanshi",
-   "bowl": "Umran Malik",
-   "tags": [],
-   "ts": 1797409486937
-  },
-  {
-   "k": "2-8.3",
-   "innings": 2,
-   "over": 8.3,
-   "txt": "Umran Malik to Angkrish Raghuvanshi, SIX",
-   "bat": "Angkrish Raghuvanshi",
-   "bowl": "Umran Malik",
-   "tags": [
-    "6"
-   ],
-   "ts": 1797409485088
-  },
-  {
-   "k": "2-8.2",
-   "innings": 2,
-   "over": 8.2,
-   "txt": "Umran Malik to Akash Anand, 1 run",
-   "bat": "Akash Anand",
-   "bowl": "Umran Malik",
-   "tags": [],
-   "ts": 1797409483796
-  },
-  {
-   "k": "2-8.1",
-   "innings": 2,
-   "over": 8.1,
-   "txt": "Umran Malik to Angkrish Raghuvanshi, 1 run",
-   "bat": "Angkrish Raghuvanshi",
-   "bowl": "Umran Malik",
-   "tags": [],
-   "ts": 1797409482485
-  },
-  {
-   "k": "2-7.6",
-   "innings": 2,
-   "over": 7.6,
-   "txt": "Sunil Kumar to Akash Anand, no run",
-   "bat": "Akash Anand",
-   "bowl": "Sunil Kumar",
-   "tags": [],
-   "ts": 1797409476659
-  },
-  {
-   "k": "2-7.5",
-   "innings": 2,
-   "over": 7.5,
-   "txt": "Sunil Kumar to Akash Anand, no run",
-   "bat": "Akash Anand",
-   "bowl": "Sunil Kumar",
-   "tags": [],
-   "ts": 1797409476044
-  },
-  {
-   "k": "2-7.4",
-   "innings": 2,
-   "over": 7.4,
-   "txt": "Sunil Kumar to Akash Anand, FOUR",
-   "bat": "Akash Anand",
-   "bowl": "Sunil Kumar",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797409474570
-  },
-  {
-   "k": "2-7.3",
-   "innings": 2,
-   "over": 7.3,
-   "txt": "Sunil Kumar to Akash Anand, no run",
-   "bat": "Akash Anand",
-   "bowl": "Sunil Kumar",
-   "tags": [],
-   "ts": 1797409470472
-  },
-  {
-   "k": "2-7.2",
-   "innings": 2,
-   "over": 7.2,
-   "txt": "Sunil Kumar to Angkrish Raghuvanshi, 1 run",
-   "bat": "Angkrish Raghuvanshi",
-   "bowl": "Sunil Kumar",
-   "tags": [],
-   "ts": 1797409469881
-  },
-  {
-   "k": "2-7.1",
-   "innings": 2,
-   "over": 7.1,
-   "txt": "Sunil Kumar to Angkrish Raghuvanshi, no run",
-   "bat": "Angkrish Raghuvanshi",
-   "bowl": "Sunil Kumar",
-   "tags": [],
-   "ts": 1797409468411
   }
  ],
  "posts": []

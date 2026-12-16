@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-16T13:55:38+05:30",
- "generated_ist": "16 Dec, 01:55 PM IST",
+ "generated": "2026-12-16T14:06:38+05:30",
+ "generated_ist": "16 Dec, 02:06 PM IST",
  "match": {
   "id": "165611",
   "label": "SAUR vs GUJ",
@@ -9,7 +9,7 @@
   "venue": "KSCA Cricket Ground",
   "city": "Alur",
   "state": "In Progress",
-  "status": "Gujarat need 257 runs",
+  "status": "Gujarat need 238 runs",
   "start": "9:00 AM",
   "day": "2026-12-16",
   "toss": {
@@ -37,37 +37,92 @@
  },
  "balls": [
   {
-   "k": "t-1797409064140",
+   "k": "ov-9",
    "innings": 2,
-   "over": 0.0,
-   "txt": "Urvil Patel, right handed bat, comes to the crease",
+   "over": 9.99,
+   "txt": "Over 9 — 1 0 4 6 0 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 11,
+   "ts": 1797410158154
+  },
+  {
+   "k": "ov-8",
+   "innings": 2,
+   "over": 8.99,
+   "txt": "Over 8 — 0 0 4 0 0 4",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 8,
+   "ts": 1797410085016
+  },
+  {
+   "k": "2-8.6",
+   "innings": 2,
+   "over": 8.6,
+   "txt": "Sakariya to Aarya Desai, no run",
+   "bat": "Aarya Desai",
+   "bowl": "Chetan Sakariya",
+   "tags": [],
+   "ts": 1797410158152
+  },
+  {
+   "k": "2-8.5",
+   "innings": 2,
+   "over": 8.5,
+   "txt": "Sakariya to Aarya Desai, no run",
+   "bat": "Aarya Desai",
+   "bowl": "Chetan Sakariya",
+   "tags": [],
+   "ts": 1797410157757
+  },
+  {
+   "k": "2-8.4",
+   "innings": 2,
+   "over": 8.4,
+   "txt": "Sakariya to Aarya Desai, SIX",
+   "bat": "Aarya Desai",
+   "bowl": "Chetan Sakariya",
+   "tags": [
+    "6"
+   ],
+   "ts": 1797410098321
+  },
+  {
+   "k": "2-8.3",
+   "innings": 2,
+   "over": 8.3,
+   "txt": "Sakariya to Aarya Desai, FOUR",
+   "bat": "Aarya Desai",
+   "bowl": "Chetan Sakariya",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797410096780
+  },
+  {
+   "k": "2-8.2",
+   "innings": 2,
+   "over": 8.2,
+   "txt": "Sakariya to Aarya Desai, no run",
+   "bat": "Aarya Desai",
+   "bowl": "Chetan Sakariya",
+   "tags": [],
+   "ts": 1797410094295
+  },
+  {
+   "k": "2-8.1",
+   "innings": 2,
+   "over": 8.1,
+   "txt": "Sakariya to Urvil Patel, 1 run",
    "bat": "Urvil Patel",
-   "bowl": "Ankur Panwar",
+   "bowl": "Chetan Sakariya",
    "tags": [],
-   "kind": "text",
-   "ts": 1797409064140
-  },
-  {
-   "k": "t-1797409057497",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Ankur Panwar to Smit Sanjay Patel, THATS OUT!! Bowled!!",
-   "bat": "Smit Patel",
-   "bowl": "Ankur Panwar",
-   "tags": [],
-   "kind": "text",
-   "ts": 1797409057497
-  },
-  {
-   "k": "t-1797409050302",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Ankur Panwar, right-arm medium, comes into the attack",
-   "bat": "Smit Patel",
-   "bowl": "Ankur Panwar",
-   "tags": [],
-   "kind": "text",
-   "ts": 1797409050302
+   "ts": 1797410093859
   },
   {
    "k": "ov-7",
@@ -80,6 +135,70 @@
    "kind": "over",
    "runs": 10,
    "ts": 1797409443479
+  },
+  {
+   "k": "2-7.6",
+   "innings": 2,
+   "over": 7.6,
+   "txt": "Ankur Panwar to Aarya Desai, FOUR",
+   "bat": "Aarya Desai",
+   "bowl": "Ankur Panwar",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797410085014
+  },
+  {
+   "k": "2-7.5",
+   "innings": 2,
+   "over": 7.5,
+   "txt": "Ankur Panwar to Aarya Desai, no run",
+   "bat": "Aarya Desai",
+   "bowl": "Ankur Panwar",
+   "tags": [],
+   "ts": 1797410082711
+  },
+  {
+   "k": "2-7.4",
+   "innings": 2,
+   "over": 7.4,
+   "txt": "Ankur Panwar to Aarya Desai, no run",
+   "bat": "Aarya Desai",
+   "bowl": "Ankur Panwar",
+   "tags": [],
+   "ts": 1797410082389
+  },
+  {
+   "k": "2-7.3",
+   "innings": 2,
+   "over": 7.3,
+   "txt": "Ankur Panwar to Aarya Desai, FOUR",
+   "bat": "Aarya Desai",
+   "bowl": "Ankur Panwar",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797410082051
+  },
+  {
+   "k": "2-7.2",
+   "innings": 2,
+   "over": 7.2,
+   "txt": "Ankur Panwar to Aarya Desai, no run",
+   "bat": "Aarya Desai",
+   "bowl": "Ankur Panwar",
+   "tags": [],
+   "ts": 1797410079425
+  },
+  {
+   "k": "2-7.1",
+   "innings": 2,
+   "over": 7.1,
+   "txt": "Ankur Panwar to Aarya Desai, no run",
+   "bat": "Aarya Desai",
+   "bowl": "Ankur Panwar",
+   "tags": [],
+   "ts": 1797410079077
   },
   {
    "k": "ov-6",
@@ -158,18 +277,6 @@
    "ts": 1797409437269
   },
   {
-   "k": "ov-5",
-   "innings": 2,
-   "over": 5.99,
-   "txt": "Over 5 — 0 0 0 0 0 Wd 1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 2,
-   "ts": 1797408731383
-  },
-  {
    "k": "2-5.6",
    "innings": 2,
    "over": 5.6,
@@ -188,88 +295,6 @@
    "bowl": "Ankur Panwar",
    "tags": [],
    "ts": 1797409069200
-  },
-  {
-   "k": "2-5.4",
-   "innings": 2,
-   "over": 5.4,
-   "txt": "Ankur Panwar to Urvil Patel, no run",
-   "bat": "Urvil Patel",
-   "bowl": "Ankur Panwar",
-   "tags": [],
-   "ts": 1797409068844
-  },
-  {
-   "k": "2-5.3",
-   "innings": 2,
-   "over": 5.3,
-   "txt": "Ankur Panwar to Smit Sanjay Patel, out Bowled!! Smit Sanjay Patel b Ankur Panwar 11(24) [4s-1]",
-   "bat": "Smit Patel",
-   "bowl": "Ankur Panwar",
-   "tags": [
-    "W"
-   ],
-   "ts": 1797409058259
-  },
-  {
-   "k": "2-5.2",
-   "innings": 2,
-   "over": 5.2,
-   "txt": "Ankur Panwar to Smit Sanjay Patel, no run",
-   "bat": "Smit Patel",
-   "bowl": "Ankur Panwar",
-   "tags": [],
-   "ts": 1797409053037
-  },
-  {
-   "k": "2-5.1",
-   "innings": 2,
-   "over": 5.1,
-   "txt": "Ankur Panwar to Smit Sanjay Patel, no run",
-   "bat": "Smit Patel",
-   "bowl": "Ankur Panwar",
-   "tags": [],
-   "ts": 1797409052683
-  },
-  {
-   "k": "2-4.6",
-   "innings": 2,
-   "over": 4.6,
-   "txt": "Sakariya to Smit Sanjay Patel, 1 run",
-   "bat": "Smit Patel",
-   "bowl": "Chetan Sakariya",
-   "tags": [],
-   "ts": 1797408731381
-  },
-  {
-   "k": "2-4.5",
-   "innings": 2,
-   "over": 4.5,
-   "txt": "Sakariya to Smit Sanjay Patel, no run",
-   "bat": "Smit Patel",
-   "bowl": "Chetan Sakariya",
-   "tags": [],
-   "ts": 1797408724837
-  },
-  {
-   "k": "2-4.4",
-   "innings": 2,
-   "over": 4.4,
-   "txt": "Sakariya to Smit Sanjay Patel, no run",
-   "bat": "Smit Patel",
-   "bowl": "Chetan Sakariya",
-   "tags": [],
-   "ts": 1797408724359
-  },
-  {
-   "k": "2-4.3",
-   "innings": 2,
-   "over": 4.3,
-   "txt": "Sakariya to Smit Sanjay Patel, no run",
-   "bat": "Smit Patel",
-   "bowl": "Chetan Sakariya",
-   "tags": [],
-   "ts": 1797408723845
   }
  ],
  "posts": []

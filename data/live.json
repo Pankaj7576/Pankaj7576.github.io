@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-16T14:03:05+05:30",
- "generated_ist": "16 Dec, 02:03 PM IST",
+ "generated": "2026-12-16T14:07:05+05:30",
+ "generated_ist": "16 Dec, 02:07 PM IST",
  "match": {
   "id": "151624",
   "label": "IND vs SL",
@@ -36,6 +36,28 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1797410146683",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "One slip for Madushanka.",
+   "bat": "IND",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797410146683
+  },
+  {
+   "k": "t-1797410119403",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Dilshan Madushanka, left-arm fast medium, comes into the attack",
+   "bat": "Rohit Sharma",
+   "bowl": "Dilshan Madushanka",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797410119403
+  },
   {
    "k": "t-1797409874504",
    "innings": 1,
@@ -224,6 +246,78 @@
    "ts": 1797323738588
   },
   {
+   "k": "ov-1",
+   "innings": 1,
+   "over": 1.99,
+   "txt": "Over 1 — 2 0 0 1 0 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 3,
+   "ts": 1797410069352
+  },
+  {
+   "k": "1-1.2",
+   "innings": 1,
+   "over": 1.2,
+   "txt": "Dilshan Madushanka to Rohit Sharma, no run",
+   "bat": "Rohit Sharma",
+   "bowl": "Dilshan Madushanka",
+   "tags": [],
+   "ts": 1797410180126
+  },
+  {
+   "k": "1-1.1",
+   "innings": 1,
+   "over": 1.1,
+   "txt": "Dilshan Madushanka to Rohit Sharma, no run, steams in from over the wicket and swings it into the right-hander. Rohit Sharma presesnts the full face of the bat and taps it to covers",
+   "bat": "Rohit Sharma",
+   "bowl": "Dilshan Madushanka",
+   "tags": [],
+   "ts": 1797410146852
+  },
+  {
+   "k": "1-0.6",
+   "innings": 1,
+   "over": 0.6,
+   "txt": "Asitha Fernando to Shubman Gill, no run, good first over by Asitha Fernando. Shubman Gill covers the out-swinger outside off and defends it back on the surface",
+   "bat": "Shubman Gill",
+   "bowl": "Asitha Fernando",
+   "tags": [],
+   "ts": 1797410069350
+  },
+  {
+   "k": "1-0.5",
+   "innings": 1,
+   "over": 0.5,
+   "txt": "Asitha Fernando to Shubman Gill, no run, back of a length delivery outside off, Shubman Gill stands tall and punches it to covers. The ball made a cracking sound as it left the bat",
+   "bat": "Shubman Gill",
+   "bowl": "Asitha Fernando",
+   "tags": [],
+   "ts": 1797410030914
+  },
+  {
+   "k": "1-0.4",
+   "innings": 1,
+   "over": 0.4,
+   "txt": "Asitha Fernando to Rohit Sharma, 1 run, to backward square leg",
+   "bat": "Rohit Sharma",
+   "bowl": "Asitha Fernando",
+   "tags": [],
+   "ts": 1797409989087
+  },
+  {
+   "k": "1-0.3",
+   "innings": 1,
+   "over": 0.3,
+   "txt": "Asitha Fernando to Rohit Sharma, no run, 130.9ks out-swinger outside off, Rohit Sharma plays away from his body and gets a thick inside edge onto his thigh pad and rolls to the off-side",
+   "bat": "Rohit Sharma",
+   "bowl": "Asitha Fernando",
+   "tags": [],
+   "ts": 1797409944880
+  },
+  {
    "k": "1-0.2",
    "innings": 1,
    "over": 0.2,
@@ -266,25 +360,25 @@
   {
    "team": "India",
    "short": "IND",
-   "runs": 2,
+   "runs": 3,
    "wickets": 0,
-   "overs": 0.3,
-   "rr": 4,
+   "overs": 1,
+   "rr": 3,
    "batting": [
     {
      "name": "Rohit Sharma",
      "out": "batting",
-     "runs": 2,
-     "balls": 3,
+     "runs": 3,
+     "balls": 4,
      "fours": 0,
      "sixes": 0,
-     "sr": 66.67
+     "sr": 75
     },
     {
      "name": "Shubman Gill",
      "out": "batting",
      "runs": 0,
-     "balls": 0,
+     "balls": 2,
      "fours": 0,
      "sixes": 0,
      "sr": 0
@@ -293,11 +387,11 @@
    "bowling": [
     {
      "name": "Asitha Fernando",
-     "overs": 0.3,
+     "overs": 1,
      "maidens": 0,
-     "runs": 2,
+     "runs": 3,
      "wickets": 0,
-     "econ": 4
+     "econ": 3
     }
    ],
    "fow": [],
