@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-16T18:33:05+05:30",
- "generated_ist": "16 Dec, 06:33 PM IST",
+ "generated": "2026-12-16T18:43:11+05:30",
+ "generated_ist": "16 Dec, 06:43 PM IST",
  "match": {
   "id": "179083",
   "label": "KGP vs VIDK",
@@ -8,8 +8,8 @@
   "series": "Indian Softball Cricket League 2026",
   "venue": "Acharya Stadium",
   "city": "Bengaluru",
-  "state": "In Progress",
-  "status": "Karunada Gaja Pade opt to bat",
+  "state": "Innings Break",
+  "status": "Innings Break",
   "start": "5:00 PM",
   "day": "2026-12-16",
   "toss": {
@@ -17,7 +17,7 @@
    "tossWinnerName": "Karunada Gaja Pade",
    "decision": "Batting"
   },
-  "result": "",
+  "result": "Innings Break",
   "team1": "Karunada Gaja Pade",
   "team2": "Vidarbha Kesari",
   "team1s": "KGP",
@@ -36,6 +36,50 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1797426406609",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "18:36 Local Time, 13:06 GMT, 18:36 IST: Innings Break - Karunada Gaja Pade - 129/6 (9)",
+   "bat": "KGP",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797426406609
+  },
+  {
+   "k": "t-1797426404026",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Raees Shaikh Waseemuddin to Mithun, THATS OUT!! Run Out!!",
+   "bat": "Mithun",
+   "bowl": "Raees Shaikh Waseemuddin",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797426404026
+  },
+  {
+   "k": "t-1797426242643",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Mithun, right handed bat, comes to the crease",
+   "bat": "Mithun",
+   "bowl": "Raees Shaikh Waseemuddin",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797426242643
+  },
+  {
+   "k": "t-1797426229153",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Raees Shaikh Waseemuddin to Shivu Madar, THATS OUT!! Caught!!",
+   "bat": "Shivu Madar",
+   "bowl": "Raees Shaikh Waseemuddin",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797426229153
+  },
   {
    "k": "t-1797426134993",
    "innings": 1,
@@ -81,26 +125,16 @@
    "ts": 1797425599684
   },
   {
-   "k": "t-1797425526267",
+   "k": "ov-9",
    "innings": 1,
-   "over": 0.0,
-   "txt": "Adarsh Hiremat, right handed bat, comes to the crease",
-   "bat": "Adarsh Hiremat",
-   "bowl": "Nihal Chetnani",
+   "over": 9.99,
+   "txt": "Over 9 — 4 W 0 W 6 W1",
+   "bat": "",
+   "bowl": "",
    "tags": [],
-   "kind": "text",
-   "ts": 1797425526267
-  },
-  {
-   "k": "t-1797425517448",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Nihal Chetnani to Prakash Gadag, THATS OUT!! Run Out!!",
-   "bat": "Prakash Gadag",
-   "bowl": "Nihal Chetnani",
-   "tags": [],
-   "kind": "text",
-   "ts": 1797425517448
+   "kind": "over",
+   "runs": 11,
+   "ts": 1797426405502
   },
   {
    "k": "ov-8",
@@ -113,6 +147,42 @@
    "kind": "over",
    "runs": 10,
    "ts": 1797425846031
+  },
+  {
+   "k": "1-8.6",
+   "innings": 1,
+   "over": 8.6,
+   "txt": "Raees Shaikh Waseemuddin to Mithun, out Adarsh Hiremat Run Out!! 1 run completed Adarsh Hiremat run out (Nishant U Katariya) 9(5) [6s-1]",
+   "bat": "Mithun",
+   "bowl": "Raees Shaikh Waseemuddin",
+   "tags": [
+    "W"
+   ],
+   "ts": 1797426405500
+  },
+  {
+   "k": "1-8.5",
+   "innings": 1,
+   "over": 8.5,
+   "txt": "Raees Shaikh Waseemuddin to Mithun, SIX",
+   "bat": "Mithun",
+   "bowl": "Raees Shaikh Waseemuddin",
+   "tags": [
+    "6"
+   ],
+   "ts": 1797426296308
+  },
+  {
+   "k": "1-8.4",
+   "innings": 1,
+   "over": 8.4,
+   "txt": "Raees Shaikh Waseemuddin to Shivu Madar, out Caught by Nishant U Katariya!! Shivu Madar c Nishant U Katariya b Raees Shaikh Waseemuddin 0(2)",
+   "bat": "Shivu Madar",
+   "bowl": "Raees Shaikh Waseemuddin",
+   "tags": [
+    "W"
+   ],
+   "ts": 1797426231353
   },
   {
    "k": "1-8.3",
@@ -147,18 +217,6 @@
     "4"
    ],
    "ts": 1797425966049
-  },
-  {
-   "k": "ov-7",
-   "innings": 1,
-   "over": 7.99,
-   "txt": "Over 7 — 4 0 1 6 W 6",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 17,
-   "ts": 1797425532832
   },
   {
    "k": "1-7.6",
@@ -221,62 +279,6 @@
    "bowl": "Nitin Suresh Kharwade",
    "tags": [],
    "ts": 1797425606733
-  },
-  {
-   "k": "1-6.6",
-   "innings": 1,
-   "over": 6.6,
-   "txt": "Nihal Chetnani to Ashok Mendis, SIX",
-   "bat": "Ashok Mendis",
-   "bowl": "Nihal Ramesh Chetnani",
-   "tags": [
-    "6"
-   ],
-   "ts": 1797425532830
-  },
-  {
-   "k": "1-6.5",
-   "innings": 1,
-   "over": 6.5,
-   "txt": "Nihal Chetnani to Prakash Gadag, out Prakash Gadag Run Out!! Prakash Gadag run out (Md Sahil Ansari) 21(7) [6s-3]",
-   "bat": "Prakash Gadag",
-   "bowl": "Nihal Ramesh Chetnani",
-   "tags": [
-    "W"
-   ],
-   "ts": 1797425518527
-  },
-  {
-   "k": "1-6.4",
-   "innings": 1,
-   "over": 6.4,
-   "txt": "Nihal Chetnani to Prakash Gadag, SIX",
-   "bat": "Prakash Gadag",
-   "bowl": "Nihal Ramesh Chetnani",
-   "tags": [
-    "6"
-   ],
-   "ts": 1797425498440
-  },
-  {
-   "k": "1-6.3",
-   "innings": 1,
-   "over": 6.3,
-   "txt": "Nihal Chetnani to Ashok Mendis, 1 run",
-   "bat": "Ashok Mendis",
-   "bowl": "Nihal Ramesh Chetnani",
-   "tags": [],
-   "ts": 1797425262606
-  },
-  {
-   "k": "1-6.2",
-   "innings": 1,
-   "over": 6.2,
-   "txt": "Nihal Chetnani to Ashok Mendis, no run",
-   "bat": "Ashok Mendis",
-   "bowl": "Nihal Ramesh Chetnani",
-   "tags": [],
-   "ts": 1797425243031
   }
  ],
  "posts": []

@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-16T18:34:05+05:30",
- "generated_ist": "16 Dec, 06:34 PM IST",
+ "generated": "2026-12-16T18:45:19+05:30",
+ "generated_ist": "16 Dec, 06:45 PM IST",
  "match": {
   "id": "169750",
   "label": "INDW vs RSAW",
@@ -9,7 +9,7 @@
   "venue": "Boland Park",
   "city": "Paarl",
   "state": "In Progress",
-  "status": "South Africa Women need 211 runs",
+  "status": "South Africa Women need 201 runs",
   "start": "1:30 PM",
   "day": "2026-12-16",
   "toss": {
@@ -37,6 +37,39 @@
  },
  "balls": [
   {
+   "k": "t-1797426742429",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Sinalo Jafta, right handed bat, comes to the crease",
+   "bat": "Sinalo Jafta",
+   "bowl": "Kranti Gaud",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797426742429
+  },
+  {
+   "k": "t-1797426680596",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Drinks. India have picked up 4 wickets. Charani once again leading the charts. She has been exceptional and that doesn't come as a surprise anymore. SA need to stitch a partnership despite the required rate creeping up.",
+   "bat": "RSAW",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797426680596
+  },
+  {
+   "k": "t-1797426536698",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Kranti Gaud to Marizanne Kapp, THATS OUT!! Caught!!",
+   "bat": "Marizanne Kapp",
+   "bowl": "Kranti Gaud",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797426536698
+  },
+  {
    "k": "t-1797426228949",
    "innings": 2,
    "over": 0.0,
@@ -59,33 +92,168 @@
    "ts": 1797426178768
   },
   {
-   "k": "t-1797425921950",
+   "k": "ov-17",
    "innings": 2,
-   "over": 0.0,
-   "txt": "Kranti Gaud [4.0-0-21-0] is back into the attack",
-   "bat": "Anneke Bosch",
-   "bowl": "Kranti Gaud",
-   "tags": [],
-   "kind": "text",
-   "ts": 1797425921950
-  },
-  {
-   "k": "ov-15",
-   "innings": 2,
-   "over": 15.99,
-   "txt": "Over 15 — 0 1 1 0 1 1",
+   "over": 17.99,
+   "txt": "Over 17 — 6 0 0 W 0 1",
    "bat": "",
    "bowl": "",
    "tags": [],
    "kind": "over",
-   "runs": 4,
-   "ts": 1797426067559
+   "runs": 7,
+   "ts": 1797426774745
+  },
+  {
+   "k": "2-17.3",
+   "innings": 2,
+   "over": 17.3,
+   "txt": "Shree Charani to Sinalo Jafta, no run",
+   "bat": "Sinalo Jafta",
+   "bowl": "Shree Charani",
+   "tags": [],
+   "ts": 1797426901959
+  },
+  {
+   "k": "2-17.2",
+   "innings": 2,
+   "over": 17.2,
+   "txt": "Shree Charani to Sune Luus, 1 run, to sweeper cover",
+   "bat": "Sune Luus",
+   "bowl": "Shree Charani",
+   "tags": [],
+   "ts": 1797426876909
+  },
+  {
+   "k": "2-17.1",
+   "innings": 2,
+   "over": 17.1,
+   "txt": "Shree Charani to Sinalo Jafta, 1 run, fuller length delivery, angled in, clipped down to deep mid for a single",
+   "bat": "Sinalo Jafta",
+   "bowl": "Shree Charani",
+   "tags": [],
+   "ts": 1797426841193
+  },
+  {
+   "k": "ov-16",
+   "innings": 2,
+   "over": 16.99,
+   "txt": "Over 16 — 1 W 0 0 0 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 2,
+   "ts": 1797426351090
+  },
+  {
+   "k": "2-16.6",
+   "innings": 2,
+   "over": 16.6,
+   "txt": "Kranti Gaud to Sinalo Jafta, 1 run, fuller length delivery, outside off, Sinalo Jafta looks to drive and gets it off the outer-edge and down to third man for a single",
+   "bat": "Sinalo Jafta",
+   "bowl": "Kranti Gaud",
+   "tags": [],
+   "ts": 1797426774743
+  },
+  {
+   "k": "2-16.5",
+   "innings": 2,
+   "over": 16.5,
+   "txt": "Kranti Gaud to Sinalo Jafta, no run, short ball, outside off, looks to pull that and misses",
+   "bat": "Sinalo Jafta",
+   "bowl": "Kranti Gaud",
+   "tags": [],
+   "ts": 1797426753299
+  },
+  {
+   "k": "2-16.4",
+   "innings": 2,
+   "over": 16.4,
+   "txt": "Kranti Gaud to Marizanne Kapp, out Caught by (sub)Harleen Deol!! India well on top now. That was not a great delivery, wide outside off, fuller length, Marizanne Kapp hit that hard but failed to keep it down. Deol, in as a sub, takes it. Huge wicket. India will be chuffed with this. Marizanne Kapp got the room to hit that hard but failed to get it in the gap. Kranti Gaud has her first. Marizanne Kapp c (sub)Harleen Deol b Kranti Gaud 7(8) [6s-1]",
+   "bat": "Marizanne Kapp",
+   "bowl": "Kranti Gaud",
+   "tags": [
+    "W"
+   ],
+   "ts": 1797426537271
+  },
+  {
+   "k": "2-16.3",
+   "innings": 2,
+   "over": 16.3,
+   "txt": "Kranti Gaud to Marizanne Kapp, no run, punches the ball down to mid-off",
+   "bat": "Marizanne Kapp",
+   "bowl": "Kranti Gaud",
+   "tags": [],
+   "ts": 1797426463432
+  },
+  {
+   "k": "2-16.2",
+   "innings": 2,
+   "over": 16.2,
+   "txt": "Kranti Gaud to Marizanne Kapp, no run, on the pads, angled in, clipped down to mid-wicket",
+   "bat": "Marizanne Kapp",
+   "bowl": "Kranti Gaud",
+   "tags": [],
+   "ts": 1797426439003
+  },
+  {
+   "k": "2-16.1",
+   "innings": 2,
+   "over": 16.1,
+   "txt": "Kranti Gaud to Marizanne Kapp, SIX, poor delivery! Was banged in short, Marizanne Kapp got into position, picked the length early and pulled it over deep square. The batter swivelled on that and pulled it away",
+   "bat": "Marizanne Kapp",
+   "bowl": "Kranti Gaud",
+   "tags": [
+    "6"
+   ],
+   "ts": 1797426404456
+  },
+  {
+   "k": "2-15.6",
+   "innings": 2,
+   "over": 15.6,
+   "txt": "Shree Charani to Marizanne Kapp, 1 run, stays back and nudges the ball down into the on-side for a single",
+   "bat": "Marizanne Kapp",
+   "bowl": "Shree Charani",
+   "tags": [],
+   "ts": 1797426351088
+  },
+  {
+   "k": "2-15.5",
+   "innings": 2,
+   "over": 15.5,
+   "txt": "Shree Charani to Marizanne Kapp, no run, goes back and defends it down into the off-side",
+   "bat": "Marizanne Kapp",
+   "bowl": "Shree Charani",
+   "tags": [],
+   "ts": 1797426327174
+  },
+  {
+   "k": "2-15.4",
+   "innings": 2,
+   "over": 15.4,
+   "txt": "Shree Charani to Marizanne Kapp, no run, flatter, outside off, pushed down into the off-side",
+   "bat": "Marizanne Kapp",
+   "bowl": "Shree Charani",
+   "tags": [],
+   "ts": 1797426305426
+  },
+  {
+   "k": "2-15.3",
+   "innings": 2,
+   "over": 15.3,
+   "txt": "Shree Charani to Marizanne Kapp, no run, flatter one, patted down into the off-side",
+   "bat": "Marizanne Kapp",
+   "bowl": "Shree Charani",
+   "tags": [],
+   "ts": 1797426282314
   },
   {
    "k": "2-15.2",
    "innings": 2,
    "over": 15.2,
-   "txt": "Shree Charani to Bosch, out Lbw!! Massive strike! Bosch lbw b Shree Charani 42(45) [4s-5 6s-2]",
+   "txt": "Shree Charani to Bosch, out Lbw!! Massive strike! Anneke Bosch walked across to play the sweep and missed the line to be struck on the pads. Anneke Bosch was given out and she started walking. Could she have reviewed it? That was a flatter one from Shree Charani and once again she has done the job. Excellent control and that seemed to be heading to the sticks. But it seems Bosch did a blunder having not reviewed it. The impact was outside the line as evident from the replays. Bosch lbw b Shree Charani 42(45) [4s-5 6s-2]",
    "bat": "Anneke Bosch",
    "bowl": "Shree Charani",
    "tags": [
@@ -102,184 +270,6 @@
    "bowl": "Shree Charani",
    "tags": [],
    "ts": 1797426134425
-  },
-  {
-   "k": "ov-14",
-   "innings": 2,
-   "over": 14.99,
-   "txt": "Over 14 — 0 0 0 0 0 0",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 0,
-   "ts": 1797425848997
-  },
-  {
-   "k": "2-14.6",
-   "innings": 2,
-   "over": 14.6,
-   "txt": "Kranti Gaud to Sune Luus, 1 run, and one more added to the tally. Fuller length delivery, outside off, cue-ends it down to third man for a single",
-   "bat": "Sune Luus",
-   "bowl": "Kranti Gaud",
-   "tags": [],
-   "ts": 1797426067557
-  },
-  {
-   "k": "2-14.5",
-   "innings": 2,
-   "over": 14.5,
-   "txt": "Kranti Gaud to Bosch, 1 run, clips a length delivery down to long leg for a single",
-   "bat": "Anneke Bosch",
-   "bowl": "Kranti Gaud",
-   "tags": [],
-   "ts": 1797426034884
-  },
-  {
-   "k": "2-14.4",
-   "innings": 2,
-   "over": 14.4,
-   "txt": "Kranti Gaud to Bosch, no run, on the sticks, Anneke Bosch defends it down to mid-off",
-   "bat": "Anneke Bosch",
-   "bowl": "Kranti Gaud",
-   "tags": [],
-   "ts": 1797426005159
-  },
-  {
-   "k": "2-14.3",
-   "innings": 2,
-   "over": 14.3,
-   "txt": "Kranti Gaud to Sune Luus, 1 run, angled in, on the pads, nudged down to deep mid for a single",
-   "bat": "Sune Luus",
-   "bowl": "Kranti Gaud",
-   "tags": [],
-   "ts": 1797425981138
-  },
-  {
-   "k": "2-14.2",
-   "innings": 2,
-   "over": 14.2,
-   "txt": "Kranti Gaud to Bosch, 1 run, hangs back and stands tall to punch it down to deep cover for a single",
-   "bat": "Anneke Bosch",
-   "bowl": "Kranti Gaud",
-   "tags": [],
-   "ts": 1797425951433
-  },
-  {
-   "k": "2-14.1",
-   "innings": 2,
-   "over": 14.1,
-   "txt": "Kranti Gaud to Bosch, no run, fuller length delivery, driven down to cover",
-   "bat": "Anneke Bosch",
-   "bowl": "Kranti Gaud",
-   "tags": [],
-   "ts": 1797425923695
-  },
-  {
-   "k": "ov-13",
-   "innings": 2,
-   "over": 13.99,
-   "txt": "Over 13 — 0 0 0 4 0 6",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 10,
-   "ts": 1797425683914
-  },
-  {
-   "k": "2-13.6",
-   "innings": 2,
-   "over": 13.6,
-   "txt": "Shree Charani to Sune Luus, no run, dot to end the over. Goes back and defends it back to the bowler. Maiden over from Shree Charani",
-   "bat": "Sune Luus",
-   "bowl": "Shree Charani",
-   "tags": [],
-   "ts": 1797425848995
-  },
-  {
-   "k": "2-13.5",
-   "innings": 2,
-   "over": 13.5,
-   "txt": "Shree Charani to Sune Luus, no run, short, chopped down into the off-side to find cover point",
-   "bat": "Sune Luus",
-   "bowl": "Shree Charani",
-   "tags": [],
-   "ts": 1797425823969
-  },
-  {
-   "k": "2-13.4",
-   "innings": 2,
-   "over": 13.4,
-   "txt": "Shree Charani to Sune Luus, no run, flatter one, Sune Luus hangs back and pats the ball down into the off-side with soft hands",
-   "bat": "Sune Luus",
-   "bowl": "Shree Charani",
-   "tags": [],
-   "ts": 1797425800949
-  },
-  {
-   "k": "2-13.3",
-   "innings": 2,
-   "over": 13.3,
-   "txt": "Shree Charani to Sune Luus, no run, on the sticks, pushed back to the bowler",
-   "bat": "Sune Luus",
-   "bowl": "Shree Charani",
-   "tags": [],
-   "ts": 1797425778799
-  },
-  {
-   "k": "2-13.2",
-   "innings": 2,
-   "over": 13.2,
-   "txt": "Shree Charani to Sune Luus, no run, angled in, flatter one, nudged down to mid-wicket",
-   "bat": "Sune Luus",
-   "bowl": "Shree Charani",
-   "tags": [],
-   "ts": 1797425754247
-  },
-  {
-   "k": "2-13.1",
-   "innings": 2,
-   "over": 13.1,
-   "txt": "Shree Charani to Sune Luus, no run, tossed up delivery, pushed down to cover",
-   "bat": "Sune Luus",
-   "bowl": "Shree Charani",
-   "tags": [],
-   "ts": 1797425729289
-  },
-  {
-   "k": "2-12.6",
-   "innings": 2,
-   "over": 12.6,
-   "txt": "Deepti Sharma to Bosch, SIX, and launched over long-off. Anneke Bosch has done this well. Deepti Sharma has been a little expensive in her first 2 overs. SA and especially Anneke Bosch not allowing her to settle down. Was a tossed up delivery, Anneke Bosch danced down and hit that over the top",
-   "bat": "Anneke Bosch",
-   "bowl": "Deepti Sharma",
-   "tags": [
-    "6"
-   ],
-   "ts": 1797425683912
-  },
-  {
-   "k": "2-12.5",
-   "innings": 2,
-   "over": 12.5,
-   "txt": "Deepti Sharma to Bosch, no run, tossed up delivery, Anneke Bosch goes back and defends it down into the off-side",
-   "bat": "Anneke Bosch",
-   "bowl": "Deepti Sharma",
-   "tags": [],
-   "ts": 1797425658609
-  },
-  {
-   "k": "2-12.4",
-   "innings": 2,
-   "over": 12.4,
-   "txt": "Deepti Sharma to Bosch, FOUR, tossed up delivery, on the sticks, Anneke Bosch sat down and muscled the slog sweep wide of deep mid for a four. Hit it well in front of square and into the gap",
-   "bat": "Anneke Bosch",
-   "bowl": "Deepti Sharma",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797425626716
   }
  ],
  "posts": []
