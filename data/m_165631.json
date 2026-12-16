@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-16T13:33:37+05:30",
- "generated_ist": "16 Dec, 01:33 PM IST",
+ "generated": "2026-12-16T13:44:36+05:30",
+ "generated_ist": "16 Dec, 01:44 PM IST",
  "match": {
   "id": "165631",
   "label": "HAR vs JHKD",
@@ -9,7 +9,7 @@
   "venue": "KSCA Cricket (3) Ground",
   "city": "Alur",
   "state": "In Progress",
-  "status": "Jharkhand need 171 runs",
+  "status": "Jharkhand need 161 runs",
   "start": "9:00 AM",
   "day": "2026-12-16",
   "toss": {
@@ -37,26 +37,90 @@
  },
  "balls": [
   {
-   "k": "t-1797407618654",
+   "k": "ov-6",
    "innings": 2,
-   "over": 0.0,
-   "txt": "Sharandeep Singh, right handed bat, comes to the crease",
+   "over": 6.99,
+   "txt": "Over 6 — 4 1 0 0 0 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 5,
+   "ts": 1797408853125
+  },
+  {
+   "k": "ov-5",
+   "innings": 2,
+   "over": 5.99,
+   "txt": "Over 5 — 0 0 0 Wd Wd 0 Wd N 1 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 5,
+   "ts": 1797408506470
+  },
+  {
+   "k": "2-5.6",
+   "innings": 2,
+   "over": 5.6,
+   "txt": "Sumit Kumar to Sharandeep Singh, no run",
    "bat": "Sharandeep Singh",
    "bowl": "Sumit Kumar",
    "tags": [],
-   "kind": "text",
-   "ts": 1797407618654
+   "ts": 1797408853123
   },
   {
-   "k": "t-1797407609073",
+   "k": "2-5.5",
    "innings": 2,
-   "over": 0.0,
-   "txt": "Sumit Kumar to Kumar Kushagra, THATS OUT!! Caught!!",
-   "bat": "Kumar Kushagra",
+   "over": 5.5,
+   "txt": "Sumit Kumar to Sharandeep Singh, no run",
+   "bat": "Sharandeep Singh",
    "bowl": "Sumit Kumar",
    "tags": [],
-   "kind": "text",
-   "ts": 1797407609073
+   "ts": 1797408850052
+  },
+  {
+   "k": "2-5.4",
+   "innings": 2,
+   "over": 5.4,
+   "txt": "Sumit Kumar to Sharandeep Singh, no run",
+   "bat": "Sharandeep Singh",
+   "bowl": "Sumit Kumar",
+   "tags": [],
+   "ts": 1797408848752
+  },
+  {
+   "k": "2-5.3",
+   "innings": 2,
+   "over": 5.3,
+   "txt": "Sumit Kumar to Sharandeep Singh, no run",
+   "bat": "Sharandeep Singh",
+   "bowl": "Sumit Kumar",
+   "tags": [],
+   "ts": 1797408848119
+  },
+  {
+   "k": "2-5.2",
+   "innings": 2,
+   "over": 5.2,
+   "txt": "Sumit Kumar to Shikhar Mohan, 1 run",
+   "bat": "Shikhar Mohan",
+   "bowl": "Sumit Kumar",
+   "tags": [],
+   "ts": 1797408847027
+  },
+  {
+   "k": "2-5.1",
+   "innings": 2,
+   "over": 5.1,
+   "txt": "Sumit Kumar to Shikhar Mohan, FOUR",
+   "bat": "Shikhar Mohan",
+   "bowl": "Sumit Kumar",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797408844932
   },
   {
    "k": "ov-4",
@@ -71,16 +135,64 @@
    "ts": 1797408058231
   },
   {
-   "k": "ov-3",
+   "k": "2-4.6",
    "innings": 2,
-   "over": 3.99,
-   "txt": "Over 3 — 0 4 4 1 0 0",
-   "bat": "",
-   "bowl": "",
+   "over": 4.6,
+   "txt": "Anshul Kamboj to Sharandeep Singh, no run",
+   "bat": "Sharandeep Singh",
+   "bowl": "Anshul Kamboj",
    "tags": [],
-   "kind": "over",
-   "runs": 9,
-   "ts": 1797407812497
+   "ts": 1797408506468
+  },
+  {
+   "k": "2-4.5",
+   "innings": 2,
+   "over": 4.5,
+   "txt": "Anshul Kamboj to Shikhar Mohan, 1 run",
+   "bat": "Shikhar Mohan",
+   "bowl": "Anshul Kamboj",
+   "tags": [],
+   "ts": 1797408503656
+  },
+  {
+   "k": "2-4.4",
+   "innings": 2,
+   "over": 4.4,
+   "txt": "Anshul Kamboj to Shikhar Mohan, no run",
+   "bat": "Shikhar Mohan",
+   "bowl": "Anshul Kamboj",
+   "tags": [],
+   "ts": 1797408495895
+  },
+  {
+   "k": "2-4.3",
+   "innings": 2,
+   "over": 4.3,
+   "txt": "Anshul Kamboj to Shikhar Mohan, no run",
+   "bat": "Shikhar Mohan",
+   "bowl": "Anshul Kamboj",
+   "tags": [],
+   "ts": 1797408491527
+  },
+  {
+   "k": "2-4.2",
+   "innings": 2,
+   "over": 4.2,
+   "txt": "Anshul Kamboj to Shikhar Mohan, no run",
+   "bat": "Shikhar Mohan",
+   "bowl": "Anshul Kamboj",
+   "tags": [],
+   "ts": 1797408490713
+  },
+  {
+   "k": "2-4.1",
+   "innings": 2,
+   "over": 4.1,
+   "txt": "Anshul Kamboj to Shikhar Mohan, no run",
+   "bat": "Shikhar Mohan",
+   "bowl": "Anshul Kamboj",
+   "tags": [],
+   "ts": 1797408489877
   },
   {
    "k": "2-3.6",
@@ -125,154 +237,6 @@
     "4"
    ],
    "ts": 1797408052425
-  },
-  {
-   "k": "2-3.2",
-   "innings": 2,
-   "over": 3.2,
-   "txt": "Sumit Kumar to Shikhar Mohan, no run",
-   "bat": "Shikhar Mohan",
-   "bowl": "Sumit Kumar",
-   "tags": [],
-   "ts": 1797408050677
-  },
-  {
-   "k": "2-3.1",
-   "innings": 2,
-   "over": 3.1,
-   "txt": "Sumit Kumar to Shikhar Mohan, no run",
-   "bat": "Shikhar Mohan",
-   "bowl": "Sumit Kumar",
-   "tags": [],
-   "ts": 1797408050077
-  },
-  {
-   "k": "ov-2",
-   "innings": 2,
-   "over": 2.99,
-   "txt": "Over 2 — 2 0 Wd 0 0 W 0",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 3,
-   "ts": 1797407620470
-  },
-  {
-   "k": "2-2.6",
-   "innings": 2,
-   "over": 2.6,
-   "txt": "Anshul Kamboj to Sharandeep Singh, no run",
-   "bat": "Sharandeep Singh",
-   "bowl": "Anshul Kamboj",
-   "tags": [],
-   "ts": 1797407812495
-  },
-  {
-   "k": "2-2.5",
-   "innings": 2,
-   "over": 2.5,
-   "txt": "Anshul Kamboj to Sharandeep Singh, no run",
-   "bat": "Sharandeep Singh",
-   "bowl": "Anshul Kamboj",
-   "tags": [],
-   "ts": 1797407809723
-  },
-  {
-   "k": "2-2.4",
-   "innings": 2,
-   "over": 2.4,
-   "txt": "Anshul Kamboj to Shikhar Mohan, 1 run",
-   "bat": "Shikhar Mohan",
-   "bowl": "Anshul Kamboj",
-   "tags": [],
-   "ts": 1797407808750
-  },
-  {
-   "k": "2-2.3",
-   "innings": 2,
-   "over": 2.3,
-   "txt": "Anshul Kamboj to Shikhar Mohan, FOUR",
-   "bat": "Shikhar Mohan",
-   "bowl": "Anshul Kamboj",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797407807245
-  },
-  {
-   "k": "2-2.2",
-   "innings": 2,
-   "over": 2.2,
-   "txt": "Anshul Kamboj to Shikhar Mohan, FOUR",
-   "bat": "Shikhar Mohan",
-   "bowl": "Anshul Kamboj",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797407805727
-  },
-  {
-   "k": "2-2.1",
-   "innings": 2,
-   "over": 2.1,
-   "txt": "Anshul Kamboj to Shikhar Mohan, no run",
-   "bat": "Shikhar Mohan",
-   "bowl": "Anshul Kamboj",
-   "tags": [],
-   "ts": 1797407803864
-  },
-  {
-   "k": "2-1.6",
-   "innings": 2,
-   "over": 1.6,
-   "txt": "Sumit Kumar to Sharandeep Singh, no run",
-   "bat": "Sharandeep Singh",
-   "bowl": "Sumit Kumar",
-   "tags": [],
-   "ts": 1797407620468
-  },
-  {
-   "k": "2-1.5",
-   "innings": 2,
-   "over": 1.5,
-   "txt": "Sumit Kumar to Kumar Kushagra, out Caught by Rahul Tewatia!! Kumar Kushagra c Rahul Tewatia b Sumit Kumar 3(6)",
-   "bat": "Kumar Kushagra",
-   "bowl": "Sumit Kumar",
-   "tags": [
-    "W"
-   ],
-   "ts": 1797407609866
-  },
-  {
-   "k": "2-1.4",
-   "innings": 2,
-   "over": 1.4,
-   "txt": "Sumit Kumar to Kumar Kushagra, no run",
-   "bat": "Kumar Kushagra",
-   "bowl": "Sumit Kumar",
-   "tags": [],
-   "ts": 1797407597496
-  },
-  {
-   "k": "2-1.3",
-   "innings": 2,
-   "over": 1.3,
-   "txt": "Sumit Kumar to Kumar Kushagra, no run",
-   "bat": "Kumar Kushagra",
-   "bowl": "Sumit Kumar",
-   "tags": [],
-   "ts": 1797407596146
-  },
-  {
-   "k": "2-1.2",
-   "innings": 2,
-   "over": 1.2,
-   "txt": "Sumit Kumar to Kumar Kushagra, no run",
-   "bat": "Kumar Kushagra",
-   "bowl": "Sumit Kumar",
-   "tags": [],
-   "ts": 1797407592950
   }
  ],
  "posts": []

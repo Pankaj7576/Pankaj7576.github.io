@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-16T13:33:28+05:30",
- "generated_ist": "16 Dec, 01:33 PM IST",
+ "generated": "2026-12-16T13:44:28+05:30",
+ "generated_ist": "16 Dec, 01:44 PM IST",
  "match": {
   "id": "165603",
   "label": "BIH vs BRD",
@@ -9,7 +9,7 @@
   "venue": "Sanosara Cricket Ground B",
   "city": "Rajkot",
   "state": "In Progress",
-  "status": "Baroda need 126 runs",
+  "status": "Baroda need 113 runs",
   "start": "9:00 AM",
   "day": "2026-12-16",
   "toss": {
@@ -37,253 +37,233 @@
  },
  "balls": [
   {
-   "k": "t-1797408026399",
+   "k": "t-1797408409569",
    "innings": 2,
    "over": 0.0,
-   "txt": "Vishnu Solanki, right handed bat, comes to the crease",
+   "txt": "Mayank Kumar, comes into the attack",
    "bat": "V Solanki",
-   "bowl": "Sakib Hussain",
+   "bowl": "Mayank Kumar",
    "tags": [],
    "kind": "text",
-   "ts": 1797408026399
+   "ts": 1797408409569
   },
   {
-   "k": "t-1797408019271",
+   "k": "ov-11",
    "innings": 2,
-   "over": 0.0,
-   "txt": "Sakib Hussain to Shivalik Sharma, THATS OUT!! Caught!!",
-   "bat": "Shivalik Sharma",
-   "bowl": "Sakib Hussain",
-   "tags": [],
-   "kind": "text",
-   "ts": 1797408019271
-  },
-  {
-   "k": "t-1797407987581",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Suraj Kashyap, right-arm off break, comes into the attack",
-   "bat": "Priyanshu Moliya",
-   "bowl": "Suraj Kashyap",
-   "tags": [],
-   "kind": "text",
-   "ts": 1797407987581
-  },
-  {
-   "k": "ov-8",
-   "innings": 2,
-   "over": 8.99,
-   "txt": "Over 8 — L1 4 W 0 0 1",
+   "over": 11.99,
+   "txt": "Over 11 — 1 4 0 1 1 0",
    "bat": "",
    "bowl": "",
    "tags": [],
    "kind": "over",
-   "runs": 6,
-   "ts": 1797408038690
+   "runs": 7,
+   "ts": 1797408655159
   },
   {
-   "k": "ov-7",
+   "k": "ov-10",
    "innings": 2,
-   "over": 7.99,
-   "txt": "Over 7 — 1 1 1 4 4 0",
+   "over": 10.99,
+   "txt": "Over 10 — 0 Wd 1 1 0 0 0",
    "bat": "",
    "bowl": "",
    "tags": [],
    "kind": "over",
-   "runs": 11,
-   "ts": 1797407997953
+   "runs": 3,
+   "ts": 1797408429799
   },
   {
-   "k": "2-7.6",
+   "k": "2-10.6",
    "innings": 2,
-   "over": 7.6,
-   "txt": "Sakib Hussain to Vishnu Solanki, 1 run",
+   "over": 10.6,
+   "txt": "Mayank Kumar to Vishnu Solanki, no run",
    "bat": "Vishnu Solanki",
-   "bowl": "Sakib Hussain",
+   "bowl": "Mayank Kumar",
    "tags": [],
-   "ts": 1797408038688
+   "ts": 1797408655157
   },
   {
-   "k": "2-7.5",
+   "k": "2-10.5",
    "innings": 2,
-   "over": 7.5,
+   "over": 10.5,
+   "txt": "Mayank Kumar to Priyanshu Moliya, 1 run",
+   "bat": "Priyanshu Moliya",
+   "bowl": "Mayank Kumar",
+   "tags": [],
+   "ts": 1797408653521
+  },
+  {
+   "k": "2-10.4",
+   "innings": 2,
+   "over": 10.4,
+   "txt": "Mayank Kumar to Vishnu Solanki, 1 run",
+   "bat": "Vishnu Solanki",
+   "bowl": "Mayank Kumar",
+   "tags": [],
+   "ts": 1797408651370
+  },
+  {
+   "k": "2-10.3",
+   "innings": 2,
+   "over": 10.3,
+   "txt": "Mayank Kumar to Vishnu Solanki, no run",
+   "bat": "Vishnu Solanki",
+   "bowl": "Mayank Kumar",
+   "tags": [],
+   "ts": 1797408649526
+  },
+  {
+   "k": "2-10.2",
+   "innings": 2,
+   "over": 10.2,
+   "txt": "Mayank Kumar to Vishnu Solanki, FOUR",
+   "bat": "Vishnu Solanki",
+   "bowl": "Mayank Kumar",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797408649066
+  },
+  {
+   "k": "2-10.1",
+   "innings": 2,
+   "over": 10.1,
+   "txt": "Mayank Kumar to Priyanshu Moliya, 1 run",
+   "bat": "Priyanshu Moliya",
+   "bowl": "Mayank Kumar",
+   "tags": [],
+   "ts": 1797408646907
+  },
+  {
+   "k": "ov-9",
+   "innings": 2,
+   "over": 9.99,
+   "txt": "Over 9 — 0 0 0 0 3 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 3,
+   "ts": 1797408416711
+  },
+  {
+   "k": "2-9.6",
+   "innings": 2,
+   "over": 9.6,
    "txt": "Sakib Hussain to Vishnu Solanki, no run",
    "bat": "Vishnu Solanki",
    "bowl": "Sakib Hussain",
    "tags": [],
-   "ts": 1797408035442
+   "ts": 1797408429797
   },
   {
-   "k": "2-7.4",
+   "k": "2-9.5",
    "innings": 2,
-   "over": 7.4,
+   "over": 9.5,
    "txt": "Sakib Hussain to Vishnu Solanki, no run",
    "bat": "Vishnu Solanki",
    "bowl": "Sakib Hussain",
    "tags": [],
-   "ts": 1797408035089
+   "ts": 1797408429041
   },
   {
-   "k": "2-7.3",
+   "k": "2-9.4",
    "innings": 2,
-   "over": 7.3,
-   "txt": "Sakib Hussain to Shivalik Sharma, out Caught by Altamish Ashraf!! Shivalik Sharma c Altamish Ashraf b Sakib Hussain 31(19) [4s-5 6s-1]",
-   "bat": "Shivalik Sharma",
-   "bowl": "Sakib Hussain",
-   "tags": [
-    "W"
-   ],
-   "ts": 1797408020446
-  },
-  {
-   "k": "2-7.2",
-   "innings": 2,
-   "over": 7.2,
-   "txt": "Sakib Hussain to Shivalik Sharma, FOUR",
-   "bat": "Shivalik Sharma",
-   "bowl": "Sakib Hussain",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797408005990
-  },
-  {
-   "k": "2-7.1",
-   "innings": 2,
-   "over": 7.1,
-   "txt": "Sakib Hussain to Priyanshu Moliya, leg byes, 1 run",
-   "bat": "Priyanshu Moliya",
+   "over": 9.4,
+   "txt": "Sakib Hussain to Vishnu Solanki, no run",
+   "bat": "Vishnu Solanki",
    "bowl": "Sakib Hussain",
    "tags": [],
-   "ts": 1797408004043
+   "ts": 1797408428649
   },
   {
-   "k": "ov-6",
+   "k": "2-9.3",
    "innings": 2,
-   "over": 6.99,
-   "txt": "Over 6 — 0 4 1 0 0 0",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 5,
-   "ts": 1797404820813
-  },
-  {
-   "k": "2-6.6",
-   "innings": 2,
-   "over": 6.6,
-   "txt": "Suraj Kashyap to Shivalik Sharma, no run",
-   "bat": "Shivalik Sharma",
-   "bowl": "Suraj Kashyap",
-   "tags": [],
-   "ts": 1797407997951
-  },
-  {
-   "k": "2-6.5",
-   "innings": 2,
-   "over": 6.5,
-   "txt": "Suraj Kashyap to Shivalik Sharma, FOUR",
-   "bat": "Shivalik Sharma",
-   "bowl": "Suraj Kashyap",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797407997176
-  },
-  {
-   "k": "2-6.4",
-   "innings": 2,
-   "over": 6.4,
-   "txt": "Suraj Kashyap to Shivalik Sharma, FOUR",
-   "bat": "Shivalik Sharma",
-   "bowl": "Suraj Kashyap",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797407994804
-  },
-  {
-   "k": "2-6.3",
-   "innings": 2,
-   "over": 6.3,
-   "txt": "Suraj Kashyap to Priyanshu Moliya, 1 run",
-   "bat": "Priyanshu Moliya",
-   "bowl": "Suraj Kashyap",
-   "tags": [],
-   "ts": 1797407993215
-  },
-  {
-   "k": "2-6.2",
-   "innings": 2,
-   "over": 6.2,
-   "txt": "Suraj Kashyap to Shivalik Sharma, 1 run",
-   "bat": "Shivalik Sharma",
-   "bowl": "Suraj Kashyap",
-   "tags": [],
-   "ts": 1797407991259
-  },
-  {
-   "k": "2-6.1",
-   "innings": 2,
-   "over": 6.1,
-   "txt": "Suraj Kashyap to Priyanshu Moliya, 1 run",
-   "bat": "Priyanshu Moliya",
-   "bowl": "Suraj Kashyap",
-   "tags": [],
-   "ts": 1797407989951
-  },
-  {
-   "k": "2-5.6",
-   "innings": 2,
-   "over": 5.6,
-   "txt": "Sakib Hussain to Shivalik Sharma, no run",
-   "bat": "Shivalik Sharma",
-   "bowl": "Sakib Hussain",
-   "tags": [],
-   "ts": 1797404820811
-  },
-  {
-   "k": "2-5.5",
-   "innings": 2,
-   "over": 5.5,
-   "txt": "Sakib Hussain to Shivalik Sharma, no run",
-   "bat": "Shivalik Sharma",
-   "bowl": "Sakib Hussain",
-   "tags": [],
-   "ts": 1797404818801
-  },
-  {
-   "k": "2-5.4",
-   "innings": 2,
-   "over": 5.4,
-   "txt": "Sakib Hussain to Shivalik Sharma, no run",
-   "bat": "Shivalik Sharma",
-   "bowl": "Sakib Hussain",
-   "tags": [],
-   "ts": 1797404818292
-  },
-  {
-   "k": "2-5.3",
-   "innings": 2,
-   "over": 5.3,
+   "over": 9.3,
    "txt": "Sakib Hussain to Priyanshu Moliya, 1 run",
    "bat": "Priyanshu Moliya",
    "bowl": "Sakib Hussain",
    "tags": [],
-   "ts": 1797404817783
+   "ts": 1797408428241
   },
   {
-   "k": "2-5.2",
+   "k": "2-9.2",
    "innings": 2,
-   "over": 5.2,
-   "txt": "Sakib Hussain to Priyanshu Moliya, FOUR",
-   "bat": "Priyanshu Moliya",
+   "over": 9.2,
+   "txt": "Sakib Hussain to Vishnu Solanki, 1 run",
+   "bat": "Vishnu Solanki",
    "bowl": "Sakib Hussain",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797404815663
+   "tags": [],
+   "ts": 1797408426022
+  },
+  {
+   "k": "2-9.1",
+   "innings": 2,
+   "over": 9.1,
+   "txt": "Sakib Hussain to Vishnu Solanki, no run",
+   "bat": "Vishnu Solanki",
+   "bowl": "Sakib Hussain",
+   "tags": [],
+   "ts": 1797408421604
+  },
+  {
+   "k": "2-8.6",
+   "innings": 2,
+   "over": 8.6,
+   "txt": "Mayank Kumar to Priyanshu Moliya, no run",
+   "bat": "Priyanshu Moliya",
+   "bowl": "Mayank Kumar",
+   "tags": [],
+   "ts": 1797408416709
+  },
+  {
+   "k": "2-8.5",
+   "innings": 2,
+   "over": 8.5,
+   "txt": "Mayank Kumar to Vishnu Solanki, 3 runs",
+   "bat": "Vishnu Solanki",
+   "bowl": "Mayank Kumar",
+   "tags": [],
+   "ts": 1797408416325
+  },
+  {
+   "k": "2-8.4",
+   "innings": 2,
+   "over": 8.4,
+   "txt": "Mayank Kumar to Vishnu Solanki, no run",
+   "bat": "Vishnu Solanki",
+   "bowl": "Mayank Kumar",
+   "tags": [],
+   "ts": 1797408414284
+  },
+  {
+   "k": "2-8.3",
+   "innings": 2,
+   "over": 8.3,
+   "txt": "Mayank Kumar to Vishnu Solanki, no run",
+   "bat": "Vishnu Solanki",
+   "bowl": "Mayank Kumar",
+   "tags": [],
+   "ts": 1797408412094
+  },
+  {
+   "k": "2-8.2",
+   "innings": 2,
+   "over": 8.2,
+   "txt": "Mayank Kumar to Vishnu Solanki, no run",
+   "bat": "Vishnu Solanki",
+   "bowl": "Mayank Kumar",
+   "tags": [],
+   "ts": 1797408411695
+  },
+  {
+   "k": "2-8.1",
+   "innings": 2,
+   "over": 8.1,
+   "txt": "Mayank Kumar to Vishnu Solanki, no run",
+   "bat": "Vishnu Solanki",
+   "bowl": "Mayank Kumar",
+   "tags": [],
+   "ts": 1797408411015
   }
  ],
  "posts": []

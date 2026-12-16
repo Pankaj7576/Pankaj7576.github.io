@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-16T13:33:45+05:30",
- "generated_ist": "16 Dec, 01:33 PM IST",
+ "generated": "2026-12-16T13:44:45+05:30",
+ "generated_ist": "16 Dec, 01:44 PM IST",
  "match": {
   "id": "165671",
   "label": "MAH vs RAJ",
@@ -9,7 +9,7 @@
   "venue": "Gokulbhai Somabhai Patel Stadium",
   "city": "Nadiad",
   "state": "In Progress",
-  "status": "Rajasthan need 325 runs",
+  "status": "Rajasthan need 308 runs",
   "start": "9:00 AM",
   "day": "2026-12-16",
   "toss": {
@@ -37,49 +37,222 @@
  },
  "balls": [
   {
-   "k": "t-1797407863373",
+   "k": "t-1797408663872",
    "innings": 2,
    "over": 0.0,
-   "txt": "Pradeep Dadhe, right-arm medium, comes into the attack",
+   "txt": "Anshul Garhwal, right handed bat, comes to the crease",
+   "bat": "Anshul Garhwal",
+   "bowl": "Pradeep Dadhe",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797408663872
+  },
+  {
+   "k": "t-1797408655781",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Pradeep Dadhe to Sachin Yadav, THATS OUT!! Bowled!!",
    "bat": "Sachin Yadav",
    "bowl": "Pradeep Dadhe",
    "tags": [],
    "kind": "text",
-   "ts": 1797407863373
+   "ts": 1797408655781
   },
   {
-   "k": "t-1797407717598",
+   "k": "ov-5",
    "innings": 2,
-   "over": 0.0,
-   "txt": "Sachin Yadav and Abhijeet Tomar are at the crease. Sachin Yadav is on strike. Mukesh Choudhary will open the attack",
-   "bat": "RAJ",
-   "bowl": "",
-   "tags": [],
-   "kind": "text",
-   "ts": 1797407717598
-  },
-  {
-   "k": "t-1797405241838",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "12:44 Local Time, 07:14 GMT: Innings Break",
-   "bat": "MAH",
-   "bowl": "",
-   "tags": [],
-   "kind": "text",
-   "ts": 1797405241838
-  },
-  {
-   "k": "ov-2",
-   "innings": 2,
-   "over": 2.99,
-   "txt": "Over 2 — B1 1 0 2 Wd 0 0",
+   "over": 5.99,
+   "txt": "Over 5 — 4 0 0 0 0 1",
    "bat": "",
    "bowl": "",
    "tags": [],
    "kind": "over",
    "runs": 5,
-   "ts": 1797407914888
+   "ts": 1797408782569
+  },
+  {
+   "k": "ov-4",
+   "innings": 2,
+   "over": 4.99,
+   "txt": "Over 4 — 4 4 W 0 4 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 12,
+   "ts": 1797408737173
+  },
+  {
+   "k": "2-4.6",
+   "innings": 2,
+   "over": 4.6,
+   "txt": "Mukesh Choudhary to Abhijeet Tomar, 1 run",
+   "bat": "Abhijeet Tomar",
+   "bowl": "Mukesh Choudhary",
+   "tags": [],
+   "ts": 1797408782567
+  },
+  {
+   "k": "2-4.5",
+   "innings": 2,
+   "over": 4.5,
+   "txt": "Mukesh Choudhary to Abhijeet Tomar, no run",
+   "bat": "Abhijeet Tomar",
+   "bowl": "Mukesh Choudhary",
+   "tags": [],
+   "ts": 1797408777406
+  },
+  {
+   "k": "2-4.4",
+   "innings": 2,
+   "over": 4.4,
+   "txt": "Mukesh Choudhary to Abhijeet Tomar, no run",
+   "bat": "Abhijeet Tomar",
+   "bowl": "Mukesh Choudhary",
+   "tags": [],
+   "ts": 1797408776080
+  },
+  {
+   "k": "2-4.3",
+   "innings": 2,
+   "over": 4.3,
+   "txt": "Mukesh Choudhary to Abhijeet Tomar, no run",
+   "bat": "Abhijeet Tomar",
+   "bowl": "Mukesh Choudhary",
+   "tags": [],
+   "ts": 1797408774644
+  },
+  {
+   "k": "2-4.2",
+   "innings": 2,
+   "over": 4.2,
+   "txt": "Mukesh Choudhary to Abhijeet Tomar, no run",
+   "bat": "Abhijeet Tomar",
+   "bowl": "Mukesh Choudhary",
+   "tags": [],
+   "ts": 1797408773421
+  },
+  {
+   "k": "2-4.1",
+   "innings": 2,
+   "over": 4.1,
+   "txt": "Mukesh Choudhary to Abhijeet Tomar, FOUR",
+   "bat": "Abhijeet Tomar",
+   "bowl": "Mukesh Choudhary",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797408766544
+  },
+  {
+   "k": "ov-3",
+   "innings": 2,
+   "over": 3.99,
+   "txt": "Over 3 — 4 0 0 0 0 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 4,
+   "ts": 1797408628377
+  },
+  {
+   "k": "2-3.6",
+   "innings": 2,
+   "over": 3.6,
+   "txt": "Pradeep Dadhe to Anshul Garhwal, no run",
+   "bat": "Anshul Garhwal",
+   "bowl": "Pradeep Dadhe",
+   "tags": [],
+   "ts": 1797408737171
+  },
+  {
+   "k": "2-3.5",
+   "innings": 2,
+   "over": 3.5,
+   "txt": "Pradeep Dadhe to Anshul Garhwal, FOUR",
+   "bat": "Anshul Garhwal",
+   "bowl": "Pradeep Dadhe",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797408685519
+  },
+  {
+   "k": "2-3.4",
+   "innings": 2,
+   "over": 3.4,
+   "txt": "Pradeep Dadhe to Anshul Garhwal, no run",
+   "bat": "Anshul Garhwal",
+   "bowl": "Pradeep Dadhe",
+   "tags": [],
+   "ts": 1797408676409
+  },
+  {
+   "k": "2-3.3",
+   "innings": 2,
+   "over": 3.3,
+   "txt": "Pradeep Dadhe to Sachin Yadav, out Bowled!! Sachin Yadav b Pradeep Dadhe 15(14) [4s-3]",
+   "bat": "Sachin Yadav",
+   "bowl": "Pradeep Dadhe",
+   "tags": [
+    "W"
+   ],
+   "ts": 1797408658133
+  },
+  {
+   "k": "2-3.2",
+   "innings": 2,
+   "over": 3.2,
+   "txt": "Pradeep Dadhe to Sachin Yadav, FOUR",
+   "bat": "Sachin Yadav",
+   "bowl": "Pradeep Dadhe",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797408644114
+  },
+  {
+   "k": "2-3.1",
+   "innings": 2,
+   "over": 3.1,
+   "txt": "Pradeep Dadhe to Sachin Yadav, FOUR",
+   "bat": "Sachin Yadav",
+   "bowl": "Pradeep Dadhe",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797408640832
+  },
+  {
+   "k": "2-2.6",
+   "innings": 2,
+   "over": 2.6,
+   "txt": "Mukesh Choudhary to Abhijeet Tomar, no run",
+   "bat": "Abhijeet Tomar",
+   "bowl": "Mukesh Choudhary",
+   "tags": [],
+   "ts": 1797408628375
+  },
+  {
+   "k": "2-2.5",
+   "innings": 2,
+   "over": 2.5,
+   "txt": "Mukesh Choudhary to Abhijeet Tomar, no run",
+   "bat": "Abhijeet Tomar",
+   "bowl": "Mukesh Choudhary",
+   "tags": [],
+   "ts": 1797408626507
+  },
+  {
+   "k": "2-2.4",
+   "innings": 2,
+   "over": 2.4,
+   "txt": "Mukesh Choudhary to Abhijeet Tomar, no run",
+   "bat": "Abhijeet Tomar",
+   "bowl": "Mukesh Choudhary",
+   "tags": [],
+   "ts": 1797408625009
   },
   {
    "k": "2-2.3",
@@ -112,162 +285,6 @@
     "4"
    ],
    "ts": 1797408002555
-  },
-  {
-   "k": "ov-1",
-   "innings": 2,
-   "over": 1.99,
-   "txt": "Over 1 — 0 0 4 0 0 1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 5,
-   "ts": 1797407754849
-  },
-  {
-   "k": "2-1.6",
-   "innings": 2,
-   "over": 1.6,
-   "txt": "Pradeep Dadhe to Sachin Yadav, no run",
-   "bat": "Sachin Yadav",
-   "bowl": "Pradeep Dadhe",
-   "tags": [],
-   "ts": 1797407914886
-  },
-  {
-   "k": "2-1.5",
-   "innings": 2,
-   "over": 1.5,
-   "txt": "Pradeep Dadhe to Sachin Yadav, no run",
-   "bat": "Sachin Yadav",
-   "bowl": "Pradeep Dadhe",
-   "tags": [],
-   "ts": 1797407912856
-  },
-  {
-   "k": "2-1.4",
-   "innings": 2,
-   "over": 1.4,
-   "txt": "Pradeep Dadhe to Sachin Yadav, 2 runs",
-   "bat": "Sachin Yadav",
-   "bowl": "Pradeep Dadhe",
-   "tags": [],
-   "ts": 1797407894310
-  },
-  {
-   "k": "2-1.3",
-   "innings": 2,
-   "over": 1.3,
-   "txt": "Pradeep Dadhe to Sachin Yadav, no run",
-   "bat": "Sachin Yadav",
-   "bowl": "Pradeep Dadhe",
-   "tags": [],
-   "ts": 1797407888839
-  },
-  {
-   "k": "2-1.2",
-   "innings": 2,
-   "over": 1.2,
-   "txt": "Pradeep Dadhe to Abhijeet Tomar, 1 run",
-   "bat": "Abhijeet Tomar",
-   "bowl": "Pradeep Dadhe",
-   "tags": [],
-   "ts": 1797407885259
-  },
-  {
-   "k": "2-1.1",
-   "innings": 2,
-   "over": 1.1,
-   "txt": "Pradeep Dadhe to Sachin Yadav, byes, 1 run",
-   "bat": "Sachin Yadav",
-   "bowl": "Pradeep Dadhe",
-   "tags": [],
-   "ts": 1797407879818
-  },
-  {
-   "k": "2-0.6",
-   "innings": 2,
-   "over": 0.6,
-   "txt": "Mukesh Choudhary to Sachin Yadav, 1 run",
-   "bat": "Sachin Yadav",
-   "bowl": "Mukesh Choudhary",
-   "tags": [],
-   "ts": 1797407754847
-  },
-  {
-   "k": "2-0.5",
-   "innings": 2,
-   "over": 0.5,
-   "txt": "Mukesh Choudhary to Sachin Yadav, no run",
-   "bat": "Sachin Yadav",
-   "bowl": "Mukesh Choudhary",
-   "tags": [],
-   "ts": 1797407749610
-  },
-  {
-   "k": "2-0.4",
-   "innings": 2,
-   "over": 0.4,
-   "txt": "Mukesh Choudhary to Sachin Yadav, no run",
-   "bat": "Sachin Yadav",
-   "bowl": "Mukesh Choudhary",
-   "tags": [],
-   "ts": 1797407747611
-  },
-  {
-   "k": "2-0.3",
-   "innings": 2,
-   "over": 0.3,
-   "txt": "Mukesh Choudhary to Sachin Yadav, FOUR",
-   "bat": "Sachin Yadav",
-   "bowl": "Mukesh Choudhary",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797407743003
-  },
-  {
-   "k": "2-0.2",
-   "innings": 2,
-   "over": 0.2,
-   "txt": "Mukesh Choudhary to Sachin Yadav, no run",
-   "bat": "Sachin Yadav",
-   "bowl": "Mukesh Choudhary",
-   "tags": [],
-   "ts": 1797407737371
-  },
-  {
-   "k": "2-0.1",
-   "innings": 2,
-   "over": 0.1,
-   "txt": "Mukesh Choudhary to Sachin Yadav, no run",
-   "bat": "Sachin Yadav",
-   "bowl": "Mukesh Choudhary",
-   "tags": [],
-   "ts": 1797407735746
-  },
-  {
-   "k": "ov-50",
-   "innings": 1,
-   "over": 50.99,
-   "txt": "Over 50 — 1 0 Wd 2 6 2 1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 13,
-   "ts": 1797405225351
-  },
-  {
-   "k": "1-49.6",
-   "innings": 1,
-   "over": 49.6,
-   "txt": "Arafat Khan to Ankit Bawne, 1 run",
-   "bat": "Ankit Bawne",
-   "bowl": "Arafat Khan",
-   "tags": [],
-   "ts": 1797405225349
   }
  ],
  "posts": []

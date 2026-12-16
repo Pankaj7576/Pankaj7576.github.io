@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-16T13:33:38+05:30",
- "generated_ist": "16 Dec, 01:33 PM IST",
+ "generated": "2026-12-16T13:44:37+05:30",
+ "generated_ist": "16 Dec, 01:44 PM IST",
  "match": {
   "id": "165641",
   "label": "DEL vs PUN",
@@ -9,7 +9,7 @@
   "venue": "Narendra Modi Stadium B Ground",
   "city": "Ahmedabad",
   "state": "In Progress",
-  "status": "Punjab need 310 runs",
+  "status": "Punjab need 295 runs",
   "start": "9:00 AM",
   "day": "2026-12-16",
   "toss": {
@@ -37,6 +37,39 @@
  },
  "balls": [
   {
+   "k": "t-1797408466429",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Prince Yadav, right-arm fast, comes into the attack",
+   "bat": "Abhishek Sharma",
+   "bowl": "Prince Yadav",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797408466429
+  },
+  {
+   "k": "t-1797408458799",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Anmolpreet Singh, right handed bat, comes to the crease",
+   "bat": "Abhishek Sharma",
+   "bowl": "Money Grewal",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797408458799
+  },
+  {
+   "k": "t-1797408451434",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Money Grewal to Prabhsimran Singh, THATS OUT!! Caught!!",
+   "bat": "Prabhsimran Singh",
+   "bowl": "Money Grewal",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797408451434
+  },
+  {
    "k": "t-1797408087184",
    "innings": 2,
    "over": 0.0,
@@ -59,26 +92,106 @@
    "ts": 1797406627360
   },
   {
-   "k": "t-1797405766320",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Prince Yadav, right handed bat, comes to the crease",
-   "bat": "Harsh Tyagi",
-   "bowl": "Gursimran Singh",
+   "k": "ov-2",
+   "innings": 2,
+   "over": 2.99,
+   "txt": "Over 2 — 4 0 Wd 4 2 0 4",
+   "bat": "",
+   "bowl": "",
    "tags": [],
-   "kind": "text",
-   "ts": 1797405766320
+   "kind": "over",
+   "runs": 15,
+   "ts": 1797408489889
   },
   {
-   "k": "t-1797405762193",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Sanvir Singh to Digvesh Singh Rathi, THATS OUT!! Caught!!",
-   "bat": "Digvesh Singh Rathi",
-   "bowl": "Sanvir Singh",
+   "k": "ov-1",
+   "innings": 2,
+   "over": 1.99,
+   "txt": "Over 1 — 4 1 1 Wd Wd 4 4 W",
+   "bat": "",
+   "bowl": "",
    "tags": [],
-   "kind": "text",
-   "ts": 1797405762193
+   "kind": "over",
+   "runs": 16,
+   "ts": 1797408453631
+  },
+  {
+   "k": "2-1.6",
+   "innings": 2,
+   "over": 1.6,
+   "txt": "Prince Yadav to Abhishek Sharma, FOUR",
+   "bat": "Abhishek Sharma",
+   "bowl": "Prince Yadav",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797408489887
+  },
+  {
+   "k": "2-1.5",
+   "innings": 2,
+   "over": 1.5,
+   "txt": "Prince Yadav to Abhishek Sharma, no run",
+   "bat": "Abhishek Sharma",
+   "bowl": "Prince Yadav",
+   "tags": [],
+   "ts": 1797408487317
+  },
+  {
+   "k": "2-1.4",
+   "innings": 2,
+   "over": 1.4,
+   "txt": "Prince Yadav to Abhishek Sharma, 2 runs",
+   "bat": "Abhishek Sharma",
+   "bowl": "Prince Yadav",
+   "tags": [],
+   "ts": 1797408485193
+  },
+  {
+   "k": "2-1.3",
+   "innings": 2,
+   "over": 1.3,
+   "txt": "Prince Yadav to Abhishek Sharma, FOUR",
+   "bat": "Abhishek Sharma",
+   "bowl": "Prince Yadav",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797408483213
+  },
+  {
+   "k": "2-1.2",
+   "innings": 2,
+   "over": 1.2,
+   "txt": "Prince Yadav to Abhishek Sharma, no run",
+   "bat": "Abhishek Sharma",
+   "bowl": "Prince Yadav",
+   "tags": [],
+   "ts": 1797408478382
+  },
+  {
+   "k": "2-1.1",
+   "innings": 2,
+   "over": 1.1,
+   "txt": "Prince Yadav to Abhishek Sharma, FOUR",
+   "bat": "Abhishek Sharma",
+   "bowl": "Prince Yadav",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797408478006
+  },
+  {
+   "k": "2-0.6",
+   "innings": 2,
+   "over": 0.6,
+   "txt": "Money Grewal to Prabhsimran Singh, out Caught by (sub)Anmol Sharma!! Prabhsimran Singh c (sub)Anmol Sharma b Money Grewal 13(5) [4s-3]",
+   "bat": "Prabhsimran Singh",
+   "bowl": "Money Grewal",
+   "tags": [
+    "W"
+   ],
+   "ts": 1797408453629
   },
   {
    "k": "2-0.5",
@@ -135,124 +248,6 @@
     "4"
    ],
    "ts": 1797408090627
-  },
-  {
-   "k": "ov-50",
-   "innings": 1,
-   "over": 50.99,
-   "txt": "Over 50 — 6 1 1 0 L1 2",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 11,
-   "ts": 1797405925391
-  },
-  {
-   "k": "ov-49",
-   "innings": 1,
-   "over": 49.99,
-   "txt": "Over 49 — 1 W 1 0 1 W",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 3,
-   "ts": 1797405763748
-  },
-  {
-   "k": "1-49.6",
-   "innings": 1,
-   "over": 49.6,
-   "txt": "Gursimran Singh to Prince Yadav, 2 runs",
-   "bat": "Prince Yadav",
-   "bowl": "Gursimran Singh",
-   "tags": [],
-   "ts": 1797405925389
-  },
-  {
-   "k": "1-49.5",
-   "innings": 1,
-   "over": 49.5,
-   "txt": "Gursimran Singh to Harsh Tyagi, leg byes, 1 run",
-   "bat": "Harsh Tyagi",
-   "bowl": "Gursimran Singh",
-   "tags": [],
-   "ts": 1797405795327
-  },
-  {
-   "k": "1-49.4",
-   "innings": 1,
-   "over": 49.4,
-   "txt": "Gursimran Singh to Harsh Tyagi, no run",
-   "bat": "Harsh Tyagi",
-   "bowl": "Gursimran Singh",
-   "tags": [],
-   "ts": 1797405790533
-  },
-  {
-   "k": "1-49.3",
-   "innings": 1,
-   "over": 49.3,
-   "txt": "Gursimran Singh to Prince Yadav, 1 run",
-   "bat": "Prince Yadav",
-   "bowl": "Gursimran Singh",
-   "tags": [],
-   "ts": 1797405787987
-  },
-  {
-   "k": "1-49.2",
-   "innings": 1,
-   "over": 49.2,
-   "txt": "Gursimran Singh to Harsh Tyagi, 1 run",
-   "bat": "Harsh Tyagi",
-   "bowl": "Gursimran Singh",
-   "tags": [],
-   "ts": 1797405785608
-  },
-  {
-   "k": "1-49.1",
-   "innings": 1,
-   "over": 49.1,
-   "txt": "Gursimran Singh to Harsh Tyagi, SIX",
-   "bat": "Harsh Tyagi",
-   "bowl": "Gursimran Singh",
-   "tags": [
-    "6"
-   ],
-   "ts": 1797405783043
-  },
-  {
-   "k": "1-48.6",
-   "innings": 1,
-   "over": 48.6,
-   "txt": "Sanvir Singh to Digvesh Singh Rathi, out Caught by Naman Dhir!! Digvesh Singh Rathi c Naman Dhir b Sanvir Singh 1(2)",
-   "bat": "Digvesh Singh Rathi",
-   "bowl": "Sanvir Singh",
-   "tags": [
-    "W"
-   ],
-   "ts": 1797405763746
-  },
-  {
-   "k": "1-48.5",
-   "innings": 1,
-   "over": 48.5,
-   "txt": "Sanvir Singh to Harsh Tyagi, 1 run",
-   "bat": "Harsh Tyagi",
-   "bowl": "Sanvir Singh",
-   "tags": [],
-   "ts": 1797405466256
-  },
-  {
-   "k": "1-48.4",
-   "innings": 1,
-   "over": 48.4,
-   "txt": "Sanvir Singh to Harsh Tyagi, no run",
-   "bat": "Harsh Tyagi",
-   "bowl": "Sanvir Singh",
-   "tags": [],
-   "ts": 1797405437591
   }
  ],
  "posts": []

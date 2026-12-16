@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-16T13:33:22+05:30",
- "generated_ist": "16 Dec, 01:33 PM IST",
+ "generated": "2026-12-16T13:44:22+05:30",
+ "generated_ist": "16 Dec, 01:44 PM IST",
  "match": {
   "id": "165583",
   "label": "RLYS vs AP",
@@ -9,7 +9,7 @@
   "venue": "Niranjan Shah Stadium, Khandheri",
   "city": "Rajkot",
   "state": "In Progress",
-  "status": "Andhra need 283 runs",
+  "status": "Andhra need 277 runs",
   "start": "9:00 AM",
   "day": "2026-12-16",
   "toss": {
@@ -37,6 +37,17 @@
  },
  "balls": [
   {
+   "k": "t-1797408209755",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Jamshed Alam, right-arm fast medium, comes into the attack",
+   "bat": "Maramreddy Hemanth Reddy",
+   "bowl": "Jamshed Alam",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797408209755
+  },
+  {
    "k": "t-1797407765027",
    "innings": 2,
    "over": 0.0,
@@ -48,15 +59,170 @@
    "ts": 1797407765027
   },
   {
-   "k": "t-1797405734454",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "12:52 Local Time, 07:22 GMT, 12:52 IST: Innings Break: Railways 282-8(50)",
-   "bat": "RLYS",
+   "k": "ov-3",
+   "innings": 2,
+   "over": 3.99,
+   "txt": "Over 3 — 2 0 0 0 1 0",
+   "bat": "",
    "bowl": "",
    "tags": [],
-   "kind": "text",
-   "ts": 1797405734454
+   "kind": "over",
+   "runs": 3,
+   "ts": 1797408542666
+  },
+  {
+   "k": "ov-2",
+   "innings": 2,
+   "over": 2.99,
+   "txt": "Over 2 — 1 1 0 0 0 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 3,
+   "ts": 1797408218816
+  },
+  {
+   "k": "2-2.6",
+   "innings": 2,
+   "over": 2.6,
+   "txt": "Rahul Sharma to CR Gnaneshwar, no run",
+   "bat": "CR Gnaneshwar",
+   "bowl": "Rahul Sharma",
+   "tags": [],
+   "ts": 1797408542664
+  },
+  {
+   "k": "2-2.5",
+   "innings": 2,
+   "over": 2.5,
+   "txt": "Rahul Sharma to Maramreddy Hemanth Reddy, 1 run",
+   "bat": "Maramreddy Hemanth Reddy",
+   "bowl": "Rahul Sharma",
+   "tags": [],
+   "ts": 1797408539071
+  },
+  {
+   "k": "2-2.4",
+   "innings": 2,
+   "over": 2.4,
+   "txt": "Rahul Sharma to Maramreddy Hemanth Reddy, no run",
+   "bat": "Maramreddy Hemanth Reddy",
+   "bowl": "Rahul Sharma",
+   "tags": [],
+   "ts": 1797408536746
+  },
+  {
+   "k": "2-2.3",
+   "innings": 2,
+   "over": 2.3,
+   "txt": "Rahul Sharma to Maramreddy Hemanth Reddy, no run",
+   "bat": "Maramreddy Hemanth Reddy",
+   "bowl": "Rahul Sharma",
+   "tags": [],
+   "ts": 1797408535912
+  },
+  {
+   "k": "2-2.2",
+   "innings": 2,
+   "over": 2.2,
+   "txt": "Rahul Sharma to Maramreddy Hemanth Reddy, no run",
+   "bat": "Maramreddy Hemanth Reddy",
+   "bowl": "Rahul Sharma",
+   "tags": [],
+   "ts": 1797408535384
+  },
+  {
+   "k": "2-2.1",
+   "innings": 2,
+   "over": 2.1,
+   "txt": "Rahul Sharma to Maramreddy Hemanth Reddy, 2 runs",
+   "bat": "Maramreddy Hemanth Reddy",
+   "bowl": "Rahul Sharma",
+   "tags": [],
+   "ts": 1797408534662
+  },
+  {
+   "k": "ov-1",
+   "innings": 2,
+   "over": 1.99,
+   "txt": "Over 1 — 0 0 0 0 0 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 0,
+   "ts": 1797408206261
+  },
+  {
+   "k": "2-1.6",
+   "innings": 2,
+   "over": 1.6,
+   "txt": "Jamshed Alam to Maramreddy Hemanth Reddy, 1 run",
+   "bat": "Maramreddy Hemanth Reddy",
+   "bowl": "Jamshed Alam",
+   "tags": [],
+   "ts": 1797408218814
+  },
+  {
+   "k": "2-1.5",
+   "innings": 2,
+   "over": 1.5,
+   "txt": "Jamshed Alam to Maramreddy Hemanth Reddy, no run",
+   "bat": "Maramreddy Hemanth Reddy",
+   "bowl": "Jamshed Alam",
+   "tags": [],
+   "ts": 1797408216008
+  },
+  {
+   "k": "2-1.4",
+   "innings": 2,
+   "over": 1.4,
+   "txt": "Jamshed Alam to Maramreddy Hemanth Reddy, no run",
+   "bat": "Maramreddy Hemanth Reddy",
+   "bowl": "Jamshed Alam",
+   "tags": [],
+   "ts": 1797408214398
+  },
+  {
+   "k": "2-1.3",
+   "innings": 2,
+   "over": 1.3,
+   "txt": "Jamshed Alam to Maramreddy Hemanth Reddy, no run",
+   "bat": "Maramreddy Hemanth Reddy",
+   "bowl": "Jamshed Alam",
+   "tags": [],
+   "ts": 1797408213580
+  },
+  {
+   "k": "2-1.2",
+   "innings": 2,
+   "over": 1.2,
+   "txt": "Jamshed Alam to CR Gnaneshwar, 1 run",
+   "bat": "CR Gnaneshwar",
+   "bowl": "Jamshed Alam",
+   "tags": [],
+   "ts": 1797408213007
+  },
+  {
+   "k": "2-1.1",
+   "innings": 2,
+   "over": 1.1,
+   "txt": "Jamshed Alam to Maramreddy Hemanth Reddy, 1 run",
+   "bat": "Maramreddy Hemanth Reddy",
+   "bowl": "Jamshed Alam",
+   "tags": [],
+   "ts": 1797408211561
+  },
+  {
+   "k": "2-0.6",
+   "innings": 2,
+   "over": 0.6,
+   "txt": "Rahul Sharma to CR Gnaneshwar, no run",
+   "bat": "CR Gnaneshwar",
+   "bowl": "Rahul Sharma",
+   "tags": [],
+   "ts": 1797408206259
   },
   {
    "k": "2-0.5",
@@ -107,182 +273,6 @@
    "bowl": "Rahul Sharma",
    "tags": [],
    "ts": 1797407771858
-  },
-  {
-   "k": "ov-50",
-   "innings": 1,
-   "over": 50.99,
-   "txt": "Over 50 — 0 4 6 0 2 2",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 14,
-   "ts": 1797405727423
-  },
-  {
-   "k": "ov-49",
-   "innings": 1,
-   "over": 49.99,
-   "txt": "Over 49 — 6 0 2 6 4 1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 19,
-   "ts": 1797405687339
-  },
-  {
-   "k": "1-49.6",
-   "innings": 1,
-   "over": 49.6,
-   "txt": "Satyanarayana Raju to Mohit Raut, 2 runs",
-   "bat": "Mohit Raut",
-   "bowl": "Satyanarayana Raju",
-   "tags": [],
-   "ts": 1797405727421
-  },
-  {
-   "k": "1-49.5",
-   "innings": 1,
-   "over": 49.5,
-   "txt": "Satyanarayana Raju to Mohit Raut, 2 runs",
-   "bat": "Mohit Raut",
-   "bowl": "Satyanarayana Raju",
-   "tags": [],
-   "ts": 1797405696994
-  },
-  {
-   "k": "1-49.4",
-   "innings": 1,
-   "over": 49.4,
-   "txt": "Satyanarayana Raju to Mohit Raut, no run",
-   "bat": "Mohit Raut",
-   "bowl": "Satyanarayana Raju",
-   "tags": [],
-   "ts": 1797405694543
-  },
-  {
-   "k": "1-49.3",
-   "innings": 1,
-   "over": 49.3,
-   "txt": "Satyanarayana Raju to Mohit Raut, SIX",
-   "bat": "Mohit Raut",
-   "bowl": "Satyanarayana Raju",
-   "tags": [
-    "6"
-   ],
-   "ts": 1797405693897
-  },
-  {
-   "k": "1-49.2",
-   "innings": 1,
-   "over": 49.2,
-   "txt": "Satyanarayana Raju to Mohit Raut, FOUR",
-   "bat": "Mohit Raut",
-   "bowl": "Satyanarayana Raju",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797405692041
-  },
-  {
-   "k": "1-49.1",
-   "innings": 1,
-   "over": 49.1,
-   "txt": "Satyanarayana Raju to Mohit Raut, no run",
-   "bat": "Mohit Raut",
-   "bowl": "Satyanarayana Raju",
-   "tags": [],
-   "ts": 1797405690340
-  },
-  {
-   "k": "ov-48",
-   "innings": 1,
-   "over": 48.99,
-   "txt": "Over 48 — 1 Wd 0 0 1 Wd 1 0",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 5,
-   "ts": 1797405672793
-  },
-  {
-   "k": "1-48.6",
-   "innings": 1,
-   "over": 48.6,
-   "txt": "Kavuri Saiteja to Mohit Raut, 1 run",
-   "bat": "Mohit Raut",
-   "bowl": "Kavuri Saiteja",
-   "tags": [],
-   "ts": 1797405687337
-  },
-  {
-   "k": "1-48.5",
-   "innings": 1,
-   "over": 48.5,
-   "txt": "Kavuri Saiteja to Mohit Raut, FOUR",
-   "bat": "Mohit Raut",
-   "bowl": "Kavuri Saiteja",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797405684339
-  },
-  {
-   "k": "1-48.4",
-   "innings": 1,
-   "over": 48.4,
-   "txt": "Kavuri Saiteja to Mohit Raut, SIX",
-   "bat": "Mohit Raut",
-   "bowl": "Kavuri Saiteja",
-   "tags": [
-    "6"
-   ],
-   "ts": 1797405682022
-  },
-  {
-   "k": "1-48.3",
-   "innings": 1,
-   "over": 48.3,
-   "txt": "Kavuri Saiteja to Mohit Raut, 2 runs",
-   "bat": "Mohit Raut",
-   "bowl": "Kavuri Saiteja",
-   "tags": [],
-   "ts": 1797405680113
-  },
-  {
-   "k": "1-48.2",
-   "innings": 1,
-   "over": 48.2,
-   "txt": "Kavuri Saiteja to Mohit Raut, no run",
-   "bat": "Mohit Raut",
-   "bowl": "Kavuri Saiteja",
-   "tags": [],
-   "ts": 1797405678357
-  },
-  {
-   "k": "1-48.1",
-   "innings": 1,
-   "over": 48.1,
-   "txt": "Kavuri Saiteja to Mohit Raut, SIX",
-   "bat": "Mohit Raut",
-   "bowl": "Kavuri Saiteja",
-   "tags": [
-    "6"
-   ],
-   "ts": 1797405677728
-  },
-  {
-   "k": "1-47.6",
-   "innings": 1,
-   "over": 47.6,
-   "txt": "Satyanarayana Raju to Rahul Sharma, no run",
-   "bat": "Rahul Sharma",
-   "bowl": "Satyanarayana Raju",
-   "tags": [],
-   "ts": 1797405672791
   }
  ],
  "posts": []
