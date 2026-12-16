@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-16T13:11:17+05:30",
- "generated_ist": "16 Dec, 01:11 PM IST",
+ "generated": "2026-12-16T13:22:19+05:30",
+ "generated_ist": "16 Dec, 01:22 PM IST",
  "match": {
   "id": "165691",
   "label": "TRI vs PDC",
@@ -8,8 +8,8 @@
   "series": "Vijay Hazare Trophy Elite 2026-27",
   "venue": "JSCA Oval Ground",
   "city": "Ranchi",
-  "state": "Innings Break",
-  "status": "Innings Break",
+  "state": "In Progress",
+  "status": "Puducherry need 314 runs",
   "start": "8:45 AM",
   "day": "2026-12-16",
   "toss": {
@@ -17,7 +17,7 @@
    "tossWinnerName": "Puducherry",
    "decision": "Bowling"
   },
-  "result": "Innings Break",
+  "result": "",
   "team1": "Tripura",
   "team2": "Puducherry",
   "team1s": "TRI",
@@ -36,6 +36,28 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1797407382787",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Manisankar Murasingh, right-arm medium, comes into the attack",
+   "bat": "Mohit Kale",
+   "bowl": "M Murasingh",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797407382787
+  },
+  {
+   "k": "t-1797407354047",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Neyan Shyam Kangayan and Mohit Kale are at the crease. Neyan Shyam Kangayan is on strike. Abhijit K Sarkar will open the attack",
+   "bat": "PDC",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797407354047
+  },
   {
    "k": "t-1797404819293",
    "innings": 1,
@@ -59,15 +81,76 @@
    "ts": 1797404654132
   },
   {
-   "k": "t-1797404198778",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Adil Ayub Tunda [8.0-0-43-1] is back into the attack",
-   "bat": "Bikramjit Debnath",
-   "bowl": "Adil Ayub Tunda",
+   "k": "ov-1",
+   "innings": 2,
+   "over": 1.99,
+   "txt": "Over 1 — 0 0 0 0 0 0",
+   "bat": "",
+   "bowl": "",
    "tags": [],
-   "kind": "text",
-   "ts": 1797404198778
+   "kind": "over",
+   "runs": 0,
+   "ts": 1797407371511
+  },
+  {
+   "k": "2-0.6",
+   "innings": 2,
+   "over": 0.6,
+   "txt": "Abhijit K Sarkar to Neyan Shyam Kangayan, no run",
+   "bat": "Neyan Shyam Kangayan",
+   "bowl": "Abhijit K Sarkar",
+   "tags": [],
+   "ts": 1797407371509
+  },
+  {
+   "k": "2-0.5",
+   "innings": 2,
+   "over": 0.5,
+   "txt": "Abhijit K Sarkar to Neyan Shyam Kangayan, no run",
+   "bat": "Neyan Shyam Kangayan",
+   "bowl": "Abhijit K Sarkar",
+   "tags": [],
+   "ts": 1797407371001
+  },
+  {
+   "k": "2-0.4",
+   "innings": 2,
+   "over": 0.4,
+   "txt": "Abhijit K Sarkar to Neyan Shyam Kangayan, no run",
+   "bat": "Neyan Shyam Kangayan",
+   "bowl": "Abhijit K Sarkar",
+   "tags": [],
+   "ts": 1797407370480
+  },
+  {
+   "k": "2-0.3",
+   "innings": 2,
+   "over": 0.3,
+   "txt": "Abhijit K Sarkar to Neyan Shyam Kangayan, no run",
+   "bat": "Neyan Shyam Kangayan",
+   "bowl": "Abhijit K Sarkar",
+   "tags": [],
+   "ts": 1797407369934
+  },
+  {
+   "k": "2-0.2",
+   "innings": 2,
+   "over": 0.2,
+   "txt": "Abhijit K Sarkar to Neyan Shyam Kangayan, no run",
+   "bat": "Neyan Shyam Kangayan",
+   "bowl": "Abhijit K Sarkar",
+   "tags": [],
+   "ts": 1797407369392
+  },
+  {
+   "k": "2-0.1",
+   "innings": 2,
+   "over": 0.1,
+   "txt": "Abhijit K Sarkar to Neyan Shyam Kangayan, no run",
+   "bat": "Neyan Shyam Kangayan",
+   "bowl": "Abhijit K Sarkar",
+   "tags": [],
+   "ts": 1797407368867
   },
   {
    "k": "ov-50",
@@ -158,18 +241,6 @@
    "ts": 1797404662542
   },
   {
-   "k": "ov-48",
-   "innings": 1,
-   "over": 48.99,
-   "txt": "Over 48 — 1 2 6 1 1 1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 12,
-   "ts": 1797404089052
-  },
-  {
    "k": "1-48.6",
    "innings": 1,
    "over": 48.6,
@@ -202,60 +273,6 @@
    "bowl": "Adil Ayub Tunda",
    "tags": [],
    "ts": 1797404416808
-  },
-  {
-   "k": "1-48.3",
-   "innings": 1,
-   "over": 48.3,
-   "txt": "Adil Ayub Tunda to Lakshay Thareja, FOUR",
-   "bat": "Lakshay Thareja",
-   "bowl": "Adil Ayub Tunda",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797404282090
-  },
-  {
-   "k": "1-48.2",
-   "innings": 1,
-   "over": 48.2,
-   "txt": "Adil Ayub Tunda to Lakshay Thareja, SIX",
-   "bat": "Lakshay Thareja",
-   "bowl": "Adil Ayub Tunda",
-   "tags": [
-    "6"
-   ],
-   "ts": 1797404209524
-  },
-  {
-   "k": "1-48.1",
-   "innings": 1,
-   "over": 48.1,
-   "txt": "Adil Ayub Tunda to Bikramjit Debnath, 1 run",
-   "bat": "Bikramjit Debnath",
-   "bowl": "Adil Ayub Tunda",
-   "tags": [],
-   "ts": 1797404206445
-  },
-  {
-   "k": "1-47.6",
-   "innings": 1,
-   "over": 47.6,
-   "txt": "Gaurav Yadav to Bikramjit Debnath, 1 run",
-   "bat": "Bikramjit Debnath",
-   "bowl": "Gaurav Yadav",
-   "tags": [],
-   "ts": 1797404089050
-  },
-  {
-   "k": "1-47.5",
-   "innings": 1,
-   "over": 47.5,
-   "txt": "Gaurav Yadav to Lakshay Thareja, 1 run",
-   "bat": "Lakshay Thareja",
-   "bowl": "Gaurav Yadav",
-   "tags": [],
-   "ts": 1797404087746
   }
  ],
  "posts": []

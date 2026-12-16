@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-16T13:11:27+05:30",
- "generated_ist": "16 Dec, 01:11 PM IST",
+ "generated": "2026-12-16T13:22:32+05:30",
+ "generated_ist": "16 Dec, 01:22 PM IST",
  "match": {
   "id": "165610",
   "label": "JK vs MUM",
@@ -8,8 +8,8 @@
   "series": "Vijay Hazare Trophy Elite 2026-27",
   "venue": "BCCI Centre of Excellence Ground 1",
   "city": "Bengaluru",
-  "state": "Innings Break",
-  "status": "Innings Break",
+  "state": "In Progress",
+  "status": "Mumbai need 206 runs",
   "start": "9:00 AM",
   "day": "2026-12-16",
   "toss": {
@@ -17,7 +17,7 @@
    "tossWinnerName": "Mumbai",
    "decision": "Bowling"
   },
-  "result": "Innings Break",
+  "result": "",
   "team1": "Jammu and Kashmir",
   "team2": "Mumbai",
   "team1s": "JK",
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1797406977381",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Yashasvi Jaiswal and Angkrish Raghuvanshi are at the crease. Yashasvi Jaiswal is on strike. Auqib Nabi will open the attack",
+   "bat": "MUM",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797406977381
+  },
   {
    "k": "t-1797404824507",
    "innings": 1,
@@ -57,6 +68,80 @@
    "tags": [],
    "kind": "text",
    "ts": 1797403868478
+  },
+  {
+   "k": "ov-1",
+   "innings": 2,
+   "over": 1.99,
+   "txt": "Over 1 — 0 0 0 0 0 4",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 4,
+   "ts": 1797407047659
+  },
+  {
+   "k": "2-0.6",
+   "innings": 2,
+   "over": 0.6,
+   "txt": "Auqib Nabi to Yashasvi Jaiswal, FOUR",
+   "bat": "Yashasvi Jaiswal",
+   "bowl": "Auqib Nabi",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797407047657
+  },
+  {
+   "k": "2-0.5",
+   "innings": 2,
+   "over": 0.5,
+   "txt": "Auqib Nabi to Yashasvi Jaiswal, no run",
+   "bat": "Yashasvi Jaiswal",
+   "bowl": "Auqib Nabi",
+   "tags": [],
+   "ts": 1797407046175
+  },
+  {
+   "k": "2-0.4",
+   "innings": 2,
+   "over": 0.4,
+   "txt": "Auqib Nabi to Yashasvi Jaiswal, no run",
+   "bat": "Yashasvi Jaiswal",
+   "bowl": "Auqib Nabi",
+   "tags": [],
+   "ts": 1797407044943
+  },
+  {
+   "k": "2-0.3",
+   "innings": 2,
+   "over": 0.3,
+   "txt": "Auqib Nabi to Yashasvi Jaiswal, no run",
+   "bat": "Yashasvi Jaiswal",
+   "bowl": "Auqib Nabi",
+   "tags": [],
+   "ts": 1797407044384
+  },
+  {
+   "k": "2-0.2",
+   "innings": 2,
+   "over": 0.2,
+   "txt": "Auqib Nabi to Yashasvi Jaiswal, no run",
+   "bat": "Yashasvi Jaiswal",
+   "bowl": "Auqib Nabi",
+   "tags": [],
+   "ts": 1797406990708
+  },
+  {
+   "k": "2-0.1",
+   "innings": 2,
+   "over": 0.1,
+   "txt": "Auqib Nabi to Yashasvi Jaiswal, no run",
+   "bat": "Yashasvi Jaiswal",
+   "bowl": "Auqib Nabi",
+   "tags": [],
+   "ts": 1797406989622
   },
   {
    "k": "ov-46",
@@ -101,18 +186,6 @@
    "bowl": "Shivam Dube",
    "tags": [],
    "ts": 1797404255208
-  },
-  {
-   "k": "ov-45",
-   "innings": 1,
-   "over": 45.99,
-   "txt": "Over 45 — 0 1 0 0 0 0",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 1,
-   "ts": 1797403545673
   },
   {
    "k": "1-45.6",
@@ -175,88 +248,6 @@
     "4"
    ],
    "ts": 1797403550594
-  },
-  {
-   "k": "ov-44",
-   "innings": 1,
-   "over": 44.99,
-   "txt": "Over 44 — 0 1 6 W 0 0",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 7,
-   "ts": 1797403538458
-  },
-  {
-   "k": "1-44.6",
-   "innings": 1,
-   "over": 44.6,
-   "txt": "Shams Mulani to Sunil Kumar, no run",
-   "bat": "Sunil Kumar",
-   "bowl": "Shams Mulani",
-   "tags": [],
-   "ts": 1797403545671
-  },
-  {
-   "k": "1-44.5",
-   "innings": 1,
-   "over": 44.5,
-   "txt": "Shams Mulani to Sunil Kumar, no run",
-   "bat": "Sunil Kumar",
-   "bowl": "Shams Mulani",
-   "tags": [],
-   "ts": 1797403545131
-  },
-  {
-   "k": "1-44.4",
-   "innings": 1,
-   "over": 44.4,
-   "txt": "Shams Mulani to Sunil Kumar, no run",
-   "bat": "Sunil Kumar",
-   "bowl": "Shams Mulani",
-   "tags": [],
-   "ts": 1797403544570
-  },
-  {
-   "k": "1-44.3",
-   "innings": 1,
-   "over": 44.3,
-   "txt": "Shams Mulani to Sunil Kumar, no run",
-   "bat": "Sunil Kumar",
-   "bowl": "Shams Mulani",
-   "tags": [],
-   "ts": 1797403543901
-  },
-  {
-   "k": "1-44.2",
-   "innings": 1,
-   "over": 44.2,
-   "txt": "Shams Mulani to Umran Malik, 1 run",
-   "bat": "Umran Malik",
-   "bowl": "Shams Mulani",
-   "tags": [],
-   "ts": 1797403543294
-  },
-  {
-   "k": "1-44.1",
-   "innings": 1,
-   "over": 44.1,
-   "txt": "Shams Mulani to Umran Malik, no run",
-   "bat": "Umran Malik",
-   "bowl": "Shams Mulani",
-   "tags": [],
-   "ts": 1797403541321
-  },
-  {
-   "k": "1-43.6",
-   "innings": 1,
-   "over": 43.6,
-   "txt": "Shardul Thakur to Sunil Kumar, no run",
-   "bat": "Sunil Kumar",
-   "bowl": "Shardul Thakur",
-   "tags": [],
-   "ts": 1797403538456
   }
  ],
  "posts": []
