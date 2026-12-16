@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-16T19:27:06+05:30",
- "generated_ist": "16 Dec, 07:27 PM IST",
+ "generated": "2026-12-16T19:30:06+05:30",
+ "generated_ist": "16 Dec, 07:30 PM IST",
  "match": {
   "id": "151624",
   "label": "IND vs SL",
@@ -9,7 +9,7 @@
   "venue": "M. Chinnaswamy Stadium",
   "city": "Bengaluru",
   "state": "In Progress",
-  "status": "Sri Lanka need 325 runs",
+  "status": "Sri Lanka need 323 runs",
   "start": "2:00 PM",
   "day": "2026-12-16",
   "toss": {
@@ -36,6 +36,28 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1797429447123",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Pavan Rathnayake, right handed bat, comes to the crease",
+   "bat": "Kusal Mendis",
+   "bowl": "Ravindra Jadeja",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797429447123
+  },
+  {
+   "k": "t-1797429358055",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Gurnoor Brar to Pathum Nissanka, THATS OUT!! Caught!!",
+   "bat": "Pathum Nissanka",
+   "bowl": "Gurnoor Brar",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797429358055
+  },
   {
    "k": "t-1797428933374",
    "innings": 2,
@@ -136,6 +158,18 @@
    "ts": 1797426553820
   },
   {
+   "k": "ov-11",
+   "innings": 2,
+   "over": 11.99,
+   "txt": "Over 11 — 0 6 1 1 0 W",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 8,
+   "ts": 1797429359814
+  },
+  {
    "k": "ov-10",
    "innings": 2,
    "over": 10.99,
@@ -146,6 +180,48 @@
    "kind": "over",
    "runs": 2,
    "ts": 1797429041059
+  },
+  {
+   "k": "2-10.6",
+   "innings": 2,
+   "over": 10.6,
+   "txt": "Gurnoor Brar to Pathum Nissanka, out Caught by Ravindra Jadeja!! Pathum Nissanka will consider himself unlucky. He smashed it right off the screws but picked the wrong fielder. This was short and wide asking to be hit. Pathum Nissanka gets across and slaps it straight to Jadeja, who didn't have to move an inch. The ball was travelling and Jadeja kept his calm and takes a sharp catch. Gurnoor Brar lets out a loud roar as he picks up his first wicket. Pathum Nissanka c Ravindra Jadeja b Gurnoor Brar 43(36) [4s-4 6s-3]",
+   "bat": "Pathum Nissanka",
+   "bowl": "Gurnoor Brar",
+   "tags": [
+    "W"
+   ],
+   "ts": 1797429359812
+  },
+  {
+   "k": "2-10.5",
+   "innings": 2,
+   "over": 10.5,
+   "txt": "Gurnoor Brar to Pathum Nissanka, no run, attempted yorker that ends up as a low full toss. Pathum Nissanka drives it to mid-off",
+   "bat": "Pathum Nissanka",
+   "bowl": "Gurnoor Brar",
+   "tags": [],
+   "ts": 1797429318285
+  },
+  {
+   "k": "2-10.4",
+   "innings": 2,
+   "over": 10.4,
+   "txt": "Gurnoor Brar to Kusal Mendis, 1 run, good running from the duo. Kusal Mendis drops the length delivery wide of mid-off and scampers across",
+   "bat": "Kusal Mendis",
+   "bowl": "Gurnoor Brar",
+   "tags": [],
+   "ts": 1797429285218
+  },
+  {
+   "k": "2-10.3",
+   "innings": 2,
+   "over": 10.3,
+   "txt": "Gurnoor Brar to Pathum Nissanka, 1 run, good length delivery on middle, Pathum Nissanka tucks it to the on-side for a single",
+   "bat": "Pathum Nissanka",
+   "bowl": "Gurnoor Brar",
+   "tags": [],
+   "ts": 1797429252678
   },
   {
    "k": "2-10.2",
@@ -816,19 +892,17 @@
    "bowl": "Mohammed Siraj",
    "tags": [],
    "ts": 1797426626649
-  },
-  {
-   "k": "2-1.1",
-   "innings": 2,
-   "over": 1.1,
-   "txt": "Mohammed Siraj to Avishka Fernando, no run, good length delivery on middle and leg, Avishka Fernando hops across his stumps and drops it to the on-side",
-   "bat": "Avishka Fernando",
-   "bowl": "Mohammed Siraj",
-   "tags": [],
-   "ts": 1797426586860
   }
  ],
  "posts": [
+  {
+   "file": "hit_151624_s1797429140829.jpg",
+   "label": "Big hit",
+   "kind": "HIT",
+   "ts": "2026-12-16T19:27",
+   "link": "posted",
+   "img": "images/hit_151624_s1797429140829.jpg"
+  },
   {
    "file": "hit_151624_s1797428803417.jpg",
    "label": "Big hit",
@@ -916,14 +990,6 @@
    "ts": "2026-12-16T16:48",
    "link": "posted",
    "img": "images/live_151624_1648.jpg"
-  },
-  {
-   "file": "hit_151624_s1797419466144.jpg",
-   "label": "Big hit",
-   "kind": "HIT",
-   "ts": "2026-12-16T16:42",
-   "link": "posted",
-   "img": "images/hit_151624_s1797419466144.jpg"
   }
  ],
  "innings": [
@@ -1140,19 +1206,19 @@
   {
    "team": "Sri Lanka",
    "short": "SL",
-   "runs": 73,
-   "wickets": 1,
-   "overs": 10.2,
-   "rr": 7.06,
+   "runs": 79,
+   "wickets": 2,
+   "overs": 11.5,
+   "rr": 6.68,
    "batting": [
     {
      "name": "Pathum Nissanka",
-     "out": "batting",
-     "runs": 42,
-     "balls": 33,
+     "out": "c Ravindra Jadeja b Gurnoor Brar",
+     "runs": 43,
+     "balls": 36,
      "fours": 4,
      "sixes": 3,
-     "sr": 127.27
+     "sr": 119.44
     },
     {
      "name": "Avishka Fernando",
@@ -1166,11 +1232,20 @@
     {
      "name": "Kusal Mendis",
      "out": "batting",
-     "runs": 3,
-     "balls": 7,
+     "runs": 6,
+     "balls": 11,
      "fours": 0,
      "sixes": 0,
-     "sr": 42.86
+     "sr": 54.55
+    },
+    {
+     "name": "Pavan Rathnayake",
+     "out": "batting",
+     "runs": 2,
+     "balls": 2,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 100
     }
    ],
    "bowling": [
@@ -1192,19 +1267,19 @@
     },
     {
      "name": "Gurnoor Brar",
-     "overs": 1.2,
+     "overs": 2,
      "maidens": 0,
-     "runs": 21,
-     "wickets": 0,
-     "econ": 15.8
+     "runs": 23,
+     "wickets": 1,
+     "econ": 11.5
     },
     {
      "name": "Ravindra Jadeja",
-     "overs": 1,
+     "overs": 1.5,
      "maidens": 0,
-     "runs": 2,
+     "runs": 6,
      "wickets": 0,
-     "econ": 2
+     "econ": 3.3
     }
    ],
    "fow": [
@@ -1213,6 +1288,12 @@
      "over": 7.3,
      "runs": 49,
      "n": 1
+    },
+    {
+     "name": "Pathum Nissanka",
+     "over": 10.6,
+     "runs": 75,
+     "n": 2
     }
    ],
    "extras": {
