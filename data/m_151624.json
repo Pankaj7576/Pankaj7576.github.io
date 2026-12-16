@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-16T17:51:05+05:30",
- "generated_ist": "16 Dec, 05:51 PM IST",
+ "generated": "2026-12-16T17:54:06+05:30",
+ "generated_ist": "16 Dec, 05:54 PM IST",
  "match": {
   "id": "151624",
   "label": "IND vs SL",
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1797423645655",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Penalty for slow-overrate, an extra fielder inside the circle for the last 2 overs",
+   "bat": "IND",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797423645655
+  },
   {
    "k": "t-1797423449078",
    "innings": 1,
@@ -532,6 +543,18 @@
    "ts": 1797413622657
   },
   {
+   "k": "ov-48",
+   "innings": 1,
+   "over": 48.99,
+   "txt": "Over 48 — 1 W 1 1 0 2",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 5,
+   "ts": 1797423617518
+  },
+  {
    "k": "ov-47",
    "innings": 1,
    "over": 47.99,
@@ -542,6 +565,26 @@
    "kind": "over",
    "runs": 14,
    "ts": 1797423296062
+  },
+  {
+   "k": "1-47.6",
+   "innings": 1,
+   "over": 47.6,
+   "txt": "Asitha Fernando to Ravindra Jadeja, 2 runs, full and wide outside off, Ravindra Jadeja lofts it over wide long-off for a couple of runs to end the over",
+   "bat": "Ravindra Jadeja",
+   "bowl": "Asitha Fernando",
+   "tags": [],
+   "ts": 1797423617516
+  },
+  {
+   "k": "1-47.5",
+   "innings": 1,
+   "over": 47.5,
+   "txt": "Asitha Fernando to Ravindra Jadeja, no run, drilled back to the bowler as Asitha Fernando goes full and straight",
+   "bat": "Ravindra Jadeja",
+   "bowl": "Asitha Fernando",
+   "tags": [],
+   "ts": 1797423571209
   },
   {
    "k": "1-47.4",
@@ -856,48 +899,6 @@
    "bowl": "Wanindu Hasaranga",
    "tags": [],
    "ts": 1797422400391
-  },
-  {
-   "k": "1-43.2",
-   "innings": 1,
-   "over": 43.2,
-   "txt": "Wanindu Hasaranga to Nitish Reddy, 1 run, tad short on the pads, nudged towards mid-wicket for a single",
-   "bat": "Nitish Kumar Reddy",
-   "bowl": "Wanindu Hasaranga",
-   "tags": [],
-   "ts": 1797422367688
-  },
-  {
-   "k": "1-43.1",
-   "innings": 1,
-   "over": 43.1,
-   "txt": "Wanindu Hasaranga to Nitish Reddy, no run, short and wide outside off, slapped towards cover by Nitish Kumar Reddy",
-   "bat": "Nitish Kumar Reddy",
-   "bowl": "Wanindu Hasaranga",
-   "tags": [],
-   "ts": 1797422349132
-  },
-  {
-   "k": "ov-42",
-   "innings": 1,
-   "over": 42.99,
-   "txt": "Over 42 — 4 2 1 1 W 1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 9,
-   "ts": 1797421953958
-  },
-  {
-   "k": "1-42.6",
-   "innings": 1,
-   "over": 42.6,
-   "txt": "Dushmantha Chameera to Nitish Reddy, 1 run, pulled through mid-wicket as the bowler goes short",
-   "bat": "Nitish Kumar Reddy",
-   "bowl": "Dushmantha Chameera",
-   "tags": [],
-   "ts": 1797422274048
   }
  ],
  "posts": [
@@ -1004,8 +1005,8 @@
    "short": "IND",
    "runs": 387,
    "wickets": 6,
-   "overs": 47.5,
-   "rr": 8.09,
+   "overs": 47.4,
+   "rr": 8.12,
    "batting": [
     {
      "name": "Rohit Sharma",
@@ -1074,20 +1075,20 @@
      "name": "Ravindra Jadeja",
      "out": "batting",
      "runs": 1,
-     "balls": 2,
+     "balls": 1,
      "fours": 0,
      "sixes": 0,
-     "sr": 50
+     "sr": 100
     }
    ],
    "bowling": [
     {
      "name": "Asitha Fernando",
-     "overs": 9.5,
+     "overs": 9.4,
      "maidens": 0,
      "runs": 71,
      "wickets": 2,
-     "econ": 7.2
+     "econ": 7.3
     },
     {
      "name": "Dilshan Madushanka",
