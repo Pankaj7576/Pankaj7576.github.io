@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-16T16:38:32+05:30",
- "generated_ist": "16 Dec, 04:38 PM IST",
+ "generated": "2026-12-16T16:49:25+05:30",
+ "generated_ist": "16 Dec, 04:49 PM IST",
  "match": {
   "id": "165611",
   "label": "SAUR vs GUJ",
@@ -9,7 +9,7 @@
   "venue": "KSCA Cricket Ground",
   "city": "Alur",
   "state": "In Progress",
-  "status": "Gujarat need 24 runs in 48 balls",
+  "status": "Gujarat won by 3 wkts",
   "start": "9:00 AM",
   "day": "2026-12-16",
   "toss": {
@@ -37,6 +37,50 @@
  },
  "balls": [
   {
+   "k": "t-1797419903967",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Ankur Panwar [8.0-0-53-2] is back into the attack",
+   "bat": "Ravi Bishnoi",
+   "bowl": "Ankur Panwar",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797419903967
+  },
+  {
+   "k": "t-1797419764073",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Ravi Bishnoi, right handed bat, comes to the crease",
+   "bat": "Vishal Jayswal",
+   "bowl": "Chetan Sakariya",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797419764073
+  },
+  {
+   "k": "t-1797419760101",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Chirag Jani to Chintan Gaja, THATS OUT!! Caught!!",
+   "bat": "Chintan Gaja",
+   "bowl": "Chirag Jani",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797419760101
+  },
+  {
+   "k": "t-1797419302999",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Chirag Jani [7.0-0-34-1] is back into the attack",
+   "bat": "Chintan Gaja",
+   "bowl": "Chirag Jani",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797419302999
+  },
+  {
    "k": "t-1797419272472",
    "innings": 2,
    "over": 0.0,
@@ -48,26 +92,106 @@
    "ts": 1797419272472
   },
   {
-   "k": "t-1797419267275",
+   "k": "ov-44",
    "innings": 2,
-   "over": 0.0,
-   "txt": "Sakariya to Axar Patel, THATS OUT!! Bowled!!",
-   "bat": "Axar Patel",
-   "bowl": "Chetan Sakariya",
+   "over": 44.99,
+   "txt": "Over 44 — 1 4 Wd 0 1 4 4",
+   "bat": "",
+   "bowl": "",
    "tags": [],
-   "kind": "text",
-   "ts": 1797419267275
+   "kind": "over",
+   "runs": 15,
+   "ts": 1797419795724
   },
   {
-   "k": "t-1797418855975",
+   "k": "2-44.1",
    "innings": 2,
-   "over": 0.0,
-   "txt": "Chetan Sakariya [7.0-0-45-0] is back into the attack",
+   "over": 44.1,
+   "txt": "Ankur Panwar to Ravi Bishnoi, FOUR",
+   "bat": "Ravi Bishnoi",
+   "bowl": "Ankur Panwar",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797419906222
+  },
+  {
+   "k": "ov-43",
+   "innings": 2,
+   "over": 43.99,
+   "txt": "Over 43 — 0 4 4 0 0 W",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 8,
+   "ts": 1797419760772
+  },
+  {
+   "k": "2-43.6",
+   "innings": 2,
+   "over": 43.6,
+   "txt": "Sakariya to Vishal Jayswal, FOUR",
+   "bat": "Vishal Jayswal",
+   "bowl": "Chetan Sakariya",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797419795722
+  },
+  {
+   "k": "2-43.5",
+   "innings": 2,
+   "over": 43.5,
+   "txt": "Sakariya to Vishal Jayswal, FOUR",
+   "bat": "Vishal Jayswal",
+   "bowl": "Chetan Sakariya",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797419794332
+  },
+  {
+   "k": "2-43.4",
+   "innings": 2,
+   "over": 43.4,
+   "txt": "Sakariya to Ravi Bishnoi, 1 run",
+   "bat": "Ravi Bishnoi",
+   "bowl": "Chetan Sakariya",
+   "tags": [],
+   "ts": 1797419791729
+  },
+  {
+   "k": "2-43.3",
+   "innings": 2,
+   "over": 43.3,
+   "txt": "Sakariya to Ravi Bishnoi, no run",
+   "bat": "Ravi Bishnoi",
+   "bowl": "Chetan Sakariya",
+   "tags": [],
+   "ts": 1797419790065
+  },
+  {
+   "k": "2-43.2",
+   "innings": 2,
+   "over": 43.2,
+   "txt": "Sakariya to Ravi Bishnoi, FOUR",
+   "bat": "Ravi Bishnoi",
+   "bowl": "Chetan Sakariya",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797419785902
+  },
+  {
+   "k": "2-43.1",
+   "innings": 2,
+   "over": 43.1,
+   "txt": "Sakariya to Vishal Jayswal, 1 run",
    "bat": "Vishal Jayswal",
    "bowl": "Chetan Sakariya",
    "tags": [],
-   "kind": "text",
-   "ts": 1797418855975
+   "ts": 1797419781089
   },
   {
    "k": "ov-42",
@@ -82,16 +206,70 @@
    "ts": 1797419282469
   },
   {
-   "k": "ov-41",
+   "k": "2-42.6",
    "innings": 2,
-   "over": 41.99,
-   "txt": "Over 41 — 0 0 2 4 1 1",
-   "bat": "",
-   "bowl": "",
+   "over": 42.6,
+   "txt": "Chirag Jani to Chintan Gaja, out Caught by Hetvik Kotak !! Chintan Gaja c Hetvik Kotak b Chirag Jani 9(7) [4s-2]",
+   "bat": "Chintan Gaja",
+   "bowl": "Chirag Jani",
+   "tags": [
+    "W"
+   ],
+   "ts": 1797419760770
+  },
+  {
+   "k": "2-42.5",
+   "innings": 2,
+   "over": 42.5,
+   "txt": "Chirag Jani to Chintan Gaja, no run",
+   "bat": "Chintan Gaja",
+   "bowl": "Chirag Jani",
    "tags": [],
-   "kind": "over",
-   "runs": 8,
-   "ts": 1797418844878
+   "ts": 1797419354457
+  },
+  {
+   "k": "2-42.4",
+   "innings": 2,
+   "over": 42.4,
+   "txt": "Chirag Jani to Chintan Gaja, no run",
+   "bat": "Chintan Gaja",
+   "bowl": "Chirag Jani",
+   "tags": [],
+   "ts": 1797419309917
+  },
+  {
+   "k": "2-42.3",
+   "innings": 2,
+   "over": 42.3,
+   "txt": "Chirag Jani to Chintan Gaja, FOUR",
+   "bat": "Chintan Gaja",
+   "bowl": "Chirag Jani",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797419309507
+  },
+  {
+   "k": "2-42.2",
+   "innings": 2,
+   "over": 42.2,
+   "txt": "Chirag Jani to Chintan Gaja, FOUR",
+   "bat": "Chintan Gaja",
+   "bowl": "Chirag Jani",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797419307898
+  },
+  {
+   "k": "2-42.1",
+   "innings": 2,
+   "over": 42.1,
+   "txt": "Chirag Jani to Chintan Gaja, no run",
+   "bat": "Chintan Gaja",
+   "bowl": "Chirag Jani",
+   "tags": [],
+   "ts": 1797419305557
   },
   {
    "k": "2-41.6",
@@ -102,188 +280,6 @@
    "bowl": "Chetan Sakariya",
    "tags": [],
    "ts": 1797419282467
-  },
-  {
-   "k": "2-41.5",
-   "innings": 2,
-   "over": 41.5,
-   "txt": "Sakariya to Axar Patel, out Bowled!! Axar Patel b Sakariya 70(69) [4s-7 6s-1]",
-   "bat": "Axar Patel",
-   "bowl": "Chetan Sakariya",
-   "tags": [
-    "W"
-   ],
-   "ts": 1797419267980
-  },
-  {
-   "k": "2-41.4",
-   "innings": 2,
-   "over": 41.4,
-   "txt": "Sakariya to Vishal Jayswal, 1 run",
-   "bat": "Vishal Jayswal",
-   "bowl": "Chetan Sakariya",
-   "tags": [],
-   "ts": 1797419259696
-  },
-  {
-   "k": "2-41.3",
-   "innings": 2,
-   "over": 41.3,
-   "txt": "Sakariya to Axar Patel, 1 run",
-   "bat": "Axar Patel",
-   "bowl": "Chetan Sakariya",
-   "tags": [],
-   "ts": 1797418866838
-  },
-  {
-   "k": "2-41.2",
-   "innings": 2,
-   "over": 41.2,
-   "txt": "Sakariya to Axar Patel, 2 runs",
-   "bat": "Axar Patel",
-   "bowl": "Chetan Sakariya",
-   "tags": [],
-   "ts": 1797418863932
-  },
-  {
-   "k": "2-41.1",
-   "innings": 2,
-   "over": 41.1,
-   "txt": "Sakariya to Vishal Jayswal, 1 run",
-   "bat": "Vishal Jayswal",
-   "bowl": "Chetan Sakariya",
-   "tags": [],
-   "ts": 1797418862264
-  },
-  {
-   "k": "ov-40",
-   "innings": 2,
-   "over": 40.99,
-   "txt": "Over 40 — 1 4 1 1 6 4",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 17,
-   "ts": 1797418390057
-  },
-  {
-   "k": "2-40.6",
-   "innings": 2,
-   "over": 40.6,
-   "txt": "Ankur Panwar to Vishal Jayswal, 1 run",
-   "bat": "Vishal Jayswal",
-   "bowl": "Ankur Panwar",
-   "tags": [],
-   "ts": 1797418844876
-  },
-  {
-   "k": "2-40.5",
-   "innings": 2,
-   "over": 40.5,
-   "txt": "Ankur Panwar to Axar Patel, 1 run",
-   "bat": "Axar Patel",
-   "bowl": "Ankur Panwar",
-   "tags": [],
-   "ts": 1797418842866
-  },
-  {
-   "k": "2-40.4",
-   "innings": 2,
-   "over": 40.4,
-   "txt": "Ankur Panwar to Axar Patel, FOUR",
-   "bat": "Axar Patel",
-   "bowl": "Ankur Panwar",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797418592127
-  },
-  {
-   "k": "2-40.3",
-   "innings": 2,
-   "over": 40.3,
-   "txt": "Ankur Panwar to Axar Patel, 2 runs",
-   "bat": "Axar Patel",
-   "bowl": "Ankur Panwar",
-   "tags": [],
-   "ts": 1797418590042
-  },
-  {
-   "k": "2-40.2",
-   "innings": 2,
-   "over": 40.2,
-   "txt": "Ankur Panwar to Axar Patel, no run",
-   "bat": "Axar Patel",
-   "bowl": "Ankur Panwar",
-   "tags": [],
-   "ts": 1797418506582
-  },
-  {
-   "k": "2-40.1",
-   "innings": 2,
-   "over": 40.1,
-   "txt": "Ankur Panwar to Axar Patel, no run",
-   "bat": "Axar Patel",
-   "bowl": "Ankur Panwar",
-   "tags": [],
-   "ts": 1797418504336
-  },
-  {
-   "k": "2-39.6",
-   "innings": 2,
-   "over": 39.6,
-   "txt": "Parth Bhut to Vishal Jayswal, FOUR",
-   "bat": "Vishal Jayswal",
-   "bowl": "Parth Bhut",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797418390055
-  },
-  {
-   "k": "2-39.5",
-   "innings": 2,
-   "over": 39.5,
-   "txt": "Parth Bhut to Vishal Jayswal, SIX",
-   "bat": "Vishal Jayswal",
-   "bowl": "Parth Bhut",
-   "tags": [
-    "6"
-   ],
-   "ts": 1797418387910
-  },
-  {
-   "k": "2-39.4",
-   "innings": 2,
-   "over": 39.4,
-   "txt": "Parth Bhut to Axar Patel, 1 run",
-   "bat": "Axar Patel",
-   "bowl": "Parth Bhut",
-   "tags": [],
-   "ts": 1797418385680
-  },
-  {
-   "k": "2-39.3",
-   "innings": 2,
-   "over": 39.3,
-   "txt": "Parth Bhut to Vishal Jayswal, 1 run",
-   "bat": "Vishal Jayswal",
-   "bowl": "Parth Bhut",
-   "tags": [],
-   "ts": 1797418384266
-  },
-  {
-   "k": "2-39.2",
-   "innings": 2,
-   "over": 39.2,
-   "txt": "Parth Bhut to Vishal Jayswal, FOUR",
-   "bat": "Vishal Jayswal",
-   "bowl": "Parth Bhut",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797418381962
   }
  ],
  "posts": []

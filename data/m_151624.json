@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-16T16:48:07+05:30",
- "generated_ist": "16 Dec, 04:48 PM IST",
+ "generated": "2026-12-16T16:51:06+05:30",
+ "generated_ist": "16 Dec, 04:51 PM IST",
  "match": {
   "id": "151624",
   "label": "IND vs SL",
@@ -355,6 +355,28 @@
    "kind": "over",
    "runs": 9,
    "ts": 1797419784061
+  },
+  {
+   "k": "1-35.2",
+   "innings": 1,
+   "over": 35.2,
+   "txt": "Dushmantha Chameera to Ishan Kishan, FOUR, to deep backward point",
+   "bat": "Ishan Kishan",
+   "bowl": "Dushmantha Chameera",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797419924097
+  },
+  {
+   "k": "1-35.1",
+   "innings": 1,
+   "over": 35.1,
+   "txt": "Dushmantha Chameera to Rohit Sharma, 1 run, short and wide outside off, Rohit Sharma throws his hands at it, slapping it through the off-side",
+   "bat": "Rohit Sharma",
+   "bowl": "Dushmantha Chameera",
+   "tags": [],
+   "ts": 1797419873737
   },
   {
    "k": "ov-34",
@@ -875,31 +897,17 @@
    "bowl": "Asitha Fernando",
    "tags": [],
    "ts": 1797417588216
-  },
-  {
-   "k": "ov-27",
-   "innings": 1,
-   "over": 27.99,
-   "txt": "Over 27 — 1 1 1 1 0 1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 5,
-   "ts": 1797417274573
-  },
-  {
-   "k": "1-27.6",
-   "innings": 1,
-   "over": 27.6,
-   "txt": "Dasun Shanaka to Ishan Kishan, no run, back of a length around off, Ishan opens the bat face and guides it to backward point",
-   "bat": "Ishan Kishan",
-   "bowl": "Dasun Shanaka",
-   "tags": [],
-   "ts": 1797417519314
   }
  ],
  "posts": [
+  {
+   "file": "live_151624_1648.jpg",
+   "label": "Over 35 • Ishan Kishan",
+   "kind": "LIVE",
+   "ts": "2026-12-16T16:48",
+   "link": "posted",
+   "img": "images/live_151624_1648.jpg"
+  },
   {
    "file": "hit_151624_s1797419466144.jpg",
    "label": "Big hit",
@@ -987,33 +995,25 @@
    "ts": "2026-12-16T15:33",
    "link": "posted",
    "img": "images/live_151624_1533.jpg"
-  },
-  {
-   "file": "mile_151624_p11808_50.jpg",
-   "label": "Milestone",
-   "kind": "MILESTONE",
-   "ts": "2026-12-16T15:27",
-   "link": "posted",
-   "img": "images/mile_151624_p11808_50.jpg"
   }
  ],
  "innings": [
   {
    "team": "India",
    "short": "IND",
-   "runs": 280,
+   "runs": 282,
    "wickets": 2,
-   "overs": 34.5,
-   "rr": 8.04,
+   "overs": 35.1,
+   "rr": 8.02,
    "batting": [
     {
      "name": "Rohit Sharma",
      "out": "batting",
-     "runs": 177,
-     "balls": 119,
+     "runs": 179,
+     "balls": 121,
      "fours": 16,
      "sixes": 11,
-     "sr": 148.74
+     "sr": 147.93
     },
     {
      "name": "Shubman Gill",
@@ -1054,11 +1054,11 @@
     },
     {
      "name": "Dilshan Madushanka",
-     "overs": 6.5,
+     "overs": 7,
      "maidens": 0,
-     "runs": 56,
+     "runs": 57,
      "wickets": 1,
-     "econ": 8.2
+     "econ": 8.1
     },
     {
      "name": "Dunith Wellalage",
@@ -1070,11 +1070,11 @@
     },
     {
      "name": "Dushmantha Chameera",
-     "overs": 5,
+     "overs": 5.1,
      "maidens": 0,
-     "runs": 39,
+     "runs": 40,
      "wickets": 0,
-     "econ": 7.8
+     "econ": 7.7
     },
     {
      "name": "Wanindu Hasaranga",

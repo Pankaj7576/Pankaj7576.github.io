@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-16T16:38:34+05:30",
- "generated_ist": "16 Dec, 04:38 PM IST",
+ "generated": "2026-12-16T16:49:27+05:30",
+ "generated_ist": "16 Dec, 04:49 PM IST",
  "match": {
   "id": "165621",
   "label": "HYD vs SER",
@@ -9,7 +9,7 @@
   "venue": "KSCA Cricket (2) Ground",
   "city": "Alur",
   "state": "In Progress",
-  "status": "Services need 169 runs in 24 balls",
+  "status": "Services need 152 runs in 12 balls",
   "start": "9:00 AM",
   "day": "2026-12-16",
   "toss": {
@@ -37,6 +37,28 @@
  },
  "balls": [
   {
+   "k": "t-1797419723979",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Sachidanand Pandey, right handed bat, comes to the crease",
+   "bat": "S Pandey",
+   "bowl": "Nitin Sai Yadav",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797419723979
+  },
+  {
+   "k": "t-1797419720824",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Nitin Sai Yadav to Mohit Kumar, THATS OUT!! Caught!!",
+   "bat": "Mohit Kumar",
+   "bowl": "Nitin Sai Yadav",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797419720824
+  },
+  {
    "k": "t-1797419251564",
    "innings": 2,
    "over": 0.0,
@@ -48,15 +70,92 @@
    "ts": 1797419251564
   },
   {
-   "k": "t-1797419243931",
+   "k": "ov-48",
    "innings": 2,
-   "over": 0.0,
-   "txt": "Saranu Nishanth to Pulkit Narang, THATS OUT!! Caught!!",
-   "bat": "Pulkit Narang",
+   "over": 48.99,
+   "txt": "Over 48 — 1 0 0 4 4 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 10,
+   "ts": 1797419748393
+  },
+  {
+   "k": "ov-47",
+   "innings": 2,
+   "over": 47.99,
+   "txt": "Over 47 — 1 4 2 W 0 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 7,
+   "ts": 1797419733289
+  },
+  {
+   "k": "2-47.6",
+   "innings": 2,
+   "over": 47.6,
+   "txt": "Saranu Nishanth to S Pandey, 1 run",
+   "bat": "Sachidanand Pandey",
    "bowl": "Saranu Nishanth",
    "tags": [],
-   "kind": "text",
-   "ts": 1797419243931
+   "ts": 1797419748391
+  },
+  {
+   "k": "2-47.5",
+   "innings": 2,
+   "over": 47.5,
+   "txt": "Saranu Nishanth to S Pandey, FOUR",
+   "bat": "Sachidanand Pandey",
+   "bowl": "Saranu Nishanth",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797419746211
+  },
+  {
+   "k": "2-47.4",
+   "innings": 2,
+   "over": 47.4,
+   "txt": "Saranu Nishanth to S Pandey, FOUR",
+   "bat": "Sachidanand Pandey",
+   "bowl": "Saranu Nishanth",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797419743571
+  },
+  {
+   "k": "2-47.3",
+   "innings": 2,
+   "over": 47.3,
+   "txt": "Saranu Nishanth to S Pandey, no run",
+   "bat": "Sachidanand Pandey",
+   "bowl": "Saranu Nishanth",
+   "tags": [],
+   "ts": 1797419740523
+  },
+  {
+   "k": "2-47.2",
+   "innings": 2,
+   "over": 47.2,
+   "txt": "Saranu Nishanth to S Pandey, no run",
+   "bat": "Sachidanand Pandey",
+   "bowl": "Saranu Nishanth",
+   "tags": [],
+   "ts": 1797419740174
+  },
+  {
+   "k": "2-47.1",
+   "innings": 2,
+   "over": 47.1,
+   "txt": "Saranu Nishanth to Poonia, 1 run",
+   "bat": "Poonam Poonia",
+   "bowl": "Saranu Nishanth",
+   "tags": [],
+   "ts": 1797419739741
   },
   {
    "k": "ov-46",
@@ -71,16 +170,68 @@
    "ts": 1797419273174
   },
   {
-   "k": "ov-45",
+   "k": "2-46.6",
    "innings": 2,
-   "over": 45.99,
-   "txt": "Over 45 — 0 0 0 0 1 0",
-   "bat": "",
-   "bowl": "",
+   "over": 46.6,
+   "txt": "Nitin Sai Yadav to S Pandey, no run",
+   "bat": "Sachidanand Pandey",
+   "bowl": "Nitin Sai Yadav",
    "tags": [],
-   "kind": "over",
-   "runs": 1,
-   "ts": 1797419226086
+   "ts": 1797419733287
+  },
+  {
+   "k": "2-46.5",
+   "innings": 2,
+   "over": 46.5,
+   "txt": "Nitin Sai Yadav to S Pandey, no run",
+   "bat": "Sachidanand Pandey",
+   "bowl": "Nitin Sai Yadav",
+   "tags": [],
+   "ts": 1797419732874
+  },
+  {
+   "k": "2-46.4",
+   "innings": 2,
+   "over": 46.4,
+   "txt": "Nitin Sai Yadav to Mohit Kumar, out Caught by Patkuri Nitish Reddy!! Mohit Kumar c Patkuri Nitish Reddy b Nitin Sai Yadav 7(5) [4s-1]",
+   "bat": "Mohit Kumar",
+   "bowl": "Nitin Sai Yadav",
+   "tags": [
+    "W"
+   ],
+   "ts": 1797419721695
+  },
+  {
+   "k": "2-46.3",
+   "innings": 2,
+   "over": 46.3,
+   "txt": "Nitin Sai Yadav to Mohit Kumar, 2 runs",
+   "bat": "Mohit Kumar",
+   "bowl": "Nitin Sai Yadav",
+   "tags": [],
+   "ts": 1797419708017
+  },
+  {
+   "k": "2-46.2",
+   "innings": 2,
+   "over": 46.2,
+   "txt": "Nitin Sai Yadav to Mohit Kumar, FOUR",
+   "bat": "Mohit Kumar",
+   "bowl": "Nitin Sai Yadav",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797419706153
+  },
+  {
+   "k": "2-46.1",
+   "innings": 2,
+   "over": 46.1,
+   "txt": "Nitin Sai Yadav to Poonia, 1 run",
+   "bat": "Poonam Poonia",
+   "bowl": "Nitin Sai Yadav",
+   "tags": [],
+   "ts": 1797419703978
   },
   {
    "k": "2-45.6",
@@ -123,148 +274,6 @@
     "W"
    ],
    "ts": 1797419244722
-  },
-  {
-   "k": "2-45.2",
-   "innings": 2,
-   "over": 45.2,
-   "txt": "Saranu Nishanth to Poonia, 1 run",
-   "bat": "Poonam Poonia",
-   "bowl": "Saranu Nishanth",
-   "tags": [],
-   "ts": 1797419233381
-  },
-  {
-   "k": "2-45.1",
-   "innings": 2,
-   "over": 45.1,
-   "txt": "Saranu Nishanth to Poonia, no run",
-   "bat": "Poonam Poonia",
-   "bowl": "Saranu Nishanth",
-   "tags": [],
-   "ts": 1797419231275
-  },
-  {
-   "k": "ov-44",
-   "innings": 2,
-   "over": 44.99,
-   "txt": "Over 44 — 0 0 1 0 1 1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 3,
-   "ts": 1797419215373
-  },
-  {
-   "k": "2-44.6",
-   "innings": 2,
-   "over": 44.6,
-   "txt": "Nitin Sai Yadav to Pulkit Narang, no run",
-   "bat": "Pulkit Narang",
-   "bowl": "Nitin Sai Yadav",
-   "tags": [],
-   "ts": 1797419226084
-  },
-  {
-   "k": "2-44.5",
-   "innings": 2,
-   "over": 44.5,
-   "txt": "Nitin Sai Yadav to Poonia, 1 run",
-   "bat": "Poonam Poonia",
-   "bowl": "Nitin Sai Yadav",
-   "tags": [],
-   "ts": 1797419225722
-  },
-  {
-   "k": "2-44.4",
-   "innings": 2,
-   "over": 44.4,
-   "txt": "Nitin Sai Yadav to Poonia, no run",
-   "bat": "Poonam Poonia",
-   "bowl": "Nitin Sai Yadav",
-   "tags": [],
-   "ts": 1797419223233
-  },
-  {
-   "k": "2-44.3",
-   "innings": 2,
-   "over": 44.3,
-   "txt": "Nitin Sai Yadav to Poonia, no run",
-   "bat": "Poonam Poonia",
-   "bowl": "Nitin Sai Yadav",
-   "tags": [],
-   "ts": 1797419222894
-  },
-  {
-   "k": "2-44.2",
-   "innings": 2,
-   "over": 44.2,
-   "txt": "Nitin Sai Yadav to Poonia, no run",
-   "bat": "Poonam Poonia",
-   "bowl": "Nitin Sai Yadav",
-   "tags": [],
-   "ts": 1797419222546
-  },
-  {
-   "k": "2-44.1",
-   "innings": 2,
-   "over": 44.1,
-   "txt": "Nitin Sai Yadav to Poonia, no run",
-   "bat": "Poonam Poonia",
-   "bowl": "Nitin Sai Yadav",
-   "tags": [],
-   "ts": 1797419222172
-  },
-  {
-   "k": "2-43.6",
-   "innings": 2,
-   "over": 43.6,
-   "txt": "Saranu Nishanth to Poonia, 1 run",
-   "bat": "Poonam Poonia",
-   "bowl": "Saranu Nishanth",
-   "tags": [],
-   "ts": 1797419215371
-  },
-  {
-   "k": "2-43.5",
-   "innings": 2,
-   "over": 43.5,
-   "txt": "Saranu Nishanth to Pulkit Narang, 1 run",
-   "bat": "Pulkit Narang",
-   "bowl": "Saranu Nishanth",
-   "tags": [],
-   "ts": 1797419211888
-  },
-  {
-   "k": "2-43.4",
-   "innings": 2,
-   "over": 43.4,
-   "txt": "Saranu Nishanth to Pulkit Narang, no run",
-   "bat": "Pulkit Narang",
-   "bowl": "Saranu Nishanth",
-   "tags": [],
-   "ts": 1797419209774
-  },
-  {
-   "k": "2-43.3",
-   "innings": 2,
-   "over": 43.3,
-   "txt": "Saranu Nishanth to Poonia, 1 run",
-   "bat": "Poonam Poonia",
-   "bowl": "Saranu Nishanth",
-   "tags": [],
-   "ts": 1797419208600
-  },
-  {
-   "k": "2-43.2",
-   "innings": 2,
-   "over": 43.2,
-   "txt": "Saranu Nishanth to Poonia, no run",
-   "bat": "Poonam Poonia",
-   "bowl": "Saranu Nishanth",
-   "tags": [],
-   "ts": 1797419206022
   }
  ],
  "posts": []
