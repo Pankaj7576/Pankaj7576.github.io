@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-16T19:06:05+05:30",
- "generated_ist": "16 Dec, 07:06 PM IST",
+ "generated": "2026-12-16T19:09:09+05:30",
+ "generated_ist": "16 Dec, 07:09 PM IST",
  "match": {
   "id": "151624",
   "label": "IND vs SL",
@@ -9,7 +9,7 @@
   "venue": "M. Chinnaswamy Stadium",
   "city": "Bengaluru",
   "state": "In Progress",
-  "status": "Sri Lanka need 354 runs",
+  "status": "Sri Lanka need 353 runs",
   "start": "2:00 PM",
   "day": "2026-12-16",
   "toss": {
@@ -81,6 +81,28 @@
    "ts": 1797426553820
   },
   {
+   "k": "ov-7",
+   "innings": 2,
+   "over": 7.99,
+   "txt": "Over 7 — 0 0 1 0 0 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 2,
+   "ts": 1797428202934
+  },
+  {
+   "k": "2-7.1",
+   "innings": 2,
+   "over": 7.1,
+   "txt": "Mohammed Siraj to Avishka Fernando, no run, 140.2ks half-volley outside off.",
+   "bat": "Avishka Fernando",
+   "bowl": "Mohammed Siraj",
+   "tags": [],
+   "ts": 1797428260483
+  },
+  {
    "k": "ov-6",
    "innings": 2,
    "over": 6.99,
@@ -91,6 +113,26 @@
    "kind": "over",
    "runs": 10,
    "ts": 1797427929757
+  },
+  {
+   "k": "2-6.6",
+   "innings": 2,
+   "over": 6.6,
+   "txt": "Jasprit Bumrah to Avishka Fernando, 1 run, angled into the hips.",
+   "bat": "Avishka Fernando",
+   "bowl": "Jasprit Bumrah",
+   "tags": [],
+   "ts": 1797428202932
+  },
+  {
+   "k": "2-6.5",
+   "innings": 2,
+   "over": 6.5,
+   "txt": "Jasprit Bumrah to Avishka Fernando, no run, another pin-point yorker from Bumrah. Avishka Fernando keeps it out",
+   "bat": "Avishka Fernando",
+   "bowl": "Jasprit Bumrah",
+   "tags": [],
+   "ts": 1797428163063
   },
   {
    "k": "2-6.4",
@@ -805,10 +847,10 @@
   {
    "team": "Sri Lanka",
    "short": "SL",
-   "runs": 44,
+   "runs": 49,
    "wickets": 0,
-   "overs": 6.3,
-   "rr": 6.77,
+   "overs": 7.2,
+   "rr": 6.68,
    "batting": [
     {
      "name": "Pathum Nissanka",
@@ -822,29 +864,29 @@
     {
      "name": "Avishka Fernando",
      "out": "batting",
-     "runs": 18,
-     "balls": 16,
-     "fours": 2,
+     "runs": 23,
+     "balls": 21,
+     "fours": 3,
      "sixes": 1,
-     "sr": 112.5
+     "sr": 109.52
     }
    ],
    "bowling": [
     {
      "name": "Jasprit Bumrah",
-     "overs": 3.3,
+     "overs": 4,
      "maidens": 0,
-     "runs": 23,
+     "runs": 24,
      "wickets": 0,
-     "econ": 6.6
+     "econ": 6
     },
     {
      "name": "Mohammed Siraj",
-     "overs": 3,
+     "overs": 3.2,
      "maidens": 0,
-     "runs": 21,
+     "runs": 25,
      "wickets": 0,
-     "econ": 7
+     "econ": 7.5
     }
    ],
    "fow": [],
