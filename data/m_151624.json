@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-16T15:03:08+05:30",
- "generated_ist": "16 Dec, 03:03 PM IST",
+ "generated": "2026-12-16T15:06:07+05:30",
+ "generated_ist": "16 Dec, 03:06 PM IST",
  "match": {
   "id": "151624",
   "label": "IND vs SL",
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1797413611615",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Dasun Shanaka, right-arm medium, comes into the attack",
+   "bat": "Shubman Gill",
+   "bowl": "Dasun Shanaka",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797413611615
+  },
   {
    "k": "t-1797413040961",
    "innings": 1,
@@ -323,6 +334,28 @@
    "ts": 1797323738588
   },
   {
+   "k": "ov-14",
+   "innings": 1,
+   "over": 14.99,
+   "txt": "Over 14 — 1 0 1 1 0 2",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 5,
+   "ts": 1797413531838
+  },
+  {
+   "k": "1-14.1",
+   "innings": 1,
+   "over": 14.1,
+   "txt": "Dasun Shanaka to Shubman Gill, no run",
+   "bat": "Shubman Gill",
+   "bowl": "Dasun Shanaka",
+   "tags": [],
+   "ts": 1797413633698
+  },
+  {
    "k": "ov-13",
    "innings": 1,
    "over": 13.99,
@@ -333,6 +366,16 @@
    "kind": "over",
    "runs": 6,
    "ts": 1797413320671
+  },
+  {
+   "k": "1-13.6",
+   "innings": 1,
+   "over": 13.6,
+   "txt": "Wanindu Hasaranga to Rohit Sharma, 2 runs, full and slower through the air. Rohit Sharma goes for the slog sweep and doesn't connect it as well as he would have liked. Deep fielder runs across and",
+   "bat": "Rohit Sharma",
+   "bowl": "Wanindu Hasaranga",
+   "tags": [],
+   "ts": 1797413531836
   },
   {
    "k": "1-13.5",
@@ -847,50 +890,6 @@
    "bowl": "Asitha Fernando",
    "tags": [],
    "ts": 1797411759475
-  },
-  {
-   "k": "1-6.5",
-   "innings": 1,
-   "over": 6.5,
-   "txt": "Asitha Fernando to Rohit Sharma, FOUR, 50 comes up for India with that beautiful shot down the ground. Was full and right in the slot. Rohit Sharma gets under the ball and smashes it down the ground. Beats mid-off and raced away for another boundary",
-   "bat": "Rohit Sharma",
-   "bowl": "Asitha Fernando",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797411714980
-  },
-  {
-   "k": "1-6.4",
-   "innings": 1,
-   "over": 6.4,
-   "txt": "Asitha Fernando to Rohit Sharma, no run, good length delivery around leg-stump. Rohit Sharma walks down the track and turns it to mid-on",
-   "bat": "Rohit Sharma",
-   "bowl": "Asitha Fernando",
-   "tags": [],
-   "ts": 1797411669111
-  },
-  {
-   "k": "1-6.3",
-   "innings": 1,
-   "over": 6.3,
-   "txt": "Asitha Fernando to Rohit Sharma, SIX, Rohit Sharma is now taking on the bowler. You cannot bowl there at that pace. He will hit you for a six all day long. Was a gentle short delivery around his hips and Rohit Sharma shuffles across to pull it over deep mid-wicket",
-   "bat": "Rohit Sharma",
-   "bowl": "Asitha Fernando",
-   "tags": [
-    "6"
-   ],
-   "ts": 1797411624802
-  },
-  {
-   "k": "1-6.2",
-   "innings": 1,
-   "over": 6.2,
-   "txt": "Asitha Fernando to Shubman Gill, 1 run, loud and clear call from Shubman Gill as they sprint across for a quick single.",
-   "bat": "Shubman Gill",
-   "bowl": "Asitha Fernando",
-   "tags": [],
-   "ts": 1797411579033
   }
  ],
  "posts": [
@@ -971,28 +970,28 @@
   {
    "team": "India",
    "short": "IND",
-   "runs": 85,
+   "runs": 96,
    "wickets": 0,
-   "overs": 12.1,
-   "rr": 6.99,
+   "overs": 14.1,
+   "rr": 6.78,
    "batting": [
     {
      "name": "Rohit Sharma",
      "out": "batting",
-     "runs": 52,
-     "balls": 42,
-     "fours": 3,
+     "runs": 60,
+     "balls": 49,
+     "fours": 4,
      "sixes": 4,
-     "sr": 123.81
+     "sr": 122.45
     },
     {
      "name": "Shubman Gill",
      "out": "batting",
-     "runs": 32,
-     "balls": 31,
+     "runs": 35,
+     "balls": 36,
      "fours": 4,
      "sixes": 1,
-     "sr": 103.23
+     "sr": 97.22
     }
    ],
    "bowling": [
@@ -1022,19 +1021,27 @@
     },
     {
      "name": "Dushmantha Chameera",
-     "overs": 2.1,
+     "overs": 3,
      "maidens": 0,
-     "runs": 10,
+     "runs": 16,
      "wickets": 0,
-     "econ": 4.6
+     "econ": 5.3
     },
     {
      "name": "Wanindu Hasaranga",
-     "overs": 1,
+     "overs": 2,
      "maidens": 0,
-     "runs": 9,
+     "runs": 14,
      "wickets": 0,
-     "econ": 9
+     "econ": 7
+    },
+    {
+     "name": "Dasun Shanaka",
+     "overs": 0.1,
+     "maidens": 0,
+     "runs": 0,
+     "wickets": 0,
+     "econ": 0
     }
    ],
    "fow": [],
