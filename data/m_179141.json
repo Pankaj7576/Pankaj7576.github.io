@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-18T16:00:29+05:30",
- "generated_ist": "18 Dec, 04:00 PM IST",
+ "generated": "2026-12-18T16:11:30+05:30",
+ "generated_ist": "18 Dec, 04:11 PM IST",
  "match": {
   "id": "179141",
   "label": "UTR vs MUMR",
@@ -9,7 +9,7 @@
   "venue": "Acharya Stadium",
   "city": "Bengaluru",
   "state": "In Progress",
-  "status": "Uttara Raptors opt to bat",
+  "status": "Mumbai Royals need 85 runs",
   "start": "3:00 PM",
   "day": "2026-12-18",
   "toss": {
@@ -36,6 +36,50 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1797590466075",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Arjun Vasita, right handed bat, comes to the crease",
+   "bat": "Arjun Vasita",
+   "bowl": "Ankit Rawat",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797590466075
+  },
+  {
+   "k": "t-1797590447916",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Ankit Rawat to Krishna Satpute, THATS OUT!! Caught!!",
+   "bat": "Krishna Satpute",
+   "bowl": "Ankit Rawat",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797590447916
+  },
+  {
+   "k": "t-1797590391476",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Krishna Satpute and Mukesh Gaikar are at the crease. Krishna Satpute is on strike. Ankit Rawat will open the attack",
+   "bat": "MUMR",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797590391476
+  },
+  {
+   "k": "t-1797589900126",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Uttara Raptors16:01 Local Time, 10:31 GMT, 16:01 IST: Innings Break : Uttara Raptors - 85-8(9)",
+   "bat": "UTR",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797589900126
+  },
   {
    "k": "t-1797589760502",
    "innings": 1,
@@ -92,15 +136,26 @@
    "ts": 1797589461105
   },
   {
-   "k": "t-1797588779142",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Ankit Rawat, right handed bat, comes to the crease",
-   "bat": "Ankit Rawat",
-   "bowl": "Sohail Shaikh",
+   "k": "2-0.2",
+   "innings": 2,
+   "over": 0.2,
+   "txt": "Ankit Rawat to Krishna Satpute, out Caught by Yash Singh!! Krishna Satpute c Yash Singh b Ankit Rawat 0(2)",
+   "bat": "Krishna Satpute",
+   "bowl": "Ankit Rawat",
+   "tags": [
+    "W"
+   ],
+   "ts": 1797590449807
+  },
+  {
+   "k": "2-0.1",
+   "innings": 2,
+   "over": 0.1,
+   "txt": "Ankit Rawat to Krishna Satpute, no run",
+   "bat": "Krishna Satpute",
+   "bowl": "Ankit Rawat",
    "tags": [],
-   "kind": "text",
-   "ts": 1797588779142
+   "ts": 1797590439983
   },
   {
    "k": "ov-9",
@@ -193,18 +248,6 @@
    "ts": 1797589463374
   },
   {
-   "k": "ov-7",
-   "innings": 1,
-   "over": 7.99,
-   "txt": "Over 7 — 0 0 1 1 W 1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 3,
-   "ts": 1797588890675
-  },
-  {
    "k": "1-7.6",
    "innings": 1,
    "over": 7.6,
@@ -213,70 +256,6 @@
    "bowl": "Prem Bhoir",
    "tags": [],
    "ts": 1797589267449
-  },
-  {
-   "k": "1-7.5",
-   "innings": 1,
-   "over": 7.5,
-   "txt": "Prem Bhoir to Muhammad Kaif, no run",
-   "bat": "Muhammad Kaif",
-   "bowl": "Prem Bhoir",
-   "tags": [],
-   "ts": 1797589076202
-  },
-  {
-   "k": "1-7.4",
-   "innings": 1,
-   "over": 7.4,
-   "txt": "Prem Bhoir to Muhammad Kaif, SIX",
-   "bat": "Muhammad Kaif",
-   "bowl": "Prem Bhoir",
-   "tags": [
-    "6"
-   ],
-   "ts": 1797589051777
-  },
-  {
-   "k": "1-7.3",
-   "innings": 1,
-   "over": 7.3,
-   "txt": "Prem Bhoir to Muhammad Kaif, SIX",
-   "bat": "Muhammad Kaif",
-   "bowl": "Prem Bhoir",
-   "tags": [
-    "6"
-   ],
-   "ts": 1797589049605
-  },
-  {
-   "k": "1-7.2",
-   "innings": 1,
-   "over": 7.2,
-   "txt": "Prem Bhoir to Ankit Rawat, 1 run",
-   "bat": "Ankit Rawat",
-   "bowl": "Prem Bhoir",
-   "tags": [],
-   "ts": 1797589047629
-  },
-  {
-   "k": "1-7.1",
-   "innings": 1,
-   "over": 7.1,
-   "txt": "Prem Bhoir to Ankit Rawat, 2 runs",
-   "bat": "Ankit Rawat",
-   "bowl": "Prem Bhoir",
-   "tags": [],
-   "ts": 1797589045794
-  },
-  {
-   "k": "1-6.6",
-   "innings": 1,
-   "over": 6.6,
-   "txt": "Sohail Shaikh to Ankit Rawat, 1 run",
-   "bat": "Ankit Rawat",
-   "bowl": "Sohail Shaikh",
-   "tags": [],
-   "ts": 1797588890673
   }
  ],
  "posts": []
