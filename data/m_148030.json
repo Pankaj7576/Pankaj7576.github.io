@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-18T20:33:18+05:30",
- "generated_ist": "18 Dec, 08:33 PM IST",
+ "generated": "2026-12-18T20:44:15+05:30",
+ "generated_ist": "18 Dec, 08:44 PM IST",
  "match": {
   "id": "148030",
   "label": "ENG vs RSA",
@@ -9,7 +9,7 @@
   "venue": "The Wanderers Stadium",
   "city": "Johannesburg",
   "state": "In Progress",
-  "status": "Day 2: 3rd Session - England lead by 274 runs",
+  "status": "Day 2: 3rd Session - England lead by 280 runs",
   "start": "1:30 PM",
   "day": "2026-12-17",
   "toss": {
@@ -37,15 +37,16 @@
  },
  "balls": [
   {
-   "k": "t-1797605478479",
+   "k": "ov-14",
    "innings": 3,
-   "over": 0.0,
-   "txt": "The keeper is now up to the stumps to keep the batter inside the crease",
-   "bat": "ENG",
+   "over": 14.99,
+   "txt": "Over 14 — 0 1 1 4 0 0",
+   "bat": "",
    "bowl": "",
    "tags": [],
-   "kind": "text",
-   "ts": 1797605478479
+   "kind": "over",
+   "runs": 6,
+   "ts": 1797606429241
   },
   {
    "k": "ov-13",
@@ -58,6 +59,68 @@
    "kind": "over",
    "runs": 8,
    "ts": 1797606159215
+  },
+  {
+   "k": "3-13.6",
+   "innings": 3,
+   "over": 13.6,
+   "txt": "Anrich Nortje to Asa Tribe, no run, 144.4 km/h, almost in the blockhole, jammed back at the bowler",
+   "bat": "Asa Tribe",
+   "bowl": "Anrich Nortje",
+   "tags": [],
+   "ts": 1797606429239
+  },
+  {
+   "k": "3-13.5",
+   "innings": 3,
+   "over": 13.5,
+   "txt": "Anrich Nortje to Asa Tribe, no run, short of length, nips in a shade, Tribe defends from the crease",
+   "bat": "Asa Tribe",
+   "bowl": "Anrich Nortje",
+   "tags": [],
+   "ts": 1797606388955
+  },
+  {
+   "k": "3-13.4",
+   "innings": 3,
+   "over": 13.4,
+   "txt": "Anrich Nortje to Asa Tribe, FOUR, beautifully timed! 144.3 km/h, length ball angling in towards middle-leg, Tribe uses the bowler's angle and pace to his advantage. Closes the bat-face to send it into the gap between mid-on and midwicket",
+   "bat": "Asa Tribe",
+   "bowl": "Anrich Nortje",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797606347657
+  },
+  {
+   "k": "3-13.3",
+   "innings": 3,
+   "over": 13.3,
+   "txt": "Anrich Nortje to Joe Root, 1 run, 139.5 km/h, Nortje goes fuller, Root taps it to cover-point's left for a sharp single. The fielder has a shy at the keeper's end and misses. Tribe would have made it",
+   "bat": "Joe Root",
+   "bowl": "Anrich Nortje",
+   "tags": [],
+   "ts": 1797606307046
+  },
+  {
+   "k": "3-13.2",
+   "innings": 3,
+   "over": 13.2,
+   "txt": "Anrich Nortje to Asa Tribe, 1 run, 137 km/h, shortish ball outside off, Tribe rides the bounce to dab it to the right of gully. Simon Harmer dives and half-stops it",
+   "bat": "Asa Tribe",
+   "bowl": "Anrich Nortje",
+   "tags": [],
+   "ts": 1797606260828
+  },
+  {
+   "k": "3-13.1",
+   "innings": 3,
+   "over": 13.1,
+   "txt": "Anrich Nortje to Asa Tribe, no run, Nortje starts his new over with a short-pitched delivery. Tribe sways away from the line of it. The debutant takes a fresh guard now...",
+   "bat": "Asa Tribe",
+   "bowl": "Anrich Nortje",
+   "tags": [],
+   "ts": 1797606221920
   },
   {
    "k": "ov-12",
@@ -214,58 +277,6 @@
    "bowl": "Wiaan Mulder",
    "tags": [],
    "ts": 1797605582196
-  },
-  {
-   "k": "3-10.5",
-   "innings": 3,
-   "over": 10.5,
-   "txt": "Wiaan Mulder to Joe Root, no run, 131.4 km/h, left alone outside off",
-   "bat": "Joe Root",
-   "bowl": "Wiaan Mulder",
-   "tags": [],
-   "ts": 1797605543254
-  },
-  {
-   "k": "3-10.4",
-   "innings": 3,
-   "over": 10.4,
-   "txt": "Wiaan Mulder to Joe Root, no run, the keeper is up to the stumps for Root as well. 129.6 km/h, length ball and that's been defended into the off-side",
-   "bat": "Joe Root",
-   "bowl": "Wiaan Mulder",
-   "tags": [],
-   "ts": 1797605506023
-  },
-  {
-   "k": "3-10.3",
-   "innings": 3,
-   "over": 10.3,
-   "txt": "Wiaan Mulder to Asa Tribe, 1 run, 127.9 km/h, Mulder pulls his length back and Tribe easily tucks it away into the midwicket pocket",
-   "bat": "Asa Tribe",
-   "bowl": "Wiaan Mulder",
-   "tags": [],
-   "ts": 1797605482602
-  },
-  {
-   "k": "3-10.2",
-   "innings": 3,
-   "over": 10.2,
-   "txt": "Wiaan Mulder to Asa Tribe, FOUR, 126.2 km/h, that's a very good shot from the debutant. Asa Tribe walks forward and across, converts this wobble-seam delivery into a full ball and brings his bottom hand into play to beautifully clip it through the gap between mid-on and midwicket",
-   "bat": "Asa Tribe",
-   "bowl": "Wiaan Mulder",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797605411148
-  },
-  {
-   "k": "3-10.1",
-   "innings": 3,
-   "over": 10.1,
-   "txt": "Wiaan Mulder to Joe Root, 1 run, short of a good length, leg-lined, Root knocks it to midwicket by closing the bat-face",
-   "bat": "Joe Root",
-   "bowl": "Wiaan Mulder",
-   "tags": [],
-   "ts": 1797605372747
   }
  ],
  "posts": []

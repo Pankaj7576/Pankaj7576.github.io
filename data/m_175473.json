@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-18T20:33:38+05:30",
- "generated_ist": "18 Dec, 08:33 PM IST",
+ "generated": "2026-12-18T20:44:46+05:30",
+ "generated_ist": "18 Dec, 08:44 PM IST",
  "match": {
   "id": "175473",
   "label": "GG vs DCP",
@@ -37,48 +37,134 @@
  },
  "balls": [
   {
-   "k": "t-1797605957957",
+   "k": "t-1797606549142",
    "innings": 1,
    "over": 0.0,
-   "txt": "Noor Ahmad, comes into the attack",
+   "txt": "Karim Janat [2.0-0-22-1] is back into the attack",
+   "bat": "Heinrich Klaasen",
+   "bowl": "Karim Janat",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797606549142
+  },
+  {
+   "k": "t-1797606449108",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Heinrich Klaasen, right handed bat, comes to the crease",
+   "bat": "Heinrich Klaasen",
+   "bowl": "Muhammad Zuhaib",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797606449108
+  },
+  {
+   "k": "t-1797606395360",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Muhammad Zuhaib to Rahmanullah Gurbaz, THATS OUT!! Run Out!!",
    "bat": "Rahmanullah Gurbaz",
-   "bowl": "Noor Ahmad",
+   "bowl": "Muhammad Zuhaib",
    "tags": [],
    "kind": "text",
-   "ts": 1797605957957
+   "ts": 1797606395360
   },
   {
-   "k": "t-1797605784933",
+   "k": "t-1797606207793",
    "innings": 1,
    "over": 0.0,
-   "txt": "Azmatullah Omarzai, right handed bat, comes to the crease",
+   "txt": "Muhammad Zuhaib, right-arm leg break, comes into the attack",
    "bat": "Azmatullah Omarzai",
-   "bowl": "Mustafizur Rahman",
+   "bowl": "Muhammad Zuhaib",
    "tags": [],
    "kind": "text",
-   "ts": 1797605784933
+   "ts": 1797606207793
   },
   {
-   "k": "t-1797605691766",
+   "k": "ov-9",
    "innings": 1,
-   "over": 0.0,
-   "txt": "Mustafizur Rahman to Sagar Kalyan, THATS OUT!! Caught!!",
-   "bat": "Sagar Kalyan",
-   "bowl": "Mustafizur Rahman",
+   "over": 9.99,
+   "txt": "Over 9 — 4 0 0 0 1 0",
+   "bat": "",
+   "bowl": "",
    "tags": [],
-   "kind": "text",
-   "ts": 1797605691766
+   "kind": "over",
+   "runs": 5,
+   "ts": 1797606732212
   },
   {
-   "k": "t-1797605610698",
+   "k": "ov-8",
    "innings": 1,
-   "over": 0.0,
-   "txt": "Mustafizur Rahman, left-arm fast medium, comes into the attack",
-   "bat": "Sagar Kalyan",
-   "bowl": "Mustafizur Rahman",
+   "over": 8.99,
+   "txt": "Over 8 — 2 4 4 1 W 1",
+   "bat": "",
+   "bowl": "",
    "tags": [],
-   "kind": "text",
-   "ts": 1797605610698
+   "kind": "over",
+   "runs": 12,
+   "ts": 1797606478100
+  },
+  {
+   "k": "1-8.6",
+   "innings": 1,
+   "over": 8.6,
+   "txt": "Karim Janat to Azmatullah Omarzai, no run, full on off at 130ks, Omarzai pushes the drive straight back to the bowler",
+   "bat": "Azmatullah Omarzai",
+   "bowl": "Karim Janat",
+   "tags": [],
+   "ts": 1797606732210
+  },
+  {
+   "k": "1-8.5",
+   "innings": 1,
+   "over": 8.5,
+   "txt": "Karim Janat to Heinrich Klaasen, 1 run, pitched up outside off at 131ks, Klaasen drives firmly to the left of sweeper cover",
+   "bat": "Heinrich Klaasen",
+   "bowl": "Karim Janat",
+   "tags": [],
+   "ts": 1797606696228
+  },
+  {
+   "k": "1-8.4",
+   "innings": 1,
+   "over": 8.4,
+   "txt": "Karim Janat to Heinrich Klaasen, no run, once again past the edge. 131 wider lines outside off, it seams in after pitching on a length and wobbles past the outside edge",
+   "bat": "Heinrich Klaasen",
+   "bowl": "Karim Janat",
+   "tags": [],
+   "ts": 1797606652334
+  },
+  {
+   "k": "1-8.3",
+   "innings": 1,
+   "over": 8.3,
+   "txt": "Karim Janat to Heinrich Klaasen, no run, length delivery in the channel outside off, Klaasen looks to punch and gets beaten on the outside edge",
+   "bat": "Heinrich Klaasen",
+   "bowl": "Karim Janat",
+   "tags": [],
+   "ts": 1797606620275
+  },
+  {
+   "k": "1-8.2",
+   "innings": 1,
+   "over": 8.2,
+   "txt": "Karim Janat to Heinrich Klaasen, no run, good length outside off, Klaasen punches it to the left of cover",
+   "bat": "Heinrich Klaasen",
+   "bowl": "Karim Janat",
+   "tags": [],
+   "ts": 1797606585591
+  },
+  {
+   "k": "1-8.1",
+   "innings": 1,
+   "over": 8.1,
+   "txt": "Karim Janat to Heinrich Klaasen, FOUR, Karim Janat shakes his head in disbelief. No slip in place and that would have been a regulation catch had there been one. Length outside off, Klaasen flashes and the outside edge runs past the diving right hand of the keeper",
+   "bat": "Heinrich Klaasen",
+   "bowl": "Karim Janat",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797606557727
   },
   {
    "k": "ov-7",
@@ -93,16 +179,70 @@
    "ts": 1797606148974
   },
   {
-   "k": "ov-6",
+   "k": "1-7.6",
    "innings": 1,
-   "over": 6.99,
-   "txt": "Over 6 — 2 W 1 1 0 0",
-   "bat": "",
-   "bowl": "",
+   "over": 7.6,
+   "txt": "Muhammad Zuhaib to Heinrich Klaasen, 1 run, full on leg stump, Klaasen gets off the mark with a flick to the left of deep mid-wicket",
+   "bat": "Heinrich Klaasen",
+   "bowl": "Muhammad Zuhaib",
    "tags": [],
-   "kind": "over",
-   "runs": 4,
-   "ts": 1797605926921
+   "ts": 1797606478098
+  },
+  {
+   "k": "1-7.5",
+   "innings": 1,
+   "over": 7.5,
+   "txt": "Muhammad Zuhaib to Rahmanullah Gurbaz, out Rahmanullah Gurbaz Run Out!! That is a gift of a wicket for the Capitals. Mix-up and Gurbaz walks back frustrated. He drove to the right of cover and kept running whilst watching the ball, Azmatullah Omarzai though did not commit fully and put his hand up after a couple of strides. Gurbaz was too far down the pitch and had no chance of getting back. A flat throw from Faf and Moores does the rest. Rahmanullah Gurbaz run out (du Plessis/Tom Moores) 30(24) [4s-4 6s-1]",
+   "bat": "Rahmanullah Gurbaz",
+   "bowl": "Muhammad Zuhaib",
+   "tags": [
+    "W"
+   ],
+   "ts": 1797606396610
+  },
+  {
+   "k": "1-7.4",
+   "innings": 1,
+   "over": 7.4,
+   "txt": "Muhammad Zuhaib to Azmatullah Omarzai, 1 run, tossed up on the stumps, easy flick to deep mid-wicket",
+   "bat": "Azmatullah Omarzai",
+   "bowl": "Muhammad Zuhaib",
+   "tags": [],
+   "ts": 1797606325208
+  },
+  {
+   "k": "1-7.3",
+   "innings": 1,
+   "over": 7.3,
+   "txt": "Muhammad Zuhaib to Azmatullah Omarzai, FOUR, back-to-back boundaries for Azmatullah Omarzai. Too full outside off, Omarzai leans into the drive and blazes it all along the ground in the gap through extra cover",
+   "bat": "Azmatullah Omarzai",
+   "bowl": "Muhammad Zuhaib",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797606282691
+  },
+  {
+   "k": "1-7.2",
+   "innings": 1,
+   "over": 7.2,
+   "txt": "Muhammad Zuhaib to Azmatullah Omarzai, FOUR, quicker and fuller outside off, Omarzai throws his hands on the drive and manages to get it racing in the gap square on the off-side",
+   "bat": "Azmatullah Omarzai",
+   "bowl": "Muhammad Zuhaib",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797606241725
+  },
+  {
+   "k": "1-7.1",
+   "innings": 1,
+   "over": 7.1,
+   "txt": "Muhammad Zuhaib to Azmatullah Omarzai, 2 runs, fuller and wider of off stump, Omarzai slaps the drive to the left of long-off",
+   "bat": "Azmatullah Omarzai",
+   "bowl": "Muhammad Zuhaib",
+   "tags": [],
+   "ts": 1797606214909
   },
   {
    "k": "1-6.6",
@@ -133,154 +273,6 @@
    "bowl": "Noor Ahmad",
    "tags": [],
    "ts": 1797606076207
-  },
-  {
-   "k": "1-6.3",
-   "innings": 1,
-   "over": 6.3,
-   "txt": "Noor Ahmad to Rahmanullah Gurbaz, no run, quicker and just outside off, Gurbaz gets across and defends it back to the bowler",
-   "bat": "Rahmanullah Gurbaz",
-   "bowl": "Noor Ahmad",
-   "tags": [],
-   "ts": 1797606048437
-  },
-  {
-   "k": "1-6.2",
-   "innings": 1,
-   "over": 6.2,
-   "txt": "Noor Ahmad to Rahmanullah Gurbaz, no run, quicker on the stumps, Gurbaz prods across and pushes it back to the bowler",
-   "bat": "Rahmanullah Gurbaz",
-   "bowl": "Noor Ahmad",
-   "tags": [],
-   "ts": 1797606026870
-  },
-  {
-   "k": "1-6.1",
-   "innings": 1,
-   "over": 6.1,
-   "txt": "Noor Ahmad to Rahmanullah Gurbaz, no run, googly outside off, Gurbaz opens the bat face and steers it to the left of backward point",
-   "bat": "Rahmanullah Gurbaz",
-   "bowl": "Noor Ahmad",
-   "tags": [],
-   "ts": 1797606003236
-  },
-  {
-   "k": "ov-5",
-   "innings": 1,
-   "over": 5.99,
-   "txt": "Over 5 — 1 0 1 1 4 6",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 13,
-   "ts": 1797605557445
-  },
-  {
-   "k": "1-5.6",
-   "innings": 1,
-   "over": 5.6,
-   "txt": "Mustafizur Rahman to Azmatullah Omarzai, no run, short of length on off stump, Omarzai punches it off the thick inside half to the right of cover",
-   "bat": "Azmatullah Omarzai",
-   "bowl": "Mustafizur Rahman",
-   "tags": [],
-   "ts": 1797605926919
-  },
-  {
-   "k": "1-5.5",
-   "innings": 1,
-   "over": 5.5,
-   "txt": "Mustafizur Rahman to Azmatullah Omarzai, no run, length delivery outside off, Omarzai opens the bat face and steers it to the right of backward point",
-   "bat": "Azmatullah Omarzai",
-   "bowl": "Mustafizur Rahman",
-   "tags": [],
-   "ts": 1797605890201
-  },
-  {
-   "k": "1-5.4",
-   "innings": 1,
-   "over": 5.4,
-   "txt": "Mustafizur Rahman to Rahmanullah Gurbaz, 1 run, slower full delivery just outside off, Gurbaz pushes the drive wide of cover and responds for a quick single",
-   "bat": "Rahmanullah Gurbaz",
-   "bowl": "Mustafizur Rahman",
-   "tags": [],
-   "ts": 1797605853293
-  },
-  {
-   "k": "1-5.3",
-   "innings": 1,
-   "over": 5.3,
-   "txt": "Mustafizur Rahman to Azmatullah Omarzai, 1 run, length delivery on leg stump, Omarzai looks to flick and gets a thick leading edge to the right of cover for a quick single",
-   "bat": "Azmatullah Omarzai",
-   "bowl": "Mustafizur Rahman",
-   "tags": [],
-   "ts": 1797605807497
-  },
-  {
-   "k": "1-5.2",
-   "innings": 1,
-   "over": 5.2,
-   "txt": "Mustafizur Rahman to Sagar Kalyan, out Caught by Hassan Khan!! The Fizz gets the breakthrough off his second ball. Short of a length slower ball angled in at the pads, Sagar Kalyan plays the whippy pull and sends it flat to Hassan Khan at deep backward square. Sagar Kalyan c Hassan Khan b Mustafizur Rahman 9(6) [4s-1]",
-   "bat": "Sagar Kalyan",
-   "bowl": "Mustafizur Rahman",
-   "tags": [
-    "W"
-   ],
-   "ts": 1797605693171
-  },
-  {
-   "k": "1-5.1",
-   "innings": 1,
-   "over": 5.1,
-   "txt": "Mustafizur Rahman to Sagar Kalyan, 2 runs, length delivery on leg stump, Kalyan whips and gets it off the thick toe end well wide of the fielder at mid-wicket to his right",
-   "bat": "Sagar Kalyan",
-   "bowl": "Mustafizur Rahman",
-   "tags": [],
-   "ts": 1797605631781
-  },
-  {
-   "k": "1-4.6",
-   "innings": 1,
-   "over": 4.6,
-   "txt": "Hassan Khan to Rahmanullah Gurbaz, SIX, smack! Dropped short outside off, Gurbaz rocks back and murders the pull all the way into the stands over mid-wicket",
-   "bat": "Rahmanullah Gurbaz",
-   "bowl": "Hassan Khan",
-   "tags": [
-    "6"
-   ],
-   "ts": 1797605557443
-  },
-  {
-   "k": "1-4.5",
-   "innings": 1,
-   "over": 4.5,
-   "txt": "Hassan Khan to Rahmanullah Gurbaz, FOUR, full at the stumps, Gurbaz kneels down and sweeps it away with great power in the gap through backward square",
-   "bat": "Rahmanullah Gurbaz",
-   "bowl": "Hassan Khan",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797605522361
-  },
-  {
-   "k": "1-4.4",
-   "innings": 1,
-   "over": 4.4,
-   "txt": "Hassan Khan to Sagar Kalyan, 1 run, just short of the fielder. Quicker slider on the stumps, Kalyan clears his front leg and mistimes the flat-bat loft that drops just short of the man at long-off to his right",
-   "bat": "Sagar Kalyan",
-   "bowl": "Hassan Khan",
-   "tags": [],
-   "ts": 1797605487458
-  },
-  {
-   "k": "1-4.3",
-   "innings": 1,
-   "over": 4.3,
-   "txt": "Hassan Khan to Rahmanullah Gurbaz, 1 run, full on leg stump, Gurbaz clips it off his toes to the right of square leg",
-   "bat": "Rahmanullah Gurbaz",
-   "bowl": "Hassan Khan",
-   "tags": [],
-   "ts": 1797605445160
   }
  ],
  "posts": []
