@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-18T22:50:30+05:30",
- "generated_ist": "18 Dec, 10:50 PM IST",
+ "generated": "2026-12-18T22:59:06+05:30",
+ "generated_ist": "18 Dec, 10:59 PM IST",
  "match": {
   "id": "179161",
   "label": "MPMR vs PGF",
@@ -8,7 +8,7 @@
   "series": "Indian Softball Cricket League 2026",
   "venue": "Acharya Stadium",
   "city": "Bengaluru",
-  "state": "In Progress",
+  "state": "Complete",
   "status": "Match tied",
   "start": "9:00 PM",
   "day": "2026-12-18",
@@ -17,7 +17,7 @@
    "tossWinnerName": "MP Malwa Royals",
    "decision": "Batting"
   },
-  "result": "",
+  "result": "Match tied",
   "team1": "MP Malwa Royals",
   "team2": "Punjab Golden Fighters",
   "team1s": "MPMR",
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1797614756095",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "22:55 Local Time, 17:25 GMT, 22:55 IST: Match Result : Match tied",
+   "bat": "PGF",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797614756095
+  },
   {
    "k": "t-1797614400294",
    "innings": 2,
@@ -101,17 +112,6 @@
    "tags": [],
    "kind": "text",
    "ts": 1797613633469
-  },
-  {
-   "k": "t-1797613457851",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Rakshak Tyagi [1.0-0-5-1] is back into the attack",
-   "bat": "Sandeep Singh",
-   "bowl": "Rakshak Tyagi",
-   "tags": [],
-   "kind": "text",
-   "ts": 1797613457851
   },
   {
    "k": "ov-7",
