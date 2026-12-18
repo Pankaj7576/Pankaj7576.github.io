@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-18T16:55:05+05:30",
- "generated_ist": "18 Dec, 04:55 PM IST",
+ "generated": "2026-12-18T17:06:07+05:30",
+ "generated_ist": "18 Dec, 05:06 PM IST",
  "match": {
   "id": "148030",
   "label": "ENG vs RSA",
@@ -9,7 +9,7 @@
   "venue": "The Wanderers Stadium",
   "city": "Johannesburg",
   "state": "In Progress",
-  "status": "Day 2: 2nd Session - South Africa trail by 291 runs",
+  "status": "Day 2: 2nd Session - South Africa trail by 285 runs",
   "start": "1:30 PM",
   "day": "2026-12-17",
   "toss": {
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1797593138681",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Wiaan Mulder, right handed bat, comes to the crease",
+   "bat": "Wiaan Mulder",
+   "bowl": "Sonny Baker",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797593138681
+  },
   {
    "k": "t-1797593034498",
    "innings": 2,
@@ -70,6 +81,122 @@
    "ts": 1797592949766
   },
   {
+   "k": "ov-28",
+   "innings": 2,
+   "over": 28.99,
+   "txt": "Over 28 — 0 0 0 0 L1 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 1,
+   "ts": 1797593579822
+  },
+  {
+   "k": "2-28.3",
+   "innings": 2,
+   "over": 28.3,
+   "txt": "Sonny Baker to Ryan Rickelton, 1 run, to backward square leg",
+   "bat": "Ryan Rickelton",
+   "bowl": "Sonny Baker",
+   "tags": [],
+   "ts": 1797593755299
+  },
+  {
+   "k": "2-28.2",
+   "innings": 2,
+   "over": 28.2,
+   "txt": "Sonny Baker to Ryan Rickelton, FOUR",
+   "bat": "Ryan Rickelton",
+   "bowl": "Sonny Baker",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797593708829
+  },
+  {
+   "k": "2-28.1",
+   "innings": 2,
+   "over": 28.1,
+   "txt": "Sonny Baker to Ryan Rickelton, no run, 143.1kph - Sonny Baker is charging up! Ryan Rickelton gets on top of the bounce and blocks",
+   "bat": "Ryan Rickelton",
+   "bowl": "Sonny Baker",
+   "tags": [],
+   "ts": 1797593655793
+  },
+  {
+   "k": "ov-27",
+   "innings": 2,
+   "over": 27.99,
+   "txt": "Over 27 — L2 W 0 0 0 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 2,
+   "ts": 1797593321600
+  },
+  {
+   "k": "2-27.6",
+   "innings": 2,
+   "over": 27.6,
+   "txt": "Ollie Robinson to Wiaan Mulder, no run, 128.3kph outside off, Wiaan Mulder mocks a block as he leaves it alone",
+   "bat": "Wiaan Mulder",
+   "bowl": "Ollie Robinson",
+   "tags": [],
+   "ts": 1797593579820
+  },
+  {
+   "k": "2-27.5",
+   "innings": 2,
+   "over": 27.5,
+   "txt": "Ollie Robinson to Ryan Rickelton, leg byes, 1 run, drifting into the pads, Rickelton misses the clip. The ball brushes his pad and dribbles away towards backward square leg",
+   "bat": "Ryan Rickelton",
+   "bowl": "Ollie Robinson",
+   "tags": [],
+   "ts": 1797593567371
+  },
+  {
+   "k": "2-27.4",
+   "innings": 2,
+   "over": 27.4,
+   "txt": "Ollie Robinson to Ryan Rickelton, no run, slanting in off the angle around off - Ryan Rickelton leaves it alone",
+   "bat": "Ryan Rickelton",
+   "bowl": "Ollie Robinson",
+   "tags": [],
+   "ts": 1797593492844
+  },
+  {
+   "k": "2-27.3",
+   "innings": 2,
+   "over": 27.3,
+   "txt": "Ollie Robinson to Ryan Rickelton, no run, Ryan Rickelton keeps out this length delivery",
+   "bat": "Ryan Rickelton",
+   "bowl": "Ollie Robinson",
+   "tags": [],
+   "ts": 1797593455400
+  },
+  {
+   "k": "2-27.2",
+   "innings": 2,
+   "over": 27.2,
+   "txt": "Ollie Robinson to Ryan Rickelton, no run, on length outside off, seams away a bit as Ryan Rickelton knocks it to cover",
+   "bat": "Ryan Rickelton",
+   "bowl": "Ollie Robinson",
+   "tags": [],
+   "ts": 1797593416802
+  },
+  {
+   "k": "2-27.1",
+   "innings": 2,
+   "over": 27.1,
+   "txt": "Ollie Robinson to Ryan Rickelton, no run, 122.2kph, Ollie Robinson goes short and Ryan Rickelton has all the time in the world to duck under it",
+   "bat": "Ryan Rickelton",
+   "bowl": "Ollie Robinson",
+   "tags": [],
+   "ts": 1797593376139
+  },
+  {
    "k": "ov-26",
    "innings": 2,
    "over": 26.99,
@@ -82,10 +209,50 @@
    "ts": 1797592867500
   },
   {
+   "k": "2-26.6",
+   "innings": 2,
+   "over": 26.6,
+   "txt": "Sonny Baker to Wiaan Mulder, no run, drops it on length around off, and Mulder chops it towards backward point",
+   "bat": "Wiaan Mulder",
+   "bowl": "Sonny Baker",
+   "tags": [],
+   "ts": 1797593321598
+  },
+  {
+   "k": "2-26.5",
+   "innings": 2,
+   "over": 26.5,
+   "txt": "Sonny Baker to Wiaan Mulder, no run, short of a good length ball on the stumps, defended to the right of the bowler",
+   "bat": "Wiaan Mulder",
+   "bowl": "Sonny Baker",
+   "tags": [],
+   "ts": 1797593278170
+  },
+  {
+   "k": "2-26.4",
+   "innings": 2,
+   "over": 26.4,
+   "txt": "Sonny Baker to Wiaan Mulder, no run, 141.1kph, back of a length, Mulder closes the bat-face but can't get it past the short leg fielder",
+   "bat": "Wiaan Mulder",
+   "bowl": "Sonny Baker",
+   "tags": [],
+   "ts": 1797593233141
+  },
+  {
+   "k": "2-26.3",
+   "innings": 2,
+   "over": 26.3,
+   "txt": "Sonny Baker to Wiaan Mulder, no run, Baker welcomes Mulder with a short ball, Mulder hops to fend it into the leg-side. Gets and inside edge onto his pads and the ball rolls back to the bowler",
+   "bat": "Wiaan Mulder",
+   "bowl": "Sonny Baker",
+   "tags": [],
+   "ts": 1797593188782
+  },
+  {
    "k": "2-26.2",
    "innings": 2,
    "over": 26.2,
-   "txt": "Sonny Baker to Temba Bavuma, out Caught by Jordan Cox!! That's a freaking snorter! Wow, wow! What a delivery! Bavuma is on the floor as the ball flies through to Cox, who pulls off an equally impressive catch behind the stumps. Temba Bavuma c Jordan Cox b Sonny Baker 19(71) [4s-2]",
+   "txt": "Sonny Baker to Temba Bavuma, out Caught by Jordan Cox!! That's a freaking snorter! Wow, wow! What a delivery! Bavuma is on the floor as the ball flies through to Cox, who pulls off an equally impressive catch behind the stumps. Just short of a length, but it kicks up much more than Bavuma expects. He can't get his bat out of the way in time and gets a top edge or glove as he loses his balance because of the pace and bounce. Cox dives high to his right and takes a good catch. 140.9kph, it actually came off the gloves and Baker has struck straightaway! Bavuma was perhaps looking to play the cut, but once the ball kicked up, he had no idea how to deal with it and ended up on the floor. South Africa's crisis man is gone! Sonny Baker's absolutely pumped, throws a fist in the air and goes around high-fiving every England player. Temba Bavuma c Jordan Cox b Sonny Baker 19(71) [4s-2]",
    "bat": "Temba Bavuma",
    "bowl": "Sonny Baker",
    "tags": [
@@ -104,18 +271,6 @@
    "ts": 1797592978876
   },
   {
-   "k": "ov-25",
-   "innings": 2,
-   "over": 25.99,
-   "txt": "Over 25 — 0 0 0 0 0 0",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 0,
-   "ts": 1797592605672
-  },
-  {
    "k": "2-25.6",
    "innings": 2,
    "over": 25.6,
@@ -124,161 +279,6 @@
    "bowl": "Ollie Robinson",
    "tags": [],
    "ts": 1797592867498
-  },
-  {
-   "k": "2-25.5",
-   "innings": 2,
-   "over": 25.5,
-   "txt": "Ollie Robinson to Ryan Rickelton, no run, 126.5kph, Ryan Rickelton offers the full face of the bat in defence as this fullish delivery rolls back to Ollie Robinson",
-   "bat": "Ryan Rickelton",
-   "bowl": "Ollie Robinson",
-   "tags": [],
-   "ts": 1797592827324
-  },
-  {
-   "k": "2-25.4",
-   "innings": 2,
-   "over": 25.4,
-   "txt": "Ollie Robinson to Temba Bavuma, 1 run, 125.2kph, Bavuma leans into the length delivery and works it tentatively towards backward square leg for a single",
-   "bat": "Temba Bavuma",
-   "bowl": "Ollie Robinson",
-   "tags": [],
-   "ts": 1797592799486
-  },
-  {
-   "k": "2-25.3",
-   "innings": 2,
-   "over": 25.3,
-   "txt": "Ollie Robinson to Temba Bavuma, no run, closer with the line and length, angling in. Bavuma shapes to defend but then tucks his bat behind his front pad",
-   "bat": "Temba Bavuma",
-   "bowl": "Ollie Robinson",
-   "tags": [],
-   "ts": 1797592742533
-  },
-  {
-   "k": "2-25.2",
-   "innings": 2,
-   "over": 25.2,
-   "txt": "Ollie Robinson to Temba Bavuma, no run, a bit wider as it goes straight on, Temba Bavuma walks across a bit and then lets it go",
-   "bat": "Temba Bavuma",
-   "bowl": "Ollie Robinson",
-   "tags": [],
-   "ts": 1797592705154
-  },
-  {
-   "k": "2-25.1",
-   "innings": 2,
-   "over": 25.1,
-   "txt": "Ollie Robinson to Temba Bavuma, no run, four slips in place, and Robinson is going to be relentless with his line. Keeps it in that sixth-seventh stump channel, and Bavuma leaves it alone",
-   "bat": "Temba Bavuma",
-   "bowl": "Ollie Robinson",
-   "tags": [
-    "6",
-    "4"
-   ],
-   "ts": 1797592662149
-  },
-  {
-   "k": "ov-24",
-   "innings": 2,
-   "over": 24.99,
-   "txt": "Over 24 — 0 0 0 0 0 0",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 0,
-   "ts": 1797592342549
-  },
-  {
-   "k": "2-24.6",
-   "innings": 2,
-   "over": 24.6,
-   "txt": "Jofra Archer to Ryan Rickelton, no run, 140.4kph, Ryan Rickelton defends this full delivery close to off after covering the stumps",
-   "bat": "Ryan Rickelton",
-   "bowl": "Jofra Archer",
-   "tags": [],
-   "ts": 1797592605670
-  },
-  {
-   "k": "2-24.5",
-   "innings": 2,
-   "over": 24.5,
-   "txt": "Jofra Archer to Ryan Rickelton, no run, comes closer with his line does Jofra Archer as he goes on the shorter side, Ryan Rickelton deflects it to mid-wicket",
-   "bat": "Ryan Rickelton",
-   "bowl": "Jofra Archer",
-   "tags": [],
-   "ts": 1797592562797
-  },
-  {
-   "k": "2-24.4",
-   "innings": 2,
-   "over": 24.4,
-   "txt": "Jofra Archer to Ryan Rickelton, no run, 139.7kph, fullish on this occasion outside off, Ryan Rickelton covers the line before letting it go",
-   "bat": "Ryan Rickelton",
-   "bowl": "Jofra Archer",
-   "tags": [],
-   "ts": 1797592521444
-  },
-  {
-   "k": "2-24.3",
-   "innings": 2,
-   "over": 24.3,
-   "txt": "Jofra Archer to Ryan Rickelton, no run, 141.1kph, nice carry through to the keeper off the length around off - left alone",
-   "bat": "Ryan Rickelton",
-   "bowl": "Jofra Archer",
-   "tags": [],
-   "ts": 1797592483010
-  },
-  {
-   "k": "2-24.2",
-   "innings": 2,
-   "over": 24.2,
-   "txt": "Jofra Archer to Ryan Rickelton, no run, shapes in this time around off back of a length, but the line is down the leg and Cox behind the stumps dives to his right to make the stop",
-   "bat": "Ryan Rickelton",
-   "bowl": "Jofra Archer",
-   "tags": [],
-   "ts": 1797592441507
-  },
-  {
-   "k": "2-24.1",
-   "innings": 2,
-   "over": 24.1,
-   "txt": "Jofra Archer to Ryan Rickelton, no run, sending it across the left-hander outside off, Ryan Rickelton doesn't bother about it",
-   "bat": "Ryan Rickelton",
-   "bowl": "Jofra Archer",
-   "tags": [],
-   "ts": 1797592405482
-  },
-  {
-   "k": "2-23.6",
-   "innings": 2,
-   "over": 23.6,
-   "txt": "Ollie Robinson to Temba Bavuma, no run, Temba Bavuma has his stumps covered as this one angles in off the length. Temba Bavuma defends neatly to cover off the front foot",
-   "bat": "Temba Bavuma",
-   "bowl": "Ollie Robinson",
-   "tags": [],
-   "ts": 1797592342547
-  },
-  {
-   "k": "2-23.5",
-   "innings": 2,
-   "over": 23.5,
-   "txt": "Ollie Robinson to Temba Bavuma, no run, in that tight channel around off, and a good leave from Temba Bavuma",
-   "bat": "Temba Bavuma",
-   "bowl": "Ollie Robinson",
-   "tags": [],
-   "ts": 1797592303754
-  },
-  {
-   "k": "2-23.4",
-   "innings": 2,
-   "over": 23.4,
-   "txt": "Ollie Robinson to Temba Bavuma, no run, comes in a bit off the shortish length, Temba Bavuma rides the bounce and defends to backward point",
-   "bat": "Temba Bavuma",
-   "bowl": "Ollie Robinson",
-   "tags": [],
-   "ts": 1797592262980
   }
  ],
  "posts": []
