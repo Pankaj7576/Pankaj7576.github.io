@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-18T15:49:27+05:30",
- "generated_ist": "18 Dec, 03:49 PM IST",
+ "generated": "2026-12-18T16:00:22+05:30",
+ "generated_ist": "18 Dec, 04:00 PM IST",
  "match": {
   "id": "178480",
   "label": "AUSW vs SLW",
@@ -8,8 +8,8 @@
   "series": "Australia Women tour of Sri Lanka, 2026",
   "venue": "Rangiri Dambulla International Stadium",
   "city": "Dambulla",
-  "state": "Wetoutfield",
-  "status": "Match delayed due to wet outfield",
+  "state": "In Progress",
+  "status": "Sri Lanka Women need 205 runs - 2nd innings reduced to 24 overs due to rain, DLS target 218",
   "start": "10:00 AM",
   "day": "2026-12-18",
   "toss": {
@@ -37,6 +37,61 @@
  },
  "balls": [
   {
+   "k": "t-1797589792513",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Megan Schutt, right-arm fast medium, comes into the attack",
+   "bat": "Chamari Athapaththu",
+   "bowl": "Megan Schutt",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797589792513
+  },
+  {
+   "k": "t-1797589445558",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Imesha Dulani, right handed bat, comes to the crease",
+   "bat": "Imesha Dulani",
+   "bowl": "Ashleigh Gardner",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797589445558
+  },
+  {
+   "k": "t-1797589436354",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Ashleigh Gardner to Vishmi Gunaratne, THATS OUT!! Caught!!",
+   "bat": "Vishmi Gunaratne",
+   "bowl": "Ashleigh Gardner",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797589436354
+  },
+  {
+   "k": "t-1797589417415",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Vishmi Gunaratne and Chamari Athapaththu are at the crease. Vishmi Gunaratne is on strike. Ashleigh Gardner will open the attack",
+   "bat": "SLW",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797589417415
+  },
+  {
+   "k": "t-1797589244903",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "15:50 Local Time, 10:20 GMT, 15:50 IST: Innings Break - Australia Women 170-1 (27.2)",
+   "bat": "AUSW",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797589244903
+  },
+  {
    "k": "t-1797580940321",
    "innings": 1,
    "over": 0.0,
@@ -48,27 +103,154 @@
    "ts": 1797580940321
   },
   {
-   "k": "t-1797580428235",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Nimasha Meepage [4.0-0-26-0] is back into the attack",
-   "bat": "Georgia Voll",
-   "bowl": "Nimasha Meepage",
-   "tags": [],
-   "kind": "text",
-   "ts": 1797580428235
-  },
-  {
-   "k": "ov-27",
-   "innings": 1,
-   "over": 27.99,
-   "txt": "Over 27 — 1 0 1 1 1 1",
+   "k": "ov-2",
+   "innings": 2,
+   "over": 2.99,
+   "txt": "Over 2 — 2 1 L1 1 4 0",
    "bat": "",
    "bowl": "",
    "tags": [],
    "kind": "over",
-   "runs": 5,
-   "ts": 1797580762501
+   "runs": 9,
+   "ts": 1797589806434
+  },
+  {
+   "k": "ov-1",
+   "innings": 2,
+   "over": 1.99,
+   "txt": "Over 1 — W 0 0 0 4 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 4,
+   "ts": 1797589461001
+  },
+  {
+   "k": "2-1.6",
+   "innings": 2,
+   "over": 1.6,
+   "txt": "Megan Schutt to Imesha Dulani, no run",
+   "bat": "Imesha Dulani",
+   "bowl": "Megan Schutt",
+   "tags": [],
+   "ts": 1797589806432
+  },
+  {
+   "k": "2-1.5",
+   "innings": 2,
+   "over": 1.5,
+   "txt": "Megan Schutt to Imesha Dulani, FOUR",
+   "bat": "Imesha Dulani",
+   "bowl": "Megan Schutt",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797589804122
+  },
+  {
+   "k": "2-1.4",
+   "innings": 2,
+   "over": 1.4,
+   "txt": "Megan Schutt to Chamari Athapaththu, 1 run",
+   "bat": "Chamari Athapaththu",
+   "bowl": "Megan Schutt",
+   "tags": [],
+   "ts": 1797589802256
+  },
+  {
+   "k": "2-1.3",
+   "innings": 2,
+   "over": 1.3,
+   "txt": "Megan Schutt to Imesha Dulani, leg byes, 1 run",
+   "bat": "Imesha Dulani",
+   "bowl": "Megan Schutt",
+   "tags": [],
+   "ts": 1797589799735
+  },
+  {
+   "k": "2-1.2",
+   "innings": 2,
+   "over": 1.2,
+   "txt": "Megan Schutt to Chamari Athapaththu, 1 run",
+   "bat": "Chamari Athapaththu",
+   "bowl": "Megan Schutt",
+   "tags": [],
+   "ts": 1797589796316
+  },
+  {
+   "k": "2-1.1",
+   "innings": 2,
+   "over": 1.1,
+   "txt": "Megan Schutt to Chamari Athapaththu, 2 runs",
+   "bat": "Chamari Athapaththu",
+   "bowl": "Megan Schutt",
+   "tags": [],
+   "ts": 1797589795158
+  },
+  {
+   "k": "2-0.6",
+   "innings": 2,
+   "over": 0.6,
+   "txt": "Ashleigh Gardner to Imesha Dulani, no run",
+   "bat": "Imesha Dulani",
+   "bowl": "Ashleigh Gardner",
+   "tags": [],
+   "ts": 1797589460999
+  },
+  {
+   "k": "2-0.5",
+   "innings": 2,
+   "over": 0.5,
+   "txt": "Ashleigh Gardner to Imesha Dulani, FOUR",
+   "bat": "Imesha Dulani",
+   "bowl": "Ashleigh Gardner",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797589457221
+  },
+  {
+   "k": "2-0.4",
+   "innings": 2,
+   "over": 0.4,
+   "txt": "Ashleigh Gardner to Imesha Dulani, no run",
+   "bat": "Imesha Dulani",
+   "bowl": "Ashleigh Gardner",
+   "tags": [],
+   "ts": 1797589454862
+  },
+  {
+   "k": "2-0.3",
+   "innings": 2,
+   "over": 0.3,
+   "txt": "Ashleigh Gardner to Imesha Dulani, no run",
+   "bat": "Imesha Dulani",
+   "bowl": "Ashleigh Gardner",
+   "tags": [],
+   "ts": 1797589454606
+  },
+  {
+   "k": "2-0.2",
+   "innings": 2,
+   "over": 0.2,
+   "txt": "Ashleigh Gardner to Imesha Dulani, no run",
+   "bat": "Imesha Dulani",
+   "bowl": "Ashleigh Gardner",
+   "tags": [],
+   "ts": 1797589453641
+  },
+  {
+   "k": "2-0.1",
+   "innings": 2,
+   "over": 0.1,
+   "txt": "Ashleigh Gardner to Vishmi Gunaratne, out Caught by Georgia Wareham!! Vishmi Gunaratne c Georgia Wareham b Ashleigh Gardner 0(1)",
+   "bat": "Vishmi Gunaratne",
+   "bowl": "Ashleigh Gardner",
+   "tags": [
+    "W"
+   ],
+   "ts": 1797589437198
   },
   {
    "k": "1-27.2",
@@ -89,180 +271,6 @@
    "bowl": "Nimasha Meepage",
    "tags": [],
    "ts": 1797580766621
-  },
-  {
-   "k": "ov-26",
-   "innings": 1,
-   "over": 26.99,
-   "txt": "Over 26 — 0 1 0 0 0 0",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 1,
-   "ts": 1797580740642
-  },
-  {
-   "k": "1-26.6",
-   "innings": 1,
-   "over": 26.6,
-   "txt": "Chethana Vimukthi to Georgia Voll, 1 run",
-   "bat": "Georgia Voll",
-   "bowl": "Chethana Vimukthi",
-   "tags": [],
-   "ts": 1797580762499
-  },
-  {
-   "k": "1-26.5",
-   "innings": 1,
-   "over": 26.5,
-   "txt": "Chethana Vimukthi to Ellyse Perry, 1 run",
-   "bat": "Ellyse Perry",
-   "bowl": "Chethana Vimukthi",
-   "tags": [],
-   "ts": 1797580760031
-  },
-  {
-   "k": "1-26.4",
-   "innings": 1,
-   "over": 26.4,
-   "txt": "Chethana Vimukthi to Georgia Voll, 1 run",
-   "bat": "Georgia Voll",
-   "bowl": "Chethana Vimukthi",
-   "tags": [],
-   "ts": 1797580757493
-  },
-  {
-   "k": "1-26.3",
-   "innings": 1,
-   "over": 26.3,
-   "txt": "Chethana Vimukthi to Ellyse Perry, 1 run",
-   "bat": "Ellyse Perry",
-   "bowl": "Chethana Vimukthi",
-   "tags": [],
-   "ts": 1797580755235
-  },
-  {
-   "k": "1-26.2",
-   "innings": 1,
-   "over": 26.2,
-   "txt": "Chethana Vimukthi to Ellyse Perry, no run",
-   "bat": "Ellyse Perry",
-   "bowl": "Chethana Vimukthi",
-   "tags": [],
-   "ts": 1797580753174
-  },
-  {
-   "k": "1-26.1",
-   "innings": 1,
-   "over": 26.1,
-   "txt": "Chethana Vimukthi to Georgia Voll, 1 run",
-   "bat": "Georgia Voll",
-   "bowl": "Chethana Vimukthi",
-   "tags": [],
-   "ts": 1797580752822
-  },
-  {
-   "k": "ov-25",
-   "innings": 1,
-   "over": 25.99,
-   "txt": "Over 25 — 1 0 Wd 2 0 0 Wd 1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 6,
-   "ts": 1797580410466
-  },
-  {
-   "k": "1-25.6",
-   "innings": 1,
-   "over": 25.6,
-   "txt": "Nimasha Meepage to Ellyse Perry, no run",
-   "bat": "Ellyse Perry",
-   "bowl": "Nimasha Meepage",
-   "tags": [],
-   "ts": 1797580740640
-  },
-  {
-   "k": "1-25.5",
-   "innings": 1,
-   "over": 25.5,
-   "txt": "Nimasha Meepage to Ellyse Perry, no run",
-   "bat": "Ellyse Perry",
-   "bowl": "Nimasha Meepage",
-   "tags": [],
-   "ts": 1797580434626
-  },
-  {
-   "k": "1-25.4",
-   "innings": 1,
-   "over": 25.4,
-   "txt": "Nimasha Meepage to Ellyse Perry, no run",
-   "bat": "Ellyse Perry",
-   "bowl": "Nimasha Meepage",
-   "tags": [],
-   "ts": 1797580433621
-  },
-  {
-   "k": "1-25.3",
-   "innings": 1,
-   "over": 25.3,
-   "txt": "Nimasha Meepage to Ellyse Perry, no run",
-   "bat": "Ellyse Perry",
-   "bowl": "Nimasha Meepage",
-   "tags": [],
-   "ts": 1797580433296
-  },
-  {
-   "k": "1-25.2",
-   "innings": 1,
-   "over": 25.2,
-   "txt": "Nimasha Meepage to Georgia Voll, 1 run",
-   "bat": "Georgia Voll",
-   "bowl": "Nimasha Meepage",
-   "tags": [],
-   "ts": 1797580431980
-  },
-  {
-   "k": "1-25.1",
-   "innings": 1,
-   "over": 25.1,
-   "txt": "Nimasha Meepage to Georgia Voll, no run",
-   "bat": "Georgia Voll",
-   "bowl": "Nimasha Meepage",
-   "tags": [],
-   "ts": 1797580430526
-  },
-  {
-   "k": "1-24.6",
-   "innings": 1,
-   "over": 24.6,
-   "txt": "Chethana Vimukthi to Georgia Voll, 1 run",
-   "bat": "Georgia Voll",
-   "bowl": "Chethana Vimukthi",
-   "tags": [],
-   "ts": 1797580410464
-  },
-  {
-   "k": "1-24.5",
-   "innings": 1,
-   "over": 24.5,
-   "txt": "Chethana Vimukthi to Georgia Voll, no run",
-   "bat": "Georgia Voll",
-   "bowl": "Chethana Vimukthi",
-   "tags": [],
-   "ts": 1797580269535
-  },
-  {
-   "k": "1-24.4",
-   "innings": 1,
-   "over": 24.4,
-   "txt": "Chethana Vimukthi to Georgia Voll, no run",
-   "bat": "Georgia Voll",
-   "bowl": "Chethana Vimukthi",
-   "tags": [],
-   "ts": 1797580266345
   }
  ],
  "posts": []

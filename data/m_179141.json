@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-18T15:49:34+05:30",
- "generated_ist": "18 Dec, 03:49 PM IST",
+ "generated": "2026-12-18T16:00:29+05:30",
+ "generated_ist": "18 Dec, 04:00 PM IST",
  "match": {
   "id": "179141",
   "label": "UTR vs MUMR",
@@ -37,6 +37,61 @@
  },
  "balls": [
   {
+   "k": "t-1797589760502",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Sohail Shaikh to Muhammad Kaif, THATS OUT!! Run Out!!",
+   "bat": "Muhammad Kaif",
+   "bowl": "Sohail Shaikh",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797589760502
+  },
+  {
+   "k": "t-1797589655608",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Sourav Chand, right handed bat, comes to the crease",
+   "bat": "Sourav Chand",
+   "bowl": "Sohail Shaikh",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797589655608
+  },
+  {
+   "k": "t-1797589597286",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Sohail Shaikh to Vajahad Ali, THATS OUT!! Caught!!",
+   "bat": "Vajahad Ali",
+   "bowl": "Sohail Shaikh",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797589597286
+  },
+  {
+   "k": "t-1797589488681",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Vajahad Ali, right handed bat, comes to the crease",
+   "bat": "Vajahad Ali",
+   "bowl": "Sohail Shaikh",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797589488681
+  },
+  {
+   "k": "t-1797589461105",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Sohail Shaikh to Ankit Rawat, THATS OUT!! Caught!!",
+   "bat": "Ankit Rawat",
+   "bowl": "Sohail Shaikh",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797589461105
+  },
+  {
    "k": "t-1797588779142",
    "innings": 1,
    "over": 0.0,
@@ -48,38 +103,94 @@
    "ts": 1797588779142
   },
   {
-   "k": "t-1797588741944",
+   "k": "ov-9",
    "innings": 1,
-   "over": 0.0,
-   "txt": "Sohail Shaikh to Saurav Rawat, THATS OUT!! Caught&Bowled!!",
-   "bat": "Saurav Rawat",
-   "bowl": "Sohail Shaikh",
+   "over": 9.99,
+   "txt": "Over 9 — W 1 1 W 1 W1",
+   "bat": "",
+   "bowl": "",
    "tags": [],
-   "kind": "text",
-   "ts": 1797588741944
-  },
-  {
-   "k": "t-1797588500520",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Sohail Shaikh, right-arm medium, comes into the attack",
-   "bat": "Saurav Rawat",
-   "bowl": "Sohail Shaikh",
-   "tags": [],
-   "kind": "text",
-   "ts": 1797588500520
+   "kind": "over",
+   "runs": 4,
+   "ts": 1797589761556
   },
   {
    "k": "ov-8",
    "innings": 1,
    "over": 8.99,
-   "txt": "Over 8 — 2 1 6 6 0 6",
+   "txt": "Over 8 — 2 1 6 6 0 N6 2",
    "bat": "",
    "bowl": "",
    "tags": [],
    "kind": "over",
-   "runs": 21,
-   "ts": 1797589112669
+   "runs": 24,
+   "ts": 1797589267451
+  },
+  {
+   "k": "1-8.6",
+   "innings": 1,
+   "over": 8.6,
+   "txt": "Sohail Shaikh to Muhammad Kaif, out Sourav Chand Run Out!! 1 run completed Sourav Chand run out (Maniratnam Surya) 1(1)",
+   "bat": "Muhammad Kaif",
+   "bowl": "Sohail Shaikh",
+   "tags": [
+    "W"
+   ],
+   "ts": 1797589761554
+  },
+  {
+   "k": "1-8.5",
+   "innings": 1,
+   "over": 8.5,
+   "txt": "Sohail Shaikh to Sourav Chand, 1 run",
+   "bat": "Sourav Chand",
+   "bowl": "Sohail Shaikh",
+   "tags": [],
+   "ts": 1797589678938
+  },
+  {
+   "k": "1-8.4",
+   "innings": 1,
+   "over": 8.4,
+   "txt": "Sohail Shaikh to Vajahad Ali, out Caught by Krishna Satpute!! Vajahad Ali c Krishna Satpute b Sohail Shaikh 1(2)",
+   "bat": "Vajahad Ali",
+   "bowl": "Sohail Shaikh",
+   "tags": [
+    "W"
+   ],
+   "ts": 1797589598186
+  },
+  {
+   "k": "1-8.3",
+   "innings": 1,
+   "over": 8.3,
+   "txt": "Sohail Shaikh to Muhammad Kaif, 1 run",
+   "bat": "Muhammad Kaif",
+   "bowl": "Sohail Shaikh",
+   "tags": [],
+   "ts": 1797589555905
+  },
+  {
+   "k": "1-8.2",
+   "innings": 1,
+   "over": 8.2,
+   "txt": "Sohail Shaikh to Vajahad Ali, 1 run",
+   "bat": "Vajahad Ali",
+   "bowl": "Sohail Shaikh",
+   "tags": [],
+   "ts": 1797589527845
+  },
+  {
+   "k": "1-8.1",
+   "innings": 1,
+   "over": 8.1,
+   "txt": "Sohail Shaikh to Ankit Rawat, out Caught by Arjun Vasita!! Ankit Rawat c Arjun Vasita b Sohail Shaikh 4(4)",
+   "bat": "Ankit Rawat",
+   "bowl": "Sohail Shaikh",
+   "tags": [
+    "W"
+   ],
+   "ts": 1797589463374
   },
   {
    "k": "ov-7",
@@ -97,13 +208,11 @@
    "k": "1-7.6",
    "innings": 1,
    "over": 7.6,
-   "txt": "Prem Bhoir to Muhammad Kaif, SIX",
+   "txt": "Prem Bhoir to Muhammad Kaif, 2 runs",
    "bat": "Muhammad Kaif",
    "bowl": "Prem Bhoir",
-   "tags": [
-    "6"
-   ],
-   "ts": 1797589112667
+   "tags": [],
+   "ts": 1797589267449
   },
   {
    "k": "1-7.5",
@@ -160,18 +269,6 @@
    "ts": 1797589045794
   },
   {
-   "k": "ov-6",
-   "innings": 1,
-   "over": 6.99,
-   "txt": "Over 6 — W 0 6 1 0 1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 8,
-   "ts": 1797588424321
-  },
-  {
    "k": "1-6.6",
    "innings": 1,
    "over": 6.6,
@@ -180,110 +277,6 @@
    "bowl": "Sohail Shaikh",
    "tags": [],
    "ts": 1797588890673
-  },
-  {
-   "k": "1-6.5",
-   "innings": 1,
-   "over": 6.5,
-   "txt": "Sohail Shaikh to Saurav Rawat, out Caught&Bowled!! Saurav Rawat c and b Sohail Shaikh 14(14) [4s-1 6s-1]",
-   "bat": "Saurav Rawat",
-   "bowl": "Sohail Shaikh",
-   "tags": [
-    "W"
-   ],
-   "ts": 1797588743531
-  },
-  {
-   "k": "1-6.4",
-   "innings": 1,
-   "over": 6.4,
-   "txt": "Sohail Shaikh to Muhammad Kaif, 1 run",
-   "bat": "Muhammad Kaif",
-   "bowl": "Sohail Shaikh",
-   "tags": [],
-   "ts": 1797588640553
-  },
-  {
-   "k": "1-6.3",
-   "innings": 1,
-   "over": 6.3,
-   "txt": "Sohail Shaikh to Saurav Rawat, 1 run",
-   "bat": "Saurav Rawat",
-   "bowl": "Sohail Shaikh",
-   "tags": [],
-   "ts": 1797588588924
-  },
-  {
-   "k": "1-6.2",
-   "innings": 1,
-   "over": 6.2,
-   "txt": "Sohail Shaikh to Saurav Rawat, no run",
-   "bat": "Saurav Rawat",
-   "bowl": "Sohail Shaikh",
-   "tags": [],
-   "ts": 1797588586464
-  },
-  {
-   "k": "1-6.1",
-   "innings": 1,
-   "over": 6.1,
-   "txt": "Sohail Shaikh to Saurav Rawat, no run",
-   "bat": "Saurav Rawat",
-   "bowl": "Sohail Shaikh",
-   "tags": [],
-   "ts": 1797588585738
-  },
-  {
-   "k": "1-5.6",
-   "innings": 1,
-   "over": 5.6,
-   "txt": "Prem Bhoir to Saurav Rawat, 1 run",
-   "bat": "Saurav Rawat",
-   "bowl": "Prem Bhoir",
-   "tags": [],
-   "ts": 1797588424319
-  },
-  {
-   "k": "1-5.5",
-   "innings": 1,
-   "over": 5.5,
-   "txt": "Prem Bhoir to Saurav Rawat, no run",
-   "bat": "Saurav Rawat",
-   "bowl": "Prem Bhoir",
-   "tags": [],
-   "ts": 1797588420135
-  },
-  {
-   "k": "1-5.4",
-   "innings": 1,
-   "over": 5.4,
-   "txt": "Prem Bhoir to Muhammad Kaif, 1 run",
-   "bat": "Muhammad Kaif",
-   "bowl": "Prem Bhoir",
-   "tags": [],
-   "ts": 1797588418363
-  },
-  {
-   "k": "1-5.3",
-   "innings": 1,
-   "over": 5.3,
-   "txt": "Prem Bhoir to Muhammad Kaif, SIX",
-   "bat": "Muhammad Kaif",
-   "bowl": "Prem Bhoir",
-   "tags": [
-    "6"
-   ],
-   "ts": 1797588416416
-  },
-  {
-   "k": "1-5.2",
-   "innings": 1,
-   "over": 5.2,
-   "txt": "Prem Bhoir to Muhammad Kaif, no run",
-   "bat": "Muhammad Kaif",
-   "bowl": "Prem Bhoir",
-   "tags": [],
-   "ts": 1797588413491
   }
  ],
  "posts": []
