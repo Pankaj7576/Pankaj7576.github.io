@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-18T23:34:23+05:30",
- "generated_ist": "18 Dec, 11:34 PM IST",
+ "generated": "2026-12-18T23:40:07+05:30",
+ "generated_ist": "18 Dec, 11:40 PM IST",
  "match": {
   "id": "175473",
   "label": "GG vs DCP",
@@ -8,8 +8,8 @@
   "series": "International League T20 2026",
   "venue": "Sharjah Cricket Stadium",
   "city": "Sharjah",
-  "state": "In Progress",
-  "status": "Dubai Capitals need 51 runs in 12 balls",
+  "state": "Complete",
+  "status": "Gulf Giants won by 50 runs",
   "start": "8:00 PM",
   "day": "2026-12-18",
   "toss": {
@@ -17,7 +17,7 @@
    "tossWinnerName": "Dubai Capitals",
    "decision": "Bowling"
   },
-  "result": "",
+  "result": "Gulf Giants won by 50 runs",
   "team1": "Gulf Giants",
   "team2": "Dubai Capitals",
   "team1s": "GG",
@@ -36,6 +36,39 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1797617235172",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "22:07 Local Time, 18:07 GMT, 23:37 IST: Two losses in the last 2 leagues games. A loss in qualifier 1 and finally the sleeping Giants are awake. No dormancy today. They have defended this total in a valiant manner. 164 never looked huge but looked enough. And in the end, it was more than enough. Joseph picked four, Akeal took three and the Giants were too hot to handle tonight. This is a sweet revenge for the Giants as they had lost twice against the Capitals in the league stages.",
+   "bat": "DCP",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797617235172
+  },
+  {
+   "k": "t-1797617116800",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Wiese to Luke Wood, THATS OUT!! Caught!!",
+   "bat": "Luke Wood",
+   "bowl": "Wiese",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797617116800
+  },
+  {
+   "k": "t-1797617079472",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "David Wiese [2.0-0-13-0] is back into the attack",
+   "bat": "Luke Wood",
+   "bowl": "Wiese",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797617079472
+  },
   {
    "k": "t-1797616919305",
    "innings": 2,
@@ -81,39 +114,6 @@
    "ts": 1797616710125
   },
   {
-   "k": "t-1797616390689",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Noor Ahmad, right handed bat, comes to the crease",
-   "bat": "Noor Ahmad",
-   "bowl": "Alzarri Joseph",
-   "tags": [],
-   "kind": "text",
-   "ts": 1797616390689
-  },
-  {
-   "k": "t-1797616308957",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Alzarri Joseph to Rovman Powell, THATS OUT!! Caught!!",
-   "bat": "Rovman Powell",
-   "bowl": "Alzarri Joseph",
-   "tags": [],
-   "kind": "text",
-   "ts": 1797616308957
-  },
-  {
-   "k": "t-1797616301282",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Will Shamsi bowl another over? Or will Wiese finish it with Al Jo with one more from Azmat?",
-   "bat": "DCP",
-   "bowl": "",
-   "tags": [],
-   "kind": "text",
-   "ts": 1797616301282
-  },
-  {
    "k": "ov-18",
    "innings": 2,
    "over": 18.99,
@@ -124,6 +124,28 @@
    "kind": "over",
    "runs": 9,
    "ts": 1797617007553
+  },
+  {
+   "k": "2-18.2",
+   "innings": 2,
+   "over": 18.2,
+   "txt": "Wiese to Luke Wood, out Caught by Akeal Hosein!! That's it. The Giants march to the finale. They win by 50 runs. That was a length delivery, angled across, Luke Wood flogged it across the line but found the man at deep mid. This is a big win. This is a statement. The Knight Riders beware! David Wiese puts the finishing touches on it. Luke Wood wanted to slam it big but no timing at all on it. Luke Wood c Akeal Hosein b Wiese 8(7) [6s-1]",
+   "bat": "Luke Wood",
+   "bowl": "David Wiese",
+   "tags": [
+    "W"
+   ],
+   "ts": 1797617118289
+  },
+  {
+   "k": "2-18.1",
+   "innings": 2,
+   "over": 18.1,
+   "txt": "Wiese to Luke Wood, no run, angled across, dragged down to long-on. Luke Wood doesn't take the single",
+   "bat": "Luke Wood",
+   "bowl": "David Wiese",
+   "tags": [],
+   "ts": 1797617090095
   },
   {
    "k": "ov-17",
@@ -141,7 +163,7 @@
    "k": "2-17.6",
    "innings": 2,
    "over": 17.6,
-   "txt": "Azmatullah Omarzai to Luke Wood, 1 run, and has been sent down to long-on for a single as that was flogged down to deep mid",
+   "txt": "Azmatullah Omarzai to Luke Wood, 1 run, and has been sent down to long-on for a single as that was flogged down to deep mid. 51 needed off 12 balls now",
    "bat": "Luke Wood",
    "bowl": "Azmatullah Omarzai",
    "tags": [],
@@ -240,29 +262,6 @@
    "bowl": "Alzarri Joseph",
    "tags": [],
    "ts": 1797616449959
-  },
-  {
-   "k": "2-16.2",
-   "innings": 2,
-   "over": 16.2,
-   "txt": "Alzarri Joseph to Noor Ahmad, no run, back of a length delivery, angled in, Noor Ahmad looks to punch it and misses. That nipped in a little",
-   "bat": "Noor Ahmad",
-   "bowl": "Alzarri Joseph",
-   "tags": [],
-   "ts": 1797616408381
-  },
-  {
-   "k": "2-16.1",
-   "innings": 2,
-   "over": 16.1,
-   "txt": "Alzarri Joseph to Rovman Powell, out Caught by Rahmanullah Gurbaz!! 22nd wicket for Alzarri Joseph in this edition. That was short, at the head of the batter. Too quick, too big on the batter and Rovman Powell looked to pull but only found the gloves of the keeper. That is the finishing move I feel. This game is done now. This has been fiery spell from Alzarri Joseph. He is bowling short and with a lot of intent. Al Jo has his fourth for the evening. He was taken for a few on the other day but this has been a defining performance tonight. Rovman Powell c Rahmanullah Gurbaz b Alzarri Joseph 8(12)",
-   "bat": "Rovman Powell",
-   "bowl": "Alzarri Joseph",
-   "tags": [
-    "W",
-    "4"
-   ],
-   "ts": 1797616310750
   }
  ],
  "posts": []
