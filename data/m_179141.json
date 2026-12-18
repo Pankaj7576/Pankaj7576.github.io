@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-18T16:55:20+05:30",
- "generated_ist": "18 Dec, 04:55 PM IST",
+ "generated": "2026-12-18T17:03:08+05:30",
+ "generated_ist": "18 Dec, 05:03 PM IST",
  "match": {
   "id": "179141",
   "label": "UTR vs MUMR",
@@ -8,8 +8,8 @@
   "series": "Indian Softball Cricket League 2026",
   "venue": "Acharya Stadium",
   "city": "Bengaluru",
-  "state": "In Progress",
-  "status": "Mumbai Royals need 10 runs in 9 balls",
+  "state": "Complete",
+  "status": "Mumbai Royals won by 6 wkts",
   "start": "3:00 PM",
   "day": "2026-12-18",
   "toss": {
@@ -17,7 +17,7 @@
    "tossWinnerName": "Uttara Raptors",
    "decision": "Batting"
   },
-  "result": "",
+  "result": "Mumbai Royals won by 6 wkts",
   "team1": "Uttara Raptors",
   "team2": "Mumbai Royals",
   "team1s": "UTR",
@@ -36,6 +36,28 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1797593336517",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "16:58 Local Time, 11:28 GMT, 16:58 IST: Match Result : Mumbai Royals won by 6 wkts",
+   "bat": "MUMR",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797593336517
+  },
+  {
+   "k": "t-1797593108714",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Prem Bhoir, right handed bat, comes to the crease",
+   "bat": "Karan Dhule",
+   "bowl": "Ankit Singh Negi",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797593108714
+  },
   {
    "k": "t-1797593090477",
    "innings": 2,
@@ -59,17 +81,6 @@
    "ts": 1797592910469
   },
   {
-   "k": "t-1797592095966",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Aajam [1.0-0-8-0] is back into the attack",
-   "bat": "Ajinkya Beloshe",
-   "bowl": "Aajam",
-   "tags": [],
-   "kind": "text",
-   "ts": 1797592095966
-  },
-  {
    "k": "ov-7",
    "innings": 2,
    "over": 7.99,
@@ -80,6 +91,30 @@
    "kind": "over",
    "runs": 7,
    "ts": 1797592768536
+  },
+  {
+   "k": "2-7.5",
+   "innings": 2,
+   "over": 7.5,
+   "txt": "Ankit Singh Negi to Karan Dhule, SIX",
+   "bat": "Karan Dhule",
+   "bowl": "Ankit Singh Negi",
+   "tags": [
+    "6"
+   ],
+   "ts": 1797593150731
+  },
+  {
+   "k": "2-7.4",
+   "innings": 2,
+   "over": 7.4,
+   "txt": "Ankit Singh Negi to Karan Dhule, SIX",
+   "bat": "Karan Dhule",
+   "bowl": "Ankit Singh Negi",
+   "tags": [
+    "6"
+   ],
+   "ts": 1797593123295
   },
   {
    "k": "2-7.3",
@@ -188,18 +223,6 @@
    "ts": 1797592463761
   },
   {
-   "k": "ov-5",
-   "innings": 2,
-   "over": 5.99,
-   "txt": "Over 5 — W 1 1 1 1 0",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 4,
-   "ts": 1797592018053
-  },
-  {
    "k": "2-5.6",
    "innings": 2,
    "over": 5.6,
@@ -242,36 +265,6 @@
    "bowl": "Aajam",
    "tags": [],
    "ts": 1797592231700
-  },
-  {
-   "k": "2-5.2",
-   "innings": 2,
-   "over": 5.2,
-   "txt": "Aajam to Karan Dhule, no run",
-   "bat": "Karan Dhule",
-   "bowl": "Aajam",
-   "tags": [],
-   "ts": 1797592160961
-  },
-  {
-   "k": "2-5.1",
-   "innings": 2,
-   "over": 5.1,
-   "txt": "Aajam to Ajinkya Beloshe, 1 run",
-   "bat": "Ajinkya Beloshe",
-   "bowl": "Aajam",
-   "tags": [],
-   "ts": 1797592160530
-  },
-  {
-   "k": "2-4.6",
-   "innings": 2,
-   "over": 4.6,
-   "txt": "Vajahad Ali to Karan Dhule, no run",
-   "bat": "Karan Dhule",
-   "bowl": "Vajahad Ali",
-   "tags": [],
-   "ts": 1797592018051
   }
  ],
  "posts": []
