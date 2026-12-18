@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-18T16:34:05+05:30",
- "generated_ist": "18 Dec, 04:34 PM IST",
+ "generated": "2026-12-18T16:44:24+05:30",
+ "generated_ist": "18 Dec, 04:44 PM IST",
  "match": {
   "id": "167457",
   "label": "ADS vs MLS",
@@ -9,7 +9,7 @@
   "venue": "Melbourne Cricket Ground",
   "city": "Melbourne",
   "state": "In Progress",
-  "status": "Melbourne Stars need 31 runs in 28 balls",
+  "status": "Melbourne Stars need 17 runs in 17 balls",
   "start": "1:45 PM",
   "day": "2026-12-18",
   "toss": {
@@ -37,6 +37,50 @@
  },
  "balls": [
   {
+   "k": "t-1797592413010",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Ben Stokes [2.0-0-18-0] is back into the attack",
+   "bat": "Hilton Cartwright",
+   "bowl": "Stokes",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797592413010
+  },
+  {
+   "k": "t-1797592197142",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Lachlan Bangs [2.0-0-14-0] is back into the attack",
+   "bat": "Hilton Cartwright",
+   "bowl": "Lachlan Bangs",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797592197142
+  },
+  {
+   "k": "t-1797592072470",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Matthew Spoors, right handed bat, comes to the crease",
+   "bat": "Matthew Spoors",
+   "bowl": "Haris Rauf",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797592072470
+  },
+  {
+   "k": "t-1797592029329",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Haris Rauf to Glenn Maxwell, THATS OUT!! Caught!!",
+   "bat": "Glenn Maxwell",
+   "bowl": "Haris Rauf",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797592029329
+  },
+  {
    "k": "t-1797591751817",
    "innings": 2,
    "over": 0.0,
@@ -59,55 +103,148 @@
    "ts": 1797591750510
   },
   {
-   "k": "t-1797591639897",
+   "k": "ov-17",
    "innings": 2,
-   "over": 0.0,
-   "txt": "Hilton Cartwright, right handed bat, comes to the crease",
-   "bat": "Hilton Cartwright",
-   "bowl": "Jerrssis Wadia",
-   "tags": [],
-   "kind": "text",
-   "ts": 1797591639897
-  },
-  {
-   "k": "t-1797591552332",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Jerrssis Wadia to Blake Macdonald, THATS OUT!! Caught!!",
-   "bat": "Blake Macdonald",
-   "bowl": "Jerrssis Wadia",
-   "tags": [],
-   "kind": "text",
-   "ts": 1797591552332
-  },
-  {
-   "k": "t-1797591493647",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Jerrssis Wadia [1.0-0-8-0] is back into the attack",
-   "bat": "Blake Macdonald",
-   "bowl": "Jerrssis Wadia",
-   "tags": [],
-   "kind": "text",
-   "ts": 1797591493647
-  },
-  {
-   "k": "ov-15",
-   "innings": 2,
-   "over": 15.99,
-   "txt": "Over 15 — 1 1 W 0 1 1",
+   "over": 17.99,
+   "txt": "Over 17 — 1 0 1 1 1 1",
    "bat": "",
    "bowl": "",
    "tags": [],
    "kind": "over",
-   "runs": 4,
-   "ts": 1797591688148
+   "runs": 5,
+   "ts": 1797592356232
+  },
+  {
+   "k": "2-17.1",
+   "innings": 2,
+   "over": 17.1,
+   "txt": "Stokes to Hilton Cartwright, 2 runs, to deep mid-wicket",
+   "bat": "Hilton Cartwright",
+   "bowl": "Ben Stokes",
+   "tags": [],
+   "ts": 1797592438445
+  },
+  {
+   "k": "ov-16",
+   "innings": 2,
+   "over": 16.99,
+   "txt": "Over 16 — 2 0 4 2 Wd W 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 9,
+   "ts": 1797592120375
+  },
+  {
+   "k": "2-16.6",
+   "innings": 2,
+   "over": 16.6,
+   "txt": "Lachlan Bangs to Hilton Cartwright, 1 run, slower yorker, Cartwright jams it down and inside edges it onto the pads. They sneak a quick single",
+   "bat": "Hilton Cartwright",
+   "bowl": "Lachlan Bangs",
+   "tags": [],
+   "ts": 1797592356230
+  },
+  {
+   "k": "2-16.5",
+   "innings": 2,
+   "over": 16.5,
+   "txt": "Lachlan Bangs to Matthew Spoors, 1 run, back of a length and angling across, Spoors hits it to covers for an easy single",
+   "bat": "Matthew Spoors",
+   "bowl": "Lachlan Bangs",
+   "tags": [],
+   "ts": 1797592354990
+  },
+  {
+   "k": "2-16.4",
+   "innings": 2,
+   "over": 16.4,
+   "txt": "Lachlan Bangs to Hilton Cartwright, 1 run, fuller length delivery on the leg stump, Cartwright chips it in the air to long-on",
+   "bat": "Hilton Cartwright",
+   "bowl": "Lachlan Bangs",
+   "tags": [],
+   "ts": 1797592290611
+  },
+  {
+   "k": "2-16.3",
+   "innings": 2,
+   "over": 16.3,
+   "txt": "Lachlan Bangs to Matthew Spoors, 1 run, slower delivery down the leg side, Spoors makes room and pushes it down to long-on",
+   "bat": "Matthew Spoors",
+   "bowl": "Lachlan Bangs",
+   "tags": [],
+   "ts": 1797592262075
+  },
+  {
+   "k": "2-16.2",
+   "innings": 2,
+   "over": 16.2,
+   "txt": "Lachlan Bangs to Matthew Spoors, no run, fuller length delivery on off, Spoors drives it to covers",
+   "bat": "Matthew Spoors",
+   "bowl": "Lachlan Bangs",
+   "tags": [],
+   "ts": 1797592234393
+  },
+  {
+   "k": "2-16.1",
+   "innings": 2,
+   "over": 16.1,
+   "txt": "Lachlan Bangs to Hilton Cartwright, 1 run, fuller and slower, Cartwright mistimes it to cover",
+   "bat": "Hilton Cartwright",
+   "bowl": "Lachlan Bangs",
+   "tags": [],
+   "ts": 1797592201530
+  },
+  {
+   "k": "2-15.6",
+   "innings": 2,
+   "over": 15.6,
+   "txt": "Haris Rauf to Matthew Spoors, no run, slower length delivery, Spoors defends it back to the bowler",
+   "bat": "Matthew Spoors",
+   "bowl": "Haris Rauf",
+   "tags": [],
+   "ts": 1797592120373
+  },
+  {
+   "k": "2-15.5",
+   "innings": 2,
+   "over": 15.5,
+   "txt": "Haris Rauf to Glenn Maxwell, out Caught by Mackenzie Harvey!! Rauf has the last laugh and breaks into a dance move. Very well bowled, slower and fuller wide outside off, Maxwell reaches out and looks to drags it over mid-wicket, but ends up toe-ending it straight to Harvey. This game changes once again. Glenn Maxwell c Mackenzie Harvey b Haris Rauf 53(34) [4s-6 6s-1]",
+   "bat": "Glenn Maxwell",
+   "bowl": "Haris Rauf",
+   "tags": [
+    "W"
+   ],
+   "ts": 1797592030076
+  },
+  {
+   "k": "2-15.4",
+   "innings": 2,
+   "over": 15.4,
+   "txt": "Haris Rauf to Glenn Maxwell, 2 runs, back of a length and angling in, Maxwell mistimes the pull in the air to deep mid-wicket, once again Harvey chases it and it eludes him",
+   "bat": "Glenn Maxwell",
+   "bowl": "Haris Rauf",
+   "tags": [],
+   "ts": 1797591932218
+  },
+  {
+   "k": "2-15.3",
+   "innings": 2,
+   "over": 15.3,
+   "txt": "Haris Rauf to Glenn Maxwell, FOUR, 22nd fifty in BBL for Maxwell, length delivery angling into the pads, Maxwell just uses the pace of the bowler and helps it round the corner to fine leg",
+   "bat": "Glenn Maxwell",
+   "bowl": "Haris Rauf",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797591874111
   },
   {
    "k": "2-15.2",
    "innings": 2,
    "over": 15.2,
-   "txt": "Haris Rauf to Glenn Maxwell, no run",
+   "txt": "Haris Rauf to Glenn Maxwell, no run, oh a play and a miss, length delivery angling in with good pace, Maxwell goes for the almighty swing and misses it. That was very close to the off-stump",
    "bat": "Glenn Maxwell",
    "bowl": "Haris Rauf",
    "tags": [],
@@ -117,147 +254,11 @@
    "k": "2-15.1",
    "innings": 2,
    "over": 15.1,
-   "txt": "Haris Rauf to Glenn Maxwell, 2 runs, to deep mid-wicket",
+   "txt": "Haris Rauf to Glenn Maxwell, 2 runs, fuller and slower, Maxwell backs away and mistimes the loft miles up in the air to deep mid-wicket. Harvery runs in from mid-wicket and the ball just fell in front of him",
    "bat": "Glenn Maxwell",
    "bowl": "Haris Rauf",
    "tags": [],
    "ts": 1797591785799
-  },
-  {
-   "k": "ov-14",
-   "innings": 2,
-   "over": 14.99,
-   "txt": "Over 14 — 1 0 1 4 Wd 1 1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 9,
-   "ts": 1797591427023
-  },
-  {
-   "k": "2-14.6",
-   "innings": 2,
-   "over": 14.6,
-   "txt": "Jerrssis Wadia to Glenn Maxwell, 1 run, too full on off, Maxwell drives it to cover",
-   "bat": "Glenn Maxwell",
-   "bowl": "Jerrssis Wadia",
-   "tags": [],
-   "ts": 1797591688146
-  },
-  {
-   "k": "2-14.5",
-   "innings": 2,
-   "over": 14.5,
-   "txt": "Jerrssis Wadia to Hilton Cartwright, 1 run, tossed up on off, Cartwright drives it covers, the fielder got some hand on it and it ricochets to long-off",
-   "bat": "Hilton Cartwright",
-   "bowl": "Jerrssis Wadia",
-   "tags": [],
-   "ts": 1797591663700
-  },
-  {
-   "k": "2-14.4",
-   "innings": 2,
-   "over": 14.4,
-   "txt": "Jerrssis Wadia to Hilton Cartwright, no run, the arm ball, which drifts in, Cartwright pushes it to covers",
-   "bat": "Hilton Cartwright",
-   "bowl": "Jerrssis Wadia",
-   "tags": [],
-   "ts": 1797591641847
-  },
-  {
-   "k": "2-14.3",
-   "innings": 2,
-   "over": 14.3,
-   "txt": "Jerrssis Wadia to Blake Macdonald, out Caught by Harry Nielsen!! Wadia has struck with the big wicket. Tossed up on middle, Macdonald gets down to sweep, but was beaten by the lack of pace and top edges it high in the air towards square-leg, where Harry Nielsen settles under it comfortably. Blake Macdonald c Harry Nielsen b Jerrssis Wadia 13(10) [4s-2]",
-   "bat": "Blake Macdonald",
-   "bowl": "Jerrssis Wadia",
-   "tags": [
-    "W"
-   ],
-   "ts": 1797591553441
-  },
-  {
-   "k": "2-14.2",
-   "innings": 2,
-   "over": 14.2,
-   "txt": "Jerrssis Wadia to Glenn Maxwell, 1 run, trifle short outside off, Maxwell cuts it away to sweeper cover",
-   "bat": "Glenn Maxwell",
-   "bowl": "Jerrssis Wadia",
-   "tags": [],
-   "ts": 1797591533566
-  },
-  {
-   "k": "2-14.1",
-   "innings": 2,
-   "over": 14.1,
-   "txt": "Jerrssis Wadia to Blake Macdonald, 1 run, low full-toss from round the wicket, Macdonald drives it down to long-on",
-   "bat": "Blake Macdonald",
-   "bowl": "Jerrssis Wadia",
-   "tags": [],
-   "ts": 1797591509251
-  },
-  {
-   "k": "2-13.6",
-   "innings": 2,
-   "over": 13.6,
-   "txt": "Lachlan Bangs to Blake Macdonald, 1 run, the off-cutter again, Macdonald knocks it with soft hands towards mid-wicket. Bangs runs in quickly and prevents the second run",
-   "bat": "Blake Macdonald",
-   "bowl": "Lachlan Bangs",
-   "tags": [],
-   "ts": 1797591427021
-  },
-  {
-   "k": "2-13.5",
-   "innings": 2,
-   "over": 13.5,
-   "txt": "Lachlan Bangs to Glenn Maxwell, 1 run, slower off-cutter on the pads, Maxwell tucks it round the corner to backward square leg",
-   "bat": "Glenn Maxwell",
-   "bowl": "Lachlan Bangs",
-   "tags": [],
-   "ts": 1797591385451
-  },
-  {
-   "k": "2-13.4",
-   "innings": 2,
-   "over": 13.4,
-   "txt": "Lachlan Bangs to Glenn Maxwell, FOUR, he sliced it over the in-field, pacy delivery this time on back of a length, Maxwell throws kitchen sink at it and slashes it to third man",
-   "bat": "Glenn Maxwell",
-   "bowl": "Lachlan Bangs",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797591289194
-  },
-  {
-   "k": "2-13.3",
-   "innings": 2,
-   "over": 13.3,
-   "txt": "Lachlan Bangs to Blake Macdonald, 1 run, back of a length slower delivery, Macdonald mistimes the cut to covers",
-   "bat": "Blake Macdonald",
-   "bowl": "Lachlan Bangs",
-   "tags": [],
-   "ts": 1797591259851
-  },
-  {
-   "k": "2-13.2",
-   "innings": 2,
-   "over": 13.2,
-   "txt": "Lachlan Bangs to Blake Macdonald, no run, well disguised slower short delivery, Macdonald closes the bat-face early and it grips on the surface. It almost lobs back to the bowler",
-   "bat": "Blake Macdonald",
-   "bowl": "Lachlan Bangs",
-   "tags": [],
-   "ts": 1797591227034
-  },
-  {
-   "k": "2-13.1",
-   "innings": 2,
-   "over": 13.1,
-   "txt": "Lachlan Bangs to Glenn Maxwell, 1 run, slower and fuller, Maxwell goes hard at it and drags it away to mid-wicket",
-   "bat": "Glenn Maxwell",
-   "bowl": "Lachlan Bangs",
-   "tags": [],
-   "ts": 1797591190090
   }
  ],
  "posts": []

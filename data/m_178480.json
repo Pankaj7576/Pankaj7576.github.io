@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-18T16:33:21+05:30",
- "generated_ist": "18 Dec, 04:33 PM IST",
+ "generated": "2026-12-18T16:45:05+05:30",
+ "generated_ist": "18 Dec, 04:45 PM IST",
  "match": {
   "id": "178480",
   "label": "AUSW vs SLW",
@@ -8,8 +8,8 @@
   "series": "Australia Women tour of Sri Lanka, 2026",
   "venue": "Rangiri Dambulla International Stadium",
   "city": "Dambulla",
-  "state": "Rain",
-  "status": "Rain stops play - Sri Lanka Women need 178 runs",
+  "state": "Complete",
+  "status": "no result due to rain",
   "start": "10:00 AM",
   "day": "2026-12-18",
   "toss": {
@@ -17,7 +17,7 @@
    "tossWinnerName": "Sri Lanka Women",
    "decision": "Bowling"
   },
-  "result": "",
+  "result": "no result due to rain",
   "team1": "Sri Lanka Women",
   "team2": "Australia Women",
   "team1s": "SLW",
@@ -36,6 +36,28 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1797592347666",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "16:40 Local Time, 11:10 GMT, 16:40 IST: - Result - No result",
+   "bat": "SLW",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797592347666
+  },
+  {
+   "k": "t-1797591084739",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "16:19 Local Time, 10:49 GMT, 16:19 IST: - Rain stops play - Sri Lanka Women 40-3 (5.4), need 178 runs",
+   "bat": "SLW",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797591084739
+  },
   {
    "k": "t-1797590792298",
    "innings": 2,
@@ -251,26 +273,6 @@
    "bowl": "Megan Schutt",
    "tags": [],
    "ts": 1797590233103
-  },
-  {
-   "k": "2-3.2",
-   "innings": 2,
-   "over": 3.2,
-   "txt": "Megan Schutt to Harshitha Samarawickrama, 1 run",
-   "bat": "Harshitha Samarawickrama",
-   "bowl": "Megan Schutt",
-   "tags": [],
-   "ts": 1797590231789
-  },
-  {
-   "k": "2-3.1",
-   "innings": 2,
-   "over": 3.1,
-   "txt": "Megan Schutt to Harshitha Samarawickrama, no run",
-   "bat": "Harshitha Samarawickrama",
-   "bowl": "Megan Schutt",
-   "tags": [],
-   "ts": 1797590229679
   }
  ],
  "posts": []
