@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-18T21:56:36+05:30",
- "generated_ist": "18 Dec, 09:56 PM IST",
+ "generated": "2026-12-18T22:07:21+05:30",
+ "generated_ist": "18 Dec, 10:07 PM IST",
  "match": {
   "id": "175473",
   "label": "GG vs DCP",
@@ -8,8 +8,8 @@
   "series": "International League T20 2026",
   "venue": "Sharjah Cricket Stadium",
   "city": "Sharjah",
-  "state": "Innings Break",
-  "status": "Innings Break",
+  "state": "In Progress",
+  "status": "Dubai Capitals need 149 runs",
   "start": "8:00 PM",
   "day": "2026-12-18",
   "toss": {
@@ -17,7 +17,7 @@
    "tossWinnerName": "Dubai Capitals",
    "decision": "Bowling"
   },
-  "result": "Innings Break",
+  "result": "",
   "team1": "Gulf Giants",
   "team2": "Dubai Capitals",
   "team1s": "GG",
@@ -36,6 +36,50 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1797611796729",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Alzarri Joseph, right-arm fast, comes into the attack",
+   "bat": "du Plessis",
+   "bowl": "Alzarri Joseph",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797611796729
+  },
+  {
+   "k": "t-1797611578342",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Wahidullah Zadran, right-arm off break, comes into the attack",
+   "bat": "du Plessis",
+   "bowl": "Wahidullah Zadran",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797611578342
+  },
+  {
+   "k": "t-1797611313876",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Phil Salt and du Plessis are at the crease. Phil Salt is on strike. Azmatullah Omarzai will open the attack",
+   "bat": "DCP",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797611313876
+  },
+  {
+   "k": "t-1797611263098",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Welcome back! Omarzai did the job with the bat and now it's time to do something special with the ball. One slip in place. Off we go...",
+   "bat": "GG",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797611263098
+  },
   {
    "k": "t-1797610774717",
    "innings": 1,
@@ -59,226 +103,160 @@
    "ts": 1797610670331
   },
   {
-   "k": "t-1797610418684",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Muhammad Arfan to Wahidullah Zadran, THATS OUT!! Run Out!!",
-   "bat": "Wahidullah Zadran",
-   "bowl": "Muhammad Arfan",
-   "tags": [],
-   "kind": "text",
-   "ts": 1797610418684
-  },
-  {
-   "k": "t-1797610389476",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Wahidullah Zadran, right handed bat, comes to the crease",
-   "bat": "Wahidullah Zadran",
-   "bowl": "Muhammad Arfan",
-   "tags": [],
-   "kind": "text",
-   "ts": 1797610389476
-  },
-  {
-   "k": "t-1797610324796",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Muhammad Arfan to Alzarri Joseph, THATS OUT!! Caught!!",
-   "bat": "Alzarri Joseph",
-   "bowl": "Muhammad Arfan",
-   "tags": [],
-   "kind": "text",
-   "ts": 1797610324796
-  },
-  {
-   "k": "t-1797610216033",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Matiullah Khan, right handed bat, comes to the crease",
-   "bat": "Matiullah Khan",
-   "bowl": "Muhammad Arfan",
-   "tags": [],
-   "kind": "text",
-   "ts": 1797610216033
-  },
-  {
-   "k": "t-1797610134964",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Muhammad Arfan to Azmatullah Omarzai, THATS OUT!! Caught!!",
-   "bat": "Azmatullah Omarzai",
-   "bowl": "Muhammad Arfan",
-   "tags": [],
-   "kind": "text",
-   "ts": 1797610134964
-  },
-  {
-   "k": "t-1797610127912",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Muhammad Arfan [2.0-0-19-0] is back into the attack",
-   "bat": "Azmatullah Omarzai",
-   "bowl": "Muhammad Arfan",
-   "tags": [],
-   "kind": "text",
-   "ts": 1797610127912
-  },
-  {
-   "k": "t-1797610064424",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Alzarri Joseph, right handed bat, comes to the crease",
-   "bat": "Alzarri Joseph",
-   "bowl": "Mustafizur Rahman",
-   "tags": [],
-   "kind": "text",
-   "ts": 1797610064424
-  },
-  {
-   "k": "t-1797609963896",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Mustafizur Rahman to Akeal Hosein, THATS OUT!! Lbw!!",
-   "bat": "Akeal Hosein",
-   "bowl": "Mustafizur Rahman",
-   "tags": [],
-   "kind": "text",
-   "ts": 1797609963896
-  },
-  {
-   "k": "t-1797609933970",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Akeal Hosein has been given out lbw. He signals for a review after completing the quick single. This looks out. Clear gap between bat and ball says the telly umpire. Three reds on ball tracking - hitting leg stump. Gone!!",
-   "bat": "GG",
-   "bowl": "",
-   "tags": [],
-   "kind": "text",
-   "ts": 1797609933970
-  },
-  {
-   "k": "t-1797609886154",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Akeal Hosein, left handed bat, comes to the crease",
-   "bat": "Akeal Hosein",
-   "bowl": "Mustafizur Rahman",
-   "tags": [],
-   "kind": "text",
-   "ts": 1797609886154
-  },
-  {
-   "k": "ov-20",
-   "innings": 1,
-   "over": 20.99,
-   "txt": "Over 20 — W 1 1 1 W W1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 4,
-   "ts": 1797610419711
-  },
-  {
-   "k": "ov-19",
-   "innings": 1,
-   "over": 19.99,
-   "txt": "Over 19 — 1 4 0 W W 0",
+   "k": "ov-2",
+   "innings": 2,
+   "over": 2.99,
+   "txt": "Over 2 — 1 1 1 1 0 1",
    "bat": "",
    "bowl": "",
    "tags": [],
    "kind": "over",
    "runs": 5,
-   "ts": 1797610069062
+   "ts": 1797611736777
   },
   {
-   "k": "1-19.6",
-   "innings": 1,
-   "over": 19.6,
-   "txt": "Muhammad Arfan to Wahidullah Zadran, out Wahidullah Zadran Run Out!! 1 run completed. Pulls the short ball to the right of deep mid-wicket and runs across for a non-existent second. A sharp throw at the batting end and the dive from Wahidullah Zadran couldn't save him ultimately. Wahidullah Zadran run out (Hassan Khan/Tom Moores) 1(1)",
-   "bat": "Wahidullah Zadran",
-   "bowl": "Muhammad Arfan",
-   "tags": [
-    "W"
-   ],
-   "ts": 1797610419709
-  },
-  {
-   "k": "1-19.5",
-   "innings": 1,
-   "over": 19.5,
-   "txt": "Muhammad Arfan to Alzarri Joseph, out Caught by Hassan Khan!! Easy catch. Alzarri Joseph pulls the short ball, but there is no pace and he skews it off the thick top-edge to the left of deep mid-wicket where Hassan Khan accepts it gleefully. Alzarri Joseph c Hassan Khan b Muhammad Arfan 1(3)",
-   "bat": "Alzarri Joseph",
-   "bowl": "Muhammad Arfan",
-   "tags": [
-    "W"
-   ],
-   "ts": 1797610326251
-  },
-  {
-   "k": "1-19.4",
-   "innings": 1,
-   "over": 19.4,
-   "txt": "Muhammad Arfan to Matiullah Khan, 1 run, full on the stumps, Matiullah gets a thick inside edge on the drive to the right of square leg",
-   "bat": "Matiullah Khan",
-   "bowl": "Muhammad Arfan",
+   "k": "2-2.1",
+   "innings": 2,
+   "over": 2.1,
+   "txt": "Alzarri Joseph to du Plessis, 5 wides",
+   "bat": "Faf du Plessis",
+   "bowl": "Alzarri Joseph",
    "tags": [],
-   "ts": 1797610286858
+   "ts": 1797611798613
   },
   {
-   "k": "1-19.3",
-   "innings": 1,
-   "over": 19.3,
-   "txt": "Muhammad Arfan to Alzarri Joseph, 1 run, full outside off, Joseph toe-ends the drive to the right of long-on",
-   "bat": "Alzarri Joseph",
-   "bowl": "Muhammad Arfan",
+   "k": "ov-1",
+   "innings": 2,
+   "over": 1.99,
+   "txt": "Over 1 — 0 4 0 1 0 1",
+   "bat": "",
+   "bowl": "",
    "tags": [],
-   "ts": 1797610255875
+   "kind": "over",
+   "runs": 6,
+   "ts": 1797611496548
   },
   {
-   "k": "1-19.2",
-   "innings": 1,
-   "over": 19.2,
-   "txt": "Muhammad Arfan to Matiullah Khan, 1 run, short of length outside off, Matiullah cuts it to the left of sweeper cover",
-   "bat": "Matiullah Khan",
-   "bowl": "Muhammad Arfan",
+   "k": "2-1.6",
+   "innings": 2,
+   "over": 1.6,
+   "txt": "Wahidullah Zadran to du Plessis, 1 run, full on the stumps, Faf prods across and pushes it to the left of short mid-wicket",
+   "bat": "Faf du Plessis",
+   "bowl": "Wahidullah Zadran",
    "tags": [],
-   "ts": 1797610226865
+   "ts": 1797611736775
   },
   {
-   "k": "1-19.1",
-   "innings": 1,
-   "over": 19.1,
-   "txt": "Muhammad Arfan to Azmatullah Omarzai, out Caught by Rehan Ahmed!! Wickets tumbling at the fag end of the innings for the Giants. Full ball bowled well wide of off stump, Omarzai goes hard on the heave and skews it off the thick toe end high into the night sky. Once again it is that man Rehan Ahmed who runs forward from sweeper cover to complete the catch. Azmatullah Omarzai c Rehan Ahmed b Muhammad Arfan 50(33) [4s-3 6s-2]",
-   "bat": "Azmatullah Omarzai",
-   "bowl": "Muhammad Arfan",
+   "k": "2-1.5",
+   "innings": 2,
+   "over": 1.5,
+   "txt": "Wahidullah Zadran to du Plessis, no run, full at the toes, Faf flicks to the right of square leg",
+   "bat": "Faf du Plessis",
+   "bowl": "Wahidullah Zadran",
+   "tags": [],
+   "ts": 1797611701234
+  },
+  {
+   "k": "2-1.4",
+   "innings": 2,
+   "over": 1.4,
+   "txt": "Wahidullah Zadran to Phil Salt, 1 run, spinning in just outside off, punched down the ground towards long-on",
+   "bat": "Philip Salt",
+   "bowl": "Wahidullah Zadran",
+   "tags": [],
+   "ts": 1797611677793
+  },
+  {
+   "k": "2-1.3",
+   "innings": 2,
+   "over": 1.3,
+   "txt": "Wahidullah Zadran to du Plessis, 1 run, short on off, Faf turns it wide of mid-wicket and hurries across for a quick single",
+   "bat": "Faf du Plessis",
+   "bowl": "Wahidullah Zadran",
+   "tags": [],
+   "ts": 1797611647796
+  },
+  {
+   "k": "2-1.2",
+   "innings": 2,
+   "over": 1.2,
+   "txt": "Wahidullah Zadran to Phil Salt, 1 run, quicker on off, Salt punches to the right of mid-off for a quick single",
+   "bat": "Philip Salt",
+   "bowl": "Wahidullah Zadran",
+   "tags": [],
+   "ts": 1797611615340
+  },
+  {
+   "k": "2-1.1",
+   "innings": 2,
+   "over": 1.1,
+   "txt": "Wahidullah Zadran to du Plessis, 1 run, quicker on the stumps, Faf flicks it to the right of square leg",
+   "bat": "Faf du Plessis",
+   "bowl": "Wahidullah Zadran",
+   "tags": [],
+   "ts": 1797611583612
+  },
+  {
+   "k": "2-0.6",
+   "innings": 2,
+   "over": 0.6,
+   "txt": "Azmatullah Omarzai to du Plessis, 1 run, short of length outside off, Faf cuts to the right of extra cover. Off the mark with a quick single is the Capitals skipper",
+   "bat": "Faf du Plessis",
+   "bowl": "Azmatullah Omarzai",
+   "tags": [],
+   "ts": 1797611496546
+  },
+  {
+   "k": "2-0.5",
+   "innings": 2,
+   "over": 0.5,
+   "txt": "Azmatullah Omarzai to du Plessis, no run, back of a length outside off, Faf opens the bat face and dabs to backward point",
+   "bat": "Faf du Plessis",
+   "bowl": "Azmatullah Omarzai",
+   "tags": [],
+   "ts": 1797611463752
+  },
+  {
+   "k": "2-0.4",
+   "innings": 2,
+   "over": 0.4,
+   "txt": "Azmatullah Omarzai to Phil Salt, 1 run, pitched up outside off, Salt toe-ends the drive to the right of the diving mid-off for a quick single",
+   "bat": "Philip Salt",
+   "bowl": "Azmatullah Omarzai",
+   "tags": [],
+   "ts": 1797611421440
+  },
+  {
+   "k": "2-0.3",
+   "innings": 2,
+   "over": 0.3,
+   "txt": "Azmatullah Omarzai to Phil Salt, no run, short of length outside off, Salt mistimes the cut back to the bowler",
+   "bat": "Philip Salt",
+   "bowl": "Azmatullah Omarzai",
+   "tags": [],
+   "ts": 1797611372996
+  },
+  {
+   "k": "2-0.2",
+   "innings": 2,
+   "over": 0.2,
+   "txt": "Azmatullah Omarzai to Phil Salt, FOUR, pitched up outside off at 129ks, Salt goes hard on the drive and picks the gap to the left of the fielder at mid-off",
+   "bat": "Philip Salt",
+   "bowl": "Azmatullah Omarzai",
    "tags": [
-    "W"
+    "4"
    ],
-   "ts": 1797610136339
+   "ts": 1797611336272
   },
   {
-   "k": "1-18.6",
-   "innings": 1,
-   "over": 18.6,
-   "txt": "Mustafizur Rahman to Alzarri Joseph, no run, no hat-trick for the Fizz. He bangs it short outside off and Joseph's attempted pull flies off the top-edge to the right of short third",
-   "bat": "Alzarri Joseph",
-   "bowl": "Mustafizur Rahman",
+   "k": "2-0.1",
+   "innings": 2,
+   "over": 0.1,
+   "txt": "Azmatullah Omarzai to Phil Salt, no run, full ball outside off, Salt drives firmly to the fielder at mid-off",
+   "bat": "Philip Salt",
+   "bowl": "Azmatullah Omarzai",
    "tags": [],
-   "ts": 1797610069060
-  },
-  {
-   "k": "1-18.5",
-   "innings": 1,
-   "over": 18.5,
-   "txt": "Mustafizur Rahman to Akeal Hosein, out Lbw!! Mustafizur Rahman is on a hat-trick. Slower full ball on the stumps, Akeal Hosein misses the slog by a long way and gets pinged dead in front of middle stump. The finger went up immediately and the review looked to be a desperate one. Akeal Hosein lbw b Mustafizur Rahman 0(1)",
-   "bat": "Akeal Hosein",
-   "bowl": "Mustafizur Rahman",
-   "tags": [
-    "W"
-   ],
-   "ts": 1797609965024
+   "ts": 1797611320064
   }
  ],
  "posts": []
