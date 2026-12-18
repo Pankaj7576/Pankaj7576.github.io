@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-18T22:07:21+05:30",
- "generated_ist": "18 Dec, 10:07 PM IST",
+ "generated": "2026-12-18T22:18:20+05:30",
+ "generated_ist": "18 Dec, 10:18 PM IST",
  "match": {
   "id": "175473",
   "label": "GG vs DCP",
@@ -9,7 +9,7 @@
   "venue": "Sharjah Cricket Stadium",
   "city": "Sharjah",
   "state": "In Progress",
-  "status": "Dubai Capitals need 149 runs",
+  "status": "Dubai Capitals need 131 runs in 94 balls",
   "start": "8:00 PM",
   "day": "2026-12-18",
   "toss": {
@@ -37,6 +37,28 @@
  },
  "balls": [
   {
+   "k": "t-1797612482387",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Rehan Ahmed, right handed bat, comes to the crease",
+   "bat": "Rehan Ahmed",
+   "bowl": "Alzarri Joseph",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797612482387
+  },
+  {
+   "k": "t-1797612409229",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Alzarri Joseph to du Plessis, THATS OUT!! Caught!!",
+   "bat": "du Plessis",
+   "bowl": "Alzarri Joseph",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797612409229
+  },
+  {
    "k": "t-1797611796729",
    "innings": 2,
    "over": 0.0,
@@ -48,59 +70,114 @@
    "ts": 1797611796729
   },
   {
-   "k": "t-1797611578342",
+   "k": "ov-4",
    "innings": 2,
-   "over": 0.0,
-   "txt": "Wahidullah Zadran, right-arm off break, comes into the attack",
-   "bat": "du Plessis",
+   "over": 4.99,
+   "txt": "Over 4 — 0 1 1 4 1 2",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 9,
+   "ts": 1797612280357
+  },
+  {
+   "k": "2-4.2",
+   "innings": 2,
+   "over": 4.2,
+   "txt": "Alzarri Joseph to du Plessis, out Caught by Heinrich Klaasen!! du Plessis c Heinrich Klaasen b Alzarri Joseph 18(17) [4s-2]",
+   "bat": "Faf du Plessis",
+   "bowl": "Alzarri Joseph",
+   "tags": [
+    "W"
+   ],
+   "ts": 1797612410627
+  },
+  {
+   "k": "2-4.1",
+   "innings": 2,
+   "over": 4.1,
+   "txt": "Alzarri Joseph to du Plessis, FOUR, to long-on",
+   "bat": "Faf du Plessis",
+   "bowl": "Alzarri Joseph",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797612344436
+  },
+  {
+   "k": "ov-3",
+   "innings": 2,
+   "over": 3.99,
+   "txt": "Over 3 — Wd5 0 0 2 1 1 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 10,
+   "ts": 1797612061264
+  },
+  {
+   "k": "2-3.6",
+   "innings": 2,
+   "over": 3.6,
+   "txt": "Wahidullah Zadran to Phil Salt, 2 runs, short on off, Salt jumps on the back foot and slaps it away wide of cover to his left",
+   "bat": "Philip Salt",
    "bowl": "Wahidullah Zadran",
    "tags": [],
-   "kind": "text",
-   "ts": 1797611578342
+   "ts": 1797612280355
   },
   {
-   "k": "t-1797611313876",
+   "k": "2-3.5",
    "innings": 2,
-   "over": 0.0,
-   "txt": "Phil Salt and du Plessis are at the crease. Phil Salt is on strike. Azmatullah Omarzai will open the attack",
-   "bat": "DCP",
-   "bowl": "",
+   "over": 3.5,
+   "txt": "Wahidullah Zadran to du Plessis, 1 run, quicker and sliding in, clipped away wide of square leg",
+   "bat": "Faf du Plessis",
+   "bowl": "Wahidullah Zadran",
    "tags": [],
-   "kind": "text",
-   "ts": 1797611313876
+   "ts": 1797612252708
   },
   {
-   "k": "t-1797611263098",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Welcome back! Omarzai did the job with the bat and now it's time to do something special with the ball. One slip in place. Off we go...",
-   "bat": "GG",
-   "bowl": "",
-   "tags": [],
-   "kind": "text",
-   "ts": 1797611263098
+   "k": "2-3.4",
+   "innings": 2,
+   "over": 3.4,
+   "txt": "Wahidullah Zadran to du Plessis, FOUR, lots of flight on this and Faf backs away to bash the drive all along the ground in the gap through extra cover",
+   "bat": "Faf du Plessis",
+   "bowl": "Wahidullah Zadran",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797612218141
   },
   {
-   "k": "t-1797610774717",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Remember, this is a venue where making the most of the powerplay is crucial, and the Capitals will be keen to get off to a brisk start before things potentially slow down in the middle overs. Can they make it three wins out of three against the Giants and seal a place in the final? Let's hope we get a thrilling finish. Back shortly for the reply...",
-   "bat": "GG",
-   "bowl": "",
+   "k": "2-3.3",
+   "innings": 2,
+   "over": 3.3,
+   "txt": "Wahidullah Zadran to Phil Salt, 1 run, flatter on the stumps, knocked down to the left of long-on",
+   "bat": "Philip Salt",
+   "bowl": "Wahidullah Zadran",
    "tags": [],
-   "kind": "text",
-   "ts": 1797610774717
+   "ts": 1797612195187
   },
   {
-   "k": "t-1797610670331",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "20:17 local, 16:17 GMT, 21:47 IST: The Capitals have successfully chased down targets of 177 and 169 against the Giants in the group stage, and tonight they need 165 to book their place in the final. There's no doubt the pressure will be immense given that this is a knockout fixture, but the Capitals will fancy their chances, having enjoyed plenty of success against the Giants this season. The Giants had a platform to launch from, but the acceleration never quite came. The Capitals did a superb job in the last eight overs, conceding just 60 runs while picking up seven wickets. Azmatullah Omarzai dug in and brought up a fifty, but apart from Miller's 18-ball 29, the others couldn't provide the finishing fireworks.",
-   "bat": "GG",
-   "bowl": "",
+   "k": "2-3.2",
+   "innings": 2,
+   "over": 3.2,
+   "txt": "Wahidullah Zadran to du Plessis, 1 run, short outside off, Faf mistimes the flick wide of mid-wicket for a quick single",
+   "bat": "Faf du Plessis",
+   "bowl": "Wahidullah Zadran",
    "tags": [],
-   "kind": "text",
-   "ts": 1797610670331
+   "ts": 1797612137695
+  },
+  {
+   "k": "2-3.1",
+   "innings": 2,
+   "over": 3.1,
+   "txt": "Wahidullah Zadran to du Plessis, no run, short on off, Faf punches it to the right of mid-off",
+   "bat": "Faf du Plessis",
+   "bowl": "Wahidullah Zadran",
+   "tags": [],
+   "ts": 1797612112643
   },
   {
    "k": "ov-2",
@@ -115,26 +192,64 @@
    "ts": 1797611736777
   },
   {
-   "k": "2-2.1",
+   "k": "2-2.6",
    "innings": 2,
-   "over": 2.1,
-   "txt": "Alzarri Joseph to du Plessis, 5 wides",
+   "over": 2.6,
+   "txt": "Alzarri Joseph to du Plessis, 1 run, skiddy length delivery slanted in on off, Faf drops it with soft hands on the leg-side for a quick single",
    "bat": "Faf du Plessis",
    "bowl": "Alzarri Joseph",
    "tags": [],
-   "ts": 1797611798613
+   "ts": 1797612061262
   },
   {
-   "k": "ov-1",
+   "k": "2-2.5",
    "innings": 2,
-   "over": 1.99,
-   "txt": "Over 1 — 0 4 0 1 0 1",
-   "bat": "",
-   "bowl": "",
+   "over": 2.5,
+   "txt": "Alzarri Joseph to Phil Salt, 1 run, length ball outside off, Salt opens the bat face and steers it down to third man",
+   "bat": "Philip Salt",
+   "bowl": "Alzarri Joseph",
    "tags": [],
-   "kind": "over",
-   "runs": 6,
-   "ts": 1797611496548
+   "ts": 1797612016772
+  },
+  {
+   "k": "2-2.4",
+   "innings": 2,
+   "over": 2.4,
+   "txt": "Alzarri Joseph to du Plessis, 1 run, short of length just outside off, Faf cuts it away to the left of backward point for a quick single",
+   "bat": "Faf du Plessis",
+   "bowl": "Alzarri Joseph",
+   "tags": [],
+   "ts": 1797611973356
+  },
+  {
+   "k": "2-2.3",
+   "innings": 2,
+   "over": 2.3,
+   "txt": "Alzarri Joseph to du Plessis, 2 runs, full outside off, Faf lofts the drive over extra cover but the ball loses pace in the outfield. Wahidullah runs back from cover, ends up sliding backwards and despite the knee getting stuck he does well to pull the ball back inches inside the ropes",
+   "bat": "Faf du Plessis",
+   "bowl": "Alzarri Joseph",
+   "tags": [],
+   "ts": 1797611932129
+  },
+  {
+   "k": "2-2.2",
+   "innings": 2,
+   "over": 2.2,
+   "txt": "Alzarri Joseph to du Plessis, no run, back of a length outside off. Faf mistimes the cut to the right of cover",
+   "bat": "Faf du Plessis",
+   "bowl": "Alzarri Joseph",
+   "tags": [],
+   "ts": 1797611881021
+  },
+  {
+   "k": "2-2.1",
+   "innings": 2,
+   "over": 2.1,
+   "txt": "Alzarri Joseph to du Plessis, no run, short and wide of off, Faf cuts and picks out backward point",
+   "bat": "Faf du Plessis",
+   "bowl": "Alzarri Joseph",
+   "tags": [],
+   "ts": 1797611842472
   },
   {
    "k": "2-1.6",
@@ -155,108 +270,6 @@
    "bowl": "Wahidullah Zadran",
    "tags": [],
    "ts": 1797611701234
-  },
-  {
-   "k": "2-1.4",
-   "innings": 2,
-   "over": 1.4,
-   "txt": "Wahidullah Zadran to Phil Salt, 1 run, spinning in just outside off, punched down the ground towards long-on",
-   "bat": "Philip Salt",
-   "bowl": "Wahidullah Zadran",
-   "tags": [],
-   "ts": 1797611677793
-  },
-  {
-   "k": "2-1.3",
-   "innings": 2,
-   "over": 1.3,
-   "txt": "Wahidullah Zadran to du Plessis, 1 run, short on off, Faf turns it wide of mid-wicket and hurries across for a quick single",
-   "bat": "Faf du Plessis",
-   "bowl": "Wahidullah Zadran",
-   "tags": [],
-   "ts": 1797611647796
-  },
-  {
-   "k": "2-1.2",
-   "innings": 2,
-   "over": 1.2,
-   "txt": "Wahidullah Zadran to Phil Salt, 1 run, quicker on off, Salt punches to the right of mid-off for a quick single",
-   "bat": "Philip Salt",
-   "bowl": "Wahidullah Zadran",
-   "tags": [],
-   "ts": 1797611615340
-  },
-  {
-   "k": "2-1.1",
-   "innings": 2,
-   "over": 1.1,
-   "txt": "Wahidullah Zadran to du Plessis, 1 run, quicker on the stumps, Faf flicks it to the right of square leg",
-   "bat": "Faf du Plessis",
-   "bowl": "Wahidullah Zadran",
-   "tags": [],
-   "ts": 1797611583612
-  },
-  {
-   "k": "2-0.6",
-   "innings": 2,
-   "over": 0.6,
-   "txt": "Azmatullah Omarzai to du Plessis, 1 run, short of length outside off, Faf cuts to the right of extra cover. Off the mark with a quick single is the Capitals skipper",
-   "bat": "Faf du Plessis",
-   "bowl": "Azmatullah Omarzai",
-   "tags": [],
-   "ts": 1797611496546
-  },
-  {
-   "k": "2-0.5",
-   "innings": 2,
-   "over": 0.5,
-   "txt": "Azmatullah Omarzai to du Plessis, no run, back of a length outside off, Faf opens the bat face and dabs to backward point",
-   "bat": "Faf du Plessis",
-   "bowl": "Azmatullah Omarzai",
-   "tags": [],
-   "ts": 1797611463752
-  },
-  {
-   "k": "2-0.4",
-   "innings": 2,
-   "over": 0.4,
-   "txt": "Azmatullah Omarzai to Phil Salt, 1 run, pitched up outside off, Salt toe-ends the drive to the right of the diving mid-off for a quick single",
-   "bat": "Philip Salt",
-   "bowl": "Azmatullah Omarzai",
-   "tags": [],
-   "ts": 1797611421440
-  },
-  {
-   "k": "2-0.3",
-   "innings": 2,
-   "over": 0.3,
-   "txt": "Azmatullah Omarzai to Phil Salt, no run, short of length outside off, Salt mistimes the cut back to the bowler",
-   "bat": "Philip Salt",
-   "bowl": "Azmatullah Omarzai",
-   "tags": [],
-   "ts": 1797611372996
-  },
-  {
-   "k": "2-0.2",
-   "innings": 2,
-   "over": 0.2,
-   "txt": "Azmatullah Omarzai to Phil Salt, FOUR, pitched up outside off at 129ks, Salt goes hard on the drive and picks the gap to the left of the fielder at mid-off",
-   "bat": "Philip Salt",
-   "bowl": "Azmatullah Omarzai",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797611336272
-  },
-  {
-   "k": "2-0.1",
-   "innings": 2,
-   "over": 0.1,
-   "txt": "Azmatullah Omarzai to Phil Salt, no run, full ball outside off, Salt drives firmly to the fielder at mid-off",
-   "bat": "Philip Salt",
-   "bowl": "Azmatullah Omarzai",
-   "tags": [],
-   "ts": 1797611320064
   }
  ],
  "posts": []
