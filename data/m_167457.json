@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-18T16:11:26+05:30",
- "generated_ist": "18 Dec, 04:11 PM IST",
+ "generated": "2026-12-18T16:22:29+05:30",
+ "generated_ist": "18 Dec, 04:22 PM IST",
  "match": {
   "id": "167457",
   "label": "ADS vs MLS",
@@ -9,7 +9,7 @@
   "venue": "Melbourne Cricket Ground",
   "city": "Melbourne",
   "state": "In Progress",
-  "status": "Melbourne Stars need 65 runs in 54 balls",
+  "status": "Melbourne Stars need 46 runs in 42 balls",
   "start": "1:45 PM",
   "day": "2026-12-18",
   "toss": {
@@ -37,6 +37,28 @@
  },
  "balls": [
   {
+   "k": "t-1797590518140",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Ben Stokes [1.0-0-7-0] is back into the attack",
+   "bat": "Glenn Maxwell",
+   "bowl": "Stokes",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797590518140
+  },
+  {
+   "k": "t-1797590513102",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Blake Macdonald, right handed bat, comes to the crease",
+   "bat": "Glenn Maxwell",
+   "bowl": "Thornton",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797590513102
+  },
+  {
    "k": "t-1797590426529",
    "innings": 2,
    "over": 0.0,
@@ -48,59 +70,90 @@
    "ts": 1797590426529
   },
   {
-   "k": "t-1797590262807",
+   "k": "ov-13",
    "innings": 2,
-   "over": 0.0,
-   "txt": "Macalister Wright, right handed bat, comes to the crease",
-   "bat": "Macalister Wright",
-   "bowl": "Haris Rauf",
-   "tags": [],
-   "kind": "text",
-   "ts": 1797590262807
-  },
-  {
-   "k": "t-1797590178514",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Haris Rauf to Sam Harper, THATS OUT!! Caught!!",
-   "bat": "Sam Harper",
-   "bowl": "Haris Rauf",
-   "tags": [],
-   "kind": "text",
-   "ts": 1797590178514
-  },
-  {
-   "k": "t-1797590174979",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Haris Rauf [1.0-0-7-0] is back into the attack",
-   "bat": "Sam Harper",
-   "bowl": "Haris Rauf",
-   "tags": [],
-   "kind": "text",
-   "ts": 1797590174979
-  },
-  {
-   "k": "t-1797590020846",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Drinks on the field now, with the Stars acing this chase...",
-   "bat": "MLS",
+   "over": 13.99,
+   "txt": "Over 13 — 1 4 Wd 0 0 0 1",
+   "bat": "",
    "bowl": "",
    "tags": [],
-   "kind": "text",
-   "ts": 1797590020846
+   "kind": "over",
+   "runs": 7,
+   "ts": 1797591123823
   },
   {
-   "k": "t-1797589783326",
+   "k": "ov-12",
    "innings": 2,
-   "over": 0.0,
-   "txt": "Henry Thornton [1.0-0-18-0] is back into the attack",
-   "bat": "Glenn Maxwell",
-   "bowl": "Thornton",
+   "over": 12.99,
+   "txt": "Over 12 — 2 L1 4 4 0 1",
+   "bat": "",
+   "bowl": "",
    "tags": [],
-   "kind": "text",
-   "ts": 1797589783326
+   "kind": "over",
+   "runs": 12,
+   "ts": 1797590736095
+  },
+  {
+   "k": "2-12.6",
+   "innings": 2,
+   "over": 12.6,
+   "txt": "Haris Rauf to Glenn Maxwell, 1 run, to mid-on",
+   "bat": "Glenn Maxwell",
+   "bowl": "Haris Rauf",
+   "tags": [],
+   "ts": 1797591123821
+  },
+  {
+   "k": "2-12.5",
+   "innings": 2,
+   "over": 12.5,
+   "txt": "Haris Rauf to Glenn Maxwell, no run, oh that is nasty, Rauf is down on the ground as the ball hit him flush on the chest. It was full and Maxwell played a full-blooded drive back at him. It hit him right on the middle and he looks okay to continue",
+   "bat": "Glenn Maxwell",
+   "bowl": "Haris Rauf",
+   "tags": [],
+   "ts": 1797591018094
+  },
+  {
+   "k": "2-12.4",
+   "innings": 2,
+   "over": 12.4,
+   "txt": "Haris Rauf to Glenn Maxwell, no run, he's hit it straight to the fielder at point, full and in the slot, Maxwell square-drives it towards the off-side",
+   "bat": "Glenn Maxwell",
+   "bowl": "Haris Rauf",
+   "tags": [],
+   "ts": 1797590979352
+  },
+  {
+   "k": "2-12.3",
+   "innings": 2,
+   "over": 12.3,
+   "txt": "Haris Rauf to Glenn Maxwell, no run, shortish outside off, Maxwell cuts it straight to point",
+   "bat": "Glenn Maxwell",
+   "bowl": "Haris Rauf",
+   "tags": [],
+   "ts": 1797590941570
+  },
+  {
+   "k": "2-12.2",
+   "innings": 2,
+   "over": 12.2,
+   "txt": "Haris Rauf to Glenn Maxwell, FOUR, he's picked the slower delivery and latched onto it in a flash, the slower ball bouncer, Maxwell gets into a good position and hammers the pull to deep mid-wicket",
+   "bat": "Glenn Maxwell",
+   "bowl": "Haris Rauf",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797590854168
+  },
+  {
+   "k": "2-12.1",
+   "innings": 2,
+   "over": 12.1,
+   "txt": "Haris Rauf to Blake Macdonald, 1 run, fuller length delivery on off, Macdonald slices it to point",
+   "bat": "Blake Macdonald",
+   "bowl": "Haris Rauf",
+   "tags": [],
+   "ts": 1797590803589
   },
   {
    "k": "ov-11",
@@ -115,22 +168,74 @@
    "ts": 1797590427534
   },
   {
-   "k": "ov-10",
+   "k": "2-11.6",
    "innings": 2,
-   "over": 10.99,
-   "txt": "Over 10 — 1 1 4 0 0 Wd 2",
-   "bat": "",
-   "bowl": "",
+   "over": 11.6,
+   "txt": "Stokes to Blake Macdonald, 1 run, fuller and slower, Macdonald drives it to sweeper cover",
+   "bat": "Blake Macdonald",
+   "bowl": "Ben Stokes",
    "tags": [],
-   "kind": "over",
-   "runs": 9,
-   "ts": 1797589988109
+   "ts": 1797590736093
+  },
+  {
+   "k": "2-11.5",
+   "innings": 2,
+   "over": 11.5,
+   "txt": "Stokes to Blake Macdonald, no run, oh this one jags back in sharply, Macdonald had backed away and looks to defend, gets an inside edge onto the pads, which could have easily gone onto hit the leg stump",
+   "bat": "Blake Macdonald",
+   "bowl": "Ben Stokes",
+   "tags": [],
+   "ts": 1797590695459
+  },
+  {
+   "k": "2-11.4",
+   "innings": 2,
+   "over": 11.4,
+   "txt": "Stokes to Blake Macdonald, FOUR, this is poor from Stokes, short and angling down the leg side, Macdonald just helps it round the corner to fine leg.",
+   "bat": "Blake Macdonald",
+   "bowl": "Ben Stokes",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797590658633
+  },
+  {
+   "k": "2-11.3",
+   "innings": 2,
+   "over": 11.3,
+   "txt": "Stokes to Blake Macdonald, FOUR, a valiant effort in the deep by Bangs, it was short and aimed at his body, Macdonald hooks it in the air to backward square leg, Bangs dived to his right, but couldn't get to it",
+   "bat": "Blake Macdonald",
+   "bowl": "Ben Stokes",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797590618248
+  },
+  {
+   "k": "2-11.2",
+   "innings": 2,
+   "over": 11.2,
+   "txt": "Stokes to Glenn Maxwell, leg byes, 1 run, too straight on the pads, Maxwell misses out and the ball rolls off the pads towards short fine",
+   "bat": "Glenn Maxwell",
+   "bowl": "Ben Stokes",
+   "tags": [],
+   "ts": 1797590582006
+  },
+  {
+   "k": "2-11.1",
+   "innings": 2,
+   "over": 11.1,
+   "txt": "Stokes to Glenn Maxwell, 2 runs, slower delivery outside off, Maxwell guides it past the fielder to third man for a couple",
+   "bat": "Glenn Maxwell",
+   "bowl": "Ben Stokes",
+   "tags": [],
+   "ts": 1797590553002
   },
   {
    "k": "2-10.6",
    "innings": 2,
    "over": 10.6,
-   "txt": "Haris Rauf to Wright, out Bowled!! Wright b Haris Rauf 2(5)",
+   "txt": "Haris Rauf to Wright, out Bowled!! Rauf strikes again, poor shot from Wright, this one nips back in from back of a length, pacy delivery, Wright was looking to guide it down, but too close to his body and only manages to drags it onto the stumps. The Stars are suddenly struggling. Wright b Haris Rauf 2(5)",
    "bat": "Macalister Wright",
    "bowl": "Haris Rauf",
    "tags": [
@@ -167,112 +272,6 @@
    "bowl": "Haris Rauf",
    "tags": [],
    "ts": 1797590310308
-  },
-  {
-   "k": "2-10.2",
-   "innings": 2,
-   "over": 10.2,
-   "txt": "Haris Rauf to Wright, no run, full and tailing into the stumps, Wright gets right behind and defends it",
-   "bat": "Macalister Wright",
-   "bowl": "Haris Rauf",
-   "tags": [],
-   "ts": 1797590267098
-  },
-  {
-   "k": "2-10.1",
-   "innings": 2,
-   "over": 10.1,
-   "txt": "Haris Rauf to Sam Harper, out Caught by Harry Nielsen!! A perfect start after the drinks, back of a length delivery angling in, Harper goes for the cheeky shot and has to depart, he moved across to the off side and attempts the paddle, only to nick it through to the keeper. needless shot as they were going at a good rate. Sam Harper c Harry Nielsen b Haris Rauf 39(34) [4s-4 6s-1]",
-   "bat": "Sam Harper",
-   "bowl": "Haris Rauf",
-   "tags": [
-    "W"
-   ],
-   "ts": 1797590179960
-  },
-  {
-   "k": "ov-9",
-   "innings": 2,
-   "over": 9.99,
-   "txt": "Over 9 — 0 0 1 1 0 Wd 2",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 5,
-   "ts": 1797589727957
-  },
-  {
-   "k": "2-9.6",
-   "innings": 2,
-   "over": 9.6,
-   "txt": "Thornton to Glenn Maxwell, 2 runs, that is terrific running, slower length delivery, Maxwell works it with soft hands to mid-wicket and they scamper back for the second",
-   "bat": "Glenn Maxwell",
-   "bowl": "Henry Thornton",
-   "tags": [],
-   "ts": 1797589988107
-  },
-  {
-   "k": "2-9.5",
-   "innings": 2,
-   "over": 9.5,
-   "txt": "Thornton to Glenn Maxwell, no run, back of a length and on middle, Maxwell mistimes the pull towards mid-off",
-   "bat": "Glenn Maxwell",
-   "bowl": "Henry Thornton",
-   "tags": [],
-   "ts": 1797589910233
-  },
-  {
-   "k": "2-9.4",
-   "innings": 2,
-   "over": 9.4,
-   "txt": "Thornton to Glenn Maxwell, no run, banged in short on the stumps, Maxwell ducks under it",
-   "bat": "Glenn Maxwell",
-   "bowl": "Henry Thornton",
-   "tags": [],
-   "ts": 1797589879773
-  },
-  {
-   "k": "2-9.3",
-   "innings": 2,
-   "over": 9.3,
-   "txt": "Thornton to Glenn Maxwell, FOUR, he's hammered it away, slower short delivery, Maxwell walks down the track and muscles it over cover. Excellent placement on that occasion!",
-   "bat": "Glenn Maxwell",
-   "bowl": "Henry Thornton",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797589846135
-  },
-  {
-   "k": "2-9.2",
-   "innings": 2,
-   "over": 9.2,
-   "txt": "Thornton to Sam Harper, 1 run, back of a length and outside off, Harper cuts it square of the wicket on the off-side",
-   "bat": "Sam Harper",
-   "bowl": "Henry Thornton",
-   "tags": [],
-   "ts": 1797589820824
-  },
-  {
-   "k": "2-9.1",
-   "innings": 2,
-   "over": 9.1,
-   "txt": "Thornton to Glenn Maxwell, 1 run, angling into the pads, Maxwell works it to deep mid-wicket",
-   "bat": "Glenn Maxwell",
-   "bowl": "Henry Thornton",
-   "tags": [],
-   "ts": 1797589786570
-  },
-  {
-   "k": "2-8.6",
-   "innings": 2,
-   "over": 8.6,
-   "txt": "Lachlan Bangs to Sam Harper, 2 runs, back of a length on middle, Harper backs away and cuts it in the gap at deep backward point",
-   "bat": "Sam Harper",
-   "bowl": "Lachlan Bangs",
-   "tags": [],
-   "ts": 1797589727955
   }
  ],
  "posts": []
