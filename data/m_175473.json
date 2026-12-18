@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-18T23:23:21+05:30",
- "generated_ist": "18 Dec, 11:23 PM IST",
+ "generated": "2026-12-18T23:34:23+05:30",
+ "generated_ist": "18 Dec, 11:34 PM IST",
  "match": {
   "id": "175473",
   "label": "GG vs DCP",
@@ -9,7 +9,7 @@
   "venue": "Sharjah Cricket Stadium",
   "city": "Sharjah",
   "state": "In Progress",
-  "status": "Dubai Capitals need 65 runs in 23 balls",
+  "status": "Dubai Capitals need 51 runs in 12 balls",
   "start": "8:00 PM",
   "day": "2026-12-18",
   "toss": {
@@ -36,6 +36,50 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1797616919305",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Muhammad Zuhaib, right handed bat, comes to the crease",
+   "bat": "Muhammad Zuhaib",
+   "bowl": "Azmatullah Omarzai",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797616919305
+  },
+  {
+   "k": "t-1797616850834",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Azmatullah Omarzai to Noor Ahmad, THATS OUT!! Caught!!",
+   "bat": "Noor Ahmad",
+   "bowl": "Azmatullah Omarzai",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797616850834
+  },
+  {
+   "k": "t-1797616833373",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Gurbaz like so often wants a review. This is an appeal for a caught behind. Is there bat? Look s close! There is a spike. Gurbaz is right! Spot on...",
+   "bat": "DCP",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797616833373
+  },
+  {
+   "k": "t-1797616710125",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Azmatullah Omarzai [2.0-0-12-1] is back into the attack",
+   "bat": "Luke Wood",
+   "bowl": "Azmatullah Omarzai",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797616710125
+  },
   {
    "k": "t-1797616390689",
    "innings": 2,
@@ -70,206 +114,155 @@
    "ts": 1797616301282
   },
   {
-   "k": "t-1797616300202",
+   "k": "ov-18",
    "innings": 2,
-   "over": 0.0,
-   "txt": "Alzarri Joseph [3.0-0-27-3] is back into the attack",
-   "bat": "Rovman Powell",
-   "bowl": "Alzarri Joseph",
-   "tags": [],
-   "kind": "text",
-   "ts": 1797616300202
-  },
-  {
-   "k": "t-1797616219019",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Luke Wood, left handed bat, comes to the crease",
-   "bat": "Luke Wood",
-   "bowl": "Akeal Hosein",
-   "tags": [],
-   "kind": "text",
-   "ts": 1797616219019
-  },
-  {
-   "k": "t-1797616130999",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Akeal Hosein to Muhammad Arfan, THATS OUT!! Caught!!",
-   "bat": "Muhammad Arfan",
-   "bowl": "Akeal Hosein",
-   "tags": [],
-   "kind": "text",
-   "ts": 1797616130999
-  },
-  {
-   "k": "t-1797615987009",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Time-out. The Giants are standing tall at this point.",
-   "bat": "DCP",
-   "bowl": "",
-   "tags": [],
-   "kind": "text",
-   "ts": 1797615987009
-  },
-  {
-   "k": "ov-16",
-   "innings": 2,
-   "over": 16.99,
-   "txt": "Over 16 — 1 0 1 1 W 0",
+   "over": 18.99,
+   "txt": "Over 18 — 6 1 W 0 1 1",
    "bat": "",
    "bowl": "",
    "tags": [],
    "kind": "over",
-   "runs": 3,
-   "ts": 1797616230646
+   "runs": 9,
+   "ts": 1797617007553
+  },
+  {
+   "k": "ov-17",
+   "innings": 2,
+   "over": 17.99,
+   "txt": "Over 17 — W 0 1 Wd L1 2 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 5,
+   "ts": 1797616645530
+  },
+  {
+   "k": "2-17.6",
+   "innings": 2,
+   "over": 17.6,
+   "txt": "Azmatullah Omarzai to Luke Wood, 1 run, and has been sent down to long-on for a single as that was flogged down to deep mid",
+   "bat": "Luke Wood",
+   "bowl": "Azmatullah Omarzai",
+   "tags": [],
+   "ts": 1797617007551
+  },
+  {
+   "k": "2-17.5",
+   "innings": 2,
+   "over": 17.5,
+   "txt": "Azmatullah Omarzai to Muhammad Zuhaib, 1 run, stabs a short of length delivery down to third man for a single",
+   "bat": "Muhammad Zuhaib",
+   "bowl": "Azmatullah Omarzai",
+   "tags": [],
+   "ts": 1797616958068
+  },
+  {
+   "k": "2-17.4",
+   "innings": 2,
+   "over": 17.4,
+   "txt": "Azmatullah Omarzai to Muhammad Zuhaib, no run, length delivery, on the sticks, Muhammad Zuhaib gets bat on it",
+   "bat": "Muhammad Zuhaib",
+   "bowl": "Azmatullah Omarzai",
+   "tags": [],
+   "ts": 1797616922957
+  },
+  {
+   "k": "2-17.3",
+   "innings": 2,
+   "over": 17.3,
+   "txt": "Azmatullah Omarzai to Noor Ahmad, out Caught by Rahmanullah Gurbaz!! Back of a length delivery, Noor Ahmad looked to flay that away on the on-side and got a feather on it. The edge was a little one but the keeper picked it up. He wanted a review and has got his team a wicket as well. Azmatullah Omarzai has his second of the evening. That was a little edge but the keeper was aware of it. Another seam up back of a length delivery and decked in a little to take the edge. Noor Ahmad c Rahmanullah Gurbaz b Azmatullah Omarzai 3(5)",
+   "bat": "Noor Ahmad",
+   "bowl": "Azmatullah Omarzai",
+   "tags": [
+    "W"
+   ],
+   "ts": 1797616852608
+  },
+  {
+   "k": "2-17.2",
+   "innings": 2,
+   "over": 17.2,
+   "txt": "Azmatullah Omarzai to Luke Wood, 1 run, short at the body, mistimed pull down to deep mid for a single. 53 needed off 16 balls now...",
+   "bat": "Luke Wood",
+   "bowl": "Azmatullah Omarzai",
+   "tags": [],
+   "ts": 1797616749011
+  },
+  {
+   "k": "2-17.1",
+   "innings": 2,
+   "over": 17.1,
+   "txt": "Azmatullah Omarzai to Luke Wood, SIX, oh hello! Wood wants to go down fighting. Azmatullah Omarzai is welcomed back with a sixer. Was a back of a length delivery, dug in, Luke Wood stayed back and lofted it over the bowler's head. Almost 76 metres hit",
+   "bat": "Luke Wood",
+   "bowl": "Azmatullah Omarzai",
+   "tags": [
+    "6"
+   ],
+   "ts": 1797616714500
+  },
+  {
+   "k": "2-16.6",
+   "innings": 2,
+   "over": 16.6,
+   "txt": "Alzarri Joseph to Noor Ahmad, no run, fastish yorker! That was speared in. Noor Ahmad was backing away to fend it and misses that. Akeal thought there was an edge but no review taken",
+   "bat": "Noor Ahmad",
+   "bowl": "Alzarri Joseph",
+   "tags": [],
+   "ts": 1797616645528
+  },
+  {
+   "k": "2-16.5",
+   "innings": 2,
+   "over": 16.5,
+   "txt": "Alzarri Joseph to Noor Ahmad, 2 runs, banged in short, angled in, Noor Ahmad hops up and lifts it over the man at point for a couple of runs",
+   "bat": "Noor Ahmad",
+   "bowl": "Alzarri Joseph",
+   "tags": [],
+   "ts": 1797616582439
+  },
+  {
+   "k": "2-16.4",
+   "innings": 2,
+   "over": 16.4,
+   "txt": "Alzarri Joseph to Luke Wood, leg byes, 1 run, banged in short, at the body, Luke Wood looks to pull and gets it off the body for a single",
+   "bat": "Luke Wood",
+   "bowl": "Alzarri Joseph",
+   "tags": [],
+   "ts": 1797616546628
+  },
+  {
+   "k": "2-16.3",
+   "innings": 2,
+   "over": 16.3,
+   "txt": "Alzarri Joseph to Noor Ahmad, 1 run, back of a length delivery, angled in, patted down into the off-side with soft hands for a single. Alzarri Joseph followed the batter again",
+   "bat": "Noor Ahmad",
+   "bowl": "Alzarri Joseph",
+   "tags": [],
+   "ts": 1797616449959
+  },
+  {
+   "k": "2-16.2",
+   "innings": 2,
+   "over": 16.2,
+   "txt": "Alzarri Joseph to Noor Ahmad, no run, back of a length delivery, angled in, Noor Ahmad looks to punch it and misses. That nipped in a little",
+   "bat": "Noor Ahmad",
+   "bowl": "Alzarri Joseph",
+   "tags": [],
+   "ts": 1797616408381
   },
   {
    "k": "2-16.1",
    "innings": 2,
    "over": 16.1,
-   "txt": "Alzarri Joseph to Rovman Powell, out Caught by Rahmanullah Gurbaz!! 22nd wicket for Alzarri Joseph in this edition. Rovman Powell c Rahmanullah Gurbaz b Alzarri Joseph 8(12)",
+   "txt": "Alzarri Joseph to Rovman Powell, out Caught by Rahmanullah Gurbaz!! 22nd wicket for Alzarri Joseph in this edition. That was short, at the head of the batter. Too quick, too big on the batter and Rovman Powell looked to pull but only found the gloves of the keeper. That is the finishing move I feel. This game is done now. This has been fiery spell from Alzarri Joseph. He is bowling short and with a lot of intent. Al Jo has his fourth for the evening. He was taken for a few on the other day but this has been a defining performance tonight. Rovman Powell c Rahmanullah Gurbaz b Alzarri Joseph 8(12)",
    "bat": "Rovman Powell",
    "bowl": "Alzarri Joseph",
    "tags": [
-    "W"
+    "W",
+    "4"
    ],
    "ts": 1797616310750
-  },
-  {
-   "k": "ov-15",
-   "innings": 2,
-   "over": 15.99,
-   "txt": "Over 15 — 1 1 1 0 0 1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 4,
-   "ts": 1797615807765
-  },
-  {
-   "k": "2-15.6",
-   "innings": 2,
-   "over": 15.6,
-   "txt": "Akeal Hosein to Luke Wood, no run, dot to end the spell for Akeal Hosein. 3 for 13 in a big game. On the sticks, pushed back to the bowler",
-   "bat": "Luke Wood",
-   "bowl": "Akeal Hosein",
-   "tags": [],
-   "ts": 1797616230644
-  },
-  {
-   "k": "2-15.5",
-   "innings": 2,
-   "over": 15.5,
-   "txt": "Akeal Hosein to Muhammad Arfan, out Caught by Alzarri Joseph!! The rate is dictating the terms and a wicket falls. Third strike for Akeal Hosein. Muhammad Arfan looks to slog sweep and has been taken at deep mid. That was in the slot, Muhammad Arfan though failed to clear the deep mid fence. The Giants tighten their grip. Akeal Hosein is having a superb day. Akeal Hosein kept it on the sticks and that again has helped him. Muhammad Arfan c Alzarri Joseph b Akeal Hosein 8(10) [4s-1]",
-   "bat": "Muhammad Arfan",
-   "bowl": "Akeal Hosein",
-   "tags": [
-    "W"
-   ],
-   "ts": 1797616132485
-  },
-  {
-   "k": "2-15.4",
-   "innings": 2,
-   "over": 15.4,
-   "txt": "Akeal Hosein to Rovman Powell, 1 run, 100 up! Steps down and drags it down to long-on for a single",
-   "bat": "Rovman Powell",
-   "bowl": "Akeal Hosein",
-   "tags": [],
-   "ts": 1797616090923
-  },
-  {
-   "k": "2-15.3",
-   "innings": 2,
-   "over": 15.3,
-   "txt": "Akeal Hosein to Muhammad Arfan, 1 run, sweeps the ball down to deep square. Akeal Hosein into his final over",
-   "bat": "Muhammad Arfan",
-   "bowl": "Akeal Hosein",
-   "tags": [],
-   "ts": 1797616063491
-  },
-  {
-   "k": "2-15.2",
-   "innings": 2,
-   "over": 15.2,
-   "txt": "Akeal Hosein to Muhammad Arfan, no run, exposes his sticks, looks to reverse sweep and misses. The ball goes over the sticks as there was an appeal from the keeper who juggled the ball",
-   "bat": "Muhammad Arfan",
-   "bowl": "Akeal Hosein",
-   "tags": [],
-   "ts": 1797616029115
-  },
-  {
-   "k": "2-15.1",
-   "innings": 2,
-   "over": 15.1,
-   "txt": "Akeal Hosein to Rovman Powell, 1 run, turned away off the pads for a single down to deep square",
-   "bat": "Rovman Powell",
-   "bowl": "Akeal Hosein",
-   "tags": [],
-   "ts": 1797615991281
-  },
-  {
-   "k": "2-14.6",
-   "innings": 2,
-   "over": 14.6,
-   "txt": "Wahidullah Zadran to Rovman Powell, 1 run, short, wide, chopped down into the off-side for a single",
-   "bat": "Rovman Powell",
-   "bowl": "Wahidullah Zadran",
-   "tags": [],
-   "ts": 1797615807763
-  },
-  {
-   "k": "2-14.5",
-   "innings": 2,
-   "over": 14.5,
-   "txt": "Wahidullah Zadran to Rovman Powell, no run, flatter again, outside off, Rovman Powell looks to stab it and misses",
-   "bat": "Rovman Powell",
-   "bowl": "Wahidullah Zadran",
-   "tags": [],
-   "ts": 1797615778599
-  },
-  {
-   "k": "2-14.4",
-   "innings": 2,
-   "over": 14.4,
-   "txt": "Wahidullah Zadran to Rovman Powell, no run, flatter one, outside off, angled in, stabbed down to short third man",
-   "bat": "Rovman Powell",
-   "bowl": "Wahidullah Zadran",
-   "tags": [],
-   "ts": 1797615759787
-  },
-  {
-   "k": "2-14.3",
-   "innings": 2,
-   "over": 14.3,
-   "txt": "Wahidullah Zadran to Muhammad Arfan, 1 run, dabbed down to short third man for a single as that was dropped short outside off",
-   "bat": "Muhammad Arfan",
-   "bowl": "Wahidullah Zadran",
-   "tags": [],
-   "ts": 1797615739680
-  },
-  {
-   "k": "2-14.2",
-   "innings": 2,
-   "over": 14.2,
-   "txt": "Wahidullah Zadran to Rovman Powell, 1 run, tossed up delivery, Rovman Powell looks to slog sweep and drags it down to short fine for a single",
-   "bat": "Rovman Powell",
-   "bowl": "Wahidullah Zadran",
-   "tags": [],
-   "ts": 1797615715899
-  },
-  {
-   "k": "2-14.1",
-   "innings": 2,
-   "over": 14.1,
-   "txt": "Wahidullah Zadran to Muhammad Arfan, 1 run, on the pads, nudged down to deep mid for a single",
-   "bat": "Muhammad Arfan",
-   "bowl": "Wahidullah Zadran",
-   "tags": [],
-   "ts": 1797615681170
   }
  ],
  "posts": []
