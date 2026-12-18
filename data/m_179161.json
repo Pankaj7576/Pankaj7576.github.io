@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-18T21:46:20+05:30",
- "generated_ist": "18 Dec, 09:46 PM IST",
+ "generated": "2026-12-18T21:56:38+05:30",
+ "generated_ist": "18 Dec, 09:56 PM IST",
  "match": {
   "id": "179161",
   "label": "MPMR vs PGF",
@@ -8,8 +8,8 @@
   "series": "Indian Softball Cricket League 2026",
   "venue": "Acharya Stadium",
   "city": "Bengaluru",
-  "state": "In Progress",
-  "status": "MP Malwa Royals opt to bat",
+  "state": "Innings Break",
+  "status": "Innings Break",
   "start": "9:00 PM",
   "day": "2026-12-18",
   "toss": {
@@ -17,7 +17,7 @@
    "tossWinnerName": "MP Malwa Royals",
    "decision": "Batting"
   },
-  "result": "",
+  "result": "Innings Break",
   "team1": "MP Malwa Royals",
   "team2": "Punjab Golden Fighters",
   "team1s": "MPMR",
@@ -37,15 +37,59 @@
  },
  "balls": [
   {
-   "k": "t-1797610253835",
+   "k": "t-1797610941880",
    "innings": 1,
    "over": 0.0,
-   "txt": "Shivam Kohara Kumar [1.0-0-9-0] is back into the attack",
-   "bat": "Shubham Patel",
+   "txt": "Mohammad Farhan Khan, right handed bat, comes to the crease",
+   "bat": "Mohammad Farhan Khan",
    "bowl": "Shivam Kohara Kumar",
    "tags": [],
    "kind": "text",
-   "ts": 1797610253835
+   "ts": 1797610941880
+  },
+  {
+   "k": "t-1797610933007",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Shivam Kohara Kumar to Himanshu Tailor, THATS OUT!! Bowled!!",
+   "bat": "Himanshu Tailor",
+   "bowl": "Shivam Kohara Kumar",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797610933007
+  },
+  {
+   "k": "t-1797610927748",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Jitendra Kumar Jaiswal, right handed bat, comes to the crease",
+   "bat": "Himanshu Tailor",
+   "bowl": "Shivam Kohara Kumar",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797610927748
+  },
+  {
+   "k": "t-1797610847186",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Shivam Kohara Kumar to Himanshu Tailor, THATS OUT!! Run Out!!",
+   "bat": "Himanshu Tailor",
+   "bowl": "Shivam Kohara Kumar",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797610847186
+  },
+  {
+   "k": "t-1797610773026",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Shivam Kohara Kumar [1.0-0-9-0] is back into the attack",
+   "bat": "MPMR",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797610773026
   },
   {
    "k": "t-1797609847106",
@@ -59,37 +103,16 @@
    "ts": 1797609847106
   },
   {
-   "k": "t-1797609780155",
+   "k": "ov-9",
    "innings": 1,
-   "over": 0.0,
-   "txt": "Balwinder Singh to Mahendra Kanare, THATS OUT!! Caught!!",
-   "bat": "Mahendra Kanare",
-   "bowl": "Balwinder Singh",
+   "over": 9.99,
+   "txt": "Over 9 — 0 1 4 WL1 W 2",
+   "bat": "",
+   "bowl": "",
    "tags": [],
-   "kind": "text",
-   "ts": 1797609780155
-  },
-  {
-   "k": "t-1797609751984",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Mahendra Kanare, right handed bat, comes to the crease",
-   "bat": "Mahendra Kanare",
-   "bowl": "Balwinder Singh",
-   "tags": [],
-   "kind": "text",
-   "ts": 1797609751984
-  },
-  {
-   "k": "t-1797609741614",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Balwinder Singh to Shubham Singh, THATS OUT!! Caught!!",
-   "bat": "Shubham Singh",
-   "bowl": "Balwinder Singh",
-   "tags": [],
-   "kind": "text",
-   "ts": 1797609741614
+   "kind": "over",
+   "runs": 8,
+   "ts": 1797610956147
   },
   {
    "k": "ov-8",
@@ -104,6 +127,40 @@
    "ts": 1797610148803
   },
   {
+   "k": "1-8.6",
+   "innings": 1,
+   "over": 8.6,
+   "txt": "Shivam Kohara Kumar to Mohammad Farhan Khan, 2 runs",
+   "bat": "Mohammad Farhan Khan",
+   "bowl": "Shivam Kohara Kumar",
+   "tags": [],
+   "ts": 1797610956145
+  },
+  {
+   "k": "1-8.5",
+   "innings": 1,
+   "over": 8.5,
+   "txt": "Shivam Kohara Kumar to Himanshu Tailor, out Bowled!! Himanshu Tailor b Shivam Kohara Kumar 16(17) [4s-2]",
+   "bat": "Himanshu Tailor",
+   "bowl": "Shivam Kohara Kumar",
+   "tags": [
+    "W"
+   ],
+   "ts": 1797610934358
+  },
+  {
+   "k": "1-8.4",
+   "innings": 1,
+   "over": 8.4,
+   "txt": "Shivam Kohara Kumar to Himanshu Tailor, leg byes, no run, out Shubham Patel Run Out!! 1 run completed [b]Ravinder Kumarrun out (Shivam Kohara Kumar) 4(5)[/b]",
+   "bat": "Himanshu Tailor",
+   "bowl": "Shivam Kohara Kumar",
+   "tags": [
+    "W"
+   ],
+   "ts": 1797610848430
+  },
+  {
    "k": "1-8.3",
    "innings": 1,
    "over": 8.3,
@@ -113,7 +170,7 @@
    "tags": [
     "4"
    ],
-   "ts": 1797610264722
+   "ts": 1797610817019
   },
   {
    "k": "1-8.2",
@@ -123,7 +180,7 @@
    "bat": "Shubham Patel",
    "bowl": "Shivam Kohara Kumar",
    "tags": [],
-   "ts": 1797610259009
+   "ts": 1797610814996
   },
   {
    "k": "1-8.1",
@@ -133,7 +190,7 @@
    "bat": "Shubham Patel",
    "bowl": "Shivam Kohara Kumar",
    "tags": [],
-   "ts": 1797610255558
+   "ts": 1797610812530
   },
   {
    "k": "ov-7",
@@ -228,50 +285,6 @@
    "bowl": "Balwinder Singh",
    "tags": [],
    "ts": 1797609868061
-  },
-  {
-   "k": "1-6.4",
-   "innings": 1,
-   "over": 6.4,
-   "txt": "Balwinder Singh to Mahendra Kanare, out Caught by Ravinder Kumar!! Mahendra Kanare c Ravinder Kumar b Balwinder Singh 0(1)",
-   "bat": "Mahendra Kanare",
-   "bowl": "Balwinder Singh",
-   "tags": [
-    "W"
-   ],
-   "ts": 1797609782655
-  },
-  {
-   "k": "1-6.3",
-   "innings": 1,
-   "over": 6.3,
-   "txt": "Balwinder Singh to Shubham Singh, out Caught by Shivam Kohara Kumar!! Shubham Singh c Shivam Kohara Kumar b Balwinder Singh 0(3)",
-   "bat": "Shubham Singh",
-   "bowl": "Balwinder Singh",
-   "tags": [
-    "W"
-   ],
-   "ts": 1797609743673
-  },
-  {
-   "k": "1-6.2",
-   "innings": 1,
-   "over": 6.2,
-   "txt": "Balwinder Singh to Himanshu Tailor, 1 run",
-   "bat": "Himanshu Tailor",
-   "bowl": "Balwinder Singh",
-   "tags": [],
-   "ts": 1797609733048
-  },
-  {
-   "k": "1-6.1",
-   "innings": 1,
-   "over": 6.1,
-   "txt": "Balwinder Singh to Himanshu Tailor, no run",
-   "bat": "Himanshu Tailor",
-   "bowl": "Balwinder Singh",
-   "tags": [],
-   "ts": 1797609706082
   }
  ],
  "posts": []
