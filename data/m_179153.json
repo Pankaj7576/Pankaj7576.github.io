@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-18T20:22:53+05:30",
- "generated_ist": "18 Dec, 08:22 PM IST",
+ "generated": "2026-12-18T20:33:36+05:30",
+ "generated_ist": "18 Dec, 08:33 PM IST",
  "match": {
   "id": "179153",
   "label": "RCBNG vs CSL",
@@ -9,7 +9,7 @@
   "venue": "Acharya Stadium",
   "city": "Bengaluru",
   "state": "In Progress",
-  "status": "Coral Strikers Lakshadweep need 90 runs in 29 balls",
+  "status": "Coral Strikers Lakshadweep need 87 runs in 15 balls",
   "start": "7:00 PM",
   "day": "2026-12-18",
   "toss": {
@@ -37,223 +37,227 @@
  },
  "balls": [
   {
-   "k": "t-1797605492595",
+   "k": "t-1797606098920",
    "innings": 2,
    "over": 0.0,
-   "txt": "C Riteesh, right-arm off break, comes into the attack",
+   "txt": "Sayyid Afzal, right handed bat, comes to the crease",
    "bat": "Sayyid Mohammed Junaid",
-   "bowl": "C Riteesh",
+   "bowl": "Manjunath",
    "tags": [],
    "kind": "text",
-   "ts": 1797605492595
+   "ts": 1797606098920
   },
   {
-   "k": "t-1797605282412",
+   "k": "t-1797606077142",
    "innings": 2,
    "over": 0.0,
-   "txt": "Imad Illu, right-arm fast, comes into the attack",
+   "txt": "Manjunath to Sayyid Mohammed Junaid, THATS OUT!! Run Out!!",
+   "bat": "Sayyid Mohammed Junaid",
+   "bowl": "Manjunath",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797606077142
+  },
+  {
+   "k": "t-1797605922967",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Manjunath, right-arm fast, comes into the attack",
+   "bat": "Sayyid Mohammed Junaid",
+   "bowl": "Manjunath",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797605922967
+  },
+  {
+   "k": "t-1797605889767",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Ali Akbar, right handed bat, comes to the crease",
+   "bat": "Ali Akbar",
+   "bowl": "Imad Illu",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797605889767
+  },
+  {
+   "k": "t-1797605871123",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Imad Illu to Mohammed irshad, THATS OUT!! Caught!!",
    "bat": "Mohammed irshad",
    "bowl": "Imad Illu",
    "tags": [],
    "kind": "text",
-   "ts": 1797605282412
+   "ts": 1797605871123
   },
   {
-   "k": "t-1797604922939",
+   "k": "ov-6",
    "innings": 2,
-   "over": 0.0,
-   "txt": "Sayyid Mohammed Junaid, right handed bat, comes to the crease",
-   "bat": "Sayyid Mohammed Junaid",
-   "bowl": "GM Atharva",
-   "tags": [],
-   "kind": "text",
-   "ts": 1797604922939
-  },
-  {
-   "k": "ov-4",
-   "innings": 2,
-   "over": 4.99,
-   "txt": "Over 4 — 0 0 0 0 0 0",
+   "over": 6.99,
+   "txt": "Over 6 — 0 0 0 0 W 0",
    "bat": "",
    "bowl": "",
    "tags": [],
    "kind": "over",
    "runs": 0,
-   "ts": 1797605406904
+   "ts": 1797605905858
+  },
+  {
+   "k": "2-6.3",
+   "innings": 2,
+   "over": 6.3,
+   "txt": "Manjunath to Sayyid Mohammed Junaid, out Ali Akbar Run Out!! 1 run completed Ali Akbar run out (Harsha) 0(1)",
+   "bat": "Sayyid Mohammed Junaid",
+   "bowl": "Manjunath",
+   "tags": [
+    "W"
+   ],
+   "ts": 1797606078451
+  },
+  {
+   "k": "2-6.2",
+   "innings": 2,
+   "over": 6.2,
+   "txt": "Manjunath to Sayyid Mohammed Junaid, no run",
+   "bat": "Sayyid Mohammed Junaid",
+   "bowl": "Manjunath",
+   "tags": [],
+   "ts": 1797606037559
+  },
+  {
+   "k": "2-6.1",
+   "innings": 2,
+   "over": 6.1,
+   "txt": "Manjunath to Sayyid Mohammed Junaid, no run",
+   "bat": "Sayyid Mohammed Junaid",
+   "bowl": "Manjunath",
+   "tags": [],
+   "ts": 1797606029955
+  },
+  {
+   "k": "ov-5",
+   "innings": 2,
+   "over": 5.99,
+   "txt": "Over 5 — 0 Wd 1 0 0 0 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 3,
+   "ts": 1797605814686
+  },
+  {
+   "k": "2-5.6",
+   "innings": 2,
+   "over": 5.6,
+   "txt": "Imad Illu to Ali Akbar, no run",
+   "bat": "Ali Akbar",
+   "bowl": "Imad Illu",
+   "tags": [],
+   "ts": 1797605905856
+  },
+  {
+   "k": "2-5.5",
+   "innings": 2,
+   "over": 5.5,
+   "txt": "Imad Illu to Mohammed irshad, out Caught by Krishna MV!! Mohammed irshad c Krishna MV b Imad Illu 5(23)",
+   "bat": "Mohammed irshad",
+   "bowl": "Imad Illu",
+   "tags": [
+    "W"
+   ],
+   "ts": 1797605872342
+  },
+  {
+   "k": "2-5.4",
+   "innings": 2,
+   "over": 5.4,
+   "txt": "Imad Illu to Mohammed irshad, no run",
+   "bat": "Mohammed irshad",
+   "bowl": "Imad Illu",
+   "tags": [],
+   "ts": 1797605824535
+  },
+  {
+   "k": "2-5.3",
+   "innings": 2,
+   "over": 5.3,
+   "txt": "Imad Illu to Mohammed irshad, no run",
+   "bat": "Mohammed irshad",
+   "bowl": "Imad Illu",
+   "tags": [],
+   "ts": 1797605823535
+  },
+  {
+   "k": "2-5.2",
+   "innings": 2,
+   "over": 5.2,
+   "txt": "Imad Illu to Mohammed irshad, no run",
+   "bat": "Mohammed irshad",
+   "bowl": "Imad Illu",
+   "tags": [],
+   "ts": 1797605823157
+  },
+  {
+   "k": "2-5.1",
+   "innings": 2,
+   "over": 5.1,
+   "txt": "Imad Illu to Mohammed irshad, no run",
+   "bat": "Mohammed irshad",
+   "bowl": "Imad Illu",
+   "tags": [],
+   "ts": 1797605822410
+  },
+  {
+   "k": "2-4.6",
+   "innings": 2,
+   "over": 4.6,
+   "txt": "C Riteesh to Mohammed irshad, 1 run",
+   "bat": "Mohammed irshad",
+   "bowl": "C Riteesh",
+   "tags": [],
+   "ts": 1797605814684
+  },
+  {
+   "k": "2-4.5",
+   "innings": 2,
+   "over": 4.5,
+   "txt": "C Riteesh to Mohammed irshad, no run",
+   "bat": "Mohammed irshad",
+   "bowl": "C Riteesh",
+   "tags": [],
+   "ts": 1797605805386
+  },
+  {
+   "k": "2-4.4",
+   "innings": 2,
+   "over": 4.4,
+   "txt": "C Riteesh to Mohammed irshad, no run",
+   "bat": "Mohammed irshad",
+   "bowl": "C Riteesh",
+   "tags": [],
+   "ts": 1797605800797
+  },
+  {
+   "k": "2-4.3",
+   "innings": 2,
+   "over": 4.3,
+   "txt": "C Riteesh to Mohammed irshad, no run",
+   "bat": "Mohammed irshad",
+   "bowl": "C Riteesh",
+   "tags": [],
+   "ts": 1797605800441
   },
   {
    "k": "2-4.2",
    "innings": 2,
    "over": 4.2,
-   "txt": "C Riteesh to Sayyid Mohammed Junaid, wide",
+   "txt": "C Riteesh to Sayyid Mohammed Junaid, 1 run",
    "bat": "Sayyid Mohammed Junaid",
    "bowl": "C Riteesh",
    "tags": [],
-   "ts": 1797605539845
-  },
-  {
-   "k": "2-4.1",
-   "innings": 2,
-   "over": 4.1,
-   "txt": "C Riteesh to Sayyid Mohammed Junaid, no run",
-   "bat": "Sayyid Mohammed Junaid",
-   "bowl": "C Riteesh",
-   "tags": [],
-   "ts": 1797605497574
-  },
-  {
-   "k": "ov-3",
-   "innings": 2,
-   "over": 3.99,
-   "txt": "Over 3 — 0 0 0 Wd 2 Wd L2 1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 7,
-   "ts": 1797605268769
-  },
-  {
-   "k": "2-3.6",
-   "innings": 2,
-   "over": 3.6,
-   "txt": "Imad Illu to Mohammed irshad, no run",
-   "bat": "Mohammed irshad",
-   "bowl": "Imad Illu",
-   "tags": [],
-   "ts": 1797605406902
-  },
-  {
-   "k": "2-3.5",
-   "innings": 2,
-   "over": 3.5,
-   "txt": "Imad Illu to Mohammed irshad, no run",
-   "bat": "Mohammed irshad",
-   "bowl": "Imad Illu",
-   "tags": [],
-   "ts": 1797605406371
-  },
-  {
-   "k": "2-3.4",
-   "innings": 2,
-   "over": 3.4,
-   "txt": "Imad Illu to Mohammed irshad, no run",
-   "bat": "Mohammed irshad",
-   "bowl": "Imad Illu",
-   "tags": [],
-   "ts": 1797605406068
-  },
-  {
-   "k": "2-3.3",
-   "innings": 2,
-   "over": 3.3,
-   "txt": "Imad Illu to Mohammed irshad, no run",
-   "bat": "Mohammed irshad",
-   "bowl": "Imad Illu",
-   "tags": [],
-   "ts": 1797605405788
-  },
-  {
-   "k": "2-3.2",
-   "innings": 2,
-   "over": 3.2,
-   "txt": "Imad Illu to Mohammed irshad, no run",
-   "bat": "Mohammed irshad",
-   "bowl": "Imad Illu",
-   "tags": [],
-   "ts": 1797605405448
-  },
-  {
-   "k": "2-3.1",
-   "innings": 2,
-   "over": 3.1,
-   "txt": "Imad Illu to Mohammed irshad, no run",
-   "bat": "Mohammed irshad",
-   "bowl": "Imad Illu",
-   "tags": [],
-   "ts": 1797605311989
-  },
-  {
-   "k": "ov-2",
-   "innings": 2,
-   "over": 2.99,
-   "txt": "Over 2 — 1 0 1 2 W 0",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 4,
-   "ts": 1797604979052
-  },
-  {
-   "k": "2-2.6",
-   "innings": 2,
-   "over": 2.6,
-   "txt": "Krishna MV to Mohammed irshad, 1 run",
-   "bat": "Mohammed irshad",
-   "bowl": "Krishna MV",
-   "tags": [],
-   "ts": 1797605268767
-  },
-  {
-   "k": "2-2.5",
-   "innings": 2,
-   "over": 2.5,
-   "txt": "Krishna MV to Mohammed irshad, leg byes, 2 runs",
-   "bat": "Mohammed irshad",
-   "bowl": "Krishna MV",
-   "tags": [],
-   "ts": 1797605204169
-  },
-  {
-   "k": "2-2.4",
-   "innings": 2,
-   "over": 2.4,
-   "txt": "Krishna MV to Mohammed irshad, 2 runs",
-   "bat": "Mohammed irshad",
-   "bowl": "Krishna MV",
-   "tags": [],
-   "ts": 1797605140216
-  },
-  {
-   "k": "2-2.3",
-   "innings": 2,
-   "over": 2.3,
-   "txt": "Krishna MV to Mohammed irshad, no run",
-   "bat": "Mohammed irshad",
-   "bowl": "Krishna MV",
-   "tags": [],
-   "ts": 1797605093832
-  },
-  {
-   "k": "2-2.2",
-   "innings": 2,
-   "over": 2.2,
-   "txt": "Krishna MV to Mohammed irshad, no run",
-   "bat": "Mohammed irshad",
-   "bowl": "Krishna MV",
-   "tags": [],
-   "ts": 1797605093196
-  },
-  {
-   "k": "2-2.1",
-   "innings": 2,
-   "over": 2.1,
-   "txt": "Krishna MV to Mohammed irshad, no run",
-   "bat": "Mohammed irshad",
-   "bowl": "Krishna MV",
-   "tags": [],
-   "ts": 1797605056274
-  },
-  {
-   "k": "2-1.6",
-   "innings": 2,
-   "over": 1.6,
-   "txt": "GM Atharva to Sayyid Mohammed Junaid, no run",
-   "bat": "Sayyid Mohammed Junaid",
-   "bowl": "GM Atharva",
-   "tags": [],
-   "ts": 1797604979050
+   "ts": 1797605799757
   }
  ],
  "posts": []
