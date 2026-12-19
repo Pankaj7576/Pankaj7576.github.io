@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-19T14:09:33+05:30",
- "generated_ist": "19 Dec, 02:09 PM IST",
+ "generated": "2026-12-19T14:19:40+05:30",
+ "generated_ist": "19 Dec, 02:19 PM IST",
  "match": {
   "id": "165721",
   "label": "TN vs MP",
@@ -9,7 +9,7 @@
   "venue": "Western Railway Ground",
   "city": "Rajkot",
   "state": "In Progress",
-  "status": "Madhya Pradesh need 288 runs",
+  "status": "Madhya Pradesh need 286 runs",
   "start": "9:00 AM",
   "day": "2026-12-19",
   "toss": {
@@ -37,6 +37,18 @@
  },
  "balls": [
   {
+   "k": "ov-9",
+   "innings": 2,
+   "over": 9.99,
+   "txt": "Over 9 — 0 3 0 L1 1 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 5,
+   "ts": 1797669556836
+  },
+  {
    "k": "ov-8",
    "innings": 2,
    "over": 8.99,
@@ -47,6 +59,36 @@
    "kind": "over",
    "runs": 6,
    "ts": 1797669483643
+  },
+  {
+   "k": "2-8.6",
+   "innings": 2,
+   "over": 8.6,
+   "txt": "Gurjapneet Singh to Shubham Sharma, no run",
+   "bat": "Shubham Sharma",
+   "bowl": "Gurjapneet Singh",
+   "tags": [],
+   "ts": 1797669556834
+  },
+  {
+   "k": "2-8.5",
+   "innings": 2,
+   "over": 8.5,
+   "txt": "Gurjapneet Singh to Yash Dubey, 1 run",
+   "bat": "Yash Dubey",
+   "bowl": "Gurjapneet Singh",
+   "tags": [],
+   "ts": 1797669555826
+  },
+  {
+   "k": "2-8.4",
+   "innings": 2,
+   "over": 8.4,
+   "txt": "Gurjapneet Singh to Shubham Sharma, leg byes, 1 run",
+   "bat": "Shubham Sharma",
+   "bowl": "Gurjapneet Singh",
+   "tags": [],
+   "ts": 1797669553039
   },
   {
    "k": "2-8.3",
@@ -247,36 +289,6 @@
     "4"
    ],
    "ts": 1797668878941
-  },
-  {
-   "k": "2-5.4",
-   "innings": 2,
-   "over": 5.4,
-   "txt": "Sonu Yadav to Yash Dubey, no run",
-   "bat": "Yash Dubey",
-   "bowl": "Sonu Yadav",
-   "tags": [],
-   "ts": 1797668876144
-  },
-  {
-   "k": "2-5.3",
-   "innings": 2,
-   "over": 5.3,
-   "txt": "Sonu Yadav to Yash Dubey, no run",
-   "bat": "Yash Dubey",
-   "bowl": "Sonu Yadav",
-   "tags": [],
-   "ts": 1797668875454
-  },
-  {
-   "k": "2-5.2",
-   "innings": 2,
-   "over": 5.2,
-   "txt": "Sonu Yadav to Yash Dubey, no run",
-   "bat": "Yash Dubey",
-   "bowl": "Sonu Yadav",
-   "tags": [],
-   "ts": 1797668874070
   }
  ],
  "posts": []

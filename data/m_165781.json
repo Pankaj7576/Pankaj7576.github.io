@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-19T14:09:44+05:30",
- "generated_ist": "19 Dec, 02:09 PM IST",
+ "generated": "2026-12-19T14:19:52+05:30",
+ "generated_ist": "19 Dec, 02:19 PM IST",
  "match": {
   "id": "165781",
   "label": "GUJ vs HYD",
@@ -9,7 +9,7 @@
   "venue": "KSCA Cricket (2) Ground",
   "city": "Alur",
   "state": "In Progress",
-  "status": "Hyderabad need 240 runs",
+  "status": "Hyderabad need 237 runs",
   "start": "9:00 AM",
   "day": "2026-12-19",
   "toss": {
@@ -37,15 +37,47 @@
  },
  "balls": [
   {
-   "k": "t-1797669060456",
+   "k": "t-1797669652297",
    "innings": 2,
    "over": 0.0,
-   "txt": "Rahul Radesh, right handed bat, comes to the crease",
-   "bat": "Rahul Radesh",
-   "bowl": "Nagwaswalla",
+   "txt": "Aarya Desai, right-arm off break, comes into the attack",
+   "bat": "Kodimela Himateja",
+   "bowl": "Aarya Desai",
    "tags": [],
    "kind": "text",
-   "ts": 1797669060456
+   "ts": 1797669652297
+  },
+  {
+   "k": "ov-10",
+   "innings": 2,
+   "over": 10.99,
+   "txt": "Over 10 — 0 1 0 0 0 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 2,
+   "ts": 1797669643648
+  },
+  {
+   "k": "2-10.2",
+   "innings": 2,
+   "over": 10.2,
+   "txt": "Aarya Desai to Rahul Radesh, 1 run",
+   "bat": "Rahul Radesh",
+   "bowl": "Aarya Desai",
+   "tags": [],
+   "ts": 1797669657960
+  },
+  {
+   "k": "2-10.1",
+   "innings": 2,
+   "over": 10.1,
+   "txt": "Aarya Desai to Kodimela Himateja, 1 run",
+   "bat": "Kodimela Himateja",
+   "bowl": "Aarya Desai",
+   "tags": [],
+   "ts": 1797669655194
   },
   {
    "k": "ov-9",
@@ -58,6 +90,36 @@
    "kind": "over",
    "runs": 8,
    "ts": 1797669463611
+  },
+  {
+   "k": "2-9.6",
+   "innings": 2,
+   "over": 9.6,
+   "txt": "Chintan Gaja to Kodimela Himateja, 1 run",
+   "bat": "Kodimela Himateja",
+   "bowl": "Chintan Gaja",
+   "tags": [],
+   "ts": 1797669643646
+  },
+  {
+   "k": "2-9.5",
+   "innings": 2,
+   "over": 9.5,
+   "txt": "Chintan Gaja to Kodimela Himateja, no run",
+   "bat": "Kodimela Himateja",
+   "bowl": "Chintan Gaja",
+   "tags": [],
+   "ts": 1797669640262
+  },
+  {
+   "k": "2-9.4",
+   "innings": 2,
+   "over": 9.4,
+   "txt": "Chintan Gaja to Kodimela Himateja, no run",
+   "bat": "Kodimela Himateja",
+   "bowl": "Chintan Gaja",
+   "tags": [],
+   "ts": 1797669639829
   },
   {
    "k": "2-9.3",
@@ -166,18 +228,6 @@
    "ts": 1797669459922
   },
   {
-   "k": "ov-7",
-   "innings": 2,
-   "over": 7.99,
-   "txt": "Over 7 — 4 4 W 0 0 0",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 8,
-   "ts": 1797669068799
-  },
-  {
    "k": "2-7.6",
    "innings": 2,
    "over": 7.6,
@@ -226,58 +276,6 @@
    "bowl": "Chintan Gaja",
    "tags": [],
    "ts": 1797669073156
-  },
-  {
-   "k": "2-7.1",
-   "innings": 2,
-   "over": 7.1,
-   "txt": "Chintan Gaja to Kodimela Himateja, no run",
-   "bat": "Kodimela Himateja",
-   "bowl": "Chintan Gaja",
-   "tags": [],
-   "ts": 1797669072814
-  },
-  {
-   "k": "2-6.6",
-   "innings": 2,
-   "over": 6.6,
-   "txt": "Nagwaswalla to Rahul Radesh, no run",
-   "bat": "Rahul Radesh",
-   "bowl": "Arzan Nagwaswalla",
-   "tags": [],
-   "ts": 1797669068797
-  },
-  {
-   "k": "2-6.5",
-   "innings": 2,
-   "over": 6.5,
-   "txt": "Nagwaswalla to Rahul Radesh, no run",
-   "bat": "Rahul Radesh",
-   "bowl": "Arzan Nagwaswalla",
-   "tags": [],
-   "ts": 1797669066900
-  },
-  {
-   "k": "2-6.4",
-   "innings": 2,
-   "over": 6.4,
-   "txt": "Nagwaswalla to Rahul Radesh, no run",
-   "bat": "Rahul Radesh",
-   "bowl": "Arzan Nagwaswalla",
-   "tags": [],
-   "ts": 1797669066518
-  },
-  {
-   "k": "2-6.3",
-   "innings": 2,
-   "over": 6.3,
-   "txt": "Nagwaswalla to Abhirath Reddy, out Caught by Japgyana Bhatt!! Abhirath Reddy c Japgyana Bhatt b Nagwaswalla 18(20) [4s-2 6s-1]",
-   "bat": "Abhirath Reddy",
-   "bowl": "Arzan Nagwaswalla",
-   "tags": [
-    "W"
-   ],
-   "ts": 1797669054716
   }
  ],
  "posts": []

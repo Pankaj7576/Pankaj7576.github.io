@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-19T14:09:43+05:30",
- "generated_ist": "19 Dec, 02:09 PM IST",
+ "generated": "2026-12-19T14:19:49+05:30",
+ "generated_ist": "19 Dec, 02:19 PM IST",
  "match": {
   "id": "165771",
   "label": "JK vs HAR",
@@ -9,7 +9,7 @@
   "venue": "KSCA Cricket Ground",
   "city": "Alur",
   "state": "In Progress",
-  "status": "Haryana need 215 runs",
+  "status": "Haryana need 204 runs",
   "start": "9:00 AM",
   "day": "2026-12-19",
   "toss": {
@@ -37,6 +37,18 @@
  },
  "balls": [
   {
+   "k": "ov-11",
+   "innings": 2,
+   "over": 11.99,
+   "txt": "Over 11 — 0 2 1 0 4 4",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 11,
+   "ts": 1797669739738
+  },
+  {
    "k": "ov-10",
    "innings": 2,
    "over": 10.99,
@@ -47,6 +59,60 @@
    "kind": "over",
    "runs": 6,
    "ts": 1797669545571
+  },
+  {
+   "k": "2-10.6",
+   "innings": 2,
+   "over": 10.6,
+   "txt": "Auqib Nabi to Yashvardhan Dalal, FOUR",
+   "bat": "Yashvardhan Dalal",
+   "bowl": "Auqib Nabi",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797669739736
+  },
+  {
+   "k": "2-10.5",
+   "innings": 2,
+   "over": 10.5,
+   "txt": "Auqib Nabi to Yashvardhan Dalal, FOUR",
+   "bat": "Yashvardhan Dalal",
+   "bowl": "Auqib Nabi",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797669736944
+  },
+  {
+   "k": "2-10.4",
+   "innings": 2,
+   "over": 10.4,
+   "txt": "Auqib Nabi to Yashvardhan Dalal, no run",
+   "bat": "Yashvardhan Dalal",
+   "bowl": "Auqib Nabi",
+   "tags": [],
+   "ts": 1797669734666
+  },
+  {
+   "k": "2-10.3",
+   "innings": 2,
+   "over": 10.3,
+   "txt": "Auqib Nabi to Himanshu Rana, 1 run",
+   "bat": "Himanshu Rana",
+   "bowl": "Auqib Nabi",
+   "tags": [],
+   "ts": 1797669552649
+  },
+  {
+   "k": "2-10.2",
+   "innings": 2,
+   "over": 10.2,
+   "txt": "Auqib Nabi to Himanshu Rana, 2 runs",
+   "bat": "Himanshu Rana",
+   "bowl": "Auqib Nabi",
+   "tags": [],
+   "ts": 1797669551161
   },
   {
    "k": "2-10.1",
@@ -207,18 +273,6 @@
    "ts": 1797669251947
   },
   {
-   "k": "ov-7",
-   "innings": 2,
-   "over": 7.99,
-   "txt": "Over 7 — 0 0 0 0 0 0",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 0,
-   "ts": 1797668708186
-  },
-  {
    "k": "2-7.6",
    "innings": 2,
    "over": 7.6,
@@ -237,56 +291,6 @@
    "bowl": "Sunil Kumar",
    "tags": [],
    "ts": 1797669247949
-  },
-  {
-   "k": "2-7.4",
-   "innings": 2,
-   "over": 7.4,
-   "txt": "Sunil Kumar to Yashvardhan Dalal, no run",
-   "bat": "Yashvardhan Dalal",
-   "bowl": "Sunil Kumar",
-   "tags": [],
-   "ts": 1797669245910
-  },
-  {
-   "k": "2-7.3",
-   "innings": 2,
-   "over": 7.3,
-   "txt": "Sunil Kumar to Yashvardhan Dalal, no run",
-   "bat": "Yashvardhan Dalal",
-   "bowl": "Sunil Kumar",
-   "tags": [],
-   "ts": 1797669245533
-  },
-  {
-   "k": "2-7.2",
-   "innings": 2,
-   "over": 7.2,
-   "txt": "Sunil Kumar to Yashvardhan Dalal, 2 runs",
-   "bat": "Yashvardhan Dalal",
-   "bowl": "Sunil Kumar",
-   "tags": [],
-   "ts": 1797668713127
-  },
-  {
-   "k": "2-7.1",
-   "innings": 2,
-   "over": 7.1,
-   "txt": "Sunil Kumar to Yashvardhan Dalal, no run",
-   "bat": "Yashvardhan Dalal",
-   "bowl": "Sunil Kumar",
-   "tags": [],
-   "ts": 1797668711964
-  },
-  {
-   "k": "2-6.6",
-   "innings": 2,
-   "over": 6.6,
-   "txt": "Auqib Nabi to Himanshu Rana, no run",
-   "bat": "Himanshu Rana",
-   "bowl": "Auqib Nabi",
-   "tags": [],
-   "ts": 1797668708184
   }
  ],
  "posts": []

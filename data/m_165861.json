@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-19T14:09:20+05:30",
- "generated_ist": "19 Dec, 02:09 PM IST",
+ "generated": "2026-12-19T14:19:37+05:30",
+ "generated_ist": "19 Dec, 02:19 PM IST",
  "match": {
   "id": "165861",
   "label": "BEN vs ODSA",
@@ -9,7 +9,7 @@
   "venue": "Taurian World School Ground",
   "city": "Ranchi",
   "state": "In Progress",
-  "status": "Odisha need 322 runs",
+  "status": "Odisha need 319 runs",
   "start": "8:45 AM",
   "day": "2026-12-19",
   "toss": {
@@ -59,15 +59,16 @@
    "ts": 1797669275637
   },
   {
-   "k": "t-1797669261985",
+   "k": "ov-13",
    "innings": 2,
-   "over": 0.0,
-   "txt": "Pradipta Pramanik, Left arm orthodox, comes into the attack",
-   "bat": "Swastik Samal",
-   "bowl": "Pradipta Pramanik",
+   "over": 13.99,
+   "txt": "Over 13 — 0 0 0 1 1 1",
+   "bat": "",
+   "bowl": "",
    "tags": [],
-   "kind": "text",
-   "ts": 1797669261985
+   "kind": "over",
+   "runs": 3,
+   "ts": 1797669585607
   },
   {
    "k": "ov-12",
@@ -80,6 +81,66 @@
    "kind": "over",
    "runs": 3,
    "ts": 1797669291563
+  },
+  {
+   "k": "2-12.6",
+   "innings": 2,
+   "over": 12.6,
+   "txt": "Pramanik to Om T Munde, 1 run",
+   "bat": "Om T Munde",
+   "bowl": "Pradipta Pramanik",
+   "tags": [],
+   "ts": 1797669585605
+  },
+  {
+   "k": "2-12.5",
+   "innings": 2,
+   "over": 12.5,
+   "txt": "Pramanik to Subhranshu Senapati, 1 run",
+   "bat": "Subhranshu Senapati",
+   "bowl": "Pradipta Pramanik",
+   "tags": [],
+   "ts": 1797669583385
+  },
+  {
+   "k": "2-12.4",
+   "innings": 2,
+   "over": 12.4,
+   "txt": "Pramanik to Om T Munde, 1 run",
+   "bat": "Om T Munde",
+   "bowl": "Pradipta Pramanik",
+   "tags": [],
+   "ts": 1797669582133
+  },
+  {
+   "k": "2-12.3",
+   "innings": 2,
+   "over": 12.3,
+   "txt": "Pramanik to Om T Munde, no run",
+   "bat": "Om T Munde",
+   "bowl": "Pradipta Pramanik",
+   "tags": [],
+   "ts": 1797669580955
+  },
+  {
+   "k": "2-12.2",
+   "innings": 2,
+   "over": 12.2,
+   "txt": "Pramanik to Om T Munde, no run",
+   "bat": "Om T Munde",
+   "bowl": "Pradipta Pramanik",
+   "tags": [],
+   "ts": 1797669580202
+  },
+  {
+   "k": "2-12.1",
+   "innings": 2,
+   "over": 12.1,
+   "txt": "Pramanik to Om T Munde, no run",
+   "bat": "Om T Munde",
+   "bowl": "Pradipta Pramanik",
+   "tags": [],
+   "ts": 1797669579284
   },
   {
    "k": "ov-11",
@@ -154,18 +215,6 @@
    "ts": 1797669286051
   },
   {
-   "k": "ov-10",
-   "innings": 2,
-   "over": 10.99,
-   "txt": "Over 10 — 1 6 0 1 4 0",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 12,
-   "ts": 1797669226887
-  },
-  {
    "k": "2-10.6",
    "innings": 2,
    "over": 10.6,
@@ -226,60 +275,6 @@
    "bowl": "Pradipta Pramanik",
    "tags": [],
    "ts": 1797669262850
-  },
-  {
-   "k": "2-9.6",
-   "innings": 2,
-   "over": 9.6,
-   "txt": "Sayan Ghosh to Om T Munde, no run",
-   "bat": "Om T Munde",
-   "bowl": "Sayan Ghosh",
-   "tags": [],
-   "ts": 1797669226885
-  },
-  {
-   "k": "2-9.5",
-   "innings": 2,
-   "over": 9.5,
-   "txt": "Sayan Ghosh to Om T Munde, FOUR",
-   "bat": "Om T Munde",
-   "bowl": "Sayan Ghosh",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797669226246
-  },
-  {
-   "k": "2-9.4",
-   "innings": 2,
-   "over": 9.4,
-   "txt": "Sayan Ghosh to Swastik Samal, 1 run",
-   "bat": "Swastik Samal",
-   "bowl": "Sayan Ghosh",
-   "tags": [],
-   "ts": 1797669223566
-  },
-  {
-   "k": "2-9.3",
-   "innings": 2,
-   "over": 9.3,
-   "txt": "Sayan Ghosh to Swastik Samal, no run",
-   "bat": "Swastik Samal",
-   "bowl": "Sayan Ghosh",
-   "tags": [],
-   "ts": 1797669221386
-  },
-  {
-   "k": "2-9.2",
-   "innings": 2,
-   "over": 9.2,
-   "txt": "Sayan Ghosh to Swastik Samal, SIX",
-   "bat": "Swastik Samal",
-   "bowl": "Sayan Ghosh",
-   "tags": [
-    "6"
-   ],
-   "ts": 1797669220320
   }
  ],
  "posts": []

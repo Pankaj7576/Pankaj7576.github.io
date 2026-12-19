@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-19T14:09:35+05:30",
- "generated_ist": "19 Dec, 02:09 PM IST",
+ "generated": "2026-12-19T14:19:41+05:30",
+ "generated_ist": "19 Dec, 02:19 PM IST",
  "match": {
   "id": "165731",
   "label": "BRD vs RLYS",
@@ -9,7 +9,7 @@
   "venue": "Niranjan Shah Stadium C",
   "city": "Rajkot",
   "state": "In Progress",
-  "status": "Railways need 246 runs",
+  "status": "Railways need 243 runs",
   "start": "9:00 AM",
   "day": "2026-12-19",
   "toss": {
@@ -37,6 +37,17 @@
  },
  "balls": [
   {
+   "k": "t-1797669718896",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Krunal Pandya [1.0-0-3-0] is back into the attack",
+   "bat": "Eshaan Goyal",
+   "bowl": "Krunal Pandya",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797669718896
+  },
+  {
    "k": "t-1797669231304",
    "innings": 2,
    "over": 0.0,
@@ -48,26 +59,88 @@
    "ts": 1797669231304
   },
   {
-   "k": "t-1797669219638",
+   "k": "ov-11",
    "innings": 2,
-   "over": 0.0,
-   "txt": "Eshaan Goyal, left handed bat, comes to the crease",
-   "bat": "Eshaan Goyal",
-   "bowl": "Atit Sheth",
+   "over": 11.99,
+   "txt": "Over 11 — 0 0 1 0 1 0",
+   "bat": "",
+   "bowl": "",
    "tags": [],
-   "kind": "text",
-   "ts": 1797669219638
+   "kind": "over",
+   "runs": 2,
+   "ts": 1797669729151
   },
   {
-   "k": "t-1797669216093",
+   "k": "ov-10",
    "innings": 2,
-   "over": 0.0,
-   "txt": "Atit Sheth to Jayant Lakhan, THATS OUT!! Caught!!",
-   "bat": "Jayant Lakhan",
-   "bowl": "Atit Sheth",
+   "over": 10.99,
+   "txt": "Over 10 — 1 1 0 0 1 0",
+   "bat": "",
+   "bowl": "",
    "tags": [],
-   "kind": "text",
-   "ts": 1797669216093
+   "kind": "over",
+   "runs": 3,
+   "ts": 1797669707143
+  },
+  {
+   "k": "2-10.6",
+   "innings": 2,
+   "over": 10.6,
+   "txt": "Krunal Pandya to Eshaan Goyal, no run",
+   "bat": "Eshaan Goyal",
+   "bowl": "Krunal Pandya",
+   "tags": [],
+   "ts": 1797669729149
+  },
+  {
+   "k": "2-10.5",
+   "innings": 2,
+   "over": 10.5,
+   "txt": "Krunal Pandya to Suraj Ahuja, 1 run",
+   "bat": "Suraj Ahuja",
+   "bowl": "Krunal Pandya",
+   "tags": [],
+   "ts": 1797669728511
+  },
+  {
+   "k": "2-10.4",
+   "innings": 2,
+   "over": 10.4,
+   "txt": "Krunal Pandya to Suraj Ahuja, no run",
+   "bat": "Suraj Ahuja",
+   "bowl": "Krunal Pandya",
+   "tags": [],
+   "ts": 1797669725858
+  },
+  {
+   "k": "2-10.3",
+   "innings": 2,
+   "over": 10.3,
+   "txt": "Krunal Pandya to Eshaan Goyal, 1 run",
+   "bat": "Eshaan Goyal",
+   "bowl": "Krunal Pandya",
+   "tags": [],
+   "ts": 1797669725125
+  },
+  {
+   "k": "2-10.2",
+   "innings": 2,
+   "over": 10.2,
+   "txt": "Krunal Pandya to Eshaan Goyal, no run",
+   "bat": "Eshaan Goyal",
+   "bowl": "Krunal Pandya",
+   "tags": [],
+   "ts": 1797669721438
+  },
+  {
+   "k": "2-10.1",
+   "innings": 2,
+   "over": 10.1,
+   "txt": "Krunal Pandya to Eshaan Goyal, no run",
+   "bat": "Eshaan Goyal",
+   "bowl": "Krunal Pandya",
+   "tags": [],
+   "ts": 1797669721048
   },
   {
    "k": "ov-9",
@@ -80,6 +153,26 @@
    "kind": "over",
    "runs": 6,
    "ts": 1797669532608
+  },
+  {
+   "k": "2-9.6",
+   "innings": 2,
+   "over": 9.6,
+   "txt": "Atit Sheth to Suraj Ahuja, no run",
+   "bat": "Suraj Ahuja",
+   "bowl": "Atit Sheth",
+   "tags": [],
+   "ts": 1797669707141
+  },
+  {
+   "k": "2-9.5",
+   "innings": 2,
+   "over": 9.5,
+   "txt": "Atit Sheth to Eshaan Goyal, 1 run",
+   "bat": "Eshaan Goyal",
+   "bowl": "Atit Sheth",
+   "tags": [],
+   "ts": 1797669706406
   },
   {
    "k": "2-9.4",
@@ -120,18 +213,6 @@
    "bowl": "Atit Sheth",
    "tags": [],
    "ts": 1797669535820
-  },
-  {
-   "k": "ov-8",
-   "innings": 2,
-   "over": 8.99,
-   "txt": "Over 8 — 0 0 0 W 0 0",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 0,
-   "ts": 1797669225715
   },
   {
    "k": "2-8.6",
@@ -194,90 +275,6 @@
     "4"
    ],
    "ts": 1797669233488
-  },
-  {
-   "k": "ov-7",
-   "innings": 2,
-   "over": 7.99,
-   "txt": "Over 7 — 1 0 2 0 0 L1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 4,
-   "ts": 1797668701477
-  },
-  {
-   "k": "2-7.6",
-   "innings": 2,
-   "over": 7.6,
-   "txt": "Atit Sheth to Eshaan Goyal, no run",
-   "bat": "Eshaan Goyal",
-   "bowl": "Atit Sheth",
-   "tags": [],
-   "ts": 1797669225713
-  },
-  {
-   "k": "2-7.5",
-   "innings": 2,
-   "over": 7.5,
-   "txt": "Atit Sheth to Eshaan Goyal, no run",
-   "bat": "Eshaan Goyal",
-   "bowl": "Atit Sheth",
-   "tags": [],
-   "ts": 1797669225398
-  },
-  {
-   "k": "2-7.4",
-   "innings": 2,
-   "over": 7.4,
-   "txt": "Atit Sheth to Jayant Lakhan, out Caught by Jitesh Sharma!! Jayant Lakhan c Jitesh Sharma b Atit Sheth 24(28) [4s-4]",
-   "bat": "Jayant Lakhan",
-   "bowl": "Atit Sheth",
-   "tags": [
-    "W"
-   ],
-   "ts": 1797669217424
-  },
-  {
-   "k": "2-7.3",
-   "innings": 2,
-   "over": 7.3,
-   "txt": "Atit Sheth to Jayant Lakhan, no run",
-   "bat": "Jayant Lakhan",
-   "bowl": "Atit Sheth",
-   "tags": [],
-   "ts": 1797669206768
-  },
-  {
-   "k": "2-7.2",
-   "innings": 2,
-   "over": 7.2,
-   "txt": "Atit Sheth to Jayant Lakhan, no run",
-   "bat": "Jayant Lakhan",
-   "bowl": "Atit Sheth",
-   "tags": [],
-   "ts": 1797669206452
-  },
-  {
-   "k": "2-7.1",
-   "innings": 2,
-   "over": 7.1,
-   "txt": "Atit Sheth to Jayant Lakhan, no run",
-   "bat": "Jayant Lakhan",
-   "bowl": "Atit Sheth",
-   "tags": [],
-   "ts": 1797669206117
-  },
-  {
-   "k": "2-6.6",
-   "innings": 2,
-   "over": 6.6,
-   "txt": "Krunal Pandya to Jayant Lakhan, leg byes, 1 run",
-   "bat": "Jayant Lakhan",
-   "bowl": "Krunal Pandya",
-   "tags": [],
-   "ts": 1797668701475
   }
  ],
  "posts": []

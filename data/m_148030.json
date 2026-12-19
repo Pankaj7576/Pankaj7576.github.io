@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-19T14:08:18+05:30",
- "generated_ist": "19 Dec, 02:08 PM IST",
+ "generated": "2026-12-19T14:19:10+05:30",
+ "generated_ist": "19 Dec, 02:19 PM IST",
  "match": {
   "id": "148030",
   "label": "ENG vs RSA",
@@ -9,7 +9,7 @@
   "venue": "The Wanderers Stadium",
   "city": "Johannesburg",
   "state": "In Progress",
-  "status": "Day 3: 1st Session - England lead by 327 runs",
+  "status": "Day 3: 1st Session - England lead by 343 runs",
   "start": "1:30 PM",
   "day": "2026-12-17",
   "toss": {
@@ -37,26 +37,145 @@
  },
  "balls": [
   {
-   "k": "t-1797669223295",
+   "k": "t-1797670047934",
    "innings": 3,
    "over": 0.0,
-   "txt": "Dan Lawrence, right handed bat, comes to the crease",
+   "txt": "Anrich Nortje [3.0-0-15-1] is back into the attack",
+   "bat": "Joe Root",
+   "bowl": "Anrich Nortje",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797670047934
+  },
+  {
+   "k": "t-1797669696642",
+   "innings": 3,
+   "over": 0.0,
+   "txt": "Round the wicket to Lawrence",
+   "bat": "ENG",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797669696642
+  },
+  {
+   "k": "t-1797669636135",
+   "innings": 3,
+   "over": 0.0,
+   "txt": "Back over the wicket",
+   "bat": "ENG",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797669636135
+  },
+  {
+   "k": "ov-30",
+   "innings": 3,
+   "over": 30.99,
+   "txt": "Over 30 — 0 0 0 0 0 2",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 2,
+   "ts": 1797669983141
+  },
+  {
+   "k": "3-30.2",
+   "innings": 3,
+   "over": 30.2,
+   "txt": "Anrich Nortje to Joe Root, FOUR, now all along the ground. Root showing different varieties of the cut shot.",
+   "bat": "Joe Root",
+   "bowl": "Anrich Nortje",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797670098295
+  },
+  {
+   "k": "3-30.1",
+   "innings": 3,
+   "over": 30.1,
+   "txt": "Anrich Nortje to Joe Root, FOUR, Nortje is greeted with a boundary. That is a top shot. Short of length outside off, but the ball was bouncing, so Root arches back and cuts it over the gully region. He went up and over intentionally",
+   "bat": "Joe Root",
+   "bowl": "Anrich Nortje",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797670053491
+  },
+  {
+   "k": "ov-29",
+   "innings": 3,
+   "over": 29.99,
+   "txt": "Over 29 — 0 0 4 0 1 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 6,
+   "ts": 1797669699595
+  },
+  {
+   "k": "3-29.6",
+   "innings": 3,
+   "over": 29.6,
+   "txt": "Kagiso Rabada to Dan Lawrence, 2 runs, 143.2ks full and slanting in, Lawrence clips it in front of square and picks up a brace",
    "bat": "Dan Lawrence",
    "bowl": "Kagiso Rabada",
    "tags": [],
-   "kind": "text",
-   "ts": 1797669223295
+   "ts": 1797669983139
   },
   {
-   "k": "t-1797669126592",
+   "k": "3-29.5",
    "innings": 3,
-   "over": 0.0,
-   "txt": "Kagiso Rabada to Harry Brook, THATS OUT!! Caught!!",
-   "bat": "Harry Brook",
+   "over": 29.5,
+   "txt": "Kagiso Rabada to Dan Lawrence, no run, on a length and outside off, Lawrence judges it well and shoulders arms",
+   "bat": "Dan Lawrence",
    "bowl": "Kagiso Rabada",
    "tags": [],
-   "kind": "text",
-   "ts": 1797669126592
+   "ts": 1797669937850
+  },
+  {
+   "k": "3-29.4",
+   "innings": 3,
+   "over": 29.4,
+   "txt": "Kagiso Rabada to Dan Lawrence, no run, strays down leg, Lawrence stays inside the line and misses the glance",
+   "bat": "Dan Lawrence",
+   "bowl": "Kagiso Rabada",
+   "tags": [],
+   "ts": 1797669902329
+  },
+  {
+   "k": "3-29.3",
+   "innings": 3,
+   "over": 29.3,
+   "txt": "Kagiso Rabada to Dan Lawrence, no run, uhhh! He's mixing it up nicely. 142.2ks fuller than good length, the line is around off and Lawrence thinks he has to play, prods across to defend and the ball whizzes past the outside edge",
+   "bat": "Dan Lawrence",
+   "bowl": "Kagiso Rabada",
+   "tags": [],
+   "ts": 1797669861559
+  },
+  {
+   "k": "3-29.2",
+   "innings": 3,
+   "over": 29.2,
+   "txt": "Kagiso Rabada to Dan Lawrence, no run, that's a good leave. Back of a length and in the corridor, Lawrence lifts his bat and lets it go",
+   "bat": "Dan Lawrence",
+   "bowl": "Kagiso Rabada",
+   "tags": [],
+   "ts": 1797669829448
+  },
+  {
+   "k": "3-29.1",
+   "innings": 3,
+   "over": 29.1,
+   "txt": "Kagiso Rabada to Dan Lawrence, no run, 137.1ks bouncer outside off, Lawrence ducks and sways out of the line",
+   "bat": "Dan Lawrence",
+   "bowl": "Kagiso Rabada",
+   "tags": [],
+   "ts": 1797669796128
   },
   {
    "k": "ov-28",
@@ -71,22 +190,72 @@
    "ts": 1797669419657
   },
   {
-   "k": "ov-27",
+   "k": "3-28.6",
    "innings": 3,
-   "over": 27.99,
-   "txt": "Over 27 — 0 L1 0 0 0 0",
-   "bat": "",
-   "bowl": "",
+   "over": 28.6,
+   "txt": "Marco Jansen to Dan Lawrence, 1 run, 140.1ks yorker length around off, Lawrence digs it out to mid-wicket and gets off the mark",
+   "bat": "Dan Lawrence",
+   "bowl": "Marco Jansen",
    "tags": [],
-   "kind": "over",
-   "runs": 1,
-   "ts": 1797669072403
+   "ts": 1797669699593
+  },
+  {
+   "k": "3-28.5",
+   "innings": 3,
+   "over": 28.5,
+   "txt": "Marco Jansen to Joe Root, 1 run, 137.7ks fuller and slanted across, Root presses forward and drives in front of square. Bavuma keeps it to a single",
+   "bat": "Joe Root",
+   "bowl": "Marco Jansen",
+   "tags": [],
+   "ts": 1797669641601
+  },
+  {
+   "k": "3-28.4",
+   "innings": 3,
+   "over": 28.4,
+   "txt": "Marco Jansen to Joe Root, no run, 134.6ks back of a length angling in, Root defends with soft hands in front of mid-wicket",
+   "bat": "Joe Root",
+   "bowl": "Marco Jansen",
+   "tags": [],
+   "ts": 1797669595489
+  },
+  {
+   "k": "3-28.3",
+   "innings": 3,
+   "over": 28.3,
+   "txt": "Marco Jansen to Joe Root, FOUR, shot! Scrambled seam delivery, it is on a length and outside off, Root gets on top of the bounce and square drives it through point. That's a classical square drive which we don't see much these days..",
+   "bat": "Joe Root",
+   "bowl": "Marco Jansen",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797669554241
+  },
+  {
+   "k": "3-28.2",
+   "innings": 3,
+   "over": 28.2,
+   "txt": "Marco Jansen to Joe Root, no run, 133.2ks back of a length outside off, Root leaves",
+   "bat": "Joe Root",
+   "bowl": "Marco Jansen",
+   "tags": [],
+   "ts": 1797669514140
+  },
+  {
+   "k": "3-28.1",
+   "innings": 3,
+   "over": 28.1,
+   "txt": "Marco Jansen to Joe Root, no run, 132.3ks short of length around off, Root rides the bounce and guides it to gully",
+   "bat": "Joe Root",
+   "bowl": "Marco Jansen",
+   "tags": [],
+   "ts": 1797669476528
   },
   {
    "k": "3-27.6",
    "innings": 3,
    "over": 27.6,
-   "txt": "Kagiso Rabada to Dan Lawrence, no run, edged and safe. He's asking questions. 143.3ks good length ball in the channel, Lawrence prods forward to defend but the extra bounce on the surface makes the ball hit the shoulder of the bat, goes on the bounce towards gully",
+   "txt": "Kagiso Rabada to Dan Lawrence, no run, edged and safe. He's asking questions. 143.3ks good length ball in the channel, Lawrence prods forward to defend but the extra bounce on the surface makes the ball hit the shoulder of the bat, goes on the bounce towards gully where Harmer makes a diving stop",
    "bat": "Dan Lawrence",
    "bowl": "Kagiso Rabada",
    "tags": [],
@@ -111,170 +280,6 @@
    "bowl": "Kagiso Rabada",
    "tags": [],
    "ts": 1797669348164
-  },
-  {
-   "k": "3-27.3",
-   "innings": 3,
-   "over": 27.3,
-   "txt": "Kagiso Rabada to Dan Lawrence, no run, spears it into the blockhole, the line is close to off and Lawrence jams it to mid-on",
-   "bat": "Dan Lawrence",
-   "bowl": "Kagiso Rabada",
-   "tags": [],
-   "ts": 1797669312664
-  },
-  {
-   "k": "3-27.2",
-   "innings": 3,
-   "over": 27.2,
-   "txt": "Kagiso Rabada to Dan Lawrence, no run, 142.5ks fullish delivery around off, Lawrence inside halves the block to square leg",
-   "bat": "Dan Lawrence",
-   "bowl": "Kagiso Rabada",
-   "tags": [],
-   "ts": 1797669279135
-  },
-  {
-   "k": "3-27.1",
-   "innings": 3,
-   "over": 27.1,
-   "txt": "Kagiso Rabada to Harry Brook, out Caught by Ryan Rickelton!! First wicket for KG in the Test, and it is the big one of Brook. But what was Brook trying to do? Yes, he is adventurous but this was plain ugly. He runs down the pitch, stays leg-side and KG spots him coming, follows and cramps him for room, Brook is in no man's land and has a tentative poke, the outside edge flies over the stumps and Ryan Rickelton takes his second catch of the day. KG is chuffed and South Africa are fighting back in this morning session. Harry Brook c Ryan Rickelton b Kagiso Rabada 9(13) [4s-2]",
-   "bat": "Harry Brook",
-   "bowl": "Kagiso Rabada",
-   "tags": [
-    "W"
-   ],
-   "ts": 1797669128374
-  },
-  {
-   "k": "ov-26",
-   "innings": 3,
-   "over": 26.99,
-   "txt": "Over 26 — 0 0 0 0 0 0",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 0,
-   "ts": 1797668770547
-  },
-  {
-   "k": "3-26.6",
-   "innings": 3,
-   "over": 26.6,
-   "txt": "Marco Jansen to Joe Root, no run, on a length and angling in, Root prods forward and blocks it on top of the bounce",
-   "bat": "Joe Root",
-   "bowl": "Marco Jansen",
-   "tags": [],
-   "ts": 1797669072401
-  },
-  {
-   "k": "3-26.5",
-   "innings": 3,
-   "over": 26.5,
-   "txt": "Marco Jansen to Joe Root, no run, ouch! Jansen is getting some awkward bounce. Once again the ball climbs more than Root expected, he was shaping to block but the ball goes past his bat and glove, hits him on the right bicep and rolls to the slip cordon",
-   "bat": "Joe Root",
-   "bowl": "Marco Jansen",
-   "tags": [],
-   "ts": 1797669035645
-  },
-  {
-   "k": "3-26.4",
-   "innings": 3,
-   "over": 26.4,
-   "txt": "Marco Jansen to Joe Root, no run, 137.6ks bit of extra lift from back of a length, Root is taken by surprise and fends it off the glove to mid-wicket",
-   "bat": "Joe Root",
-   "bowl": "Marco Jansen",
-   "tags": [],
-   "ts": 1797668998035
-  },
-  {
-   "k": "3-26.3",
-   "innings": 3,
-   "over": 26.3,
-   "txt": "Marco Jansen to Joe Root, no run, 137.9ks fuller than good length, Root leans across and pushes it to cover",
-   "bat": "Joe Root",
-   "bowl": "Marco Jansen",
-   "tags": [],
-   "ts": 1797668961303
-  },
-  {
-   "k": "3-26.2",
-   "innings": 3,
-   "over": 26.2,
-   "txt": "Marco Jansen to Harry Brook, leg byes, 1 run, 137.3ks angling down leg, Brook misses the glance and the ball deflects off the pad",
-   "bat": "Harry Brook",
-   "bowl": "Marco Jansen",
-   "tags": [],
-   "ts": 1797668933632
-  },
-  {
-   "k": "3-26.1",
-   "innings": 3,
-   "over": 26.1,
-   "txt": "Marco Jansen to Harry Brook, no run, 130.3ks short of length around off, Brook stays leg-side and directs it square. Pretorius dives near point and stops the single",
-   "bat": "Harry Brook",
-   "bowl": "Marco Jansen",
-   "tags": [],
-   "ts": 1797668857747
-  },
-  {
-   "k": "3-25.6",
-   "innings": 3,
-   "over": 25.6,
-   "txt": "Kagiso Rabada to Joe Root, no run, uhhh! That's a nothing shot from Root. He tries to steer a back of a length delivery that's too close to him, the bounce on the surface takes it over the outside edge",
-   "bat": "Joe Root",
-   "bowl": "Kagiso Rabada",
-   "tags": [],
-   "ts": 1797668770545
-  },
-  {
-   "k": "3-25.5",
-   "innings": 3,
-   "over": 25.5,
-   "txt": "Kagiso Rabada to Joe Root, no run, 147.3ks full and angling in, Root turns it wristily to mid-on",
-   "bat": "Joe Root",
-   "bowl": "Kagiso Rabada",
-   "tags": [],
-   "ts": 1797668738448
-  },
-  {
-   "k": "3-25.4",
-   "innings": 3,
-   "over": 25.4,
-   "txt": "Kagiso Rabada to Joe Root, no run, 142.5ks back of a length around off, Root opens the bat face and guides it to backward point",
-   "bat": "Joe Root",
-   "bowl": "Kagiso Rabada",
-   "tags": [],
-   "ts": 1797668700382
-  },
-  {
-   "k": "3-25.3",
-   "innings": 3,
-   "over": 25.3,
-   "txt": "Kagiso Rabada to Joe Root, no run, 142.9ks on a length and close to off, Root defends with the bat and pad together",
-   "bat": "Joe Root",
-   "bowl": "Kagiso Rabada",
-   "tags": [],
-   "ts": 1797668661701
-  },
-  {
-   "k": "3-25.2",
-   "innings": 3,
-   "over": 25.2,
-   "txt": "Kagiso Rabada to Joe Root, no run, 138.7ks good length ball around off, Root blocks with the head on top of the ball",
-   "bat": "Joe Root",
-   "bowl": "Kagiso Rabada",
-   "tags": [],
-   "ts": 1797668627736
-  },
-  {
-   "k": "3-25.1",
-   "innings": 3,
-   "over": 25.1,
-   "txt": "Kagiso Rabada to Joe Root, no run, back of a length outside off, Root goes feeling for the ball before withdrawing his bat inside the line",
-   "bat": "Joe Root",
-   "bowl": "Kagiso Rabada",
-   "tags": [],
-   "ts": 1797668592992
   }
  ],
  "posts": []

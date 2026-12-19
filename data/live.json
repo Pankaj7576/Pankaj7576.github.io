@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-19T14:18:08+05:30",
- "generated_ist": "19 Dec, 02:18 PM IST",
+ "generated": "2026-12-19T14:21:05+05:30",
+ "generated_ist": "19 Dec, 02:21 PM IST",
  "match": {
   "id": "151635",
   "label": "IND vs SL",
@@ -36,6 +36,28 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1797670127884",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Apoorva : India could have chosen to bat first to challenge their own bowlers; since the series was on the line, it was also an opportunity to see how the bowlers would perform under pressure.",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797670127884
+  },
+  {
+   "k": "t-1797670087680",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Manjesh: I think if Sundar isn't going to bowl around 7-8 overs per match, Naman Dhir should be preferred in the upcoming series.",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797670087680
+  },
   {
    "k": "t-1797669453717",
    "innings": 1,
@@ -223,6 +245,46 @@
    "kind": "over",
    "runs": 7,
    "ts": 1797669982470
+  },
+  {
+   "k": "1-3.4",
+   "innings": 1,
+   "over": 3.4,
+   "txt": "Mohammed Siraj to Pathum Nissanka, no run",
+   "bat": "Pathum Nissanka",
+   "bowl": "Mohammed Siraj",
+   "tags": [],
+   "ts": 1797670166626
+  },
+  {
+   "k": "1-3.3",
+   "innings": 1,
+   "over": 3.3,
+   "txt": "Mohammed Siraj to Pathum Nissanka, no run",
+   "bat": "Pathum Nissanka",
+   "bowl": "Mohammed Siraj",
+   "tags": [],
+   "ts": 1797670127883
+  },
+  {
+   "k": "1-3.2",
+   "innings": 1,
+   "over": 3.2,
+   "txt": "Mohammed Siraj to Kamindu Mendis, 1 run, inside edge now through backward square leg. Short of a length delivery on the stumps, Kamindu wanted to defend",
+   "bat": "Kamindu Mendis",
+   "bowl": "Mohammed Siraj",
+   "tags": [],
+   "ts": 1797670087679
+  },
+  {
+   "k": "1-3.1",
+   "innings": 1,
+   "over": 3.1,
+   "txt": "Mohammed Siraj to Kamindu Mendis, no run, beaten! Short of a length delivery outside off stump, Kamindu plays inside the line and misses",
+   "bat": "Kamindu Mendis",
+   "bowl": "Mohammed Siraj",
+   "tags": [],
+   "ts": 1797670050644
   },
   {
    "k": "ov-2",
@@ -457,46 +519,46 @@
   {
    "team": "Sri Lanka",
    "short": "SL",
-   "runs": 22,
+   "runs": 23,
    "wickets": 0,
-   "overs": 2.5,
-   "rr": 7.76,
+   "overs": 3.3,
+   "rr": 6.57,
    "batting": [
     {
      "name": "Pathum Nissanka",
      "out": "batting",
      "runs": 19,
-     "balls": 14,
+     "balls": 16,
      "fours": 3,
      "sixes": 0,
-     "sr": 135.71
+     "sr": 118.75
     },
     {
      "name": "Kamindu Mendis",
      "out": "batting",
-     "runs": 3,
-     "balls": 3,
+     "runs": 4,
+     "balls": 5,
      "fours": 0,
      "sixes": 0,
-     "sr": 100
+     "sr": 80
     }
    ],
    "bowling": [
     {
      "name": "Jasprit Bumrah",
-     "overs": 1.5,
+     "overs": 2,
      "maidens": 0,
      "runs": 12,
      "wickets": 0,
-     "econ": 6.5
+     "econ": 6
     },
     {
      "name": "Mohammed Siraj",
-     "overs": 1,
+     "overs": 1.3,
      "maidens": 0,
-     "runs": 10,
+     "runs": 11,
      "wickets": 0,
-     "econ": 10
+     "econ": 7.3
     }
    ],
    "fow": [],

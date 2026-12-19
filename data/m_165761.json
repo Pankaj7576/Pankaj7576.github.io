@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-19T14:09:41+05:30",
- "generated_ist": "19 Dec, 02:09 PM IST",
+ "generated": "2026-12-19T14:19:47+05:30",
+ "generated_ist": "19 Dec, 02:19 PM IST",
  "match": {
   "id": "165761",
   "label": "SER vs SAUR",
@@ -9,7 +9,7 @@
   "venue": "M. Chinnaswamy Stadium",
   "city": "Bengaluru",
   "state": "In Progress",
-  "status": "Saurashtra need 289 runs",
+  "status": "Saurashtra need 282 runs",
   "start": "9:00 AM",
   "day": "2026-12-19",
   "toss": {
@@ -37,17 +37,6 @@
  },
  "balls": [
   {
-   "k": "t-1797669429972",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Sammar Gajjar, left handed bat, comes to the crease",
-   "bat": "Sammar Gajjar",
-   "bowl": "S Pandey",
-   "tags": [],
-   "kind": "text",
-   "ts": 1797669429972
-  },
-  {
    "k": "ov-10",
    "innings": 2,
    "over": 10.99,
@@ -58,6 +47,58 @@
    "kind": "over",
    "runs": 5,
    "ts": 1797669481685
+  },
+  {
+   "k": "2-10.5",
+   "innings": 2,
+   "over": 10.5,
+   "txt": "S Pandey to Prerak Mankad, 1 run",
+   "bat": "Prerak Mankad",
+   "bowl": "Sachidanand Pandey",
+   "tags": [],
+   "ts": 1797670165291
+  },
+  {
+   "k": "2-10.4",
+   "innings": 2,
+   "over": 10.4,
+   "txt": "S Pandey to Prerak Mankad, FOUR",
+   "bat": "Prerak Mankad",
+   "bowl": "Sachidanand Pandey",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797670163768
+  },
+  {
+   "k": "2-10.3",
+   "innings": 2,
+   "over": 10.3,
+   "txt": "S Pandey to Sammar Gajjar, 1 run",
+   "bat": "Sammar Gajjar",
+   "bowl": "Sachidanand Pandey",
+   "tags": [],
+   "ts": 1797670162306
+  },
+  {
+   "k": "2-10.2",
+   "innings": 2,
+   "over": 10.2,
+   "txt": "S Pandey to Sammar Gajjar, no run",
+   "bat": "Sammar Gajjar",
+   "bowl": "Sachidanand Pandey",
+   "tags": [],
+   "ts": 1797670160565
+  },
+  {
+   "k": "2-10.1",
+   "innings": 2,
+   "over": 10.1,
+   "txt": "S Pandey to Prerak Mankad, 1 run",
+   "bat": "Prerak Mankad",
+   "bowl": "Sachidanand Pandey",
+   "tags": [],
+   "ts": 1797670159746
   },
   {
    "k": "ov-9",
@@ -206,18 +247,6 @@
    "ts": 1797669460530
   },
   {
-   "k": "ov-7",
-   "innings": 2,
-   "over": 7.99,
-   "txt": "Over 7 — 0 0 0 1 W 0",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 1,
-   "ts": 1797669442863
-  },
-  {
    "k": "2-7.6",
    "innings": 2,
    "over": 7.6,
@@ -246,46 +275,6 @@
    "bowl": "Mohit Kumar",
    "tags": [],
    "ts": 1797669450594
-  },
-  {
-   "k": "2-7.3",
-   "innings": 2,
-   "over": 7.3,
-   "txt": "Mohit Kumar to Sammar Gajjar, 1 run",
-   "bat": "Sammar Gajjar",
-   "bowl": "Mohit Kumar",
-   "tags": [],
-   "ts": 1797669449761
-  },
-  {
-   "k": "2-7.2",
-   "innings": 2,
-   "over": 7.2,
-   "txt": "Mohit Kumar to Sammar Gajjar, no run",
-   "bat": "Sammar Gajjar",
-   "bowl": "Mohit Kumar",
-   "tags": [],
-   "ts": 1797669448230
-  },
-  {
-   "k": "2-7.1",
-   "innings": 2,
-   "over": 7.1,
-   "txt": "Mohit Kumar to Prerak Mankad, 1 run",
-   "bat": "Prerak Mankad",
-   "bowl": "Mohit Kumar",
-   "tags": [],
-   "ts": 1797669447419
-  },
-  {
-   "k": "2-6.6",
-   "innings": 2,
-   "over": 6.6,
-   "txt": "S Pandey to Sammar Gajjar, no run",
-   "bat": "Sammar Gajjar",
-   "bowl": "Sachidanand Pandey",
-   "tags": [],
-   "ts": 1797669442861
   }
  ],
  "posts": []

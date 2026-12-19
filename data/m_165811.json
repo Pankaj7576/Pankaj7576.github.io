@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-19T14:09:26+05:30",
- "generated_ist": "19 Dec, 02:09 PM IST",
+ "generated": "2026-12-19T14:19:58+05:30",
+ "generated_ist": "19 Dec, 02:19 PM IST",
  "match": {
   "id": "165811",
   "label": "MAH vs PUN",
@@ -9,7 +9,7 @@
   "venue": "Gujarat College Ground",
   "city": "Ahmedabad",
   "state": "In Progress",
-  "status": "Punjab need 263 runs",
+  "status": "Punjab need 246 runs",
   "start": "9:00 AM",
   "day": "2026-12-19",
   "toss": {
@@ -37,37 +37,153 @@
  },
  "balls": [
   {
-   "k": "t-1797669499145",
+   "k": "t-1797669972665",
    "innings": 2,
    "over": 0.0,
-   "txt": "Tanay Sanghvi, right-arm medium, comes into the attack",
+   "txt": "Vicky Ostwal, Left arm orthodox, comes into the attack",
+   "bat": "Uday Saharan",
+   "bowl": "Vicky Ostwal",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797669972665
+  },
+  {
+   "k": "ov-11",
+   "innings": 2,
+   "over": 11.99,
+   "txt": "Over 11 — 1 0 0 1 0 4",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 6,
+   "ts": 1797669989045
+  },
+  {
+   "k": "2-11.5",
+   "innings": 2,
+   "over": 11.5,
+   "txt": "Tanay Sanghvi to Uday Saharan, 1 run",
+   "bat": "Uday Saharan",
+   "bowl": "Tanay Sanghvi",
+   "tags": [],
+   "ts": 1797670100386
+  },
+  {
+   "k": "2-11.4",
+   "innings": 2,
+   "over": 11.4,
+   "txt": "Tanay Sanghvi to Uday Saharan, no run",
+   "bat": "Uday Saharan",
+   "bowl": "Tanay Sanghvi",
+   "tags": [],
+   "ts": 1797670097038
+  },
+  {
+   "k": "2-11.3",
+   "innings": 2,
+   "over": 11.3,
+   "txt": "Tanay Sanghvi to Uday Saharan, no run",
+   "bat": "Uday Saharan",
+   "bowl": "Tanay Sanghvi",
+   "tags": [],
+   "ts": 1797670094847
+  },
+  {
+   "k": "2-11.2",
+   "innings": 2,
+   "over": 11.2,
+   "txt": "Tanay Sanghvi to Anmolpreet Singh, 1 run",
    "bat": "Anmolpreet Singh",
    "bowl": "Tanay Sanghvi",
    "tags": [],
-   "kind": "text",
-   "ts": 1797669499145
+   "ts": 1797670091698
   },
   {
-   "k": "t-1797668812447",
+   "k": "2-11.1",
    "innings": 2,
-   "over": 0.0,
-   "txt": "Uday Saharan, right handed bat, comes to the crease",
+   "over": 11.1,
+   "txt": "Tanay Sanghvi to Anmolpreet Singh, FOUR",
    "bat": "Anmolpreet Singh",
-   "bowl": "Pradeep Dadhe",
-   "tags": [],
-   "kind": "text",
-   "ts": 1797668812447
+   "bowl": "Tanay Sanghvi",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797670088353
   },
   {
-   "k": "t-1797668807938",
+   "k": "ov-10",
    "innings": 2,
-   "over": 0.0,
-   "txt": "Mukesh Choudhary to Arjun Rajput, THATS OUT!! Caught!!",
-   "bat": "Arjun Rajput",
-   "bowl": "Mukesh Choudhary",
+   "over": 10.99,
+   "txt": "Over 10 — 4 0 0 0 1 0",
+   "bat": "",
+   "bowl": "",
    "tags": [],
-   "kind": "text",
-   "ts": 1797668807938
+   "kind": "over",
+   "runs": 5,
+   "ts": 1797669956076
+  },
+  {
+   "k": "2-10.6",
+   "innings": 2,
+   "over": 10.6,
+   "txt": "Vicky Ostwal to Uday Saharan, FOUR",
+   "bat": "Uday Saharan",
+   "bowl": "Vicky Ostwal",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797669989043
+  },
+  {
+   "k": "2-10.5",
+   "innings": 2,
+   "over": 10.5,
+   "txt": "Vicky Ostwal to Uday Saharan, no run",
+   "bat": "Uday Saharan",
+   "bowl": "Vicky Ostwal",
+   "tags": [],
+   "ts": 1797669984657
+  },
+  {
+   "k": "2-10.4",
+   "innings": 2,
+   "over": 10.4,
+   "txt": "Vicky Ostwal to Anmolpreet Singh, 1 run",
+   "bat": "Anmolpreet Singh",
+   "bowl": "Vicky Ostwal",
+   "tags": [],
+   "ts": 1797669981525
+  },
+  {
+   "k": "2-10.3",
+   "innings": 2,
+   "over": 10.3,
+   "txt": "Vicky Ostwal to Anmolpreet Singh, no run",
+   "bat": "Anmolpreet Singh",
+   "bowl": "Vicky Ostwal",
+   "tags": [],
+   "ts": 1797669978564
+  },
+  {
+   "k": "2-10.2",
+   "innings": 2,
+   "over": 10.2,
+   "txt": "Vicky Ostwal to Anmolpreet Singh, no run",
+   "bat": "Anmolpreet Singh",
+   "bowl": "Vicky Ostwal",
+   "tags": [],
+   "ts": 1797669977292
+  },
+  {
+   "k": "2-10.1",
+   "innings": 2,
+   "over": 10.1,
+   "txt": "Vicky Ostwal to Uday Saharan, 1 run",
+   "bat": "Uday Saharan",
+   "bowl": "Vicky Ostwal",
+   "tags": [],
+   "ts": 1797669975838
   },
   {
    "k": "ov-9",
@@ -82,16 +198,66 @@
    "ts": 1797669530478
   },
   {
-   "k": "ov-8",
+   "k": "2-9.6",
    "innings": 2,
-   "over": 8.99,
-   "txt": "Over 8 — 4 1 1 0",
-   "bat": "",
-   "bowl": "",
+   "over": 9.6,
+   "txt": "Tanay Sanghvi to Anmolpreet Singh, no run",
+   "bat": "Anmolpreet Singh",
+   "bowl": "Tanay Sanghvi",
    "tags": [],
-   "kind": "over",
-   "runs": 6,
-   "ts": 1797669515302
+   "ts": 1797669956074
+  },
+  {
+   "k": "2-9.5",
+   "innings": 2,
+   "over": 9.5,
+   "txt": "Tanay Sanghvi to Uday Saharan, 1 run",
+   "bat": "Uday Saharan",
+   "bowl": "Tanay Sanghvi",
+   "tags": [],
+   "ts": 1797669951431
+  },
+  {
+   "k": "2-9.4",
+   "innings": 2,
+   "over": 9.4,
+   "txt": "Tanay Sanghvi to Uday Saharan, no run",
+   "bat": "Uday Saharan",
+   "bowl": "Tanay Sanghvi",
+   "tags": [],
+   "ts": 1797669947461
+  },
+  {
+   "k": "2-9.3",
+   "innings": 2,
+   "over": 9.3,
+   "txt": "Tanay Sanghvi to Uday Saharan, no run",
+   "bat": "Uday Saharan",
+   "bowl": "Tanay Sanghvi",
+   "tags": [],
+   "ts": 1797669945735
+  },
+  {
+   "k": "2-9.2",
+   "innings": 2,
+   "over": 9.2,
+   "txt": "Tanay Sanghvi to Uday Saharan, no run",
+   "bat": "Uday Saharan",
+   "bowl": "Tanay Sanghvi",
+   "tags": [],
+   "ts": 1797669943836
+  },
+  {
+   "k": "2-9.1",
+   "innings": 2,
+   "over": 9.1,
+   "txt": "Tanay Sanghvi to Uday Saharan, FOUR",
+   "bat": "Uday Saharan",
+   "bowl": "Tanay Sanghvi",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797669941889
   },
   {
    "k": "2-8.6",
@@ -114,166 +280,6 @@
    "bowl": "Mukesh Choudhary",
    "tags": [],
    "ts": 1797669526580
-  },
-  {
-   "k": "2-8.4",
-   "innings": 2,
-   "over": 8.4,
-   "txt": "Mukesh Choudhary to Uday Saharan, no run",
-   "bat": "Uday Saharan",
-   "bowl": "Mukesh Choudhary",
-   "tags": [],
-   "ts": 1797669524795
-  },
-  {
-   "k": "2-8.3",
-   "innings": 2,
-   "over": 8.3,
-   "txt": "Mukesh Choudhary to Anmolpreet Singh, 1 run",
-   "bat": "Anmolpreet Singh",
-   "bowl": "Mukesh Choudhary",
-   "tags": [],
-   "ts": 1797669523857
-  },
-  {
-   "k": "2-8.2",
-   "innings": 2,
-   "over": 8.2,
-   "txt": "Mukesh Choudhary to Uday Saharan, 1 run",
-   "bat": "Uday Saharan",
-   "bowl": "Mukesh Choudhary",
-   "tags": [],
-   "ts": 1797669521759
-  },
-  {
-   "k": "2-8.1",
-   "innings": 2,
-   "over": 8.1,
-   "txt": "Mukesh Choudhary to Uday Saharan, FOUR",
-   "bat": "Uday Saharan",
-   "bowl": "Mukesh Choudhary",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797669519531
-  },
-  {
-   "k": "ov-7",
-   "innings": 2,
-   "over": 7.99,
-   "txt": "Over 7 — 0 0 Wd 4 0 0 W",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 5,
-   "ts": 1797668808805
-  },
-  {
-   "k": "2-7.6",
-   "innings": 2,
-   "over": 7.6,
-   "txt": "Tanay Sanghvi to Anmolpreet Singh, no run",
-   "bat": "Anmolpreet Singh",
-   "bowl": "Tanay Sanghvi",
-   "tags": [],
-   "ts": 1797669515300
-  },
-  {
-   "k": "2-7.5",
-   "innings": 2,
-   "over": 7.5,
-   "txt": "Tanay Sanghvi to Uday Saharan, 1 run",
-   "bat": "Uday Saharan",
-   "bowl": "Tanay Sanghvi",
-   "tags": [],
-   "ts": 1797669511200
-  },
-  {
-   "k": "2-7.4",
-   "innings": 2,
-   "over": 7.4,
-   "txt": "Tanay Sanghvi to Uday Saharan, FOUR",
-   "bat": "Uday Saharan",
-   "bowl": "Tanay Sanghvi",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797669506379
-  },
-  {
-   "k": "2-7.3",
-   "innings": 2,
-   "over": 7.3,
-   "txt": "Tanay Sanghvi to Uday Saharan, no run",
-   "bat": "Uday Saharan",
-   "bowl": "Tanay Sanghvi",
-   "tags": [],
-   "ts": 1797669505025
-  },
-  {
-   "k": "2-7.2",
-   "innings": 2,
-   "over": 7.2,
-   "txt": "Tanay Sanghvi to Uday Saharan, no run",
-   "bat": "Uday Saharan",
-   "bowl": "Tanay Sanghvi",
-   "tags": [],
-   "ts": 1797669504049
-  },
-  {
-   "k": "2-7.1",
-   "innings": 2,
-   "over": 7.1,
-   "txt": "Tanay Sanghvi to Anmolpreet Singh, 1 run",
-   "bat": "Anmolpreet Singh",
-   "bowl": "Tanay Sanghvi",
-   "tags": [],
-   "ts": 1797669502981
-  },
-  {
-   "k": "2-6.6",
-   "innings": 2,
-   "over": 6.6,
-   "txt": "Mukesh Choudhary to Arjun Rajput, out Caught by Niraj Joshi!! Arjun Rajput c Niraj Joshi b Mukesh Choudhary 9(18) [4s-2]",
-   "bat": "Arjun Rajput",
-   "bowl": "Mukesh Choudhary",
-   "tags": [
-    "W"
-   ],
-   "ts": 1797668808803
-  },
-  {
-   "k": "2-6.5",
-   "innings": 2,
-   "over": 6.5,
-   "txt": "Mukesh Choudhary to Arjun Rajput, no run",
-   "bat": "Arjun Rajput",
-   "bowl": "Mukesh Choudhary",
-   "tags": [],
-   "ts": 1797668797880
-  },
-  {
-   "k": "2-6.4",
-   "innings": 2,
-   "over": 6.4,
-   "txt": "Mukesh Choudhary to Arjun Rajput, no run",
-   "bat": "Arjun Rajput",
-   "bowl": "Mukesh Choudhary",
-   "tags": [],
-   "ts": 1797668796993
-  },
-  {
-   "k": "2-6.3",
-   "innings": 2,
-   "over": 6.3,
-   "txt": "Mukesh Choudhary to Arjun Rajput, FOUR",
-   "bat": "Arjun Rajput",
-   "bowl": "Mukesh Choudhary",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797668796188
   }
  ],
  "posts": []
