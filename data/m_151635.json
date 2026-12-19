@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-19T18:19:12+05:30",
- "generated_ist": "19 Dec, 06:19 PM IST",
+ "generated": "2026-12-19T18:23:15+05:30",
+ "generated_ist": "19 Dec, 06:23 PM IST",
  "match": {
   "id": "151635",
   "label": "IND vs SL",
@@ -9,7 +9,7 @@
   "venue": "Narendra Modi Stadium",
   "city": "Ahmedabad",
   "state": "In Progress",
-  "status": "India need 297 runs",
+  "status": "India need 298 runs",
   "start": "2:00 PM",
   "day": "2026-12-19",
   "toss": {
@@ -146,6 +146,28 @@
    "kind": "over",
    "runs": 10,
    "ts": 1797684398658
+  },
+  {
+   "k": "2-1.4",
+   "innings": 2,
+   "over": 1.4,
+   "txt": "Dilshan Madushanka to Shubman Gill, FOUR, square of the wicket",
+   "bat": "Shubman Gill",
+   "bowl": "Dilshan Madushanka",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797684585707
+  },
+  {
+   "k": "2-1.3",
+   "innings": 2,
+   "over": 1.3,
+   "txt": "Dilshan Madushanka to Shubman Gill, no run, short of length delivery angling away outside off stump, Gill lets this pass",
+   "bat": "Shubman Gill",
+   "bowl": "Dilshan Madushanka",
+   "tags": [],
+   "ts": 1797684550042
   },
   {
    "k": "2-1.2",
@@ -655,19 +677,19 @@
   {
    "team": "India",
    "short": "IND",
-   "runs": 10,
+   "runs": 14,
    "wickets": 0,
-   "overs": 1,
-   "rr": 10,
+   "overs": 1.1,
+   "rr": 12,
    "batting": [
     {
      "name": "Rohit Sharma",
      "out": "batting",
-     "runs": 1,
-     "balls": 4,
-     "fours": 0,
+     "runs": 5,
+     "balls": 5,
+     "fours": 1,
      "sixes": 0,
-     "sr": 25
+     "sr": 100
     },
     {
      "name": "Shubman Gill",
@@ -687,6 +709,14 @@
      "runs": 10,
      "wickets": 0,
      "econ": 10
+    },
+    {
+     "name": "Dilshan Madushanka",
+     "overs": 0.1,
+     "maidens": 0,
+     "runs": 4,
+     "wickets": 0,
+     "econ": 24
     }
    ],
    "fow": [],
