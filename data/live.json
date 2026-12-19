@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-19T18:12:09+05:30",
- "generated_ist": "19 Dec, 06:12 PM IST",
+ "generated": "2026-12-19T18:19:12+05:30",
+ "generated_ist": "19 Dec, 06:19 PM IST",
  "match": {
   "id": "151635",
   "label": "IND vs SL",
@@ -8,8 +8,8 @@
   "series": "Sri Lanka tour of India, 2026",
   "venue": "Narendra Modi Stadium",
   "city": "Ahmedabad",
-  "state": "Innings Break",
-  "status": "Innings Break",
+  "state": "In Progress",
+  "status": "India need 297 runs",
   "start": "2:00 PM",
   "day": "2026-12-19",
   "toss": {
@@ -17,7 +17,7 @@
    "tossWinnerName": "India",
    "decision": "Bowling"
   },
-  "result": "Innings Break",
+  "result": "",
   "team1": "India",
   "team2": "Sri Lanka",
   "team1s": "IND",
@@ -36,6 +36,28 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1797684462996",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Dilshan Madushanka, left-arm fast medium, comes into the attack",
+   "bat": "Rohit Sharma",
+   "bowl": "Dilshan Madushanka",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797684462996
+  },
+  {
+   "k": "t-1797684139809",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Rohit Sharma and Shubman Gill are at the crease. Rohit Sharma is on strike. Asitha Fernando will open the attack",
+   "bat": "IND",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797684139809
+  },
   {
    "k": "t-1797684018130",
    "innings": 1,
@@ -112,6 +134,104 @@
    "tags": [],
    "kind": "text",
    "ts": 1797681645440
+  },
+  {
+   "k": "ov-1",
+   "innings": 2,
+   "over": 1.99,
+   "txt": "Over 1 — 0 0 0 1 Wd 4 4",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 10,
+   "ts": 1797684398658
+  },
+  {
+   "k": "2-1.2",
+   "innings": 2,
+   "over": 1.2,
+   "txt": "Dilshan Madushanka to Rohit Sharma, 1 run, to deep square leg",
+   "bat": "Rohit Sharma",
+   "bowl": "Dilshan Madushanka",
+   "tags": [],
+   "ts": 1797684508721
+  },
+  {
+   "k": "2-1.1",
+   "innings": 2,
+   "over": 1.1,
+   "txt": "Dilshan Madushanka to Rohit Sharma, FOUR, leans nicely into",
+   "bat": "Rohit Sharma",
+   "bowl": "Dilshan Madushanka",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797684466386
+  },
+  {
+   "k": "2-0.6",
+   "innings": 2,
+   "over": 0.6,
+   "txt": "Asitha Fernando to Shubman Gill, FOUR, tickled fine and he now has back-to-back fours! Another spray on the pads from Shubman, Gill says thank you very much and clips it to fine leg",
+   "bat": "Shubman Gill",
+   "bowl": "Asitha Fernando",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797684398656
+  },
+  {
+   "k": "2-0.5",
+   "innings": 2,
+   "over": 0.5,
+   "txt": "Asitha Fernando to Shubman Gill, FOUR, clipped away through mid-wicket and king of Ahmedabad is away! Shubman Gill lets this length delivery come and flicks through mid-wicket",
+   "bat": "Shubman Gill",
+   "bowl": "Asitha Fernando",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797684358218
+  },
+  {
+   "k": "2-0.4",
+   "innings": 2,
+   "over": 0.4,
+   "txt": "Asitha Fernando to Rohit Sharma, 1 run, bit of shape back into the RHB and Rohit manages to flick to fine leg. He's off the mark",
+   "bat": "Rohit Sharma",
+   "bowl": "Asitha Fernando",
+   "tags": [],
+   "ts": 1797684274128
+  },
+  {
+   "k": "2-0.3",
+   "innings": 2,
+   "over": 0.3,
+   "txt": "Asitha Fernando to Rohit Sharma, no run, full delivery on the stumps, Rohit works it to the on-side",
+   "bat": "Rohit Sharma",
+   "bowl": "Asitha Fernando",
+   "tags": [],
+   "ts": 1797684224598
+  },
+  {
+   "k": "2-0.2",
+   "innings": 2,
+   "over": 0.2,
+   "txt": "Asitha Fernando to Rohit Sharma, no run, full and swinging away outside off stump, Rohit taps it to the off-side",
+   "bat": "Rohit Sharma",
+   "bowl": "Asitha Fernando",
+   "tags": [],
+   "ts": 1797684169627
+  },
+  {
+   "k": "2-0.1",
+   "innings": 2,
+   "over": 0.1,
+   "txt": "Asitha Fernando to Rohit Sharma, no run, starts with a slight away-swinger, just a hint of movement. Rohit looks for a single after blocking it towards backward point, but Gill isn't interested and sends him back just in time. The fielder moves to his left, collects and then turns to throw at the stumps at the batting end and misses, but Rohit was safely back inside the crease anyway",
+   "bat": "Rohit Sharma",
+   "bowl": "Asitha Fernando",
+   "tags": [],
+   "ts": 1797684150580
   },
   {
    "k": "ov-50",
@@ -529,8 +649,57 @@
     "total": 15,
     "wides": 8
    },
-   "batting_team": true,
+   "batting_team": false,
    "id": 5
+  },
+  {
+   "team": "India",
+   "short": "IND",
+   "runs": 10,
+   "wickets": 0,
+   "overs": 1,
+   "rr": 10,
+   "batting": [
+    {
+     "name": "Rohit Sharma",
+     "out": "batting",
+     "runs": 1,
+     "balls": 4,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 25
+    },
+    {
+     "name": "Shubman Gill",
+     "out": "batting",
+     "runs": 8,
+     "balls": 2,
+     "fours": 2,
+     "sixes": 0,
+     "sr": 400
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Asitha Fernando",
+     "overs": 1,
+     "maidens": 0,
+     "runs": 10,
+     "wickets": 0,
+     "econ": 10
+    }
+   ],
+   "fow": [],
+   "extras": {
+    "byes": 0,
+    "legByes": 0,
+    "noBalls": 0,
+    "penalty": 0,
+    "total": 1,
+    "wides": 1
+   },
+   "batting_team": true,
+   "id": 2
   }
  ],
  "snap": {
