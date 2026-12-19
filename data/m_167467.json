@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-19T13:40:30+05:30",
- "generated_ist": "19 Dec, 01:40 PM IST",
+ "generated": "2026-12-19T13:51:34+05:30",
+ "generated_ist": "19 Dec, 01:51 PM IST",
  "match": {
   "id": "167467",
   "label": "SYT vs SYS",
@@ -8,7 +8,7 @@
   "series": "Big Bash League 2026-27",
   "venue": "Sydney Showground Stadium",
   "city": "Sydney",
-  "state": "Toss",
+  "state": "In Progress",
   "status": "Sydney Sixers opt to bowl",
   "start": "1:45 PM",
   "day": "2026-12-19",
@@ -37,10 +37,54 @@
  },
  "balls": [
   {
+   "k": "t-1797668359235",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Sean Abbott, right-arm fast medium, comes into the attack",
+   "bat": "David Warner",
+   "bowl": "Sean Abbott",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797668359235
+  },
+  {
+   "k": "t-1797668226454",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "David Warner batting almost a metre outside his crease.",
+   "bat": "SYT",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797668226454
+  },
+  {
+   "k": "t-1797668130468",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Sam Konstas and David Warner are at the crease. Sam Konstas is on strike. Ben Dwarshuis will open the attack",
+   "bat": "SYT",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797668130468
+  },
+  {
+   "k": "t-1797668077892",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "We are ready. The players are out there. Dwarshius will open for the Sixers. A slip and a catching mid-wicket in.",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797668077892
+  },
+  {
    "k": "t-1797666448804",
    "innings": 1,
    "over": 0.0,
-   "txt": "Sydney Sixers (Playing XI): Tim Seifert, Oliver Davies, Josh Philippe(w), Lachlan Shaw, Jack Edwards(c), Jordan Silk, Joel Davies, Ben Dwarshuis, Hayden Kerr, Sean Abbott, Jafer Chohan",
+   "txt": "Sydney Sixers (Playing XI): Tim Seifert, Oliver Davies, Josh Philippe(w), Lachlan Shaw, Jack Edwards(c), Jordan Silk, Joel Davies, Ben Dwarshuis, Hayden Kerr, Sean Abbott, Jafer Chohan, Jake Scott (Designated fielder)",
    "bat": "",
    "bowl": "",
    "tags": [],
@@ -51,7 +95,7 @@
    "k": "t-1797666383570",
    "innings": 1,
    "over": 0.0,
-   "txt": "Sydney Thunder (Playing XI): David Warner(c), Sam Konstas, Cameron Bancroft, Matthew Gilkes, Sam Billings(w), James Bazley, Chris Green, Daniel Sams, Tom Andrews, Trent Boult, Lockie Ferguson",
+   "txt": "Sydney Thunder (Playing XI): David Warner(c), Sam Konstas, Cameron Bancroft, Matthew Gilkes, Sam Billings(w), James Bazley, Chris Green, Daniel Sams, Tom Andrews, Trent Boult, Lockie Ferguson, Hugo Burdon (Designated fielder)",
    "bat": "",
    "bowl": "",
    "tags": [],
@@ -103,15 +147,98 @@
    "ts": 1797586342882
   },
   {
-   "k": "t-1797586150739",
+   "k": "ov-1",
    "innings": 1,
-   "over": 0.0,
-   "txt": "Sydney Thunder Squad: David Warner(c), Sam Konstas, Cameron Bancroft, Matthew Gilkes, Sam Billings(w), Nic Maddinson, Chris Green, Daniel Sams, Trent Boult, Lockie Ferguson, Tanveer Sangha, Hugo Burdon, Tom Andrews, James Bazley",
+   "over": 1.99,
+   "txt": "Over 1 — 1 0 2 0 1 0",
    "bat": "",
    "bowl": "",
    "tags": [],
-   "kind": "text",
-   "ts": 1797586150739
+   "kind": "over",
+   "runs": 4,
+   "ts": 1797668306920
+  },
+  {
+   "k": "1-1.2",
+   "innings": 1,
+   "over": 1.2,
+   "txt": "Sean Abbott to David Warner, 1 run, to cover",
+   "bat": "David Warner",
+   "bowl": "Sean Abbott",
+   "tags": [],
+   "ts": 1797668429329
+  },
+  {
+   "k": "1-1.1",
+   "innings": 1,
+   "over": 1.1,
+   "txt": "Sean Abbott to David Warner, SIX, thick top-edge and six over Josh Philippe. It's full on leg-stump, David Warner flicks and the top-edge flies away. Just clears the fence",
+   "bat": "David Warner",
+   "bowl": "Sean Abbott",
+   "tags": [
+    "6"
+   ],
+   "ts": 1797668391714
+  },
+  {
+   "k": "1-0.6",
+   "innings": 1,
+   "over": 0.6,
+   "txt": "Ben Dwarshuis to Sam Konstas, no run, full and shapes back in late, Sam Konstas comes down the track to drive and the thick inside edge finds mid-wicket. Good first over",
+   "bat": "Sam Konstas",
+   "bowl": "Ben Dwarshuis",
+   "tags": [],
+   "ts": 1797668306918
+  },
+  {
+   "k": "1-0.5",
+   "innings": 1,
+   "over": 0.5,
+   "txt": "Ben Dwarshuis to David Warner, 1 run, thick outside edge and doesn't carry to third man. Full and shapes away outside off, David Warner gets forward to loft, flies off a thick outside edge and was in the air for a long time. Would've carried to a conventional third man",
+   "bat": "David Warner",
+   "bowl": "Ben Dwarshuis",
+   "tags": [],
+   "ts": 1797668273686
+  },
+  {
+   "k": "1-0.4",
+   "innings": 1,
+   "over": 0.4,
+   "txt": "Ben Dwarshuis to David Warner, no run, full outswinger outside off, shapes away, David Warner gets forward to loft and the swing away beats the outside edge",
+   "bat": "David Warner",
+   "bowl": "Ben Dwarshuis",
+   "tags": [],
+   "ts": 1797668232401
+  },
+  {
+   "k": "1-0.3",
+   "innings": 1,
+   "over": 0.3,
+   "txt": "Ben Dwarshuis to David Warner, 2 runs, full outswinger outside off, David Warner gets forward and drives wide of extra-cover. The outfield is slow, so just two",
+   "bat": "David Warner",
+   "bowl": "Ben Dwarshuis",
+   "tags": [],
+   "ts": 1797668208644
+  },
+  {
+   "k": "1-0.2",
+   "innings": 1,
+   "over": 0.2,
+   "txt": "Ben Dwarshuis to David Warner, no run, Ben Dwarshuis threatens to shy back at David Warner who advances and drives it back to the bowler",
+   "bat": "David Warner",
+   "bowl": "Ben Dwarshuis",
+   "tags": [],
+   "ts": 1797668167921
+  },
+  {
+   "k": "1-0.1",
+   "innings": 1,
+   "over": 0.1,
+   "txt": "Ben Dwarshuis to Sam Konstas, 1 run, late inswinging yorker and it's a good first ball. Swings late to middle-stump and Sam Konstas gets forward to drive, the thick inside edge goes to deep backward square-leg",
+   "bat": "Sam Konstas",
+   "bowl": "Ben Dwarshuis",
+   "tags": [],
+   "ts": 1797668145151
   }
  ],
  "posts": []
