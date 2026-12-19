@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-19T13:46:46+05:30",
- "generated_ist": "19 Dec, 01:46 PM IST",
+ "generated": "2026-12-19T13:58:21+05:30",
+ "generated_ist": "19 Dec, 01:58 PM IST",
  "match": {
   "id": "165741",
   "label": "UTK vs VID",
@@ -9,7 +9,7 @@
   "venue": "Sanosara Cricket Ground A",
   "city": "Rajkot",
   "state": "In Progress",
-  "status": "Vidarbha need 236 runs",
+  "status": "Vidarbha need 198 runs",
   "start": "9:00 AM",
   "day": "2026-12-19",
   "toss": {
@@ -37,233 +37,236 @@
  },
  "balls": [
   {
-   "k": "t-1797666676424",
+   "k": "ov-8",
    "innings": 2,
-   "over": 0.0,
-   "txt": "Devendra Singh Bora, comes into the attack",
-   "bat": "Danish Malewar",
-   "bowl": "Devendra Singh Bora",
-   "tags": [],
-   "kind": "text",
-   "ts": 1797666676424
-  },
-  {
-   "k": "ov-3",
-   "innings": 2,
-   "over": 3.99,
-   "txt": "Over 3 — 0 2 0 0 0 L1",
+   "over": 8.99,
+   "txt": "Over 8 — 0 1 1 4 1 0",
    "bat": "",
    "bowl": "",
    "tags": [],
    "kind": "over",
-   "runs": 3,
-   "ts": 1797667093368
+   "runs": 7,
+   "ts": 1797668672328
   },
   {
-   "k": "ov-2",
+   "k": "2-8.5",
    "innings": 2,
-   "over": 2.99,
-   "txt": "Over 2 — 0 0 0 1 0 1",
+   "over": 8.5,
+   "txt": "Abhay Negi to Danish Malewar, no run",
+   "bat": "Danish Malewar",
+   "bowl": "Abhay Negi",
+   "tags": [],
+   "ts": 1797668681909
+  },
+  {
+   "k": "2-8.4",
+   "innings": 2,
+   "over": 8.4,
+   "txt": "Abhay Negi to Danish Malewar, 2 runs",
+   "bat": "Danish Malewar",
+   "bowl": "Abhay Negi",
+   "tags": [],
+   "ts": 1797668681459
+  },
+  {
+   "k": "2-8.3",
+   "innings": 2,
+   "over": 8.3,
+   "txt": "Abhay Negi to Danish Malewar, no run",
+   "bat": "Danish Malewar",
+   "bowl": "Abhay Negi",
+   "tags": [],
+   "ts": 1797668679171
+  },
+  {
+   "k": "2-8.2",
+   "innings": 2,
+   "over": 8.2,
+   "txt": "Abhay Negi to Danish Malewar, FOUR",
+   "bat": "Danish Malewar",
+   "bowl": "Abhay Negi",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797668678691
+  },
+  {
+   "k": "2-8.1",
+   "innings": 2,
+   "over": 8.1,
+   "txt": "Abhay Negi to Danish Malewar, FOUR",
+   "bat": "Danish Malewar",
+   "bowl": "Abhay Negi",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797668677381
+  },
+  {
+   "k": "ov-7",
+   "innings": 2,
+   "over": 7.99,
+   "txt": "Over 7 — 0 0 0 0 N 1 0",
    "bat": "",
    "bowl": "",
    "tags": [],
    "kind": "over",
    "runs": 2,
-   "ts": 1797666684348
+   "ts": 1797668250846
   },
   {
-   "k": "2-2.6",
+   "k": "2-7.6",
    "innings": 2,
-   "over": 2.6,
-   "txt": "Abhay Negi to Atharva Taide, leg byes, 1 run",
+   "over": 7.6,
+   "txt": "Janmejay Joshi to Atharva Taide, no run",
    "bat": "Atharva Taide",
-   "bowl": "Abhay Negi",
+   "bowl": "Janmejay Joshi",
    "tags": [],
-   "ts": 1797667093366
+   "ts": 1797668672326
   },
   {
-   "k": "2-2.5",
+   "k": "2-7.5",
    "innings": 2,
-   "over": 2.5,
-   "txt": "Abhay Negi to Atharva Taide, no run",
+   "over": 7.5,
+   "txt": "Janmejay Joshi to Danish Malewar, 1 run",
+   "bat": "Danish Malewar",
+   "bowl": "Janmejay Joshi",
+   "tags": [],
+   "ts": 1797668671903
+  },
+  {
+   "k": "2-7.4",
+   "innings": 2,
+   "over": 7.4,
+   "txt": "Janmejay Joshi to Danish Malewar, FOUR",
+   "bat": "Danish Malewar",
+   "bowl": "Janmejay Joshi",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797668670090
+  },
+  {
+   "k": "2-7.3",
+   "innings": 2,
+   "over": 7.3,
+   "txt": "Janmejay Joshi to Atharva Taide, 1 run",
    "bat": "Atharva Taide",
-   "bowl": "Abhay Negi",
+   "bowl": "Janmejay Joshi",
    "tags": [],
-   "ts": 1797667090528
+   "ts": 1797668668603
   },
   {
-   "k": "2-2.4",
+   "k": "2-7.2",
    "innings": 2,
-   "over": 2.4,
-   "txt": "Abhay Negi to Atharva Taide, no run",
-   "bat": "Atharva Taide",
-   "bowl": "Abhay Negi",
+   "over": 7.2,
+   "txt": "Janmejay Joshi to Danish Malewar, 1 run",
+   "bat": "Danish Malewar",
+   "bowl": "Janmejay Joshi",
    "tags": [],
-   "ts": 1797667089641
+   "ts": 1797668667296
   },
   {
-   "k": "2-2.3",
+   "k": "2-7.1",
    "innings": 2,
-   "over": 2.3,
-   "txt": "Abhay Negi to Atharva Taide, no run",
-   "bat": "Atharva Taide",
-   "bowl": "Abhay Negi",
+   "over": 7.1,
+   "txt": "Janmejay Joshi to Danish Malewar, no run",
+   "bat": "Danish Malewar",
+   "bowl": "Janmejay Joshi",
    "tags": [],
-   "ts": 1797667089260
+   "ts": 1797668665671
   },
   {
-   "k": "2-2.2",
+   "k": "ov-6",
    "innings": 2,
-   "over": 2.2,
-   "txt": "Abhay Negi to Atharva Taide, 2 runs",
-   "bat": "Atharva Taide",
-   "bowl": "Abhay Negi",
-   "tags": [],
-   "ts": 1797667088852
-  },
-  {
-   "k": "2-2.1",
-   "innings": 2,
-   "over": 2.1,
-   "txt": "Abhay Negi to Atharva Taide, no run",
-   "bat": "Atharva Taide",
-   "bowl": "Abhay Negi",
-   "tags": [],
-   "ts": 1797667087206
-  },
-  {
-   "k": "ov-1",
-   "innings": 2,
-   "over": 1.99,
-   "txt": "Over 1 — 0 0 Wd 0 4 0 0",
+   "over": 6.99,
+   "txt": "Over 6 — 0 0 0 0",
    "bat": "",
    "bowl": "",
    "tags": [],
    "kind": "over",
-   "runs": 5,
-   "ts": 1797666646586
+   "runs": 0,
+   "ts": 1797668239766
   },
   {
-   "k": "2-1.6",
+   "k": "2-6.6",
    "innings": 2,
-   "over": 1.6,
-   "txt": "Devendra Singh Bora to Atharva Taide, 1 run",
+   "over": 6.6,
+   "txt": "Abhay Negi to Atharva Taide, no run",
    "bat": "Atharva Taide",
-   "bowl": "Devendra Singh Bora",
+   "bowl": "Abhay Negi",
    "tags": [],
-   "ts": 1797666684346
+   "ts": 1797668250844
   },
   {
-   "k": "2-1.5",
+   "k": "2-6.5",
    "innings": 2,
-   "over": 1.5,
-   "txt": "Devendra Singh Bora to Atharva Taide, no run",
-   "bat": "Atharva Taide",
-   "bowl": "Devendra Singh Bora",
-   "tags": [],
-   "ts": 1797666682387
-  },
-  {
-   "k": "2-1.4",
-   "innings": 2,
-   "over": 1.4,
-   "txt": "Devendra Singh Bora to Danish Malewar, 1 run",
+   "over": 6.5,
+   "txt": "Abhay Negi to Danish Malewar, 1 run",
    "bat": "Danish Malewar",
-   "bowl": "Devendra Singh Bora",
+   "bowl": "Abhay Negi",
    "tags": [],
-   "ts": 1797666681935
+   "ts": 1797668250381
   },
   {
-   "k": "2-1.3",
+   "k": "2-6.4",
    "innings": 2,
-   "over": 1.3,
-   "txt": "Devendra Singh Bora to Danish Malewar, no run",
+   "over": 6.4,
+   "txt": "Abhay Negi to Danish Malewar, no run",
    "bat": "Danish Malewar",
-   "bowl": "Devendra Singh Bora",
+   "bowl": "Abhay Negi",
    "tags": [],
-   "ts": 1797666679652
+   "ts": 1797668246141
   },
   {
-   "k": "2-1.2",
+   "k": "2-6.3",
    "innings": 2,
-   "over": 1.2,
-   "txt": "Devendra Singh Bora to Danish Malewar, no run",
+   "over": 6.3,
+   "txt": "Abhay Negi to Danish Malewar, no run",
    "bat": "Danish Malewar",
-   "bowl": "Devendra Singh Bora",
+   "bowl": "Abhay Negi",
    "tags": [],
-   "ts": 1797666679276
+   "ts": 1797668245876
   },
   {
-   "k": "2-1.1",
+   "k": "2-6.2",
    "innings": 2,
-   "over": 1.1,
-   "txt": "Devendra Singh Bora to Danish Malewar, no run",
+   "over": 6.2,
+   "txt": "Abhay Negi to Danish Malewar, no run",
    "bat": "Danish Malewar",
-   "bowl": "Devendra Singh Bora",
-   "tags": [],
-   "ts": 1797666678883
-  },
-  {
-   "k": "2-0.6",
-   "innings": 2,
-   "over": 0.6,
-   "txt": "Abhay Negi to Atharva Taide, no run",
-   "bat": "Atharva Taide",
    "bowl": "Abhay Negi",
    "tags": [],
-   "ts": 1797666646584
+   "ts": 1797668245568
   },
   {
-   "k": "2-0.5",
+   "k": "2-6.1",
    "innings": 2,
-   "over": 0.5,
-   "txt": "Abhay Negi to Atharva Taide, no run",
-   "bat": "Atharva Taide",
+   "over": 6.1,
+   "txt": "Abhay Negi to Danish Malewar, no run",
+   "bat": "Danish Malewar",
    "bowl": "Abhay Negi",
    "tags": [],
-   "ts": 1797666646198
+   "ts": 1797668245230
   },
   {
-   "k": "2-0.4",
+   "k": "2-5.6",
    "innings": 2,
-   "over": 0.4,
-   "txt": "Abhay Negi to Atharva Taide, FOUR",
+   "over": 5.6,
+   "txt": "Janmejay Joshi to Atharva Taide, no run",
    "bat": "Atharva Taide",
-   "bowl": "Abhay Negi",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797666645634
-  },
-  {
-   "k": "2-0.3",
-   "innings": 2,
-   "over": 0.3,
-   "txt": "Abhay Negi to Atharva Taide, no run",
-   "bat": "Atharva Taide",
-   "bowl": "Abhay Negi",
+   "bowl": "Janmejay Joshi",
    "tags": [],
-   "ts": 1797666643796
+   "ts": 1797668239764
   },
   {
-   "k": "2-0.2",
+   "k": "2-5.5",
    "innings": 2,
-   "over": 0.2,
-   "txt": "Abhay Negi to Atharva Taide, no run",
+   "over": 5.5,
+   "txt": "Janmejay Joshi to Atharva Taide, no run",
    "bat": "Atharva Taide",
-   "bowl": "Abhay Negi",
+   "bowl": "Janmejay Joshi",
    "tags": [],
-   "ts": 1797666641118
-  },
-  {
-   "k": "2-0.1",
-   "innings": 2,
-   "over": 0.1,
-   "txt": "Abhay Negi to Atharva Taide, no run",
-   "bat": "Atharva Taide",
-   "bowl": "Abhay Negi",
-   "tags": [],
-   "ts": 1797666640779
+   "ts": 1797668239453
   }
  ],
  "posts": []

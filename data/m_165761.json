@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-19T13:46:50+05:30",
- "generated_ist": "19 Dec, 01:46 PM IST",
+ "generated": "2026-12-19T13:58:26+05:30",
+ "generated_ist": "19 Dec, 01:58 PM IST",
  "match": {
   "id": "165761",
   "label": "SER vs SAUR",
@@ -8,8 +8,8 @@
   "series": "Vijay Hazare Trophy Elite 2026-27",
   "venue": "M. Chinnaswamy Stadium",
   "city": "Bengaluru",
-  "state": "Innings Break",
-  "status": "Innings Break",
+  "state": "In Progress",
+  "status": "Saurashtra need 299 runs",
   "start": "9:00 AM",
   "day": "2026-12-19",
   "toss": {
@@ -17,7 +17,7 @@
    "tossWinnerName": "Services",
    "decision": "Batting"
   },
-  "result": "Innings Break",
+  "result": "",
   "team1": "Saurashtra",
   "team2": "Services",
   "team1s": "SAUR",
@@ -37,213 +37,249 @@
  },
  "balls": [
   {
-   "k": "t-1797665011896",
-   "innings": 1,
+   "k": "t-1797668491543",
+   "innings": 2,
    "over": 0.0,
-   "txt": "12:53 Local Time, 07:23 GMT, 12:53 IST: Innings Break",
-   "bat": "SER",
-   "bowl": "",
+   "txt": "Prerak Mankad, right handed bat, comes to the crease",
+   "bat": "Prerak Mankad",
+   "bowl": "Mohit Kumar",
    "tags": [],
    "kind": "text",
-   "ts": 1797665011896
+   "ts": 1797668491543
   },
   {
-   "k": "t-1797665004640",
-   "innings": 1,
+   "k": "t-1797668472101",
+   "innings": 2,
    "over": 0.0,
-   "txt": "Chirag Jani to Poonia, THATS OUT!! Run Out!!",
-   "bat": "Poonia",
-   "bowl": "Chirag Jani",
+   "txt": "Mohit Kumar to Vishvaraj Jadeja, THATS OUT!! Caught!!",
+   "bat": "Vishvaraj Jadeja",
+   "bowl": "Mohit Kumar",
    "tags": [],
    "kind": "text",
-   "ts": 1797665004640
+   "ts": 1797668472101
   },
   {
-   "k": "t-1797664963023",
-   "innings": 1,
+   "k": "t-1797668458284",
+   "innings": 2,
    "over": 0.0,
-   "txt": "Chirag Jani [7.0-0-56-0] is back into the attack",
-   "bat": "Poonia",
-   "bowl": "Chirag Jani",
+   "txt": "Mohit Kumar, right-arm fast medium, comes into the attack",
+   "bat": "Vishvaraj Jadeja",
+   "bowl": "Mohit Kumar",
    "tags": [],
    "kind": "text",
-   "ts": 1797664963023
+   "ts": 1797668458284
   },
   {
-   "k": "t-1797664942697",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Poonam Poonia, right handed bat, comes to the crease",
-   "bat": "Poonia",
-   "bowl": "Chetan Sakariya",
-   "tags": [],
-   "kind": "text",
-   "ts": 1797664942697
-  },
-  {
-   "k": "t-1797664923662",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Sakariya to Arjun Sharma, THATS OUT!! Caught!!",
-   "bat": "Arjun Sharma",
-   "bowl": "Chetan Sakariya",
-   "tags": [],
-   "kind": "text",
-   "ts": 1797664923662
-  },
-  {
-   "k": "ov-50",
-   "innings": 1,
-   "over": 50.99,
-   "txt": "Over 50 — L1 6 Wd 0 1 4 W",
+   "k": "ov-6",
+   "innings": 2,
+   "over": 6.99,
+   "txt": "Over 6 — 0 0 0 W 0 1",
    "bat": "",
    "bowl": "",
    "tags": [],
    "kind": "over",
-   "runs": 13,
-   "ts": 1797665005495
+   "runs": 1,
+   "ts": 1797668499244
   },
   {
-   "k": "ov-49",
-   "innings": 1,
-   "over": 49.99,
-   "txt": "Over 49 — W L1 2 Wd Wd 6 1 1",
+   "k": "ov-5",
+   "innings": 2,
+   "over": 5.99,
+   "txt": "Over 5 — 0 0 1 2 0 4",
    "bat": "",
    "bowl": "",
    "tags": [],
    "kind": "over",
-   "runs": 13,
-   "ts": 1797664958680
+   "runs": 7,
+   "ts": 1797668445076
   },
   {
-   "k": "1-49.6",
-   "innings": 1,
-   "over": 49.6,
-   "txt": "Chirag Jani to Poonia, out Poonia Run Out!! Poonia run out (Chirag Jani) 5(5) [4s-1]",
-   "bat": "Poonam Poonia",
-   "bowl": "Chirag Jani",
+   "k": "2-5.6",
+   "innings": 2,
+   "over": 5.6,
+   "txt": "Mohit Kumar to Prerak Mankad, 1 run",
+   "bat": "Prerak Mankad",
+   "bowl": "Mohit Kumar",
+   "tags": [],
+   "ts": 1797668499242
+  },
+  {
+   "k": "2-5.5",
+   "innings": 2,
+   "over": 5.5,
+   "txt": "Mohit Kumar to Prerak Mankad, no run",
+   "bat": "Prerak Mankad",
+   "bowl": "Mohit Kumar",
+   "tags": [],
+   "ts": 1797668495007
+  },
+  {
+   "k": "2-5.4",
+   "innings": 2,
+   "over": 5.4,
+   "txt": "Mohit Kumar to Vishvaraj Jadeja, out Caught by Paliwal!! Vishvaraj Jadeja c Paliwal b Mohit Kumar 13(19) [4s-2]",
+   "bat": "Vishvaraj Jadeja",
+   "bowl": "Mohit Kumar",
    "tags": [
     "W"
    ],
-   "ts": 1797665005493
+   "ts": 1797668472908
   },
   {
-   "k": "1-49.5",
-   "innings": 1,
-   "over": 49.5,
-   "txt": "Chirag Jani to Poonia, FOUR",
-   "bat": "Poonam Poonia",
-   "bowl": "Chirag Jani",
+   "k": "2-5.3",
+   "innings": 2,
+   "over": 5.3,
+   "txt": "Mohit Kumar to Vishvaraj Jadeja, no run",
+   "bat": "Vishvaraj Jadeja",
+   "bowl": "Mohit Kumar",
+   "tags": [],
+   "ts": 1797668460776
+  },
+  {
+   "k": "2-5.2",
+   "innings": 2,
+   "over": 5.2,
+   "txt": "Mohit Kumar to Vishvaraj Jadeja, no run",
+   "bat": "Vishvaraj Jadeja",
+   "bowl": "Mohit Kumar",
+   "tags": [],
+   "ts": 1797668460087
+  },
+  {
+   "k": "2-5.1",
+   "innings": 2,
+   "over": 5.1,
+   "txt": "Mohit Kumar to Vishvaraj Jadeja, no run",
+   "bat": "Vishvaraj Jadeja",
+   "bowl": "Mohit Kumar",
+   "tags": [],
+   "ts": 1797668459322
+  },
+  {
+   "k": "ov-4",
+   "innings": 2,
+   "over": 4.99,
+   "txt": "Over 4 — 4 0 0 4 0 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 8,
+   "ts": 1797668414229
+  },
+  {
+   "k": "2-4.6",
+   "innings": 2,
+   "over": 4.6,
+   "txt": "S Pandey to Harvik Desai, FOUR",
+   "bat": "Harvik Desai",
+   "bowl": "Sachidanand Pandey",
    "tags": [
     "4"
    ],
-   "ts": 1797664974339
+   "ts": 1797668445074
   },
   {
-   "k": "1-49.4",
-   "innings": 1,
-   "over": 49.4,
-   "txt": "Chirag Jani to Vineet Dhankhar, 1 run",
-   "bat": "Vineet Dhankhar",
-   "bowl": "Chirag Jani",
+   "k": "2-4.5",
+   "innings": 2,
+   "over": 4.5,
+   "txt": "S Pandey to Harvik Desai, no run",
+   "bat": "Harvik Desai",
+   "bowl": "Sachidanand Pandey",
    "tags": [],
-   "ts": 1797664970918
+   "ts": 1797668431397
   },
   {
-   "k": "1-49.3",
-   "innings": 1,
-   "over": 49.3,
-   "txt": "Chirag Jani to Vineet Dhankhar, no run",
-   "bat": "Vineet Dhankhar",
-   "bowl": "Chirag Jani",
+   "k": "2-4.4",
+   "innings": 2,
+   "over": 4.4,
+   "txt": "S Pandey to Harvik Desai, 2 runs",
+   "bat": "Harvik Desai",
+   "bowl": "Sachidanand Pandey",
    "tags": [],
-   "ts": 1797664969313
+   "ts": 1797668429318
   },
   {
-   "k": "1-49.2",
-   "innings": 1,
-   "over": 49.2,
-   "txt": "Chirag Jani to Vineet Dhankhar, SIX",
-   "bat": "Vineet Dhankhar",
-   "bowl": "Chirag Jani",
+   "k": "2-4.3",
+   "innings": 2,
+   "over": 4.3,
+   "txt": "S Pandey to Vishvaraj Jadeja, 1 run",
+   "bat": "Vishvaraj Jadeja",
+   "bowl": "Sachidanand Pandey",
+   "tags": [],
+   "ts": 1797668423187
+  },
+  {
+   "k": "2-4.2",
+   "innings": 2,
+   "over": 4.2,
+   "txt": "S Pandey to Vishvaraj Jadeja, no run",
+   "bat": "Vishvaraj Jadeja",
+   "bowl": "Sachidanand Pandey",
+   "tags": [],
+   "ts": 1797668420460
+  },
+  {
+   "k": "2-4.1",
+   "innings": 2,
+   "over": 4.1,
+   "txt": "S Pandey to Vishvaraj Jadeja, no run",
+   "bat": "Vishvaraj Jadeja",
+   "bowl": "Sachidanand Pandey",
+   "tags": [],
+   "ts": 1797668419280
+  },
+  {
+   "k": "2-3.6",
+   "innings": 2,
+   "over": 3.6,
+   "txt": "Poonia to Harvik Desai, no run",
+   "bat": "Harvik Desai",
+   "bowl": "Poonam Poonia",
+   "tags": [],
+   "ts": 1797668414227
+  },
+  {
+   "k": "2-3.5",
+   "innings": 2,
+   "over": 3.5,
+   "txt": "Poonia to Harvik Desai, no run",
+   "bat": "Harvik Desai",
+   "bowl": "Poonam Poonia",
+   "tags": [],
+   "ts": 1797668411197
+  },
+  {
+   "k": "2-3.4",
+   "innings": 2,
+   "over": 3.4,
+   "txt": "Poonia to Harvik Desai, FOUR",
+   "bat": "Harvik Desai",
+   "bowl": "Poonam Poonia",
    "tags": [
-    "6"
+    "4"
    ],
-   "ts": 1797664967453
+   "ts": 1797668408471
   },
   {
-   "k": "1-49.1",
-   "innings": 1,
-   "over": 49.1,
-   "txt": "Chirag Jani to Poonia, leg byes, 1 run",
-   "bat": "Poonam Poonia",
-   "bowl": "Chirag Jani",
+   "k": "2-3.3",
+   "innings": 2,
+   "over": 3.3,
+   "txt": "Poonia to Harvik Desai, no run",
+   "bat": "Harvik Desai",
+   "bowl": "Poonam Poonia",
    "tags": [],
-   "ts": 1797664965952
+   "ts": 1797668406377
   },
   {
-   "k": "1-48.6",
-   "innings": 1,
-   "over": 48.6,
-   "txt": "Sakariya to Poonia, 1 run",
-   "bat": "Poonam Poonia",
-   "bowl": "Chetan Sakariya",
+   "k": "2-3.2",
+   "innings": 2,
+   "over": 3.2,
+   "txt": "Poonia to Harvik Desai, no run",
+   "bat": "Harvik Desai",
+   "bowl": "Poonam Poonia",
    "tags": [],
-   "ts": 1797664958678
-  },
-  {
-   "k": "1-48.5",
-   "innings": 1,
-   "over": 48.5,
-   "txt": "Sakariya to Vineet Dhankhar, 1 run",
-   "bat": "Vineet Dhankhar",
-   "bowl": "Chetan Sakariya",
-   "tags": [],
-   "ts": 1797664955968
-  },
-  {
-   "k": "1-48.4",
-   "innings": 1,
-   "over": 48.4,
-   "txt": "Sakariya to Vineet Dhankhar, SIX",
-   "bat": "Vineet Dhankhar",
-   "bowl": "Chetan Sakariya",
-   "tags": [
-    "6"
-   ],
-   "ts": 1797664952699
-  },
-  {
-   "k": "1-48.3",
-   "innings": 1,
-   "over": 48.3,
-   "txt": "Sakariya to Vineet Dhankhar, 2 runs",
-   "bat": "Vineet Dhankhar",
-   "bowl": "Chetan Sakariya",
-   "tags": [],
-   "ts": 1797664947492
-  },
-  {
-   "k": "1-48.2",
-   "innings": 1,
-   "over": 48.2,
-   "txt": "Sakariya to Poonia, leg byes, 1 run",
-   "bat": "Poonam Poonia",
-   "bowl": "Chetan Sakariya",
-   "tags": [],
-   "ts": 1797664945545
-  },
-  {
-   "k": "1-48.1",
-   "innings": 1,
-   "over": 48.1,
-   "txt": "Sakariya to Arjun Sharma, out Caught by Chirag Jani!! Arjun Sharma c Chirag Jani b Sakariya 14(10) [4s-1]",
-   "bat": "Arjun Sharma",
-   "bowl": "Chetan Sakariya",
-   "tags": [
-    "W"
-   ],
-   "ts": 1797664924662
+   "ts": 1797668405569
   }
  ],
  "posts": []

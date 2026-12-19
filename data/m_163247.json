@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-19T13:47:01+05:30",
- "generated_ist": "19 Dec, 01:47 PM IST",
+ "generated": "2026-12-19T13:58:51+05:30",
+ "generated_ist": "19 Dec, 01:58 PM IST",
  "match": {
   "id": "163247",
   "label": "SKM vs NGL",
@@ -9,7 +9,7 @@
   "venue": "Holkar Stadium",
   "city": "Indore",
   "state": "In Progress",
-  "status": "Nagaland need 240 runs",
+  "status": "Nagaland need 220 runs",
   "start": "9:00 AM",
   "day": "2026-12-19",
   "toss": {
@@ -37,259 +37,251 @@
  },
  "balls": [
   {
-   "k": "t-1797668082366",
+   "k": "t-1797668676626",
    "innings": 2,
    "over": 0.0,
-   "txt": "Kranthi Kumar, right-arm medium, comes into the attack",
-   "bat": "Sedezhalie Rupero",
-   "bowl": "Kranthi Kumar",
+   "txt": "Chetan Bist, right handed bat, comes to the crease",
+   "bat": "Chetan Bist",
+   "bowl": "Satyajeet Bachhav",
    "tags": [],
    "kind": "text",
-   "ts": 1797668082366
+   "ts": 1797668676626
   },
   {
-   "k": "ov-6",
+   "k": "t-1797668667406",
    "innings": 2,
-   "over": 6.99,
-   "txt": "Over 6 — 0 0 1 0 0 0",
+   "over": 0.0,
+   "txt": "Satyajeet Bachhav to Sedezhalie Rupero, THATS OUT!! Lbw!!",
+   "bat": "Sedezhalie Rupero",
+   "bowl": "Satyajeet Bachhav",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797668667406
+  },
+  {
+   "k": "t-1797668582971",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Satyajeet Bachhav, Left arm orthodox, comes into the attack",
+   "bat": "Hokaito Zhimomi",
+   "bowl": "Satyajeet Bachhav",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797668582971
+  },
+  {
+   "k": "ov-9",
+   "innings": 2,
+   "over": 9.99,
+   "txt": "Over 9 — 0 0 1 0 W 0",
    "bat": "",
    "bowl": "",
    "tags": [],
    "kind": "over",
    "runs": 1,
-   "ts": 1797668090965
+   "ts": 1797668677879
   },
   {
-   "k": "ov-5",
+   "k": "ov-8",
    "innings": 2,
-   "over": 5.99,
-   "txt": "Over 5 — 1 0 0 4 1 0",
+   "over": 8.99,
+   "txt": "Over 8 — 0 0 1 1 4 1",
    "bat": "",
    "bowl": "",
    "tags": [],
    "kind": "over",
-   "runs": 6,
-   "ts": 1797667532596
+   "runs": 7,
+   "ts": 1797668576008
   },
   {
-   "k": "2-5.6",
+   "k": "2-8.6",
    "innings": 2,
-   "over": 5.6,
-   "txt": "Kranthi Kumar to Hokaito Zhimomi, no run",
+   "over": 8.6,
+   "txt": "Satyajeet Bachhav to Chetan Bist, no run",
+   "bat": "Chetan Bist",
+   "bowl": "Satyajeet Bachhav",
+   "tags": [],
+   "ts": 1797668677877
+  },
+  {
+   "k": "2-8.5",
+   "innings": 2,
+   "over": 8.5,
+   "txt": "Satyajeet Bachhav to Sedezhalie Rupero, out Lbw!! Sedezhalie Rupero lbw b Satyajeet Bachhav 21(23) [4s-2 6s-1]",
+   "bat": "Sedezhalie Rupero",
+   "bowl": "Satyajeet Bachhav",
+   "tags": [
+    "W"
+   ],
+   "ts": 1797668668372
+  },
+  {
+   "k": "2-8.4",
+   "innings": 2,
+   "over": 8.4,
+   "txt": "Satyajeet Bachhav to Sedezhalie Rupero, no run",
+   "bat": "Sedezhalie Rupero",
+   "bowl": "Satyajeet Bachhav",
+   "tags": [],
+   "ts": 1797668643413
+  },
+  {
+   "k": "2-8.3",
+   "innings": 2,
+   "over": 8.3,
+   "txt": "Satyajeet Bachhav to Hokaito Zhimomi, 1 run",
+   "bat": "Hokaito Zhimomi",
+   "bowl": "Satyajeet Bachhav",
+   "tags": [],
+   "ts": 1797668642980
+  },
+  {
+   "k": "2-8.2",
+   "innings": 2,
+   "over": 8.2,
+   "txt": "Satyajeet Bachhav to Hokaito Zhimomi, no run",
+   "bat": "Hokaito Zhimomi",
+   "bowl": "Satyajeet Bachhav",
+   "tags": [],
+   "ts": 1797668635729
+  },
+  {
+   "k": "2-8.1",
+   "innings": 2,
+   "over": 8.1,
+   "txt": "Satyajeet Bachhav to Hokaito Zhimomi, no run",
+   "bat": "Hokaito Zhimomi",
+   "bowl": "Satyajeet Bachhav",
+   "tags": [],
+   "ts": 1797668635257
+  },
+  {
+   "k": "ov-7",
+   "innings": 2,
+   "over": 7.99,
+   "txt": "Over 7 — 0 6 0 1 4 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 12,
+   "ts": 1797668391491
+  },
+  {
+   "k": "2-7.6",
+   "innings": 2,
+   "over": 7.6,
+   "txt": "Kranthi Kumar to Hokaito Zhimomi, 1 run",
    "bat": "Hokaito Zhimomi",
    "bowl": "Kranthi Kumar",
    "tags": [],
-   "ts": 1797668090963
+   "ts": 1797668576006
   },
   {
-   "k": "2-5.5",
+   "k": "2-7.5",
    "innings": 2,
-   "over": 5.5,
-   "txt": "Kranthi Kumar to Hokaito Zhimomi, no run",
+   "over": 7.5,
+   "txt": "Kranthi Kumar to Hokaito Zhimomi, FOUR",
    "bat": "Hokaito Zhimomi",
    "bowl": "Kranthi Kumar",
-   "tags": [],
-   "ts": 1797668089620
+   "tags": [
+    "4"
+   ],
+   "ts": 1797668573809
   },
   {
-   "k": "2-5.4",
+   "k": "2-7.4",
    "innings": 2,
-   "over": 5.4,
-   "txt": "Kranthi Kumar to Hokaito Zhimomi, no run",
-   "bat": "Hokaito Zhimomi",
-   "bowl": "Kranthi Kumar",
-   "tags": [],
-   "ts": 1797668089134
-  },
-  {
-   "k": "2-5.3",
-   "innings": 2,
-   "over": 5.3,
+   "over": 7.4,
    "txt": "Kranthi Kumar to Sedezhalie Rupero, 1 run",
    "bat": "Sedezhalie Rupero",
    "bowl": "Kranthi Kumar",
    "tags": [],
-   "ts": 1797668088611
+   "ts": 1797668572028
   },
   {
-   "k": "2-5.2",
+   "k": "2-7.3",
    "innings": 2,
-   "over": 5.2,
-   "txt": "Kranthi Kumar to Sedezhalie Rupero, no run",
-   "bat": "Sedezhalie Rupero",
+   "over": 7.3,
+   "txt": "Kranthi Kumar to Hokaito Zhimomi, 1 run",
+   "bat": "Hokaito Zhimomi",
    "bowl": "Kranthi Kumar",
    "tags": [],
-   "ts": 1797668086021
+   "ts": 1797668570271
   },
   {
-   "k": "2-5.1",
+   "k": "2-7.2",
    "innings": 2,
-   "over": 5.1,
-   "txt": "Kranthi Kumar to Sedezhalie Rupero, no run",
-   "bat": "Sedezhalie Rupero",
+   "over": 7.2,
+   "txt": "Kranthi Kumar to Hokaito Zhimomi, no run",
+   "bat": "Hokaito Zhimomi",
    "bowl": "Kranthi Kumar",
    "tags": [],
-   "ts": 1797668085590
+   "ts": 1797668561221
   },
   {
-   "k": "ov-4",
+   "k": "2-7.1",
    "innings": 2,
-   "over": 4.99,
-   "txt": "Over 4 — 2 4 4 0 1 0",
-   "bat": "",
-   "bowl": "",
+   "over": 7.1,
+   "txt": "Kranthi Kumar to Hokaito Zhimomi, no run",
+   "bat": "Hokaito Zhimomi",
+   "bowl": "Kranthi Kumar",
    "tags": [],
-   "kind": "over",
-   "runs": 11,
-   "ts": 1797667517864
+   "ts": 1797668560060
   },
   {
-   "k": "2-4.6",
+   "k": "2-6.6",
    "innings": 2,
-   "over": 4.6,
-   "txt": "Palzor Tamang to Hokaito Zhimomi, no run",
+   "over": 6.6,
+   "txt": "Palzor Tamang to Hokaito Zhimomi, 1 run",
    "bat": "Hokaito Zhimomi",
    "bowl": "Palzor Tamang",
    "tags": [],
-   "ts": 1797667532594
+   "ts": 1797668391489
   },
   {
-   "k": "2-4.5",
+   "k": "2-6.5",
    "innings": 2,
-   "over": 4.5,
+   "over": 6.5,
+   "txt": "Palzor Tamang to Hokaito Zhimomi, FOUR",
+   "bat": "Hokaito Zhimomi",
+   "bowl": "Palzor Tamang",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797668389820
+  },
+  {
+   "k": "2-6.4",
+   "innings": 2,
+   "over": 6.4,
    "txt": "Palzor Tamang to Sedezhalie Rupero, 1 run",
    "bat": "Sedezhalie Rupero",
    "bowl": "Palzor Tamang",
    "tags": [],
-   "ts": 1797667532197
+   "ts": 1797668388111
   },
   {
-   "k": "2-4.4",
+   "k": "2-6.3",
    "innings": 2,
-   "over": 4.4,
-   "txt": "Palzor Tamang to Sedezhalie Rupero, FOUR",
-   "bat": "Sedezhalie Rupero",
-   "bowl": "Palzor Tamang",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797667530693
-  },
-  {
-   "k": "2-4.3",
-   "innings": 2,
-   "over": 4.3,
+   "over": 6.3,
    "txt": "Palzor Tamang to Sedezhalie Rupero, no run",
    "bat": "Sedezhalie Rupero",
    "bowl": "Palzor Tamang",
    "tags": [],
-   "ts": 1797667527887
+   "ts": 1797668386281
   },
   {
-   "k": "2-4.2",
+   "k": "2-6.2",
    "innings": 2,
-   "over": 4.2,
-   "txt": "Palzor Tamang to Sedezhalie Rupero, no run",
+   "over": 6.2,
+   "txt": "Palzor Tamang to Sedezhalie Rupero, SIX",
    "bat": "Sedezhalie Rupero",
    "bowl": "Palzor Tamang",
-   "tags": [],
-   "ts": 1797667527547
-  },
-  {
-   "k": "2-4.1",
-   "innings": 2,
-   "over": 4.1,
-   "txt": "Palzor Tamang to Hokaito Zhimomi, 1 run",
-   "bat": "Hokaito Zhimomi",
-   "bowl": "Palzor Tamang",
-   "tags": [],
-   "ts": 1797667526475
-  },
-  {
-   "k": "ov-3",
-   "innings": 2,
-   "over": 3.99,
-   "txt": "Over 3 — 0 1 0 1 1 1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 4,
-   "ts": 1797666957848
-  },
-  {
-   "k": "2-3.6",
-   "innings": 2,
-   "over": 3.6,
-   "txt": "Abishek Kumar to Sedezhalie Rupero, no run",
-   "bat": "Sedezhalie Rupero",
-   "bowl": "Abishek Kumar",
-   "tags": [],
-   "ts": 1797667517862
-  },
-  {
-   "k": "2-3.5",
-   "innings": 2,
-   "over": 3.5,
-   "txt": "Abishek Kumar to Hokaito Zhimomi, 1 run",
-   "bat": "Hokaito Zhimomi",
-   "bowl": "Abishek Kumar",
-   "tags": [],
-   "ts": 1797667094328
-  },
-  {
-   "k": "2-3.4",
-   "innings": 2,
-   "over": 3.4,
-   "txt": "Abishek Kumar to Hokaito Zhimomi, no run",
-   "bat": "Hokaito Zhimomi",
-   "bowl": "Abishek Kumar",
-   "tags": [],
-   "ts": 1797667092570
-  },
-  {
-   "k": "2-3.3",
-   "innings": 2,
-   "over": 3.3,
-   "txt": "Abishek Kumar to Hokaito Zhimomi, FOUR",
-   "bat": "Hokaito Zhimomi",
-   "bowl": "Abishek Kumar",
    "tags": [
-    "4"
+    "6"
    ],
-   "ts": 1797667091325
-  },
-  {
-   "k": "2-3.2",
-   "innings": 2,
-   "over": 3.2,
-   "txt": "Abishek Kumar to Hokaito Zhimomi, FOUR",
-   "bat": "Hokaito Zhimomi",
-   "bowl": "Abishek Kumar",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797667089757
-  },
-  {
-   "k": "2-3.1",
-   "innings": 2,
-   "over": 3.1,
-   "txt": "Abishek Kumar to Hokaito Zhimomi, 2 runs",
-   "bat": "Hokaito Zhimomi",
-   "bowl": "Abishek Kumar",
-   "tags": [],
-   "ts": 1797667087097
-  },
-  {
-   "k": "2-2.6",
-   "innings": 2,
-   "over": 2.6,
-   "txt": "Palzor Tamang to Hokaito Zhimomi, 1 run",
-   "bat": "Hokaito Zhimomi",
-   "bowl": "Palzor Tamang",
-   "tags": [],
-   "ts": 1797666957846
+   "ts": 1797668385597
   }
  ],
  "posts": []
