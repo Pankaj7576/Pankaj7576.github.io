@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-19T18:49:48+05:30",
- "generated_ist": "19 Dec, 06:49 PM IST",
+ "generated": "2026-12-19T18:53:08+05:30",
+ "generated_ist": "19 Dec, 06:53 PM IST",
  "match": {
   "id": "151635",
   "label": "IND vs SL",
@@ -9,7 +9,7 @@
   "venue": "Narendra Modi Stadium",
   "city": "Ahmedabad",
   "state": "In Progress",
-  "status": "India need 250 runs",
+  "status": "India need 240 runs",
   "start": "2:00 PM",
   "day": "2026-12-19",
   "toss": {
@@ -59,6 +59,60 @@
    "ts": 1797685625550
   },
   {
+   "k": "ov-9",
+   "innings": 2,
+   "over": 9.99,
+   "txt": "Over 9 — 0 4 0 0 4 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 8,
+   "ts": 1797686436919
+  },
+  {
+   "k": "2-9.4",
+   "innings": 2,
+   "over": 9.4,
+   "txt": "Dunith Wellalage to Virat Kohli, 2 runs, to deep square leg",
+   "bat": "Virat Kohli",
+   "bowl": "Dunith Wellalage",
+   "tags": [],
+   "ts": 1797686565360
+  },
+  {
+   "k": "2-9.3",
+   "innings": 2,
+   "over": 9.3,
+   "txt": "Dunith Wellalage to Virat Kohli, no run",
+   "bat": "Virat Kohli",
+   "bowl": "Dunith Wellalage",
+   "tags": [],
+   "ts": 1797686546670
+  },
+  {
+   "k": "2-9.2",
+   "innings": 2,
+   "over": 9.2,
+   "txt": "Dunith Wellalage to Virat Kohli, no run",
+   "bat": "Virat Kohli",
+   "bowl": "Dunith Wellalage",
+   "tags": [],
+   "ts": 1797686530974
+  },
+  {
+   "k": "2-9.1",
+   "innings": 2,
+   "over": 9.1,
+   "txt": "Dunith Wellalage to Virat Kohli, FOUR, to deep extra cover",
+   "bat": "Virat Kohli",
+   "bowl": "Dunith Wellalage",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797686503952
+  },
+  {
    "k": "ov-8",
    "innings": 2,
    "over": 8.99,
@@ -69,6 +123,48 @@
    "kind": "over",
    "runs": 5,
    "ts": 1797686180682
+  },
+  {
+   "k": "2-8.6",
+   "innings": 2,
+   "over": 8.6,
+   "txt": "Dilshan Madushanka to Shubman Gill, no run",
+   "bat": "Shubman Gill",
+   "bowl": "Dilshan Madushanka",
+   "tags": [],
+   "ts": 1797686436917
+  },
+  {
+   "k": "2-8.5",
+   "innings": 2,
+   "over": 8.5,
+   "txt": "Dilshan Madushanka to Shubman Gill, FOUR, oh the ball escapes off bottom of the bat. Gill wanted to cut this short of length delivery outside off stump, Gill",
+   "bat": "Shubman Gill",
+   "bowl": "Dilshan Madushanka",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797686398134
+  },
+  {
+   "k": "2-8.4",
+   "innings": 2,
+   "over": 8.4,
+   "txt": "Dilshan Madushanka to Shubman Gill, no run",
+   "bat": "Shubman Gill",
+   "bowl": "Dilshan Madushanka",
+   "tags": [],
+   "ts": 1797686359239
+  },
+  {
+   "k": "2-8.3",
+   "innings": 2,
+   "over": 8.3,
+   "txt": "Dilshan Madushanka to Shubman Gill, no run, full delivery, Gill drives to the left of the bowler",
+   "bat": "Shubman Gill",
+   "bowl": "Dilshan Madushanka",
+   "tags": [],
+   "ts": 1797686321213
   },
   {
    "k": "2-8.2",
@@ -608,10 +704,10 @@
   {
    "team": "India",
    "short": "IND",
-   "runs": 62,
+   "runs": 66,
    "wickets": 1,
-   "overs": 8.4,
-   "rr": 7.15,
+   "overs": 9,
+   "rr": 7.33,
    "batting": [
     {
      "name": "Rohit Sharma",
@@ -625,11 +721,11 @@
     {
      "name": "Shubman Gill",
      "out": "batting",
-     "runs": 30,
-     "balls": 28,
-     "fours": 5,
+     "runs": 34,
+     "balls": 30,
+     "fours": 6,
      "sixes": 0,
-     "sr": 107.14
+     "sr": 113.33
     },
     {
      "name": "Virat Kohli",
@@ -652,11 +748,11 @@
     },
     {
      "name": "Dilshan Madushanka",
-     "overs": 2.4,
+     "overs": 3,
      "maidens": 0,
-     "runs": 25,
+     "runs": 29,
      "wickets": 0,
-     "econ": 9.4
+     "econ": 9.7
     },
     {
      "name": "Dunith Wellalage",
