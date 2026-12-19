@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-19T13:36:09+05:30",
- "generated_ist": "19 Dec, 01:36 PM IST",
+ "generated": "2026-12-19T13:46:26+05:30",
+ "generated_ist": "19 Dec, 01:46 PM IST",
  "match": {
   "id": "165791",
   "label": "JHKD vs MUM",
@@ -9,7 +9,7 @@
   "venue": "KSCA Cricket (3) Ground",
   "city": "Alur",
   "state": "In Progress",
-  "status": "Mumbai need 184 runs",
+  "status": "Mumbai need 163 runs",
   "start": "9:00 AM",
   "day": "2026-12-19",
   "toss": {
@@ -37,26 +37,101 @@
  },
  "balls": [
   {
-   "k": "t-1797666765177",
+   "k": "t-1797668064937",
    "innings": 2,
    "over": 0.0,
-   "txt": "Suved Parkar, right handed bat, comes to the crease",
-   "bat": "Suved Parkar",
-   "bowl": "Shubham Kumar Singh",
+   "txt": "Harsh Raj Harendrakumar, comes into the attack",
+   "bat": "Yashasvi Jaiswal",
+   "bowl": "Harsh Raj",
    "tags": [],
    "kind": "text",
-   "ts": 1797666765177
+   "ts": 1797668064937
   },
   {
-   "k": "t-1797666761159",
+   "k": "ov-10",
    "innings": 2,
-   "over": 0.0,
-   "txt": "Shubham Kumar Singh to Musheer Khan, THATS OUT!! Caught!!",
-   "bat": "Musheer Khan",
-   "bowl": "Shubham Kumar Singh",
+   "over": 10.99,
+   "txt": "Over 10 — Wd 0 0 1 1 Wd 0 4",
+   "bat": "",
+   "bowl": "",
    "tags": [],
-   "kind": "text",
-   "ts": 1797666761159
+   "kind": "over",
+   "runs": 8,
+   "ts": 1797668169002
+  },
+  {
+   "k": "ov-9",
+   "innings": 2,
+   "over": 9.99,
+   "txt": "Over 9 — 6 0 0 2 4 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 13,
+   "ts": 1797667746830
+  },
+  {
+   "k": "2-9.6",
+   "innings": 2,
+   "over": 9.6,
+   "txt": "Harsh Raj to Yashasvi Jaiswal, FOUR",
+   "bat": "Yashasvi Jaiswal",
+   "bowl": "Harsh Raj Harendrakumar",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797668169000
+  },
+  {
+   "k": "2-9.5",
+   "innings": 2,
+   "over": 9.5,
+   "txt": "Harsh Raj to Yashasvi Jaiswal, no run",
+   "bat": "Yashasvi Jaiswal",
+   "bowl": "Harsh Raj Harendrakumar",
+   "tags": [],
+   "ts": 1797668082824
+  },
+  {
+   "k": "2-9.4",
+   "innings": 2,
+   "over": 9.4,
+   "txt": "Harsh Raj to Suved Parkar, 1 run",
+   "bat": "Suved Parkar",
+   "bowl": "Harsh Raj Harendrakumar",
+   "tags": [],
+   "ts": 1797668077468
+  },
+  {
+   "k": "2-9.3",
+   "innings": 2,
+   "over": 9.3,
+   "txt": "Harsh Raj to Yashasvi Jaiswal, 1 run",
+   "bat": "Yashasvi Jaiswal",
+   "bowl": "Harsh Raj Harendrakumar",
+   "tags": [],
+   "ts": 1797668074509
+  },
+  {
+   "k": "2-9.2",
+   "innings": 2,
+   "over": 9.2,
+   "txt": "Harsh Raj to Yashasvi Jaiswal, no run",
+   "bat": "Yashasvi Jaiswal",
+   "bowl": "Harsh Raj Harendrakumar",
+   "tags": [],
+   "ts": 1797668071442
+  },
+  {
+   "k": "2-9.1",
+   "innings": 2,
+   "over": 9.1,
+   "txt": "Harsh Raj to Yashasvi Jaiswal, no run",
+   "bat": "Yashasvi Jaiswal",
+   "bowl": "Harsh Raj Harendrakumar",
+   "tags": [],
+   "ts": 1797668070734
   },
   {
    "k": "ov-8",
@@ -71,16 +146,68 @@
    "ts": 1797667278832
   },
   {
-   "k": "ov-7",
+   "k": "2-8.6",
    "innings": 2,
-   "over": 7.99,
-   "txt": "Over 7 — 1 0 0 0 1 1",
-   "bat": "",
-   "bowl": "",
+   "over": 8.6,
+   "txt": "Sushant Mishra to Yashasvi Jaiswal, 1 run",
+   "bat": "Yashasvi Jaiswal",
+   "bowl": "Sushant Mishra",
    "tags": [],
-   "kind": "over",
-   "runs": 3,
-   "ts": 1797667144971
+   "ts": 1797667746828
+  },
+  {
+   "k": "2-8.5",
+   "innings": 2,
+   "over": 8.5,
+   "txt": "Sushant Mishra to Yashasvi Jaiswal, FOUR",
+   "bat": "Yashasvi Jaiswal",
+   "bowl": "Sushant Mishra",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797667744697
+  },
+  {
+   "k": "2-8.4",
+   "innings": 2,
+   "over": 8.4,
+   "txt": "Sushant Mishra to Yashasvi Jaiswal, 2 runs",
+   "bat": "Yashasvi Jaiswal",
+   "bowl": "Sushant Mishra",
+   "tags": [],
+   "ts": 1797667742860
+  },
+  {
+   "k": "2-8.3",
+   "innings": 2,
+   "over": 8.3,
+   "txt": "Sushant Mishra to Yashasvi Jaiswal, no run",
+   "bat": "Yashasvi Jaiswal",
+   "bowl": "Sushant Mishra",
+   "tags": [],
+   "ts": 1797667741388
+  },
+  {
+   "k": "2-8.2",
+   "innings": 2,
+   "over": 8.2,
+   "txt": "Sushant Mishra to Yashasvi Jaiswal, no run",
+   "bat": "Yashasvi Jaiswal",
+   "bowl": "Sushant Mishra",
+   "tags": [],
+   "ts": 1797667740618
+  },
+  {
+   "k": "2-8.1",
+   "innings": 2,
+   "over": 8.1,
+   "txt": "Sushant Mishra to Yashasvi Jaiswal, SIX",
+   "bat": "Yashasvi Jaiswal",
+   "bowl": "Sushant Mishra",
+   "tags": [
+    "6"
+   ],
+   "ts": 1797667739970
   },
   {
    "k": "2-7.6",
@@ -135,152 +262,6 @@
    "bowl": "Shubham Kumar Singh",
    "tags": [],
    "ts": 1797667267364
-  },
-  {
-   "k": "2-7.1",
-   "innings": 2,
-   "over": 7.1,
-   "txt": "Shubham Kumar Singh to Yashasvi Jaiswal, no run",
-   "bat": "Yashasvi Jaiswal",
-   "bowl": "Shubham Kumar Singh",
-   "tags": [],
-   "ts": 1797667266722
-  },
-  {
-   "k": "ov-6",
-   "innings": 2,
-   "over": 6.99,
-   "txt": "Over 6 — 0 0 1 W 0 4",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 5,
-   "ts": 1797666769724
-  },
-  {
-   "k": "2-6.6",
-   "innings": 2,
-   "over": 6.6,
-   "txt": "Sushant Mishra to Yashasvi Jaiswal, 1 run",
-   "bat": "Yashasvi Jaiswal",
-   "bowl": "Sushant Mishra",
-   "tags": [],
-   "ts": 1797667144969
-  },
-  {
-   "k": "2-6.5",
-   "innings": 2,
-   "over": 6.5,
-   "txt": "Sushant Mishra to Suved Parkar, 1 run",
-   "bat": "Suved Parkar",
-   "bowl": "Sushant Mishra",
-   "tags": [],
-   "ts": 1797667142837
-  },
-  {
-   "k": "2-6.4",
-   "innings": 2,
-   "over": 6.4,
-   "txt": "Sushant Mishra to Suved Parkar, no run",
-   "bat": "Suved Parkar",
-   "bowl": "Sushant Mishra",
-   "tags": [],
-   "ts": 1797667140698
-  },
-  {
-   "k": "2-6.3",
-   "innings": 2,
-   "over": 6.3,
-   "txt": "Sushant Mishra to Suved Parkar, no run",
-   "bat": "Suved Parkar",
-   "bowl": "Sushant Mishra",
-   "tags": [],
-   "ts": 1797667140168
-  },
-  {
-   "k": "2-6.2",
-   "innings": 2,
-   "over": 6.2,
-   "txt": "Sushant Mishra to Suved Parkar, no run",
-   "bat": "Suved Parkar",
-   "bowl": "Sushant Mishra",
-   "tags": [],
-   "ts": 1797667139474
-  },
-  {
-   "k": "2-6.1",
-   "innings": 2,
-   "over": 6.1,
-   "txt": "Sushant Mishra to Yashasvi Jaiswal, 1 run",
-   "bat": "Yashasvi Jaiswal",
-   "bowl": "Sushant Mishra",
-   "tags": [],
-   "ts": 1797667138650
-  },
-  {
-   "k": "2-5.6",
-   "innings": 2,
-   "over": 5.6,
-   "txt": "Shubham Kumar Singh to Suved Parkar, FOUR",
-   "bat": "Suved Parkar",
-   "bowl": "Shubham Kumar Singh",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797666769722
-  },
-  {
-   "k": "2-5.5",
-   "innings": 2,
-   "over": 5.5,
-   "txt": "Shubham Kumar Singh to Suved Parkar, no run",
-   "bat": "Suved Parkar",
-   "bowl": "Shubham Kumar Singh",
-   "tags": [],
-   "ts": 1797666766605
-  },
-  {
-   "k": "2-5.4",
-   "innings": 2,
-   "over": 5.4,
-   "txt": "Shubham Kumar Singh to Musheer Khan, out Caught by Kumar Kushagra!! Musheer Khan c Kumar Kushagra b Shubham Kumar Singh 9(13) [4s-2]",
-   "bat": "Musheer Khan",
-   "bowl": "Shubham Kumar Singh",
-   "tags": [
-    "W"
-   ],
-   "ts": 1797666761891
-  },
-  {
-   "k": "2-5.3",
-   "innings": 2,
-   "over": 5.3,
-   "txt": "Shubham Kumar Singh to Yashasvi Jaiswal, 1 run",
-   "bat": "Yashasvi Jaiswal",
-   "bowl": "Shubham Kumar Singh",
-   "tags": [],
-   "ts": 1797666759132
-  },
-  {
-   "k": "2-5.2",
-   "innings": 2,
-   "over": 5.2,
-   "txt": "Shubham Kumar Singh to Yashasvi Jaiswal, no run",
-   "bat": "Yashasvi Jaiswal",
-   "bowl": "Shubham Kumar Singh",
-   "tags": [],
-   "ts": 1797666757403
-  },
-  {
-   "k": "2-5.1",
-   "innings": 2,
-   "over": 5.1,
-   "txt": "Shubham Kumar Singh to Yashasvi Jaiswal, no run",
-   "bat": "Yashasvi Jaiswal",
-   "bowl": "Shubham Kumar Singh",
-   "tags": [],
-   "ts": 1797666756860
   }
  ],
  "posts": []

@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-19T13:36:11+05:30",
- "generated_ist": "19 Dec, 01:36 PM IST",
+ "generated": "2026-12-19T13:46:28+05:30",
+ "generated_ist": "19 Dec, 01:46 PM IST",
  "match": {
   "id": "165801",
   "label": "GOA vs CDG",
@@ -8,8 +8,8 @@
   "series": "Vijay Hazare Trophy Elite 2026-27",
   "venue": "Lal Bahadur Shastri Stadium",
   "city": "Vallabh Vidyanagar, Anand",
-  "state": "Innings Break",
-  "status": "Innings Break",
+  "state": "In Progress",
+  "status": "Chandigarh need 256 runs",
   "start": "9:00 AM",
   "day": "2026-12-19",
   "toss": {
@@ -17,7 +17,7 @@
    "tossWinnerName": "Goa",
    "decision": "Batting"
   },
-  "result": "Innings Break",
+  "result": "",
   "team1": "Chandigarh",
   "team2": "Goa",
   "team1s": "CDG",
@@ -37,6 +37,50 @@
  },
  "balls": [
   {
+   "k": "t-1797667864085",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Shivam Bhambri, right handed bat, comes to the crease",
+   "bat": "Shivam Bhambri",
+   "bowl": "Ruthvik Naik",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797667864085
+  },
+  {
+   "k": "t-1797667859003",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Ruthvik Naik to Manan Vohra, THATS OUT!! Caught!!",
+   "bat": "Manan Vohra",
+   "bowl": "Ruthvik Naik",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797667859003
+  },
+  {
+   "k": "t-1797667841745",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Ruthvik Naik, right-arm medium, comes into the attack",
+   "bat": "Manan Vohra",
+   "bowl": "Ruthvik Naik",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797667841745
+  },
+  {
+   "k": "t-1797667814781",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Manan Vohra and Devang Kaushik are at the crease. Manan Vohra is on strike. V Koushik will open the attack",
+   "bat": "CDG",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797667814781
+  },
+  {
    "k": "t-1797666318995",
    "innings": 1,
    "over": 0.0,
@@ -48,37 +92,152 @@
    "ts": 1797666318995
   },
   {
-   "k": "t-1797666302644",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Hartejassvi Kapoor [9.0-0-37-2] is back into the attack",
-   "bat": "Yash Kasvankar",
-   "bowl": "Hartejassvi Kapoor",
+   "k": "ov-2",
+   "innings": 2,
+   "over": 2.99,
+   "txt": "Over 2 — 0 0 4 W 2 0",
+   "bat": "",
+   "bowl": "",
    "tags": [],
-   "kind": "text",
-   "ts": 1797666302644
+   "kind": "over",
+   "runs": 6,
+   "ts": 1797667876295
   },
   {
-   "k": "t-1797666275070",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Mandeep singh [8.0-0-36-3] is back into the attack",
-   "bat": "Yash Kasvankar",
-   "bowl": "Mandeep singh",
+   "k": "ov-1",
+   "innings": 2,
+   "over": 1.99,
+   "txt": "Over 1 — 0 0 2 1 0 0",
+   "bat": "",
+   "bowl": "",
    "tags": [],
-   "kind": "text",
-   "ts": 1797666275070
+   "kind": "over",
+   "runs": 3,
+   "ts": 1797667835981
   },
   {
-   "k": "t-1797664780281",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Ruthvik Naik, right handed bat, comes to the crease",
-   "bat": "Ruthvik Naik",
-   "bowl": "Hartejassvi Kapoor",
+   "k": "2-1.6",
+   "innings": 2,
+   "over": 1.6,
+   "txt": "Ruthvik Naik to Shivam Bhambri, no run",
+   "bat": "Shivam Bhambri",
+   "bowl": "Ruthvik Naik",
    "tags": [],
-   "kind": "text",
-   "ts": 1797664780281
+   "ts": 1797667876293
+  },
+  {
+   "k": "2-1.5",
+   "innings": 2,
+   "over": 1.5,
+   "txt": "Ruthvik Naik to Shivam Bhambri, 2 runs",
+   "bat": "Shivam Bhambri",
+   "bowl": "Ruthvik Naik",
+   "tags": [],
+   "ts": 1797667873419
+  },
+  {
+   "k": "2-1.4",
+   "innings": 2,
+   "over": 1.4,
+   "txt": "Ruthvik Naik to Manan Vohra, out Caught by Prabhudessai!! Manan Vohra c Prabhudessai b Ruthvik Naik 7(8) [4s-1]",
+   "bat": "Manan Vohra",
+   "bowl": "Ruthvik Naik",
+   "tags": [
+    "W"
+   ],
+   "ts": 1797667859855
+  },
+  {
+   "k": "2-1.3",
+   "innings": 2,
+   "over": 1.3,
+   "txt": "Ruthvik Naik to Manan Vohra, FOUR",
+   "bat": "Manan Vohra",
+   "bowl": "Ruthvik Naik",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797667845547
+  },
+  {
+   "k": "2-1.2",
+   "innings": 2,
+   "over": 1.2,
+   "txt": "Ruthvik Naik to Manan Vohra, no run",
+   "bat": "Manan Vohra",
+   "bowl": "Ruthvik Naik",
+   "tags": [],
+   "ts": 1797667843399
+  },
+  {
+   "k": "2-1.1",
+   "innings": 2,
+   "over": 1.1,
+   "txt": "Ruthvik Naik to Manan Vohra, no run",
+   "bat": "Manan Vohra",
+   "bowl": "Ruthvik Naik",
+   "tags": [],
+   "ts": 1797667842851
+  },
+  {
+   "k": "2-0.6",
+   "innings": 2,
+   "over": 0.6,
+   "txt": "V Koushik to Devang Kaushik, no run",
+   "bat": "Devang Kaushik",
+   "bowl": "Vasuki Koushik",
+   "tags": [],
+   "ts": 1797667835979
+  },
+  {
+   "k": "2-0.5",
+   "innings": 2,
+   "over": 0.5,
+   "txt": "V Koushik to Devang Kaushik, no run",
+   "bat": "Devang Kaushik",
+   "bowl": "Vasuki Koushik",
+   "tags": [],
+   "ts": 1797667832832
+  },
+  {
+   "k": "2-0.4",
+   "innings": 2,
+   "over": 0.4,
+   "txt": "V Koushik to Manan Vohra, 1 run",
+   "bat": "Manan Vohra",
+   "bowl": "Vasuki Koushik",
+   "tags": [],
+   "ts": 1797667831590
+  },
+  {
+   "k": "2-0.3",
+   "innings": 2,
+   "over": 0.3,
+   "txt": "V Koushik to Manan Vohra, 2 runs",
+   "bat": "Manan Vohra",
+   "bowl": "Vasuki Koushik",
+   "tags": [],
+   "ts": 1797667830060
+  },
+  {
+   "k": "2-0.2",
+   "innings": 2,
+   "over": 0.2,
+   "txt": "V Koushik to Manan Vohra, no run",
+   "bat": "Manan Vohra",
+   "bowl": "Vasuki Koushik",
+   "tags": [],
+   "ts": 1797667828162
+  },
+  {
+   "k": "2-0.1",
+   "innings": 2,
+   "over": 0.1,
+   "txt": "V Koushik to Manan Vohra, no run",
+   "bat": "Manan Vohra",
+   "bowl": "Vasuki Koushik",
+   "tags": [],
+   "ts": 1797667826695
   },
   {
    "k": "ov-50",
@@ -91,18 +250,6 @@
    "kind": "over",
    "runs": 4,
    "ts": 1797666312965
-  },
-  {
-   "k": "ov-49",
-   "innings": 1,
-   "over": 49.99,
-   "txt": "Over 49 — 2 1 B1 0 0 1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 5,
-   "ts": 1797666296790
   },
   {
    "k": "1-49.6",
@@ -133,150 +280,6 @@
    "bowl": "Hartejassvi Kapoor",
    "tags": [],
    "ts": 1797666307800
-  },
-  {
-   "k": "1-49.3",
-   "innings": 1,
-   "over": 49.3,
-   "txt": "Hartejassvi Kapoor to Ruthvik Naik, no run",
-   "bat": "Ruthvik Naik",
-   "bowl": "Hartejassvi Kapoor",
-   "tags": [],
-   "ts": 1797666306357
-  },
-  {
-   "k": "1-49.2",
-   "innings": 1,
-   "over": 49.2,
-   "txt": "Hartejassvi Kapoor to Ruthvik Naik, no run",
-   "bat": "Ruthvik Naik",
-   "bowl": "Hartejassvi Kapoor",
-   "tags": [],
-   "ts": 1797666305757
-  },
-  {
-   "k": "1-49.1",
-   "innings": 1,
-   "over": 49.1,
-   "txt": "Hartejassvi Kapoor to Yash Kasvankar, 1 run",
-   "bat": "Yash Kasvankar",
-   "bowl": "Hartejassvi Kapoor",
-   "tags": [],
-   "ts": 1797666304694
-  },
-  {
-   "k": "ov-48",
-   "innings": 1,
-   "over": 48.99,
-   "txt": "Over 48 — 1 W 0 1 1 4",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 7,
-   "ts": 1797664798383
-  },
-  {
-   "k": "1-48.6",
-   "innings": 1,
-   "over": 48.6,
-   "txt": "Mandeep singh to Yash Kasvankar, 1 run",
-   "bat": "Yash Kasvankar",
-   "bowl": "Mandeep singh",
-   "tags": [],
-   "ts": 1797666296788
-  },
-  {
-   "k": "1-48.5",
-   "innings": 1,
-   "over": 48.5,
-   "txt": "Mandeep singh to Yash Kasvankar, no run",
-   "bat": "Yash Kasvankar",
-   "bowl": "Mandeep singh",
-   "tags": [],
-   "ts": 1797666290706
-  },
-  {
-   "k": "1-48.4",
-   "innings": 1,
-   "over": 48.4,
-   "txt": "Mandeep singh to Yash Kasvankar, no run",
-   "bat": "Yash Kasvankar",
-   "bowl": "Mandeep singh",
-   "tags": [],
-   "ts": 1797666289858
-  },
-  {
-   "k": "1-48.3",
-   "innings": 1,
-   "over": 48.3,
-   "txt": "Mandeep singh to Ruthvik Naik, byes, 1 run",
-   "bat": "Ruthvik Naik",
-   "bowl": "Mandeep singh",
-   "tags": [],
-   "ts": 1797666288505
-  },
-  {
-   "k": "1-48.2",
-   "innings": 1,
-   "over": 48.2,
-   "txt": "Mandeep singh to Yash Kasvankar, 1 run",
-   "bat": "Yash Kasvankar",
-   "bowl": "Mandeep singh",
-   "tags": [],
-   "ts": 1797666286098
-  },
-  {
-   "k": "1-48.1",
-   "innings": 1,
-   "over": 48.1,
-   "txt": "Mandeep singh to Yash Kasvankar, 2 runs",
-   "bat": "Yash Kasvankar",
-   "bowl": "Mandeep singh",
-   "tags": [],
-   "ts": 1797666283627
-  },
-  {
-   "k": "1-47.6",
-   "innings": 1,
-   "over": 47.6,
-   "txt": "Hartejassvi Kapoor to Ruthvik Naik, FOUR",
-   "bat": "Ruthvik Naik",
-   "bowl": "Hartejassvi Kapoor",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797664798381
-  },
-  {
-   "k": "1-47.5",
-   "innings": 1,
-   "over": 47.5,
-   "txt": "Hartejassvi Kapoor to Yash Kasvankar, 1 run",
-   "bat": "Yash Kasvankar",
-   "bowl": "Hartejassvi Kapoor",
-   "tags": [],
-   "ts": 1797664795295
-  },
-  {
-   "k": "1-47.4",
-   "innings": 1,
-   "over": 47.4,
-   "txt": "Hartejassvi Kapoor to Ruthvik Naik, 1 run",
-   "bat": "Ruthvik Naik",
-   "bowl": "Hartejassvi Kapoor",
-   "tags": [],
-   "ts": 1797664792051
-  },
-  {
-   "k": "1-47.3",
-   "innings": 1,
-   "over": 47.3,
-   "txt": "Hartejassvi Kapoor to Ruthvik Naik, no run",
-   "bat": "Ruthvik Naik",
-   "bowl": "Hartejassvi Kapoor",
-   "tags": [],
-   "ts": 1797664789285
   }
  ],
  "posts": []
