@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-19T14:52:29+05:30",
- "generated_ist": "19 Dec, 02:52 PM IST",
+ "generated": "2026-12-19T15:04:21+05:30",
+ "generated_ist": "19 Dec, 03:04 PM IST",
  "match": {
   "id": "165840",
   "label": "UP vs PDC",
@@ -9,7 +9,7 @@
   "venue": "JSCA International Stadium Complex",
   "city": "Ranchi",
   "state": "In Progress",
-  "status": "Puducherry need 245 runs",
+  "status": "Puducherry need 226 runs",
   "start": "8:45 AM",
   "day": "2026-12-19",
   "toss": {
@@ -37,6 +37,39 @@
  },
  "balls": [
   {
+   "k": "t-1797672203109",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Sagar Udeshi, left handed bat, comes to the crease",
+   "bat": "Sagar Udeshi",
+   "bowl": "Kartik Tyagi",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797672203109
+  },
+  {
+   "k": "t-1797672197718",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Kartik Tyagi to Nitin Pranaav, THATS OUT!! Caught!!",
+   "bat": "Nitin Pranaav",
+   "bowl": "Kartik Tyagi",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797672197718
+  },
+  {
+   "k": "t-1797672153368",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Kartik Tyagi [2.0-0-6-1] is back into the attack",
+   "bat": "Nitin Pranaav",
+   "bowl": "Kartik Tyagi",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797672153368
+  },
+  {
    "k": "t-1797672120687",
    "innings": 2,
    "over": 0.0,
@@ -48,26 +81,26 @@
    "ts": 1797672120687
   },
   {
-   "k": "t-1797672073001",
+   "k": "ov-23",
    "innings": 2,
-   "over": 0.0,
-   "txt": "Sagar Trivedi, left handed bat, comes to the crease",
-   "bat": "Sagar Trivedi",
-   "bowl": "Kartik Tyagi",
+   "over": 23.99,
+   "txt": "Over 23 — W Wd 0 1 N 4 6 6",
+   "bat": "",
+   "bowl": "",
    "tags": [],
-   "kind": "text",
-   "ts": 1797672073001
+   "kind": "over",
+   "runs": 19,
+   "ts": 1797672839547
   },
   {
-   "k": "t-1797672049088",
+   "k": "2-23.1",
    "innings": 2,
-   "over": 0.0,
-   "txt": "Kartik Tyagi to Aman Khan, THATS OUT!! Caught!!",
-   "bat": "Aman Khan",
-   "bowl": "Kartik Tyagi",
+   "over": 23.1,
+   "txt": "Karan Sharma to Sagar Udeshi, no run",
+   "bat": "Sagar Udeshi",
+   "bowl": "Karan Sharma",
    "tags": [],
-   "kind": "text",
-   "ts": 1797672049088
+   "ts": 1797672843999
   },
   {
    "k": "ov-22",
@@ -80,6 +113,74 @@
    "kind": "over",
    "runs": 11,
    "ts": 1797672129826
+  },
+  {
+   "k": "2-22.6",
+   "innings": 2,
+   "over": 22.6,
+   "txt": "Kartik Tyagi to Sagar Trivedi, SIX",
+   "bat": "Sagar Trivedi",
+   "bowl": "Kartik Tyagi",
+   "tags": [
+    "6"
+   ],
+   "ts": 1797672839545
+  },
+  {
+   "k": "2-22.5",
+   "innings": 2,
+   "over": 22.5,
+   "txt": "Kartik Tyagi to Sagar Trivedi, SIX",
+   "bat": "Sagar Trivedi",
+   "bowl": "Kartik Tyagi",
+   "tags": [
+    "6"
+   ],
+   "ts": 1797672838277
+  },
+  {
+   "k": "2-22.4",
+   "innings": 2,
+   "over": 22.4,
+   "txt": "Kartik Tyagi to Sagar Trivedi, FOUR",
+   "bat": "Sagar Trivedi",
+   "bowl": "Kartik Tyagi",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797672218644
+  },
+  {
+   "k": "2-22.3",
+   "innings": 2,
+   "over": 22.3,
+   "txt": "Kartik Tyagi to Sagar Udeshi, 1 run",
+   "bat": "Sagar Udeshi",
+   "bowl": "Kartik Tyagi",
+   "tags": [],
+   "ts": 1797672214967
+  },
+  {
+   "k": "2-22.2",
+   "innings": 2,
+   "over": 22.2,
+   "txt": "Kartik Tyagi to Sagar Udeshi, no run",
+   "bat": "Sagar Udeshi",
+   "bowl": "Kartik Tyagi",
+   "tags": [],
+   "ts": 1797672213149
+  },
+  {
+   "k": "2-22.1",
+   "innings": 2,
+   "over": 22.1,
+   "txt": "Kartik Tyagi to Nitin Pranaav, out Caught by Priyam Garg!! Nitin Pranaav c Priyam Garg b Kartik Tyagi 6(20)",
+   "bat": "Nitin Pranaav",
+   "bowl": "Kartik Tyagi",
+   "tags": [
+    "W"
+   ],
+   "ts": 1797672198364
   },
   {
    "k": "ov-21",
@@ -158,18 +259,6 @@
    "ts": 1797672125135
   },
   {
-   "k": "ov-20",
-   "innings": 2,
-   "over": 20.99,
-   "txt": "Over 20 — 0 0 W 4 0 0",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 4,
-   "ts": 1797672089924
-  },
-  {
    "k": "2-20.6",
    "innings": 2,
    "over": 20.6,
@@ -180,114 +269,6 @@
     "6"
    ],
    "ts": 1797672100800
-  },
-  {
-   "k": "2-20.5",
-   "innings": 2,
-   "over": 20.5,
-   "txt": "Kartik Yadav to Sagar Trivedi, SIX",
-   "bat": "Sagar Trivedi",
-   "bowl": "Kartik Yadav",
-   "tags": [
-    "6"
-   ],
-   "ts": 1797672098858
-  },
-  {
-   "k": "2-20.4",
-   "innings": 2,
-   "over": 20.4,
-   "txt": "Kartik Yadav to Sagar Trivedi, no run",
-   "bat": "Sagar Trivedi",
-   "bowl": "Kartik Yadav",
-   "tags": [],
-   "ts": 1797672097691
-  },
-  {
-   "k": "2-20.3",
-   "innings": 2,
-   "over": 20.3,
-   "txt": "Kartik Yadav to Sagar Trivedi, no run",
-   "bat": "Sagar Trivedi",
-   "bowl": "Kartik Yadav",
-   "tags": [],
-   "ts": 1797672097224
-  },
-  {
-   "k": "2-20.2",
-   "innings": 2,
-   "over": 20.2,
-   "txt": "Kartik Yadav to Sagar Trivedi, FOUR",
-   "bat": "Sagar Trivedi",
-   "bowl": "Kartik Yadav",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797672096534
-  },
-  {
-   "k": "2-20.1",
-   "innings": 2,
-   "over": 20.1,
-   "txt": "Kartik Yadav to Nitin Pranaav, 1 run",
-   "bat": "Nitin Pranaav",
-   "bowl": "Kartik Yadav",
-   "tags": [],
-   "ts": 1797672095255
-  },
-  {
-   "k": "2-19.6",
-   "innings": 2,
-   "over": 19.6,
-   "txt": "Kartik Tyagi to Sagar Trivedi, no run",
-   "bat": "Sagar Trivedi",
-   "bowl": "Kartik Tyagi",
-   "tags": [],
-   "ts": 1797672089922
-  },
-  {
-   "k": "2-19.5",
-   "innings": 2,
-   "over": 19.5,
-   "txt": "Kartik Tyagi to Sagar Trivedi, no run",
-   "bat": "Sagar Trivedi",
-   "bowl": "Kartik Tyagi",
-   "tags": [],
-   "ts": 1797672089470
-  },
-  {
-   "k": "2-19.4",
-   "innings": 2,
-   "over": 19.4,
-   "txt": "Kartik Tyagi to Sagar Trivedi, FOUR",
-   "bat": "Sagar Trivedi",
-   "bowl": "Kartik Tyagi",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797672088870
-  },
-  {
-   "k": "2-19.3",
-   "innings": 2,
-   "over": 19.3,
-   "txt": "Kartik Tyagi to Aman Khan, out Caught by (sub)Prashant Veer!! Aman Khan c (sub)Prashant Veer b Kartik Tyagi 1(4)",
-   "bat": "Aman Khan",
-   "bowl": "Kartik Tyagi",
-   "tags": [
-    "W"
-   ],
-   "ts": 1797672049752
-  },
-  {
-   "k": "2-19.2",
-   "innings": 2,
-   "over": 19.2,
-   "txt": "Kartik Tyagi to Aman Khan, no run",
-   "bat": "Aman Khan",
-   "bowl": "Kartik Tyagi",
-   "tags": [],
-   "ts": 1797671150147
   }
  ],
  "posts": []
