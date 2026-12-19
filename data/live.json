@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-19T14:27:04+05:30",
- "generated_ist": "19 Dec, 02:27 PM IST",
+ "generated": "2026-12-19T14:32:08+05:30",
+ "generated_ist": "19 Dec, 02:32 PM IST",
  "match": {
   "id": "151635",
   "label": "IND vs SL",
@@ -36,6 +36,28 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1797670768555",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Laxman Viswanath: @Apoorva - If India had chosen to bat first, there will be a section of fans who would have demanded them to chase today, given the fact that they batted first in both the previous games of the series. Can't please everyone mate!",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797670768555
+  },
+  {
+   "k": "t-1797670690704",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "India have actually done well to bowl to the field. 9 runs came off an edge and wides. Otherwise, they have managed to stem the flow. Meanwhile, between overs, Rohit, KL and Gill were in a discussing with Rohit suggesting something. Virat also then joined them.",
+   "bat": "SL",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797670690704
+  },
   {
    "k": "t-1797670534308",
    "innings": 1,
@@ -268,6 +290,18 @@
    "ts": 1797583067824
   },
   {
+   "k": "ov-6",
+   "innings": 1,
+   "over": 6.99,
+   "txt": "Over 6 — 1 1 1 1 2 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 7,
+   "ts": 1797670861302
+  },
+  {
    "k": "ov-5",
    "innings": 1,
    "over": 5.99,
@@ -278,6 +312,66 @@
    "kind": "over",
    "runs": 10,
    "ts": 1797670572085
+  },
+  {
+   "k": "1-5.6",
+   "innings": 1,
+   "over": 5.6,
+   "txt": "Mohammed Siraj to Pathum Nissanka, 1 run, to sweeper cover",
+   "bat": "Pathum Nissanka",
+   "bowl": "Mohammed Siraj",
+   "tags": [],
+   "ts": 1797670861300
+  },
+  {
+   "k": "1-5.5",
+   "innings": 1,
+   "over": 5.5,
+   "txt": "Mohammed Siraj to Pathum Nissanka, 2 runs, Pathum Nissanka lost shape as he swung too hard at this length delivery that jumped on him. Ball hit him on the splice of the bat and escaped the mid-wicket fielder easily to the right",
+   "bat": "Pathum Nissanka",
+   "bowl": "Mohammed Siraj",
+   "tags": [],
+   "ts": 1797670816578
+  },
+  {
+   "k": "1-5.4",
+   "innings": 1,
+   "over": 5.4,
+   "txt": "Mohammed Siraj to Kamindu Mendis, 1 run, on the stumps, glancedd to backward square leg",
+   "bat": "Kamindu Mendis",
+   "bowl": "Mohammed Siraj",
+   "tags": [],
+   "ts": 1797670768554
+  },
+  {
+   "k": "1-5.3",
+   "innings": 1,
+   "over": 5.3,
+   "txt": "Mohammed Siraj to Pathum Nissanka, 1 run, worked away through square leg",
+   "bat": "Pathum Nissanka",
+   "bowl": "Mohammed Siraj",
+   "tags": [],
+   "ts": 1797670723179
+  },
+  {
+   "k": "1-5.2",
+   "innings": 1,
+   "over": 5.2,
+   "txt": "Mohammed Siraj to Kamindu Mendis, 1 run, to third man",
+   "bat": "Kamindu Mendis",
+   "bowl": "Mohammed Siraj",
+   "tags": [],
+   "ts": 1797670681697
+  },
+  {
+   "k": "1-5.1",
+   "innings": 1,
+   "over": 5.1,
+   "txt": "Mohammed Siraj to Pathum Nissanka, 1 run, to sweeper cover",
+   "bat": "Pathum Nissanka",
+   "bowl": "Mohammed Siraj",
+   "tags": [],
+   "ts": 1797670641871
   },
   {
    "k": "ov-4",
@@ -658,25 +752,25 @@
   {
    "team": "Sri Lanka",
    "short": "SL",
-   "runs": 34,
+   "runs": 40,
    "wickets": 0,
-   "overs": 4.5,
-   "rr": 7.03,
+   "overs": 5.5,
+   "rr": 6.86,
    "batting": [
     {
      "name": "Pathum Nissanka",
      "out": "batting",
-     "runs": 25,
-     "balls": 23,
+     "runs": 29,
+     "balls": 26,
      "fours": 4,
      "sixes": 0,
-     "sr": 108.7
+     "sr": 111.54
     },
     {
      "name": "Kamindu Mendis",
      "out": "batting",
-     "runs": 4,
-     "balls": 6,
+     "runs": 6,
+     "balls": 9,
      "fours": 0,
      "sixes": 0,
      "sr": 66.67
@@ -685,19 +779,19 @@
    "bowling": [
     {
      "name": "Jasprit Bumrah",
-     "overs": 2.5,
+     "overs": 3,
      "maidens": 0,
      "runs": 22,
      "wickets": 0,
-     "econ": 7.8
+     "econ": 7.3
     },
     {
      "name": "Mohammed Siraj",
-     "overs": 2,
+     "overs": 2.5,
      "maidens": 0,
-     "runs": 12,
+     "runs": 18,
      "wickets": 0,
-     "econ": 6
+     "econ": 6.4
     }
    ],
    "fow": [],

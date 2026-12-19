@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-19T14:19:10+05:30",
- "generated_ist": "19 Dec, 02:19 PM IST",
+ "generated": "2026-12-19T14:30:29+05:30",
+ "generated_ist": "19 Dec, 02:30 PM IST",
  "match": {
   "id": "148030",
   "label": "ENG vs RSA",
@@ -9,7 +9,7 @@
   "venue": "The Wanderers Stadium",
   "city": "Johannesburg",
   "state": "In Progress",
-  "status": "Day 3: 1st Session - England lead by 343 runs",
+  "status": "Day 3: 1st Session - England lead by 360 runs",
   "start": "1:30 PM",
   "day": "2026-12-17",
   "toss": {
@@ -37,6 +37,50 @@
  },
  "balls": [
   {
+   "k": "t-1797670776530",
+   "innings": 3,
+   "over": 0.0,
+   "txt": "Chat between Nortje and Bavuma. Second slip has been sent to third man",
+   "bat": "ENG",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797670776530
+  },
+  {
+   "k": "t-1797670405568",
+   "innings": 3,
+   "over": 0.0,
+   "txt": "Rickelton is up the stumps. Just a slip and gully in place",
+   "bat": "ENG",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797670405568
+  },
+  {
+   "k": "t-1797670370241",
+   "innings": 3,
+   "over": 0.0,
+   "txt": "Wiaan Mulder [3.0-0-14-0] is back into the attack",
+   "bat": "Joe Root",
+   "bowl": "Wiaan Mulder",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797670370241
+  },
+  {
+   "k": "t-1797670286891",
+   "innings": 3,
+   "over": 0.0,
+   "txt": "From the South Africa dressing room: \"Lhuan-dré Pretorius sustained an injury to his right thumb while fielding. He is currently undergoing further medical assessments.\"",
+   "bat": "ENG",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797670286891
+  },
+  {
    "k": "t-1797670047934",
    "innings": 3,
    "over": 0.0,
@@ -48,44 +92,170 @@
    "ts": 1797670047934
   },
   {
-   "k": "t-1797669696642",
+   "k": "ov-32",
    "innings": 3,
-   "over": 0.0,
-   "txt": "Round the wicket to Lawrence",
-   "bat": "ENG",
-   "bowl": "",
-   "tags": [],
-   "kind": "text",
-   "ts": 1797669696642
-  },
-  {
-   "k": "t-1797669636135",
-   "innings": 3,
-   "over": 0.0,
-   "txt": "Back over the wicket",
-   "bat": "ENG",
-   "bowl": "",
-   "tags": [],
-   "kind": "text",
-   "ts": 1797669636135
-  },
-  {
-   "k": "ov-30",
-   "innings": 3,
-   "over": 30.99,
-   "txt": "Over 30 — 0 0 0 0 0 2",
+   "over": 32.99,
+   "txt": "Over 32 — 2 0 0 0 0 0",
    "bat": "",
    "bowl": "",
    "tags": [],
    "kind": "over",
    "runs": 2,
-   "ts": 1797669983141
+   "ts": 1797670570276
+  },
+  {
+   "k": "3-32.3",
+   "innings": 3,
+   "over": 32.3,
+   "txt": "Anrich Nortje to Joe Root, 1 run, not all that short but Root thinks he can pull, swivels around and toe-ends it to mid-wicket",
+   "bat": "Joe Root",
+   "bowl": "Anrich Nortje",
+   "tags": [],
+   "ts": 1797670724421
+  },
+  {
+   "k": "3-32.2",
+   "innings": 3,
+   "over": 32.2,
+   "txt": "Anrich Nortje to Dan Lawrence, 1 run, 140.6ks short of length delivery, Lawrence fends it off the gloves to the leg-side and Root calls him through",
+   "bat": "Dan Lawrence",
+   "bowl": "Anrich Nortje",
+   "tags": [],
+   "ts": 1797670676829
+  },
+  {
+   "k": "3-32.1",
+   "innings": 3,
+   "over": 32.1,
+   "txt": "Anrich Nortje to Dan Lawrence, FOUR, Nortje is leaking runs. Back of a length and outside off, Lawrence stands tall and punches it in front of square. It was the width that allowed Lawrence to play that shot",
+   "bat": "Dan Lawrence",
+   "bowl": "Anrich Nortje",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797670632560
+  },
+  {
+   "k": "ov-31",
+   "innings": 3,
+   "over": 31.99,
+   "txt": "Over 31 — 4 4 1 4 0 4",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 17,
+   "ts": 1797670284893
+  },
+  {
+   "k": "3-31.6",
+   "innings": 3,
+   "over": 31.6,
+   "txt": "Wiaan Mulder to Joe Root, no run, 125.8ks on a length and outside off, Root lifts his bat and lets it go",
+   "bat": "Joe Root",
+   "bowl": "Wiaan Mulder",
+   "tags": [],
+   "ts": 1797670570274
+  },
+  {
+   "k": "3-31.5",
+   "innings": 3,
+   "over": 31.5,
+   "txt": "Wiaan Mulder to Joe Root, no run, shaping away outside off, Root shoulders arms and it is a good take by Rickelton",
+   "bat": "Joe Root",
+   "bowl": "Wiaan Mulder",
+   "tags": [],
+   "ts": 1797670529564
+  },
+  {
+   "k": "3-31.4",
+   "innings": 3,
+   "over": 31.4,
+   "txt": "Wiaan Mulder to Joe Root, no run, 130ks fuller than good length, Root moves forward and blocks to the off-side",
+   "bat": "Joe Root",
+   "bowl": "Wiaan Mulder",
+   "tags": [],
+   "ts": 1797670490769
+  },
+  {
+   "k": "3-31.3",
+   "innings": 3,
+   "over": 31.3,
+   "txt": "Wiaan Mulder to Joe Root, no run, 127.5ks full delivery on leg, Root pushes it with a straight bat to mid-on",
+   "bat": "Joe Root",
+   "bowl": "Wiaan Mulder",
+   "tags": [],
+   "ts": 1797670451625
+  },
+  {
+   "k": "3-31.2",
+   "innings": 3,
+   "over": 31.2,
+   "txt": "Wiaan Mulder to Joe Root, no run, 126.6ks on a length and close to off, Root angles it towards backward point",
+   "bat": "Joe Root",
+   "bowl": "Wiaan Mulder",
+   "tags": [],
+   "ts": 1797670411740
+  },
+  {
+   "k": "3-31.1",
+   "innings": 3,
+   "over": 31.1,
+   "txt": "Wiaan Mulder to Joe Root, 2 runs, 127.6ks fuller and around off, Root clips it between mid-wicket and mid-on, easy couple",
+   "bat": "Joe Root",
+   "bowl": "Wiaan Mulder",
+   "tags": [],
+   "ts": 1797670377303
+  },
+  {
+   "k": "3-30.6",
+   "innings": 3,
+   "over": 30.6,
+   "txt": "Anrich Nortje to Dan Lawrence, FOUR, streaky, but four more. 17 from the over. 138.8ks short ball that keeps rising, Lawrence decides to play the pull and gets into an awkward position, the top-edge flies over the slip cordon and lands safely near third man. There was no space for Lawrence to extend his arms and play the pull, he was cramped and the ball hits the bat more than the other way round",
+   "bat": "Dan Lawrence",
+   "bowl": "Anrich Nortje",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797670284891
+  },
+  {
+   "k": "3-30.5",
+   "innings": 3,
+   "over": 30.5,
+   "txt": "Anrich Nortje to Dan Lawrence, no run, 144.4ks back of a length delivery, Lawrence rides the bounce and drops it with soft hands to the off-side",
+   "bat": "Dan Lawrence",
+   "bowl": "Anrich Nortje",
+   "tags": [],
+   "ts": 1797670237527
+  },
+  {
+   "k": "3-30.4",
+   "innings": 3,
+   "over": 30.4,
+   "txt": "Anrich Nortje to Dan Lawrence, FOUR, Nortje leaking runs.. South Africa can't afford this. Now Lawrence cuts one to the rope. 142.2ks short of length outside off, Lawrence stands tall to get on top of the bounce and cuts it square. The fielder in the deep gets around and dives but can't stop the boundary",
+   "bat": "Dan Lawrence",
+   "bowl": "Anrich Nortje",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797670193835
+  },
+  {
+   "k": "3-30.3",
+   "innings": 3,
+   "over": 30.3,
+   "txt": "Anrich Nortje to Joe Root, 1 run, backward point was sent back and Root picks him out. Nortje is short and wide again, Root cuts along the ground",
+   "bat": "Joe Root",
+   "bowl": "Anrich Nortje",
+   "tags": [],
+   "ts": 1797670149676
   },
   {
    "k": "3-30.2",
    "innings": 3,
    "over": 30.2,
-   "txt": "Anrich Nortje to Joe Root, FOUR, now all along the ground. Root showing different varieties of the cut shot.",
+   "txt": "Anrich Nortje to Joe Root, FOUR, now all along the ground. Root showing different varieties of the cut shot. Short of length and this is closer to his body, allowing him to get on top of the bounce and almost guide it behind square on the off-side",
    "bat": "Joe Root",
    "bowl": "Anrich Nortje",
    "tags": [
@@ -104,182 +274,6 @@
     "4"
    ],
    "ts": 1797670053491
-  },
-  {
-   "k": "ov-29",
-   "innings": 3,
-   "over": 29.99,
-   "txt": "Over 29 — 0 0 4 0 1 1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 6,
-   "ts": 1797669699595
-  },
-  {
-   "k": "3-29.6",
-   "innings": 3,
-   "over": 29.6,
-   "txt": "Kagiso Rabada to Dan Lawrence, 2 runs, 143.2ks full and slanting in, Lawrence clips it in front of square and picks up a brace",
-   "bat": "Dan Lawrence",
-   "bowl": "Kagiso Rabada",
-   "tags": [],
-   "ts": 1797669983139
-  },
-  {
-   "k": "3-29.5",
-   "innings": 3,
-   "over": 29.5,
-   "txt": "Kagiso Rabada to Dan Lawrence, no run, on a length and outside off, Lawrence judges it well and shoulders arms",
-   "bat": "Dan Lawrence",
-   "bowl": "Kagiso Rabada",
-   "tags": [],
-   "ts": 1797669937850
-  },
-  {
-   "k": "3-29.4",
-   "innings": 3,
-   "over": 29.4,
-   "txt": "Kagiso Rabada to Dan Lawrence, no run, strays down leg, Lawrence stays inside the line and misses the glance",
-   "bat": "Dan Lawrence",
-   "bowl": "Kagiso Rabada",
-   "tags": [],
-   "ts": 1797669902329
-  },
-  {
-   "k": "3-29.3",
-   "innings": 3,
-   "over": 29.3,
-   "txt": "Kagiso Rabada to Dan Lawrence, no run, uhhh! He's mixing it up nicely. 142.2ks fuller than good length, the line is around off and Lawrence thinks he has to play, prods across to defend and the ball whizzes past the outside edge",
-   "bat": "Dan Lawrence",
-   "bowl": "Kagiso Rabada",
-   "tags": [],
-   "ts": 1797669861559
-  },
-  {
-   "k": "3-29.2",
-   "innings": 3,
-   "over": 29.2,
-   "txt": "Kagiso Rabada to Dan Lawrence, no run, that's a good leave. Back of a length and in the corridor, Lawrence lifts his bat and lets it go",
-   "bat": "Dan Lawrence",
-   "bowl": "Kagiso Rabada",
-   "tags": [],
-   "ts": 1797669829448
-  },
-  {
-   "k": "3-29.1",
-   "innings": 3,
-   "over": 29.1,
-   "txt": "Kagiso Rabada to Dan Lawrence, no run, 137.1ks bouncer outside off, Lawrence ducks and sways out of the line",
-   "bat": "Dan Lawrence",
-   "bowl": "Kagiso Rabada",
-   "tags": [],
-   "ts": 1797669796128
-  },
-  {
-   "k": "ov-28",
-   "innings": 3,
-   "over": 28.99,
-   "txt": "Over 28 — W 0 0 0 0 0",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 0,
-   "ts": 1797669419657
-  },
-  {
-   "k": "3-28.6",
-   "innings": 3,
-   "over": 28.6,
-   "txt": "Marco Jansen to Dan Lawrence, 1 run, 140.1ks yorker length around off, Lawrence digs it out to mid-wicket and gets off the mark",
-   "bat": "Dan Lawrence",
-   "bowl": "Marco Jansen",
-   "tags": [],
-   "ts": 1797669699593
-  },
-  {
-   "k": "3-28.5",
-   "innings": 3,
-   "over": 28.5,
-   "txt": "Marco Jansen to Joe Root, 1 run, 137.7ks fuller and slanted across, Root presses forward and drives in front of square. Bavuma keeps it to a single",
-   "bat": "Joe Root",
-   "bowl": "Marco Jansen",
-   "tags": [],
-   "ts": 1797669641601
-  },
-  {
-   "k": "3-28.4",
-   "innings": 3,
-   "over": 28.4,
-   "txt": "Marco Jansen to Joe Root, no run, 134.6ks back of a length angling in, Root defends with soft hands in front of mid-wicket",
-   "bat": "Joe Root",
-   "bowl": "Marco Jansen",
-   "tags": [],
-   "ts": 1797669595489
-  },
-  {
-   "k": "3-28.3",
-   "innings": 3,
-   "over": 28.3,
-   "txt": "Marco Jansen to Joe Root, FOUR, shot! Scrambled seam delivery, it is on a length and outside off, Root gets on top of the bounce and square drives it through point. That's a classical square drive which we don't see much these days..",
-   "bat": "Joe Root",
-   "bowl": "Marco Jansen",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797669554241
-  },
-  {
-   "k": "3-28.2",
-   "innings": 3,
-   "over": 28.2,
-   "txt": "Marco Jansen to Joe Root, no run, 133.2ks back of a length outside off, Root leaves",
-   "bat": "Joe Root",
-   "bowl": "Marco Jansen",
-   "tags": [],
-   "ts": 1797669514140
-  },
-  {
-   "k": "3-28.1",
-   "innings": 3,
-   "over": 28.1,
-   "txt": "Marco Jansen to Joe Root, no run, 132.3ks short of length around off, Root rides the bounce and guides it to gully",
-   "bat": "Joe Root",
-   "bowl": "Marco Jansen",
-   "tags": [],
-   "ts": 1797669476528
-  },
-  {
-   "k": "3-27.6",
-   "innings": 3,
-   "over": 27.6,
-   "txt": "Kagiso Rabada to Dan Lawrence, no run, edged and safe. He's asking questions. 143.3ks good length ball in the channel, Lawrence prods forward to defend but the extra bounce on the surface makes the ball hit the shoulder of the bat, goes on the bounce towards gully where Harmer makes a diving stop",
-   "bat": "Dan Lawrence",
-   "bowl": "Kagiso Rabada",
-   "tags": [],
-   "ts": 1797669419655
-  },
-  {
-   "k": "3-27.5",
-   "innings": 3,
-   "over": 27.5,
-   "txt": "Kagiso Rabada to Dan Lawrence, no run, now comes the bouncer. KG is fired up and you can see that in the way he is running in. This is outside off and Lawrence ducks under, allows it to sail over him",
-   "bat": "Dan Lawrence",
-   "bowl": "Kagiso Rabada",
-   "tags": [],
-   "ts": 1797669384047
-  },
-  {
-   "k": "3-27.4",
-   "innings": 3,
-   "over": 27.4,
-   "txt": "Kagiso Rabada to Dan Lawrence, no run, 143.1ks once more goes full and at the stumps, Lawrence manages to keep it out. Almost closed his bat face early there",
-   "bat": "Dan Lawrence",
-   "bowl": "Kagiso Rabada",
-   "tags": [],
-   "ts": 1797669348164
   }
  ],
  "posts": []
