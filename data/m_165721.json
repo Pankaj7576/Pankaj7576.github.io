@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-19T15:22:15+05:30",
- "generated_ist": "19 Dec, 03:22 PM IST",
+ "generated": "2026-12-19T15:32:43+05:30",
+ "generated_ist": "19 Dec, 03:32 PM IST",
  "match": {
   "id": "165721",
   "label": "TN vs MP",
@@ -9,7 +9,7 @@
   "venue": "Western Railway Ground",
   "city": "Rajkot",
   "state": "In Progress",
-  "status": "Madhya Pradesh need 206 runs",
+  "status": "Madhya Pradesh need 196 runs",
   "start": "9:00 AM",
   "day": "2026-12-19",
   "toss": {
@@ -37,26 +37,101 @@
  },
  "balls": [
   {
-   "k": "t-1797673477740",
+   "k": "t-1797674282372",
    "innings": 2,
    "over": 0.0,
-   "txt": "Atharv Mahajan, left handed bat, comes to the crease",
+   "txt": "Gurjapneet Singh [5.0-0-21-1] is back into the attack",
    "bat": "Atharv Mahajan",
-   "bowl": "Sonu Yadav",
+   "bowl": "Gurjapneet Singh",
    "tags": [],
    "kind": "text",
-   "ts": 1797673477740
+   "ts": 1797674282372
   },
   {
-   "k": "t-1797673474127",
+   "k": "ov-27",
    "innings": 2,
-   "over": 0.0,
-   "txt": "Sonu Yadav to Yash Dubey, THATS OUT!! Caught!!",
-   "bat": "Yash Dubey",
-   "bowl": "Sonu Yadav",
+   "over": 27.99,
+   "txt": "Over 27 — 0 0 4 2 1 0",
+   "bat": "",
+   "bowl": "",
    "tags": [],
-   "kind": "text",
-   "ts": 1797673474127
+   "kind": "over",
+   "runs": 7,
+   "ts": 1797674526524
+  },
+  {
+   "k": "ov-26",
+   "innings": 2,
+   "over": 26.99,
+   "txt": "Over 26 — 0 0 1 1 1 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 3,
+   "ts": 1797674277523
+  },
+  {
+   "k": "2-26.6",
+   "innings": 2,
+   "over": 26.6,
+   "txt": "Gurjapneet Singh to Shubham Sharma, no run",
+   "bat": "Shubham Sharma",
+   "bowl": "Gurjapneet Singh",
+   "tags": [],
+   "ts": 1797674526522
+  },
+  {
+   "k": "2-26.5",
+   "innings": 2,
+   "over": 26.5,
+   "txt": "Gurjapneet Singh to Atharv Mahajan, 1 run",
+   "bat": "Atharv Mahajan",
+   "bowl": "Gurjapneet Singh",
+   "tags": [],
+   "ts": 1797674298003
+  },
+  {
+   "k": "2-26.4",
+   "innings": 2,
+   "over": 26.4,
+   "txt": "Gurjapneet Singh to Atharv Mahajan, 2 runs",
+   "bat": "Atharv Mahajan",
+   "bowl": "Gurjapneet Singh",
+   "tags": [],
+   "ts": 1797674294170
+  },
+  {
+   "k": "2-26.3",
+   "innings": 2,
+   "over": 26.3,
+   "txt": "Gurjapneet Singh to Atharv Mahajan, FOUR",
+   "bat": "Atharv Mahajan",
+   "bowl": "Gurjapneet Singh",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797674290235
+  },
+  {
+   "k": "2-26.2",
+   "innings": 2,
+   "over": 26.2,
+   "txt": "Gurjapneet Singh to Atharv Mahajan, no run",
+   "bat": "Atharv Mahajan",
+   "bowl": "Gurjapneet Singh",
+   "tags": [],
+   "ts": 1797674287222
+  },
+  {
+   "k": "2-26.1",
+   "innings": 2,
+   "over": 26.1,
+   "txt": "Gurjapneet Singh to Atharv Mahajan, no run",
+   "bat": "Atharv Mahajan",
+   "bowl": "Gurjapneet Singh",
+   "tags": [],
+   "ts": 1797674286227
   },
   {
    "k": "ov-25",
@@ -69,6 +144,66 @@
    "kind": "over",
    "runs": 3,
    "ts": 1797673680828
+  },
+  {
+   "k": "2-25.6",
+   "innings": 2,
+   "over": 25.6,
+   "txt": "Sai Kishore to Shubham Sharma, no run",
+   "bat": "Shubham Sharma",
+   "bowl": "Ravisrinivasan Sai Kishore",
+   "tags": [],
+   "ts": 1797674277521
+  },
+  {
+   "k": "2-25.5",
+   "innings": 2,
+   "over": 25.5,
+   "txt": "Sai Kishore to Atharv Mahajan, 1 run",
+   "bat": "Atharv Mahajan",
+   "bowl": "Ravisrinivasan Sai Kishore",
+   "tags": [],
+   "ts": 1797674276134
+  },
+  {
+   "k": "2-25.4",
+   "innings": 2,
+   "over": 25.4,
+   "txt": "Sai Kishore to Shubham Sharma, 1 run",
+   "bat": "Shubham Sharma",
+   "bowl": "Ravisrinivasan Sai Kishore",
+   "tags": [],
+   "ts": 1797674273887
+  },
+  {
+   "k": "2-25.3",
+   "innings": 2,
+   "over": 25.3,
+   "txt": "Sai Kishore to Atharv Mahajan, 1 run",
+   "bat": "Atharv Mahajan",
+   "bowl": "Ravisrinivasan Sai Kishore",
+   "tags": [],
+   "ts": 1797674272213
+  },
+  {
+   "k": "2-25.2",
+   "innings": 2,
+   "over": 25.2,
+   "txt": "Sai Kishore to Atharv Mahajan, no run",
+   "bat": "Atharv Mahajan",
+   "bowl": "Ravisrinivasan Sai Kishore",
+   "tags": [],
+   "ts": 1797674270763
+  },
+  {
+   "k": "2-25.1",
+   "innings": 2,
+   "over": 25.1,
+   "txt": "Sai Kishore to Atharv Mahajan, no run",
+   "bat": "Atharv Mahajan",
+   "bowl": "Ravisrinivasan Sai Kishore",
+   "tags": [],
+   "ts": 1797674269832
   },
   {
    "k": "ov-24",
@@ -143,18 +278,6 @@
    "ts": 1797673673294
   },
   {
-   "k": "ov-23",
-   "innings": 2,
-   "over": 23.99,
-   "txt": "Over 23 — 0 1 1 W 0 1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 3,
-   "ts": 1797673485575
-  },
-  {
    "k": "2-23.6",
    "innings": 2,
    "over": 23.6,
@@ -163,118 +286,6 @@
    "bowl": "Ravisrinivasan Sai Kishore",
    "tags": [],
    "ts": 1797673497897
-  },
-  {
-   "k": "2-23.5",
-   "innings": 2,
-   "over": 23.5,
-   "txt": "Sai Kishore to Atharv Mahajan, 1 run",
-   "bat": "Atharv Mahajan",
-   "bowl": "Ravisrinivasan Sai Kishore",
-   "tags": [],
-   "ts": 1797673497237
-  },
-  {
-   "k": "2-23.4",
-   "innings": 2,
-   "over": 23.4,
-   "txt": "Sai Kishore to Shubham Sharma, 1 run",
-   "bat": "Shubham Sharma",
-   "bowl": "Ravisrinivasan Sai Kishore",
-   "tags": [],
-   "ts": 1797673495382
-  },
-  {
-   "k": "2-23.3",
-   "innings": 2,
-   "over": 23.3,
-   "txt": "Sai Kishore to Shubham Sharma, no run",
-   "bat": "Shubham Sharma",
-   "bowl": "Ravisrinivasan Sai Kishore",
-   "tags": [],
-   "ts": 1797673493924
-  },
-  {
-   "k": "2-23.2",
-   "innings": 2,
-   "over": 23.2,
-   "txt": "Sai Kishore to Shubham Sharma, no run",
-   "bat": "Shubham Sharma",
-   "bowl": "Ravisrinivasan Sai Kishore",
-   "tags": [],
-   "ts": 1797673492877
-  },
-  {
-   "k": "2-23.1",
-   "innings": 2,
-   "over": 23.1,
-   "txt": "Sai Kishore to Atharv Mahajan, 1 run",
-   "bat": "Atharv Mahajan",
-   "bowl": "Ravisrinivasan Sai Kishore",
-   "tags": [],
-   "ts": 1797673492277
-  },
-  {
-   "k": "2-22.6",
-   "innings": 2,
-   "over": 22.6,
-   "txt": "Sonu Yadav to Atharv Mahajan, 1 run",
-   "bat": "Atharv Mahajan",
-   "bowl": "Sonu Yadav",
-   "tags": [],
-   "ts": 1797673485573
-  },
-  {
-   "k": "2-22.5",
-   "innings": 2,
-   "over": 22.5,
-   "txt": "Sonu Yadav to Atharv Mahajan, no run",
-   "bat": "Atharv Mahajan",
-   "bowl": "Sonu Yadav",
-   "tags": [],
-   "ts": 1797673483302
-  },
-  {
-   "k": "2-22.4",
-   "innings": 2,
-   "over": 22.4,
-   "txt": "Sonu Yadav to Yash Dubey, out Caught by Mohamed Ali!! Yash Dubey c Mohamed Ali b Sonu Yadav 64(76) [4s-8]",
-   "bat": "Yash Dubey",
-   "bowl": "Sonu Yadav",
-   "tags": [
-    "W"
-   ],
-   "ts": 1797673475400
-  },
-  {
-   "k": "2-22.3",
-   "innings": 2,
-   "over": 22.3,
-   "txt": "Sonu Yadav to Shubham Sharma, 1 run",
-   "bat": "Shubham Sharma",
-   "bowl": "Sonu Yadav",
-   "tags": [],
-   "ts": 1797673153635
-  },
-  {
-   "k": "2-22.2",
-   "innings": 2,
-   "over": 22.2,
-   "txt": "Sonu Yadav to Yash Dubey, 1 run",
-   "bat": "Yash Dubey",
-   "bowl": "Sonu Yadav",
-   "tags": [],
-   "ts": 1797673151718
-  },
-  {
-   "k": "2-22.1",
-   "innings": 2,
-   "over": 22.1,
-   "txt": "Sonu Yadav to Yash Dubey, no run",
-   "bat": "Yash Dubey",
-   "bowl": "Sonu Yadav",
-   "tags": [],
-   "ts": 1797673148805
   }
  ],
  "posts": []

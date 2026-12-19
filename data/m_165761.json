@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-19T15:22:24+05:30",
- "generated_ist": "19 Dec, 03:22 PM IST",
+ "generated": "2026-12-19T15:32:51+05:30",
+ "generated_ist": "19 Dec, 03:32 PM IST",
  "match": {
   "id": "165761",
   "label": "SER vs SAUR",
@@ -9,7 +9,7 @@
   "venue": "M. Chinnaswamy Stadium",
   "city": "Bengaluru",
   "state": "In Progress",
-  "status": "Saurashtra need 212 runs",
+  "status": "Saurashtra need 156 runs",
   "start": "9:00 AM",
   "day": "2026-12-19",
   "toss": {
@@ -37,257 +37,244 @@
  },
  "balls": [
   {
-   "k": "t-1797672475427",
+   "k": "t-1797674136399",
    "innings": 2,
    "over": 0.0,
-   "txt": "Chirag Jani, right handed bat, comes to the crease",
+   "txt": "Vineet Dhankhar, right-arm leg break, comes into the attack",
+   "bat": "Sammar Gajjar",
+   "bowl": "Vineet Dhankhar",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797674136399
+  },
+  {
+   "k": "t-1797674117378",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Pulkit Narang [6.0-0-39-0] is back into the attack",
    "bat": "Sammar Gajjar",
    "bowl": "Pulkit Narang",
    "tags": [],
    "kind": "text",
-   "ts": 1797672475427
+   "ts": 1797674117378
   },
   {
-   "k": "ov-23",
+   "k": "ov-31",
    "innings": 2,
-   "over": 23.99,
-   "txt": "Over 23 — 0 0 0 1 1 1",
+   "over": 31.99,
+   "txt": "Over 31 — 0 1 1 1 4 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 7,
+   "ts": 1797674156605
+  },
+  {
+   "k": "ov-30",
+   "innings": 2,
+   "over": 30.99,
+   "txt": "Over 30 — 0 0 2 0 0 1",
    "bat": "",
    "bowl": "",
    "tags": [],
    "kind": "over",
    "runs": 3,
-   "ts": 1797672519312
+   "ts": 1797674144689
   },
   {
-   "k": "ov-22",
+   "k": "2-30.6",
    "innings": 2,
-   "over": 22.99,
-   "txt": "Over 22 — 0 0 0 0 1 0",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 1,
-   "ts": 1797672504686
-  },
-  {
-   "k": "2-22.6",
-   "innings": 2,
-   "over": 22.6,
-   "txt": "Pulkit Narang to Chirag Jani, 1 run",
-   "bat": "Chirag Jani",
-   "bowl": "Pulkit Narang",
-   "tags": [],
-   "ts": 1797672519310
-  },
-  {
-   "k": "2-22.5",
-   "innings": 2,
-   "over": 22.5,
-   "txt": "Pulkit Narang to Sammar Gajjar, 1 run",
-   "bat": "Sammar Gajjar",
-   "bowl": "Pulkit Narang",
-   "tags": [],
-   "ts": 1797672515404
-  },
-  {
-   "k": "2-22.4",
-   "innings": 2,
-   "over": 22.4,
-   "txt": "Pulkit Narang to Chirag Jani, 1 run",
-   "bat": "Chirag Jani",
-   "bowl": "Pulkit Narang",
-   "tags": [],
-   "ts": 1797672512212
-  },
-  {
-   "k": "2-22.3",
-   "innings": 2,
-   "over": 22.3,
+   "over": 30.6,
    "txt": "Pulkit Narang to Chirag Jani, no run",
    "bat": "Chirag Jani",
    "bowl": "Pulkit Narang",
    "tags": [],
-   "ts": 1797672509574
+   "ts": 1797674156603
   },
   {
-   "k": "2-22.2",
+   "k": "2-30.5",
    "innings": 2,
-   "over": 22.2,
-   "txt": "Pulkit Narang to Chirag Jani, no run",
-   "bat": "Chirag Jani",
-   "bowl": "Pulkit Narang",
-   "tags": [],
-   "ts": 1797672508637
-  },
-  {
-   "k": "2-22.1",
-   "innings": 2,
-   "over": 22.1,
-   "txt": "Pulkit Narang to Chirag Jani, no run",
-   "bat": "Chirag Jani",
-   "bowl": "Pulkit Narang",
-   "tags": [],
-   "ts": 1797672508005
-  },
-  {
-   "k": "ov-21",
-   "innings": 2,
-   "over": 21.99,
-   "txt": "Over 21 — 1 4 0 1 1 1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 8,
-   "ts": 1797672490971
-  },
-  {
-   "k": "2-21.6",
-   "innings": 2,
-   "over": 21.6,
-   "txt": "Arjun Sharma to Sammar Gajjar, no run",
-   "bat": "Sammar Gajjar",
-   "bowl": "Arjun Sharma",
-   "tags": [],
-   "ts": 1797672504684
-  },
-  {
-   "k": "2-21.5",
-   "innings": 2,
-   "over": 21.5,
-   "txt": "Arjun Sharma to Chirag Jani, 1 run",
-   "bat": "Chirag Jani",
-   "bowl": "Arjun Sharma",
-   "tags": [],
-   "ts": 1797672501946
-  },
-  {
-   "k": "2-21.4",
-   "innings": 2,
-   "over": 21.4,
-   "txt": "Arjun Sharma to Chirag Jani, no run",
-   "bat": "Chirag Jani",
-   "bowl": "Arjun Sharma",
-   "tags": [],
-   "ts": 1797672499258
-  },
-  {
-   "k": "2-21.3",
-   "innings": 2,
-   "over": 21.3,
-   "txt": "Arjun Sharma to Chirag Jani, no run",
-   "bat": "Chirag Jani",
-   "bowl": "Arjun Sharma",
-   "tags": [],
-   "ts": 1797672498327
-  },
-  {
-   "k": "2-21.2",
-   "innings": 2,
-   "over": 21.2,
-   "txt": "Arjun Sharma to Chirag Jani, no run",
-   "bat": "Chirag Jani",
-   "bowl": "Arjun Sharma",
-   "tags": [],
-   "ts": 1797672497580
-  },
-  {
-   "k": "2-21.1",
-   "innings": 2,
-   "over": 21.1,
-   "txt": "Arjun Sharma to Chirag Jani, no run",
-   "bat": "Chirag Jani",
-   "bowl": "Arjun Sharma",
-   "tags": [],
-   "ts": 1797672496040
-  },
-  {
-   "k": "ov-20",
-   "innings": 2,
-   "over": 20.99,
-   "txt": "Over 20 — 0 0 1 0 4 W",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 5,
-   "ts": 1797672458823
-  },
-  {
-   "k": "2-20.6",
-   "innings": 2,
-   "over": 20.6,
-   "txt": "Pulkit Narang to Chirag Jani, 1 run",
-   "bat": "Chirag Jani",
-   "bowl": "Pulkit Narang",
-   "tags": [],
-   "ts": 1797672490969
-  },
-  {
-   "k": "2-20.5",
-   "innings": 2,
-   "over": 20.5,
-   "txt": "Pulkit Narang to Sammar Gajjar, 1 run",
-   "bat": "Sammar Gajjar",
-   "bowl": "Pulkit Narang",
-   "tags": [],
-   "ts": 1797672487967
-  },
-  {
-   "k": "2-20.4",
-   "innings": 2,
-   "over": 20.4,
-   "txt": "Pulkit Narang to Chirag Jani, 1 run",
-   "bat": "Chirag Jani",
-   "bowl": "Pulkit Narang",
-   "tags": [],
-   "ts": 1797672485489
-  },
-  {
-   "k": "2-20.3",
-   "innings": 2,
-   "over": 20.3,
-   "txt": "Pulkit Narang to Chirag Jani, no run",
-   "bat": "Chirag Jani",
-   "bowl": "Pulkit Narang",
-   "tags": [],
-   "ts": 1797672482934
-  },
-  {
-   "k": "2-20.2",
-   "innings": 2,
-   "over": 20.2,
+   "over": 30.5,
    "txt": "Pulkit Narang to Chirag Jani, FOUR",
    "bat": "Chirag Jani",
    "bowl": "Pulkit Narang",
    "tags": [
     "4"
    ],
-   "ts": 1797672481795
+   "ts": 1797674153883
   },
   {
-   "k": "2-20.1",
+   "k": "2-30.4",
    "innings": 2,
-   "over": 20.1,
+   "over": 30.4,
    "txt": "Pulkit Narang to Sammar Gajjar, 1 run",
    "bat": "Sammar Gajjar",
    "bowl": "Pulkit Narang",
    "tags": [],
-   "ts": 1797672479659
+   "ts": 1797674151697
   },
   {
-   "k": "2-19.6",
+   "k": "2-30.3",
    "innings": 2,
-   "over": 19.6,
-   "txt": "Arjun Sharma to Prerak Mankad, out Caught by S Pandey!! Prerak Mankad c S Pandey b Arjun Sharma 55(50) [4s-9]",
-   "bat": "Prerak Mankad",
-   "bowl": "Arjun Sharma",
-   "tags": [
-    "W"
-   ],
-   "ts": 1797672458821
+   "over": 30.3,
+   "txt": "Pulkit Narang to Chirag Jani, 1 run",
+   "bat": "Chirag Jani",
+   "bowl": "Pulkit Narang",
+   "tags": [],
+   "ts": 1797674149797
+  },
+  {
+   "k": "2-30.2",
+   "innings": 2,
+   "over": 30.2,
+   "txt": "Pulkit Narang to Sammar Gajjar, 1 run",
+   "bat": "Sammar Gajjar",
+   "bowl": "Pulkit Narang",
+   "tags": [],
+   "ts": 1797674148294
+  },
+  {
+   "k": "2-30.1",
+   "innings": 2,
+   "over": 30.1,
+   "txt": "Pulkit Narang to Sammar Gajjar, no run",
+   "bat": "Sammar Gajjar",
+   "bowl": "Pulkit Narang",
+   "tags": [],
+   "ts": 1797674146810
+  },
+  {
+   "k": "ov-29",
+   "innings": 2,
+   "over": 29.99,
+   "txt": "Over 29 — 1 0 1 1 1 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 5,
+   "ts": 1797674129703
+  },
+  {
+   "k": "2-29.6",
+   "innings": 2,
+   "over": 29.6,
+   "txt": "Vineet Dhankhar to Sammar Gajjar, 1 run",
+   "bat": "Sammar Gajjar",
+   "bowl": "Vineet Dhankhar",
+   "tags": [],
+   "ts": 1797674144687
+  },
+  {
+   "k": "2-29.5",
+   "innings": 2,
+   "over": 29.5,
+   "txt": "Vineet Dhankhar to Sammar Gajjar, no run",
+   "bat": "Sammar Gajjar",
+   "bowl": "Vineet Dhankhar",
+   "tags": [],
+   "ts": 1797674141385
+  },
+  {
+   "k": "2-29.4",
+   "innings": 2,
+   "over": 29.4,
+   "txt": "Vineet Dhankhar to Sammar Gajjar, no run",
+   "bat": "Sammar Gajjar",
+   "bowl": "Vineet Dhankhar",
+   "tags": [],
+   "ts": 1797674140763
+  },
+  {
+   "k": "2-29.3",
+   "innings": 2,
+   "over": 29.3,
+   "txt": "Vineet Dhankhar to Sammar Gajjar, 2 runs",
+   "bat": "Sammar Gajjar",
+   "bowl": "Vineet Dhankhar",
+   "tags": [],
+   "ts": 1797674139684
+  },
+  {
+   "k": "2-29.2",
+   "innings": 2,
+   "over": 29.2,
+   "txt": "Vineet Dhankhar to Sammar Gajjar, no run",
+   "bat": "Sammar Gajjar",
+   "bowl": "Vineet Dhankhar",
+   "tags": [],
+   "ts": 1797674137785
+  },
+  {
+   "k": "2-29.1",
+   "innings": 2,
+   "over": 29.1,
+   "txt": "Vineet Dhankhar to Sammar Gajjar, no run",
+   "bat": "Sammar Gajjar",
+   "bowl": "Vineet Dhankhar",
+   "tags": [],
+   "ts": 1797674137294
+  },
+  {
+   "k": "2-28.6",
+   "innings": 2,
+   "over": 28.6,
+   "txt": "Pulkit Narang to Sammar Gajjar, 1 run",
+   "bat": "Sammar Gajjar",
+   "bowl": "Pulkit Narang",
+   "tags": [],
+   "ts": 1797674129701
+  },
+  {
+   "k": "2-28.5",
+   "innings": 2,
+   "over": 28.5,
+   "txt": "Pulkit Narang to Chirag Jani, 1 run",
+   "bat": "Chirag Jani",
+   "bowl": "Pulkit Narang",
+   "tags": [],
+   "ts": 1797674125410
+  },
+  {
+   "k": "2-28.4",
+   "innings": 2,
+   "over": 28.4,
+   "txt": "Pulkit Narang to Sammar Gajjar, 1 run",
+   "bat": "Sammar Gajjar",
+   "bowl": "Pulkit Narang",
+   "tags": [],
+   "ts": 1797674123667
+  },
+  {
+   "k": "2-28.3",
+   "innings": 2,
+   "over": 28.3,
+   "txt": "Pulkit Narang to Chirag Jani, 1 run",
+   "bat": "Chirag Jani",
+   "bowl": "Pulkit Narang",
+   "tags": [],
+   "ts": 1797674121939
+  },
+  {
+   "k": "2-28.2",
+   "innings": 2,
+   "over": 28.2,
+   "txt": "Pulkit Narang to Chirag Jani, no run",
+   "bat": "Chirag Jani",
+   "bowl": "Pulkit Narang",
+   "tags": [],
+   "ts": 1797674119965
+  },
+  {
+   "k": "2-28.1",
+   "innings": 2,
+   "over": 28.1,
+   "txt": "Pulkit Narang to Sammar Gajjar, 1 run",
+   "bat": "Sammar Gajjar",
+   "bowl": "Pulkit Narang",
+   "tags": [],
+   "ts": 1797674119363
   }
  ],
  "posts": []
