@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-19T18:38:39+05:30",
- "generated_ist": "19 Dec, 06:38 PM IST",
+ "generated": "2026-12-19T18:40:18+05:30",
+ "generated_ist": "19 Dec, 06:40 PM IST",
  "match": {
   "id": "151635",
   "label": "IND vs SL",
@@ -9,7 +9,7 @@
   "venue": "Narendra Modi Stadium",
   "city": "Ahmedabad",
   "state": "In Progress",
-  "status": "India need 264 runs",
+  "status": "India need 263 runs",
   "start": "2:00 PM",
   "day": "2026-12-19",
   "toss": {
@@ -169,6 +169,18 @@
    "ts": 1797681645440
   },
   {
+   "k": "ov-6",
+   "innings": 2,
+   "over": 6.99,
+   "txt": "Over 6 — 0 4 1 1 0 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 6,
+   "ts": 1797685751626
+  },
+  {
    "k": "ov-5",
    "innings": 2,
    "over": 5.99,
@@ -179,6 +191,36 @@
    "kind": "over",
    "runs": 2,
    "ts": 1797685570777
+  },
+  {
+   "k": "2-5.6",
+   "innings": 2,
+   "over": 5.6,
+   "txt": "Dunith Wellalage to Shubman Gill, no run, full and on the stumps, Gill defends",
+   "bat": "Shubman Gill",
+   "bowl": "Dunith Wellalage",
+   "tags": [],
+   "ts": 1797685751624
+  },
+  {
+   "k": "2-5.5",
+   "innings": 2,
+   "over": 5.5,
+   "txt": "Dunith Wellalage to Shubman Gill, no run, on the leg stump, defended to the on-side",
+   "bat": "Shubman Gill",
+   "bowl": "Dunith Wellalage",
+   "tags": [],
+   "ts": 1797685726595
+  },
+  {
+   "k": "2-5.4",
+   "innings": 2,
+   "over": 5.4,
+   "txt": "Dunith Wellalage to Virat Kohli, 1 run, stays leg-side of this flighted delivery and drives to mid-off",
+   "bat": "Virat Kohli",
+   "bowl": "Dunith Wellalage",
+   "tags": [],
+   "ts": 1797685707672
   },
   {
    "k": "2-5.3",
@@ -1001,10 +1043,10 @@
   {
    "team": "India",
    "short": "IND",
-   "runs": 43,
+   "runs": 49,
    "wickets": 1,
-   "overs": 5,
-   "rr": 8.6,
+   "overs": 6,
+   "rr": 8.17,
    "batting": [
     {
      "name": "Rohit Sharma",
@@ -1018,20 +1060,20 @@
     {
      "name": "Shubman Gill",
      "out": "batting",
-     "runs": 16,
-     "balls": 11,
-     "fours": 3,
+     "runs": 21,
+     "balls": 16,
+     "fours": 4,
      "sixes": 0,
-     "sr": 145.45
+     "sr": 131.25
     },
     {
      "name": "Virat Kohli",
      "out": "batting",
-     "runs": 1,
-     "balls": 3,
+     "runs": 2,
+     "balls": 4,
      "fours": 0,
      "sixes": 0,
-     "sr": 33.33
+     "sr": 50
     }
    ],
    "bowling": [
@@ -1050,6 +1092,14 @@
      "runs": 21,
      "wickets": 0,
      "econ": 10.5
+    },
+    {
+     "name": "Dunith Wellalage",
+     "overs": 1,
+     "maidens": 0,
+     "runs": 6,
+     "wickets": 0,
+     "econ": 6
     }
    ],
    "fow": [
