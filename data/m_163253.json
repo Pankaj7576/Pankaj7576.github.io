@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-19T15:33:06+05:30",
- "generated_ist": "19 Dec, 03:33 PM IST",
+ "generated": "2026-12-19T18:00:10+05:30",
+ "generated_ist": "19 Dec, 06:00 PM IST",
  "match": {
   "id": "163253",
   "label": "MNP vs MIZ",
@@ -8,8 +8,8 @@
   "series": "Vijay Hazare Trophy Plate 2026",
   "venue": "Emerald High School Ground",
   "city": "Indore",
-  "state": "In Progress",
-  "status": "Mizoram need 57 runs",
+  "state": "Complete",
+  "status": "Mizoram won by 6 wkts",
   "start": "9:00 AM",
   "day": "2026-12-19",
   "toss": {
@@ -17,7 +17,7 @@
    "tossWinnerName": "Manipur",
    "decision": "Batting"
   },
-  "result": "",
+  "result": "Mizoram won by 6 wkts",
   "team1": "Mizoram",
   "team2": "Manipur",
   "team1s": "MIZ",
@@ -37,235 +37,248 @@
  },
  "balls": [
   {
-   "k": "t-1797673849633",
+   "k": "t-1797677322411",
    "innings": 2,
    "over": 0.0,
-   "txt": "Jotin Pheiroijam [4.0-0-16-1] is back into the attack",
-   "bat": "Khiangte Vanrotlinga",
-   "bowl": "Jotin Pheiroijam",
+   "txt": "16:18 Local Time, 10:48 GMT, Result: Mizoram won by 6 wkts",
+   "bat": "MIZ",
+   "bowl": "",
    "tags": [],
    "kind": "text",
-   "ts": 1797673849633
+   "ts": 1797677322411
   },
   {
-   "k": "ov-31",
+   "k": "t-1797676978461",
    "innings": 2,
-   "over": 31.99,
-   "txt": "Over 31 — 0 1 1 1 1 1",
+   "over": 0.0,
+   "txt": "Sultan Karim [7.0-0-33-0] is back into the attack",
+   "bat": "Joseph Lalthankhuma",
+   "bowl": "Sultan Karim",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797676978461
+  },
+  {
+   "k": "ov-44",
+   "innings": 2,
+   "over": 44.99,
+   "txt": "Over 44 — 4 0 1 0 1 4",
    "bat": "",
    "bowl": "",
    "tags": [],
    "kind": "over",
-   "runs": 5,
-   "ts": 1797674357367
+   "runs": 10,
+   "ts": 1797677290180
   },
   {
-   "k": "2-31.5",
+   "k": "2-44.1",
    "innings": 2,
-   "over": 31.5,
-   "txt": "Jotin Pheiroijam to Khiangte Vanrotlinga, FOUR",
-   "bat": "Khiangte Vanrotlinga",
-   "bowl": "Jotin Pheiroijam",
+   "over": 44.1,
+   "txt": "Sultan Karim to Joseph Lalthankhuma, FOUR",
+   "bat": "Joseph Lalthankhuma",
+   "bowl": "Sultan Karim",
    "tags": [
     "4"
    ],
-   "ts": 1797674485875
+   "ts": 1797677321474
   },
   {
-   "k": "2-31.4",
+   "k": "ov-43",
    "innings": 2,
-   "over": 31.4,
-   "txt": "Jotin Pheiroijam to Khiangte Vanrotlinga, FOUR",
+   "over": 43.99,
+   "txt": "Over 43 — 0 0 0 0 1 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 2,
+   "ts": 1797677038789
+  },
+  {
+   "k": "2-43.6",
+   "innings": 2,
+   "over": 43.6,
+   "txt": "Bishworjit Konthoujam to Khiangte Vanrotlinga, FOUR",
    "bat": "Khiangte Vanrotlinga",
-   "bowl": "Jotin Pheiroijam",
+   "bowl": "Bishworjit Konthoujam",
    "tags": [
     "4"
    ],
-   "ts": 1797674483979
+   "ts": 1797677290178
   },
   {
-   "k": "2-31.3",
+   "k": "2-43.5",
    "innings": 2,
-   "over": 31.3,
-   "txt": "Jotin Pheiroijam to Khiangte Vanrotlinga, no run",
+   "over": 43.5,
+   "txt": "Bishworjit Konthoujam to Joseph Lalthankhuma, 1 run",
+   "bat": "Joseph Lalthankhuma",
+   "bowl": "Bishworjit Konthoujam",
+   "tags": [],
+   "ts": 1797677216717
+  },
+  {
+   "k": "2-43.4",
+   "innings": 2,
+   "over": 43.4,
+   "txt": "Bishworjit Konthoujam to Joseph Lalthankhuma, no run",
+   "bat": "Joseph Lalthankhuma",
+   "bowl": "Bishworjit Konthoujam",
+   "tags": [],
+   "ts": 1797677214618
+  },
+  {
+   "k": "2-43.3",
+   "innings": 2,
+   "over": 43.3,
+   "txt": "Bishworjit Konthoujam to Khiangte Vanrotlinga, 1 run",
    "bat": "Khiangte Vanrotlinga",
-   "bowl": "Jotin Pheiroijam",
+   "bowl": "Bishworjit Konthoujam",
    "tags": [],
-   "ts": 1797674446847
+   "ts": 1797677214171
   },
   {
-   "k": "2-31.2",
+   "k": "2-43.2",
    "innings": 2,
-   "over": 31.2,
-   "txt": "Jotin Pheiroijam to Manender Singh, 1 run",
-   "bat": "Manender Narender Singh",
-   "bowl": "Jotin Pheiroijam",
-   "tags": [],
-   "ts": 1797674446388
-  },
-  {
-   "k": "2-31.1",
-   "innings": 2,
-   "over": 31.1,
-   "txt": "Jotin Pheiroijam to Khiangte Vanrotlinga, 1 run",
+   "over": 43.2,
+   "txt": "Bishworjit Konthoujam to Khiangte Vanrotlinga, no run",
    "bat": "Khiangte Vanrotlinga",
-   "bowl": "Jotin Pheiroijam",
+   "bowl": "Bishworjit Konthoujam",
    "tags": [],
-   "ts": 1797674444515
+   "ts": 1797677212127
   },
   {
-   "k": "ov-30",
+   "k": "2-43.1",
    "innings": 2,
-   "over": 30.99,
-   "txt": "Over 30 — 0 2 0 0 1 0",
+   "over": 43.1,
+   "txt": "Bishworjit Konthoujam to Khiangte Vanrotlinga, FOUR",
+   "bat": "Khiangte Vanrotlinga",
+   "bowl": "Bishworjit Konthoujam",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797677211661
+  },
+  {
+   "k": "ov-42",
+   "innings": 2,
+   "over": 42.99,
+   "txt": "Over 42 — 1 0 L1 1 0 0",
    "bat": "",
    "bowl": "",
    "tags": [],
    "kind": "over",
    "runs": 3,
-   "ts": 1797674078343
+   "ts": 1797676767769
   },
   {
-   "k": "2-30.6",
+   "k": "2-42.6",
    "innings": 2,
-   "over": 30.6,
+   "over": 42.6,
    "txt": "Sultan Karim to Khiangte Vanrotlinga, 1 run",
    "bat": "Khiangte Vanrotlinga",
    "bowl": "Sultan Karim",
    "tags": [],
-   "ts": 1797674357365
+   "ts": 1797677038787
   },
   {
-   "k": "2-30.5",
+   "k": "2-42.5",
    "innings": 2,
-   "over": 30.5,
-   "txt": "Sultan Karim to Manender Singh, 1 run",
-   "bat": "Manender Narender Singh",
+   "over": 42.5,
+   "txt": "Sultan Karim to Joseph Lalthankhuma, 1 run",
+   "bat": "Joseph Lalthankhuma",
    "bowl": "Sultan Karim",
    "tags": [],
-   "ts": 1797674355572
+   "ts": 1797677034591
   },
   {
-   "k": "2-30.4",
+   "k": "2-42.4",
    "innings": 2,
-   "over": 30.4,
-   "txt": "Sultan Karim to Khiangte Vanrotlinga, 1 run",
-   "bat": "Khiangte Vanrotlinga",
+   "over": 42.4,
+   "txt": "Sultan Karim to Joseph Lalthankhuma, no run",
+   "bat": "Joseph Lalthankhuma",
    "bowl": "Sultan Karim",
    "tags": [],
-   "ts": 1797674255069
+   "ts": 1797677031424
   },
   {
-   "k": "2-30.3",
+   "k": "2-42.3",
    "innings": 2,
-   "over": 30.3,
-   "txt": "Sultan Karim to Manender Singh, 1 run",
-   "bat": "Manender Narender Singh",
+   "over": 42.3,
+   "txt": "Sultan Karim to Joseph Lalthankhuma, no run",
+   "bat": "Joseph Lalthankhuma",
    "bowl": "Sultan Karim",
    "tags": [],
-   "ts": 1797674253231
+   "ts": 1797677030882
   },
   {
-   "k": "2-30.2",
+   "k": "2-42.2",
    "innings": 2,
-   "over": 30.2,
-   "txt": "Sultan Karim to Khiangte Vanrotlinga, 1 run",
-   "bat": "Khiangte Vanrotlinga",
+   "over": 42.2,
+   "txt": "Sultan Karim to Joseph Lalthankhuma, no run",
+   "bat": "Joseph Lalthankhuma",
    "bowl": "Sultan Karim",
    "tags": [],
-   "ts": 1797674251514
+   "ts": 1797677030267
   },
   {
-   "k": "2-30.1",
+   "k": "2-42.1",
    "innings": 2,
-   "over": 30.1,
-   "txt": "Sultan Karim to Khiangte Vanrotlinga, no run",
-   "bat": "Khiangte Vanrotlinga",
+   "over": 42.1,
+   "txt": "Sultan Karim to Joseph Lalthankhuma, no run",
+   "bat": "Joseph Lalthankhuma",
    "bowl": "Sultan Karim",
    "tags": [],
-   "ts": 1797674248756
+   "ts": 1797677029661
   },
   {
-   "k": "ov-29",
+   "k": "2-41.6",
    "innings": 2,
-   "over": 29.99,
-   "txt": "Over 29 — 1 0 1 1 0 1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 4,
-   "ts": 1797673767222
-  },
-  {
-   "k": "2-29.6",
-   "innings": 2,
-   "over": 29.6,
-   "txt": "Jotin Pheiroijam to Manender Singh, no run",
-   "bat": "Manender Narender Singh",
-   "bowl": "Jotin Pheiroijam",
-   "tags": [],
-   "ts": 1797674078341
-  },
-  {
-   "k": "2-29.5",
-   "innings": 2,
-   "over": 29.5,
-   "txt": "Jotin Pheiroijam to Khiangte Vanrotlinga, 1 run",
+   "over": 41.6,
+   "txt": "Bishworjit Konthoujam to Khiangte Vanrotlinga, no run",
    "bat": "Khiangte Vanrotlinga",
-   "bowl": "Jotin Pheiroijam",
+   "bowl": "Bishworjit Konthoujam",
    "tags": [],
-   "ts": 1797674077893
+   "ts": 1797676767767
   },
   {
-   "k": "2-29.4",
+   "k": "2-41.5",
    "innings": 2,
-   "over": 29.4,
-   "txt": "Jotin Pheiroijam to Khiangte Vanrotlinga, no run",
+   "over": 41.5,
+   "txt": "Bishworjit Konthoujam to Khiangte Vanrotlinga, no run",
    "bat": "Khiangte Vanrotlinga",
-   "bowl": "Jotin Pheiroijam",
+   "bowl": "Bishworjit Konthoujam",
    "tags": [],
-   "ts": 1797673971041
+   "ts": 1797676767394
   },
   {
-   "k": "2-29.3",
+   "k": "2-41.4",
    "innings": 2,
-   "over": 29.3,
-   "txt": "Jotin Pheiroijam to Khiangte Vanrotlinga, no run",
-   "bat": "Khiangte Vanrotlinga",
-   "bowl": "Jotin Pheiroijam",
+   "over": 41.4,
+   "txt": "Bishworjit Konthoujam to Joseph Lalthankhuma, 1 run",
+   "bat": "Joseph Lalthankhuma",
+   "bowl": "Bishworjit Konthoujam",
    "tags": [],
-   "ts": 1797673859173
+   "ts": 1797676766757
   },
   {
-   "k": "2-29.2",
+   "k": "2-41.3",
    "innings": 2,
-   "over": 29.2,
-   "txt": "Jotin Pheiroijam to Khiangte Vanrotlinga, 2 runs",
+   "over": 41.3,
+   "txt": "Bishworjit Konthoujam to Khiangte Vanrotlinga, leg byes, 1 run",
    "bat": "Khiangte Vanrotlinga",
-   "bowl": "Jotin Pheiroijam",
+   "bowl": "Bishworjit Konthoujam",
    "tags": [],
-   "ts": 1797673858667
+   "ts": 1797676764836
   },
   {
-   "k": "2-29.1",
+   "k": "2-41.2",
    "innings": 2,
-   "over": 29.1,
-   "txt": "Jotin Pheiroijam to Khiangte Vanrotlinga, no run",
+   "over": 41.2,
+   "txt": "Bishworjit Konthoujam to Khiangte Vanrotlinga, no run",
    "bat": "Khiangte Vanrotlinga",
-   "bowl": "Jotin Pheiroijam",
+   "bowl": "Bishworjit Konthoujam",
    "tags": [],
-   "ts": 1797673856580
-  },
-  {
-   "k": "2-28.6",
-   "innings": 2,
-   "over": 28.6,
-   "txt": "Sultan Karim to Khiangte Vanrotlinga, 1 run",
-   "bat": "Khiangte Vanrotlinga",
-   "bowl": "Sultan Karim",
-   "tags": [],
-   "ts": 1797673767220
+   "ts": 1797676762426
   }
  ],
  "posts": []

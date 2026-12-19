@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-19T15:32:39+05:30",
- "generated_ist": "19 Dec, 03:32 PM IST",
+ "generated": "2026-12-19T18:00:30+05:30",
+ "generated_ist": "19 Dec, 06:00 PM IST",
  "match": {
   "id": "165851",
   "label": "KER vs TRI",
@@ -8,8 +8,8 @@
   "series": "Vijay Hazare Trophy Elite 2026-27",
   "venue": "Usha Martin Ground",
   "city": "Ranchi",
-  "state": "In Progress",
-  "status": "Tripura need 123 runs",
+  "state": "Complete",
+  "status": "Kerala won by 7 runs (VJD Method)",
   "start": "8:45 AM",
   "day": "2026-12-19",
   "toss": {
@@ -17,7 +17,7 @@
    "tossWinnerName": "Kerala",
    "decision": "Batting"
   },
-  "result": "",
+  "result": "Kerala won by 7 runs (VJD Method)",
   "team1": "Tripura",
   "team2": "Kerala",
   "team1s": "TRI",
@@ -37,252 +37,254 @@
  },
  "balls": [
   {
-   "k": "ov-28",
+   "k": "t-1797682782562",
    "innings": 2,
-   "over": 28.99,
-   "txt": "Over 28 — 2 0 0 1 1 1",
+   "over": 0.0,
+   "txt": "Result: Kerala won by 7 runs (VJD Method)",
+   "bat": "TRI",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797682782562
+  },
+  {
+   "k": "t-1797682583689",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Bad light stops play",
+   "bat": "TRI",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797682583689
+  },
+  {
+   "k": "t-1797680194380",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Ajay Sarkar, right handed bat, comes to the crease",
+   "bat": "Ajay Sarkar",
+   "bowl": "Mampuzha Harikrishnan",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797680194380
+  },
+  {
+   "k": "t-1797680182464",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "MU Harikrishnan to Parvez Sultan, THATS OUT!! Bowled!!",
+   "bat": "Parvez Sultan",
+   "bowl": "Mampuzha Harikrishnan",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797680182464
+  },
+  {
+   "k": "t-1797679771286",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Mampuzha Harikrishnan [6.0-0-37-0] is back into the attack",
+   "bat": "Parvez Sultan",
+   "bowl": "Mampuzha Harikrishnan",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797679771286
+  },
+  {
+   "k": "t-1797679305285",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Nikhil Muraleedharan [7.0-0-37-0] is back into the attack",
+   "bat": "Abhijit K Sarkar",
+   "bowl": "Nikhil Muraleedharan",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797679305285
+  },
+  {
+   "k": "ov-47",
+   "innings": 2,
+   "over": 47.99,
+   "txt": "Over 47 — 0 2 0 4 W 1",
    "bat": "",
    "bowl": "",
    "tags": [],
    "kind": "over",
-   "runs": 5,
-   "ts": 1797674389174
+   "runs": 7,
+   "ts": 1797680198242
   },
   {
-   "k": "ov-27",
+   "k": "ov-46",
    "innings": 2,
-   "over": 27.99,
-   "txt": "Over 27 — 0 0 0 1 0 1",
+   "over": 46.99,
+   "txt": "Over 46 — 0 1 4 1 6 0",
    "bat": "",
    "bowl": "",
    "tags": [],
    "kind": "over",
-   "runs": 2,
-   "ts": 1797674374540
+   "runs": 12,
+   "ts": 1797679504618
   },
   {
-   "k": "2-27.6",
+   "k": "2-46.6",
    "innings": 2,
-   "over": 27.6,
-   "txt": "MU Harikrishnan to Murasingh, 1 run",
-   "bat": "Manisankar Murasingh",
+   "over": 46.6,
+   "txt": "MU Harikrishnan to A S Sarkar, 1 run",
+   "bat": "Ajay Sarkar",
    "bowl": "Mampuzha Harikrishnan",
    "tags": [],
-   "ts": 1797674389172
+   "ts": 1797680198240
   },
   {
-   "k": "2-27.5",
+   "k": "2-46.5",
    "innings": 2,
-   "over": 27.5,
-   "txt": "MU Harikrishnan to Mandeep, 1 run",
-   "bat": "Mandeep Singh",
+   "over": 46.5,
+   "txt": "MU Harikrishnan to Parvez Sultan, out Bowled!! Parvez Sultan b MU Harikrishnan 14(18) [4s-2]",
+   "bat": "Parvez Sultan",
+   "bowl": "Mampuzha Harikrishnan",
+   "tags": [
+    "W"
+   ],
+   "ts": 1797680183489
+  },
+  {
+   "k": "2-46.4",
+   "innings": 2,
+   "over": 46.4,
+   "txt": "MU Harikrishnan to Parvez Sultan, FOUR",
+   "bat": "Parvez Sultan",
+   "bowl": "Mampuzha Harikrishnan",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797679815377
+  },
+  {
+   "k": "2-46.3",
+   "innings": 2,
+   "over": 46.3,
+   "txt": "MU Harikrishnan to Parvez Sultan, no run",
+   "bat": "Parvez Sultan",
    "bowl": "Mampuzha Harikrishnan",
    "tags": [],
-   "ts": 1797674386244
+   "ts": 1797679779198
   },
   {
-   "k": "2-27.4",
+   "k": "2-46.2",
    "innings": 2,
-   "over": 27.4,
-   "txt": "MU Harikrishnan to Murasingh, 1 run",
-   "bat": "Manisankar Murasingh",
+   "over": 46.2,
+   "txt": "MU Harikrishnan to Parvez Sultan, 2 runs",
+   "bat": "Parvez Sultan",
    "bowl": "Mampuzha Harikrishnan",
    "tags": [],
-   "ts": 1797674384501
+   "ts": 1797679778677
   },
   {
-   "k": "2-27.3",
+   "k": "2-46.1",
    "innings": 2,
-   "over": 27.3,
-   "txt": "MU Harikrishnan to Murasingh, no run",
-   "bat": "Manisankar Murasingh",
+   "over": 46.1,
+   "txt": "MU Harikrishnan to Parvez Sultan, no run",
+   "bat": "Parvez Sultan",
    "bowl": "Mampuzha Harikrishnan",
    "tags": [],
-   "ts": 1797674383169
+   "ts": 1797679774764
   },
   {
-   "k": "2-27.2",
+   "k": "ov-45",
    "innings": 2,
-   "over": 27.2,
-   "txt": "MU Harikrishnan to Murasingh, no run",
-   "bat": "Manisankar Murasingh",
-   "bowl": "Mampuzha Harikrishnan",
-   "tags": [],
-   "ts": 1797674382134
-  },
-  {
-   "k": "2-27.1",
-   "innings": 2,
-   "over": 27.1,
-   "txt": "MU Harikrishnan to Murasingh, 2 runs",
-   "bat": "Manisankar Murasingh",
-   "bowl": "Mampuzha Harikrishnan",
-   "tags": [],
-   "ts": 1797674381197
-  },
-  {
-   "k": "ov-26",
-   "innings": 2,
-   "over": 26.99,
-   "txt": "Over 26 — 0 0 0 1 0 0",
+   "over": 45.99,
+   "txt": "Over 45 — 1 W 1 1 1 0",
    "bat": "",
    "bowl": "",
    "tags": [],
    "kind": "over",
-   "runs": 1,
-   "ts": 1797674367331
+   "runs": 4,
+   "ts": 1797679301250
   },
   {
-   "k": "2-26.6",
+   "k": "2-45.6",
    "innings": 2,
-   "over": 26.6,
-   "txt": "Jalaj Saxena to Murasingh, 1 run",
-   "bat": "Manisankar Murasingh",
-   "bowl": "Jalaj Saxena",
+   "over": 45.6,
+   "txt": "Nikhil Muraleedharan to Abhijit K Sarkar, no run",
+   "bat": "Abhijit K Sarkar",
+   "bowl": "Nikhil Muraleedharan",
    "tags": [],
-   "ts": 1797674374538
+   "ts": 1797679504616
   },
   {
-   "k": "2-26.5",
+   "k": "2-45.5",
    "innings": 2,
-   "over": 26.5,
-   "txt": "Jalaj Saxena to Murasingh, no run",
-   "bat": "Manisankar Murasingh",
-   "bowl": "Jalaj Saxena",
-   "tags": [],
-   "ts": 1797674372803
+   "over": 45.5,
+   "txt": "Nikhil Muraleedharan to Abhijit K Sarkar, SIX",
+   "bat": "Abhijit K Sarkar",
+   "bowl": "Nikhil Muraleedharan",
+   "tags": [
+    "6"
+   ],
+   "ts": 1797679504049
   },
   {
-   "k": "2-26.4",
+   "k": "2-45.4",
    "innings": 2,
-   "over": 26.4,
-   "txt": "Jalaj Saxena to Mandeep, 1 run",
-   "bat": "Mandeep Singh",
-   "bowl": "Jalaj Saxena",
+   "over": 45.4,
+   "txt": "Nikhil Muraleedharan to Parvez Sultan, 1 run",
+   "bat": "Parvez Sultan",
+   "bowl": "Nikhil Muraleedharan",
    "tags": [],
-   "ts": 1797674372267
+   "ts": 1797679500397
   },
   {
-   "k": "2-26.3",
+   "k": "2-45.3",
    "innings": 2,
-   "over": 26.3,
-   "txt": "Jalaj Saxena to Mandeep, no run",
-   "bat": "Mandeep Singh",
-   "bowl": "Jalaj Saxena",
-   "tags": [],
-   "ts": 1797674370465
+   "over": 45.3,
+   "txt": "Nikhil Muraleedharan to Parvez Sultan, FOUR",
+   "bat": "Parvez Sultan",
+   "bowl": "Nikhil Muraleedharan",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797679496597
   },
   {
-   "k": "2-26.2",
+   "k": "2-45.2",
    "innings": 2,
-   "over": 26.2,
-   "txt": "Jalaj Saxena to Mandeep, no run",
-   "bat": "Mandeep Singh",
-   "bowl": "Jalaj Saxena",
+   "over": 45.2,
+   "txt": "Nikhil Muraleedharan to Abhijit K Sarkar, 1 run",
+   "bat": "Abhijit K Sarkar",
+   "bowl": "Nikhil Muraleedharan",
    "tags": [],
-   "ts": 1797674370024
+   "ts": 1797679493502
   },
   {
-   "k": "2-26.1",
+   "k": "2-45.1",
    "innings": 2,
-   "over": 26.1,
-   "txt": "Jalaj Saxena to Mandeep, no run",
-   "bat": "Mandeep Singh",
-   "bowl": "Jalaj Saxena",
+   "over": 45.1,
+   "txt": "Nikhil Muraleedharan to Abhijit K Sarkar, no run",
+   "bat": "Abhijit K Sarkar",
+   "bowl": "Nikhil Muraleedharan",
    "tags": [],
-   "ts": 1797674369365
+   "ts": 1797679490574
   },
   {
-   "k": "ov-25",
+   "k": "2-44.6",
    "innings": 2,
-   "over": 25.99,
-   "txt": "Over 25 — 1 W 0 2 0 0",
-   "bat": "",
-   "bowl": "",
+   "over": 44.6,
+   "txt": "Akhil Scaria to Parvez Sultan, no run",
+   "bat": "Parvez Sultan",
+   "bowl": "Akhil Scaria",
    "tags": [],
-   "kind": "over",
-   "runs": 3,
-   "ts": 1797673963017
+   "ts": 1797679301248
   },
   {
-   "k": "2-25.6",
+   "k": "2-44.5",
    "innings": 2,
-   "over": 25.6,
-   "txt": "MU Harikrishnan to Murasingh, no run",
-   "bat": "Manisankar Murasingh",
-   "bowl": "Mampuzha Harikrishnan",
+   "over": 44.5,
+   "txt": "Akhil Scaria to Abhijit K Sarkar, 1 run",
+   "bat": "Abhijit K Sarkar",
+   "bowl": "Akhil Scaria",
    "tags": [],
-   "ts": 1797674367329
-  },
-  {
-   "k": "2-25.5",
-   "innings": 2,
-   "over": 25.5,
-   "txt": "MU Harikrishnan to Murasingh, no run",
-   "bat": "Manisankar Murasingh",
-   "bowl": "Mampuzha Harikrishnan",
-   "tags": [],
-   "ts": 1797673973722
-  },
-  {
-   "k": "2-25.4",
-   "innings": 2,
-   "over": 25.4,
-   "txt": "MU Harikrishnan to Mandeep, 1 run",
-   "bat": "Mandeep Singh",
-   "bowl": "Mampuzha Harikrishnan",
-   "tags": [],
-   "ts": 1797673971964
-  },
-  {
-   "k": "2-25.3",
-   "innings": 2,
-   "over": 25.3,
-   "txt": "MU Harikrishnan to Mandeep, no run",
-   "bat": "Mandeep Singh",
-   "bowl": "Mampuzha Harikrishnan",
-   "tags": [],
-   "ts": 1797673967722
-  },
-  {
-   "k": "2-25.2",
-   "innings": 2,
-   "over": 25.2,
-   "txt": "MU Harikrishnan to Mandeep, no run",
-   "bat": "Mandeep Singh",
-   "bowl": "Mampuzha Harikrishnan",
-   "tags": [],
-   "ts": 1797673967086
-  },
-  {
-   "k": "2-25.1",
-   "innings": 2,
-   "over": 25.1,
-   "txt": "MU Harikrishnan to Mandeep, no run",
-   "bat": "Mandeep Singh",
-   "bowl": "Mampuzha Harikrishnan",
-   "tags": [],
-   "ts": 1797673966673
-  },
-  {
-   "k": "2-24.6",
-   "innings": 2,
-   "over": 24.6,
-   "txt": "Jalaj Saxena to Murasingh, no run",
-   "bat": "Manisankar Murasingh",
-   "bowl": "Jalaj Saxena",
-   "tags": [],
-   "ts": 1797673963015
-  },
-  {
-   "k": "2-24.5",
-   "innings": 2,
-   "over": 24.5,
-   "txt": "Jalaj Saxena to Murasingh, no run",
-   "bat": "Manisankar Murasingh",
-   "bowl": "Jalaj Saxena",
-   "tags": [],
-   "ts": 1797673962521
+   "ts": 1797679299413
   }
  ],
  "posts": []

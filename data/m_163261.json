@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-19T15:33:08+05:30",
- "generated_ist": "19 Dec, 03:33 PM IST",
+ "generated": "2026-12-19T18:00:11+05:30",
+ "generated_ist": "19 Dec, 06:00 PM IST",
  "match": {
   "id": "163261",
   "label": "ARNP vs MGLY",
@@ -8,8 +8,8 @@
   "series": "Vijay Hazare Trophy Plate 2026",
   "venue": "Neena Vinod Agarwal Sports Academy",
   "city": "Indore",
-  "state": "In Progress",
-  "status": "Meghalaya need 32 runs",
+  "state": "Complete",
+  "status": "Meghalaya won by 6 wkts",
   "start": "9:00 AM",
   "day": "2026-12-19",
   "toss": {
@@ -17,7 +17,7 @@
    "tossWinnerName": "Arunachal Pradesh",
    "decision": "Batting"
   },
-  "result": "",
+  "result": "Meghalaya won by 6 wkts",
   "team1": "Meghalaya",
   "team2": "Arunachal Pradesh",
   "team1s": "MGLY",
@@ -37,241 +37,247 @@
  },
  "balls": [
   {
-   "k": "t-1797674293487",
+   "k": "t-1797676179914",
    "innings": 2,
    "over": 0.0,
-   "txt": "Amarjeet Sharma [4.0-0-29-0] is back into the attack",
-   "bat": "Srinivas Sharath",
-   "bowl": "Amarjeet Sharma",
+   "txt": "15:59 Local Time, 10:29 GMT, 15:59 IST: Result: Meghalaya won by 6 wkts",
+   "bat": "MGLY",
+   "bowl": "",
    "tags": [],
    "kind": "text",
-   "ts": 1797674293487
+   "ts": 1797676179914
   },
   {
-   "k": "ov-32",
+   "k": "ov-39",
    "innings": 2,
-   "over": 32.99,
-   "txt": "Over 32 — 1 1 0 1 0 0",
+   "over": 39.99,
+   "txt": "Over 39 — 1 0 L1 6 2 1",
    "bat": "",
    "bowl": "",
    "tags": [],
    "kind": "over",
-   "runs": 3,
-   "ts": 1797674287914
+   "runs": 11,
+   "ts": 1797676168345
   },
   {
-   "k": "2-32.5",
+   "k": "2-39.2",
    "innings": 2,
-   "over": 32.5,
-   "txt": "Amarjeet Sharma to Raj Biswa, 1 run",
-   "bat": "Raj Biswa",
-   "bowl": "Amarjeet Sharma",
+   "over": 39.2,
+   "txt": "Mibom Mosu to Srinivas Sharath, FOUR",
+   "bat": "Srinivas Sharath",
+   "bowl": "Mibom Mosu",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797676174210
+  },
+  {
+   "k": "2-39.1",
+   "innings": 2,
+   "over": 39.1,
+   "txt": "Mibom Mosu to Srinivas Sharath, no run",
+   "bat": "Srinivas Sharath",
+   "bowl": "Mibom Mosu",
    "tags": [],
-   "ts": 1797674304147
+   "ts": 1797676172904
   },
   {
-   "k": "2-32.4",
+   "k": "ov-38",
    "innings": 2,
-   "over": 32.4,
-   "txt": "Amarjeet Sharma to Raj Biswa, no run",
-   "bat": "Raj Biswa",
-   "bowl": "Amarjeet Sharma",
+   "over": 38.99,
+   "txt": "Over 38 — 0 0 4 0 1 0",
+   "bat": "",
+   "bowl": "",
    "tags": [],
-   "ts": 1797674302560
+   "kind": "over",
+   "runs": 5,
+   "ts": 1797676136778
   },
   {
-   "k": "2-32.3",
+   "k": "2-38.6",
    "innings": 2,
-   "over": 32.3,
-   "txt": "Amarjeet Sharma to Raj Biswa, no run",
-   "bat": "Raj Biswa",
-   "bowl": "Amarjeet Sharma",
-   "tags": [],
-   "ts": 1797674302050
-  },
-  {
-   "k": "2-32.2",
-   "innings": 2,
-   "over": 32.2,
+   "over": 38.6,
    "txt": "Amarjeet Sharma to Srinivas Sharath, 1 run",
    "bat": "Srinivas Sharath",
    "bowl": "Amarjeet Sharma",
    "tags": [],
-   "ts": 1797674301377
+   "ts": 1797676168343
   },
   {
-   "k": "2-32.1",
+   "k": "2-38.5",
    "innings": 2,
-   "over": 32.1,
+   "over": 38.5,
+   "txt": "Amarjeet Sharma to Srinivas Sharath, 2 runs",
+   "bat": "Srinivas Sharath",
+   "bowl": "Amarjeet Sharma",
+   "tags": [],
+   "ts": 1797676165581
+  },
+  {
+   "k": "2-38.4",
+   "innings": 2,
+   "over": 38.4,
+   "txt": "Amarjeet Sharma to Srinivas Sharath, SIX",
+   "bat": "Srinivas Sharath",
+   "bowl": "Amarjeet Sharma",
+   "tags": [
+    "6"
+   ],
+   "ts": 1797676164145
+  },
+  {
+   "k": "2-38.3",
+   "innings": 2,
+   "over": 38.3,
+   "txt": "Amarjeet Sharma to Swarajeet Das, leg byes, 1 run",
+   "bat": "Swarajeet Das",
+   "bowl": "Amarjeet Sharma",
+   "tags": [],
+   "ts": 1797676162308
+  },
+  {
+   "k": "2-38.2",
+   "innings": 2,
+   "over": 38.2,
+   "txt": "Amarjeet Sharma to Swarajeet Das, no run",
+   "bat": "Swarajeet Das",
+   "bowl": "Amarjeet Sharma",
+   "tags": [],
+   "ts": 1797676159949
+  },
+  {
+   "k": "2-38.1",
+   "innings": 2,
+   "over": 38.1,
+   "txt": "Amarjeet Sharma to Srinivas Sharath, 1 run",
+   "bat": "Srinivas Sharath",
+   "bowl": "Amarjeet Sharma",
+   "tags": [],
+   "ts": 1797676139770
+  },
+  {
+   "k": "ov-37",
+   "innings": 2,
+   "over": 37.99,
+   "txt": "Over 37 — 0 1 1 0 1 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 3,
+   "ts": 1797675333122
+  },
+  {
+   "k": "2-37.6",
+   "innings": 2,
+   "over": 37.6,
+   "txt": "Mibom Mosu to Swarajeet Das, no run",
+   "bat": "Swarajeet Das",
+   "bowl": "Mibom Mosu",
+   "tags": [],
+   "ts": 1797676136776
+  },
+  {
+   "k": "2-37.5",
+   "innings": 2,
+   "over": 37.5,
+   "txt": "Mibom Mosu to Srinivas Sharath, 1 run",
+   "bat": "Srinivas Sharath",
+   "bowl": "Mibom Mosu",
+   "tags": [],
+   "ts": 1797676136107
+  },
+  {
+   "k": "2-37.4",
+   "innings": 2,
+   "over": 37.4,
+   "txt": "Mibom Mosu to Srinivas Sharath, no run",
+   "bat": "Srinivas Sharath",
+   "bowl": "Mibom Mosu",
+   "tags": [],
+   "ts": 1797676134735
+  },
+  {
+   "k": "2-37.3",
+   "innings": 2,
+   "over": 37.3,
+   "txt": "Mibom Mosu to Srinivas Sharath, FOUR",
+   "bat": "Srinivas Sharath",
+   "bowl": "Mibom Mosu",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797676134099
+  },
+  {
+   "k": "2-37.2",
+   "innings": 2,
+   "over": 37.2,
+   "txt": "Mibom Mosu to Srinivas Sharath, no run",
+   "bat": "Srinivas Sharath",
+   "bowl": "Mibom Mosu",
+   "tags": [],
+   "ts": 1797676132824
+  },
+  {
+   "k": "2-37.1",
+   "innings": 2,
+   "over": 37.1,
+   "txt": "Mibom Mosu to Srinivas Sharath, no run",
+   "bat": "Srinivas Sharath",
+   "bowl": "Mibom Mosu",
+   "tags": [],
+   "ts": 1797675336132
+  },
+  {
+   "k": "2-36.6",
+   "innings": 2,
+   "over": 36.6,
+   "txt": "Amarjeet Sharma to Swarajeet Das, no run",
+   "bat": "Swarajeet Das",
+   "bowl": "Amarjeet Sharma",
+   "tags": [],
+   "ts": 1797675333120
+  },
+  {
+   "k": "2-36.5",
+   "innings": 2,
+   "over": 36.5,
+   "txt": "Amarjeet Sharma to Srinivas Sharath, 1 run",
+   "bat": "Srinivas Sharath",
+   "bowl": "Amarjeet Sharma",
+   "tags": [],
+   "ts": 1797675332449
+  },
+  {
+   "k": "2-36.4",
+   "innings": 2,
+   "over": 36.4,
    "txt": "Amarjeet Sharma to Srinivas Sharath, no run",
    "bat": "Srinivas Sharath",
    "bowl": "Amarjeet Sharma",
    "tags": [],
-   "ts": 1797674300137
+   "ts": 1797675330073
   },
   {
-   "k": "ov-31",
+   "k": "2-36.3",
    "innings": 2,
-   "over": 31.99,
-   "txt": "Over 31 — 0 0 1 1 1 0",
-   "bat": "",
-   "bowl": "",
+   "over": 36.3,
+   "txt": "Amarjeet Sharma to Swarajeet Das, 1 run",
+   "bat": "Swarajeet Das",
+   "bowl": "Amarjeet Sharma",
    "tags": [],
-   "kind": "over",
-   "runs": 3,
-   "ts": 1797674274785
+   "ts": 1797675329606
   },
   {
-   "k": "2-31.6",
+   "k": "2-36.2",
    "innings": 2,
-   "over": 31.6,
-   "txt": "Techi Neri to Raj Biswa, no run",
-   "bat": "Raj Biswa",
-   "bowl": "Techi Neri",
-   "tags": [],
-   "ts": 1797674287912
-  },
-  {
-   "k": "2-31.5",
-   "innings": 2,
-   "over": 31.5,
-   "txt": "Techi Neri to Raj Biswa, no run",
-   "bat": "Raj Biswa",
-   "bowl": "Techi Neri",
-   "tags": [],
-   "ts": 1797674287310
-  },
-  {
-   "k": "2-31.4",
-   "innings": 2,
-   "over": 31.4,
-   "txt": "Techi Neri to Srinivas Sharath, 1 run",
+   "over": 36.2,
+   "txt": "Amarjeet Sharma to Srinivas Sharath, 1 run",
    "bat": "Srinivas Sharath",
-   "bowl": "Techi Neri",
+   "bowl": "Amarjeet Sharma",
    "tags": [],
-   "ts": 1797674285997
-  },
-  {
-   "k": "2-31.3",
-   "innings": 2,
-   "over": 31.3,
-   "txt": "Techi Neri to Srinivas Sharath, no run",
-   "bat": "Srinivas Sharath",
-   "bowl": "Techi Neri",
-   "tags": [],
-   "ts": 1797674284628
-  },
-  {
-   "k": "2-31.2",
-   "innings": 2,
-   "over": 31.2,
-   "txt": "Techi Neri to Raj Biswa, 1 run",
-   "bat": "Raj Biswa",
-   "bowl": "Techi Neri",
-   "tags": [],
-   "ts": 1797674283949
-  },
-  {
-   "k": "2-31.1",
-   "innings": 2,
-   "over": 31.1,
-   "txt": "Techi Neri to Srinivas Sharath, 1 run",
-   "bat": "Srinivas Sharath",
-   "bowl": "Techi Neri",
-   "tags": [],
-   "ts": 1797674278475
-  },
-  {
-   "k": "ov-30",
-   "innings": 2,
-   "over": 30.99,
-   "txt": "Over 30 — 1 0 1 0 1 0",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 3,
-   "ts": 1797674266084
-  },
-  {
-   "k": "2-30.6",
-   "innings": 2,
-   "over": 30.6,
-   "txt": "Shuhel Ansari to Raj Biswa, no run",
-   "bat": "Raj Biswa",
-   "bowl": "Shuhel Ansari",
-   "tags": [],
-   "ts": 1797674274783
-  },
-  {
-   "k": "2-30.5",
-   "innings": 2,
-   "over": 30.5,
-   "txt": "Shuhel Ansari to Srinivas Sharath, 1 run",
-   "bat": "Srinivas Sharath",
-   "bowl": "Shuhel Ansari",
-   "tags": [],
-   "ts": 1797674274137
-  },
-  {
-   "k": "2-30.4",
-   "innings": 2,
-   "over": 30.4,
-   "txt": "Shuhel Ansari to Raj Biswa, 1 run",
-   "bat": "Raj Biswa",
-   "bowl": "Shuhel Ansari",
-   "tags": [],
-   "ts": 1797674271811
-  },
-  {
-   "k": "2-30.3",
-   "innings": 2,
-   "over": 30.3,
-   "txt": "Shuhel Ansari to Srinivas Sharath, 1 run",
-   "bat": "Srinivas Sharath",
-   "bowl": "Shuhel Ansari",
-   "tags": [],
-   "ts": 1797674270711
-  },
-  {
-   "k": "2-30.2",
-   "innings": 2,
-   "over": 30.2,
-   "txt": "Shuhel Ansari to Srinivas Sharath, no run",
-   "bat": "Srinivas Sharath",
-   "bowl": "Shuhel Ansari",
-   "tags": [],
-   "ts": 1797674269043
-  },
-  {
-   "k": "2-30.1",
-   "innings": 2,
-   "over": 30.1,
-   "txt": "Shuhel Ansari to Srinivas Sharath, no run",
-   "bat": "Srinivas Sharath",
-   "bowl": "Shuhel Ansari",
-   "tags": [],
-   "ts": 1797674268548
-  },
-  {
-   "k": "2-29.6",
-   "innings": 2,
-   "over": 29.6,
-   "txt": "Techi Neri to Raj Biswa, no run",
-   "bat": "Raj Biswa",
-   "bowl": "Techi Neri",
-   "tags": [],
-   "ts": 1797674266082
-  },
-  {
-   "k": "2-29.5",
-   "innings": 2,
-   "over": 29.5,
-   "txt": "Techi Neri to Srinivas Sharath, 1 run",
-   "bat": "Srinivas Sharath",
-   "bowl": "Techi Neri",
-   "tags": [],
-   "ts": 1797674265442
+   "ts": 1797675328210
   }
  ],
  "posts": []
