@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-19T14:24:08+05:30",
- "generated_ist": "19 Dec, 02:24 PM IST",
+ "generated": "2026-12-19T14:27:04+05:30",
+ "generated_ist": "19 Dec, 02:27 PM IST",
  "match": {
   "id": "151635",
   "label": "IND vs SL",
@@ -36,6 +36,28 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1797670534308",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Vivek : @Apoorva, I did think about that, but we also need to remember that we lost an ODI series against New Zealand earlier this year.",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797670534308
+  },
+  {
+   "k": "t-1797670467120",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Rohit is at widish slip after that edged four",
+   "bat": "SL",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797670467120
+  },
   {
    "k": "t-1797670286374",
    "innings": 1,
@@ -246,6 +268,18 @@
    "ts": 1797583067824
   },
   {
+   "k": "ov-5",
+   "innings": 1,
+   "over": 5.99,
+   "txt": "Over 5 — 0 4 Wd5 0 1 0 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 10,
+   "ts": 1797670572085
+  },
+  {
    "k": "ov-4",
    "innings": 1,
    "over": 4.99,
@@ -256,6 +290,46 @@
    "kind": "over",
    "runs": 2,
    "ts": 1797670247042
+  },
+  {
+   "k": "1-4.6",
+   "innings": 1,
+   "over": 4.6,
+   "txt": "Jasprit Bumrah to Kamindu Mendis, no run, beaten! Slower delivery moving away outside off stump, Mendis looks to defend",
+   "bat": "Kamindu Mendis",
+   "bowl": "Jasprit Bumrah",
+   "tags": [],
+   "ts": 1797670572083
+  },
+  {
+   "k": "1-4.5",
+   "innings": 1,
+   "over": 4.5,
+   "txt": "Jasprit Bumrah to Kamindu Mendis, no run, short of length delivery outside off stump, Mendis punches it to cover",
+   "bat": "Kamindu Mendis",
+   "bowl": "Jasprit Bumrah",
+   "tags": [],
+   "ts": 1797670534307
+  },
+  {
+   "k": "1-4.4",
+   "innings": 1,
+   "over": 4.4,
+   "txt": "Jasprit Bumrah to Pathum Nissanka, 1 run, nicely guided off the back foot, Nissanka slices it to deep point",
+   "bat": "Pathum Nissanka",
+   "bowl": "Jasprit Bumrah",
+   "tags": [],
+   "ts": 1797670492824
+  },
+  {
+   "k": "1-4.3",
+   "innings": 1,
+   "over": 4.3,
+   "txt": "Jasprit Bumrah to Pathum Nissanka, no run, short of length delivery on the stumps, Nissanka defends",
+   "bat": "Pathum Nissanka",
+   "bowl": "Jasprit Bumrah",
+   "tags": [],
+   "ts": 1797670451659
   },
   {
    "k": "1-4.2",
@@ -584,38 +658,38 @@
   {
    "team": "Sri Lanka",
    "short": "SL",
-   "runs": 28,
+   "runs": 34,
    "wickets": 0,
-   "overs": 4.2,
-   "rr": 6.46,
+   "overs": 4.5,
+   "rr": 7.03,
    "batting": [
     {
      "name": "Pathum Nissanka",
      "out": "batting",
-     "runs": 24,
-     "balls": 21,
+     "runs": 25,
+     "balls": 23,
      "fours": 4,
      "sixes": 0,
-     "sr": 114.29
+     "sr": 108.7
     },
     {
      "name": "Kamindu Mendis",
      "out": "batting",
      "runs": 4,
-     "balls": 5,
+     "balls": 6,
      "fours": 0,
      "sixes": 0,
-     "sr": 80
+     "sr": 66.67
     }
    ],
    "bowling": [
     {
      "name": "Jasprit Bumrah",
-     "overs": 2.2,
+     "overs": 2.5,
      "maidens": 0,
-     "runs": 16,
+     "runs": 22,
      "wickets": 0,
-     "econ": 6.9
+     "econ": 7.8
     },
     {
      "name": "Mohammed Siraj",
@@ -632,8 +706,8 @@
     "legByes": 0,
     "noBalls": 0,
     "penalty": 0,
-    "total": 0,
-    "wides": 0
+    "total": 5,
+    "wides": 5
    },
    "batting_team": true,
    "id": 5
