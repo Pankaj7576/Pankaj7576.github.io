@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-19T15:05:03+05:30",
- "generated_ist": "19 Dec, 03:05 PM IST",
+ "generated": "2026-12-19T15:22:36+05:30",
+ "generated_ist": "19 Dec, 03:22 PM IST",
  "match": {
   "id": "165831",
   "label": "DEL vs RAJ",
@@ -9,7 +9,7 @@
   "venue": "Gokulbhai Somabhai Patel Stadium",
   "city": "Nadiad",
   "state": "In Progress",
-  "status": "Rajasthan need 246 runs",
+  "status": "Rajasthan need 227 runs",
   "start": "9:00 AM",
   "day": "2026-12-19",
   "toss": {
@@ -37,37 +37,81 @@
  },
  "balls": [
   {
-   "k": "t-1797672543486",
+   "k": "t-1797673934543",
    "innings": 2,
    "over": 0.0,
-   "txt": "Sumit Mathur, Left arm orthodox, comes into the attack",
+   "txt": "Harsh Tyagi [1.0-0-11-0] is back into the attack",
    "bat": "Kartik Sharma",
-   "bowl": "Sumit Mathur",
+   "bowl": "Harsh Tyagi",
    "tags": [],
    "kind": "text",
-   "ts": 1797672543486
+   "ts": 1797673934543
   },
   {
-   "k": "t-1797672041134",
+   "k": "ov-24",
    "innings": 2,
-   "over": 0.0,
-   "txt": "Kartik Sharma, right handed bat, comes to the crease",
-   "bat": "Kartik Sharma",
-   "bowl": "Digvesh Singh Rathi",
+   "over": 24.99,
+   "txt": "Over 24 — 1 1 1 1 1 0",
+   "bat": "",
+   "bowl": "",
    "tags": [],
-   "kind": "text",
-   "ts": 1797672041134
+   "kind": "over",
+   "runs": 5,
+   "ts": 1797673930779
   },
   {
-   "k": "t-1797672017687",
+   "k": "2-24.5",
    "innings": 2,
-   "over": 0.0,
-   "txt": "Digvesh Singh Rathi to Sachin Yadav, THATS OUT!! Caught!!",
-   "bat": "Sachin Yadav",
-   "bowl": "Digvesh Singh Rathi",
+   "over": 24.5,
+   "txt": "Harsh Tyagi to Kartik Sharma, SIX",
+   "bat": "Kartik Sharma",
+   "bowl": "Harsh Tyagi",
+   "tags": [
+    "6"
+   ],
+   "ts": 1797673945328
+  },
+  {
+   "k": "2-24.4",
+   "innings": 2,
+   "over": 24.4,
+   "txt": "Harsh Tyagi to Raj Sharma, 1 run",
+   "bat": "Raj Sharma",
+   "bowl": "Harsh Tyagi",
    "tags": [],
-   "kind": "text",
-   "ts": 1797672017687
+   "ts": 1797673942601
+  },
+  {
+   "k": "2-24.3",
+   "innings": 2,
+   "over": 24.3,
+   "txt": "Harsh Tyagi to Kartik Sharma, 1 run",
+   "bat": "Kartik Sharma",
+   "bowl": "Harsh Tyagi",
+   "tags": [],
+   "ts": 1797673940494
+  },
+  {
+   "k": "2-24.2",
+   "innings": 2,
+   "over": 24.2,
+   "txt": "Harsh Tyagi to Kartik Sharma, SIX",
+   "bat": "Kartik Sharma",
+   "bowl": "Harsh Tyagi",
+   "tags": [
+    "6"
+   ],
+   "ts": 1797673937961
+  },
+  {
+   "k": "2-24.1",
+   "innings": 2,
+   "over": 24.1,
+   "txt": "Harsh Tyagi to Kartik Sharma, no run",
+   "bat": "Kartik Sharma",
+   "bowl": "Harsh Tyagi",
+   "tags": [],
+   "ts": 1797673935490
   },
   {
    "k": "ov-23",
@@ -80,6 +124,66 @@
    "kind": "over",
    "runs": 13,
    "ts": 1797672567819
+  },
+  {
+   "k": "2-23.6",
+   "innings": 2,
+   "over": 23.6,
+   "txt": "Sumit Mathur to Raj Sharma, no run",
+   "bat": "Raj Sharma",
+   "bowl": "Sumit Mathur",
+   "tags": [],
+   "ts": 1797673930777
+  },
+  {
+   "k": "2-23.5",
+   "innings": 2,
+   "over": 23.5,
+   "txt": "Sumit Mathur to Kartik Sharma, 1 run",
+   "bat": "Kartik Sharma",
+   "bowl": "Sumit Mathur",
+   "tags": [],
+   "ts": 1797673927601
+  },
+  {
+   "k": "2-23.4",
+   "innings": 2,
+   "over": 23.4,
+   "txt": "Sumit Mathur to Raj Sharma, 1 run",
+   "bat": "Raj Sharma",
+   "bowl": "Sumit Mathur",
+   "tags": [],
+   "ts": 1797673925368
+  },
+  {
+   "k": "2-23.3",
+   "innings": 2,
+   "over": 23.3,
+   "txt": "Sumit Mathur to Kartik Sharma, 1 run",
+   "bat": "Kartik Sharma",
+   "bowl": "Sumit Mathur",
+   "tags": [],
+   "ts": 1797673923855
+  },
+  {
+   "k": "2-23.2",
+   "innings": 2,
+   "over": 23.2,
+   "txt": "Sumit Mathur to Raj Sharma, 1 run",
+   "bat": "Raj Sharma",
+   "bowl": "Sumit Mathur",
+   "tags": [],
+   "ts": 1797673922319
+  },
+  {
+   "k": "2-23.1",
+   "innings": 2,
+   "over": 23.1,
+   "txt": "Sumit Mathur to Kartik Sharma, 1 run",
+   "bat": "Kartik Sharma",
+   "bowl": "Sumit Mathur",
+   "tags": [],
+   "ts": 1797673920487
   },
   {
    "k": "ov-22",
@@ -158,18 +262,6 @@
    "ts": 1797672559153
   },
   {
-   "k": "ov-21",
-   "innings": 2,
-   "over": 21.99,
-   "txt": "Over 21 — Wd5 0 1 0 W 0 1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 7,
-   "ts": 1797672045346
-  },
-  {
    "k": "2-21.6",
    "innings": 2,
    "over": 21.6,
@@ -188,100 +280,6 @@
    "bowl": "Sumit Mathur",
    "tags": [],
    "ts": 1797672549677
-  },
-  {
-   "k": "2-21.4",
-   "innings": 2,
-   "over": 21.4,
-   "txt": "Sumit Mathur to Raj Sharma, 1 run",
-   "bat": "Raj Sharma",
-   "bowl": "Sumit Mathur",
-   "tags": [],
-   "ts": 1797672549044
-  },
-  {
-   "k": "2-21.3",
-   "innings": 2,
-   "over": 21.3,
-   "txt": "Sumit Mathur to Raj Sharma, FOUR",
-   "bat": "Raj Sharma",
-   "bowl": "Sumit Mathur",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797672547604
-  },
-  {
-   "k": "2-21.2",
-   "innings": 2,
-   "over": 21.2,
-   "txt": "Sumit Mathur to Raj Sharma, no run",
-   "bat": "Raj Sharma",
-   "bowl": "Sumit Mathur",
-   "tags": [],
-   "ts": 1797672546036
-  },
-  {
-   "k": "2-21.1",
-   "innings": 2,
-   "over": 21.1,
-   "txt": "Sumit Mathur to Kartik Sharma, 1 run",
-   "bat": "Kartik Sharma",
-   "bowl": "Sumit Mathur",
-   "tags": [],
-   "ts": 1797672545426
-  },
-  {
-   "k": "2-20.6",
-   "innings": 2,
-   "over": 20.6,
-   "txt": "Digvesh Singh Rathi to Kartik Sharma, 1 run",
-   "bat": "Kartik Sharma",
-   "bowl": "Digvesh Singh Rathi",
-   "tags": [],
-   "ts": 1797672045344
-  },
-  {
-   "k": "2-20.5",
-   "innings": 2,
-   "over": 20.5,
-   "txt": "Digvesh Singh Rathi to Kartik Sharma, no run",
-   "bat": "Kartik Sharma",
-   "bowl": "Digvesh Singh Rathi",
-   "tags": [],
-   "ts": 1797672042529
-  },
-  {
-   "k": "2-20.4",
-   "innings": 2,
-   "over": 20.4,
-   "txt": "Digvesh Singh Rathi to Sachin Yadav, out Caught by Navdeep Saini!! Sachin Yadav c Navdeep Saini b Digvesh Singh Rathi 55(70) [4s-6 6s-2]",
-   "bat": "Sachin Yadav",
-   "bowl": "Digvesh Singh Rathi",
-   "tags": [
-    "W"
-   ],
-   "ts": 1797672018514
-  },
-  {
-   "k": "2-20.3",
-   "innings": 2,
-   "over": 20.3,
-   "txt": "Digvesh Singh Rathi to Sachin Yadav, no run",
-   "bat": "Sachin Yadav",
-   "bowl": "Digvesh Singh Rathi",
-   "tags": [],
-   "ts": 1797672006066
-  },
-  {
-   "k": "2-20.2",
-   "innings": 2,
-   "over": 20.2,
-   "txt": "Digvesh Singh Rathi to Raj Sharma, 1 run",
-   "bat": "Raj Sharma",
-   "bowl": "Digvesh Singh Rathi",
-   "tags": [],
-   "ts": 1797672005326
   }
  ],
  "posts": []

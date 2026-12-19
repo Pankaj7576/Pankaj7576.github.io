@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-19T15:05:37+05:30",
- "generated_ist": "19 Dec, 03:05 PM IST",
+ "generated": "2026-12-19T15:22:51+05:30",
+ "generated_ist": "19 Dec, 03:22 PM IST",
  "match": {
   "id": "165791",
   "label": "JHKD vs MUM",
@@ -8,8 +8,8 @@
   "series": "Vijay Hazare Trophy Elite 2026-27",
   "venue": "KSCA Cricket (3) Ground",
   "city": "Alur",
-  "state": "In Progress",
-  "status": "Mumbai need 40 runs",
+  "state": "Complete",
+  "status": "Mumbai won by 7 wkts",
   "start": "9:00 AM",
   "day": "2026-12-19",
   "toss": {
@@ -17,7 +17,7 @@
    "tossWinnerName": "Mumbai",
    "decision": "Bowling"
   },
-  "result": "",
+  "result": "Mumbai won by 7 wkts",
   "team1": "Mumbai",
   "team2": "Jharkhand",
   "team1s": "MUM",
@@ -37,15 +37,158 @@
  },
  "balls": [
   {
-   "k": "t-1797672481115",
+   "k": "t-1797673771377",
    "innings": 2,
    "over": 0.0,
-   "txt": "Shubham Kumar Singh [4.0-0-19-1] is back into the attack",
+   "txt": "Result: Mumbai won by 7 wkts",
+   "bat": "MUM",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797673771377
+  },
+  {
+   "k": "t-1797673109122",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Harsh Raj Harendrakumar [4.0-0-29-0] is back into the attack",
+   "bat": "Sarfaraz Khan",
+   "bowl": "Harsh Raj",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797673109122
+  },
+  {
+   "k": "ov-31",
+   "innings": 2,
+   "over": 31.99,
+   "txt": "Over 31 — 4 1 4 1 1 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 12,
+   "ts": 1797673544044
+  },
+  {
+   "k": "2-31.4",
+   "innings": 2,
+   "over": 31.4,
+   "txt": "Harsh Raj to Yashasvi Jaiswal, FOUR",
+   "bat": "Yashasvi Jaiswal",
+   "bowl": "Harsh Raj Harendrakumar",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797673754055
+  },
+  {
+   "k": "2-31.3",
+   "innings": 2,
+   "over": 31.3,
+   "txt": "Harsh Raj to Sarfaraz Khan, 1 run",
+   "bat": "Sarfaraz Khan",
+   "bowl": "Harsh Raj Harendrakumar",
+   "tags": [],
+   "ts": 1797673707627
+  },
+  {
+   "k": "2-31.2",
+   "innings": 2,
+   "over": 31.2,
+   "txt": "Harsh Raj to Sarfaraz Khan, no run",
+   "bat": "Sarfaraz Khan",
+   "bowl": "Harsh Raj Harendrakumar",
+   "tags": [],
+   "ts": 1797673665849
+  },
+  {
+   "k": "2-31.1",
+   "innings": 2,
+   "over": 31.1,
+   "txt": "Harsh Raj to Sarfaraz Khan, FOUR",
+   "bat": "Sarfaraz Khan",
+   "bowl": "Harsh Raj Harendrakumar",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797673665239
+  },
+  {
+   "k": "ov-30",
+   "innings": 2,
+   "over": 30.99,
+   "txt": "Over 30 — 6 6 6 0 1 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 20,
+   "ts": 1797673512364
+  },
+  {
+   "k": "2-30.6",
+   "innings": 2,
+   "over": 30.6,
+   "txt": "Shubham Kumar Singh to Sarfaraz Khan, 1 run",
+   "bat": "Sarfaraz Khan",
+   "bowl": "Shubham Kumar Singh",
+   "tags": [],
+   "ts": 1797673544042
+  },
+  {
+   "k": "2-30.5",
+   "innings": 2,
+   "over": 30.5,
+   "txt": "Shubham Kumar Singh to Yashasvi Jaiswal, 1 run",
    "bat": "Yashasvi Jaiswal",
    "bowl": "Shubham Kumar Singh",
    "tags": [],
-   "kind": "text",
-   "ts": 1797672481115
+   "ts": 1797673526013
+  },
+  {
+   "k": "2-30.4",
+   "innings": 2,
+   "over": 30.4,
+   "txt": "Shubham Kumar Singh to Sarfaraz Khan, 1 run",
+   "bat": "Sarfaraz Khan",
+   "bowl": "Shubham Kumar Singh",
+   "tags": [],
+   "ts": 1797673524124
+  },
+  {
+   "k": "2-30.3",
+   "innings": 2,
+   "over": 30.3,
+   "txt": "Shubham Kumar Singh to Sarfaraz Khan, FOUR",
+   "bat": "Sarfaraz Khan",
+   "bowl": "Shubham Kumar Singh",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797673520735
+  },
+  {
+   "k": "2-30.2",
+   "innings": 2,
+   "over": 30.2,
+   "txt": "Shubham Kumar Singh to Yashasvi Jaiswal, 1 run",
+   "bat": "Yashasvi Jaiswal",
+   "bowl": "Shubham Kumar Singh",
+   "tags": [],
+   "ts": 1797673518961
+  },
+  {
+   "k": "2-30.1",
+   "innings": 2,
+   "over": 30.1,
+   "txt": "Shubham Kumar Singh to Yashasvi Jaiswal, FOUR",
+   "bat": "Yashasvi Jaiswal",
+   "bowl": "Shubham Kumar Singh",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797673516712
   },
   {
    "k": "ov-29",
@@ -60,16 +203,70 @@
    "ts": 1797672820282
   },
   {
-   "k": "ov-28",
+   "k": "2-29.6",
    "innings": 2,
-   "over": 28.99,
-   "txt": "Over 28 — 1 1 1 2 6 1",
-   "bat": "",
-   "bowl": "",
+   "over": 29.6,
+   "txt": "Harsh Raj to Yashasvi Jaiswal, 1 run",
+   "bat": "Yashasvi Jaiswal",
+   "bowl": "Harsh Raj Harendrakumar",
    "tags": [],
-   "kind": "over",
-   "runs": 12,
-   "ts": 1797672616967
+   "ts": 1797673512362
+  },
+  {
+   "k": "2-29.5",
+   "innings": 2,
+   "over": 29.5,
+   "txt": "Harsh Raj to Sarfaraz Khan, 1 run",
+   "bat": "Sarfaraz Khan",
+   "bowl": "Harsh Raj Harendrakumar",
+   "tags": [],
+   "ts": 1797673120852
+  },
+  {
+   "k": "2-29.4",
+   "innings": 2,
+   "over": 29.4,
+   "txt": "Harsh Raj to Sarfaraz Khan, no run",
+   "bat": "Sarfaraz Khan",
+   "bowl": "Harsh Raj Harendrakumar",
+   "tags": [],
+   "ts": 1797673118303
+  },
+  {
+   "k": "2-29.3",
+   "innings": 2,
+   "over": 29.3,
+   "txt": "Harsh Raj to Sarfaraz Khan, SIX",
+   "bat": "Sarfaraz Khan",
+   "bowl": "Harsh Raj Harendrakumar",
+   "tags": [
+    "6"
+   ],
+   "ts": 1797673117644
+  },
+  {
+   "k": "2-29.2",
+   "innings": 2,
+   "over": 29.2,
+   "txt": "Harsh Raj to Sarfaraz Khan, SIX",
+   "bat": "Sarfaraz Khan",
+   "bowl": "Harsh Raj Harendrakumar",
+   "tags": [
+    "6"
+   ],
+   "ts": 1797673115808
+  },
+  {
+   "k": "2-29.1",
+   "innings": 2,
+   "over": 29.1,
+   "txt": "Harsh Raj to Sarfaraz Khan, SIX",
+   "bat": "Sarfaraz Khan",
+   "bowl": "Harsh Raj Harendrakumar",
+   "tags": [
+    "6"
+   ],
+   "ts": 1797673113428
   },
   {
    "k": "2-28.6",
@@ -92,206 +289,6 @@
     "6"
    ],
    "ts": 1797672766489
-  },
-  {
-   "k": "2-28.4",
-   "innings": 2,
-   "over": 28.4,
-   "txt": "Shubham Kumar Singh to Sarfaraz Khan, no run",
-   "bat": "Sarfaraz Khan",
-   "bowl": "Shubham Kumar Singh",
-   "tags": [],
-   "ts": 1797672764967
-  },
-  {
-   "k": "2-28.3",
-   "innings": 2,
-   "over": 28.3,
-   "txt": "Shubham Kumar Singh to Sarfaraz Khan, 2 runs",
-   "bat": "Sarfaraz Khan",
-   "bowl": "Shubham Kumar Singh",
-   "tags": [],
-   "ts": 1797672764253
-  },
-  {
-   "k": "2-28.2",
-   "innings": 2,
-   "over": 28.2,
-   "txt": "Shubham Kumar Singh to Yashasvi Jaiswal, 1 run",
-   "bat": "Yashasvi Jaiswal",
-   "bowl": "Shubham Kumar Singh",
-   "tags": [],
-   "ts": 1797672762087
-  },
-  {
-   "k": "2-28.1",
-   "innings": 2,
-   "over": 28.1,
-   "txt": "Shubham Kumar Singh to Sarfaraz Khan, 1 run",
-   "bat": "Sarfaraz Khan",
-   "bowl": "Shubham Kumar Singh",
-   "tags": [],
-   "ts": 1797672760344
-  },
-  {
-   "k": "ov-27",
-   "innings": 2,
-   "over": 27.99,
-   "txt": "Over 27 — 2 4 1 0 4 0",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 11,
-   "ts": 1797672493604
-  },
-  {
-   "k": "2-27.6",
-   "innings": 2,
-   "over": 27.6,
-   "txt": "Anukul Roy to Sarfaraz Khan, 1 run",
-   "bat": "Sarfaraz Khan",
-   "bowl": "Anukul Roy",
-   "tags": [],
-   "ts": 1797672616965
-  },
-  {
-   "k": "2-27.5",
-   "innings": 2,
-   "over": 27.5,
-   "txt": "Anukul Roy to Sarfaraz Khan, SIX",
-   "bat": "Sarfaraz Khan",
-   "bowl": "Anukul Roy",
-   "tags": [
-    "6"
-   ],
-   "ts": 1797672614719
-  },
-  {
-   "k": "2-27.4",
-   "innings": 2,
-   "over": 27.4,
-   "txt": "Anukul Roy to Sarfaraz Khan, 2 runs",
-   "bat": "Sarfaraz Khan",
-   "bowl": "Anukul Roy",
-   "tags": [],
-   "ts": 1797672612607
-  },
-  {
-   "k": "2-27.3",
-   "innings": 2,
-   "over": 27.3,
-   "txt": "Anukul Roy to Yashasvi Jaiswal, 1 run",
-   "bat": "Yashasvi Jaiswal",
-   "bowl": "Anukul Roy",
-   "tags": [],
-   "ts": 1797672610928
-  },
-  {
-   "k": "2-27.2",
-   "innings": 2,
-   "over": 27.2,
-   "txt": "Anukul Roy to Sarfaraz Khan, 1 run",
-   "bat": "Sarfaraz Khan",
-   "bowl": "Anukul Roy",
-   "tags": [],
-   "ts": 1797672608906
-  },
-  {
-   "k": "2-27.1",
-   "innings": 2,
-   "over": 27.1,
-   "txt": "Anukul Roy to Yashasvi Jaiswal, 1 run",
-   "bat": "Yashasvi Jaiswal",
-   "bowl": "Anukul Roy",
-   "tags": [],
-   "ts": 1797672606835
-  },
-  {
-   "k": "ov-26",
-   "innings": 2,
-   "over": 26.99,
-   "txt": "Over 26 — 0 1 0 1 4 0",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 6,
-   "ts": 1797672014834
-  },
-  {
-   "k": "2-26.6",
-   "innings": 2,
-   "over": 26.6,
-   "txt": "Shubham Kumar Singh to Sarfaraz Khan, no run",
-   "bat": "Sarfaraz Khan",
-   "bowl": "Shubham Kumar Singh",
-   "tags": [],
-   "ts": 1797672493602
-  },
-  {
-   "k": "2-26.5",
-   "innings": 2,
-   "over": 26.5,
-   "txt": "Shubham Kumar Singh to Sarfaraz Khan, FOUR",
-   "bat": "Sarfaraz Khan",
-   "bowl": "Shubham Kumar Singh",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797672492608
-  },
-  {
-   "k": "2-26.4",
-   "innings": 2,
-   "over": 26.4,
-   "txt": "Shubham Kumar Singh to Sarfaraz Khan, no run",
-   "bat": "Sarfaraz Khan",
-   "bowl": "Shubham Kumar Singh",
-   "tags": [],
-   "ts": 1797672491080
-  },
-  {
-   "k": "2-26.3",
-   "innings": 2,
-   "over": 26.3,
-   "txt": "Shubham Kumar Singh to Yashasvi Jaiswal, 1 run",
-   "bat": "Yashasvi Jaiswal",
-   "bowl": "Shubham Kumar Singh",
-   "tags": [],
-   "ts": 1797672490175
-  },
-  {
-   "k": "2-26.2",
-   "innings": 2,
-   "over": 26.2,
-   "txt": "Shubham Kumar Singh to Yashasvi Jaiswal, FOUR",
-   "bat": "Yashasvi Jaiswal",
-   "bowl": "Shubham Kumar Singh",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797672488544
-  },
-  {
-   "k": "2-26.1",
-   "innings": 2,
-   "over": 26.1,
-   "txt": "Shubham Kumar Singh to Yashasvi Jaiswal, 2 runs",
-   "bat": "Yashasvi Jaiswal",
-   "bowl": "Shubham Kumar Singh",
-   "tags": [],
-   "ts": 1797672486836
-  },
-  {
-   "k": "2-25.6",
-   "innings": 2,
-   "over": 25.6,
-   "txt": "Anukul Roy to Sarfaraz Khan, no run",
-   "bat": "Sarfaraz Khan",
-   "bowl": "Anukul Roy",
-   "tags": [],
-   "ts": 1797672014832
   }
  ],
  "posts": []

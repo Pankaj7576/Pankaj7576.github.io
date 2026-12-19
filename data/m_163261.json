@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-19T15:05:45+05:30",
- "generated_ist": "19 Dec, 03:05 PM IST",
+ "generated": "2026-12-19T15:22:43+05:30",
+ "generated_ist": "19 Dec, 03:22 PM IST",
  "match": {
   "id": "163261",
   "label": "ARNP vs MGLY",
@@ -9,7 +9,7 @@
   "venue": "Neena Vinod Agarwal Sports Academy",
   "city": "Indore",
   "state": "In Progress",
-  "status": "Meghalaya need 48 runs",
+  "status": "Meghalaya need 43 runs",
   "start": "9:00 AM",
   "day": "2026-12-19",
   "toss": {
@@ -37,15 +37,99 @@
  },
  "balls": [
   {
-   "k": "t-1797672793331",
+   "k": "t-1797673360775",
    "innings": 2,
    "over": 0.0,
-   "txt": "Techi Neri [2.0-0-6-0] is back into the attack",
-   "bat": "Raj Biswa",
-   "bowl": "Techi Neri",
+   "txt": "Shuhel Ansari [3.0-0-17-0] is back into the attack",
+   "bat": "Srinivas Sharath",
+   "bowl": "Shuhel Ansari",
    "tags": [],
    "kind": "text",
-   "ts": 1797672793331
+   "ts": 1797673360775
+  },
+  {
+   "k": "ov-29",
+   "innings": 2,
+   "over": 29.99,
+   "txt": "Over 29 — 1 0 0 1 1 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 3,
+   "ts": 1797673366726
+  },
+  {
+   "k": "ov-28",
+   "innings": 2,
+   "over": 28.99,
+   "txt": "Over 28 — 0 1 0 1 0 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 2,
+   "ts": 1797673253548
+  },
+  {
+   "k": "2-28.6",
+   "innings": 2,
+   "over": 28.6,
+   "txt": "Shuhel Ansari to Raj Biswa, no run",
+   "bat": "Raj Biswa",
+   "bowl": "Shuhel Ansari",
+   "tags": [],
+   "ts": 1797673366724
+  },
+  {
+   "k": "2-28.5",
+   "innings": 2,
+   "over": 28.5,
+   "txt": "Shuhel Ansari to Srinivas Sharath, 1 run",
+   "bat": "Srinivas Sharath",
+   "bowl": "Shuhel Ansari",
+   "tags": [],
+   "ts": 1797673365942
+  },
+  {
+   "k": "2-28.4",
+   "innings": 2,
+   "over": 28.4,
+   "txt": "Shuhel Ansari to Raj Biswa, 1 run",
+   "bat": "Raj Biswa",
+   "bowl": "Shuhel Ansari",
+   "tags": [],
+   "ts": 1797673364888
+  },
+  {
+   "k": "2-28.3",
+   "innings": 2,
+   "over": 28.3,
+   "txt": "Shuhel Ansari to Raj Biswa, no run",
+   "bat": "Raj Biswa",
+   "bowl": "Shuhel Ansari",
+   "tags": [],
+   "ts": 1797673363505
+  },
+  {
+   "k": "2-28.2",
+   "innings": 2,
+   "over": 28.2,
+   "txt": "Shuhel Ansari to Raj Biswa, no run",
+   "bat": "Raj Biswa",
+   "bowl": "Shuhel Ansari",
+   "tags": [],
+   "ts": 1797673362953
+  },
+  {
+   "k": "2-28.1",
+   "innings": 2,
+   "over": 28.1,
+   "txt": "Shuhel Ansari to Srinivas Sharath, 1 run",
+   "bat": "Srinivas Sharath",
+   "bowl": "Shuhel Ansari",
+   "tags": [],
+   "ts": 1797673362330
   },
   {
    "k": "ov-27",
@@ -58,6 +142,66 @@
    "kind": "over",
    "runs": 9,
    "ts": 1797672894516
+  },
+  {
+   "k": "2-27.6",
+   "innings": 2,
+   "over": 27.6,
+   "txt": "Techi Neri to Raj Biswa, no run",
+   "bat": "Raj Biswa",
+   "bowl": "Techi Neri",
+   "tags": [],
+   "ts": 1797673253546
+  },
+  {
+   "k": "2-27.5",
+   "innings": 2,
+   "over": 27.5,
+   "txt": "Techi Neri to Raj Biswa, no run",
+   "bat": "Raj Biswa",
+   "bowl": "Techi Neri",
+   "tags": [],
+   "ts": 1797673253134
+  },
+  {
+   "k": "2-27.4",
+   "innings": 2,
+   "over": 27.4,
+   "txt": "Techi Neri to Srinivas Sharath, 1 run",
+   "bat": "Srinivas Sharath",
+   "bowl": "Techi Neri",
+   "tags": [],
+   "ts": 1797673252705
+  },
+  {
+   "k": "2-27.3",
+   "innings": 2,
+   "over": 27.3,
+   "txt": "Techi Neri to Srinivas Sharath, no run",
+   "bat": "Srinivas Sharath",
+   "bowl": "Techi Neri",
+   "tags": [],
+   "ts": 1797673251536
+  },
+  {
+   "k": "2-27.2",
+   "innings": 2,
+   "over": 27.2,
+   "txt": "Techi Neri to Raj Biswa, 1 run",
+   "bat": "Raj Biswa",
+   "bowl": "Techi Neri",
+   "tags": [],
+   "ts": 1797673250977
+  },
+  {
+   "k": "2-27.1",
+   "innings": 2,
+   "over": 27.1,
+   "txt": "Techi Neri to Raj Biswa, no run",
+   "bat": "Raj Biswa",
+   "bowl": "Techi Neri",
+   "tags": [],
+   "ts": 1797673249784
   },
   {
    "k": "ov-26",
@@ -136,18 +280,6 @@
    "ts": 1797672814605
   },
   {
-   "k": "ov-25",
-   "innings": 2,
-   "over": 25.99,
-   "txt": "Over 25 — 0 0 1 1 1 0",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 3,
-   "ts": 1797672787806
-  },
-  {
    "k": "2-25.6",
    "innings": 2,
    "over": 25.6,
@@ -156,140 +288,6 @@
    "bowl": "Techi Neri",
    "tags": [],
    "ts": 1797672807214
-  },
-  {
-   "k": "2-25.5",
-   "innings": 2,
-   "over": 25.5,
-   "txt": "Techi Neri to Raj Biswa, no run",
-   "bat": "Raj Biswa",
-   "bowl": "Techi Neri",
-   "tags": [],
-   "ts": 1797672805513
-  },
-  {
-   "k": "2-25.4",
-   "innings": 2,
-   "over": 25.4,
-   "txt": "Techi Neri to Raj Biswa, no run",
-   "bat": "Raj Biswa",
-   "bowl": "Techi Neri",
-   "tags": [],
-   "ts": 1797672804183
-  },
-  {
-   "k": "2-25.3",
-   "innings": 2,
-   "over": 25.3,
-   "txt": "Techi Neri to Raj Biswa, no run",
-   "bat": "Raj Biswa",
-   "bowl": "Techi Neri",
-   "tags": [],
-   "ts": 1797672803763
-  },
-  {
-   "k": "2-25.2",
-   "innings": 2,
-   "over": 25.2,
-   "txt": "Techi Neri to Raj Biswa, no run",
-   "bat": "Raj Biswa",
-   "bowl": "Techi Neri",
-   "tags": [],
-   "ts": 1797672803300
-  },
-  {
-   "k": "2-25.1",
-   "innings": 2,
-   "over": 25.1,
-   "txt": "Techi Neri to Raj Biswa, FOUR",
-   "bat": "Raj Biswa",
-   "bowl": "Techi Neri",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797672795350
-  },
-  {
-   "k": "ov-24",
-   "innings": 2,
-   "over": 24.99,
-   "txt": "Over 24 — 4 0 1 4 1 1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 11,
-   "ts": 1797672251684
-  },
-  {
-   "k": "2-24.6",
-   "innings": 2,
-   "over": 24.6,
-   "txt": "Darge Bagra to Srinivas Sharath, no run",
-   "bat": "Srinivas Sharath",
-   "bowl": "Darge Bagra",
-   "tags": [],
-   "ts": 1797672787804
-  },
-  {
-   "k": "2-24.5",
-   "innings": 2,
-   "over": 24.5,
-   "txt": "Darge Bagra to Raj Biswa, 1 run",
-   "bat": "Raj Biswa",
-   "bowl": "Darge Bagra",
-   "tags": [],
-   "ts": 1797672786539
-  },
-  {
-   "k": "2-24.4",
-   "innings": 2,
-   "over": 24.4,
-   "txt": "Darge Bagra to Srinivas Sharath, 1 run",
-   "bat": "Srinivas Sharath",
-   "bowl": "Darge Bagra",
-   "tags": [],
-   "ts": 1797672785535
-  },
-  {
-   "k": "2-24.3",
-   "innings": 2,
-   "over": 24.3,
-   "txt": "Darge Bagra to Raj Biswa, 1 run",
-   "bat": "Raj Biswa",
-   "bowl": "Darge Bagra",
-   "tags": [],
-   "ts": 1797672784131
-  },
-  {
-   "k": "2-24.2",
-   "innings": 2,
-   "over": 24.2,
-   "txt": "Darge Bagra to Raj Biswa, no run",
-   "bat": "Raj Biswa",
-   "bowl": "Darge Bagra",
-   "tags": [],
-   "ts": 1797672782731
-  },
-  {
-   "k": "2-24.1",
-   "innings": 2,
-   "over": 24.1,
-   "txt": "Darge Bagra to Raj Biswa, no run",
-   "bat": "Raj Biswa",
-   "bowl": "Darge Bagra",
-   "tags": [],
-   "ts": 1797672782206
-  },
-  {
-   "k": "2-23.6",
-   "innings": 2,
-   "over": 23.6,
-   "txt": "Amarjeet Sharma to Raj Biswa, 1 run",
-   "bat": "Raj Biswa",
-   "bowl": "Amarjeet Sharma",
-   "tags": [],
-   "ts": 1797672251682
   }
  ],
  "posts": []

@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-19T15:01:10+05:30",
- "generated_ist": "19 Dec, 03:01 PM IST",
+ "generated": "2026-12-19T15:22:50+05:30",
+ "generated_ist": "19 Dec, 03:22 PM IST",
  "match": {
   "id": "179171",
   "label": "JHV vs SZP",
@@ -8,7 +8,7 @@
   "series": "Indian Softball Cricket League 2026",
   "venue": "Acharya Stadium",
   "city": "Bengaluru",
-  "state": "Toss",
+  "state": "In Progress",
   "status": "South Zone PDC opt to bowl",
   "start": "3:00 PM",
   "day": "2026-12-19",
@@ -36,6 +36,50 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1797673923241",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Satyam Dullay, comes into the attack",
+   "bat": "Panchanand Kumar Singh",
+   "bowl": "Satyam Dullay",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797673923241
+  },
+  {
+   "k": "t-1797673829667",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Panchanand Kumar Singh and Sonu Kumar are at the crease. Panchanand Kumar Singh is on strike. Yogendra Khare will open the attack",
+   "bat": "JHV",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797673829667
+  },
+  {
+   "k": "t-1797673782689",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "South Zone PDC (Playing XI): Yogendra Khare, Suraj Singh, Afzal Ansari, Harish Kumar(w/c), Faizal, Amit Naik, Satyam Dullay, Sanjiv, Abhijit, Arun, Pavan",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797673782689
+  },
+  {
+   "k": "t-1797673681109",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Jharkhand Vanguard (Playing XI): Sonu Kumar, Krishn Kumar Dubey, Sandeep Kumar Yadav(w), Panchanand Kumar Singh, Vineet Kumar Tanti, Vivek Khalkho, Tushar Karan, Rohit Kumar, Rahul Nath Sahi(c), Pramod Tuddu, Balram Nayk",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797673681109
+  },
   {
    "k": "t-1797672493916",
    "innings": 1,
@@ -68,6 +112,80 @@
    "tags": [],
    "kind": "text",
    "ts": 1797595847915
+  },
+  {
+   "k": "ov-1",
+   "innings": 1,
+   "over": 1.99,
+   "txt": "Over 1 — 1 1 0 1 6 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 9,
+   "ts": 1797673892688
+  },
+  {
+   "k": "1-0.6",
+   "innings": 1,
+   "over": 0.6,
+   "txt": "Yogendra Khare to Sonu Kumar, no run",
+   "bat": "Sonu Kumar",
+   "bowl": "Yogendra Khare",
+   "tags": [],
+   "ts": 1797673892686
+  },
+  {
+   "k": "1-0.5",
+   "innings": 1,
+   "over": 0.5,
+   "txt": "Yogendra Khare to Sonu Kumar, SIX",
+   "bat": "Sonu Kumar",
+   "bowl": "Yogendra Khare",
+   "tags": [
+    "6"
+   ],
+   "ts": 1797673892109
+  },
+  {
+   "k": "1-0.4",
+   "innings": 1,
+   "over": 0.4,
+   "txt": "Yogendra Khare to Panchanand Kumar Singh, 1 run",
+   "bat": "Panchanand Kumar Singh",
+   "bowl": "Yogendra Khare",
+   "tags": [],
+   "ts": 1797673889929
+  },
+  {
+   "k": "1-0.3",
+   "innings": 1,
+   "over": 0.3,
+   "txt": "Yogendra Khare to Panchanand Kumar Singh, no run",
+   "bat": "Panchanand Kumar Singh",
+   "bowl": "Yogendra Khare",
+   "tags": [],
+   "ts": 1797673887693
+  },
+  {
+   "k": "1-0.2",
+   "innings": 1,
+   "over": 0.2,
+   "txt": "Yogendra Khare to Sonu Kumar, 1 run",
+   "bat": "Sonu Kumar",
+   "bowl": "Yogendra Khare",
+   "tags": [],
+   "ts": 1797673887092
+  },
+  {
+   "k": "1-0.1",
+   "innings": 1,
+   "over": 0.1,
+   "txt": "Yogendra Khare to Panchanand Kumar Singh, 1 run",
+   "bat": "Panchanand Kumar Singh",
+   "bowl": "Yogendra Khare",
+   "tags": [],
+   "ts": 1797673853303
   }
  ],
  "posts": []
