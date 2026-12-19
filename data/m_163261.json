@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-19T14:31:50+05:30",
- "generated_ist": "19 Dec, 02:31 PM IST",
+ "generated": "2026-12-19T14:44:19+05:30",
+ "generated_ist": "19 Dec, 02:44 PM IST",
  "match": {
   "id": "163261",
   "label": "ARNP vs MGLY",
@@ -9,7 +9,7 @@
   "venue": "Neena Vinod Agarwal Sports Academy",
   "city": "Indore",
   "state": "In Progress",
-  "status": "Meghalaya need 105 runs",
+  "status": "Meghalaya need 102 runs",
   "start": "9:00 AM",
   "day": "2026-12-19",
   "toss": {
@@ -37,15 +37,16 @@
  },
  "balls": [
   {
-   "k": "t-1797670746271",
+   "k": "ov-19",
    "innings": 2,
-   "over": 0.0,
-   "txt": "Shuhel Ansari [1.0-0-4-0] is back into the attack",
-   "bat": "Raj Biswa",
-   "bowl": "Shuhel Ansari",
+   "over": 19.99,
+   "txt": "Over 19 — 1 6 1 0 0 0",
+   "bat": "",
+   "bowl": "",
    "tags": [],
-   "kind": "text",
-   "ts": 1797670746271
+   "kind": "over",
+   "runs": 8,
+   "ts": 1797671402801
   },
   {
    "k": "ov-18",
@@ -57,7 +58,57 @@
    "tags": [],
    "kind": "over",
    "runs": 8,
-   "ts": 1797670736066
+   "ts": 1797671342169
+  },
+  {
+   "k": "2-18.6",
+   "innings": 2,
+   "over": 18.6,
+   "txt": "Shuhel Ansari to Srinivas Sharath, 1 run",
+   "bat": "Srinivas Sharath",
+   "bowl": "Shuhel Ansari",
+   "tags": [],
+   "ts": 1797671402799
+  },
+  {
+   "k": "2-18.5",
+   "innings": 2,
+   "over": 18.5,
+   "txt": "Shuhel Ansari to Srinivas Sharath, no run",
+   "bat": "Srinivas Sharath",
+   "bowl": "Shuhel Ansari",
+   "tags": [],
+   "ts": 1797671401113
+  },
+  {
+   "k": "2-18.4",
+   "innings": 2,
+   "over": 18.4,
+   "txt": "Shuhel Ansari to Srinivas Sharath, no run",
+   "bat": "Srinivas Sharath",
+   "bowl": "Shuhel Ansari",
+   "tags": [],
+   "ts": 1797671400686
+  },
+  {
+   "k": "2-18.3",
+   "innings": 2,
+   "over": 18.3,
+   "txt": "Shuhel Ansari to Raj Biswa, 1 run",
+   "bat": "Raj Biswa",
+   "bowl": "Shuhel Ansari",
+   "tags": [],
+   "ts": 1797671399563
+  },
+  {
+   "k": "2-18.2",
+   "innings": 2,
+   "over": 18.2,
+   "txt": "Shuhel Ansari to Srinivas Sharath, 1 run",
+   "bat": "Srinivas Sharath",
+   "bowl": "Shuhel Ansari",
+   "tags": [],
+   "ts": 1797671397025
   },
   {
    "k": "2-18.1",
@@ -67,7 +118,7 @@
    "bat": "Raj Biswa",
    "bowl": "Shuhel Ansari",
    "tags": [],
-   "ts": 1797670747988
+   "ts": 1797671394333
   },
   {
    "k": "ov-17",
@@ -89,7 +140,7 @@
    "bat": "Srinivas Sharath",
    "bowl": "Salil Malhotra",
    "tags": [],
-   "ts": 1797670736064
+   "ts": 1797671342167
   },
   {
    "k": "2-17.5",
@@ -228,36 +279,6 @@
     "4"
    ],
    "ts": 1797670116238
-  },
-  {
-   "k": "2-15.5",
-   "innings": 2,
-   "over": 15.5,
-   "txt": "Salil Malhotra to Srinivas Sharath, 1 run",
-   "bat": "Srinivas Sharath",
-   "bowl": "Salil Malhotra",
-   "tags": [],
-   "ts": 1797670113817
-  },
-  {
-   "k": "2-15.4",
-   "innings": 2,
-   "over": 15.4,
-   "txt": "Salil Malhotra to Srinivas Sharath, no run",
-   "bat": "Srinivas Sharath",
-   "bowl": "Salil Malhotra",
-   "tags": [],
-   "ts": 1797670108489
-  },
-  {
-   "k": "2-15.3",
-   "innings": 2,
-   "over": 15.3,
-   "txt": "Salil Malhotra to Srinivas Sharath, no run",
-   "bat": "Srinivas Sharath",
-   "bowl": "Salil Malhotra",
-   "tags": [],
-   "ts": 1797670107118
   }
  ],
  "posts": []
