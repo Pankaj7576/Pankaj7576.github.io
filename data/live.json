@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-19T14:44:06+05:30",
- "generated_ist": "19 Dec, 02:44 PM IST",
+ "generated": "2026-12-19T14:45:08+05:30",
+ "generated_ist": "19 Dec, 02:45 PM IST",
  "match": {
   "id": "151635",
   "label": "IND vs SL",
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1797671634082",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "This is the fifth time that Jadeja has been introduced within the first seven overs of an ODI innings, the last of which was against Australia in Ranchi in March 2019.",
+   "bat": "SL",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797671634082
+  },
   {
    "k": "t-1797671524358",
    "innings": 1,
@@ -366,6 +377,36 @@
    "kind": "over",
    "runs": 5,
    "ts": 1797671465495
+  },
+  {
+   "k": "1-9.4",
+   "innings": 1,
+   "over": 9.4,
+   "txt": "Mohammed Siraj to Kamindu Mendis, no run",
+   "bat": "Kamindu Mendis",
+   "bowl": "Mohammed Siraj",
+   "tags": [],
+   "ts": 1797671681635
+  },
+  {
+   "k": "1-9.3",
+   "innings": 1,
+   "over": 9.3,
+   "txt": "Mohammed Siraj to Pathum Nissanka, 1 run, fullish delivery, Nissanka works it through square leg",
+   "bat": "Pathum Nissanka",
+   "bowl": "Mohammed Siraj",
+   "tags": [],
+   "ts": 1797671633442
+  },
+  {
+   "k": "1-9.2",
+   "innings": 1,
+   "over": 9.2,
+   "txt": "Mohammed Siraj to Kamindu Mendis, 1 run, short of length delivery on the leg stump, Kamindu works it through backward square leg",
+   "bat": "Kamindu Mendis",
+   "bowl": "Mohammed Siraj",
+   "tags": [],
+   "ts": 1797671577867
   },
   {
    "k": "1-9.1",
@@ -846,46 +887,6 @@
    "bowl": "Jasprit Bumrah",
    "tags": [],
    "ts": 1797669949419
-  },
-  {
-   "k": "1-2.4",
-   "innings": 1,
-   "over": 2.4,
-   "txt": "Jasprit Bumrah to Pathum Nissanka, 2 runs, short of length delivery on the stumps, Pathum clipped through backward square leg",
-   "bat": "Pathum Nissanka",
-   "bowl": "Jasprit Bumrah",
-   "tags": [],
-   "ts": 1797669893674
-  },
-  {
-   "k": "1-2.3",
-   "innings": 1,
-   "over": 2.3,
-   "txt": "Jasprit Bumrah to Kamindu Mendis, 1 run, to backward square leg",
-   "bat": "Kamindu Mendis",
-   "bowl": "Jasprit Bumrah",
-   "tags": [],
-   "ts": 1797669847741
-  },
-  {
-   "k": "1-2.2",
-   "innings": 1,
-   "over": 2.2,
-   "txt": "Jasprit Bumrah to Kamindu Mendis, no run",
-   "bat": "Kamindu Mendis",
-   "bowl": "Jasprit Bumrah",
-   "tags": [],
-   "ts": 1797669810973
-  },
-  {
-   "k": "1-2.1",
-   "innings": 1,
-   "over": 2.1,
-   "txt": "Jasprit Bumrah to Kamindu Mendis, 2 runs, short of length delivery outside off stump, Mendis defends off the back foot, gets it wide of Jaddu but Jaddu hunts it down with a slide",
-   "bat": "Kamindu Mendis",
-   "bowl": "Jasprit Bumrah",
-   "tags": [],
-   "ts": 1797669762788
   }
  ],
  "posts": [
@@ -910,19 +911,19 @@
   {
    "team": "Sri Lanka",
    "short": "SL",
-   "runs": 57,
+   "runs": 53,
    "wickets": 0,
-   "overs": 9,
-   "rr": 6.33,
+   "overs": 8.3,
+   "rr": 6.24,
    "batting": [
     {
      "name": "Pathum Nissanka",
      "out": "batting",
-     "runs": 37,
-     "balls": 40,
-     "fours": 5,
+     "runs": 33,
+     "balls": 37,
+     "fours": 4,
      "sixes": 0,
-     "sr": 92.5
+     "sr": 89.19
     },
     {
      "name": "Kamindu Mendis",
@@ -953,11 +954,11 @@
     },
     {
      "name": "Ravindra Jadeja",
-     "overs": 2,
+     "overs": 1.3,
      "maidens": 0,
-     "runs": 8,
+     "runs": 4,
      "wickets": 0,
-     "econ": 4
+     "econ": 2.7
     },
     {
      "name": "Washington Sundar",
