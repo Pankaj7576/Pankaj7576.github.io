@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-19T12:06:47+05:30",
- "generated_ist": "19 Dec, 12:06 PM IST",
+ "generated": "2026-12-19T13:00:42+05:30",
+ "generated_ist": "19 Dec, 01:00 PM IST",
  "match": {
   "id": "165811",
   "label": "MAH vs PUN",
@@ -8,8 +8,8 @@
   "series": "Vijay Hazare Trophy Elite 2026-27",
   "venue": "Gujarat College Ground",
   "city": "Ahmedabad",
-  "state": "In Progress",
-  "status": "Maharashtra opt to bat",
+  "state": "Innings Break",
+  "status": "Innings Break",
   "start": "9:00 AM",
   "day": "2026-12-19",
   "toss": {
@@ -17,7 +17,7 @@
    "tossWinnerName": "Maharashtra",
    "decision": "Batting"
   },
-  "result": "",
+  "result": "Innings Break",
   "team1": "Punjab",
   "team2": "Maharashtra",
   "team1s": "PUN",
@@ -37,259 +37,262 @@
  },
  "balls": [
   {
-   "k": "t-1797661332778",
+   "k": "t-1797664358549",
    "innings": 1,
    "over": 0.0,
-   "txt": "Harpreet Brar [8.0-0-34-0] is back into the attack",
-   "bat": "Arshin Kulkarni",
-   "bowl": "Harpreet Brar",
+   "txt": "12:42 Local Time, 07:12 GMT, 12:42 IST: Innings Break",
+   "bat": "MAH",
+   "bowl": "",
    "tags": [],
    "kind": "text",
-   "ts": 1797661332778
+   "ts": 1797664358549
   },
   {
-   "k": "ov-42",
+   "k": "t-1797664344874",
    "innings": 1,
-   "over": 42.99,
-   "txt": "Over 42 — 4 1 1 0 0 1",
+   "over": 0.0,
+   "txt": "Mukesh Choudhary, left handed bat, comes to the crease",
+   "bat": "Mukesh Choudhary",
+   "bowl": "Sukhdeep Bajwa",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797664344874
+  },
+  {
+   "k": "t-1797664341396",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Sukhdeep Bajwa to Tanay Sanghvi, THATS OUT!! Caught!!",
+   "bat": "Tanay Sanghvi",
+   "bowl": "Sukhdeep Bajwa",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797664341396
+  },
+  {
+   "k": "t-1797664315912",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Tanay Sanghvi, left handed bat, comes to the crease",
+   "bat": "Tanay Sanghvi",
+   "bowl": "Gursimran Singh",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797664315912
+  },
+  {
+   "k": "t-1797664303377",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Gursimran Singh to Ankit Bawne, THATS OUT!! Bowled!!",
+   "bat": "Ankit Bawne",
+   "bowl": "Gursimran Singh",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797664303377
+  },
+  {
+   "k": "t-1797664286237",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Gursimran Singh [6.0-0-37-1] is back into the attack",
+   "bat": "Ankit Bawne",
+   "bowl": "Gursimran Singh",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797664286237
+  },
+  {
+   "k": "ov-50",
+   "innings": 1,
+   "over": 50.99,
+   "txt": "Over 50 — 4 4 1 4 W 4",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 17,
+   "ts": 1797664352515
+  },
+  {
+   "k": "ov-49",
+   "innings": 1,
+   "over": 49.99,
+   "txt": "Over 49 — 1 6 1 6 W 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 14,
+   "ts": 1797664318990
+  },
+  {
+   "k": "1-49.6",
+   "innings": 1,
+   "over": 49.6,
+   "txt": "Sukhdeep Bajwa to Mukesh Choudhary, FOUR",
+   "bat": "Mukesh Choudhary",
+   "bowl": "Sukhdeep Bajwa",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797664352513
+  },
+  {
+   "k": "1-49.5",
+   "innings": 1,
+   "over": 49.5,
+   "txt": "Sukhdeep Bajwa to Tanay Sanghvi, out Caught by Mayank Markande!! Tanay Sanghvi c Mayank Markande b Sukhdeep Bajwa 4(3) [4s-1]",
+   "bat": "Tanay Sanghvi",
+   "bowl": "Sukhdeep Bajwa",
+   "tags": [
+    "W"
+   ],
+   "ts": 1797664342216
+  },
+  {
+   "k": "1-49.4",
+   "innings": 1,
+   "over": 49.4,
+   "txt": "Sukhdeep Bajwa to Tanay Sanghvi, FOUR",
+   "bat": "Tanay Sanghvi",
+   "bowl": "Sukhdeep Bajwa",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797664329648
+  },
+  {
+   "k": "1-49.3",
+   "innings": 1,
+   "over": 49.3,
+   "txt": "Sukhdeep Bajwa to Shamshuzama Kazi, 1 run",
+   "bat": "Shamshuzama Kazi",
+   "bowl": "Sukhdeep Bajwa",
+   "tags": [],
+   "ts": 1797664326152
+  },
+  {
+   "k": "1-49.2",
+   "innings": 1,
+   "over": 49.2,
+   "txt": "Sukhdeep Bajwa to Shamshuzama Kazi, FOUR",
+   "bat": "Shamshuzama Kazi",
+   "bowl": "Sukhdeep Bajwa",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797664324603
+  },
+  {
+   "k": "1-49.1",
+   "innings": 1,
+   "over": 49.1,
+   "txt": "Sukhdeep Bajwa to Shamshuzama Kazi, FOUR",
+   "bat": "Shamshuzama Kazi",
+   "bowl": "Sukhdeep Bajwa",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797664322895
+  },
+  {
+   "k": "ov-48",
+   "innings": 1,
+   "over": 48.99,
+   "txt": "Over 48 — 1 4 W 0 1 1",
    "bat": "",
    "bowl": "",
    "tags": [],
    "kind": "over",
    "runs": 7,
-   "ts": 1797662151526
+   "ts": 1797663704250
   },
   {
-   "k": "ov-41",
+   "k": "1-48.6",
    "innings": 1,
-   "over": 41.99,
-   "txt": "Over 41 — 1 1 4 1 1 1",
-   "bat": "",
-   "bowl": "",
+   "over": 48.6,
+   "txt": "Gursimran Singh to Tanay Sanghvi, no run",
+   "bat": "Tanay Sanghvi",
+   "bowl": "Gursimran Singh",
    "tags": [],
-   "kind": "over",
-   "runs": 9,
-   "ts": 1797662138040
+   "ts": 1797664318988
   },
   {
-   "k": "1-41.6",
+   "k": "1-48.5",
    "innings": 1,
-   "over": 41.6,
-   "txt": "Harpreet Brar to Arshin Kulkarni, 1 run",
-   "bat": "Arshin Kulkarni",
-   "bowl": "Harpreet Brar",
-   "tags": [],
-   "ts": 1797662151524
-  },
-  {
-   "k": "1-41.5",
-   "innings": 1,
-   "over": 41.5,
-   "txt": "Harpreet Brar to Arshin Kulkarni, no run",
-   "bat": "Arshin Kulkarni",
-   "bowl": "Harpreet Brar",
-   "tags": [],
-   "ts": 1797662146736
-  },
-  {
-   "k": "1-41.4",
-   "innings": 1,
-   "over": 41.4,
-   "txt": "Harpreet Brar to Arshin Kulkarni, no run",
-   "bat": "Arshin Kulkarni",
-   "bowl": "Harpreet Brar",
-   "tags": [],
-   "ts": 1797662145430
-  },
-  {
-   "k": "1-41.3",
-   "innings": 1,
-   "over": 41.3,
-   "txt": "Harpreet Brar to Ankit Bawne, 1 run",
+   "over": 48.5,
+   "txt": "Gursimran Singh to Ankit Bawne, out Bowled!! Ankit Bawne b Gursimran Singh 77(75) [4s-6 6s-1]",
    "bat": "Ankit Bawne",
-   "bowl": "Harpreet Brar",
-   "tags": [],
-   "ts": 1797662144431
-  },
-  {
-   "k": "1-41.2",
-   "innings": 1,
-   "over": 41.2,
-   "txt": "Harpreet Brar to Arshin Kulkarni, 1 run",
-   "bat": "Arshin Kulkarni",
-   "bowl": "Harpreet Brar",
-   "tags": [],
-   "ts": 1797662142647
-  },
-  {
-   "k": "1-41.1",
-   "innings": 1,
-   "over": 41.1,
-   "txt": "Harpreet Brar to Arshin Kulkarni, FOUR",
-   "bat": "Arshin Kulkarni",
-   "bowl": "Harpreet Brar",
+   "bowl": "Gursimran Singh",
    "tags": [
-    "4"
+    "W"
    ],
-   "ts": 1797662140885
+   "ts": 1797664304165
   },
   {
-   "k": "ov-40",
+   "k": "1-48.4",
    "innings": 1,
-   "over": 40.99,
-   "txt": "Over 40 — 1 0 1 0 1 4",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 7,
-   "ts": 1797662124689
-  },
-  {
-   "k": "1-40.6",
-   "innings": 1,
-   "over": 40.6,
-   "txt": "Sanvir Singh to Arshin Kulkarni, 1 run",
-   "bat": "Arshin Kulkarni",
-   "bowl": "Sanvir Singh",
-   "tags": [],
-   "ts": 1797662138038
-  },
-  {
-   "k": "1-40.5",
-   "innings": 1,
-   "over": 40.5,
-   "txt": "Sanvir Singh to Ankit Bawne, 1 run",
+   "over": 48.4,
+   "txt": "Gursimran Singh to Ankit Bawne, SIX",
    "bat": "Ankit Bawne",
-   "bowl": "Sanvir Singh",
-   "tags": [],
-   "ts": 1797662134345
-  },
-  {
-   "k": "1-40.4",
-   "innings": 1,
-   "over": 40.4,
-   "txt": "Sanvir Singh to Arshin Kulkarni, 1 run",
-   "bat": "Arshin Kulkarni",
-   "bowl": "Sanvir Singh",
-   "tags": [],
-   "ts": 1797662132059
-  },
-  {
-   "k": "1-40.3",
-   "innings": 1,
-   "over": 40.3,
-   "txt": "Sanvir Singh to Arshin Kulkarni, FOUR, the partnership between Arshin Kulkarni and Ankit Bawne is now",
-   "bat": "Arshin Kulkarni",
-   "bowl": "Sanvir Singh",
+   "bowl": "Gursimran Singh",
    "tags": [
-    "4"
+    "6"
    ],
-   "ts": 1797662130548
+   "ts": 1797664294421
   },
   {
-   "k": "1-40.2",
+   "k": "1-48.3",
    "innings": 1,
-   "over": 40.2,
-   "txt": "Sanvir Singh to Ankit Bawne, 1 run",
-   "bat": "Ankit Bawne",
-   "bowl": "Sanvir Singh",
+   "over": 48.3,
+   "txt": "Gursimran Singh to Shamshuzama Kazi, 1 run",
+   "bat": "Shamshuzama Kazi",
+   "bowl": "Gursimran Singh",
    "tags": [],
-   "ts": 1797662129186
+   "ts": 1797664292696
   },
   {
-   "k": "1-40.1",
+   "k": "1-48.2",
    "innings": 1,
-   "over": 40.1,
-   "txt": "Sanvir Singh to Arshin Kulkarni, 1 run",
-   "bat": "Arshin Kulkarni",
-   "bowl": "Sanvir Singh",
-   "tags": [],
-   "ts": 1797662127661
-  },
-  {
-   "k": "ov-39",
-   "innings": 1,
-   "over": 39.99,
-   "txt": "Over 39 — 4 1 1 1 0 1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 8,
-   "ts": 1797661198784
-  },
-  {
-   "k": "1-39.6",
-   "innings": 1,
-   "over": 39.6,
-   "txt": "Harpreet Brar to Ankit Bawne, FOUR",
-   "bat": "Ankit Bawne",
-   "bowl": "Harpreet Brar",
+   "over": 48.2,
+   "txt": "Gursimran Singh to Shamshuzama Kazi, SIX",
+   "bat": "Shamshuzama Kazi",
+   "bowl": "Gursimran Singh",
    "tags": [
-    "4"
+    "6"
    ],
-   "ts": 1797662124687
+   "ts": 1797664291211
   },
   {
-   "k": "1-39.5",
+   "k": "1-48.1",
    "innings": 1,
-   "over": 39.5,
-   "txt": "Harpreet Brar to Arshin Kulkarni, 1 run",
-   "bat": "Arshin Kulkarni",
-   "bowl": "Harpreet Brar",
-   "tags": [],
-   "ts": 1797661345871
-  },
-  {
-   "k": "1-39.4",
-   "innings": 1,
-   "over": 39.4,
-   "txt": "Harpreet Brar to Arshin Kulkarni, no run",
-   "bat": "Arshin Kulkarni",
-   "bowl": "Harpreet Brar",
-   "tags": [],
-   "ts": 1797661343273
-  },
-  {
-   "k": "1-39.3",
-   "innings": 1,
-   "over": 39.3,
-   "txt": "Harpreet Brar to Ankit Bawne, 1 run",
+   "over": 48.1,
+   "txt": "Gursimran Singh to Ankit Bawne, 1 run",
    "bat": "Ankit Bawne",
-   "bowl": "Harpreet Brar",
+   "bowl": "Gursimran Singh",
    "tags": [],
-   "ts": 1797661341230
+   "ts": 1797664288989
   },
   {
-   "k": "1-39.2",
+   "k": "1-47.6",
    "innings": 1,
-   "over": 39.2,
-   "txt": "Harpreet Brar to Ankit Bawne, no run",
+   "over": 47.6,
+   "txt": "Sukhdeep Bajwa to Ankit Bawne, 1 run",
    "bat": "Ankit Bawne",
-   "bowl": "Harpreet Brar",
+   "bowl": "Sukhdeep Bajwa",
    "tags": [],
-   "ts": 1797661337304
+   "ts": 1797663704248
   },
   {
-   "k": "1-39.1",
+   "k": "1-47.5",
    "innings": 1,
-   "over": 39.1,
-   "txt": "Harpreet Brar to Arshin Kulkarni, 1 run",
-   "bat": "Arshin Kulkarni",
-   "bowl": "Harpreet Brar",
+   "over": 47.5,
+   "txt": "Sukhdeep Bajwa to Shamshuzama Kazi, 1 run",
+   "bat": "Shamshuzama Kazi",
+   "bowl": "Sukhdeep Bajwa",
    "tags": [],
-   "ts": 1797661335332
-  },
-  {
-   "k": "1-38.6",
-   "innings": 1,
-   "over": 38.6,
-   "txt": "Sanvir Singh to Arshin Kulkarni, 1 run",
-   "bat": "Arshin Kulkarni",
-   "bowl": "Sanvir Singh",
-   "tags": [],
-   "ts": 1797661198782
+   "ts": 1797663701901
   }
  ],
  "posts": []

@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-19T12:06:33+05:30",
- "generated_ist": "19 Dec, 12:06 PM IST",
+ "generated": "2026-12-19T13:00:38+05:30",
+ "generated_ist": "19 Dec, 01:00 PM IST",
  "match": {
   "id": "165851",
   "label": "KER vs TRI",
@@ -8,8 +8,8 @@
   "series": "Vijay Hazare Trophy Elite 2026-27",
   "venue": "Usha Martin Ground",
   "city": "Ranchi",
-  "state": "In Progress",
-  "status": "Kerala opt to bat",
+  "state": "Innings Break",
+  "status": "Innings Break",
   "start": "8:45 AM",
   "day": "2026-12-19",
   "toss": {
@@ -17,7 +17,7 @@
    "tossWinnerName": "Kerala",
    "decision": "Batting"
   },
-  "result": "",
+  "result": "Innings Break",
   "team1": "Tripura",
   "team2": "Kerala",
   "team1s": "TRI",
@@ -37,249 +37,218 @@
  },
  "balls": [
   {
-   "k": "t-1797661906207",
+   "k": "ov-50",
    "innings": 1,
-   "over": 0.0,
-   "txt": "Ajay Sarkar [6.0-1-12-2] is back into the attack",
-   "bat": "Krishna Devan",
-   "bowl": "Ajay Sarkar",
-   "tags": [],
-   "kind": "text",
-   "ts": 1797661906207
-  },
-  {
-   "k": "t-1797661565936",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Krishna Devan, right handed bat, comes to the crease",
-   "bat": "Krishna Devan",
-   "bowl": "M Murasingh",
-   "tags": [],
-   "kind": "text",
-   "ts": 1797661565936
-  },
-  {
-   "k": "t-1797661561264",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Murasingh to Akhil Scaria, THATS OUT!! Caught!!",
-   "bat": "Akhil Scaria",
-   "bowl": "M Murasingh",
-   "tags": [],
-   "kind": "text",
-   "ts": 1797661561264
-  },
-  {
-   "k": "ov-40",
-   "innings": 1,
-   "over": 40.99,
-   "txt": "Over 40 — 1 6 1 1 1 0",
+   "over": 50.99,
+   "txt": "Over 50 — 0 Wd 0 0 N 4 4 2",
    "bat": "",
    "bowl": "",
    "tags": [],
    "kind": "over",
-   "runs": 10,
-   "ts": 1797661951522
+   "runs": 12,
+   "ts": 1797664805088
   },
   {
-   "k": "ov-39",
+   "k": "ov-49",
    "innings": 1,
-   "over": 39.99,
-   "txt": "Over 39 — 0 1 0 0 0 1",
+   "over": 49.99,
+   "txt": "Over 49 — 0 6 2 4 0 1",
    "bat": "",
    "bowl": "",
    "tags": [],
    "kind": "over",
-   "runs": 2,
-   "ts": 1797661583963
+   "runs": 13,
+   "ts": 1797664426904
   },
   {
-   "k": "1-39.6",
+   "k": "1-49.6",
    "innings": 1,
-   "over": 39.6,
-   "txt": "A S Sarkar to Krishna Devan, no run",
-   "bat": "Krishna Devan",
-   "bowl": "Ajay Sarkar",
-   "tags": [],
-   "ts": 1797661951520
-  },
-  {
-   "k": "1-39.5",
-   "innings": 1,
-   "over": 39.5,
-   "txt": "A S Sarkar to Salman Nizar, 1 run",
+   "over": 49.6,
+   "txt": "A S Sarkar to Salman Nizar, 2 runs",
    "bat": "Salman Nizar",
    "bowl": "Ajay Sarkar",
    "tags": [],
-   "ts": 1797661950018
+   "ts": 1797664805086
   },
   {
-   "k": "1-39.4",
+   "k": "1-49.5",
    "innings": 1,
-   "over": 39.4,
-   "txt": "A S Sarkar to Krishna Devan, 1 run",
-   "bat": "Krishna Devan",
-   "bowl": "Ajay Sarkar",
-   "tags": [],
-   "ts": 1797661918726
-  },
-  {
-   "k": "1-39.3",
-   "innings": 1,
-   "over": 39.3,
-   "txt": "A S Sarkar to Salman Nizar, 1 run",
-   "bat": "Salman Nizar",
-   "bowl": "Ajay Sarkar",
-   "tags": [],
-   "ts": 1797661916455
-  },
-  {
-   "k": "1-39.2",
-   "innings": 1,
-   "over": 39.2,
-   "txt": "A S Sarkar to Salman Nizar, SIX",
+   "over": 49.5,
+   "txt": "A S Sarkar to Salman Nizar, FOUR",
    "bat": "Salman Nizar",
    "bowl": "Ajay Sarkar",
    "tags": [
-    "6"
+    "4"
    ],
-   "ts": 1797661914568
+   "ts": 1797664600891
   },
   {
-   "k": "1-39.1",
+   "k": "1-49.4",
    "innings": 1,
-   "over": 39.1,
-   "txt": "A S Sarkar to Krishna Devan, 1 run",
-   "bat": "Krishna Devan",
+   "over": 49.4,
+   "txt": "A S Sarkar to Salman Nizar, FOUR",
+   "bat": "Salman Nizar",
+   "bowl": "Ajay Sarkar",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797664599079
+  },
+  {
+   "k": "1-49.3",
+   "innings": 1,
+   "over": 49.3,
+   "txt": "A S Sarkar to Salman Nizar, no run",
+   "bat": "Salman Nizar",
    "bowl": "Ajay Sarkar",
    "tags": [],
-   "ts": 1797661910199
+   "ts": 1797664549328
   },
   {
-   "k": "ov-38",
+   "k": "1-49.2",
    "innings": 1,
-   "over": 38.99,
-   "txt": "Over 38 — 1 6 0 W 0 0",
+   "over": 49.2,
+   "txt": "A S Sarkar to Salman Nizar, no run",
+   "bat": "Salman Nizar",
+   "bowl": "Ajay Sarkar",
+   "tags": [],
+   "ts": 1797664548731
+  },
+  {
+   "k": "1-49.1",
+   "innings": 1,
+   "over": 49.1,
+   "txt": "A S Sarkar to Salman Nizar, no run",
+   "bat": "Salman Nizar",
+   "bowl": "Ajay Sarkar",
+   "tags": [],
+   "ts": 1797664429358
+  },
+  {
+   "k": "ov-48",
+   "innings": 1,
+   "over": 48.99,
+   "txt": "Over 48 — 1 0 1 0 0 1",
    "bat": "",
    "bowl": "",
    "tags": [],
    "kind": "over",
-   "runs": 7,
-   "ts": 1797661573324
+   "runs": 3,
+   "ts": 1797664146301
   },
   {
-   "k": "1-38.6",
+   "k": "1-48.6",
    "innings": 1,
-   "over": 38.6,
-   "txt": "Mandeep to Krishna Devan, 1 run",
-   "bat": "Krishna Devan",
-   "bowl": "Mandeep Singh",
-   "tags": [],
-   "ts": 1797661583961
-  },
-  {
-   "k": "1-38.5",
-   "innings": 1,
-   "over": 38.5,
-   "txt": "Mandeep to Krishna Devan, no run",
-   "bat": "Krishna Devan",
-   "bowl": "Mandeep Singh",
-   "tags": [],
-   "ts": 1797661581272
-  },
-  {
-   "k": "1-38.4",
-   "innings": 1,
-   "over": 38.4,
-   "txt": "Mandeep to Krishna Devan, no run",
-   "bat": "Krishna Devan",
-   "bowl": "Mandeep Singh",
-   "tags": [],
-   "ts": 1797661580710
-  },
-  {
-   "k": "1-38.3",
-   "innings": 1,
-   "over": 38.3,
-   "txt": "Mandeep to Krishna Devan, no run",
-   "bat": "Krishna Devan",
-   "bowl": "Mandeep Singh",
-   "tags": [],
-   "ts": 1797661579889
-  },
-  {
-   "k": "1-38.2",
-   "innings": 1,
-   "over": 38.2,
-   "txt": "Mandeep to Salman Nizar, 1 run",
+   "over": 48.6,
+   "txt": "Murasingh to Salman Nizar, 1 run",
    "bat": "Salman Nizar",
-   "bowl": "Mandeep Singh",
-   "tags": [],
-   "ts": 1797661579231
-  },
-  {
-   "k": "1-38.1",
-   "innings": 1,
-   "over": 38.1,
-   "txt": "Mandeep to Salman Nizar, no run",
-   "bat": "Salman Nizar",
-   "bowl": "Mandeep Singh",
-   "tags": [],
-   "ts": 1797661575071
-  },
-  {
-   "k": "1-37.6",
-   "innings": 1,
-   "over": 37.6,
-   "txt": "Murasingh to Krishna Devan, no run",
-   "bat": "Krishna Devan",
    "bowl": "Manisankar Murasingh",
    "tags": [],
-   "ts": 1797661573322
+   "ts": 1797664426902
   },
   {
-   "k": "1-37.5",
+   "k": "1-48.5",
    "innings": 1,
-   "over": 37.5,
-   "txt": "Murasingh to Krishna Devan, no run",
-   "bat": "Krishna Devan",
+   "over": 48.5,
+   "txt": "Murasingh to Salman Nizar, no run",
+   "bat": "Salman Nizar",
    "bowl": "Manisankar Murasingh",
    "tags": [],
-   "ts": 1797661572416
+   "ts": 1797664424997
   },
   {
-   "k": "1-37.4",
+   "k": "1-48.4",
    "innings": 1,
-   "over": 37.4,
-   "txt": "Murasingh to Akhil Scaria, out Caught by (sub)Udiyan Bose!! Akhil Scaria c (sub)Udiyan Bose b Murasingh 39(56) [4s-1 6s-3]",
-   "bat": "Akhil Scaria",
+   "over": 48.4,
+   "txt": "Murasingh to Salman Nizar, FOUR",
+   "bat": "Salman Nizar",
    "bowl": "Manisankar Murasingh",
    "tags": [
-    "W"
+    "4"
    ],
-   "ts": 1797661561958
+   "ts": 1797664424315
   },
   {
-   "k": "1-37.3",
+   "k": "1-48.3",
    "innings": 1,
-   "over": 37.3,
-   "txt": "Murasingh to Akhil Scaria, no run",
-   "bat": "Akhil Scaria",
+   "over": 48.3,
+   "txt": "Murasingh to Salman Nizar, 2 runs",
+   "bat": "Salman Nizar",
    "bowl": "Manisankar Murasingh",
    "tags": [],
-   "ts": 1797661549170
+   "ts": 1797664421815
   },
   {
-   "k": "1-37.2",
+   "k": "1-48.2",
    "innings": 1,
-   "over": 37.2,
-   "txt": "Murasingh to Akhil Scaria, SIX",
-   "bat": "Akhil Scaria",
+   "over": 48.2,
+   "txt": "Murasingh to Salman Nizar, SIX",
+   "bat": "Salman Nizar",
    "bowl": "Manisankar Murasingh",
    "tags": [
     "6"
    ],
-   "ts": 1797661548264
+   "ts": 1797664152469
+  },
+  {
+   "k": "1-48.1",
+   "innings": 1,
+   "over": 48.1,
+   "txt": "Murasingh to Salman Nizar, no run",
+   "bat": "Salman Nizar",
+   "bowl": "Manisankar Murasingh",
+   "tags": [],
+   "ts": 1797664149398
+  },
+  {
+   "k": "1-47.6",
+   "innings": 1,
+   "over": 47.6,
+   "txt": "A S Sarkar to Salman Nizar, 1 run",
+   "bat": "Salman Nizar",
+   "bowl": "Ajay Sarkar",
+   "tags": [],
+   "ts": 1797664146299
+  },
+  {
+   "k": "1-47.5",
+   "innings": 1,
+   "over": 47.5,
+   "txt": "A S Sarkar to Salman Nizar, no run",
+   "bat": "Salman Nizar",
+   "bowl": "Ajay Sarkar",
+   "tags": [],
+   "ts": 1797664010525
+  },
+  {
+   "k": "1-47.4",
+   "innings": 1,
+   "over": 47.4,
+   "txt": "A S Sarkar to Salman Nizar, no run",
+   "bat": "Salman Nizar",
+   "bowl": "Ajay Sarkar",
+   "tags": [],
+   "ts": 1797664009775
+  },
+  {
+   "k": "1-47.3",
+   "innings": 1,
+   "over": 47.3,
+   "txt": "A S Sarkar to MU Harikrishnan, 1 run",
+   "bat": "Mampuzha Harikrishnan",
+   "bowl": "Ajay Sarkar",
+   "tags": [],
+   "ts": 1797664008785
+  },
+  {
+   "k": "1-47.2",
+   "innings": 1,
+   "over": 47.2,
+   "txt": "A S Sarkar to MU Harikrishnan, no run",
+   "bat": "Mampuzha Harikrishnan",
+   "bowl": "Ajay Sarkar",
+   "tags": [],
+   "ts": 1797664005746
   }
  ],
  "posts": []

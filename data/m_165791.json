@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-19T12:06:45+05:30",
- "generated_ist": "19 Dec, 12:06 PM IST",
+ "generated": "2026-12-19T13:01:00+05:30",
+ "generated_ist": "19 Dec, 01:01 PM IST",
  "match": {
   "id": "165791",
   "label": "JHKD vs MUM",
@@ -8,8 +8,8 @@
   "series": "Vijay Hazare Trophy Elite 2026-27",
   "venue": "KSCA Cricket (3) Ground",
   "city": "Alur",
-  "state": "In Progress",
-  "status": "Mumbai opt to bowl",
+  "state": "Innings Break",
+  "status": "Innings Break",
   "start": "9:00 AM",
   "day": "2026-12-19",
   "toss": {
@@ -17,7 +17,7 @@
    "tossWinnerName": "Mumbai",
    "decision": "Bowling"
   },
-  "result": "",
+  "result": "Innings Break",
   "team1": "Mumbai",
   "team2": "Jharkhand",
   "team1s": "MUM",
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1797662808106",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Onkar Tarmale to Harsh Raj, THATS OUT!! Caught!!",
+   "bat": "Harsh Raj",
+   "bowl": "Onkar Tarmale",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797662808106
+  },
   {
    "k": "t-1797662173682",
    "innings": 1,
@@ -70,17 +81,6 @@
    "ts": 1797661834768
   },
   {
-   "k": "t-1797661497044",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Onkar Tarmale [5.0-2-25-0] is back into the attack",
-   "bat": "Md Kounain Quraishi",
-   "bowl": "Onkar Tarmale",
-   "tags": [],
-   "kind": "text",
-   "ts": 1797661497044
-  },
-  {
    "k": "ov-46",
    "innings": 1,
    "over": 46.99,
@@ -91,6 +91,18 @@
    "kind": "over",
    "runs": 17,
    "ts": 1797662192059
+  },
+  {
+   "k": "1-46.1",
+   "innings": 1,
+   "over": 46.1,
+   "txt": "Onkar Tarmale to Harsh Raj, out Caught by Akash Anand!! Harsh Raj c Akash Anand b Onkar Tarmale 14(9) [6s-2]",
+   "bat": "Harsh Raj Harendrakumar",
+   "bowl": "Onkar Tarmale",
+   "tags": [
+    "W"
+   ],
+   "ts": 1797662810751
   },
   {
    "k": "ov-45",
@@ -209,26 +221,6 @@
    "bowl": "Onkar Tarmale",
    "tags": [],
    "ts": 1797661662292
-  },
-  {
-   "k": "1-44.2",
-   "innings": 1,
-   "over": 44.2,
-   "txt": "Onkar Tarmale to Md Kounain Quraishi, no run",
-   "bat": "Md Kounain Quraishi",
-   "bowl": "Onkar Tarmale",
-   "tags": [],
-   "ts": 1797661500633
-  },
-  {
-   "k": "1-44.1",
-   "innings": 1,
-   "over": 44.1,
-   "txt": "Onkar Tarmale to Md Kounain Quraishi, no run",
-   "bat": "Md Kounain Quraishi",
-   "bowl": "Onkar Tarmale",
-   "tags": [],
-   "ts": 1797661499919
   }
  ],
  "posts": []

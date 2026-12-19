@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-19T12:06:38+05:30",
- "generated_ist": "19 Dec, 12:06 PM IST",
+ "generated": "2026-12-19T13:00:51+05:30",
+ "generated_ist": "19 Dec, 01:00 PM IST",
  "match": {
   "id": "165741",
   "label": "UTK vs VID",
@@ -8,8 +8,8 @@
   "series": "Vijay Hazare Trophy Elite 2026-27",
   "venue": "Sanosara Cricket Ground A",
   "city": "Rajkot",
-  "state": "In Progress",
-  "status": "Vidarbha opt to bowl",
+  "state": "Innings Break",
+  "status": "Innings Break",
   "start": "9:00 AM",
   "day": "2026-12-19",
   "toss": {
@@ -17,7 +17,7 @@
    "tossWinnerName": "Vidarbha",
    "decision": "Bowling"
   },
-  "result": "",
+  "result": "Innings Break",
   "team1": "Uttarakhand",
   "team2": "Vidarbha",
   "team1s": "UTK",
@@ -37,249 +37,246 @@
  },
  "balls": [
   {
-   "k": "t-1797661937024",
+   "k": "t-1797664129815",
    "innings": 1,
    "over": 0.0,
-   "txt": "Darshan Nalkande [6.0-0-35-0] is back into the attack",
-   "bat": "Vaibhav Kandpal",
+   "txt": "12:38 Local Time, 07:08 GMT, 12:38 IST: Innings Break- Uttarakhand 245(49.3)",
+   "bat": "UTK",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797664129815
+  },
+  {
+   "k": "t-1797664125687",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Yash Thakur to Devendra Singh Bora, THATS OUT!! Caught!!",
+   "bat": "Devendra Singh Bora",
+   "bowl": "Yash Thakur",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797664125687
+  },
+  {
+   "k": "t-1797664093128",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Devendra Singh Bora, right handed bat, comes to the crease",
+   "bat": "Devendra Singh Bora",
    "bowl": "Darshan Nalkande",
    "tags": [],
    "kind": "text",
-   "ts": 1797661937024
+   "ts": 1797664093128
   },
   {
-   "k": "t-1797661911777",
+   "k": "t-1797664091162",
    "innings": 1,
    "over": 0.0,
-   "txt": "Abhay Negi, right handed bat, comes to the crease",
-   "bat": "Abhay Negi",
-   "bowl": "Harsh Dubey",
+   "txt": "Darshan Nalkande to Mayank Mishra, THATS OUT!! Lbw!!",
+   "bat": "UTK",
+   "bowl": "Darshan Nalkande",
    "tags": [],
    "kind": "text",
-   "ts": 1797661911777
+   "ts": 1797664091162
   },
   {
-   "k": "t-1797661901856",
+   "k": "t-1797664086122",
    "innings": 1,
    "over": 0.0,
-   "txt": "Harsh Dubey to Vijay Sharma, THATS OUT!! Caught!!",
-   "bat": "Vijay Sharma",
-   "bowl": "Harsh Dubey",
+   "txt": "Janmejay Joshi, left handed bat, comes to the crease",
+   "bat": "Mayank Mishra",
+   "bowl": "Darshan Nalkande",
    "tags": [],
    "kind": "text",
-   "ts": 1797661901856
+   "ts": 1797664086122
   },
   {
-   "k": "ov-44",
+   "k": "t-1797664076301",
    "innings": 1,
-   "over": 44.99,
-   "txt": "Over 44 — 1 0 0 0 0 4",
+   "over": 0.0,
+   "txt": "Yash Thakur to Vaibhav Kandpal, THATS OUT!! Caught!!",
+   "bat": "Vaibhav Kandpal",
+   "bowl": "Yash Thakur",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797664076301
+  },
+  {
+   "k": "ov-49",
+   "innings": 1,
+   "over": 49.99,
+   "txt": "Over 49 — W 4 2 1 1 0",
    "bat": "",
    "bowl": "",
    "tags": [],
    "kind": "over",
-   "runs": 5,
-   "ts": 1797661928479
+   "runs": 8,
+   "ts": 1797664114751
   },
   {
-   "k": "1-44.4",
+   "k": "1-49.3",
    "innings": 1,
-   "over": 44.4,
-   "txt": "Darshan Nalkande to Vaibhav Kandpal, 1 run",
-   "bat": "Vaibhav Kandpal",
-   "bowl": "Darshan Nalkande",
-   "tags": [],
-   "ts": 1797661943445
-  },
-  {
-   "k": "1-44.3",
-   "innings": 1,
-   "over": 44.3,
-   "txt": "Darshan Nalkande to Vaibhav Kandpal, FOUR",
-   "bat": "Vaibhav Kandpal",
-   "bowl": "Darshan Nalkande",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797661942172
-  },
-  {
-   "k": "1-44.2",
-   "innings": 1,
-   "over": 44.2,
-   "txt": "Darshan Nalkande to Abhay Negi, 1 run",
-   "bat": "Abhay Negi",
-   "bowl": "Darshan Nalkande",
-   "tags": [],
-   "ts": 1797661940910
-  },
-  {
-   "k": "1-44.1",
-   "innings": 1,
-   "over": 44.1,
-   "txt": "Darshan Nalkande to Vaibhav Kandpal, 1 run",
-   "bat": "Vaibhav Kandpal",
-   "bowl": "Darshan Nalkande",
-   "tags": [],
-   "ts": 1797661939380
-  },
-  {
-   "k": "ov-43",
-   "innings": 1,
-   "over": 43.99,
-   "txt": "Over 43 — 1 2 W 0 1 1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 5,
-   "ts": 1797661920026
-  },
-  {
-   "k": "1-43.6",
-   "innings": 1,
-   "over": 43.6,
-   "txt": "Nachiket Bhute to Abhay Negi, FOUR",
-   "bat": "Abhay Negi",
-   "bowl": "Nachiket Bhute",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797661928477
-  },
-  {
-   "k": "1-43.5",
-   "innings": 1,
-   "over": 43.5,
-   "txt": "Nachiket Bhute to Abhay Negi, no run",
-   "bat": "Abhay Negi",
-   "bowl": "Nachiket Bhute",
-   "tags": [],
-   "ts": 1797661926897
-  },
-  {
-   "k": "1-43.4",
-   "innings": 1,
-   "over": 43.4,
-   "txt": "Nachiket Bhute to Abhay Negi, no run",
-   "bat": "Abhay Negi",
-   "bowl": "Nachiket Bhute",
-   "tags": [],
-   "ts": 1797661926242
-  },
-  {
-   "k": "1-43.3",
-   "innings": 1,
-   "over": 43.3,
-   "txt": "Nachiket Bhute to Abhay Negi, no run",
-   "bat": "Abhay Negi",
-   "bowl": "Nachiket Bhute",
-   "tags": [],
-   "ts": 1797661925978
-  },
-  {
-   "k": "1-43.2",
-   "innings": 1,
-   "over": 43.2,
-   "txt": "Nachiket Bhute to Abhay Negi, no run",
-   "bat": "Abhay Negi",
-   "bowl": "Nachiket Bhute",
-   "tags": [],
-   "ts": 1797661925674
-  },
-  {
-   "k": "1-43.1",
-   "innings": 1,
-   "over": 43.1,
-   "txt": "Nachiket Bhute to Vaibhav Kandpal, 1 run",
-   "bat": "Vaibhav Kandpal",
-   "bowl": "Nachiket Bhute",
-   "tags": [],
-   "ts": 1797661925291
-  },
-  {
-   "k": "ov-42",
-   "innings": 1,
-   "over": 42.99,
-   "txt": "Over 42 — W 1 1 0 0 0",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 2,
-   "ts": 1797661650672
-  },
-  {
-   "k": "1-42.6",
-   "innings": 1,
-   "over": 42.6,
-   "txt": "Harsh Dubey to Vaibhav Kandpal, 1 run",
-   "bat": "Vaibhav Kandpal",
-   "bowl": "Harsh Dubey",
-   "tags": [],
-   "ts": 1797661920024
-  },
-  {
-   "k": "1-42.5",
-   "innings": 1,
-   "over": 42.5,
-   "txt": "Harsh Dubey to Abhay Negi, 1 run",
-   "bat": "Abhay Negi",
-   "bowl": "Harsh Dubey",
-   "tags": [],
-   "ts": 1797661918094
-  },
-  {
-   "k": "1-42.4",
-   "innings": 1,
-   "over": 42.4,
-   "txt": "Harsh Dubey to Abhay Negi, no run",
-   "bat": "Abhay Negi",
-   "bowl": "Harsh Dubey",
-   "tags": [],
-   "ts": 1797661916304
-  },
-  {
-   "k": "1-42.3",
-   "innings": 1,
-   "over": 42.3,
-   "txt": "Harsh Dubey to Vijay Sharma, out Caught by Nachiket Bhute!! Vijay Sharma c Nachiket Bhute b Harsh Dubey 3(6)",
-   "bat": "Vijay Sharma",
-   "bowl": "Harsh Dubey",
+   "over": 49.3,
+   "txt": "Yash Thakur to Devendra Singh Bora, out Caught by Atharva Taide!! Devendra Singh Bora c Atharva Taide b Yash Thakur 11(6) [4s-2]",
+   "bat": "Devendra Singh Bora",
+   "bowl": "Yash Thakur",
    "tags": [
     "W"
    ],
-   "ts": 1797661902575
+   "ts": 1797664126836
   },
   {
-   "k": "1-42.2",
+   "k": "1-49.2",
    "innings": 1,
-   "over": 42.2,
-   "txt": "Harsh Dubey to Vijay Sharma, 2 runs",
-   "bat": "Vijay Sharma",
-   "bowl": "Harsh Dubey",
+   "over": 49.2,
+   "txt": "Yash Thakur to Devendra Singh Bora, FOUR",
+   "bat": "Devendra Singh Bora",
+   "bowl": "Yash Thakur",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797664120688
+  },
+  {
+   "k": "1-49.1",
+   "innings": 1,
+   "over": 49.1,
+   "txt": "Yash Thakur to Janmejay Joshi, 1 run",
+   "bat": "Janmejay Joshi",
+   "bowl": "Yash Thakur",
    "tags": [],
-   "ts": 1797661887706
+   "ts": 1797664119265
   },
   {
-   "k": "1-42.1",
+   "k": "ov-48",
    "innings": 1,
-   "over": 42.1,
-   "txt": "Harsh Dubey to Vaibhav Kandpal, 1 run",
+   "over": 48.99,
+   "txt": "Over 48 — 2 4 1 0 1 W",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 8,
+   "ts": 1797664077259
+  },
+  {
+   "k": "1-48.6",
+   "innings": 1,
+   "over": 48.6,
+   "txt": "Darshan Nalkande to Devendra Singh Bora, no run",
+   "bat": "Devendra Singh Bora",
+   "bowl": "Darshan Nalkande",
+   "tags": [],
+   "ts": 1797664114749
+  },
+  {
+   "k": "1-48.5",
+   "innings": 1,
+   "over": 48.5,
+   "txt": "Darshan Nalkande to Janmejay Joshi, 1 run",
+   "bat": "Janmejay Joshi",
+   "bowl": "Darshan Nalkande",
+   "tags": [],
+   "ts": 1797664114301
+  },
+  {
+   "k": "1-48.4",
+   "innings": 1,
+   "over": 48.4,
+   "txt": "Darshan Nalkande to Devendra Singh Bora, 1 run",
+   "bat": "Devendra Singh Bora",
+   "bowl": "Darshan Nalkande",
+   "tags": [],
+   "ts": 1797664112973
+  },
+  {
+   "k": "1-48.3",
+   "innings": 1,
+   "over": 48.3,
+   "txt": "Darshan Nalkande to Devendra Singh Bora, 2 runs",
+   "bat": "Devendra Singh Bora",
+   "bowl": "Darshan Nalkande",
+   "tags": [],
+   "ts": 1797664111079
+  },
+  {
+   "k": "1-48.2",
+   "innings": 1,
+   "over": 48.2,
+   "txt": "Darshan Nalkande to Devendra Singh Bora, FOUR",
+   "bat": "Devendra Singh Bora",
+   "bowl": "Darshan Nalkande",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797664109370
+  },
+  {
+   "k": "1-48.1",
+   "innings": 1,
+   "over": 48.1,
+   "txt": "Darshan Nalkande to Mayank Mishra, out Lbw!! Mayank Mishra lbw b Darshan Nalkande 3(5)",
+   "bat": "Mayank Mishra",
+   "bowl": "Darshan Nalkande",
+   "tags": [
+    "W"
+   ],
+   "ts": 1797664091810
+  },
+  {
+   "k": "1-47.6",
+   "innings": 1,
+   "over": 47.6,
+   "txt": "Yash Thakur to Vaibhav Kandpal, out Caught by Harsh Dubey!! Vaibhav Kandpal c Harsh Dubey b Yash Thakur 80(84) [4s-7]",
    "bat": "Vaibhav Kandpal",
-   "bowl": "Harsh Dubey",
-   "tags": [],
-   "ts": 1797661656364
+   "bowl": "Yash Thakur",
+   "tags": [
+    "W"
+   ],
+   "ts": 1797664077257
   },
   {
-   "k": "1-41.6",
+   "k": "1-47.5",
    "innings": 1,
-   "over": 41.6,
-   "txt": "Nachiket Bhute to Vijay Sharma, no run",
-   "bat": "Vijay Sharma",
-   "bowl": "Nachiket Bhute",
+   "over": 47.5,
+   "txt": "Yash Thakur to Mayank Mishra, 1 run",
+   "bat": "Mayank Mishra",
+   "bowl": "Yash Thakur",
    "tags": [],
-   "ts": 1797661650670
+   "ts": 1797664068140
+  },
+  {
+   "k": "1-47.4",
+   "innings": 1,
+   "over": 47.4,
+   "txt": "Yash Thakur to Mayank Mishra, no run",
+   "bat": "Mayank Mishra",
+   "bowl": "Yash Thakur",
+   "tags": [],
+   "ts": 1797663954498
+  },
+  {
+   "k": "1-47.3",
+   "innings": 1,
+   "over": 47.3,
+   "txt": "Yash Thakur to Vaibhav Kandpal, 1 run",
+   "bat": "Vaibhav Kandpal",
+   "bowl": "Yash Thakur",
+   "tags": [],
+   "ts": 1797663954056
+  },
+  {
+   "k": "1-47.2",
+   "innings": 1,
+   "over": 47.2,
+   "txt": "Yash Thakur to Vaibhav Kandpal, FOUR",
+   "bat": "Vaibhav Kandpal",
+   "bowl": "Yash Thakur",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797663952666
   }
  ],
  "posts": []
