@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-19T13:11:42+05:30",
- "generated_ist": "19 Dec, 01:11 PM IST",
+ "generated": "2026-12-19T13:22:54+05:30",
+ "generated_ist": "19 Dec, 01:22 PM IST",
  "match": {
   "id": "165781",
   "label": "GUJ vs HYD",
@@ -8,8 +8,8 @@
   "series": "Vijay Hazare Trophy Elite 2026-27",
   "venue": "KSCA Cricket (2) Ground",
   "city": "Alur",
-  "state": "Innings Break",
-  "status": "Innings Break",
+  "state": "In Progress",
+  "status": "Hyderabad need 286 runs",
   "start": "9:00 AM",
   "day": "2026-12-19",
   "toss": {
@@ -17,7 +17,7 @@
    "tossWinnerName": "Gujarat",
    "decision": "Batting"
   },
-  "result": "Innings Break",
+  "result": "",
   "team1": "Gujarat",
   "team2": "Hyderabad",
   "team1s": "GUJ",
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1797666739347",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Patkuri Nitish Reddy and Abhirath Reddy are at the crease. Patkuri Nitish Reddy is on strike. Nagwaswalla will open the attack",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797666739347
+  },
   {
    "k": "t-1797664387580",
    "innings": 1,
@@ -68,6 +79,38 @@
    "tags": [],
    "kind": "text",
    "ts": 1797664353725
+  },
+  {
+   "k": "2-0.3",
+   "innings": 2,
+   "over": 0.3,
+   "txt": "Nagwaswalla to Patkuri Nitish Reddy, no run",
+   "bat": "Patkuri Nitish Reddy",
+   "bowl": "Arzan Nagwaswalla",
+   "tags": [],
+   "ts": 1797666743404
+  },
+  {
+   "k": "2-0.2",
+   "innings": 2,
+   "over": 0.2,
+   "txt": "Nagwaswalla to Patkuri Nitish Reddy, no run",
+   "bat": "Patkuri Nitish Reddy",
+   "bowl": "Arzan Nagwaswalla",
+   "tags": [],
+   "ts": 1797666742053
+  },
+  {
+   "k": "2-0.1",
+   "innings": 2,
+   "over": 0.1,
+   "txt": "Nagwaswalla to Patkuri Nitish Reddy, FOUR",
+   "bat": "Patkuri Nitish Reddy",
+   "bowl": "Arzan Nagwaswalla",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797666741662
   },
   {
    "k": "ov-49",
@@ -228,48 +271,6 @@
    "bowl": "Ajay Dev Goud",
    "tags": [],
    "ts": 1797663830568
-  },
-  {
-   "k": "1-47.4",
-   "innings": 1,
-   "over": 47.4,
-   "txt": "Ajay Dev Goud to Nagwaswalla, 1 run",
-   "bat": "Arzan Nagwaswalla",
-   "bowl": "Ajay Dev Goud",
-   "tags": [],
-   "ts": 1797663830063
-  },
-  {
-   "k": "1-47.3",
-   "innings": 1,
-   "over": 47.3,
-   "txt": "Ajay Dev Goud to Nagwaswalla, FOUR",
-   "bat": "Arzan Nagwaswalla",
-   "bowl": "Ajay Dev Goud",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797663828563
-  },
-  {
-   "k": "1-47.2",
-   "innings": 1,
-   "over": 47.2,
-   "txt": "Ajay Dev Goud to Nagwaswalla, no run",
-   "bat": "Arzan Nagwaswalla",
-   "bowl": "Ajay Dev Goud",
-   "tags": [],
-   "ts": 1797663489033
-  },
-  {
-   "k": "1-47.1",
-   "innings": 1,
-   "over": 47.1,
-   "txt": "Ajay Dev Goud to Japgyana Bhatt, 1 run",
-   "bat": "Japagnya Bhatt",
-   "bowl": "Ajay Dev Goud",
-   "tags": [],
-   "ts": 1797663488607
   }
  ],
  "posts": []

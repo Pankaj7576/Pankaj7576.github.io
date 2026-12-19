@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-19T13:11:51+05:30",
- "generated_ist": "19 Dec, 01:11 PM IST",
+ "generated": "2026-12-19T13:23:02+05:30",
+ "generated_ist": "19 Dec, 01:23 PM IST",
  "match": {
   "id": "163253",
   "label": "MNP vs MIZ",
@@ -8,8 +8,8 @@
   "series": "Vijay Hazare Trophy Plate 2026",
   "venue": "Emerald High School Ground",
   "city": "Indore",
-  "state": "Innings Break",
-  "status": "Innings Break",
+  "state": "In Progress",
+  "status": "Mizoram need 222 runs",
   "start": "9:00 AM",
   "day": "2026-12-19",
   "toss": {
@@ -17,7 +17,7 @@
    "tossWinnerName": "Manipur",
    "decision": "Batting"
   },
-  "result": "Innings Break",
+  "result": "",
   "team1": "Mizoram",
   "team2": "Manipur",
   "team1s": "MIZ",
@@ -37,6 +37,17 @@
  },
  "balls": [
   {
+   "k": "t-1797666618509",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Lalhruaizela and Manender Singh are at the crease. Lalhruaizela is on strike. Bishworjit Konthoujam will open the attack",
+   "bat": "MIZ",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797666618509
+  },
+  {
    "k": "t-1797665374248",
    "innings": 1,
    "over": 0.0,
@@ -46,6 +57,80 @@
    "tags": [],
    "kind": "text",
    "ts": 1797665374248
+  },
+  {
+   "k": "ov-1",
+   "innings": 2,
+   "over": 1.99,
+   "txt": "Over 1 — 0 0 0 4 0 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 4,
+   "ts": 1797666634766
+  },
+  {
+   "k": "2-0.6",
+   "innings": 2,
+   "over": 0.6,
+   "txt": "Bishworjit Konthoujam to Lalhruaizela, no run",
+   "bat": "Lalhruaizela",
+   "bowl": "Bishworjit Konthoujam",
+   "tags": [],
+   "ts": 1797666634764
+  },
+  {
+   "k": "2-0.5",
+   "innings": 2,
+   "over": 0.5,
+   "txt": "Bishworjit Konthoujam to Lalhruaizela, no run",
+   "bat": "Lalhruaizela",
+   "bowl": "Bishworjit Konthoujam",
+   "tags": [],
+   "ts": 1797666634399
+  },
+  {
+   "k": "2-0.4",
+   "innings": 2,
+   "over": 0.4,
+   "txt": "Bishworjit Konthoujam to Lalhruaizela, FOUR",
+   "bat": "Lalhruaizela",
+   "bowl": "Bishworjit Konthoujam",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797666633989
+  },
+  {
+   "k": "2-0.3",
+   "innings": 2,
+   "over": 0.3,
+   "txt": "Bishworjit Konthoujam to Lalhruaizela, no run",
+   "bat": "Lalhruaizela",
+   "bowl": "Bishworjit Konthoujam",
+   "tags": [],
+   "ts": 1797666631250
+  },
+  {
+   "k": "2-0.2",
+   "innings": 2,
+   "over": 0.2,
+   "txt": "Bishworjit Konthoujam to Lalhruaizela, no run",
+   "bat": "Lalhruaizela",
+   "bowl": "Bishworjit Konthoujam",
+   "tags": [],
+   "ts": 1797666630738
+  },
+  {
+   "k": "2-0.1",
+   "innings": 2,
+   "over": 0.1,
+   "txt": "Bishworjit Konthoujam to Lalhruaizela, no run",
+   "bat": "Lalhruaizela",
+   "bowl": "Bishworjit Konthoujam",
+   "tags": [],
+   "ts": 1797666630187
   },
   {
    "k": "ov-50",
@@ -134,18 +219,6 @@
    "ts": 1797665161360
   },
   {
-   "k": "ov-48",
-   "innings": 1,
-   "over": 48.99,
-   "txt": "Over 48 — 0 0 6 6 4 6",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 22,
-   "ts": 1797663642946
-  },
-  {
    "k": "1-48.6",
    "innings": 1,
    "over": 48.6,
@@ -204,96 +277,6 @@
    "bowl": "Kuldip Yadav",
    "tags": [],
    "ts": 1797663958624
-  },
-  {
-   "k": "ov-47",
-   "innings": 1,
-   "over": 47.99,
-   "txt": "Over 47 — 0 0 0 0 0 0",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 0,
-   "ts": 1797663416366
-  },
-  {
-   "k": "1-47.6",
-   "innings": 1,
-   "over": 47.6,
-   "txt": "Khiangte Vanrotlinga to Jotin Pheiroijam, SIX",
-   "bat": "Jotin Pheiroijam",
-   "bowl": "Khiangte Vanrotlinga",
-   "tags": [
-    "6"
-   ],
-   "ts": 1797663642944
-  },
-  {
-   "k": "1-47.5",
-   "innings": 1,
-   "over": 47.5,
-   "txt": "Khiangte Vanrotlinga to Jotin Pheiroijam, FOUR",
-   "bat": "Jotin Pheiroijam",
-   "bowl": "Khiangte Vanrotlinga",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797663639641
-  },
-  {
-   "k": "1-47.4",
-   "innings": 1,
-   "over": 47.4,
-   "txt": "Khiangte Vanrotlinga to Jotin Pheiroijam, SIX",
-   "bat": "Jotin Pheiroijam",
-   "bowl": "Khiangte Vanrotlinga",
-   "tags": [
-    "6"
-   ],
-   "ts": 1797663637062
-  },
-  {
-   "k": "1-47.3",
-   "innings": 1,
-   "over": 47.3,
-   "txt": "Khiangte Vanrotlinga to Jotin Pheiroijam, SIX",
-   "bat": "Jotin Pheiroijam",
-   "bowl": "Khiangte Vanrotlinga",
-   "tags": [
-    "6"
-   ],
-   "ts": 1797663635736
-  },
-  {
-   "k": "1-47.2",
-   "innings": 1,
-   "over": 47.2,
-   "txt": "Khiangte Vanrotlinga to Jotin Pheiroijam, no run",
-   "bat": "Jotin Pheiroijam",
-   "bowl": "Khiangte Vanrotlinga",
-   "tags": [],
-   "ts": 1797663632902
-  },
-  {
-   "k": "1-47.1",
-   "innings": 1,
-   "over": 47.1,
-   "txt": "Khiangte Vanrotlinga to Jotin Pheiroijam, no run",
-   "bat": "Jotin Pheiroijam",
-   "bowl": "Khiangte Vanrotlinga",
-   "tags": [],
-   "ts": 1797663632664
-  },
-  {
-   "k": "1-46.6",
-   "innings": 1,
-   "over": 46.6,
-   "txt": "Kuldip Yadav to Yumnam C Nganba, no run",
-   "bat": "Yumnam Chingkhei Nganba",
-   "bowl": "Kuldip Yadav",
-   "tags": [],
-   "ts": 1797663416364
   }
  ],
  "posts": []

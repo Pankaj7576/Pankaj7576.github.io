@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-19T13:11:31+05:30",
- "generated_ist": "19 Dec, 01:11 PM IST",
+ "generated": "2026-12-19T13:22:40+05:30",
+ "generated_ist": "19 Dec, 01:22 PM IST",
  "match": {
   "id": "165850",
   "label": "ASM vs KAR",
@@ -8,8 +8,8 @@
   "series": "Vijay Hazare Trophy Elite 2026-27",
   "venue": "JSCA Oval Ground",
   "city": "Ranchi",
-  "state": "Innings Break",
-  "status": "Innings Break",
+  "state": "In Progress",
+  "status": "Karnataka need 311 runs",
   "start": "8:45 AM",
   "day": "2026-12-19",
   "toss": {
@@ -17,7 +17,7 @@
    "tossWinnerName": "Karnataka",
    "decision": "Bowling"
   },
-  "result": "Innings Break",
+  "result": "",
   "team1": "Karnataka",
   "team2": "Assam",
   "team1s": "KAR",
@@ -37,249 +37,237 @@
  },
  "balls": [
   {
-   "k": "t-1797664555249",
-   "innings": 1,
+   "k": "t-1797666643682",
+   "innings": 2,
    "over": 0.0,
-   "txt": "Vidwath Kaverappa to Akash Sengupta, THATS OUT!! Caught!!",
-   "bat": "Akash Sengupta",
-   "bowl": "Vidwath Kaverappa",
+   "txt": "Ayushman Malakar, right-arm medium, comes into the attack",
+   "bat": "Mayank Agarwal",
+   "bowl": "Ayushman Malakar",
    "tags": [],
    "kind": "text",
-   "ts": 1797664555249
+   "ts": 1797666643682
   },
   {
-   "k": "t-1797663512101",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Amlanjyoti Paresh Das, right handed bat, comes to the crease",
-   "bat": "Amlanjyoti Paresh Das",
-   "bowl": "Vidwath Kaverappa",
-   "tags": [],
-   "kind": "text",
-   "ts": 1797663512101
-  },
-  {
-   "k": "t-1797663504507",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Vidwath Kaverappa to Ayushman Malakar, THATS OUT!! Bowled!!",
-   "bat": "Ayushman Malakar",
-   "bowl": "Vidwath Kaverappa",
-   "tags": [],
-   "kind": "text",
-   "ts": 1797663504507
-  },
-  {
-   "k": "ov-50",
-   "innings": 1,
-   "over": 50.99,
-   "txt": "Over 50 — 4 6 1 4 1 W",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 16,
-   "ts": 1797664558393
-  },
-  {
-   "k": "ov-49",
-   "innings": 1,
-   "over": 49.99,
-   "txt": "Over 49 — 1 1 1 4 1 4",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 12,
-   "ts": 1797663763980
-  },
-  {
-   "k": "1-49.6",
-   "innings": 1,
-   "over": 49.6,
-   "txt": "Vidwath Kaverappa to Akash Sengupta, out Caught by KL Shrijith!! Akash Sengupta c KL Shrijith b Vidwath Kaverappa 44(33) [4s-3 6s-3]",
-   "bat": "Akash Sengupta",
-   "bowl": "Vidwath Kaverappa",
-   "tags": [
-    "W"
-   ],
-   "ts": 1797664558391
-  },
-  {
-   "k": "1-49.5",
-   "innings": 1,
-   "over": 49.5,
-   "txt": "Vidwath Kaverappa to Amlanjyoti Paresh Das, 1 run",
-   "bat": "Amlanjyoti Paresh Das",
-   "bowl": "Vidwath Kaverappa",
-   "tags": [],
-   "ts": 1797663939747
-  },
-  {
-   "k": "1-49.4",
-   "innings": 1,
-   "over": 49.4,
-   "txt": "Vidwath Kaverappa to Amlanjyoti Paresh Das, FOUR",
-   "bat": "Amlanjyoti Paresh Das",
-   "bowl": "Vidwath Kaverappa",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797663937770
-  },
-  {
-   "k": "1-49.3",
-   "innings": 1,
-   "over": 49.3,
-   "txt": "Vidwath Kaverappa to Akash Sengupta, 1 run",
-   "bat": "Akash Sengupta",
-   "bowl": "Vidwath Kaverappa",
-   "tags": [],
-   "ts": 1797663935946
-  },
-  {
-   "k": "1-49.2",
-   "innings": 1,
-   "over": 49.2,
-   "txt": "Vidwath Kaverappa to Akash Sengupta, SIX",
-   "bat": "Akash Sengupta",
-   "bowl": "Vidwath Kaverappa",
-   "tags": [
-    "6"
-   ],
-   "ts": 1797663934507
-  },
-  {
-   "k": "1-49.1",
-   "innings": 1,
-   "over": 49.1,
-   "txt": "Vidwath Kaverappa to Akash Sengupta, FOUR",
-   "bat": "Akash Sengupta",
-   "bowl": "Vidwath Kaverappa",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797663933101
-  },
-  {
-   "k": "ov-48",
-   "innings": 1,
-   "over": 48.99,
-   "txt": "Over 48 — 1 0 1 W 4 1",
+   "k": "ov-3",
+   "innings": 2,
+   "over": 3.99,
+   "txt": "Over 3 — 1 Wd2 4 0 0 0 0",
    "bat": "",
    "bowl": "",
    "tags": [],
    "kind": "over",
    "runs": 7,
-   "ts": 1797663519568
+   "ts": 1797666661575
   },
   {
-   "k": "1-48.6",
-   "innings": 1,
-   "over": 48.6,
-   "txt": "Abhilash Shetty to Amlanjyoti Paresh Das, FOUR",
-   "bat": "Amlanjyoti Paresh Das",
-   "bowl": "Abhilash Shetty",
+   "k": "ov-2",
+   "innings": 2,
+   "over": 2.99,
+   "txt": "Over 2 — 0 L1 0 0 0 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 1,
+   "ts": 1797666649184
+  },
+  {
+   "k": "2-2.6",
+   "innings": 2,
+   "over": 2.6,
+   "txt": "Mrinmoy Dutta to Mayank Agarwal, no run",
+   "bat": "Mayank Agarwal",
+   "bowl": "Mrinmoy Dutta",
+   "tags": [],
+   "ts": 1797666661573
+  },
+  {
+   "k": "2-2.5",
+   "innings": 2,
+   "over": 2.5,
+   "txt": "Mrinmoy Dutta to Mayank Agarwal, no run",
+   "bat": "Mayank Agarwal",
+   "bowl": "Mrinmoy Dutta",
+   "tags": [],
+   "ts": 1797666661066
+  },
+  {
+   "k": "2-2.4",
+   "innings": 2,
+   "over": 2.4,
+   "txt": "Mrinmoy Dutta to Mayank Agarwal, no run",
+   "bat": "Mayank Agarwal",
+   "bowl": "Mrinmoy Dutta",
+   "tags": [],
+   "ts": 1797666660374
+  },
+  {
+   "k": "2-2.3",
+   "innings": 2,
+   "over": 2.3,
+   "txt": "Mrinmoy Dutta to Mayank Agarwal, no run",
+   "bat": "Mayank Agarwal",
+   "bowl": "Mrinmoy Dutta",
+   "tags": [],
+   "ts": 1797666659764
+  },
+  {
+   "k": "2-2.2",
+   "innings": 2,
+   "over": 2.2,
+   "txt": "Mrinmoy Dutta to Mayank Agarwal, FOUR",
+   "bat": "Mayank Agarwal",
+   "bowl": "Mrinmoy Dutta",
    "tags": [
     "4"
    ],
-   "ts": 1797663763978
+   "ts": 1797666659236
   },
   {
-   "k": "1-48.5",
-   "innings": 1,
-   "over": 48.5,
-   "txt": "Abhilash Shetty to Akash Sengupta, 1 run",
-   "bat": "Akash Sengupta",
-   "bowl": "Abhilash Shetty",
+   "k": "2-2.1",
+   "innings": 2,
+   "over": 2.1,
+   "txt": "Mrinmoy Dutta to Mayank Agarwal, 1 run",
+   "bat": "Mayank Agarwal",
+   "bowl": "Mrinmoy Dutta",
    "tags": [],
-   "ts": 1797663761713
+   "ts": 1797666655399
   },
   {
-   "k": "1-48.4",
-   "innings": 1,
-   "over": 48.4,
-   "txt": "Abhilash Shetty to Akash Sengupta, FOUR",
-   "bat": "Akash Sengupta",
-   "bowl": "Abhilash Shetty",
+   "k": "ov-1",
+   "innings": 2,
+   "over": 1.99,
+   "txt": "Over 1 — 4 0 0 4 0 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 8,
+   "ts": 1797666639794
+  },
+  {
+   "k": "2-1.6",
+   "innings": 2,
+   "over": 1.6,
+   "txt": "Ayushman Malakar to Nikin Jose, no run",
+   "bat": "Nikin Jose",
+   "bowl": "Ayushman Malakar",
+   "tags": [],
+   "ts": 1797666649182
+  },
+  {
+   "k": "2-1.5",
+   "innings": 2,
+   "over": 1.5,
+   "txt": "Ayushman Malakar to Nikin Jose, no run",
+   "bat": "Nikin Jose",
+   "bowl": "Ayushman Malakar",
+   "tags": [],
+   "ts": 1797666648690
+  },
+  {
+   "k": "2-1.4",
+   "innings": 2,
+   "over": 1.4,
+   "txt": "Ayushman Malakar to Nikin Jose, no run",
+   "bat": "Nikin Jose",
+   "bowl": "Ayushman Malakar",
+   "tags": [],
+   "ts": 1797666648083
+  },
+  {
+   "k": "2-1.3",
+   "innings": 2,
+   "over": 1.3,
+   "txt": "Ayushman Malakar to Nikin Jose, no run",
+   "bat": "Nikin Jose",
+   "bowl": "Ayushman Malakar",
+   "tags": [],
+   "ts": 1797666647598
+  },
+  {
+   "k": "2-1.2",
+   "innings": 2,
+   "over": 1.2,
+   "txt": "Ayushman Malakar to Mayank Agarwal, leg byes, 1 run",
+   "bat": "Mayank Agarwal",
+   "bowl": "Ayushman Malakar",
+   "tags": [],
+   "ts": 1797666647005
+  },
+  {
+   "k": "2-1.1",
+   "innings": 2,
+   "over": 1.1,
+   "txt": "Ayushman Malakar to Mayank Agarwal, no run",
+   "bat": "Mayank Agarwal",
+   "bowl": "Ayushman Malakar",
+   "tags": [],
+   "ts": 1797666644925
+  },
+  {
+   "k": "2-0.6",
+   "innings": 2,
+   "over": 0.6,
+   "txt": "Mrinmoy Dutta to Nikin Jose, no run",
+   "bat": "Nikin Jose",
+   "bowl": "Mrinmoy Dutta",
+   "tags": [],
+   "ts": 1797666639792
+  },
+  {
+   "k": "2-0.5",
+   "innings": 2,
+   "over": 0.5,
+   "txt": "Mrinmoy Dutta to Nikin Jose, no run",
+   "bat": "Nikin Jose",
+   "bowl": "Mrinmoy Dutta",
+   "tags": [],
+   "ts": 1797666639009
+  },
+  {
+   "k": "2-0.4",
+   "innings": 2,
+   "over": 0.4,
+   "txt": "Mrinmoy Dutta to Nikin Jose, FOUR",
+   "bat": "Nikin Jose",
+   "bowl": "Mrinmoy Dutta",
    "tags": [
     "4"
    ],
-   "ts": 1797663759558
+   "ts": 1797666638384
   },
   {
-   "k": "1-48.3",
-   "innings": 1,
-   "over": 48.3,
-   "txt": "Abhilash Shetty to Amlanjyoti Paresh Das, 1 run",
-   "bat": "Amlanjyoti Paresh Das",
-   "bowl": "Abhilash Shetty",
+   "k": "2-0.3",
+   "innings": 2,
+   "over": 0.3,
+   "txt": "Mrinmoy Dutta to Nikin Jose, no run",
+   "bat": "Nikin Jose",
+   "bowl": "Mrinmoy Dutta",
    "tags": [],
-   "ts": 1797663757766
+   "ts": 1797666635927
   },
   {
-   "k": "1-48.2",
-   "innings": 1,
-   "over": 48.2,
-   "txt": "Abhilash Shetty to Akash Sengupta, 1 run",
-   "bat": "Akash Sengupta",
-   "bowl": "Abhilash Shetty",
+   "k": "2-0.2",
+   "innings": 2,
+   "over": 0.2,
+   "txt": "Mrinmoy Dutta to Nikin Jose, no run",
+   "bat": "Nikin Jose",
+   "bowl": "Mrinmoy Dutta",
    "tags": [],
-   "ts": 1797663755448
+   "ts": 1797666635227
   },
   {
-   "k": "1-48.1",
-   "innings": 1,
-   "over": 48.1,
-   "txt": "Abhilash Shetty to Amlanjyoti Paresh Das, 1 run",
-   "bat": "Amlanjyoti Paresh Das",
-   "bowl": "Abhilash Shetty",
-   "tags": [],
-   "ts": 1797663753239
-  },
-  {
-   "k": "1-47.6",
-   "innings": 1,
-   "over": 47.6,
-   "txt": "Vidwath Kaverappa to Amlanjyoti Paresh Das, 1 run",
-   "bat": "Amlanjyoti Paresh Das",
-   "bowl": "Vidwath Kaverappa",
-   "tags": [],
-   "ts": 1797663519566
-  },
-  {
-   "k": "1-47.5",
-   "innings": 1,
-   "over": 47.5,
-   "txt": "Vidwath Kaverappa to Amlanjyoti Paresh Das, FOUR",
-   "bat": "Amlanjyoti Paresh Das",
-   "bowl": "Vidwath Kaverappa",
+   "k": "2-0.1",
+   "innings": 2,
+   "over": 0.1,
+   "txt": "Mrinmoy Dutta to Nikin Jose, FOUR",
+   "bat": "Nikin Jose",
+   "bowl": "Mrinmoy Dutta",
    "tags": [
     "4"
    ],
-   "ts": 1797663515955
-  },
-  {
-   "k": "1-47.4",
-   "innings": 1,
-   "over": 47.4,
-   "txt": "Vidwath Kaverappa to Ayushman Malakar, out Bowled!! Ayushman Malakar b Vidwath Kaverappa 13(11) [6s-1]",
-   "bat": "Ayushman Malakar",
-   "bowl": "Vidwath Kaverappa",
-   "tags": [
-    "W"
-   ],
-   "ts": 1797663506293
-  },
-  {
-   "k": "1-47.3",
-   "innings": 1,
-   "over": 47.3,
-   "txt": "Vidwath Kaverappa to Akash Sengupta, 1 run",
-   "bat": "Akash Sengupta",
-   "bowl": "Vidwath Kaverappa",
-   "tags": [],
-   "ts": 1797663234450
+   "ts": 1797666634342
   }
  ],
  "posts": []

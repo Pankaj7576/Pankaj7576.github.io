@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-19T13:11:43+05:30",
- "generated_ist": "19 Dec, 01:11 PM IST",
+ "generated": "2026-12-19T13:22:57+05:30",
+ "generated_ist": "19 Dec, 01:22 PM IST",
  "match": {
   "id": "165791",
   "label": "JHKD vs MUM",
@@ -8,8 +8,8 @@
   "series": "Vijay Hazare Trophy Elite 2026-27",
   "venue": "KSCA Cricket (3) Ground",
   "city": "Alur",
-  "state": "Innings Break",
-  "status": "Innings Break",
+  "state": "In Progress",
+  "status": "Mumbai need 200 runs",
   "start": "9:00 AM",
   "day": "2026-12-19",
   "toss": {
@@ -17,7 +17,7 @@
    "tossWinnerName": "Mumbai",
    "decision": "Bowling"
   },
-  "result": "Innings Break",
+  "result": "",
   "team1": "Mumbai",
   "team2": "Jharkhand",
   "team1s": "MUM",
@@ -37,190 +37,244 @@
  },
  "balls": [
   {
-   "k": "t-1797662808106",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Onkar Tarmale to Harsh Raj, THATS OUT!! Caught!!",
-   "bat": "Harsh Raj",
-   "bowl": "Onkar Tarmale",
-   "tags": [],
-   "kind": "text",
-   "ts": 1797662808106
-  },
-  {
-   "k": "t-1797662173682",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Suryansh Shedge [4.0-0-30-1] is back into the attack",
-   "bat": "Harsh Raj",
-   "bowl": "Suryansh Shedge",
-   "tags": [],
-   "kind": "text",
-   "ts": 1797662173682
-  },
-  {
-   "k": "t-1797661838258",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Shubham Kumar Singh, right handed bat, comes to the crease",
-   "bat": "Shubham Kumar Singh",
-   "bowl": "Onkar Tarmale",
-   "tags": [],
-   "kind": "text",
-   "ts": 1797661838258
-  },
-  {
-   "k": "t-1797661834768",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Onkar Tarmale to Md Kounain Quraishi, THATS OUT!! Caught!!",
-   "bat": "Md Kounain Quraishi",
-   "bowl": "Onkar Tarmale",
-   "tags": [],
-   "kind": "text",
-   "ts": 1797661834768
-  },
-  {
-   "k": "ov-46",
-   "innings": 1,
-   "over": 46.99,
-   "txt": "Over 46 — 6 0 Wd 6 1 1 Wd 1",
+   "k": "ov-5",
+   "innings": 2,
+   "over": 5.99,
+   "txt": "Over 5 — 1 0 0 0 0 4",
    "bat": "",
    "bowl": "",
    "tags": [],
    "kind": "over",
-   "runs": 17,
-   "ts": 1797662192059
+   "runs": 5,
+   "ts": 1797666755787
   },
   {
-   "k": "1-46.1",
-   "innings": 1,
-   "over": 46.1,
-   "txt": "Onkar Tarmale to Harsh Raj, out Caught by Akash Anand!! Harsh Raj c Akash Anand b Onkar Tarmale 14(9) [6s-2]",
-   "bat": "Harsh Raj Harendrakumar",
-   "bowl": "Onkar Tarmale",
-   "tags": [
-    "W"
-   ],
-   "ts": 1797662810751
+   "k": "2-5.3",
+   "innings": 2,
+   "over": 5.3,
+   "txt": "Shubham Kumar Singh to Yashasvi Jaiswal, 1 run",
+   "bat": "Yashasvi Jaiswal",
+   "bowl": "Shubham Kumar Singh",
+   "tags": [],
+   "ts": 1797666759132
   },
   {
-   "k": "ov-45",
-   "innings": 1,
-   "over": 45.99,
-   "txt": "Over 45 — 0 0 Wd 0 0 W Wd 0",
+   "k": "2-5.2",
+   "innings": 2,
+   "over": 5.2,
+   "txt": "Shubham Kumar Singh to Yashasvi Jaiswal, no run",
+   "bat": "Yashasvi Jaiswal",
+   "bowl": "Shubham Kumar Singh",
+   "tags": [],
+   "ts": 1797666757403
+  },
+  {
+   "k": "2-5.1",
+   "innings": 2,
+   "over": 5.1,
+   "txt": "Shubham Kumar Singh to Yashasvi Jaiswal, no run",
+   "bat": "Yashasvi Jaiswal",
+   "bowl": "Shubham Kumar Singh",
+   "tags": [],
+   "ts": 1797666756860
+  },
+  {
+   "k": "ov-4",
+   "innings": 2,
+   "over": 4.99,
+   "txt": "Over 4 — 0 1 1 0 1 0",
    "bat": "",
    "bowl": "",
    "tags": [],
    "kind": "over",
-   "runs": 2,
-   "ts": 1797661852442
+   "runs": 3,
+   "ts": 1797666747236
   },
   {
-   "k": "1-45.6",
-   "innings": 1,
-   "over": 45.6,
-   "txt": "Suryansh Shedge to Harsh Raj, 1 run",
-   "bat": "Harsh Raj Harendrakumar",
-   "bowl": "Suryansh Shedge",
-   "tags": [],
-   "ts": 1797662192057
-  },
-  {
-   "k": "1-45.5",
-   "innings": 1,
-   "over": 45.5,
-   "txt": "Suryansh Shedge to Shubham Kumar Singh, 1 run",
-   "bat": "Shubham Kumar Singh",
-   "bowl": "Suryansh Shedge",
-   "tags": [],
-   "ts": 1797662187422
-  },
-  {
-   "k": "1-45.4",
-   "innings": 1,
-   "over": 45.4,
-   "txt": "Suryansh Shedge to Harsh Raj, 1 run",
-   "bat": "Harsh Raj Harendrakumar",
-   "bowl": "Suryansh Shedge",
-   "tags": [],
-   "ts": 1797662185347
-  },
-  {
-   "k": "1-45.3",
-   "innings": 1,
-   "over": 45.3,
-   "txt": "Suryansh Shedge to Harsh Raj, SIX",
-   "bat": "Harsh Raj Harendrakumar",
-   "bowl": "Suryansh Shedge",
+   "k": "2-4.6",
+   "innings": 2,
+   "over": 4.6,
+   "txt": "Sushant Mishra to Musheer Khan, FOUR",
+   "bat": "Musheer Khan",
+   "bowl": "Sushant Mishra",
    "tags": [
-    "6"
+    "4"
    ],
-   "ts": 1797662183530
+   "ts": 1797666755785
   },
   {
-   "k": "1-45.2",
-   "innings": 1,
-   "over": 45.2,
-   "txt": "Suryansh Shedge to Harsh Raj, no run",
-   "bat": "Harsh Raj Harendrakumar",
-   "bowl": "Suryansh Shedge",
+   "k": "2-4.5",
+   "innings": 2,
+   "over": 4.5,
+   "txt": "Sushant Mishra to Musheer Khan, no run",
+   "bat": "Musheer Khan",
+   "bowl": "Sushant Mishra",
    "tags": [],
-   "ts": 1797662179923
+   "ts": 1797666753555
   },
   {
-   "k": "1-45.1",
-   "innings": 1,
-   "over": 45.1,
-   "txt": "Suryansh Shedge to Harsh Raj, SIX",
-   "bat": "Harsh Raj Harendrakumar",
-   "bowl": "Suryansh Shedge",
+   "k": "2-4.4",
+   "innings": 2,
+   "over": 4.4,
+   "txt": "Sushant Mishra to Musheer Khan, no run",
+   "bat": "Musheer Khan",
+   "bowl": "Sushant Mishra",
+   "tags": [],
+   "ts": 1797666752825
+  },
+  {
+   "k": "2-4.3",
+   "innings": 2,
+   "over": 4.3,
+   "txt": "Sushant Mishra to Musheer Khan, no run",
+   "bat": "Musheer Khan",
+   "bowl": "Sushant Mishra",
+   "tags": [],
+   "ts": 1797666752311
+  },
+  {
+   "k": "2-4.2",
+   "innings": 2,
+   "over": 4.2,
+   "txt": "Sushant Mishra to Musheer Khan, no run",
+   "bat": "Musheer Khan",
+   "bowl": "Sushant Mishra",
+   "tags": [],
+   "ts": 1797666751809
+  },
+  {
+   "k": "2-4.1",
+   "innings": 2,
+   "over": 4.1,
+   "txt": "Sushant Mishra to Yashasvi Jaiswal, 1 run",
+   "bat": "Yashasvi Jaiswal",
+   "bowl": "Sushant Mishra",
+   "tags": [],
+   "ts": 1797666751257
+  },
+  {
+   "k": "ov-3",
+   "innings": 2,
+   "over": 3.99,
+   "txt": "Over 3 — W 0 0 0 4 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 4,
+   "ts": 1797666736400
+  },
+  {
+   "k": "2-3.6",
+   "innings": 2,
+   "over": 3.6,
+   "txt": "Shubham Kumar Singh to Musheer Khan, no run",
+   "bat": "Musheer Khan",
+   "bowl": "Shubham Kumar Singh",
+   "tags": [],
+   "ts": 1797666747234
+  },
+  {
+   "k": "2-3.5",
+   "innings": 2,
+   "over": 3.5,
+   "txt": "Shubham Kumar Singh to Yashasvi Jaiswal, 1 run",
+   "bat": "Yashasvi Jaiswal",
+   "bowl": "Shubham Kumar Singh",
+   "tags": [],
+   "ts": 1797666746328
+  },
+  {
+   "k": "2-3.4",
+   "innings": 2,
+   "over": 3.4,
+   "txt": "Shubham Kumar Singh to Yashasvi Jaiswal, no run",
+   "bat": "Yashasvi Jaiswal",
+   "bowl": "Shubham Kumar Singh",
+   "tags": [],
+   "ts": 1797666745009
+  },
+  {
+   "k": "2-3.3",
+   "innings": 2,
+   "over": 3.3,
+   "txt": "Shubham Kumar Singh to Musheer Khan, 1 run",
+   "bat": "Musheer Khan",
+   "bowl": "Shubham Kumar Singh",
+   "tags": [],
+   "ts": 1797666744308
+  },
+  {
+   "k": "2-3.2",
+   "innings": 2,
+   "over": 3.2,
+   "txt": "Shubham Kumar Singh to Yashasvi Jaiswal, 1 run",
+   "bat": "Yashasvi Jaiswal",
+   "bowl": "Shubham Kumar Singh",
+   "tags": [],
+   "ts": 1797666742616
+  },
+  {
+   "k": "2-3.1",
+   "innings": 2,
+   "over": 3.1,
+   "txt": "Shubham Kumar Singh to Yashasvi Jaiswal, no run",
+   "bat": "Yashasvi Jaiswal",
+   "bowl": "Shubham Kumar Singh",
+   "tags": [],
+   "ts": 1797666741415
+  },
+  {
+   "k": "2-2.6",
+   "innings": 2,
+   "over": 2.6,
+   "txt": "Sushant Mishra to Musheer Khan, no run",
+   "bat": "Musheer Khan",
+   "bowl": "Sushant Mishra",
+   "tags": [],
+   "ts": 1797666736398
+  },
+  {
+   "k": "2-2.5",
+   "innings": 2,
+   "over": 2.5,
+   "txt": "Sushant Mishra to Musheer Khan, FOUR",
+   "bat": "Musheer Khan",
+   "bowl": "Sushant Mishra",
    "tags": [
-    "6"
+    "4"
    ],
-   "ts": 1797662178330
+   "ts": 1797666735867
   },
   {
-   "k": "1-44.6",
-   "innings": 1,
-   "over": 44.6,
-   "txt": "Onkar Tarmale to Shubham Kumar Singh, no run",
-   "bat": "Shubham Kumar Singh",
-   "bowl": "Onkar Tarmale",
+   "k": "2-2.4",
+   "innings": 2,
+   "over": 2.4,
+   "txt": "Sushant Mishra to Musheer Khan, no run",
+   "bat": "Musheer Khan",
+   "bowl": "Sushant Mishra",
    "tags": [],
-   "ts": 1797661852440
+   "ts": 1797666734186
   },
   {
-   "k": "1-44.5",
-   "innings": 1,
-   "over": 44.5,
-   "txt": "Onkar Tarmale to Md Kounain Quraishi, out Caught by Suved Parkar!! Md Kounain Quraishi c Suved Parkar b Onkar Tarmale 16(32) [4s-1]",
-   "bat": "Md Kounain Quraishi",
-   "bowl": "Onkar Tarmale",
-   "tags": [
-    "W"
-   ],
-   "ts": 1797661836592
-  },
-  {
-   "k": "1-44.4",
-   "innings": 1,
-   "over": 44.4,
-   "txt": "Onkar Tarmale to Md Kounain Quraishi, no run",
-   "bat": "Md Kounain Quraishi",
-   "bowl": "Onkar Tarmale",
+   "k": "2-2.3",
+   "innings": 2,
+   "over": 2.3,
+   "txt": "Sushant Mishra to Musheer Khan, no run",
+   "bat": "Musheer Khan",
+   "bowl": "Sushant Mishra",
    "tags": [],
-   "ts": 1797661662734
+   "ts": 1797666733018
   },
   {
-   "k": "1-44.3",
-   "innings": 1,
-   "over": 44.3,
-   "txt": "Onkar Tarmale to Md Kounain Quraishi, no run",
-   "bat": "Md Kounain Quraishi",
-   "bowl": "Onkar Tarmale",
+   "k": "2-2.2",
+   "innings": 2,
+   "over": 2.2,
+   "txt": "Sushant Mishra to Musheer Khan, no run",
+   "bat": "Musheer Khan",
+   "bowl": "Sushant Mishra",
    "tags": [],
-   "ts": 1797661662292
+   "ts": 1797666732457
   }
  ],
  "posts": []

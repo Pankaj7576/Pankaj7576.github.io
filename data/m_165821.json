@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-19T13:11:47+05:30",
- "generated_ist": "19 Dec, 01:11 PM IST",
+ "generated": "2026-12-19T13:22:44+05:30",
+ "generated_ist": "19 Dec, 01:22 PM IST",
  "match": {
   "id": "165821",
   "label": "CG vs HP",
@@ -8,8 +8,8 @@
   "series": "Vijay Hazare Trophy Elite 2026-27",
   "venue": "ADSA Railways Cricket Ground",
   "city": "Ahmedabad",
-  "state": "In Progress",
-  "status": "Chhattisgarh opt to bat",
+  "state": "Innings Break",
+  "status": "Innings Break",
   "start": "9:00 AM",
   "day": "2026-12-19",
   "toss": {
@@ -17,7 +17,7 @@
    "tossWinnerName": "Chhattisgarh",
    "decision": "Batting"
   },
-  "result": "",
+  "result": "Innings Break",
   "team1": "Himachal Pradesh",
   "team2": "Chhattisgarh",
   "team1s": "HP",
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1797666064508",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "12:38 Local Time, 07:08 GMT, 12:38 IST: Chhattisgarh 309-7(50)",
+   "bat": "CG",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797666064508
+  },
   {
    "k": "t-1797665948983",
    "innings": 1,
@@ -242,16 +253,6 @@
    "bowl": "Jitender Rana",
    "tags": [],
    "ts": 1797663538168
-  },
-  {
-   "k": "1-47.3",
-   "innings": 1,
-   "over": 47.3,
-   "txt": "Jitender Rana to Bharat Gondwani, 2 runs",
-   "bat": "Bharat Gondwani",
-   "bowl": "Jitender Rana",
-   "tags": [],
-   "ts": 1797663536762
   }
  ],
  "posts": []
