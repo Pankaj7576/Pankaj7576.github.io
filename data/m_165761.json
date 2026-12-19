@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-19T14:44:05+05:30",
- "generated_ist": "19 Dec, 02:44 PM IST",
+ "generated": "2026-12-19T14:54:18+05:30",
+ "generated_ist": "19 Dec, 02:54 PM IST",
  "match": {
   "id": "165761",
   "label": "SER vs SAUR",
@@ -9,7 +9,7 @@
   "venue": "M. Chinnaswamy Stadium",
   "city": "Bengaluru",
   "state": "In Progress",
-  "status": "Saurashtra need 240 runs",
+  "status": "Saurashtra need 229 runs",
   "start": "9:00 AM",
   "day": "2026-12-19",
   "toss": {
@@ -37,6 +37,18 @@
  },
  "balls": [
   {
+   "k": "ov-19",
+   "innings": 2,
+   "over": 19.99,
+   "txt": "Over 19 — 1 4 4 1 1 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 11,
+   "ts": 1797671631913
+  },
+  {
    "k": "ov-18",
    "innings": 2,
    "over": 18.99,
@@ -47,6 +59,70 @@
    "kind": "over",
    "runs": 2,
    "ts": 1797671618674
+  },
+  {
+   "k": "2-18.6",
+   "innings": 2,
+   "over": 18.6,
+   "txt": "Pulkit Narang to Prerak Mankad, no run",
+   "bat": "Prerak Mankad",
+   "bowl": "Pulkit Narang",
+   "tags": [],
+   "ts": 1797671631911
+  },
+  {
+   "k": "2-18.5",
+   "innings": 2,
+   "over": 18.5,
+   "txt": "Pulkit Narang to Sammar Gajjar, 1 run",
+   "bat": "Sammar Gajjar",
+   "bowl": "Pulkit Narang",
+   "tags": [],
+   "ts": 1797671628960
+  },
+  {
+   "k": "2-18.4",
+   "innings": 2,
+   "over": 18.4,
+   "txt": "Pulkit Narang to Prerak Mankad, 1 run",
+   "bat": "Prerak Mankad",
+   "bowl": "Pulkit Narang",
+   "tags": [],
+   "ts": 1797671627453
+  },
+  {
+   "k": "2-18.3",
+   "innings": 2,
+   "over": 18.3,
+   "txt": "Pulkit Narang to Prerak Mankad, FOUR",
+   "bat": "Prerak Mankad",
+   "bowl": "Pulkit Narang",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797671624626
+  },
+  {
+   "k": "2-18.2",
+   "innings": 2,
+   "over": 18.2,
+   "txt": "Pulkit Narang to Prerak Mankad, FOUR",
+   "bat": "Prerak Mankad",
+   "bowl": "Pulkit Narang",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797671622909
+  },
+  {
+   "k": "2-18.1",
+   "innings": 2,
+   "over": 18.1,
+   "txt": "Pulkit Narang to Sammar Gajjar, 1 run",
+   "bat": "Sammar Gajjar",
+   "bowl": "Pulkit Narang",
+   "tags": [],
+   "ts": 1797671621601
   },
   {
    "k": "ov-17",
@@ -195,18 +271,6 @@
    "ts": 1797671400260
   },
   {
-   "k": "ov-15",
-   "innings": 2,
-   "over": 15.99,
-   "txt": "Over 15 — 0 0 4 1 0 0",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 5,
-   "ts": 1797671020184
-  },
-  {
    "k": "2-15.6",
    "innings": 2,
    "over": 15.6,
@@ -225,66 +289,6 @@
    "bowl": "Arjun Sharma",
    "tags": [],
    "ts": 1797671060442
-  },
-  {
-   "k": "2-15.4",
-   "innings": 2,
-   "over": 15.4,
-   "txt": "Arjun Sharma to Sammar Gajjar, 1 run",
-   "bat": "Sammar Gajjar",
-   "bowl": "Arjun Sharma",
-   "tags": [],
-   "ts": 1797671058938
-  },
-  {
-   "k": "2-15.3",
-   "innings": 2,
-   "over": 15.3,
-   "txt": "Arjun Sharma to Prerak Mankad, 1 run",
-   "bat": "Prerak Mankad",
-   "bowl": "Arjun Sharma",
-   "tags": [],
-   "ts": 1797671050127
-  },
-  {
-   "k": "2-15.2",
-   "innings": 2,
-   "over": 15.2,
-   "txt": "Arjun Sharma to Prerak Mankad, no run",
-   "bat": "Prerak Mankad",
-   "bowl": "Arjun Sharma",
-   "tags": [],
-   "ts": 1797671047061
-  },
-  {
-   "k": "2-15.1",
-   "innings": 2,
-   "over": 15.1,
-   "txt": "Arjun Sharma to Prerak Mankad, no run",
-   "bat": "Prerak Mankad",
-   "bowl": "Arjun Sharma",
-   "tags": [],
-   "ts": 1797671045464
-  },
-  {
-   "k": "2-14.6",
-   "innings": 2,
-   "over": 14.6,
-   "txt": "Pulkit Narang to Sammar Gajjar, no run",
-   "bat": "Sammar Gajjar",
-   "bowl": "Pulkit Narang",
-   "tags": [],
-   "ts": 1797671020182
-  },
-  {
-   "k": "2-14.5",
-   "innings": 2,
-   "over": 14.5,
-   "txt": "Pulkit Narang to Sammar Gajjar, no run",
-   "bat": "Sammar Gajjar",
-   "bowl": "Pulkit Narang",
-   "tags": [],
-   "ts": 1797671017222
   }
  ],
  "posts": []

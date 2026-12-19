@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-19T14:41:19+05:30",
- "generated_ist": "19 Dec, 02:41 PM IST",
+ "generated": "2026-12-19T14:52:10+05:30",
+ "generated_ist": "19 Dec, 02:52 PM IST",
  "match": {
   "id": "148030",
   "label": "ENG vs RSA",
@@ -9,7 +9,7 @@
   "venue": "The Wanderers Stadium",
   "city": "Johannesburg",
   "state": "In Progress",
-  "status": "Day 3: 1st Session - England lead by 372 runs",
+  "status": "Day 3: 1st Session - England lead by 381 runs",
   "start": "1:30 PM",
   "day": "2026-12-17",
   "toss": {
@@ -37,6 +37,28 @@
  },
  "balls": [
   {
+   "k": "t-1797671982446",
+   "innings": 3,
+   "over": 0.0,
+   "txt": "There's a short leg in place this over",
+   "bat": "ENG",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797671982446
+  },
+  {
+   "k": "t-1797671686932",
+   "innings": 3,
+   "over": 0.0,
+   "txt": "Mulder to continue with the keeper up. A slip in place",
+   "bat": "ENG",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797671686932
+  },
+  {
    "k": "t-1797671448518",
    "innings": 3,
    "over": 0.0,
@@ -48,229 +70,200 @@
    "ts": 1797671448518
   },
   {
-   "k": "t-1797671444319",
+   "k": "ov-36",
    "innings": 3,
-   "over": 0.0,
-   "txt": "Spin for the first time today. A slip in place",
-   "bat": "ENG",
-   "bowl": "",
-   "tags": [],
-   "kind": "text",
-   "ts": 1797671444319
-  },
-  {
-   "k": "t-1797671179656",
-   "innings": 3,
-   "over": 0.0,
-   "txt": "Drinks are on the field. That was an even hour of play. South Africa picked up a couple of wickets, but those two overs from Nortje, where he's been taken for 29 runs has shifted the momentum back towards England. The lead has crossed 350 and the visitors won't be planning a declaration, plenty of time left and they would want to bat the hosts out of the contest.",
-   "bat": "ENG",
-   "bowl": "",
-   "tags": [],
-   "kind": "text",
-   "ts": 1797671179656
-  },
-  {
-   "k": "t-1797670776530",
-   "innings": 3,
-   "over": 0.0,
-   "txt": "Chat between Nortje and Bavuma. Second slip has been sent to third man",
-   "bat": "ENG",
-   "bowl": "",
-   "tags": [],
-   "kind": "text",
-   "ts": 1797670776530
-  },
-  {
-   "k": "ov-34",
-   "innings": 3,
-   "over": 34.99,
-   "txt": "Over 34 — N B4 0 0 0 1 0",
+   "over": 36.99,
+   "txt": "Over 36 — 0 0 0 0 0 0",
    "bat": "",
    "bowl": "",
    "tags": [],
    "kind": "over",
-   "runs": 6,
-   "ts": 1797671391383
+   "runs": 0,
+   "ts": 1797671900276
+  },
+  {
+   "k": "3-36.5",
+   "innings": 3,
+   "over": 36.5,
+   "txt": "Simon Harmer to Joe Root, 1 run, very full, Root sweeps again and beats the man at short leg",
+   "bat": "Joe Root",
+   "bowl": "Simon Harmer",
+   "tags": [],
+   "ts": 1797672073292
+  },
+  {
+   "k": "3-36.4",
+   "innings": 3,
+   "over": 36.4,
+   "txt": "Simon Harmer to Joe Root, no run, nudged to midwicket off the front foot",
+   "bat": "Joe Root",
+   "bowl": "Simon Harmer",
+   "tags": [],
+   "ts": 1797672050021
+  },
+  {
+   "k": "3-36.3",
+   "innings": 3,
+   "over": 36.3,
+   "txt": "Simon Harmer to Joe Root, FOUR, 84.9 km/h, there's the hard sweep from Joe Root. Walks across, gets low and brooms fiercely with the spin through square leg",
+   "bat": "Joe Root",
+   "bowl": "Simon Harmer",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797672012576
+  },
+  {
+   "k": "3-36.2",
+   "innings": 3,
+   "over": 36.2,
+   "txt": "Simon Harmer to Dan Lawrence, 1 run, 91.5 km/h, fuller ball, turned to the right of midwicket for a quick single",
+   "bat": "Dan Lawrence",
+   "bowl": "Simon Harmer",
+   "tags": [],
+   "ts": 1797671986701
+  },
+  {
+   "k": "3-36.1",
+   "innings": 3,
+   "over": 36.1,
+   "txt": "Simon Harmer to Dan Lawrence, no run, 93.7 km/h, jabs this short of length ball to midwicket",
+   "bat": "Dan Lawrence",
+   "bowl": "Simon Harmer",
+   "tags": [],
+   "ts": 1797671966156
+  },
+  {
+   "k": "ov-35",
+   "innings": 3,
+   "over": 35.99,
+   "txt": "Over 35 — 0 0 0 1 1 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 3,
+   "ts": 1797671634867
+  },
+  {
+   "k": "3-35.6",
+   "innings": 3,
+   "over": 35.6,
+   "txt": "Wiaan Mulder to Joe Root, no run, edge and it falls well short of Marco Jansen at first slip. 127.2 km/h, a gentle push at this length ball outside off. Doesn't go hard and hence the outside nick doesn't carry",
+   "bat": "Joe Root",
+   "bowl": "Wiaan Mulder",
+   "tags": [],
+   "ts": 1797671900274
+  },
+  {
+   "k": "3-35.5",
+   "innings": 3,
+   "over": 35.5,
+   "txt": "Wiaan Mulder to Joe Root, no run, 131.2 km/h, hint of extra bounce from a length, Root gets forward to knock it into the leg-side but gets hit high on the bat. The ball dies down into the pitch",
+   "bat": "Joe Root",
+   "bowl": "Wiaan Mulder",
+   "tags": [],
+   "ts": 1797671858641
+  },
+  {
+   "k": "3-35.4",
+   "innings": 3,
+   "over": 35.4,
+   "txt": "Wiaan Mulder to Joe Root, no run, 127.9 km/h, push-driven straight to Bavuma at short cover",
+   "bat": "Joe Root",
+   "bowl": "Wiaan Mulder",
+   "tags": [],
+   "ts": 1797671817457
+  },
+  {
+   "k": "3-35.3",
+   "innings": 3,
+   "over": 35.3,
+   "txt": "Wiaan Mulder to Joe Root, no run, 124.5 km/h, another good shot, this time towards the point region, but Ackerman (point) makes a sharp stop, with a dive to his right. It was another firm drive off the front foot from the England captain",
+   "bat": "Joe Root",
+   "bowl": "Wiaan Mulder",
+   "tags": [],
+   "ts": 1797671780776
+  },
+  {
+   "k": "3-35.2",
+   "innings": 3,
+   "over": 35.2,
+   "txt": "Wiaan Mulder to Joe Root, no run, a good-looking shot for no run. Pitched up outside off at 127.7 km/h, Root leans forward and drives firmly but straight to mid-off",
+   "bat": "Joe Root",
+   "bowl": "Wiaan Mulder",
+   "tags": [],
+   "ts": 1797671740138
+  },
+  {
+   "k": "3-35.1",
+   "innings": 3,
+   "over": 35.1,
+   "txt": "Wiaan Mulder to Joe Root, no run, 129.4 km/h, Root defends this length ball back to the bowler and Mulder showcases some football skills to pick it up. Cheers from the crowd follows",
+   "bat": "Joe Root",
+   "bowl": "Wiaan Mulder",
+   "tags": [],
+   "ts": 1797671698654
+  },
+  {
+   "k": "3-34.6",
+   "innings": 3,
+   "over": 34.6,
+   "txt": "Simon Harmer to Joe Root, 1 run, 85.4 km/h, fullish just outside off, worked with the spin to backward square leg after getting forward",
+   "bat": "Joe Root",
+   "bowl": "Simon Harmer",
+   "tags": [],
+   "ts": 1797671634865
+  },
+  {
+   "k": "3-34.5",
+   "innings": 3,
+   "over": 34.5,
+   "txt": "Simon Harmer to Dan Lawrence, 1 run, 81.1 km/h, now, Lawrence attempts the reverse-sweep. The length isn't full enough and he gets a top-edge that falls miles short of the deep backward point fielder",
+   "bat": "Dan Lawrence",
+   "bowl": "Simon Harmer",
+   "tags": [],
+   "ts": 1797671603641
+  },
+  {
+   "k": "3-34.4",
+   "innings": 3,
+   "over": 34.4,
+   "txt": "Simon Harmer to Joe Root, 1 run, 97.3 km/h, full delivery, Root reverse-sweeps this quicker ball to deep backward point",
+   "bat": "Joe Root",
+   "bowl": "Simon Harmer",
+   "tags": [],
+   "ts": 1797671566156
+  },
+  {
+   "k": "3-34.3",
+   "innings": 3,
+   "over": 34.3,
+   "txt": "Simon Harmer to Joe Root, no run, 86.9 km/h, flatter in trajectory, spins back in from a length and Root goes on the back foot to defend. The inside edge goes between his pads and rolls towards vacant short leg",
+   "bat": "Joe Root",
+   "bowl": "Simon Harmer",
+   "tags": [],
+   "ts": 1797671535424
+  },
+  {
+   "k": "3-34.2",
+   "innings": 3,
+   "over": 34.2,
+   "txt": "Simon Harmer to Joe Root, no run, 81 km/h, Root goes for the sweep. There's an appeal for lbw, turned down. Bavuma has a chat with his teammates and decides against the review. Did he get a glove on it? Replays show that it hit the glove/wrist band. Good call not to send it upstairs",
+   "bat": "Joe Root",
+   "bowl": "Simon Harmer",
+   "tags": [],
+   "ts": 1797671506657
   },
   {
    "k": "3-34.1",
    "innings": 3,
    "over": 34.1,
-   "txt": "Simon Harmer to Joe Root, no run",
+   "txt": "Simon Harmer to Joe Root, no run, 85.8 km/h, tossed up ball, drifts into the right-hander and Root walks across to clip. Only manages an inside edge and the ball dies down on the leg-side",
    "bat": "Joe Root",
    "bowl": "Simon Harmer",
    "tags": [],
    "ts": 1797671464636
-  },
-  {
-   "k": "ov-33",
-   "innings": 3,
-   "over": 33.99,
-   "txt": "Over 33 — 4 1 1 0 6 0",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 12,
-   "ts": 1797670903977
-  },
-  {
-   "k": "3-33.6",
-   "innings": 3,
-   "over": 33.6,
-   "txt": "Wiaan Mulder to Dan Lawrence, no run, with the keeper going back, Lawrence walks forward and across. It's a length ball outside off and Lawrence shoulders arms",
-   "bat": "Dan Lawrence",
-   "bowl": "Wiaan Mulder",
-   "tags": [],
-   "ts": 1797671391381
-  },
-  {
-   "k": "3-33.5",
-   "innings": 3,
-   "over": 33.5,
-   "txt": "Wiaan Mulder to Joe Root, 1 run, 129.9 km/h, pitched up ball, driven to the left of the bowler. Temba Bavuma dives to his right at mid-off and flicks it towards the converging mid-on fielder",
-   "bat": "Joe Root",
-   "bowl": "Wiaan Mulder",
-   "tags": [],
-   "ts": 1797671351595
-  },
-  {
-   "k": "3-33.4",
-   "innings": 3,
-   "over": 33.4,
-   "txt": "Wiaan Mulder to Joe Root, no run, Mulder has his hands on head. 126.3 km/h, Root looks to work this fullish length ball into the leg-side. The ball may have seamed away a bit. Off the leading edge and it rolls to cover",
-   "bat": "Joe Root",
-   "bowl": "Wiaan Mulder",
-   "tags": [],
-   "ts": 1797671304656
-  },
-  {
-   "k": "3-33.3",
-   "innings": 3,
-   "over": 33.3,
-   "txt": "Wiaan Mulder to Joe Root, no run, fraction short, middle-stump line, blocked from the crease",
-   "bat": "Joe Root",
-   "bowl": "Wiaan Mulder",
-   "tags": [],
-   "ts": 1797671265110
-  },
-  {
-   "k": "3-33.2",
-   "innings": 3,
-   "over": 33.2,
-   "txt": "Wiaan Mulder to Joe Root, no run, 126.3 km/h, fullish ball, Root defends",
-   "bat": "Joe Root",
-   "bowl": "Wiaan Mulder",
-   "tags": [],
-   "ts": 1797671227494
-  },
-  {
-   "k": "3-33.1",
-   "innings": 3,
-   "over": 33.1,
-   "txt": "Wiaan Mulder to Joe Root, byes, FOUR, fullish ball that seams away with extra bounce. Root leaves it alone. The keeper can only get a glove on it. The slip fielder dives to his left but it's out of his reach. Four bonus runs for England",
-   "bat": "Joe Root",
-   "bowl": "Wiaan Mulder",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797671195816
-  },
-  {
-   "k": "ov-32",
-   "innings": 3,
-   "over": 32.99,
-   "txt": "Over 32 — 2 0 0 0 0 0",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 2,
-   "ts": 1797670570276
-  },
-  {
-   "k": "3-32.6",
-   "innings": 3,
-   "over": 32.6,
-   "txt": "Anrich Nortje to Dan Lawrence, no run, bumper outside off, Lawrence sways out of the line and lets it pass",
-   "bat": "Dan Lawrence",
-   "bowl": "Anrich Nortje",
-   "tags": [],
-   "ts": 1797670903975
-  },
-  {
-   "k": "3-32.5",
-   "innings": 3,
-   "over": 32.5,
-   "txt": "Anrich Nortje to Dan Lawrence, SIX, Lawrence is up for the short-ball plan. He waits back in the crease for that length, gets into an excellent position and nails the pull over mid-wicket. The timing and pace of Nortje takes it 10-15 rows back into the stands. 87 meters..",
-   "bat": "Dan Lawrence",
-   "bowl": "Anrich Nortje",
-   "tags": [
-    "6"
-   ],
-   "ts": 1797670855461
-  },
-  {
-   "k": "3-32.4",
-   "innings": 3,
-   "over": 32.4,
-   "txt": "Anrich Nortje to Dan Lawrence, no run, bouncer but it is too short and too high, Lawrence doesn't even duck completely as he allows it to sail over",
-   "bat": "Dan Lawrence",
-   "bowl": "Anrich Nortje",
-   "tags": [],
-   "ts": 1797670825068
-  },
-  {
-   "k": "3-32.3",
-   "innings": 3,
-   "over": 32.3,
-   "txt": "Anrich Nortje to Joe Root, 1 run, not all that short but Root thinks he can pull, swivels around and toe-ends it to mid-wicket",
-   "bat": "Joe Root",
-   "bowl": "Anrich Nortje",
-   "tags": [],
-   "ts": 1797670724421
-  },
-  {
-   "k": "3-32.2",
-   "innings": 3,
-   "over": 32.2,
-   "txt": "Anrich Nortje to Dan Lawrence, 1 run, 140.6ks short of length delivery, Lawrence fends it off the gloves to the leg-side and Root calls him through",
-   "bat": "Dan Lawrence",
-   "bowl": "Anrich Nortje",
-   "tags": [],
-   "ts": 1797670676829
-  },
-  {
-   "k": "3-32.1",
-   "innings": 3,
-   "over": 32.1,
-   "txt": "Anrich Nortje to Dan Lawrence, FOUR, Nortje is leaking runs. Back of a length and outside off, Lawrence stands tall and punches it in front of square. It was the width that allowed Lawrence to play that shot",
-   "bat": "Dan Lawrence",
-   "bowl": "Anrich Nortje",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797670632560
-  },
-  {
-   "k": "3-31.6",
-   "innings": 3,
-   "over": 31.6,
-   "txt": "Wiaan Mulder to Joe Root, no run, 125.8ks on a length and outside off, Root lifts his bat and lets it go",
-   "bat": "Joe Root",
-   "bowl": "Wiaan Mulder",
-   "tags": [],
-   "ts": 1797670570274
-  },
-  {
-   "k": "3-31.5",
-   "innings": 3,
-   "over": 31.5,
-   "txt": "Wiaan Mulder to Joe Root, no run, shaping away outside off, Root shoulders arms and it is a good take by Rickelton",
-   "bat": "Joe Root",
-   "bowl": "Wiaan Mulder",
-   "tags": [],
-   "ts": 1797670529564
   }
  ],
  "posts": []
