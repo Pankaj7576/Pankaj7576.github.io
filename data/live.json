@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-19T14:03:06+05:30",
- "generated_ist": "19 Dec, 02:03 PM IST",
+ "generated": "2026-12-19T14:06:07+05:30",
+ "generated_ist": "19 Dec, 02:06 PM IST",
  "match": {
   "id": "151635",
   "label": "IND vs SL",
@@ -8,7 +8,7 @@
   "series": "Sri Lanka tour of India, 2026",
   "venue": "Narendra Modi Stadium",
   "city": "Ahmedabad",
-  "state": "Toss",
+  "state": "In Progress",
   "status": "India opt to bowl",
   "start": "2:00 PM",
   "day": "2026-12-19",
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1797669201450",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Pathum Nissanka and Kamindu Mendis are at the crease. Pathum Nissanka is on strike. Jasprit Bumrah will open the attack",
+   "bat": "SL",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797669201450
+  },
   {
    "k": "t-1797668898998",
    "innings": 1,
@@ -178,6 +189,48 @@
    "tags": [],
    "kind": "text",
    "ts": 1797583067824
+  },
+  {
+   "k": "1-0.4",
+   "innings": 1,
+   "over": 0.4,
+   "txt": "Jasprit Bumrah to Pathum Nissanka, no run, good length delivery on the off stump, Nissanka knocks it to the on-side",
+   "bat": "Pathum Nissanka",
+   "bowl": "Jasprit Bumrah",
+   "tags": [],
+   "ts": 1797669313185
+  },
+  {
+   "k": "1-0.3",
+   "innings": 1,
+   "over": 0.3,
+   "txt": "Jasprit Bumrah to Pathum Nissanka, FOUR, 132.7kph juicy ball, hit me ball from Jasprit Bumrah.",
+   "bat": "Pathum Nissanka",
+   "bowl": "Jasprit Bumrah",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797669270513
+  },
+  {
+   "k": "1-0.2",
+   "innings": 1,
+   "over": 0.2,
+   "txt": "Jasprit Bumrah to Pathum Nissanka, no run, good length delivery just outside off, Nissanka defends from the crease",
+   "bat": "Pathum Nissanka",
+   "bowl": "Jasprit Bumrah",
+   "tags": [],
+   "ts": 1797669230424
+  },
+  {
+   "k": "1-0.1",
+   "innings": 1,
+   "over": 0.1,
+   "txt": "Jasprit Bumrah to Pathum Nissanka, no run, floaty full ball outside off stump, driven off the front foot to mid-off. Gentle hint of away swing on that ball from Bumrah",
+   "bat": "Pathum Nissanka",
+   "bowl": "Jasprit Bumrah",
+   "tags": [],
+   "ts": 1797669206577
   }
  ],
  "posts": [
@@ -198,7 +251,57 @@
    "img": "images/preview_151635.jpg"
   }
  ],
- "innings": [],
+ "innings": [
+  {
+   "team": "Sri Lanka",
+   "short": "SL",
+   "runs": 4,
+   "wickets": 0,
+   "overs": 0.3,
+   "rr": 8,
+   "batting": [
+    {
+     "name": "Pathum Nissanka",
+     "out": "batting",
+     "runs": 4,
+     "balls": 3,
+     "fours": 1,
+     "sixes": 0,
+     "sr": 133.33
+    },
+    {
+     "name": "Kamindu Mendis",
+     "out": "batting",
+     "runs": 0,
+     "balls": 0,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Jasprit Bumrah",
+     "overs": 0.3,
+     "maidens": 0,
+     "runs": 4,
+     "wickets": 0,
+     "econ": 8
+    }
+   ],
+   "fow": [],
+   "extras": {
+    "byes": 0,
+    "legByes": 0,
+    "noBalls": 0,
+    "penalty": 0,
+    "total": 0,
+    "wides": 0
+   },
+   "batting_team": true,
+   "id": 5
+  }
+ ],
  "snap": {
   "striker": null,
   "nonstriker": null,
