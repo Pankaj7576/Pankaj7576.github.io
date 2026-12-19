@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-19T14:35:20+05:30",
- "generated_ist": "19 Dec, 02:35 PM IST",
+ "generated": "2026-12-19T14:46:09+05:30",
+ "generated_ist": "19 Dec, 02:46 PM IST",
  "match": {
   "id": "167467",
   "label": "SYT vs SYS",
@@ -8,8 +8,8 @@
   "series": "Big Bash League 2026-27",
   "venue": "Sydney Showground Stadium",
   "city": "Sydney",
-  "state": "Rain",
-  "status": "Rain stops play",
+  "state": "In Progress",
+  "status": "Match reduced to 17 overs per side due to rain",
   "start": "1:45 PM",
   "day": "2026-12-19",
   "toss": {
@@ -36,6 +36,50 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1797671697244",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Jafer Chohan to Sam Konstas, THATS OUT!! Bowled!!",
+   "bat": "Sam Konstas",
+   "bowl": "Jafer Chohan",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797671697244
+  },
+  {
+   "k": "t-1797671653191",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Jafer Chohan, right-arm leg break, comes into the attack",
+   "bat": "Sam Konstas",
+   "bowl": "Jafer Chohan",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797671653191
+  },
+  {
+   "k": "t-1797671549029",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "We are back. The players out there. Chohan will restart.",
+   "bat": "SYT",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797671549029
+  },
+  {
+   "k": "t-1797671444867",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "20:10 Local Time, 09:10 GMT, 14:40 IST: Good news as the below tweet suggests. Play to begin in 5 minutes.",
+   "bat": "SYT",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797671444867
+  },
   {
    "k": "t-1797670541730",
    "innings": 1,
@@ -93,16 +137,16 @@
    "ts": 1797669831561
   },
   {
-   "k": "ov-6",
+   "k": "1-7.1",
    "innings": 1,
-   "over": 6.99,
-   "txt": "Over 6 — 1 0 Wd 2 6 1 1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 12,
-   "ts": 1797669623605
+   "over": 7.1,
+   "txt": "Jafer Chohan to Sam Konstas, out Bowled!! Premeditated and gone. On a good length on leg-stump, Sam Konstas goes for the reverse-sweep and gloves it on to off-stump. Sam Konstas b Jafer Chohan 32(24) [4s-4 6s-1]",
+   "bat": "Sam Konstas",
+   "bowl": "Jafer Chohan",
+   "tags": [
+    "W"
+   ],
+   "ts": 1797671698306
   },
   {
    "k": "1-6.6",
@@ -165,68 +209,6 @@
    "bowl": "Joel Davies",
    "tags": [],
    "ts": 1797669682184
-  },
-  {
-   "k": "1-5.6",
-   "innings": 1,
-   "over": 5.6,
-   "txt": "Ben Dwarshuis to David Warner, 1 run, fullish outside off, David Warner gets forward to loft, but the ball seems to have stopped on him, the thick outside edge doesn't carry to third man though",
-   "bat": "David Warner",
-   "bowl": "Ben Dwarshuis",
-   "tags": [],
-   "ts": 1797669623603
-  },
-  {
-   "k": "1-5.5",
-   "innings": 1,
-   "over": 5.5,
-   "txt": "Ben Dwarshuis to Sam Konstas, 1 run, fullish and wide outside off, Sam Konstas gets forward and reaches for it to drive nicely, but picks out sweeper cover",
-   "bat": "Sam Konstas",
-   "bowl": "Ben Dwarshuis",
-   "tags": [],
-   "ts": 1797669591267
-  },
-  {
-   "k": "1-5.4",
-   "innings": 1,
-   "over": 5.4,
-   "txt": "Ben Dwarshuis to Sam Konstas, SIX, Sam Konstas comes down the track and takes it from a length on off, lofts and lots of height but the distance as well. Mid-off is inside and it just clears the fence at long-off",
-   "bat": "Sam Konstas",
-   "bowl": "Ben Dwarshuis",
-   "tags": [
-    "6"
-   ],
-   "ts": 1797669555619
-  },
-  {
-   "k": "1-5.3",
-   "innings": 1,
-   "over": 5.3,
-   "txt": "Ben Dwarshuis to Sam Konstas, 2 runs, superb running. On a short of length on off, dropped in front of backward point and they take one. The throw is wide of the stumps at Sam Konstas' end and there's no backing up at backward square leg, so one turns into two",
-   "bat": "Sam Konstas",
-   "bowl": "Ben Dwarshuis",
-   "tags": [],
-   "ts": 1797669519208
-  },
-  {
-   "k": "1-5.2",
-   "innings": 1,
-   "over": 5.2,
-   "txt": "Ben Dwarshuis to Sam Konstas, no run, length delivery on leg-stump, Sam Konstas gets forward to push, off the thick outer half of the bat to cover",
-   "bat": "Sam Konstas",
-   "bowl": "Ben Dwarshuis",
-   "tags": [],
-   "ts": 1797669452646
-  },
-  {
-   "k": "1-5.1",
-   "innings": 1,
-   "over": 5.1,
-   "txt": "Ben Dwarshuis to David Warner, 1 run, short of length outside off, David Warner goes on the back foot and opens the face of the bat to glide it down to third man",
-   "bat": "David Warner",
-   "bowl": "Ben Dwarshuis",
-   "tags": [],
-   "ts": 1797669424127
   }
  ],
  "posts": []
