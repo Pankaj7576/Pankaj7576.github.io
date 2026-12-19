@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-19T15:05:25+05:30",
- "generated_ist": "19 Dec, 03:05 PM IST",
+ "generated": "2026-12-19T15:06:30+05:30",
+ "generated_ist": "19 Dec, 03:06 PM IST",
  "match": {
   "id": "151635",
   "label": "IND vs SL",
@@ -500,6 +500,16 @@
    "ts": 1797672853782
   },
   {
+   "k": "1-15.2",
+   "innings": 1,
+   "over": 15.2,
+   "txt": "Gurnoor Brar to Pathum Nissanka, 1 run, full delivery outside off stump, Nissanka leans forward and drives to deep cover",
+   "bat": "Pathum Nissanka",
+   "bowl": "Gurnoor Brar",
+   "tags": [],
+   "ts": 1797672932843
+  },
+  {
    "k": "1-15.1",
    "innings": 1,
    "over": 15.1,
@@ -886,16 +896,6 @@
    "kind": "over",
    "runs": 5,
    "ts": 1797671465495
-  },
-  {
-   "k": "1-9.6",
-   "innings": 1,
-   "over": 9.6,
-   "txt": "Mohammed Siraj to Pathum Nissanka, 1 run, on the pads, clipped through backward square leg",
-   "bat": "Pathum Nissanka",
-   "bowl": "Mohammed Siraj",
-   "tags": [],
-   "ts": 1797671774124
   }
  ],
  "posts": [
@@ -944,19 +944,19 @@
   {
    "team": "Sri Lanka",
    "short": "SL",
-   "runs": 80,
+   "runs": 81,
    "wickets": 1,
-   "overs": 14.5,
-   "rr": 5.39,
+   "overs": 15.3,
+   "rr": 5.23,
    "batting": [
     {
      "name": "Pathum Nissanka",
      "out": "batting",
-     "runs": 52,
-     "balls": 59,
+     "runs": 53,
+     "balls": 61,
      "fours": 7,
      "sixes": 0,
-     "sr": 88.14
+     "sr": 86.89
     },
     {
      "name": "Kamindu Mendis",
@@ -971,10 +971,10 @@
      "name": "Kusal Mendis",
      "out": "batting",
      "runs": 3,
-     "balls": 8,
+     "balls": 10,
      "fours": 0,
      "sixes": 0,
-     "sr": 37.5
+     "sr": 30
     }
    ],
    "bowling": [
@@ -996,11 +996,11 @@
     },
     {
      "name": "Ravindra Jadeja",
-     "overs": 4.5,
+     "overs": 5,
      "maidens": 1,
      "runs": 13,
      "wickets": 1,
-     "econ": 2.7
+     "econ": 2.6
     },
     {
      "name": "Washington Sundar",
@@ -1012,11 +1012,11 @@
     },
     {
      "name": "Gurnoor Brar",
-     "overs": 2,
+     "overs": 2.3,
      "maidens": 0,
-     "runs": 12,
+     "runs": 13,
      "wickets": 0,
-     "econ": 6
+     "econ": 5.2
     }
    ],
    "fow": [
