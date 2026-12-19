@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-19T14:06:07+05:30",
- "generated_ist": "19 Dec, 02:06 PM IST",
+ "generated": "2026-12-19T14:09:10+05:30",
+ "generated_ist": "19 Dec, 02:09 PM IST",
  "match": {
   "id": "151635",
   "label": "IND vs SL",
@@ -36,6 +36,28 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1797669453717",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Siraj wants one of his fielders to be placed precisely",
+   "bat": "SL",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797669453717
+  },
+  {
+   "k": "t-1797669453172",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Mohammed Siraj, right-arm fast, comes into the attack",
+   "bat": "Pathum Nissanka",
+   "bowl": "Mohammed Siraj",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797669453172
+  },
   {
    "k": "t-1797669201450",
    "innings": 1,
@@ -191,6 +213,62 @@
    "ts": 1797583067824
   },
   {
+   "k": "ov-1",
+   "innings": 1,
+   "over": 1.99,
+   "txt": "Over 1 — 0 0 4 0 0 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 5,
+   "ts": 1797669401683
+  },
+  {
+   "k": "1-1.2",
+   "innings": 1,
+   "over": 1.2,
+   "txt": "Mohammed Siraj to Pathum Nissanka, FOUR, square of the wicket",
+   "bat": "Pathum Nissanka",
+   "bowl": "Mohammed Siraj",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797669511726
+  },
+  {
+   "k": "1-1.1",
+   "innings": 1,
+   "over": 1.1,
+   "txt": "Mohammed Siraj to Pathum Nissanka, FOUR, my my!",
+   "bat": "Pathum Nissanka",
+   "bowl": "Mohammed Siraj",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797669467542
+  },
+  {
+   "k": "1-0.6",
+   "innings": 1,
+   "over": 0.6,
+   "txt": "Jasprit Bumrah to Pathum Nissanka, 1 run, fullish delivery, 131.9kph, Nissanka guides it to third man",
+   "bat": "Pathum Nissanka",
+   "bowl": "Jasprit Bumrah",
+   "tags": [],
+   "ts": 1797669401681
+  },
+  {
+   "k": "1-0.5",
+   "innings": 1,
+   "over": 0.5,
+   "txt": "Jasprit Bumrah to Pathum Nissanka, no run, fullish delivery outside off stump, Nissanka defends",
+   "bat": "Pathum Nissanka",
+   "bowl": "Jasprit Bumrah",
+   "tags": [],
+   "ts": 1797669351072
+  },
+  {
    "k": "1-0.4",
    "innings": 1,
    "over": 0.4,
@@ -255,19 +333,19 @@
   {
    "team": "Sri Lanka",
    "short": "SL",
-   "runs": 4,
+   "runs": 9,
    "wickets": 0,
-   "overs": 0.3,
-   "rr": 8,
+   "overs": 1.1,
+   "rr": 7.71,
    "batting": [
     {
      "name": "Pathum Nissanka",
      "out": "batting",
-     "runs": 4,
-     "balls": 3,
-     "fours": 1,
+     "runs": 9,
+     "balls": 7,
+     "fours": 2,
      "sixes": 0,
-     "sr": 133.33
+     "sr": 128.57
     },
     {
      "name": "Kamindu Mendis",
@@ -282,11 +360,19 @@
    "bowling": [
     {
      "name": "Jasprit Bumrah",
-     "overs": 0.3,
+     "overs": 1,
+     "maidens": 0,
+     "runs": 5,
+     "wickets": 0,
+     "econ": 5
+    },
+    {
+     "name": "Mohammed Siraj",
+     "overs": 0.1,
      "maidens": 0,
      "runs": 4,
      "wickets": 0,
-     "econ": 8
+     "econ": 24
     }
    ],
    "fow": [],
