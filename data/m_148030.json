@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-19T18:30:52+05:30",
- "generated_ist": "19 Dec, 06:30 PM IST",
+ "generated": "2026-12-19T18:47:54+05:30",
+ "generated_ist": "19 Dec, 06:47 PM IST",
  "match": {
   "id": "148030",
   "label": "ENG vs RSA",
@@ -8,8 +8,8 @@
   "series": "England tour of South Africa, 2026-27",
   "venue": "The Wanderers Stadium",
   "city": "Johannesburg",
-  "state": "Innings Break",
-  "status": "Day 3: Innings Break - England lead by 550 runs",
+  "state": "In Progress",
+  "status": "Day 3: 3rd Session - South Africa need 540 runs",
   "start": "1:30 PM",
   "day": "2026-12-17",
   "toss": {
@@ -17,7 +17,7 @@
    "tossWinnerName": "England",
    "decision": "Batting"
   },
-  "result": "Day 3: Innings Break - England lead by 550 runs",
+  "result": "",
   "team1": "South Africa",
   "team2": "England",
   "team1s": "RSA",
@@ -37,252 +37,242 @@
  },
  "balls": [
   {
-   "k": "t-1797685137411",
-   "innings": 3,
+   "k": "t-1797685536530",
+   "innings": 4,
    "over": 0.0,
-   "txt": "Welcome back for the final session of the day. The South African openers make their way out to the middle and the England players disperse from the huddle. Barring the final session on the opening day, nothing much has gone the hosts' way in this Test. Can they show some resilience",
-   "bat": "ENG",
+   "txt": "Gus Atkinson, right-arm fast medium, comes into the attack",
+   "bat": "MJ Ackerman",
+   "bowl": "Gus Atkinson",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797685536530
+  },
+  {
+   "k": "t-1797685534606",
+   "innings": 4,
+   "over": 0.0,
+   "txt": "Two slips and a gully. Gus Atkinson to start from round the wicket",
+   "bat": "RSA",
    "bowl": "",
    "tags": [],
    "kind": "text",
-   "ts": 1797685137411
+   "ts": 1797685534606
   },
   {
-   "k": "t-1797684620013",
-   "innings": 3,
-   "over": 0.0,
-   "txt": "14:50 Local Time, 12:50 GMT, 18:20 IST: Well, well, England have declared! Seven sessions remain in this Test. South Africa need 551 runs, while England need 10 wickets. We all know who the favourites are! The hosts were bowled out for just 150 yesterday, inside 51 overs. How will they fare in their final innings? We'll find out shortly.",
-   "bat": "ENG",
-   "bowl": "",
-   "tags": [],
-   "kind": "text",
-   "ts": 1797684620013
-  },
-  {
-   "k": "t-1797684023804",
-   "innings": 3,
-   "over": 0.0,
-   "txt": "Most Test hundreds51 - Sachin Tendulkar45 - Jacques Kallis42 - Joe Root41 - Ricky Ponting38 - Kumar Sangakkara37 - Steven Smith",
-   "bat": "ENG",
-   "bowl": "",
-   "tags": [],
-   "kind": "text",
-   "ts": 1797684023804
-  },
-  {
-   "k": "t-1797684019804",
-   "innings": 3,
-   "over": 0.0,
-   "txt": "14:40 Local Time, 12:40 GMT, 18:10 IST | Tea, Day 3: This session - 26 overs | 141 runs | 3 wickets. Joe Root raises his bat as he walks back and he receives a standing ovation from his teammates in the dressing room. Century number 42! It takes him past Ricky Ponting and into the third place on the all-time list of Test centurions. He might have reached the landmark with a streaky boundary, but it's been a chanceless knock from the England captain on a tricky deck. He's upped the ante significantly, scoring 46 runs off his last 23 balls. England's lead is exactly 550. Nortje picked up a couple of wickets and Jofra fell to a half-tracker from Harmer. However, shoulders have started to drop in the South African camp. Will there be a declaration shortly? Or will the Proteas be sent on some more leather hunt? We'll find out shortly...",
-   "bat": "ENG",
-   "bowl": "",
-   "tags": [],
-   "kind": "text",
-   "ts": 1797684019804
-  },
-  {
-   "k": "t-1797684007343",
-   "innings": 3,
-   "over": 0.0,
-   "txt": "Aiden Markram delayed proceedings so that they don't bowl another over.",
-   "bat": "ENG",
-   "bowl": "",
-   "tags": [],
-   "kind": "text",
-   "ts": 1797684007343
-  },
-  {
-   "k": "t-1797683793262",
-   "innings": 3,
-   "over": 0.0,
-   "txt": "Aiden Markram, right-arm off break, comes into the attack",
-   "bat": "Ollie Robinson",
-   "bowl": "Aiden Markram",
-   "tags": [],
-   "kind": "text",
-   "ts": 1797683793262
-  },
-  {
-   "k": "ov-72",
-   "innings": 3,
-   "over": 72.99,
-   "txt": "Over 72 — 0 2 1 1 1 4",
+   "k": "ov-3",
+   "innings": 4,
+   "over": 3.99,
+   "txt": "Over 3 — 0 L1 0 1 2 2",
    "bat": "",
    "bowl": "",
    "tags": [],
    "kind": "over",
-   "runs": 9,
-   "ts": 1797684012020
+   "runs": 6,
+   "ts": 1797686017483
   },
   {
-   "k": "ov-71",
-   "innings": 3,
-   "over": 71.99,
-   "txt": "Over 71 — 1 0 0 1 6 0",
+   "k": "4-3.5",
+   "innings": 4,
+   "over": 3.5,
+   "txt": "Gus Atkinson to Aiden Markram, no run, 136.2 km/h, short of length, Markram hops and taps it to point",
+   "bat": "Aiden Markram",
+   "bowl": "Gus Atkinson",
+   "tags": [],
+   "ts": 1797686238361
+  },
+  {
+   "k": "4-3.4",
+   "innings": 4,
+   "over": 3.4,
+   "txt": "Gus Atkinson to Aiden Markram, no run, 130.6 km/h, extra bounce from a good length outside off, Markram leaves it alone and watches the ball go into the keeper's mitts",
+   "bat": "Aiden Markram",
+   "bowl": "Gus Atkinson",
+   "tags": [],
+   "ts": 1797686201204
+  },
+  {
+   "k": "4-3.3",
+   "innings": 4,
+   "over": 3.3,
+   "txt": "Gus Atkinson to MJ Ackerman, 1 run, 135.8 km/h, back of a length angling in towards leg, good lift and Ackerman does well to play with a loose bottom hand and turn it to backward square leg",
+   "bat": "Marques Ackerman",
+   "bowl": "Gus Atkinson",
+   "tags": [],
+   "ts": 1797686156824
+  },
+  {
+   "k": "4-3.2",
+   "innings": 4,
+   "over": 3.2,
+   "txt": "Gus Atkinson to MJ Ackerman, no run, 137.8 km/h, on a length and angling in, Ackerman moves across, gets forward and then shoulders arms",
+   "bat": "Marques Ackerman",
+   "bowl": "Gus Atkinson",
+   "tags": [],
+   "ts": 1797686116639
+  },
+  {
+   "k": "4-3.1",
+   "innings": 4,
+   "over": 3.1,
+   "txt": "Gus Atkinson to MJ Ackerman, 2 runs, 137.6 km/h, full and angling in, Ackerman gets forward and pushes it straight of wide mid-off for a brace",
+   "bat": "Marques Ackerman",
+   "bowl": "Gus Atkinson",
+   "tags": [],
+   "ts": 1797686084537
+  },
+  {
+   "k": "ov-2",
+   "innings": 4,
+   "over": 2.99,
+   "txt": "Over 2 — 0 0 0 0 0 0",
    "bat": "",
    "bowl": "",
    "tags": [],
    "kind": "over",
-   "runs": 8,
-   "ts": 1797683747407
+   "runs": 0,
+   "ts": 1797685733403
   },
   {
-   "k": "3-71.6",
-   "innings": 3,
-   "over": 71.6,
-   "txt": "Aiden Markram to Joe Root, FOUR, poor delivery to finish the session. Was short and down the leg-side. Joe Root goes on the back foot and pulls it to the right of deep backward square leg for four",
-   "bat": "Joe Root",
-   "bowl": "Aiden Markram",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797684012018
-  },
-  {
-   "k": "3-71.5",
-   "innings": 3,
-   "over": 71.5,
-   "txt": "Aiden Markram to Ollie Robinson, 1 run, cries of catch it by the keeper, but Ollie Robinson has pulled in to the left of deep square leg. The ball falls short of the fielder, who runs across to his left and stops it",
-   "bat": "Ollie Robinson",
-   "bowl": "Aiden Markram",
+   "k": "4-2.6",
+   "innings": 4,
+   "over": 2.6,
+   "txt": "Ollie Robinson to Aiden Markram, 2 runs, closes the bat-face at the right time to work this in-slanter between mid-on and midwicket",
+   "bat": "Aiden Markram",
+   "bowl": "Ollie Robinson",
    "tags": [],
-   "ts": 1797683943179
+   "ts": 1797686017481
   },
   {
-   "k": "3-71.4",
-   "innings": 3,
-   "over": 71.4,
-   "txt": "Aiden Markram to Joe Root, 1 run, tucked off the hips to deep square leg",
-   "bat": "Joe Root",
-   "bowl": "Aiden Markram",
+   "k": "4-2.5",
+   "innings": 4,
+   "over": 2.5,
+   "txt": "Ollie Robinson to Aiden Markram, 2 runs, 130.1 km/h, short of length, leg-lined, neatly tucked through square leg for a brace",
+   "bat": "Aiden Markram",
+   "bowl": "Ollie Robinson",
    "tags": [],
-   "ts": 1797683907169
+   "ts": 1797685973898
   },
   {
-   "k": "3-71.3",
-   "innings": 3,
-   "over": 71.3,
-   "txt": "Aiden Markram to Ollie Robinson, 1 run, off-break down the leg-side. Was short too, Ollie Robinson can't put it away. He clips it behind square on the on-side",
-   "bat": "Ollie Robinson",
-   "bowl": "Aiden Markram",
+   "k": "4-2.4",
+   "innings": 4,
+   "over": 2.4,
+   "txt": "Ollie Robinson to MJ Ackerman, 1 run, 122.4 km/h, shortened length, Ackerman rides the bounce and pushes it to the right of cover and gets off the mark with a brisk single",
+   "bat": "Marques Ackerman",
+   "bowl": "Ollie Robinson",
    "tags": [],
-   "ts": 1797683881224
+   "ts": 1797685926720
   },
   {
-   "k": "3-71.2",
-   "innings": 3,
-   "over": 71.2,
-   "txt": "Aiden Markram to Ollie Robinson, 2 runs, off-break outside off. Ollie Robinson goes for the reverse sweep and hits it fine to third man. Good running ensures the duo get back for a brace",
-   "bat": "Ollie Robinson",
-   "bowl": "Aiden Markram",
+   "k": "4-2.3",
+   "innings": 4,
+   "over": 2.3,
+   "txt": "Ollie Robinson to MJ Ackerman, no run, beaten! From round the wicket, Robinson angles in a length ball and gets it to nibble away. Ackerman shuffles to push at it and misses. Robinson gives a stare to the batter",
+   "bat": "Marques Ackerman",
+   "bowl": "Ollie Robinson",
    "tags": [],
-   "ts": 1797683845292
+   "ts": 1797685881440
   },
   {
-   "k": "3-71.1",
-   "innings": 3,
-   "over": 71.1,
-   "txt": "Aiden Markram to Ollie Robinson, no run, flatter delivery across the right-hander. Ollie Robinson blocks it back on the pitch",
-   "bat": "Ollie Robinson",
-   "bowl": "Aiden Markram",
+   "k": "4-2.2",
+   "innings": 4,
+   "over": 2.2,
+   "txt": "Ollie Robinson to Aiden Markram, leg byes, 1 run, 125.3 km/h, straying onto the pads, Markram is late on the flick, the ball rolls to fine leg off the thigh pad",
+   "bat": "Aiden Markram",
+   "bowl": "Ollie Robinson",
    "tags": [],
-   "ts": 1797683809382
+   "ts": 1797685864440
   },
   {
-   "k": "ov-70",
-   "innings": 3,
-   "over": 70.99,
-   "txt": "Over 70 — N2 0 1 1 2 1 4",
+   "k": "4-2.1",
+   "innings": 4,
+   "over": 2.1,
+   "txt": "Ollie Robinson to Aiden Markram, no run, 124 km/h, bit of extra bounce from a good length, Markram defends from the crease and the bottom hand comes off the bat handle",
+   "bat": "Aiden Markram",
+   "bowl": "Ollie Robinson",
+   "tags": [],
+   "ts": 1797685785647
+  },
+  {
+   "k": "ov-1",
+   "innings": 4,
+   "over": 1.99,
+   "txt": "Over 1 — 0 0 0 0 2 0",
    "bat": "",
    "bowl": "",
    "tags": [],
    "kind": "over",
-   "runs": 12,
-   "ts": 1797683516451
+   "runs": 2,
+   "ts": 1797685468435
   },
   {
-   "k": "3-70.6",
-   "innings": 3,
-   "over": 70.6,
-   "txt": "Simon Harmer to Joe Root, no run, fired in on middle and leg, Joe Root mistimes it back to Simon Harmer",
-   "bat": "Joe Root",
-   "bowl": "Simon Harmer",
+   "k": "4-1.6",
+   "innings": 4,
+   "over": 1.6,
+   "txt": "Gus Atkinson to MJ Ackerman, no run, short ball to end the over and Ackerman ducks under it",
+   "bat": "Marques Ackerman",
+   "bowl": "Gus Atkinson",
    "tags": [],
-   "ts": 1797683747405
+   "ts": 1797685733401
   },
   {
-   "k": "3-70.5",
-   "innings": 3,
-   "over": 70.5,
-   "txt": "Simon Harmer to Joe Root, SIX, good shot. Flighted delivery on middle and leg, Joe Root gets under the ball and slog sweeps it high and handsome over deep mid-wicket. The fielder in the deep watches the ball fly over him and land into the grass banks",
-   "bat": "Joe Root",
-   "bowl": "Simon Harmer",
-   "tags": [
-    "6"
-   ],
-   "ts": 1797683715952
-  },
-  {
-   "k": "3-70.4",
-   "innings": 3,
-   "over": 70.4,
-   "txt": "Simon Harmer to Ollie Robinson, 1 run, tossed up delivery on middle, Ollie Robinson gets low and sweeps it to deep square leg",
-   "bat": "Ollie Robinson",
-   "bowl": "Simon Harmer",
+   "k": "4-1.5",
+   "innings": 4,
+   "over": 1.5,
+   "txt": "Gus Atkinson to MJ Ackerman, no run, 138.9 km/h, pitched up, a big forward press from Ackerman to drive, finds wide mid-off",
+   "bat": "Marques Ackerman",
+   "bowl": "Gus Atkinson",
    "tags": [],
-   "ts": 1797683684802
+   "ts": 1797685695676
   },
   {
-   "k": "3-70.3",
-   "innings": 3,
-   "over": 70.3,
-   "txt": "Simon Harmer to Ollie Robinson, no run, did that come off the bat? Short leg fielder was interested and he dives forward to get and catch it. The ball falls well short. Ollie Robinson goes for the reverse sweep and gets it of the toe end in front of short leg",
-   "bat": "Ollie Robinson",
-   "bowl": "Simon Harmer",
+   "k": "4-1.4",
+   "innings": 4,
+   "over": 1.4,
+   "txt": "Gus Atkinson to MJ Ackerman, no run, 138.2 km/h, Atkinson slips in an inswinging yorker. Don't think Ackerman saw that coming. But he somehow manages to keep it out. He is off-balance as he brings his bat down and luckily gets an inside edge onto the boot. There was a mild query for lbw but the England players knew that there was some wood on it",
+   "bat": "Marques Ackerman",
+   "bowl": "Gus Atkinson",
    "tags": [],
-   "ts": 1797683645090
+   "ts": 1797685651080
   },
   {
-   "k": "3-70.2",
-   "innings": 3,
-   "over": 70.2,
-   "txt": "Simon Harmer to Ollie Robinson, no run, spins into the right-hander. Ollie Robinson defends it to short leg",
-   "bat": "Ollie Robinson",
-   "bowl": "Simon Harmer",
+   "k": "4-1.3",
+   "innings": 4,
+   "over": 1.3,
+   "txt": "Gus Atkinson to MJ Ackerman, no run, 137.2 km/h, Atkinson goes fuller on this occasion, Ackerman takes a step forward before shouldering arms",
+   "bat": "Marques Ackerman",
+   "bowl": "Gus Atkinson",
    "tags": [],
-   "ts": 1797683602555
+   "ts": 1797685611055
   },
   {
-   "k": "3-70.1",
-   "innings": 3,
-   "over": 70.1,
-   "txt": "Simon Harmer to Joe Root, 1 run, rank long hop from the bowler. Joe Root goes for the pull. Hits it in the air, but luckily for him the timing wasn't great and the ball falls short of the deep mid-wicket fielder",
-   "bat": "Joe Root",
-   "bowl": "Simon Harmer",
+   "k": "4-1.2",
+   "innings": 4,
+   "over": 1.2,
+   "txt": "Gus Atkinson to MJ Ackerman, no run, 135.7 km/h, short of a good length, no movement off the deck, Ackerman leaves it alone on line",
+   "bat": "Marques Ackerman",
+   "bowl": "Gus Atkinson",
    "tags": [],
-   "ts": 1797683577304
+   "ts": 1797685579330
   },
   {
-   "k": "3-69.6",
-   "innings": 3,
-   "over": 69.6,
-   "txt": "Marco Jansen to Ollie Robinson, FOUR, Marco Jansen comes round the wicket and bowls it right in the slot. Ollie Robinson lines himself up and hoicks it with the line over mid-on",
-   "bat": "Ollie Robinson",
-   "bowl": "Marco Jansen",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797683516449
-  },
-  {
-   "k": "3-69.5",
-   "innings": 3,
-   "over": 69.5,
-   "txt": "Marco Jansen to Joe Root, 1 run, another short delivery from Marco Jansen. Joe Root reaches out for the pull as the ball was well over his head and goes for the pull. Hits it of the top-edge and the ball falls to no man's land between the keeper and fine leg",
-   "bat": "Joe Root",
-   "bowl": "Marco Jansen",
+   "k": "4-1.1",
+   "innings": 4,
+   "over": 1.1,
+   "txt": "Gus Atkinson to MJ Ackerman, no run, Atkinson starts with an in-angling short of a good length ball down leg, goes past Ackerman's flick",
+   "bat": "Marques Ackerman",
+   "bowl": "Gus Atkinson",
    "tags": [],
-   "ts": 1797683454220
+   "ts": 1797685546775
+  },
+  {
+   "k": "4-0.6",
+   "innings": 4,
+   "over": 0.6,
+   "txt": "Ollie Robinson to Aiden Markram, no run, 127.2 km/h, short of length ball around off, Markram covers the line to keep it out on the off-side",
+   "bat": "Aiden Markram",
+   "bowl": "Ollie Robinson",
+   "tags": [],
+   "ts": 1797685468433
   }
  ],
  "posts": []

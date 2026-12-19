@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-19T18:37:38+05:30",
- "generated_ist": "19 Dec, 06:37 PM IST",
+ "generated": "2026-12-19T18:49:33+05:30",
+ "generated_ist": "19 Dec, 06:49 PM IST",
  "match": {
   "id": "179173",
   "label": "HHNE vs RCBNG",
@@ -8,8 +8,8 @@
   "series": "Indian Softball Cricket League 2026",
   "venue": "Acharya Stadium",
   "city": "Bengaluru",
-  "state": "In Progress",
-  "status": "Real Challengers Bengaluru need 17 runs in 22 balls",
+  "state": "Complete",
+  "status": "Real Challengers Bengaluru won by 5 wkts",
   "start": "5:00 PM",
   "day": "2026-12-19",
   "toss": {
@@ -17,7 +17,7 @@
    "tossWinnerName": "Hima Hawks North East",
    "decision": "Batting"
   },
-  "result": "",
+  "result": "Real Challengers Bengaluru won by 5 wkts",
   "team1": "Real Challengers Bengaluru",
   "team2": "Hima Hawks North East",
   "team1s": "RCBNG",
@@ -36,6 +36,28 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1797686111957",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "18:45 Local Time, 13:15 GMT, 18:45 IST: Match Result : Real Challengers Bengaluru won by 5 wkts",
+   "bat": "RCBNG",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797686111957
+  },
+  {
+   "k": "t-1797685948042",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Srinivas Prasad N, right handed bat, comes to the crease",
+   "bat": "Srinivas Prasad N",
+   "bowl": "Ayan Khan",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797685948042
+  },
   {
    "k": "t-1797685492359",
    "innings": 2,
@@ -81,15 +103,94 @@
    "ts": 1797685384791
   },
   {
-   "k": "t-1797685138292",
+   "k": "ov-7",
    "innings": 2,
-   "over": 0.0,
-   "txt": "S M Sohail Ahmed, right-arm fast medium, comes into the attack",
-   "bat": "Harsha",
+   "over": 7.99,
+   "txt": "Over 7 — 1 4 6 0 0 6",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 17,
+   "ts": 1797686030022
+  },
+  {
+   "k": "ov-6",
+   "innings": 2,
+   "over": 6.99,
+   "txt": "Over 6 — 1 W 0 0 1 4",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 6,
+   "ts": 1797685968700
+  },
+  {
+   "k": "2-6.6",
+   "innings": 2,
+   "over": 6.6,
+   "txt": "S M Sohail Ahmed to C Riteesh, SIX",
+   "bat": "C Riteesh",
+   "bowl": "S M Sohail Ahmed",
+   "tags": [
+    "6"
+   ],
+   "ts": 1797686030020
+  },
+  {
+   "k": "2-6.5",
+   "innings": 2,
+   "over": 6.5,
+   "txt": "S M Sohail Ahmed to C Riteesh, no run",
+   "bat": "C Riteesh",
    "bowl": "S M Sohail Ahmed",
    "tags": [],
-   "kind": "text",
-   "ts": 1797685138292
+   "ts": 1797686011567
+  },
+  {
+   "k": "2-6.4",
+   "innings": 2,
+   "over": 6.4,
+   "txt": "S M Sohail Ahmed to C Riteesh, no run",
+   "bat": "C Riteesh",
+   "bowl": "S M Sohail Ahmed",
+   "tags": [],
+   "ts": 1797686011036
+  },
+  {
+   "k": "2-6.3",
+   "innings": 2,
+   "over": 6.3,
+   "txt": "S M Sohail Ahmed to C Riteesh, SIX",
+   "bat": "C Riteesh",
+   "bowl": "S M Sohail Ahmed",
+   "tags": [
+    "6"
+   ],
+   "ts": 1797685994942
+  },
+  {
+   "k": "2-6.2",
+   "innings": 2,
+   "over": 6.2,
+   "txt": "S M Sohail Ahmed to C Riteesh, FOUR",
+   "bat": "C Riteesh",
+   "bowl": "S M Sohail Ahmed",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797685984890
+  },
+  {
+   "k": "2-6.1",
+   "innings": 2,
+   "over": 6.1,
+   "txt": "S M Sohail Ahmed to Srinivas Prasad N, 1 run",
+   "bat": "Srinivas Prasad N",
+   "bowl": "S M Sohail Ahmed",
+   "tags": [],
+   "ts": 1797685982030
   },
   {
    "k": "ov-5",
@@ -102,6 +203,48 @@
    "kind": "over",
    "runs": 7,
    "ts": 1797685385866
+  },
+  {
+   "k": "2-5.6",
+   "innings": 2,
+   "over": 5.6,
+   "txt": "Ayan Khan to C Riteesh, FOUR",
+   "bat": "C Riteesh",
+   "bowl": "Ayan Khan",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797685968698
+  },
+  {
+   "k": "2-5.5",
+   "innings": 2,
+   "over": 5.5,
+   "txt": "Ayan Khan to Srinivas Prasad N, 1 run",
+   "bat": "Srinivas Prasad N",
+   "bowl": "Ayan Khan",
+   "tags": [],
+   "ts": 1797685963355
+  },
+  {
+   "k": "2-5.4",
+   "innings": 2,
+   "over": 5.4,
+   "txt": "Ayan Khan to Srinivas Prasad N, no run",
+   "bat": "Srinivas Prasad N",
+   "bowl": "Ayan Khan",
+   "tags": [],
+   "ts": 1797685960351
+  },
+  {
+   "k": "2-5.3",
+   "innings": 2,
+   "over": 5.3,
+   "txt": "Ayan Khan to Srinivas Prasad N, no run",
+   "bat": "Srinivas Prasad N",
+   "bowl": "Ayan Khan",
+   "tags": [],
+   "ts": 1797685956179
   },
   {
    "k": "2-5.2",
@@ -126,18 +269,6 @@
    "ts": 1797685466364
   },
   {
-   "k": "ov-4",
-   "innings": 2,
-   "over": 4.99,
-   "txt": "Over 4 — 0 1 0 0 4 1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 6,
-   "ts": 1797684950394
-  },
-  {
    "k": "2-4.6",
    "innings": 2,
    "over": 4.6,
@@ -148,120 +279,6 @@
     "W"
    ],
    "ts": 1797685385864
-  },
-  {
-   "k": "2-4.5",
-   "innings": 2,
-   "over": 4.5,
-   "txt": "S M Sohail Ahmed to C Riteesh, 1 run",
-   "bat": "C Riteesh",
-   "bowl": "S M Sohail Ahmed",
-   "tags": [],
-   "ts": 1797685282421
-  },
-  {
-   "k": "2-4.4",
-   "innings": 2,
-   "over": 4.4,
-   "txt": "S M Sohail Ahmed to C Riteesh, no run",
-   "bat": "C Riteesh",
-   "bowl": "S M Sohail Ahmed",
-   "tags": [],
-   "ts": 1797685192058
-  },
-  {
-   "k": "2-4.3",
-   "innings": 2,
-   "over": 4.3,
-   "txt": "S M Sohail Ahmed to C Riteesh, FOUR",
-   "bat": "C Riteesh",
-   "bowl": "S M Sohail Ahmed",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797685152779
-  },
-  {
-   "k": "2-4.2",
-   "innings": 2,
-   "over": 4.2,
-   "txt": "S M Sohail Ahmed to Harsha, 1 run",
-   "bat": "Harsha",
-   "bowl": "S M Sohail Ahmed",
-   "tags": [],
-   "ts": 1797685145206
-  },
-  {
-   "k": "2-4.1",
-   "innings": 2,
-   "over": 4.1,
-   "txt": "S M Sohail Ahmed to Harsha, no run",
-   "bat": "Harsha",
-   "bowl": "S M Sohail Ahmed",
-   "tags": [],
-   "ts": 1797685139107
-  },
-  {
-   "k": "2-3.6",
-   "innings": 2,
-   "over": 3.6,
-   "txt": "Srimanta Saikia to Harsha, 1 run",
-   "bat": "Harsha",
-   "bowl": "Srimanta Saikia",
-   "tags": [],
-   "ts": 1797684950392
-  },
-  {
-   "k": "2-3.5",
-   "innings": 2,
-   "over": 3.5,
-   "txt": "Srimanta Saikia to Harsha, FOUR",
-   "bat": "Harsha",
-   "bowl": "Srimanta Saikia",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797684906304
-  },
-  {
-   "k": "2-3.4",
-   "innings": 2,
-   "over": 3.4,
-   "txt": "Srimanta Saikia to Harsha, no run",
-   "bat": "Harsha",
-   "bowl": "Srimanta Saikia",
-   "tags": [],
-   "ts": 1797684839581
-  },
-  {
-   "k": "2-3.3",
-   "innings": 2,
-   "over": 3.3,
-   "txt": "Srimanta Saikia to Harsha, no run",
-   "bat": "Harsha",
-   "bowl": "Srimanta Saikia",
-   "tags": [],
-   "ts": 1797684817253
-  },
-  {
-   "k": "2-3.2",
-   "innings": 2,
-   "over": 3.2,
-   "txt": "Srimanta Saikia to C Riteesh, 1 run",
-   "bat": "C Riteesh",
-   "bowl": "Srimanta Saikia",
-   "tags": [],
-   "ts": 1797684816611
-  },
-  {
-   "k": "2-3.1",
-   "innings": 2,
-   "over": 3.1,
-   "txt": "Srimanta Saikia to C Riteesh, no run",
-   "bat": "C Riteesh",
-   "bowl": "Srimanta Saikia",
-   "tags": [],
-   "ts": 1797684722058
   }
  ],
  "posts": []
