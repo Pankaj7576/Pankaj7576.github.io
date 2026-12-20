@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-20T08:03:10+05:30",
- "generated_ist": "20 Dec, 08:03 AM IST",
+ "generated": "2026-12-20T13:57:47+05:30",
+ "generated_ist": "20 Dec, 01:57 PM IST",
  "match": {
   "id": "171890",
   "label": "TIT vs DOL",
@@ -8,8 +8,8 @@
   "series": "CSA Four-Day Series Division One 2026-27",
   "venue": "Kingsmead",
   "city": "Durban",
-  "state": "Stumps",
-  "status": "Day 2: Stumps - Titans lead by 110 runs",
+  "state": "Complete",
+  "status": "Dolphins won by 1 wkt",
   "start": "1:30 PM",
   "day": "2026-12-17",
   "toss": {
@@ -17,7 +17,7 @@
    "tossWinnerName": "Titans",
    "decision": "Batting"
   },
-  "result": "",
+  "result": "Dolphins won by 1 wkt",
   "team1": "Dolphins",
   "team2": "Titans",
   "team1s": "DOL",
@@ -36,6 +36,28 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1797745495358",
+   "innings": 4,
+   "over": 0.0,
+   "txt": "Match result: Dolphins won by 1 wicket",
+   "bat": "DOL",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797745495358
+  },
+  {
+   "k": "t-1797744970472",
+   "innings": 3,
+   "over": 0.0,
+   "txt": "Innings break: Titans 274 all-out, lead by 172 runs",
+   "bat": "TIT",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797744970472
+  },
   {
    "k": "t-1797654980822",
    "innings": 3,

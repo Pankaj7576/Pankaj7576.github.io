@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-20T08:03:16+05:30",
- "generated_ist": "20 Dec, 08:03 AM IST",
+ "generated": "2026-12-20T13:58:23+05:30",
+ "generated_ist": "20 Dec, 01:58 PM IST",
  "match": {
   "id": "172120",
   "label": "BOR vs ESTORM",
@@ -8,8 +8,8 @@
   "series": "CSA Three-Day Series Division Two 2026-27",
   "venue": "Buffalo Park",
   "city": "East London",
-  "state": "Stumps",
-  "status": "Day 2: Stumps - Border lead by 153 runs",
+  "state": "Complete",
+  "status": "Match drawn",
   "start": "1:30 PM",
   "day": "2026-12-17",
   "toss": {
@@ -17,7 +17,7 @@
    "tossWinnerName": "Eastern Storm",
    "decision": "Bowling"
   },
-  "result": "",
+  "result": "Match drawn",
   "team1": "Border",
   "team2": "Eastern Storm",
   "team1s": "BOR",
@@ -36,6 +36,28 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1797746394815",
+   "innings": 4,
+   "over": 0.0,
+   "txt": "Match result: Match drawn",
+   "bat": "ESTORM",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797746394815
+  },
+  {
+   "k": "t-1797746071078",
+   "innings": 3,
+   "over": 0.0,
+   "txt": "Innings break: Border 159 all-out, lead by 205 runs",
+   "bat": "BOR",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797746071078
+  },
   {
    "k": "t-1797666097384",
    "innings": 3,
