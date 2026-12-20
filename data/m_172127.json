@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-20T08:03:19+05:30",
- "generated_ist": "20 Dec, 08:03 AM IST",
+ "generated": "2026-12-20T14:00:23+05:30",
+ "generated_ist": "20 Dec, 02:00 PM IST",
  "match": {
   "id": "172127",
   "label": "NCAPE vs KZNIN",
@@ -8,8 +8,8 @@
   "series": "CSA Three-Day Series Division Two 2026-27",
   "venue": "Diamond Oval",
   "city": "Kimberley",
-  "state": "Stumps",
-  "status": "Day 2: Stumps - KwaZulu-Natal Inland Tuskers lead by 65 runs",
+  "state": "Complete",
+  "status": "Match drawn",
   "start": "1:30 PM",
   "day": "2026-12-17",
   "toss": {
@@ -17,7 +17,7 @@
    "tossWinnerName": "Northern Cape",
    "decision": "Batting"
   },
-  "result": "",
+  "result": "Match drawn",
   "team1": "Northern Cape",
   "team2": "KwaZulu-Natal Inland Tuskers",
   "team1s": "NCAPE",
@@ -36,6 +36,28 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1797747179391",
+   "innings": 3,
+   "over": 0.0,
+   "txt": "Match result: Match drawn",
+   "bat": "NCAPE",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797747179391
+  },
+  {
+   "k": "t-1797746696947",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Innings break: KwaZulu-Natal Inland 269 all-out, lead by 94 runs",
+   "bat": "KZNIN",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797746696947
+  },
   {
    "k": "t-1797666661956",
    "innings": 2,
