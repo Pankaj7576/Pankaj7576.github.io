@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-20T13:57:05+05:30",
- "generated_ist": "20 Dec, 01:57 PM IST",
+ "generated": "2026-12-20T14:07:24+05:30",
+ "generated_ist": "20 Dec, 02:07 PM IST",
  "match": {
   "id": "180865",
   "label": "INDWU19 vs SLWU19",
@@ -8,7 +8,7 @@
   "series": "ACC Women's U19 Asia Cup 2026",
   "venue": "ICC Academy Ground No 2",
   "city": "Dubai",
-  "state": "Toss",
+  "state": "In Progress",
   "status": "Sri Lanka Women U19 opt to bowl",
   "start": "2:00 PM",
   "day": "2026-12-20",
@@ -36,6 +36,39 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1797755815862",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Chamodhi Herath, right-arm off break, comes into the attack",
+   "bat": "Ira Jadhav",
+   "bowl": "Chamodhi Herath",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797755815862
+  },
+  {
+   "k": "t-1797755640766",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Deeya Yadav and Ira Jadhav are at the crease. Deeya Yadav is on strike. Chamudi Praboda will open the attack",
+   "bat": "INDWU19",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797755640766
+  },
+  {
+   "k": "t-1797755252400",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Sri Lanka Women U19 (Playing XI): Sanjana Kavindi, Vimoksha Balasuriya, Nethagi Isuranjali(w), Limansa Thilakarathna, Danodya Sewmini, Umayangana Peiris, Chamudi Praboda(c), Shashini Gimhani, Aseni Thalagune, Chamodhi Herath, Pramudi Methsara",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797755252400
+  },
   {
    "k": "t-1797755139099",
    "innings": 1,
@@ -79,6 +112,90 @@
    "tags": [],
    "kind": "text",
    "ts": 1797681709006
+  },
+  {
+   "k": "ov-1",
+   "innings": 1,
+   "over": 1.99,
+   "txt": "Over 1 — 1 0 0 4 0 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 6,
+   "ts": 1797755744184
+  },
+  {
+   "k": "1-1.1",
+   "innings": 1,
+   "over": 1.1,
+   "txt": "Chamodhi Herath to Ira Jadhav, 1 run",
+   "bat": "Ira Jadhav",
+   "bowl": "Chamodhi Herath",
+   "tags": [],
+   "ts": 1797755818214
+  },
+  {
+   "k": "1-0.6",
+   "innings": 1,
+   "over": 0.6,
+   "txt": "Chamudi Praboda to Ira Jadhav, 1 run",
+   "bat": "Ira Jadhav",
+   "bowl": "Chamudi Praboda",
+   "tags": [],
+   "ts": 1797755744182
+  },
+  {
+   "k": "1-0.5",
+   "innings": 1,
+   "over": 0.5,
+   "txt": "Chamudi Praboda to Ira Jadhav, no run",
+   "bat": "Ira Jadhav",
+   "bowl": "Chamudi Praboda",
+   "tags": [],
+   "ts": 1797755714965
+  },
+  {
+   "k": "1-0.4",
+   "innings": 1,
+   "over": 0.4,
+   "txt": "Chamudi Praboda to Ira Jadhav, FOUR",
+   "bat": "Ira Jadhav",
+   "bowl": "Chamudi Praboda",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797755676807
+  },
+  {
+   "k": "1-0.3",
+   "innings": 1,
+   "over": 0.3,
+   "txt": "Chamudi Praboda to Ira Jadhav, no run",
+   "bat": "Ira Jadhav",
+   "bowl": "Chamudi Praboda",
+   "tags": [],
+   "ts": 1797755645712
+  },
+  {
+   "k": "1-0.2",
+   "innings": 1,
+   "over": 0.2,
+   "txt": "Chamudi Praboda to Ira Jadhav, no run",
+   "bat": "Ira Jadhav",
+   "bowl": "Chamudi Praboda",
+   "tags": [],
+   "ts": 1797755645362
+  },
+  {
+   "k": "1-0.1",
+   "innings": 1,
+   "over": 0.1,
+   "txt": "Chamudi Praboda to Deeya Yadav, 1 run",
+   "bat": "Deeya Yadav",
+   "bowl": "Chamudi Praboda",
+   "tags": [],
+   "ts": 1797755644640
   }
  ],
  "posts": []
