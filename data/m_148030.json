@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-20T14:22:51+05:30",
- "generated_ist": "20 Dec, 02:22 PM IST",
+ "generated": "2026-12-20T14:34:39+05:30",
+ "generated_ist": "20 Dec, 02:34 PM IST",
  "match": {
   "id": "148030",
   "label": "ENG vs RSA",
@@ -9,7 +9,7 @@
   "venue": "The Wanderers Stadium",
   "city": "Johannesburg",
   "state": "In Progress",
-  "status": "Day 4: 1st Session - South Africa need 358 runs",
+  "status": "Day 4: 1st Session - South Africa need 351 runs",
   "start": "1:30 PM",
   "day": "2026-12-17",
   "toss": {
@@ -37,27 +37,224 @@
  },
  "balls": [
   {
-   "k": "t-1797756515098",
+   "k": "t-1797756981905",
    "innings": 4,
    "over": 0.0,
-   "txt": "Slip and silly mid-on in place",
+   "txt": "Dan Lawrence [8.0-1-48-1] is back into the attack",
+   "bat": "Temba Bavuma",
+   "bowl": "Dan Lawrence",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797756981905
+  },
+  {
+   "k": "t-1797756958694",
+   "innings": 4,
+   "over": 0.0,
+   "txt": "Spin time. A slip and short leg in place",
    "bat": "RSA",
    "bowl": "",
    "tags": [],
    "kind": "text",
-   "ts": 1797756515098
+   "ts": 1797756958694
   },
   {
-   "k": "ov-40",
+   "k": "ov-43",
    "innings": 4,
-   "over": 40.99,
-   "txt": "Over 40 — 0 0 2 0 0 0",
+   "over": 43.99,
+   "txt": "Over 43 — 0 0 0 0 0 0",
    "bat": "",
    "bowl": "",
    "tags": [],
    "kind": "over",
-   "runs": 2,
-   "ts": 1797756606431
+   "runs": 0,
+   "ts": 1797757406320
+  },
+  {
+   "k": "ov-42",
+   "innings": 4,
+   "over": 42.99,
+   "txt": "Over 42 — 1 1 0 0 4 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 7,
+   "ts": 1797757147518
+  },
+  {
+   "k": "4-42.6",
+   "innings": 4,
+   "over": 42.6,
+   "txt": "Ollie Robinson to Temba Bavuma, no run, 127.4 km/h, shortish ball, Bavuma hops and blocks it into off",
+   "bat": "Temba Bavuma",
+   "bowl": "Ollie Robinson",
+   "tags": [],
+   "ts": 1797757406318
+  },
+  {
+   "k": "4-42.5",
+   "innings": 4,
+   "over": 42.5,
+   "txt": "Ollie Robinson to Temba Bavuma, no run, 123.3 km/h, short of length, back and across movement from Bavuma to block it back to the bowler",
+   "bat": "Temba Bavuma",
+   "bowl": "Ollie Robinson",
+   "tags": [],
+   "ts": 1797757367600
+  },
+  {
+   "k": "4-42.4",
+   "innings": 4,
+   "over": 42.4,
+   "txt": "Ollie Robinson to Temba Bavuma, no run, 127.7 km/h, wide of the crease, full and angled in, driven to mid-on",
+   "bat": "Temba Bavuma",
+   "bowl": "Ollie Robinson",
+   "tags": [],
+   "ts": 1797757329572
+  },
+  {
+   "k": "4-42.3",
+   "innings": 4,
+   "over": 42.3,
+   "txt": "Ollie Robinson to Temba Bavuma, no run, 126.6 km/h, very full outside off, Bavuma miscues the drive to mid-off",
+   "bat": "Temba Bavuma",
+   "bowl": "Ollie Robinson",
+   "tags": [],
+   "ts": 1797757293551
+  },
+  {
+   "k": "4-42.2",
+   "innings": 4,
+   "over": 42.2,
+   "txt": "Ollie Robinson to Temba Bavuma, no run, 126 km/h, fuller and angling in towards off, Bavuma gets forward and to knock it to short midwicket",
+   "bat": "Temba Bavuma",
+   "bowl": "Ollie Robinson",
+   "tags": [],
+   "ts": 1797757255274
+  },
+  {
+   "k": "4-42.1",
+   "innings": 4,
+   "over": 42.1,
+   "txt": "Ollie Robinson to Temba Bavuma, no run, 123.6 km/h, length ball, blocked to cover off the back foot",
+   "bat": "Temba Bavuma",
+   "bowl": "Ollie Robinson",
+   "tags": [],
+   "ts": 1797757204986
+  },
+  {
+   "k": "ov-41",
+   "innings": 4,
+   "over": 41.99,
+   "txt": "Over 41 — 4 0 0 0 0 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 4,
+   "ts": 1797756888461
+  },
+  {
+   "k": "4-41.6",
+   "innings": 4,
+   "over": 41.6,
+   "txt": "Dan Lawrence to Temba Bavuma, 1 run, 87.5 km/h, slow spin, Bavuma has ample time on the back foot to turn it to square leg. The single brings up South Africa's 200",
+   "bat": "Temba Bavuma",
+   "bowl": "Dan Lawrence",
+   "tags": [],
+   "ts": 1797757147516
+  },
+  {
+   "k": "4-41.5",
+   "innings": 4,
+   "over": 41.5,
+   "txt": "Dan Lawrence to Temba Bavuma, FOUR, 85.4 km/h, a drag down and the line is outside leg as well. May not have bounced much but Bavuma quickly rocks back and pivots to pull it square of the man at 45",
+   "bat": "Temba Bavuma",
+   "bowl": "Dan Lawrence",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797757116307
+  },
+  {
+   "k": "4-41.4",
+   "innings": 4,
+   "over": 41.4,
+   "txt": "Dan Lawrence to Temba Bavuma, no run, 89.4 km/h, over the wicket now, leg-lined length ball, glanced to short fine leg",
+   "bat": "Temba Bavuma",
+   "bowl": "Dan Lawrence",
+   "tags": [],
+   "ts": 1797757063998
+  },
+  {
+   "k": "4-41.3",
+   "innings": 4,
+   "over": 41.3,
+   "txt": "Dan Lawrence to Temba Bavuma, no run, 87 km/h, Bavuma gets forward and wrists this full ball to short midwicket and Duckett has a shy at the bowler's end. No harm done",
+   "bat": "Temba Bavuma",
+   "bowl": "Dan Lawrence",
+   "tags": [],
+   "ts": 1797757031487
+  },
+  {
+   "k": "4-41.2",
+   "innings": 4,
+   "over": 41.2,
+   "txt": "Dan Lawrence to Wiaan Mulder, 1 run, 86.5 km/h, Mulder clips this full ball on leg through midwicket",
+   "bat": "Wiaan Mulder",
+   "bowl": "Dan Lawrence",
+   "tags": [],
+   "ts": 1797757009279
+  },
+  {
+   "k": "4-41.1",
+   "innings": 4,
+   "over": 41.1,
+   "txt": "Dan Lawrence to Temba Bavuma, 1 run, 87.6 km/h, round the wicket, tossed up ball, very full and Bavuma knocks it to deep-ish mid-on for a quick single",
+   "bat": "Temba Bavuma",
+   "bowl": "Dan Lawrence",
+   "tags": [],
+   "ts": 1797756984008
+  },
+  {
+   "k": "4-40.6",
+   "innings": 4,
+   "over": 40.6,
+   "txt": "Ollie Robinson to Wiaan Mulder, no run, 126.3 km/h, slightly fuller, Mulder bunts it to mid-on",
+   "bat": "Wiaan Mulder",
+   "bowl": "Ollie Robinson",
+   "tags": [],
+   "ts": 1797756888459
+  },
+  {
+   "k": "4-40.5",
+   "innings": 4,
+   "over": 40.5,
+   "txt": "Ollie Robinson to Wiaan Mulder, no run, 127 km/h, Robinson is bowling it in the right channels. Nibbles in a shade from a length and a forward-pressing Mulder defends it off the inner edge",
+   "bat": "Wiaan Mulder",
+   "bowl": "Ollie Robinson",
+   "tags": [],
+   "ts": 1797756848404
+  },
+  {
+   "k": "4-40.4",
+   "innings": 4,
+   "over": 40.4,
+   "txt": "Ollie Robinson to Wiaan Mulder, no run, 127 km/h, another in-seamer, Mulder turns it to short midwicket",
+   "bat": "Wiaan Mulder",
+   "bowl": "Ollie Robinson",
+   "tags": [],
+   "ts": 1797756810567
+  },
+  {
+   "k": "4-40.3",
+   "innings": 4,
+   "over": 40.3,
+   "txt": "Ollie Robinson to Wiaan Mulder, no run, 126.3 km/h, loud appeal for lbw, turned down by Nitin Menon. Root has a chat with his teammates and decides not to review. Nips in a shade from a length, Mulder is half-forward to defend and UltraEdge shows that he got an inside edge onto the pad",
+   "bat": "Wiaan Mulder",
+   "bowl": "Ollie Robinson",
+   "tags": [],
+   "ts": 1797756766687
   },
   {
    "k": "4-40.2",
@@ -68,212 +265,6 @@
    "bowl": "Ollie Robinson",
    "tags": [],
    "ts": 1797756707246
-  },
-  {
-   "k": "4-40.1",
-   "innings": 4,
-   "over": 40.1,
-   "txt": "Ollie Robinson to Wiaan Mulder, FOUR, top shot to get off the mark! 130.4 km/h, pitched up by Robinson and Mulder presses forward to play a textbook drive and beats mid-off to his left",
-   "bat": "Wiaan Mulder",
-   "bowl": "Ollie Robinson",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797756670059
-  },
-  {
-   "k": "ov-39",
-   "innings": 4,
-   "over": 39.99,
-   "txt": "Over 39 — 0 0 0 1 0 0",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 1,
-   "ts": 1797756300452
-  },
-  {
-   "k": "4-39.6",
-   "innings": 4,
-   "over": 39.6,
-   "txt": "Gus Atkinson to Temba Bavuma, no run, 136.6 km/h, defensively turns this short of length ball to midwicket",
-   "bat": "Temba Bavuma",
-   "bowl": "Gus Atkinson",
-   "tags": [],
-   "ts": 1797756606429
-  },
-  {
-   "k": "4-39.5",
-   "innings": 4,
-   "over": 39.5,
-   "txt": "Gus Atkinson to Temba Bavuma, no run, 136.1 km/h, Bavuma in on the shuffle to turn this length ball into the leg-side, finds mid-on",
-   "bat": "Temba Bavuma",
-   "bowl": "Gus Atkinson",
-   "tags": [],
-   "ts": 1797756552847
-  },
-  {
-   "k": "4-39.4",
-   "innings": 4,
-   "over": 39.4,
-   "txt": "Gus Atkinson to Temba Bavuma, no run, 136.8 km/h, back and across movement from Bavuma to block this short of a good length ball into the off-side",
-   "bat": "Temba Bavuma",
-   "bowl": "Gus Atkinson",
-   "tags": [],
-   "ts": 1797756519507
-  },
-  {
-   "k": "4-39.3",
-   "innings": 4,
-   "over": 39.3,
-   "txt": "Gus Atkinson to Temba Bavuma, 2 runs, 135 km/h, back of a length outside off, Bavuma gets on top of the bounce and punches it to the right of gully",
-   "bat": "Temba Bavuma",
-   "bowl": "Gus Atkinson",
-   "tags": [],
-   "ts": 1797756458740
-  },
-  {
-   "k": "4-39.2",
-   "innings": 4,
-   "over": 39.2,
-   "txt": "Gus Atkinson to Temba Bavuma, no run, 133 km/h, driven on the rise, but straight to Duckett at short cover",
-   "bat": "Temba Bavuma",
-   "bowl": "Gus Atkinson",
-   "tags": [],
-   "ts": 1797756402475
-  },
-  {
-   "k": "4-39.1",
-   "innings": 4,
-   "over": 39.1,
-   "txt": "Gus Atkinson to Temba Bavuma, no run, 136.3 km/h, short of a good length ball with the keeper up, Bavuma defends off the back foot",
-   "bat": "Temba Bavuma",
-   "bowl": "Gus Atkinson",
-   "tags": [],
-   "ts": 1797756362017
-  },
-  {
-   "k": "ov-38",
-   "innings": 4,
-   "over": 38.99,
-   "txt": "Over 38 — 0 0 0 0 0 1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 1,
-   "ts": 1797756006254
-  },
-  {
-   "k": "4-38.6",
-   "innings": 4,
-   "over": 38.6,
-   "txt": "Ollie Robinson to Wiaan Mulder, no run, 125.3 km/h, full and that's been driven to mid-off",
-   "bat": "Wiaan Mulder",
-   "bowl": "Ollie Robinson",
-   "tags": [],
-   "ts": 1797756300450
-  },
-  {
-   "k": "4-38.5",
-   "innings": 4,
-   "over": 38.5,
-   "txt": "Ollie Robinson to Wiaan Mulder, no run, 130.9 km/h, over the wicket to Mulder, length ball angling in, blocked solidly",
-   "bat": "Wiaan Mulder",
-   "bowl": "Ollie Robinson",
-   "tags": [],
-   "ts": 1797756259603
-  },
-  {
-   "k": "4-38.4",
-   "innings": 4,
-   "over": 38.4,
-   "txt": "Ollie Robinson to Temba Bavuma, 1 run, 127 km/h, length ball just outside off, Bavuma drops it in front of cover for a quick single",
-   "bat": "Temba Bavuma",
-   "bowl": "Ollie Robinson",
-   "tags": [],
-   "ts": 1797756218997
-  },
-  {
-   "k": "4-38.3",
-   "innings": 4,
-   "over": 38.3,
-   "txt": "Ollie Robinson to Temba Bavuma, no run, 125.7 km/h, Robinson from round the wicket now. Angling away outside off and Bavuma has a wild slash at it. Bounces more than he expects and goes over the blade",
-   "bat": "Temba Bavuma",
-   "bowl": "Ollie Robinson",
-   "tags": [],
-   "ts": 1797756172022
-  },
-  {
-   "k": "4-38.2",
-   "innings": 4,
-   "over": 38.2,
-   "txt": "Ollie Robinson to Temba Bavuma, no run, 122.5 km/h, slanted into the right-hander, Bavuma hops across to block",
-   "bat": "Temba Bavuma",
-   "bowl": "Ollie Robinson",
-   "tags": [],
-   "ts": 1797756127102
-  },
-  {
-   "k": "4-38.1",
-   "innings": 4,
-   "over": 38.1,
-   "txt": "Ollie Robinson to Temba Bavuma, no run, 129.2 km/h, fuller than a length with two slips and a gully in place, blocked off the front foot",
-   "bat": "Temba Bavuma",
-   "bowl": "Ollie Robinson",
-   "tags": [],
-   "ts": 1797756070876
-  },
-  {
-   "k": "4-37.6",
-   "innings": 4,
-   "over": 37.6,
-   "txt": "Gus Atkinson to Temba Bavuma, 1 run, 'catch,' is the cry from the men behind the stumps. Fullish ball and Bavuma pushed it uppishly. Goes exactly between the bowler and the silly mid-off fielder",
-   "bat": "Temba Bavuma",
-   "bowl": "Gus Atkinson",
-   "tags": [],
-   "ts": 1797756006252
-  },
-  {
-   "k": "4-37.5",
-   "innings": 4,
-   "over": 37.5,
-   "txt": "Gus Atkinson to Temba Bavuma, no run, 136.2 km/h, back of a length, Bavuma stands tall in his defence",
-   "bat": "Temba Bavuma",
-   "bowl": "Gus Atkinson",
-   "tags": [],
-   "ts": 1797755996105
-  },
-  {
-   "k": "4-37.4",
-   "innings": 4,
-   "over": 37.4,
-   "txt": "Gus Atkinson to Temba Bavuma, no run, 136.8 km/h, fraction short, Bavuma turns it to midwicket",
-   "bat": "Temba Bavuma",
-   "bowl": "Gus Atkinson",
-   "tags": [],
-   "ts": 1797755918953
-  },
-  {
-   "k": "4-37.3",
-   "innings": 4,
-   "over": 37.3,
-   "txt": "Gus Atkinson to Temba Bavuma, no run, 132.8 km/h, length ball, Bavuma shuffles and taps it into off",
-   "bat": "Temba Bavuma",
-   "bowl": "Gus Atkinson",
-   "tags": [],
-   "ts": 1797755880844
-  },
-  {
-   "k": "4-37.2",
-   "innings": 4,
-   "over": 37.2,
-   "txt": "Gus Atkinson to Temba Bavuma, no run, 135.3 km/h, fuller ball, Bavuma defends it towards midwicket",
-   "bat": "Temba Bavuma",
-   "bowl": "Gus Atkinson",
-   "tags": [],
-   "ts": 1797755835867
   }
  ],
  "posts": []
