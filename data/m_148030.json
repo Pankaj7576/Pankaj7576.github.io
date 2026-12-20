@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-20T14:02:06+05:30",
- "generated_ist": "20 Dec, 02:02 PM IST",
+ "generated": "2026-12-20T14:12:24+05:30",
+ "generated_ist": "20 Dec, 02:12 PM IST",
  "match": {
   "id": "148030",
   "label": "ENG vs RSA",
@@ -9,7 +9,7 @@
   "venue": "The Wanderers Stadium",
   "city": "Johannesburg",
   "state": "In Progress",
-  "status": "Day 4: 1st Session - South Africa need 366 runs",
+  "status": "Day 4: 1st Session - South Africa need 365 runs",
   "start": "1:30 PM",
   "day": "2026-12-17",
   "toss": {
@@ -37,6 +37,39 @@
  },
  "balls": [
   {
+   "k": "t-1797755687983",
+   "innings": 4,
+   "over": 0.0,
+   "txt": "Wiaan Mulder, right handed bat, comes to the crease",
+   "bat": "Wiaan Mulder",
+   "bowl": "Ollie Robinson",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797755687983
+  },
+  {
+   "k": "t-1797755626788",
+   "innings": 4,
+   "over": 0.0,
+   "txt": "Ollie Robinson to MJ Ackerman, THATS OUT!! Lbw!!",
+   "bat": "MJ Ackerman",
+   "bowl": "Ollie Robinson",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797755626788
+  },
+  {
+   "k": "t-1797755578731",
+   "innings": 4,
+   "over": 0.0,
+   "txt": "DRS taken by South Africa. Original decision is out, final decision is out. Review lost",
+   "bat": "RSA",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797755578731
+  },
+  {
    "k": "t-1797755368898",
    "innings": 4,
    "over": 0.0,
@@ -46,6 +79,110 @@
    "tags": [],
    "kind": "text",
    "ts": 1797755368898
+  },
+  {
+   "k": "ov-38",
+   "innings": 4,
+   "over": 38.99,
+   "txt": "Over 38 — 0 0 0 0 0 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 1,
+   "ts": 1797756006254
+  },
+  {
+   "k": "4-38.2",
+   "innings": 4,
+   "over": 38.2,
+   "txt": "Ollie Robinson to Temba Bavuma, no run",
+   "bat": "Temba Bavuma",
+   "bowl": "Ollie Robinson",
+   "tags": [],
+   "ts": 1797756127102
+  },
+  {
+   "k": "4-38.1",
+   "innings": 4,
+   "over": 38.1,
+   "txt": "Ollie Robinson to Temba Bavuma, no run, 129.2 km/h, fuller than a length with two slips and a gully in place, blocked off the front foot",
+   "bat": "Temba Bavuma",
+   "bowl": "Ollie Robinson",
+   "tags": [],
+   "ts": 1797756070876
+  },
+  {
+   "k": "ov-37",
+   "innings": 4,
+   "over": 37.99,
+   "txt": "Over 37 — 6 0 0 0 W 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 6,
+   "ts": 1797755745383
+  },
+  {
+   "k": "4-37.6",
+   "innings": 4,
+   "over": 37.6,
+   "txt": "Gus Atkinson to Temba Bavuma, 1 run, 'catch,' is the cry from the men behind the stumps. Fullish ball and Bavuma pushed it uppishly. Goes exactly between the bowler and the silly mid-off fielder",
+   "bat": "Temba Bavuma",
+   "bowl": "Gus Atkinson",
+   "tags": [],
+   "ts": 1797756006252
+  },
+  {
+   "k": "4-37.5",
+   "innings": 4,
+   "over": 37.5,
+   "txt": "Gus Atkinson to Temba Bavuma, no run, 136.2 km/h, back of a length, Bavuma stands tall in his defence",
+   "bat": "Temba Bavuma",
+   "bowl": "Gus Atkinson",
+   "tags": [],
+   "ts": 1797755996105
+  },
+  {
+   "k": "4-37.4",
+   "innings": 4,
+   "over": 37.4,
+   "txt": "Gus Atkinson to Temba Bavuma, no run, 136.8 km/h, fraction short, Bavuma turns it to midwicket",
+   "bat": "Temba Bavuma",
+   "bowl": "Gus Atkinson",
+   "tags": [],
+   "ts": 1797755918953
+  },
+  {
+   "k": "4-37.3",
+   "innings": 4,
+   "over": 37.3,
+   "txt": "Gus Atkinson to Temba Bavuma, no run, 132.8 km/h, length ball, Bavuma shuffles and taps it into off",
+   "bat": "Temba Bavuma",
+   "bowl": "Gus Atkinson",
+   "tags": [],
+   "ts": 1797755880844
+  },
+  {
+   "k": "4-37.2",
+   "innings": 4,
+   "over": 37.2,
+   "txt": "Gus Atkinson to Temba Bavuma, no run, 135.3 km/h, fuller ball, Bavuma defends it towards midwicket",
+   "bat": "Temba Bavuma",
+   "bowl": "Gus Atkinson",
+   "tags": [],
+   "ts": 1797755835867
+  },
+  {
+   "k": "4-37.1",
+   "innings": 4,
+   "over": 37.1,
+   "txt": "Gus Atkinson to Temba Bavuma, no run, 133.8 km/h, back of a length, defended off the back foot",
+   "bat": "Temba Bavuma",
+   "bowl": "Gus Atkinson",
+   "tags": [],
+   "ts": 1797755796962
   },
   {
    "k": "ov-36",
@@ -60,10 +197,42 @@
    "ts": 1797755305062
   },
   {
+   "k": "4-36.6",
+   "innings": 4,
+   "over": 36.6,
+   "txt": "Ollie Robinson to Wiaan Mulder, no run, beaten first ball! Good length holding its line outside off, Mulder pokes and the ball beats the outside edge",
+   "bat": "Wiaan Mulder",
+   "bowl": "Ollie Robinson",
+   "tags": [],
+   "ts": 1797755745381
+  },
+  {
+   "k": "4-36.5",
+   "innings": 4,
+   "over": 36.5,
+   "txt": "Ollie Robinson to MJ Ackerman, out Lbw!! Marques Ackerman has been adjudged lbw! He isn't interested in reviewing but Bavuma persuades him to send it upstairs. Three reds on HawkEye and England get the centurion. Very full ball at 125.7 km/h, very close to a yorker, a shuffling Ackerman misses the flick and is rapped low on the front pad adjacent to the middle-stump. UltraEdge confirms no inside edge and ball-tracking shows it to be crashing into middle and off. Too many risks taken in this over and he perishes. Walks off to a standing ovation from the Wanderers crowd. As he makes his way up the tunnel steps towards the dressing room, he gives the advertising panel covering the staircase an angry thump with his right forearm. MJ Ackerman lbw b Ollie Robinson 124(122) [4s-18 6s-3]",
+   "bat": "MJ Ackerman",
+   "bowl": "Ollie Robinson",
+   "tags": [
+    "W"
+   ],
+   "ts": 1797755627580
+  },
+  {
+   "k": "4-36.4",
+   "innings": 4,
+   "over": 36.4,
+   "txt": "Ollie Robinson to MJ Ackerman, no run, third time he's attempted the scoop shot, hasn't put bat on ball even once. Full outside off, misses",
+   "bat": "Marques Ackerman",
+   "bowl": "Ollie Robinson",
+   "tags": [],
+   "ts": 1797755513740
+  },
+  {
    "k": "4-36.3",
    "innings": 4,
    "over": 36.3,
-   "txt": "Ollie Robinson to MJ Ackerman, no run",
+   "txt": "Ollie Robinson to MJ Ackerman, no run, 130.8 km/h, walks across and flicks this low full toss straight to midwicket",
    "bat": "Marques Ackerman",
    "bowl": "Ollie Robinson",
    "tags": [],
@@ -92,18 +261,6 @@
    "ts": 1797755381617
   },
   {
-   "k": "ov-35",
-   "innings": 4,
-   "over": 35.99,
-   "txt": "Over 35 — 1 0 0 N 0 0 N 0",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 3,
-   "ts": 1797755050871
-  },
-  {
    "k": "4-35.6",
    "innings": 4,
    "over": 35.6,
@@ -122,128 +279,6 @@
    "bowl": "Gus Atkinson",
    "tags": [],
    "ts": 1797755280714
-  },
-  {
-   "k": "4-35.4",
-   "innings": 4,
-   "over": 35.4,
-   "txt": "Gus Atkinson to Temba Bavuma, no run, 139.1 km/h, full ball, blocked to the left of the bowler, rolls to mid-off",
-   "bat": "Temba Bavuma",
-   "bowl": "Gus Atkinson",
-   "tags": [],
-   "ts": 1797755213369
-  },
-  {
-   "k": "4-35.3",
-   "innings": 4,
-   "over": 35.3,
-   "txt": "Gus Atkinson to Temba Bavuma, no run, 136.6 km/h, fraction short, Bavuma stands tall to push it into the off-side and gets an inside edge that rolls towards midwicket",
-   "bat": "Temba Bavuma",
-   "bowl": "Gus Atkinson",
-   "tags": [],
-   "ts": 1797755175190
-  },
-  {
-   "k": "4-35.2",
-   "innings": 4,
-   "over": 35.2,
-   "txt": "Gus Atkinson to Temba Bavuma, no run, 134.7 km/h, similar ball, Bavuma defends to mid-on",
-   "bat": "Temba Bavuma",
-   "bowl": "Gus Atkinson",
-   "tags": [],
-   "ts": 1797755138324
-  },
-  {
-   "k": "4-35.1",
-   "innings": 4,
-   "over": 35.1,
-   "txt": "Gus Atkinson to Temba Bavuma, no run, fullish ball angling in, Bavuma push-drives to mid-on",
-   "bat": "Temba Bavuma",
-   "bowl": "Gus Atkinson",
-   "tags": [],
-   "ts": 1797755100733
-  },
-  {
-   "k": "ov-34",
-   "innings": 4,
-   "over": 34.99,
-   "txt": "Over 34 — 0 6 0 0 0 0",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 6,
-   "ts": 1797754690702
-  },
-  {
-   "k": "4-34.6",
-   "innings": 4,
-   "over": 34.6,
-   "txt": "Ollie Robinson to MJ Ackerman, no run, 128.7 km/h, fuller and wide of off, Ackerman shoulders arms",
-   "bat": "Marques Ackerman",
-   "bowl": "Ollie Robinson",
-   "tags": [],
-   "ts": 1797755050869
-  },
-  {
-   "k": "4-34.5",
-   "innings": 4,
-   "over": 34.5,
-   "txt": "Ollie Robinson to MJ Ackerman, no run, 128 km/h, shortened length, a hopping Ackerman drops it adjacent to the pitch on the on-side",
-   "bat": "Marques Ackerman",
-   "bowl": "Ollie Robinson",
-   "tags": [],
-   "ts": 1797754958447
-  },
-  {
-   "k": "4-34.4",
-   "innings": 4,
-   "over": 34.4,
-   "txt": "Ollie Robinson to MJ Ackerman, no run, 129.3 km/h, angling away outside off, left alone",
-   "bat": "Marques Ackerman",
-   "bowl": "Ollie Robinson",
-   "tags": [],
-   "ts": 1797754918627
-  },
-  {
-   "k": "4-34.3",
-   "innings": 4,
-   "over": 34.3,
-   "txt": "Ollie Robinson to MJ Ackerman, no run, 128.8 km/h, oh, Marques Ackerman tries something ambitious. Gets down on one leg to play the premeditated scoop shot. It's a length ball that beats the outside edge and hits him on the left shoulder",
-   "bat": "Marques Ackerman",
-   "bowl": "Ollie Robinson",
-   "tags": [],
-   "ts": 1797754834821
-  },
-  {
-   "k": "4-34.2",
-   "innings": 4,
-   "over": 34.2,
-   "txt": "Ollie Robinson to MJ Ackerman, no run, 125.3 km/h, a free-flowing drive off the front foot against this pitched up delivery. Root makes a tumbling stop to his left at mid-off",
-   "bat": "Marques Ackerman",
-   "bowl": "Ollie Robinson",
-   "tags": [],
-   "ts": 1797754796913
-  },
-  {
-   "k": "4-34.1",
-   "innings": 4,
-   "over": 34.1,
-   "txt": "Ollie Robinson to Temba Bavuma, 1 run, 124.3 km/h, nips in does this fullish ball, Bavuma gets forward to defend and the ball rolls through backward square leg off the inner edge",
-   "bat": "Temba Bavuma",
-   "bowl": "Ollie Robinson",
-   "tags": [],
-   "ts": 1797754751247
-  },
-  {
-   "k": "4-33.6",
-   "innings": 4,
-   "over": 33.6,
-   "txt": "Gus Atkinson to MJ Ackerman, no run, 139 km/h, pitched up delivery, driven firmly to mid-off off the front foot",
-   "bat": "Marques Ackerman",
-   "bowl": "Gus Atkinson",
-   "tags": [],
-   "ts": 1797754690700
   }
  ],
  "posts": []
