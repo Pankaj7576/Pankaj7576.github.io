@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-20T14:43:09+05:30",
- "generated_ist": "20 Dec, 02:43 PM IST",
+ "generated": "2026-12-20T15:05:44+05:30",
+ "generated_ist": "20 Dec, 03:05 PM IST",
  "match": {
   "id": "179201",
   "label": "SZP vs MSS",
@@ -8,7 +8,7 @@
   "series": "Indian Softball Cricket League 2026",
   "venue": "Acharya Stadium",
   "city": "Bengaluru",
-  "state": "Toss",
+  "state": "In Progress",
   "status": "Maharashtra Super Strikers opt to bowl",
   "start": "3:00 PM",
   "day": "2026-12-20",
@@ -36,6 +36,39 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1797759230645",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Amit Naik, right handed bat, comes to the crease",
+   "bat": "Amit Naik",
+   "bowl": "Mayur Masal",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797759230645
+  },
+  {
+   "k": "t-1797759209590",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Mayur Masal to Harish Kumar, THATS OUT!! Caught!!",
+   "bat": "Harish Kumar",
+   "bowl": "Mayur Masal",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797759209590
+  },
+  {
+   "k": "t-1797759194278",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Harish Kumar and Faizal are at the crease. Harish Kumar is on strike. Mayur Masal will open the attack",
+   "bat": "SZP",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797759194278
+  },
   {
    "k": "t-1797757922568",
    "innings": 1,
@@ -101,6 +134,62 @@
    "tags": [],
    "kind": "text",
    "ts": 1797703563359
+  },
+  {
+   "k": "1-0.5",
+   "innings": 1,
+   "over": 0.5,
+   "txt": "Mayur Masal to Faizal, FOUR",
+   "bat": "Faizal",
+   "bowl": "Mayur Masal",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797759303380
+  },
+  {
+   "k": "1-0.4",
+   "innings": 1,
+   "over": 0.4,
+   "txt": "Mayur Masal to Faizal, no run",
+   "bat": "Faizal",
+   "bowl": "Mayur Masal",
+   "tags": [],
+   "ts": 1797759276844
+  },
+  {
+   "k": "1-0.3",
+   "innings": 1,
+   "over": 0.3,
+   "txt": "Mayur Masal to Amit Naik, leg byes, 1 run",
+   "bat": "Amit Naik",
+   "bowl": "Mayur Masal",
+   "tags": [],
+   "ts": 1797759259643
+  },
+  {
+   "k": "1-0.2",
+   "innings": 1,
+   "over": 0.2,
+   "txt": "Mayur Masal to Amit Naik, FOUR",
+   "bat": "Amit Naik",
+   "bowl": "Mayur Masal",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797759234207
+  },
+  {
+   "k": "1-0.1",
+   "innings": 1,
+   "over": 0.1,
+   "txt": "Mayur Masal to Harish Kumar, out Caught by Rahul Lohar!! Harish Kumar c Rahul Lohar b Mayur Masal 0(1)",
+   "bat": "Harish Kumar",
+   "bowl": "Mayur Masal",
+   "tags": [
+    "W"
+   ],
+   "ts": 1797759213096
   }
  ],
  "posts": []
