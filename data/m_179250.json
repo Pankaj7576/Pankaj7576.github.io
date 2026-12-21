@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-21T19:21:08+05:30",
- "generated_ist": "21 Dec, 07:21 PM IST",
+ "generated": "2026-12-21T19:32:14+05:30",
+ "generated_ist": "21 Dec, 07:32 PM IST",
  "match": {
   "id": "179250",
   "label": "SZP vs CSL",
@@ -37,6 +37,61 @@
  },
  "balls": [
   {
+   "k": "t-1797861433160",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Abhijit, right handed bat, comes to the crease",
+   "bat": "Abhijit",
+   "bowl": "Mohammed Shuaib",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797861433160
+  },
+  {
+   "k": "t-1797861386840",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Mohammed Shuaib to Amit Naik, THATS OUT!! Caught!!",
+   "bat": "Amit Naik",
+   "bowl": "Mohammed Shuaib",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797861386840
+  },
+  {
+   "k": "t-1797861306619",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Amit Naik, right handed bat, comes to the crease",
+   "bat": "Amit Naik",
+   "bowl": "Mohammed Shuaib",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797861306619
+  },
+  {
+   "k": "t-1797861196798",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Mohammed Shuaib to Arun, THATS OUT!! Caught!!",
+   "bat": "Arun",
+   "bowl": "Mohammed Shuaib",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797861196798
+  },
+  {
+   "k": "t-1797861170354",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Mohammed Shuaib, right-arm fast, comes into the attack",
+   "bat": "Arun",
+   "bowl": "Mohammed Shuaib",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797861170354
+  },
+  {
    "k": "t-1797860777813",
    "innings": 1,
    "over": 0.0,
@@ -59,37 +114,16 @@
    "ts": 1797860695460
   },
   {
-   "k": "t-1797860685650",
+   "k": "ov-5",
    "innings": 1,
-   "over": 0.0,
-   "txt": "Shan, right handed bat, comes to the crease",
-   "bat": "Shan",
-   "bowl": "Mohammed Madani",
+   "over": 5.99,
+   "txt": "Over 5 — 1 1 W L2 W 1",
+   "bat": "",
+   "bowl": "",
    "tags": [],
-   "kind": "text",
-   "ts": 1797860685650
-  },
-  {
-   "k": "t-1797860673482",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Mohammed Madani to Harish Kumar, THATS OUT!! Caught!!",
-   "bat": "Harish Kumar",
-   "bowl": "Mohammed Madani",
-   "tags": [],
-   "kind": "text",
-   "ts": 1797860673482
-  },
-  {
-   "k": "t-1797860659128",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Mohammed Madani, right-arm fast medium, comes into the attack",
-   "bat": "Harish Kumar",
-   "bowl": "Mohammed Madani",
-   "tags": [],
-   "kind": "text",
-   "ts": 1797860659128
+   "kind": "over",
+   "runs": 5,
+   "ts": 1797861583883
   },
   {
    "k": "ov-4",
@@ -104,16 +138,68 @@
    "ts": 1797860962200
   },
   {
-   "k": "ov-3",
+   "k": "1-4.6",
    "innings": 1,
-   "over": 3.99,
-   "txt": "Over 3 — 1 1 0 6 0 1",
-   "bat": "",
-   "bowl": "",
+   "over": 4.6,
+   "txt": "Mohammed Shuaib to Abhijit, 1 run",
+   "bat": "Abhijit",
+   "bowl": "Mohammed Shuaib",
    "tags": [],
-   "kind": "over",
-   "runs": 9,
-   "ts": 1797860586594
+   "ts": 1797861583881
+  },
+  {
+   "k": "1-4.5",
+   "innings": 1,
+   "over": 4.5,
+   "txt": "Mohammed Shuaib to Amit Naik, out Caught by Sayyid Mohammed Junaid!! Amit Naik c Sayyid Mohammed Junaid b Mohammed Shuaib 0(2)",
+   "bat": "Amit Naik",
+   "bowl": "Mohammed Shuaib",
+   "tags": [
+    "W"
+   ],
+   "ts": 1797861388088
+  },
+  {
+   "k": "1-4.4",
+   "innings": 1,
+   "over": 4.4,
+   "txt": "Mohammed Shuaib to Amit Naik, leg byes, 2 runs",
+   "bat": "Amit Naik",
+   "bowl": "Mohammed Shuaib",
+   "tags": [],
+   "ts": 1797861380229
+  },
+  {
+   "k": "1-4.3",
+   "innings": 1,
+   "over": 4.3,
+   "txt": "Mohammed Shuaib to Arun, out Caught by Sayyid Mohammed Junaid!! Arun c Sayyid Mohammed Junaid b Mohammed Shuaib 6(5) [4s-1]",
+   "bat": "Arun",
+   "bowl": "Mohammed Shuaib",
+   "tags": [
+    "W"
+   ],
+   "ts": 1797861198375
+  },
+  {
+   "k": "1-4.2",
+   "innings": 1,
+   "over": 4.2,
+   "txt": "Mohammed Shuaib to Balakrishnan, 1 run",
+   "bat": "Balakrishnan",
+   "bowl": "Mohammed Shuaib",
+   "tags": [],
+   "ts": 1797861179635
+  },
+  {
+   "k": "1-4.1",
+   "innings": 1,
+   "over": 4.1,
+   "txt": "Mohammed Shuaib to Arun, 1 run",
+   "bat": "Arun",
+   "bowl": "Mohammed Shuaib",
+   "tags": [],
+   "ts": 1797861175786
   },
   {
    "k": "1-3.6",
@@ -168,102 +254,6 @@
     "W"
    ],
    "ts": 1797860696652
-  },
-  {
-   "k": "1-3.1",
-   "innings": 1,
-   "over": 3.1,
-   "txt": "Mohammed Madani to Harish Kumar, out Caught by Naseem Sha!! Harish Kumar c Naseem Sha b Mohammed Madani 12(11) [4s-1 6s-1]",
-   "bat": "Harish Kumar",
-   "bowl": "Mohammed Madani",
-   "tags": [
-    "W"
-   ],
-   "ts": 1797860674410
-  },
-  {
-   "k": "ov-2",
-   "innings": 1,
-   "over": 2.99,
-   "txt": "Over 2 — 0 6 0 6 0 0",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 12,
-   "ts": 1797860347901
-  },
-  {
-   "k": "1-2.6",
-   "innings": 1,
-   "over": 2.6,
-   "txt": "Mohammed irshad to Harish Kumar, 1 run",
-   "bat": "Harish Kumar",
-   "bowl": "Mohammed irshad",
-   "tags": [],
-   "ts": 1797860586592
-  },
-  {
-   "k": "1-2.5",
-   "innings": 1,
-   "over": 2.5,
-   "txt": "Mohammed irshad to Harish Kumar, no run",
-   "bat": "Harish Kumar",
-   "bowl": "Mohammed irshad",
-   "tags": [],
-   "ts": 1797860584168
-  },
-  {
-   "k": "1-2.4",
-   "innings": 1,
-   "over": 2.4,
-   "txt": "Mohammed irshad to Harish Kumar, SIX",
-   "bat": "Harish Kumar",
-   "bowl": "Mohammed irshad",
-   "tags": [
-    "6"
-   ],
-   "ts": 1797860445842
-  },
-  {
-   "k": "1-2.3",
-   "innings": 1,
-   "over": 2.3,
-   "txt": "Mohammed irshad to Harish Kumar, no run",
-   "bat": "Harish Kumar",
-   "bowl": "Mohammed irshad",
-   "tags": [],
-   "ts": 1797860443637
-  },
-  {
-   "k": "1-2.2",
-   "innings": 1,
-   "over": 2.2,
-   "txt": "Mohammed irshad to Balakrishnan, 1 run",
-   "bat": "Balakrishnan",
-   "bowl": "Mohammed irshad",
-   "tags": [],
-   "ts": 1797860441203
-  },
-  {
-   "k": "1-2.1",
-   "innings": 1,
-   "over": 2.1,
-   "txt": "Mohammed irshad to Harish Kumar, 1 run",
-   "bat": "Harish Kumar",
-   "bowl": "Mohammed irshad",
-   "tags": [],
-   "ts": 1797860356838
-  },
-  {
-   "k": "1-1.6",
-   "innings": 1,
-   "over": 1.6,
-   "txt": "Naseem Sha to Balakrishnan, no run",
-   "bat": "Balakrishnan",
-   "bowl": "Naseem Sha",
-   "tags": [],
-   "ts": 1797860347899
   }
  ],
  "posts": []
