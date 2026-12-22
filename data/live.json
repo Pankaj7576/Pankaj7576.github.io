@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-22T23:09:04+05:30",
- "generated_ist": "22 Dec, 11:09 PM IST",
+ "generated": "2026-12-22T23:12:06+05:30",
+ "generated_ist": "22 Dec, 11:12 PM IST",
  "match": {
   "id": "169761",
   "label": "INDW vs RSAW",
@@ -9,7 +9,7 @@
   "venue": "Mangaung Oval",
   "city": "Bloemfontein",
   "state": "In Progress",
-  "status": "South Africa Women need 237 runs",
+  "status": "South Africa Women need 231 runs",
   "start": "5:30 PM",
   "day": "2026-12-22",
   "toss": {
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1797961084744",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Shree Charani [5.0-1-28-1] is back into the attack",
+   "bat": "Marizanne Kapp",
+   "bowl": "Shree Charani",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797961084744
+  },
   {
    "k": "t-1797960882833",
    "innings": 2,
@@ -92,6 +103,18 @@
    "ts": 1797959901009
   },
   {
+   "k": "ov-26",
+   "innings": 2,
+   "over": 26.99,
+   "txt": "Over 26 — 1 0 0 4 1 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 6,
+   "ts": 1797961224818
+  },
+  {
    "k": "ov-25",
    "innings": 2,
    "over": 25.99,
@@ -102,6 +125,68 @@
    "kind": "over",
    "runs": 2,
    "ts": 1797961020325
+  },
+  {
+   "k": "2-25.6",
+   "innings": 2,
+   "over": 25.6,
+   "txt": "Shree Charani to Marizanne Kapp, no run, dot ball to end the over. Marizanne Kapp hangs back and pats it back to the bowler",
+   "bat": "Marizanne Kapp",
+   "bowl": "Shree Charani",
+   "tags": [],
+   "ts": 1797961224816
+  },
+  {
+   "k": "2-25.5",
+   "innings": 2,
+   "over": 25.5,
+   "txt": "Shree Charani to Annerie Dercksen, 1 run, to deep mid-wicket",
+   "bat": "Annerie Dercksen",
+   "bowl": "Shree Charani",
+   "tags": [],
+   "ts": 1797961200264
+  },
+  {
+   "k": "2-25.4",
+   "innings": 2,
+   "over": 25.4,
+   "txt": "Shree Charani to Annerie Dercksen, FOUR, tossed up delivery",
+   "bat": "Annerie Dercksen",
+   "bowl": "Shree Charani",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797961162617
+  },
+  {
+   "k": "2-25.3",
+   "innings": 2,
+   "over": 25.3,
+   "txt": "Shree Charani to Annerie Dercksen, no run, flighted one, Annerie Dercksen plays back and stabs it down to cover",
+   "bat": "Annerie Dercksen",
+   "bowl": "Shree Charani",
+   "tags": [],
+   "ts": 1797961137876
+  },
+  {
+   "k": "2-25.2",
+   "innings": 2,
+   "over": 25.2,
+   "txt": "Shree Charani to Annerie Dercksen, no run, hangs back and plays it down to cover as the ball skidded on after landing",
+   "bat": "Annerie Dercksen",
+   "bowl": "Shree Charani",
+   "tags": [],
+   "ts": 1797961115890
+  },
+  {
+   "k": "2-25.1",
+   "innings": 2,
+   "over": 25.1,
+   "txt": "Shree Charani to Marizanne Kapp, 1 run, hangs back and punches that down to deep cover for a single",
+   "bat": "Marizanne Kapp",
+   "bowl": "Shree Charani",
+   "tags": [],
+   "ts": 1797961088930
   },
   {
    "k": "ov-24",
@@ -652,10 +737,10 @@
   {
    "team": "South Africa Women",
    "short": "RSAW",
-   "runs": 140,
+   "runs": 148,
    "wickets": 4,
-   "overs": 24.1,
-   "rr": 5.79,
+   "overs": 26,
+   "rr": 5.69,
    "batting": [
     {
      "name": "Laura Wolvaardt",
@@ -696,20 +781,20 @@
     {
      "name": "Marizanne Kapp",
      "out": "batting",
-     "runs": 8,
-     "balls": 10,
+     "runs": 9,
+     "balls": 12,
      "fours": 1,
      "sixes": 0,
-     "sr": 80
+     "sr": 75
     },
     {
      "name": "Annerie Dercksen",
      "out": "batting",
-     "runs": 0,
-     "balls": 0,
-     "fours": 0,
+     "runs": 7,
+     "balls": 9,
+     "fours": 1,
      "sixes": 0,
-     "sr": 0
+     "sr": 77.78
     }
    ],
    "bowling": [
@@ -731,11 +816,11 @@
     },
     {
      "name": "Shree Charani",
-     "overs": 5,
+     "overs": 6,
      "maidens": 1,
-     "runs": 28,
+     "runs": 34,
      "wickets": 1,
-     "econ": 5.6
+     "econ": 5.7
     },
     {
      "name": "Deepti Sharma",
@@ -755,11 +840,11 @@
     },
     {
      "name": "Shafali Verma",
-     "overs": 3.1,
+     "overs": 4,
      "maidens": 0,
-     "runs": 12,
+     "runs": 14,
      "wickets": 2,
-     "econ": 3.8
+     "econ": 3.5
     }
    ],
    "fow": [
