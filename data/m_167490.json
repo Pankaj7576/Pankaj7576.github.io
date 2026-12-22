@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-22T15:35:06+05:30",
- "generated_ist": "22 Dec, 03:35 PM IST",
+ "generated": "2026-12-22T15:46:03+05:30",
+ "generated_ist": "22 Dec, 03:46 PM IST",
  "match": {
   "id": "167490",
   "label": "MLR vs SYS",
@@ -8,8 +8,8 @@
   "series": "Big Bash League 2026-27",
   "venue": "Sydney Cricket Ground",
   "city": "Sydney",
-  "state": "Innings Break",
-  "status": "Innings Break",
+  "state": "In Progress",
+  "status": "Sydney Sixers need 216 runs",
   "start": "1:45 PM",
   "day": "2026-12-22",
   "toss": {
@@ -17,7 +17,7 @@
    "tossWinnerName": "Sydney Sixers",
    "decision": "Bowling"
   },
-  "result": "Innings Break",
+  "result": "",
   "team1": "Sydney Sixers",
   "team2": "Melbourne Renegades",
   "team1s": "SYS",
@@ -36,6 +36,39 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1797934516056",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Thomas Stewart Rogers, right-arm fast medium, comes into the attack",
+   "bat": "Tim Seifert",
+   "bowl": "Tom Rogers",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797934516056
+  },
+  {
+   "k": "t-1797934355375",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Oliver Davies and Tim Seifert are at the crease. Oliver Davies is on strike. Ben Manenti will open the attack",
+   "bat": "SYS",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797934355375
+  },
+  {
+   "k": "t-1797934062275",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "The Sixers openers - Tim Seifert and Oliver Davies - are making their way out for the chase, one that looked almost impossible when Jake Fraser-McGurk was tearing into the bowling. But a late collapse in the final four overs has left the door ajar for the Sixers. It's still a stiff challenge, but certainly a lot more gettable than it seemed when JFM was operating at his brutal best. Right then, we are ready to roll..",
+   "bat": "MLR",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797934062275
+  },
   {
    "k": "t-1797933436796",
    "innings": 1,
@@ -70,37 +103,90 @@
    "ts": 1797933038398
   },
   {
-   "k": "t-1797932988202",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Jack Edwards to Matt Hennig, THATS OUT!! Lbw!!",
-   "bat": "Matt Hennig",
-   "bowl": "Jack Edwards",
+   "k": "ov-1",
+   "innings": 2,
+   "over": 1.99,
+   "txt": "Over 1 — 0 4 0 6 1 1",
+   "bat": "",
+   "bowl": "",
    "tags": [],
-   "kind": "text",
-   "ts": 1797932988202
+   "kind": "over",
+   "runs": 12,
+   "ts": 1797934477346
   },
   {
-   "k": "t-1797932945634",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Matt Hennig, right handed bat, comes to the crease",
-   "bat": "Matt Hennig",
-   "bowl": "Jack Edwards",
+   "k": "2-1.1",
+   "innings": 2,
+   "over": 1.1,
+   "txt": "Tom Rogers to Tim Seifert, 1 run, to third man",
+   "bat": "Tim Seifert",
+   "bowl": "Thomas Stewart Rogers",
    "tags": [],
-   "kind": "text",
-   "ts": 1797932945634
+   "ts": 1797934544399
   },
   {
-   "k": "t-1797932931452",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Jack Edwards to Sam Elliott, THATS OUT!! Caught!!",
-   "bat": "Sam Elliott",
-   "bowl": "Jack Edwards",
+   "k": "2-0.6",
+   "innings": 2,
+   "over": 0.6,
+   "txt": "Ben Manenti to Tim Seifert, 1 run, Tim Seifert eases this fullish delivery to long-on and retains the strike",
+   "bat": "Tim Seifert",
+   "bowl": "Ben Manenti",
    "tags": [],
-   "kind": "text",
-   "ts": 1797932931452
+   "ts": 1797934477344
+  },
+  {
+   "k": "2-0.5",
+   "innings": 2,
+   "over": 0.5,
+   "txt": "Ben Manenti to Oliver Davies, 1 run, Oliver Davies shimmies down the track once again and works this flat delivery into the on side",
+   "bat": "Oliver Davies",
+   "bowl": "Ben Manenti",
+   "tags": [],
+   "ts": 1797934448748
+  },
+  {
+   "k": "2-0.4",
+   "innings": 2,
+   "over": 0.4,
+   "txt": "Ben Manenti to Oliver Davies, SIX, excellent from Davies! Looks like the arm ball, very full and drifting away. Davies dances down the track and launches it over deep extra cover for a flat six",
+   "bat": "Oliver Davies",
+   "bowl": "Ben Manenti",
+   "tags": [
+    "6"
+   ],
+   "ts": 1797934424262
+  },
+  {
+   "k": "2-0.3",
+   "innings": 2,
+   "over": 0.3,
+   "txt": "Ben Manenti to Oliver Davies, no run, slower with a hint of spin in, Oliver Davies knocks it into the off side",
+   "bat": "Oliver Davies",
+   "bowl": "Ben Manenti",
+   "tags": [],
+   "ts": 1797934402380
+  },
+  {
+   "k": "2-0.2",
+   "innings": 2,
+   "over": 0.2,
+   "txt": "Ben Manenti to Oliver Davies, FOUR, that's a full toss and it gets the right treatment! Drifting in, Davies opens the bat face and carves it through cover-point for four",
+   "bat": "Oliver Davies",
+   "bowl": "Ben Manenti",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797934374693
+  },
+  {
+   "k": "2-0.1",
+   "innings": 2,
+   "over": 0.1,
+   "txt": "Ben Manenti to Oliver Davies, no run, Manenti starts with long-on and deep mid-wicket in place. He drops it very full and wide outside off, and the right-hander jams it out towards cover",
+   "bat": "Oliver Davies",
+   "bowl": "Ben Manenti",
+   "tags": [],
+   "ts": 1797934360553
   },
   {
    "k": "ov-20",
@@ -113,18 +199,6 @@
    "kind": "over",
    "runs": 10,
    "ts": 1797933394390
-  },
-  {
-   "k": "ov-19",
-   "innings": 1,
-   "over": 19.99,
-   "txt": "Over 19 — 0 Wd 1 4 2 W W",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 8,
-   "ts": 1797932991240
   },
   {
    "k": "1-19.6",
@@ -189,72 +263,6 @@
     "4"
    ],
    "ts": 1797933150708
-  },
-  {
-   "k": "1-18.6",
-   "innings": 1,
-   "over": 18.6,
-   "txt": "Jack Edwards to Matt Hennig, out Lbw!! Back-to-back wickets for Jack Edwards. He doesn't appeal. Starts to celebrate as soon as Matt Hennig missed the straight ball. Was a slower full delivery that dipped in front of him. Matt Hennig was looking to work it to the on-side and misses. The umpire had his finger up in a flash. Matt Hennig lbw b Jack Edwards 0(1)",
-   "bat": "Matt Hennig",
-   "bowl": "Jack Edwards",
-   "tags": [
-    "W"
-   ],
-   "ts": 1797932991238
-  },
-  {
-   "k": "1-18.5",
-   "innings": 1,
-   "over": 18.5,
-   "txt": "Jack Edwards to Sam Elliott, out Caught by Lachlan Shaw!! Slower delivery down the leg-side. Sam Elliott flicks it off his pads and finds deep square leg. Lachlan Shaw runs forward and takes a good low catch. Renegades could get bowled out here. Sam Elliott c Lachlan Shaw b Jack Edwards 6(5) [4s-1]",
-   "bat": "Sam Elliott",
-   "bowl": "Jack Edwards",
-   "tags": [
-    "W"
-   ],
-   "ts": 1797932933673
-  },
-  {
-   "k": "1-18.4",
-   "innings": 1,
-   "over": 18.4,
-   "txt": "Jack Edwards to Sam Elliott, 2 runs, slower delivery on middle, Sam Elliott whips it wide of long-on again for a brace",
-   "bat": "Sam Elliott",
-   "bowl": "Jack Edwards",
-   "tags": [],
-   "ts": 1797932871577
-  },
-  {
-   "k": "1-18.3",
-   "innings": 1,
-   "over": 18.3,
-   "txt": "Jack Edwards to Sam Elliott, FOUR, what an effort in the deep by Abbott. He nearly saved 3 runs for his team. Runs to his right and put in a full length dive. Sticks his right hand and stops the ball in front of the rope, but can't keep his hand in control. It slides and touches the rope. Was whipped to the right of long-on",
-   "bat": "Sam Elliott",
-   "bowl": "Jack Edwards",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797932839128
-  },
-  {
-   "k": "1-18.2",
-   "innings": 1,
-   "over": 18.2,
-   "txt": "Jack Edwards to Tom Rogers, 1 run, slower delivery outside off, Thomas Stewart Rogers dabs it down to third man for a run",
-   "bat": "Thomas Stewart Rogers",
-   "bowl": "Jack Edwards",
-   "tags": [],
-   "ts": 1797932767164
-  },
-  {
-   "k": "1-18.1",
-   "innings": 1,
-   "over": 18.1,
-   "txt": "Jack Edwards to Tom Rogers, no run, takes the pace off and angles it away on a length. Tom Rogers stabs at it but is beaten by the lack of pace and bounce",
-   "bat": "Thomas Stewart Rogers",
-   "bowl": "Jack Edwards",
-   "tags": [],
-   "ts": 1797932710848
   }
  ],
  "posts": []
