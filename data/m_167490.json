@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-22T14:19:04+05:30",
- "generated_ist": "22 Dec, 02:19 PM IST",
+ "generated": "2026-12-22T14:29:05+05:30",
+ "generated_ist": "22 Dec, 02:29 PM IST",
  "match": {
   "id": "167490",
   "label": "MLR vs SYS",
@@ -37,6 +37,28 @@
  },
  "balls": [
   {
+   "k": "t-1797929790021",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Sean Abbott [1.0-0-17-0] is back into the attack",
+   "bat": "Harry Dixon",
+   "bowl": "Sean Abbott",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797929790021
+  },
+  {
+   "k": "t-1797929558966",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Jack Edwards [1.0-0-17-0] is back into the attack",
+   "bat": "Jake Fraser-McGurk",
+   "bowl": "Jack Edwards",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797929558966
+  },
+  {
    "k": "t-1797929236230",
    "innings": 1,
    "over": 0.0,
@@ -48,26 +70,120 @@
    "ts": 1797929236230
   },
   {
-   "k": "t-1797928955141",
+   "k": "ov-9",
    "innings": 1,
-   "over": 0.0,
-   "txt": "Chris Jordan, right-arm fast medium, comes into the attack",
-   "bat": "Harry Dixon",
-   "bowl": "Chris Jordan",
+   "over": 9.99,
+   "txt": "Over 9 — 1 1 1 0 0 1",
+   "bat": "",
+   "bowl": "",
    "tags": [],
-   "kind": "text",
-   "ts": 1797928955141
+   "kind": "over",
+   "runs": 4,
+   "ts": 1797929747161
   },
   {
-   "k": "t-1797928625101",
+   "k": "1-9.3",
    "innings": 1,
-   "over": 0.0,
-   "txt": "Sean Abbott, right-arm fast medium, comes into the attack",
+   "over": 9.3,
+   "txt": "Sean Abbott to Harry Dixon, no run, similar line and length from Sean Abbott. Harry Dixon gets a thick inside edge onto the pad and rolls to the off-side",
    "bat": "Harry Dixon",
    "bowl": "Sean Abbott",
    "tags": [],
-   "kind": "text",
-   "ts": 1797928625101
+   "ts": 1797929915109
+  },
+  {
+   "k": "1-9.2",
+   "innings": 1,
+   "over": 9.2,
+   "txt": "Sean Abbott to Harry Dixon, no run, good length delivery on off-stump. Pushed back to Sean Abbott",
+   "bat": "Harry Dixon",
+   "bowl": "Sean Abbott",
+   "tags": [],
+   "ts": 1797929884439
+  },
+  {
+   "k": "1-9.1",
+   "innings": 1,
+   "over": 9.1,
+   "txt": "Sean Abbott to Harry Dixon, FOUR, another boundary towards deep cover for Harry Dixon. His fourth one in that region. Sean Abbott bowls it short and wide outside off. Harry Dixon moves across and cuts it to deep cover. Fielder in the deep can't get anywhere near",
+   "bat": "Harry Dixon",
+   "bowl": "Sean Abbott",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797929807244
+  },
+  {
+   "k": "ov-8",
+   "innings": 1,
+   "over": 8.99,
+   "txt": "Over 8 — 1 6 6 2 1 4",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 20,
+   "ts": 1797929490439
+  },
+  {
+   "k": "1-8.6",
+   "innings": 1,
+   "over": 8.6,
+   "txt": "Jack Edwards to Harry Dixon, 1 run, knocked down to mid-off and keeps the strike with a single",
+   "bat": "Harry Dixon",
+   "bowl": "Jack Edwards",
+   "tags": [],
+   "ts": 1797929747159
+  },
+  {
+   "k": "1-8.5",
+   "innings": 1,
+   "over": 8.5,
+   "txt": "Jack Edwards to Harry Dixon, no run, good length delivery outside off, Harry Dixon pushes it to covers",
+   "bat": "Harry Dixon",
+   "bowl": "Jack Edwards",
+   "tags": [],
+   "ts": 1797929707116
+  },
+  {
+   "k": "1-8.4",
+   "innings": 1,
+   "over": 8.4,
+   "txt": "Jack Edwards to Harry Dixon, no run, slower short delivery outside off. Harry Dixon goes for the pull and misses",
+   "bat": "Harry Dixon",
+   "bowl": "Jack Edwards",
+   "tags": [],
+   "ts": 1797929674713
+  },
+  {
+   "k": "1-8.3",
+   "innings": 1,
+   "over": 8.3,
+   "txt": "Jack Edwards to Fraser-McGurk, 1 run, shortish in length outside off. Jake Fraser-McGurk chips it over the bowler",
+   "bat": "Jake Fraser-McGurk",
+   "bowl": "Jack Edwards",
+   "tags": [],
+   "ts": 1797929645526
+  },
+  {
+   "k": "1-8.2",
+   "innings": 1,
+   "over": 8.2,
+   "txt": "Jack Edwards to Harry Dixon, 1 run, into the pads and is tucked behind square for a single",
+   "bat": "Harry Dixon",
+   "bowl": "Jack Edwards",
+   "tags": [],
+   "ts": 1797929598138
+  },
+  {
+   "k": "1-8.1",
+   "innings": 1,
+   "over": 8.1,
+   "txt": "Jack Edwards to Fraser-McGurk, 1 run, knocked down to long-on for single",
+   "bat": "Jake Fraser-McGurk",
+   "bowl": "Jack Edwards",
+   "tags": [],
+   "ts": 1797929562161
   },
   {
    "k": "ov-7",
@@ -82,10 +198,54 @@
    "ts": 1797929204360
   },
   {
+   "k": "1-7.6",
+   "innings": 1,
+   "over": 7.6,
+   "txt": "Jafer Chohan to Harry Dixon, FOUR, shortish and outside off, Harry Dixon cuts it to deep cover for four more. Fourth boundary for Harry Dixon",
+   "bat": "Harry Dixon",
+   "bowl": "Jafer Chohan",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797929490437
+  },
+  {
+   "k": "1-7.5",
+   "innings": 1,
+   "over": 7.5,
+   "txt": "Jafer Chohan to Fraser-McGurk, 1 run, a single will do it. Fastest hundred in BBL history! Have taken him just 32 balls! Take a bow Jake Fraser-McGurk. Loud cheers in the crowd as Jake Fraser-McGurk tucks the leg-break to deep square leg and gets to the three figure mark. Takes his helmet off and raises his bat to the crowd to soak in the applause. Dixon gives him a big hug and then pats him on the back",
+   "bat": "Jake Fraser-McGurk",
+   "bowl": "Jafer Chohan",
+   "tags": [],
+   "ts": 1797929447463
+  },
+  {
+   "k": "1-7.4",
+   "innings": 1,
+   "over": 7.4,
+   "txt": "Jafer Chohan to Fraser-McGurk, 2 runs, mistimes it over covers. Gets back for a brace and gets to 99",
+   "bat": "Jake Fraser-McGurk",
+   "bowl": "Jafer Chohan",
+   "tags": [],
+   "ts": 1797929392245
+  },
+  {
+   "k": "1-7.3",
+   "innings": 1,
+   "over": 7.3,
+   "txt": "Jafer Chohan to Fraser-McGurk, SIX, wrong-un down the leg-side. Jake Fraser-McGurk gets inside the line of the ball and pulls it over deep square. Huge hit that and he is one hit away from a fastest hundred in BBL",
+   "bat": "Jake Fraser-McGurk",
+   "bowl": "Jafer Chohan",
+   "tags": [
+    "6"
+   ],
+   "ts": 1797929351002
+  },
+  {
    "k": "1-7.2",
    "innings": 1,
    "over": 7.2,
-   "txt": "Jafer Chohan to Fraser-McGurk, SIX, to fine leg",
+   "txt": "Jafer Chohan to Fraser-McGurk, SIX, flighted delivery on middle, Jake Fraser-McGurk sinks low and slog sweeps it high and handsome over deep square leg. The fielder watches it sail over him comfortably",
    "bat": "Jake Fraser-McGurk",
    "bowl": "Jafer Chohan",
    "tags": [
@@ -104,18 +264,6 @@
    "ts": 1797929268477
   },
   {
-   "k": "ov-6",
-   "innings": 1,
-   "over": 6.99,
-   "txt": "Over 6 — 4 0 L1 4 4 Wd 4",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 18,
-   "ts": 1797928871303
-  },
-  {
    "k": "1-6.6",
    "innings": 1,
    "over": 6.6,
@@ -124,160 +272,6 @@
    "bowl": "Chris Jordan",
    "tags": [],
    "ts": 1797929204358
-  },
-  {
-   "k": "1-6.5",
-   "innings": 1,
-   "over": 6.5,
-   "txt": "Chris Jordan to Harry Dixon, no run, angled into the left-hander from round the wicket. Harry Dixon turns it to short mid-wicket",
-   "bat": "Harry Dixon",
-   "bowl": "Chris Jordan",
-   "tags": [],
-   "ts": 1797929155273
-  },
-  {
-   "k": "1-6.4",
-   "innings": 1,
-   "over": 6.4,
-   "txt": "Chris Jordan to Fraser-McGurk, 1 run, half-volley outside off, Jake Fraser-McGurk drills the drive to sweeper cover. There was protection in the deep as he bowls it full and wide of off",
-   "bat": "Jake Fraser-McGurk",
-   "bowl": "Chris Jordan",
-   "tags": [],
-   "ts": 1797929113486
-  },
-  {
-   "k": "1-6.3",
-   "innings": 1,
-   "over": 6.3,
-   "txt": "Chris Jordan to Fraser-McGurk, no run, very full and close to the tramline. Jake Fraser-McGurk tries to reach out for the ball with an open face of the bat and misses",
-   "bat": "Jake Fraser-McGurk",
-   "bowl": "Chris Jordan",
-   "tags": [],
-   "ts": 1797929069302
-  },
-  {
-   "k": "1-6.2",
-   "innings": 1,
-   "over": 6.2,
-   "txt": "Chris Jordan to Harry Dixon, 1 run, good length delivery into the body, Harry Dixon tucks it to the on-side and hands the strike back to Fraser-McGurk",
-   "bat": "Harry Dixon",
-   "bowl": "Chris Jordan",
-   "tags": [],
-   "ts": 1797929005924
-  },
-  {
-   "k": "1-6.1",
-   "innings": 1,
-   "over": 6.1,
-   "txt": "Chris Jordan to Harry Dixon, no run, rare dot ball! Chris Jordan attacks the stumps on the good length. Harry Dixon taps it back to the bowler",
-   "bat": "Harry Dixon",
-   "bowl": "Chris Jordan",
-   "tags": [],
-   "ts": 1797928959234
-  },
-  {
-   "k": "ov-5",
-   "innings": 1,
-   "over": 5.99,
-   "txt": "Over 5 — 2 4 6 0 6 6",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 24,
-   "ts": 1797928573599
-  },
-  {
-   "k": "1-5.6",
-   "innings": 1,
-   "over": 5.6,
-   "txt": "Sean Abbott to Fraser-McGurk, FOUR, Sean Abbott is unlucky. Another edge that runs down to third man. Jake Fraser-McGurk puts his head down to a full delivery and looks to hit over long-off. He only manages a thick outside edge that flies between the keeper and the short third man fielder. 100 comes up for Renegades in just 6 overs",
-   "bat": "Jake Fraser-McGurk",
-   "bowl": "Sean Abbott",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797928871301
-  },
-  {
-   "k": "1-5.5",
-   "innings": 1,
-   "over": 5.5,
-   "txt": "Sean Abbott to Fraser-McGurk, FOUR, edged and four more. Short and closer to off-stump. Jake Fraser-McGurk slashes hard and gets a thick outside edge past the keeper's reach. Runs away down to third man",
-   "bat": "Jake Fraser-McGurk",
-   "bowl": "Sean Abbott",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797928799900
-  },
-  {
-   "k": "1-5.4",
-   "innings": 1,
-   "over": 5.4,
-   "txt": "Sean Abbott to Fraser-McGurk, FOUR, Jake Fraser-McGurk is just playing with the field. He sees the fine leg fielder is wider and gets inside the line of the ball and scoops it fine. Few bounces and over the ropes for four",
-   "bat": "Jake Fraser-McGurk",
-   "bowl": "Sean Abbott",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797928765910
-  },
-  {
-   "k": "1-5.3",
-   "innings": 1,
-   "over": 5.3,
-   "txt": "Sean Abbott to Harry Dixon, leg byes, was there an inside edge? No Harry Dixon misses the tuck and is hit high on the front pad to a good length delivery outside leg-stump. The duo sneak in a quick single",
-   "bat": "Harry Dixon",
-   "bowl": "Sean Abbott",
-   "tags": [],
-   "ts": 1797928727234
-  },
-  {
-   "k": "1-5.2",
-   "innings": 1,
-   "over": 5.2,
-   "txt": "Sean Abbott to Harry Dixon, no run, good length delivery outside off, punched off the back foot",
-   "bat": "Harry Dixon",
-   "bowl": "Sean Abbott",
-   "tags": [],
-   "ts": 1797928681279
-  },
-  {
-   "k": "1-5.1",
-   "innings": 1,
-   "over": 5.1,
-   "txt": "Sean Abbott to Harry Dixon, FOUR, Harry Dixon is dealing in fours. Was short and into the body. Harry Dixon rolls his wrists on the pull and hits it along the ground. Beats deep square leg fielder for four",
-   "bat": "Harry Dixon",
-   "bowl": "Sean Abbott",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797928654080
-  },
-  {
-   "k": "1-4.6",
-   "innings": 1,
-   "over": 4.6,
-   "txt": "Joel Davies to Fraser-McGurk, SIX, make that three in the over. Jake Fraser-McGurk gets inside the line of the ball and pulls it over short fine leg. Adjusts well and gets under the ball to get all the power to hit it for a six",
-   "bat": "Jake Fraser-McGurk",
-   "bowl": "Joel Davies",
-   "tags": [
-    "6"
-   ],
-   "ts": 1797928573597
-  },
-  {
-   "k": "1-4.5",
-   "innings": 1,
-   "over": 4.5,
-   "txt": "Joel Davies to Fraser-McGurk, SIX, second six in the over. You cannot bowl short to him. He jumps on the back foot and pulls it over mid-wicket",
-   "bat": "Jake Fraser-McGurk",
-   "bowl": "Joel Davies",
-   "tags": [
-    "6"
-   ],
-   "ts": 1797928534378
   }
  ],
  "posts": []
