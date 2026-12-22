@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-22T18:55:05+05:30",
- "generated_ist": "22 Dec, 06:55 PM IST",
+ "generated": "2026-12-22T19:06:04+05:30",
+ "generated_ist": "22 Dec, 07:06 PM IST",
  "match": {
   "id": "151646",
   "label": "SL vs IND",
@@ -8,7 +8,7 @@
   "series": "Sri Lanka tour of India, 2026",
   "venue": "Niranjan Shah Stadium, Khandheri",
   "city": "Rajkot",
-  "state": "Toss",
+  "state": "In Progress",
   "status": "India opt to bowl",
   "start": "7:00 PM",
   "day": "2026-12-22",
@@ -37,10 +37,21 @@
  },
  "balls": [
   {
+   "k": "t-1797946361869",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Pathum Nissanka and Lahiru Udara are at the crease. Pathum Nissanka is on strike. Arshdeep Singh will open the attack",
+   "bat": "SL",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797946361869
+  },
+  {
    "k": "t-1797945802568",
    "innings": 1,
    "over": 0.0,
-   "txt": "The players line up for the national anthems, beginning with Sri Lanka's followed by India's.",
+   "txt": "The players line up for the anthems, starting with Sri Lanka's national anthem, followed by India's national song and anthem. We are all set for the start. Shreyas has a big smile on his face as the Sri Lankan players walk out to the middle. The countdown is done and Arshdeep will start with a wide slip in.",
    "bat": "",
    "bowl": "",
    "tags": [],
@@ -147,37 +158,54 @@
    "ts": 1797941711285
   },
   {
-   "k": "t-1797941705499",
+   "k": "1-0.5",
    "innings": 1,
-   "over": 0.0,
-   "txt": "17:45 Local Time, 12:15 GMT, 17:45 IST: Hello and welcome to our live coverage of the first T20I between India and Sri Lanka in Rajkot as both teams look to end 2026 on a strong note. India come back to T20Is after a gap since November 1 with young names like Vaibhav Sooryavanshi, Prince Yadav, and Prabhsimran Singh in the picture alongside runscorers Ishan Kishan and Abhishek Sharma, while captain Shreyas Iyer is under the lens after losing the ODI vice-captaincy. Sri Lanka are still looking for their first bilateral T20I series win of the year after a tough run, with Pathum Nissanka returning at the top and skipper Kusal Mendis backing young Sineth Jayawardena to take on India’s strong batting side.",
-   "bat": "",
-   "bowl": "",
+   "over": 0.5,
+   "txt": "Arshdeep Singh to Pathum Nissanka, leg byes, 1 run",
+   "bat": "Pathum Nissanka",
+   "bowl": "Arshdeep Singh",
    "tags": [],
-   "kind": "text",
-   "ts": 1797941705499
+   "ts": 1797946528443
   },
   {
-   "k": "t-1797848064850",
+   "k": "1-0.4",
    "innings": 1,
-   "over": 0.0,
-   "txt": "India Squad: Vaibhav Sooryavanshi, Abhishek Sharma, Ishan Kishan(w), Shreyas Iyer(c), Tilak Varma, Naman Dhir, Shivam Dube, Axar Patel, Arshdeep Singh, Varun Chakaravarthy, Mohammed Siraj, Gurnoor Brar, Prince Yadav, Shahbaz Ahmed, Prabhsimran Singh",
-   "bat": "",
-   "bowl": "",
+   "over": 0.4,
+   "txt": "Arshdeep Singh to Pathum Nissanka, no run, good length and on leg-stump, Pathum Nissanka goes on the back foot and nudges it to mid-wicket",
+   "bat": "Pathum Nissanka",
+   "bowl": "Arshdeep Singh",
    "tags": [],
-   "kind": "text",
-   "ts": 1797848064850
+   "ts": 1797946481758
   },
   {
-   "k": "t-1797847975712",
+   "k": "1-0.3",
    "innings": 1,
-   "over": 0.0,
-   "txt": "Sri Lanka Squad: Pathum Nissanka, Lahiru Udara, Kusal Mendis(w/c), Kamindu Mendis, Sineth Jayawardena, Dasun Shanaka, Janith Liyanage, Maheesh Theekshana, Vijayakanth Viyaskanth, Dushmantha Chameera, Binura Fernando, Eshan Malinga, Nuwan Thushara, Chamindu Wickramasinghe, Tharindu Ratnayake",
-   "bat": "",
-   "bowl": "",
+   "over": 0.3,
+   "txt": "Arshdeep Singh to Pathum Nissanka, no run, short of length and pitches outside leg, Pathum Nissanka goes on the back foot to pull, misses. Rapped on the thigh. Rose to trouble Nissanka",
+   "bat": "Pathum Nissanka",
+   "bowl": "Arshdeep Singh",
    "tags": [],
-   "kind": "text",
-   "ts": 1797847975712
+   "ts": 1797946443736
+  },
+  {
+   "k": "1-0.2",
+   "innings": 1,
+   "over": 0.2,
+   "txt": "Arshdeep Singh to Lahiru Udara, 1 run, fullish on off, Lahiru Udara gets forward to push through cover-point and is off the mark",
+   "bat": "Lahiru Udara",
+   "bowl": "Arshdeep Singh",
+   "tags": [],
+   "ts": 1797946412822
+  },
+  {
+   "k": "1-0.1",
+   "innings": 1,
+   "over": 0.1,
+   "txt": "Arshdeep Singh to Pathum Nissanka, 1 run, full on off, late shape away, Pathum Nissanka gets forward and drives through the vacant cover-point area and is off the mark",
+   "bat": "Pathum Nissanka",
+   "bowl": "Arshdeep Singh",
+   "tags": [],
+   "ts": 1797946400214
   }
  ],
  "posts": []
