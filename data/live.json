@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-22T23:33:03+05:30",
- "generated_ist": "22 Dec, 11:33 PM IST",
+ "generated": "2026-12-22T23:36:04+05:30",
+ "generated_ist": "22 Dec, 11:36 PM IST",
  "match": {
   "id": "169761",
   "label": "INDW vs RSAW",
@@ -9,7 +9,7 @@
   "venue": "Mangaung Oval",
   "city": "Bloemfontein",
   "state": "In Progress",
-  "status": "South Africa Women need 204 runs",
+  "status": "South Africa Women need 198 runs",
   "start": "5:30 PM",
   "day": "2026-12-22",
   "toss": {
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1797962579972",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Any over less than 8-9 per over from here on and India won't complain much. The rate is more than 10 and still lot of overs to go.",
+   "bat": "RSAW",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797962579972
+  },
   {
    "k": "t-1797962395330",
    "innings": 2,
@@ -158,6 +169,40 @@
    "ts": 1797959901009
   },
   {
+   "k": "ov-31",
+   "innings": 2,
+   "over": 31.99,
+   "txt": "Over 31 — 0 0 1 0 2 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 3,
+   "ts": 1797962525477
+  },
+  {
+   "k": "2-31.2",
+   "innings": 2,
+   "over": 31.2,
+   "txt": "Sayali Satghare to Yasmeen Khan, no run",
+   "bat": "Yasmeen Khan",
+   "bowl": "Sayali Satghare",
+   "tags": [],
+   "ts": 1797962626075
+  },
+  {
+   "k": "2-31.1",
+   "innings": 2,
+   "over": 31.1,
+   "txt": "Sayali Satghare to Yasmeen Khan, FOUR, Yasmeen Khan gets lucky",
+   "bat": "Yasmeen Khan",
+   "bowl": "Sayali Satghare",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797962587860
+  },
+  {
    "k": "ov-30",
    "innings": 2,
    "over": 30.99,
@@ -168,6 +213,36 @@
    "kind": "over",
    "runs": 6,
    "ts": 1797962317745
+  },
+  {
+   "k": "2-30.6",
+   "innings": 2,
+   "over": 30.6,
+   "txt": "Deepti Sharma to Marizanne Kapp, no run, flatter, shorter, outside off, Marizanne Kapp looks to dab it down and misses",
+   "bat": "Marizanne Kapp",
+   "bowl": "Deepti Sharma",
+   "tags": [],
+   "ts": 1797962525475
+  },
+  {
+   "k": "2-30.5",
+   "innings": 2,
+   "over": 30.5,
+   "txt": "Deepti Sharma to Marizanne Kapp, 2 runs, to backward square leg",
+   "bat": "Marizanne Kapp",
+   "bowl": "Deepti Sharma",
+   "tags": [],
+   "ts": 1797962499925
+  },
+  {
+   "k": "2-30.4",
+   "innings": 2,
+   "over": 30.4,
+   "txt": "Deepti Sharma to Marizanne Kapp, no run",
+   "bat": "Marizanne Kapp",
+   "bowl": "Deepti Sharma",
+   "tags": [],
+   "ts": 1797962475903
   },
   {
    "k": "2-30.3",
@@ -810,82 +885,6 @@
    "bowl": "Prema Rawat",
    "tags": [],
    "ts": 1797960284293
-  },
-  {
-   "k": "2-21.5",
-   "innings": 2,
-   "over": 21.5,
-   "txt": "Prema Rawat to Bosch, SIX, second six off the over. Anneke Bosch has decided she has had enough. Was a tossed up delivery, Anneke Bosch gets under it and smokes it over long-on. She dances down to reach the pitch of the ball",
-   "bat": "Anneke Bosch",
-   "bowl": "Prema Rawat",
-   "tags": [
-    "6"
-   ],
-   "ts": 1797960247583
-  },
-  {
-   "k": "2-21.4",
-   "innings": 2,
-   "over": 21.4,
-   "txt": "Prema Rawat to Marizanne Kapp, 1 run, hangs back and pats the ball down into the off-side for a single",
-   "bat": "Marizanne Kapp",
-   "bowl": "Prema Rawat",
-   "tags": [],
-   "ts": 1797960224342
-  },
-  {
-   "k": "2-21.3",
-   "innings": 2,
-   "over": 21.3,
-   "txt": "Prema Rawat to Marizanne Kapp, FOUR, this is the kind of over SA would want more of. 11 off the over already. Was a tossed up delivery, Marizanne Kapp sits down and controls the slog sweep over mid-wicket for a four",
-   "bat": "Marizanne Kapp",
-   "bowl": "Prema Rawat",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797960190508
-  },
-  {
-   "k": "2-21.2",
-   "innings": 2,
-   "over": 21.2,
-   "txt": "Prema Rawat to Bosch, 1 run, goes back and punches the ball down to deep cover for a single",
-   "bat": "Anneke Bosch",
-   "bowl": "Prema Rawat",
-   "tags": [],
-   "ts": 1797960151212
-  },
-  {
-   "k": "2-21.1",
-   "innings": 2,
-   "over": 21.1,
-   "txt": "Prema Rawat to Bosch, SIX, tossed up delivery, Anneke Bosch dances down and slams it over long-on. That was a huge hit. Lovely use of the feet from her and a good swing of the bat to take it over the fence",
-   "bat": "Anneke Bosch",
-   "bowl": "Prema Rawat",
-   "tags": [
-    "6"
-   ],
-   "ts": 1797960116933
-  },
-  {
-   "k": "2-20.6",
-   "innings": 2,
-   "over": 20.6,
-   "txt": "Shafali Verma to Marizanne Kapp, no run, fuller length delivery, outside off, stabs the ball down to cover",
-   "bat": "Marizanne Kapp",
-   "bowl": "Shafali Verma",
-   "tags": [],
-   "ts": 1797960065904
-  },
-  {
-   "k": "2-20.5",
-   "innings": 2,
-   "over": 20.5,
-   "txt": "Shafali Verma to Marizanne Kapp, no run, on the sticks, gets a leading edge back to the bowler",
-   "bat": "Marizanne Kapp",
-   "bowl": "Shafali Verma",
-   "tags": [],
-   "ts": 1797960043123
   }
  ],
  "posts": [],
@@ -1074,9 +1073,9 @@
   {
    "team": "South Africa Women",
    "short": "RSAW",
-   "runs": 175,
+   "runs": 177,
    "wickets": 5,
-   "overs": 30.3,
+   "overs": 30.5,
    "rr": 5.74,
    "batting": [
     {
@@ -1118,11 +1117,11 @@
     {
      "name": "Marizanne Kapp",
      "out": "batting",
-     "runs": 25,
-     "balls": 22,
+     "runs": 27,
+     "balls": 24,
      "fours": 3,
      "sixes": 0,
-     "sr": 113.64
+     "sr": 112.5
     },
     {
      "name": "Annerie Dercksen",
@@ -1170,11 +1169,11 @@
     },
     {
      "name": "Deepti Sharma",
-     "overs": 4.3,
+     "overs": 4.5,
      "maidens": 0,
-     "runs": 17,
+     "runs": 19,
      "wickets": 0,
-     "econ": 3.8
+     "econ": 3.9
     },
     {
      "name": "Prema Rawat",
