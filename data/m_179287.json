@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-22T21:30:08+05:30",
- "generated_ist": "22 Dec, 09:30 PM IST",
+ "generated": "2026-12-22T21:33:05+05:30",
+ "generated_ist": "22 Dec, 09:33 PM IST",
  "match": {
   "id": "179287",
   "label": "RCBNG vs MSS",
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1797955140596",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Najir Shaikh, right-arm fast, comes into the attack",
+   "bat": "Swasthik",
+   "bowl": "Najir Shaikh",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797955140596
+  },
   {
    "k": "t-1797954885051",
    "innings": 1,
@@ -168,6 +179,48 @@
    "kind": "over",
    "runs": 3,
    "ts": 1797955041769
+  },
+  {
+   "k": "1-5.4",
+   "innings": 1,
+   "over": 5.4,
+   "txt": "Najir Shaikh to Swasthik, SIX",
+   "bat": "Swasthik",
+   "bowl": "Najir Shaikh",
+   "tags": [
+    "6"
+   ],
+   "ts": 1797955309202
+  },
+  {
+   "k": "1-5.3",
+   "innings": 1,
+   "over": 5.3,
+   "txt": "Najir Shaikh to Swasthik, no run",
+   "bat": "Swasthik",
+   "bowl": "Najir Shaikh",
+   "tags": [],
+   "ts": 1797955264661
+  },
+  {
+   "k": "1-5.2",
+   "innings": 1,
+   "over": 5.2,
+   "txt": "Najir Shaikh to Imad Illu, 1 run",
+   "bat": "Imad Illu",
+   "bowl": "Najir Shaikh",
+   "tags": [],
+   "ts": 1797955236377
+  },
+  {
+   "k": "1-5.1",
+   "innings": 1,
+   "over": 5.1,
+   "txt": "Najir Shaikh to Swasthik, 1 run",
+   "bat": "Swasthik",
+   "bowl": "Najir Shaikh",
+   "tags": [],
+   "ts": 1797955211614
   },
   {
    "k": "ov-4",
@@ -535,19 +588,19 @@
   {
    "team": "Real Challengers Bengaluru",
    "short": "RCBNG",
-   "runs": 34,
+   "runs": 42,
    "wickets": 1,
-   "overs": 5,
-   "rr": 6.8,
+   "overs": 5.4,
+   "rr": 7.41,
    "batting": [
     {
      "name": "Swasthik",
      "out": "batting",
-     "runs": 12,
-     "balls": 12,
+     "runs": 19,
+     "balls": 15,
      "fours": 2,
-     "sixes": 0,
-     "sr": 100
+     "sixes": 1,
+     "sr": 126.67
     },
     {
      "name": "Pawan Warrior",
@@ -561,11 +614,11 @@
     {
      "name": "Imad Illu",
      "out": "batting",
-     "runs": 1,
-     "balls": 3,
+     "runs": 2,
+     "balls": 4,
      "fours": 0,
      "sixes": 0,
-     "sr": 33.33
+     "sr": 50
     }
    ],
    "bowling": [
@@ -592,6 +645,14 @@
      "runs": 2,
      "wickets": 0,
      "econ": 2
+    },
+    {
+     "name": "Najir Shaikh",
+     "overs": 0.4,
+     "maidens": 0,
+     "runs": 8,
+     "wickets": 0,
+     "econ": 12
     }
    ],
    "fow": [

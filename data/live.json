@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-22T21:30:12+05:30",
- "generated_ist": "22 Dec, 09:30 PM IST",
+ "generated": "2026-12-22T21:33:09+05:30",
+ "generated_ist": "22 Dec, 09:33 PM IST",
  "match": {
   "id": "169761",
   "label": "INDW vs RSAW",
@@ -9,7 +9,7 @@
   "venue": "Mangaung Oval",
   "city": "Bloemfontein",
   "state": "In Progress",
-  "status": "South Africa Women need 377 runs",
+  "status": "South Africa Women need 366 runs",
   "start": "5:30 PM",
   "day": "2026-12-22",
   "toss": {
@@ -124,6 +124,28 @@
    "kind": "over",
    "runs": 1,
    "ts": 1797955062670
+  },
+  {
+   "k": "2-1.3",
+   "innings": 2,
+   "over": 1.3,
+   "txt": "Jintimani Kalita to Laura Wolvaardt, no ball, FOUR",
+   "bat": "Laura Wolvaardt",
+   "bowl": "Jintimani Kalita",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797955322461
+  },
+  {
+   "k": "2-1.2",
+   "innings": 2,
+   "over": 1.2,
+   "txt": "Jintimani Kalita to Alexandra Candler, no run, length delivery just outside off, Candler shuffles forward and blunts it to the left of short mid-wicket",
+   "bat": "Alexandra Clare Candler",
+   "bowl": "Jintimani Kalita",
+   "tags": [],
+   "ts": 1797955197779
   },
   {
    "k": "2-1.1",
@@ -612,48 +634,56 @@
   {
    "team": "South Africa Women",
    "short": "RSAW",
-   "runs": 0,
+   "runs": 9,
    "wickets": 0,
-   "overs": 0.3,
-   "rr": 0,
+   "overs": 1.2,
+   "rr": 6.75,
    "batting": [
     {
      "name": "Laura Wolvaardt",
      "out": "batting",
-     "runs": 0,
-     "balls": 3,
-     "fours": 0,
+     "runs": 4,
+     "balls": 7,
+     "fours": 1,
      "sixes": 0,
-     "sr": 0
+     "sr": 57.14
     },
     {
      "name": "Alexandra Clare Candler",
      "out": "batting",
-     "runs": 0,
-     "balls": 0,
+     "runs": 1,
+     "balls": 3,
      "fours": 0,
      "sixes": 0,
-     "sr": 0
+     "sr": 33.33
     }
    ],
    "bowling": [
     {
      "name": "Sayali Satghare",
-     "overs": 0.3,
+     "overs": 1,
      "maidens": 0,
-     "runs": 0,
+     "runs": 1,
      "wickets": 0,
-     "econ": 0
+     "econ": 1
+    },
+    {
+     "name": "Jintimani Kalita",
+     "overs": 0.2,
+     "maidens": 0,
+     "runs": 8,
+     "wickets": 0,
+     "econ": 24
     }
    ],
    "fow": [],
    "extras": {
     "byes": 0,
     "legByes": 0,
-    "noBalls": 0,
+    "noBalls": 2,
     "penalty": 0,
-    "total": 0,
-    "wides": 0
+    "total": 4,
+    "wides": 2
    },
    "batting_team": true,
    "id": 260
