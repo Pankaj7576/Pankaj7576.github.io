@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-22T21:21:06+05:30",
- "generated_ist": "22 Dec, 09:21 PM IST",
+ "generated": "2026-12-22T21:24:07+05:30",
+ "generated_ist": "22 Dec, 09:24 PM IST",
  "match": {
   "id": "151646",
   "label": "SL vs IND",
@@ -9,7 +9,7 @@
   "venue": "Niranjan Shah Stadium, Khandheri",
   "city": "Rajkot",
   "state": "In Progress",
-  "status": "India need 68 runs in 78 balls",
+  "status": "India need 57 runs in 75 balls",
   "start": "7:00 PM",
   "day": "2026-12-22",
   "toss": {
@@ -256,6 +256,40 @@
    "kind": "over",
    "runs": 5,
    "ts": 1797954576730
+  },
+  {
+   "k": "2-7.3",
+   "innings": 2,
+   "over": 7.3,
+   "txt": "Eshan Malinga to Ishan Kishan, FOUR, to fine leg",
+   "bat": "Ishan Kishan",
+   "bowl": "Eshan Malinga",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797954754784
+  },
+  {
+   "k": "2-7.2",
+   "innings": 2,
+   "over": 7.2,
+   "txt": "Eshan Malinga to Ishan Kishan, 2 runs, to deep mid-wicket, the partnership between Ishan Kishan and Abhishek Sharma is now",
+   "bat": "Ishan Kishan",
+   "bowl": "Eshan Malinga",
+   "tags": [],
+   "ts": 1797954716529
+  },
+  {
+   "k": "2-7.1",
+   "innings": 2,
+   "over": 7.1,
+   "txt": "Eshan Malinga to Ishan Kishan, FOUR, through the diving mid-off fielder.",
+   "bat": "Ishan Kishan",
+   "bowl": "Eshan Malinga",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797954645579
   },
   {
    "k": "ov-6",
@@ -1048,10 +1082,10 @@
   {
    "team": "India",
    "short": "IND",
-   "runs": 101,
+   "runs": 108,
    "wickets": 1,
-   "overs": 7,
-   "rr": 14.43,
+   "overs": 7.2,
+   "rr": 14.73,
    "batting": [
     {
      "name": "Vaibhav Sooryavanshi",
@@ -1074,11 +1108,11 @@
     {
      "name": "Ishan Kishan",
      "out": "batting",
-     "runs": 30,
-     "balls": 17,
-     "fours": 3,
+     "runs": 36,
+     "balls": 19,
+     "fours": 4,
      "sixes": 2,
-     "sr": 176.47
+     "sr": 189.47
     }
    ],
    "bowling": [
@@ -1108,11 +1142,11 @@
     },
     {
      "name": "Eshan Malinga",
-     "overs": 1,
+     "overs": 1.2,
      "maidens": 0,
-     "runs": 14,
+     "runs": 21,
      "wickets": 0,
-     "econ": 14
+     "econ": 15.8
     }
    ],
    "fow": [
@@ -1128,8 +1162,8 @@
     "legByes": 0,
     "noBalls": 0,
     "penalty": 0,
-    "total": 2,
-    "wides": 2
+    "total": 3,
+    "wides": 3
    },
    "batting_team": true,
    "id": 2
