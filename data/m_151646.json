@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-22T22:00:13+05:30",
- "generated_ist": "22 Dec, 10:00 PM IST",
+ "generated": "2026-12-22T22:03:09+05:30",
+ "generated_ist": "22 Dec, 10:03 PM IST",
  "match": {
   "id": "151646",
   "label": "SL vs IND",
@@ -9,7 +9,7 @@
   "venue": "Niranjan Shah Stadium, Khandheri",
   "city": "Rajkot",
   "state": "In Progress",
-  "status": "India need 20 runs in 33 balls",
+  "status": "India need 20 runs in 32 balls",
   "start": "7:00 PM",
   "day": "2026-12-22",
   "toss": {
@@ -36,6 +36,28 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1797957010462",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Shivam Dube, left handed bat, comes to the crease",
+   "bat": "Shivam Dube",
+   "bowl": "Maheesh Theekshana",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797957010462
+  },
+  {
+   "k": "t-1797956961870",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Maheesh Theekshana to Tilak Varma, THATS OUT!! Caught!!",
+   "bat": "Tilak Varma",
+   "bowl": "Maheesh Theekshana",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797956961870
+  },
   {
    "k": "t-1797956834696",
    "innings": 2,
@@ -456,6 +478,18 @@
    "ts": 1797956788765
   },
   {
+   "k": "2-14.4",
+   "innings": 2,
+   "over": 14.4,
+   "txt": "Maheesh Theekshana to Tilak Varma, out Caught by Nuwan Thushara!! And he's gone. Tilak Varma c Nuwan Thushara b Maheesh Theekshana 21(22) [4s-1]",
+   "bat": "Tilak Varma",
+   "bowl": "Maheesh Theekshana",
+   "tags": [
+    "W"
+   ],
+   "ts": 1797956963463
+  },
+  {
    "k": "2-14.3",
    "innings": 2,
    "over": 14.3,
@@ -860,36 +894,6 @@
    "kind": "over",
    "runs": 14,
    "ts": 1797954966369
-  },
-  {
-   "k": "2-8.6",
-   "innings": 2,
-   "over": 8.6,
-   "txt": "Tharindu Ratnayake to Tilak Varma, 1 run, 94ks quicker and fuller, Tilak pushes it to sweeper cover",
-   "bat": "Tilak Varma",
-   "bowl": "Tharindu Ratnayake",
-   "tags": [],
-   "ts": 1797955295807
-  },
-  {
-   "k": "2-8.5",
-   "innings": 2,
-   "over": 8.5,
-   "txt": "Tharindu Ratnayake to Tilak Varma, no run, worked to the left of Ratnayake and Tilak wants a single. Iyer sends him back quickly",
-   "bat": "Tilak Varma",
-   "bowl": "Tharindu Ratnayake",
-   "tags": [],
-   "ts": 1797955259970
-  },
-  {
-   "k": "2-8.4",
-   "innings": 2,
-   "over": 8.4,
-   "txt": "Tharindu Ratnayake to Tilak Varma, no run, 89.3ks flighted around off, Tilak drives and picks out cover",
-   "bat": "Tilak Varma",
-   "bowl": "Tharindu Ratnayake",
-   "tags": [],
-   "ts": 1797955243791
   }
  ],
  "posts": [],
@@ -1106,10 +1110,10 @@
   {
    "team": "India",
    "short": "IND",
-   "runs": 145,
-   "wickets": 4,
-   "overs": 14.2,
-   "rr": 10.12,
+   "runs": 149,
+   "wickets": 5,
+   "overs": 14.4,
+   "rr": 10.16,
    "batting": [
     {
      "name": "Vaibhav Sooryavanshi",
@@ -1149,12 +1153,12 @@
     },
     {
      "name": "Tilak Varma",
-     "out": "batting",
-     "runs": 17,
-     "balls": 20,
-     "fours": 0,
+     "out": "c Nuwan Thushara b Maheesh Theekshana",
+     "runs": 21,
+     "balls": 22,
+     "fours": 1,
      "sixes": 0,
-     "sr": 85
+     "sr": 95.45
     },
     {
      "name": "Naman Dhir",
@@ -1164,6 +1168,15 @@
      "fours": 0,
      "sixes": 0,
      "sr": 76.92
+    },
+    {
+     "name": "Shivam Dube",
+     "out": "batting",
+     "runs": 0,
+     "balls": 0,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 0
     }
    ],
    "bowling": [
@@ -1177,11 +1190,11 @@
     },
     {
      "name": "Maheesh Theekshana",
-     "overs": 3.2,
+     "overs": 3.4,
      "maidens": 0,
-     "runs": 43,
-     "wickets": 0,
-     "econ": 12.9
+     "runs": 47,
+     "wickets": 1,
+     "econ": 12.8
     },
     {
      "name": "Tharindu Ratnayake",
@@ -1232,6 +1245,12 @@
      "over": 9.4,
      "runs": 121,
      "n": 4
+    },
+    {
+     "name": "Tilak Varma",
+     "over": 14.4,
+     "runs": 149,
+     "n": 5
     }
    ],
    "extras": {
