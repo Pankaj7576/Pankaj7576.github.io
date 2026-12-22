@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-22T20:30:08+05:30",
- "generated_ist": "22 Dec, 08:30 PM IST",
+ "generated": "2026-12-22T20:33:07+05:30",
+ "generated_ist": "22 Dec, 08:33 PM IST",
  "match": {
   "id": "179280",
   "label": "CSL vs PGF",
@@ -9,7 +9,7 @@
   "venue": "Acharya Stadium",
   "city": "Bengaluru",
   "state": "In Progress",
-  "status": "Punjab Golden Fighters need 5 runs in 24 balls",
+  "status": "Punjab Golden Fighters need 18 runs in 27 balls",
   "start": "7:00 PM",
   "day": "2026-12-22",
   "toss": {
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1797951608483",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Mohammad Athab, right-arm medium, comes into the attack",
+   "bat": "Ravinder Kumar",
+   "bowl": "Mohammad Athab",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797951608483
+  },
   {
    "k": "t-1797951258979",
    "innings": 2,
@@ -190,6 +201,50 @@
    "kind": "over",
    "runs": 19,
    "ts": 1797951537582
+  },
+  {
+   "k": "2-5.4",
+   "innings": 2,
+   "over": 5.4,
+   "txt": "Mohammad Athab to Ravinder Kumar, FOUR",
+   "bat": "Ravinder Kumar",
+   "bowl": "Mohammad Athab",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797951704188
+  },
+  {
+   "k": "2-5.3",
+   "innings": 2,
+   "over": 5.3,
+   "txt": "Mohammad Athab to Ravinder Kumar, FOUR",
+   "bat": "Ravinder Kumar",
+   "bowl": "Mohammad Athab",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797951678240
+  },
+  {
+   "k": "2-5.2",
+   "innings": 2,
+   "over": 5.2,
+   "txt": "Mohammad Athab to Ravinder Kumar, no run",
+   "bat": "Ravinder Kumar",
+   "bowl": "Mohammad Athab",
+   "tags": [],
+   "ts": 1797951666375
+  },
+  {
+   "k": "2-5.1",
+   "innings": 2,
+   "over": 5.1,
+   "txt": "Mohammad Athab to Ravinder Kumar, no run",
+   "bat": "Ravinder Kumar",
+   "bowl": "Mohammad Athab",
+   "tags": [],
+   "ts": 1797951610089
   },
   {
    "k": "ov-4",
@@ -878,19 +933,19 @@
   {
    "team": "Punjab Golden Fighters",
    "short": "PGF",
-   "runs": 51,
+   "runs": 45,
    "wickets": 2,
-   "overs": 5,
-   "rr": 10.2,
+   "overs": 4.5,
+   "rr": 9.31,
    "batting": [
     {
      "name": "Ravinder Kumar",
      "out": "batting",
-     "runs": 33,
-     "balls": 16,
+     "runs": 39,
+     "balls": 17,
      "fours": 5,
-     "sixes": 1,
-     "sr": 206.25
+     "sixes": 2,
+     "sr": 229.41
     },
     {
      "name": "Abdur Rehman",
@@ -913,11 +968,11 @@
     {
      "name": "Sahil Sharma",
      "out": "batting",
-     "runs": 14,
-     "balls": 7,
+     "runs": 3,
+     "balls": 5,
      "fours": 0,
-     "sixes": 2,
-     "sr": 200
+     "sixes": 0,
+     "sr": 60
     }
    ],
    "bowling": [
@@ -947,11 +1002,11 @@
     },
     {
      "name": "Adnan",
-     "overs": 1,
+     "overs": 0.5,
      "maidens": 0,
-     "runs": 19,
+     "runs": 13,
      "wickets": 0,
-     "econ": 19
+     "econ": 15.6
     }
    ],
    "fow": [
@@ -973,8 +1028,8 @@
     "legByes": 0,
     "noBalls": 0,
     "penalty": 0,
-    "total": 4,
-    "wides": 4
+    "total": 3,
+    "wides": 3
    },
    "batting_team": true,
    "id": 3923
