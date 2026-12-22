@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-22T21:42:13+05:30",
- "generated_ist": "22 Dec, 09:42 PM IST",
+ "generated": "2026-12-22T21:45:06+05:30",
+ "generated_ist": "22 Dec, 09:45 PM IST",
  "match": {
   "id": "169761",
   "label": "INDW vs RSAW",
@@ -9,7 +9,7 @@
   "venue": "Mangaung Oval",
   "city": "Bloemfontein",
   "state": "In Progress",
-  "status": "South Africa Women need 356 runs",
+  "status": "South Africa Women need 351 runs",
   "start": "5:30 PM",
   "day": "2026-12-22",
   "toss": {
@@ -136,6 +136,18 @@
    "ts": 1797952590882
   },
   {
+   "k": "ov-4",
+   "innings": 2,
+   "over": 4.99,
+   "txt": "Over 4 — 0 0 0 1 4 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 5,
+   "ts": 1797955997234
+  },
+  {
    "k": "ov-3",
    "innings": 2,
    "over": 3.99,
@@ -146,6 +158,48 @@
    "kind": "over",
    "runs": 10,
    "ts": 1797955766415
+  },
+  {
+   "k": "2-3.6",
+   "innings": 2,
+   "over": 3.6,
+   "txt": "Jintimani Kalita to Alexandra Candler, no run, 106ks good length outside off, left alone to the keeper",
+   "bat": "Alexandra Clare Candler",
+   "bowl": "Jintimani Kalita",
+   "tags": [],
+   "ts": 1797955997232
+  },
+  {
+   "k": "2-3.5",
+   "innings": 2,
+   "over": 3.5,
+   "txt": "Jintimani Kalita to Alexandra Candler, FOUR, to third man",
+   "bat": "Alexandra Clare Candler",
+   "bowl": "Jintimani Kalita",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797955957949
+  },
+  {
+   "k": "2-3.4",
+   "innings": 2,
+   "over": 3.4,
+   "txt": "Jintimani Kalita to Bosch, 1 run, to backward square leg",
+   "bat": "Anneke Bosch",
+   "bowl": "Jintimani Kalita",
+   "tags": [],
+   "ts": 1797955923058
+  },
+  {
+   "k": "2-3.3",
+   "innings": 2,
+   "over": 3.3,
+   "txt": "Jintimani Kalita to Bosch, no run",
+   "bat": "Anneke Bosch",
+   "bowl": "Jintimani Kalita",
+   "tags": [],
+   "ts": 1797955886272
   },
   {
    "k": "2-3.2",
@@ -796,10 +850,10 @@
   {
    "team": "South Africa Women",
    "short": "RSAW",
-   "runs": 23,
+   "runs": 28,
    "wickets": 1,
-   "overs": 2.5,
-   "rr": 8.12,
+   "overs": 3.5,
+   "rr": 7.3,
    "batting": [
     {
      "name": "Laura Wolvaardt",
@@ -813,38 +867,38 @@
     {
      "name": "Alexandra Clare Candler",
      "out": "batting",
-     "runs": 11,
-     "balls": 8,
-     "fours": 2,
+     "runs": 15,
+     "balls": 10,
+     "fours": 3,
      "sixes": 0,
-     "sr": 137.5
+     "sr": 150
     },
     {
      "name": "Anneke Bosch",
      "out": "batting",
-     "runs": 0,
-     "balls": 2,
+     "runs": 1,
+     "balls": 6,
      "fours": 0,
      "sixes": 0,
-     "sr": 0
+     "sr": 16.67
     }
    ],
    "bowling": [
     {
      "name": "Sayali Satghare",
-     "overs": 1.5,
+     "overs": 2,
      "maidens": 0,
      "runs": 11,
      "wickets": 0,
-     "econ": 6
+     "econ": 5.5
     },
     {
      "name": "Jintimani Kalita",
-     "overs": 1,
+     "overs": 1.5,
      "maidens": 0,
-     "runs": 12,
+     "runs": 17,
      "wickets": 1,
-     "econ": 12
+     "econ": 9.3
     }
    ],
    "fow": [

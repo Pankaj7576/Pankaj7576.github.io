@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-22T21:42:07+05:30",
- "generated_ist": "22 Dec, 09:42 PM IST",
+ "generated": "2026-12-22T21:45:04+05:30",
+ "generated_ist": "22 Dec, 09:45 PM IST",
  "match": {
   "id": "179287",
   "label": "RCBNG vs MSS",
@@ -36,6 +36,39 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1797955947893",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Shabari, right handed bat, comes to the crease",
+   "bat": "Shabari",
+   "bowl": "Anurag Mishra",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797955947893
+  },
+  {
+   "k": "t-1797955927451",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Anurag Mishra to Imad Illu, THATS OUT!! Run Out!!",
+   "bat": "Imad Illu",
+   "bowl": "Anurag Mishra",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797955927451
+  },
+  {
+   "k": "t-1797955809386",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Anurag Mishra, comes into the attack",
+   "bat": "C Riteesh",
+   "bowl": "Anurag Mishra",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797955809386
+  },
   {
    "k": "t-1797955675259",
    "innings": 1,
@@ -201,6 +234,50 @@
    "kind": "over",
    "runs": 12,
    "ts": 1797955718716
+  },
+  {
+   "k": "1-7.4",
+   "innings": 1,
+   "over": 7.4,
+   "txt": "Anurag Mishra to C Riteesh, SIX",
+   "bat": "C Riteesh",
+   "bowl": "Anurag Mishra",
+   "tags": [
+    "6"
+   ],
+   "ts": 1797956022522
+  },
+  {
+   "k": "1-7.3",
+   "innings": 1,
+   "over": 7.3,
+   "txt": "Anurag Mishra to Imad Illu, out Imad Illu Run Out!! Imad Illu run out (Anurag Mishra/Anurag Mishra) 9(8) [6s-1]",
+   "bat": "Imad Illu",
+   "bowl": "Anurag Mishra",
+   "tags": [
+    "W"
+   ],
+   "ts": 1797955929527
+  },
+  {
+   "k": "1-7.2",
+   "innings": 1,
+   "over": 7.2,
+   "txt": "Anurag Mishra to Imad Illu, no run",
+   "bat": "Imad Illu",
+   "bowl": "Anurag Mishra",
+   "tags": [],
+   "ts": 1797955858186
+  },
+  {
+   "k": "1-7.1",
+   "innings": 1,
+   "over": 7.1,
+   "txt": "Anurag Mishra to C Riteesh, 1 run",
+   "bat": "C Riteesh",
+   "bowl": "Anurag Mishra",
+   "tags": [],
+   "ts": 1797955832579
   },
   {
    "k": "ov-6",
@@ -722,19 +799,19 @@
   {
    "team": "Real Challengers Bengaluru",
    "short": "RCBNG",
-   "runs": 55,
-   "wickets": 1,
-   "overs": 6.3,
-   "rr": 8.46,
+   "runs": 67,
+   "wickets": 3,
+   "overs": 7.4,
+   "rr": 8.74,
    "batting": [
     {
      "name": "Swasthik",
-     "out": "batting",
-     "runs": 25,
-     "balls": 18,
-     "fours": 2,
+     "out": "c Rahul Lohar b Asif Shaikh",
+     "runs": 29,
+     "balls": 20,
+     "fours": 3,
      "sixes": 2,
-     "sr": 138.89
+     "sr": 145
     },
     {
      "name": "Pawan Warrior",
@@ -747,12 +824,30 @@
     },
     {
      "name": "Imad Illu",
-     "out": "batting",
+     "out": "run out (Anurag Mishra/Anurag Mishra)",
      "runs": 9,
-     "balls": 6,
+     "balls": 8,
      "fours": 0,
      "sixes": 1,
-     "sr": 150
+     "sr": 112.5
+    },
+    {
+     "name": "C Riteesh",
+     "out": "batting",
+     "runs": 8,
+     "balls": 3,
+     "fours": 0,
+     "sixes": 1,
+     "sr": 266.67
+    },
+    {
+     "name": "Shabari",
+     "out": "batting",
+     "runs": 0,
+     "balls": 0,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 0
     }
    ],
    "bowling": [
@@ -774,11 +869,11 @@
     },
     {
      "name": "Asif Shaikh",
-     "overs": 1.3,
+     "overs": 2,
      "maidens": 0,
-     "runs": 9,
-     "wickets": 0,
-     "econ": 6
+     "runs": 14,
+     "wickets": 1,
+     "econ": 7
     },
     {
      "name": "Najir Shaikh",
@@ -787,6 +882,14 @@
      "runs": 14,
      "wickets": 0,
      "econ": 14
+    },
+    {
+     "name": "Anurag Mishra",
+     "overs": 0.4,
+     "maidens": 0,
+     "runs": 7,
+     "wickets": 0,
+     "econ": 10.5
     }
    ],
    "fow": [
@@ -795,6 +898,18 @@
      "over": 3.4,
      "runs": 31,
      "n": 1
+    },
+    {
+     "name": "Swasthik",
+     "over": 6.5,
+     "runs": 59,
+     "n": 2
+    },
+    {
+     "name": "Imad Illu",
+     "over": 7.3,
+     "runs": 61,
+     "n": 3
     }
    ],
    "extras": {
