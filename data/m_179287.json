@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-22T22:24:09+05:30",
- "generated_ist": "22 Dec, 10:24 PM IST",
+ "generated": "2026-12-22T22:27:07+05:30",
+ "generated_ist": "22 Dec, 10:27 PM IST",
  "match": {
   "id": "179287",
   "label": "RCBNG vs MSS",
@@ -9,7 +9,7 @@
   "venue": "Acharya Stadium",
   "city": "Bengaluru",
   "state": "In Progress",
-  "status": "Maharashtra Super Strikers need 29 runs in 32 balls",
+  "status": "Maharashtra Super Strikers need 27 runs in 30 balls",
   "start": "9:00 PM",
   "day": "2026-12-22",
   "toss": {
@@ -92,6 +92,18 @@
    "ts": 1797956447456
   },
   {
+   "k": "ov-4",
+   "innings": 2,
+   "over": 4.99,
+   "txt": "Over 4 — 4 0 1 1 1 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 8,
+   "ts": 1797958496391
+  },
+  {
    "k": "ov-3",
    "innings": 2,
    "over": 3.99,
@@ -102,6 +114,26 @@
    "kind": "over",
    "runs": 18,
    "ts": 1797958179040
+  },
+  {
+   "k": "2-3.6",
+   "innings": 2,
+   "over": 3.6,
+   "txt": "Imad Illu to Rahul Lohar, 1 run",
+   "bat": "Rahul Lohar",
+   "bowl": "Imad Illu",
+   "tags": [],
+   "ts": 1797958496389
+  },
+  {
+   "k": "2-3.5",
+   "innings": 2,
+   "over": 3.5,
+   "txt": "Imad Illu to Rohit Kharat, 1 run",
+   "bat": "Rohit Kharat",
+   "bowl": "Imad Illu",
+   "tags": [],
+   "ts": 1797958453539
   },
   {
    "k": "2-3.4",
@@ -538,28 +570,28 @@
   {
    "team": "Maharashtra Super Strikers",
    "short": "MSS",
-   "runs": 56,
+   "runs": 59,
    "wickets": 0,
-   "overs": 3.4,
-   "rr": 15.27,
+   "overs": 4.1,
+   "rr": 14.16,
    "batting": [
     {
      "name": "Rahul Lohar",
      "out": "batting",
-     "runs": 46,
-     "balls": 16,
+     "runs": 48,
+     "balls": 18,
      "fours": 8,
      "sixes": 2,
-     "sr": 287.5
+     "sr": 266.67
     },
     {
      "name": "Rohit Kharat",
      "out": "batting",
-     "runs": 10,
-     "balls": 6,
+     "runs": 11,
+     "balls": 7,
      "fours": 2,
      "sixes": 0,
-     "sr": 166.67
+     "sr": 157.14
     }
    ],
    "bowling": [
@@ -589,11 +621,19 @@
     },
     {
      "name": "Imad Illu",
-     "overs": 0.4,
+     "overs": 1,
      "maidens": 0,
-     "runs": 6,
+     "runs": 8,
      "wickets": 0,
-     "econ": 9
+     "econ": 8
+    },
+    {
+     "name": "Yashwanth B M",
+     "overs": 0.1,
+     "maidens": 0,
+     "runs": 1,
+     "wickets": 0,
+     "econ": 6
     }
    ],
    "fow": [],

@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-22T22:24:11+05:30",
- "generated_ist": "22 Dec, 10:24 PM IST",
+ "generated": "2026-12-22T22:27:08+05:30",
+ "generated_ist": "22 Dec, 10:27 PM IST",
  "match": {
   "id": "169761",
   "label": "INDW vs RSAW",
@@ -37,6 +37,17 @@
  },
  "balls": [
   {
+   "k": "t-1797958464884",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Shree Charani to Alexandra Candler, THATS OUT!! Caught!!",
+   "bat": "Alexandra Clare Candler",
+   "bowl": "Shree Charani",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797958464884
+  },
+  {
    "k": "t-1797957882977",
    "innings": 2,
    "over": 0.0,
@@ -58,6 +69,18 @@
    "kind": "over",
    "runs": 5,
    "ts": 1797958350321
+  },
+  {
+   "k": "2-14.3",
+   "innings": 2,
+   "over": 14.3,
+   "txt": "Shree Charani to Alexandra Candler, out Caught by Richa Ghosh!! Alexandra Candler c Richa Ghosh b Shree Charani 37(39) [4s-5]",
+   "bat": "Alexandra Clare Candler",
+   "bowl": "Shree Charani",
+   "tags": [
+    "W"
+   ],
+   "ts": 1797958466011
   },
   {
    "k": "2-14.2",
@@ -607,9 +630,9 @@
    "team": "South Africa Women",
    "short": "RSAW",
    "runs": 73,
-   "wickets": 1,
-   "overs": 14.2,
-   "rr": 5.09,
+   "wickets": 2,
+   "overs": 14.3,
+   "rr": 5.03,
    "batting": [
     {
      "name": "Laura Wolvaardt",
@@ -622,12 +645,12 @@
     },
     {
      "name": "Alexandra Clare Candler",
-     "out": "batting",
+     "out": "c Richa Ghosh b Shree Charani",
      "runs": 37,
-     "balls": 38,
+     "balls": 39,
      "fours": 5,
      "sixes": 0,
-     "sr": 97.37
+     "sr": 94.87
     },
     {
      "name": "Anneke Bosch",
@@ -658,11 +681,11 @@
     },
     {
      "name": "Shree Charani",
-     "overs": 3.2,
+     "overs": 3.3,
      "maidens": 1,
      "runs": 12,
-     "wickets": 0,
-     "econ": 3.6
+     "wickets": 1,
+     "econ": 3.4
     },
     {
      "name": "Deepti Sharma",
@@ -679,6 +702,12 @@
      "over": 1.4,
      "runs": 13,
      "n": 1
+    },
+    {
+     "name": "Alexandra Clare Candler",
+     "over": 14.3,
+     "runs": 73,
+     "n": 2
     }
    ],
    "extras": {
