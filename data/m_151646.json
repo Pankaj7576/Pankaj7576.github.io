@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-22T21:12:11+05:30",
- "generated_ist": "22 Dec, 09:12 PM IST",
+ "generated": "2026-12-22T21:15:06+05:30",
+ "generated_ist": "22 Dec, 09:15 PM IST",
  "match": {
   "id": "151646",
   "label": "SL vs IND",
@@ -9,7 +9,7 @@
   "venue": "Niranjan Shah Stadium, Khandheri",
   "city": "Rajkot",
   "state": "In Progress",
-  "status": "India need 87 runs in 90 balls",
+  "status": "India need 83 runs in 87 balls",
   "start": "7:00 PM",
   "day": "2026-12-22",
   "toss": {
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1797954162038",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Eshan Malinga, right-arm fast medium, comes into the attack",
+   "bat": "Ishan Kishan",
+   "bowl": "Eshan Malinga",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797954162038
+  },
   {
    "k": "t-1797954004062",
    "innings": 2,
@@ -223,6 +234,38 @@
    "kind": "over",
    "runs": 13,
    "ts": 1797954092838
+  },
+  {
+   "k": "2-5.3",
+   "innings": 2,
+   "over": 5.3,
+   "txt": "Eshan Malinga to Ishan Kishan, no run",
+   "bat": "Ishan Kishan",
+   "bowl": "Eshan Malinga",
+   "tags": [],
+   "ts": 1797954240935
+  },
+  {
+   "k": "2-5.2",
+   "innings": 2,
+   "over": 5.2,
+   "txt": "Eshan Malinga to Ishan Kishan, FOUR, slower short delivery outside off. The ball sits on the surface for too long and Ishan Kishan did well to wait for the ball and time the flat batted shot over covers.",
+   "bat": "Ishan Kishan",
+   "bowl": "Eshan Malinga",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797954205412
+  },
+  {
+   "k": "2-5.1",
+   "innings": 2,
+   "over": 5.1,
+   "txt": "Eshan Malinga to Ishan Kishan, no run, good start by Eshan Malinga. Bowls it on a back of a length and cramps Ishan Kishan for room, who hops across and taps it to the right of the bowler",
+   "bat": "Ishan Kishan",
+   "bowl": "Eshan Malinga",
+   "tags": [],
+   "ts": 1797954166698
   },
   {
    "k": "ov-4",
@@ -867,8 +910,8 @@
    "short": "IND",
    "runs": 82,
    "wickets": 1,
-   "overs": 5,
-   "rr": 16.4,
+   "overs": 5.1,
+   "rr": 15.87,
    "batting": [
     {
      "name": "Vaibhav Sooryavanshi",
@@ -892,10 +935,10 @@
      "name": "Ishan Kishan",
      "out": "batting",
      "runs": 14,
-     "balls": 9,
+     "balls": 10,
      "fours": 1,
      "sixes": 1,
-     "sr": 155.56
+     "sr": 140
     }
    ],
    "bowling": [
@@ -922,6 +965,14 @@
      "runs": 28,
      "wickets": 1,
      "econ": 14
+    },
+    {
+     "name": "Eshan Malinga",
+     "overs": 0.1,
+     "maidens": 0,
+     "runs": 0,
+     "wickets": 0,
+     "econ": 0
     }
    ],
    "fow": [
