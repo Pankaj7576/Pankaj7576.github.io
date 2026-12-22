@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-22T20:21:30+05:30",
- "generated_ist": "22 Dec, 08:21 PM IST",
+ "generated": "2026-12-22T20:24:09+05:30",
+ "generated_ist": "22 Dec, 08:24 PM IST",
  "match": {
   "id": "169761",
   "label": "INDW vs RSAW",
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1797951130524",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Nonkululeko Mlaba to Harmanpreet Kaur, THATS OUT!! Caught!!",
+   "bat": "Harmanpreet Kaur",
+   "bowl": "Nonkululeko Mlaba",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797951130524
+  },
   {
    "k": "t-1797950906447",
    "innings": 1,
@@ -157,6 +168,28 @@
    "kind": "over",
    "runs": 12,
    "ts": 1797951003378
+  },
+  {
+   "k": "1-43.2",
+   "innings": 1,
+   "over": 43.2,
+   "txt": "Nonkululeko Mlaba to Harmanpreet Kaur, out Caught by Bosch!! Bosch takes a blinder at long-off. Harmanpreet Kaur charged down, lofted it after getting under it. Harmanpreet Kaur c Bosch b Nonkululeko Mlaba 9(10)",
+   "bat": "Harmanpreet Kaur",
+   "bowl": "Nonkululeko Mlaba",
+   "tags": [
+    "W"
+   ],
+   "ts": 1797951131433
+  },
+  {
+   "k": "1-43.1",
+   "innings": 1,
+   "over": 43.1,
+   "txt": "Nonkululeko Mlaba to Shafali Verma, 1 run, tossed up delivery, Shafali Verma drags the ball down to long-on for a single",
+   "bat": "Shafali Verma",
+   "bowl": "Nonkululeko Mlaba",
+   "tags": [],
+   "ts": 1797951096473
   },
   {
    "k": "ov-42",
@@ -676,10 +709,10 @@
   {
    "team": "India Women",
    "short": "INDW",
-   "runs": 301,
-   "wickets": 2,
-   "overs": 43,
-   "rr": 7,
+   "runs": 303,
+   "wickets": 3,
+   "overs": 43.3,
+   "rr": 6.97,
    "batting": [
     {
      "name": "Pratika Rawal",
@@ -702,17 +735,26 @@
     {
      "name": "Shafali Verma",
      "out": "batting",
-     "runs": 130,
-     "balls": 117,
+     "runs": 131,
+     "balls": 118,
      "fours": 11,
      "sixes": 5,
-     "sr": 111.11
+     "sr": 111.02
     },
     {
      "name": "Harmanpreet Kaur",
-     "out": "batting",
+     "out": "c Anneke Bosch b Nonkululeko Mlaba",
      "runs": 9,
-     "balls": 9,
+     "balls": 10,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 90
+    },
+    {
+     "name": "Richa Ghosh",
+     "out": "batting",
+     "runs": 1,
+     "balls": 1,
      "fours": 0,
      "sixes": 0,
      "sr": 100
@@ -745,11 +787,11 @@
     },
     {
      "name": "Nonkululeko Mlaba",
-     "overs": 8,
+     "overs": 8.3,
      "maidens": 0,
-     "runs": 72,
-     "wickets": 0,
-     "econ": 9
+     "runs": 74,
+     "wickets": 1,
+     "econ": 8.7
     },
     {
      "name": "Anneke Bosch",
@@ -796,6 +838,12 @@
      "over": 39.4,
      "runs": 272,
      "n": 2
+    },
+    {
+     "name": "Harmanpreet Kaur",
+     "over": 43.2,
+     "runs": 302,
+     "n": 3
     }
    ],
    "extras": {
