@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-22T22:09:16+05:30",
- "generated_ist": "22 Dec, 10:09 PM IST",
+ "generated": "2026-12-22T22:12:19+05:30",
+ "generated_ist": "22 Dec, 10:12 PM IST",
  "match": {
   "id": "169761",
   "label": "INDW vs RSAW",
@@ -179,6 +179,16 @@
    "kind": "over",
    "runs": 3,
    "ts": 1797957504780
+  },
+  {
+   "k": "2-10.1",
+   "innings": 2,
+   "over": 10.1,
+   "txt": "Shree Charani to Alexandra Candler, 1 run, to deep mid-wicket",
+   "bat": "Alexandra Clare Candler",
+   "bowl": "Shree Charani",
+   "tags": [],
+   "ts": 1797957592351
   },
   {
    "k": "ov-9",
@@ -875,16 +885,6 @@
    "bowl": "Sayali Satghare",
    "tags": [],
    "ts": 1797954993152
-  },
-  {
-   "k": "2-0.3",
-   "innings": 2,
-   "over": 0.3,
-   "txt": "Sayali Satghare to Laura Wolvaardt, no run, on a length outside off stump, Wolvaardt prods across and blocks it to the left of cover",
-   "bat": "Laura Wolvaardt",
-   "bowl": "Sayali Satghare",
-   "tags": [],
-   "ts": 1797954929455
   }
  ],
  "posts": [],
@@ -1073,10 +1073,10 @@
   {
    "team": "South Africa Women",
    "short": "RSAW",
-   "runs": 55,
+   "runs": 56,
    "wickets": 1,
-   "overs": 9.5,
-   "rr": 5.59,
+   "overs": 10.1,
+   "rr": 5.51,
    "batting": [
     {
      "name": "Laura Wolvaardt",
@@ -1090,20 +1090,20 @@
     {
      "name": "Alexandra Clare Candler",
      "out": "batting",
-     "runs": 26,
-     "balls": 27,
+     "runs": 27,
+     "balls": 28,
      "fours": 5,
      "sixes": 0,
-     "sr": 96.3
+     "sr": 96.43
     },
     {
      "name": "Anneke Bosch",
      "out": "batting",
      "runs": 16,
-     "balls": 25,
+     "balls": 26,
      "fours": 2,
      "sixes": 0,
-     "sr": 64
+     "sr": 61.54
     }
    ],
    "bowling": [
@@ -1125,19 +1125,19 @@
     },
     {
      "name": "Shree Charani",
-     "overs": 1,
+     "overs": 1.1,
      "maidens": 1,
-     "runs": 0,
+     "runs": 1,
      "wickets": 0,
-     "econ": 0
+     "econ": 0.9
     },
     {
      "name": "Deepti Sharma",
-     "overs": 0.5,
+     "overs": 1,
      "maidens": 0,
      "runs": 3,
      "wickets": 0,
-     "econ": 3.6
+     "econ": 3
     }
    ],
    "fow": [

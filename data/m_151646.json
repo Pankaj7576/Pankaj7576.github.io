@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-22T22:09:14+05:30",
- "generated_ist": "22 Dec, 10:09 PM IST",
+ "generated": "2026-12-22T22:12:14+05:30",
+ "generated_ist": "22 Dec, 10:12 PM IST",
  "match": {
   "id": "151646",
   "label": "SL vs IND",
@@ -8,8 +8,8 @@
   "series": "Sri Lanka tour of India, 2026",
   "venue": "Niranjan Shah Stadium, Khandheri",
   "city": "Rajkot",
-  "state": "In Progress",
-  "status": "India need 5 runs in 23 balls",
+  "state": "Complete",
+  "status": "India won by 5 wkts",
   "start": "7:00 PM",
   "day": "2026-12-22",
   "toss": {
@@ -17,7 +17,7 @@
    "tossWinnerName": "India",
    "decision": "Bowling"
   },
-  "result": "",
+  "result": "India won by 5 wkts",
   "team1": "India",
   "team2": "Sri Lanka",
   "team1s": "IND",
@@ -489,6 +489,28 @@
    "ts": 1797957403696
   },
   {
+   "k": "2-16.3",
+   "innings": 2,
+   "over": 16.3,
+   "txt": "Kamindu Mendis to Naman Dhir, 1 run, India win by 5 wickets. They take a 1-0 lead in the series as the fireworks go off at Rajkot. The players exchange handshakes.",
+   "bat": "Naman Dhir",
+   "bowl": "Kamindu Mendis",
+   "tags": [],
+   "ts": 1797957545170
+  },
+  {
+   "k": "2-16.2",
+   "innings": 2,
+   "over": 16.2,
+   "txt": "Kamindu Mendis to Naman Dhir, FOUR, India are almost there. 93.7ks leg-lined delivery, Dhir kneels down and sweeps it over short fine. The line from Kamindu allowed him to play that shot and he got enough elevation to clear the fielder",
+   "bat": "Naman Dhir",
+   "bowl": "Kamindu Mendis",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797957507463
+  },
+  {
    "k": "2-16.1",
    "innings": 2,
    "over": 16.1,
@@ -877,26 +899,6 @@
    "kind": "over",
    "runs": 5,
    "ts": 1797955801991
-  },
-  {
-   "k": "2-10.6",
-   "innings": 2,
-   "over": 10.6,
-   "txt": "Maheesh Theekshana to Tilak Varma, 1 run, to deep mid-wicket",
-   "bat": "Tilak Varma",
-   "bowl": "Maheesh Theekshana",
-   "tags": [],
-   "ts": 1797956023636
-  },
-  {
-   "k": "2-10.5",
-   "innings": 2,
-   "over": 10.5,
-   "txt": "Maheesh Theekshana to Naman Dhir, 1 run, 98.6ks too straight - on middle and leg, Dhir tucks it in front of square on the leg-side",
-   "bat": "Naman Dhir",
-   "bowl": "Maheesh Theekshana",
-   "tags": [],
-   "ts": 1797955991734
   }
  ],
  "posts": [],
@@ -1095,7 +1097,7 @@
     {
      "name": "Tharindu Ratnayake",
      "over": 20,
-     "runs": 169,
+     "runs": 168,
      "n": 8
     }
    ],
@@ -1165,7 +1167,7 @@
     },
     {
      "name": "Naman Dhir",
-     "out": "batting",
+     "out": "not out",
      "runs": 28,
      "balls": 19,
      "fours": 2,
@@ -1174,7 +1176,7 @@
     },
     {
      "name": "Shivam Dube",
-     "out": "batting",
+     "out": "not out",
      "runs": 2,
      "balls": 5,
      "fours": 0,
