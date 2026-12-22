@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-22T20:27:11+05:30",
- "generated_ist": "22 Dec, 08:27 PM IST",
+ "generated": "2026-12-22T20:30:08+05:30",
+ "generated_ist": "22 Dec, 08:30 PM IST",
  "match": {
   "id": "179280",
   "label": "CSL vs PGF",
@@ -9,7 +9,7 @@
   "venue": "Acharya Stadium",
   "city": "Bengaluru",
   "state": "In Progress",
-  "status": "Punjab Golden Fighters need 24 runs in 30 balls",
+  "status": "Punjab Golden Fighters need 5 runs in 24 balls",
   "start": "7:00 PM",
   "day": "2026-12-22",
   "toss": {
@@ -180,6 +180,18 @@
    "ts": 1797948939811
   },
   {
+   "k": "ov-5",
+   "innings": 2,
+   "over": 5.99,
+   "txt": "Over 5 — 0 Wd 4 1 0 6 Wd 6",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 19,
+   "ts": 1797951537582
+  },
+  {
    "k": "ov-4",
    "innings": 2,
    "over": 4.99,
@@ -190,6 +202,62 @@
    "kind": "over",
    "runs": 14,
    "ts": 1797951183161
+  },
+  {
+   "k": "2-4.6",
+   "innings": 2,
+   "over": 4.6,
+   "txt": "Adnan to Sahil Sharma, SIX",
+   "bat": "Sahil Sharma",
+   "bowl": "Adnan",
+   "tags": [
+    "6"
+   ],
+   "ts": 1797951537580
+  },
+  {
+   "k": "2-4.5",
+   "innings": 2,
+   "over": 4.5,
+   "txt": "Adnan to Sahil Sharma, SIX",
+   "bat": "Sahil Sharma",
+   "bowl": "Adnan",
+   "tags": [
+    "6"
+   ],
+   "ts": 1797951478646
+  },
+  {
+   "k": "2-4.4",
+   "innings": 2,
+   "over": 4.4,
+   "txt": "Adnan to Sahil Sharma, no run",
+   "bat": "Sahil Sharma",
+   "bowl": "Adnan",
+   "tags": [],
+   "ts": 1797951476567
+  },
+  {
+   "k": "2-4.3",
+   "innings": 2,
+   "over": 4.3,
+   "txt": "Adnan to Ravinder Kumar, 1 run",
+   "bat": "Ravinder Kumar",
+   "bowl": "Adnan",
+   "tags": [],
+   "ts": 1797951391569
+  },
+  {
+   "k": "2-4.2",
+   "innings": 2,
+   "over": 4.2,
+   "txt": "Adnan to Ravinder Kumar, FOUR",
+   "bat": "Ravinder Kumar",
+   "bowl": "Adnan",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797951348392
   },
   {
    "k": "2-4.1",
@@ -810,19 +878,19 @@
   {
    "team": "Punjab Golden Fighters",
    "short": "PGF",
-   "runs": 32,
+   "runs": 51,
    "wickets": 2,
-   "overs": 4,
-   "rr": 8,
+   "overs": 5,
+   "rr": 10.2,
    "batting": [
     {
      "name": "Ravinder Kumar",
      "out": "batting",
-     "runs": 28,
-     "balls": 13,
-     "fours": 4,
+     "runs": 33,
+     "balls": 16,
+     "fours": 5,
      "sixes": 1,
-     "sr": 215.38
+     "sr": 206.25
     },
     {
      "name": "Abdur Rehman",
@@ -845,11 +913,11 @@
     {
      "name": "Sahil Sharma",
      "out": "batting",
-     "runs": 2,
-     "balls": 4,
+     "runs": 14,
+     "balls": 7,
      "fours": 0,
-     "sixes": 0,
-     "sr": 50
+     "sixes": 2,
+     "sr": 200
     }
    ],
    "bowling": [
@@ -876,6 +944,14 @@
      "runs": 14,
      "wickets": 0,
      "econ": 14
+    },
+    {
+     "name": "Adnan",
+     "overs": 1,
+     "maidens": 0,
+     "runs": 19,
+     "wickets": 0,
+     "econ": 19
     }
    ],
    "fow": [
@@ -897,8 +973,8 @@
     "legByes": 0,
     "noBalls": 0,
     "penalty": 0,
-    "total": 2,
-    "wides": 2
+    "total": 4,
+    "wides": 4
    },
    "batting_team": true,
    "id": 3923

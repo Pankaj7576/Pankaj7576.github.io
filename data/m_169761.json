@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-22T20:27:13+05:30",
- "generated_ist": "22 Dec, 08:27 PM IST",
+ "generated": "2026-12-22T20:30:10+05:30",
+ "generated_ist": "22 Dec, 08:30 PM IST",
  "match": {
   "id": "169761",
   "label": "INDW vs RSAW",
@@ -36,6 +36,28 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1797951445472",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Marizanne Kapp [6.0-0-24-1] is back into the attack",
+   "bat": "Richa Ghosh",
+   "bowl": "Marizanne Kapp",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797951445472
+  },
+  {
+   "k": "t-1797951338849",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Jemimah Rodrigues, right handed bat, comes to the crease",
+   "bat": "Jemimah Rodrigues",
+   "bowl": "Nonkululeko Mlaba",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797951338849
+  },
   {
    "k": "t-1797951269434",
    "innings": 1,
@@ -180,6 +202,38 @@
    "ts": 1797949523485
   },
   {
+   "k": "ov-44",
+   "innings": 1,
+   "over": 44.99,
+   "txt": "Over 44 — 1 W 1 W 2 4",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 8,
+   "ts": 1797951382659
+  },
+  {
+   "k": "1-44.2",
+   "innings": 1,
+   "over": 44.2,
+   "txt": "Marizanne Kapp to Richa Ghosh, 5 wides",
+   "bat": "Richa Ghosh",
+   "bowl": "Marizanne Kapp",
+   "tags": [],
+   "ts": 1797951481795
+  },
+  {
+   "k": "1-44.1",
+   "innings": 1,
+   "over": 44.1,
+   "txt": "Marizanne Kapp to Richa Ghosh, 2 runs, square of the wicket",
+   "bat": "Richa Ghosh",
+   "bowl": "Marizanne Kapp",
+   "tags": [],
+   "ts": 1797951451661
+  },
+  {
    "k": "ov-43",
    "innings": 1,
    "over": 43.99,
@@ -190,6 +244,28 @@
    "kind": "over",
    "runs": 12,
    "ts": 1797951003378
+  },
+  {
+   "k": "1-43.6",
+   "innings": 1,
+   "over": 43.6,
+   "txt": "Nonkululeko Mlaba to Jemimah Rodrigues, FOUR, Jemimah Rodrigues means business from the word go! Fuller ball, well outside off, poor delivery and Jemimah Rodrigues reaches out and drills that uppishly wide of cover for a four. There was a shout of 'catch' but was in the gap",
+   "bat": "Jemimah Rodrigues",
+   "bowl": "Nonkululeko Mlaba",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797951382657
+  },
+  {
+   "k": "1-43.5",
+   "innings": 1,
+   "over": 43.5,
+   "txt": "Nonkululeko Mlaba to Jemimah Rodrigues, 2 runs, to deep mid-wicket",
+   "bat": "Jemimah Rodrigues",
+   "bowl": "Nonkululeko Mlaba",
+   "tags": [],
+   "ts": 1797951359552
   },
   {
    "k": "1-43.4",
@@ -753,10 +829,10 @@
   {
    "team": "India Women",
    "short": "INDW",
-   "runs": 302,
-   "wickets": 3,
-   "overs": 43.2,
-   "rr": 6.97,
+   "runs": 320,
+   "wickets": 4,
+   "overs": 44.2,
+   "rr": 7.22,
    "batting": [
     {
      "name": "Pratika Rawal",
@@ -778,12 +854,12 @@
     },
     {
      "name": "Shafali Verma",
-     "out": "batting",
+     "out": "c Anneke Bosch b Nonkululeko Mlaba",
      "runs": 131,
-     "balls": 118,
+     "balls": 119,
      "fours": 11,
      "sixes": 5,
-     "sr": 111.02
+     "sr": 110.08
     },
     {
      "name": "Harmanpreet Kaur",
@@ -793,16 +869,34 @@
      "fours": 0,
      "sixes": 0,
      "sr": 90
+    },
+    {
+     "name": "Richa Ghosh",
+     "out": "batting",
+     "runs": 7,
+     "balls": 3,
+     "fours": 1,
+     "sixes": 0,
+     "sr": 233.33
+    },
+    {
+     "name": "Jemimah Rodrigues",
+     "out": "batting",
+     "runs": 6,
+     "balls": 2,
+     "fours": 1,
+     "sixes": 0,
+     "sr": 300
     }
    ],
    "bowling": [
     {
      "name": "Marizanne Kapp",
-     "overs": 6,
+     "overs": 6.2,
      "maidens": 0,
-     "runs": 24,
+     "runs": 35,
      "wickets": 1,
-     "econ": 4
+     "econ": 5.5
     },
     {
      "name": "Ayabonga Khaka",
@@ -822,11 +916,11 @@
     },
     {
      "name": "Nonkululeko Mlaba",
-     "overs": 8.2,
+     "overs": 9,
      "maidens": 0,
-     "runs": 73,
-     "wickets": 1,
-     "econ": 8.8
+     "runs": 80,
+     "wickets": 2,
+     "econ": 8.9
     },
     {
      "name": "Anneke Bosch",
@@ -879,6 +973,12 @@
      "over": 43.2,
      "runs": 302,
      "n": 3
+    },
+    {
+     "name": "Shafali Verma",
+     "over": 43.4,
+     "runs": 303,
+     "n": 4
     }
    ],
    "extras": {
@@ -886,8 +986,8 @@
     "legByes": 4,
     "noBalls": 0,
     "penalty": 0,
-    "total": 17,
-    "wides": 12
+    "total": 22,
+    "wides": 17
    },
    "batting_team": true,
    "id": 97
