@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-22T19:45:06+05:30",
- "generated_ist": "22 Dec, 07:45 PM IST",
+ "generated": "2026-12-22T19:48:07+05:30",
+ "generated_ist": "22 Dec, 07:48 PM IST",
  "match": {
   "id": "169761",
   "label": "INDW vs RSAW",
@@ -37,6 +37,17 @@
  },
  "balls": [
   {
+   "k": "t-1797948991999",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Sune Luus [2.0-0-17-0] is back into the attack",
+   "bat": "Smriti Mandhana",
+   "bowl": "Sune Luus",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797948991999
+  },
+  {
    "k": "t-1797948778766",
    "innings": 1,
    "over": 0.0,
@@ -69,6 +80,36 @@
    "kind": "over",
    "runs": 6,
    "ts": 1797948699271
+  },
+  {
+   "k": "1-34.3",
+   "innings": 1,
+   "over": 34.3,
+   "txt": "Sune Luus to Shafali Verma, no run",
+   "bat": "Shafali Verma",
+   "bowl": "Sune Luus",
+   "tags": [],
+   "ts": 1797949079711
+  },
+  {
+   "k": "1-34.2",
+   "innings": 1,
+   "over": 34.2,
+   "txt": "Sune Luus to Smriti Mandhana, 1 run, to long-off",
+   "bat": "Smriti Mandhana",
+   "bowl": "Sune Luus",
+   "tags": [],
+   "ts": 1797949047814
+  },
+  {
+   "k": "1-34.1",
+   "innings": 1,
+   "over": 34.1,
+   "txt": "Sune Luus to Smriti Mandhana, no run",
+   "bat": "Smriti Mandhana",
+   "bowl": "Sune Luus",
+   "tags": [],
+   "ts": 1797949030203
   },
   {
    "k": "ov-33",
@@ -284,10 +325,10 @@
   {
    "team": "India Women",
    "short": "INDW",
-   "runs": 228,
+   "runs": 229,
    "wickets": 1,
-   "overs": 34,
-   "rr": 6.71,
+   "overs": 34.2,
+   "rr": 6.67,
    "batting": [
     {
      "name": "Pratika Rawal",
@@ -301,11 +342,11 @@
     {
      "name": "Smriti Mandhana",
      "out": "batting",
-     "runs": 108,
-     "balls": 98,
+     "runs": 109,
+     "balls": 100,
      "fours": 11,
      "sixes": 1,
-     "sr": 110.2
+     "sr": 109
     },
     {
      "name": "Shafali Verma",
@@ -376,11 +417,11 @@
     },
     {
      "name": "Sune Luus",
-     "overs": 2,
+     "overs": 2.2,
      "maidens": 0,
-     "runs": 17,
+     "runs": 18,
      "wickets": 0,
-     "econ": 8.5
+     "econ": 7.7
     }
    ],
    "fow": [
