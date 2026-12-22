@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-22T15:17:05+05:30",
- "generated_ist": "22 Dec, 03:17 PM IST",
+ "generated": "2026-12-22T15:28:03+05:30",
+ "generated_ist": "22 Dec, 03:28 PM IST",
  "match": {
   "id": "179261",
   "label": "MPMR vs RCBNG",
@@ -37,6 +37,72 @@
  },
  "balls": [
   {
+   "k": "t-1797933346824",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Manjunath to Himanshu Tailor, THATS OUT!! Caught!!",
+   "bat": "Himanshu Tailor",
+   "bowl": "Manjunath",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797933346824
+  },
+  {
+   "k": "t-1797933239564",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Himanshu Tailor, right handed bat, comes to the crease",
+   "bat": "Himanshu Tailor",
+   "bowl": "Manjunath",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797933239564
+  },
+  {
+   "k": "t-1797933201291",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Manjunath to Rahul Nirmal, THATS OUT!! Caught!!",
+   "bat": "Rahul Nirmal",
+   "bowl": "Manjunath",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797933201291
+  },
+  {
+   "k": "t-1797933109925",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Manjunath, right-arm fast, comes into the attack",
+   "bat": "Wasif Ahmed Shah",
+   "bowl": "Manjunath",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797933109925
+  },
+  {
+   "k": "t-1797932981254",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Rahul Nirmal, right handed bat, comes to the crease",
+   "bat": "Rahul Nirmal",
+   "bowl": "Imad Illu",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797932981254
+  },
+  {
+   "k": "t-1797932881298",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Imad Illu to Shubham Singh, THATS OUT!! Bowled!!",
+   "bat": "Shubham Singh",
+   "bowl": "Imad Illu",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797932881298
+  },
+  {
    "k": "t-1797932631854",
    "innings": 1,
    "over": 0.0,
@@ -48,37 +114,144 @@
    "ts": 1797932631854
   },
   {
-   "k": "t-1797932300077",
+   "k": "ov-5",
    "innings": 1,
-   "over": 0.0,
-   "txt": "GM Atharva, right-arm fast, comes into the attack",
-   "bat": "Wasif Ahmed Shah",
-   "bowl": "GM Atharva",
-   "tags": [],
-   "kind": "text",
-   "ts": 1797932300077
-  },
-  {
-   "k": "ov-3",
-   "innings": 1,
-   "over": 3.99,
-   "txt": "Over 3 — 1 1 0 1 1 L2",
+   "over": 5.99,
+   "txt": "Over 5 — 0 2 1 W 0 W",
    "bat": "",
    "bowl": "",
    "tags": [],
    "kind": "over",
-   "runs": 6,
-   "ts": 1797932560243
+   "runs": 3,
+   "ts": 1797933348214
+  },
+  {
+   "k": "ov-4",
+   "innings": 1,
+   "over": 4.99,
+   "txt": "Over 4 — 1 Wd 2 0 W 0 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 4,
+   "ts": 1797932982680
+  },
+  {
+   "k": "1-4.6",
+   "innings": 1,
+   "over": 4.6,
+   "txt": "Manjunath to Himanshu Tailor, out Caught by Krishna MV!! Himanshu Tailor c Krishna MV b Manjunath 0(2)",
+   "bat": "Himanshu Tailor",
+   "bowl": "Manjunath",
+   "tags": [
+    "W"
+   ],
+   "ts": 1797933348212
+  },
+  {
+   "k": "1-4.5",
+   "innings": 1,
+   "over": 4.5,
+   "txt": "Manjunath to Himanshu Tailor, no run",
+   "bat": "Himanshu Tailor",
+   "bowl": "Manjunath",
+   "tags": [],
+   "ts": 1797933340069
+  },
+  {
+   "k": "1-4.4",
+   "innings": 1,
+   "over": 4.4,
+   "txt": "Manjunath to Rahul Nirmal, out Caught by Pawan Warrior!! Rahul Nirmal c Pawan Warrior b Manjunath 0(3)",
+   "bat": "Rahul Nirmal",
+   "bowl": "Manjunath",
+   "tags": [
+    "W"
+   ],
+   "ts": 1797933202284
+  },
+  {
+   "k": "1-4.3",
+   "innings": 1,
+   "over": 4.3,
+   "txt": "Manjunath to Wasif Ahmed Shah, 1 run",
+   "bat": "Wasif Ahmed Shah",
+   "bowl": "Manjunath",
+   "tags": [],
+   "ts": 1797933135013
+  },
+  {
+   "k": "1-4.2",
+   "innings": 1,
+   "over": 4.2,
+   "txt": "Manjunath to Wasif Ahmed Shah, 2 runs",
+   "bat": "Wasif Ahmed Shah",
+   "bowl": "Manjunath",
+   "tags": [],
+   "ts": 1797933126202
+  },
+  {
+   "k": "1-4.1",
+   "innings": 1,
+   "over": 4.1,
+   "txt": "Manjunath to Wasif Ahmed Shah, no run",
+   "bat": "Wasif Ahmed Shah",
+   "bowl": "Manjunath",
+   "tags": [],
+   "ts": 1797933112279
+  },
+  {
+   "k": "1-3.6",
+   "innings": 1,
+   "over": 3.6,
+   "txt": "Imad Illu to Rahul Nirmal, no run",
+   "bat": "Rahul Nirmal",
+   "bowl": "Imad Illu",
+   "tags": [],
+   "ts": 1797932982678
+  },
+  {
+   "k": "1-3.5",
+   "innings": 1,
+   "over": 3.5,
+   "txt": "Imad Illu to Rahul Nirmal, no run",
+   "bat": "Rahul Nirmal",
+   "bowl": "Imad Illu",
+   "tags": [],
+   "ts": 1797932982148
+  },
+  {
+   "k": "1-3.4",
+   "innings": 1,
+   "over": 3.4,
+   "txt": "Imad Illu to Shubham Singh, out Bowled!! Shubham Singh b Imad Illu 4(10)",
+   "bat": "Shubham Singh",
+   "bowl": "Imad Illu",
+   "tags": [
+    "W"
+   ],
+   "ts": 1797932882340
+  },
+  {
+   "k": "1-3.3",
+   "innings": 1,
+   "over": 3.3,
+   "txt": "Imad Illu to Shubham Singh, no run",
+   "bat": "Shubham Singh",
+   "bowl": "Imad Illu",
+   "tags": [],
+   "ts": 1797932841657
   },
   {
    "k": "1-3.2",
    "innings": 1,
    "over": 3.2,
-   "txt": "Imad Illu to Shubham Singh, wide",
+   "txt": "Imad Illu to Shubham Singh, 2 runs",
    "bat": "Shubham Singh",
    "bowl": "Imad Illu",
    "tags": [],
-   "ts": 1797932763782
+   "ts": 1797932814576
   },
   {
    "k": "1-3.1",
@@ -89,196 +262,6 @@
    "bowl": "Imad Illu",
    "tags": [],
    "ts": 1797932653905
-  },
-  {
-   "k": "ov-2",
-   "innings": 1,
-   "over": 2.99,
-   "txt": "Over 2 — 6 0 2 0 6 4",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 18,
-   "ts": 1797932328718
-  },
-  {
-   "k": "1-2.6",
-   "innings": 1,
-   "over": 2.6,
-   "txt": "Krishna MV to Shubham Singh, leg byes, 2 runs",
-   "bat": "Shubham Singh",
-   "bowl": "Krishna MV",
-   "tags": [],
-   "ts": 1797932560241
-  },
-  {
-   "k": "1-2.5",
-   "innings": 1,
-   "over": 2.5,
-   "txt": "Krishna MV to Wasif Ahmed Shah, 1 run",
-   "bat": "Wasif Ahmed Shah",
-   "bowl": "Krishna MV",
-   "tags": [],
-   "ts": 1797932558082
-  },
-  {
-   "k": "1-2.4",
-   "innings": 1,
-   "over": 2.4,
-   "txt": "Krishna MV to Shubham Singh, 1 run",
-   "bat": "Shubham Singh",
-   "bowl": "Krishna MV",
-   "tags": [],
-   "ts": 1797932454763
-  },
-  {
-   "k": "1-2.3",
-   "innings": 1,
-   "over": 2.3,
-   "txt": "Krishna MV to Shubham Singh, no run",
-   "bat": "Shubham Singh",
-   "bowl": "Krishna MV",
-   "tags": [],
-   "ts": 1797932447696
-  },
-  {
-   "k": "1-2.2",
-   "innings": 1,
-   "over": 2.2,
-   "txt": "Krishna MV to Wasif Ahmed Shah, 1 run",
-   "bat": "Wasif Ahmed Shah",
-   "bowl": "Krishna MV",
-   "tags": [],
-   "ts": 1797932385467
-  },
-  {
-   "k": "1-2.1",
-   "innings": 1,
-   "over": 2.1,
-   "txt": "Krishna MV to Shubham Singh, 1 run",
-   "bat": "Shubham Singh",
-   "bowl": "Krishna MV",
-   "tags": [],
-   "ts": 1797932367629
-  },
-  {
-   "k": "ov-1",
-   "innings": 1,
-   "over": 1.99,
-   "txt": "Over 1 — 0 4 1 0 0 0",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 5,
-   "ts": 1797932289278
-  },
-  {
-   "k": "1-1.6",
-   "innings": 1,
-   "over": 1.6,
-   "txt": "GM Atharva to Wasif Ahmed Shah, FOUR",
-   "bat": "Wasif Ahmed Shah",
-   "bowl": "GM Atharva",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797932328716
-  },
-  {
-   "k": "1-1.5",
-   "innings": 1,
-   "over": 1.5,
-   "txt": "GM Atharva to Wasif Ahmed Shah, SIX",
-   "bat": "Wasif Ahmed Shah",
-   "bowl": "GM Atharva",
-   "tags": [
-    "6"
-   ],
-   "ts": 1797932313523
-  },
-  {
-   "k": "1-1.4",
-   "innings": 1,
-   "over": 1.4,
-   "txt": "GM Atharva to Wasif Ahmed Shah, no run",
-   "bat": "Wasif Ahmed Shah",
-   "bowl": "GM Atharva",
-   "tags": [],
-   "ts": 1797932311602
-  },
-  {
-   "k": "1-1.3",
-   "innings": 1,
-   "over": 1.3,
-   "txt": "GM Atharva to Wasif Ahmed Shah, 2 runs",
-   "bat": "Wasif Ahmed Shah",
-   "bowl": "GM Atharva",
-   "tags": [],
-   "ts": 1797932310788
-  },
-  {
-   "k": "1-1.2",
-   "innings": 1,
-   "over": 1.2,
-   "txt": "GM Atharva to Wasif Ahmed Shah, no run",
-   "bat": "Wasif Ahmed Shah",
-   "bowl": "GM Atharva",
-   "tags": [],
-   "ts": 1797932305750
-  },
-  {
-   "k": "1-1.1",
-   "innings": 1,
-   "over": 1.1,
-   "txt": "GM Atharva to Wasif Ahmed Shah, SIX",
-   "bat": "Wasif Ahmed Shah",
-   "bowl": "GM Atharva",
-   "tags": [
-    "6"
-   ],
-   "ts": 1797932304765
-  },
-  {
-   "k": "1-0.6",
-   "innings": 1,
-   "over": 0.6,
-   "txt": "Krishna MV to Shubham Singh, no run",
-   "bat": "Shubham Singh",
-   "bowl": "Krishna MV",
-   "tags": [],
-   "ts": 1797932289276
-  },
-  {
-   "k": "1-0.5",
-   "innings": 1,
-   "over": 0.5,
-   "txt": "Krishna MV to Shubham Singh, no run",
-   "bat": "Shubham Singh",
-   "bowl": "Krishna MV",
-   "tags": [],
-   "ts": 1797932285478
-  },
-  {
-   "k": "1-0.4",
-   "innings": 1,
-   "over": 0.4,
-   "txt": "Krishna MV to Shubham Singh, no run",
-   "bat": "Shubham Singh",
-   "bowl": "Krishna MV",
-   "tags": [],
-   "ts": 1797932284502
-  },
-  {
-   "k": "1-0.3",
-   "innings": 1,
-   "over": 0.3,
-   "txt": "Krishna MV to Wasif Ahmed Shah, 1 run",
-   "bat": "Wasif Ahmed Shah",
-   "bowl": "Krishna MV",
-   "tags": [],
-   "ts": 1797932283385
   }
  ],
  "posts": []
