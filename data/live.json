@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-22T22:45:06+05:30",
- "generated_ist": "22 Dec, 10:45 PM IST",
+ "generated": "2026-12-22T22:48:11+05:30",
+ "generated_ist": "22 Dec, 10:48 PM IST",
  "match": {
   "id": "169761",
   "label": "INDW vs RSAW",
@@ -9,7 +9,7 @@
   "venue": "Mangaung Oval",
   "city": "Bloemfontein",
   "state": "In Progress",
-  "status": "South Africa Women need 275 runs",
+  "status": "South Africa Women need 272 runs",
   "start": "5:30 PM",
   "day": "2026-12-22",
   "toss": {
@@ -92,6 +92,68 @@
    "ts": 1797958464884
   },
   {
+   "k": "ov-19",
+   "innings": 2,
+   "over": 19.99,
+   "txt": "Over 19 — 0 2 1 0 1 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 4,
+   "ts": 1797959604603
+  },
+  {
+   "k": "2-19.5",
+   "innings": 2,
+   "over": 19.5,
+   "txt": "Prema Rawat to Sune Luus, 1 run, to sweeper cover",
+   "bat": "Sune Luus",
+   "bowl": "Prema Rawat",
+   "tags": [],
+   "ts": 1797959754451
+  },
+  {
+   "k": "2-19.4",
+   "innings": 2,
+   "over": 19.4,
+   "txt": "Prema Rawat to Bosch, 1 run, single down to deep backward",
+   "bat": "Anneke Bosch",
+   "bowl": "Prema Rawat",
+   "tags": [],
+   "ts": 1797959726718
+  },
+  {
+   "k": "2-19.3",
+   "innings": 2,
+   "over": 19.3,
+   "txt": "Prema Rawat to Bosch, no run, tossed up delivery, Anneke Bosch chips down the track and defends it back to the bowler",
+   "bat": "Anneke Bosch",
+   "bowl": "Prema Rawat",
+   "tags": [],
+   "ts": 1797959705584
+  },
+  {
+   "k": "2-19.2",
+   "innings": 2,
+   "over": 19.2,
+   "txt": "Prema Rawat to Bosch, no run",
+   "bat": "Anneke Bosch",
+   "bowl": "Prema Rawat",
+   "tags": [],
+   "ts": 1797959686646
+  },
+  {
+   "k": "2-19.1",
+   "innings": 2,
+   "over": 19.1,
+   "txt": "Prema Rawat to Sune Luus, 1 run, on the pads, nudged wide of mid-wicket for a single",
+   "bat": "Sune Luus",
+   "bowl": "Prema Rawat",
+   "tags": [],
+   "ts": 1797959661879
+  },
+  {
    "k": "ov-18",
    "innings": 2,
    "over": 18.99,
@@ -102,6 +164,16 @@
    "kind": "over",
    "runs": 3,
    "ts": 1797959405603
+  },
+  {
+   "k": "2-18.6",
+   "innings": 2,
+   "over": 18.6,
+   "txt": "Shafali Verma to Bosch, no run, flatter one, angled across, Anneke Bosch stabs the ball down to cover",
+   "bat": "Anneke Bosch",
+   "bowl": "Shafali Verma",
+   "tags": [],
+   "ts": 1797959604601
   },
   {
    "k": "2-18.5",
@@ -698,10 +770,10 @@
   {
    "team": "South Africa Women",
    "short": "RSAW",
-   "runs": 104,
+   "runs": 102,
    "wickets": 2,
-   "overs": 18.5,
-   "rr": 5.52,
+   "overs": 18.2,
+   "rr": 5.56,
    "batting": [
     {
      "name": "Laura Wolvaardt",
@@ -724,20 +796,20 @@
     {
      "name": "Anneke Bosch",
      "out": "batting",
-     "runs": 43,
-     "balls": 57,
+     "runs": 42,
+     "balls": 56,
      "fours": 6,
      "sixes": 0,
-     "sr": 75.44
+     "sr": 75
     },
     {
      "name": "Sune Luus",
      "out": "batting",
-     "runs": 10,
-     "balls": 10,
+     "runs": 9,
+     "balls": 8,
      "fours": 1,
      "sixes": 0,
-     "sr": 100
+     "sr": 112.5
     }
    ],
    "bowling": [
@@ -783,11 +855,11 @@
     },
     {
      "name": "Shafali Verma",
-     "overs": 0.5,
+     "overs": 0.2,
      "maidens": 0,
-     "runs": 4,
+     "runs": 2,
      "wickets": 0,
-     "econ": 4.8
+     "econ": 6
     }
    ],
    "fow": [
