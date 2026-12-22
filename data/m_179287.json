@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-22T21:48:13+05:30",
- "generated_ist": "22 Dec, 09:48 PM IST",
+ "generated": "2026-12-22T21:51:09+05:30",
+ "generated_ist": "22 Dec, 09:51 PM IST",
  "match": {
   "id": "179287",
   "label": "RCBNG vs MSS",
@@ -8,8 +8,8 @@
   "series": "Indian Softball Cricket League 2026",
   "venue": "Acharya Stadium",
   "city": "Bengaluru",
-  "state": "In Progress",
-  "status": "Maharashtra Super Strikers opt to bowl",
+  "state": "Innings Break",
+  "status": "Innings Break",
   "start": "9:00 PM",
   "day": "2026-12-22",
   "toss": {
@@ -17,7 +17,7 @@
    "tossWinnerName": "Maharashtra Super Strikers",
    "decision": "Bowling"
   },
-  "result": "",
+  "result": "Innings Break",
   "team1": "Real Challengers Bengaluru",
   "team2": "Maharashtra Super Strikers",
   "team1s": "RCBNG",
@@ -224,6 +224,18 @@
    "ts": 1797867198616
   },
   {
+   "k": "ov-9",
+   "innings": 1,
+   "over": 9.99,
+   "txt": "Over 9 — 0 1 1 6 2 6",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 16,
+   "ts": 1797956369610
+  },
+  {
    "k": "ov-8",
    "innings": 1,
    "over": 8.99,
@@ -234,6 +246,50 @@
    "kind": "over",
    "runs": 8,
    "ts": 1797956096197
+  },
+  {
+   "k": "1-8.6",
+   "innings": 1,
+   "over": 8.6,
+   "txt": "Asif Shaikh to C Riteesh, SIX",
+   "bat": "C Riteesh",
+   "bowl": "Asif Shaikh",
+   "tags": [
+    "6"
+   ],
+   "ts": 1797956369608
+  },
+  {
+   "k": "1-8.5",
+   "innings": 1,
+   "over": 8.5,
+   "txt": "Asif Shaikh to C Riteesh, 2 runs",
+   "bat": "C Riteesh",
+   "bowl": "Asif Shaikh",
+   "tags": [],
+   "ts": 1797956316975
+  },
+  {
+   "k": "1-8.4",
+   "innings": 1,
+   "over": 8.4,
+   "txt": "Asif Shaikh to C Riteesh, SIX",
+   "bat": "C Riteesh",
+   "bowl": "Asif Shaikh",
+   "tags": [
+    "6"
+   ],
+   "ts": 1797956269414
+  },
+  {
+   "k": "1-8.3",
+   "innings": 1,
+   "over": 8.3,
+   "txt": "Asif Shaikh to Shabari, 1 run",
+   "bat": "Shabari",
+   "bowl": "Asif Shaikh",
+   "tags": [],
+   "ts": 1797956237419
   },
   {
    "k": "1-8.2",
@@ -851,10 +907,10 @@
   {
    "team": "Real Challengers Bengaluru",
    "short": "RCBNG",
-   "runs": 69,
+   "runs": 84,
    "wickets": 3,
-   "overs": 8.2,
-   "rr": 8.28,
+   "overs": 9,
+   "rr": 9.33,
    "batting": [
     {
      "name": "Swasthik",
@@ -885,21 +941,21 @@
     },
     {
      "name": "C Riteesh",
-     "out": "batting",
-     "runs": 10,
-     "balls": 7,
+     "out": "not out",
+     "runs": 24,
+     "balls": 10,
      "fours": 0,
-     "sixes": 1,
-     "sr": 142.86
+     "sixes": 3,
+     "sr": 240
     },
     {
      "name": "Shabari",
-     "out": "batting",
-     "runs": 0,
-     "balls": 0,
+     "out": "not out",
+     "runs": 1,
+     "balls": 1,
      "fours": 0,
      "sixes": 0,
-     "sr": 0
+     "sr": 100
     }
    ],
    "bowling": [
@@ -921,11 +977,11 @@
     },
     {
      "name": "Asif Shaikh",
-     "overs": 2.2,
+     "overs": 3,
      "maidens": 0,
-     "runs": 15,
+     "runs": 30,
      "wickets": 1,
-     "econ": 6.4
+     "econ": 10
     },
     {
      "name": "Najir Shaikh",
