@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-22T22:21:05+05:30",
- "generated_ist": "22 Dec, 10:21 PM IST",
+ "generated": "2026-12-22T22:24:11+05:30",
+ "generated_ist": "22 Dec, 10:24 PM IST",
  "match": {
   "id": "169761",
   "label": "INDW vs RSAW",
@@ -9,7 +9,7 @@
   "venue": "Mangaung Oval",
   "city": "Bloemfontein",
   "state": "In Progress",
-  "status": "South Africa Women need 313 runs",
+  "status": "South Africa Women need 306 runs",
   "start": "5:30 PM",
   "day": "2026-12-22",
   "toss": {
@@ -48,6 +48,38 @@
    "ts": 1797957882977
   },
   {
+   "k": "ov-14",
+   "innings": 2,
+   "over": 14.99,
+   "txt": "Over 14 — 1 0 1 2 1 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 5,
+   "ts": 1797958350321
+  },
+  {
+   "k": "2-14.2",
+   "innings": 2,
+   "over": 14.2,
+   "txt": "Shree Charani to Bosch, 1 run, to long-off",
+   "bat": "Anneke Bosch",
+   "bowl": "Shree Charani",
+   "tags": [],
+   "ts": 1797958428703
+  },
+  {
+   "k": "2-14.1",
+   "innings": 2,
+   "over": 14.1,
+   "txt": "Shree Charani to Alexandra Candler, 1 run, to sweeper cover",
+   "bat": "Alexandra Clare Candler",
+   "bowl": "Shree Charani",
+   "tags": [],
+   "ts": 1797958405798
+  },
+  {
    "k": "ov-13",
    "innings": 2,
    "over": 13.99,
@@ -58,6 +90,66 @@
    "kind": "over",
    "runs": 5,
    "ts": 1797958163177
+  },
+  {
+   "k": "2-13.6",
+   "innings": 2,
+   "over": 13.6,
+   "txt": "Deepti Sharma to Bosch, no run, looks to flick the offbreak and sends a thick leading edge to the left of backward point",
+   "bat": "Anneke Bosch",
+   "bowl": "Deepti Sharma",
+   "tags": [],
+   "ts": 1797958350319
+  },
+  {
+   "k": "2-13.5",
+   "innings": 2,
+   "over": 13.5,
+   "txt": "Deepti Sharma to Alexandra Candler, 1 run, to long-on",
+   "bat": "Alexandra Clare Candler",
+   "bowl": "Deepti Sharma",
+   "tags": [],
+   "ts": 1797958322160
+  },
+  {
+   "k": "2-13.4",
+   "innings": 2,
+   "over": 13.4,
+   "txt": "Deepti Sharma to Alexandra Candler, 2 runs, to deep mid-wicket",
+   "bat": "Alexandra Clare Candler",
+   "bowl": "Deepti Sharma",
+   "tags": [],
+   "ts": 1797958292006
+  },
+  {
+   "k": "2-13.3",
+   "innings": 2,
+   "over": 13.3,
+   "txt": "Deepti Sharma to Bosch, 1 run, offbreak keeps low on off, Bosch manages to pull it off the inside half to mid-wicket",
+   "bat": "Anneke Bosch",
+   "bowl": "Deepti Sharma",
+   "tags": [],
+   "ts": 1797958266623
+  },
+  {
+   "k": "2-13.2",
+   "innings": 2,
+   "over": 13.2,
+   "txt": "Deepti Sharma to Bosch, no run",
+   "bat": "Anneke Bosch",
+   "bowl": "Deepti Sharma",
+   "tags": [],
+   "ts": 1797958239825
+  },
+  {
+   "k": "2-13.1",
+   "innings": 2,
+   "over": 13.1,
+   "txt": "Deepti Sharma to Alexandra Candler, 1 run, to mid-wicket",
+   "bat": "Alexandra Clare Candler",
+   "bowl": "Deepti Sharma",
+   "tags": [],
+   "ts": 1797958215581
   },
   {
    "k": "ov-12",
@@ -514,10 +606,10 @@
   {
    "team": "South Africa Women",
    "short": "RSAW",
-   "runs": 66,
+   "runs": 73,
    "wickets": 1,
-   "overs": 13,
-   "rr": 5.08,
+   "overs": 14.2,
+   "rr": 5.09,
    "batting": [
     {
      "name": "Laura Wolvaardt",
@@ -531,20 +623,20 @@
     {
      "name": "Alexandra Clare Candler",
      "out": "batting",
-     "runs": 32,
-     "balls": 34,
+     "runs": 37,
+     "balls": 38,
      "fours": 5,
      "sixes": 0,
-     "sr": 94.12
+     "sr": 97.37
     },
     {
      "name": "Anneke Bosch",
      "out": "batting",
-     "runs": 21,
-     "balls": 37,
+     "runs": 23,
+     "balls": 41,
      "fours": 3,
      "sixes": 0,
-     "sr": 56.76
+     "sr": 56.1
     }
    ],
    "bowling": [
@@ -566,19 +658,19 @@
     },
     {
      "name": "Shree Charani",
-     "overs": 3,
+     "overs": 3.2,
      "maidens": 1,
-     "runs": 10,
+     "runs": 12,
      "wickets": 0,
-     "econ": 3.3
+     "econ": 3.6
     },
     {
      "name": "Deepti Sharma",
-     "overs": 2,
+     "overs": 3,
      "maidens": 0,
-     "runs": 4,
+     "runs": 9,
      "wickets": 0,
-     "econ": 2
+     "econ": 3
     }
    ],
    "fow": [

@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-22T22:21:05+05:30",
- "generated_ist": "22 Dec, 10:21 PM IST",
+ "generated": "2026-12-22T22:24:09+05:30",
+ "generated_ist": "22 Dec, 10:24 PM IST",
  "match": {
   "id": "179287",
   "label": "RCBNG vs MSS",
@@ -9,7 +9,7 @@
   "venue": "Acharya Stadium",
   "city": "Bengaluru",
   "state": "In Progress",
-  "status": "Maharashtra Super Strikers need 39 runs in 37 balls",
+  "status": "Maharashtra Super Strikers need 29 runs in 32 balls",
   "start": "9:00 PM",
   "day": "2026-12-22",
   "toss": {
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1797958279132",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Imad Illu, right-arm fast, comes into the attack",
+   "bat": "Rohit Kharat",
+   "bowl": "Imad Illu",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797958279132
+  },
   {
    "k": "t-1797957950035",
    "innings": 2,
@@ -81,6 +92,60 @@
    "ts": 1797956447456
   },
   {
+   "k": "ov-3",
+   "innings": 2,
+   "over": 3.99,
+   "txt": "Over 3 — 4 0 0 4 6 4",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 18,
+   "ts": 1797958179040
+  },
+  {
+   "k": "2-3.4",
+   "innings": 2,
+   "over": 3.4,
+   "txt": "Imad Illu to Rahul Lohar, 1 run",
+   "bat": "Rahul Lohar",
+   "bowl": "Imad Illu",
+   "tags": [],
+   "ts": 1797958417710
+  },
+  {
+   "k": "2-3.3",
+   "innings": 2,
+   "over": 3.3,
+   "txt": "Imad Illu to Rohit Kharat, 1 run, to short mid-wicket",
+   "bat": "Rohit Kharat",
+   "bowl": "Imad Illu",
+   "tags": [],
+   "ts": 1797958377064
+  },
+  {
+   "k": "2-3.2",
+   "innings": 2,
+   "over": 3.2,
+   "txt": "Imad Illu to Rohit Kharat, no run",
+   "bat": "Rohit Kharat",
+   "bowl": "Imad Illu",
+   "tags": [],
+   "ts": 1797958352497
+  },
+  {
+   "k": "2-3.1",
+   "innings": 2,
+   "over": 3.1,
+   "txt": "Imad Illu to Rohit Kharat, FOUR",
+   "bat": "Rohit Kharat",
+   "bowl": "Imad Illu",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797958320291
+  },
+  {
    "k": "ov-2",
    "innings": 2,
    "over": 2.99,
@@ -91,6 +156,18 @@
    "kind": "over",
    "runs": 10,
    "ts": 1797957805757
+  },
+  {
+   "k": "2-2.6",
+   "innings": 2,
+   "over": 2.6,
+   "txt": "Manjunath to Rahul Lohar, FOUR, to long-off, the partnership between Rahul Lohar and Rohit Kharat is now",
+   "bat": "Rahul Lohar",
+   "bowl": "Manjunath",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797958179038
   },
   {
    "k": "2-2.5",
@@ -461,26 +538,26 @@
   {
    "team": "Maharashtra Super Strikers",
    "short": "MSS",
-   "runs": 36,
+   "runs": 56,
    "wickets": 0,
-   "overs": 2.2,
-   "rr": 15.43,
+   "overs": 3.4,
+   "rr": 15.27,
    "batting": [
     {
      "name": "Rahul Lohar",
      "out": "batting",
-     "runs": 31,
-     "balls": 11,
-     "fours": 6,
-     "sixes": 1,
-     "sr": 281.82
+     "runs": 46,
+     "balls": 16,
+     "fours": 8,
+     "sixes": 2,
+     "sr": 287.5
     },
     {
      "name": "Rohit Kharat",
      "out": "batting",
-     "runs": 5,
-     "balls": 3,
-     "fours": 1,
+     "runs": 10,
+     "balls": 6,
+     "fours": 2,
      "sixes": 0,
      "sr": 166.67
     }
@@ -504,11 +581,19 @@
     },
     {
      "name": "Manjunath",
-     "overs": 0.2,
+     "overs": 1,
      "maidens": 0,
-     "runs": 4,
+     "runs": 18,
      "wickets": 0,
-     "econ": 12
+     "econ": 18
+    },
+    {
+     "name": "Imad Illu",
+     "overs": 0.4,
+     "maidens": 0,
+     "runs": 6,
+     "wickets": 0,
+     "econ": 9
     }
    ],
    "fow": [],
