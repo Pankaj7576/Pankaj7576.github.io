@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-22T20:51:12+05:30",
- "generated_ist": "22 Dec, 08:51 PM IST",
+ "generated": "2026-12-22T21:00:10+05:30",
+ "generated_ist": "22 Dec, 09:00 PM IST",
  "match": {
   "id": "169761",
   "label": "INDW vs RSAW",
@@ -8,8 +8,8 @@
   "series": "India Women tour of South Africa, 2026",
   "venue": "Mangaung Oval",
   "city": "Bloemfontein",
-  "state": "In Progress",
-  "status": "India Women opt to bat",
+  "state": "Innings Break",
+  "status": "Innings Break",
   "start": "5:30 PM",
   "day": "2026-12-22",
   "toss": {
@@ -17,7 +17,7 @@
    "tossWinnerName": "India Women",
    "decision": "Batting"
   },
-  "result": "",
+  "result": "Innings Break",
   "team1": "South Africa Women",
   "team2": "India Women",
   "team1s": "RSAW",
@@ -59,59 +59,16 @@
    "ts": 1797952590882
   },
   {
-   "k": "t-1797952291968",
+   "k": "ov-50",
    "innings": 1,
-   "over": 0.0,
-   "txt": "Tumi Sekhukhune [5.0-0-41-1] is back into the attack",
-   "bat": "Deepti Sharma",
-   "bowl": "Tumi Sekhukhune",
+   "over": 50.99,
+   "txt": "Over 50 — 0 0 4 4 4 4",
+   "bat": "",
+   "bowl": "",
    "tags": [],
-   "kind": "text",
-   "ts": 1797952291968
-  },
-  {
-   "k": "t-1797952066165",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Ayabonga Khaka [8.0-0-36-0] is back into the attack",
-   "bat": "Deepti Sharma",
-   "bowl": "Ayabonga Khaka",
-   "tags": [],
-   "kind": "text",
-   "ts": 1797952066165
-  },
-  {
-   "k": "t-1797951650148",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Deepti Sharma, left handed bat, comes to the crease",
-   "bat": "Deepti Sharma",
-   "bowl": "Marizanne Kapp",
-   "tags": [],
-   "kind": "text",
-   "ts": 1797951650148
-  },
-  {
-   "k": "t-1797951591603",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Marizanne Kapp to Richa Ghosh, THATS OUT!! Caught!!",
-   "bat": "Richa Ghosh",
-   "bowl": "Marizanne Kapp",
-   "tags": [],
-   "kind": "text",
-   "ts": 1797951591603
-  },
-  {
-   "k": "t-1797951445472",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Marizanne Kapp [6.0-0-24-1] is back into the attack",
-   "bat": "Richa Ghosh",
-   "bowl": "Marizanne Kapp",
-   "tags": [],
-   "kind": "text",
-   "ts": 1797951445472
+   "kind": "over",
+   "runs": 16,
+   "ts": 1797953034775
   },
   {
    "k": "ov-49",
@@ -124,6 +81,74 @@
    "kind": "over",
    "runs": 8,
    "ts": 1797952778067
+  },
+  {
+   "k": "1-49.6",
+   "innings": 1,
+   "over": 49.6,
+   "txt": "Ayabonga Khaka to Jemimah Rodrigues, FOUR, massive total! Vital cameo. That angled in, Jemimah Rodrigues backs away and drills it over cover. She just toyed with the mind of the bowler in this over. Four fours to end the innings. This is a huggeeeeeee effort from the Indians",
+   "bat": "Jemimah Rodrigues",
+   "bowl": "Ayabonga Khaka",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797953034773
+  },
+  {
+   "k": "1-49.5",
+   "innings": 1,
+   "over": 49.5,
+   "txt": "Ayabonga Khaka to Jemimah Rodrigues, FOUR, three in a row! India getting the final hurrah. Again walks across, the bowler goes fuller length and wider. Jemimah Rodrigues kept her balance to steer that between short third and point",
+   "bat": "Jemimah Rodrigues",
+   "bowl": "Ayabonga Khaka",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797952986297
+  },
+  {
+   "k": "1-49.4",
+   "innings": 1,
+   "over": 49.4,
+   "txt": "Ayabonga Khaka to Jemimah Rodrigues, FOUR, boundary again! India will accept this with open arms. Fuller ball, wide outside off, Jemimah Rodrigues walks across and drills it over mid-off",
+   "bat": "Jemimah Rodrigues",
+   "bowl": "Ayabonga Khaka",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797952936940
+  },
+  {
+   "k": "1-49.3",
+   "innings": 1,
+   "over": 49.3,
+   "txt": "Ayabonga Khaka to Jemimah Rodrigues, FOUR, this will make Jemimah Rodrigues little happy. Walks across, takes it from the sticks and paddles it wide of short fine",
+   "bat": "Jemimah Rodrigues",
+   "bowl": "Ayabonga Khaka",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797952900730
+  },
+  {
+   "k": "1-49.2",
+   "innings": 1,
+   "over": 49.2,
+   "txt": "Ayabonga Khaka to Jemimah Rodrigues, no run, goes for the reverse paddle, finds the short third fielder. Jemi will be gutted. She doesn't get the single also",
+   "bat": "Jemimah Rodrigues",
+   "bowl": "Ayabonga Khaka",
+   "tags": [],
+   "ts": 1797952869344
+  },
+  {
+   "k": "1-49.1",
+   "innings": 1,
+   "over": 49.1,
+   "txt": "Ayabonga Khaka to Jemimah Rodrigues, no run, walks across, looks to cut it and misses. Misses it",
+   "bat": "Jemimah Rodrigues",
+   "bowl": "Ayabonga Khaka",
+   "tags": [],
+   "ts": 1797952841723
   },
   {
    "k": "ov-48",
@@ -151,7 +176,7 @@
    "k": "1-48.5",
    "innings": 1,
    "over": 48.5,
-   "txt": "Marizanne Kapp to Deepti Sharma, 1 run, to deep mid-wicket",
+   "txt": "Marizanne Kapp to Deepti Sharma, 1 run, fuller length delivery, angled in, chipped in the air and lands well short of deep mid. They get a single",
    "bat": "Deepti Sharma",
    "bowl": "Marizanne Kapp",
    "tags": [],
@@ -161,7 +186,7 @@
    "k": "1-48.4",
    "innings": 1,
    "over": 48.4,
-   "txt": "Marizanne Kapp to Jemimah Rodrigues, 1 run, stabs the ball down into the off-side",
+   "txt": "Marizanne Kapp to Jemimah Rodrigues, 1 run, stabs the ball down into the off-side for a single",
    "bat": "Jemimah Rodrigues",
    "bowl": "Marizanne Kapp",
    "tags": [],
@@ -183,7 +208,7 @@
    "k": "1-48.2",
    "innings": 1,
    "over": 48.2,
-   "txt": "Marizanne Kapp to Deepti Sharma, 1 run, to point",
+   "txt": "Marizanne Kapp to Deepti Sharma, 1 run, backs away and stabs the ball down into the off-side for a single",
    "bat": "Deepti Sharma",
    "bowl": "Marizanne Kapp",
    "tags": [],
@@ -193,23 +218,11 @@
    "k": "1-48.1",
    "innings": 1,
    "over": 48.1,
-   "txt": "Marizanne Kapp to Deepti Sharma, no run",
+   "txt": "Marizanne Kapp to Deepti Sharma, no run, very full, angled in, Deepti Sharma looks to clip it and misses. Not called as a wide",
    "bat": "Deepti Sharma",
    "bowl": "Marizanne Kapp",
    "tags": [],
    "ts": 1797952601306
-  },
-  {
-   "k": "ov-47",
-   "innings": 1,
-   "over": 47.99,
-   "txt": "Over 47 — 1 0 0 1 2 1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 5,
-   "ts": 1797952240323
   },
   {
    "k": "1-47.6",
@@ -235,7 +248,7 @@
    "k": "1-47.4",
    "innings": 1,
    "over": 47.4,
-   "txt": "Tumi Sekhukhune to Deepti Sharma, 1 run, to mid-wicket",
+   "txt": "Tumi Sekhukhune to Deepti Sharma, 1 run, one more. 11 runs off the over so far. On the sticks, nudged down to deep mid for a single",
    "bat": "Deepti Sharma",
    "bowl": "Tumi Sekhukhune",
    "tags": [],
@@ -245,7 +258,7 @@
    "k": "1-47.3",
    "innings": 1,
    "over": 47.3,
-   "txt": "Tumi Sekhukhune to Deepti Sharma, 2 runs",
+   "txt": "Tumi Sekhukhune to Deepti Sharma, 2 runs, on the sticks, on a length, Deepti Sharma nudges the ball down to deep mid for a single",
    "bat": "Deepti Sharma",
    "bowl": "Tumi Sekhukhune",
    "tags": [],
@@ -267,225 +280,13 @@
    "k": "1-47.1",
    "innings": 1,
    "over": 47.1,
-   "txt": "Tumi Sekhukhune to Deepti Sharma, FOUR, to long-off",
+   "txt": "Tumi Sekhukhune to Deepti Sharma, FOUR, fuller length delivery, on the sticks, Deepti Sharma backs away and drills it wide of mid-off for a four",
    "bat": "Deepti Sharma",
    "bowl": "Tumi Sekhukhune",
    "tags": [
     "4"
    ],
    "ts": 1797952318576
-  },
-  {
-   "k": "ov-46",
-   "innings": 1,
-   "over": 46.99,
-   "txt": "Over 46 — 1 1 4 2 1 4",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 13,
-   "ts": 1797951996590
-  },
-  {
-   "k": "1-46.6",
-   "innings": 1,
-   "over": 46.6,
-   "txt": "Ayabonga Khaka to Deepti Sharma, 1 run, single to end the over. On the pads, clipped down to deep mid for a single",
-   "bat": "Deepti Sharma",
-   "bowl": "Ayabonga Khaka",
-   "tags": [],
-   "ts": 1797952240321
-  },
-  {
-   "k": "1-46.5",
-   "innings": 1,
-   "over": 46.5,
-   "txt": "Ayabonga Khaka to Deepti Sharma, 2 runs, two more. Was a leading edge, the ball spooned up and fell short of mid-off. The fielder had a shy and missed. The missed attempt allowed one more",
-   "bat": "Deepti Sharma",
-   "bowl": "Ayabonga Khaka",
-   "tags": [],
-   "ts": 1797952212069
-  },
-  {
-   "k": "1-46.4",
-   "innings": 1,
-   "over": 46.4,
-   "txt": "Ayabonga Khaka to Jemimah Rodrigues, 1 run, Ayabonga Khaka using her experience.",
-   "bat": "Jemimah Rodrigues",
-   "bowl": "Ayabonga Khaka",
-   "tags": [],
-   "ts": 1797952169652
-  },
-  {
-   "k": "1-46.3",
-   "innings": 1,
-   "over": 46.3,
-   "txt": "Ayabonga Khaka to Jemimah Rodrigues, no run, another dot. Only one off the over so far. Was slower, on the pads, swept down to short fine",
-   "bat": "Jemimah Rodrigues",
-   "bowl": "Ayabonga Khaka",
-   "tags": [],
-   "ts": 1797952139682
-  },
-  {
-   "k": "1-46.2",
-   "innings": 1,
-   "over": 46.2,
-   "txt": "Ayabonga Khaka to Jemimah Rodrigues, no run, dot ball! Precious. Was short, outside off, chopped down to point",
-   "bat": "Jemimah Rodrigues",
-   "bowl": "Ayabonga Khaka",
-   "tags": [],
-   "ts": 1797952112743
-  },
-  {
-   "k": "1-46.1",
-   "innings": 1,
-   "over": 46.1,
-   "txt": "Ayabonga Khaka to Deepti Sharma, 1 run, very full, on the pads, clipped down to deep mid for a single",
-   "bat": "Deepti Sharma",
-   "bowl": "Ayabonga Khaka",
-   "tags": [],
-   "ts": 1797952078674
-  },
-  {
-   "k": "ov-45",
-   "innings": 1,
-   "over": 45.99,
-   "txt": "Over 45 — 2 Wd5 4 W 1 1 1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 14,
-   "ts": 1797951765573
-  },
-  {
-   "k": "1-45.6",
-   "innings": 1,
-   "over": 45.6,
-   "txt": "Nonkululeko Mlaba to Jemimah Rodrigues, FOUR, boundary again! Little short, Jemimah Rodrigues goes back and chops the ball wide of short third for a four",
-   "bat": "Jemimah Rodrigues",
-   "bowl": "Nonkululeko Mlaba",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797951996588
-  },
-  {
-   "k": "1-45.5",
-   "innings": 1,
-   "over": 45.5,
-   "txt": "Nonkululeko Mlaba to Deepti Sharma, 1 run, clips the ball down to deep mid for a single",
-   "bat": "Deepti Sharma",
-   "bowl": "Nonkululeko Mlaba",
-   "tags": [],
-   "ts": 1797951972980
-  },
-  {
-   "k": "1-45.4",
-   "innings": 1,
-   "over": 45.4,
-   "txt": "Nonkululeko Mlaba to Deepti Sharma, 2 runs, Bosch saves two! Deepti Sharma charges down and clips it. The fielder dived to her left and stopped two for her team",
-   "bat": "Deepti Sharma",
-   "bowl": "Nonkululeko Mlaba",
-   "tags": [],
-   "ts": 1797951938805
-  },
-  {
-   "k": "1-45.3",
-   "innings": 1,
-   "over": 45.3,
-   "txt": "Nonkululeko Mlaba to Deepti Sharma, FOUR, boundary! Much needed. Was dropped short, Deepti Sharma hangs back to pull it and gets it wide of deep backward. She wanted to get two out of it. She was shouting 'easy two hai' but the ball kept running away from the fielder in the deep",
-   "bat": "Deepti Sharma",
-   "bowl": "Nonkululeko Mlaba",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797951901548
-  },
-  {
-   "k": "1-45.2",
-   "innings": 1,
-   "over": 45.2,
-   "txt": "Nonkululeko Mlaba to Jemimah Rodrigues, 1 run, tossed up delivery, Jemimah Rodrigues sits down to slog sweep it down to deep mid for a single",
-   "bat": "Jemimah Rodrigues",
-   "bowl": "Nonkululeko Mlaba",
-   "tags": [],
-   "ts": 1797951859405
-  },
-  {
-   "k": "1-45.1",
-   "innings": 1,
-   "over": 45.1,
-   "txt": "Nonkululeko Mlaba to Deepti Sharma, 1 run, on the pads, nudged down to deep mid for a single",
-   "bat": "Deepti Sharma",
-   "bowl": "Nonkululeko Mlaba",
-   "tags": [],
-   "ts": 1797951834113
-  },
-  {
-   "k": "1-44.6",
-   "innings": 1,
-   "over": 44.6,
-   "txt": "Marizanne Kapp to Deepti Sharma, 1 run, very full, angled in, clipped down behind square for a single",
-   "bat": "Deepti Sharma",
-   "bowl": "Marizanne Kapp",
-   "tags": [],
-   "ts": 1797951765571
-  },
-  {
-   "k": "1-44.5",
-   "innings": 1,
-   "over": 44.5,
-   "txt": "Marizanne Kapp to Jemimah Rodrigues, 1 run, nudges the ball down into the on-side for a single",
-   "bat": "Jemimah Rodrigues",
-   "bowl": "Marizanne Kapp",
-   "tags": [],
-   "ts": 1797951724628
-  },
-  {
-   "k": "1-44.4",
-   "innings": 1,
-   "over": 44.4,
-   "txt": "Marizanne Kapp to Deepti Sharma, 1 run, gets that away off the pads for a single",
-   "bat": "Deepti Sharma",
-   "bowl": "Marizanne Kapp",
-   "tags": [],
-   "ts": 1797951675164
-  },
-  {
-   "k": "1-44.3",
-   "innings": 1,
-   "over": 44.3,
-   "txt": "Marizanne Kapp to Richa Ghosh, out Caught by Ayabonga Khaka!! Taken at short fine. That was a slower one, angled in, Richa Ghosh looked to flay that away one handed into the on-side. More of a top-edge and the ball lobbed down to short fine. SA fighting back here. Marizanne Kapp comes back really well in this over. Very clever use of the slower ball. Richa Ghosh was unable to get it wide of the fielder. Richa Ghosh c Ayabonga Khaka b Marizanne Kapp 7(4) [4s-1]",
-   "bat": "Richa Ghosh",
-   "bowl": "Marizanne Kapp",
-   "tags": [
-    "W"
-   ],
-   "ts": 1797951592817
-  },
-  {
-   "k": "1-44.2",
-   "innings": 1,
-   "over": 44.2,
-   "txt": "Marizanne Kapp to Richa Ghosh, FOUR, slower one, angled in, Richa Ghosh backs away and chops the ball between point and short third man. That was placed to precision",
-   "bat": "Richa Ghosh",
-   "bowl": "Marizanne Kapp",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797951514774
-  },
-  {
-   "k": "1-44.1",
-   "innings": 1,
-   "over": 44.1,
-   "txt": "Marizanne Kapp to Richa Ghosh, 2 runs, squeezes the ball away and the fielder at point dived to get some hand on it. They get a brace. That was fuller and at the sticks",
-   "bat": "Richa Ghosh",
-   "bowl": "Marizanne Kapp",
-   "tags": [],
-   "ts": 1797951451661
   }
  ],
  "posts": [],
@@ -493,10 +294,10 @@
   {
    "team": "India Women",
    "short": "INDW",
-   "runs": 362,
+   "runs": 378,
    "wickets": 5,
-   "overs": 49,
-   "rr": 7.39,
+   "overs": 50,
+   "rr": 7.56,
    "batting": [
     {
      "name": "Pratika Rawal",
@@ -545,16 +346,16 @@
     },
     {
      "name": "Jemimah Rodrigues",
-     "out": "batting",
-     "runs": 21,
-     "balls": 13,
-     "fours": 3,
+     "out": "not out",
+     "runs": 37,
+     "balls": 19,
+     "fours": 7,
      "sixes": 0,
-     "sr": 161.54
+     "sr": 194.74
     },
     {
      "name": "Deepti Sharma",
-     "out": "batting",
+     "out": "not out",
      "runs": 27,
      "balls": 16,
      "fours": 3,
@@ -573,11 +374,11 @@
     },
     {
      "name": "Ayabonga Khaka",
-     "overs": 9,
+     "overs": 10,
      "maidens": 0,
-     "runs": 41,
+     "runs": 57,
      "wickets": 0,
-     "econ": 4.6
+     "econ": 5.7
     },
     {
      "name": "Nadine de Klerk",
