@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-22T15:46:03+05:30",
- "generated_ist": "22 Dec, 03:46 PM IST",
+ "generated": "2026-12-22T15:56:04+05:30",
+ "generated_ist": "22 Dec, 03:56 PM IST",
  "match": {
   "id": "167490",
   "label": "MLR vs SYS",
@@ -9,7 +9,7 @@
   "venue": "Sydney Cricket Ground",
   "city": "Sydney",
   "state": "In Progress",
-  "status": "Sydney Sixers need 216 runs",
+  "status": "Sydney Sixers need 191 runs",
   "start": "1:45 PM",
   "day": "2026-12-22",
   "toss": {
@@ -37,6 +37,39 @@
  },
  "balls": [
   {
+   "k": "t-1797935020534",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Josh Philippe, right handed bat, comes to the crease",
+   "bat": "Josh Philippe",
+   "bowl": "Sam Elliott",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797935020534
+  },
+  {
+   "k": "t-1797934973395",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Sam Elliott to Tim Seifert, THATS OUT!! Caught!!",
+   "bat": "Tim Seifert",
+   "bowl": "Sam Elliott",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797934973395
+  },
+  {
+   "k": "t-1797934814987",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Sam Elliott, right-arm medium, comes into the attack",
+   "bat": "Tim Seifert",
+   "bowl": "Sam Elliott",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797934814987
+  },
+  {
    "k": "t-1797934516056",
    "innings": 2,
    "over": 0.0,
@@ -48,59 +81,104 @@
    "ts": 1797934516056
   },
   {
-   "k": "t-1797934355375",
+   "k": "ov-3",
    "innings": 2,
-   "over": 0.0,
-   "txt": "Oliver Davies and Tim Seifert are at the crease. Oliver Davies is on strike. Ben Manenti will open the attack",
-   "bat": "SYS",
+   "over": 3.99,
+   "txt": "Over 3 — 0 6 0 4 W 1",
+   "bat": "",
    "bowl": "",
    "tags": [],
-   "kind": "text",
-   "ts": 1797934355375
+   "kind": "over",
+   "runs": 11,
+   "ts": 1797935060454
   },
   {
-   "k": "t-1797934062275",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "The Sixers openers - Tim Seifert and Oliver Davies - are making their way out for the chase, one that looked almost impossible when Jake Fraser-McGurk was tearing into the bowling. But a late collapse in the final four overs has left the door ajar for the Sixers. It's still a stiff challenge, but certainly a lot more gettable than it seemed when JFM was operating at his brutal best. Right then, we are ready to roll..",
-   "bat": "MLR",
+   "k": "2-3.1",
+   "innings": 2,
+   "over": 3.1,
+   "txt": "Tom Rogers to Josh Philippe, 2 runs, Josh Philippe just steers it to the left of deep backward point and comes back for two",
+   "bat": "Josh Philippe",
+   "bowl": "Thomas Stewart Rogers",
+   "tags": [],
+   "ts": 1797935117280
+  },
+  {
+   "k": "ov-2",
+   "innings": 2,
+   "over": 2.99,
+   "txt": "Over 2 — 1 4 4 0 0 4",
+   "bat": "",
    "bowl": "",
    "tags": [],
-   "kind": "text",
-   "ts": 1797934062275
+   "kind": "over",
+   "runs": 13,
+   "ts": 1797934760800
   },
   {
-   "k": "t-1797933436796",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Jake Fraser-McGurk had spoken to Kaushik Rangarajan about rediscovering his hunger for the game. Today, he let that hunger do the talking, smashing the fastest century in BBL history in a breathtaking display of power-hitting.",
-   "bat": "MLR",
-   "bowl": "",
+   "k": "2-2.6",
+   "innings": 2,
+   "over": 2.6,
+   "txt": "Sam Elliott to Josh Philippe, 1 run, whips it to the right of mid-wicket to get off the mark",
+   "bat": "Josh Philippe",
+   "bowl": "Sam Elliott",
    "tags": [],
-   "kind": "text",
-   "ts": 1797933436796
+   "ts": 1797935060452
   },
   {
-   "k": "t-1797933078008",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Chris Jordan [3.0-0-26-0] is back into the attack",
-   "bat": "Tom Rogers",
-   "bowl": "Chris Jordan",
-   "tags": [],
-   "kind": "text",
-   "ts": 1797933078008
+   "k": "2-2.5",
+   "innings": 2,
+   "over": 2.5,
+   "txt": "Sam Elliott to Tim Seifert, out Caught by Sutherland!! Will Sutherland makes a relatively tough catch look simple and silences the crowd! Seifert is forward and looks to go down the ground, but doesn't quite get the length he needs and miscues it high over the cover ring. Sutherland runs back and takes it neatly. Tim Seifert c Sutherland b Sam Elliott 12(7) [4s-1 6s-1]",
+   "bat": "Tim Seifert",
+   "bowl": "Sam Elliott",
+   "tags": [
+    "W"
+   ],
+   "ts": 1797934975208
   },
   {
-   "k": "t-1797933038398",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Callum Stow, right handed bat, comes to the crease",
-   "bat": "Tom Rogers",
-   "bowl": "Jafer Chohan",
+   "k": "2-2.4",
+   "innings": 2,
+   "over": 2.4,
+   "txt": "Sam Elliott to Tim Seifert, FOUR, doesn't matter how he comes at it, there's not enough bounce to control the swipe. He gets it off the inner half, one hand comes off the bat, but it still runs away to deep backward square leg for four",
+   "bat": "Tim Seifert",
+   "bowl": "Sam Elliott",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797934930579
+  },
+  {
+   "k": "2-2.3",
+   "innings": 2,
+   "over": 2.3,
+   "txt": "Sam Elliott to Tim Seifert, no run, Tim Seifert moves across to play the scoop but misses, with the ball passing just wide of leg stump. No wide given, as he had moved across",
+   "bat": "Tim Seifert",
+   "bowl": "Sam Elliott",
    "tags": [],
-   "kind": "text",
-   "ts": 1797933038398
+   "ts": 1797934898246
+  },
+  {
+   "k": "2-2.2",
+   "innings": 2,
+   "over": 2.2,
+   "txt": "Sam Elliott to Tim Seifert, SIX, Seifert goes past 2000 T20 runs for the year and gets there in style! Makes room, gets on the back foot and carves it over deep backward point for six runs",
+   "bat": "Tim Seifert",
+   "bowl": "Sam Elliott",
+   "tags": [
+    "6"
+   ],
+   "ts": 1797934862518
+  },
+  {
+   "k": "2-2.1",
+   "innings": 2,
+   "over": 2.1,
+   "txt": "Sam Elliott to Tim Seifert, no run, hint of inward movement off the pitch, just short of a length. Seifert misses the tuck and is struck on the pads",
+   "bat": "Tim Seifert",
+   "bowl": "Sam Elliott",
+   "tags": [],
+   "ts": 1797934829413
   },
   {
    "k": "ov-1",
@@ -115,10 +193,66 @@
    "ts": 1797934477346
   },
   {
+   "k": "2-1.6",
+   "innings": 2,
+   "over": 1.6,
+   "txt": "Tom Rogers to Oliver Davies, FOUR, Oliver Davies gets hold of this one, but it drops just short of the deep mid-wicket fence. Slightly fuller and angling into the stumps, Davies swings across the line and connects well enough to pick up his third four of the over",
+   "bat": "Oliver Davies",
+   "bowl": "Thomas Stewart Rogers",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797934760798
+  },
+  {
+   "k": "2-1.5",
+   "innings": 2,
+   "over": 1.5,
+   "txt": "Tom Rogers to Oliver Davies, no run, not all that short, and Davies goes for the swipe but gets an inside edge onto his pads",
+   "bat": "Oliver Davies",
+   "bowl": "Thomas Stewart Rogers",
+   "tags": [],
+   "ts": 1797934709466
+  },
+  {
+   "k": "2-1.4",
+   "innings": 2,
+   "over": 1.4,
+   "txt": "Tom Rogers to Oliver Davies, no run, goes away off the length outside off, Oliver Davies is down the track trying to slam it towards deep extra cover, but misses",
+   "bat": "Oliver Davies",
+   "bowl": "Thomas Stewart Rogers",
+   "tags": [],
+   "ts": 1797934670827
+  },
+  {
+   "k": "2-1.3",
+   "innings": 2,
+   "over": 1.3,
+   "txt": "Tom Rogers to Oliver Davies, FOUR, this one has width, and Davies cashes in, smashing the cut towards the same region. Third man dives and stretches across, but can't stop it",
+   "bat": "Oliver Davies",
+   "bowl": "Thomas Stewart Rogers",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797934624106
+  },
+  {
+   "k": "2-1.2",
+   "innings": 2,
+   "over": 1.2,
+   "txt": "Tom Rogers to Oliver Davies, FOUR, really good from Davies! A 136.8kph delivery, back of a length around off and not a bad ball, but Davies makes room and slices the punch past backward point for four runs",
+   "bat": "Oliver Davies",
+   "bowl": "Thomas Stewart Rogers",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797934582294
+  },
+  {
    "k": "2-1.1",
    "innings": 2,
    "over": 1.1,
-   "txt": "Tom Rogers to Tim Seifert, 1 run, to third man",
+   "txt": "Tom Rogers to Tim Seifert, 1 run, short of a length and shapes away a touch, Tim Seifert stands tall and outside halves it to third man for a single",
    "bat": "Tim Seifert",
    "bowl": "Thomas Stewart Rogers",
    "tags": [],
@@ -155,114 +289,6 @@
     "6"
    ],
    "ts": 1797934424262
-  },
-  {
-   "k": "2-0.3",
-   "innings": 2,
-   "over": 0.3,
-   "txt": "Ben Manenti to Oliver Davies, no run, slower with a hint of spin in, Oliver Davies knocks it into the off side",
-   "bat": "Oliver Davies",
-   "bowl": "Ben Manenti",
-   "tags": [],
-   "ts": 1797934402380
-  },
-  {
-   "k": "2-0.2",
-   "innings": 2,
-   "over": 0.2,
-   "txt": "Ben Manenti to Oliver Davies, FOUR, that's a full toss and it gets the right treatment! Drifting in, Davies opens the bat face and carves it through cover-point for four",
-   "bat": "Oliver Davies",
-   "bowl": "Ben Manenti",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797934374693
-  },
-  {
-   "k": "2-0.1",
-   "innings": 2,
-   "over": 0.1,
-   "txt": "Ben Manenti to Oliver Davies, no run, Manenti starts with long-on and deep mid-wicket in place. He drops it very full and wide outside off, and the right-hander jams it out towards cover",
-   "bat": "Oliver Davies",
-   "bowl": "Ben Manenti",
-   "tags": [],
-   "ts": 1797934360553
-  },
-  {
-   "k": "ov-20",
-   "innings": 1,
-   "over": 20.99,
-   "txt": "Over 20 — 4 0 0 1 B1 4",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 10,
-   "ts": 1797933394390
-  },
-  {
-   "k": "1-19.6",
-   "innings": 1,
-   "over": 19.6,
-   "txt": "Chris Jordan to Tom Rogers, FOUR, Rogers has finished the innings with a boundary. Was full and outside off. Thomas Stewart Rogers sinks low and scoops it over fine leg. He falls over as he makes the connection. Few bounces and over the ropes",
-   "bat": "Thomas Stewart Rogers",
-   "bowl": "Chris Jordan",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797933394388
-  },
-  {
-   "k": "1-19.5",
-   "innings": 1,
-   "over": 19.5,
-   "txt": "Chris Jordan to Callum Stow, byes, 1 run, Callum Stow misses the cut to a length delivery outside off and scampers across for a bye. Rogers was ready and sprints across to the danger end. Makes it in time as the keeper too fails to hit the stumps",
-   "bat": "Callum Stow",
-   "bowl": "Chris Jordan",
-   "tags": [],
-   "ts": 1797933349190
-  },
-  {
-   "k": "1-19.4",
-   "innings": 1,
-   "over": 19.4,
-   "txt": "Chris Jordan to Tom Rogers, 1 run, width on offer outside off. Thomas Stewart Rogers cuts it to deep point and gets to the other end",
-   "bat": "Thomas Stewart Rogers",
-   "bowl": "Chris Jordan",
-   "tags": [],
-   "ts": 1797933281595
-  },
-  {
-   "k": "1-19.3",
-   "innings": 1,
-   "over": 19.3,
-   "txt": "Chris Jordan to Tom Rogers, no run, yorker outside off, Thomas Stewart Rogers can't get his bat down in time",
-   "bat": "Thomas Stewart Rogers",
-   "bowl": "Chris Jordan",
-   "tags": [],
-   "ts": 1797933237766
-  },
-  {
-   "k": "1-19.2",
-   "innings": 1,
-   "over": 19.2,
-   "txt": "Chris Jordan to Tom Rogers, no run, very full on middle and leg, Thomas Stewart Rogers wrists it to the on-side",
-   "bat": "Thomas Stewart Rogers",
-   "bowl": "Chris Jordan",
-   "tags": [],
-   "ts": 1797933198972
-  },
-  {
-   "k": "1-19.1",
-   "innings": 1,
-   "over": 19.1,
-   "txt": "Chris Jordan to Tom Rogers, FOUR, Renegades get to their highest score in BBL with that boundary. Was a length delivery outside off, Thomas Stewart Rogers chips it over cover and picks up four. Timed it so well that ball goes away in a flash",
-   "bat": "Thomas Stewart Rogers",
-   "bowl": "Chris Jordan",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797933150708
   }
  ],
  "posts": []
