@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-22T20:15:11+05:30",
- "generated_ist": "22 Dec, 08:15 PM IST",
+ "generated": "2026-12-22T20:18:06+05:30",
+ "generated_ist": "22 Dec, 08:18 PM IST",
  "match": {
   "id": "169761",
   "label": "INDW vs RSAW",
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1797950675541",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Nonkululeko Mlaba [7.0-0-63-0] is back into the attack",
+   "bat": "Harmanpreet Kaur",
+   "bowl": "Nonkululeko Mlaba",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797950675541
+  },
   {
    "k": "t-1797950448698",
    "innings": 1,
@@ -103,6 +114,18 @@
    "ts": 1797949523485
   },
   {
+   "k": "ov-42",
+   "innings": 1,
+   "over": 42.99,
+   "txt": "Over 42 — 1 4 1 1 1 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 9,
+   "ts": 1797950793833
+  },
+  {
    "k": "ov-41",
    "innings": 1,
    "over": 41.99,
@@ -113,6 +136,68 @@
    "kind": "over",
    "runs": 6,
    "ts": 1797950622232
+  },
+  {
+   "k": "1-41.6",
+   "innings": 1,
+   "over": 41.6,
+   "txt": "Nonkululeko Mlaba to Harmanpreet Kaur, 1 run, to long-on",
+   "bat": "Harmanpreet Kaur",
+   "bowl": "Nonkululeko Mlaba",
+   "tags": [],
+   "ts": 1797950793831
+  },
+  {
+   "k": "1-41.5",
+   "innings": 1,
+   "over": 41.5,
+   "txt": "Nonkululeko Mlaba to Shafali Verma, 1 run, charges down, belts it down to long-off for a single",
+   "bat": "Shafali Verma",
+   "bowl": "Nonkululeko Mlaba",
+   "tags": [],
+   "ts": 1797950771984
+  },
+  {
+   "k": "1-41.4",
+   "innings": 1,
+   "over": 41.4,
+   "txt": "Nonkululeko Mlaba to Harmanpreet Kaur, 1 run, to deep square leg",
+   "bat": "Harmanpreet Kaur",
+   "bowl": "Nonkululeko Mlaba",
+   "tags": [],
+   "ts": 1797950754023
+  },
+  {
+   "k": "1-41.3",
+   "innings": 1,
+   "over": 41.3,
+   "txt": "Nonkululeko Mlaba to Shafali Verma, 1 run, to deep mid-wicket",
+   "bat": "Shafali Verma",
+   "bowl": "Nonkululeko Mlaba",
+   "tags": [],
+   "ts": 1797950725293
+  },
+  {
+   "k": "1-41.2",
+   "innings": 1,
+   "over": 41.2,
+   "txt": "Nonkululeko Mlaba to Shafali Verma, FOUR, straight down the ground",
+   "bat": "Shafali Verma",
+   "bowl": "Nonkululeko Mlaba",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797950701084
+  },
+  {
+   "k": "1-41.1",
+   "innings": 1,
+   "over": 41.1,
+   "txt": "Nonkululeko Mlaba to Harmanpreet Kaur, 1 run",
+   "bat": "Harmanpreet Kaur",
+   "bowl": "Nonkululeko Mlaba",
+   "tags": [],
+   "ts": 1797950678404
   },
   {
    "k": "ov-40",
@@ -482,10 +567,10 @@
   {
    "team": "India Women",
    "short": "INDW",
-   "runs": 277,
+   "runs": 290,
    "wickets": 2,
-   "overs": 40.3,
-   "rr": 6.84,
+   "overs": 42.1,
+   "rr": 6.88,
    "batting": [
     {
      "name": "Pratika Rawal",
@@ -508,17 +593,17 @@
     {
      "name": "Shafali Verma",
      "out": "batting",
-     "runs": 113,
-     "balls": 109,
-     "fours": 8,
+     "runs": 120,
+     "balls": 113,
+     "fours": 9,
      "sixes": 5,
-     "sr": 103.67
+     "sr": 106.19
     },
     {
      "name": "Harmanpreet Kaur",
      "out": "batting",
-     "runs": 2,
-     "balls": 2,
+     "runs": 8,
+     "balls": 8,
      "fours": 0,
      "sixes": 0,
      "sr": 100
@@ -527,19 +612,19 @@
    "bowling": [
     {
      "name": "Marizanne Kapp",
-     "overs": 5.3,
+     "overs": 6,
      "maidens": 0,
-     "runs": 21,
+     "runs": 24,
      "wickets": 1,
-     "econ": 3.8
+     "econ": 4
     },
     {
      "name": "Ayabonga Khaka",
-     "overs": 7,
+     "overs": 7.1,
      "maidens": 0,
-     "runs": 24,
+     "runs": 25,
      "wickets": 0,
-     "econ": 3.4
+     "econ": 3.5
     },
     {
      "name": "Nadine de Klerk",
@@ -551,9 +636,9 @@
     },
     {
      "name": "Nonkululeko Mlaba",
-     "overs": 7,
+     "overs": 8,
      "maidens": 0,
-     "runs": 63,
+     "runs": 72,
      "wickets": 0,
      "econ": 9
     },

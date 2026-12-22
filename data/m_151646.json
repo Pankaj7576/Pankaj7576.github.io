@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-22T20:15:08+05:30",
- "generated_ist": "22 Dec, 08:15 PM IST",
+ "generated": "2026-12-22T20:18:03+05:30",
+ "generated_ist": "22 Dec, 08:18 PM IST",
  "match": {
   "id": "151646",
   "label": "SL vs IND",
@@ -135,6 +135,58 @@
    "kind": "over",
    "runs": 5,
    "ts": 1797950587011
+  },
+  {
+   "k": "1-16.5",
+   "innings": 1,
+   "over": 16.5,
+   "txt": "Prince Yadav to Wickramasinghe, no run, slower and short on the stumps, Chamindu Wickramasinghe lets it go.",
+   "bat": "Chamindu Wickramasinghe",
+   "bowl": "Prince Yadav",
+   "tags": [],
+   "ts": 1797950807590
+  },
+  {
+   "k": "1-16.4",
+   "innings": 1,
+   "over": 16.4,
+   "txt": "Prince Yadav to Janith Liyanage, 1 run, low full-toss and sliding into leg-stump, Janith Liyanage gets forward and heaves it to deep mid-wicket. Again straight to the fielder",
+   "bat": "Janith Liyanage",
+   "bowl": "Prince Yadav",
+   "tags": [],
+   "ts": 1797950772774
+  },
+  {
+   "k": "1-16.3",
+   "innings": 1,
+   "over": 16.3,
+   "txt": "Prince Yadav to Janith Liyanage, SIX, too many slower short balls at Janith Liyanage and he has picked this. Was sliding down leg, Liyanage goes on the back foot and pulls over the fielder at fine-leg. Meaty blow",
+   "bat": "Janith Liyanage",
+   "bowl": "Prince Yadav",
+   "tags": [
+    "6"
+   ],
+   "ts": 1797950722311
+  },
+  {
+   "k": "1-16.2",
+   "innings": 1,
+   "over": 16.2,
+   "txt": "Prince Yadav to Wickramasinghe, 1 run, to deep mid-wicket",
+   "bat": "Chamindu Wickramasinghe",
+   "bowl": "Prince Yadav",
+   "tags": [],
+   "ts": 1797950693075
+  },
+  {
+   "k": "1-16.1",
+   "innings": 1,
+   "over": 16.1,
+   "txt": "Prince Yadav to Janith Liyanage, 1 run, slower short delivery on middle, Janith Liyanage goes on the back foot and pulls to deep square leg",
+   "bat": "Janith Liyanage",
+   "bowl": "Prince Yadav",
+   "tags": [],
+   "ts": 1797950642783
   },
   {
    "k": "ov-15",
@@ -480,10 +532,10 @@
   {
    "team": "Sri Lanka",
    "short": "SL",
-   "runs": 137,
+   "runs": 147,
    "wickets": 5,
-   "overs": 15.4,
-   "rr": 8.74,
+   "overs": 16.5,
+   "rr": 8.73,
    "batting": [
     {
      "name": "Pathum Nissanka",
@@ -533,30 +585,30 @@
     {
      "name": "Janith Liyanage",
      "out": "batting",
-     "runs": 18,
-     "balls": 12,
+     "runs": 27,
+     "balls": 16,
      "fours": 0,
-     "sixes": 2,
-     "sr": 150
+     "sixes": 3,
+     "sr": 168.75
     },
     {
      "name": "Chamindu Wickramasinghe",
      "out": "batting",
-     "runs": 4,
-     "balls": 4,
+     "runs": 5,
+     "balls": 7,
      "fours": 0,
      "sixes": 0,
-     "sr": 100
+     "sr": 71.43
     }
    ],
    "bowling": [
     {
      "name": "Arshdeep Singh",
-     "overs": 2.4,
+     "overs": 3,
      "maidens": 0,
-     "runs": 21,
+     "runs": 22,
      "wickets": 0,
-     "econ": 7.9
+     "econ": 7.3
     },
     {
      "name": "Axar Patel",
@@ -576,11 +628,11 @@
     },
     {
      "name": "Prince Yadav",
-     "overs": 2,
+     "overs": 2.5,
      "maidens": 0,
-     "runs": 29,
+     "runs": 38,
      "wickets": 0,
-     "econ": 14.5
+     "econ": 13.4
     },
     {
      "name": "Shivam Dube",
