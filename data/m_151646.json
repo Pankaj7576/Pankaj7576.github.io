@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-22T21:27:08+05:30",
- "generated_ist": "22 Dec, 09:27 PM IST",
+ "generated": "2026-12-22T21:30:09+05:30",
+ "generated_ist": "22 Dec, 09:30 PM IST",
  "match": {
   "id": "151646",
   "label": "SL vs IND",
@@ -9,7 +9,7 @@
   "venue": "Niranjan Shah Stadium, Khandheri",
   "city": "Rajkot",
   "state": "In Progress",
-  "status": "India need 54 runs in 73 balls",
+  "status": "India need 52 runs in 69 balls",
   "start": "7:00 PM",
   "day": "2026-12-22",
   "toss": {
@@ -37,6 +37,50 @@
  },
  "balls": [
   {
+   "k": "t-1797955125336",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Tharindu Ratnayake to Abhishek Sharma, THATS OUT!! Caught!!",
+   "bat": "Abhishek Sharma",
+   "bowl": "Tharindu Ratnayake",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797955125336
+  },
+  {
+   "k": "t-1797955081232",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Now left-arm spin to Iyer",
+   "bat": "IND",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797955081232
+  },
+  {
+   "k": "t-1797955037527",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Tharindu Ratnayake [2.0-0-28-1] is back into the attack",
+   "bat": "Abhishek Sharma",
+   "bowl": "Tharindu Ratnayake",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797955037527
+  },
+  {
+   "k": "t-1797954994946",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Shreyas Iyer, right handed bat, comes to the crease",
+   "bat": "Abhishek Sharma",
+   "bowl": "Maheesh Theekshana",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797954994946
+  },
+  {
    "k": "t-1797954922415",
    "innings": 2,
    "over": 0.0,
@@ -57,6 +101,17 @@
    "tags": [],
    "kind": "text",
    "ts": 1797954909162
+  },
+  {
+   "k": "t-1797954890033",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "High full toss and is taken at short third man. Umpires ask Ishan to stay. They want to check if it is below the waist line. Replays come in and it is a fair delivery. Ishan departs.",
+   "bat": "IND",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797954890033
   },
   {
    "k": "t-1797954514060",
@@ -268,6 +323,50 @@
    "ts": 1797951775057
   },
   {
+   "k": "ov-8",
+   "innings": 2,
+   "over": 8.99,
+   "txt": "Over 8 — 4 Wd 2 4 Wd 1 1 W",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 14,
+   "ts": 1797954966369
+  },
+  {
+   "k": "2-8.3",
+   "innings": 2,
+   "over": 8.3,
+   "txt": "Tharindu Ratnayake to Abhishek Sharma, out Caught by Eshan Malinga!! Abhishek Sharma c Eshan Malinga b Tharindu Ratnayake 48(19) [4s-4 6s-4]",
+   "bat": "Abhishek Sharma",
+   "bowl": "Tharindu Ratnayake",
+   "tags": [
+    "W"
+   ],
+   "ts": 1797955126021
+  },
+  {
+   "k": "2-8.2",
+   "innings": 2,
+   "over": 8.2,
+   "txt": "Tharindu Ratnayake to Shreyas Iyer, 1 run, tossed up around off, Iyer eases it down to long-off",
+   "bat": "Shreyas Iyer",
+   "bowl": "Tharindu Ratnayake",
+   "tags": [],
+   "ts": 1797955090010
+  },
+  {
+   "k": "2-8.1",
+   "innings": 2,
+   "over": 8.1,
+   "txt": "Tharindu Ratnayake to Abhishek Sharma, 1 run, flatter and sliding in, Abhishek sits and sweeps it in front of square. Nissanka gives chase and quickly releases the ball. Abhishek wanted a second but is sent back, right call",
+   "bat": "Abhishek Sharma",
+   "bowl": "Tharindu Ratnayake",
+   "tags": [],
+   "ts": 1797955041889
+  },
+  {
    "k": "ov-7",
    "innings": 2,
    "over": 7.99,
@@ -278,6 +377,18 @@
    "kind": "over",
    "runs": 5,
    "ts": 1797954576730
+  },
+  {
+   "k": "2-7.6",
+   "innings": 2,
+   "over": 7.6,
+   "txt": "Eshan Malinga to Ishan Kishan, out Caught by Maheesh Theekshana!! End of a good knock by Ishan Kishan. This was a high full toss that surprised Ishan. He opens the face of the bat and tries to hit it over backward point. Gets it off the outside half fo the bat and flies to the right of short third man. Ishan Kishan c Maheesh Theekshana b Eshan Malinga 41(22) [4s-5 6s-2]",
+   "bat": "Ishan Kishan",
+   "bowl": "Eshan Malinga",
+   "tags": [
+    "W"
+   ],
+   "ts": 1797954966367
   },
   {
    "k": "2-7.5",
@@ -810,104 +921,6 @@
    "bowl": "Nuwan Thushara",
    "tags": [],
    "ts": 1797952997007
-  },
-  {
-   "k": "2-0.5",
-   "innings": 2,
-   "over": 0.5,
-   "txt": "Nuwan Thushara to Abhishek Sharma, no run, 135.1ks length delivery outside off. Doesn't get to swing in this ball. Driven straight to cover of the front foot",
-   "bat": "Abhishek Sharma",
-   "bowl": "Nuwan Thushara",
-   "tags": [],
-   "ts": 1797952952814
-  },
-  {
-   "k": "2-0.4",
-   "innings": 2,
-   "over": 0.4,
-   "txt": "Nuwan Thushara to Vaibhav Sooryavanshi, 1 run, Nuwan Thushara pulls his length back a touch and bowls it on middle. Vaibhav Sooryavanshi wrists it wide of mid-on for a quick single",
-   "bat": "Vaibhav Sooryavanshi",
-   "bowl": "Nuwan Thushara",
-   "tags": [],
-   "ts": 1797952909883
-  },
-  {
-   "k": "2-0.3",
-   "innings": 2,
-   "over": 0.3,
-   "txt": "Nuwan Thushara to Vaibhav Sooryavanshi, SIX, you can't bowl there to Vaibhav Sooryavanshi. This was full and on the pads. Vaibhav Sooryavanshi goes for the full blooded flick and sends it sailing deep into backward square leg",
-   "bat": "Vaibhav Sooryavanshi",
-   "bowl": "Nuwan Thushara",
-   "tags": [
-    "6"
-   ],
-   "ts": 1797952851646
-  },
-  {
-   "k": "2-0.2",
-   "innings": 2,
-   "over": 0.2,
-   "txt": "Nuwan Thushara to Vaibhav Sooryavanshi, no run, another low full toss from Thushara. Vaibhav Sooryavanshi opens the face of the bat and slices it to backward point",
-   "bat": "Vaibhav Sooryavanshi",
-   "bowl": "Nuwan Thushara",
-   "tags": [],
-   "ts": 1797952755306
-  },
-  {
-   "k": "2-0.1",
-   "innings": 2,
-   "over": 0.1,
-   "txt": "Nuwan Thushara to Vaibhav Sooryavanshi, 2 runs, Nuwan Thushara slings in a full toss around off-stump. Vaibhav Sooryavanshi drives it along the ground through the covers. Gets off the mark with a brace as two fielders give chase and pull it back before the ropes",
-   "bat": "Vaibhav Sooryavanshi",
-   "bowl": "Nuwan Thushara",
-   "tags": [],
-   "ts": 1797952722513
-  },
-  {
-   "k": "ov-20",
-   "innings": 1,
-   "over": 20.99,
-   "txt": "Over 20 — 0 2 0 2 4 WB1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 9,
-   "ts": 1797951776795
-  },
-  {
-   "k": "1-19.6",
-   "innings": 1,
-   "over": 19.6,
-   "txt": "Arshdeep Singh to Tharindu Ratnayake, byes, 1 run, out Tharindu Ratnayake Run Out!! 1 run completed. Good delivery and it's under the bat and wide outside off, very full, Tharindu Ratnayake can't get bat on the drive and they steal a bye as Ishan Kishan lobs it to Arshdeep Singh. Ratnayake was in the way as Arshdeep tried to collect it. Had he done so, he had a chance to run Ratnayake out. Instead it goes to long-on. Maheesh Theekshana is already down for the 2nd run, Ratnayake knows he has got in the way of Arshdeep, so is not interested initially to go for it. But does after seeing his partner. A superb direct-hit from Tilak at the keeper's end catches Ratnayake well short. India could well have appealed for obstruction from Ratnayake there on Arshdeep but it all ends well with a direct-hit. Tharindu Ratnayake run out (Tilak Varma) 15(11) [4s-2]",
-   "bat": "Tharindu Ratnayake",
-   "bowl": "Arshdeep Singh",
-   "tags": [
-    "W"
-   ],
-   "ts": 1797951776793
-  },
-  {
-   "k": "1-19.5",
-   "innings": 1,
-   "over": 19.5,
-   "txt": "Arshdeep Singh to Tharindu Ratnayake, FOUR, Arshdeep Singh goes round the wicket and gives away four. It's a slower short delivery on middle, Tharindu Ratnayake backs away and pulls well, almost all the way, one bounce over the ropes at deep mid-wicket. That is a handy four for Sri Lanka",
-   "bat": "Tharindu Ratnayake",
-   "bowl": "Arshdeep Singh",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797951662583
-  },
-  {
-   "k": "1-19.4",
-   "innings": 1,
-   "over": 19.4,
-   "txt": "Arshdeep Singh to Tharindu Ratnayake, 2 runs, low full-toss on leg-stump, Tharindu Ratnayake clears his front leg, makes room and heaves it wide of long-on for two. Tilak the man",
-   "bat": "Tharindu Ratnayake",
-   "bowl": "Arshdeep Singh",
-   "tags": [],
-   "ts": 1797951603578
   }
  ],
  "posts": [],
@@ -1125,9 +1138,9 @@
    "team": "India",
    "short": "IND",
    "runs": 115,
-   "wickets": 1,
-   "overs": 7.5,
-   "rr": 14.68,
+   "wickets": 2,
+   "overs": 8,
+   "rr": 14.38,
    "batting": [
     {
      "name": "Vaibhav Sooryavanshi",
@@ -1149,12 +1162,21 @@
     },
     {
      "name": "Ishan Kishan",
-     "out": "batting",
+     "out": "c Maheesh Theekshana b Eshan Malinga",
      "runs": 41,
-     "balls": 21,
+     "balls": 22,
      "fours": 5,
      "sixes": 2,
-     "sr": 195.24
+     "sr": 186.36
+    },
+    {
+     "name": "Shreyas Iyer",
+     "out": "batting",
+     "runs": 0,
+     "balls": 0,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 0
     }
    ],
    "bowling": [
@@ -1184,11 +1206,11 @@
     },
     {
      "name": "Eshan Malinga",
-     "overs": 1.5,
+     "overs": 2,
      "maidens": 0,
      "runs": 28,
-     "wickets": 0,
-     "econ": 15.3
+     "wickets": 1,
+     "econ": 14
     }
    ],
    "fow": [
@@ -1197,6 +1219,12 @@
      "over": 2.5,
      "runs": 57,
      "n": 1
+    },
+    {
+     "name": "Ishan Kishan",
+     "over": 7.6,
+     "runs": 115,
+     "n": 2
     }
    ],
    "extras": {

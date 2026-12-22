@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-22T21:27:07+05:30",
- "generated_ist": "22 Dec, 09:27 PM IST",
+ "generated": "2026-12-22T21:30:08+05:30",
+ "generated_ist": "22 Dec, 09:30 PM IST",
  "match": {
   "id": "179287",
   "label": "RCBNG vs MSS",
@@ -158,6 +158,18 @@
    "ts": 1797867198616
   },
   {
+   "k": "ov-5",
+   "innings": 1,
+   "over": 5.99,
+   "txt": "Over 5 — 1 1 0 0 0 L1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 3,
+   "ts": 1797955041769
+  },
+  {
    "k": "ov-4",
    "innings": 1,
    "over": 4.99,
@@ -168,6 +180,16 @@
    "kind": "over",
    "runs": 5,
    "ts": 1797954821098
+  },
+  {
+   "k": "1-4.6",
+   "innings": 1,
+   "over": 4.6,
+   "txt": "Asif Shaikh to Swasthik, leg byes, 1 run",
+   "bat": "Swasthik",
+   "bowl": "Asif Shaikh",
+   "tags": [],
+   "ts": 1797955041767
   },
   {
    "k": "1-4.5",
@@ -513,19 +535,19 @@
   {
    "team": "Real Challengers Bengaluru",
    "short": "RCBNG",
-   "runs": 31,
+   "runs": 34,
    "wickets": 1,
-   "overs": 4,
-   "rr": 7.75,
+   "overs": 5,
+   "rr": 6.8,
    "batting": [
     {
      "name": "Swasthik",
      "out": "batting",
-     "runs": 11,
-     "balls": 7,
+     "runs": 12,
+     "balls": 12,
      "fours": 2,
      "sixes": 0,
-     "sr": 157.14
+     "sr": 100
     },
     {
      "name": "Pawan Warrior",
@@ -539,11 +561,11 @@
     {
      "name": "Imad Illu",
      "out": "batting",
-     "runs": 0,
-     "balls": 2,
+     "runs": 1,
+     "balls": 3,
      "fours": 0,
      "sixes": 0,
-     "sr": 0
+     "sr": 33.33
     }
    ],
    "bowling": [
@@ -562,6 +584,14 @@
      "runs": 12,
      "wickets": 1,
      "econ": 6
+    },
+    {
+     "name": "Asif Shaikh",
+     "overs": 1,
+     "maidens": 0,
+     "runs": 2,
+     "wickets": 0,
+     "econ": 2
     }
    ],
    "fow": [
@@ -574,10 +604,10 @@
    ],
    "extras": {
     "byes": 0,
-    "legByes": 0,
+    "legByes": 1,
     "noBalls": 0,
     "penalty": 0,
-    "total": 1,
+    "total": 2,
     "wides": 1
    },
    "batting_team": true,

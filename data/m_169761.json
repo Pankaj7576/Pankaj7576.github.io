@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-22T21:27:09+05:30",
- "generated_ist": "22 Dec, 09:27 PM IST",
+ "generated": "2026-12-22T21:30:12+05:30",
+ "generated_ist": "22 Dec, 09:30 PM IST",
  "match": {
   "id": "169761",
   "label": "INDW vs RSAW",
@@ -9,7 +9,7 @@
   "venue": "Mangaung Oval",
   "city": "Bloemfontein",
   "state": "In Progress",
-  "status": "South Africa Women need 379 runs",
+  "status": "South Africa Women need 377 runs",
   "start": "5:30 PM",
   "day": "2026-12-22",
   "toss": {
@@ -37,6 +37,17 @@
  },
  "balls": [
   {
+   "k": "t-1797955105669",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Jintimani Kalita, right-arm fast, comes into the attack",
+   "bat": "Alexandra Clare Candler",
+   "bowl": "Jintimani Kalita",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797955105669
+  },
+  {
    "k": "t-1797954884232",
    "innings": 2,
    "over": 0.0,
@@ -46,6 +57,17 @@
    "tags": [],
    "kind": "text",
    "ts": 1797954884232
+  },
+  {
+   "k": "t-1797954810653",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Welcome back! No slips for Satghare, off we go...",
+   "bat": "INDW",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797954810653
   },
   {
    "k": "t-1797953185686",
@@ -90,6 +112,68 @@
    "tags": [],
    "kind": "text",
    "ts": 1797952590882
+  },
+  {
+   "k": "ov-1",
+   "innings": 2,
+   "over": 1.99,
+   "txt": "Over 1 — 0 0 0 Wd 0 0 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 1,
+   "ts": 1797955062670
+  },
+  {
+   "k": "2-1.1",
+   "innings": 2,
+   "over": 1.1,
+   "txt": "Jintimani Kalita to Alexandra Candler, wide",
+   "bat": "Alexandra Clare Candler",
+   "bowl": "Jintimani Kalita",
+   "tags": [],
+   "ts": 1797955131731
+  },
+  {
+   "k": "2-0.6",
+   "innings": 2,
+   "over": 0.6,
+   "txt": "Sayali Satghare to Laura Wolvaardt, no run, length delivery swinging down the leg-side, Wolvaardt tries to get bat on the glance, but no dice!",
+   "bat": "Laura Wolvaardt",
+   "bowl": "Sayali Satghare",
+   "tags": [],
+   "ts": 1797955062668
+  },
+  {
+   "k": "2-0.5",
+   "innings": 2,
+   "over": 0.5,
+   "txt": "Sayali Satghare to Laura Wolvaardt, no run",
+   "bat": "Laura Wolvaardt",
+   "bowl": "Sayali Satghare",
+   "tags": [],
+   "ts": 1797955026729
+  },
+  {
+   "k": "2-0.4",
+   "innings": 2,
+   "over": 0.4,
+   "txt": "Sayali Satghare to Laura Wolvaardt, no run",
+   "bat": "Laura Wolvaardt",
+   "bowl": "Sayali Satghare",
+   "tags": [],
+   "ts": 1797954993152
+  },
+  {
+   "k": "2-0.3",
+   "innings": 2,
+   "over": 0.3,
+   "txt": "Sayali Satghare to Laura Wolvaardt, no run, on a length outside off stump, Wolvaardt prods across and blocks it to the left of cover",
+   "bat": "Laura Wolvaardt",
+   "bowl": "Sayali Satghare",
+   "tags": [],
+   "ts": 1797954929455
   },
   {
    "k": "2-0.2",
@@ -524,6 +608,55 @@
    },
    "batting_team": false,
    "id": 97
+  },
+  {
+   "team": "South Africa Women",
+   "short": "RSAW",
+   "runs": 0,
+   "wickets": 0,
+   "overs": 0.3,
+   "rr": 0,
+   "batting": [
+    {
+     "name": "Laura Wolvaardt",
+     "out": "batting",
+     "runs": 0,
+     "balls": 3,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 0
+    },
+    {
+     "name": "Alexandra Clare Candler",
+     "out": "batting",
+     "runs": 0,
+     "balls": 0,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Sayali Satghare",
+     "overs": 0.3,
+     "maidens": 0,
+     "runs": 0,
+     "wickets": 0,
+     "econ": 0
+    }
+   ],
+   "fow": [],
+   "extras": {
+    "byes": 0,
+    "legByes": 0,
+    "noBalls": 0,
+    "penalty": 0,
+    "total": 0,
+    "wides": 0
+   },
+   "batting_team": true,
+   "id": 260
   }
  ],
  "snap": {
