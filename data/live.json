@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-22T23:30:04+05:30",
- "generated_ist": "22 Dec, 11:30 PM IST",
+ "generated": "2026-12-22T23:33:03+05:30",
+ "generated_ist": "22 Dec, 11:33 PM IST",
  "match": {
   "id": "169761",
   "label": "INDW vs RSAW",
@@ -9,7 +9,7 @@
   "venue": "Mangaung Oval",
   "city": "Bloemfontein",
   "state": "In Progress",
-  "status": "South Africa Women need 205 runs",
+  "status": "South Africa Women need 204 runs",
   "start": "5:30 PM",
   "day": "2026-12-22",
   "toss": {
@@ -168,6 +168,36 @@
    "kind": "over",
    "runs": 6,
    "ts": 1797962317745
+  },
+  {
+   "k": "2-30.3",
+   "innings": 2,
+   "over": 30.3,
+   "txt": "Deepti Sharma to Yasmeen Khan, 1 run, to deep square leg",
+   "bat": "Yasmeen Khan",
+   "bowl": "Deepti Sharma",
+   "tags": [],
+   "ts": 1797962450837
+  },
+  {
+   "k": "2-30.2",
+   "innings": 2,
+   "over": 30.2,
+   "txt": "Deepti Sharma to Yasmeen Khan, no run",
+   "bat": "Yasmeen Khan",
+   "bowl": "Deepti Sharma",
+   "tags": [],
+   "ts": 1797962426806
+  },
+  {
+   "k": "2-30.1",
+   "innings": 2,
+   "over": 30.1,
+   "txt": "Deepti Sharma to Yasmeen Khan, no run, the offie is back. Tossed up ball, pushed back to the bowler",
+   "bat": "Yasmeen Khan",
+   "bowl": "Deepti Sharma",
+   "tags": [],
+   "ts": 1797962411826
   },
   {
    "k": "ov-29",
@@ -856,38 +886,6 @@
    "bowl": "Shafali Verma",
    "tags": [],
    "ts": 1797960043123
-  },
-  {
-   "k": "2-20.4",
-   "innings": 2,
-   "over": 20.4,
-   "txt": "Shafali Verma to Marizanne Kapp, no run, hangs back and defends it",
-   "bat": "Marizanne Kapp",
-   "bowl": "Shafali Verma",
-   "tags": [],
-   "ts": 1797960026443
-  },
-  {
-   "k": "2-20.3",
-   "innings": 2,
-   "over": 20.3,
-   "txt": "Shafali Verma to Sune Luus, out Bowled!! That's a grubber. That is unplayable. Went round the wicket, angled across, Sune Luus looks to push it away and misses. The ball kept low and went under the bat. That almost rolled along. Sune Luus was stuck on the back foot trying to play that but had no chance in the end. Shafali Verma now has a wicket as well. Can she do anything wrong today? India get their third wicket. Sune Luus b Shafali Verma 12(13) [4s-1]",
-   "bat": "Sune Luus",
-   "bowl": "Shafali Verma",
-   "tags": [
-    "W"
-   ],
-   "ts": 1797959902451
-  },
-  {
-   "k": "2-20.2",
-   "innings": 2,
-   "over": 20.2,
-   "txt": "Shafali Verma to Bosch, 1 run, on the sticks, Anneke Bosch nudges the ball down to deep mid for a single. Fifty for Anneke Bosch. But she has to up her rate from here on",
-   "bat": "Anneke Bosch",
-   "bowl": "Shafali Verma",
-   "tags": [],
-   "ts": 1797959873564
   }
  ],
  "posts": [],
@@ -1076,10 +1074,10 @@
   {
    "team": "South Africa Women",
    "short": "RSAW",
-   "runs": 174,
+   "runs": 175,
    "wickets": 5,
-   "overs": 30,
-   "rr": 5.8,
+   "overs": 30.3,
+   "rr": 5.74,
    "batting": [
     {
      "name": "Laura Wolvaardt",
@@ -1138,11 +1136,11 @@
     {
      "name": "Yasmeen Khan",
      "out": "batting",
-     "runs": 10,
-     "balls": 12,
+     "runs": 11,
+     "balls": 15,
      "fours": 1,
      "sixes": 0,
-     "sr": 83.33
+     "sr": 73.33
     }
    ],
    "bowling": [
@@ -1172,11 +1170,11 @@
     },
     {
      "name": "Deepti Sharma",
-     "overs": 4,
+     "overs": 4.3,
      "maidens": 0,
-     "runs": 16,
+     "runs": 17,
      "wickets": 0,
-     "econ": 4
+     "econ": 3.8
     },
     {
      "name": "Prema Rawat",
