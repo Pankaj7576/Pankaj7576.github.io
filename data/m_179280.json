@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-22T19:51:09+05:30",
- "generated_ist": "22 Dec, 07:51 PM IST",
+ "generated": "2026-12-22T19:54:09+05:30",
+ "generated_ist": "22 Dec, 07:54 PM IST",
  "match": {
   "id": "179280",
   "label": "CSL vs PGF",
@@ -36,6 +36,50 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1797949280055",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Mohammed Shuaib, right handed bat, comes to the crease",
+   "bat": "Mohammed Shuaib",
+   "bowl": "Jashandeep Singh",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797949280055
+  },
+  {
+   "k": "t-1797949274082",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Jashandeep Singh to Sayyid Afzal, THATS OUT!! Caught!!",
+   "bat": "Sayyid Afzal",
+   "bowl": "Jashandeep Singh",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797949274082
+  },
+  {
+   "k": "t-1797949263771",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Mohammed Shuaib, right handed bat, comes to the crease",
+   "bat": "Mohammed Shuaib",
+   "bowl": "Jashandeep Singh",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797949263771
+  },
+  {
+   "k": "t-1797949221669",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Jashandeep Singh to Sayyid Afzal, THATS OUT!! Caught!!",
+   "bat": "Sayyid Afzal",
+   "bowl": "Jashandeep Singh",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797949221669
+  },
   {
    "k": "t-1797949041833",
    "innings": 1,
@@ -146,6 +190,28 @@
    "kind": "over",
    "runs": 8,
    "ts": 1797948941203
+  },
+  {
+   "k": "1-8.3",
+   "innings": 1,
+   "over": 8.3,
+   "txt": "Jashandeep Singh to Mohammed Shuaib, 2 runs",
+   "bat": "Mohammed Shuaib",
+   "bowl": "Jashandeep Singh",
+   "tags": [],
+   "ts": 1797949307092
+  },
+  {
+   "k": "1-8.2",
+   "innings": 1,
+   "over": 8.2,
+   "txt": "Jashandeep Singh to Sayyid Afzal, out Caught by Ravinder Kumar!! Sayyid Afzal c Ravinder Kumar b Jashandeep Singh 0(1)",
+   "bat": "Sayyid Afzal",
+   "bowl": "Jashandeep Singh",
+   "tags": [
+    "W"
+   ],
+   "ts": 1797949223107
   },
   {
    "k": "1-8.1",
@@ -335,10 +401,10 @@
   {
    "team": "Coral Strikers Lakshadweep",
    "short": "CSL",
-   "runs": 51,
-   "wickets": 6,
-   "overs": 8.1,
-   "rr": 6.24,
+   "runs": 55,
+   "wickets": 7,
+   "overs": 9,
+   "rr": 6.11,
    "batting": [
     {
      "name": "Sayyid Mohammed Junaid",
@@ -405,12 +471,21 @@
     },
     {
      "name": "Sayyid Afzal",
-     "out": "batting",
+     "out": "c Balwinder Singh b Jashandeep Singh",
      "runs": 0,
-     "balls": 0,
+     "balls": 1,
      "fours": 0,
      "sixes": 0,
      "sr": 0
+    },
+    {
+     "name": "Mohammed Shuaib",
+     "out": "batting",
+     "runs": 4,
+     "balls": 4,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 100
     }
    ],
    "bowling": [
@@ -432,11 +507,11 @@
     },
     {
      "name": "Jashandeep Singh",
-     "overs": 1.1,
+     "overs": 2,
      "maidens": 0,
-     "runs": 4,
-     "wickets": 0,
-     "econ": 3.4
+     "runs": 8,
+     "wickets": 1,
+     "econ": 4
     },
     {
      "name": "Balwinder Singh",
@@ -491,6 +566,12 @@
      "over": 7.6,
      "runs": 50,
      "n": 6
+    },
+    {
+     "name": "Sayyid Afzal",
+     "over": 8.2,
+     "runs": 51,
+     "n": 7
     }
    ],
    "extras": {
