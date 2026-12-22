@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-22T23:12:06+05:30",
- "generated_ist": "22 Dec, 11:12 PM IST",
+ "generated": "2026-12-22T23:15:04+05:30",
+ "generated_ist": "22 Dec, 11:15 PM IST",
  "match": {
   "id": "169761",
   "label": "INDW vs RSAW",
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1797961329424",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Annerie Dercksen is down on her back. The Physio is having a look. Some issues with the ankle I guess. This happened all of a sudden. Didn't see this coming.",
+   "bat": "RSAW",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797961329424
+  },
   {
    "k": "t-1797961084744",
    "innings": 2,
@@ -738,9 +749,9 @@
    "team": "South Africa Women",
    "short": "RSAW",
    "runs": 148,
-   "wickets": 4,
-   "overs": 26,
-   "rr": 5.69,
+   "wickets": 5,
+   "overs": 26.2,
+   "rr": 5.62,
    "batting": [
     {
      "name": "Laura Wolvaardt",
@@ -789,12 +800,12 @@
     },
     {
      "name": "Annerie Dercksen",
-     "out": "batting",
+     "out": "c Richa Ghosh b Shafali Verma",
      "runs": 7,
-     "balls": 9,
+     "balls": 11,
      "fours": 1,
      "sixes": 0,
-     "sr": 77.78
+     "sr": 63.64
     }
    ],
    "bowling": [
@@ -840,11 +851,11 @@
     },
     {
      "name": "Shafali Verma",
-     "overs": 4,
+     "overs": 4.2,
      "maidens": 0,
      "runs": 14,
-     "wickets": 2,
-     "econ": 3.5
+     "wickets": 3,
+     "econ": 3.2
     }
    ],
    "fow": [
@@ -871,6 +882,12 @@
      "over": 24.1,
      "runs": 140,
      "n": 4
+    },
+    {
+     "name": "Annerie Dercksen",
+     "over": 26.2,
+     "runs": 148,
+     "n": 5
     }
    ],
    "extras": {
