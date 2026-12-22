@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-22T20:18:03+05:30",
- "generated_ist": "22 Dec, 08:18 PM IST",
+ "generated": "2026-12-22T20:21:23+05:30",
+ "generated_ist": "22 Dec, 08:21 PM IST",
  "match": {
   "id": "151646",
   "label": "SL vs IND",
@@ -36,6 +36,39 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1797951042875",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Tharindu Ratnayake, left handed bat, comes to the crease",
+   "bat": "Tharindu Ratnayake",
+   "bowl": "Varun Chakaravarthy",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797951042875
+  },
+  {
+   "k": "t-1797950978753",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Varun Chakaravarthy to Janith Liyanage, THATS OUT!! Caught!!",
+   "bat": "Janith Liyanage",
+   "bowl": "Varun Chakaravarthy",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797950978753
+  },
+  {
+   "k": "t-1797950875351",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Varun Chakaravarthy [3.0-0-14-0] is back into the attack",
+   "bat": "Chamindu Wickramasinghe",
+   "bowl": "Varun Chakaravarthy",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797950875351
+  },
   {
    "k": "t-1797950501640",
    "innings": 1,
@@ -125,6 +158,62 @@
    "ts": 1797949625050
   },
   {
+   "k": "ov-17",
+   "innings": 1,
+   "over": 17.99,
+   "txt": "Over 17 — 1 1 6 1 0 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 10,
+   "ts": 1797950847360
+  },
+  {
+   "k": "1-17.4",
+   "innings": 1,
+   "over": 17.4,
+   "txt": "Varun Chakaravarthy to Tharindu Ratnayake, FOUR, to square third man",
+   "bat": "Tharindu Ratnayake",
+   "bowl": "Varun Chakaravarthy",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797951073360
+  },
+  {
+   "k": "1-17.3",
+   "innings": 1,
+   "over": 17.3,
+   "txt": "Varun Chakaravarthy to Janith Liyanage, out Caught by Axar Patel!! Good catch by Axar at long-off as he dives forward. He can do no wrong tonight. The leg-break and it's short of length on off, seam slightly angled as it comes down, Janith Liyanage goes on the back foot to punch and that's where he made a mistake. The extra bounce forces the mistimed loft and Axar takes a fine catch moving forward. Janith Liyanage c Axar Patel b Varun Chakaravarthy 27(17) [6s-3]",
+   "bat": "Janith Liyanage",
+   "bowl": "Varun Chakaravarthy",
+   "tags": [
+    "W"
+   ],
+   "ts": 1797950979655
+  },
+  {
+   "k": "1-17.2",
+   "innings": 1,
+   "over": 17.2,
+   "txt": "Varun Chakaravarthy to Wickramasinghe, 1 run, similar delivery to the last one, on a good length and Chamindu Wickramasinghe this time heaves this to the deep mid-wicket fielder, but straight to him",
+   "bat": "Chamindu Wickramasinghe",
+   "bowl": "Varun Chakaravarthy",
+   "tags": [],
+   "ts": 1797950939238
+  },
+  {
+   "k": "1-17.1",
+   "innings": 1,
+   "over": 17.1,
+   "txt": "Varun Chakaravarthy to Wickramasinghe, no run, just over middle and leg-stump. On a length and pitches outside leg, turns from there, with bounce, Chamindu Wickramasinghe looks to hoick. Deflects off Ishan Kishan's gloves on to his body. Near the throat, he rubs it down",
+   "bat": "Chamindu Wickramasinghe",
+   "bowl": "Varun Chakaravarthy",
+   "tags": [],
+   "ts": 1797950911604
+  },
+  {
    "k": "ov-16",
    "innings": 1,
    "over": 16.99,
@@ -135,6 +224,16 @@
    "kind": "over",
    "runs": 5,
    "ts": 1797950587011
+  },
+  {
+   "k": "1-16.6",
+   "innings": 1,
+   "over": 16.6,
+   "txt": "Prince Yadav to Wickramasinghe, 1 run, full on middle and off, Chamindu Wickramasinghe gets forward to drive hard and straight to long-on. Made room slightly but that's a good ball",
+   "bat": "Chamindu Wickramasinghe",
+   "bowl": "Prince Yadav",
+   "tags": [],
+   "ts": 1797950847358
   },
   {
    "k": "1-16.5",
@@ -532,10 +631,10 @@
   {
    "team": "Sri Lanka",
    "short": "SL",
-   "runs": 147,
-   "wickets": 5,
-   "overs": 16.5,
-   "rr": 8.73,
+   "runs": 153,
+   "wickets": 6,
+   "overs": 17.4,
+   "rr": 8.66,
    "batting": [
     {
      "name": "Pathum Nissanka",
@@ -584,21 +683,30 @@
     },
     {
      "name": "Janith Liyanage",
-     "out": "batting",
+     "out": "c Axar Patel b Varun Chakaravarthy",
      "runs": 27,
-     "balls": 16,
+     "balls": 17,
      "fours": 0,
      "sixes": 3,
-     "sr": 168.75
+     "sr": 158.82
     },
     {
      "name": "Chamindu Wickramasinghe",
      "out": "batting",
-     "runs": 5,
-     "balls": 7,
+     "runs": 7,
+     "balls": 10,
      "fours": 0,
      "sixes": 0,
-     "sr": 71.43
+     "sr": 70
+    },
+    {
+     "name": "Tharindu Ratnayake",
+     "out": "batting",
+     "runs": 4,
+     "balls": 1,
+     "fours": 1,
+     "sixes": 0,
+     "sr": 400
     }
    ],
    "bowling": [
@@ -620,19 +728,19 @@
     },
     {
      "name": "Varun Chakaravarthy",
-     "overs": 3,
+     "overs": 3.4,
      "maidens": 0,
-     "runs": 14,
-     "wickets": 0,
-     "econ": 4.7
+     "runs": 19,
+     "wickets": 1,
+     "econ": 5.2
     },
     {
      "name": "Prince Yadav",
-     "overs": 2.5,
+     "overs": 3,
      "maidens": 0,
-     "runs": 38,
+     "runs": 39,
      "wickets": 0,
-     "econ": 13.4
+     "econ": 13
     },
     {
      "name": "Shivam Dube",
@@ -689,6 +797,12 @@
      "over": 13.6,
      "runs": 124,
      "n": 5
+    },
+    {
+     "name": "Janith Liyanage",
+     "over": 17.3,
+     "runs": 149,
+     "n": 6
     }
    ],
    "extras": {
