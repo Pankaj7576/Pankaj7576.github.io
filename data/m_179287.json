@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-22T21:33:05+05:30",
- "generated_ist": "22 Dec, 09:33 PM IST",
+ "generated": "2026-12-22T21:36:06+05:30",
+ "generated_ist": "22 Dec, 09:36 PM IST",
  "match": {
   "id": "179287",
   "label": "RCBNG vs MSS",
@@ -169,6 +169,18 @@
    "ts": 1797867198616
   },
   {
+   "k": "ov-6",
+   "innings": 1,
+   "over": 6.99,
+   "txt": "Over 6 — 1 1 0 6 6 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 14,
+   "ts": 1797955416608
+  },
+  {
    "k": "ov-5",
    "innings": 1,
    "over": 5.99,
@@ -179,6 +191,28 @@
    "kind": "over",
    "runs": 3,
    "ts": 1797955041769
+  },
+  {
+   "k": "1-5.6",
+   "innings": 1,
+   "over": 5.6,
+   "txt": "Najir Shaikh to Swasthik, no run",
+   "bat": "Swasthik",
+   "bowl": "Najir Shaikh",
+   "tags": [],
+   "ts": 1797955416606
+  },
+  {
+   "k": "1-5.5",
+   "innings": 1,
+   "over": 5.5,
+   "txt": "Najir Shaikh to Swasthik, SIX",
+   "bat": "Swasthik",
+   "bowl": "Najir Shaikh",
+   "tags": [
+    "6"
+   ],
+   "ts": 1797955366061
   },
   {
    "k": "1-5.4",
@@ -588,19 +622,19 @@
   {
    "team": "Real Challengers Bengaluru",
    "short": "RCBNG",
-   "runs": 42,
+   "runs": 48,
    "wickets": 1,
-   "overs": 5.4,
-   "rr": 7.41,
+   "overs": 6,
+   "rr": 8,
    "batting": [
     {
      "name": "Swasthik",
      "out": "batting",
-     "runs": 19,
-     "balls": 15,
+     "runs": 25,
+     "balls": 17,
      "fours": 2,
-     "sixes": 1,
-     "sr": 126.67
+     "sixes": 2,
+     "sr": 147.06
     },
     {
      "name": "Pawan Warrior",
@@ -648,11 +682,11 @@
     },
     {
      "name": "Najir Shaikh",
-     "overs": 0.4,
+     "overs": 1,
      "maidens": 0,
-     "runs": 8,
+     "runs": 14,
      "wickets": 0,
-     "econ": 12
+     "econ": 14
     }
    ],
    "fow": [

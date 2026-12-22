@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-22T21:33:07+05:30",
- "generated_ist": "22 Dec, 09:33 PM IST",
+ "generated": "2026-12-22T21:36:08+05:30",
+ "generated_ist": "22 Dec, 09:36 PM IST",
  "match": {
   "id": "151646",
   "label": "SL vs IND",
@@ -9,7 +9,7 @@
   "venue": "Niranjan Shah Stadium, Khandheri",
   "city": "Rajkot",
   "state": "In Progress",
-  "status": "India need 50 runs in 65 balls",
+  "status": "India need 48 runs in 62 balls",
   "start": "7:00 PM",
   "day": "2026-12-22",
   "toss": {
@@ -36,6 +36,28 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1797955494206",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Dasun Shanaka to Shreyas Iyer, THATS OUT!! Caught!!",
+   "bat": "Shreyas Iyer",
+   "bowl": "Dasun Shanaka",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797955494206
+  },
+  {
+   "k": "t-1797955387531",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Kusal Mendis is up to the stumps",
+   "bat": "IND",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797955387531
+  },
   {
    "k": "t-1797955359550",
    "innings": 2,
@@ -355,6 +377,38 @@
    "kind": "over",
    "runs": 3,
    "ts": 1797955295809
+  },
+  {
+   "k": "2-9.4",
+   "innings": 2,
+   "over": 9.4,
+   "txt": "Dasun Shanaka to Shreyas Iyer, out Caught by Kamindu Mendis!! Shreyas Iyer c Kamindu Mendis b Dasun Shanaka 2(3)",
+   "bat": "Shreyas Iyer",
+   "bowl": "Dasun Shanaka",
+   "tags": [
+    "W"
+   ],
+   "ts": 1797955499304
+  },
+  {
+   "k": "2-9.3",
+   "innings": 2,
+   "over": 9.3,
+   "txt": "Dasun Shanaka to Tilak Varma, 1 run, to long-on",
+   "bat": "Tilak Varma",
+   "bowl": "Dasun Shanaka",
+   "tags": [],
+   "ts": 1797955444365
+  },
+  {
+   "k": "2-9.2",
+   "innings": 2,
+   "over": 9.2,
+   "txt": "Dasun Shanaka to Shreyas Iyer, 1 run, 101.2ks good length ball around off, Iyer punches to long-on",
+   "bat": "Shreyas Iyer",
+   "bowl": "Dasun Shanaka",
+   "tags": [],
+   "ts": 1797955407845
   },
   {
    "k": "2-9.1",
@@ -853,64 +907,6 @@
     "W"
    ],
    "ts": 1797953483672
-  },
-  {
-   "k": "2-2.4",
-   "innings": 2,
-   "over": 2.4,
-   "txt": "Tharindu Ratnayake to Vaibhav Sooryavanshi, SIX, to mid-wicket",
-   "bat": "Vaibhav Sooryavanshi",
-   "bowl": "Tharindu Ratnayake",
-   "tags": [
-    "6"
-   ],
-   "ts": 1797953440389
-  },
-  {
-   "k": "2-2.3",
-   "innings": 2,
-   "over": 2.3,
-   "txt": "Tharindu Ratnayake to Vaibhav Sooryavanshi, FOUR, to long-off, the partnership between Vaibhav Sooryavanshi and Abhishek Sharma is now",
-   "bat": "Vaibhav Sooryavanshi",
-   "bowl": "Tharindu Ratnayake",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797953398642
-  },
-  {
-   "k": "2-2.2",
-   "innings": 2,
-   "over": 2.2,
-   "txt": "Tharindu Ratnayake to Vaibhav Sooryavanshi, FOUR, square of the wicket",
-   "bat": "Vaibhav Sooryavanshi",
-   "bowl": "Tharindu Ratnayake",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797953374267
-  },
-  {
-   "k": "2-2.1",
-   "innings": 2,
-   "over": 2.1,
-   "txt": "Tharindu Ratnayake to Vaibhav Sooryavanshi, no run, was that an edge? Mendis wasn't sure where the ball went. Was shortish and close to off-stump.",
-   "bat": "Vaibhav Sooryavanshi",
-   "bowl": "Tharindu Ratnayake",
-   "tags": [],
-   "ts": 1797953354510
-  },
-  {
-   "k": "ov-1",
-   "innings": 2,
-   "over": 1.99,
-   "txt": "Over 1 — 2 0 Wd 6 1 0 1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 11,
-   "ts": 1797952997009
   }
  ],
  "posts": [],
@@ -1127,10 +1123,10 @@
   {
    "team": "India",
    "short": "IND",
-   "runs": 119,
-   "wickets": 3,
-   "overs": 9.1,
-   "rr": 12.98,
+   "runs": 121,
+   "wickets": 4,
+   "overs": 9.4,
+   "rr": 12.52,
    "batting": [
     {
      "name": "Vaibhav Sooryavanshi",
@@ -1161,21 +1157,21 @@
     },
     {
      "name": "Shreyas Iyer",
-     "out": "batting",
-     "runs": 1,
-     "balls": 1,
+     "out": "c Kamindu Mendis b Dasun Shanaka",
+     "runs": 2,
+     "balls": 3,
      "fours": 0,
      "sixes": 0,
-     "sr": 100
+     "sr": 66.67
     },
     {
      "name": "Tilak Varma",
      "out": "batting",
-     "runs": 2,
-     "balls": 4,
+     "runs": 3,
+     "balls": 5,
      "fours": 0,
      "sixes": 0,
-     "sr": 50
+     "sr": 60
     }
    ],
    "bowling": [
@@ -1213,11 +1209,11 @@
     },
     {
      "name": "Dasun Shanaka",
-     "overs": 0.1,
+     "overs": 0.4,
      "maidens": 0,
-     "runs": 1,
-     "wickets": 0,
-     "econ": 6
+     "runs": 3,
+     "wickets": 1,
+     "econ": 4.5
     }
    ],
    "fow": [
@@ -1238,6 +1234,12 @@
      "over": 8.3,
      "runs": 117,
      "n": 3
+    },
+    {
+     "name": "Shreyas Iyer",
+     "over": 9.4,
+     "runs": 121,
+     "n": 4
     }
    ],
    "extras": {

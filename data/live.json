@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-22T21:33:09+05:30",
- "generated_ist": "22 Dec, 09:33 PM IST",
+ "generated": "2026-12-22T21:36:09+05:30",
+ "generated_ist": "22 Dec, 09:36 PM IST",
  "match": {
   "id": "169761",
   "label": "INDW vs RSAW",
@@ -36,6 +36,28 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1797955494300",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Anneke Bosch, right handed bat, comes to the crease",
+   "bat": "Anneke Bosch",
+   "bowl": "Jintimani Kalita",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797955494300
+  },
+  {
+   "k": "t-1797955424131",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Jintimani Kalita to Laura Wolvaardt, THATS OUT!! Caught!!",
+   "bat": "Laura Wolvaardt",
+   "bowl": "Jintimani Kalita",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797955424131
+  },
   {
    "k": "t-1797955105669",
    "innings": 2,
@@ -124,6 +146,18 @@
    "kind": "over",
    "runs": 1,
    "ts": 1797955062670
+  },
+  {
+   "k": "2-1.4",
+   "innings": 2,
+   "over": 1.4,
+   "txt": "Jintimani Kalita to Laura Wolvaardt, out Caught by Richa Ghosh!! Jintimani Kalita has the last laugh Laura Wolvaardt c Richa Ghosh b Jintimani Kalita 8(9) [4s-2]",
+   "bat": "Laura Wolvaardt",
+   "bowl": "Jintimani Kalita",
+   "tags": [
+    "W"
+   ],
+   "ts": 1797955424709
   },
   {
    "k": "2-1.3",
@@ -634,19 +668,19 @@
   {
    "team": "South Africa Women",
    "short": "RSAW",
-   "runs": 9,
-   "wickets": 0,
-   "overs": 1.2,
-   "rr": 6.75,
+   "runs": 13,
+   "wickets": 1,
+   "overs": 1.4,
+   "rr": 7.8,
    "batting": [
     {
      "name": "Laura Wolvaardt",
-     "out": "batting",
-     "runs": 4,
-     "balls": 7,
-     "fours": 1,
+     "out": "c Richa Ghosh b Jintimani Kalita",
+     "runs": 8,
+     "balls": 9,
+     "fours": 2,
      "sixes": 0,
-     "sr": 57.14
+     "sr": 88.89
     },
     {
      "name": "Alexandra Clare Candler",
@@ -656,6 +690,15 @@
      "fours": 0,
      "sixes": 0,
      "sr": 33.33
+    },
+    {
+     "name": "Anneke Bosch",
+     "out": "batting",
+     "runs": 0,
+     "balls": 0,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 0
     }
    ],
    "bowling": [
@@ -669,14 +712,21 @@
     },
     {
      "name": "Jintimani Kalita",
-     "overs": 0.2,
+     "overs": 0.4,
      "maidens": 0,
-     "runs": 8,
-     "wickets": 0,
-     "econ": 24
+     "runs": 12,
+     "wickets": 1,
+     "econ": 18
     }
    ],
-   "fow": [],
+   "fow": [
+    {
+     "name": "Laura Wolvaardt",
+     "over": 1.4,
+     "runs": 13,
+     "n": 1
+    }
+   ],
    "extras": {
     "byes": 0,
     "legByes": 0,
