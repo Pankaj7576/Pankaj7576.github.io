@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-22T22:27:07+05:30",
- "generated_ist": "22 Dec, 10:27 PM IST",
+ "generated": "2026-12-22T22:30:08+05:30",
+ "generated_ist": "22 Dec, 10:30 PM IST",
  "match": {
   "id": "179287",
   "label": "RCBNG vs MSS",
@@ -9,7 +9,7 @@
   "venue": "Acharya Stadium",
   "city": "Bengaluru",
   "state": "In Progress",
-  "status": "Maharashtra Super Strikers need 27 runs in 30 balls",
+  "status": "Maharashtra Super Strikers need 24 runs in 28 balls",
   "start": "9:00 PM",
   "day": "2026-12-22",
   "toss": {
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1797958563764",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Yashwanth B M, right-arm fast medium, comes into the attack",
+   "bat": "Rahul Lohar",
+   "bowl": "Yashwanth B M",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797958563764
+  },
   {
    "k": "t-1797958279132",
    "innings": 2,
@@ -102,6 +113,26 @@
    "kind": "over",
    "runs": 8,
    "ts": 1797958496391
+  },
+  {
+   "k": "2-4.2",
+   "innings": 2,
+   "over": 4.2,
+   "txt": "Yashwanth B M to Rohit Kharat, 2 runs, to deep square leg",
+   "bat": "Rohit Kharat",
+   "bowl": "Yashwanth B M",
+   "tags": [],
+   "ts": 1797958662561
+  },
+  {
+   "k": "2-4.1",
+   "innings": 2,
+   "over": 4.1,
+   "txt": "Yashwanth B M to Rahul Lohar, 1 run",
+   "bat": "Rahul Lohar",
+   "bowl": "Yashwanth B M",
+   "tags": [],
+   "ts": 1797958604653
   },
   {
    "k": "ov-3",
@@ -570,19 +601,19 @@
   {
    "team": "Maharashtra Super Strikers",
    "short": "MSS",
-   "runs": 59,
+   "runs": 57,
    "wickets": 0,
-   "overs": 4.1,
-   "rr": 14.16,
+   "overs": 3.5,
+   "rr": 14.87,
    "batting": [
     {
      "name": "Rahul Lohar",
      "out": "batting",
-     "runs": 48,
-     "balls": 18,
+     "runs": 46,
+     "balls": 16,
      "fours": 8,
      "sixes": 2,
-     "sr": 266.67
+     "sr": 287.5
     },
     {
      "name": "Rohit Kharat",
@@ -621,19 +652,11 @@
     },
     {
      "name": "Imad Illu",
-     "overs": 1,
+     "overs": 0.5,
      "maidens": 0,
-     "runs": 8,
+     "runs": 7,
      "wickets": 0,
-     "econ": 8
-    },
-    {
-     "name": "Yashwanth B M",
-     "overs": 0.1,
-     "maidens": 0,
-     "runs": 1,
-     "wickets": 0,
-     "econ": 6
+     "econ": 8.4
     }
    ],
    "fow": [],
