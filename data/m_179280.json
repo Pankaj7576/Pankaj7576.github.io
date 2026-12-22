@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-22T20:06:09+05:30",
- "generated_ist": "22 Dec, 08:06 PM IST",
+ "generated": "2026-12-22T20:09:10+05:30",
+ "generated_ist": "22 Dec, 08:09 PM IST",
  "match": {
   "id": "179280",
   "label": "CSL vs PGF",
@@ -9,7 +9,7 @@
   "venue": "Acharya Stadium",
   "city": "Bengaluru",
   "state": "In Progress",
-  "status": "Punjab Golden Fighters need 54 runs in 49 balls",
+  "status": "Punjab Golden Fighters need 44 runs in 46 balls",
   "start": "7:00 PM",
   "day": "2026-12-22",
   "toss": {
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1797950239223",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Mohammed Shuaib, right-arm fast, comes into the attack",
+   "bat": "Ravinder Kumar",
+   "bowl": "Mohammed Shuaib",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797950239223
+  },
   {
    "k": "t-1797949959810",
    "innings": 2,
@@ -81,28 +92,6 @@
    "ts": 1797949274082
   },
   {
-   "k": "t-1797949263771",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Mohammed Shuaib, right handed bat, comes to the crease",
-   "bat": "Mohammed Shuaib",
-   "bowl": "Jashandeep Singh",
-   "tags": [],
-   "kind": "text",
-   "ts": 1797949263771
-  },
-  {
-   "k": "t-1797949221669",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Jashandeep Singh to Sayyid Afzal, THATS OUT!! Caught!!",
-   "bat": "Sayyid Afzal",
-   "bowl": "Jashandeep Singh",
-   "tags": [],
-   "kind": "text",
-   "ts": 1797949221669
-  },
-  {
    "k": "t-1797949041833",
    "innings": 1,
    "over": 0.0,
@@ -136,80 +125,50 @@
    "ts": 1797948939811
   },
   {
-   "k": "t-1797948817203",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Salman, right handed bat, comes to the crease",
-   "bat": "Salman",
-   "bowl": "Rohit Kalsi",
+   "k": "ov-1",
+   "innings": 2,
+   "over": 1.99,
+   "txt": "Over 1 — 0 1 0 0 0 Wd 0",
+   "bat": "",
+   "bowl": "",
    "tags": [],
-   "kind": "text",
-   "ts": 1797948817203
+   "kind": "over",
+   "runs": 2,
+   "ts": 1797950118372
   },
   {
-   "k": "t-1797948788157",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Rohit Kalsi to Mohammed irshad, THATS OUT!! Run Out!!",
-   "bat": "Mohammed irshad",
-   "bowl": "Rohit Kalsi",
-   "tags": [],
-   "kind": "text",
-   "ts": 1797948788157
+   "k": "2-1.2",
+   "innings": 2,
+   "over": 1.2,
+   "txt": "Mohammed Shuaib to Ravinder Kumar, SIX",
+   "bat": "Ravinder Kumar",
+   "bowl": "Mohammed Shuaib",
+   "tags": [
+    "6"
+   ],
+   "ts": 1797950258246
   },
   {
-   "k": "t-1797948499528",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Mohammed irshad, right handed bat, comes to the crease",
-   "bat": "Mohammed Shambheel",
-   "bowl": "Rohit Kalsi",
-   "tags": [],
-   "kind": "text",
-   "ts": 1797948499528
-  },
-  {
-   "k": "t-1797948449814",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Balwinder Singh to Mohammed Madani, THATS OUT!! Caught!!",
-   "bat": "Mohammed Madani",
-   "bowl": "Balwinder Singh",
-   "tags": [],
-   "kind": "text",
-   "ts": 1797948449814
-  },
-  {
-   "k": "t-1797948289632",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Mohammed Madani, right handed bat, comes to the crease",
-   "bat": "Mohammed Shambheel",
-   "bowl": "Balwinder Singh",
-   "tags": [],
-   "kind": "text",
-   "ts": 1797948289632
-  },
-  {
-   "k": "t-1797948242355",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Rohit Kalsi to Mohammad Athab, THATS OUT!! Caught!!",
-   "bat": "Mohammad Athab",
-   "bowl": "Rohit Kalsi",
-   "tags": [],
-   "kind": "text",
-   "ts": 1797948242355
+   "k": "2-1.1",
+   "innings": 2,
+   "over": 1.1,
+   "txt": "Mohammed Shuaib to Ravinder Kumar, FOUR",
+   "bat": "Ravinder Kumar",
+   "bowl": "Mohammed Shuaib",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797950255266
   },
   {
    "k": "2-0.6",
    "innings": 2,
    "over": 0.6,
-   "txt": "Mohammed irshad to Abdur Rehman, wide",
+   "txt": "Mohammed irshad to Abdur Rehman, no run",
    "bat": "Abdur Rehman",
    "bowl": "Mohammed irshad",
    "tags": [],
-   "ts": 1797950096813
+   "ts": 1797950118370
   },
   {
    "k": "2-0.5",
@@ -329,13 +288,13 @@
    "k": "1-8.2",
    "innings": 1,
    "over": 8.2,
-   "txt": "Jashandeep Singh to Sayyid Afzal, out Caught by Ravinder Kumar!! Sayyid Afzal c Ravinder Kumar b Jashandeep Singh 0(1)",
+   "txt": "Jashandeep Singh to Sayyid Afzal, out Caught by Balwinder Singh!! Sayyid Afzal c Balwinder Singh b Jashandeep Singh 0(1)",
    "bat": "Sayyid Afzal",
    "bowl": "Jashandeep Singh",
    "tags": [
     "W"
    ],
-   "ts": 1797949223107
+   "ts": 1797949275572
   },
   {
    "k": "1-8.1",
@@ -346,18 +305,6 @@
    "bowl": "Jashandeep Singh",
    "tags": [],
    "ts": 1797949046964
-  },
-  {
-   "k": "ov-7",
-   "innings": 1,
-   "over": 7.99,
-   "txt": "Over 7 — 0 2 0 Wd 1 0 W",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 4,
-   "ts": 1797948450715
   },
   {
    "k": "1-7.6",
@@ -400,124 +347,6 @@
    "bowl": "Rohit Kalsi",
    "tags": [],
    "ts": 1797948856083
-  },
-  {
-   "k": "1-7.2",
-   "innings": 1,
-   "over": 7.2,
-   "txt": "Rohit Kalsi to Mohammed irshad, out Mohammed irshad Run Out!! Mohammed irshad run out (Ravinder Kumar) 2(3)",
-   "bat": "Mohammed irshad",
-   "bowl": "Rohit Kalsi",
-   "tags": [
-    "W"
-   ],
-   "ts": 1797948789701
-  },
-  {
-   "k": "1-7.1",
-   "innings": 1,
-   "over": 7.1,
-   "txt": "Rohit Kalsi to Mohammed Shambheel, 1 run",
-   "bat": "Mohammed Shambheel",
-   "bowl": "Rohit Kalsi",
-   "tags": [],
-   "ts": 1797948557747
-  },
-  {
-   "k": "ov-6",
-   "innings": 1,
-   "over": 6.99,
-   "txt": "Over 6 — 1 1 1 1 0 W",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 4,
-   "ts": 1797948246651
-  },
-  {
-   "k": "1-6.6",
-   "innings": 1,
-   "over": 6.6,
-   "txt": "Balwinder Singh to Mohammed Madani, out Caught by Ravinder Kumar!! Mohammed Madani c Ravinder Kumar b Balwinder Singh 0(2)",
-   "bat": "Mohammed Madani",
-   "bowl": "Balwinder Singh",
-   "tags": [
-    "W"
-   ],
-   "ts": 1797948450713
-  },
-  {
-   "k": "1-6.5",
-   "innings": 1,
-   "over": 6.5,
-   "txt": "Balwinder Singh to Mohammed Madani, no run",
-   "bat": "Mohammed Madani",
-   "bowl": "Balwinder Singh",
-   "tags": [],
-   "ts": 1797948429679
-  },
-  {
-   "k": "1-6.4",
-   "innings": 1,
-   "over": 6.4,
-   "txt": "Balwinder Singh to Mohammed Shambheel, 1 run",
-   "bat": "Mohammed Shambheel",
-   "bowl": "Balwinder Singh",
-   "tags": [],
-   "ts": 1797948410736
-  },
-  {
-   "k": "1-6.3",
-   "innings": 1,
-   "over": 6.3,
-   "txt": "Balwinder Singh to Mohammed Shambheel, no run",
-   "bat": "Mohammed Shambheel",
-   "bowl": "Balwinder Singh",
-   "tags": [],
-   "ts": 1797948364696
-  },
-  {
-   "k": "1-6.2",
-   "innings": 1,
-   "over": 6.2,
-   "txt": "Balwinder Singh to Mohammed Shambheel, 2 runs",
-   "bat": "Mohammed Shambheel",
-   "bowl": "Balwinder Singh",
-   "tags": [],
-   "ts": 1797948335517
-  },
-  {
-   "k": "1-6.1",
-   "innings": 1,
-   "over": 6.1,
-   "txt": "Balwinder Singh to Mohammed Shambheel, no run",
-   "bat": "Mohammed Shambheel",
-   "bowl": "Balwinder Singh",
-   "tags": [],
-   "ts": 1797948312176
-  },
-  {
-   "k": "1-5.6",
-   "innings": 1,
-   "over": 5.6,
-   "txt": "Rohit Kalsi to Mohammad Athab, out Caught by Mohit Singh!! Mohammad Athab c Mohit Singh b Rohit Kalsi 12(13) [4s-1]",
-   "bat": "Mohammad Athab",
-   "bowl": "Rohit Kalsi",
-   "tags": [
-    "W"
-   ],
-   "ts": 1797948246649
-  },
-  {
-   "k": "1-5.5",
-   "innings": 1,
-   "over": 5.5,
-   "txt": "Rohit Kalsi to Mohammad Athab, no run",
-   "bat": "Mohammad Athab",
-   "bowl": "Rohit Kalsi",
-   "tags": [],
-   "ts": 1797948201584
   }
  ],
  "posts": [],
@@ -712,25 +541,25 @@
   {
    "team": "Punjab Golden Fighters",
    "short": "PGF",
-   "runs": 1,
+   "runs": 12,
    "wickets": 0,
-   "overs": 0.3,
-   "rr": 2,
+   "overs": 1.2,
+   "rr": 9,
    "batting": [
     {
      "name": "Ravinder Kumar",
      "out": "batting",
-     "runs": 1,
-     "balls": 2,
-     "fours": 0,
-     "sixes": 0,
-     "sr": 50
+     "runs": 11,
+     "balls": 4,
+     "fours": 1,
+     "sixes": 1,
+     "sr": 275
     },
     {
      "name": "Abdur Rehman",
      "out": "batting",
      "runs": 0,
-     "balls": 1,
+     "balls": 4,
      "fours": 0,
      "sixes": 0,
      "sr": 0
@@ -739,11 +568,19 @@
    "bowling": [
     {
      "name": "Mohammed irshad",
-     "overs": 0.3,
+     "overs": 1,
      "maidens": 0,
-     "runs": 1,
+     "runs": 2,
      "wickets": 0,
      "econ": 2
+    },
+    {
+     "name": "Mohammed Shuaib",
+     "overs": 0.2,
+     "maidens": 0,
+     "runs": 10,
+     "wickets": 0,
+     "econ": 30
     }
    ],
    "fow": [],
@@ -752,8 +589,8 @@
     "legByes": 0,
     "noBalls": 0,
     "penalty": 0,
-    "total": 0,
-    "wides": 0
+    "total": 1,
+    "wides": 1
    },
    "batting_team": true,
    "id": 3923
