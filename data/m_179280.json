@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-22T20:00:10+05:30",
- "generated_ist": "22 Dec, 08:00 PM IST",
+ "generated": "2026-12-22T20:03:12+05:30",
+ "generated_ist": "22 Dec, 08:03 PM IST",
  "match": {
   "id": "179280",
   "label": "CSL vs PGF",
@@ -8,8 +8,8 @@
   "series": "Indian Softball Cricket League 2026",
   "venue": "Acharya Stadium",
   "city": "Bengaluru",
-  "state": "Innings Break",
-  "status": "Innings Break",
+  "state": "In Progress",
+  "status": "Punjab Golden Fighters need 55 runs in 52 balls",
   "start": "7:00 PM",
   "day": "2026-12-22",
   "toss": {
@@ -17,7 +17,7 @@
    "tossWinnerName": "Coral Strikers Lakshadweep",
    "decision": "Batting"
   },
-  "result": "Innings Break",
+  "result": "",
   "team1": "Punjab Golden Fighters",
   "team2": "Coral Strikers Lakshadweep",
   "team1s": "PGF",
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1797949959810",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Ravinder Kumar and Abdur Rehman are at the crease. Ravinder Kumar is on strike. Mohammed irshad will open the attack",
+   "bat": "PGF",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797949959810
+  },
   {
    "k": "t-1797949608460",
    "innings": 1,
@@ -189,6 +200,26 @@
    "tags": [],
    "kind": "text",
    "ts": 1797948242355
+  },
+  {
+   "k": "2-0.2",
+   "innings": 2,
+   "over": 0.2,
+   "txt": "Mohammed irshad to Ravinder Kumar, 1 run",
+   "bat": "Ravinder Kumar",
+   "bowl": "Mohammed irshad",
+   "tags": [],
+   "ts": 1797949975811
+  },
+  {
+   "k": "2-0.1",
+   "innings": 2,
+   "over": 0.1,
+   "txt": "Mohammed irshad to Ravinder Kumar, no run",
+   "bat": "Ravinder Kumar",
+   "bowl": "Mohammed irshad",
+   "tags": [],
+   "ts": 1797949963928
   },
   {
    "k": "ov-9",
@@ -635,7 +666,7 @@
     "total": 8,
     "wides": 5
    },
-   "batting_team": true,
+   "batting_team": false,
    "id": 3910
   }
  ],

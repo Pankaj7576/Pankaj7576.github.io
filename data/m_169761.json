@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-22T20:00:11+05:30",
- "generated_ist": "22 Dec, 08:00 PM IST",
+ "generated": "2026-12-22T20:03:13+05:30",
+ "generated_ist": "22 Dec, 08:03 PM IST",
  "match": {
   "id": "169761",
   "label": "INDW vs RSAW",
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1797949848379",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Annerie Dercksen [3.0-0-19-0] is back into the attack",
+   "bat": "Shafali Verma",
+   "bowl": "Annerie Dercksen",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797949848379
+  },
   {
    "k": "t-1797949523485",
    "innings": 1,
@@ -81,6 +92,60 @@
    "ts": 1797948523786
   },
   {
+   "k": "ov-38",
+   "innings": 1,
+   "over": 38.99,
+   "txt": "Over 38 — 1 1 0 0 1 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 4,
+   "ts": 1797949801110
+  },
+  {
+   "k": "1-38.4",
+   "innings": 1,
+   "over": 38.4,
+   "txt": "Annerie Dercksen to Shafali Verma, wide, \\",
+   "bat": "Shafali Verma",
+   "bowl": "Annerie Dercksen",
+   "tags": [],
+   "ts": 1797949975305
+  },
+  {
+   "k": "1-38.3",
+   "innings": 1,
+   "over": 38.3,
+   "txt": "Annerie Dercksen to Smriti Mandhana, 1 run, looks to pull a length delivery and gets it off the thick inside half to the left of deep backward square",
+   "bat": "Smriti Mandhana",
+   "bowl": "Annerie Dercksen",
+   "tags": [],
+   "ts": 1797949942886
+  },
+  {
+   "k": "1-38.2",
+   "innings": 1,
+   "over": 38.2,
+   "txt": "Annerie Dercksen to Smriti Mandhana, FOUR, slower length ball wide of off, Smriti makes room and thrashes the loft over mid-off with an air of authority. Plenty of bottom hand power involved in that stroke from the Indian skipper",
+   "bat": "Smriti Mandhana",
+   "bowl": "Annerie Dercksen",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797949908998
+  },
+  {
+   "k": "1-38.1",
+   "innings": 1,
+   "over": 38.1,
+   "txt": "Annerie Dercksen to Shafali Verma, 1 run, good length on middle and leg, Shafali flicks it off her pads to the right of backward square leg",
+   "bat": "Shafali Verma",
+   "bowl": "Annerie Dercksen",
+   "tags": [],
+   "ts": 1797949866719
+  },
+  {
    "k": "ov-37",
    "innings": 1,
    "over": 37.99,
@@ -91,6 +156,46 @@
    "kind": "over",
    "runs": 7,
    "ts": 1797949474145
+  },
+  {
+   "k": "1-37.6",
+   "innings": 1,
+   "over": 37.6,
+   "txt": "Tumi Sekhukhune to Shafali Verma, 1 run, straight down the ground",
+   "bat": "Shafali Verma",
+   "bowl": "Tumi Sekhukhune",
+   "tags": [],
+   "ts": 1797949801108
+  },
+  {
+   "k": "1-37.5",
+   "innings": 1,
+   "over": 37.5,
+   "txt": "Tumi Sekhukhune to Smriti Mandhana, 1 run, to long-off",
+   "bat": "Smriti Mandhana",
+   "bowl": "Tumi Sekhukhune",
+   "tags": [],
+   "ts": 1797949769736
+  },
+  {
+   "k": "1-37.4",
+   "innings": 1,
+   "over": 37.4,
+   "txt": "Tumi Sekhukhune to Smriti Mandhana, no run",
+   "bat": "Smriti Mandhana",
+   "bowl": "Tumi Sekhukhune",
+   "tags": [],
+   "ts": 1797949737571
+  },
+  {
+   "k": "1-37.3",
+   "innings": 1,
+   "over": 37.3,
+   "txt": "Tumi Sekhukhune to Smriti Mandhana, no run",
+   "bat": "Smriti Mandhana",
+   "bowl": "Tumi Sekhukhune",
+   "tags": [],
+   "ts": 1797949706488
   },
   {
    "k": "1-37.2",
@@ -546,10 +651,10 @@
   {
    "team": "India Women",
    "short": "INDW",
-   "runs": 247,
+   "runs": 256,
    "wickets": 1,
-   "overs": 37.2,
-   "rr": 6.62,
+   "overs": 38.3,
+   "rr": 6.65,
    "batting": [
     {
      "name": "Pratika Rawal",
@@ -563,20 +668,20 @@
     {
      "name": "Smriti Mandhana",
      "out": "batting",
-     "runs": 123,
-     "balls": 108,
-     "fours": 12,
+     "runs": 129,
+     "balls": 113,
+     "fours": 13,
      "sixes": 2,
-     "sr": 113.89
+     "sr": 114.16
     },
     {
      "name": "Shafali Verma",
      "out": "batting",
-     "runs": 100,
-     "balls": 101,
+     "runs": 102,
+     "balls": 103,
      "fours": 8,
      "sixes": 4,
-     "sr": 99.01
+     "sr": 99.03
     }
    ],
    "bowling": [
@@ -622,19 +727,19 @@
     },
     {
      "name": "Tumi Sekhukhune",
-     "overs": 3.2,
+     "overs": 4,
      "maidens": 0,
-     "runs": 30,
+     "runs": 32,
      "wickets": 0,
-     "econ": 9
+     "econ": 8
     },
     {
      "name": "Annerie Dercksen",
-     "overs": 3,
+     "overs": 3.3,
      "maidens": 0,
-     "runs": 19,
+     "runs": 26,
      "wickets": 0,
-     "econ": 6.3
+     "econ": 7.4
     },
     {
      "name": "Sune Luus",
@@ -658,8 +763,8 @@
     "legByes": 4,
     "noBalls": 0,
     "penalty": 0,
-    "total": 16,
-    "wides": 11
+    "total": 17,
+    "wides": 12
    },
    "batting_team": true,
    "id": 97
