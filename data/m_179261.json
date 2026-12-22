@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-22T16:54:07+05:30",
- "generated_ist": "22 Dec, 04:54 PM IST",
+ "generated": "2026-12-22T16:56:05+05:30",
+ "generated_ist": "22 Dec, 04:56 PM IST",
  "match": {
   "id": "179261",
   "label": "MPMR vs RCBNG",
@@ -8,8 +8,8 @@
   "series": "Indian Softball Cricket League 2026",
   "venue": "Acharya Stadium",
   "city": "Bengaluru",
-  "state": "In Progress",
-  "status": "Real Challengers Bengaluru need 3 runs in 8 balls",
+  "state": "Complete",
+  "status": "Real Challengers Bengaluru won by 6 wkts",
   "start": "3:00 PM",
   "day": "2026-12-22",
   "toss": {
@@ -17,7 +17,7 @@
    "tossWinnerName": "Real Challengers Bengaluru",
    "decision": "Bowling"
   },
-  "result": "",
+  "result": "Real Challengers Bengaluru won by 6 wkts",
   "team1": "Real Challengers Bengaluru",
   "team2": "MP Malwa Royals",
   "team1s": "RCBNG",
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1797938648869",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Result: Real Challengers Bengaluru won by 6 wkts",
+   "bat": "RCBNG",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797938648869
+  },
   {
    "k": "t-1797938542966",
    "innings": 2,
@@ -92,6 +103,18 @@
    "ts": 1797938116592
   },
   {
+   "k": "ov-8",
+   "innings": 2,
+   "over": 8.99,
+   "txt": "Over 8 — 0 1 Wd 4 W 2 6",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 14,
+   "ts": 1797938635880
+  },
+  {
    "k": "ov-7",
    "innings": 2,
    "over": 7.99,
@@ -102,6 +125,28 @@
    "kind": "over",
    "runs": 16,
    "ts": 1797938118037
+  },
+  {
+   "k": "2-7.6",
+   "innings": 2,
+   "over": 7.6,
+   "txt": "Jitendra Kumar Jaiswal to Mahesh Kumar N, SIX",
+   "bat": "Mahesh Kumar N",
+   "bowl": "Jitendra Kumar Jaiswal",
+   "tags": [
+    "6"
+   ],
+   "ts": 1797938635878
+  },
+  {
+   "k": "2-7.5",
+   "innings": 2,
+   "over": 7.5,
+   "txt": "Jitendra Kumar Jaiswal to Mahesh Kumar N, 2 runs",
+   "bat": "Mahesh Kumar N",
+   "bowl": "Jitendra Kumar Jaiswal",
+   "tags": [],
+   "ts": 1797938584024
   },
   {
    "k": "2-7.4",
@@ -146,18 +191,6 @@
    "bowl": "Jitendra Kumar Jaiswal",
    "tags": [],
    "ts": 1797938228208
-  },
-  {
-   "k": "ov-6",
-   "innings": 2,
-   "over": 6.99,
-   "txt": "Over 6 — 1 0 1 1 0 0",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 3,
-   "ts": 1797937606662
   },
   {
    "k": "2-6.6",
@@ -224,26 +257,6 @@
    "bowl": "Akash Mishra Ankit Yoddha",
    "tags": [],
    "ts": 1797937835398
-  },
-  {
-   "k": "2-5.6",
-   "innings": 2,
-   "over": 5.6,
-   "txt": "Rahul Choungad to Shabari, no run",
-   "bat": "Shabari",
-   "bowl": "Rahul Choungad",
-   "tags": [],
-   "ts": 1797937606660
-  },
-  {
-   "k": "2-5.5",
-   "innings": 2,
-   "over": 5.5,
-   "txt": "Rahul Choungad to Shabari, no run",
-   "bat": "Shabari",
-   "bowl": "Rahul Choungad",
-   "tags": [],
-   "ts": 1797937567230
   }
  ],
  "posts": []
