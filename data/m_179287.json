@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-22T21:36:06+05:30",
- "generated_ist": "22 Dec, 09:36 PM IST",
+ "generated": "2026-12-22T21:39:05+05:30",
+ "generated_ist": "22 Dec, 09:39 PM IST",
  "match": {
   "id": "179287",
   "label": "RCBNG vs MSS",
@@ -179,6 +179,50 @@
    "kind": "over",
    "runs": 14,
    "ts": 1797955416608
+  },
+  {
+   "k": "1-6.4",
+   "innings": 1,
+   "over": 6.4,
+   "txt": "Asif Shaikh to Swasthik, FOUR",
+   "bat": "Swasthik",
+   "bowl": "Asif Shaikh",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797955575010
+  },
+  {
+   "k": "1-6.3",
+   "innings": 1,
+   "over": 6.3,
+   "txt": "Asif Shaikh to Swasthik, no run",
+   "bat": "Swasthik",
+   "bowl": "Asif Shaikh",
+   "tags": [],
+   "ts": 1797955556271
+  },
+  {
+   "k": "1-6.2",
+   "innings": 1,
+   "over": 6.2,
+   "txt": "Asif Shaikh to Imad Illu, 1 run",
+   "bat": "Imad Illu",
+   "bowl": "Asif Shaikh",
+   "tags": [],
+   "ts": 1797955519601
+  },
+  {
+   "k": "1-6.1",
+   "innings": 1,
+   "over": 6.1,
+   "txt": "Asif Shaikh to Imad Illu, SIX",
+   "bat": "Imad Illu",
+   "bowl": "Asif Shaikh",
+   "tags": [
+    "6"
+   ],
+   "ts": 1797955487540
   },
   {
    "k": "ov-5",
@@ -622,19 +666,19 @@
   {
    "team": "Real Challengers Bengaluru",
    "short": "RCBNG",
-   "runs": 48,
+   "runs": 59,
    "wickets": 1,
-   "overs": 6,
-   "rr": 8,
+   "overs": 6.4,
+   "rr": 8.85,
    "batting": [
     {
      "name": "Swasthik",
      "out": "batting",
-     "runs": 25,
-     "balls": 17,
-     "fours": 2,
+     "runs": 29,
+     "balls": 19,
+     "fours": 3,
      "sixes": 2,
-     "sr": 147.06
+     "sr": 152.63
     },
     {
      "name": "Pawan Warrior",
@@ -648,11 +692,11 @@
     {
      "name": "Imad Illu",
      "out": "batting",
-     "runs": 2,
-     "balls": 4,
+     "runs": 9,
+     "balls": 6,
      "fours": 0,
-     "sixes": 0,
-     "sr": 50
+     "sixes": 1,
+     "sr": 150
     }
    ],
    "bowling": [
@@ -674,11 +718,11 @@
     },
     {
      "name": "Asif Shaikh",
-     "overs": 1,
+     "overs": 1.4,
      "maidens": 0,
-     "runs": 2,
+     "runs": 13,
      "wickets": 0,
-     "econ": 2
+     "econ": 7.8
     },
     {
      "name": "Najir Shaikh",
