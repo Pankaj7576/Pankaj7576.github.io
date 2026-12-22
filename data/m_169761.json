@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-22T20:09:12+05:30",
- "generated_ist": "22 Dec, 08:09 PM IST",
+ "generated": "2026-12-22T20:12:08+05:30",
+ "generated_ist": "22 Dec, 08:12 PM IST",
  "match": {
   "id": "169761",
   "label": "INDW vs RSAW",
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1797950309378",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Harmanpreet Kaur, right handed bat, comes to the crease",
+   "bat": "Harmanpreet Kaur",
+   "bowl": "Tumi Sekhukhune",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797950309378
+  },
   {
    "k": "t-1797950219829",
    "innings": 1,
@@ -81,6 +92,18 @@
    "ts": 1797949523485
   },
   {
+   "k": "ov-40",
+   "innings": 1,
+   "over": 40.99,
+   "txt": "Over 40 — 6 1 0 W 1 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 9,
+   "ts": 1797950399102
+  },
+  {
    "k": "ov-39",
    "innings": 1,
    "over": 39.99,
@@ -91,6 +114,26 @@
    "kind": "over",
    "runs": 16,
    "ts": 1797950068440
+  },
+  {
+   "k": "1-39.6",
+   "innings": 1,
+   "over": 39.6,
+   "txt": "Tumi Sekhukhune to Shafali Verma, 1 run, to long-on",
+   "bat": "Shafali Verma",
+   "bowl": "Tumi Sekhukhune",
+   "tags": [],
+   "ts": 1797950399100
+  },
+  {
+   "k": "1-39.5",
+   "innings": 1,
+   "over": 39.5,
+   "txt": "Tumi Sekhukhune to Harmanpreet Kaur, 1 run, to mid-wicket",
+   "bat": "Harmanpreet Kaur",
+   "bowl": "Tumi Sekhukhune",
+   "tags": [],
+   "ts": 1797950376064
   },
   {
    "k": "1-39.4",
@@ -356,10 +399,10 @@
   {
    "team": "India Women",
    "short": "INDW",
-   "runs": 272,
+   "runs": 277,
    "wickets": 2,
-   "overs": 39.4,
-   "rr": 6.86,
+   "overs": 40.3,
+   "rr": 6.84,
    "batting": [
     {
      "name": "Pratika Rawal",
@@ -382,21 +425,30 @@
     {
      "name": "Shafali Verma",
      "out": "batting",
-     "runs": 110,
-     "balls": 106,
+     "runs": 113,
+     "balls": 109,
      "fours": 8,
      "sixes": 5,
-     "sr": 103.77
+     "sr": 103.67
+    },
+    {
+     "name": "Harmanpreet Kaur",
+     "out": "batting",
+     "runs": 2,
+     "balls": 2,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 100
     }
    ],
    "bowling": [
     {
      "name": "Marizanne Kapp",
-     "overs": 5,
+     "overs": 5.3,
      "maidens": 0,
-     "runs": 18,
+     "runs": 21,
      "wickets": 1,
-     "econ": 3.6
+     "econ": 3.8
     },
     {
      "name": "Ayabonga Khaka",
@@ -432,11 +484,11 @@
     },
     {
      "name": "Tumi Sekhukhune",
-     "overs": 4.4,
+     "overs": 5,
      "maidens": 0,
-     "runs": 39,
+     "runs": 41,
      "wickets": 1,
-     "econ": 8.4
+     "econ": 8.2
     },
     {
      "name": "Annerie Dercksen",
