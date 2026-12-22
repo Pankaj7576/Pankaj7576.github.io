@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-22T21:06:13+05:30",
- "generated_ist": "22 Dec, 09:06 PM IST",
+ "generated": "2026-12-22T21:09:11+05:30",
+ "generated_ist": "22 Dec, 09:09 PM IST",
  "match": {
   "id": "151646",
   "label": "SL vs IND",
@@ -9,7 +9,7 @@
   "venue": "Niranjan Shah Stadium, Khandheri",
   "city": "Rajkot",
   "state": "In Progress",
-  "status": "India need 112 runs",
+  "status": "India need 106 runs",
   "start": "7:00 PM",
   "day": "2026-12-22",
   "toss": {
@@ -36,6 +36,28 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1797953658492",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Fastest team 50s by balls in T20Is (FM sides) 2.2 overs Ind vs NZ Wellington 2026 (Sooryavanshi 13 off 6, Abhishek 34 off 9) 2.3 overs Ind vs SL Rajkot 2026 (Sooryavanshi 17 off 7, Abhishek 33 off 8) 2.4 overs NZ vs Sco The Oval 2009 2.4 overs NZ vs Eng Auckland 2019 2.4 overs SA vs WI Centurion 2023",
+   "bat": "IND",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797953658492
+  },
+  {
+   "k": "t-1797953653672",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Nuwan Thushara [1.0-0-11-0] is back into the attack",
+   "bat": "Ishan Kishan",
+   "bowl": "Nuwan Thushara",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797953653672
+  },
   {
    "k": "t-1797953532753",
    "innings": 2,
@@ -179,6 +201,48 @@
    "kind": "over",
    "runs": 15,
    "ts": 1797953593333
+  },
+  {
+   "k": "2-3.4",
+   "innings": 2,
+   "over": 3.4,
+   "txt": "Nuwan Thushara to Ishan Kishan, 1 run, to mid-wicket",
+   "bat": "Ishan Kishan",
+   "bowl": "Nuwan Thushara",
+   "tags": [],
+   "ts": 1797953790667
+  },
+  {
+   "k": "2-3.3",
+   "innings": 2,
+   "over": 3.3,
+   "txt": "Nuwan Thushara to Ishan Kishan, no run",
+   "bat": "Ishan Kishan",
+   "bowl": "Nuwan Thushara",
+   "tags": [],
+   "ts": 1797953741490
+  },
+  {
+   "k": "2-3.2",
+   "innings": 2,
+   "over": 3.2,
+   "txt": "Nuwan Thushara to Ishan Kishan, FOUR, in-swinger across the left-hander. The ball keeps a tad low as Nuwan Thushara gets it to skid on the surface. Ishan Kishan goes for the cut and gets a thick inside edge past the keeper's reach.",
+   "bat": "Ishan Kishan",
+   "bowl": "Nuwan Thushara",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797953703298
+  },
+  {
+   "k": "2-3.1",
+   "innings": 2,
+   "over": 3.1,
+   "txt": "Nuwan Thushara to Ishan Kishan, no run, good length delivery outside off, Ishan Kishan taps it wide of covers",
+   "bat": "Ishan Kishan",
+   "bowl": "Nuwan Thushara",
+   "tags": [],
+   "ts": 1797953663313
   },
   {
    "k": "ov-2",
@@ -669,10 +733,10 @@
   {
    "team": "India",
    "short": "IND",
-   "runs": 57,
+   "runs": 69,
    "wickets": 1,
-   "overs": 2.5,
-   "rr": 20.12,
+   "overs": 4,
+   "rr": 17.25,
    "batting": [
     {
      "name": "Vaibhav Sooryavanshi",
@@ -686,28 +750,28 @@
     {
      "name": "Abhishek Sharma",
      "out": "batting",
-     "runs": 33,
-     "balls": 8,
-     "fours": 2,
+     "runs": 39,
+     "balls": 10,
+     "fours": 3,
      "sixes": 4,
-     "sr": 412.5
+     "sr": 390
     },
     {
      "name": "Ishan Kishan",
      "out": "batting",
-     "runs": 0,
-     "balls": 0,
-     "fours": 0,
+     "runs": 6,
+     "balls": 5,
+     "fours": 1,
      "sixes": 0,
-     "sr": 0
+     "sr": 120
     }
    ],
    "bowling": [
     {
      "name": "Nuwan Thushara",
-     "overs": 1,
+     "overs": 2,
      "maidens": 0,
-     "runs": 11,
+     "runs": 22,
      "wickets": 0,
      "econ": 11
     },
@@ -721,11 +785,11 @@
     },
     {
      "name": "Tharindu Ratnayake",
-     "overs": 0.5,
+     "overs": 1,
      "maidens": 0,
-     "runs": 14,
+     "runs": 15,
      "wickets": 1,
-     "econ": 16.8
+     "econ": 15
     }
    ],
    "fow": [
