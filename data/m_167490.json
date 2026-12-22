@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-22T16:07:06+05:30",
- "generated_ist": "22 Dec, 04:07 PM IST",
+ "generated": "2026-12-22T16:18:03+05:30",
+ "generated_ist": "22 Dec, 04:18 PM IST",
  "match": {
   "id": "167490",
   "label": "MLR vs SYS",
@@ -9,7 +9,7 @@
   "venue": "Sydney Cricket Ground",
   "city": "Sydney",
   "state": "In Progress",
-  "status": "Sydney Sixers need 156 runs in 86 balls",
+  "status": "Sydney Sixers need 139 runs in 72 balls",
   "start": "1:45 PM",
   "day": "2026-12-22",
   "toss": {
@@ -37,6 +37,39 @@
  },
  "balls": [
   {
+   "k": "t-1797936260099",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Matt Hennig, right-arm medium, comes into the attack",
+   "bat": "Josh Philippe",
+   "bowl": "Matt Hennig",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797936260099
+  },
+  {
+   "k": "t-1797936051831",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Jordan Silk, right handed bat, comes to the crease",
+   "bat": "Jordan Silk",
+   "bowl": "Sutherland",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797936051831
+  },
+  {
+   "k": "t-1797935988658",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Sutherland to Lachlan Shaw, THATS OUT!! Caught!!",
+   "bat": "Lachlan Shaw",
+   "bowl": "Sutherland",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797935988658
+  },
+  {
    "k": "t-1797935803289",
    "innings": 2,
    "over": 0.0,
@@ -59,224 +92,200 @@
    "ts": 1797935753269
   },
   {
-   "k": "t-1797935627999",
+   "k": "ov-8",
    "innings": 2,
-   "over": 0.0,
-   "txt": "Sam Elliott [1.0-0-11-1] is back into the attack",
-   "bat": "Oliver Davies",
-   "bowl": "Sam Elliott",
-   "tags": [],
-   "kind": "text",
-   "ts": 1797935627999
-  },
-  {
-   "k": "t-1797935389473",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Will Sutherland, right-arm fast medium, comes into the attack",
-   "bat": "Josh Philippe",
-   "bowl": "Sutherland",
-   "tags": [],
-   "kind": "text",
-   "ts": 1797935389473
-  },
-  {
-   "k": "ov-5",
-   "innings": 2,
-   "over": 5.99,
-   "txt": "Over 5 — 1 0 0 2 4 1",
+   "over": 8.99,
+   "txt": "Over 8 — 0 4 1 0 0 1",
    "bat": "",
    "bowl": "",
    "tags": [],
    "kind": "over",
-   "runs": 8,
-   "ts": 1797935575574
+   "runs": 6,
+   "ts": 1797936430649
+  },
+  {
+   "k": "ov-7",
+   "innings": 2,
+   "over": 7.99,
+   "txt": "Over 7 — 0 W 1 3 1 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 6,
+   "ts": 1797936177547
+  },
+  {
+   "k": "2-7.6",
+   "innings": 2,
+   "over": 7.6,
+   "txt": "Matt Hennig to Jordan Silk, 1 run, hits the length hard and getting it to angle in, Jordan Silk tucks it off the higher part of the bat and gets a single to the right of the bowler",
+   "bat": "Jordan Silk",
+   "bowl": "Matt Hennig",
+   "tags": [],
+   "ts": 1797936430647
+  },
+  {
+   "k": "2-7.5",
+   "innings": 2,
+   "over": 7.5,
+   "txt": "Matt Hennig to Jordan Silk, no run, 142.5kph, yorker length now just outside off, Jordan Silk jams it straight to cover",
+   "bat": "Jordan Silk",
+   "bowl": "Matt Hennig",
+   "tags": [],
+   "ts": 1797936395134
+  },
+  {
+   "k": "2-7.4",
+   "innings": 2,
+   "over": 7.4,
+   "txt": "Matt Hennig to Jordan Silk, no run, another one of back of a length around off at 137.4kph, Jordan Silk can only dab it to point",
+   "bat": "Jordan Silk",
+   "bowl": "Matt Hennig",
+   "tags": [],
+   "ts": 1797936361329
+  },
+  {
+   "k": "2-7.3",
+   "innings": 2,
+   "over": 7.3,
+   "txt": "Matt Hennig to Josh Philippe, 1 run, short and outside off, Josh Philippe punches it to deep point along the ground and moves to the other end",
+   "bat": "Josh Philippe",
+   "bowl": "Matt Hennig",
+   "tags": [],
+   "ts": 1797936326688
+  },
+  {
+   "k": "2-7.2",
+   "innings": 2,
+   "over": 7.2,
+   "txt": "Matt Hennig to Josh Philippe, FOUR, just gets some bat on it, and that's all Philippe needs! Drifting down leg, he tickles it fine for four. Easy pickings",
+   "bat": "Josh Philippe",
+   "bowl": "Matt Hennig",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797936288660
+  },
+  {
+   "k": "2-7.1",
+   "innings": 2,
+   "over": 7.1,
+   "txt": "Matt Hennig to Josh Philippe, no run, stifled appeal for LBW, but it looks to be going down leg. Fullish and angling into the pads, Philippe misses the clip and is struck on the front pad",
+   "bat": "Josh Philippe",
+   "bowl": "Matt Hennig",
+   "tags": [],
+   "ts": 1797936260874
+  },
+  {
+   "k": "ov-6",
+   "innings": 2,
+   "over": 6.99,
+   "txt": "Over 6 — 4 0 4 W 1 4",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 13,
+   "ts": 1797935885891
+  },
+  {
+   "k": "2-6.6",
+   "innings": 2,
+   "over": 6.6,
+   "txt": "Sutherland to Josh Philippe, 1 run, just six off the over! Josh Philippe can only work this in-slanter to deep mid-wicket for a single",
+   "bat": "Josh Philippe",
+   "bowl": "Will Sutherland",
+   "tags": [
+    "6"
+   ],
+   "ts": 1797936177545
+  },
+  {
+   "k": "2-6.5",
+   "innings": 2,
+   "over": 6.5,
+   "txt": "Sutherland to Jordan Silk, 1 run, width on offer, Jordan Silk slashes it to sweeper cover along the carpet",
+   "bat": "Jordan Silk",
+   "bowl": "Will Sutherland",
+   "tags": [],
+   "ts": 1797936143066
+  },
+  {
+   "k": "2-6.4",
+   "innings": 2,
+   "over": 6.4,
+   "txt": "Sutherland to Josh Philippe, 3 runs, slanting into the pads on a heavy length, and Philippe hops across to whip it through mid-wicket. The fielder at deep square leg moves across and dives to his left and saves one run for his team",
+   "bat": "Josh Philippe",
+   "bowl": "Will Sutherland",
+   "tags": [],
+   "ts": 1797936111201
+  },
+  {
+   "k": "2-6.3",
+   "innings": 2,
+   "over": 6.3,
+   "txt": "Sutherland to Jordan Silk, 1 run, fullish and angling into the stumps, Jordan Silk whips it to deep backward square leg",
+   "bat": "Jordan Silk",
+   "bowl": "Will Sutherland",
+   "tags": [],
+   "ts": 1797936067321
+  },
+  {
+   "k": "2-6.2",
+   "innings": 2,
+   "over": 6.2,
+   "txt": "Sutherland to Lachlan Shaw, out Caught by Harry Dixon!! Looks like the pace is taken off, and Shaw doesn't get hold of it. A hard-length delivery, and he moves across to launch it over long-on but gets no timing, spooning it towards wide long-on. The long-on fielder has plenty of time to move across to his right and take the catch. The hard length is proving effective for the Renegades. Lachlan Shaw c Harry Dixon b Sutherland 1(3)",
+   "bat": "Lachlan Shaw",
+   "bowl": "Will Sutherland",
+   "tags": [
+    "W"
+   ],
+   "ts": 1797935989673
+  },
+  {
+   "k": "2-6.1",
+   "innings": 2,
+   "over": 6.1,
+   "txt": "Sutherland to Lachlan Shaw, no run, hard length close to off, Lachlan Shaw blocks it to cover",
+   "bat": "Lachlan Shaw",
+   "bowl": "Will Sutherland",
+   "tags": [],
+   "ts": 1797935950936
+  },
+  {
+   "k": "2-5.6",
+   "innings": 2,
+   "over": 5.6,
+   "txt": "Sam Elliott to Josh Philippe, FOUR, pad-lined, and Philippe moves across to glance it fine, beating the diving long-leg fielder for four runs",
+   "bat": "Josh Philippe",
+   "bowl": "Sam Elliott",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797935885889
+  },
+  {
+   "k": "2-5.5",
+   "innings": 2,
+   "over": 5.5,
+   "txt": "Sam Elliott to Lachlan Shaw, 1 run, Lachlan Shaw doesn't quite control the whip off the pads, but gets enough on it to clear the leaping short mid-wicket fielder",
+   "bat": "Lachlan Shaw",
+   "bowl": "Sam Elliott",
+   "tags": [],
+   "ts": 1797935851907
   },
   {
    "k": "2-5.4",
    "innings": 2,
    "over": 5.4,
-   "txt": "Sam Elliott to Oliver Davies, out Caught by Bairstow!! Oliver Davies c Bairstow b Sam Elliott 56(23) [4s-8 6s-3]",
+   "txt": "Sam Elliott to Oliver Davies, out Caught by Bairstow!! Gone! A much-needed breakthrough for the Renegades, and the batter who was looking in phenomenal hitting form has to depart. Sam Elliott hits a hard length around off, Davies is on the move, looking to come down the track and launch it through the off side, but only manages an outside edge through to the keeper. Bairstow makes no mistake! Oliver Davies c Bairstow b Sam Elliott 56(23) [4s-8 6s-3]",
    "bat": "Oliver Davies",
    "bowl": "Sam Elliott",
    "tags": [
     "W"
    ],
    "ts": 1797935754352
-  },
-  {
-   "k": "2-5.3",
-   "innings": 2,
-   "over": 5.3,
-   "txt": "Sam Elliott to Oliver Davies, FOUR, you can't bowl there to Davies, or any batter in the world! He moves across to this full delivery on leg stump and whips it to the right of short fine leg",
-   "bat": "Oliver Davies",
-   "bowl": "Sam Elliott",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797935707854
-  },
-  {
-   "k": "2-5.2",
-   "innings": 2,
-   "over": 5.2,
-   "txt": "Sam Elliott to Oliver Davies, no run, hard length on the off and missle from Sam Elliott as Oliver Davies makes room and slashes it to backward point off the back foot",
-   "bat": "Oliver Davies",
-   "bowl": "Sam Elliott",
-   "tags": [],
-   "ts": 1797935676411
-  },
-  {
-   "k": "2-5.1",
-   "innings": 2,
-   "over": 5.1,
-   "txt": "Sam Elliott to Oliver Davies, FOUR, the slower one ends up as a half-volley outside off, and Davies smokes the drive through deep extra cover for four. He brings up his fifty off just 20 deliveries",
-   "bat": "Oliver Davies",
-   "bowl": "Sam Elliott",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797935637393
-  },
-  {
-   "k": "ov-4",
-   "innings": 2,
-   "over": 4.99,
-   "txt": "Over 4 — 2 1 6 4 6 2",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 21,
-   "ts": 1797935329862
-  },
-  {
-   "k": "2-4.6",
-   "innings": 2,
-   "over": 4.6,
-   "txt": "Sutherland to Oliver Davies, 1 run, Oliver Davies knocks it past the diving Will Sutherland and gets a single",
-   "bat": "Oliver Davies",
-   "bowl": "Will Sutherland",
-   "tags": [],
-   "ts": 1797935575572
-  },
-  {
-   "k": "2-4.5",
-   "innings": 2,
-   "over": 4.5,
-   "txt": "Sutherland to Oliver Davies, FOUR, short around off, and Davies makes room to swat it off the back foot. Doesn't quite get hold of it, but gets enough on it to beat the sweeper to the right for four runs",
-   "bat": "Oliver Davies",
-   "bowl": "Will Sutherland",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797935534082
-  },
-  {
-   "k": "2-4.4",
-   "innings": 2,
-   "over": 4.4,
-   "txt": "Sutherland to Oliver Davies, 2 runs, Sutherland isn't happy with the fielder at deep mid-wicket. Davies works this away with soft hands, and they come back for two as the fielder is slow to get across to the ball",
-   "bat": "Oliver Davies",
-   "bowl": "Will Sutherland",
-   "tags": [],
-   "ts": 1797935500480
-  },
-  {
-   "k": "2-4.3",
-   "innings": 2,
-   "over": 4.3,
-   "txt": "Sutherland to Oliver Davies, no run, extra bounce and pace from Sutherland! Hits the pitch hard and gets it to tail in with the angle. Davies makes room to carve it over point but misses",
-   "bat": "Oliver Davies",
-   "bowl": "Will Sutherland",
-   "tags": [],
-   "ts": 1797935466996
-  },
-  {
-   "k": "2-4.2",
-   "innings": 2,
-   "over": 4.2,
-   "txt": "Sutherland to Oliver Davies, no run, heavy length at 134.6kph, angling in, and Davies gets an inside edge onto his pads while trying to tuck it away",
-   "bat": "Oliver Davies",
-   "bowl": "Will Sutherland",
-   "tags": [],
-   "ts": 1797935434024
-  },
-  {
-   "k": "2-4.1",
-   "innings": 2,
-   "over": 4.1,
-   "txt": "Sutherland to Josh Philippe, 1 run, hard length around off, and Philippe looks to work it into the on side, moving across, but gets a leading edge towards sweeper cover",
-   "bat": "Josh Philippe",
-   "bowl": "Will Sutherland",
-   "tags": [],
-   "ts": 1797935403513
-  },
-  {
-   "k": "2-3.6",
-   "innings": 2,
-   "over": 3.6,
-   "txt": "Tom Rogers to Oliver Davies, 2 runs, change up, slanting into the pads, and Oliver Davies helps it to the right of deep backward square leg. The fielder dives and keeps it to two",
-   "bat": "Oliver Davies",
-   "bowl": "Thomas Stewart Rogers",
-   "tags": [],
-   "ts": 1797935329860
-  },
-  {
-   "k": "2-3.5",
-   "innings": 2,
-   "over": 3.5,
-   "txt": "Tom Rogers to Oliver Davies, SIX, that's a bad ball from Rogers, and Davies isn't going to miss out! Not short enough, at rib height, and he swivels to hammer the pull over deep square leg. Races to 39 off just 13",
-   "bat": "Oliver Davies",
-   "bowl": "Thomas Stewart Rogers",
-   "tags": [
-    "6"
-   ],
-   "ts": 1797935285139
-  },
-  {
-   "k": "2-3.4",
-   "innings": 2,
-   "over": 3.4,
-   "txt": "Tom Rogers to Oliver Davies, FOUR, the slower one goes wrong. Short and wide, it sits up nicely for Davies, who slaps it through cover-point for four",
-   "bat": "Oliver Davies",
-   "bowl": "Thomas Stewart Rogers",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797935236897
-  },
-  {
-   "k": "2-3.3",
-   "innings": 2,
-   "over": 3.3,
-   "txt": "Tom Rogers to Oliver Davies, SIX, wow, Davies has absolutely whacked that high and handsome over deep mid-wicket! It's fullish, Davies clears his front leg and launches it into the stands. A beautiful swing of the bat, tailor-made for modern T20 cricket",
-   "bat": "Oliver Davies",
-   "bowl": "Thomas Stewart Rogers",
-   "tags": [
-    "6"
-   ],
-   "ts": 1797935194036
-  },
-  {
-   "k": "2-3.2",
-   "innings": 2,
-   "over": 3.2,
-   "txt": "Tom Rogers to Josh Philippe, 1 run, drifting into the pads, and Philippe misses the clip, getting an inside edge onto his pads as the ball rolls towards square leg",
-   "bat": "Josh Philippe",
-   "bowl": "Thomas Stewart Rogers",
-   "tags": [],
-   "ts": 1797935166690
-  },
-  {
-   "k": "2-3.1",
-   "innings": 2,
-   "over": 3.1,
-   "txt": "Tom Rogers to Josh Philippe, 2 runs, Josh Philippe just steers it to the left of deep backward point and comes back for two",
-   "bat": "Josh Philippe",
-   "bowl": "Thomas Stewart Rogers",
-   "tags": [],
-   "ts": 1797935117280
   }
  ],
  "posts": []
