@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-22T20:36:07+05:30",
- "generated_ist": "22 Dec, 08:36 PM IST",
+ "generated": "2026-12-22T20:39:07+05:30",
+ "generated_ist": "22 Dec, 08:39 PM IST",
  "match": {
   "id": "151646",
   "label": "SL vs IND",
@@ -36,6 +36,28 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1797951916427",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Innings of two halves First 10 overs: 99/3 (13 X 4s, 4 X 6s) Last 10 overs: 69/5 (3 X 4s, 3 X 6s)Pace vs spin this innings Pace: 1/91 in 9 overs (ER 10.11) Spin: 6/74 in 11 overs (ER 6.72)The last time a team successfully defended a sub-170 target against India in India was New Zealand in Nagpur (target 127) in WT20 2016.India have dropped 66 catches across 39 innings – the most by a team in a calendar year in T20Is.",
+   "bat": "SL",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797951916427
+  },
+  {
+   "k": "t-1797951914426",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "20:35 Local Time, 15:05 GMT, 20:35 IST: Disappointing back 10 overs for Sri Lanka.",
+   "bat": "SL",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797951914426
+  },
   {
    "k": "t-1797951775057",
    "innings": 1,
@@ -857,10 +879,10 @@
   {
    "team": "Sri Lanka",
    "short": "SL",
-   "runs": 167,
-   "wickets": 7,
-   "overs": 19.5,
-   "rr": 8.42,
+   "runs": 168,
+   "wickets": 8,
+   "overs": 20,
+   "rr": 8.4,
    "batting": [
     {
      "name": "Pathum Nissanka",
@@ -927,16 +949,16 @@
     },
     {
      "name": "Tharindu Ratnayake",
-     "out": "batting",
+     "out": "run out (Tilak Varma)",
      "runs": 15,
-     "balls": 10,
+     "balls": 11,
      "fours": 2,
      "sixes": 0,
-     "sr": 150
+     "sr": 136.36
     },
     {
      "name": "Maheesh Theekshana",
-     "out": "batting",
+     "out": "not out",
      "runs": 0,
      "balls": 0,
      "fours": 0,
@@ -947,11 +969,11 @@
    "bowling": [
     {
      "name": "Arshdeep Singh",
-     "overs": 3.5,
+     "overs": 4,
      "maidens": 0,
      "runs": 30,
      "wickets": 0,
-     "econ": 7.8
+     "econ": 7.5
     },
     {
      "name": "Axar Patel",
@@ -1044,14 +1066,20 @@
      "over": 18.6,
      "runs": 159,
      "n": 7
+    },
+    {
+     "name": "Tharindu Ratnayake",
+     "over": 20,
+     "runs": 169,
+     "n": 8
     }
    ],
    "extras": {
-    "byes": 1,
+    "byes": 2,
     "legByes": 1,
     "noBalls": 0,
     "penalty": 0,
-    "total": 2,
+    "total": 3,
     "wides": 0
    },
    "batting_team": true,
