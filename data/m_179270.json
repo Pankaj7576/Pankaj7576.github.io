@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-22T17:11:09+05:30",
- "generated_ist": "22 Dec, 05:11 PM IST",
+ "generated": "2026-12-22T17:22:05+05:30",
+ "generated_ist": "22 Dec, 05:22 PM IST",
  "match": {
   "id": "179270",
   "label": "HHNE vs SZP",
@@ -8,7 +8,7 @@
   "series": "Indian Softball Cricket League 2026",
   "venue": "Acharya Stadium",
   "city": "Bengaluru",
-  "state": "Toss",
+  "state": "In Progress",
   "status": "Hima Hawks North East opt to bat",
   "start": "5:00 PM",
   "day": "2026-12-22",
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1797939981869",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Krishna Thapa and Bishnu Mahato are at the crease. Krishna Thapa is on strike. Sanjiv will open the attack",
+   "bat": "HHNE",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797939981869
+  },
   {
    "k": "t-1797936815452",
    "innings": 1,
@@ -101,6 +112,60 @@
    "tags": [],
    "kind": "text",
    "ts": 1797859346466
+  },
+  {
+   "k": "1-0.5",
+   "innings": 1,
+   "over": 0.5,
+   "txt": "Sanjiv to Krishna Thapa, no run",
+   "bat": "Krishna Thapa",
+   "bowl": "Sanjiv",
+   "tags": [],
+   "ts": 1797940249452
+  },
+  {
+   "k": "1-0.4",
+   "innings": 1,
+   "over": 0.4,
+   "txt": "Sanjiv to Krishna Thapa, FOUR",
+   "bat": "Krishna Thapa",
+   "bowl": "Sanjiv",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797940241941
+  },
+  {
+   "k": "1-0.3",
+   "innings": 1,
+   "over": 0.3,
+   "txt": "Sanjiv to Krishna Thapa, no run",
+   "bat": "Krishna Thapa",
+   "bowl": "Sanjiv",
+   "tags": [],
+   "ts": 1797940239413
+  },
+  {
+   "k": "1-0.2",
+   "innings": 1,
+   "over": 0.2,
+   "txt": "Sanjiv to Krishna Thapa, no run",
+   "bat": "Krishna Thapa",
+   "bowl": "Sanjiv",
+   "tags": [],
+   "ts": 1797940238901
+  },
+  {
+   "k": "1-0.1",
+   "innings": 1,
+   "over": 0.1,
+   "txt": "Sanjiv to Krishna Thapa, FOUR",
+   "bat": "Krishna Thapa",
+   "bowl": "Sanjiv",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797940012271
   }
  ],
  "posts": []

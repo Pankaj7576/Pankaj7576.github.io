@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-22T17:11:08+05:30",
- "generated_ist": "22 Dec, 05:11 PM IST",
+ "generated": "2026-12-22T17:22:05+05:30",
+ "generated_ist": "22 Dec, 05:22 PM IST",
  "match": {
   "id": "167490",
   "label": "MLR vs SYS",
@@ -8,8 +8,8 @@
   "series": "Big Bash League 2026-27",
   "venue": "Sydney Cricket Ground",
   "city": "Sydney",
-  "state": "In Progress",
-  "status": "Sydney Sixers need 47 runs in 10 balls",
+  "state": "Complete",
+  "status": "Melbourne Renegades won by 25 runs",
   "start": "1:45 PM",
   "day": "2026-12-22",
   "toss": {
@@ -17,7 +17,7 @@
    "tossWinnerName": "Sydney Sixers",
    "decision": "Bowling"
   },
-  "result": "",
+  "result": "Melbourne Renegades won by 25 runs",
   "team1": "Sydney Sixers",
   "team2": "Melbourne Renegades",
   "team1s": "SYS",
@@ -37,6 +37,50 @@
  },
  "balls": [
   {
+   "k": "t-1797940167387",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "22:49 Local Time, 11:49 GMT, 17:19 IST: The Sixers were well in the hunt as long as Oliver Davies and Josh Philippe were at the crease. But once the pair was dismissed, the contest swung decisively in the Renegades' favour, and defending 228 became a far more straightforward task.",
+   "bat": "SYS",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797940167387
+  },
+  {
+   "k": "t-1797940024336",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Sean Abbott, right handed bat, comes to the crease",
+   "bat": "Sean Abbott",
+   "bowl": "Sam Elliott",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797940024336
+  },
+  {
+   "k": "t-1797939981516",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Sam Elliott to Chris Jordan, THATS OUT!! Caught&Bowled!!",
+   "bat": "Chris Jordan",
+   "bowl": "Sam Elliott",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797939981516
+  },
+  {
+   "k": "t-1797939808844",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Sam Elliott [2.0-0-24-2] is back into the attack",
+   "bat": "Chris Jordan",
+   "bowl": "Sam Elliott",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797939808844
+  },
+  {
    "k": "t-1797939586994",
    "innings": 2,
    "over": 0.0,
@@ -48,59 +92,92 @@
    "ts": 1797939586994
   },
   {
-   "k": "t-1797939332216",
+   "k": "ov-20",
    "innings": 2,
-   "over": 0.0,
-   "txt": "Thomas Stewart Rogers [3.0-0-37-1] is back into the attack",
-   "bat": "Chris Jordan",
-   "bowl": "Tom Rogers",
-   "tags": [],
-   "kind": "text",
-   "ts": 1797939332216
-  },
-  {
-   "k": "t-1797939273781",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "The on-air commentary suggests it's cramps, and the physio is out to have a look. Hopefully, it's nothing more serious like a hamstring injury. The Sixers can ill afford to lose him early in the season. He's having some pickle juice, so it looks like cramps. The physio has a smile on his face as well, which is a reassuring sign. And Jordan is ready to go now, phew",
-   "bat": "SYS",
+   "over": 20.99,
+   "txt": "Over 20 — 1 Wd 1 6 W 1 2",
+   "bat": "",
    "bowl": "",
    "tags": [],
-   "kind": "text",
-   "ts": 1797939273781
+   "kind": "over",
+   "runs": 12,
+   "ts": 1797940116109
   },
   {
-   "k": "t-1797939109972",
+   "k": "ov-19",
    "innings": 2,
-   "over": 0.0,
-   "txt": "Chris Jordan, right handed bat, comes to the crease",
-   "bat": "Chris Jordan",
-   "bowl": "Callum Stow",
+   "over": 19.99,
+   "txt": "Over 19 — 1 2 2 0 6 1",
+   "bat": "",
+   "bowl": "",
    "tags": [],
-   "kind": "text",
-   "ts": 1797939109972
+   "kind": "over",
+   "runs": 12,
+   "ts": 1797939790937
   },
   {
-   "k": "t-1797939064596",
+   "k": "2-19.6",
    "innings": 2,
-   "over": 0.0,
-   "txt": "Callum Stow to Ben Dwarshuis, THATS OUT!! Caught!!",
-   "bat": "Ben Dwarshuis",
-   "bowl": "Callum Stow",
-   "tags": [],
-   "kind": "text",
-   "ts": 1797939064596
-  },
-  {
-   "k": "t-1797938940309",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Callum Stow [2.0-0-21-0] is back into the attack",
+   "over": 19.6,
+   "txt": "Sam Elliott to Joel Davies, 2 runs, Melbourne Renegades open their account in BBL 2026-27 with a 25-run win! This one is slower and shorter, and the left-hander gets a top edge on the pull towards the right of deep square leg for a couple of runs",
    "bat": "Joel Davies",
-   "bowl": "Callum Stow",
+   "bowl": "Sam Elliott",
    "tags": [],
-   "kind": "text",
-   "ts": 1797938940309
+   "ts": 1797940116107
+  },
+  {
+   "k": "2-19.5",
+   "innings": 2,
+   "over": 19.5,
+   "txt": "Sam Elliott to Sean Abbott, 1 run, pace off, on a shortish length outside off. Abbott gets an under-edge that drops close to him, and they sneak through for a single",
+   "bat": "Sean Abbott",
+   "bowl": "Sam Elliott",
+   "tags": [],
+   "ts": 1797940067112
+  },
+  {
+   "k": "2-19.4",
+   "innings": 2,
+   "over": 19.4,
+   "txt": "Sam Elliott to Chris Jordan, out Caught&Bowled!! Sam Elliott gets his revenge with the very next delivery! Hits a hard length outside off, and Jordan looks to launch it down the ground with a flat-batted swing but miscues it high to his right. The bowler follows through and takes a good catch. Chris Jordan c and b Sam Elliott 22(12) [6s-2]",
+   "bat": "Chris Jordan",
+   "bowl": "Sam Elliott",
+   "tags": [
+    "W"
+   ],
+   "ts": 1797939982509
+  },
+  {
+   "k": "2-19.3",
+   "innings": 2,
+   "over": 19.3,
+   "txt": "Sam Elliott to Chris Jordan, SIX, Jordan reads the slower one early and waits for it before smoking it over wide long-on for six - 200 up for the Sixers",
+   "bat": "Chris Jordan",
+   "bowl": "Sam Elliott",
+   "tags": [
+    "6"
+   ],
+   "ts": 1797939948087
+  },
+  {
+   "k": "2-19.2",
+   "innings": 2,
+   "over": 19.2,
+   "txt": "Sam Elliott to Joel Davies, 1 run, another pace off delivery on the leg at 108.5kph, Joel Davies clips it off the inner half to short fine",
+   "bat": "Joel Davies",
+   "bowl": "Sam Elliott",
+   "tags": [],
+   "ts": 1797939923986
+  },
+  {
+   "k": "2-19.1",
+   "innings": 2,
+   "over": 19.1,
+   "txt": "Sam Elliott to Chris Jordan, 1 run, change up outside off, Chris Jordan drags this full delivery to wide long-on",
+   "bat": "Chris Jordan",
+   "bowl": "Sam Elliott",
+   "tags": [],
+   "ts": 1797939842338
   },
   {
    "k": "ov-18",
@@ -115,10 +192,52 @@
    "ts": 1797939530711
   },
   {
+   "k": "2-18.6",
+   "innings": 2,
+   "over": 18.6,
+   "txt": "Matt Hennig to Chris Jordan, 1 run, very full on leg, Chris Jordan shovels it to deep square leg for a single",
+   "bat": "Chris Jordan",
+   "bowl": "Matt Hennig",
+   "tags": [],
+   "ts": 1797939790935
+  },
+  {
+   "k": "2-18.5",
+   "innings": 2,
+   "over": 18.5,
+   "txt": "Matt Hennig to Chris Jordan, SIX, Jordan gets underneath this length ball and gets enough meat on it to clear long-off for six",
+   "bat": "Chris Jordan",
+   "bowl": "Matt Hennig",
+   "tags": [
+    "6"
+   ],
+   "ts": 1797939752199
+  },
+  {
+   "k": "2-18.4",
+   "innings": 2,
+   "over": 18.4,
+   "txt": "Matt Hennig to Chris Jordan, no run, Chris Jordan swings and misses, completely undone by the slower delivery",
+   "bat": "Chris Jordan",
+   "bowl": "Matt Hennig",
+   "tags": [],
+   "ts": 1797939713474
+  },
+  {
+   "k": "2-18.3",
+   "innings": 2,
+   "over": 18.3,
+   "txt": "Matt Hennig to Chris Jordan, 2 runs, full and Chris Jordan flicks it to deep mid-wicket for a couple of runs",
+   "bat": "Chris Jordan",
+   "bowl": "Matt Hennig",
+   "tags": [],
+   "ts": 1797939683183
+  },
+  {
    "k": "2-18.2",
    "innings": 2,
    "over": 18.2,
-   "txt": "Matt Hennig to Chris Jordan, 2 runs, to deep mid-wicket",
+   "txt": "Matt Hennig to Chris Jordan, 2 runs, slight appeal from Bairstow for a run-out at the batting end. The throw comes in from wide long-on, and Jordan is just about in. It's very close, with his bat still in the air, but he just about gets his right boot down in time",
    "bat": "Chris Jordan",
    "bowl": "Matt Hennig",
    "tags": [],
@@ -133,18 +252,6 @@
    "bowl": "Matt Hennig",
    "tags": [],
    "ts": 1797939591646
-  },
-  {
-   "k": "ov-17",
-   "innings": 2,
-   "over": 17.99,
-   "txt": "Over 17 — 6 6 1 W 1 0",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 14,
-   "ts": 1797939181216
   },
   {
    "k": "2-17.6",
@@ -165,112 +272,6 @@
    "bowl": "Thomas Stewart Rogers",
    "tags": [],
    "ts": 1797939500890
-  },
-  {
-   "k": "2-17.4",
-   "innings": 2,
-   "over": 17.4,
-   "txt": "Tom Rogers to Joel Davies, 1 run, pace off, and Davies gets down on one knee to help it on its way towards fine leg, but finds the fielder stationed in the deep",
-   "bat": "Joel Davies",
-   "bowl": "Thomas Stewart Rogers",
-   "tags": [],
-   "ts": 1797939460984
-  },
-  {
-   "k": "2-17.3",
-   "innings": 2,
-   "over": 17.3,
-   "txt": "Tom Rogers to Chris Jordan, 1 run, wide yorker, and Jordan just manages to squeeze the drive towards sweeper cover.",
-   "bat": "Chris Jordan",
-   "bowl": "Thomas Stewart Rogers",
-   "tags": [],
-   "ts": 1797939429525
-  },
-  {
-   "k": "2-17.2",
-   "innings": 2,
-   "over": 17.2,
-   "txt": "Tom Rogers to Joel Davies, 1 run, full toss, and Davies makes room before slashing it towards sweeper cover along the ground for a single",
-   "bat": "Joel Davies",
-   "bowl": "Thomas Stewart Rogers",
-   "tags": [],
-   "ts": 1797939397833
-  },
-  {
-   "k": "2-17.1",
-   "innings": 2,
-   "over": 17.1,
-   "txt": "Tom Rogers to Chris Jordan, 1 run, Thomas Stewart Rogers bowls it wide as Jordan reaches out and mistimes it towards long-off",
-   "bat": "Chris Jordan",
-   "bowl": "Thomas Stewart Rogers",
-   "tags": [],
-   "ts": 1797939362789
-  },
-  {
-   "k": "2-16.6",
-   "innings": 2,
-   "over": 16.6,
-   "txt": "Callum Stow to Joel Davies, no run, Davies misses the reverse sweep, and Jordan now signals for the physio to come out",
-   "bat": "Joel Davies",
-   "bowl": "Callum Stow",
-   "tags": [],
-   "ts": 1797939181214
-  },
-  {
-   "k": "2-16.5",
-   "innings": 2,
-   "over": 16.5,
-   "txt": "Callum Stow to Chris Jordan, 1 run, tossed up outside off, Jordan drives it towards sweeper cover and sets off for a run, but seems to have hurt his hamstring while trying to make it through",
-   "bat": "Chris Jordan",
-   "bowl": "Callum Stow",
-   "tags": [],
-   "ts": 1797939148665
-  },
-  {
-   "k": "2-16.4",
-   "innings": 2,
-   "over": 16.4,
-   "txt": "Callum Stow to Ben Dwarshuis, out Caught by Harry Dixon!! A few cries of “catch it” as the ball hangs in the air, and it settles safely into the fielder’s hands at long-off. A half-tracker outside off, and Dwarshuis tries to muscle it down the ground, but attempting that shot off the back foot is always difficult. He picks out the fielder and will have to go back. Ben Dwarshuis c Harry Dixon b Callum Stow 11(7) [4s-2]",
-   "bat": "Ben Dwarshuis",
-   "bowl": "Callum Stow",
-   "tags": [
-    "W"
-   ],
-   "ts": 1797939066190
-  },
-  {
-   "k": "2-16.3",
-   "innings": 2,
-   "over": 16.3,
-   "txt": "Callum Stow to Joel Davies, 1 run, extra bounce off a length catches Davies by surprise, and he mistimes the pull to mid-wicket",
-   "bat": "Joel Davies",
-   "bowl": "Callum Stow",
-   "tags": [],
-   "ts": 1797939024295
-  },
-  {
-   "k": "2-16.2",
-   "innings": 2,
-   "over": 16.2,
-   "txt": "Callum Stow to Joel Davies, SIX, this one's full, not a full toss, and around off, but Davies manages to get low and time the slog-sweep beautifully over the same region for back-to-back sixes",
-   "bat": "Joel Davies",
-   "bowl": "Callum Stow",
-   "tags": [
-    "6"
-   ],
-   "ts": 1797938976920
-  },
-  {
-   "k": "2-16.1",
-   "innings": 2,
-   "over": 16.1,
-   "txt": "Callum Stow to Joel Davies, SIX, dipping full toss, and Davies dispatches it over deep mid-wicket! Slower through the air, but he sinks low and smokes it over the ropes",
-   "bat": "Joel Davies",
-   "bowl": "Callum Stow",
-   "tags": [
-    "6"
-   ],
-   "ts": 1797938943888
   }
  ],
  "posts": []
