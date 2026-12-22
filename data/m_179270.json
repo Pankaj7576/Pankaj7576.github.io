@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-22T18:20:58+05:30",
- "generated_ist": "22 Dec, 06:20 PM IST",
+ "generated": "2026-12-22T18:31:06+05:30",
+ "generated_ist": "22 Dec, 06:31 PM IST",
  "match": {
   "id": "179270",
   "label": "HHNE vs SZP",
@@ -9,7 +9,7 @@
   "venue": "Acharya Stadium",
   "city": "Bengaluru",
   "state": "In Progress",
-  "status": "South Zone PDC need 49 runs in 48 balls",
+  "status": "South Zone PDC need 33 runs in 35 balls",
   "start": "5:00 PM",
   "day": "2026-12-22",
   "toss": {
@@ -37,6 +37,39 @@
  },
  "balls": [
   {
+   "k": "t-1797944371273",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "S M Sohail Ahmed, right-arm fast medium, comes into the attack",
+   "bat": "Amit Naik",
+   "bowl": "S M Sohail Ahmed",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797944371273
+  },
+  {
+   "k": "t-1797944283181",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Shan, right handed bat, comes to the crease",
+   "bat": "Shan",
+   "bowl": "Omprakash Mahanta",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797944283181
+  },
+  {
+   "k": "t-1797944184749",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Omprakash Mahanta to Harish Kumar, THATS OUT!! Caught!!",
+   "bat": "Harish Kumar",
+   "bowl": "Omprakash Mahanta",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797944184749
+  },
+  {
    "k": "t-1797943817457",
    "innings": 2,
    "over": 0.0,
@@ -48,59 +81,102 @@
    "ts": 1797943817457
   },
   {
-   "k": "t-1797943661941",
+   "k": "ov-3",
    "innings": 2,
-   "over": 0.0,
-   "txt": "Amit Naik, right handed bat, comes to the crease",
+   "over": 3.99,
+   "txt": "Over 3 — 1 1 4 1 W 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 7,
+   "ts": 1797944288551
+  },
+  {
+   "k": "2-3.1",
+   "innings": 2,
+   "over": 3.1,
+   "txt": "S M Sohail Ahmed to Amit Naik, 1 run",
+   "bat": "Amit Naik",
+   "bowl": "S M Sohail Ahmed",
+   "tags": [],
+   "ts": 1797944417295
+  },
+  {
+   "k": "ov-2",
+   "innings": 2,
+   "over": 2.99,
+   "txt": "Over 2 — 4 0 4 0 0 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 8,
+   "ts": 1797943974783
+  },
+  {
+   "k": "2-2.6",
+   "innings": 2,
+   "over": 2.6,
+   "txt": "Omprakash Mahanta to Shan, no run",
+   "bat": "Shan",
+   "bowl": "Omprakash Mahanta",
+   "tags": [],
+   "ts": 1797944288549
+  },
+  {
+   "k": "2-2.5",
+   "innings": 2,
+   "over": 2.5,
+   "txt": "Omprakash Mahanta to Harish Kumar, out Caught by Rohit Rai!! Harish Kumar c Rohit Rai b Omprakash Mahanta 10(9) [4s-2]",
+   "bat": "Harish Kumar",
+   "bowl": "Omprakash Mahanta",
+   "tags": [
+    "W"
+   ],
+   "ts": 1797944186017
+  },
+  {
+   "k": "2-2.4",
+   "innings": 2,
+   "over": 2.4,
+   "txt": "Omprakash Mahanta to Amit Naik, 1 run",
    "bat": "Amit Naik",
    "bowl": "Omprakash Mahanta",
    "tags": [],
-   "kind": "text",
-   "ts": 1797943661941
+   "ts": 1797944172806
   },
   {
-   "k": "t-1797943584480",
+   "k": "2-2.3",
    "innings": 2,
-   "over": 0.0,
-   "txt": "Omprakash Mahanta to Balakrishnan, THATS OUT!! Bowled!!",
-   "bat": "Balakrishnan",
+   "over": 2.3,
+   "txt": "Omprakash Mahanta to Amit Naik, FOUR",
+   "bat": "Amit Naik",
+   "bowl": "Omprakash Mahanta",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797944110327
+  },
+  {
+   "k": "2-2.2",
+   "innings": 2,
+   "over": 2.2,
+   "txt": "Omprakash Mahanta to Harish Kumar, 1 run",
+   "bat": "Harish Kumar",
    "bowl": "Omprakash Mahanta",
    "tags": [],
-   "kind": "text",
-   "ts": 1797943584480
+   "ts": 1797944100161
   },
   {
-   "k": "t-1797943532497",
+   "k": "2-2.1",
    "innings": 2,
-   "over": 0.0,
-   "txt": "Balakrishnan and Harish Kumar are at the crease. Balakrishnan is on strike. Omprakash Mahanta will open the attack",
-   "bat": "SZP",
-   "bowl": "",
+   "over": 2.1,
+   "txt": "Omprakash Mahanta to Amit Naik, 1 run",
+   "bat": "Amit Naik",
+   "bowl": "Omprakash Mahanta",
    "tags": [],
-   "kind": "text",
-   "ts": 1797943532497
-  },
-  {
-   "k": "t-1797942981505",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Raunak Jaiswal to Ayan Khan, THATS OUT!! Caught!!",
-   "bat": "Ayan Khan",
-   "bowl": "Raunak Jaiswal",
-   "tags": [],
-   "kind": "text",
-   "ts": 1797942981505
-  },
-  {
-   "k": "t-1797942687337",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Ayan Khan, right handed bat, comes to the crease",
-   "bat": "Ayan Khan",
-   "bowl": "Divek Kumar",
-   "tags": [],
-   "kind": "text",
-   "ts": 1797942687337
+   "ts": 1797944054429
   },
   {
    "k": "ov-1",
@@ -113,6 +189,70 @@
    "kind": "over",
    "runs": 2,
    "ts": 1797943748819
+  },
+  {
+   "k": "2-1.6",
+   "innings": 2,
+   "over": 1.6,
+   "txt": "Srimanta Saikia to Harish Kumar, no run",
+   "bat": "Harish Kumar",
+   "bowl": "Srimanta Saikia",
+   "tags": [],
+   "ts": 1797943974781
+  },
+  {
+   "k": "2-1.5",
+   "innings": 2,
+   "over": 1.5,
+   "txt": "Srimanta Saikia to Harish Kumar, no run",
+   "bat": "Harish Kumar",
+   "bowl": "Srimanta Saikia",
+   "tags": [],
+   "ts": 1797943926765
+  },
+  {
+   "k": "2-1.4",
+   "innings": 2,
+   "over": 1.4,
+   "txt": "Srimanta Saikia to Harish Kumar, no run",
+   "bat": "Harish Kumar",
+   "bowl": "Srimanta Saikia",
+   "tags": [],
+   "ts": 1797943918486
+  },
+  {
+   "k": "2-1.3",
+   "innings": 2,
+   "over": 1.3,
+   "txt": "Srimanta Saikia to Harish Kumar, FOUR",
+   "bat": "Harish Kumar",
+   "bowl": "Srimanta Saikia",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797943863934
+  },
+  {
+   "k": "2-1.2",
+   "innings": 2,
+   "over": 1.2,
+   "txt": "Srimanta Saikia to Harish Kumar, no run",
+   "bat": "Harish Kumar",
+   "bowl": "Srimanta Saikia",
+   "tags": [],
+   "ts": 1797943859214
+  },
+  {
+   "k": "2-1.1",
+   "innings": 2,
+   "over": 1.1,
+   "txt": "Srimanta Saikia to Harish Kumar, FOUR",
+   "bat": "Harish Kumar",
+   "bowl": "Srimanta Saikia",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797943824498
   },
   {
    "k": "2-0.6",
@@ -143,136 +283,6 @@
    "bowl": "Omprakash Mahanta",
    "tags": [],
    "ts": 1797943673749
-  },
-  {
-   "k": "2-0.3",
-   "innings": 2,
-   "over": 0.3,
-   "txt": "Omprakash Mahanta to Balakrishnan, out Bowled!! Balakrishnan b Omprakash Mahanta 0(3)",
-   "bat": "Balakrishnan",
-   "bowl": "Omprakash Mahanta",
-   "tags": [
-    "W"
-   ],
-   "ts": 1797943585782
-  },
-  {
-   "k": "2-0.2",
-   "innings": 2,
-   "over": 0.2,
-   "txt": "Omprakash Mahanta to Balakrishnan, no run",
-   "bat": "Balakrishnan",
-   "bowl": "Omprakash Mahanta",
-   "tags": [],
-   "ts": 1797943568413
-  },
-  {
-   "k": "2-0.1",
-   "innings": 2,
-   "over": 0.1,
-   "txt": "Omprakash Mahanta to Balakrishnan, no run",
-   "bat": "Balakrishnan",
-   "bowl": "Omprakash Mahanta",
-   "tags": [],
-   "ts": 1797943553831
-  },
-  {
-   "k": "ov-9",
-   "innings": 1,
-   "over": 9.99,
-   "txt": "Over 9 — 4 0 1 B1 L1 W",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 7,
-   "ts": 1797942982480
-  },
-  {
-   "k": "ov-8",
-   "innings": 1,
-   "over": 8.99,
-   "txt": "Over 8 — 1 0 N1 0 0 W 0",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 3,
-   "ts": 1797942690838
-  },
-  {
-   "k": "1-8.6",
-   "innings": 1,
-   "over": 8.6,
-   "txt": "Raunak Jaiswal to Ayan Khan, out Caught by Arun!! Ayan Khan c Arun b Raunak Jaiswal 0(3)",
-   "bat": "Ayan Khan",
-   "bowl": "Raunak Jaiswal",
-   "tags": [
-    "W"
-   ],
-   "ts": 1797942982478
-  },
-  {
-   "k": "1-8.5",
-   "innings": 1,
-   "over": 8.5,
-   "txt": "Raunak Jaiswal to Anuj Chhetri, leg byes, 1 run",
-   "bat": "Anuj Chhetri",
-   "bowl": "Raunak Jaiswal",
-   "tags": [],
-   "ts": 1797942922250
-  },
-  {
-   "k": "1-8.4",
-   "innings": 1,
-   "over": 8.4,
-   "txt": "Raunak Jaiswal to Ayan Khan, byes, 1 run",
-   "bat": "Ayan Khan",
-   "bowl": "Raunak Jaiswal",
-   "tags": [],
-   "ts": 1797942906868
-  },
-  {
-   "k": "1-8.3",
-   "innings": 1,
-   "over": 8.3,
-   "txt": "Raunak Jaiswal to Anuj Chhetri, 1 run",
-   "bat": "Anuj Chhetri",
-   "bowl": "Raunak Jaiswal",
-   "tags": [],
-   "ts": 1797942862847
-  },
-  {
-   "k": "1-8.2",
-   "innings": 1,
-   "over": 8.2,
-   "txt": "Raunak Jaiswal to Anuj Chhetri, no run",
-   "bat": "Anuj Chhetri",
-   "bowl": "Raunak Jaiswal",
-   "tags": [],
-   "ts": 1797942858541
-  },
-  {
-   "k": "1-8.1",
-   "innings": 1,
-   "over": 8.1,
-   "txt": "Raunak Jaiswal to Anuj Chhetri, FOUR",
-   "bat": "Anuj Chhetri",
-   "bowl": "Raunak Jaiswal",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797942772679
-  },
-  {
-   "k": "1-7.6",
-   "innings": 1,
-   "over": 7.6,
-   "txt": "Divek Kumar to Ayan Khan, no run",
-   "bat": "Ayan Khan",
-   "bowl": "Divek Kumar",
-   "tags": [],
-   "ts": 1797942690836
   }
  ],
  "posts": []
