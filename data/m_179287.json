@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-22T21:45:04+05:30",
- "generated_ist": "22 Dec, 09:45 PM IST",
+ "generated": "2026-12-22T21:48:13+05:30",
+ "generated_ist": "22 Dec, 09:48 PM IST",
  "match": {
   "id": "179287",
   "label": "RCBNG vs MSS",
@@ -224,6 +224,38 @@
    "ts": 1797867198616
   },
   {
+   "k": "ov-8",
+   "innings": 1,
+   "over": 8.99,
+   "txt": "Over 8 — 1 0 W 6 0 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 8,
+   "ts": 1797956096197
+  },
+  {
+   "k": "1-8.2",
+   "innings": 1,
+   "over": 8.2,
+   "txt": "Asif Shaikh to C Riteesh, 1 run",
+   "bat": "C Riteesh",
+   "bowl": "Asif Shaikh",
+   "tags": [],
+   "ts": 1797956193126
+  },
+  {
+   "k": "1-8.1",
+   "innings": 1,
+   "over": 8.1,
+   "txt": "Asif Shaikh to C Riteesh, no run",
+   "bat": "C Riteesh",
+   "bowl": "Asif Shaikh",
+   "tags": [],
+   "ts": 1797956171616
+  },
+  {
    "k": "ov-7",
    "innings": 1,
    "over": 7.99,
@@ -234,6 +266,26 @@
    "kind": "over",
    "runs": 12,
    "ts": 1797955718716
+  },
+  {
+   "k": "1-7.6",
+   "innings": 1,
+   "over": 7.6,
+   "txt": "Anurag Mishra to C Riteesh, 1 run",
+   "bat": "C Riteesh",
+   "bowl": "Anurag Mishra",
+   "tags": [],
+   "ts": 1797956096195
+  },
+  {
+   "k": "1-7.5",
+   "innings": 1,
+   "over": 7.5,
+   "txt": "Anurag Mishra to C Riteesh, no run",
+   "bat": "C Riteesh",
+   "bowl": "Anurag Mishra",
+   "tags": [],
+   "ts": 1797956062040
   },
   {
    "k": "1-7.4",
@@ -799,10 +851,10 @@
   {
    "team": "Real Challengers Bengaluru",
    "short": "RCBNG",
-   "runs": 67,
+   "runs": 69,
    "wickets": 3,
-   "overs": 7.4,
-   "rr": 8.74,
+   "overs": 8.2,
+   "rr": 8.28,
    "batting": [
     {
      "name": "Swasthik",
@@ -834,11 +886,11 @@
     {
      "name": "C Riteesh",
      "out": "batting",
-     "runs": 8,
-     "balls": 3,
+     "runs": 10,
+     "balls": 7,
      "fours": 0,
      "sixes": 1,
-     "sr": 266.67
+     "sr": 142.86
     },
     {
      "name": "Shabari",
@@ -869,11 +921,11 @@
     },
     {
      "name": "Asif Shaikh",
-     "overs": 2,
+     "overs": 2.2,
      "maidens": 0,
-     "runs": 14,
+     "runs": 15,
      "wickets": 1,
-     "econ": 7
+     "econ": 6.4
     },
     {
      "name": "Najir Shaikh",
@@ -885,11 +937,11 @@
     },
     {
      "name": "Anurag Mishra",
-     "overs": 0.4,
+     "overs": 1,
      "maidens": 0,
-     "runs": 7,
+     "runs": 8,
      "wickets": 0,
-     "econ": 10.5
+     "econ": 8
     }
    ],
    "fow": [

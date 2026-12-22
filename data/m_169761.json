@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-22T21:45:06+05:30",
- "generated_ist": "22 Dec, 09:45 PM IST",
+ "generated": "2026-12-22T21:48:17+05:30",
+ "generated_ist": "22 Dec, 09:48 PM IST",
  "match": {
   "id": "169761",
   "label": "INDW vs RSAW",
@@ -9,7 +9,7 @@
   "venue": "Mangaung Oval",
   "city": "Bloemfontein",
   "state": "In Progress",
-  "status": "South Africa Women need 351 runs",
+  "status": "South Africa Women need 356 runs",
   "start": "5:30 PM",
   "day": "2026-12-22",
   "toss": {
@@ -146,6 +146,36 @@
    "kind": "over",
    "runs": 5,
    "ts": 1797955997234
+  },
+  {
+   "k": "2-4.3",
+   "innings": 2,
+   "over": 4.3,
+   "txt": "Sayali Satghare to Bosch, no run",
+   "bat": "Anneke Bosch",
+   "bowl": "Sayali Satghare",
+   "tags": [],
+   "ts": 1797956130353
+  },
+  {
+   "k": "2-4.2",
+   "innings": 2,
+   "over": 4.2,
+   "txt": "Sayali Satghare to Bosch, 2 runs, to deep mid-wicket",
+   "bat": "Anneke Bosch",
+   "bowl": "Sayali Satghare",
+   "tags": [],
+   "ts": 1797956101532
+  },
+  {
+   "k": "2-4.1",
+   "innings": 2,
+   "over": 4.1,
+   "txt": "Sayali Satghare to Bosch, no run",
+   "bat": "Anneke Bosch",
+   "bowl": "Sayali Satghare",
+   "tags": [],
+   "ts": 1797956066439
   },
   {
    "k": "ov-3",
@@ -850,10 +880,10 @@
   {
    "team": "South Africa Women",
    "short": "RSAW",
-   "runs": 28,
+   "runs": 23,
    "wickets": 1,
-   "overs": 3.5,
-   "rr": 7.3,
+   "overs": 3.1,
+   "rr": 7.26,
    "batting": [
     {
      "name": "Laura Wolvaardt",
@@ -867,20 +897,20 @@
     {
      "name": "Alexandra Clare Candler",
      "out": "batting",
-     "runs": 15,
-     "balls": 10,
-     "fours": 3,
+     "runs": 11,
+     "balls": 9,
+     "fours": 2,
      "sixes": 0,
-     "sr": 150
+     "sr": 122.22
     },
     {
      "name": "Anneke Bosch",
      "out": "batting",
-     "runs": 1,
-     "balls": 6,
+     "runs": 0,
+     "balls": 3,
      "fours": 0,
      "sixes": 0,
-     "sr": 16.67
+     "sr": 0
     }
    ],
    "bowling": [
@@ -894,11 +924,11 @@
     },
     {
      "name": "Jintimani Kalita",
-     "overs": 1.5,
+     "overs": 1.1,
      "maidens": 0,
-     "runs": 17,
+     "runs": 12,
      "wickets": 1,
-     "econ": 9.3
+     "econ": 10.3
     }
    ],
    "fow": [
