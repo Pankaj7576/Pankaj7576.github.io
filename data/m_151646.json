@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-22T19:48:04+05:30",
- "generated_ist": "22 Dec, 07:48 PM IST",
+ "generated": "2026-12-22T19:51:07+05:30",
+ "generated_ist": "22 Dec, 07:51 PM IST",
  "match": {
   "id": "151646",
   "label": "SL vs IND",
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1797949187294",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Time for a drink.",
+   "bat": "SL",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797949187294
+  },
   {
    "k": "t-1797949019609",
    "innings": 1,
@@ -114,6 +125,18 @@
    "ts": 1797948282903
   },
   {
+   "k": "ov-10",
+   "innings": 1,
+   "over": 10.99,
+   "txt": "Over 10 — 1 0 0 0 1 3",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 5,
+   "ts": 1797949108518
+  },
+  {
    "k": "ov-9",
    "innings": 1,
    "over": 9.99,
@@ -124,6 +147,16 @@
    "kind": "over",
    "runs": 15,
    "ts": 1797948863689
+  },
+  {
+   "k": "1-9.6",
+   "innings": 1,
+   "over": 9.6,
+   "txt": "Varun Chakaravarthy to Lahiru Udara, 3 runs, good length on off, Lahiru Udara goes on the back foot and tucks wide of long-on. A direct-hit at the keeper's end. It ricochets away from short third man and one turns into three. That's unfortunate for India. Tilak the man with the throw. Dube was at short third and he ran after it",
+   "bat": "Lahiru Udara",
+   "bowl": "Varun Chakaravarthy",
+   "tags": [],
+   "ts": 1797949108516
   },
   {
    "k": "1-9.5",
@@ -401,10 +434,10 @@
   {
    "team": "Sri Lanka",
    "short": "SL",
-   "runs": 96,
+   "runs": 99,
    "wickets": 3,
-   "overs": 9.5,
-   "rr": 9.76,
+   "overs": 10,
+   "rr": 9.9,
    "batting": [
     {
      "name": "Pathum Nissanka",
@@ -418,11 +451,11 @@
     {
      "name": "Lahiru Udara",
      "out": "batting",
-     "runs": 35,
-     "balls": 22,
+     "runs": 38,
+     "balls": 23,
      "fours": 6,
      "sixes": 0,
-     "sr": 159.09
+     "sr": 165.22
     },
     {
      "name": "Kusal Mendis",
@@ -471,11 +504,11 @@
     },
     {
      "name": "Varun Chakaravarthy",
-     "overs": 2.5,
+     "overs": 3,
      "maidens": 0,
-     "runs": 11,
+     "runs": 14,
      "wickets": 0,
-     "econ": 3.9
+     "econ": 4.7
     },
     {
      "name": "Prince Yadav",

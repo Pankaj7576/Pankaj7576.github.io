@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-22T19:48:07+05:30",
- "generated_ist": "22 Dec, 07:48 PM IST",
+ "generated": "2026-12-22T19:51:10+05:30",
+ "generated_ist": "22 Dec, 07:51 PM IST",
  "match": {
   "id": "169761",
   "label": "INDW vs RSAW",
@@ -70,6 +70,18 @@
    "ts": 1797948523786
   },
   {
+   "k": "ov-35",
+   "innings": 1,
+   "over": 35.99,
+   "txt": "Over 35 — 0 1 0 0 1 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 2,
+   "ts": 1797949127054
+  },
+  {
    "k": "ov-34",
    "innings": 1,
    "over": 34.99,
@@ -80,6 +92,36 @@
    "kind": "over",
    "runs": 6,
    "ts": 1797948699271
+  },
+  {
+   "k": "1-34.6",
+   "innings": 1,
+   "over": 34.6,
+   "txt": "Sune Luus to Smriti Mandhana, no run",
+   "bat": "Smriti Mandhana",
+   "bowl": "Sune Luus",
+   "tags": [],
+   "ts": 1797949127052
+  },
+  {
+   "k": "1-34.5",
+   "innings": 1,
+   "over": 34.5,
+   "txt": "Sune Luus to Shafali Verma, 1 run, to long-on",
+   "bat": "Shafali Verma",
+   "bowl": "Sune Luus",
+   "tags": [],
+   "ts": 1797949106298
+  },
+  {
+   "k": "1-34.4",
+   "innings": 1,
+   "over": 34.4,
+   "txt": "Sune Luus to Shafali Verma, no run, short outside off, Shafali punches off the back foot to the left of cover",
+   "bat": "Shafali Verma",
+   "bowl": "Sune Luus",
+   "tags": [],
+   "ts": 1797949090202
   },
   {
    "k": "1-34.3",
@@ -325,10 +367,10 @@
   {
    "team": "India Women",
    "short": "INDW",
-   "runs": 229,
+   "runs": 230,
    "wickets": 1,
-   "overs": 34.2,
-   "rr": 6.67,
+   "overs": 35.1,
+   "rr": 6.54,
    "batting": [
     {
      "name": "Pratika Rawal",
@@ -343,19 +385,19 @@
      "name": "Smriti Mandhana",
      "out": "batting",
      "runs": 109,
-     "balls": 100,
+     "balls": 101,
      "fours": 11,
      "sixes": 1,
-     "sr": 109
+     "sr": 107.92
     },
     {
      "name": "Shafali Verma",
      "out": "batting",
-     "runs": 96,
-     "balls": 91,
+     "runs": 97,
+     "balls": 95,
      "fours": 8,
      "sixes": 4,
-     "sr": 105.49
+     "sr": 102.11
     }
    ],
    "bowling": [
@@ -369,11 +411,11 @@
     },
     {
      "name": "Ayabonga Khaka",
-     "overs": 6,
+     "overs": 6.1,
      "maidens": 0,
      "runs": 16,
      "wickets": 0,
-     "econ": 2.7
+     "econ": 2.6
     },
     {
      "name": "Nadine de Klerk",
@@ -417,11 +459,11 @@
     },
     {
      "name": "Sune Luus",
-     "overs": 2.2,
+     "overs": 3,
      "maidens": 0,
-     "runs": 18,
+     "runs": 19,
      "wickets": 0,
-     "econ": 7.7
+     "econ": 6.3
     }
    ],
    "fow": [
