@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-22T22:57:06+05:30",
- "generated_ist": "22 Dec, 10:57 PM IST",
+ "generated": "2026-12-22T23:00:09+05:30",
+ "generated_ist": "22 Dec, 11:00 PM IST",
  "match": {
   "id": "169761",
   "label": "INDW vs RSAW",
@@ -9,7 +9,7 @@
   "venue": "Mangaung Oval",
   "city": "Bloemfontein",
   "state": "In Progress",
-  "status": "South Africa Women need 248 runs",
+  "status": "South Africa Women need 246 runs",
   "start": "5:30 PM",
   "day": "2026-12-22",
   "toss": {
@@ -59,6 +59,18 @@
    "ts": 1797959901009
   },
   {
+   "k": "ov-23",
+   "innings": 2,
+   "over": 23.99,
+   "txt": "Over 23 — 0 1 1 0 1 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 3,
+   "ts": 1797960480849
+  },
+  {
    "k": "ov-22",
    "innings": 2,
    "over": 22.99,
@@ -69,6 +81,56 @@
    "kind": "over",
    "runs": 18,
    "ts": 1797960284295
+  },
+  {
+   "k": "2-22.6",
+   "innings": 2,
+   "over": 22.6,
+   "txt": "Shafali Verma to Bosch, no run",
+   "bat": "Anneke Bosch",
+   "bowl": "Shafali Verma",
+   "tags": [],
+   "ts": 1797960480847
+  },
+  {
+   "k": "2-22.5",
+   "innings": 2,
+   "over": 22.5,
+   "txt": "Shafali Verma to Marizanne Kapp, 1 run, to deep mid-wicket",
+   "bat": "Marizanne Kapp",
+   "bowl": "Shafali Verma",
+   "tags": [],
+   "ts": 1797960456709
+  },
+  {
+   "k": "2-22.4",
+   "innings": 2,
+   "over": 22.4,
+   "txt": "Shafali Verma to Marizanne Kapp, no run, tossed up delivery",
+   "bat": "Marizanne Kapp",
+   "bowl": "Shafali Verma",
+   "tags": [],
+   "ts": 1797960426925
+  },
+  {
+   "k": "2-22.3",
+   "innings": 2,
+   "over": 22.3,
+   "txt": "Shafali Verma to Bosch, 1 run, one more. Shafali Verma not giving much away for the batter to work with.",
+   "bat": "Anneke Bosch",
+   "bowl": "Shafali Verma",
+   "tags": [],
+   "ts": 1797960398274
+  },
+  {
+   "k": "2-22.2",
+   "innings": 2,
+   "over": 22.2,
+   "txt": "Shafali Verma to Marizanne Kapp, 1 run, hangs back and nudges the ball down into the on-side for a single",
+   "bat": "Marizanne Kapp",
+   "bowl": "Shafali Verma",
+   "tags": [],
+   "ts": 1797960365160
   },
   {
    "k": "2-22.1",
@@ -481,10 +543,10 @@
   {
    "team": "South Africa Women",
    "short": "RSAW",
-   "runs": 131,
+   "runs": 134,
    "wickets": 3,
-   "overs": 22,
-   "rr": 5.95,
+   "overs": 23,
+   "rr": 5.83,
    "batting": [
     {
      "name": "Laura Wolvaardt",
@@ -507,11 +569,11 @@
     {
      "name": "Anneke Bosch",
      "out": "batting",
-     "runs": 63,
-     "balls": 68,
+     "runs": 64,
+     "balls": 70,
      "fours": 7,
      "sixes": 2,
-     "sr": 92.65
+     "sr": 91.43
     },
     {
      "name": "Sune Luus",
@@ -525,11 +587,11 @@
     {
      "name": "Marizanne Kapp",
      "out": "batting",
-     "runs": 5,
-     "balls": 5,
+     "runs": 7,
+     "balls": 9,
      "fours": 1,
      "sixes": 0,
-     "sr": 100
+     "sr": 77.78
     }
    ],
    "bowling": [
@@ -575,11 +637,11 @@
     },
     {
      "name": "Shafali Verma",
-     "overs": 2,
+     "overs": 3,
      "maidens": 0,
-     "runs": 9,
+     "runs": 12,
      "wickets": 1,
-     "econ": 4.5
+     "econ": 4
     }
    ],
    "fow": [
