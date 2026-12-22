@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-22T13:35:04+05:30",
- "generated_ist": "22 Dec, 01:35 PM IST",
+ "generated": "2026-12-22T13:46:03+05:30",
+ "generated_ist": "22 Dec, 01:46 PM IST",
  "match": {
   "id": "167490",
   "label": "MLR vs SYS",
@@ -8,7 +8,7 @@
   "series": "Big Bash League 2026-27",
   "venue": "Sydney Cricket Ground",
   "city": "Sydney",
-  "state": "Toss",
+  "state": "In Progress",
   "status": "Sydney Sixers opt to bowl",
   "start": "1:45 PM",
   "day": "2026-12-22",
@@ -36,6 +36,39 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1797927330417",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Joel Davies to Josh Brown, THATS OUT!! Caught!!",
+   "bat": "Josh Brown",
+   "bowl": "Joel Davies",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797927330417
+  },
+  {
+   "k": "t-1797927325774",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Josh Brown and Fraser-McGurk are at the crease. Josh Brown is on strike. Joel Davies will open the attack",
+   "bat": "MLR",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797927325774
+  },
+  {
+   "k": "t-1797927186951",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Time for the action to get underway. The openers walk out now followed by Sixers. Sydney start with spin.",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797927186951
+  },
   {
    "k": "t-1797925109841",
    "innings": 1,
@@ -123,6 +156,19 @@
    "tags": [],
    "kind": "text",
    "ts": 1797841437818
+  },
+  {
+   "k": "1-0.1",
+   "innings": 1,
+   "over": 0.1,
+   "txt": "Joel Davies to Josh Brown, out Caught by Josh Philippe!! Perfect start for Sixers. Wicket off the very first ball and Josh Brown goes for a golden duck. Josh Brown c Josh Philippe b Joel Davies 0(1)",
+   "bat": "Josh Brown",
+   "bowl": "Joel Davies",
+   "tags": [
+    "W",
+    "6"
+   ],
+   "ts": 1797927332502
   }
  ],
  "posts": []
