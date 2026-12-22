@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-22T18:09:36+05:30",
- "generated_ist": "22 Dec, 06:09 PM IST",
+ "generated": "2026-12-22T18:20:58+05:30",
+ "generated_ist": "22 Dec, 06:20 PM IST",
  "match": {
   "id": "179270",
   "label": "HHNE vs SZP",
@@ -8,8 +8,8 @@
   "series": "Indian Softball Cricket League 2026",
   "venue": "Acharya Stadium",
   "city": "Bengaluru",
-  "state": "Innings Break",
-  "status": "Innings Break",
+  "state": "In Progress",
+  "status": "South Zone PDC need 49 runs in 48 balls",
   "start": "5:00 PM",
   "day": "2026-12-22",
   "toss": {
@@ -17,7 +17,7 @@
    "tossWinnerName": "Hima Hawks North East",
    "decision": "Batting"
   },
-  "result": "Innings Break",
+  "result": "",
   "team1": "South Zone PDC",
   "team2": "Hima Hawks North East",
   "team1s": "SZP",
@@ -36,6 +36,50 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1797943817457",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Srimanta Saikia, right-arm fast medium, comes into the attack",
+   "bat": "Harish Kumar",
+   "bowl": "Srimanta Saikia",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797943817457
+  },
+  {
+   "k": "t-1797943661941",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Amit Naik, right handed bat, comes to the crease",
+   "bat": "Amit Naik",
+   "bowl": "Omprakash Mahanta",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797943661941
+  },
+  {
+   "k": "t-1797943584480",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Omprakash Mahanta to Balakrishnan, THATS OUT!! Bowled!!",
+   "bat": "Balakrishnan",
+   "bowl": "Omprakash Mahanta",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797943584480
+  },
+  {
+   "k": "t-1797943532497",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Balakrishnan and Harish Kumar are at the crease. Balakrishnan is on strike. Omprakash Mahanta will open the attack",
+   "bat": "SZP",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797943532497
+  },
   {
    "k": "t-1797942981505",
    "innings": 1,
@@ -59,26 +103,78 @@
    "ts": 1797942687337
   },
   {
-   "k": "t-1797942632376",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Divek Kumar to Basant Chetri, THATS OUT!! Caught!!",
-   "bat": "Basant Chetri",
-   "bowl": "Divek Kumar",
+   "k": "ov-1",
+   "innings": 2,
+   "over": 1.99,
+   "txt": "Over 1 — 0 0 W 0 1 1",
+   "bat": "",
+   "bowl": "",
    "tags": [],
-   "kind": "text",
-   "ts": 1797942632376
+   "kind": "over",
+   "runs": 2,
+   "ts": 1797943748819
   },
   {
-   "k": "t-1797942585286",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Basant Chetri, right handed bat, comes to the crease",
-   "bat": "Basant Chetri",
-   "bowl": "Raunak Jaiswal",
+   "k": "2-0.6",
+   "innings": 2,
+   "over": 0.6,
+   "txt": "Omprakash Mahanta to Harish Kumar, 1 run",
+   "bat": "Harish Kumar",
+   "bowl": "Omprakash Mahanta",
    "tags": [],
-   "kind": "text",
-   "ts": 1797942585286
+   "ts": 1797943748817
+  },
+  {
+   "k": "2-0.5",
+   "innings": 2,
+   "over": 0.5,
+   "txt": "Omprakash Mahanta to Amit Naik, 1 run",
+   "bat": "Amit Naik",
+   "bowl": "Omprakash Mahanta",
+   "tags": [],
+   "ts": 1797943711462
+  },
+  {
+   "k": "2-0.4",
+   "innings": 2,
+   "over": 0.4,
+   "txt": "Omprakash Mahanta to Amit Naik, no run",
+   "bat": "Amit Naik",
+   "bowl": "Omprakash Mahanta",
+   "tags": [],
+   "ts": 1797943673749
+  },
+  {
+   "k": "2-0.3",
+   "innings": 2,
+   "over": 0.3,
+   "txt": "Omprakash Mahanta to Balakrishnan, out Bowled!! Balakrishnan b Omprakash Mahanta 0(3)",
+   "bat": "Balakrishnan",
+   "bowl": "Omprakash Mahanta",
+   "tags": [
+    "W"
+   ],
+   "ts": 1797943585782
+  },
+  {
+   "k": "2-0.2",
+   "innings": 2,
+   "over": 0.2,
+   "txt": "Omprakash Mahanta to Balakrishnan, no run",
+   "bat": "Balakrishnan",
+   "bowl": "Omprakash Mahanta",
+   "tags": [],
+   "ts": 1797943568413
+  },
+  {
+   "k": "2-0.1",
+   "innings": 2,
+   "over": 0.1,
+   "txt": "Omprakash Mahanta to Balakrishnan, no run",
+   "bat": "Balakrishnan",
+   "bowl": "Omprakash Mahanta",
+   "tags": [],
+   "ts": 1797943553831
   },
   {
    "k": "ov-9",
@@ -169,18 +265,6 @@
    "ts": 1797942772679
   },
   {
-   "k": "ov-7",
-   "innings": 1,
-   "over": 7.99,
-   "txt": "Over 7 — 1 1 W 1 W 1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 4,
-   "ts": 1797942588229
-  },
-  {
    "k": "1-7.6",
    "innings": 1,
    "over": 7.6,
@@ -189,80 +273,6 @@
    "bowl": "Divek Kumar",
    "tags": [],
    "ts": 1797942690836
-  },
-  {
-   "k": "1-7.5",
-   "innings": 1,
-   "over": 7.5,
-   "txt": "Divek Kumar to Basant Chetri, out Caught by Harish Kumar!! Basant Chetri c Harish Kumar b Divek Kumar 2(5)",
-   "bat": "Basant Chetri",
-   "bowl": "Divek Kumar",
-   "tags": [
-    "W"
-   ],
-   "ts": 1797942633597
-  },
-  {
-   "k": "1-7.4",
-   "innings": 1,
-   "over": 7.4,
-   "txt": "Divek Kumar to Basant Chetri, no run",
-   "bat": "Basant Chetri",
-   "bowl": "Divek Kumar",
-   "tags": [],
-   "ts": 1797942628990
-  },
-  {
-   "k": "1-7.3",
-   "innings": 1,
-   "over": 7.3,
-   "txt": "Divek Kumar to Basant Chetri, no run",
-   "bat": "Basant Chetri",
-   "bowl": "Divek Kumar",
-   "tags": [],
-   "ts": 1797942628190
-  },
-  {
-   "k": "1-7.2",
-   "innings": 1,
-   "over": 7.2,
-   "txt": "Divek Kumar to Anuj Chhetri, no run",
-   "bat": "Anuj Chhetri",
-   "bowl": "Divek Kumar",
-   "tags": [],
-   "ts": 1797942601606
-  },
-  {
-   "k": "1-7.1",
-   "innings": 1,
-   "over": 7.1,
-   "txt": "Divek Kumar to Basant Chetri, 1 run",
-   "bat": "Basant Chetri",
-   "bowl": "Divek Kumar",
-   "tags": [],
-   "ts": 1797942600480
-  },
-  {
-   "k": "1-6.6",
-   "innings": 1,
-   "over": 6.6,
-   "txt": "Raunak Jaiswal to Basant Chetri, 1 run",
-   "bat": "Basant Chetri",
-   "bowl": "Raunak Jaiswal",
-   "tags": [],
-   "ts": 1797942588227
-  },
-  {
-   "k": "1-6.5",
-   "innings": 1,
-   "over": 6.5,
-   "txt": "Raunak Jaiswal to Samir Shah, out Caught by Arun!! Samir Shah c Arun b Raunak Jaiswal 1(2)",
-   "bat": "Samir Shah",
-   "bowl": "Raunak Jaiswal",
-   "tags": [
-    "W"
-   ],
-   "ts": 1797942582835
   }
  ],
  "posts": []
