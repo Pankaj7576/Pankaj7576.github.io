@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-22T22:06:12+05:30",
- "generated_ist": "22 Dec, 10:06 PM IST",
+ "generated": "2026-12-22T22:09:14+05:30",
+ "generated_ist": "22 Dec, 10:09 PM IST",
  "match": {
   "id": "151646",
   "label": "SL vs IND",
@@ -9,7 +9,7 @@
   "venue": "Niranjan Shah Stadium, Khandheri",
   "city": "Rajkot",
   "state": "In Progress",
-  "status": "India need 11 runs in 26 balls",
+  "status": "India need 5 runs in 23 balls",
   "start": "7:00 PM",
   "day": "2026-12-22",
   "toss": {
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1797957468195",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Kamindu Mendis, right-arm off break, comes into the attack",
+   "bat": "Naman Dhir",
+   "bowl": "Kamindu Mendis",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797957468195
+  },
   {
    "k": "t-1797957010462",
    "innings": 2,
@@ -466,6 +477,30 @@
    "ts": 1797951775057
   },
   {
+   "k": "ov-16",
+   "innings": 2,
+   "over": 16.99,
+   "txt": "Over 16 — 0 1 4 1 0 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 6,
+   "ts": 1797957403696
+  },
+  {
+   "k": "2-16.1",
+   "innings": 2,
+   "over": 16.1,
+   "txt": "Kamindu Mendis to Naman Dhir, SIX, lovely shot!",
+   "bat": "Naman Dhir",
+   "bowl": "Kamindu Mendis",
+   "tags": [
+    "6"
+   ],
+   "ts": 1797957471092
+  },
+  {
    "k": "ov-15",
    "innings": 2,
    "over": 15.99,
@@ -476,6 +511,26 @@
    "kind": "over",
    "runs": 8,
    "ts": 1797957100869
+  },
+  {
+   "k": "2-15.6",
+   "innings": 2,
+   "over": 15.6,
+   "txt": "Nuwan Thushara to Shivam Dube, no run, 119.3ks slower ball on leg, Dube swings hard and misses.",
+   "bat": "Shivam Dube",
+   "bowl": "Nuwan Thushara",
+   "tags": [],
+   "ts": 1797957403694
+  },
+  {
+   "k": "2-15.5",
+   "innings": 2,
+   "over": 15.5,
+   "txt": "Nuwan Thushara to Shivam Dube, no run, slower ball down leg, Dube misses the glance and the ball brushes the pad on the way to Kusal Mendis",
+   "bat": "Shivam Dube",
+   "bowl": "Nuwan Thushara",
+   "tags": [],
+   "ts": 1797957369316
   },
   {
    "k": "2-15.4",
@@ -842,58 +897,6 @@
    "bowl": "Maheesh Theekshana",
    "tags": [],
    "ts": 1797955991734
-  },
-  {
-   "k": "2-10.4",
-   "innings": 2,
-   "over": 10.4,
-   "txt": "Maheesh Theekshana to Tilak Varma, 1 run, to deep mid-wicket",
-   "bat": "Tilak Varma",
-   "bowl": "Maheesh Theekshana",
-   "tags": [],
-   "ts": 1797955963895
-  },
-  {
-   "k": "2-10.3",
-   "innings": 2,
-   "over": 10.3,
-   "txt": "Maheesh Theekshana to Tilak Varma, no run, 97ks sliding in with the arm, Tilak punches it to cover",
-   "bat": "Tilak Varma",
-   "bowl": "Maheesh Theekshana",
-   "tags": [],
-   "ts": 1797955941669
-  },
-  {
-   "k": "2-10.2",
-   "innings": 2,
-   "over": 10.2,
-   "txt": "Maheesh Theekshana to Naman Dhir, 1 run, 102.2ks carrom ball outside off, Dhir sits back and knocks it past cover",
-   "bat": "Naman Dhir",
-   "bowl": "Maheesh Theekshana",
-   "tags": [],
-   "ts": 1797955915601
-  },
-  {
-   "k": "2-10.1",
-   "innings": 2,
-   "over": 10.1,
-   "txt": "Maheesh Theekshana to Tilak Varma, 1 run, 97.8ks drifting in from round the wicket, Tilak nudges it into the vacant mid-wicket pocket",
-   "bat": "Tilak Varma",
-   "bowl": "Maheesh Theekshana",
-   "tags": [],
-   "ts": 1797955870536
-  },
-  {
-   "k": "ov-9",
-   "innings": 2,
-   "over": 9.99,
-   "txt": "Over 9 — 1 1 W 0 0 1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 3,
-   "ts": 1797955295809
   }
  ],
  "posts": [],
@@ -1110,10 +1113,10 @@
   {
    "team": "India",
    "short": "IND",
-   "runs": 158,
+   "runs": 169,
    "wickets": 5,
-   "overs": 15.4,
-   "rr": 10.09,
+   "overs": 16.3,
+   "rr": 10.24,
    "batting": [
     {
      "name": "Vaibhav Sooryavanshi",
@@ -1163,30 +1166,30 @@
     {
      "name": "Naman Dhir",
      "out": "batting",
-     "runs": 17,
-     "balls": 16,
-     "fours": 1,
-     "sixes": 0,
-     "sr": 106.25
+     "runs": 28,
+     "balls": 19,
+     "fours": 2,
+     "sixes": 1,
+     "sr": 147.37
     },
     {
      "name": "Shivam Dube",
      "out": "batting",
      "runs": 2,
-     "balls": 3,
+     "balls": 5,
      "fours": 0,
      "sixes": 0,
-     "sr": 66.67
+     "sr": 40
     }
    ],
    "bowling": [
     {
      "name": "Nuwan Thushara",
-     "overs": 3.4,
+     "overs": 4,
      "maidens": 0,
      "runs": 31,
      "wickets": 0,
-     "econ": 8.5
+     "econ": 7.8
     },
     {
      "name": "Maheesh Theekshana",
@@ -1219,6 +1222,14 @@
      "runs": 5,
      "wickets": 1,
      "econ": 5
+    },
+    {
+     "name": "Kamindu Mendis",
+     "overs": 0.3,
+     "maidens": 0,
+     "runs": 11,
+     "wickets": 0,
+     "econ": 22
     }
    ],
    "fow": [

@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-22T22:06:14+05:30",
- "generated_ist": "22 Dec, 10:06 PM IST",
+ "generated": "2026-12-22T22:09:16+05:30",
+ "generated_ist": "22 Dec, 10:09 PM IST",
  "match": {
   "id": "169761",
   "label": "INDW vs RSAW",
@@ -9,7 +9,7 @@
   "venue": "Mangaung Oval",
   "city": "Bloemfontein",
   "state": "In Progress",
-  "status": "South Africa Women need 326 runs",
+  "status": "South Africa Women need 324 runs",
   "start": "5:30 PM",
   "day": "2026-12-22",
   "toss": {
@@ -169,6 +169,18 @@
    "ts": 1797952590882
   },
   {
+   "k": "ov-10",
+   "innings": 2,
+   "over": 10.99,
+   "txt": "Over 10 — 1 1 0 0 1 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 3,
+   "ts": 1797957504780
+  },
+  {
    "k": "ov-9",
    "innings": 2,
    "over": 9.99,
@@ -179,6 +191,56 @@
    "kind": "over",
    "runs": 1,
    "ts": 1797957257971
+  },
+  {
+   "k": "2-9.6",
+   "innings": 2,
+   "over": 9.6,
+   "txt": "Deepti Sharma to Bosch, no run",
+   "bat": "Anneke Bosch",
+   "bowl": "Deepti Sharma",
+   "tags": [],
+   "ts": 1797957504778
+  },
+  {
+   "k": "2-9.5",
+   "innings": 2,
+   "over": 9.5,
+   "txt": "Deepti Sharma to Alexandra Candler, 1 run, slower and just outside off, Candler uses her wrists to flick it into the mid-wicket pocket",
+   "bat": "Alexandra Clare Candler",
+   "bowl": "Deepti Sharma",
+   "tags": [],
+   "ts": 1797957473425
+  },
+  {
+   "k": "2-9.4",
+   "innings": 2,
+   "over": 9.4,
+   "txt": "Deepti Sharma to Alexandra Candler, no run, tossed up on off, Candler looks to work leg-side and sends a leading edge back to the bowler",
+   "bat": "Alexandra Clare Candler",
+   "bowl": "Deepti Sharma",
+   "tags": [],
+   "ts": 1797957452934
+  },
+  {
+   "k": "2-9.3",
+   "innings": 2,
+   "over": 9.3,
+   "txt": "Deepti Sharma to Alexandra Candler, no run, clipped off the pads to the right of short fine",
+   "bat": "Alexandra Clare Candler",
+   "bowl": "Deepti Sharma",
+   "tags": [],
+   "ts": 1797957434594
+  },
+  {
+   "k": "2-9.2",
+   "innings": 2,
+   "over": 9.2,
+   "txt": "Deepti Sharma to Bosch, 1 run, to short mid-wicket",
+   "bat": "Anneke Bosch",
+   "bowl": "Deepti Sharma",
+   "tags": [],
+   "ts": 1797957393985
   },
   {
    "k": "2-9.1",
@@ -823,74 +885,6 @@
    "bowl": "Sayali Satghare",
    "tags": [],
    "ts": 1797954929455
-  },
-  {
-   "k": "2-0.2",
-   "innings": 2,
-   "over": 0.2,
-   "txt": "Sayali Satghare to Laura Wolvaardt, no run",
-   "bat": "Laura Wolvaardt",
-   "bowl": "Sayali Satghare",
-   "tags": [],
-   "ts": 1797954901864
-  },
-  {
-   "k": "2-0.1",
-   "innings": 2,
-   "over": 0.1,
-   "txt": "Sayali Satghare to Laura Wolvaardt, no run",
-   "bat": "Laura Wolvaardt",
-   "bowl": "Sayali Satghare",
-   "tags": [],
-   "ts": 1797954894442
-  },
-  {
-   "k": "ov-50",
-   "innings": 1,
-   "over": 50.99,
-   "txt": "Over 50 — 0 0 4 4 4 4",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 16,
-   "ts": 1797953034775
-  },
-  {
-   "k": "ov-49",
-   "innings": 1,
-   "over": 49.99,
-   "txt": "Over 49 — 0 1 4 1 1 1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 8,
-   "ts": 1797952778067
-  },
-  {
-   "k": "1-49.6",
-   "innings": 1,
-   "over": 49.6,
-   "txt": "Ayabonga Khaka to Jemimah Rodrigues, FOUR, massive total! Vital cameo. That angled in, Jemimah Rodrigues backs away and drills it over cover. She just toyed with the mind of the bowler in this over. Four fours to end the innings. This is a huggeeeeeee effort from the Indians",
-   "bat": "Jemimah Rodrigues",
-   "bowl": "Ayabonga Khaka",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797953034773
-  },
-  {
-   "k": "1-49.5",
-   "innings": 1,
-   "over": 49.5,
-   "txt": "Ayabonga Khaka to Jemimah Rodrigues, FOUR, three in a row! India getting the final hurrah. Again walks across, the bowler goes fuller length and wider. Jemimah Rodrigues kept her balance to steer that between short third and point",
-   "bat": "Jemimah Rodrigues",
-   "bowl": "Ayabonga Khaka",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797952986297
   }
  ],
  "posts": [],
@@ -1079,10 +1073,10 @@
   {
    "team": "South Africa Women",
    "short": "RSAW",
-   "runs": 53,
+   "runs": 55,
    "wickets": 1,
-   "overs": 9.1,
-   "rr": 5.78,
+   "overs": 9.5,
+   "rr": 5.59,
    "batting": [
     {
      "name": "Laura Wolvaardt",
@@ -1096,20 +1090,20 @@
     {
      "name": "Alexandra Clare Candler",
      "out": "batting",
-     "runs": 25,
-     "balls": 24,
+     "runs": 26,
+     "balls": 27,
      "fours": 5,
      "sixes": 0,
-     "sr": 104.17
+     "sr": 96.3
     },
     {
      "name": "Anneke Bosch",
      "out": "batting",
-     "runs": 15,
-     "balls": 24,
+     "runs": 16,
+     "balls": 25,
      "fours": 2,
      "sixes": 0,
-     "sr": 62.5
+     "sr": 64
     }
    ],
    "bowling": [
@@ -1139,11 +1133,11 @@
     },
     {
      "name": "Deepti Sharma",
-     "overs": 0.1,
+     "overs": 0.5,
      "maidens": 0,
-     "runs": 1,
+     "runs": 3,
      "wickets": 0,
-     "econ": 6
+     "econ": 3.6
     }
    ],
    "fow": [

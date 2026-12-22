@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-22T22:06:09+05:30",
- "generated_ist": "22 Dec, 10:06 PM IST",
+ "generated": "2026-12-22T22:09:09+05:30",
+ "generated_ist": "22 Dec, 10:09 PM IST",
  "match": {
   "id": "179287",
   "label": "RCBNG vs MSS",
@@ -9,7 +9,7 @@
   "venue": "Acharya Stadium",
   "city": "Bengaluru",
   "state": "In Progress",
-  "status": "Maharashtra Super Strikers need 67 runs in 49 balls",
+  "status": "Maharashtra Super Strikers need 63 runs in 48 balls",
   "start": "9:00 PM",
   "day": "2026-12-22",
   "toss": {
@@ -244,6 +244,18 @@
    "tags": [],
    "kind": "text",
    "ts": 1797867198616
+  },
+  {
+   "k": "2-0.6",
+   "innings": 2,
+   "over": 0.6,
+   "txt": "Krishna MV to Rahul Lohar, FOUR",
+   "bat": "Rahul Lohar",
+   "bowl": "Krishna MV",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797957405506
   },
   {
    "k": "2-0.5",
@@ -898,16 +910,6 @@
     "6"
    ],
    "ts": 1797954145113
-  },
-  {
-   "k": "1-1.2",
-   "innings": 1,
-   "over": 1.2,
-   "txt": "Jahid Pathan to Pawan Warrior, no run",
-   "bat": "Pawan Warrior",
-   "bowl": "Jahid Pathan",
-   "tags": [],
-   "ts": 1797954135742
   }
  ],
  "posts": [],
@@ -1042,19 +1044,19 @@
   {
    "team": "Maharashtra Super Strikers",
    "short": "MSS",
-   "runs": 18,
+   "runs": 22,
    "wickets": 0,
-   "overs": 0.5,
-   "rr": 21.6,
+   "overs": 1,
+   "rr": 22,
    "batting": [
     {
      "name": "Rahul Lohar",
      "out": "batting",
-     "runs": 18,
-     "balls": 5,
-     "fours": 3,
+     "runs": 22,
+     "balls": 6,
+     "fours": 4,
      "sixes": 1,
-     "sr": 360
+     "sr": 366.67
     },
     {
      "name": "Rohit Kharat",
@@ -1069,11 +1071,11 @@
    "bowling": [
     {
      "name": "Krishna MV",
-     "overs": 0.5,
+     "overs": 1,
      "maidens": 0,
-     "runs": 18,
+     "runs": 22,
      "wickets": 0,
-     "econ": 21.6
+     "econ": 22
     }
    ],
    "fow": [],
