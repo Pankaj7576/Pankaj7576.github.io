@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-22T17:56:42+05:30",
- "generated_ist": "22 Dec, 05:56 PM IST",
+ "generated": "2026-12-22T18:09:36+05:30",
+ "generated_ist": "22 Dec, 06:09 PM IST",
  "match": {
   "id": "179270",
   "label": "HHNE vs SZP",
@@ -8,8 +8,8 @@
   "series": "Indian Softball Cricket League 2026",
   "venue": "Acharya Stadium",
   "city": "Bengaluru",
-  "state": "In Progress",
-  "status": "Hima Hawks North East opt to bat",
+  "state": "Innings Break",
+  "status": "Innings Break",
   "start": "5:00 PM",
   "day": "2026-12-22",
   "toss": {
@@ -17,7 +17,7 @@
    "tossWinnerName": "Hima Hawks North East",
    "decision": "Batting"
   },
-  "result": "",
+  "result": "Innings Break",
   "team1": "South Zone PDC",
   "team2": "Hima Hawks North East",
   "team1s": "SZP",
@@ -37,7 +37,40 @@
  },
  "balls": [
   {
-   "k": "t-1797942241521",
+   "k": "t-1797942981505",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Raunak Jaiswal to Ayan Khan, THATS OUT!! Caught!!",
+   "bat": "Ayan Khan",
+   "bowl": "Raunak Jaiswal",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797942981505
+  },
+  {
+   "k": "t-1797942687337",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Ayan Khan, right handed bat, comes to the crease",
+   "bat": "Ayan Khan",
+   "bowl": "Divek Kumar",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797942687337
+  },
+  {
+   "k": "t-1797942632376",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Divek Kumar to Basant Chetri, THATS OUT!! Caught!!",
+   "bat": "Basant Chetri",
+   "bowl": "Divek Kumar",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797942632376
+  },
+  {
+   "k": "t-1797942585286",
    "innings": 1,
    "over": 0.0,
    "txt": "Basant Chetri, right handed bat, comes to the crease",
@@ -45,95 +78,95 @@
    "bowl": "Raunak Jaiswal",
    "tags": [],
    "kind": "text",
-   "ts": 1797942241521
+   "ts": 1797942585286
   },
   {
-   "k": "t-1797942213557",
+   "k": "ov-9",
    "innings": 1,
-   "over": 0.0,
-   "txt": "Raunak Jaiswal to Samir Shah, THATS OUT!! Caught!!",
-   "bat": "Samir Shah",
-   "bowl": "Raunak Jaiswal",
+   "over": 9.99,
+   "txt": "Over 9 — 4 0 1 B1 L1 W",
+   "bat": "",
+   "bowl": "",
    "tags": [],
-   "kind": "text",
-   "ts": 1797942213557
+   "kind": "over",
+   "runs": 7,
+   "ts": 1797942982480
   },
   {
-   "k": "t-1797942153914",
+   "k": "ov-8",
    "innings": 1,
-   "over": 0.0,
-   "txt": "Anuj Chhetri, right handed bat, comes to the crease",
+   "over": 8.99,
+   "txt": "Over 8 — 1 0 N1 0 0 W 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 3,
+   "ts": 1797942690838
+  },
+  {
+   "k": "1-8.6",
+   "innings": 1,
+   "over": 8.6,
+   "txt": "Raunak Jaiswal to Ayan Khan, out Caught by Arun!! Ayan Khan c Arun b Raunak Jaiswal 0(3)",
+   "bat": "Ayan Khan",
+   "bowl": "Raunak Jaiswal",
+   "tags": [
+    "W"
+   ],
+   "ts": 1797942982478
+  },
+  {
+   "k": "1-8.5",
+   "innings": 1,
+   "over": 8.5,
+   "txt": "Raunak Jaiswal to Anuj Chhetri, leg byes, 1 run",
    "bat": "Anuj Chhetri",
    "bowl": "Raunak Jaiswal",
    "tags": [],
-   "kind": "text",
-   "ts": 1797942153914
+   "ts": 1797942922250
   },
   {
-   "k": "t-1797942086892",
+   "k": "1-8.4",
    "innings": 1,
-   "over": 0.0,
-   "txt": "Raunak Jaiswal to Rohit Rai, THATS OUT!! Caught!!",
-   "bat": "Rohit Rai",
+   "over": 8.4,
+   "txt": "Raunak Jaiswal to Ayan Khan, byes, 1 run",
+   "bat": "Ayan Khan",
    "bowl": "Raunak Jaiswal",
    "tags": [],
-   "kind": "text",
-   "ts": 1797942086892
+   "ts": 1797942906868
   },
   {
-   "k": "t-1797942009652",
+   "k": "1-8.3",
    "innings": 1,
-   "over": 0.0,
-   "txt": "Raunak Jaiswal, right-arm medium, comes into the attack",
-   "bat": "Rohit Rai",
+   "over": 8.3,
+   "txt": "Raunak Jaiswal to Anuj Chhetri, 1 run",
+   "bat": "Anuj Chhetri",
    "bowl": "Raunak Jaiswal",
    "tags": [],
-   "kind": "text",
-   "ts": 1797942009652
+   "ts": 1797942862847
   },
   {
-   "k": "t-1797942001896",
+   "k": "1-8.2",
    "innings": 1,
-   "over": 0.0,
-   "txt": "Samir Shah, right handed bat, comes to the crease",
-   "bat": "Rohit Rai",
-   "bowl": "Abhijit",
+   "over": 8.2,
+   "txt": "Raunak Jaiswal to Anuj Chhetri, no run",
+   "bat": "Anuj Chhetri",
+   "bowl": "Raunak Jaiswal",
    "tags": [],
-   "kind": "text",
-   "ts": 1797942001896
+   "ts": 1797942858541
   },
   {
-   "k": "t-1797941900000",
+   "k": "1-8.1",
    "innings": 1,
-   "over": 0.0,
-   "txt": "Yogendra Khare to Priyottam Das, THATS OUT!! Caught!!",
-   "bat": "Priyottam Das",
-   "bowl": "Yogendra Khare",
-   "tags": [],
-   "kind": "text",
-   "ts": 1797941900000
-  },
-  {
-   "k": "t-1797941814205",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Priyottam Das, right handed bat, comes to the crease",
-   "bat": "Priyottam Das",
-   "bowl": "Yogendra Khare",
-   "tags": [],
-   "kind": "text",
-   "ts": 1797941814205
-  },
-  {
-   "k": "t-1797941722470",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Yogendra Khare to Krishna Thapa, THATS OUT!! Caught!!",
-   "bat": "Krishna Thapa",
-   "bowl": "Yogendra Khare",
-   "tags": [],
-   "kind": "text",
-   "ts": 1797941722470
+   "over": 8.1,
+   "txt": "Raunak Jaiswal to Anuj Chhetri, FOUR",
+   "bat": "Anuj Chhetri",
+   "bowl": "Raunak Jaiswal",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797942772679
   },
   {
    "k": "ov-7",
@@ -145,19 +178,69 @@
    "tags": [],
    "kind": "over",
    "runs": 4,
-   "ts": 1797942276338
+   "ts": 1797942588229
   },
   {
-   "k": "ov-6",
+   "k": "1-7.6",
    "innings": 1,
-   "over": 6.99,
-   "txt": "Over 6 — 0 1 W 4 0 W",
-   "bat": "",
-   "bowl": "",
+   "over": 7.6,
+   "txt": "Divek Kumar to Ayan Khan, no run",
+   "bat": "Ayan Khan",
+   "bowl": "Divek Kumar",
    "tags": [],
-   "kind": "over",
-   "runs": 5,
-   "ts": 1797941904308
+   "ts": 1797942690836
+  },
+  {
+   "k": "1-7.5",
+   "innings": 1,
+   "over": 7.5,
+   "txt": "Divek Kumar to Basant Chetri, out Caught by Harish Kumar!! Basant Chetri c Harish Kumar b Divek Kumar 2(5)",
+   "bat": "Basant Chetri",
+   "bowl": "Divek Kumar",
+   "tags": [
+    "W"
+   ],
+   "ts": 1797942633597
+  },
+  {
+   "k": "1-7.4",
+   "innings": 1,
+   "over": 7.4,
+   "txt": "Divek Kumar to Basant Chetri, no run",
+   "bat": "Basant Chetri",
+   "bowl": "Divek Kumar",
+   "tags": [],
+   "ts": 1797942628990
+  },
+  {
+   "k": "1-7.3",
+   "innings": 1,
+   "over": 7.3,
+   "txt": "Divek Kumar to Basant Chetri, no run",
+   "bat": "Basant Chetri",
+   "bowl": "Divek Kumar",
+   "tags": [],
+   "ts": 1797942628190
+  },
+  {
+   "k": "1-7.2",
+   "innings": 1,
+   "over": 7.2,
+   "txt": "Divek Kumar to Anuj Chhetri, no run",
+   "bat": "Anuj Chhetri",
+   "bowl": "Divek Kumar",
+   "tags": [],
+   "ts": 1797942601606
+  },
+  {
+   "k": "1-7.1",
+   "innings": 1,
+   "over": 7.1,
+   "txt": "Divek Kumar to Basant Chetri, 1 run",
+   "bat": "Basant Chetri",
+   "bowl": "Divek Kumar",
+   "tags": [],
+   "ts": 1797942600480
   },
   {
    "k": "1-6.6",
@@ -167,7 +250,7 @@
    "bat": "Basant Chetri",
    "bowl": "Raunak Jaiswal",
    "tags": [],
-   "ts": 1797942276336
+   "ts": 1797942588227
   },
   {
    "k": "1-6.5",
@@ -179,105 +262,7 @@
    "tags": [
     "W"
    ],
-   "ts": 1797942214825
-  },
-  {
-   "k": "1-6.4",
-   "innings": 1,
-   "over": 6.4,
-   "txt": "Raunak Jaiswal to Anuj Chhetri, 1 run",
-   "bat": "Anuj Chhetri",
-   "bowl": "Raunak Jaiswal",
-   "tags": [],
-   "ts": 1797942161533
-  },
-  {
-   "k": "1-6.3",
-   "innings": 1,
-   "over": 6.3,
-   "txt": "Raunak Jaiswal to Rohit Rai, out Caught by Sanjiv!! Rohit Rai c Sanjiv b Raunak Jaiswal 3(7)",
-   "bat": "Rohit Rai",
-   "bowl": "Raunak Jaiswal",
-   "tags": [
-    "W"
-   ],
-   "ts": 1797942089264
-  },
-  {
-   "k": "1-6.2",
-   "innings": 1,
-   "over": 6.2,
-   "txt": "Raunak Jaiswal to Samir Shah, 1 run",
-   "bat": "Samir Shah",
-   "bowl": "Raunak Jaiswal",
-   "tags": [],
-   "ts": 1797942026539
-  },
-  {
-   "k": "1-6.1",
-   "innings": 1,
-   "over": 6.1,
-   "txt": "Raunak Jaiswal to Rohit Rai, 1 run",
-   "bat": "Rohit Rai",
-   "bowl": "Raunak Jaiswal",
-   "tags": [],
-   "ts": 1797942014664
-  },
-  {
-   "k": "1-5.6",
-   "innings": 1,
-   "over": 5.6,
-   "txt": "Yogendra Khare to Priyottam Das, out Caught by Satyam Dullay!! Priyottam Das c Satyam Dullay b Yogendra Khare 4(3) [4s-1]",
-   "bat": "Priyottam Das",
-   "bowl": "Yogendra Khare",
-   "tags": [
-    "W"
-   ],
-   "ts": 1797941904306
-  },
-  {
-   "k": "1-5.5",
-   "innings": 1,
-   "over": 5.5,
-   "txt": "Yogendra Khare to Priyottam Das, no run",
-   "bat": "Priyottam Das",
-   "bowl": "Yogendra Khare",
-   "tags": [],
-   "ts": 1797941854921
-  },
-  {
-   "k": "1-5.4",
-   "innings": 1,
-   "over": 5.4,
-   "txt": "Yogendra Khare to Priyottam Das, FOUR",
-   "bat": "Priyottam Das",
-   "bowl": "Yogendra Khare",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797941822214
-  },
-  {
-   "k": "1-5.3",
-   "innings": 1,
-   "over": 5.3,
-   "txt": "Yogendra Khare to Krishna Thapa, out Caught by Shan!! Krishna Thapa c Shan b Yogendra Khare 17(18) [4s-3]",
-   "bat": "Krishna Thapa",
-   "bowl": "Yogendra Khare",
-   "tags": [
-    "W"
-   ],
-   "ts": 1797941723593
-  },
-  {
-   "k": "1-5.2",
-   "innings": 1,
-   "over": 5.2,
-   "txt": "Yogendra Khare to Rohit Rai, 1 run",
-   "bat": "Rohit Rai",
-   "bowl": "Yogendra Khare",
-   "tags": [],
-   "ts": 1797941658672
+   "ts": 1797942582835
   }
  ],
  "posts": []
