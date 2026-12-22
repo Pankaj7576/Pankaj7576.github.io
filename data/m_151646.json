@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-22T20:48:26+05:30",
- "generated_ist": "22 Dec, 08:48 PM IST",
+ "generated": "2026-12-22T20:51:10+05:30",
+ "generated_ist": "22 Dec, 08:51 PM IST",
  "match": {
   "id": "151646",
   "label": "SL vs IND",
@@ -8,8 +8,8 @@
   "series": "Sri Lanka tour of India, 2026",
   "venue": "Niranjan Shah Stadium, Khandheri",
   "city": "Rajkot",
-  "state": "Innings Break",
-  "status": "Innings Break",
+  "state": "In Progress",
+  "status": "India need 166 runs",
   "start": "7:00 PM",
   "day": "2026-12-22",
   "toss": {
@@ -17,7 +17,7 @@
    "tossWinnerName": "India",
    "decision": "Bowling"
   },
-  "result": "Innings Break",
+  "result": "",
   "team1": "India",
   "team2": "Sri Lanka",
   "team1s": "IND",
@@ -36,6 +36,28 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1797952719207",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Vaibhav Sooryavanshi and Abhishek Sharma are at the crease. Vaibhav Sooryavanshi is on strike. Nuwan Thushara will open the attack",
+   "bat": "IND",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797952719207
+  },
+  {
+   "k": "t-1797952239172",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Vaibhav walks out for a quick knock on the sidelines and Abhishek Sharma joins in late. Both of them sit for a quick breather before walking out as the Sri Lankans break their huddle and jog onto the field. Time for the action to get underway.",
+   "bat": "SL",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797952239172
+  },
   {
    "k": "t-1797952219838",
    "innings": 1,
@@ -123,6 +145,36 @@
    "tags": [],
    "kind": "text",
    "ts": 1797951394181
+  },
+  {
+   "k": "2-0.3",
+   "innings": 2,
+   "over": 0.3,
+   "txt": "Nuwan Thushara to Vaibhav Sooryavanshi, wide",
+   "bat": "Vaibhav Sooryavanshi",
+   "bowl": "Nuwan Thushara",
+   "tags": [],
+   "ts": 1797952814626
+  },
+  {
+   "k": "2-0.2",
+   "innings": 2,
+   "over": 0.2,
+   "txt": "Nuwan Thushara to Vaibhav Sooryavanshi, no run, another low full toss from Thushara. Vaibhav Sooryavanshi opens the face of the bat and slices it to backward point",
+   "bat": "Vaibhav Sooryavanshi",
+   "bowl": "Nuwan Thushara",
+   "tags": [],
+   "ts": 1797952755306
+  },
+  {
+   "k": "2-0.1",
+   "innings": 2,
+   "over": 0.1,
+   "txt": "Nuwan Thushara to Vaibhav Sooryavanshi, 2 runs, to deep extra cover",
+   "bat": "Vaibhav Sooryavanshi",
+   "bowl": "Nuwan Thushara",
+   "tags": [],
+   "ts": 1797952722513
   },
   {
    "k": "ov-20",
@@ -515,7 +567,7 @@
     "total": 3,
     "wides": 0
    },
-   "batting_team": true,
+   "batting_team": false,
    "id": 5
   }
  ],

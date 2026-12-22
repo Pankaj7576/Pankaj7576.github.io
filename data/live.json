@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-22T20:48:28+05:30",
- "generated_ist": "22 Dec, 08:48 PM IST",
+ "generated": "2026-12-22T20:51:12+05:30",
+ "generated_ist": "22 Dec, 08:51 PM IST",
  "match": {
   "id": "169761",
   "label": "INDW vs RSAW",
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1797952825511",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Ayabonga Khaka [9.0-0-41-0] is back into the attack",
+   "bat": "Jemimah Rodrigues",
+   "bowl": "Ayabonga Khaka",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797952825511
+  },
   {
    "k": "t-1797952590882",
    "innings": 1,
@@ -103,6 +114,18 @@
    "ts": 1797951445472
   },
   {
+   "k": "ov-49",
+   "innings": 1,
+   "over": 49.99,
+   "txt": "Over 49 — 0 1 4 1 1 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 8,
+   "ts": 1797952778067
+  },
+  {
    "k": "ov-48",
    "innings": 1,
    "over": 48.99,
@@ -113,6 +136,48 @@
    "kind": "over",
    "runs": 13,
    "ts": 1797952520764
+  },
+  {
+   "k": "1-48.6",
+   "innings": 1,
+   "over": 48.6,
+   "txt": "Marizanne Kapp to Jemimah Rodrigues, 1 run, single to end the over and was intelligent from the bowler. The batter dragged it down to deep mid for a single",
+   "bat": "Jemimah Rodrigues",
+   "bowl": "Marizanne Kapp",
+   "tags": [],
+   "ts": 1797952778065
+  },
+  {
+   "k": "1-48.5",
+   "innings": 1,
+   "over": 48.5,
+   "txt": "Marizanne Kapp to Deepti Sharma, 1 run, to deep mid-wicket",
+   "bat": "Deepti Sharma",
+   "bowl": "Marizanne Kapp",
+   "tags": [],
+   "ts": 1797952747397
+  },
+  {
+   "k": "1-48.4",
+   "innings": 1,
+   "over": 48.4,
+   "txt": "Marizanne Kapp to Jemimah Rodrigues, 1 run, stabs the ball down into the off-side",
+   "bat": "Jemimah Rodrigues",
+   "bowl": "Marizanne Kapp",
+   "tags": [],
+   "ts": 1797952711233
+  },
+  {
+   "k": "1-48.3",
+   "innings": 1,
+   "over": 48.3,
+   "txt": "Marizanne Kapp to Jemimah Rodrigues, FOUR, India needed this. This was a tonic much needed actually. Backs away too much and slices the ball over cover for a four",
+   "bat": "Jemimah Rodrigues",
+   "bowl": "Marizanne Kapp",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797952660188
   },
   {
    "k": "1-48.2",
@@ -428,10 +493,10 @@
   {
    "team": "India Women",
    "short": "INDW",
-   "runs": 349,
+   "runs": 362,
    "wickets": 5,
-   "overs": 47.2,
-   "rr": 7.37,
+   "overs": 49,
+   "rr": 7.39,
    "batting": [
     {
      "name": "Pratika Rawal",
@@ -481,30 +546,30 @@
     {
      "name": "Jemimah Rodrigues",
      "out": "batting",
-     "runs": 13,
-     "balls": 8,
-     "fours": 2,
+     "runs": 21,
+     "balls": 13,
+     "fours": 3,
      "sixes": 0,
-     "sr": 162.5
+     "sr": 161.54
     },
     {
      "name": "Deepti Sharma",
      "out": "batting",
-     "runs": 22,
-     "balls": 11,
+     "runs": 27,
+     "balls": 16,
      "fours": 3,
      "sixes": 0,
-     "sr": 200
+     "sr": 168.75
     }
    ],
    "bowling": [
     {
      "name": "Marizanne Kapp",
-     "overs": 7,
+     "overs": 8,
      "maidens": 0,
-     "runs": 38,
+     "runs": 46,
      "wickets": 2,
-     "econ": 5.4
+     "econ": 5.8
     },
     {
      "name": "Ayabonga Khaka",
@@ -540,11 +605,11 @@
     },
     {
      "name": "Tumi Sekhukhune",
-     "overs": 5.2,
+     "overs": 6,
      "maidens": 0,
-     "runs": 49,
+     "runs": 54,
      "wickets": 1,
-     "econ": 9.2
+     "econ": 9
     },
     {
      "name": "Annerie Dercksen",
