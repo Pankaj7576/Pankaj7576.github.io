@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-22T23:42:04+05:30",
- "generated_ist": "22 Dec, 11:42 PM IST",
+ "generated": "2026-12-22T23:45:04+05:30",
+ "generated_ist": "22 Dec, 11:45 PM IST",
  "match": {
   "id": "169761",
   "label": "INDW vs RSAW",
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1797963141601",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Prema Rawat to Marizanne Kapp, THATS OUT!! Bowled!!",
+   "bat": "Marizanne Kapp",
+   "bowl": "Prema Rawat",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797963141601
+  },
   {
    "k": "t-1797963049925",
    "innings": 2,
@@ -190,6 +201,38 @@
    "kind": "over",
    "runs": 7,
    "ts": 1797962993676
+  },
+  {
+   "k": "2-33.4",
+   "innings": 2,
+   "over": 33.4,
+   "txt": "Prema Rawat to Marizanne Kapp, out Bowled!! Marizanne Kapp b Prema Rawat 37(32) [4s-5]",
+   "bat": "Marizanne Kapp",
+   "bowl": "Prema Rawat",
+   "tags": [
+    "W"
+   ],
+   "ts": 1797963143002
+  },
+  {
+   "k": "2-33.3",
+   "innings": 2,
+   "over": 33.3,
+   "txt": "Prema Rawat to Marizanne Kapp, no run, tossed up delivery, paddled down to short fine",
+   "bat": "Marizanne Kapp",
+   "bowl": "Prema Rawat",
+   "tags": [],
+   "ts": 1797963114341
+  },
+  {
+   "k": "2-33.2",
+   "innings": 2,
+   "over": 33.2,
+   "txt": "Prema Rawat to Marizanne Kapp, no run, hangs back and defends it down into the off-side",
+   "bat": "Marizanne Kapp",
+   "bowl": "Prema Rawat",
+   "tags": [],
+   "ts": 1797963090764
   },
   {
    "k": "2-33.1",
@@ -846,50 +889,6 @@
    "bowl": "Shafali Verma",
    "tags": [],
    "ts": 1797960955733
-  },
-  {
-   "k": "2-24.2",
-   "innings": 2,
-   "over": 24.2,
-   "txt": "Shafali Verma to Annerie Dercksen, no run",
-   "bat": "Annerie Dercksen",
-   "bowl": "Shafali Verma",
-   "tags": [],
-   "ts": 1797960916837
-  },
-  {
-   "k": "2-24.1",
-   "innings": 2,
-   "over": 24.1,
-   "txt": "Shafali Verma to Bosch, out Caught by Richa Ghosh!! Bosch c Richa Ghosh b Shafali Verma 65(76) [4s-7 6s-2]",
-   "bat": "Anneke Bosch",
-   "bowl": "Shafali Verma",
-   "tags": [
-    "W"
-   ],
-   "ts": 1797960833830
-  },
-  {
-   "k": "ov-23",
-   "innings": 2,
-   "over": 23.99,
-   "txt": "Over 23 — 0 1 1 0 1 0",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 3,
-   "ts": 1797960480849
-  },
-  {
-   "k": "2-23.6",
-   "innings": 2,
-   "over": 23.6,
-   "txt": "Prema Rawat to Bosch, 1 run, and dropped by the fielder at short fine. Was a flatter one, Anneke Bosch walked across and hit it flat. The fielder dived forward to grab it. The fielder went with hard hands and ended up dropping it. Anneke Bosch gets a chance",
-   "bat": "Anneke Bosch",
-   "bowl": "Prema Rawat",
-   "tags": [],
-   "ts": 1797960686943
   }
  ],
  "posts": [],
@@ -1078,10 +1077,10 @@
   {
    "team": "South Africa Women",
    "short": "RSAW",
-   "runs": 189,
+   "runs": 198,
    "wickets": 5,
-   "overs": 32.4,
-   "rr": 5.79,
+   "overs": 33.2,
+   "rr": 5.94,
    "batting": [
     {
      "name": "Laura Wolvaardt",
@@ -1122,11 +1121,11 @@
     {
      "name": "Marizanne Kapp",
      "out": "batting",
-     "runs": 28,
-     "balls": 26,
-     "fours": 3,
+     "runs": 37,
+     "balls": 30,
+     "fours": 5,
      "sixes": 0,
-     "sr": 107.69
+     "sr": 123.33
     },
     {
      "name": "Annerie Dercksen",
@@ -1174,19 +1173,19 @@
     },
     {
      "name": "Deepti Sharma",
-     "overs": 5.4,
+     "overs": 6,
      "maidens": 0,
-     "runs": 21,
+     "runs": 26,
      "wickets": 0,
-     "econ": 3.7
+     "econ": 4.3
     },
     {
      "name": "Prema Rawat",
-     "overs": 4,
+     "overs": 4.2,
      "maidens": 0,
-     "runs": 27,
+     "runs": 31,
      "wickets": 0,
-     "econ": 6.8
+     "econ": 7.2
     },
     {
      "name": "Shafali Verma",
