@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-22T23:06:04+05:30",
- "generated_ist": "22 Dec, 11:06 PM IST",
+ "generated": "2026-12-22T23:09:04+05:30",
+ "generated_ist": "22 Dec, 11:09 PM IST",
  "match": {
   "id": "169761",
   "label": "INDW vs RSAW",
@@ -9,7 +9,7 @@
   "venue": "Mangaung Oval",
   "city": "Bloemfontein",
   "state": "In Progress",
-  "status": "South Africa Women need 239 runs",
+  "status": "South Africa Women need 237 runs",
   "start": "5:30 PM",
   "day": "2026-12-22",
   "toss": {
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1797960882833",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Annerie Dercksen, right handed bat, comes to the crease",
+   "bat": "Annerie Dercksen",
+   "bowl": "Shafali Verma",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797960882833
+  },
   {
    "k": "t-1797960833145",
    "innings": 2,
@@ -81,6 +92,18 @@
    "ts": 1797959901009
   },
   {
+   "k": "ov-25",
+   "innings": 2,
+   "over": 25.99,
+   "txt": "Over 25 — W 0 0 0 0 2",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 2,
+   "ts": 1797961020325
+  },
+  {
    "k": "ov-24",
    "innings": 2,
    "over": 24.99,
@@ -91,6 +114,56 @@
    "kind": "over",
    "runs": 6,
    "ts": 1797960686945
+  },
+  {
+   "k": "2-24.6",
+   "innings": 2,
+   "over": 24.6,
+   "txt": "Shafali Verma to Annerie Dercksen, 2 runs, hangs back",
+   "bat": "Annerie Dercksen",
+   "bowl": "Shafali Verma",
+   "tags": [],
+   "ts": 1797961020323
+  },
+  {
+   "k": "2-24.5",
+   "innings": 2,
+   "over": 24.5,
+   "txt": "Shafali Verma to Annerie Dercksen, no run, on the sticks, skids on, Annerie Dercksen hangs back and nudges the ball down to mid-wicket",
+   "bat": "Annerie Dercksen",
+   "bowl": "Shafali Verma",
+   "tags": [],
+   "ts": 1797960997420
+  },
+  {
+   "k": "2-24.4",
+   "innings": 2,
+   "over": 24.4,
+   "txt": "Shafali Verma to Annerie Dercksen, no run, tossed up delivery, spins away, Annerie Dercksen looks to defend and gets beaten",
+   "bat": "Annerie Dercksen",
+   "bowl": "Shafali Verma",
+   "tags": [],
+   "ts": 1797960975992
+  },
+  {
+   "k": "2-24.3",
+   "innings": 2,
+   "over": 24.3,
+   "txt": "Shafali Verma to Annerie Dercksen, no run",
+   "bat": "Annerie Dercksen",
+   "bowl": "Shafali Verma",
+   "tags": [],
+   "ts": 1797960955733
+  },
+  {
+   "k": "2-24.2",
+   "innings": 2,
+   "over": 24.2,
+   "txt": "Shafali Verma to Annerie Dercksen, no run",
+   "bat": "Annerie Dercksen",
+   "bowl": "Shafali Verma",
+   "tags": [],
+   "ts": 1797960916837
   },
   {
    "k": "2-24.1",
@@ -628,6 +701,15 @@
      "fours": 1,
      "sixes": 0,
      "sr": 80
+    },
+    {
+     "name": "Annerie Dercksen",
+     "out": "batting",
+     "runs": 0,
+     "balls": 0,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 0
     }
    ],
    "bowling": [
