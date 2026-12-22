@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-22T16:29:06+05:30",
- "generated_ist": "22 Dec, 04:29 PM IST",
+ "generated": "2026-12-22T16:39:08+05:30",
+ "generated_ist": "22 Dec, 04:39 PM IST",
  "match": {
   "id": "167490",
   "label": "MLR vs SYS",
@@ -9,7 +9,7 @@
   "venue": "Sydney Cricket Ground",
   "city": "Sydney",
   "state": "In Progress",
-  "status": "Sydney Sixers need 118 runs in 60 balls",
+  "status": "Sydney Sixers need 100 runs in 46 balls",
   "start": "1:45 PM",
   "day": "2026-12-22",
   "toss": {
@@ -37,6 +37,50 @@
  },
  "balls": [
   {
+   "k": "t-1797937667741",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Callum Stow [1.0-0-12-0] is back into the attack",
+   "bat": "Jordan Silk",
+   "bowl": "Callum Stow",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797937667741
+  },
+  {
+   "k": "t-1797937648199",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Jack Edwards, right handed bat, comes to the crease",
+   "bat": "Jordan Silk",
+   "bowl": "Michael Bracewell",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797937648199
+  },
+  {
+   "k": "t-1797937563434",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Sutherland to Josh Philippe, THATS OUT!! Caught!!",
+   "bat": "Josh Philippe",
+   "bowl": "Sutherland",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797937563434
+  },
+  {
+   "k": "t-1797937367048",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Will Sutherland [2.0-0-14-1] is back into the attack",
+   "bat": "Josh Philippe",
+   "bowl": "Sutherland",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797937367048
+  },
+  {
    "k": "t-1797937122706",
    "innings": 2,
    "over": 0.0,
@@ -59,227 +103,174 @@
    "ts": 1797937020869
   },
   {
-   "k": "t-1797936502279",
+   "k": "ov-12",
    "innings": 2,
-   "over": 0.0,
-   "txt": "Callum Stow, comes into the attack",
+   "over": 12.99,
+   "txt": "Over 12 — 2 1 1 0 0 W",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 4,
+   "ts": 1797937565037
+  },
+  {
+   "k": "2-12.2",
+   "innings": 2,
+   "over": 12.2,
+   "txt": "Callum Stow to Jordan Silk, 1 run, tossed up outside off, Jordan Silk drives to deep cover",
    "bat": "Jordan Silk",
    "bowl": "Callum Stow",
    "tags": [],
-   "kind": "text",
-   "ts": 1797936502279
+   "ts": 1797937707740
   },
   {
-   "k": "ov-10",
+   "k": "2-12.1",
    "innings": 2,
-   "over": 10.99,
-   "txt": "Over 10 — 4 2 0 1 1 1",
+   "over": 12.1,
+   "txt": "Callum Stow to Jordan Silk, FOUR, that's a poor delivery, but it almost brings a wicket! A dipping full toss on middle and off, and Silk goes for the slog-sweep towards deep mid-wicket. The fielder is in to cut off the two, but has to backtrack and leap, getting both hands to it. He can't hold on, though, and the ball drops just in front of the ropes",
+   "bat": "Jordan Silk",
+   "bowl": "Callum Stow",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797937669908
+  },
+  {
+   "k": "ov-11",
+   "innings": 2,
+   "over": 11.99,
+   "txt": "Over 11 — 1 B1 0 L1 4 2",
    "bat": "",
    "bowl": "",
    "tags": [],
    "kind": "over",
    "runs": 9,
-   "ts": 1797936980121
+   "ts": 1797937306232
   },
   {
-   "k": "ov-9",
+   "k": "2-11.6",
    "innings": 2,
-   "over": 9.99,
-   "txt": "Over 9 — 1 6 2 1 1 1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 12,
-   "ts": 1797936657986
-  },
-  {
-   "k": "2-9.6",
-   "innings": 2,
-   "over": 9.6,
-   "txt": "Matt Hennig to Josh Philippe, 1 run, full and angling into middle and leg, Philippe gently works it to the right of mid-wicket for a single",
+   "over": 11.6,
+   "txt": "Sutherland to Josh Philippe, out Caught by Harry Dixon!! Two dots and a wicket! This is exactly the over the Renegades were looking for, with the skipper stepping up with the ball in hand. The dangerous Philippe is gone! A 106.3kph slower delivery around off, and Philippe plants his knee to heave it over deep mid-wicket, but fails to get the desired connection. He picks out the fielder, who makes no mistake. Josh Philippe c Harry Dixon b Sutherland 40(27) [4s-3 6s-1]",
    "bat": "Josh Philippe",
-   "bowl": "Matt Hennig",
-   "tags": [],
-   "ts": 1797936980119
+   "bowl": "Will Sutherland",
+   "tags": [
+    "W"
+   ],
+   "ts": 1797937565035
   },
   {
-   "k": "2-9.5",
+   "k": "2-11.5",
    "innings": 2,
-   "over": 9.5,
-   "txt": "Matt Hennig to Jordan Silk, 1 run, Jordan Silk backs away and Matt Hennig follows him with a shortish delivery. Silk controls the pull to deep backward square leg for a single",
+   "over": 11.5,
+   "txt": "Sutherland to Josh Philippe, no run, skids through outside off as Josh Philippe backs away for the cut but misses",
+   "bat": "Josh Philippe",
+   "bowl": "Will Sutherland",
+   "tags": [],
+   "ts": 1797937525521
+  },
+  {
+   "k": "2-11.4",
+   "innings": 2,
+   "over": 11.4,
+   "txt": "Sutherland to Josh Philippe, no run, Sutherland sees Philippe moving across, looking to play the ramp, so bowls it short and wide outside off. Philippe tries to adjust but can't make contact",
+   "bat": "Josh Philippe",
+   "bowl": "Will Sutherland",
+   "tags": [],
+   "ts": 1797937499752
+  },
+  {
+   "k": "2-11.3",
+   "innings": 2,
+   "over": 11.3,
+   "txt": "Sutherland to Jordan Silk, 1 run, full leg-cutter around off, and Silk gets it off the inner half of the bat towards deep square leg",
    "bat": "Jordan Silk",
-   "bowl": "Matt Hennig",
+   "bowl": "Will Sutherland",
    "tags": [],
-   "ts": 1797936939805
+   "ts": 1797937464965
   },
   {
-   "k": "2-9.4",
+   "k": "2-11.2",
    "innings": 2,
-   "over": 9.4,
-   "txt": "Matt Hennig to Josh Philippe, 1 run, 143.9kph, same length, but bowled at a higher pace this time, and it rushes Philippe on the pull. Somehow, he manages to get it off the inner half and sends it towards deep square leg",
+   "over": 11.2,
+   "txt": "Sutherland to Josh Philippe, 1 run, shortish outside off, Josh Philippe shuffles across and swipes it to deep mid-wicket",
    "bat": "Josh Philippe",
-   "bowl": "Matt Hennig",
+   "bowl": "Will Sutherland",
    "tags": [],
-   "ts": 1797936911030
+   "ts": 1797937416568
   },
   {
-   "k": "2-9.3",
+   "k": "2-11.1",
    "innings": 2,
-   "over": 9.3,
-   "txt": "Matt Hennig to Josh Philippe, no run, brilliant change-up from Henriques! Short and pace off, and Philippe is way too early into the pull. He cops it on the right elbow and goes down on both knees, calling for some medical attention. The physio comes out to have a look. Hopefully, nothing serious! Yup, he is ready to go again",
+   "over": 11.1,
+   "txt": "Sutherland to Josh Philippe, 2 runs, good work by the fielder at mid-off! Full and driven firmly to his left. He puts in a full-length dive, gets a hand to it and saves a couple of runs for his team",
    "bat": "Josh Philippe",
-   "bowl": "Matt Hennig",
+   "bowl": "Will Sutherland",
    "tags": [],
-   "ts": 1797936791800
+   "ts": 1797937384465
   },
   {
-   "k": "2-9.2",
+   "k": "2-10.6",
    "innings": 2,
-   "over": 9.2,
-   "txt": "Matt Hennig to Josh Philippe, 2 runs, short enough outside off for Josh Philippe to steer it to the right of third man and come back for the second",
-   "bat": "Josh Philippe",
-   "bowl": "Matt Hennig",
+   "over": 10.6,
+   "txt": "Michael Bracewell to Jordan Silk, 2 runs, tossed up on the stumps, and Silk chips it over the bowler's head for a couple",
+   "bat": "Jordan Silk",
+   "bowl": "Michael Bracewell",
    "tags": [],
-   "ts": 1797936751879
+   "ts": 1797937306230
   },
   {
-   "k": "2-9.1",
+   "k": "2-10.5",
    "innings": 2,
-   "over": 9.1,
-   "txt": "Matt Hennig to Josh Philippe, FOUR, that's quality from Philippe! Short, and it looks to come through with extra bounce, but Philippe is quick onto the back foot and pulls it neatly to the left of deep square leg for four runs",
-   "bat": "Josh Philippe",
-   "bowl": "Matt Hennig",
+   "over": 10.5,
+   "txt": "Michael Bracewell to Jordan Silk, FOUR, really good from Silk! He pre-empts the sweep, moves across and places it to the right of deep backward square leg for a boundary",
+   "bat": "Jordan Silk",
+   "bowl": "Michael Bracewell",
    "tags": [
     "4"
    ],
-   "ts": 1797936717974
+   "ts": 1797937271891
   },
   {
-   "k": "ov-8",
+   "k": "2-10.4",
    "innings": 2,
-   "over": 8.99,
-   "txt": "Over 8 — 0 4 1 0 0 1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 6,
-   "ts": 1797936430649
-  },
-  {
-   "k": "2-8.6",
-   "innings": 2,
-   "over": 8.6,
-   "txt": "Callum Stow to Josh Philippe, 1 run, keeps the wrong'un away from Philippe, who can only swipe it down to long-on for a single",
+   "over": 10.4,
+   "txt": "Michael Bracewell to Josh Philippe, leg byes, 1 run, slower and shorter, turning into the pads. Philippe misses the pull, but they get a leg-bye as it rolls to the right of short fine leg",
    "bat": "Josh Philippe",
-   "bowl": "Callum Stow",
+   "bowl": "Michael Bracewell",
    "tags": [],
-   "ts": 1797936657984
+   "ts": 1797937254322
   },
   {
-   "k": "2-8.5",
+   "k": "2-10.3",
    "innings": 2,
-   "over": 8.5,
-   "txt": "Callum Stow to Jordan Silk, 1 run, quicker and shorter, Jordan Silk rocks back and pulls it to deep square leg only for a single",
+   "over": 10.3,
+   "txt": "Michael Bracewell to Josh Philippe, no run, tossed up around off, Josh Philippe reaches out and drives to cover",
+   "bat": "Josh Philippe",
+   "bowl": "Michael Bracewell",
+   "tags": [],
+   "ts": 1797937222050
+  },
+  {
+   "k": "2-10.2",
+   "innings": 2,
+   "over": 10.2,
+   "txt": "Michael Bracewell to Jordan Silk, byes, 1 run, slows this one up around off as Silk shapes for the reverse sweep and misses. The keeper fumbles, allowing them to sneak a bye",
    "bat": "Jordan Silk",
-   "bowl": "Callum Stow",
+   "bowl": "Michael Bracewell",
    "tags": [],
-   "ts": 1797936625229
+   "ts": 1797937205546
   },
   {
-   "k": "2-8.4",
+   "k": "2-10.1",
    "innings": 2,
-   "over": 8.4,
-   "txt": "Callum Stow to Josh Philippe, 1 run, slower googly outside off, turning away and Josh Philippe drags it to deep mid-wicket",
+   "over": 10.1,
+   "txt": "Michael Bracewell to Josh Philippe, 1 run, turns in off the shortish length, Josh Philippe is on the back foot as he works it through mid-wicket",
    "bat": "Josh Philippe",
-   "bowl": "Callum Stow",
+   "bowl": "Michael Bracewell",
    "tags": [],
-   "ts": 1797936597387
-  },
-  {
-   "k": "2-8.3",
-   "innings": 2,
-   "over": 8.3,
-   "txt": "Callum Stow to Josh Philippe, 2 runs, flat and quick, rushing Philippe as he shapes for the pull. He adjusts and flat bats it to the left of long-on, coming back for two",
-   "bat": "Josh Philippe",
-   "bowl": "Callum Stow",
-   "tags": [],
-   "ts": 1797936559776
-  },
-  {
-   "k": "2-8.2",
-   "innings": 2,
-   "over": 8.2,
-   "txt": "Callum Stow to Josh Philippe, SIX, pumped! Philippe goes down on one knee to this full delivery, brings plenty of bottom hand into the slog-sweep and sends it sailing over deep mid-wicket for six",
-   "bat": "Josh Philippe",
-   "bowl": "Callum Stow",
-   "tags": [
-    "6"
-   ],
-   "ts": 1797936527597
-  },
-  {
-   "k": "2-8.1",
-   "innings": 2,
-   "over": 8.1,
-   "txt": "Callum Stow to Jordan Silk, 1 run, anticipates the sweep, but this one is slower through the air and takes a top edge that flies over the keeper",
-   "bat": "Jordan Silk",
-   "bowl": "Callum Stow",
-   "tags": [],
-   "ts": 1797936511241
-  },
-  {
-   "k": "2-7.6",
-   "innings": 2,
-   "over": 7.6,
-   "txt": "Matt Hennig to Jordan Silk, 1 run, hits the length hard and getting it to angle in, Jordan Silk tucks it off the higher part of the bat and gets a single to the right of the bowler",
-   "bat": "Jordan Silk",
-   "bowl": "Matt Hennig",
-   "tags": [],
-   "ts": 1797936430647
-  },
-  {
-   "k": "2-7.5",
-   "innings": 2,
-   "over": 7.5,
-   "txt": "Matt Hennig to Jordan Silk, no run, 142.5kph, yorker length now just outside off, Jordan Silk jams it straight to cover",
-   "bat": "Jordan Silk",
-   "bowl": "Matt Hennig",
-   "tags": [],
-   "ts": 1797936395134
-  },
-  {
-   "k": "2-7.4",
-   "innings": 2,
-   "over": 7.4,
-   "txt": "Matt Hennig to Jordan Silk, no run, another one of back of a length around off at 137.4kph, Jordan Silk can only dab it to point",
-   "bat": "Jordan Silk",
-   "bowl": "Matt Hennig",
-   "tags": [],
-   "ts": 1797936361329
-  },
-  {
-   "k": "2-7.3",
-   "innings": 2,
-   "over": 7.3,
-   "txt": "Matt Hennig to Josh Philippe, 1 run, short and outside off, Josh Philippe punches it to deep point along the ground and moves to the other end",
-   "bat": "Josh Philippe",
-   "bowl": "Matt Hennig",
-   "tags": [],
-   "ts": 1797936326688
-  },
-  {
-   "k": "2-7.2",
-   "innings": 2,
-   "over": 7.2,
-   "txt": "Matt Hennig to Josh Philippe, FOUR, just gets some bat on it, and that's all Philippe needs! Drifting down leg, he tickles it fine for four. Easy pickings",
-   "bat": "Josh Philippe",
-   "bowl": "Matt Hennig",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797936288660
+   "ts": 1797937158665
   }
  ],
  "posts": []
