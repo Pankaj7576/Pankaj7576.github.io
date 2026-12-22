@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-22T20:33:06+05:30",
- "generated_ist": "22 Dec, 08:33 PM IST",
+ "generated": "2026-12-22T20:36:07+05:30",
+ "generated_ist": "22 Dec, 08:36 PM IST",
  "match": {
   "id": "151646",
   "label": "SL vs IND",
@@ -8,8 +8,8 @@
   "series": "Sri Lanka tour of India, 2026",
   "venue": "Niranjan Shah Stadium, Khandheri",
   "city": "Rajkot",
-  "state": "In Progress",
-  "status": "India opt to bowl",
+  "state": "Innings Break",
+  "status": "Innings Break",
   "start": "7:00 PM",
   "day": "2026-12-22",
   "toss": {
@@ -17,7 +17,7 @@
    "tossWinnerName": "India",
    "decision": "Bowling"
   },
-  "result": "",
+  "result": "Innings Break",
   "team1": "India",
   "team2": "Sri Lanka",
   "team1s": "IND",
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1797951775057",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Arshdeep Singh to Tharindu Ratnayake, THATS OUT!! Run Out!!",
+   "bat": "Tharindu Ratnayake",
+   "bowl": "Arshdeep Singh",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797951775057
+  },
   {
    "k": "t-1797951449034",
    "innings": 1,
@@ -191,6 +202,18 @@
    "ts": 1797949625050
   },
   {
+   "k": "ov-20",
+   "innings": 1,
+   "over": 20.99,
+   "txt": "Over 20 — 0 2 0 2 4 WB1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 9,
+   "ts": 1797951776795
+  },
+  {
    "k": "ov-19",
    "innings": 1,
    "over": 19.99,
@@ -201,6 +224,18 @@
    "kind": "over",
    "runs": 5,
    "ts": 1797951394945
+  },
+  {
+   "k": "1-19.6",
+   "innings": 1,
+   "over": 19.6,
+   "txt": "Arshdeep Singh to Tharindu Ratnayake, byes, 1 run, out Tharindu Ratnayake Run Out!! 1 run completed Tharindu Ratnayake run out (Tilak Varma) 15(11) [4s-2]",
+   "bat": "Tharindu Ratnayake",
+   "bowl": "Arshdeep Singh",
+   "tags": [
+    "W"
+   ],
+   "ts": 1797951776793
   },
   {
    "k": "1-19.5",
@@ -822,10 +857,10 @@
   {
    "team": "Sri Lanka",
    "short": "SL",
-   "runs": 161,
+   "runs": 167,
    "wickets": 7,
-   "overs": 19.3,
-   "rr": 8.26,
+   "overs": 19.5,
+   "rr": 8.42,
    "batting": [
     {
      "name": "Pathum Nissanka",
@@ -893,11 +928,11 @@
     {
      "name": "Tharindu Ratnayake",
      "out": "batting",
-     "runs": 9,
-     "balls": 8,
-     "fours": 1,
+     "runs": 15,
+     "balls": 10,
+     "fours": 2,
      "sixes": 0,
-     "sr": 112.5
+     "sr": 150
     },
     {
      "name": "Maheesh Theekshana",
@@ -912,11 +947,11 @@
    "bowling": [
     {
      "name": "Arshdeep Singh",
-     "overs": 3.3,
+     "overs": 3.5,
      "maidens": 0,
-     "runs": 24,
+     "runs": 30,
      "wickets": 0,
-     "econ": 6.9
+     "econ": 7.8
     },
     {
      "name": "Axar Patel",
