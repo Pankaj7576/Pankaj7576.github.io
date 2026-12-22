@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-22T23:18:06+05:30",
- "generated_ist": "22 Dec, 11:18 PM IST",
+ "generated": "2026-12-22T23:24:06+05:30",
+ "generated_ist": "22 Dec, 11:24 PM IST",
  "match": {
   "id": "169761",
   "label": "INDW vs RSAW",
@@ -9,7 +9,7 @@
   "venue": "Mangaung Oval",
   "city": "Bloemfontein",
   "state": "In Progress",
-  "status": "South Africa Women need 230 runs",
+  "status": "South Africa Women need 219 runs",
   "start": "5:30 PM",
   "day": "2026-12-22",
   "toss": {
@@ -136,6 +136,112 @@
    "ts": 1797959901009
   },
   {
+   "k": "ov-28",
+   "innings": 2,
+   "over": 28.99,
+   "txt": "Over 28 — 0 2 4 1 1 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 9,
+   "ts": 1797961868666
+  },
+  {
+   "k": "2-28.2",
+   "innings": 2,
+   "over": 28.2,
+   "txt": "Shafali Verma to Yasmeen Khan, no run",
+   "bat": "Yasmeen Khan",
+   "bowl": "Shafali Verma",
+   "tags": [],
+   "ts": 1797961959075
+  },
+  {
+   "k": "2-28.1",
+   "innings": 2,
+   "over": 28.1,
+   "txt": "Shafali Verma to Marizanne Kapp, 1 run, to sweeper cover",
+   "bat": "Marizanne Kapp",
+   "bowl": "Shafali Verma",
+   "tags": [],
+   "ts": 1797961917381
+  },
+  {
+   "k": "ov-27",
+   "innings": 2,
+   "over": 27.99,
+   "txt": "Over 27 — 0 W 0 0 1 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 2,
+   "ts": 1797961641629
+  },
+  {
+   "k": "2-27.6",
+   "innings": 2,
+   "over": 27.6,
+   "txt": "Shree Charani to Marizanne Kapp, 1 run, to long-off",
+   "bat": "Marizanne Kapp",
+   "bowl": "Shree Charani",
+   "tags": [],
+   "ts": 1797961868664
+  },
+  {
+   "k": "2-27.5",
+   "innings": 2,
+   "over": 27.5,
+   "txt": "Shree Charani to Yasmeen Khan, 1 run, tossed up delivery",
+   "bat": "Yasmeen Khan",
+   "bowl": "Shree Charani",
+   "tags": [],
+   "ts": 1797961838019
+  },
+  {
+   "k": "2-27.4",
+   "innings": 2,
+   "over": 27.4,
+   "txt": "Shree Charani to Marizanne Kapp, 1 run, to mid-wicket",
+   "bat": "Marizanne Kapp",
+   "bowl": "Shree Charani",
+   "tags": [],
+   "ts": 1797961801700
+  },
+  {
+   "k": "2-27.3",
+   "innings": 2,
+   "over": 27.3,
+   "txt": "Shree Charani to Marizanne Kapp, FOUR, boundary added. Shree Charani has been a little expensive tonight.",
+   "bat": "Marizanne Kapp",
+   "bowl": "Shree Charani",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797961760708
+  },
+  {
+   "k": "2-27.2",
+   "innings": 2,
+   "over": 27.2,
+   "txt": "Shree Charani to Marizanne Kapp, 2 runs, to deep mid-wicket",
+   "bat": "Marizanne Kapp",
+   "bowl": "Shree Charani",
+   "tags": [],
+   "ts": 1797961728766
+  },
+  {
+   "k": "2-27.1",
+   "innings": 2,
+   "over": 27.1,
+   "txt": "Shree Charani to Marizanne Kapp, no run",
+   "bat": "Marizanne Kapp",
+   "bowl": "Shree Charani",
+   "tags": [],
+   "ts": 1797961695093
+  },
+  {
    "k": "ov-26",
    "innings": 2,
    "over": 26.99,
@@ -146,6 +252,16 @@
    "kind": "over",
    "runs": 6,
    "ts": 1797961224818
+  },
+  {
+   "k": "2-26.6",
+   "innings": 2,
+   "over": 26.6,
+   "txt": "Shafali Verma to Marizanne Kapp, 1 run",
+   "bat": "Marizanne Kapp",
+   "bowl": "Shafali Verma",
+   "tags": [],
+   "ts": 1797961641627
   },
   {
    "k": "2-26.5",
@@ -822,10 +938,10 @@
   {
    "team": "South Africa Women",
    "short": "RSAW",
-   "runs": 149,
+   "runs": 159,
    "wickets": 5,
-   "overs": 26.5,
-   "rr": 5.55,
+   "overs": 28,
+   "rr": 5.68,
    "batting": [
     {
      "name": "Laura Wolvaardt",
@@ -866,11 +982,11 @@
     {
      "name": "Marizanne Kapp",
      "out": "batting",
-     "runs": 9,
-     "balls": 12,
-     "fours": 1,
+     "runs": 18,
+     "balls": 18,
+     "fours": 2,
      "sixes": 0,
-     "sr": 75
+     "sr": 100
     },
     {
      "name": "Annerie Dercksen",
@@ -884,11 +1000,11 @@
     {
      "name": "Yasmeen Khan",
      "out": "batting",
-     "runs": 1,
-     "balls": 3,
+     "runs": 2,
+     "balls": 4,
      "fours": 0,
      "sixes": 0,
-     "sr": 33.33
+     "sr": 50
     }
    ],
    "bowling": [
@@ -910,11 +1026,11 @@
     },
     {
      "name": "Shree Charani",
-     "overs": 6,
+     "overs": 7,
      "maidens": 1,
-     "runs": 34,
+     "runs": 43,
      "wickets": 1,
-     "econ": 5.7
+     "econ": 6.1
     },
     {
      "name": "Deepti Sharma",
@@ -934,11 +1050,11 @@
     },
     {
      "name": "Shafali Verma",
-     "overs": 4.5,
+     "overs": 5,
      "maidens": 0,
-     "runs": 15,
+     "runs": 16,
      "wickets": 3,
-     "econ": 3.1
+     "econ": 3.2
     }
    ],
    "fow": [
