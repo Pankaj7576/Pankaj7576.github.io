@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-22T21:03:06+05:30",
- "generated_ist": "22 Dec, 09:03 PM IST",
+ "generated": "2026-12-22T21:06:13+05:30",
+ "generated_ist": "22 Dec, 09:06 PM IST",
  "match": {
   "id": "151646",
   "label": "SL vs IND",
@@ -9,7 +9,7 @@
   "venue": "Niranjan Shah Stadium, Khandheri",
   "city": "Rajkot",
   "state": "In Progress",
-  "status": "India need 118 runs",
+  "status": "India need 112 runs",
   "start": "7:00 PM",
   "day": "2026-12-22",
   "toss": {
@@ -36,6 +36,28 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1797953532753",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Ishan Kishan, left handed bat, comes to the crease",
+   "bat": "Ishan Kishan",
+   "bowl": "Tharindu Ratnayake",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797953532753
+  },
+  {
+   "k": "t-1797953483076",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Tharindu Ratnayake to Vaibhav Sooryavanshi, THATS OUT!! Caught!!",
+   "bat": "Vaibhav Sooryavanshi",
+   "bowl": "Tharindu Ratnayake",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797953483076
+  },
   {
    "k": "t-1797953420869",
    "innings": 2,
@@ -147,6 +169,18 @@
    "ts": 1797951775057
   },
   {
+   "k": "ov-3",
+   "innings": 2,
+   "over": 3.99,
+   "txt": "Over 3 — 0 4 4 6 W 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 15,
+   "ts": 1797953593333
+  },
+  {
    "k": "ov-2",
    "innings": 2,
    "over": 2.99,
@@ -157,6 +191,28 @@
    "kind": "over",
    "runs": 32,
    "ts": 1797953277629
+  },
+  {
+   "k": "2-2.6",
+   "innings": 2,
+   "over": 2.6,
+   "txt": "Tharindu Ratnayake to Ishan Kishan, 1 run, in the air and wide of Tharindu Ratnayake. Ishan Kishan checks his shot",
+   "bat": "Ishan Kishan",
+   "bowl": "Tharindu Ratnayake",
+   "tags": [],
+   "ts": 1797953593331
+  },
+  {
+   "k": "2-2.5",
+   "innings": 2,
+   "over": 2.5,
+   "txt": "Tharindu Ratnayake to Vaibhav Sooryavanshi, out Caught by Kamindu Mendis!! One shot too many and Vaibhav Sooryavanshi persishes. Vaibhav Sooryavanshi c Kamindu Mendis b Tharindu Ratnayake 23(9) [4s-2 6s-2]",
+   "bat": "Vaibhav Sooryavanshi",
+   "bowl": "Tharindu Ratnayake",
+   "tags": [
+    "W"
+   ],
+   "ts": 1797953483672
   },
   {
    "k": "2-2.4",
@@ -613,28 +669,37 @@
   {
    "team": "India",
    "short": "IND",
-   "runs": 23,
-   "wickets": 0,
-   "overs": 1.2,
-   "rr": 17.25,
+   "runs": 57,
+   "wickets": 1,
+   "overs": 2.5,
+   "rr": 20.12,
    "batting": [
     {
      "name": "Vaibhav Sooryavanshi",
-     "out": "batting",
-     "runs": 9,
-     "balls": 4,
-     "fours": 0,
-     "sixes": 1,
-     "sr": 225
+     "out": "c Kamindu Mendis b Tharindu Ratnayake",
+     "runs": 23,
+     "balls": 9,
+     "fours": 2,
+     "sixes": 2,
+     "sr": 255.56
     },
     {
      "name": "Abhishek Sharma",
      "out": "batting",
-     "runs": 13,
-     "balls": 4,
+     "runs": 33,
+     "balls": 8,
+     "fours": 2,
+     "sixes": 4,
+     "sr": 412.5
+    },
+    {
+     "name": "Ishan Kishan",
+     "out": "batting",
+     "runs": 0,
+     "balls": 0,
      "fours": 0,
-     "sixes": 2,
-     "sr": 325
+     "sixes": 0,
+     "sr": 0
     }
    ],
    "bowling": [
@@ -648,14 +713,29 @@
     },
     {
      "name": "Maheesh Theekshana",
-     "overs": 0.2,
+     "overs": 1,
      "maidens": 0,
-     "runs": 12,
+     "runs": 32,
      "wickets": 0,
-     "econ": 36
+     "econ": 32
+    },
+    {
+     "name": "Tharindu Ratnayake",
+     "overs": 0.5,
+     "maidens": 0,
+     "runs": 14,
+     "wickets": 1,
+     "econ": 16.8
     }
    ],
-   "fow": [],
+   "fow": [
+    {
+     "name": "Vaibhav Sooryavanshi",
+     "over": 2.5,
+     "runs": 57,
+     "n": 1
+    }
+   ],
    "extras": {
     "byes": 0,
     "legByes": 0,
