@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-22T21:18:18+05:30",
- "generated_ist": "22 Dec, 09:18 PM IST",
+ "generated": "2026-12-22T21:21:06+05:30",
+ "generated_ist": "22 Dec, 09:21 PM IST",
  "match": {
   "id": "151646",
   "label": "SL vs IND",
@@ -9,7 +9,7 @@
   "venue": "Niranjan Shah Stadium, Khandheri",
   "city": "Rajkot",
   "state": "In Progress",
-  "status": "India need 87 runs in 89 balls",
+  "status": "India need 68 runs in 78 balls",
   "start": "7:00 PM",
   "day": "2026-12-22",
   "toss": {
@@ -36,6 +36,28 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1797954514060",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Highest Powerplay totals for India 118/0 vs NZ Wellington 2026 100/0 vs Afg Delhi 2026 96/1 vs SL Rajkot 2026 95/1 vs Eng Wankhede 2025 94/2 vs NZ Guwahati 2026 94/1 vs NZ Christchurch 2026 92/0 vs NZ Ahmedabad 2026Seven times India have breached 90 runs inside the Powerplay, six times in 2026 along.This is the second highest Powerplay total against Sri Lanka behind West Indies’ 98 in Coolidge in 2021.",
+   "bat": "IND",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797954514060
+  },
+  {
+   "k": "t-1797954401941",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Maheesh Theekshana [1.0-0-32-0] is back into the attack",
+   "bat": "Abhishek Sharma",
+   "bowl": "Maheesh Theekshana",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797954401941
+  },
   {
    "k": "t-1797954162038",
    "innings": 2,
@@ -224,6 +246,18 @@
    "ts": 1797951775057
   },
   {
+   "k": "ov-7",
+   "innings": 2,
+   "over": 7.99,
+   "txt": "Over 7 — 0 1 1 Wd 1 1 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 5,
+   "ts": 1797954576730
+  },
+  {
    "k": "ov-6",
    "innings": 2,
    "over": 6.99,
@@ -234,6 +268,66 @@
    "kind": "over",
    "runs": 14,
    "ts": 1797954354961
+  },
+  {
+   "k": "2-6.6",
+   "innings": 2,
+   "over": 6.6,
+   "txt": "Maheesh Theekshana to Abhishek Sharma, no run",
+   "bat": "Abhishek Sharma",
+   "bowl": "Maheesh Theekshana",
+   "tags": [],
+   "ts": 1797954576728
+  },
+  {
+   "k": "2-6.5",
+   "innings": 2,
+   "over": 6.5,
+   "txt": "Maheesh Theekshana to Ishan Kishan, 1 run, flatter outside off, Ishan Kishan taps it wide of cover and gets across for a run",
+   "bat": "Ishan Kishan",
+   "bowl": "Maheesh Theekshana",
+   "tags": [],
+   "ts": 1797954553830
+  },
+  {
+   "k": "2-6.4",
+   "innings": 2,
+   "over": 6.4,
+   "txt": "Maheesh Theekshana to Abhishek Sharma, 1 run, to long-on",
+   "bat": "Abhishek Sharma",
+   "bowl": "Maheesh Theekshana",
+   "tags": [],
+   "ts": 1797954527151
+  },
+  {
+   "k": "2-6.3",
+   "innings": 2,
+   "over": 6.3,
+   "txt": "Maheesh Theekshana to Ishan Kishan, 1 run, quicker on off-stump. Driven down to long-on",
+   "bat": "Ishan Kishan",
+   "bowl": "Maheesh Theekshana",
+   "tags": [],
+   "ts": 1797954479366
+  },
+  {
+   "k": "2-6.2",
+   "innings": 2,
+   "over": 6.2,
+   "txt": "Maheesh Theekshana to Abhishek Sharma, 1 run, spins away from the left-hander. Abhishek Sharma chops the cut wide of point",
+   "bat": "Abhishek Sharma",
+   "bowl": "Maheesh Theekshana",
+   "tags": [],
+   "ts": 1797954449086
+  },
+  {
+   "k": "2-6.1",
+   "innings": 2,
+   "over": 6.1,
+   "txt": "Maheesh Theekshana to Abhishek Sharma, no run, short delivery down the leg-side. Abhishek pulls it to the left of the Nissanka, who dives across at backward square leg and saves a certain boundary",
+   "bat": "Abhishek Sharma",
+   "bowl": "Maheesh Theekshana",
+   "tags": [],
+   "ts": 1797954432821
   },
   {
    "k": "ov-5",
@@ -954,10 +1048,10 @@
   {
    "team": "India",
    "short": "IND",
-   "runs": 96,
+   "runs": 101,
    "wickets": 1,
-   "overs": 6,
-   "rr": 16,
+   "overs": 7,
+   "rr": 14.43,
    "batting": [
     {
      "name": "Vaibhav Sooryavanshi",
@@ -971,20 +1065,20 @@
     {
      "name": "Abhishek Sharma",
      "out": "batting",
-     "runs": 44,
-     "balls": 12,
+     "runs": 46,
+     "balls": 16,
      "fours": 4,
      "sixes": 4,
-     "sr": 366.67
+     "sr": 287.5
     },
     {
      "name": "Ishan Kishan",
      "out": "batting",
-     "runs": 28,
-     "balls": 15,
+     "runs": 30,
+     "balls": 17,
      "fours": 3,
      "sixes": 2,
-     "sr": 186.67
+     "sr": 176.47
     }
    ],
    "bowling": [
@@ -998,11 +1092,11 @@
     },
     {
      "name": "Maheesh Theekshana",
-     "overs": 1,
+     "overs": 2,
      "maidens": 0,
-     "runs": 32,
+     "runs": 37,
      "wickets": 0,
-     "econ": 32
+     "econ": 18.5
     },
     {
      "name": "Tharindu Ratnayake",
@@ -1034,8 +1128,8 @@
     "legByes": 0,
     "noBalls": 0,
     "penalty": 0,
-    "total": 1,
-    "wides": 1
+    "total": 2,
+    "wides": 2
    },
    "batting_team": true,
    "id": 2
