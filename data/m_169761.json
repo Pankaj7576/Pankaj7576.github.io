@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-22T23:48:05+05:30",
- "generated_ist": "22 Dec, 11:48 PM IST",
+ "generated": "2026-12-22T23:51:05+05:30",
+ "generated_ist": "22 Dec, 11:51 PM IST",
  "match": {
   "id": "169761",
   "label": "INDW vs RSAW",
@@ -9,7 +9,7 @@
   "venue": "Mangaung Oval",
   "city": "Bloemfontein",
   "state": "In Progress",
-  "status": "South Africa Women need 175 runs in 93 balls",
+  "status": "South Africa Women need 175 runs in 91 balls",
   "start": "5:30 PM",
   "day": "2026-12-22",
   "toss": {
@@ -36,6 +36,28 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1797963576592",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Ayabonga Khaka, right handed bat, comes to the crease",
+   "bat": "Ayabonga Khaka",
+   "bowl": "Deepti Sharma",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797963576592
+  },
+  {
+   "k": "t-1797963486647",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Deepti Sharma to Yasmeen Khan, THATS OUT!! Bowled!!",
+   "bat": "Yasmeen Khan",
+   "bowl": "Deepti Sharma",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797963486647
+  },
   {
    "k": "t-1797963338990",
    "innings": 2,
@@ -223,6 +245,28 @@
    "kind": "over",
    "runs": 4,
    "ts": 1797963364842
+  },
+  {
+   "k": "2-34.5",
+   "innings": 2,
+   "over": 34.5,
+   "txt": "Deepti Sharma to Ayabonga Khaka, no run",
+   "bat": "Ayabonga Khaka",
+   "bowl": "Deepti Sharma",
+   "tags": [],
+   "ts": 1797963583627
+  },
+  {
+   "k": "2-34.4",
+   "innings": 2,
+   "over": 34.4,
+   "txt": "Deepti Sharma to Yasmeen Khan, out Bowled!! Another one down. Another step closer to a win. That was tossed up, Yasmeen Khan b Deepti Sharma 28(28) [4s-3 6s-1]",
+   "bat": "Yasmeen Khan",
+   "bowl": "Deepti Sharma",
+   "tags": [
+    "W"
+   ],
+   "ts": 1797963488661
   },
   {
    "k": "2-34.3",
@@ -849,50 +893,6 @@
    "bowl": "Shafali Verma",
    "tags": [],
    "ts": 1797961460355
-  },
-  {
-   "k": "ov-25",
-   "innings": 2,
-   "over": 25.99,
-   "txt": "Over 25 — W 0 0 0 0 2",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 2,
-   "ts": 1797961020325
-  },
-  {
-   "k": "2-25.6",
-   "innings": 2,
-   "over": 25.6,
-   "txt": "Shree Charani to Marizanne Kapp, no run, dot ball to end the over. Marizanne Kapp hangs back and pats it back to the bowler",
-   "bat": "Marizanne Kapp",
-   "bowl": "Shree Charani",
-   "tags": [],
-   "ts": 1797961224816
-  },
-  {
-   "k": "2-25.5",
-   "innings": 2,
-   "over": 25.5,
-   "txt": "Shree Charani to Annerie Dercksen, 1 run, to deep mid-wicket",
-   "bat": "Annerie Dercksen",
-   "bowl": "Shree Charani",
-   "tags": [],
-   "ts": 1797961200264
-  },
-  {
-   "k": "2-25.4",
-   "innings": 2,
-   "over": 25.4,
-   "txt": "Shree Charani to Annerie Dercksen, FOUR, tossed up delivery",
-   "bat": "Annerie Dercksen",
-   "bowl": "Shree Charani",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797961162617
   }
  ],
  "posts": [],
