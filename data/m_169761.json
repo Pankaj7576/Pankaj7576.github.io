@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-22T20:24:09+05:30",
- "generated_ist": "22 Dec, 08:24 PM IST",
+ "generated": "2026-12-22T20:27:13+05:30",
+ "generated_ist": "22 Dec, 08:27 PM IST",
  "match": {
   "id": "169761",
   "label": "INDW vs RSAW",
@@ -36,6 +36,28 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1797951269434",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Nonkululeko Mlaba to Shafali Verma, THATS OUT!! Caught!!",
+   "bat": "Shafali Verma",
+   "bowl": "Nonkululeko Mlaba",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797951269434
+  },
+  {
+   "k": "t-1797951206050",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Richa Ghosh, right handed bat, comes to the crease",
+   "bat": "Richa Ghosh",
+   "bowl": "Nonkululeko Mlaba",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797951206050
+  },
   {
    "k": "t-1797951130524",
    "innings": 1,
@@ -168,6 +190,28 @@
    "kind": "over",
    "runs": 12,
    "ts": 1797951003378
+  },
+  {
+   "k": "1-43.4",
+   "innings": 1,
+   "over": 43.4,
+   "txt": "Nonkululeko Mlaba to Shafali Verma, out Caught by Bosch!! Bosch takes another. India losing some momentum. That was a high ball. This time a much easier take. Shafali Verma c Bosch b Nonkululeko Mlaba 131(119) [4s-11 6s-5]",
+   "bat": "Shafali Verma",
+   "bowl": "Nonkululeko Mlaba",
+   "tags": [
+    "W"
+   ],
+   "ts": 1797951270079
+  },
+  {
+   "k": "1-43.3",
+   "innings": 1,
+   "over": 43.3,
+   "txt": "Nonkululeko Mlaba to Richa Ghosh, 1 run, slaps that down to long-off for a single",
+   "bat": "Richa Ghosh",
+   "bowl": "Nonkululeko Mlaba",
+   "tags": [],
+   "ts": 1797951231760
   },
   {
    "k": "1-43.2",
@@ -709,9 +753,9 @@
   {
    "team": "India Women",
    "short": "INDW",
-   "runs": 303,
+   "runs": 302,
    "wickets": 3,
-   "overs": 43.3,
+   "overs": 43.2,
    "rr": 6.97,
    "batting": [
     {
@@ -749,15 +793,6 @@
      "fours": 0,
      "sixes": 0,
      "sr": 90
-    },
-    {
-     "name": "Richa Ghosh",
-     "out": "batting",
-     "runs": 1,
-     "balls": 1,
-     "fours": 0,
-     "sixes": 0,
-     "sr": 100
     }
    ],
    "bowling": [
@@ -787,11 +822,11 @@
     },
     {
      "name": "Nonkululeko Mlaba",
-     "overs": 8.3,
+     "overs": 8.2,
      "maidens": 0,
-     "runs": 74,
+     "runs": 73,
      "wickets": 1,
-     "econ": 8.7
+     "econ": 8.8
     },
     {
      "name": "Anneke Bosch",

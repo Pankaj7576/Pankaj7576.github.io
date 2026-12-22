@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-22T20:24:07+05:30",
- "generated_ist": "22 Dec, 08:24 PM IST",
+ "generated": "2026-12-22T20:27:11+05:30",
+ "generated_ist": "22 Dec, 08:27 PM IST",
  "match": {
   "id": "179280",
   "label": "CSL vs PGF",
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1797951258979",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Adnan, right-arm fast medium, comes into the attack",
+   "bat": "Ravinder Kumar",
+   "bowl": "Adnan",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797951258979
+  },
   {
    "k": "t-1797950622062",
    "innings": 2,
@@ -179,6 +190,16 @@
    "kind": "over",
    "runs": 14,
    "ts": 1797951183161
+  },
+  {
+   "k": "2-4.1",
+   "innings": 2,
+   "over": 4.1,
+   "txt": "Adnan to Ravinder Kumar, no run",
+   "bat": "Ravinder Kumar",
+   "bowl": "Adnan",
+   "tags": [],
+   "ts": 1797951297743
   },
   {
    "k": "ov-3",
@@ -789,19 +810,19 @@
   {
    "team": "Punjab Golden Fighters",
    "short": "PGF",
-   "runs": 30,
+   "runs": 32,
    "wickets": 2,
-   "overs": 3.4,
-   "rr": 8.18,
+   "overs": 4,
+   "rr": 8,
    "batting": [
     {
      "name": "Ravinder Kumar",
      "out": "batting",
-     "runs": 27,
-     "balls": 12,
+     "runs": 28,
+     "balls": 13,
      "fours": 4,
      "sixes": 1,
-     "sr": 225
+     "sr": 215.38
     },
     {
      "name": "Abdur Rehman",
@@ -825,10 +846,10 @@
      "name": "Sahil Sharma",
      "out": "batting",
      "runs": 2,
-     "balls": 3,
+     "balls": 4,
      "fours": 0,
      "sixes": 0,
-     "sr": 66.67
+     "sr": 50
     }
    ],
    "bowling": [
@@ -850,11 +871,11 @@
     },
     {
      "name": "Mohammed Madani",
-     "overs": 0.4,
+     "overs": 1,
      "maidens": 0,
-     "runs": 12,
+     "runs": 14,
      "wickets": 0,
-     "econ": 18
+     "econ": 14
     }
    ],
    "fow": [
@@ -876,8 +897,8 @@
     "legByes": 0,
     "noBalls": 0,
     "penalty": 0,
-    "total": 1,
-    "wides": 1
+    "total": 2,
+    "wides": 2
    },
    "batting_team": true,
    "id": 3923
