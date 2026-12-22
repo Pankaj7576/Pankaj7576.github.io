@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-22T20:03:12+05:30",
- "generated_ist": "22 Dec, 08:03 PM IST",
+ "generated": "2026-12-22T20:06:09+05:30",
+ "generated_ist": "22 Dec, 08:06 PM IST",
  "match": {
   "id": "179280",
   "label": "CSL vs PGF",
@@ -9,7 +9,7 @@
   "venue": "Acharya Stadium",
   "city": "Bengaluru",
   "state": "In Progress",
-  "status": "Punjab Golden Fighters need 55 runs in 52 balls",
+  "status": "Punjab Golden Fighters need 54 runs in 49 balls",
   "start": "7:00 PM",
   "day": "2026-12-22",
   "toss": {
@@ -200,6 +200,46 @@
    "tags": [],
    "kind": "text",
    "ts": 1797948242355
+  },
+  {
+   "k": "2-0.6",
+   "innings": 2,
+   "over": 0.6,
+   "txt": "Mohammed irshad to Abdur Rehman, wide",
+   "bat": "Abdur Rehman",
+   "bowl": "Mohammed irshad",
+   "tags": [],
+   "ts": 1797950096813
+  },
+  {
+   "k": "2-0.5",
+   "innings": 2,
+   "over": 0.5,
+   "txt": "Mohammed irshad to Abdur Rehman, no run",
+   "bat": "Abdur Rehman",
+   "bowl": "Mohammed irshad",
+   "tags": [],
+   "ts": 1797950066169
+  },
+  {
+   "k": "2-0.4",
+   "innings": 2,
+   "over": 0.4,
+   "txt": "Mohammed irshad to Abdur Rehman, no run",
+   "bat": "Abdur Rehman",
+   "bowl": "Mohammed irshad",
+   "tags": [],
+   "ts": 1797950044884
+  },
+  {
+   "k": "2-0.3",
+   "innings": 2,
+   "over": 0.3,
+   "txt": "Mohammed irshad to Abdur Rehman, no run",
+   "bat": "Abdur Rehman",
+   "bowl": "Mohammed irshad",
+   "tags": [],
+   "ts": 1797950021690
   },
   {
    "k": "2-0.2",
@@ -668,6 +708,55 @@
    },
    "batting_team": false,
    "id": 3910
+  },
+  {
+   "team": "Punjab Golden Fighters",
+   "short": "PGF",
+   "runs": 1,
+   "wickets": 0,
+   "overs": 0.3,
+   "rr": 2,
+   "batting": [
+    {
+     "name": "Ravinder Kumar",
+     "out": "batting",
+     "runs": 1,
+     "balls": 2,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 50
+    },
+    {
+     "name": "Abdur Rehman",
+     "out": "batting",
+     "runs": 0,
+     "balls": 1,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Mohammed irshad",
+     "overs": 0.3,
+     "maidens": 0,
+     "runs": 1,
+     "wickets": 0,
+     "econ": 2
+    }
+   ],
+   "fow": [],
+   "extras": {
+    "byes": 0,
+    "legByes": 0,
+    "noBalls": 0,
+    "penalty": 0,
+    "total": 0,
+    "wides": 0
+   },
+   "batting_team": true,
+   "id": 3923
   }
  ],
  "snap": {
