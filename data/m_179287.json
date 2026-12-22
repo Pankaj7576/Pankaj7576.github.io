@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-22T21:09:08+05:30",
- "generated_ist": "22 Dec, 09:09 PM IST",
+ "generated": "2026-12-22T21:12:09+05:30",
+ "generated_ist": "22 Dec, 09:12 PM IST",
  "match": {
   "id": "179287",
   "label": "RCBNG vs MSS",
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1797954026103",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Jahid Pathan, right-arm fast, comes into the attack",
+   "bat": "Pawan Warrior",
+   "bowl": "Jahid Pathan",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797954026103
+  },
   {
    "k": "t-1797953676270",
    "innings": 1,
@@ -114,6 +125,38 @@
    "ts": 1797867198616
   },
   {
+   "k": "ov-1",
+   "innings": 1,
+   "over": 1.99,
+   "txt": "Over 1 — Wd 0 0 4 1 0 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 7,
+   "ts": 1797953953080
+  },
+  {
+   "k": "1-0.6",
+   "innings": 1,
+   "over": 0.6,
+   "txt": "Mayur Masal to Pawan Warrior, 1 run",
+   "bat": "Pawan Warrior",
+   "bowl": "Mayur Masal",
+   "tags": [],
+   "ts": 1797953953078
+  },
+  {
+   "k": "1-0.5",
+   "innings": 1,
+   "over": 0.5,
+   "txt": "Mayur Masal to Pawan Warrior, no run",
+   "bat": "Pawan Warrior",
+   "bowl": "Mayur Masal",
+   "tags": [],
+   "ts": 1797953922024
+  },
+  {
    "k": "1-0.4",
    "innings": 1,
    "over": 0.4,
@@ -157,7 +200,57 @@
   }
  ],
  "posts": [],
- "innings": [],
+ "innings": [
+  {
+   "team": "Real Challengers Bengaluru",
+   "short": "RCBNG",
+   "runs": 7,
+   "wickets": 0,
+   "overs": 1,
+   "rr": 7,
+   "batting": [
+    {
+     "name": "Swasthik",
+     "out": "batting",
+     "runs": 5,
+     "balls": 4,
+     "fours": 1,
+     "sixes": 0,
+     "sr": 125
+    },
+    {
+     "name": "Pawan Warrior",
+     "out": "batting",
+     "runs": 1,
+     "balls": 2,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 50
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Mayur Masal",
+     "overs": 1,
+     "maidens": 0,
+     "runs": 7,
+     "wickets": 0,
+     "econ": 7
+    }
+   ],
+   "fow": [],
+   "extras": {
+    "byes": 0,
+    "legByes": 0,
+    "noBalls": 0,
+    "penalty": 0,
+    "total": 1,
+    "wides": 1
+   },
+   "batting_team": true,
+   "id": 3900
+  }
+ ],
  "snap": {
   "striker": null,
   "nonstriker": null,
