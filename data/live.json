@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-22T23:03:25+05:30",
- "generated_ist": "22 Dec, 11:03 PM IST",
+ "generated": "2026-12-22T23:06:04+05:30",
+ "generated_ist": "22 Dec, 11:06 PM IST",
  "match": {
   "id": "169761",
   "label": "INDW vs RSAW",
@@ -9,7 +9,7 @@
   "venue": "Mangaung Oval",
   "city": "Bloemfontein",
   "state": "In Progress",
-  "status": "South Africa Women need 244 runs",
+  "status": "South Africa Women need 239 runs",
   "start": "5:30 PM",
   "day": "2026-12-22",
   "toss": {
@@ -37,6 +37,28 @@
  },
  "balls": [
   {
+   "k": "t-1797960833145",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Shafali Verma to Bosch, THATS OUT!! Caught!!",
+   "bat": "Anneke Bosch",
+   "bowl": "Shafali Verma",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797960833145
+  },
+  {
+   "k": "t-1797960803342",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "A juggling effort from Ghosh and she has convinced her skipper to review it. That was a tossed up delivery, angled across",
+   "bat": "RSAW",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797960803342
+  },
+  {
    "k": "t-1797959956033",
    "innings": 2,
    "over": 0.0,
@@ -46,6 +68,41 @@
    "tags": [],
    "kind": "text",
    "ts": 1797959956033
+  },
+  {
+   "k": "t-1797959901009",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Shafali Verma to Sune Luus, THATS OUT!! Bowled!!",
+   "bat": "Sune Luus",
+   "bowl": "Shafali Verma",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797959901009
+  },
+  {
+   "k": "ov-24",
+   "innings": 2,
+   "over": 24.99,
+   "txt": "Over 24 — 1 0 0 L4 0 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 6,
+   "ts": 1797960686945
+  },
+  {
+   "k": "2-24.1",
+   "innings": 2,
+   "over": 24.1,
+   "txt": "Shafali Verma to Bosch, out Caught by Richa Ghosh!! Bosch c Richa Ghosh b Shafali Verma 65(76) [4s-7 6s-2]",
+   "bat": "Anneke Bosch",
+   "bowl": "Shafali Verma",
+   "tags": [
+    "W"
+   ],
+   "ts": 1797960833830
   },
   {
    "k": "ov-23",
@@ -58,6 +115,38 @@
    "kind": "over",
    "runs": 3,
    "ts": 1797960480849
+  },
+  {
+   "k": "2-23.6",
+   "innings": 2,
+   "over": 23.6,
+   "txt": "Prema Rawat to Bosch, 1 run, and dropped by the fielder at short fine. Was a flatter one, Anneke Bosch walked across and hit it flat. The fielder dived forward to grab it. The fielder went with hard hands and ended up dropping it. Anneke Bosch gets a chance",
+   "bat": "Anneke Bosch",
+   "bowl": "Prema Rawat",
+   "tags": [],
+   "ts": 1797960686943
+  },
+  {
+   "k": "2-23.5",
+   "innings": 2,
+   "over": 23.5,
+   "txt": "Prema Rawat to Bosch, no run, tossed up delivery, on the pads, Anneke Bosch paddles it down to short fine",
+   "bat": "Anneke Bosch",
+   "bowl": "Prema Rawat",
+   "tags": [],
+   "ts": 1797960660711
+  },
+  {
+   "k": "2-23.4",
+   "innings": 2,
+   "over": 23.4,
+   "txt": "Prema Rawat to Bosch, leg byes, FOUR, and a boundary welcomed by SA and Anneke Bosch. Was on the sticks, Anneke Bosch sat down to sweep it andleg byes given by the umpire. But I think she got a bottom edge on it",
+   "bat": "Anneke Bosch",
+   "bowl": "Prema Rawat",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797960629615
   },
   {
    "k": "2-23.3",
@@ -280,6 +369,28 @@
     "W"
    ],
    "ts": 1797959902451
+  },
+  {
+   "k": "2-20.2",
+   "innings": 2,
+   "over": 20.2,
+   "txt": "Shafali Verma to Bosch, 1 run, on the sticks, Anneke Bosch nudges the ball down to deep mid for a single. Fifty for Anneke Bosch. But she has to up her rate from here on",
+   "bat": "Anneke Bosch",
+   "bowl": "Shafali Verma",
+   "tags": [],
+   "ts": 1797959873564
+  },
+  {
+   "k": "2-20.1",
+   "innings": 2,
+   "over": 20.1,
+   "txt": "Shafali Verma to Bosch, FOUR, tossed up delivery, on the sticks, Anneke Bosch sits down after walking across to help it over short fine",
+   "bat": "Anneke Bosch",
+   "bowl": "Shafali Verma",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797959840016
   }
  ],
  "posts": [],
@@ -468,10 +579,10 @@
   {
    "team": "South Africa Women",
    "short": "RSAW",
-   "runs": 135,
-   "wickets": 3,
-   "overs": 23.3,
-   "rr": 5.74,
+   "runs": 140,
+   "wickets": 4,
+   "overs": 24.1,
+   "rr": 5.79,
    "batting": [
     {
      "name": "Laura Wolvaardt",
@@ -493,12 +604,12 @@
     },
     {
      "name": "Anneke Bosch",
-     "out": "batting",
-     "runs": 64,
-     "balls": 72,
+     "out": "c Richa Ghosh b Shafali Verma",
+     "runs": 65,
+     "balls": 76,
      "fours": 7,
      "sixes": 2,
-     "sr": 88.89
+     "sr": 85.53
     },
     {
      "name": "Sune Luus",
@@ -554,19 +665,19 @@
     },
     {
      "name": "Prema Rawat",
-     "overs": 3.3,
+     "overs": 4,
      "maidens": 0,
-     "runs": 26,
+     "runs": 27,
      "wickets": 0,
-     "econ": 7.4
+     "econ": 6.8
     },
     {
      "name": "Shafali Verma",
-     "overs": 3,
+     "overs": 3.1,
      "maidens": 0,
      "runs": 12,
-     "wickets": 1,
-     "econ": 4
+     "wickets": 2,
+     "econ": 3.8
     }
    ],
    "fow": [
@@ -587,14 +698,20 @@
      "over": 20.3,
      "runs": 113,
      "n": 3
+    },
+    {
+     "name": "Anneke Bosch",
+     "over": 24.1,
+     "runs": 140,
+     "n": 4
     }
    ],
    "extras": {
     "byes": 0,
-    "legByes": 2,
+    "legByes": 6,
     "noBalls": 2,
     "penalty": 0,
-    "total": 6,
+    "total": 10,
     "wides": 2
    },
    "batting_team": true,
