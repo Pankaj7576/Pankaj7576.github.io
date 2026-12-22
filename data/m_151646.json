@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-22T21:39:06+05:30",
- "generated_ist": "22 Dec, 09:39 PM IST",
+ "generated": "2026-12-22T21:42:12+05:30",
+ "generated_ist": "22 Dec, 09:42 PM IST",
  "match": {
   "id": "151646",
   "label": "SL vs IND",
@@ -9,7 +9,7 @@
   "venue": "Niranjan Shah Stadium, Khandheri",
   "city": "Rajkot",
   "state": "In Progress",
-  "status": "India need 48 runs in 62 balls",
+  "status": "India need 46 runs in 60 balls",
   "start": "7:00 PM",
   "day": "2026-12-22",
   "toss": {
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1797955758040",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Naman Dhir, right handed bat, comes to the crease",
+   "bat": "Naman Dhir",
+   "bowl": "Dasun Shanaka",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797955758040
+  },
   {
    "k": "t-1797955610263",
    "innings": 2,
@@ -378,6 +389,18 @@
    "ts": 1797951775057
   },
   {
+   "k": "ov-10",
+   "innings": 2,
+   "over": 10.99,
+   "txt": "Over 10 — 1 1 1 W 1 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 5,
+   "ts": 1797955801991
+  },
+  {
    "k": "ov-9",
    "innings": 2,
    "over": 9.99,
@@ -388,6 +411,26 @@
    "kind": "over",
    "runs": 3,
    "ts": 1797955295809
+  },
+  {
+   "k": "2-9.6",
+   "innings": 2,
+   "over": 9.6,
+   "txt": "Dasun Shanaka to Tilak Varma, 1 run, to deep mid-wicket",
+   "bat": "Tilak Varma",
+   "bowl": "Dasun Shanaka",
+   "tags": [],
+   "ts": 1797955801989
+  },
+  {
+   "k": "2-9.5",
+   "innings": 2,
+   "over": 9.5,
+   "txt": "Dasun Shanaka to Naman Dhir, 1 run, 122.4ks fuller and outside off, Dhir drives to sweeper cover",
+   "bat": "Naman Dhir",
+   "bowl": "Dasun Shanaka",
+   "tags": [],
+   "ts": 1797955762987
   },
   {
    "k": "2-9.4",
@@ -862,50 +905,6 @@
    "bowl": "Nuwan Thushara",
    "tags": [],
    "ts": 1797953741490
-  },
-  {
-   "k": "2-3.2",
-   "innings": 2,
-   "over": 3.2,
-   "txt": "Nuwan Thushara to Ishan Kishan, FOUR, in-swinger across the left-hander. The ball keeps a tad low as Nuwan Thushara gets it to skid on the surface. Ishan Kishan goes for the cut and gets a thick inside edge past the keeper's reach.",
-   "bat": "Ishan Kishan",
-   "bowl": "Nuwan Thushara",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797953703298
-  },
-  {
-   "k": "2-3.1",
-   "innings": 2,
-   "over": 3.1,
-   "txt": "Nuwan Thushara to Ishan Kishan, no run, good length delivery outside off, Ishan Kishan taps it wide of covers",
-   "bat": "Ishan Kishan",
-   "bowl": "Nuwan Thushara",
-   "tags": [],
-   "ts": 1797953663313
-  },
-  {
-   "k": "ov-2",
-   "innings": 2,
-   "over": 2.99,
-   "txt": "Over 2 — 6 6 6 6 4 4",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 32,
-   "ts": 1797953277629
-  },
-  {
-   "k": "2-2.6",
-   "innings": 2,
-   "over": 2.6,
-   "txt": "Tharindu Ratnayake to Ishan Kishan, 1 run, in the air and wide of Tharindu Ratnayake. Ishan Kishan checks his shot",
-   "bat": "Ishan Kishan",
-   "bowl": "Tharindu Ratnayake",
-   "tags": [],
-   "ts": 1797953593331
   }
  ],
  "posts": [],
@@ -1122,10 +1121,10 @@
   {
    "team": "India",
    "short": "IND",
-   "runs": 121,
+   "runs": 123,
    "wickets": 4,
-   "overs": 9.4,
-   "rr": 12.52,
+   "overs": 10,
+   "rr": 12.3,
    "batting": [
     {
      "name": "Vaibhav Sooryavanshi",
@@ -1166,11 +1165,20 @@
     {
      "name": "Tilak Varma",
      "out": "batting",
-     "runs": 3,
-     "balls": 5,
+     "runs": 4,
+     "balls": 6,
      "fours": 0,
      "sixes": 0,
-     "sr": 60
+     "sr": 66.67
+    },
+    {
+     "name": "Naman Dhir",
+     "out": "batting",
+     "runs": 1,
+     "balls": 1,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 100
     }
    ],
    "bowling": [
@@ -1208,11 +1216,11 @@
     },
     {
      "name": "Dasun Shanaka",
-     "overs": 0.4,
+     "overs": 1,
      "maidens": 0,
-     "runs": 3,
+     "runs": 5,
      "wickets": 1,
-     "econ": 4.5
+     "econ": 5
     }
    ],
    "fow": [
