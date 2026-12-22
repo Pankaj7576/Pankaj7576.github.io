@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-22T20:12:08+05:30",
- "generated_ist": "22 Dec, 08:12 PM IST",
+ "generated": "2026-12-22T20:15:11+05:30",
+ "generated_ist": "22 Dec, 08:15 PM IST",
  "match": {
   "id": "169761",
   "label": "INDW vs RSAW",
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1797950448698",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Marizanne Kapp [5.0-0-18-1] is back into the attack",
+   "bat": "Shafali Verma",
+   "bowl": "Marizanne Kapp",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797950448698
+  },
   {
    "k": "t-1797950309378",
    "innings": 1,
@@ -92,6 +103,18 @@
    "ts": 1797949523485
   },
   {
+   "k": "ov-41",
+   "innings": 1,
+   "over": 41.99,
+   "txt": "Over 41 — 1 1 1 1 1 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 6,
+   "ts": 1797950622232
+  },
+  {
    "k": "ov-40",
    "innings": 1,
    "over": 40.99,
@@ -102,6 +125,66 @@
    "kind": "over",
    "runs": 9,
    "ts": 1797950399102
+  },
+  {
+   "k": "1-40.6",
+   "innings": 1,
+   "over": 40.6,
+   "txt": "Marizanne Kapp to Harmanpreet Kaur, 1 run, to backward square leg",
+   "bat": "Harmanpreet Kaur",
+   "bowl": "Marizanne Kapp",
+   "tags": [],
+   "ts": 1797950622230
+  },
+  {
+   "k": "1-40.5",
+   "innings": 1,
+   "over": 40.5,
+   "txt": "Marizanne Kapp to Shafali Verma, 1 run, sends this down to long-off for a single. Was hit on the up and wide of long-off for a run",
+   "bat": "Shafali Verma",
+   "bowl": "Marizanne Kapp",
+   "tags": [],
+   "ts": 1797950590647
+  },
+  {
+   "k": "1-40.4",
+   "innings": 1,
+   "over": 40.4,
+   "txt": "Marizanne Kapp to Harmanpreet Kaur, 1 run, another run added to the tally.",
+   "bat": "Harmanpreet Kaur",
+   "bowl": "Marizanne Kapp",
+   "tags": [],
+   "ts": 1797950552337
+  },
+  {
+   "k": "1-40.3",
+   "innings": 1,
+   "over": 40.3,
+   "txt": "Marizanne Kapp to Shafali Verma, 1 run, 3 singles off the over so far. Very full, on the sticks, angled in, clipped down to long-on for a single",
+   "bat": "Shafali Verma",
+   "bowl": "Marizanne Kapp",
+   "tags": [],
+   "ts": 1797950524528
+  },
+  {
+   "k": "1-40.2",
+   "innings": 1,
+   "over": 40.2,
+   "txt": "Marizanne Kapp to Harmanpreet Kaur, 1 run, Harmanpreet Kaur does the right thing. She should feed as much strike as she can as Shafali Verma has been hitting the ball well. That angled in, was on the sticks, nudged down to mid-wicket for a single",
+   "bat": "Harmanpreet Kaur",
+   "bowl": "Marizanne Kapp",
+   "tags": [],
+   "ts": 1797950495929
+  },
+  {
+   "k": "1-40.1",
+   "innings": 1,
+   "over": 40.1,
+   "txt": "Marizanne Kapp to Shafali Verma, 1 run",
+   "bat": "Shafali Verma",
+   "bowl": "Marizanne Kapp",
+   "tags": [],
+   "ts": 1797950459365
   },
   {
    "k": "ov-39",
@@ -399,10 +482,10 @@
   {
    "team": "India Women",
    "short": "INDW",
-   "runs": 275,
+   "runs": 277,
    "wickets": 2,
-   "overs": 40.1,
-   "rr": 6.85,
+   "overs": 40.3,
+   "rr": 6.84,
    "batting": [
     {
      "name": "Pratika Rawal",
@@ -425,17 +508,17 @@
     {
      "name": "Shafali Verma",
      "out": "batting",
-     "runs": 112,
-     "balls": 108,
+     "runs": 113,
+     "balls": 109,
      "fours": 8,
      "sixes": 5,
-     "sr": 103.7
+     "sr": 103.67
     },
     {
      "name": "Harmanpreet Kaur",
      "out": "batting",
-     "runs": 1,
-     "balls": 1,
+     "runs": 2,
+     "balls": 2,
      "fours": 0,
      "sixes": 0,
      "sr": 100
@@ -444,11 +527,11 @@
    "bowling": [
     {
      "name": "Marizanne Kapp",
-     "overs": 5.1,
+     "overs": 5.3,
      "maidens": 0,
-     "runs": 19,
+     "runs": 21,
      "wickets": 1,
-     "econ": 3.7
+     "econ": 3.8
     },
     {
      "name": "Ayabonga Khaka",

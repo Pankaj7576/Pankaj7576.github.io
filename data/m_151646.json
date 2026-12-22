@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-22T20:12:05+05:30",
- "generated_ist": "22 Dec, 08:12 PM IST",
+ "generated": "2026-12-22T20:15:08+05:30",
+ "generated_ist": "22 Dec, 08:15 PM IST",
  "match": {
   "id": "151646",
   "label": "SL vs IND",
@@ -36,6 +36,28 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1797950501640",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Lahiru Udara today Powerplay: 30 off 16 (6 X 4s) Post Powerplay: 15 off 18 (No boundaries)",
+   "bat": "SL",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797950501640
+  },
+  {
+   "k": "t-1797950426474",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "First four-wicket haul for Axar Patel in T20IsBest T20I figures for Axar Patel 4/26 vs SL Rajkot 2026 3/9 vs NZ Kolkata 2021 3/15 vs WI Lauderhill 2022 3/16 vs Aus Raipur 2023",
+   "bat": "SL",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797950426474
+  },
   {
    "k": "t-1797950345180",
    "innings": 1,
@@ -103,6 +125,18 @@
    "ts": 1797949625050
   },
   {
+   "k": "ov-16",
+   "innings": 1,
+   "over": 16.99,
+   "txt": "Over 16 — 1 2 1 0 1 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 5,
+   "ts": 1797950587011
+  },
+  {
    "k": "ov-15",
    "innings": 1,
    "over": 15.99,
@@ -113,6 +147,56 @@
    "kind": "over",
    "runs": 9,
    "ts": 1797950280755
+  },
+  {
+   "k": "1-15.6",
+   "innings": 1,
+   "over": 15.6,
+   "txt": "Arshdeep Singh to Wickramasinghe, no run, superb yorker from round the wicket. Right up there, Chamindu Wickramasinghe does well to dig it out",
+   "bat": "Chamindu Wickramasinghe",
+   "bowl": "Arshdeep Singh",
+   "tags": [],
+   "ts": 1797950587009
+  },
+  {
+   "k": "1-15.5",
+   "innings": 1,
+   "over": 15.5,
+   "txt": "Arshdeep Singh to Janith Liyanage, 1 run, slower-ball and a low full-toss outside off, Janith Liyanage gets forward to drive, off the bottom of the bat to sweeper cover",
+   "bat": "Janith Liyanage",
+   "bowl": "Arshdeep Singh",
+   "tags": [],
+   "ts": 1797950542617
+  },
+  {
+   "k": "1-15.4",
+   "innings": 1,
+   "over": 15.4,
+   "txt": "Arshdeep Singh to Janith Liyanage, no run, slower short delivery on the stumps, Janith Liyanage looks to ramp this, misses. Tennis-ball bounce and called as one short delivery for the over",
+   "bat": "Janith Liyanage",
+   "bowl": "Arshdeep Singh",
+   "tags": [],
+   "ts": 1797950499640
+  },
+  {
+   "k": "1-15.3",
+   "innings": 1,
+   "over": 15.3,
+   "txt": "Arshdeep Singh to Wickramasinghe, 1 run, to deep square leg",
+   "bat": "Chamindu Wickramasinghe",
+   "bowl": "Arshdeep Singh",
+   "tags": [],
+   "ts": 1797950460527
+  },
+  {
+   "k": "1-15.2",
+   "innings": 1,
+   "over": 15.2,
+   "txt": "Arshdeep Singh to Wickramasinghe, 2 runs, to long-off",
+   "bat": "Chamindu Wickramasinghe",
+   "bowl": "Arshdeep Singh",
+   "tags": [],
+   "ts": 1797950424474
   },
   {
    "k": "1-15.1",
@@ -398,8 +482,8 @@
    "short": "SL",
    "runs": 137,
    "wickets": 5,
-   "overs": 15.3,
-   "rr": 8.84,
+   "overs": 15.4,
+   "rr": 8.74,
    "batting": [
     {
      "name": "Pathum Nissanka",
@@ -450,10 +534,10 @@
      "name": "Janith Liyanage",
      "out": "batting",
      "runs": 18,
-     "balls": 11,
+     "balls": 12,
      "fours": 0,
      "sixes": 2,
-     "sr": 163.64
+     "sr": 150
     },
     {
      "name": "Chamindu Wickramasinghe",
@@ -468,11 +552,11 @@
    "bowling": [
     {
      "name": "Arshdeep Singh",
-     "overs": 2.3,
+     "overs": 2.4,
      "maidens": 0,
      "runs": 21,
      "wickets": 0,
-     "econ": 8.4
+     "econ": 7.9
     },
     {
      "name": "Axar Patel",
