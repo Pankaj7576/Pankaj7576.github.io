@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-22T22:15:07+05:30",
- "generated_ist": "22 Dec, 10:15 PM IST",
+ "generated": "2026-12-22T22:18:07+05:30",
+ "generated_ist": "22 Dec, 10:18 PM IST",
  "match": {
   "id": "179287",
   "label": "RCBNG vs MSS",
@@ -9,7 +9,7 @@
   "venue": "Acharya Stadium",
   "city": "Bengaluru",
   "state": "In Progress",
-  "status": "Maharashtra Super Strikers need 53 runs in 43 balls",
+  "status": "Maharashtra Super Strikers need 53 runs in 42 balls",
   "start": "9:00 PM",
   "day": "2026-12-22",
   "toss": {
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1797957950035",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Manjunath, right-arm fast, comes into the attack",
+   "bat": "Rahul Lohar",
+   "bowl": "Manjunath",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797957950035
+  },
   {
    "k": "t-1797957576078",
    "innings": 2,
@@ -255,6 +266,28 @@
    "tags": [],
    "kind": "text",
    "ts": 1797867198616
+  },
+  {
+   "k": "2-2.1",
+   "innings": 2,
+   "over": 2.1,
+   "txt": "Manjunath to Rahul Lohar, FOUR",
+   "bat": "Rahul Lohar",
+   "bowl": "Manjunath",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797957954332
+  },
+  {
+   "k": "2-1.6",
+   "innings": 2,
+   "over": 1.6,
+   "txt": "Druva to Rohit Kharat, no run",
+   "bat": "Rohit Kharat",
+   "bowl": "Druva",
+   "tags": [],
+   "ts": 1797957805755
   },
   {
    "k": "2-1.5",
@@ -881,36 +914,6 @@
     "6"
    ],
    "ts": 1797954462113
-  },
-  {
-   "k": "1-2.4",
-   "innings": 1,
-   "over": 2.4,
-   "txt": "Mayur Masal to Swasthik, 1 run",
-   "bat": "Swasthik",
-   "bowl": "Mayur Masal",
-   "tags": [],
-   "ts": 1797954432198
-  },
-  {
-   "k": "1-2.3",
-   "innings": 1,
-   "over": 2.3,
-   "txt": "Mayur Masal to Pawan Warrior, 1 run",
-   "bat": "Pawan Warrior",
-   "bowl": "Mayur Masal",
-   "tags": [],
-   "ts": 1797954382122
-  },
-  {
-   "k": "1-2.2",
-   "innings": 1,
-   "over": 2.2,
-   "txt": "Mayur Masal to Pawan Warrior, no run",
-   "bat": "Pawan Warrior",
-   "bowl": "Mayur Masal",
-   "tags": [],
-   "ts": 1797954352651
   }
  ],
  "posts": [],
