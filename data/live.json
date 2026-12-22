@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-22T23:45:04+05:30",
- "generated_ist": "22 Dec, 11:45 PM IST",
+ "generated": "2026-12-22T23:48:05+05:30",
+ "generated_ist": "22 Dec, 11:48 PM IST",
  "match": {
   "id": "169761",
   "label": "INDW vs RSAW",
@@ -9,7 +9,7 @@
   "venue": "Mangaung Oval",
   "city": "Bloemfontein",
   "state": "In Progress",
-  "status": "South Africa Women need 181 runs",
+  "status": "South Africa Women need 175 runs in 93 balls",
   "start": "5:30 PM",
   "day": "2026-12-22",
   "toss": {
@@ -36,6 +36,28 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1797963338990",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Nadine de Klerk, right handed bat, comes to the crease",
+   "bat": "Nadine de Klerk",
+   "bowl": "Prema Rawat",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797963338990
+  },
+  {
+   "k": "t-1797963290750",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Drinks. India have been superb throughout the series.",
+   "bat": "RSAW",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797963290750
+  },
   {
    "k": "t-1797963141601",
    "innings": 2,
@@ -191,6 +213,50 @@
    "ts": 1797959901009
   },
   {
+   "k": "ov-34",
+   "innings": 2,
+   "over": 34.99,
+   "txt": "Over 34 — 4 0 0 W 0 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 4,
+   "ts": 1797963364842
+  },
+  {
+   "k": "2-34.3",
+   "innings": 2,
+   "over": 34.3,
+   "txt": "Deepti Sharma to Yasmeen Khan, no run",
+   "bat": "Yasmeen Khan",
+   "bowl": "Deepti Sharma",
+   "tags": [],
+   "ts": 1797963469477
+  },
+  {
+   "k": "2-34.2",
+   "innings": 2,
+   "over": 34.2,
+   "txt": "Deepti Sharma to Yasmeen Khan, SIX, to mid-wicket",
+   "bat": "Yasmeen Khan",
+   "bowl": "Deepti Sharma",
+   "tags": [
+    "6"
+   ],
+   "ts": 1797963441613
+  },
+  {
+   "k": "2-34.1",
+   "innings": 2,
+   "over": 34.1,
+   "txt": "Deepti Sharma to Yasmeen Khan, no run, tossed up delivery, Yasmeen Khan stabs it back to the bowler",
+   "bat": "Yasmeen Khan",
+   "bowl": "Deepti Sharma",
+   "tags": [],
+   "ts": 1797963414846
+  },
+  {
    "k": "ov-33",
    "innings": 2,
    "over": 33.99,
@@ -201,6 +267,26 @@
    "kind": "over",
    "runs": 7,
    "ts": 1797962993676
+  },
+  {
+   "k": "2-33.6",
+   "innings": 2,
+   "over": 33.6,
+   "txt": "Prema Rawat to Nadine de Klerk, no run, tossed up delivery, driven down to cover off the front foot",
+   "bat": "Nadine de Klerk",
+   "bowl": "Prema Rawat",
+   "tags": [],
+   "ts": 1797963364840
+  },
+  {
+   "k": "2-33.5",
+   "innings": 2,
+   "over": 33.5,
+   "txt": "Prema Rawat to Nadine de Klerk, no run",
+   "bat": "Nadine de Klerk",
+   "bowl": "Prema Rawat",
+   "tags": [],
+   "ts": 1797963349926
   },
   {
    "k": "2-33.4",
@@ -807,88 +893,6 @@
     "4"
    ],
    "ts": 1797961162617
-  },
-  {
-   "k": "2-25.3",
-   "innings": 2,
-   "over": 25.3,
-   "txt": "Shree Charani to Annerie Dercksen, no run, flighted one, Annerie Dercksen plays back and stabs it down to cover",
-   "bat": "Annerie Dercksen",
-   "bowl": "Shree Charani",
-   "tags": [],
-   "ts": 1797961137876
-  },
-  {
-   "k": "2-25.2",
-   "innings": 2,
-   "over": 25.2,
-   "txt": "Shree Charani to Annerie Dercksen, no run, hangs back and plays it down to cover as the ball skidded on after landing",
-   "bat": "Annerie Dercksen",
-   "bowl": "Shree Charani",
-   "tags": [],
-   "ts": 1797961115890
-  },
-  {
-   "k": "2-25.1",
-   "innings": 2,
-   "over": 25.1,
-   "txt": "Shree Charani to Marizanne Kapp, 1 run, hangs back and punches that down to deep cover for a single",
-   "bat": "Marizanne Kapp",
-   "bowl": "Shree Charani",
-   "tags": [],
-   "ts": 1797961088930
-  },
-  {
-   "k": "ov-24",
-   "innings": 2,
-   "over": 24.99,
-   "txt": "Over 24 — 1 0 0 L4 0 1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 6,
-   "ts": 1797960686945
-  },
-  {
-   "k": "2-24.6",
-   "innings": 2,
-   "over": 24.6,
-   "txt": "Shafali Verma to Annerie Dercksen, 2 runs, hangs back",
-   "bat": "Annerie Dercksen",
-   "bowl": "Shafali Verma",
-   "tags": [],
-   "ts": 1797961020323
-  },
-  {
-   "k": "2-24.5",
-   "innings": 2,
-   "over": 24.5,
-   "txt": "Shafali Verma to Annerie Dercksen, no run, on the sticks, skids on, Annerie Dercksen hangs back and nudges the ball down to mid-wicket",
-   "bat": "Annerie Dercksen",
-   "bowl": "Shafali Verma",
-   "tags": [],
-   "ts": 1797960997420
-  },
-  {
-   "k": "2-24.4",
-   "innings": 2,
-   "over": 24.4,
-   "txt": "Shafali Verma to Annerie Dercksen, no run, tossed up delivery, spins away, Annerie Dercksen looks to defend and gets beaten",
-   "bat": "Annerie Dercksen",
-   "bowl": "Shafali Verma",
-   "tags": [],
-   "ts": 1797960975992
-  },
-  {
-   "k": "2-24.3",
-   "innings": 2,
-   "over": 24.3,
-   "txt": "Shafali Verma to Annerie Dercksen, no run",
-   "bat": "Annerie Dercksen",
-   "bowl": "Shafali Verma",
-   "tags": [],
-   "ts": 1797960955733
   }
  ],
  "posts": [],
@@ -1077,10 +1081,10 @@
   {
    "team": "South Africa Women",
    "short": "RSAW",
-   "runs": 198,
-   "wickets": 5,
-   "overs": 33.2,
-   "rr": 5.94,
+   "runs": 204,
+   "wickets": 6,
+   "overs": 34.3,
+   "rr": 5.91,
    "batting": [
     {
      "name": "Laura Wolvaardt",
@@ -1120,12 +1124,12 @@
     },
     {
      "name": "Marizanne Kapp",
-     "out": "batting",
+     "out": "b Prema Rawat",
      "runs": 37,
-     "balls": 30,
+     "balls": 32,
      "fours": 5,
      "sixes": 0,
-     "sr": 123.33
+     "sr": 115.62
     },
     {
      "name": "Annerie Dercksen",
@@ -1139,11 +1143,20 @@
     {
      "name": "Yasmeen Khan",
      "out": "batting",
-     "runs": 22,
-     "balls": 24,
+     "runs": 28,
+     "balls": 27,
      "fours": 3,
+     "sixes": 1,
+     "sr": 103.7
+    },
+    {
+     "name": "Nadine de Klerk",
+     "out": "batting",
+     "runs": 0,
+     "balls": 2,
+     "fours": 0,
      "sixes": 0,
-     "sr": 91.67
+     "sr": 0
     }
    ],
    "bowling": [
@@ -1173,19 +1186,19 @@
     },
     {
      "name": "Deepti Sharma",
-     "overs": 6,
+     "overs": 6.3,
      "maidens": 0,
-     "runs": 26,
+     "runs": 32,
      "wickets": 0,
-     "econ": 4.3
+     "econ": 4.9
     },
     {
      "name": "Prema Rawat",
-     "overs": 4.2,
+     "overs": 5,
      "maidens": 0,
      "runs": 31,
-     "wickets": 0,
-     "econ": 7.2
+     "wickets": 1,
+     "econ": 6.2
     },
     {
      "name": "Shafali Verma",
@@ -1226,6 +1239,12 @@
      "over": 26.2,
      "runs": 148,
      "n": 5
+    },
+    {
+     "name": "Marizanne Kapp",
+     "over": 33.4,
+     "runs": 198,
+     "n": 6
     }
    ],
    "extras": {
