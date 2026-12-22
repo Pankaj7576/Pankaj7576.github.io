@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-22T21:24:09+05:30",
- "generated_ist": "22 Dec, 09:24 PM IST",
+ "generated": "2026-12-22T21:27:09+05:30",
+ "generated_ist": "22 Dec, 09:27 PM IST",
  "match": {
   "id": "169761",
   "label": "INDW vs RSAW",
@@ -8,8 +8,8 @@
   "series": "India Women tour of South Africa, 2026",
   "venue": "Mangaung Oval",
   "city": "Bloemfontein",
-  "state": "Innings Break",
-  "status": "Innings Break",
+  "state": "In Progress",
+  "status": "South Africa Women need 379 runs",
   "start": "5:30 PM",
   "day": "2026-12-22",
   "toss": {
@@ -17,7 +17,7 @@
    "tossWinnerName": "India Women",
    "decision": "Batting"
   },
-  "result": "Innings Break",
+  "result": "",
   "team1": "South Africa Women",
   "team2": "India Women",
   "team1s": "RSAW",
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1797954884232",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Laura Wolvaardt and Alexandra Candler are at the crease. Laura Wolvaardt is on strike. Sayali Satghare will open the attack",
+   "bat": "RSAW",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797954884232
+  },
   {
    "k": "t-1797953185686",
    "innings": 1,
@@ -79,6 +90,26 @@
    "tags": [],
    "kind": "text",
    "ts": 1797952590882
+  },
+  {
+   "k": "2-0.2",
+   "innings": 2,
+   "over": 0.2,
+   "txt": "Sayali Satghare to Laura Wolvaardt, no run",
+   "bat": "Laura Wolvaardt",
+   "bowl": "Sayali Satghare",
+   "tags": [],
+   "ts": 1797954901864
+  },
+  {
+   "k": "2-0.1",
+   "innings": 2,
+   "over": 0.1,
+   "txt": "Sayali Satghare to Laura Wolvaardt, no run",
+   "bat": "Laura Wolvaardt",
+   "bowl": "Sayali Satghare",
+   "tags": [],
+   "ts": 1797954894442
   },
   {
    "k": "ov-50",
@@ -491,7 +522,7 @@
     "total": 22,
     "wides": 17
    },
-   "batting_team": true,
+   "batting_team": false,
    "id": 97
   }
  ],

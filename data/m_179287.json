@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-22T21:24:06+05:30",
- "generated_ist": "22 Dec, 09:24 PM IST",
+ "generated": "2026-12-22T21:27:07+05:30",
+ "generated_ist": "22 Dec, 09:27 PM IST",
  "match": {
   "id": "179287",
   "label": "RCBNG vs MSS",
@@ -36,6 +36,39 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1797954885051",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Asif Shaikh, right-arm fast, comes into the attack",
+   "bat": "Swasthik",
+   "bowl": "Asif Shaikh",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797954885051
+  },
+  {
+   "k": "t-1797954796032",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Imad Illu, right handed bat, comes to the crease",
+   "bat": "Imad Illu",
+   "bowl": "Jahid Pathan",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797954796032
+  },
+  {
+   "k": "t-1797954729990",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Jahid Pathan to Pawan Warrior, THATS OUT!! Caught!!",
+   "bat": "Pawan Warrior",
+   "bowl": "Jahid Pathan",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797954729990
+  },
   {
    "k": "t-1797954026103",
    "innings": 1,
@@ -125,6 +158,68 @@
    "ts": 1797867198616
   },
   {
+   "k": "ov-4",
+   "innings": 1,
+   "over": 4.99,
+   "txt": "Over 4 — 4 1 0 W 0 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 5,
+   "ts": 1797954821098
+  },
+  {
+   "k": "1-4.5",
+   "innings": 1,
+   "over": 4.5,
+   "txt": "Asif Shaikh to Swasthik, no run",
+   "bat": "Swasthik",
+   "bowl": "Asif Shaikh",
+   "tags": [],
+   "ts": 1797955011007
+  },
+  {
+   "k": "1-4.4",
+   "innings": 1,
+   "over": 4.4,
+   "txt": "Asif Shaikh to Swasthik, no run",
+   "bat": "Swasthik",
+   "bowl": "Asif Shaikh",
+   "tags": [],
+   "ts": 1797954982716
+  },
+  {
+   "k": "1-4.3",
+   "innings": 1,
+   "over": 4.3,
+   "txt": "Asif Shaikh to Swasthik, no run",
+   "bat": "Swasthik",
+   "bowl": "Asif Shaikh",
+   "tags": [],
+   "ts": 1797954961223
+  },
+  {
+   "k": "1-4.2",
+   "innings": 1,
+   "over": 4.2,
+   "txt": "Asif Shaikh to Imad Illu, 1 run",
+   "bat": "Imad Illu",
+   "bowl": "Asif Shaikh",
+   "tags": [],
+   "ts": 1797954930600
+  },
+  {
+   "k": "1-4.1",
+   "innings": 1,
+   "over": 4.1,
+   "txt": "Asif Shaikh to Swasthik, 1 run",
+   "bat": "Swasthik",
+   "bowl": "Asif Shaikh",
+   "tags": [],
+   "ts": 1797954898640
+  },
+  {
    "k": "ov-3",
    "innings": 1,
    "over": 3.99,
@@ -135,6 +230,38 @@
    "kind": "over",
    "runs": 12,
    "ts": 1797954497871
+  },
+  {
+   "k": "1-3.6",
+   "innings": 1,
+   "over": 3.6,
+   "txt": "Jahid Pathan to Imad Illu, no run",
+   "bat": "Imad Illu",
+   "bowl": "Jahid Pathan",
+   "tags": [],
+   "ts": 1797954821096
+  },
+  {
+   "k": "1-3.5",
+   "innings": 1,
+   "over": 3.5,
+   "txt": "Jahid Pathan to Imad Illu, no run",
+   "bat": "Imad Illu",
+   "bowl": "Jahid Pathan",
+   "tags": [],
+   "ts": 1797954798058
+  },
+  {
+   "k": "1-3.4",
+   "innings": 1,
+   "over": 3.4,
+   "txt": "Jahid Pathan to Pawan Warrior, out Caught by Vishal Dharak!! Pawan Warrior c Vishal Dharak b Jahid Pathan 19(15) [4s-1 6s-2]",
+   "bat": "Pawan Warrior",
+   "bowl": "Jahid Pathan",
+   "tags": [
+    "W"
+   ],
+   "ts": 1797954731923
   },
   {
    "k": "1-3.3",
@@ -387,9 +514,9 @@
    "team": "Real Challengers Bengaluru",
    "short": "RCBNG",
    "runs": 31,
-   "wickets": 0,
-   "overs": 3.2,
-   "rr": 9.3,
+   "wickets": 1,
+   "overs": 4,
+   "rr": 7.75,
    "batting": [
     {
      "name": "Swasthik",
@@ -402,12 +529,21 @@
     },
     {
      "name": "Pawan Warrior",
-     "out": "batting",
+     "out": "c Vishal Dharak b Jahid Pathan",
      "runs": 19,
-     "balls": 13,
+     "balls": 15,
      "fours": 1,
      "sixes": 2,
-     "sr": 146.15
+     "sr": 126.67
+    },
+    {
+     "name": "Imad Illu",
+     "out": "batting",
+     "runs": 0,
+     "balls": 2,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 0
     }
    ],
    "bowling": [
@@ -421,14 +557,21 @@
     },
     {
      "name": "Jahid Pathan",
-     "overs": 1.2,
+     "overs": 2,
      "maidens": 0,
      "runs": 12,
-     "wickets": 0,
-     "econ": 9
+     "wickets": 1,
+     "econ": 6
     }
    ],
-   "fow": [],
+   "fow": [
+    {
+     "name": "Pawan Warrior",
+     "over": 3.4,
+     "runs": 31,
+     "n": 1
+    }
+   ],
    "extras": {
     "byes": 0,
     "legByes": 0,

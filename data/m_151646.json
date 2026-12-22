@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-22T21:24:07+05:30",
- "generated_ist": "22 Dec, 09:24 PM IST",
+ "generated": "2026-12-22T21:27:08+05:30",
+ "generated_ist": "22 Dec, 09:27 PM IST",
  "match": {
   "id": "151646",
   "label": "SL vs IND",
@@ -9,7 +9,7 @@
   "venue": "Niranjan Shah Stadium, Khandheri",
   "city": "Rajkot",
   "state": "In Progress",
-  "status": "India need 57 runs in 75 balls",
+  "status": "India need 54 runs in 73 balls",
   "start": "7:00 PM",
   "day": "2026-12-22",
   "toss": {
@@ -36,6 +36,28 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1797954922415",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "High full toss and is taken at short third man. Umpires ask Ishan to stay. They want to check if it is below the waist line.",
+   "bat": "IND",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797954922415
+  },
+  {
+   "k": "t-1797954909162",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Eshan Malinga to Ishan Kishan, THATS OUT!! Caught!!",
+   "bat": "Ishan Kishan",
+   "bowl": "Eshan Malinga",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797954909162
+  },
   {
    "k": "t-1797954514060",
    "innings": 2,
@@ -256,6 +278,26 @@
    "kind": "over",
    "runs": 5,
    "ts": 1797954576730
+  },
+  {
+   "k": "2-7.5",
+   "innings": 2,
+   "over": 7.5,
+   "txt": "Eshan Malinga to Abhishek Sharma, 1 run, length delivery outside off, Abhishek Sharma gets on top of the bounce and hits it wide of cover",
+   "bat": "Abhishek Sharma",
+   "bowl": "Eshan Malinga",
+   "tags": [],
+   "ts": 1797954870903
+  },
+  {
+   "k": "2-7.4",
+   "innings": 2,
+   "over": 7.4,
+   "txt": "Eshan Malinga to Ishan Kishan, 1 run, to long-on",
+   "bat": "Ishan Kishan",
+   "bowl": "Eshan Malinga",
+   "tags": [],
+   "ts": 1797954830323
   },
   {
    "k": "2-7.3",
@@ -1082,10 +1124,10 @@
   {
    "team": "India",
    "short": "IND",
-   "runs": 108,
+   "runs": 115,
    "wickets": 1,
-   "overs": 7.2,
-   "rr": 14.73,
+   "overs": 7.5,
+   "rr": 14.68,
    "batting": [
     {
      "name": "Vaibhav Sooryavanshi",
@@ -1099,20 +1141,20 @@
     {
      "name": "Abhishek Sharma",
      "out": "batting",
-     "runs": 46,
-     "balls": 16,
+     "runs": 47,
+     "balls": 17,
      "fours": 4,
      "sixes": 4,
-     "sr": 287.5
+     "sr": 276.47
     },
     {
      "name": "Ishan Kishan",
      "out": "batting",
-     "runs": 36,
-     "balls": 19,
-     "fours": 4,
+     "runs": 41,
+     "balls": 21,
+     "fours": 5,
      "sixes": 2,
-     "sr": 189.47
+     "sr": 195.24
     }
    ],
    "bowling": [
@@ -1142,11 +1184,11 @@
     },
     {
      "name": "Eshan Malinga",
-     "overs": 1.2,
+     "overs": 1.5,
      "maidens": 0,
-     "runs": 21,
+     "runs": 28,
      "wickets": 0,
-     "econ": 15.8
+     "econ": 15.3
     }
    ],
    "fow": [
@@ -1162,8 +1204,8 @@
     "legByes": 0,
     "noBalls": 0,
     "penalty": 0,
-    "total": 3,
-    "wides": 3
+    "total": 4,
+    "wides": 4
    },
    "batting_team": true,
    "id": 2
