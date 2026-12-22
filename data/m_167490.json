@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-22T15:56:04+05:30",
- "generated_ist": "22 Dec, 03:56 PM IST",
+ "generated": "2026-12-22T16:07:06+05:30",
+ "generated_ist": "22 Dec, 04:07 PM IST",
  "match": {
   "id": "167490",
   "label": "MLR vs SYS",
@@ -9,7 +9,7 @@
   "venue": "Sydney Cricket Ground",
   "city": "Sydney",
   "state": "In Progress",
-  "status": "Sydney Sixers need 191 runs",
+  "status": "Sydney Sixers need 156 runs in 86 balls",
   "start": "1:45 PM",
   "day": "2026-12-22",
   "toss": {
@@ -37,60 +37,236 @@
  },
  "balls": [
   {
-   "k": "t-1797935020534",
+   "k": "t-1797935803289",
    "innings": 2,
    "over": 0.0,
-   "txt": "Josh Philippe, right handed bat, comes to the crease",
+   "txt": "Lachlan Shaw, right handed bat, comes to the crease",
+   "bat": "Lachlan Shaw",
+   "bowl": "Sam Elliott",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797935803289
+  },
+  {
+   "k": "t-1797935753269",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Sam Elliott to Oliver Davies, THATS OUT!! Caught!!",
+   "bat": "Oliver Davies",
+   "bowl": "Sam Elliott",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797935753269
+  },
+  {
+   "k": "t-1797935627999",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Sam Elliott [1.0-0-11-1] is back into the attack",
+   "bat": "Oliver Davies",
+   "bowl": "Sam Elliott",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797935627999
+  },
+  {
+   "k": "t-1797935389473",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Will Sutherland, right-arm fast medium, comes into the attack",
    "bat": "Josh Philippe",
-   "bowl": "Sam Elliott",
+   "bowl": "Sutherland",
    "tags": [],
    "kind": "text",
-   "ts": 1797935020534
+   "ts": 1797935389473
   },
   {
-   "k": "t-1797934973395",
+   "k": "ov-5",
    "innings": 2,
-   "over": 0.0,
-   "txt": "Sam Elliott to Tim Seifert, THATS OUT!! Caught!!",
-   "bat": "Tim Seifert",
-   "bowl": "Sam Elliott",
-   "tags": [],
-   "kind": "text",
-   "ts": 1797934973395
-  },
-  {
-   "k": "t-1797934814987",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Sam Elliott, right-arm medium, comes into the attack",
-   "bat": "Tim Seifert",
-   "bowl": "Sam Elliott",
-   "tags": [],
-   "kind": "text",
-   "ts": 1797934814987
-  },
-  {
-   "k": "t-1797934516056",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Thomas Stewart Rogers, right-arm fast medium, comes into the attack",
-   "bat": "Tim Seifert",
-   "bowl": "Tom Rogers",
-   "tags": [],
-   "kind": "text",
-   "ts": 1797934516056
-  },
-  {
-   "k": "ov-3",
-   "innings": 2,
-   "over": 3.99,
-   "txt": "Over 3 — 0 6 0 4 W 1",
+   "over": 5.99,
+   "txt": "Over 5 — 1 0 0 2 4 1",
    "bat": "",
    "bowl": "",
    "tags": [],
    "kind": "over",
-   "runs": 11,
-   "ts": 1797935060454
+   "runs": 8,
+   "ts": 1797935575574
+  },
+  {
+   "k": "2-5.4",
+   "innings": 2,
+   "over": 5.4,
+   "txt": "Sam Elliott to Oliver Davies, out Caught by Bairstow!! Oliver Davies c Bairstow b Sam Elliott 56(23) [4s-8 6s-3]",
+   "bat": "Oliver Davies",
+   "bowl": "Sam Elliott",
+   "tags": [
+    "W"
+   ],
+   "ts": 1797935754352
+  },
+  {
+   "k": "2-5.3",
+   "innings": 2,
+   "over": 5.3,
+   "txt": "Sam Elliott to Oliver Davies, FOUR, you can't bowl there to Davies, or any batter in the world! He moves across to this full delivery on leg stump and whips it to the right of short fine leg",
+   "bat": "Oliver Davies",
+   "bowl": "Sam Elliott",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797935707854
+  },
+  {
+   "k": "2-5.2",
+   "innings": 2,
+   "over": 5.2,
+   "txt": "Sam Elliott to Oliver Davies, no run, hard length on the off and missle from Sam Elliott as Oliver Davies makes room and slashes it to backward point off the back foot",
+   "bat": "Oliver Davies",
+   "bowl": "Sam Elliott",
+   "tags": [],
+   "ts": 1797935676411
+  },
+  {
+   "k": "2-5.1",
+   "innings": 2,
+   "over": 5.1,
+   "txt": "Sam Elliott to Oliver Davies, FOUR, the slower one ends up as a half-volley outside off, and Davies smokes the drive through deep extra cover for four. He brings up his fifty off just 20 deliveries",
+   "bat": "Oliver Davies",
+   "bowl": "Sam Elliott",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797935637393
+  },
+  {
+   "k": "ov-4",
+   "innings": 2,
+   "over": 4.99,
+   "txt": "Over 4 — 2 1 6 4 6 2",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 21,
+   "ts": 1797935329862
+  },
+  {
+   "k": "2-4.6",
+   "innings": 2,
+   "over": 4.6,
+   "txt": "Sutherland to Oliver Davies, 1 run, Oliver Davies knocks it past the diving Will Sutherland and gets a single",
+   "bat": "Oliver Davies",
+   "bowl": "Will Sutherland",
+   "tags": [],
+   "ts": 1797935575572
+  },
+  {
+   "k": "2-4.5",
+   "innings": 2,
+   "over": 4.5,
+   "txt": "Sutherland to Oliver Davies, FOUR, short around off, and Davies makes room to swat it off the back foot. Doesn't quite get hold of it, but gets enough on it to beat the sweeper to the right for four runs",
+   "bat": "Oliver Davies",
+   "bowl": "Will Sutherland",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797935534082
+  },
+  {
+   "k": "2-4.4",
+   "innings": 2,
+   "over": 4.4,
+   "txt": "Sutherland to Oliver Davies, 2 runs, Sutherland isn't happy with the fielder at deep mid-wicket. Davies works this away with soft hands, and they come back for two as the fielder is slow to get across to the ball",
+   "bat": "Oliver Davies",
+   "bowl": "Will Sutherland",
+   "tags": [],
+   "ts": 1797935500480
+  },
+  {
+   "k": "2-4.3",
+   "innings": 2,
+   "over": 4.3,
+   "txt": "Sutherland to Oliver Davies, no run, extra bounce and pace from Sutherland! Hits the pitch hard and gets it to tail in with the angle. Davies makes room to carve it over point but misses",
+   "bat": "Oliver Davies",
+   "bowl": "Will Sutherland",
+   "tags": [],
+   "ts": 1797935466996
+  },
+  {
+   "k": "2-4.2",
+   "innings": 2,
+   "over": 4.2,
+   "txt": "Sutherland to Oliver Davies, no run, heavy length at 134.6kph, angling in, and Davies gets an inside edge onto his pads while trying to tuck it away",
+   "bat": "Oliver Davies",
+   "bowl": "Will Sutherland",
+   "tags": [],
+   "ts": 1797935434024
+  },
+  {
+   "k": "2-4.1",
+   "innings": 2,
+   "over": 4.1,
+   "txt": "Sutherland to Josh Philippe, 1 run, hard length around off, and Philippe looks to work it into the on side, moving across, but gets a leading edge towards sweeper cover",
+   "bat": "Josh Philippe",
+   "bowl": "Will Sutherland",
+   "tags": [],
+   "ts": 1797935403513
+  },
+  {
+   "k": "2-3.6",
+   "innings": 2,
+   "over": 3.6,
+   "txt": "Tom Rogers to Oliver Davies, 2 runs, change up, slanting into the pads, and Oliver Davies helps it to the right of deep backward square leg. The fielder dives and keeps it to two",
+   "bat": "Oliver Davies",
+   "bowl": "Thomas Stewart Rogers",
+   "tags": [],
+   "ts": 1797935329860
+  },
+  {
+   "k": "2-3.5",
+   "innings": 2,
+   "over": 3.5,
+   "txt": "Tom Rogers to Oliver Davies, SIX, that's a bad ball from Rogers, and Davies isn't going to miss out! Not short enough, at rib height, and he swivels to hammer the pull over deep square leg. Races to 39 off just 13",
+   "bat": "Oliver Davies",
+   "bowl": "Thomas Stewart Rogers",
+   "tags": [
+    "6"
+   ],
+   "ts": 1797935285139
+  },
+  {
+   "k": "2-3.4",
+   "innings": 2,
+   "over": 3.4,
+   "txt": "Tom Rogers to Oliver Davies, FOUR, the slower one goes wrong. Short and wide, it sits up nicely for Davies, who slaps it through cover-point for four",
+   "bat": "Oliver Davies",
+   "bowl": "Thomas Stewart Rogers",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797935236897
+  },
+  {
+   "k": "2-3.3",
+   "innings": 2,
+   "over": 3.3,
+   "txt": "Tom Rogers to Oliver Davies, SIX, wow, Davies has absolutely whacked that high and handsome over deep mid-wicket! It's fullish, Davies clears his front leg and launches it into the stands. A beautiful swing of the bat, tailor-made for modern T20 cricket",
+   "bat": "Oliver Davies",
+   "bowl": "Thomas Stewart Rogers",
+   "tags": [
+    "6"
+   ],
+   "ts": 1797935194036
+  },
+  {
+   "k": "2-3.2",
+   "innings": 2,
+   "over": 3.2,
+   "txt": "Tom Rogers to Josh Philippe, 1 run, drifting into the pads, and Philippe misses the clip, getting an inside edge onto his pads as the ball rolls towards square leg",
+   "bat": "Josh Philippe",
+   "bowl": "Thomas Stewart Rogers",
+   "tags": [],
+   "ts": 1797935166690
   },
   {
    "k": "2-3.1",
@@ -101,194 +277,6 @@
    "bowl": "Thomas Stewart Rogers",
    "tags": [],
    "ts": 1797935117280
-  },
-  {
-   "k": "ov-2",
-   "innings": 2,
-   "over": 2.99,
-   "txt": "Over 2 — 1 4 4 0 0 4",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 13,
-   "ts": 1797934760800
-  },
-  {
-   "k": "2-2.6",
-   "innings": 2,
-   "over": 2.6,
-   "txt": "Sam Elliott to Josh Philippe, 1 run, whips it to the right of mid-wicket to get off the mark",
-   "bat": "Josh Philippe",
-   "bowl": "Sam Elliott",
-   "tags": [],
-   "ts": 1797935060452
-  },
-  {
-   "k": "2-2.5",
-   "innings": 2,
-   "over": 2.5,
-   "txt": "Sam Elliott to Tim Seifert, out Caught by Sutherland!! Will Sutherland makes a relatively tough catch look simple and silences the crowd! Seifert is forward and looks to go down the ground, but doesn't quite get the length he needs and miscues it high over the cover ring. Sutherland runs back and takes it neatly. Tim Seifert c Sutherland b Sam Elliott 12(7) [4s-1 6s-1]",
-   "bat": "Tim Seifert",
-   "bowl": "Sam Elliott",
-   "tags": [
-    "W"
-   ],
-   "ts": 1797934975208
-  },
-  {
-   "k": "2-2.4",
-   "innings": 2,
-   "over": 2.4,
-   "txt": "Sam Elliott to Tim Seifert, FOUR, doesn't matter how he comes at it, there's not enough bounce to control the swipe. He gets it off the inner half, one hand comes off the bat, but it still runs away to deep backward square leg for four",
-   "bat": "Tim Seifert",
-   "bowl": "Sam Elliott",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797934930579
-  },
-  {
-   "k": "2-2.3",
-   "innings": 2,
-   "over": 2.3,
-   "txt": "Sam Elliott to Tim Seifert, no run, Tim Seifert moves across to play the scoop but misses, with the ball passing just wide of leg stump. No wide given, as he had moved across",
-   "bat": "Tim Seifert",
-   "bowl": "Sam Elliott",
-   "tags": [],
-   "ts": 1797934898246
-  },
-  {
-   "k": "2-2.2",
-   "innings": 2,
-   "over": 2.2,
-   "txt": "Sam Elliott to Tim Seifert, SIX, Seifert goes past 2000 T20 runs for the year and gets there in style! Makes room, gets on the back foot and carves it over deep backward point for six runs",
-   "bat": "Tim Seifert",
-   "bowl": "Sam Elliott",
-   "tags": [
-    "6"
-   ],
-   "ts": 1797934862518
-  },
-  {
-   "k": "2-2.1",
-   "innings": 2,
-   "over": 2.1,
-   "txt": "Sam Elliott to Tim Seifert, no run, hint of inward movement off the pitch, just short of a length. Seifert misses the tuck and is struck on the pads",
-   "bat": "Tim Seifert",
-   "bowl": "Sam Elliott",
-   "tags": [],
-   "ts": 1797934829413
-  },
-  {
-   "k": "ov-1",
-   "innings": 2,
-   "over": 1.99,
-   "txt": "Over 1 — 0 4 0 6 1 1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 12,
-   "ts": 1797934477346
-  },
-  {
-   "k": "2-1.6",
-   "innings": 2,
-   "over": 1.6,
-   "txt": "Tom Rogers to Oliver Davies, FOUR, Oliver Davies gets hold of this one, but it drops just short of the deep mid-wicket fence. Slightly fuller and angling into the stumps, Davies swings across the line and connects well enough to pick up his third four of the over",
-   "bat": "Oliver Davies",
-   "bowl": "Thomas Stewart Rogers",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797934760798
-  },
-  {
-   "k": "2-1.5",
-   "innings": 2,
-   "over": 1.5,
-   "txt": "Tom Rogers to Oliver Davies, no run, not all that short, and Davies goes for the swipe but gets an inside edge onto his pads",
-   "bat": "Oliver Davies",
-   "bowl": "Thomas Stewart Rogers",
-   "tags": [],
-   "ts": 1797934709466
-  },
-  {
-   "k": "2-1.4",
-   "innings": 2,
-   "over": 1.4,
-   "txt": "Tom Rogers to Oliver Davies, no run, goes away off the length outside off, Oliver Davies is down the track trying to slam it towards deep extra cover, but misses",
-   "bat": "Oliver Davies",
-   "bowl": "Thomas Stewart Rogers",
-   "tags": [],
-   "ts": 1797934670827
-  },
-  {
-   "k": "2-1.3",
-   "innings": 2,
-   "over": 1.3,
-   "txt": "Tom Rogers to Oliver Davies, FOUR, this one has width, and Davies cashes in, smashing the cut towards the same region. Third man dives and stretches across, but can't stop it",
-   "bat": "Oliver Davies",
-   "bowl": "Thomas Stewart Rogers",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797934624106
-  },
-  {
-   "k": "2-1.2",
-   "innings": 2,
-   "over": 1.2,
-   "txt": "Tom Rogers to Oliver Davies, FOUR, really good from Davies! A 136.8kph delivery, back of a length around off and not a bad ball, but Davies makes room and slices the punch past backward point for four runs",
-   "bat": "Oliver Davies",
-   "bowl": "Thomas Stewart Rogers",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797934582294
-  },
-  {
-   "k": "2-1.1",
-   "innings": 2,
-   "over": 1.1,
-   "txt": "Tom Rogers to Tim Seifert, 1 run, short of a length and shapes away a touch, Tim Seifert stands tall and outside halves it to third man for a single",
-   "bat": "Tim Seifert",
-   "bowl": "Thomas Stewart Rogers",
-   "tags": [],
-   "ts": 1797934544399
-  },
-  {
-   "k": "2-0.6",
-   "innings": 2,
-   "over": 0.6,
-   "txt": "Ben Manenti to Tim Seifert, 1 run, Tim Seifert eases this fullish delivery to long-on and retains the strike",
-   "bat": "Tim Seifert",
-   "bowl": "Ben Manenti",
-   "tags": [],
-   "ts": 1797934477344
-  },
-  {
-   "k": "2-0.5",
-   "innings": 2,
-   "over": 0.5,
-   "txt": "Ben Manenti to Oliver Davies, 1 run, Oliver Davies shimmies down the track once again and works this flat delivery into the on side",
-   "bat": "Oliver Davies",
-   "bowl": "Ben Manenti",
-   "tags": [],
-   "ts": 1797934448748
-  },
-  {
-   "k": "2-0.4",
-   "innings": 2,
-   "over": 0.4,
-   "txt": "Ben Manenti to Oliver Davies, SIX, excellent from Davies! Looks like the arm ball, very full and drifting away. Davies dances down the track and launches it over deep extra cover for a flat six",
-   "bat": "Oliver Davies",
-   "bowl": "Ben Manenti",
-   "tags": [
-    "6"
-   ],
-   "ts": 1797934424262
   }
  ],
  "posts": []
