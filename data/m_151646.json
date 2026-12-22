@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-22T19:54:06+05:30",
- "generated_ist": "22 Dec, 07:54 PM IST",
+ "generated": "2026-12-22T19:57:14+05:30",
+ "generated_ist": "22 Dec, 07:57 PM IST",
  "match": {
   "id": "151646",
   "label": "SL vs IND",
@@ -36,6 +36,28 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1797949501530",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Axar Patel [2.0-0-15-2] is back into the attack",
+   "bat": "Dasun Shanaka",
+   "bowl": "Axar Patel",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797949501530
+  },
+  {
+   "k": "t-1797949395663",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Pace vs spin so far tonightPace: 0/54 in 4 overs (ER 13.50) Spin: 3/44 in 6 overs (ER 7.33)",
+   "bat": "SL",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797949395663
+  },
   {
    "k": "t-1797949298094",
    "innings": 1,
@@ -136,6 +158,48 @@
    "ts": 1797948282903
   },
   {
+   "k": "ov-11",
+   "innings": 1,
+   "over": 11.99,
+   "txt": "Over 11 — 1 1 1 0 1 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 4,
+   "ts": 1797949450442
+  },
+  {
+   "k": "1-11.3",
+   "innings": 1,
+   "over": 11.3,
+   "txt": "Axar Patel to Dasun Shanaka, 1 run, to sweeper cover",
+   "bat": "Dasun Shanaka",
+   "bowl": "Axar Patel",
+   "tags": [],
+   "ts": 1797949548471
+  },
+  {
+   "k": "1-11.2",
+   "innings": 1,
+   "over": 11.2,
+   "txt": "Axar Patel to Lahiru Udara, 1 run, out with a direct-hit.",
+   "bat": "Lahiru Udara",
+   "bowl": "Axar Patel",
+   "tags": [],
+   "ts": 1797949529556
+  },
+  {
+   "k": "1-11.1",
+   "innings": 1,
+   "over": 11.1,
+   "txt": "Axar Patel to Dasun Shanaka, 1 run, to long-off",
+   "bat": "Dasun Shanaka",
+   "bowl": "Axar Patel",
+   "tags": [],
+   "ts": 1797949504214
+  },
+  {
    "k": "ov-10",
    "innings": 1,
    "over": 10.99,
@@ -146,6 +210,66 @@
    "kind": "over",
    "runs": 5,
    "ts": 1797949108518
+  },
+  {
+   "k": "1-10.6",
+   "innings": 1,
+   "over": 10.6,
+   "txt": "Abhishek Sharma to Lahiru Udara, no run, flat good length just outside leg, Lahiru Udara backs away to cut, misses, so close to the leg-stump.",
+   "bat": "Lahiru Udara",
+   "bowl": "Abhishek Sharma",
+   "tags": [],
+   "ts": 1797949450440
+  },
+  {
+   "k": "1-10.5",
+   "innings": 1,
+   "over": 10.5,
+   "txt": "Abhishek Sharma to Dasun Shanaka, 1 run, pushed through flat on leg-stump, Dasun Shanaka goes on the back foot and punches to long-on",
+   "bat": "Dasun Shanaka",
+   "bowl": "Abhishek Sharma",
+   "tags": [],
+   "ts": 1797949428805
+  },
+  {
+   "k": "1-10.4",
+   "innings": 1,
+   "over": 10.4,
+   "txt": "Abhishek Sharma to Dasun Shanaka, no run, tossed up full on middle, Dasun Shanaka gets forward to drive, the thick outside edge rolls to short third man",
+   "bat": "Dasun Shanaka",
+   "bowl": "Abhishek Sharma",
+   "tags": [],
+   "ts": 1797949408674
+  },
+  {
+   "k": "1-10.3",
+   "innings": 1,
+   "over": 10.3,
+   "txt": "Abhishek Sharma to Lahiru Udara, 1 run, flat good length on middle, Lahiru Udara goes on the back foot and punches to long-on",
+   "bat": "Lahiru Udara",
+   "bowl": "Abhishek Sharma",
+   "tags": [],
+   "ts": 1797949382652
+  },
+  {
+   "k": "1-10.2",
+   "innings": 1,
+   "over": 10.2,
+   "txt": "Abhishek Sharma to Dasun Shanaka, 1 run, good length on middle, Dasun Shanaka and punches to long-on",
+   "bat": "Dasun Shanaka",
+   "bowl": "Abhishek Sharma",
+   "tags": [],
+   "ts": 1797949360495
+  },
+  {
+   "k": "1-10.1",
+   "innings": 1,
+   "over": 10.1,
+   "txt": "Abhishek Sharma to Lahiru Udara, 1 run, good length on middle, Lahiru Udara goes on the back foot and tucks it to deep mid-wicket",
+   "bat": "Lahiru Udara",
+   "bowl": "Abhishek Sharma",
+   "tags": [],
+   "ts": 1797949331353
   },
   {
    "k": "ov-9",
@@ -445,10 +569,10 @@
   {
    "team": "Sri Lanka",
    "short": "SL",
-   "runs": 99,
+   "runs": 111,
    "wickets": 3,
-   "overs": 10,
-   "rr": 9.9,
+   "overs": 11.5,
+   "rr": 9.38,
    "batting": [
     {
      "name": "Pathum Nissanka",
@@ -462,11 +586,11 @@
     {
      "name": "Lahiru Udara",
      "out": "batting",
-     "runs": 38,
-     "balls": 23,
+     "runs": 42,
+     "balls": 28,
      "fours": 6,
      "sixes": 0,
-     "sr": 165.22
+     "sr": 150
     },
     {
      "name": "Kusal Mendis",
@@ -489,11 +613,11 @@
     {
      "name": "Dasun Shanaka",
      "out": "batting",
-     "runs": 1,
-     "balls": 4,
-     "fours": 0,
+     "runs": 9,
+     "balls": 10,
+     "fours": 1,
      "sixes": 0,
-     "sr": 25
+     "sr": 90
     }
    ],
    "bowling": [
@@ -507,11 +631,11 @@
     },
     {
      "name": "Axar Patel",
-     "overs": 2,
+     "overs": 2.5,
      "maidens": 0,
-     "runs": 15,
+     "runs": 23,
      "wickets": 2,
-     "econ": 7.5
+     "econ": 8.1
     },
     {
      "name": "Varun Chakaravarthy",
@@ -544,6 +668,14 @@
      "runs": 15,
      "wickets": 1,
      "econ": 15
+    },
+    {
+     "name": "Abhishek Sharma",
+     "overs": 1,
+     "maidens": 0,
+     "runs": 4,
+     "wickets": 0,
+     "econ": 4
     }
    ],
    "fow": [

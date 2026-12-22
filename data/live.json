@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-22T19:54:10+05:30",
- "generated_ist": "22 Dec, 07:54 PM IST",
+ "generated": "2026-12-22T19:57:19+05:30",
+ "generated_ist": "22 Dec, 07:57 PM IST",
  "match": {
   "id": "169761",
   "label": "INDW vs RSAW",
@@ -70,6 +70,18 @@
    "ts": 1797948523786
   },
   {
+   "k": "ov-37",
+   "innings": 1,
+   "over": 37.99,
+   "txt": "Over 37 — 0 4 1 1 1 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 7,
+   "ts": 1797949474145
+  },
+  {
    "k": "ov-36",
    "innings": 1,
    "over": 36.99,
@@ -80,6 +92,26 @@
    "kind": "over",
    "runs": 8,
    "ts": 1797949308273
+  },
+  {
+   "k": "1-36.6",
+   "innings": 1,
+   "over": 36.6,
+   "txt": "Sune Luus to Shafali Verma, no run",
+   "bat": "Shafali Verma",
+   "bowl": "Sune Luus",
+   "tags": [],
+   "ts": 1797949474143
+  },
+  {
+   "k": "1-36.5",
+   "innings": 1,
+   "over": 36.5,
+   "txt": "Sune Luus to Smriti Mandhana, 1 run, tossed up on off, Smriti advances and drives to long-off",
+   "bat": "Smriti Mandhana",
+   "bowl": "Sune Luus",
+   "tags": [],
+   "ts": 1797949455271
   },
   {
    "k": "1-36.4",
@@ -483,10 +515,10 @@
   {
    "team": "India Women",
    "short": "INDW",
-   "runs": 242,
+   "runs": 247,
    "wickets": 1,
-   "overs": 36.2,
-   "rr": 6.66,
+   "overs": 37.2,
+   "rr": 6.62,
    "batting": [
     {
      "name": "Pratika Rawal",
@@ -500,20 +532,20 @@
     {
      "name": "Smriti Mandhana",
      "out": "batting",
-     "runs": 120,
-     "balls": 105,
+     "runs": 123,
+     "balls": 108,
      "fours": 12,
      "sixes": 2,
-     "sr": 114.29
+     "sr": 113.89
     },
     {
      "name": "Shafali Verma",
      "out": "batting",
-     "runs": 98,
-     "balls": 98,
+     "runs": 100,
+     "balls": 101,
      "fours": 8,
      "sixes": 4,
-     "sr": 100
+     "sr": 99.01
     }
    ],
    "bowling": [
@@ -559,11 +591,11 @@
     },
     {
      "name": "Tumi Sekhukhune",
-     "overs": 3,
+     "overs": 3.2,
      "maidens": 0,
-     "runs": 28,
+     "runs": 30,
      "wickets": 0,
-     "econ": 9.3
+     "econ": 9
     },
     {
      "name": "Annerie Dercksen",
@@ -575,11 +607,11 @@
     },
     {
      "name": "Sune Luus",
-     "overs": 3.2,
+     "overs": 4,
      "maidens": 0,
-     "runs": 23,
+     "runs": 26,
      "wickets": 0,
-     "econ": 6.9
+     "econ": 6.5
     }
    ],
    "fow": [

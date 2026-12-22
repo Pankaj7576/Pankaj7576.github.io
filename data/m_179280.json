@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-22T19:54:09+05:30",
- "generated_ist": "22 Dec, 07:54 PM IST",
+ "generated": "2026-12-22T19:57:16+05:30",
+ "generated_ist": "22 Dec, 07:57 PM IST",
  "match": {
   "id": "179280",
   "label": "CSL vs PGF",
@@ -8,8 +8,8 @@
   "series": "Indian Softball Cricket League 2026",
   "venue": "Acharya Stadium",
   "city": "Bengaluru",
-  "state": "In Progress",
-  "status": "Coral Strikers Lakshadweep opt to bat",
+  "state": "Innings Break",
+  "status": "Innings Break",
   "start": "7:00 PM",
   "day": "2026-12-22",
   "toss": {
@@ -17,7 +17,7 @@
    "tossWinnerName": "Coral Strikers Lakshadweep",
    "decision": "Batting"
   },
-  "result": "",
+  "result": "Innings Break",
   "team1": "Punjab Golden Fighters",
   "team2": "Coral Strikers Lakshadweep",
   "team1s": "PGF",
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1797949608460",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Innings Break- Coral Strikers Lakshadweep 55-7(9)",
+   "bat": "CSL",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797949608460
+  },
   {
    "k": "t-1797949280055",
    "innings": 1,
@@ -180,6 +191,18 @@
    "ts": 1797948242355
   },
   {
+   "k": "ov-9",
+   "innings": 1,
+   "over": 9.99,
+   "txt": "Over 9 — 1 W 2 0 2 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 5,
+   "ts": 1797949384896
+  },
+  {
    "k": "ov-8",
    "innings": 1,
    "over": 8.99,
@@ -190,6 +213,36 @@
    "kind": "over",
    "runs": 8,
    "ts": 1797948941203
+  },
+  {
+   "k": "1-8.6",
+   "innings": 1,
+   "over": 8.6,
+   "txt": "Jashandeep Singh to Mohammed Shuaib, no run",
+   "bat": "Mohammed Shuaib",
+   "bowl": "Jashandeep Singh",
+   "tags": [],
+   "ts": 1797949384894
+  },
+  {
+   "k": "1-8.5",
+   "innings": 1,
+   "over": 8.5,
+   "txt": "Jashandeep Singh to Mohammed Shuaib, 2 runs",
+   "bat": "Mohammed Shuaib",
+   "bowl": "Jashandeep Singh",
+   "tags": [],
+   "ts": 1797949363174
+  },
+  {
+   "k": "1-8.4",
+   "innings": 1,
+   "over": 8.4,
+   "txt": "Jashandeep Singh to Mohammed Shuaib, no run",
+   "bat": "Mohammed Shuaib",
+   "bowl": "Jashandeep Singh",
+   "tags": [],
+   "ts": 1797949330609
   },
   {
    "k": "1-8.3",
