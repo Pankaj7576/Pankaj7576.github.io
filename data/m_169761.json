@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-22T21:54:11+05:30",
- "generated_ist": "22 Dec, 09:54 PM IST",
+ "generated": "2026-12-22T21:57:08+05:30",
+ "generated_ist": "22 Dec, 09:57 PM IST",
  "match": {
   "id": "169761",
   "label": "INDW vs RSAW",
@@ -9,7 +9,7 @@
   "venue": "Mangaung Oval",
   "city": "Bloemfontein",
   "state": "In Progress",
-  "status": "South Africa Women need 343 runs",
+  "status": "South Africa Women need 337 runs",
   "start": "5:30 PM",
   "day": "2026-12-22",
   "toss": {
@@ -146,6 +146,48 @@
    "kind": "over",
    "runs": 1,
    "ts": 1797956490152
+  },
+  {
+   "k": "2-6.4",
+   "innings": 2,
+   "over": 6.4,
+   "txt": "Sayali Satghare to Bosch, no run",
+   "bat": "Anneke Bosch",
+   "bowl": "Sayali Satghare",
+   "tags": [],
+   "ts": 1797956681850
+  },
+  {
+   "k": "2-6.3",
+   "innings": 2,
+   "over": 6.3,
+   "txt": "Sayali Satghare to Bosch, no run, length ball outside off, Bosch opens the bat face and pushes the drive to backward point",
+   "bat": "Anneke Bosch",
+   "bowl": "Sayali Satghare",
+   "tags": [],
+   "ts": 1797956644606
+  },
+  {
+   "k": "2-6.2",
+   "innings": 2,
+   "over": 6.2,
+   "txt": "Sayali Satghare to Bosch, 2 runs, misfield! Bosch goes after the width and slaps the drive to the right of backward point where the fielder allows the ball to slip through her palm. Sweeper tidies up and keeps it down to a couple",
+   "bat": "Anneke Bosch",
+   "bowl": "Sayali Satghare",
+   "tags": [],
+   "ts": 1797956597822
+  },
+  {
+   "k": "2-6.1",
+   "innings": 2,
+   "over": 6.1,
+   "txt": "Sayali Satghare to Bosch, FOUR, to long-off",
+   "bat": "Anneke Bosch",
+   "bowl": "Sayali Satghare",
+   "tags": [
+    "4"
+   ],
+   "ts": 1797956552555
   },
   {
    "k": "ov-5",
@@ -996,10 +1038,10 @@
   {
    "team": "South Africa Women",
    "short": "RSAW",
-   "runs": 36,
+   "runs": 40,
    "wickets": 1,
-   "overs": 6,
-   "rr": 6,
+   "overs": 6.1,
+   "rr": 6.49,
    "batting": [
     {
      "name": "Laura Wolvaardt",
@@ -1022,21 +1064,21 @@
     {
      "name": "Anneke Bosch",
      "out": "batting",
-     "runs": 5,
-     "balls": 14,
-     "fours": 0,
+     "runs": 9,
+     "balls": 15,
+     "fours": 1,
      "sixes": 0,
-     "sr": 35.71
+     "sr": 60
     }
    ],
    "bowling": [
     {
      "name": "Sayali Satghare",
-     "overs": 3,
+     "overs": 3.1,
      "maidens": 0,
-     "runs": 18,
+     "runs": 22,
      "wickets": 0,
-     "econ": 6
+     "econ": 6.9
     },
     {
      "name": "Jintimani Kalita",

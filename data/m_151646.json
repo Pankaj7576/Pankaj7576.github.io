@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-22T21:54:09+05:30",
- "generated_ist": "22 Dec, 09:54 PM IST",
+ "generated": "2026-12-22T21:57:06+05:30",
+ "generated_ist": "22 Dec, 09:57 PM IST",
  "match": {
   "id": "151646",
   "label": "SL vs IND",
@@ -9,7 +9,7 @@
   "venue": "Niranjan Shah Stadium, Khandheri",
   "city": "Rajkot",
   "state": "In Progress",
-  "status": "India need 30 runs in 44 balls",
+  "status": "India need 27 runs in 40 balls",
   "start": "7:00 PM",
   "day": "2026-12-22",
   "toss": {
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1797956551292",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Nuwan Thushara [2.0-0-22-0] is back into the attack",
+   "bat": "Naman Dhir",
+   "bowl": "Nuwan Thushara",
+   "tags": [],
+   "kind": "text",
+   "ts": 1797956551292
+  },
   {
    "k": "t-1797956359544",
    "innings": 2,
@@ -432,6 +443,36 @@
    "kind": "over",
    "runs": 5,
    "ts": 1797956510119
+  },
+  {
+   "k": "2-13.3",
+   "innings": 2,
+   "over": 13.3,
+   "txt": "Nuwan Thushara to Tilak Varma, 1 run, 116.9ks off-pace delivery, Tilak guides it behind square on the leg-side.",
+   "bat": "Tilak Varma",
+   "bowl": "Nuwan Thushara",
+   "tags": [],
+   "ts": 1797956671518
+  },
+  {
+   "k": "2-13.2",
+   "innings": 2,
+   "over": 13.2,
+   "txt": "Nuwan Thushara to Tilak Varma, no run, strays down leg, Tilak moves inside the line and misses the glance. Once again umpire Rohan Pandit doesn't reckon it is a wide. Tilak did move there",
+   "bat": "Tilak Varma",
+   "bowl": "Nuwan Thushara",
+   "tags": [],
+   "ts": 1797956635778
+  },
+  {
+   "k": "2-13.1",
+   "innings": 2,
+   "over": 13.1,
+   "txt": "Nuwan Thushara to Naman Dhir, 1 run, 117.8ks slower short of length delivery, Dhir helps it along to fine leg",
+   "bat": "Naman Dhir",
+   "bowl": "Nuwan Thushara",
+   "tags": [],
+   "ts": 1797956589018
   },
   {
    "k": "ov-12",
@@ -852,50 +893,6 @@
     "4"
    ],
    "ts": 1797954754784
-  },
-  {
-   "k": "2-7.2",
-   "innings": 2,
-   "over": 7.2,
-   "txt": "Eshan Malinga to Ishan Kishan, 2 runs, to deep mid-wicket, the partnership between Ishan Kishan and Abhishek Sharma is now",
-   "bat": "Ishan Kishan",
-   "bowl": "Eshan Malinga",
-   "tags": [],
-   "ts": 1797954716529
-  },
-  {
-   "k": "2-7.1",
-   "innings": 2,
-   "over": 7.1,
-   "txt": "Eshan Malinga to Ishan Kishan, FOUR, through the diving mid-off fielder.",
-   "bat": "Ishan Kishan",
-   "bowl": "Eshan Malinga",
-   "tags": [
-    "4"
-   ],
-   "ts": 1797954645579
-  },
-  {
-   "k": "ov-6",
-   "innings": 2,
-   "over": 6.99,
-   "txt": "Over 6 — 0 4 0 6 0 4",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 14,
-   "ts": 1797954354961
-  },
-  {
-   "k": "2-6.6",
-   "innings": 2,
-   "over": 6.6,
-   "txt": "Maheesh Theekshana to Abhishek Sharma, no run",
-   "bat": "Abhishek Sharma",
-   "bowl": "Maheesh Theekshana",
-   "tags": [],
-   "ts": 1797954576728
   }
  ],
  "posts": [],
@@ -1112,10 +1109,10 @@
   {
    "team": "India",
    "short": "IND",
-   "runs": 139,
+   "runs": 142,
    "wickets": 4,
-   "overs": 12.4,
-   "rr": 10.97,
+   "overs": 13.2,
+   "rr": 10.65,
    "batting": [
     {
      "name": "Vaibhav Sooryavanshi",
@@ -1156,17 +1153,17 @@
     {
      "name": "Tilak Varma",
      "out": "batting",
-     "runs": 15,
-     "balls": 17,
+     "runs": 16,
+     "balls": 19,
      "fours": 0,
      "sixes": 0,
-     "sr": 88.24
+     "sr": 84.21
     },
     {
      "name": "Naman Dhir",
      "out": "batting",
-     "runs": 6,
-     "balls": 6,
+     "runs": 8,
+     "balls": 8,
      "fours": 0,
      "sixes": 0,
      "sr": 100
@@ -1175,11 +1172,11 @@
    "bowling": [
     {
      "name": "Nuwan Thushara",
-     "overs": 2,
+     "overs": 2.2,
      "maidens": 0,
-     "runs": 22,
+     "runs": 23,
      "wickets": 0,
-     "econ": 11
+     "econ": 9.9
     },
     {
      "name": "Maheesh Theekshana",
@@ -1191,11 +1188,11 @@
     },
     {
      "name": "Tharindu Ratnayake",
-     "overs": 3.4,
+     "overs": 4,
      "maidens": 0,
-     "runs": 34,
+     "runs": 36,
      "wickets": 2,
-     "econ": 9.3
+     "econ": 9
     },
     {
      "name": "Eshan Malinga",
