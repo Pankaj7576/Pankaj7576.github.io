@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-23T17:39:07+05:30",
- "generated_ist": "23 Dec, 05:39 PM IST",
+ "generated": "2026-12-23T17:42:06+05:30",
+ "generated_ist": "23 Dec, 05:42 PM IST",
  "match": {
   "id": "179293",
   "label": "PGF vs RCBNG",
@@ -36,6 +36,28 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798027766730",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Druva, right-arm fast, comes into the attack",
+   "bat": "Abdur Rehman",
+   "bowl": "Druva",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798027766730
+  },
+  {
+   "k": "t-1798027707233",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Sahil Sharma, right handed bat, comes to the crease",
+   "bat": "Abdur Rehman",
+   "bowl": "GM Atharva",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798027707233
+  },
   {
    "k": "t-1798027641761",
    "innings": 1,
@@ -395,19 +417,19 @@
   {
    "team": "Punjab Golden Fighters",
    "short": "PGF",
-   "runs": 33,
-   "wickets": 2,
-   "overs": 3,
-   "rr": 11,
+   "runs": 25,
+   "wickets": 1,
+   "overs": 1.5,
+   "rr": 13.64,
    "batting": [
     {
      "name": "Abdur Rehman",
      "out": "batting",
-     "runs": 27,
-     "balls": 10,
-     "fours": 4,
+     "runs": 21,
+     "balls": 7,
+     "fours": 3,
      "sixes": 1,
-     "sr": 270
+     "sr": 300
     },
     {
      "name": "Ravinder Kumar",
@@ -420,30 +442,30 @@
     },
     {
      "name": "Mohit Singh",
-     "out": "lbw b Krishna MV",
-     "runs": 6,
-     "balls": 6,
+     "out": "batting",
+     "runs": 4,
+     "balls": 2,
      "fours": 1,
      "sixes": 0,
-     "sr": 100
+     "sr": 200
     }
    ],
    "bowling": [
     {
      "name": "Krishna MV",
-     "overs": 2,
+     "overs": 1,
      "maidens": 0,
-     "runs": 11,
-     "wickets": 2,
-     "econ": 5.5
+     "runs": 7,
+     "wickets": 1,
+     "econ": 7
     },
     {
      "name": "GM Atharva",
-     "overs": 1,
+     "overs": 0.5,
      "maidens": 0,
-     "runs": 22,
+     "runs": 18,
      "wickets": 0,
-     "econ": 22
+     "econ": 21.6
     }
    ],
    "fow": [
@@ -452,12 +474,6 @@
      "over": 0.4,
      "runs": 3,
      "n": 1
-    },
-    {
-     "name": "Mohit Singh",
-     "over": 2.6,
-     "runs": 33,
-     "n": 2
     }
    ],
    "extras": {
