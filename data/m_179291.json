@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-23T16:51:05+05:30",
- "generated_ist": "23 Dec, 04:51 PM IST",
+ "generated": "2026-12-23T16:54:05+05:30",
+ "generated_ist": "23 Dec, 04:54 PM IST",
  "match": {
   "id": "179291",
   "label": "JHV vs MPMR",
@@ -9,7 +9,7 @@
   "venue": "Acharya Stadium",
   "city": "Bengaluru",
   "state": "In Progress",
-  "status": "MP Malwa Royals need 25 runs in 12 balls",
+  "status": "MP Malwa Royals need 23 runs in 11 balls",
   "start": "3:00 PM",
   "day": "2026-12-23",
   "toss": {
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798024747307",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Vivek Khalkho [1.0-0-11-0] is back into the attack",
+   "bat": "Himanshu Tailor",
+   "bowl": "Vivek Khalkho",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798024747307
+  },
   {
    "k": "t-1798024640247",
    "innings": 2,
@@ -124,6 +135,48 @@
    "kind": "over",
    "runs": 9,
    "ts": 1798024675759
+  },
+  {
+   "k": "2-7.4",
+   "innings": 2,
+   "over": 7.4,
+   "txt": "Vivek Khalkho to Himanshu Tailor, FOUR",
+   "bat": "Himanshu Tailor",
+   "bowl": "Vivek Khalkho",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798024892286
+  },
+  {
+   "k": "2-7.3",
+   "innings": 2,
+   "over": 7.3,
+   "txt": "Vivek Khalkho to Himanshu Tailor, no run",
+   "bat": "Himanshu Tailor",
+   "bowl": "Vivek Khalkho",
+   "tags": [],
+   "ts": 1798024864775
+  },
+  {
+   "k": "2-7.2",
+   "innings": 2,
+   "over": 7.2,
+   "txt": "Vivek Khalkho to Jitendra Kumar Jaiswal, 1 run",
+   "bat": "Jitendra Kumar Jaiswal",
+   "bowl": "Vivek Khalkho",
+   "tags": [],
+   "ts": 1798024828975
+  },
+  {
+   "k": "2-7.1",
+   "innings": 2,
+   "over": 7.1,
+   "txt": "Vivek Khalkho to Himanshu Tailor, 1 run",
+   "bat": "Himanshu Tailor",
+   "bowl": "Vivek Khalkho",
+   "tags": [],
+   "ts": 1798024800613
   },
   {
    "k": "ov-6",
@@ -445,10 +498,10 @@
   {
    "team": "MP Malwa Royals",
    "short": "MPMR",
-   "runs": 76,
+   "runs": 78,
    "wickets": 4,
-   "overs": 7,
-   "rr": 10.86,
+   "overs": 7.1,
+   "rr": 10.88,
    "batting": [
     {
      "name": "Wasif Ahmed Shah",
@@ -471,11 +524,11 @@
     {
      "name": "Himanshu Tailor",
      "out": "batting",
-     "runs": 40,
-     "balls": 16,
+     "runs": 41,
+     "balls": 17,
      "fours": 2,
      "sixes": 4,
-     "sr": 250
+     "sr": 241.18
     },
     {
      "name": "Shubham Singh",
@@ -524,11 +577,11 @@
     },
     {
      "name": "Vivek Khalkho",
-     "overs": 1,
+     "overs": 1.1,
      "maidens": 0,
-     "runs": 11,
+     "runs": 13,
      "wickets": 0,
-     "econ": 11
+     "econ": 11.1
     },
     {
      "name": "Rahul Nath Sahi",
@@ -570,8 +623,8 @@
     "legByes": 1,
     "noBalls": 0,
     "penalty": 0,
-    "total": 2,
-    "wides": 1
+    "total": 3,
+    "wides": 2
    },
    "batting_team": true,
    "id": 3920
