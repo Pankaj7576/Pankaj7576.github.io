@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-23T18:03:10+05:30",
- "generated_ist": "23 Dec, 06:03 PM IST",
+ "generated": "2026-12-23T18:06:16+05:30",
+ "generated_ist": "23 Dec, 06:06 PM IST",
  "match": {
   "id": "179293",
   "label": "PGF vs RCBNG",
@@ -36,6 +36,50 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798029277921",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Balwinder Singh, right handed bat, comes to the crease",
+   "bat": "Balwinder Singh",
+   "bowl": "Manjunath",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798029277921
+  },
+  {
+   "k": "t-1798029234516",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Manjunath to Davinder Singh, THATS OUT!! Caught!!",
+   "bat": "Davinder Singh",
+   "bowl": "Manjunath",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798029234516
+  },
+  {
+   "k": "t-1798029138857",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Davinder Singh, right handed bat, comes to the crease",
+   "bat": "Davinder Singh",
+   "bowl": "Manjunath",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798029138857
+  },
+  {
+   "k": "t-1798029124005",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Manjunath to Gurjot Singh, THATS OUT!! Caught!!",
+   "bat": "Gurjot Singh",
+   "bowl": "Manjunath",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798029124005
+  },
   {
    "k": "t-1798028947435",
    "innings": 1,
@@ -300,6 +344,40 @@
    "kind": "over",
    "runs": 5,
    "ts": 1798029027359
+  },
+  {
+   "k": "1-7.3",
+   "innings": 1,
+   "over": 7.3,
+   "txt": "Manjunath to Davinder Singh, out Caught by Druva!! Davinder Singh c Druva b Manjunath 0(2)",
+   "bat": "Davinder Singh",
+   "bowl": "Manjunath",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798029235890
+  },
+  {
+   "k": "1-7.2",
+   "innings": 1,
+   "over": 7.2,
+   "txt": "Manjunath to Davinder Singh, no run",
+   "bat": "Davinder Singh",
+   "bowl": "Manjunath",
+   "tags": [],
+   "ts": 1798029194754
+  },
+  {
+   "k": "1-7.1",
+   "innings": 1,
+   "over": 7.1,
+   "txt": "Manjunath to Gurjot Singh, out Caught by Pruthvi!! Gurjot Singh c Pruthvi b Manjunath 1(3)",
+   "bat": "Gurjot Singh",
+   "bowl": "Manjunath",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798029125181
   },
   {
    "k": "ov-6",
@@ -838,9 +916,9 @@
    "team": "Punjab Golden Fighters",
    "short": "PGF",
    "runs": 70,
-   "wickets": 6,
-   "overs": 6.5,
-   "rr": 10.24,
+   "wickets": 8,
+   "overs": 7.3,
+   "rr": 9.33,
    "batting": [
     {
      "name": "Abdur Rehman",
@@ -900,19 +978,37 @@
      "name": "Jashandeep Singh",
      "out": "batting",
      "runs": 0,
-     "balls": 0,
+     "balls": 1,
      "fours": 0,
      "sixes": 0,
      "sr": 0
     },
     {
      "name": "Gurjot Singh",
-     "out": "batting",
+     "out": "c Pruthvi b Manjunath",
      "runs": 1,
+     "balls": 3,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 33.33
+    },
+    {
+     "name": "Davinder Singh",
+     "out": "c Druva b Manjunath",
+     "runs": 0,
      "balls": 2,
      "fours": 0,
      "sixes": 0,
-     "sr": 50
+     "sr": 0
+    },
+    {
+     "name": "Balwinder Singh",
+     "out": "batting",
+     "runs": 0,
+     "balls": 0,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 0
     }
    ],
    "bowling": [
@@ -942,19 +1038,19 @@
     },
     {
      "name": "Manjunath",
-     "overs": 1,
+     "overs": 1.3,
      "maidens": 0,
      "runs": 13,
-     "wickets": 1,
-     "econ": 13
+     "wickets": 3,
+     "econ": 8.7
     },
     {
      "name": "C Riteesh",
-     "overs": 0.5,
+     "overs": 1,
      "maidens": 0,
      "runs": 5,
      "wickets": 1,
-     "econ": 6
+     "econ": 5
     }
    ],
    "fow": [
@@ -993,6 +1089,18 @@
      "over": 6.3,
      "runs": 69,
      "n": 6
+    },
+    {
+     "name": "Gurjot Singh",
+     "over": 7.1,
+     "runs": 70,
+     "n": 7
+    },
+    {
+     "name": "Davinder Singh",
+     "over": 7.3,
+     "runs": 70,
+     "n": 8
     }
    ],
    "extras": {
