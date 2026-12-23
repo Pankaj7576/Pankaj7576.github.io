@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-23T15:45:07+05:30",
- "generated_ist": "23 Dec, 03:45 PM IST",
+ "generated": "2026-12-23T15:48:06+05:30",
+ "generated_ist": "23 Dec, 03:48 PM IST",
  "match": {
   "id": "179291",
   "label": "JHV vs MPMR",
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798020846194",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Ajay Parmar [1.0-0-7-1] is back into the attack",
+   "bat": "Vineet Kumar Tanti",
+   "bowl": "Ajay Parmar",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798020846194
+  },
   {
    "k": "t-1798020457271",
    "innings": 1,
@@ -322,6 +333,50 @@
    "kind": "over",
    "runs": 20,
    "ts": 1798020745418
+  },
+  {
+   "k": "1-7.4",
+   "innings": 1,
+   "over": 7.4,
+   "txt": "Ajay Parmar to Vineet Kumar Tanti, SIX",
+   "bat": "Vineet Kumar Tanti",
+   "bowl": "Ajay Parmar",
+   "tags": [
+    "6"
+   ],
+   "ts": 1798020945091
+  },
+  {
+   "k": "1-7.3",
+   "innings": 1,
+   "over": 7.3,
+   "txt": "Ajay Parmar to Vineet Kumar Tanti, no run",
+   "bat": "Vineet Kumar Tanti",
+   "bowl": "Ajay Parmar",
+   "tags": [],
+   "ts": 1798020910890
+  },
+  {
+   "k": "1-7.2",
+   "innings": 1,
+   "over": 7.2,
+   "txt": "Ajay Parmar to Vineet Kumar Tanti, FOUR",
+   "bat": "Vineet Kumar Tanti",
+   "bowl": "Ajay Parmar",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798020855679
+  },
+  {
+   "k": "1-7.1",
+   "innings": 1,
+   "over": 7.1,
+   "txt": "Ajay Parmar to Vineet Kumar Tanti, no run",
+   "bat": "Vineet Kumar Tanti",
+   "bowl": "Ajay Parmar",
+   "tags": [],
+   "ts": 1798020847098
   },
   {
    "k": "ov-6",
@@ -849,10 +904,10 @@
   {
    "team": "Jharkhand Vanguard",
    "short": "JHV",
-   "runs": 67,
+   "runs": 51,
    "wickets": 5,
-   "overs": 7,
-   "rr": 9.57,
+   "overs": 6.1,
+   "rr": 8.27,
    "batting": [
     {
      "name": "Panchanand Kumar Singh",
@@ -902,20 +957,20 @@
     {
      "name": "Pramod Tuddu",
      "out": "batting",
-     "runs": 20,
-     "balls": 9,
-     "fours": 2,
-     "sixes": 1,
-     "sr": 222.22
+     "runs": 5,
+     "balls": 5,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 100
     },
     {
      "name": "Vineet Kumar Tanti",
      "out": "batting",
-     "runs": 10,
-     "balls": 4,
+     "runs": 9,
+     "balls": 3,
      "fours": 0,
      "sixes": 1,
-     "sr": 250
+     "sr": 300
     }
    ],
    "bowling": [
@@ -929,11 +984,11 @@
     },
     {
      "name": "Rakshak Tyagi",
-     "overs": 2,
+     "overs": 1.1,
      "maidens": 0,
-     "runs": 33,
+     "runs": 17,
      "wickets": 0,
-     "econ": 16.5
+     "econ": 14.6
     },
     {
      "name": "Rahul Choungad",
