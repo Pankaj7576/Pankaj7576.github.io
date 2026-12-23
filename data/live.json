@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-23T17:03:09+05:30",
- "generated_ist": "23 Dec, 05:03 PM IST",
+ "generated": "2026-12-23T17:06:09+05:30",
+ "generated_ist": "23 Dec, 05:06 PM IST",
  "match": {
   "id": "179291",
   "label": "JHV vs MPMR",
@@ -9,7 +9,7 @@
   "venue": "Acharya Stadium",
   "city": "Bengaluru",
   "state": "In Progress",
-  "status": "MP Malwa Royals need 16 runs in 4 balls",
+  "status": "Jharkhand Vanguard won by 14 runs",
   "start": "3:00 PM",
   "day": "2026-12-23",
   "toss": {
@@ -36,6 +36,39 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798025516447",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "17:01 Local Time, 11:31 GMT, 17:01 IST: Result- Jharkhand Vanguard won by 14 runs",
+   "bat": "MPMR",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798025516447
+  },
+  {
+   "k": "t-1798025492793",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Rahul Choungad, right handed bat, comes to the crease",
+   "bat": "Rahul Choungad",
+   "bowl": "Tushar Karan",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798025492793
+  },
+  {
+   "k": "t-1798025483659",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Tushar Karan to Himanshu Tailor, THATS OUT!! Run Out!!",
+   "bat": "Himanshu Tailor",
+   "bowl": "Tushar Karan",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798025483659
+  },
   {
    "k": "t-1798025312324",
    "innings": 2,
@@ -158,6 +191,18 @@
    "ts": 1798023848341
   },
   {
+   "k": "ov-9",
+   "innings": 2,
+   "over": 9.99,
+   "txt": "Over 9 — Wd 1 1 0 4 1 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 8,
+   "ts": 1798025513787
+  },
+  {
    "k": "ov-8",
    "innings": 2,
    "over": 8.99,
@@ -168,6 +213,28 @@
    "kind": "over",
    "runs": 8,
    "ts": 1798025163960
+  },
+  {
+   "k": "2-8.6",
+   "innings": 2,
+   "over": 8.6,
+   "txt": "Tushar Karan to Rahul Choungad, no run",
+   "bat": "Rahul Choungad",
+   "bowl": "Tushar Karan",
+   "tags": [],
+   "ts": 1798025513785
+  },
+  {
+   "k": "2-8.5",
+   "innings": 2,
+   "over": 8.5,
+   "txt": "Tushar Karan to Himanshu Tailor, out Himanshu Tailor Run Out!! 1 run completed Himanshu Tailor run out (Pramod Tuddu/Sandeep Kumar Yadav) 48(26) [4s-3 6s-4]",
+   "bat": "Himanshu Tailor",
+   "bowl": "Tushar Karan",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798025484339
   },
   {
    "k": "2-8.4",
