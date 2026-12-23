@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-23T17:00:05+05:30",
- "generated_ist": "23 Dec, 05:00 PM IST",
+ "generated": "2026-12-23T17:03:09+05:30",
+ "generated_ist": "23 Dec, 05:03 PM IST",
  "match": {
   "id": "179291",
   "label": "JHV vs MPMR",
@@ -9,7 +9,7 @@
   "venue": "Acharya Stadium",
   "city": "Bengaluru",
   "state": "In Progress",
-  "status": "MP Malwa Royals need 17 runs in 5 balls",
+  "status": "MP Malwa Royals need 16 runs in 4 balls",
   "start": "3:00 PM",
   "day": "2026-12-23",
   "toss": {
@@ -36,6 +36,28 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798025312324",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Shubham Patel, right handed bat, comes to the crease",
+   "bat": "Himanshu Tailor",
+   "bowl": "Tushar Karan",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798025312324
+  },
+  {
+   "k": "t-1798025302953",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Tushar Karan to Himanshu Tailor, THATS OUT!! Run Out!!",
+   "bat": "Himanshu Tailor",
+   "bowl": "Tushar Karan",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798025302953
+  },
   {
    "k": "t-1798025194067",
    "innings": 2,
@@ -146,6 +168,38 @@
    "kind": "over",
    "runs": 8,
    "ts": 1798025163960
+  },
+  {
+   "k": "2-8.4",
+   "innings": 2,
+   "over": 8.4,
+   "txt": "Tushar Karan to Himanshu Tailor, no run",
+   "bat": "Himanshu Tailor",
+   "bowl": "Tushar Karan",
+   "tags": [],
+   "ts": 1798025390577
+  },
+  {
+   "k": "2-8.3",
+   "innings": 2,
+   "over": 8.3,
+   "txt": "Tushar Karan to Himanshu Tailor, no run",
+   "bat": "Himanshu Tailor",
+   "bowl": "Tushar Karan",
+   "tags": [],
+   "ts": 1798025388216
+  },
+  {
+   "k": "2-8.2",
+   "innings": 2,
+   "over": 8.2,
+   "txt": "Tushar Karan to Himanshu Tailor, out Jitendra Kumar Jaiswal Run Out!! 1 run completed Jitendra Kumar Jaiswal run out (Krishn Kumar Dubey) 2(2)",
+   "bat": "Himanshu Tailor",
+   "bowl": "Tushar Karan",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798025303794
   },
   {
    "k": "2-8.1",
@@ -551,10 +605,10 @@
   {
    "team": "MP Malwa Royals",
    "short": "MPMR",
-   "runs": 84,
-   "wickets": 4,
-   "overs": 8.1,
-   "rr": 10.29,
+   "runs": 85,
+   "wickets": 5,
+   "overs": 8.4,
+   "rr": 9.81,
    "batting": [
     {
      "name": "Wasif Ahmed Shah",
@@ -577,11 +631,11 @@
     {
      "name": "Himanshu Tailor",
      "out": "batting",
-     "runs": 46,
-     "balls": 22,
+     "runs": 47,
+     "balls": 25,
      "fours": 3,
      "sixes": 4,
-     "sr": 209.09
+     "sr": 188
     },
     {
      "name": "Shubham Singh",
@@ -603,12 +657,21 @@
     },
     {
      "name": "Jitendra Kumar Jaiswal",
-     "out": "batting",
+     "out": "run out (Krishn Kumar Dubey)",
      "runs": 2,
      "balls": 2,
      "fours": 0,
      "sixes": 0,
      "sr": 100
+    },
+    {
+     "name": "Shubham Patel",
+     "out": "batting",
+     "runs": 0,
+     "balls": 0,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 0
     }
    ],
    "bowling": [
@@ -646,11 +709,11 @@
     },
     {
      "name": "Tushar Karan",
-     "overs": 0.1,
+     "overs": 0.4,
      "maidens": 0,
-     "runs": 0,
+     "runs": 1,
      "wickets": 0,
-     "econ": 0
+     "econ": 1.5
     }
    ],
    "fow": [
@@ -677,6 +740,12 @@
      "over": 6.4,
      "runs": 74,
      "n": 4
+    },
+    {
+     "name": "Jitendra Kumar Jaiswal",
+     "over": 8.2,
+     "runs": 85,
+     "n": 5
     }
    ],
    "extras": {
