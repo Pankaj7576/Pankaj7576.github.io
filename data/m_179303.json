@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-23T20:27:04+05:30",
- "generated_ist": "23 Dec, 08:27 PM IST",
+ "generated": "2026-12-23T20:30:07+05:30",
+ "generated_ist": "23 Dec, 08:30 PM IST",
  "match": {
   "id": "179303",
   "label": "HHNE vs CSL",
@@ -9,7 +9,7 @@
   "venue": "Acharya Stadium",
   "city": "Bengaluru",
   "state": "In Progress",
-  "status": "Coral Strikers Lakshadweep need 48 runs in 47 balls",
+  "status": "Coral Strikers Lakshadweep need 40 runs in 41 balls",
   "start": "7:00 PM",
   "day": "2026-12-23",
   "toss": {
@@ -125,6 +125,28 @@
    "ts": 1798036017849
   },
   {
+   "k": "ov-2",
+   "innings": 2,
+   "over": 2.99,
+   "txt": "Over 2 — 0 N2 P 0 Wd 2 0 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 11,
+   "ts": 1798037945286
+  },
+  {
+   "k": "2-2.1",
+   "innings": 2,
+   "over": 2.1,
+   "txt": "Omprakash Mahanta to Ali Akbar, no run",
+   "bat": "Ali Akbar",
+   "bowl": "Omprakash Mahanta",
+   "tags": [],
+   "ts": 1798037954373
+  },
+  {
    "k": "ov-1",
    "innings": 2,
    "over": 1.99,
@@ -135,6 +157,46 @@
    "kind": "over",
    "runs": 3,
    "ts": 1798037416794
+  },
+  {
+   "k": "2-1.6",
+   "innings": 2,
+   "over": 1.6,
+   "txt": "Srimanta Saikia to Sayyid Mohammed Junaid, no run",
+   "bat": "Sayyid Mohammed Junaid",
+   "bowl": "Srimanta Saikia",
+   "tags": [],
+   "ts": 1798037945284
+  },
+  {
+   "k": "2-1.5",
+   "innings": 2,
+   "over": 1.5,
+   "txt": "Srimanta Saikia to Sayyid Mohammed Junaid, no run",
+   "bat": "Sayyid Mohammed Junaid",
+   "bowl": "Srimanta Saikia",
+   "tags": [],
+   "ts": 1798037943062
+  },
+  {
+   "k": "2-1.4",
+   "innings": 2,
+   "over": 1.4,
+   "txt": "Srimanta Saikia to Sayyid Mohammed Junaid, 2 runs",
+   "bat": "Sayyid Mohammed Junaid",
+   "bowl": "Srimanta Saikia",
+   "tags": [],
+   "ts": 1798037930675
+  },
+  {
+   "k": "2-1.3",
+   "innings": 2,
+   "over": 1.3,
+   "txt": "Srimanta Saikia to Sayyid Mohammed Junaid, no run",
+   "bat": "Sayyid Mohammed Junaid",
+   "bowl": "Srimanta Saikia",
+   "tags": [],
+   "ts": 1798037826546
   },
   {
    "k": "2-1.2",
@@ -617,19 +679,19 @@
   {
    "team": "Coral Strikers Lakshadweep",
    "short": "CSL",
-   "runs": 6,
+   "runs": 14,
    "wickets": 0,
-   "overs": 1.1,
-   "rr": 5.14,
+   "overs": 1.4,
+   "rr": 8.4,
    "batting": [
     {
      "name": "Sayyid Mohammed Junaid",
      "out": "batting",
-     "runs": 4,
-     "balls": 4,
+     "runs": 6,
+     "balls": 7,
      "fours": 0,
      "sixes": 0,
-     "sr": 100
+     "sr": 85.71
     },
     {
      "name": "Ali Akbar",
@@ -652,11 +714,11 @@
     },
     {
      "name": "Srimanta Saikia",
-     "overs": 0.1,
+     "overs": 0.4,
      "maidens": 0,
-     "runs": 3,
+     "runs": 6,
      "wickets": 0,
-     "econ": 18
+     "econ": 9
     }
    ],
    "fow": [],
@@ -664,9 +726,9 @@
     "byes": 0,
     "legByes": 0,
     "noBalls": 1,
-    "penalty": 0,
-    "total": 1,
-    "wides": 0
+    "penalty": 5,
+    "total": 7,
+    "wides": 1
    },
    "batting_team": true,
    "id": 3910
