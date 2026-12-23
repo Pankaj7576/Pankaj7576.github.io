@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-23T20:39:09+05:30",
- "generated_ist": "23 Dec, 08:39 PM IST",
+ "generated": "2026-12-23T20:42:17+05:30",
+ "generated_ist": "23 Dec, 08:42 PM IST",
  "match": {
   "id": "179303",
   "label": "HHNE vs CSL",
@@ -9,7 +9,7 @@
   "venue": "Acharya Stadium",
   "city": "Bengaluru",
   "state": "In Progress",
-  "status": "Coral Strikers Lakshadweep need 30 runs in 33 balls",
+  "status": "Coral Strikers Lakshadweep need 27 runs in 30 balls",
   "start": "7:00 PM",
   "day": "2026-12-23",
   "toss": {
@@ -136,6 +136,18 @@
    "ts": 1798036017849
   },
   {
+   "k": "ov-4",
+   "innings": 2,
+   "over": 4.99,
+   "txt": "Over 4 — 1 1 0 1 1 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 5,
+   "ts": 1798038599378
+  },
+  {
    "k": "ov-3",
    "innings": 2,
    "over": 3.99,
@@ -146,6 +158,36 @@
    "kind": "over",
    "runs": 8,
    "ts": 1798038322183
+  },
+  {
+   "k": "2-3.6",
+   "innings": 2,
+   "over": 3.6,
+   "txt": "Ayan Khan to Ali Akbar, 1 run",
+   "bat": "Ali Akbar",
+   "bowl": "Ayan Khan",
+   "tags": [],
+   "ts": 1798038599376
+  },
+  {
+   "k": "2-3.5",
+   "innings": 2,
+   "over": 3.5,
+   "txt": "Ayan Khan to Sayyid Mohammed Junaid, 1 run",
+   "bat": "Sayyid Mohammed Junaid",
+   "bowl": "Ayan Khan",
+   "tags": [],
+   "ts": 1798038560777
+  },
+  {
+   "k": "2-3.4",
+   "innings": 2,
+   "over": 3.4,
+   "txt": "Ayan Khan to Ali Akbar, 1 run",
+   "bat": "Ali Akbar",
+   "bowl": "Ayan Khan",
+   "tags": [],
+   "ts": 1798038520399
   },
   {
    "k": "2-3.3",
@@ -784,28 +826,28 @@
   {
    "team": "Coral Strikers Lakshadweep",
    "short": "CSL",
-   "runs": 23,
+   "runs": 27,
    "wickets": 0,
-   "overs": 3.1,
-   "rr": 7.26,
+   "overs": 4,
+   "rr": 6.75,
    "batting": [
     {
      "name": "Sayyid Mohammed Junaid",
      "out": "batting",
-     "runs": 7,
-     "balls": 11,
+     "runs": 9,
+     "balls": 13,
      "fours": 0,
      "sixes": 0,
-     "sr": 63.64
+     "sr": 69.23
     },
     {
      "name": "Ali Akbar",
      "out": "batting",
-     "runs": 8,
-     "balls": 9,
+     "runs": 10,
+     "balls": 12,
      "fours": 1,
      "sixes": 0,
-     "sr": 88.89
+     "sr": 83.33
     }
    ],
    "bowling": [
@@ -827,11 +869,11 @@
     },
     {
      "name": "Ayan Khan",
-     "overs": 0.1,
+     "overs": 1,
      "maidens": 0,
-     "runs": 1,
+     "runs": 5,
      "wickets": 0,
-     "econ": 6
+     "econ": 5
     }
    ],
    "fow": [],
