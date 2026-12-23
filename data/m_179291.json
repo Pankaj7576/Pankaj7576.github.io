@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-23T15:48:06+05:30",
- "generated_ist": "23 Dec, 03:48 PM IST",
+ "generated": "2026-12-23T15:51:06+05:30",
+ "generated_ist": "23 Dec, 03:51 PM IST",
  "match": {
   "id": "179291",
   "label": "JHV vs MPMR",
@@ -36,6 +36,28 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798021142899",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Sandeep Kumar Yadav, right handed bat, comes to the crease",
+   "bat": "Sandeep Kumar Yadav",
+   "bowl": "Ajay Parmar",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798021142899
+  },
+  {
+   "k": "t-1798021094598",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Ajay Parmar to Vineet Kumar Tanti, THATS OUT!! Caught!!",
+   "bat": "Vineet Kumar Tanti",
+   "bowl": "Ajay Parmar",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798021094598
+  },
   {
    "k": "t-1798020846194",
    "innings": 1,
@@ -333,6 +355,16 @@
    "kind": "over",
    "runs": 20,
    "ts": 1798020745418
+  },
+  {
+   "k": "1-7.5",
+   "innings": 1,
+   "over": 7.5,
+   "txt": "Ajay Parmar to Vineet Kumar Tanti, wide",
+   "bat": "Vineet Kumar Tanti",
+   "bowl": "Ajay Parmar",
+   "tags": [],
+   "ts": 1798020974671
   },
   {
    "k": "1-7.4",
@@ -875,28 +907,6 @@
    "bowl": "Jitendra Kumar Jaiswal",
    "tags": [],
    "ts": 1798018340329
-  },
-  {
-   "k": "1-0.2",
-   "innings": 1,
-   "over": 0.2,
-   "txt": "Jitendra Kumar Jaiswal to Panchanand Kumar Singh, out Caught by Himanshu Tailor!! Panchanand Kumar Singh c Himanshu Tailor b Jitendra Kumar Jaiswal 0(2)",
-   "bat": "Panchanand Kumar Singh",
-   "bowl": "Jitendra Kumar Jaiswal",
-   "tags": [
-    "W"
-   ],
-   "ts": 1798018249693
-  },
-  {
-   "k": "1-0.1",
-   "innings": 1,
-   "over": 0.1,
-   "txt": "Jitendra Kumar Jaiswal to Panchanand Kumar Singh, no run",
-   "bat": "Panchanand Kumar Singh",
-   "bowl": "Jitendra Kumar Jaiswal",
-   "tags": [],
-   "ts": 1798018235383
   }
  ],
  "posts": [],
@@ -904,10 +914,10 @@
   {
    "team": "Jharkhand Vanguard",
    "short": "JHV",
-   "runs": 51,
+   "runs": 77,
    "wickets": 5,
-   "overs": 6.1,
-   "rr": 8.27,
+   "overs": 7.4,
+   "rr": 10.04,
    "batting": [
     {
      "name": "Panchanand Kumar Singh",
@@ -957,20 +967,20 @@
     {
      "name": "Pramod Tuddu",
      "out": "batting",
-     "runs": 5,
-     "balls": 5,
-     "fours": 0,
-     "sixes": 0,
-     "sr": 100
+     "runs": 20,
+     "balls": 9,
+     "fours": 2,
+     "sixes": 1,
+     "sr": 222.22
     },
     {
      "name": "Vineet Kumar Tanti",
      "out": "batting",
-     "runs": 9,
-     "balls": 3,
-     "fours": 0,
-     "sixes": 1,
-     "sr": 300
+     "runs": 20,
+     "balls": 8,
+     "fours": 1,
+     "sixes": 2,
+     "sr": 250
     }
    ],
    "bowling": [
@@ -984,11 +994,11 @@
     },
     {
      "name": "Rakshak Tyagi",
-     "overs": 1.1,
+     "overs": 2,
      "maidens": 0,
-     "runs": 17,
+     "runs": 33,
      "wickets": 0,
-     "econ": 14.6
+     "econ": 16.5
     },
     {
      "name": "Rahul Choungad",
@@ -1000,11 +1010,11 @@
     },
     {
      "name": "Ajay Parmar",
-     "overs": 1,
+     "overs": 1.4,
      "maidens": 0,
-     "runs": 7,
+     "runs": 17,
      "wickets": 1,
-     "econ": 7
+     "econ": 10.2
     }
    ],
    "fow": [
