@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-23T20:36:27+05:30",
- "generated_ist": "23 Dec, 08:36 PM IST",
+ "generated": "2026-12-23T20:39:09+05:30",
+ "generated_ist": "23 Dec, 08:39 PM IST",
  "match": {
   "id": "179303",
   "label": "HHNE vs CSL",
@@ -9,7 +9,7 @@
   "venue": "Acharya Stadium",
   "city": "Bengaluru",
   "state": "In Progress",
-  "status": "Coral Strikers Lakshadweep need 40 runs in 44 balls",
+  "status": "Coral Strikers Lakshadweep need 30 runs in 33 balls",
   "start": "7:00 PM",
   "day": "2026-12-23",
   "toss": {
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798038415975",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Ayan Khan, right-arm fast medium, comes into the attack",
+   "bat": "Ali Akbar",
+   "bowl": "Ayan Khan",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798038415975
+  },
   {
    "k": "t-1798037484762",
    "innings": 2,
@@ -125,6 +136,48 @@
    "ts": 1798036017849
   },
   {
+   "k": "ov-3",
+   "innings": 2,
+   "over": 3.99,
+   "txt": "Over 3 — 0 4 1 0 1 Wd 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 8,
+   "ts": 1798038322183
+  },
+  {
+   "k": "2-3.3",
+   "innings": 2,
+   "over": 3.3,
+   "txt": "Ayan Khan to Ali Akbar, no run",
+   "bat": "Ali Akbar",
+   "bowl": "Ayan Khan",
+   "tags": [],
+   "ts": 1798038484224
+  },
+  {
+   "k": "2-3.2",
+   "innings": 2,
+   "over": 3.2,
+   "txt": "Ayan Khan to Sayyid Mohammed Junaid, 1 run",
+   "bat": "Sayyid Mohammed Junaid",
+   "bowl": "Ayan Khan",
+   "tags": [],
+   "ts": 1798038450631
+  },
+  {
+   "k": "2-3.1",
+   "innings": 2,
+   "over": 3.1,
+   "txt": "Ayan Khan to Ali Akbar, 1 run",
+   "bat": "Ali Akbar",
+   "bowl": "Ayan Khan",
+   "tags": [],
+   "ts": 1798038419160
+  },
+  {
    "k": "ov-2",
    "innings": 2,
    "over": 2.99,
@@ -135,6 +188,26 @@
    "kind": "over",
    "runs": 11,
    "ts": 1798037945286
+  },
+  {
+   "k": "2-2.6",
+   "innings": 2,
+   "over": 2.6,
+   "txt": "Omprakash Mahanta to Ali Akbar, 1 run",
+   "bat": "Ali Akbar",
+   "bowl": "Omprakash Mahanta",
+   "tags": [],
+   "ts": 1798038322181
+  },
+  {
+   "k": "2-2.5",
+   "innings": 2,
+   "over": 2.5,
+   "txt": "Omprakash Mahanta to Sayyid Mohammed Junaid, 1 run",
+   "bat": "Sayyid Mohammed Junaid",
+   "bowl": "Omprakash Mahanta",
+   "tags": [],
+   "ts": 1798038263195
   },
   {
    "k": "2-2.4",
@@ -711,44 +784,52 @@
   {
    "team": "Coral Strikers Lakshadweep",
    "short": "CSL",
-   "runs": 19,
+   "runs": 23,
    "wickets": 0,
-   "overs": 2.4,
-   "rr": 7.12,
+   "overs": 3.1,
+   "rr": 7.26,
    "batting": [
     {
      "name": "Sayyid Mohammed Junaid",
      "out": "batting",
-     "runs": 6,
-     "balls": 10,
+     "runs": 7,
+     "balls": 11,
      "fours": 0,
      "sixes": 0,
-     "sr": 60
+     "sr": 63.64
     },
     {
      "name": "Ali Akbar",
      "out": "batting",
-     "runs": 6,
-     "balls": 7,
+     "runs": 8,
+     "balls": 9,
      "fours": 1,
      "sixes": 0,
-     "sr": 85.71
+     "sr": 88.89
     }
    ],
    "bowling": [
     {
      "name": "Omprakash Mahanta",
-     "overs": 1.4,
+     "overs": 2,
      "maidens": 0,
-     "runs": 8,
+     "runs": 11,
      "wickets": 0,
-     "econ": 4.8
+     "econ": 5.5
     },
     {
      "name": "Srimanta Saikia",
      "overs": 1,
      "maidens": 0,
      "runs": 6,
+     "wickets": 0,
+     "econ": 6
+    },
+    {
+     "name": "Ayan Khan",
+     "overs": 0.1,
+     "maidens": 0,
+     "runs": 1,
      "wickets": 0,
      "econ": 6
     }
@@ -759,8 +840,8 @@
     "legByes": 0,
     "noBalls": 1,
     "penalty": 5,
-    "total": 7,
-    "wides": 1
+    "total": 8,
+    "wides": 2
    },
    "batting_team": true,
    "id": 3910
