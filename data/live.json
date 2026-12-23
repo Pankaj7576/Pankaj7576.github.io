@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-23T17:48:14+05:30",
- "generated_ist": "23 Dec, 05:48 PM IST",
+ "generated": "2026-12-23T17:51:08+05:30",
+ "generated_ist": "23 Dec, 05:51 PM IST",
  "match": {
   "id": "179293",
   "label": "PGF vs RCBNG",
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798028128786",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Manjunath, right-arm fast, comes into the attack",
+   "bat": "Abdur Rehman",
+   "bowl": "Manjunath",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798028128786
+  },
   {
    "k": "t-1798027766730",
    "innings": 1,
@@ -190,6 +201,40 @@
    "kind": "over",
    "runs": 13,
    "ts": 1798028030500
+  },
+  {
+   "k": "1-4.3",
+   "innings": 1,
+   "over": 4.3,
+   "txt": "Manjunath to Sahil Sharma, SIX",
+   "bat": "Sahil Sharma",
+   "bowl": "Manjunath",
+   "tags": [
+    "6"
+   ],
+   "ts": 1798028263357
+  },
+  {
+   "k": "1-4.2",
+   "innings": 1,
+   "over": 4.2,
+   "txt": "Manjunath to Abdur Rehman, 1 run",
+   "bat": "Abdur Rehman",
+   "bowl": "Manjunath",
+   "tags": [],
+   "ts": 1798028196708
+  },
+  {
+   "k": "1-4.1",
+   "innings": 1,
+   "over": 4.1,
+   "txt": "Manjunath to Abdur Rehman, SIX",
+   "bat": "Abdur Rehman",
+   "bowl": "Manjunath",
+   "tags": [
+    "6"
+   ],
+   "ts": 1798028136600
   },
   {
    "k": "ov-3",
@@ -495,19 +540,19 @@
   {
    "team": "Punjab Golden Fighters",
    "short": "PGF",
-   "runs": 46,
+   "runs": 52,
    "wickets": 2,
-   "overs": 4,
-   "rr": 11.5,
+   "overs": 4.1,
+   "rr": 12.48,
    "batting": [
     {
      "name": "Abdur Rehman",
      "out": "batting",
-     "runs": 32,
-     "balls": 12,
+     "runs": 38,
+     "balls": 13,
      "fours": 5,
-     "sixes": 1,
-     "sr": 266.67
+     "sixes": 2,
+     "sr": 292.31
     },
     {
      "name": "Ravinder Kumar",
@@ -561,6 +606,14 @@
      "runs": 13,
      "wickets": 0,
      "econ": 13
+    },
+    {
+     "name": "Manjunath",
+     "overs": 0.1,
+     "maidens": 0,
+     "runs": 6,
+     "wickets": 0,
+     "econ": 36
     }
    ],
    "fow": [
