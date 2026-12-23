@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-23T20:24:07+05:30",
- "generated_ist": "23 Dec, 08:24 PM IST",
+ "generated": "2026-12-23T20:27:04+05:30",
+ "generated_ist": "23 Dec, 08:27 PM IST",
  "match": {
   "id": "179303",
   "label": "HHNE vs CSL",
@@ -9,7 +9,7 @@
   "venue": "Acharya Stadium",
   "city": "Bengaluru",
   "state": "In Progress",
-  "status": "Coral Strikers Lakshadweep need 51 runs in 48 balls",
+  "status": "Coral Strikers Lakshadweep need 48 runs in 47 balls",
   "start": "7:00 PM",
   "day": "2026-12-23",
   "toss": {
@@ -135,6 +135,26 @@
    "kind": "over",
    "runs": 3,
    "ts": 1798037416794
+  },
+  {
+   "k": "2-1.2",
+   "innings": 2,
+   "over": 1.2,
+   "txt": "Srimanta Saikia to Sayyid Mohammed Junaid, no ball, 2 runs",
+   "bat": "Sayyid Mohammed Junaid",
+   "bowl": "Srimanta Saikia",
+   "tags": [],
+   "ts": 1798037554400
+  },
+  {
+   "k": "2-1.1",
+   "innings": 2,
+   "over": 1.1,
+   "txt": "Srimanta Saikia to Sayyid Mohammed Junaid, no run",
+   "bat": "Sayyid Mohammed Junaid",
+   "bowl": "Srimanta Saikia",
+   "tags": [],
+   "ts": 1798037546703
   },
   {
    "k": "2-0.6",
@@ -593,6 +613,63 @@
    },
    "batting_team": false,
    "id": 3893
+  },
+  {
+   "team": "Coral Strikers Lakshadweep",
+   "short": "CSL",
+   "runs": 6,
+   "wickets": 0,
+   "overs": 1.1,
+   "rr": 5.14,
+   "batting": [
+    {
+     "name": "Sayyid Mohammed Junaid",
+     "out": "batting",
+     "runs": 4,
+     "balls": 4,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 100
+    },
+    {
+     "name": "Ali Akbar",
+     "out": "batting",
+     "runs": 1,
+     "balls": 4,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 25
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Omprakash Mahanta",
+     "overs": 1,
+     "maidens": 0,
+     "runs": 3,
+     "wickets": 0,
+     "econ": 3
+    },
+    {
+     "name": "Srimanta Saikia",
+     "overs": 0.1,
+     "maidens": 0,
+     "runs": 3,
+     "wickets": 0,
+     "econ": 18
+    }
+   ],
+   "fow": [],
+   "extras": {
+    "byes": 0,
+    "legByes": 0,
+    "noBalls": 1,
+    "penalty": 0,
+    "total": 1,
+    "wides": 0
+   },
+   "batting_team": true,
+   "id": 3910
   }
  ],
  "snap": {
