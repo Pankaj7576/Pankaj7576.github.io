@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-23T16:00:05+05:30",
- "generated_ist": "23 Dec, 04:00 PM IST",
+ "generated": "2026-12-23T16:03:08+05:30",
+ "generated_ist": "23 Dec, 04:03 PM IST",
  "match": {
   "id": "167491",
   "label": "SYT vs ADS",
@@ -9,7 +9,7 @@
   "venue": "Adelaide Oval",
   "city": "Adelaide",
   "state": "In Progress",
-  "status": "Adelaide Strikers need 102 runs in 92 balls",
+  "status": "Adelaide Strikers need 101 runs in 88 balls",
   "start": "1:45 PM",
   "day": "2026-12-23",
   "toss": {
@@ -36,6 +36,39 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798021862082",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Mark Chapman, left handed bat, comes to the crease",
+   "bat": "Mark Chapman",
+   "bowl": "Tom Andrews",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798021862082
+  },
+  {
+   "k": "t-1798021830069",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Tom Andrews to Stokes, THATS OUT!! Lbw!!",
+   "bat": "Stokes",
+   "bowl": "Tom Andrews",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798021830069
+  },
+  {
+   "k": "t-1798021777993",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Tom Andrews, Left arm orthodox, comes into the attack",
+   "bat": "Stokes",
+   "bowl": "Tom Andrews",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798021777993
+  },
   {
    "k": "t-1798021645093",
    "innings": 2,
@@ -377,6 +410,28 @@
    "kind": "over",
    "runs": 6,
    "ts": 1798021742600
+  },
+  {
+   "k": "2-5.2",
+   "innings": 2,
+   "over": 5.2,
+   "txt": "Tom Andrews to Mark Chapman, 1 run, to long-off",
+   "bat": "Mark Chapman",
+   "bowl": "Tom Andrews",
+   "tags": [],
+   "ts": 1798021915197
+  },
+  {
+   "k": "2-5.1",
+   "innings": 2,
+   "over": 5.1,
+   "txt": "Tom Andrews to Stokes, out Lbw!! ! Stokes' scratchy knock comes to an end. Stokes lbw b Tom Andrews 6(11) [4s-1]",
+   "bat": "Ben Stokes",
+   "bowl": "Tom Andrews",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798021831142
   },
   {
    "k": "ov-4",
@@ -837,60 +892,6 @@
    "bowl": "Haris Rauf",
    "tags": [],
    "ts": 1798018867951
-  },
-  {
-   "k": "1-18.2",
-   "innings": 1,
-   "over": 18.2,
-   "txt": "Haris Rauf to Tom Andrews, no run, full-toss from Rauf and Andrews picks out mid-wicket with a gentle clip",
-   "bat": "Tom Andrews",
-   "bowl": "Haris Rauf",
-   "tags": [],
-   "ts": 1798018825885
-  },
-  {
-   "k": "1-18.1",
-   "innings": 1,
-   "over": 18.1,
-   "txt": "Haris Rauf to Tom Andrews, no run",
-   "bat": "Tom Andrews",
-   "bowl": "Haris Rauf",
-   "tags": [],
-   "ts": 1798018791053
-  },
-  {
-   "k": "ov-17",
-   "innings": 1,
-   "over": 17.99,
-   "txt": "Over 17 — 1 6 1 0 1 1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 10,
-   "ts": 1798018362625
-  },
-  {
-   "k": "1-17.6",
-   "innings": 1,
-   "over": 17.6,
-   "txt": "Liam Scott to Lockie Ferguson, FOUR, to third man",
-   "bat": "Lockie Ferguson",
-   "bowl": "Liam Scott",
-   "tags": [
-    "4"
-   ],
-   "ts": 1798018716611
-  },
-  {
-   "k": "1-17.5",
-   "innings": 1,
-   "over": 17.5,
-   "txt": "Liam Scott to Lockie Ferguson, no run, fuller length delivery outside off - driven straight to the fielder at mid-off",
-   "bat": "Lockie Ferguson",
-   "bowl": "Liam Scott",
-   "tags": [],
-   "ts": 1798018683863
   }
  ],
  "posts": [],
@@ -1131,10 +1132,10 @@
   {
    "team": "Adelaide Strikers",
    "short": "ADS",
-   "runs": 32,
-   "wickets": 2,
-   "overs": 4.4,
-   "rr": 6.86,
+   "runs": 35,
+   "wickets": 3,
+   "overs": 5.4,
+   "rr": 6.18,
    "batting": [
     {
      "name": "Matthew Short",
@@ -1147,12 +1148,12 @@
     },
     {
      "name": "Ben Stokes",
-     "out": "batting",
+     "out": "lbw b Tom Andrews",
      "runs": 6,
-     "balls": 10,
+     "balls": 11,
      "fours": 1,
      "sixes": 0,
-     "sr": 60
+     "sr": 54.55
     },
     {
      "name": "Mackenzie Harvey",
@@ -1162,16 +1163,34 @@
      "fours": 1,
      "sixes": 1,
      "sr": 200
+    },
+    {
+     "name": "Liam Scott",
+     "out": "batting",
+     "runs": 2,
+     "balls": 4,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 50
+    },
+    {
+     "name": "Mark Chapman",
+     "out": "batting",
+     "runs": 1,
+     "balls": 1,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 100
     }
    ],
    "bowling": [
     {
      "name": "Trent Boult",
-     "overs": 2.4,
+     "overs": 3,
      "maidens": 1,
      "runs": 12,
      "wickets": 2,
-     "econ": 4.5
+     "econ": 4
     },
     {
      "name": "Lockie Ferguson",
@@ -1188,6 +1207,14 @@
      "runs": 11,
      "wickets": 0,
      "econ": 11
+    },
+    {
+     "name": "Tom Andrews",
+     "overs": 0.4,
+     "maidens": 0,
+     "runs": 3,
+     "wickets": 1,
+     "econ": 4.5
     }
    ],
    "fow": [
@@ -1202,6 +1229,12 @@
      "over": 4.4,
      "runs": 32,
      "n": 2
+    },
+    {
+     "name": "Ben Stokes",
+     "over": 5.1,
+     "runs": 32,
+     "n": 3
     }
    ],
    "extras": {
