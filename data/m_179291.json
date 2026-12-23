@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-23T15:39:07+05:30",
- "generated_ist": "23 Dec, 03:39 PM IST",
+ "generated": "2026-12-23T15:42:05+05:30",
+ "generated_ist": "23 Dec, 03:42 PM IST",
  "match": {
   "id": "179291",
   "label": "JHV vs MPMR",
@@ -322,6 +322,16 @@
    "kind": "over",
    "runs": 11,
    "ts": 1798020318120
+  },
+  {
+   "k": "1-6.2",
+   "innings": 1,
+   "over": 6.2,
+   "txt": "Rakshak Tyagi to Pramod Tuddu, no ball, 2 runs",
+   "bat": "Pramod Tuddu",
+   "bowl": "Rakshak Tyagi",
+   "tags": [],
+   "ts": 1798020549082
   },
   {
    "k": "1-6.1",
@@ -781,10 +791,10 @@
   {
    "team": "Jharkhand Vanguard",
    "short": "JHV",
-   "runs": 48,
+   "runs": 52,
    "wickets": 5,
-   "overs": 6.1,
-   "rr": 7.78,
+   "overs": 6.2,
+   "rr": 8.21,
    "batting": [
     {
      "name": "Panchanand Kumar Singh",
@@ -834,11 +844,11 @@
     {
      "name": "Pramod Tuddu",
      "out": "batting",
-     "runs": 3,
-     "balls": 4,
+     "runs": 6,
+     "balls": 6,
      "fours": 0,
      "sixes": 0,
-     "sr": 75
+     "sr": 100
     },
     {
      "name": "Vineet Kumar Tanti",
@@ -861,11 +871,11 @@
     },
     {
      "name": "Rakshak Tyagi",
-     "overs": 1.1,
+     "overs": 1.2,
      "maidens": 0,
-     "runs": 14,
+     "runs": 18,
      "wickets": 0,
-     "econ": 12
+     "econ": 13.5
     },
     {
      "name": "Rahul Choungad",
@@ -919,9 +929,9 @@
    "extras": {
     "byes": 0,
     "legByes": 2,
-    "noBalls": 0,
+    "noBalls": 1,
     "penalty": 0,
-    "total": 3,
+    "total": 4,
     "wides": 1
    },
    "batting_team": true,
