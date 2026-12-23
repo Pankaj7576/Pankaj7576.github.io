@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-23T16:36:04+05:30",
- "generated_ist": "23 Dec, 04:36 PM IST",
+ "generated": "2026-12-23T16:39:06+05:30",
+ "generated_ist": "23 Dec, 04:39 PM IST",
  "match": {
   "id": "179291",
   "label": "JHV vs MPMR",
@@ -9,7 +9,7 @@
   "venue": "Acharya Stadium",
   "city": "Bengaluru",
   "state": "In Progress",
-  "status": "MP Malwa Royals need 39 runs in 23 balls",
+  "status": "MP Malwa Royals need 39 runs in 22 balls",
   "start": "3:00 PM",
   "day": "2026-12-23",
   "toss": {
@@ -36,6 +36,39 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798024010460",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Mahendra Kanare, right handed bat, comes to the crease",
+   "bat": "Mahendra Kanare",
+   "bowl": "Rahul Nath Sahi",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798024010460
+  },
+  {
+   "k": "t-1798023939464",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Rahul Nath Sahi to Shubham Singh, THATS OUT!! Caught!!",
+   "bat": "Shubham Singh",
+   "bowl": "Rahul Nath Sahi",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798023939464
+  },
+  {
+   "k": "t-1798023920834",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Shubham Singh, right handed bat, comes to the crease",
+   "bat": "Shubham Singh",
+   "bowl": "Rahul Nath Sahi",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798023920834
+  },
   {
    "k": "t-1798023848341",
    "innings": 2,
@@ -70,6 +103,17 @@
    "ts": 1798023166695
   },
   {
+   "k": "t-1798022888218",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Vivek Khalkho, right-arm medium, comes into the attack",
+   "bat": "Rahul Nirmal",
+   "bowl": "Vivek Khalkho",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798022888218
+  },
+  {
    "k": "ov-5",
    "innings": 2,
    "over": 5.99,
@@ -80,6 +124,18 @@
    "kind": "over",
    "runs": 18,
    "ts": 1798023740507
+  },
+  {
+   "k": "2-5.2",
+   "innings": 2,
+   "over": 5.2,
+   "txt": "Rahul Nath Sahi to Shubham Singh, out Caught by Sandeep Kumar Yadav!! Shubham Singh c Sandeep Kumar Yadav b Rahul Nath Sahi 0(1)",
+   "bat": "Shubham Singh",
+   "bowl": "Rahul Nath Sahi",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798023941252
   },
   {
    "k": "2-5.1",
@@ -486,9 +542,9 @@
    "team": "MP Malwa Royals",
    "short": "MPMR",
    "runs": 62,
-   "wickets": 1,
-   "overs": 5,
-   "rr": 12.4,
+   "wickets": 3,
+   "overs": 5.2,
+   "rr": 11.62,
    "batting": [
     {
      "name": "Wasif Ahmed Shah",
@@ -501,12 +557,12 @@
     },
     {
      "name": "Rahul Nirmal",
-     "out": "batting",
+     "out": "c Vivek Khalkho b Rahul Nath Sahi",
      "runs": 14,
-     "balls": 10,
+     "balls": 11,
      "fours": 2,
      "sixes": 0,
-     "sr": 140
+     "sr": 127.27
     },
     {
      "name": "Himanshu Tailor",
@@ -516,6 +572,24 @@
      "fours": 2,
      "sixes": 4,
      "sr": 292.31
+    },
+    {
+     "name": "Shubham Singh",
+     "out": "c Sandeep Kumar Yadav b Rahul Nath Sahi",
+     "runs": 0,
+     "balls": 1,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 0
+    },
+    {
+     "name": "Mahendra Kanare",
+     "out": "batting",
+     "runs": 0,
+     "balls": 0,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 0
     }
    ],
    "bowling": [
@@ -545,11 +619,11 @@
     },
     {
      "name": "Rahul Nath Sahi",
-     "overs": 1,
+     "overs": 1.2,
      "maidens": 0,
      "runs": 10,
-     "wickets": 0,
-     "econ": 10
+     "wickets": 2,
+     "econ": 7.5
     }
    ],
    "fow": [
@@ -558,6 +632,18 @@
      "over": 1.4,
      "runs": 15,
      "n": 1
+    },
+    {
+     "name": "Rahul Nirmal",
+     "over": 5.1,
+     "runs": 62,
+     "n": 2
+    },
+    {
+     "name": "Shubham Singh",
+     "over": 5.2,
+     "runs": 62,
+     "n": 3
     }
    ],
    "extras": {
