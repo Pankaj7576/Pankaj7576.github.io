@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-23T18:42:05+05:30",
- "generated_ist": "23 Dec, 06:42 PM IST",
+ "generated": "2026-12-23T18:45:06+05:30",
+ "generated_ist": "23 Dec, 06:45 PM IST",
  "match": {
   "id": "179293",
   "label": "PGF vs RCBNG",
@@ -9,7 +9,7 @@
   "venue": "Acharya Stadium",
   "city": "Bengaluru",
   "state": "In Progress",
-  "status": "Real Challengers Bengaluru need 41 runs in 26 balls",
+  "status": "Real Challengers Bengaluru need 37 runs in 20 balls",
   "start": "5:00 PM",
   "day": "2026-12-23",
   "toss": {
@@ -488,6 +488,46 @@
    "ts": 1797943342033
   },
   {
+   "k": "2-5.4",
+   "innings": 2,
+   "over": 5.4,
+   "txt": "Rohit Kalsi to Shabari, 1 run",
+   "bat": "Shabari",
+   "bowl": "Rohit Kalsi",
+   "tags": [],
+   "ts": 1798031571493
+  },
+  {
+   "k": "2-5.3",
+   "innings": 2,
+   "over": 5.3,
+   "txt": "Rohit Kalsi to Shabari, no run",
+   "bat": "Shabari",
+   "bowl": "Rohit Kalsi",
+   "tags": [],
+   "ts": 1798031535293
+  },
+  {
+   "k": "2-5.2",
+   "innings": 2,
+   "over": 5.2,
+   "txt": "Rohit Kalsi to C Riteesh, 1 run",
+   "bat": "C Riteesh",
+   "bowl": "Rohit Kalsi",
+   "tags": [],
+   "ts": 1798031496818
+  },
+  {
+   "k": "2-5.1",
+   "innings": 2,
+   "over": 5.1,
+   "txt": "Rohit Kalsi to C Riteesh, 2 runs",
+   "bat": "C Riteesh",
+   "bowl": "Rohit Kalsi",
+   "tags": [],
+   "ts": 1798031463799
+  },
+  {
    "k": "2-4.6",
    "innings": 2,
    "over": 4.6,
@@ -854,52 +894,6 @@
    "bowl": "Manjunath",
    "tags": [],
    "ts": 1798029325625
-  },
-  {
-   "k": "1-7.3",
-   "innings": 1,
-   "over": 7.3,
-   "txt": "Manjunath to Davinder Singh, out Caught by Druva!! Davinder Singh c Druva b Manjunath 0(2)",
-   "bat": "Davinder Singh",
-   "bowl": "Manjunath",
-   "tags": [
-    "W"
-   ],
-   "ts": 1798029235890
-  },
-  {
-   "k": "1-7.2",
-   "innings": 1,
-   "over": 7.2,
-   "txt": "Manjunath to Davinder Singh, no run",
-   "bat": "Davinder Singh",
-   "bowl": "Manjunath",
-   "tags": [],
-   "ts": 1798029194754
-  },
-  {
-   "k": "1-7.1",
-   "innings": 1,
-   "over": 7.1,
-   "txt": "Manjunath to Gurjot Singh, out Caught by Pruthvi!! Gurjot Singh c Pruthvi b Manjunath 1(3)",
-   "bat": "Gurjot Singh",
-   "bowl": "Manjunath",
-   "tags": [
-    "W"
-   ],
-   "ts": 1798029125181
-  },
-  {
-   "k": "ov-6",
-   "innings": 1,
-   "over": 6.99,
-   "txt": "Over 6 — 0 W 6 0 0 W",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 6,
-   "ts": 1798028743369
   }
  ],
  "posts": [],
@@ -1130,10 +1124,10 @@
   {
    "team": "Real Challengers Bengaluru",
    "short": "RCBNG",
-   "runs": 32,
+   "runs": 36,
    "wickets": 1,
-   "overs": 5,
-   "rr": 6.4,
+   "overs": 5.4,
+   "rr": 6.35,
    "batting": [
     {
      "name": "Swasthik",
@@ -1147,20 +1141,20 @@
     {
      "name": "C Riteesh",
      "out": "batting",
-     "runs": 7,
-     "balls": 9,
+     "runs": 10,
+     "balls": 11,
      "fours": 0,
      "sixes": 0,
-     "sr": 77.78
+     "sr": 90.91
     },
     {
      "name": "Shabari",
      "out": "batting",
-     "runs": 24,
-     "balls": 18,
+     "runs": 25,
+     "balls": 20,
      "fours": 2,
      "sixes": 2,
-     "sr": 133.33
+     "sr": 125
     }
    ],
    "bowling": [
@@ -1190,11 +1184,11 @@
     },
     {
      "name": "Rohit Kalsi",
-     "overs": 1,
+     "overs": 1.4,
      "maidens": 0,
-     "runs": 7,
+     "runs": 11,
      "wickets": 0,
-     "econ": 7
+     "econ": 6.6
     },
     {
      "name": "Balwinder Singh",
