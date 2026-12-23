@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-23T16:57:06+05:30",
- "generated_ist": "23 Dec, 04:57 PM IST",
+ "generated": "2026-12-23T17:00:05+05:30",
+ "generated_ist": "23 Dec, 05:00 PM IST",
  "match": {
   "id": "179291",
   "label": "JHV vs MPMR",
@@ -9,7 +9,7 @@
   "venue": "Acharya Stadium",
   "city": "Bengaluru",
   "state": "In Progress",
-  "status": "MP Malwa Royals need 18 runs in 8 balls",
+  "status": "MP Malwa Royals need 17 runs in 5 balls",
   "start": "3:00 PM",
   "day": "2026-12-23",
   "toss": {
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798025194067",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Tushar Karan, right-arm medium, comes into the attack",
+   "bat": "Himanshu Tailor",
+   "bowl": "Tushar Karan",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798025194067
+  },
   {
    "k": "t-1798024747307",
    "innings": 2,
@@ -123,6 +134,28 @@
    "tags": [],
    "kind": "text",
    "ts": 1798023848341
+  },
+  {
+   "k": "ov-8",
+   "innings": 2,
+   "over": 8.99,
+   "txt": "Over 8 — Wd 1 1 0 4 1 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 8,
+   "ts": 1798025163960
+  },
+  {
+   "k": "2-8.1",
+   "innings": 2,
+   "over": 8.1,
+   "txt": "Tushar Karan to Himanshu Tailor, no run",
+   "bat": "Himanshu Tailor",
+   "bowl": "Tushar Karan",
+   "tags": [],
+   "ts": 1798025223896
   },
   {
    "k": "ov-7",
@@ -518,10 +551,10 @@
   {
    "team": "MP Malwa Royals",
    "short": "MPMR",
-   "runs": 85,
+   "runs": 84,
    "wickets": 4,
-   "overs": 7.5,
-   "rr": 10.85,
+   "overs": 8.1,
+   "rr": 10.29,
    "batting": [
     {
      "name": "Wasif Ahmed Shah",
@@ -545,10 +578,10 @@
      "name": "Himanshu Tailor",
      "out": "batting",
      "runs": 46,
-     "balls": 20,
+     "balls": 22,
      "fours": 3,
      "sixes": 4,
-     "sr": 230
+     "sr": 209.09
     },
     {
      "name": "Shubham Singh",
@@ -597,11 +630,11 @@
     },
     {
      "name": "Vivek Khalkho",
-     "overs": 1.5,
+     "overs": 2,
      "maidens": 0,
-     "runs": 20,
+     "runs": 19,
      "wickets": 0,
-     "econ": 10.9
+     "econ": 9.5
     },
     {
      "name": "Rahul Nath Sahi",
@@ -610,6 +643,14 @@
      "runs": 15,
      "wickets": 2,
      "econ": 7.5
+    },
+    {
+     "name": "Tushar Karan",
+     "overs": 0.1,
+     "maidens": 0,
+     "runs": 0,
+     "wickets": 0,
+     "econ": 0
     }
    ],
    "fow": [
@@ -643,8 +684,8 @@
     "legByes": 1,
     "noBalls": 0,
     "penalty": 0,
-    "total": 4,
-    "wides": 3
+    "total": 3,
+    "wides": 2
    },
    "batting_team": true,
    "id": 3920
