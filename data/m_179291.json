@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-23T15:30:05+05:30",
- "generated_ist": "23 Dec, 03:30 PM IST",
+ "generated": "2026-12-23T15:33:07+05:30",
+ "generated_ist": "23 Dec, 03:33 PM IST",
  "match": {
   "id": "179291",
   "label": "JHV vs MPMR",
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798020054133",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Rahul Choungad [1.0-0-4-1] is back into the attack",
+   "bat": "Pramod Tuddu",
+   "bowl": "Rahul Choungad",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798020054133
+  },
   {
    "k": "t-1798019859114",
    "innings": 1,
@@ -268,6 +279,18 @@
    "ts": 1797942917740
   },
   {
+   "k": "ov-5",
+   "innings": 1,
+   "over": 5.99,
+   "txt": "Over 5 — 1 1 L2 W 1 4",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 9,
+   "ts": 1798019955813
+  },
+  {
    "k": "ov-4",
    "innings": 1,
    "over": 4.99,
@@ -278,6 +301,28 @@
    "kind": "over",
    "runs": 5,
    "ts": 1798019499915
+  },
+  {
+   "k": "1-4.6",
+   "innings": 1,
+   "over": 4.6,
+   "txt": "Ajay Parmar to Vivek Khalkho, FOUR",
+   "bat": "Vivek Khalkho",
+   "bowl": "Ajay Parmar",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798019955811
+  },
+  {
+   "k": "1-4.5",
+   "innings": 1,
+   "over": 4.5,
+   "txt": "Ajay Parmar to Pramod Tuddu, 1 run",
+   "bat": "Pramod Tuddu",
+   "bowl": "Ajay Parmar",
+   "tags": [],
+   "ts": 1798019933598
   },
   {
    "k": "1-4.4",
@@ -666,6 +711,15 @@
      "fours": 0,
      "sixes": 0,
      "sr": 33.33
+    },
+    {
+     "name": "Pramod Tuddu",
+     "out": "batting",
+     "runs": 0,
+     "balls": 0,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 0
     }
    ],
    "bowling": [
