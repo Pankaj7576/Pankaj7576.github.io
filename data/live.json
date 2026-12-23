@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-23T16:09:07+05:30",
- "generated_ist": "23 Dec, 04:09 PM IST",
+ "generated": "2026-12-23T16:12:05+05:30",
+ "generated_ist": "23 Dec, 04:12 PM IST",
  "match": {
   "id": "167491",
   "label": "SYT vs ADS",
@@ -9,7 +9,7 @@
   "venue": "Adelaide Oval",
   "city": "Adelaide",
   "state": "In Progress",
-  "status": "Adelaide Strikers need 94 runs in 84 balls",
+  "status": "Adelaide Strikers need 84 runs in 75 balls",
   "start": "1:45 PM",
   "day": "2026-12-23",
   "toss": {
@@ -36,6 +36,28 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798022308443",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "It's drizzling...",
+   "bat": "ADS",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798022308443
+  },
+  {
+   "k": "t-1798022302325",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Lockie Ferguson [1.0-0-7-0] is back into the attack",
+   "bat": "Mark Chapman",
+   "bowl": "Lockie Ferguson",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798022302325
+  },
   {
    "k": "t-1798022052076",
    "innings": 2,
@@ -411,6 +433,48 @@
    "ts": 1798013892646
   },
   {
+   "k": "ov-7",
+   "innings": 2,
+   "over": 7.99,
+   "txt": "Over 7 — 1 2 1 2 1 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 8,
+   "ts": 1798022262220
+  },
+  {
+   "k": "2-7.3",
+   "innings": 2,
+   "over": 7.3,
+   "txt": "Lockie Ferguson to Mark Chapman, no run, fuller than a length outside off, pushed to mid-off",
+   "bat": "Mark Chapman",
+   "bowl": "Lockie Ferguson",
+   "tags": [],
+   "ts": 1798022380621
+  },
+  {
+   "k": "2-7.2",
+   "innings": 2,
+   "over": 7.2,
+   "txt": "Lockie Ferguson to Liam Scott, 1 run, 139.1 km/h, off-stump line, whipped to deep square leg",
+   "bat": "Liam Scott",
+   "bowl": "Lockie Ferguson",
+   "tags": [],
+   "ts": 1798022350874
+  },
+  {
+   "k": "2-7.1",
+   "innings": 2,
+   "over": 7.1,
+   "txt": "Lockie Ferguson to Mark Chapman, 1 run, back of a length, guided to third man",
+   "bat": "Mark Chapman",
+   "bowl": "Lockie Ferguson",
+   "tags": [],
+   "ts": 1798022319048
+  },
+  {
    "k": "ov-6",
    "innings": 2,
    "over": 6.99,
@@ -421,6 +485,26 @@
    "kind": "over",
    "runs": 8,
    "ts": 1798022032398
+  },
+  {
+   "k": "2-6.6",
+   "innings": 2,
+   "over": 6.6,
+   "txt": "Chris Green to Mark Chapman, 1 run, 92.1 km/h, darted in towards leg, Chapman works it into the midwicket pocket to keep the strike",
+   "bat": "Mark Chapman",
+   "bowl": "Chris Green",
+   "tags": [],
+   "ts": 1798022262218
+  },
+  {
+   "k": "2-6.5",
+   "innings": 2,
+   "over": 6.5,
+   "txt": "Chris Green to Liam Scott, 1 run, 88.9 km/h, offbreak on leg, nudged to short fine leg",
+   "bat": "Liam Scott",
+   "bowl": "Chris Green",
+   "tags": [],
+   "ts": 1798022234339
   },
   {
    "k": "2-6.4",
@@ -809,90 +893,6 @@
    "bowl": "Trent Boult",
    "tags": [],
    "ts": 1798020391513
-  },
-  {
-   "k": "2-0.5",
-   "innings": 2,
-   "over": 0.5,
-   "txt": "Trent Boult to Matthew Short, no run, angling in towards middle",
-   "bat": "Matthew Short",
-   "bowl": "Trent Boult",
-   "tags": [],
-   "ts": 1798020358865
-  },
-  {
-   "k": "2-0.4",
-   "innings": 2,
-   "over": 0.4,
-   "txt": "Trent Boult to Matthew Short, no run, slip removed. 133.6 km/h, length ball, pushed to mid-off",
-   "bat": "Matthew Short",
-   "bowl": "Trent Boult",
-   "tags": [],
-   "ts": 1798020311482
-  },
-  {
-   "k": "2-0.3",
-   "innings": 2,
-   "over": 0.3,
-   "txt": "Trent Boult to Matthew Short, no run, 141 km/h, short of length, Short nudges it towards midwicket",
-   "bat": "Matthew Short",
-   "bowl": "Trent Boult",
-   "tags": [],
-   "ts": 1798020276783
-  },
-  {
-   "k": "2-0.2",
-   "innings": 2,
-   "over": 0.2,
-   "txt": "Trent Boult to Matthew Short, no run, skids off the deck, the ball shapes in as well, Short is stuck in the crease to defend. Beats the inside edge and hits him on the thigh pad",
-   "bat": "Matthew Short",
-   "bowl": "Trent Boult",
-   "tags": [],
-   "ts": 1798020240779
-  },
-  {
-   "k": "2-0.1",
-   "innings": 2,
-   "over": 0.1,
-   "txt": "Trent Boult to Matthew Short, no run, inswinger, extra bounce as well, Short stands tall and defends off the outer half of the bat. He was actually looking to work it into the leg-side",
-   "bat": "Matthew Short",
-   "bowl": "Trent Boult",
-   "tags": [],
-   "ts": 1798020216902
-  },
-  {
-   "k": "ov-20",
-   "innings": 1,
-   "over": 20.99,
-   "txt": "Over 20 — 1 0 1 2 L1 Wd L1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 7,
-   "ts": 1798019284237
-  },
-  {
-   "k": "ov-19",
-   "innings": 1,
-   "over": 19.99,
-   "txt": "Over 19 — 0 0 3 0 W 1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 4,
-   "ts": 1798019044934
-  },
-  {
-   "k": "1-19.6",
-   "innings": 1,
-   "over": 19.6,
-   "txt": "Lachlan Bangs to Tom Andrews, wide, another slower ball from Bangs, but he's pushed it well outside off and it's called as a wide",
-   "bat": "Tom Andrews",
-   "bowl": "Lachlan Bangs",
-   "tags": [],
-   "ts": 1798019253265
   }
  ],
  "posts": [],
@@ -1133,9 +1133,9 @@
   {
    "team": "Adelaide Strikers",
    "short": "ADS",
-   "runs": 40,
+   "runs": 50,
    "wickets": 3,
-   "overs": 6,
+   "overs": 7.3,
    "rr": 6.67,
    "batting": [
     {
@@ -1168,17 +1168,17 @@
     {
      "name": "Liam Scott",
      "out": "batting",
-     "runs": 7,
-     "balls": 6,
+     "runs": 12,
+     "balls": 10,
      "fours": 1,
      "sixes": 0,
-     "sr": 116.67
+     "sr": 120
     },
     {
      "name": "Mark Chapman",
      "out": "batting",
-     "runs": 1,
-     "balls": 1,
+     "runs": 6,
+     "balls": 6,
      "fours": 0,
      "sixes": 0,
      "sr": 100
@@ -1195,11 +1195,11 @@
     },
     {
      "name": "Lockie Ferguson",
-     "overs": 1,
+     "overs": 1.3,
      "maidens": 0,
-     "runs": 7,
+     "runs": 9,
      "wickets": 0,
-     "econ": 7
+     "econ": 6
     },
     {
      "name": "Daniel Sams",
@@ -1215,6 +1215,14 @@
      "maidens": 0,
      "runs": 8,
      "wickets": 1,
+     "econ": 8
+    },
+    {
+     "name": "Chris Green",
+     "overs": 1,
+     "maidens": 0,
+     "runs": 8,
+     "wickets": 0,
      "econ": 8
     }
    ],
