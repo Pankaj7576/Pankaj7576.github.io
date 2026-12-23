@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-23T18:27:12+05:30",
- "generated_ist": "23 Dec, 06:27 PM IST",
+ "generated": "2026-12-23T18:30:13+05:30",
+ "generated_ist": "23 Dec, 06:30 PM IST",
  "match": {
   "id": "179293",
   "label": "PGF vs RCBNG",
@@ -9,7 +9,7 @@
   "venue": "Acharya Stadium",
   "city": "Bengaluru",
   "state": "In Progress",
-  "status": "Real Challengers Bengaluru need 64 runs in 42 balls",
+  "status": "Real Challengers Bengaluru need 63 runs in 41 balls",
   "start": "5:00 PM",
   "day": "2026-12-23",
   "toss": {
@@ -466,6 +466,38 @@
    "ts": 1797943342033
   },
   {
+   "k": "2-2.3",
+   "innings": 2,
+   "over": 2.3,
+   "txt": "Feeroj Khan to Shabari, SIX",
+   "bat": "Shabari",
+   "bowl": "Feeroj Khan",
+   "tags": [
+    "6"
+   ],
+   "ts": 1798030675112
+  },
+  {
+   "k": "2-2.2",
+   "innings": 2,
+   "over": 2.2,
+   "txt": "Feeroj Khan to Shabari, 2 runs",
+   "bat": "Shabari",
+   "bowl": "Feeroj Khan",
+   "tags": [],
+   "ts": 1798030649082
+  },
+  {
+   "k": "2-2.1",
+   "innings": 2,
+   "over": 2.1,
+   "txt": "Feeroj Khan to C Riteesh, 1 run",
+   "bat": "C Riteesh",
+   "bowl": "Feeroj Khan",
+   "tags": [],
+   "ts": 1798030591816
+  },
+  {
    "k": "2-1.6",
    "innings": 2,
    "over": 1.6,
@@ -878,40 +910,6 @@
     "W"
    ],
    "ts": 1798028351739
-  },
-  {
-   "k": "1-4.3",
-   "innings": 1,
-   "over": 4.3,
-   "txt": "Manjunath to Sahil Sharma, SIX",
-   "bat": "Sahil Sharma",
-   "bowl": "Manjunath",
-   "tags": [
-    "6"
-   ],
-   "ts": 1798028263357
-  },
-  {
-   "k": "1-4.2",
-   "innings": 1,
-   "over": 4.2,
-   "txt": "Manjunath to Abdur Rehman, 1 run",
-   "bat": "Abdur Rehman",
-   "bowl": "Manjunath",
-   "tags": [],
-   "ts": 1798028196708
-  },
-  {
-   "k": "1-4.1",
-   "innings": 1,
-   "over": 4.1,
-   "txt": "Manjunath to Abdur Rehman, SIX",
-   "bat": "Abdur Rehman",
-   "bowl": "Manjunath",
-   "tags": [
-    "6"
-   ],
-   "ts": 1798028136600
   }
  ],
  "posts": [],
@@ -1142,10 +1140,10 @@
   {
    "team": "Real Challengers Bengaluru",
    "short": "RCBNG",
-   "runs": 2,
+   "runs": 18,
    "wickets": 1,
-   "overs": 1,
-   "rr": 2,
+   "overs": 2.3,
+   "rr": 7.2,
    "batting": [
     {
      "name": "Swasthik",
@@ -1159,20 +1157,20 @@
     {
      "name": "C Riteesh",
      "out": "batting",
-     "runs": 1,
-     "balls": 1,
+     "runs": 3,
+     "balls": 5,
      "fours": 0,
      "sixes": 0,
-     "sr": 100
+     "sr": 60
     },
     {
      "name": "Shabari",
      "out": "batting",
-     "runs": 0,
-     "balls": 2,
+     "runs": 14,
+     "balls": 7,
      "fours": 0,
-     "sixes": 0,
-     "sr": 0
+     "sixes": 2,
+     "sr": 200
     }
    ],
    "bowling": [
@@ -1183,6 +1181,22 @@
      "runs": 2,
      "wickets": 1,
      "econ": 2
+    },
+    {
+     "name": "Jashandeep Singh",
+     "overs": 1,
+     "maidens": 0,
+     "runs": 7,
+     "wickets": 0,
+     "econ": 7
+    },
+    {
+     "name": "Feeroj Khan",
+     "overs": 0.3,
+     "maidens": 0,
+     "runs": 9,
+     "wickets": 0,
+     "econ": 18
     }
    ],
    "fow": [
