@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-23T19:30:04+05:30",
- "generated_ist": "23 Dec, 07:30 PM IST",
+ "generated": "2026-12-23T19:33:08+05:30",
+ "generated_ist": "23 Dec, 07:33 PM IST",
  "match": {
   "id": "179303",
   "label": "HHNE vs CSL",
@@ -36,6 +36,50 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798034509616",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Anuj Chhetri, right handed bat, comes to the crease",
+   "bat": "Anuj Chhetri",
+   "bowl": "Mohammed irshad",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798034509616
+  },
+  {
+   "k": "t-1798034503396",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Mohammed irshad to Rohit Rai, THATS OUT!! Caught!!",
+   "bat": "Rohit Rai",
+   "bowl": "Mohammed irshad",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798034503396
+  },
+  {
+   "k": "t-1798034457333",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Rohit Rai, right handed bat, comes to the crease",
+   "bat": "Rohit Rai",
+   "bowl": "Mohammed irshad",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798034457333
+  },
+  {
+   "k": "t-1798034388860",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Mohammed irshad to Samir Shah, THATS OUT!! Caught!!",
+   "bat": "Samir Shah",
+   "bowl": "Mohammed irshad",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798034388860
+  },
   {
    "k": "t-1798034147163",
    "innings": 1,
@@ -179,6 +223,40 @@
    "kind": "over",
    "runs": 1,
    "ts": 1798034175877
+  },
+  {
+   "k": "1-2.5",
+   "innings": 1,
+   "over": 2.5,
+   "txt": "Mohammed irshad to Rohit Rai, out Caught by Mohammad Sahil!! Rohit Rai c Mohammad Sahil b Mohammed irshad 0(2)",
+   "bat": "Rohit Rai",
+   "bowl": "Mohammed irshad",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798034505114
+  },
+  {
+   "k": "1-2.4",
+   "innings": 1,
+   "over": 2.4,
+   "txt": "Mohammed irshad to Rohit Rai, no run",
+   "bat": "Rohit Rai",
+   "bowl": "Mohammed irshad",
+   "tags": [],
+   "ts": 1798034467998
+  },
+  {
+   "k": "1-2.3",
+   "innings": 1,
+   "over": 2.3,
+   "txt": "Mohammed irshad to Samir Shah, out Caught by Sayyid Afzal!! Samir Shah c Sayyid Afzal b Mohammed irshad 0(4)",
+   "bat": "Samir Shah",
+   "bowl": "Mohammed irshad",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798034390776
   },
   {
    "k": "1-2.2",
@@ -344,10 +422,10 @@
   {
    "team": "Hima Hawks North East",
    "short": "HHNE",
-   "runs": 8,
+   "runs": 7,
    "wickets": 2,
-   "overs": 2.2,
-   "rr": 3.43,
+   "overs": 2,
+   "rr": 3.5,
    "batting": [
     {
      "name": "S M Sohail Ahmed",
@@ -361,11 +439,11 @@
     {
      "name": "Krishna Thapa",
      "out": "batting",
-     "runs": 3,
-     "balls": 5,
+     "runs": 2,
+     "balls": 4,
      "fours": 0,
      "sixes": 0,
-     "sr": 60
+     "sr": 50
     },
     {
      "name": "Priyottam Das",
@@ -380,7 +458,7 @@
      "name": "Samir Shah",
      "out": "batting",
      "runs": 0,
-     "balls": 3,
+     "balls": 2,
      "fours": 0,
      "sixes": 0,
      "sr": 0
@@ -389,11 +467,11 @@
    "bowling": [
     {
      "name": "Mohammed irshad",
-     "overs": 1.2,
+     "overs": 1,
      "maidens": 0,
-     "runs": 7,
+     "runs": 6,
      "wickets": 1,
-     "econ": 5.2
+     "econ": 6
     },
     {
      "name": "Mohammed Shuaib",
