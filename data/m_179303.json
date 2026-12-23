@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-23T19:15:06+05:30",
- "generated_ist": "23 Dec, 07:15 PM IST",
+ "generated": "2026-12-23T19:18:04+05:30",
+ "generated_ist": "23 Dec, 07:18 PM IST",
  "match": {
   "id": "179303",
   "label": "HHNE vs CSL",
@@ -8,7 +8,7 @@
   "series": "Indian Softball Cricket League 2026",
   "venue": "Acharya Stadium",
   "city": "Bengaluru",
-  "state": "Toss",
+  "state": "In Progress",
   "status": "Coral Strikers Lakshadweep opt to bowl",
   "start": "7:00 PM",
   "day": "2026-12-23",
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798033561487",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "S M Sohail Ahmed and Krishna Thapa are at the crease. S M Sohail Ahmed is on strike. Mohammed irshad will open the attack",
+   "bat": "HHNE",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798033561487
+  },
   {
    "k": "t-1798030834232",
    "innings": 1,
@@ -101,6 +112,26 @@
    "tags": [],
    "kind": "text",
    "ts": 1797959977589
+  },
+  {
+   "k": "1-0.2",
+   "innings": 1,
+   "over": 0.2,
+   "txt": "Mohammed irshad to S M Sohail Ahmed, 1 run",
+   "bat": "S M Sohail Ahmed",
+   "bowl": "Mohammed irshad",
+   "tags": [],
+   "ts": 1798033593767
+  },
+  {
+   "k": "1-0.1",
+   "innings": 1,
+   "over": 0.1,
+   "txt": "Mohammed irshad to S M Sohail Ahmed, no run",
+   "bat": "S M Sohail Ahmed",
+   "bowl": "Mohammed irshad",
+   "tags": [],
+   "ts": 1798033567966
   }
  ],
  "posts": [],
