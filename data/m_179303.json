@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-23T20:54:06+05:30",
- "generated_ist": "23 Dec, 08:54 PM IST",
+ "generated": "2026-12-23T20:57:07+05:30",
+ "generated_ist": "23 Dec, 08:57 PM IST",
  "match": {
   "id": "179303",
   "label": "HHNE vs CSL",
@@ -9,7 +9,7 @@
   "venue": "Acharya Stadium",
   "city": "Bengaluru",
   "state": "In Progress",
-  "status": "Coral Strikers Lakshadweep need 7 runs in 18 balls",
+  "status": "Coral Strikers Lakshadweep need 6 runs in 14 balls",
   "start": "7:00 PM",
   "day": "2026-12-23",
   "toss": {
@@ -36,6 +36,39 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798039527177",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Ayan Khan to Mohammad Athab, THATS OUT!! Caught!!",
+   "bat": "Mohammad Athab",
+   "bowl": "Ayan Khan",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798039527177
+  },
+  {
+   "k": "t-1798039393517",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Mohammed irshad, right handed bat, comes to the crease",
+   "bat": "Mohammed irshad",
+   "bowl": "Ayan Khan",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798039393517
+  },
+  {
+   "k": "t-1798039335752",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Ayan Khan to Ali Akbar, THATS OUT!! Caught!!",
+   "bat": "Ali Akbar",
+   "bowl": "Ayan Khan",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798039335752
+  },
   {
    "k": "t-1798039308057",
    "innings": 2,
@@ -212,6 +245,50 @@
    "kind": "over",
    "runs": 8,
    "ts": 1798039248015
+  },
+  {
+   "k": "2-6.4",
+   "innings": 2,
+   "over": 6.4,
+   "txt": "Ayan Khan to Mohammad Athab, out Caught by Priyottam Das!! Mohammad Athab c Priyottam Das b Ayan Khan 16(8) [4s-3]",
+   "bat": "Mohammad Athab",
+   "bowl": "Ayan Khan",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798039528810
+  },
+  {
+   "k": "2-6.3",
+   "innings": 2,
+   "over": 6.3,
+   "txt": "Ayan Khan to Mohammed irshad, 1 run",
+   "bat": "Mohammed irshad",
+   "bowl": "Ayan Khan",
+   "tags": [],
+   "ts": 1798039453554
+  },
+  {
+   "k": "2-6.2",
+   "innings": 2,
+   "over": 6.2,
+   "txt": "Ayan Khan to Mohammed irshad, no run",
+   "bat": "Mohammed irshad",
+   "bowl": "Ayan Khan",
+   "tags": [],
+   "ts": 1798039414316
+  },
+  {
+   "k": "2-6.1",
+   "innings": 2,
+   "over": 6.1,
+   "txt": "Ayan Khan to Ali Akbar, out Caught by Rohit Rai!! Ali Akbar c Rohit Rai b Ayan Khan 13(17) [4s-1]",
+   "bat": "Ali Akbar",
+   "bowl": "Ayan Khan",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798039337749
   },
   {
    "k": "ov-5",
@@ -1044,10 +1121,10 @@
   {
    "team": "Coral Strikers Lakshadweep",
    "short": "CSL",
-   "runs": 47,
-   "wickets": 1,
-   "overs": 6,
-   "rr": 7.83,
+   "runs": 48,
+   "wickets": 2,
+   "overs": 6.3,
+   "rr": 7.38,
    "batting": [
     {
      "name": "Sayyid Mohammed Junaid",
@@ -1060,12 +1137,12 @@
     },
     {
      "name": "Ali Akbar",
-     "out": "batting",
+     "out": "c Rohit Rai b Ayan Khan",
      "runs": 13,
-     "balls": 16,
+     "balls": 17,
      "fours": 1,
      "sixes": 0,
-     "sr": 81.25
+     "sr": 76.47
     },
     {
      "name": "Mohammad Athab",
@@ -1075,6 +1152,15 @@
      "fours": 3,
      "sixes": 0,
      "sr": 228.57
+    },
+    {
+     "name": "Mohammed irshad",
+     "out": "batting",
+     "runs": 1,
+     "balls": 2,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 50
     }
    ],
    "bowling": [
@@ -1096,11 +1182,11 @@
     },
     {
      "name": "Ayan Khan",
-     "overs": 1,
+     "overs": 1.3,
      "maidens": 0,
-     "runs": 5,
-     "wickets": 0,
-     "econ": 5
+     "runs": 6,
+     "wickets": 1,
+     "econ": 4
     },
     {
      "name": "Priyottam Das",
@@ -1117,6 +1203,12 @@
      "over": 4.2,
      "runs": 28,
      "n": 1
+    },
+    {
+     "name": "Ali Akbar",
+     "over": 6.1,
+     "runs": 47,
+     "n": 2
     }
    ],
    "extras": {
