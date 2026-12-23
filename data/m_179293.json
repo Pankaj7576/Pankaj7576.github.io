@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-23T18:33:11+05:30",
- "generated_ist": "23 Dec, 06:33 PM IST",
+ "generated": "2026-12-23T18:36:05+05:30",
+ "generated_ist": "23 Dec, 06:36 PM IST",
  "match": {
   "id": "179293",
   "label": "PGF vs RCBNG",
@@ -9,7 +9,7 @@
   "venue": "Acharya Stadium",
   "city": "Bengaluru",
   "state": "In Progress",
-  "status": "Real Challengers Bengaluru need 53 runs in 36 balls",
+  "status": "Real Challengers Bengaluru need 50 runs in 32 balls",
   "start": "5:00 PM",
   "day": "2026-12-23",
   "toss": {
@@ -477,6 +477,46 @@
    "ts": 1797943342033
   },
   {
+   "k": "2-3.4",
+   "innings": 2,
+   "over": 3.4,
+   "txt": "Rohit Kalsi to C Riteesh, 1 run",
+   "bat": "C Riteesh",
+   "bowl": "Rohit Kalsi",
+   "tags": [],
+   "ts": 1798031037598
+  },
+  {
+   "k": "2-3.3",
+   "innings": 2,
+   "over": 3.3,
+   "txt": "Rohit Kalsi to Shabari, 1 run",
+   "bat": "Shabari",
+   "bowl": "Rohit Kalsi",
+   "tags": [],
+   "ts": 1798031002601
+  },
+  {
+   "k": "2-3.2",
+   "innings": 2,
+   "over": 3.2,
+   "txt": "Rohit Kalsi to Shabari, no run",
+   "bat": "Shabari",
+   "bowl": "Rohit Kalsi",
+   "tags": [],
+   "ts": 1798030974655
+  },
+  {
+   "k": "2-3.1",
+   "innings": 2,
+   "over": 3.1,
+   "txt": "Rohit Kalsi to C Riteesh, 1 run",
+   "bat": "C Riteesh",
+   "bowl": "Rohit Kalsi",
+   "tags": [],
+   "ts": 1798030936335
+  },
+  {
    "k": "2-2.6",
    "innings": 2,
    "over": 2.6,
@@ -863,50 +903,6 @@
    "bowl": "Druva",
    "tags": [],
    "ts": 1798028698545
-  },
-  {
-   "k": "1-5.4",
-   "innings": 1,
-   "over": 5.4,
-   "txt": "Druva to Ajay Sharma, no run",
-   "bat": "Ajay Sharma",
-   "bowl": "Druva",
-   "tags": [],
-   "ts": 1798028668196
-  },
-  {
-   "k": "1-5.3",
-   "innings": 1,
-   "over": 5.3,
-   "txt": "Druva to Ajay Sharma, SIX",
-   "bat": "Ajay Sharma",
-   "bowl": "Druva",
-   "tags": [
-    "6"
-   ],
-   "ts": 1798028627516
-  },
-  {
-   "k": "1-5.2",
-   "innings": 1,
-   "over": 5.2,
-   "txt": "Druva to Abdur Rehman, out Caught by Swasthik!! Abdur Rehman c Swasthik b Druva 39(16) [4s-5 6s-2]",
-   "bat": "Abdur Rehman",
-   "bowl": "Druva",
-   "tags": [
-    "W"
-   ],
-   "ts": 1798028531165
-  },
-  {
-   "k": "1-5.1",
-   "innings": 1,
-   "over": 5.1,
-   "txt": "Druva to Abdur Rehman, no run",
-   "bat": "Abdur Rehman",
-   "bowl": "Druva",
-   "tags": [],
-   "ts": 1798028502606
   }
  ],
  "posts": [],
@@ -1137,10 +1133,10 @@
   {
    "team": "Real Challengers Bengaluru",
    "short": "RCBNG",
-   "runs": 20,
+   "runs": 23,
    "wickets": 1,
-   "overs": 3,
-   "rr": 6.67,
+   "overs": 3.4,
+   "rr": 6.27,
    "batting": [
     {
      "name": "Swasthik",
@@ -1154,20 +1150,20 @@
     {
      "name": "C Riteesh",
      "out": "batting",
-     "runs": 4,
-     "balls": 6,
+     "runs": 6,
+     "balls": 8,
      "fours": 0,
      "sixes": 0,
-     "sr": 66.67
+     "sr": 75
     },
     {
      "name": "Shabari",
      "out": "batting",
-     "runs": 15,
-     "balls": 9,
+     "runs": 16,
+     "balls": 11,
      "fours": 0,
      "sixes": 2,
-     "sr": 166.67
+     "sr": 145.45
     }
    ],
    "bowling": [
@@ -1194,6 +1190,14 @@
      "runs": 11,
      "wickets": 0,
      "econ": 11
+    },
+    {
+     "name": "Rohit Kalsi",
+     "overs": 0.4,
+     "maidens": 0,
+     "runs": 3,
+     "wickets": 0,
+     "econ": 4.5
     }
    ],
    "fow": [
