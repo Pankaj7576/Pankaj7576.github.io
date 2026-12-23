@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-23T15:57:07+05:30",
- "generated_ist": "23 Dec, 03:57 PM IST",
+ "generated": "2026-12-23T16:00:05+05:30",
+ "generated_ist": "23 Dec, 04:00 PM IST",
  "match": {
   "id": "179291",
   "label": "JHV vs MPMR",
@@ -8,8 +8,8 @@
   "series": "Indian Softball Cricket League 2026",
   "venue": "Acharya Stadium",
   "city": "Bengaluru",
-  "state": "In Progress",
-  "status": "Jharkhand Vanguard opt to bat",
+  "state": "Innings Break",
+  "status": "Innings Break",
   "start": "3:00 PM",
   "day": "2026-12-23",
   "toss": {
@@ -17,7 +17,7 @@
    "tossWinnerName": "Jharkhand Vanguard",
    "decision": "Batting"
   },
-  "result": "",
+  "result": "Innings Break",
   "team1": "Jharkhand Vanguard",
   "team2": "MP Malwa Royals",
   "team1s": "JHV",
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798021554099",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "15:55 Local Time, 10:25 GMT, 15:55 IST: Innings Break- Jharkhand Vanguard 100-6(9)",
+   "bat": "JHV",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798021554099
+  },
   {
    "k": "t-1798021339356",
    "innings": 1,
@@ -902,18 +913,6 @@
    "bowl": "Rahul Choungad",
    "tags": [],
    "ts": 1798018792730
-  },
-  {
-   "k": "ov-1",
-   "innings": 1,
-   "over": 1.99,
-   "txt": "Over 1 — 0 W 1 0 4 0",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 5,
-   "ts": 1798018439140
   }
  ],
  "posts": [],

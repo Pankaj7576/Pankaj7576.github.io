@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-23T15:57:09+05:30",
- "generated_ist": "23 Dec, 03:57 PM IST",
+ "generated": "2026-12-23T16:00:05+05:30",
+ "generated_ist": "23 Dec, 04:00 PM IST",
  "match": {
   "id": "167491",
   "label": "SYT vs ADS",
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798021645093",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Liam Scott, right handed bat, comes to the crease",
+   "bat": "Liam Scott",
+   "bowl": "Trent Boult",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798021645093
+  },
   {
    "k": "t-1798021595169",
    "innings": 2,
@@ -356,6 +367,18 @@
    "ts": 1798013892646
   },
   {
+   "k": "ov-5",
+   "innings": 2,
+   "over": 5.99,
+   "txt": "Over 5 — 2 4 0 W 0 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 6,
+   "ts": 1798021742600
+  },
+  {
    "k": "ov-4",
    "innings": 2,
    "over": 4.99,
@@ -366,6 +389,26 @@
    "kind": "over",
    "runs": 12,
    "ts": 1798021416959
+  },
+  {
+   "k": "2-4.6",
+   "innings": 2,
+   "over": 4.6,
+   "txt": "Trent Boult to Liam Scott, no run",
+   "bat": "Liam Scott",
+   "bowl": "Trent Boult",
+   "tags": [],
+   "ts": 1798021742598
+  },
+  {
+   "k": "2-4.5",
+   "innings": 2,
+   "over": 4.5,
+   "txt": "Trent Boult to Liam Scott, no run, almost another wicket! From round the wicket, Boult bowls a in-slanter. Seams back in off the deck to beat the inside edge of the batter",
+   "bat": "Liam Scott",
+   "bowl": "Trent Boult",
+   "tags": [],
+   "ts": 1798021698876
   },
   {
    "k": "2-4.4",
@@ -848,50 +891,6 @@
    "bowl": "Liam Scott",
    "tags": [],
    "ts": 1798018683863
-  },
-  {
-   "k": "1-17.4",
-   "innings": 1,
-   "over": 17.4,
-   "txt": "Liam Scott to Daniel Sams, out Caught by Stokes!! Two wickets in the over and Thunder are falling away at the end. Daniel Sams c Stokes b Liam Scott 52(37) [4s-4 6s-3]",
-   "bat": "Daniel Sams",
-   "bowl": "Liam Scott",
-   "tags": [
-    "W"
-   ],
-   "ts": 1798018596678
-  },
-  {
-   "k": "1-17.3",
-   "innings": 1,
-   "over": 17.3,
-   "txt": "Liam Scott to Tom Andrews, 1 run, on a length and angling into the pads, clipped past mid-wicket for a single",
-   "bat": "Tom Andrews",
-   "bowl": "Liam Scott",
-   "tags": [],
-   "ts": 1798018555850
-  },
-  {
-   "k": "1-17.2",
-   "innings": 1,
-   "over": 17.2,
-   "txt": "Liam Scott to Aidan O’Connor, out Caught by Lloyd Pope!! Cheeky, but it's gone all wrong for O’Connor - was a pre-empted reverse lap, but Scott went full and wide of off - O’Connor had to reach out on the shot, gets it off the inner half and pops it towards short fine instead. A simple catch for Pope and the Thunder have lost their 7th wicket. Aidan O’Connor c Lloyd Pope b Liam Scott 4(7)",
-   "bat": "Aidan O’Connor",
-   "bowl": "Liam Scott",
-   "tags": [
-    "W"
-   ],
-   "ts": 1798018460143
-  },
-  {
-   "k": "1-17.1",
-   "innings": 1,
-   "over": 17.1,
-   "txt": "Liam Scott to Daniel Sams, 1 run, fuller length delivery outside off - Sams goes hard on the drive and inside halves it to the on-side",
-   "bat": "Daniel Sams",
-   "bowl": "Liam Scott",
-   "tags": [],
-   "ts": 1798018416537
   }
  ],
  "posts": [],
