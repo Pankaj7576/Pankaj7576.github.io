@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-23T20:57:07+05:30",
- "generated_ist": "23 Dec, 08:57 PM IST",
+ "generated": "2026-12-23T21:00:07+05:30",
+ "generated_ist": "23 Dec, 09:00 PM IST",
  "match": {
   "id": "179303",
   "label": "HHNE vs CSL",
@@ -9,7 +9,7 @@
   "venue": "Acharya Stadium",
   "city": "Bengaluru",
   "state": "In Progress",
-  "status": "Coral Strikers Lakshadweep need 6 runs in 14 balls",
+  "status": "Coral Strikers Lakshadweep need 7 runs in 17 balls",
   "start": "7:00 PM",
   "day": "2026-12-23",
   "toss": {
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798039572927",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Mohammed Shambheel, right handed bat, comes to the crease",
+   "bat": "Mohammed Shambheel",
+   "bowl": "Ayan Khan",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798039572927
+  },
   {
    "k": "t-1798039527177",
    "innings": 2,
@@ -245,6 +256,26 @@
    "kind": "over",
    "runs": 8,
    "ts": 1798039248015
+  },
+  {
+   "k": "2-6.6",
+   "innings": 2,
+   "over": 6.6,
+   "txt": "Ayan Khan to Mohammed Shambheel, no run",
+   "bat": "Mohammed Shambheel",
+   "bowl": "Ayan Khan",
+   "tags": [],
+   "ts": 1798039618797
+  },
+  {
+   "k": "2-6.5",
+   "innings": 2,
+   "over": 6.5,
+   "txt": "Ayan Khan to Mohammed Shambheel, no run",
+   "bat": "Mohammed Shambheel",
+   "bowl": "Ayan Khan",
+   "tags": [],
+   "ts": 1798039590099
   },
   {
    "k": "2-6.4",
@@ -865,38 +896,6 @@
     "6"
    ],
    "ts": 1798036109159
-  },
-  {
-   "k": "1-7.2",
-   "innings": 1,
-   "over": 7.2,
-   "txt": "Mohammad Athab to Mahammad Wahid, 1 run",
-   "bat": "Mahammad Wahid",
-   "bowl": "Mohammad Athab",
-   "tags": [],
-   "ts": 1798036078425
-  },
-  {
-   "k": "1-7.1",
-   "innings": 1,
-   "over": 7.1,
-   "txt": "Mohammad Athab to Mahammad Wahid, FOUR",
-   "bat": "Mahammad Wahid",
-   "bowl": "Mohammad Athab",
-   "tags": [
-    "4"
-   ],
-   "ts": 1798036031719
-  },
-  {
-   "k": "1-6.6",
-   "innings": 1,
-   "over": 6.6,
-   "txt": "Mohammed Madani to Bishnu Mahato, no run",
-   "bat": "Bishnu Mahato",
-   "bowl": "Mohammed Madani",
-   "tags": [],
-   "ts": 1798035945582
   }
  ],
  "posts": [],
@@ -1122,9 +1121,9 @@
    "team": "Coral Strikers Lakshadweep",
    "short": "CSL",
    "runs": 48,
-   "wickets": 2,
-   "overs": 6.3,
-   "rr": 7.38,
+   "wickets": 3,
+   "overs": 6.4,
+   "rr": 7.2,
    "batting": [
     {
      "name": "Sayyid Mohammed Junaid",
@@ -1146,12 +1145,12 @@
     },
     {
      "name": "Mohammad Athab",
-     "out": "batting",
+     "out": "c Priyottam Das b Ayan Khan",
      "runs": 16,
-     "balls": 7,
+     "balls": 8,
      "fours": 3,
      "sixes": 0,
-     "sr": 228.57
+     "sr": 200
     },
     {
      "name": "Mohammed irshad",
@@ -1182,11 +1181,11 @@
     },
     {
      "name": "Ayan Khan",
-     "overs": 1.3,
+     "overs": 1.4,
      "maidens": 0,
      "runs": 6,
-     "wickets": 1,
-     "econ": 4
+     "wickets": 2,
+     "econ": 3.6
     },
     {
      "name": "Priyottam Das",
@@ -1209,6 +1208,12 @@
      "over": 6.1,
      "runs": 47,
      "n": 2
+    },
+    {
+     "name": "Mohammad Athab",
+     "over": 6.4,
+     "runs": 48,
+     "n": 3
     }
    ],
    "extras": {
