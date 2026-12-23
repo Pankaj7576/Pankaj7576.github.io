@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-23T17:21:06+05:30",
- "generated_ist": "23 Dec, 05:21 PM IST",
+ "generated": "2026-12-23T17:24:04+05:30",
+ "generated_ist": "23 Dec, 05:24 PM IST",
  "match": {
   "id": "179293",
   "label": "PGF vs RCBNG",
@@ -8,7 +8,7 @@
   "series": "Indian Softball Cricket League 2026",
   "venue": "Acharya Stadium",
   "city": "Bengaluru",
-  "state": "Toss",
+  "state": "In Progress",
   "status": "Real Challengers Bengaluru opt to bowl",
   "start": "5:00 PM",
   "day": "2026-12-23",
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798026595115",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Abdur Rehman and Ravinder Kumar are at the crease. Abdur Rehman is on strike. Krishna MV will open the attack",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798026595115
+  },
   {
    "k": "t-1798026034618",
    "innings": 1,
@@ -101,6 +112,36 @@
    "tags": [],
    "kind": "text",
    "ts": 1797943342033
+  },
+  {
+   "k": "1-0.3",
+   "innings": 1,
+   "over": 0.3,
+   "txt": "Krishna MV to Ravinder Kumar, no run",
+   "bat": "Ravinder Kumar",
+   "bowl": "Krishna MV",
+   "tags": [],
+   "ts": 1798026646245
+  },
+  {
+   "k": "1-0.2",
+   "innings": 1,
+   "over": 0.2,
+   "txt": "Krishna MV to Abdur Rehman, 1 run",
+   "bat": "Abdur Rehman",
+   "bowl": "Krishna MV",
+   "tags": [],
+   "ts": 1798026602098
+  },
+  {
+   "k": "1-0.1",
+   "innings": 1,
+   "over": 0.1,
+   "txt": "Krishna MV to Abdur Rehman, 2 runs",
+   "bat": "Abdur Rehman",
+   "bowl": "Krishna MV",
+   "tags": [],
+   "ts": 1798026598908
   }
  ],
  "posts": [],
