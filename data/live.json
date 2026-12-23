@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-23T15:12:06+05:30",
- "generated_ist": "23 Dec, 03:12 PM IST",
+ "generated": "2026-12-23T15:15:08+05:30",
+ "generated_ist": "23 Dec, 03:15 PM IST",
  "match": {
   "id": "167491",
   "label": "SYT vs ADS",
@@ -36,6 +36,39 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798019065338",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Lachlan Bangs [2.0-0-13-1] is back into the attack",
+   "bat": "Trent Boult",
+   "bowl": "Lachlan Bangs",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798019065338
+  },
+  {
+   "k": "t-1798018963608",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Trent Boult, right handed bat, comes to the crease",
+   "bat": "Trent Boult",
+   "bowl": "Haris Rauf",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798018963608
+  },
+  {
+   "k": "t-1798018954614",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Haris Rauf to Lockie Ferguson, THATS OUT!! Caught!!",
+   "bat": "Lockie Ferguson",
+   "bowl": "Haris Rauf",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798018954614
+  },
   {
    "k": "t-1798018739569",
    "innings": 1,
@@ -191,6 +224,28 @@
    "ts": 1798013892646
   },
   {
+   "k": "ov-19",
+   "innings": 1,
+   "over": 19.99,
+   "txt": "Over 19 — 0 0 3 0 W 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 4,
+   "ts": 1798019044934
+  },
+  {
+   "k": "1-19.1",
+   "innings": 1,
+   "over": 19.1,
+   "txt": "Lachlan Bangs to Trent Boult, 1 run, to deep mid-wicket",
+   "bat": "Trent Boult",
+   "bowl": "Lachlan Bangs",
+   "tags": [],
+   "ts": 1798019102228
+  },
+  {
    "k": "ov-18",
    "innings": 1,
    "over": 18.99,
@@ -201,6 +256,58 @@
    "kind": "over",
    "runs": 6,
    "ts": 1798018716613
+  },
+  {
+   "k": "1-18.6",
+   "innings": 1,
+   "over": 18.6,
+   "txt": "Haris Rauf to Trent Boult, 1 run, short of a good length and on off, Boult hops across and pushes it in front of mid-on for a single",
+   "bat": "Trent Boult",
+   "bowl": "Haris Rauf",
+   "tags": [],
+   "ts": 1798019044932
+  },
+  {
+   "k": "1-18.5",
+   "innings": 1,
+   "over": 18.5,
+   "txt": "Haris Rauf to Lockie Ferguson, out Caught by Mark Chapman!! A sitter at mid-off and Haris Rauf has a wicket as well. Hard length on off and Ferguson was in no position on the pull - hit high on the bat and spooned a simple catch to Chapman, at the edge of the circle at mid-off. Lockie Ferguson c Mark Chapman b Haris Rauf 4(4) [4s-1]",
+   "bat": "Lockie Ferguson",
+   "bowl": "Haris Rauf",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798018956123
+  },
+  {
+   "k": "1-18.4",
+   "innings": 1,
+   "over": 18.4,
+   "txt": "Haris Rauf to Lockie Ferguson, no run",
+   "bat": "Lockie Ferguson",
+   "bowl": "Haris Rauf",
+   "tags": [],
+   "ts": 1798018911322
+  },
+  {
+   "k": "1-18.3",
+   "innings": 1,
+   "over": 18.3,
+   "txt": "Haris Rauf to Tom Andrews, 3 runs, fuller length delivery and pushed across the left-hander - Andrews leans across and then finds the drive wide of mid-off with a well-timed drive, chase for Stokes and they're back for the third",
+   "bat": "Tom Andrews",
+   "bowl": "Haris Rauf",
+   "tags": [],
+   "ts": 1798018867951
+  },
+  {
+   "k": "1-18.2",
+   "innings": 1,
+   "over": 18.2,
+   "txt": "Haris Rauf to Tom Andrews, no run, full-toss from Rauf and Andrews picks out mid-wicket with a gentle clip",
+   "bat": "Tom Andrews",
+   "bowl": "Haris Rauf",
+   "tags": [],
+   "ts": 1798018825885
   },
   {
    "k": "1-18.1",
@@ -658,10 +765,10 @@
   {
    "team": "Sydney Thunder",
    "short": "SYT",
-   "runs": 122,
-   "wickets": 8,
-   "overs": 18.1,
-   "rr": 6.72,
+   "runs": 127,
+   "wickets": 9,
+   "overs": 19.1,
+   "rr": 6.63,
    "batting": [
     {
      "name": "Cameron Bancroft",
@@ -738,20 +845,29 @@
     {
      "name": "Tom Andrews",
      "out": "batting",
-     "runs": 1,
-     "balls": 2,
+     "runs": 4,
+     "balls": 4,
      "fours": 0,
      "sixes": 0,
-     "sr": 50
+     "sr": 100
     },
     {
      "name": "Lockie Ferguson",
-     "out": "batting",
+     "out": "c Mark Chapman b Haris Rauf",
      "runs": 4,
-     "balls": 2,
+     "balls": 4,
      "fours": 1,
      "sixes": 0,
-     "sr": 200
+     "sr": 100
+    },
+    {
+     "name": "Trent Boult",
+     "out": "batting",
+     "runs": 2,
+     "balls": 2,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 100
     }
    ],
    "bowling": [
@@ -781,11 +897,11 @@
     },
     {
      "name": "Haris Rauf",
-     "overs": 3.1,
+     "overs": 4,
      "maidens": 0,
-     "runs": 30,
-     "wickets": 0,
-     "econ": 9.5
+     "runs": 34,
+     "wickets": 1,
+     "econ": 8.5
     },
     {
      "name": "Lloyd Pope",
@@ -805,9 +921,9 @@
     },
     {
      "name": "Lachlan Bangs",
-     "overs": 2,
+     "overs": 2.1,
      "maidens": 0,
-     "runs": 13,
+     "runs": 14,
      "wickets": 1,
      "econ": 6.5
     }
@@ -860,6 +976,12 @@
      "over": 17.4,
      "runs": 118,
      "n": 8
+    },
+    {
+     "name": "Lockie Ferguson",
+     "over": 18.5,
+     "runs": 125,
+     "n": 9
     }
    ],
    "extras": {
