@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-23T19:45:07+05:30",
- "generated_ist": "23 Dec, 07:45 PM IST",
+ "generated": "2026-12-23T19:48:05+05:30",
+ "generated_ist": "23 Dec, 07:48 PM IST",
  "match": {
   "id": "179303",
   "label": "HHNE vs CSL",
@@ -202,6 +202,18 @@
    "ts": 1798033776134
   },
   {
+   "k": "ov-5",
+   "innings": 1,
+   "over": 5.99,
+   "txt": "Over 5 — Wd 0 1 0 1 4 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 8,
+   "ts": 1798035315857
+  },
+  {
    "k": "ov-4",
    "innings": 1,
    "over": 4.99,
@@ -212,6 +224,16 @@
    "kind": "over",
    "runs": 4,
    "ts": 1798034903325
+  },
+  {
+   "k": "1-4.6",
+   "innings": 1,
+   "over": 4.6,
+   "txt": "Mohammed Shuaib to Krishna Thapa, 1 run",
+   "bat": "Krishna Thapa",
+   "bowl": "Mohammed Shuaib",
+   "tags": [],
+   "ts": 1798035315855
   },
   {
    "k": "1-4.5",
@@ -553,10 +575,10 @@
   {
    "team": "Hima Hawks North East",
    "short": "HHNE",
-   "runs": 16,
+   "runs": 21,
    "wickets": 6,
-   "overs": 4.4,
-   "rr": 3.43,
+   "overs": 5,
+   "rr": 4.2,
    "batting": [
     {
      "name": "S M Sohail Ahmed",
@@ -570,11 +592,11 @@
     {
      "name": "Krishna Thapa",
      "out": "batting",
-     "runs": 4,
-     "balls": 7,
-     "fours": 0,
+     "runs": 9,
+     "balls": 9,
+     "fours": 1,
      "sixes": 0,
-     "sr": 57.14
+     "sr": 100
     },
     {
      "name": "Priyottam Das",
@@ -642,11 +664,11 @@
     },
     {
      "name": "Mohammed Shuaib",
-     "overs": 1.4,
+     "overs": 2,
      "maidens": 0,
-     "runs": 4,
+     "runs": 9,
      "wickets": 1,
-     "econ": 2.4
+     "econ": 4.5
     },
     {
      "name": "Naseem Sha",
