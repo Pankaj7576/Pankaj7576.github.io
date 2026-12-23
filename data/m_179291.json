@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-23T16:24:04+05:30",
- "generated_ist": "23 Dec, 04:24 PM IST",
+ "generated": "2026-12-23T16:27:07+05:30",
+ "generated_ist": "23 Dec, 04:27 PM IST",
  "match": {
   "id": "179291",
   "label": "JHV vs MPMR",
@@ -9,7 +9,7 @@
   "venue": "Acharya Stadium",
   "city": "Bengaluru",
   "state": "In Progress",
-  "status": "MP Malwa Royals need 67 runs in 36 balls",
+  "status": "MP Malwa Royals need 58 runs in 31 balls",
   "start": "3:00 PM",
   "day": "2026-12-23",
   "toss": {
@@ -147,6 +147,18 @@
    "ts": 1798021094598
   },
   {
+   "k": "ov-4",
+   "innings": 2,
+   "over": 4.99,
+   "txt": "Over 4 — 0 1 1 1 6 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 10,
+   "ts": 1798023391162
+  },
+  {
    "k": "ov-3",
    "innings": 2,
    "over": 3.99,
@@ -157,6 +169,68 @@
    "kind": "over",
    "runs": 11,
    "ts": 1798023096196
+  },
+  {
+   "k": "2-3.6",
+   "innings": 2,
+   "over": 3.6,
+   "txt": "Rahul Nath Sahi to Himanshu Tailor, 1 run",
+   "bat": "Himanshu Tailor",
+   "bowl": "Rahul Nath Sahi",
+   "tags": [],
+   "ts": 1798023391160
+  },
+  {
+   "k": "2-3.5",
+   "innings": 2,
+   "over": 3.5,
+   "txt": "Rahul Nath Sahi to Himanshu Tailor, SIX",
+   "bat": "Himanshu Tailor",
+   "bowl": "Rahul Nath Sahi",
+   "tags": [
+    "6"
+   ],
+   "ts": 1798023340093
+  },
+  {
+   "k": "2-3.4",
+   "innings": 2,
+   "over": 3.4,
+   "txt": "Rahul Nath Sahi to Rahul Nirmal, 1 run",
+   "bat": "Rahul Nirmal",
+   "bowl": "Rahul Nath Sahi",
+   "tags": [],
+   "ts": 1798023306512
+  },
+  {
+   "k": "2-3.3",
+   "innings": 2,
+   "over": 3.3,
+   "txt": "Rahul Nath Sahi to Himanshu Tailor, 1 run",
+   "bat": "Himanshu Tailor",
+   "bowl": "Rahul Nath Sahi",
+   "tags": [],
+   "ts": 1798023265449
+  },
+  {
+   "k": "2-3.2",
+   "innings": 2,
+   "over": 3.2,
+   "txt": "Rahul Nath Sahi to Rahul Nirmal, 1 run",
+   "bat": "Rahul Nirmal",
+   "bowl": "Rahul Nath Sahi",
+   "tags": [],
+   "ts": 1798023224855
+  },
+  {
+   "k": "2-3.1",
+   "innings": 2,
+   "over": 3.1,
+   "txt": "Rahul Nath Sahi to Rahul Nirmal, no run",
+   "bat": "Rahul Nirmal",
+   "bowl": "Rahul Nath Sahi",
+   "tags": [],
+   "ts": 1798023187125
   },
   {
    "k": "ov-2",
@@ -666,10 +740,10 @@
   {
    "team": "MP Malwa Royals",
    "short": "MPMR",
-   "runs": 34,
+   "runs": 35,
    "wickets": 1,
-   "overs": 3,
-   "rr": 11.33,
+   "overs": 3.2,
+   "rr": 10.5,
    "batting": [
     {
      "name": "Wasif Ahmed Shah",
@@ -683,11 +757,11 @@
     {
      "name": "Rahul Nirmal",
      "out": "batting",
-     "runs": 7,
-     "balls": 5,
+     "runs": 8,
+     "balls": 7,
      "fours": 1,
      "sixes": 0,
-     "sr": 140
+     "sr": 114.29
     },
     {
      "name": "Himanshu Tailor",
@@ -723,6 +797,14 @@
      "runs": 11,
      "wickets": 0,
      "econ": 11
+    },
+    {
+     "name": "Rahul Nath Sahi",
+     "overs": 0.2,
+     "maidens": 0,
+     "runs": 1,
+     "wickets": 0,
+     "econ": 3
     }
    ],
    "fow": [
