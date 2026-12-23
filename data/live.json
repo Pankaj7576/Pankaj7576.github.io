@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-23T18:54:05+05:30",
- "generated_ist": "23 Dec, 06:54 PM IST",
+ "generated": "2026-12-23T18:57:08+05:30",
+ "generated_ist": "23 Dec, 06:57 PM IST",
  "match": {
   "id": "179293",
   "label": "PGF vs RCBNG",
@@ -9,7 +9,7 @@
   "venue": "Acharya Stadium",
   "city": "Bengaluru",
   "state": "In Progress",
-  "status": "Real Challengers Bengaluru need 20 runs in 12 balls",
+  "status": "Real Challengers Bengaluru need 18 runs in 11 balls",
   "start": "5:00 PM",
   "day": "2026-12-23",
   "toss": {
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798032153042",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Jashandeep Singh [1.0-0-7-0] is back into the attack",
+   "bat": "Harsha",
+   "bowl": "Jashandeep Singh",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798032153042
+  },
   {
    "k": "t-1798031906505",
    "innings": 2,
@@ -532,6 +543,36 @@
    "ts": 1797943342033
   },
   {
+   "k": "2-7.3",
+   "innings": 2,
+   "over": 7.3,
+   "txt": "Jashandeep Singh to C Riteesh, 2 runs",
+   "bat": "C Riteesh",
+   "bowl": "Jashandeep Singh",
+   "tags": [],
+   "ts": 1798032260891
+  },
+  {
+   "k": "2-7.2",
+   "innings": 2,
+   "over": 7.2,
+   "txt": "Jashandeep Singh to Harsha, 1 run",
+   "bat": "Harsha",
+   "bowl": "Jashandeep Singh",
+   "tags": [],
+   "ts": 1798032219867
+  },
+  {
+   "k": "2-7.1",
+   "innings": 2,
+   "over": 7.1,
+   "txt": "Jashandeep Singh to Harsha, 2 runs",
+   "bat": "Harsha",
+   "bowl": "Jashandeep Singh",
+   "tags": [],
+   "ts": 1798032161892
+  },
+  {
    "k": "2-6.6",
    "innings": 2,
    "over": 6.6,
@@ -858,46 +899,6 @@
     "6"
    ],
    "ts": 1798030473091
-  },
-  {
-   "k": "2-1.5",
-   "innings": 2,
-   "over": 1.5,
-   "txt": "Jashandeep Singh to Shabari, no run",
-   "bat": "Shabari",
-   "bowl": "Jashandeep Singh",
-   "tags": [],
-   "ts": 1798030439070
-  },
-  {
-   "k": "2-1.4",
-   "innings": 2,
-   "over": 1.4,
-   "txt": "Jashandeep Singh to Shabari, no run",
-   "bat": "Shabari",
-   "bowl": "Jashandeep Singh",
-   "tags": [],
-   "ts": 1798030408040
-  },
-  {
-   "k": "2-1.3",
-   "innings": 2,
-   "over": 1.3,
-   "txt": "Jashandeep Singh to C Riteesh, 1 run",
-   "bat": "C Riteesh",
-   "bowl": "Jashandeep Singh",
-   "tags": [],
-   "ts": 1798030366702
-  },
-  {
-   "k": "2-1.2",
-   "innings": 2,
-   "over": 1.2,
-   "txt": "Jashandeep Singh to C Riteesh, no run",
-   "bat": "C Riteesh",
-   "bowl": "Jashandeep Singh",
-   "tags": [],
-   "ts": 1798030330479
   }
  ],
  "posts": [],
@@ -1128,10 +1129,10 @@
   {
    "team": "Real Challengers Bengaluru",
    "short": "RCBNG",
-   "runs": 53,
+   "runs": 64,
    "wickets": 3,
-   "overs": 7,
-   "rr": 7.57,
+   "overs": 7.5,
+   "rr": 8.17,
    "batting": [
     {
      "name": "Swasthik",
@@ -1145,11 +1146,11 @@
     {
      "name": "C Riteesh",
      "out": "batting",
-     "runs": 11,
-     "balls": 12,
+     "runs": 19,
+     "balls": 15,
      "fours": 0,
-     "sixes": 0,
-     "sr": 91.67
+     "sixes": 1,
+     "sr": 126.67
     },
     {
      "name": "Shabari",
@@ -1172,11 +1173,11 @@
     {
      "name": "Harsha",
      "out": "batting",
-     "runs": 15,
-     "balls": 4,
+     "runs": 18,
+     "balls": 6,
      "fours": 2,
      "sixes": 1,
-     "sr": 375
+     "sr": 300
     }
    ],
    "bowling": [
@@ -1190,11 +1191,11 @@
     },
     {
      "name": "Jashandeep Singh",
-     "overs": 1,
+     "overs": 1.5,
      "maidens": 0,
-     "runs": 7,
+     "runs": 18,
      "wickets": 0,
-     "econ": 7
+     "econ": 9.8
     },
     {
      "name": "Feeroj Khan",
