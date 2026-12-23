@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-23T21:09:04+05:30",
- "generated_ist": "23 Dec, 09:09 PM IST",
+ "generated": "2026-12-23T23:09:40+05:30",
+ "generated_ist": "23 Dec, 11:09 PM IST",
  "match": {
   "id": "179313",
   "label": "MPMR vs SZP",
@@ -8,8 +8,8 @@
   "series": "Indian Softball Cricket League 2026",
   "venue": "Acharya Stadium",
   "city": "Bengaluru",
-  "state": "Toss",
-  "status": "MP Malwa Royals opt to bat",
+  "state": "In Progress",
+  "status": "South Zone PDC need 30 runs in 11 balls",
   "start": "9:00 PM",
   "day": "2026-12-23",
   "toss": {
@@ -36,6 +36,72 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798047562361",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Rahul Choungad [1.0-0-6-1] is back into the attack",
+   "bat": "Sanjiv",
+   "bowl": "Rahul Choungad",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798047562361
+  },
+  {
+   "k": "t-1798047433335",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Sanjiv, right handed bat, comes to the crease",
+   "bat": "Sanjiv",
+   "bowl": "Rakshak Tyagi",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798047433335
+  },
+  {
+   "k": "t-1798047411703",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Rakshak Tyagi to Divek Kumar, THATS OUT!! Caught!!",
+   "bat": "Divek Kumar",
+   "bowl": "Rakshak Tyagi",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798047411703
+  },
+  {
+   "k": "t-1798046892820",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Gokul, right handed bat, comes to the crease",
+   "bat": "Gokul",
+   "bowl": "Jitendra Kumar Jaiswal",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798046892820
+  },
+  {
+   "k": "t-1798046883253",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Jitendra Kumar Jaiswal to Abhijit, THATS OUT!! Caught!!",
+   "bat": "Abhijit",
+   "bowl": "Jitendra Kumar Jaiswal",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798046883253
+  },
+  {
+   "k": "t-1798046813560",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Jitendra Kumar Jaiswal [1.0-0-5-1] is back into the attack",
+   "bat": "Abhijit",
+   "bowl": "Jitendra Kumar Jaiswal",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798046813560
+  },
   {
    "k": "t-1798038072368",
    "innings": 1,
@@ -101,10 +167,479 @@
    "tags": [],
    "kind": "text",
    "ts": 1797960431517
+  },
+  {
+   "k": "ov-7",
+   "innings": 2,
+   "over": 7.99,
+   "txt": "Over 7 — 1 1 L1 W 0 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 4,
+   "ts": 1798047497009
+  },
+  {
+   "k": "2-7.1",
+   "innings": 2,
+   "over": 7.1,
+   "txt": "Rahul Choungad to Sanjiv, 1 run",
+   "bat": "Sanjiv",
+   "bowl": "Rahul Choungad",
+   "tags": [],
+   "ts": 1798047577367
+  },
+  {
+   "k": "ov-6",
+   "innings": 2,
+   "over": 6.99,
+   "txt": "Over 6 — W 4 Wd 4 1 0 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 10,
+   "ts": 1798047158519
+  },
+  {
+   "k": "2-6.6",
+   "innings": 2,
+   "over": 6.6,
+   "txt": "Rakshak Tyagi to Sanjiv, 1 run",
+   "bat": "Sanjiv",
+   "bowl": "Rakshak Tyagi",
+   "tags": [],
+   "ts": 1798047497007
+  },
+  {
+   "k": "2-6.5",
+   "innings": 2,
+   "over": 6.5,
+   "txt": "Rakshak Tyagi to Sanjiv, no run",
+   "bat": "Sanjiv",
+   "bowl": "Rakshak Tyagi",
+   "tags": [],
+   "ts": 1798047463681
+  },
+  {
+   "k": "2-6.4",
+   "innings": 2,
+   "over": 6.4,
+   "txt": "Rakshak Tyagi to Divek Kumar, out Caught by Rahul Nirmal!! Divek Kumar c Rahul Nirmal b Rakshak Tyagi 3(8)",
+   "bat": "Divek Kumar",
+   "bowl": "Rakshak Tyagi",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798047415179
+  },
+  {
+   "k": "2-6.3",
+   "innings": 2,
+   "over": 6.3,
+   "txt": "Rakshak Tyagi to Gokul, leg byes, 1 run",
+   "bat": "Gokul",
+   "bowl": "Rakshak Tyagi",
+   "tags": [],
+   "ts": 1798047345191
+  },
+  {
+   "k": "2-6.2",
+   "innings": 2,
+   "over": 6.2,
+   "txt": "Rakshak Tyagi to Divek Kumar, 1 run",
+   "bat": "Divek Kumar",
+   "bowl": "Rakshak Tyagi",
+   "tags": [],
+   "ts": 1798047300027
+  },
+  {
+   "k": "2-6.1",
+   "innings": 2,
+   "over": 6.1,
+   "txt": "Rakshak Tyagi to Gokul, 1 run",
+   "bat": "Gokul",
+   "bowl": "Rakshak Tyagi",
+   "tags": [],
+   "ts": 1798047266323
+  },
+  {
+   "k": "2-5.6",
+   "innings": 2,
+   "over": 5.6,
+   "txt": "Jitendra Kumar Jaiswal to Divek Kumar, no run",
+   "bat": "Divek Kumar",
+   "bowl": "Jitendra Kumar Jaiswal",
+   "tags": [],
+   "ts": 1798047158517
+  },
+  {
+   "k": "2-5.5",
+   "innings": 2,
+   "over": 5.5,
+   "txt": "Jitendra Kumar Jaiswal to Divek Kumar, no run",
+   "bat": "Divek Kumar",
+   "bowl": "Jitendra Kumar Jaiswal",
+   "tags": [],
+   "ts": 1798047130430
+  },
+  {
+   "k": "2-5.4",
+   "innings": 2,
+   "over": 5.4,
+   "txt": "Jitendra Kumar Jaiswal to Gokul, 1 run",
+   "bat": "Gokul",
+   "bowl": "Jitendra Kumar Jaiswal",
+   "tags": [],
+   "ts": 1798047094461
+  },
+  {
+   "k": "2-5.3",
+   "innings": 2,
+   "over": 5.3,
+   "txt": "Jitendra Kumar Jaiswal to Gokul, FOUR",
+   "bat": "Gokul",
+   "bowl": "Jitendra Kumar Jaiswal",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798047018463
+  },
+  {
+   "k": "2-5.2",
+   "innings": 2,
+   "over": 5.2,
+   "txt": "Jitendra Kumar Jaiswal to Gokul, FOUR",
+   "bat": "Gokul",
+   "bowl": "Jitendra Kumar Jaiswal",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798046944742
+  },
+  {
+   "k": "2-5.1",
+   "innings": 2,
+   "over": 5.1,
+   "txt": "Jitendra Kumar Jaiswal to Abhijit, out Caught by Saket Lanjeewar!! Abhijit c Saket Lanjeewar b Jitendra Kumar Jaiswal 3(6)",
+   "bat": "Abhijit",
+   "bowl": "Jitendra Kumar Jaiswal",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798046885161
   }
  ],
  "posts": [],
- "innings": [],
+ "innings": [
+  {
+   "team": "MP Malwa Royals",
+   "short": "MPMR",
+   "runs": 74,
+   "wickets": 4,
+   "overs": 9,
+   "rr": 8.22,
+   "batting": [
+    {
+     "name": "Rahul Nirmal",
+     "out": "c Abhijit b Sanjiv",
+     "runs": 0,
+     "balls": 2,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 0
+    },
+    {
+     "name": "Wasif Ahmed Shah",
+     "out": "c Amit Naik b Satyam Dullay",
+     "runs": 0,
+     "balls": 3,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 0
+    },
+    {
+     "name": "Ayaz Anwar",
+     "out": "c Divek Kumar b Sanjiv",
+     "runs": 0,
+     "balls": 3,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 0
+    },
+    {
+     "name": "Himanshu Tailor",
+     "out": "not out",
+     "runs": 41,
+     "balls": 22,
+     "fours": 4,
+     "sixes": 2,
+     "sr": 186.36
+    },
+    {
+     "name": "Shubham Patel",
+     "out": "run out (Abhijit/Sanjiv)",
+     "runs": 2,
+     "balls": 3,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 66.67
+    },
+    {
+     "name": "Shubham Singh",
+     "out": "not out",
+     "runs": 30,
+     "balls": 21,
+     "fours": 4,
+     "sixes": 1,
+     "sr": 142.86
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Sanjiv",
+     "overs": 2,
+     "maidens": 0,
+     "runs": 10,
+     "wickets": 2,
+     "econ": 5
+    },
+    {
+     "name": "Satyam Dullay",
+     "overs": 2,
+     "maidens": 0,
+     "runs": 18,
+     "wickets": 1,
+     "econ": 9
+    },
+    {
+     "name": "Gokul",
+     "overs": 2,
+     "maidens": 0,
+     "runs": 22,
+     "wickets": 0,
+     "econ": 11
+    },
+    {
+     "name": "Abhijit",
+     "overs": 2,
+     "maidens": 0,
+     "runs": 12,
+     "wickets": 0,
+     "econ": 6
+    },
+    {
+     "name": "Raunak Jaiswal",
+     "overs": 1,
+     "maidens": 0,
+     "runs": 12,
+     "wickets": 0,
+     "econ": 12
+    }
+   ],
+   "fow": [
+    {
+     "name": "Rahul Nirmal",
+     "over": 0.2,
+     "runs": 0,
+     "n": 1
+    },
+    {
+     "name": "Ayaz Anwar",
+     "over": 0.5,
+     "runs": 1,
+     "n": 2
+    },
+    {
+     "name": "Wasif Ahmed Shah",
+     "over": 1.3,
+     "runs": 3,
+     "n": 3
+    },
+    {
+     "name": "Shubham Patel",
+     "over": 2.5,
+     "runs": 12,
+     "n": 4
+    }
+   ],
+   "extras": {
+    "byes": 0,
+    "legByes": 0,
+    "noBalls": 0,
+    "penalty": 0,
+    "total": 1,
+    "wides": 1
+   },
+   "batting_team": false,
+   "id": 3920
+  },
+  {
+   "team": "South Zone PDC",
+   "short": "SZP",
+   "runs": 45,
+   "wickets": 6,
+   "overs": 7.1,
+   "rr": 6.28,
+   "batting": [
+    {
+     "name": "Balakrishnan",
+     "out": "c Mahendra Kanare b Ajay Parmar",
+     "runs": 23,
+     "balls": 14,
+     "fours": 3,
+     "sixes": 1,
+     "sr": 164.29
+    },
+    {
+     "name": "Harish Kumar",
+     "out": "c Himanshu Tailor b Jitendra Kumar Jaiswal",
+     "runs": 1,
+     "balls": 2,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 50
+    },
+    {
+     "name": "Amit Naik",
+     "out": "c Rahul Nirmal b Rahul Choungad",
+     "runs": 1,
+     "balls": 3,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 33.33
+    },
+    {
+     "name": "Abhijit",
+     "out": "c Saket Lanjeewar b Jitendra Kumar Jaiswal",
+     "runs": 3,
+     "balls": 6,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 50
+    },
+    {
+     "name": "Shan",
+     "out": "c Wasif Ahmed Shah b Rakshak Tyagi",
+     "runs": 0,
+     "balls": 2,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 0
+    },
+    {
+     "name": "Divek Kumar",
+     "out": "c Rahul Nirmal b Rakshak Tyagi",
+     "runs": 3,
+     "balls": 8,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 37.5
+    },
+    {
+     "name": "Gokul",
+     "out": "batting",
+     "runs": 10,
+     "balls": 5,
+     "fours": 2,
+     "sixes": 0,
+     "sr": 200
+    },
+    {
+     "name": "Sanjiv",
+     "out": "batting",
+     "runs": 2,
+     "balls": 3,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 66.67
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Jitendra Kumar Jaiswal",
+     "overs": 2,
+     "maidens": 0,
+     "runs": 15,
+     "wickets": 2,
+     "econ": 7.5
+    },
+    {
+     "name": "Ajay Parmar",
+     "overs": 2,
+     "maidens": 0,
+     "runs": 16,
+     "wickets": 1,
+     "econ": 8
+    },
+    {
+     "name": "Rahul Choungad",
+     "overs": 1.1,
+     "maidens": 0,
+     "runs": 7,
+     "wickets": 1,
+     "econ": 6
+    },
+    {
+     "name": "Rakshak Tyagi",
+     "overs": 2,
+     "maidens": 0,
+     "runs": 6,
+     "wickets": 2,
+     "econ": 3
+    }
+   ],
+   "fow": [
+    {
+     "name": "Harish Kumar",
+     "over": 0.4,
+     "runs": 3,
+     "n": 1
+    },
+    {
+     "name": "Amit Naik",
+     "over": 2.4,
+     "runs": 21,
+     "n": 2
+    },
+    {
+     "name": "Balakrishnan",
+     "over": 3.5,
+     "runs": 27,
+     "n": 3
+    },
+    {
+     "name": "Shan",
+     "over": 4.2,
+     "runs": 28,
+     "n": 4
+    },
+    {
+     "name": "Abhijit",
+     "over": 5.1,
+     "runs": 30,
+     "n": 5
+    },
+    {
+     "name": "Divek Kumar",
+     "over": 6.4,
+     "runs": 43,
+     "n": 6
+    }
+   ],
+   "extras": {
+    "byes": 0,
+    "legByes": 1,
+    "noBalls": 0,
+    "penalty": 0,
+    "total": 2,
+    "wides": 1
+   },
+   "batting_team": true,
+   "id": 3933
+  }
+ ],
  "snap": {
   "striker": null,
   "nonstriker": null,
