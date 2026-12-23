@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-23T23:18:06+05:30",
- "generated_ist": "23 Dec, 11:18 PM IST",
+ "generated": "2026-12-23T23:21:05+05:30",
+ "generated_ist": "23 Dec, 11:21 PM IST",
  "match": {
   "id": "179313",
   "label": "MPMR vs SZP",
@@ -9,7 +9,7 @@
   "venue": "Acharya Stadium",
   "city": "Bengaluru",
   "state": "In Progress",
-  "status": "South Zone PDC need 24 runs in 6 balls",
+  "status": "South Zone PDC need 19 runs in 3 balls",
   "start": "9:00 PM",
   "day": "2026-12-23",
   "toss": {
@@ -36,6 +36,28 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798048130233",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Suraj Singh, right handed bat, comes to the crease",
+   "bat": "Suraj Singh",
+   "bowl": "Mahendra Kanare",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798048130233
+  },
+  {
+   "k": "t-1798048088410",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Mahendra Kanare to Gokul, THATS OUT!! Caught!!",
+   "bat": "Gokul",
+   "bowl": "Mahendra Kanare",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798048088410
+  },
   {
    "k": "t-1798047926915",
    "innings": 2,
@@ -190,6 +212,40 @@
    "kind": "over",
    "runs": 7,
    "ts": 1798047833300
+  },
+  {
+   "k": "2-8.3",
+   "innings": 2,
+   "over": 8.3,
+   "txt": "Mahendra Kanare to Gokul, out Caught by Himanshu Tailor!! Gokul c Himanshu Tailor b Mahendra Kanare 15(10) [4s-3]",
+   "bat": "Gokul",
+   "bowl": "Mahendra Kanare",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798048090197
+  },
+  {
+   "k": "2-8.2",
+   "innings": 2,
+   "over": 8.2,
+   "txt": "Mahendra Kanare to Sanjiv, 1 run",
+   "bat": "Sanjiv",
+   "bowl": "Mahendra Kanare",
+   "tags": [],
+   "ts": 1798048057195
+  },
+  {
+   "k": "2-8.1",
+   "innings": 2,
+   "over": 8.1,
+   "txt": "Mahendra Kanare to Sanjiv, FOUR",
+   "bat": "Sanjiv",
+   "bowl": "Mahendra Kanare",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798048000121
   },
   {
    "k": "ov-7",
@@ -553,10 +609,10 @@
   {
    "team": "South Zone PDC",
    "short": "SZP",
-   "runs": 47,
-   "wickets": 6,
-   "overs": 7.4,
-   "rr": 6.13,
+   "runs": 58,
+   "wickets": 7,
+   "overs": 8.4,
+   "rr": 6.69,
    "batting": [
     {
      "name": "Balakrishnan",
@@ -614,21 +670,30 @@
     },
     {
      "name": "Gokul",
-     "out": "batting",
-     "runs": 11,
-     "balls": 7,
-     "fours": 2,
+     "out": "c Himanshu Tailor b Mahendra Kanare",
+     "runs": 15,
+     "balls": 10,
+     "fours": 3,
      "sixes": 0,
-     "sr": 157.14
+     "sr": 150
     },
     {
      "name": "Sanjiv",
      "out": "batting",
-     "runs": 2,
-     "balls": 4,
+     "runs": 7,
+     "balls": 6,
+     "fours": 1,
+     "sixes": 0,
+     "sr": 116.67
+    },
+    {
+     "name": "Suraj Singh",
+     "out": "batting",
+     "runs": 0,
+     "balls": 1,
      "fours": 0,
      "sixes": 0,
-     "sr": 50
+     "sr": 0
     }
    ],
    "bowling": [
@@ -650,11 +715,11 @@
     },
     {
      "name": "Rahul Choungad",
-     "overs": 1.4,
+     "overs": 2,
      "maidens": 0,
-     "runs": 8,
+     "runs": 12,
      "wickets": 1,
-     "econ": 4.8
+     "econ": 6
     },
     {
      "name": "Rakshak Tyagi",
@@ -663,6 +728,14 @@
      "runs": 6,
      "wickets": 2,
      "econ": 3
+    },
+    {
+     "name": "Mahendra Kanare",
+     "overs": 0.4,
+     "maidens": 0,
+     "runs": 5,
+     "wickets": 1,
+     "econ": 7.5
     }
    ],
    "fow": [
@@ -701,14 +774,20 @@
      "over": 6.4,
      "runs": 43,
      "n": 6
+    },
+    {
+     "name": "Gokul",
+     "over": 8.3,
+     "runs": 56,
+     "n": 7
     }
    ],
    "extras": {
     "byes": 0,
-    "legByes": 2,
+    "legByes": 4,
     "noBalls": 0,
     "penalty": 0,
-    "total": 3,
+    "total": 5,
     "wides": 1
    },
    "batting_team": true,
