@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-23T15:36:06+05:30",
- "generated_ist": "23 Dec, 03:36 PM IST",
+ "generated": "2026-12-23T15:39:07+05:30",
+ "generated_ist": "23 Dec, 03:39 PM IST",
  "match": {
   "id": "179291",
   "label": "JHV vs MPMR",
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798020457271",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Rakshak Tyagi [1.0-0-13-0] is back into the attack",
+   "bat": "Pramod Tuddu",
+   "bowl": "Rakshak Tyagi",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798020457271
+  },
   {
    "k": "t-1798020164306",
    "innings": 1,
@@ -301,6 +312,28 @@
    "ts": 1797942917740
   },
   {
+   "k": "ov-6",
+   "innings": 1,
+   "over": 6.99,
+   "txt": "Over 6 — 1 W 1 1 2 6",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 11,
+   "ts": 1798020318120
+  },
+  {
+   "k": "1-6.1",
+   "innings": 1,
+   "over": 6.1,
+   "txt": "Rakshak Tyagi to Pramod Tuddu, no run",
+   "bat": "Pramod Tuddu",
+   "bowl": "Rakshak Tyagi",
+   "tags": [],
+   "ts": 1798020484596
+  },
+  {
    "k": "ov-5",
    "innings": 1,
    "over": 5.99,
@@ -311,6 +344,18 @@
    "kind": "over",
    "runs": 9,
    "ts": 1798019955813
+  },
+  {
+   "k": "1-5.6",
+   "innings": 1,
+   "over": 5.6,
+   "txt": "Rahul Choungad to Vineet Kumar Tanti, SIX",
+   "bat": "Vineet Kumar Tanti",
+   "bowl": "Rahul Choungad",
+   "tags": [
+    "6"
+   ],
+   "ts": 1798020318118
   },
   {
    "k": "1-5.5",
@@ -736,10 +781,10 @@
   {
    "team": "Jharkhand Vanguard",
    "short": "JHV",
-   "runs": 41,
+   "runs": 48,
    "wickets": 5,
-   "overs": 5.5,
-   "rr": 7.03,
+   "overs": 6.1,
+   "rr": 7.78,
    "batting": [
     {
      "name": "Panchanand Kumar Singh",
@@ -790,19 +835,19 @@
      "name": "Pramod Tuddu",
      "out": "batting",
      "runs": 3,
-     "balls": 3,
+     "balls": 4,
      "fours": 0,
      "sixes": 0,
-     "sr": 100
+     "sr": 75
     },
     {
      "name": "Vineet Kumar Tanti",
      "out": "batting",
-     "runs": 3,
-     "balls": 2,
+     "runs": 9,
+     "balls": 3,
      "fours": 0,
-     "sixes": 0,
-     "sr": 150
+     "sixes": 1,
+     "sr": 300
     }
    ],
    "bowling": [
@@ -816,19 +861,19 @@
     },
     {
      "name": "Rakshak Tyagi",
-     "overs": 1,
+     "overs": 1.1,
      "maidens": 0,
-     "runs": 13,
+     "runs": 14,
      "wickets": 0,
-     "econ": 13
+     "econ": 12
     },
     {
      "name": "Rahul Choungad",
-     "overs": 1.5,
+     "overs": 2,
      "maidens": 0,
-     "runs": 9,
+     "runs": 15,
      "wickets": 2,
-     "econ": 4.9
+     "econ": 7.5
     },
     {
      "name": "Ajay Parmar",
@@ -876,8 +921,8 @@
     "legByes": 2,
     "noBalls": 0,
     "penalty": 0,
-    "total": 2,
-    "wides": 0
+    "total": 3,
+    "wides": 1
    },
    "batting_team": true,
    "id": 3883
