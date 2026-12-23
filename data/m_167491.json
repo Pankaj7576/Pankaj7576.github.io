@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-23T15:51:07+05:30",
- "generated_ist": "23 Dec, 03:51 PM IST",
+ "generated": "2026-12-23T15:54:05+05:30",
+ "generated_ist": "23 Dec, 03:54 PM IST",
  "match": {
   "id": "167491",
   "label": "SYT vs ADS",
@@ -9,7 +9,7 @@
   "venue": "Adelaide Oval",
   "city": "Adelaide",
   "state": "In Progress",
-  "status": "Adelaide Strikers need 120 runs",
+  "status": "Adelaide Strikers need 112 runs",
   "start": "1:45 PM",
   "day": "2026-12-23",
   "toss": {
@@ -343,6 +343,58 @@
    "tags": [],
    "kind": "text",
    "ts": 1798013892646
+  },
+  {
+   "k": "2-3.5",
+   "innings": 2,
+   "over": 3.5,
+   "txt": "Daniel Sams to Mackenzie Harvey, leg byes, 1 run",
+   "bat": "Mackenzie Harvey",
+   "bowl": "Daniel Sams",
+   "tags": [],
+   "ts": 1798021383127
+  },
+  {
+   "k": "2-3.4",
+   "innings": 2,
+   "over": 3.4,
+   "txt": "Daniel Sams to Mackenzie Harvey, SIX, first six of the innings! Mackenzie Harvey slightly crouches and pulls this shortish ball over backward square leg. Hugo Burdon, the man in the deep, is interested. He times his jump well. But the ball",
+   "bat": "Mackenzie Harvey",
+   "bowl": "Daniel Sams",
+   "tags": [
+    "6"
+   ],
+   "ts": 1798021332114
+  },
+  {
+   "k": "2-3.3",
+   "innings": 2,
+   "over": 3.3,
+   "txt": "Daniel Sams to Stokes, 1 run, Sams pulls his length back, Stokes walks forward and across to turn it to midwicket for a quick single",
+   "bat": "Ben Stokes",
+   "bowl": "Daniel Sams",
+   "tags": [],
+   "ts": 1798021291478
+  },
+  {
+   "k": "2-3.2",
+   "innings": 2,
+   "over": 3.2,
+   "txt": "Daniel Sams to Stokes, no run, gentle outswinger now, Stokes gets forward and taps it towards cover",
+   "bat": "Ben Stokes",
+   "bowl": "Daniel Sams",
+   "tags": [],
+   "ts": 1798021253216
+  },
+  {
+   "k": "2-3.1",
+   "innings": 2,
+   "over": 3.1,
+   "txt": "Daniel Sams to Stokes, no run, over the wicket, bit of shape into the left-hander. Stokes is half-forward to clip and misses to get hit on the pad",
+   "bat": "Ben Stokes",
+   "bowl": "Daniel Sams",
+   "tags": [],
+   "ts": 1798021220178
   },
   {
    "k": "2-2.6",
@@ -835,58 +887,6 @@
    "bowl": "Lloyd Pope",
    "tags": [],
    "ts": 1798018216611
-  },
-  {
-   "k": "1-15.6",
-   "innings": 1,
-   "over": 15.6,
-   "txt": "Lachlan Bangs to Aidan O’Connor, 1 run, short of a good length and at the stumps, tucked wide of mid-wicket for a single",
-   "bat": "Aidan O’Connor",
-   "bowl": "Lachlan Bangs",
-   "tags": [],
-   "ts": 1798018151270
-  },
-  {
-   "k": "1-15.5",
-   "innings": 1,
-   "over": 15.5,
-   "txt": "Lachlan Bangs to Daniel Sams, 1 run, another slower cutter on off - dabbed to the left of backward point for a single",
-   "bat": "Daniel Sams",
-   "bowl": "Lachlan Bangs",
-   "tags": [],
-   "ts": 1798018114569
-  },
-  {
-   "k": "1-15.4",
-   "innings": 1,
-   "over": 15.4,
-   "txt": "Lachlan Bangs to Daniel Sams, no run, the off-cutter from Bangs, pushed across the right-hander - Sams throws his hands on the drive and missed",
-   "bat": "Daniel Sams",
-   "bowl": "Lachlan Bangs",
-   "tags": [],
-   "ts": 1798018084416
-  },
-  {
-   "k": "1-15.3",
-   "innings": 1,
-   "over": 15.3,
-   "txt": "Lachlan Bangs to Aidan O’Connor, 1 run, on a good length and angling across the right-hander - O’Connor looks to drive and gets a thick outside edge to third man",
-   "bat": "Aidan O’Connor",
-   "bowl": "Lachlan Bangs",
-   "tags": [],
-   "ts": 1798018023579
-  },
-  {
-   "k": "ov-3",
-   "innings": 1,
-   "over": 3.99,
-   "txt": "Over 3 — 1 4 0 4 1 0",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 10,
-   "ts": 1798014667652
   }
  ],
  "posts": [],
@@ -1127,10 +1127,10 @@
   {
    "team": "Adelaide Strikers",
    "short": "ADS",
-   "runs": 14,
+   "runs": 12,
    "wickets": 1,
-   "overs": 3,
-   "rr": 4.67,
+   "overs": 2.5,
+   "rr": 4.24,
    "batting": [
     {
      "name": "Matthew Short",
@@ -1153,21 +1153,21 @@
     {
      "name": "Mackenzie Harvey",
      "out": "batting",
-     "runs": 2,
-     "balls": 1,
+     "runs": 0,
+     "balls": 0,
      "fours": 0,
      "sixes": 0,
-     "sr": 200
+     "sr": 0
     }
    ],
    "bowling": [
     {
      "name": "Trent Boult",
-     "overs": 2,
+     "overs": 1.5,
      "maidens": 1,
-     "runs": 6,
+     "runs": 4,
      "wickets": 1,
-     "econ": 3
+     "econ": 2.2
     },
     {
      "name": "Lockie Ferguson",
