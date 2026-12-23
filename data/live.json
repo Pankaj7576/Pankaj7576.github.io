@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-23T16:21:06+05:30",
- "generated_ist": "23 Dec, 04:21 PM IST",
+ "generated": "2026-12-23T16:24:05+05:30",
+ "generated_ist": "23 Dec, 04:24 PM IST",
  "match": {
   "id": "167491",
   "label": "SYT vs ADS",
@@ -36,6 +36,28 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798023141903",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Daniel Sams [1.0-0-11-0] is back into the attack",
+   "bat": "Mark Chapman",
+   "bowl": "Daniel Sams",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798023141903
+  },
+  {
+   "k": "t-1798023009770",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Drinks! Adelaide Strikers lost their top three cheaply but these two have steadied the ship. The asking rate isn't an issue for the home team. They are still the favourites.",
+   "bat": "ADS",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798023009770
+  },
   {
    "k": "t-1798022771370",
    "innings": 2,
@@ -91,6 +113,16 @@
    "kind": "over",
    "runs": 9,
    "ts": 1798022983338
+  },
+  {
+   "k": "2-10.1",
+   "innings": 2,
+   "over": 10.1,
+   "txt": "Daniel Sams to Mark Chapman, 1 run, to deep mid-wicket",
+   "bat": "Mark Chapman",
+   "bowl": "Daniel Sams",
+   "tags": [],
+   "ts": 1798023168812
   },
   {
    "k": "ov-9",
@@ -653,10 +685,10 @@
   {
    "team": "Adelaide Strikers",
    "short": "ADS",
-   "runs": 68,
+   "runs": 69,
    "wickets": 3,
-   "overs": 10,
-   "rr": 6.8,
+   "overs": 10.1,
+   "rr": 6.79,
    "batting": [
     {
      "name": "Matthew Short",
@@ -697,11 +729,11 @@
     {
      "name": "Mark Chapman",
      "out": "batting",
-     "runs": 19,
-     "balls": 18,
+     "runs": 20,
+     "balls": 19,
      "fours": 1,
      "sixes": 0,
-     "sr": 105.56
+     "sr": 105.26
     }
    ],
    "bowling": [
@@ -723,11 +755,11 @@
     },
     {
      "name": "Daniel Sams",
-     "overs": 1,
+     "overs": 1.1,
      "maidens": 0,
-     "runs": 11,
+     "runs": 12,
      "wickets": 0,
-     "econ": 11
+     "econ": 10.3
     },
     {
      "name": "Tom Andrews",
