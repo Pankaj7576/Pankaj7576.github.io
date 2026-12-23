@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-23T16:30:05+05:30",
- "generated_ist": "23 Dec, 04:30 PM IST",
+ "generated": "2026-12-23T16:33:08+05:30",
+ "generated_ist": "23 Dec, 04:33 PM IST",
  "match": {
   "id": "167491",
   "label": "SYT vs ADS",
@@ -9,7 +9,7 @@
   "venue": "Adelaide Oval",
   "city": "Adelaide",
   "state": "In Progress",
-  "status": "Adelaide Strikers need 49 runs in 49 balls",
+  "status": "Adelaide Strikers need 40 runs in 43 balls",
   "start": "1:45 PM",
   "day": "2026-12-23",
   "toss": {
@@ -37,6 +37,17 @@
  },
  "balls": [
   {
+   "k": "t-1798023581241",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Chris Green [2.0-0-13-0] is back into the attack",
+   "bat": "Mark Chapman",
+   "bowl": "Chris Green",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798023581241
+  },
+  {
    "k": "t-1798023398126",
    "innings": 2,
    "over": 0.0,
@@ -59,59 +70,68 @@
    "ts": 1798023141903
   },
   {
-   "k": "t-1798023009770",
+   "k": "ov-12",
    "innings": 2,
-   "over": 0.0,
-   "txt": "Drinks! Adelaide Strikers lost their top three cheaply but these two have steadied the ship. The asking rate isn't an issue for the home team. They are still the favourites.",
-   "bat": "ADS",
+   "over": 12.99,
+   "txt": "Over 12 — 1 1 0 2 4 1",
+   "bat": "",
    "bowl": "",
    "tags": [],
-   "kind": "text",
-   "ts": 1798023009770
+   "kind": "over",
+   "runs": 9,
+   "ts": 1798023553786
   },
   {
-   "k": "t-1798022771370",
+   "k": "2-12.5",
    "innings": 2,
-   "over": 0.0,
-   "txt": "Aidan O’Connor, right-arm fast medium, comes into the attack",
-   "bat": "Mark Chapman",
-   "bowl": "Aidan O’Connor",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798022771370
-  },
-  {
-   "k": "t-1798022308443",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "It's drizzling!",
-   "bat": "ADS",
-   "bowl": "",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798022308443
-  },
-  {
-   "k": "t-1798022302325",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Lockie Ferguson [1.0-0-7-0] is back into the attack",
-   "bat": "Mark Chapman",
-   "bowl": "Lockie Ferguson",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798022302325
-  },
-  {
-   "k": "t-1798022052076",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Chris Green, right-arm off break, comes into the attack",
+   "over": 12.5,
+   "txt": "Chris Green to Liam Scott, 1 run, to deep square leg",
    "bat": "Liam Scott",
    "bowl": "Chris Green",
    "tags": [],
-   "kind": "text",
-   "ts": 1798022052076
+   "ts": 1798023713717
+  },
+  {
+   "k": "2-12.4",
+   "innings": 2,
+   "over": 12.4,
+   "txt": "Chris Green to Mark Chapman, 1 run, to deep mid-wicket",
+   "bat": "Mark Chapman",
+   "bowl": "Chris Green",
+   "tags": [],
+   "ts": 1798023691049
+  },
+  {
+   "k": "2-12.3",
+   "innings": 2,
+   "over": 12.3,
+   "txt": "Chris Green to Liam Scott, 1 run, flighted delivery on off, worked down to long-on for a single",
+   "bat": "Liam Scott",
+   "bowl": "Chris Green",
+   "tags": [],
+   "ts": 1798023667562
+  },
+  {
+   "k": "2-12.2",
+   "innings": 2,
+   "over": 12.2,
+   "txt": "Chris Green to Mark Chapman, 1 run, tossed up on middle and off, dragged behind square on the on-side for a single",
+   "bat": "Mark Chapman",
+   "bowl": "Chris Green",
+   "tags": [],
+   "ts": 1798023645946
+  },
+  {
+   "k": "2-12.1",
+   "innings": 2,
+   "over": 12.1,
+   "txt": "Chris Green to Mark Chapman, FOUR, crunched, Chapman is changing gears - flighted delivery outside off and it's right in the slot - the left-hander gets down low, rides the bounce and swipes it through mid-wicket for a boundary",
+   "bat": "Mark Chapman",
+   "bowl": "Chris Green",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798023610617
   },
   {
    "k": "ov-11",
@@ -126,10 +146,20 @@
    "ts": 1798023368764
   },
   {
+   "k": "2-11.6",
+   "innings": 2,
+   "over": 11.6,
+   "txt": "Tom Andrews to Mark Chapman, 1 run, flighted delivery on off, eased down to long-on for a single",
+   "bat": "Mark Chapman",
+   "bowl": "Tom Andrews",
+   "tags": [],
+   "ts": 1798023553784
+  },
+  {
    "k": "2-11.5",
    "innings": 2,
    "over": 11.5,
-   "txt": "Tom Andrews to Mark Chapman, FOUR, to deep mid-wicket, the partnership between Mark Chapman and Liam Scott is now",
+   "txt": "Tom Andrews to Mark Chapman, FOUR, clubbed, Chapman doesn't miss out this time - fraction short and on off, he's quick to swivel across and hammers the pull over mid-wicket, one bounce and over the ropes",
    "bat": "Mark Chapman",
    "bowl": "Tom Andrews",
    "tags": [
@@ -141,7 +171,7 @@
    "k": "2-11.4",
    "innings": 2,
    "over": 11.4,
-   "txt": "Tom Andrews to Mark Chapman, 2 runs, to deep mid-wicket",
+   "txt": "Tom Andrews to Mark Chapman, 2 runs, a top-edge on the pull and Chapman gets away, dropped short and on off - Chapman rocked back on the pull and gets a steepling top-edge over mid-wicket - Hugo Burdon runs in from the deep, but the ball drops agonizingly in front of him",
    "bat": "Mark Chapman",
    "bowl": "Tom Andrews",
    "tags": [],
@@ -151,7 +181,7 @@
    "k": "2-11.3",
    "innings": 2,
    "over": 11.3,
-   "txt": "Tom Andrews to Mark Chapman, no run",
+   "txt": "Tom Andrews to Mark Chapman, no run, tossed up slower and drifting across the left-hander - Chapman was early into the dab and gets an under-edge that bounces onto the pad",
    "bat": "Mark Chapman",
    "bowl": "Tom Andrews",
    "tags": [],
@@ -178,18 +208,6 @@
    "ts": 1798023425534
   },
   {
-   "k": "ov-10",
-   "innings": 2,
-   "over": 10.99,
-   "txt": "Over 10 — 0 4 2 1 1 1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 9,
-   "ts": 1798022983338
-  },
-  {
    "k": "2-10.6",
    "innings": 2,
    "over": 10.6,
@@ -213,7 +231,7 @@
    "k": "2-10.4",
    "innings": 2,
    "over": 10.4,
-   "txt": "Daniel Sams to Mark Chapman, 2 runs, to long-on",
+   "txt": "Daniel Sams to Mark Chapman, 2 runs, slower ball outside off - Chapman runs down the pitch and inside halves the drive to the right of long-on, comes back for the second run",
    "bat": "Mark Chapman",
    "bowl": "Daniel Sams",
    "tags": [],
@@ -233,7 +251,7 @@
    "k": "2-10.2",
    "innings": 2,
    "over": 10.2,
-   "txt": "Daniel Sams to Liam Scott, 2 runs, the slower ball from Sams, Liam Scott nudgesx it with soft hands towards midon - Sams gave chase and then tumbled as he slid, allowing the batters to come back for the second",
+   "txt": "Daniel Sams to Liam Scott, 2 runs, the slower ball from Sams, Liam Scott nudges it with soft hands towards mid-on - Sams gave chase and then tumbled as he slid, allowing the batters to come back for the second",
    "bat": "Liam Scott",
    "bowl": "Daniel Sams",
    "tags": [],
@@ -243,333 +261,11 @@
    "k": "2-10.1",
    "innings": 2,
    "over": 10.1,
-   "txt": "Daniel Sams to Mark Chapman, 1 run, to deep mid-wicket",
+   "txt": "Daniel Sams to Mark Chapman, 1 run, on a length and angling into the pads, clipped through mid-wicket for a single",
    "bat": "Mark Chapman",
    "bowl": "Daniel Sams",
    "tags": [],
    "ts": 1798023168812
-  },
-  {
-   "k": "ov-9",
-   "innings": 2,
-   "over": 9.99,
-   "txt": "Over 9 — 0 1 1 1 1 1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 5,
-   "ts": 1798022739820
-  },
-  {
-   "k": "2-9.6",
-   "innings": 2,
-   "over": 9.6,
-   "txt": "Aidan O’Connor to Mark Chapman, 1 run, 134.2 km/h, short of length, Chapman looks to tuck it away and gets a leading edge. The ball rolls",
-   "bat": "Mark Chapman",
-   "bowl": "Aidan O’Connor",
-   "tags": [],
-   "ts": 1798022983336
-  },
-  {
-   "k": "2-9.5",
-   "innings": 2,
-   "over": 9.5,
-   "txt": "Aidan O’Connor to Liam Scott, 1 run, 133.6 km/h, flicked through midwicket. The call is for two but they settle for a single even as Bancroft fumbles a bit",
-   "bat": "Liam Scott",
-   "bowl": "Aidan O’Connor",
-   "tags": [],
-   "ts": 1798022951720
-  },
-  {
-   "k": "2-9.4",
-   "innings": 2,
-   "over": 9.4,
-   "txt": "Aidan O’Connor to Mark Chapman, 1 run, 135.2 km/h, wristily turns this length ball to deep midwicket. A slight fumble in the deep but the fielder recovers quickly to release the ball",
-   "bat": "Mark Chapman",
-   "bowl": "Aidan O’Connor",
-   "tags": [],
-   "ts": 1798022904521
-  },
-  {
-   "k": "2-9.3",
-   "innings": 2,
-   "over": 9.3,
-   "txt": "Aidan O’Connor to Mark Chapman, 2 runs, 133.7 km/h, tucked through midwicket and the batters run hard to take two. Applause from the Adelaide crowd",
-   "bat": "Mark Chapman",
-   "bowl": "Aidan O’Connor",
-   "tags": [],
-   "ts": 1798022874418
-  },
-  {
-   "k": "2-9.2",
-   "innings": 2,
-   "over": 9.2,
-   "txt": "Aidan O’Connor to Mark Chapman, FOUR, that's bulleted away to the fence. Not very short, but Chapman picks the length early and pulls this skiddy hip-high ball to the left of midwicket. Powerful stroke",
-   "bat": "Mark Chapman",
-   "bowl": "Aidan O’Connor",
-   "tags": [
-    "4"
-   ],
-   "ts": 1798022836205
-  },
-  {
-   "k": "2-9.1",
-   "innings": 2,
-   "over": 9.1,
-   "txt": "Aidan O’Connor to Mark Chapman, no run, round the wicket, short of a good length, Chapman comes down the track and chops it to backward point",
-   "bat": "Mark Chapman",
-   "bowl": "Aidan O’Connor",
-   "tags": [],
-   "ts": 1798022801628
-  },
-  {
-   "k": "ov-8",
-   "innings": 2,
-   "over": 8.99,
-   "txt": "Over 8 — 1 1 0 N1 1 0 1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 6,
-   "ts": 1798022527077
-  },
-  {
-   "k": "2-8.6",
-   "innings": 2,
-   "over": 8.6,
-   "txt": "Chris Green to Mark Chapman, 1 run, knocks this length ball down to long-on",
-   "bat": "Mark Chapman",
-   "bowl": "Chris Green",
-   "tags": [],
-   "ts": 1798022739818
-  },
-  {
-   "k": "2-8.5",
-   "innings": 2,
-   "over": 8.5,
-   "txt": "Chris Green to Liam Scott, 1 run, 91.6 km/h, leg-lined, flicked to deep square leg",
-   "bat": "Liam Scott",
-   "bowl": "Chris Green",
-   "tags": [],
-   "ts": 1798022712934
-  },
-  {
-   "k": "2-8.4",
-   "innings": 2,
-   "over": 8.4,
-   "txt": "Chris Green to Mark Chapman, 1 run, 92.1 km/h, darted in towards off, Chapman rocks back to cut and under-edges. The ball eludes the leg-stump and rolls to short fine leg",
-   "bat": "Mark Chapman",
-   "bowl": "Chris Green",
-   "tags": [],
-   "ts": 1798022686975
-  },
-  {
-   "k": "2-8.3",
-   "innings": 2,
-   "over": 8.3,
-   "txt": "Chris Green to Liam Scott, 1 run, 90.6 km/h, hint of spin from a length, pushed towards cover for a quick single",
-   "bat": "Liam Scott",
-   "bowl": "Chris Green",
-   "tags": [],
-   "ts": 1798022661090
-  },
-  {
-   "k": "2-8.2",
-   "innings": 2,
-   "over": 8.2,
-   "txt": "Chris Green to Mark Chapman, 1 run, fraction short, pulled to deep midwicket",
-   "bat": "Mark Chapman",
-   "bowl": "Chris Green",
-   "tags": [],
-   "ts": 1798022629416
-  },
-  {
-   "k": "2-8.1",
-   "innings": 2,
-   "over": 8.1,
-   "txt": "Chris Green to Mark Chapman, no run, 91.6 km/h, non-turner on the stumps, Chapman goes back and slaps it back to the bowler",
-   "bat": "Mark Chapman",
-   "bowl": "Chris Green",
-   "tags": [],
-   "ts": 1798022579629
-  },
-  {
-   "k": "ov-7",
-   "innings": 2,
-   "over": 7.99,
-   "txt": "Over 7 — 1 2 1 2 1 1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 8,
-   "ts": 1798022262220
-  },
-  {
-   "k": "2-7.6",
-   "innings": 2,
-   "over": 7.6,
-   "txt": "Lockie Ferguson to Mark Chapman, 1 run, hard length outside off, Chapman gets on top of the bounce and taps it in front of backward point for a single",
-   "bat": "Mark Chapman",
-   "bowl": "Lockie Ferguson",
-   "tags": [],
-   "ts": 1798022527075
-  },
-  {
-   "k": "2-7.5",
-   "innings": 2,
-   "over": 7.5,
-   "txt": "Lockie Ferguson to Mark Chapman, no run, Chapman is early into the pull now and gets hit on the left forearm",
-   "bat": "Mark Chapman",
-   "bowl": "Lockie Ferguson",
-   "tags": [],
-   "ts": 1798022491755
-  },
-  {
-   "k": "2-7.4",
-   "innings": 2,
-   "over": 7.4,
-   "txt": "Lockie Ferguson to Liam Scott, 1 run, just a single off the free-hit. Hits the deck hard as he goes short. Scott hurriedly pulls and top-edges towards square leg",
-   "bat": "Liam Scott",
-   "bowl": "Lockie Ferguson",
-   "tags": [],
-   "ts": 1798022462447
-  },
-  {
-   "k": "2-7.3",
-   "innings": 2,
-   "over": 7.3,
-   "txt": "Lockie Ferguson to Mark Chapman, no run, fuller than a length outside off, pushed to mid-off",
-   "bat": "Mark Chapman",
-   "bowl": "Lockie Ferguson",
-   "tags": [],
-   "ts": 1798022380621
-  },
-  {
-   "k": "2-7.2",
-   "innings": 2,
-   "over": 7.2,
-   "txt": "Lockie Ferguson to Liam Scott, 1 run, 139.1 km/h, off-stump line, whipped to deep square leg",
-   "bat": "Liam Scott",
-   "bowl": "Lockie Ferguson",
-   "tags": [],
-   "ts": 1798022350874
-  },
-  {
-   "k": "2-7.1",
-   "innings": 2,
-   "over": 7.1,
-   "txt": "Lockie Ferguson to Mark Chapman, 1 run, back of a length, guided to third man",
-   "bat": "Mark Chapman",
-   "bowl": "Lockie Ferguson",
-   "tags": [],
-   "ts": 1798022319048
-  },
-  {
-   "k": "ov-6",
-   "innings": 2,
-   "over": 6.99,
-   "txt": "Over 6 — W 1 0 2 4 1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 8,
-   "ts": 1798022032398
-  },
-  {
-   "k": "2-6.6",
-   "innings": 2,
-   "over": 6.6,
-   "txt": "Chris Green to Mark Chapman, 1 run, 92.1 km/h, darted in towards leg, Chapman works it into the midwicket pocket to keep the strike",
-   "bat": "Mark Chapman",
-   "bowl": "Chris Green",
-   "tags": [],
-   "ts": 1798022262218
-  },
-  {
-   "k": "2-6.5",
-   "innings": 2,
-   "over": 6.5,
-   "txt": "Chris Green to Liam Scott, 1 run, 88.9 km/h, offbreak on leg, nudged to short fine leg",
-   "bat": "Liam Scott",
-   "bowl": "Chris Green",
-   "tags": [],
-   "ts": 1798022234339
-  },
-  {
-   "k": "2-6.4",
-   "innings": 2,
-   "over": 6.4,
-   "txt": "Chris Green to Liam Scott, 2 runs, 90.9 km/h, leg-lined, worked through square leg",
-   "bat": "Liam Scott",
-   "bowl": "Chris Green",
-   "tags": [],
-   "ts": 1798022210508
-  },
-  {
-   "k": "2-6.3",
-   "innings": 2,
-   "over": 6.3,
-   "txt": "Chris Green to Mark Chapman, 1 run, 87.9 km/h, another cut off the back foot. Warner half-stops with a full length dive to his left in the cover region",
-   "bat": "Mark Chapman",
-   "bowl": "Chris Green",
-   "tags": [],
-   "ts": 1798022176129
-  },
-  {
-   "k": "2-6.2",
-   "innings": 2,
-   "over": 6.2,
-   "txt": "Chris Green to Mark Chapman, 2 runs, round the wicket to the left-hander. 93.9 km/h, quicker one, Chapman chops it through extra cover",
-   "bat": "Mark Chapman",
-   "bowl": "Chris Green",
-   "tags": [],
-   "ts": 1798022151080
-  },
-  {
-   "k": "2-6.1",
-   "innings": 2,
-   "over": 6.1,
-   "txt": "Chris Green to Liam Scott, 1 run, 85.3 km/h, over the wicket, off-break on a length, Scott stands tall to knock it to long-on",
-   "bat": "Liam Scott",
-   "bowl": "Chris Green",
-   "tags": [],
-   "ts": 1798022110510
-  },
-  {
-   "k": "2-5.6",
-   "innings": 2,
-   "over": 5.6,
-   "txt": "Tom Andrews to Liam Scott, 1 run, full ball on middle, flicked to deep midwicket",
-   "bat": "Liam Scott",
-   "bowl": "Tom Andrews",
-   "tags": [],
-   "ts": 1798022032396
-  },
-  {
-   "k": "2-5.5",
-   "innings": 2,
-   "over": 5.5,
-   "txt": "Tom Andrews to Liam Scott, FOUR, a drag down from Andrews, Scott is quick to rock back and pull it through midwicket. The man in the deep runs to his right but the ball is out of his reach",
-   "bat": "Liam Scott",
-   "bowl": "Tom Andrews",
-   "tags": [
-    "4"
-   ],
-   "ts": 1798021997401
-  },
-  {
-   "k": "2-5.4",
-   "innings": 2,
-   "over": 5.4,
-   "txt": "Tom Andrews to Liam Scott, 2 runs, 87 km/h, slower through the air, the line is around off, Scott gets low and sweeps to fine leg to get off the mark",
-   "bat": "Liam Scott",
-   "bowl": "Tom Andrews",
-   "tags": [],
-   "ts": 1798021975229
   }
  ],
  "posts": [],
@@ -810,10 +506,10 @@
   {
    "team": "Adelaide Strikers",
    "short": "ADS",
-   "runs": 85,
+   "runs": 91,
    "wickets": 3,
-   "overs": 11.5,
-   "rr": 7.18,
+   "overs": 12.2,
+   "rr": 7.38,
    "batting": [
     {
      "name": "Matthew Short",
@@ -854,11 +550,11 @@
     {
      "name": "Mark Chapman",
      "out": "batting",
-     "runs": 30,
-     "balls": 25,
-     "fours": 2,
+     "runs": 36,
+     "balls": 28,
+     "fours": 3,
      "sixes": 0,
-     "sr": 120
+     "sr": 128.57
     }
    ],
    "bowling": [
@@ -888,19 +584,19 @@
     },
     {
      "name": "Tom Andrews",
-     "overs": 1.5,
+     "overs": 2,
      "maidens": 0,
-     "runs": 16,
+     "runs": 17,
      "wickets": 1,
-     "econ": 8.7
+     "econ": 8.5
     },
     {
      "name": "Chris Green",
-     "overs": 2,
+     "overs": 2.2,
      "maidens": 0,
-     "runs": 13,
+     "runs": 18,
      "wickets": 0,
-     "econ": 6.5
+     "econ": 7.7
     },
     {
      "name": "Aidan O’Connor",
