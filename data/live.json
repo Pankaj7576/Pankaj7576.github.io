@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-23T17:30:10+05:30",
- "generated_ist": "23 Dec, 05:30 PM IST",
+ "generated": "2026-12-23T17:33:07+05:30",
+ "generated_ist": "23 Dec, 05:33 PM IST",
  "match": {
   "id": "179293",
   "label": "PGF vs RCBNG",
@@ -147,6 +147,18 @@
    "ts": 1797943342033
   },
   {
+   "k": "ov-2",
+   "innings": 1,
+   "over": 2.99,
+   "txt": "Over 2 — 0 4 4 4 6 4",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 22,
+   "ts": 1798027318586
+  },
+  {
    "k": "ov-1",
    "innings": 1,
    "over": 1.99,
@@ -157,6 +169,18 @@
    "kind": "over",
    "runs": 7,
    "ts": 1798026913968
+  },
+  {
+   "k": "1-1.6",
+   "innings": 1,
+   "over": 1.6,
+   "txt": "GM Atharva to Abdur Rehman, FOUR",
+   "bat": "Abdur Rehman",
+   "bowl": "GM Atharva",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798027318584
   },
   {
    "k": "1-1.5",
@@ -286,41 +310,65 @@
   {
    "team": "Punjab Golden Fighters",
    "short": "PGF",
-   "runs": 3,
-   "wickets": 0,
-   "overs": 0.3,
-   "rr": 6,
+   "runs": 29,
+   "wickets": 1,
+   "overs": 2,
+   "rr": 14.5,
    "batting": [
     {
      "name": "Abdur Rehman",
      "out": "batting",
-     "runs": 3,
-     "balls": 2,
-     "fours": 0,
-     "sixes": 0,
-     "sr": 150
+     "runs": 25,
+     "balls": 8,
+     "fours": 4,
+     "sixes": 1,
+     "sr": 312.5
     },
     {
      "name": "Ravinder Kumar",
-     "out": "batting",
+     "out": "lbw b Krishna MV",
      "runs": 0,
-     "balls": 1,
+     "balls": 2,
      "fours": 0,
      "sixes": 0,
      "sr": 0
+    },
+    {
+     "name": "Mohit Singh",
+     "out": "batting",
+     "runs": 4,
+     "balls": 2,
+     "fours": 1,
+     "sixes": 0,
+     "sr": 200
     }
    ],
    "bowling": [
     {
      "name": "Krishna MV",
-     "overs": 0.3,
+     "overs": 1,
      "maidens": 0,
-     "runs": 3,
+     "runs": 7,
+     "wickets": 1,
+     "econ": 7
+    },
+    {
+     "name": "GM Atharva",
+     "overs": 1,
+     "maidens": 0,
+     "runs": 22,
      "wickets": 0,
-     "econ": 6
+     "econ": 22
     }
    ],
-   "fow": [],
+   "fow": [
+    {
+     "name": "Ravinder Kumar",
+     "over": 0.4,
+     "runs": 3,
+     "n": 1
+    }
+   ],
    "extras": {
     "byes": 0,
     "legByes": 0,
