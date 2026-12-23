@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-23T16:12:05+05:30",
- "generated_ist": "23 Dec, 04:12 PM IST",
+ "generated": "2026-12-23T16:15:09+05:30",
+ "generated_ist": "23 Dec, 04:15 PM IST",
  "match": {
   "id": "167491",
   "label": "SYT vs ADS",
@@ -9,7 +9,7 @@
   "venue": "Adelaide Oval",
   "city": "Adelaide",
   "state": "In Progress",
-  "status": "Adelaide Strikers need 84 runs in 75 balls",
+  "status": "Adelaide Strikers need 79 runs in 70 balls",
   "start": "1:45 PM",
   "day": "2026-12-23",
   "toss": {
@@ -40,7 +40,7 @@
    "k": "t-1798022308443",
    "innings": 2,
    "over": 0.0,
-   "txt": "It's drizzling...",
+   "txt": "It's drizzling!",
    "bat": "ADS",
    "bowl": "",
    "tags": [],
@@ -70,367 +70,36 @@
    "ts": 1798022052076
   },
   {
-   "k": "t-1798021862082",
+   "k": "ov-8",
    "innings": 2,
-   "over": 0.0,
-   "txt": "Mark Chapman, left handed bat, comes to the crease",
+   "over": 8.99,
+   "txt": "Over 8 — 1 1 0 N1 1 0 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 6,
+   "ts": 1798022527077
+  },
+  {
+   "k": "2-8.2",
+   "innings": 2,
+   "over": 8.2,
+   "txt": "Chris Green to Mark Chapman, 1 run, fraction short, pulled to deep midwicket",
    "bat": "Mark Chapman",
-   "bowl": "Tom Andrews",
+   "bowl": "Chris Green",
    "tags": [],
-   "kind": "text",
-   "ts": 1798021862082
+   "ts": 1798022629416
   },
   {
-   "k": "t-1798021830069",
+   "k": "2-8.1",
    "innings": 2,
-   "over": 0.0,
-   "txt": "Tom Andrews to Stokes, THATS OUT!! Lbw!!",
-   "bat": "Stokes",
-   "bowl": "Tom Andrews",
+   "over": 8.1,
+   "txt": "Chris Green to Mark Chapman, no run, 91.6 km/h, non-turner on the stumps, Chapman goes back and slaps it back to the bowler",
+   "bat": "Mark Chapman",
+   "bowl": "Chris Green",
    "tags": [],
-   "kind": "text",
-   "ts": 1798021830069
-  },
-  {
-   "k": "t-1798021777993",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Tom Andrews, Left arm orthodox, comes into the attack",
-   "bat": "Stokes",
-   "bowl": "Tom Andrews",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798021777993
-  },
-  {
-   "k": "t-1798021645093",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Liam Scott, right handed bat, comes to the crease",
-   "bat": "Liam Scott",
-   "bowl": "Trent Boult",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798021645093
-  },
-  {
-   "k": "t-1798021595169",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Trent Boult to Mackenzie Harvey, THATS OUT!! Bowled!!",
-   "bat": "Mackenzie Harvey",
-   "bowl": "Trent Boult",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798021595169
-  },
-  {
-   "k": "t-1798021189016",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Daniel Sams, left-arm fast medium, comes into the attack",
-   "bat": "Stokes",
-   "bowl": "Daniel Sams",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798021189016
-  },
-  {
-   "k": "t-1798021100318",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Mackenzie Harvey, left handed bat, comes to the crease",
-   "bat": "Mackenzie Harvey",
-   "bowl": "Trent Boult",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798021100318
-  },
-  {
-   "k": "t-1798021065912",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Trent Boult to Matthew Short, THATS OUT!! Caught!!",
-   "bat": "Matthew Short",
-   "bowl": "Trent Boult",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798021065912
-  },
-  {
-   "k": "t-1798020957163",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "A mandatory concussion test",
-   "bat": "ADS",
-   "bowl": "",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798020957163
-  },
-  {
-   "k": "t-1798020485279",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "False start for Ferguson",
-   "bat": "ADS",
-   "bowl": "",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798020485279
-  },
-  {
-   "k": "t-1798020439208",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Another Kiwi from the other end. A slip in place",
-   "bat": "ADS",
-   "bowl": "",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798020439208
-  },
-  {
-   "k": "t-1798020406095",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Lockie Ferguson, right-arm fast, comes into the attack",
-   "bat": "Stokes",
-   "bowl": "Lockie Ferguson",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798020406095
-  },
-  {
-   "k": "t-1798020342511",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Boult switches to round the wicket. There's a short midwicket in place",
-   "bat": "ADS",
-   "bowl": "",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798020342511
-  },
-  {
-   "k": "t-1798020213799",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Matthew Short and Stokes are at the crease. Matthew Short is on strike. Trent Boult will open the attack",
-   "bat": "ADS",
-   "bowl": "",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798020213799
-  },
-  {
-   "k": "t-1798019802091",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Welcome back for the run-chase. Sydney Thunder's 133 is the second lowest total batting first this season. Can they put up a fight with the ball?",
-   "bat": "SYT",
-   "bowl": "",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798019802091
-  },
-  {
-   "k": "t-1798019321568",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "20:18 Local Time, 09:48 GMT, 15:18 IST:",
-   "bat": "SYT",
-   "bowl": "",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798019321568
-  },
-  {
-   "k": "t-1798019065338",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Lachlan Bangs [2.0-0-13-1] is back into the attack",
-   "bat": "Trent Boult",
-   "bowl": "Lachlan Bangs",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798019065338
-  },
-  {
-   "k": "t-1798018963608",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Trent Boult, right handed bat, comes to the crease",
-   "bat": "Trent Boult",
-   "bowl": "Haris Rauf",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798018963608
-  },
-  {
-   "k": "t-1798018954614",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Haris Rauf to Lockie Ferguson, THATS OUT!! Caught!!",
-   "bat": "Lockie Ferguson",
-   "bowl": "Haris Rauf",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798018954614
-  },
-  {
-   "k": "t-1798018739569",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Haris Rauf [3.0-0-30-0] is back into the attack",
-   "bat": "Tom Andrews",
-   "bowl": "Haris Rauf",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798018739569
-  },
-  {
-   "k": "t-1798018637503",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Lockie Ferguson, right handed bat, comes to the crease",
-   "bat": "Lockie Ferguson",
-   "bowl": "Liam Scott",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798018637503
-  },
-  {
-   "k": "t-1798018595427",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Liam Scott to Daniel Sams, THATS OUT!! Caught!!",
-   "bat": "Daniel Sams",
-   "bowl": "Liam Scott",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798018595427
-  },
-  {
-   "k": "t-1798018503105",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Tom Andrews, left handed bat, comes to the crease",
-   "bat": "Tom Andrews",
-   "bowl": "Liam Scott",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798018503105
-  },
-  {
-   "k": "t-1798018459220",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Liam Scott to Aidan O’Connor, THATS OUT!! Caught!!",
-   "bat": "Aidan O’Connor",
-   "bowl": "Liam Scott",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798018459220
-  },
-  {
-   "k": "t-1798018391462",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Liam Scott [2.0-0-9-1] is back into the attack",
-   "bat": "Daniel Sams",
-   "bowl": "Liam Scott",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798018391462
-  },
-  {
-   "k": "t-1798018190683",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Lloyd Pope [3.0-0-13-1] is back into the attack",
-   "bat": "Aidan O’Connor",
-   "bowl": "Lloyd Pope",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798018190683
-  },
-  {
-   "k": "t-1798014294057",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Sam Billings, right handed bat, comes to the crease",
-   "bat": "Sam Billings",
-   "bowl": "Stokes",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798014294057
-  },
-  {
-   "k": "t-1798014244186",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Stokes to Bancroft, THATS OUT!! Caught!!",
-   "bat": "Bancroft",
-   "bowl": "Stokes",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798014244186
-  },
-  {
-   "k": "t-1798014123015",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Ben Stokes, right-arm fast medium, comes into the attack",
-   "bat": "Bancroft",
-   "bowl": "Stokes",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798014123015
-  },
-  {
-   "k": "t-1798014036240",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Nic Maddinson, left handed bat, comes to the crease",
-   "bat": "Nic Maddinson",
-   "bowl": "McAndrew",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798014036240
-  },
-  {
-   "k": "t-1798014004753",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "McAndrew to Matthew Gilkes, THATS OUT!! Lbw!!",
-   "bat": "Matthew Gilkes",
-   "bowl": "McAndrew",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798014004753
-  },
-  {
-   "k": "t-1798013937276",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Matthew Gilkes, left handed bat, comes to the crease",
-   "bat": "Matthew Gilkes",
-   "bowl": "McAndrew",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798013937276
-  },
-  {
-   "k": "t-1798013892646",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "McAndrew to David Warner, THATS OUT!! Caught!!",
-   "bat": "David Warner",
-   "bowl": "McAndrew",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798013892646
+   "ts": 1798022579629
   },
   {
    "k": "ov-7",
@@ -443,6 +112,36 @@
    "kind": "over",
    "runs": 8,
    "ts": 1798022262220
+  },
+  {
+   "k": "2-7.6",
+   "innings": 2,
+   "over": 7.6,
+   "txt": "Lockie Ferguson to Mark Chapman, 1 run, hard length outside off, Chapman gets on top of the bounce and taps it in front of backward point for a single",
+   "bat": "Mark Chapman",
+   "bowl": "Lockie Ferguson",
+   "tags": [],
+   "ts": 1798022527075
+  },
+  {
+   "k": "2-7.5",
+   "innings": 2,
+   "over": 7.5,
+   "txt": "Lockie Ferguson to Mark Chapman, no run, Chapman is early into the pull now and gets hit on the left forearm",
+   "bat": "Mark Chapman",
+   "bowl": "Lockie Ferguson",
+   "tags": [],
+   "ts": 1798022491755
+  },
+  {
+   "k": "2-7.4",
+   "innings": 2,
+   "over": 7.4,
+   "txt": "Lockie Ferguson to Liam Scott, 1 run, just a single off the free-hit. Hits the deck hard as he goes short. Scott hurriedly pulls and top-edges towards square leg",
+   "bat": "Liam Scott",
+   "bowl": "Lockie Ferguson",
+   "tags": [],
+   "ts": 1798022462447
   },
   {
    "k": "2-7.3",
@@ -530,7 +229,7 @@
    "k": "2-6.2",
    "innings": 2,
    "over": 6.2,
-   "txt": "Chris Green to Mark Chapman, 2 runs, round the wicket to the left-hander. 93.9 km/h, quicker one, Chapman",
+   "txt": "Chris Green to Mark Chapman, 2 runs, round the wicket to the left-hander. 93.9 km/h, quicker one, Chapman chops it through extra cover",
    "bat": "Mark Chapman",
    "bowl": "Chris Green",
    "tags": [],
@@ -547,22 +246,10 @@
    "ts": 1798022110510
   },
   {
-   "k": "ov-5",
-   "innings": 2,
-   "over": 5.99,
-   "txt": "Over 5 — 2 4 0 W 0 0",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 6,
-   "ts": 1798021742600
-  },
-  {
    "k": "2-5.6",
    "innings": 2,
    "over": 5.6,
-   "txt": "Tom Andrews to Liam Scott, 1 run, to deep mid-wicket",
+   "txt": "Tom Andrews to Liam Scott, 1 run, full ball on middle, flicked to deep midwicket",
    "bat": "Liam Scott",
    "bowl": "Tom Andrews",
    "tags": [],
@@ -572,327 +259,13 @@
    "k": "2-5.5",
    "innings": 2,
    "over": 5.5,
-   "txt": "Tom Andrews to Liam Scott, FOUR, a drag down from Andrews, Scott is quick to rock back and pull it through midwicket. The man in the deep runs to his right",
+   "txt": "Tom Andrews to Liam Scott, FOUR, a drag down from Andrews, Scott is quick to rock back and pull it through midwicket. The man in the deep runs to his right but the ball is out of his reach",
    "bat": "Liam Scott",
    "bowl": "Tom Andrews",
    "tags": [
     "4"
    ],
    "ts": 1798021997401
-  },
-  {
-   "k": "2-5.4",
-   "innings": 2,
-   "over": 5.4,
-   "txt": "Tom Andrews to Liam Scott, 2 runs, 87 km/h, slower through the air, the line is around off, Scott gets low and sweeps to fine leg to get off the mark",
-   "bat": "Liam Scott",
-   "bowl": "Tom Andrews",
-   "tags": [],
-   "ts": 1798021975229
-  },
-  {
-   "k": "2-5.3",
-   "innings": 2,
-   "over": 5.3,
-   "txt": "Tom Andrews to Liam Scott, no run, a slip in place for the right-hander. 95.7 km/h, Scott goes on the back foot to punch, it's a non-turner and inside-edges to midwicket",
-   "bat": "Liam Scott",
-   "bowl": "Tom Andrews",
-   "tags": [],
-   "ts": 1798021949268
-  },
-  {
-   "k": "2-5.2",
-   "innings": 2,
-   "over": 5.2,
-   "txt": "Tom Andrews to Mark Chapman, 1 run, to long-off",
-   "bat": "Mark Chapman",
-   "bowl": "Tom Andrews",
-   "tags": [],
-   "ts": 1798021915197
-  },
-  {
-   "k": "2-5.1",
-   "innings": 2,
-   "over": 5.1,
-   "txt": "Tom Andrews to Stokes, out Lbw!! ! Stokes' scratchy knock comes to an end. Stokes lbw b Tom Andrews 6(11) [4s-1]",
-   "bat": "Ben Stokes",
-   "bowl": "Tom Andrews",
-   "tags": [
-    "W"
-   ],
-   "ts": 1798021831142
-  },
-  {
-   "k": "ov-4",
-   "innings": 2,
-   "over": 4.99,
-   "txt": "Over 4 — 0 0 1 6 L1 4",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 12,
-   "ts": 1798021416959
-  },
-  {
-   "k": "2-4.6",
-   "innings": 2,
-   "over": 4.6,
-   "txt": "Trent Boult to Liam Scott, no run",
-   "bat": "Liam Scott",
-   "bowl": "Trent Boult",
-   "tags": [],
-   "ts": 1798021742598
-  },
-  {
-   "k": "2-4.5",
-   "innings": 2,
-   "over": 4.5,
-   "txt": "Trent Boult to Liam Scott, no run, almost another wicket! From round the wicket, Boult bowls a in-slanter. Seams back in off the deck to beat the inside edge of the batter",
-   "bat": "Liam Scott",
-   "bowl": "Trent Boult",
-   "tags": [],
-   "ts": 1798021698876
-  },
-  {
-   "k": "2-4.4",
-   "innings": 2,
-   "over": 4.4,
-   "txt": "Trent Boult to Mackenzie Harvey, out Bowled!! Chopped on! 134 km/h, short of length, skids off the deck. Harvey crouches a bit to Mackenzie Harvey b Trent Boult 14(7) [4s-1 6s-1]",
-   "bat": "Mackenzie Harvey",
-   "bowl": "Trent Boult",
-   "tags": [
-    "W"
-   ],
-   "ts": 1798021597205
-  },
-  {
-   "k": "2-4.3",
-   "innings": 2,
-   "over": 4.3,
-   "txt": "Trent Boult to Mackenzie Harvey, no run, skiddy in-slanter, Harvey pushes it defensively to Bancroft at short midwicket",
-   "bat": "Mackenzie Harvey",
-   "bowl": "Trent Boult",
-   "tags": [],
-   "ts": 1798021556625
-  },
-  {
-   "k": "2-4.2",
-   "innings": 2,
-   "over": 4.2,
-   "txt": "Trent Boult to Mackenzie Harvey, FOUR, 133.5 km/h, short of length on off, Harvey spots the length and brings his bottom hand into play to jab it straight of mid-on. The quick outfield takes care of the rest",
-   "bat": "Mackenzie Harvey",
-   "bowl": "Trent Boult",
-   "tags": [
-    "4"
-   ],
-   "ts": 1798021524237
-  },
-  {
-   "k": "2-4.1",
-   "innings": 2,
-   "over": 4.1,
-   "txt": "Trent Boult to Mackenzie Harvey, 2 runs, 134.9 km/h",
-   "bat": "Mackenzie Harvey",
-   "bowl": "Trent Boult",
-   "tags": [],
-   "ts": 1798021491675
-  },
-  {
-   "k": "2-3.6",
-   "innings": 2,
-   "over": 3.6,
-   "txt": "Daniel Sams to Stokes, FOUR, to deep mid-wicket",
-   "bat": "Ben Stokes",
-   "bowl": "Daniel Sams",
-   "tags": [
-    "4"
-   ],
-   "ts": 1798021416957
-  },
-  {
-   "k": "2-3.5",
-   "innings": 2,
-   "over": 3.5,
-   "txt": "Daniel Sams to Mackenzie Harvey, leg byes, 1 run",
-   "bat": "Mackenzie Harvey",
-   "bowl": "Daniel Sams",
-   "tags": [],
-   "ts": 1798021383127
-  },
-  {
-   "k": "2-3.4",
-   "innings": 2,
-   "over": 3.4,
-   "txt": "Daniel Sams to Mackenzie Harvey, SIX, first six of the innings! Mackenzie Harvey slightly crouches and pulls this shortish ball over backward square leg. Hugo Burdon, the man in the deep, is interested. He times his jump well. But the ball",
-   "bat": "Mackenzie Harvey",
-   "bowl": "Daniel Sams",
-   "tags": [
-    "6"
-   ],
-   "ts": 1798021332114
-  },
-  {
-   "k": "2-3.3",
-   "innings": 2,
-   "over": 3.3,
-   "txt": "Daniel Sams to Stokes, 1 run, Sams pulls his length back, Stokes walks forward and across to turn it to midwicket for a quick single",
-   "bat": "Ben Stokes",
-   "bowl": "Daniel Sams",
-   "tags": [],
-   "ts": 1798021291478
-  },
-  {
-   "k": "2-3.2",
-   "innings": 2,
-   "over": 3.2,
-   "txt": "Daniel Sams to Stokes, no run, gentle outswinger now, Stokes gets forward and taps it towards cover",
-   "bat": "Ben Stokes",
-   "bowl": "Daniel Sams",
-   "tags": [],
-   "ts": 1798021253216
-  },
-  {
-   "k": "2-3.1",
-   "innings": 2,
-   "over": 3.1,
-   "txt": "Daniel Sams to Stokes, no run, over the wicket, bit of shape into the left-hander. Stokes is half-forward to clip and misses to get hit on the pad",
-   "bat": "Ben Stokes",
-   "bowl": "Daniel Sams",
-   "tags": [],
-   "ts": 1798021220178
-  },
-  {
-   "k": "2-2.6",
-   "innings": 2,
-   "over": 2.6,
-   "txt": "Trent Boult to Mackenzie Harvey, 2 runs, 133.5 km/h, short of a good length, tucked away to deep mid-wicket n front of square on the leg-side and Mackenzie Harvey opens his account with a brace",
-   "bat": "Mackenzie Harvey",
-   "bowl": "Trent Boult",
-   "tags": [],
-   "ts": 1798021152295
-  },
-  {
-   "k": "2-2.5",
-   "innings": 2,
-   "over": 2.5,
-   "txt": "Trent Boult to Matthew Short, out Caught by Nic Maddinson!! 132.5 km/h, Matthew Short c Nic Maddinson b Trent Boult 4(11)",
-   "bat": "Matthew Short",
-   "bowl": "Trent Boult",
-   "tags": [
-    "W"
-   ],
-   "ts": 1798021067536
-  },
-  {
-   "k": "2-2.4",
-   "innings": 2,
-   "over": 2.4,
-   "txt": "Trent Boult to Stokes, 1 run, outswinger, on a length and wide of off, Stokes chops it to the right of cover, who makes a diving stop. Aidan O’Connor was the fielder. Stokes opens his account",
-   "bat": "Ben Stokes",
-   "bowl": "Trent Boult",
-   "tags": [],
-   "ts": 1798021001982
-  },
-  {
-   "k": "2-2.3",
-   "innings": 2,
-   "over": 2.3,
-   "txt": "Trent Boult to Stokes, no run, over the wicket, with a slip in place, Boult bowls a short ball. Stokes swivels to pull. He's early into the shot. Gets a glove on it, the ball brushes the helmet grille as well before dribbling towards the keeper",
-   "bat": "Ben Stokes",
-   "bowl": "Trent Boult",
-   "tags": [],
-   "ts": 1798020906198
-  },
-  {
-   "k": "2-2.2",
-   "innings": 2,
-   "over": 2.2,
-   "txt": "Trent Boult to Matthew Short, 1 run, 132.1 km/h, swinging into the pads, worked through backward square leg",
-   "bat": "Matthew Short",
-   "bowl": "Trent Boult",
-   "tags": [],
-   "ts": 1798020854937
-  },
-  {
-   "k": "2-2.1",
-   "innings": 2,
-   "over": 2.1,
-   "txt": "Trent Boult to Matthew Short, 2 runs, in the air and safe! 136.9 km/h, Short shimmies down the track to heave across the line. It's an in-slanting short of length ball and he miscues it over midwicket. Falls in no-man's land and collects two",
-   "bat": "Matthew Short",
-   "bowl": "Trent Boult",
-   "tags": [],
-   "ts": 1798020815709
-  },
-  {
-   "k": "2-1.6",
-   "innings": 2,
-   "over": 1.6,
-   "txt": "Lockie Ferguson to Matthew Short, 1 run, first run off the bat in this innings! Angling in towards leg and Short tucks uppishly through backward square leg",
-   "bat": "Matthew Short",
-   "bowl": "Lockie Ferguson",
-   "tags": [],
-   "ts": 1798020748181
-  },
-  {
-   "k": "2-1.5",
-   "innings": 2,
-   "over": 1.5,
-   "txt": "Lockie Ferguson to Matthew Short, no run, short of length, tapped to backward point",
-   "bat": "Matthew Short",
-   "bowl": "Lockie Ferguson",
-   "tags": [],
-   "ts": 1798020712780
-  },
-  {
-   "k": "2-1.4",
-   "innings": 2,
-   "over": 1.4,
-   "txt": "Lockie Ferguson to Stokes, wide, 145.3 km/h, full and wide of off",
-   "bat": "Ben Stokes",
-   "bowl": "Lockie Ferguson",
-   "tags": [],
-   "ts": 1798020658921
-  },
-  {
-   "k": "2-1.3",
-   "innings": 2,
-   "over": 1.3,
-   "txt": "Lockie Ferguson to Stokes, wide, extra bounce down leg, Stokes swivels to pull and misses",
-   "bat": "Ben Stokes",
-   "bowl": "Lockie Ferguson",
-   "tags": [],
-   "ts": 1798020587946
-  },
-  {
-   "k": "2-1.2",
-   "innings": 2,
-   "over": 1.2,
-   "txt": "Lockie Ferguson to Stokes, 5 wides, bonus runs and Adelaide Strikers are underway! Stokes back away early. Ferguson, probably distracted by that, bowls an inswinger well down leg.",
-   "bat": "Ben Stokes",
-   "bowl": "Lockie Ferguson",
-   "tags": [],
-   "ts": 1798020509790
-  },
-  {
-   "k": "2-1.1",
-   "innings": 2,
-   "over": 1.1,
-   "txt": "Lockie Ferguson to Stokes, no run, 130 km/h, hard length from over the wicket, Stokes defends from the crease",
-   "bat": "Ben Stokes",
-   "bowl": "Lockie Ferguson",
-   "tags": [],
-   "ts": 1798020456370
-  },
-  {
-   "k": "2-0.6",
-   "innings": 2,
-   "over": 0.6,
-   "txt": "Trent Boult to Matthew Short, no run, maiden over! 137.1 km/h, length ball that shapes in a bit, Short is half-forward to drive and inside-edges onto his pad. The ball dribbles towards point and the batters can't steal the single",
-   "bat": "Matthew Short",
-   "bowl": "Trent Boult",
-   "tags": [],
-   "ts": 1798020391513
   }
  ],
  "posts": [],
@@ -1133,10 +506,10 @@
   {
    "team": "Adelaide Strikers",
    "short": "ADS",
-   "runs": 50,
+   "runs": 54,
    "wickets": 3,
-   "overs": 7.3,
-   "rr": 6.67,
+   "overs": 8.1,
+   "rr": 6.61,
    "batting": [
     {
      "name": "Matthew Short",
@@ -1168,20 +541,20 @@
     {
      "name": "Liam Scott",
      "out": "batting",
-     "runs": 12,
-     "balls": 10,
+     "runs": 13,
+     "balls": 11,
      "fours": 1,
      "sixes": 0,
-     "sr": 120
+     "sr": 118.18
     },
     {
      "name": "Mark Chapman",
      "out": "batting",
-     "runs": 6,
-     "balls": 6,
+     "runs": 8,
+     "balls": 10,
      "fours": 0,
      "sixes": 0,
-     "sr": 100
+     "sr": 80
     }
    ],
    "bowling": [
@@ -1195,11 +568,11 @@
     },
     {
      "name": "Lockie Ferguson",
-     "overs": 1.3,
+     "overs": 2,
      "maidens": 0,
-     "runs": 9,
+     "runs": 13,
      "wickets": 0,
-     "econ": 6
+     "econ": 6.5
     },
     {
      "name": "Daniel Sams",
@@ -1219,11 +592,11 @@
     },
     {
      "name": "Chris Green",
-     "overs": 1,
+     "overs": 1.1,
      "maidens": 0,
      "runs": 8,
      "wickets": 0,
-     "econ": 8
+     "econ": 6.9
     }
    ],
    "fow": [
@@ -1249,9 +622,9 @@
    "extras": {
     "byes": 1,
     "legByes": 1,
-    "noBalls": 0,
+    "noBalls": 1,
     "penalty": 0,
-    "total": 8,
+    "total": 9,
     "wides": 6
    },
    "batting_team": true,
