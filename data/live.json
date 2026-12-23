@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-23T17:24:04+05:30",
- "generated_ist": "23 Dec, 05:24 PM IST",
+ "generated": "2026-12-23T17:27:17+05:30",
+ "generated_ist": "23 Dec, 05:27 PM IST",
  "match": {
   "id": "179293",
   "label": "PGF vs RCBNG",
@@ -36,6 +36,28 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798026842649",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Mohit Singh, right handed bat, comes to the crease",
+   "bat": "Mohit Singh",
+   "bowl": "Krishna MV",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798026842649
+  },
+  {
+   "k": "t-1798026811809",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Krishna MV to Ravinder Kumar, THATS OUT!! Lbw!!",
+   "bat": "Ravinder Kumar",
+   "bowl": "Krishna MV",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798026811809
+  },
   {
    "k": "t-1798026595115",
    "innings": 1,
@@ -114,6 +136,52 @@
    "ts": 1797943342033
   },
   {
+   "k": "ov-1",
+   "innings": 1,
+   "over": 1.99,
+   "txt": "Over 1 — 2 1 0 W 4 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 7,
+   "ts": 1798026913968
+  },
+  {
+   "k": "1-0.6",
+   "innings": 1,
+   "over": 0.6,
+   "txt": "Krishna MV to Mohit Singh, no run",
+   "bat": "Mohit Singh",
+   "bowl": "Krishna MV",
+   "tags": [],
+   "ts": 1798026913966
+  },
+  {
+   "k": "1-0.5",
+   "innings": 1,
+   "over": 0.5,
+   "txt": "Krishna MV to Mohit Singh, FOUR",
+   "bat": "Mohit Singh",
+   "bowl": "Krishna MV",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798026881352
+  },
+  {
+   "k": "1-0.4",
+   "innings": 1,
+   "over": 0.4,
+   "txt": "Krishna MV to Ravinder Kumar, out Lbw!! Ravinder Kumar lbw b Krishna MV 0(2)",
+   "bat": "Ravinder Kumar",
+   "bowl": "Krishna MV",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798026812501
+  },
+  {
    "k": "1-0.3",
    "innings": 1,
    "over": 0.3,
@@ -145,7 +213,73 @@
   }
  ],
  "posts": [],
- "innings": [],
+ "innings": [
+  {
+   "team": "Punjab Golden Fighters",
+   "short": "PGF",
+   "runs": 7,
+   "wickets": 1,
+   "overs": 1,
+   "rr": 7,
+   "batting": [
+    {
+     "name": "Abdur Rehman",
+     "out": "batting",
+     "runs": 3,
+     "balls": 2,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 150
+    },
+    {
+     "name": "Ravinder Kumar",
+     "out": "lbw b Krishna MV",
+     "runs": 0,
+     "balls": 2,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 0
+    },
+    {
+     "name": "Mohit Singh",
+     "out": "batting",
+     "runs": 4,
+     "balls": 2,
+     "fours": 1,
+     "sixes": 0,
+     "sr": 200
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Krishna MV",
+     "overs": 1,
+     "maidens": 0,
+     "runs": 7,
+     "wickets": 1,
+     "econ": 7
+    }
+   ],
+   "fow": [
+    {
+     "name": "Ravinder Kumar",
+     "over": 0.4,
+     "runs": 3,
+     "n": 1
+    }
+   ],
+   "extras": {
+    "byes": 0,
+    "legByes": 0,
+    "noBalls": 0,
+    "penalty": 0,
+    "total": 0,
+    "wides": 0
+   },
+   "batting_team": true,
+   "id": 3923
+  }
+ ],
  "snap": {
   "striker": null,
   "nonstriker": null,
