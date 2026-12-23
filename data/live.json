@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-23T17:51:08+05:30",
- "generated_ist": "23 Dec, 05:51 PM IST",
+ "generated": "2026-12-23T17:54:13+05:30",
+ "generated_ist": "23 Dec, 05:54 PM IST",
  "match": {
   "id": "179293",
   "label": "PGF vs RCBNG",
@@ -36,6 +36,50 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798028601330",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Ajay Sharma, right handed bat, comes to the crease",
+   "bat": "Ajay Sharma",
+   "bowl": "Druva",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798028601330
+  },
+  {
+   "k": "t-1798028530290",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Druva to Abdur Rehman, THATS OUT!! Caught!!",
+   "bat": "Abdur Rehman",
+   "bowl": "Druva",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798028530290
+  },
+  {
+   "k": "t-1798028365247",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Sandeep Singh, right handed bat, comes to the crease",
+   "bat": "Sandeep Singh",
+   "bowl": "Manjunath",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798028365247
+  },
+  {
+   "k": "t-1798028351033",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Manjunath to Sahil Sharma, THATS OUT!! Caught!!",
+   "bat": "Sahil Sharma",
+   "bowl": "Manjunath",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798028351033
+  },
   {
    "k": "t-1798028128786",
    "innings": 1,
@@ -191,6 +235,52 @@
    "ts": 1797943342033
   },
   {
+   "k": "ov-5",
+   "innings": 1,
+   "over": 5.99,
+   "txt": "Over 5 — 6 1 6 W 0 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 13,
+   "ts": 1798028420495
+  },
+  {
+   "k": "1-5.3",
+   "innings": 1,
+   "over": 5.3,
+   "txt": "Druva to Ajay Sharma, SIX",
+   "bat": "Ajay Sharma",
+   "bowl": "Druva",
+   "tags": [
+    "6"
+   ],
+   "ts": 1798028627516
+  },
+  {
+   "k": "1-5.2",
+   "innings": 1,
+   "over": 5.2,
+   "txt": "Druva to Abdur Rehman, out Caught by Swasthik!! Abdur Rehman c Swasthik b Druva 39(16) [4s-5 6s-2]",
+   "bat": "Abdur Rehman",
+   "bowl": "Druva",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798028531165
+  },
+  {
+   "k": "1-5.1",
+   "innings": 1,
+   "over": 5.1,
+   "txt": "Druva to Abdur Rehman, no run",
+   "bat": "Abdur Rehman",
+   "bowl": "Druva",
+   "tags": [],
+   "ts": 1798028502606
+  },
+  {
    "k": "ov-4",
    "innings": 1,
    "over": 4.99,
@@ -201,6 +291,38 @@
    "kind": "over",
    "runs": 13,
    "ts": 1798028030500
+  },
+  {
+   "k": "1-4.6",
+   "innings": 1,
+   "over": 4.6,
+   "txt": "Manjunath to Sandeep Singh, no run",
+   "bat": "Sandeep Singh",
+   "bowl": "Manjunath",
+   "tags": [],
+   "ts": 1798028420493
+  },
+  {
+   "k": "1-4.5",
+   "innings": 1,
+   "over": 4.5,
+   "txt": "Manjunath to Sandeep Singh, no run",
+   "bat": "Sandeep Singh",
+   "bowl": "Manjunath",
+   "tags": [],
+   "ts": 1798028395492
+  },
+  {
+   "k": "1-4.4",
+   "innings": 1,
+   "over": 4.4,
+   "txt": "Manjunath to Sahil Sharma, out Caught by (sub)Shabari!! Sahil Sharma c (sub)Shabari b Manjunath 14(6) [4s-2 6s-1]",
+   "bat": "Sahil Sharma",
+   "bowl": "Manjunath",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798028351739
   },
   {
    "k": "1-4.3",
@@ -540,19 +662,19 @@
   {
    "team": "Punjab Golden Fighters",
    "short": "PGF",
-   "runs": 52,
-   "wickets": 2,
-   "overs": 4.1,
-   "rr": 12.48,
+   "runs": 65,
+   "wickets": 4,
+   "overs": 5.3,
+   "rr": 11.82,
    "batting": [
     {
      "name": "Abdur Rehman",
-     "out": "batting",
-     "runs": 38,
-     "balls": 13,
+     "out": "c Swasthik b Druva",
+     "runs": 39,
+     "balls": 16,
      "fours": 5,
      "sixes": 2,
-     "sr": 292.31
+     "sr": 243.75
     },
     {
      "name": "Ravinder Kumar",
@@ -574,12 +696,30 @@
     },
     {
      "name": "Sahil Sharma",
-     "out": "batting",
-     "runs": 8,
-     "balls": 4,
+     "out": "c (sub)Shabari b Manjunath",
+     "runs": 14,
+     "balls": 6,
      "fours": 2,
+     "sixes": 1,
+     "sr": 233.33
+    },
+    {
+     "name": "Sandeep Singh",
+     "out": "batting",
+     "runs": 0,
+     "balls": 2,
+     "fours": 0,
      "sixes": 0,
-     "sr": 200
+     "sr": 0
+    },
+    {
+     "name": "Ajay Sharma",
+     "out": "batting",
+     "runs": 6,
+     "balls": 1,
+     "fours": 0,
+     "sixes": 1,
+     "sr": 600
     }
    ],
    "bowling": [
@@ -601,19 +741,19 @@
     },
     {
      "name": "Druva",
-     "overs": 1,
+     "overs": 1.3,
      "maidens": 0,
-     "runs": 13,
-     "wickets": 0,
-     "econ": 13
+     "runs": 19,
+     "wickets": 1,
+     "econ": 12.7
     },
     {
      "name": "Manjunath",
-     "overs": 0.1,
+     "overs": 1,
      "maidens": 0,
-     "runs": 6,
-     "wickets": 0,
-     "econ": 36
+     "runs": 13,
+     "wickets": 1,
+     "econ": 13
     }
    ],
    "fow": [
@@ -628,6 +768,18 @@
      "over": 2.6,
      "runs": 33,
      "n": 2
+    },
+    {
+     "name": "Sahil Sharma",
+     "over": 4.4,
+     "runs": 59,
+     "n": 3
+    },
+    {
+     "name": "Abdur Rehman",
+     "over": 5.2,
+     "runs": 59,
+     "n": 4
     }
    ],
    "extras": {
