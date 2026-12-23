@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-23T16:27:09+05:30",
- "generated_ist": "23 Dec, 04:27 PM IST",
+ "generated": "2026-12-23T16:30:05+05:30",
+ "generated_ist": "23 Dec, 04:30 PM IST",
  "match": {
   "id": "167491",
   "label": "SYT vs ADS",
@@ -9,7 +9,7 @@
   "venue": "Adelaide Oval",
   "city": "Adelaide",
   "state": "In Progress",
-  "status": "Adelaide Strikers need 59 runs in 55 balls",
+  "status": "Adelaide Strikers need 49 runs in 49 balls",
   "start": "1:45 PM",
   "day": "2026-12-23",
   "toss": {
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798023398126",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Tom Andrews [1.0-0-8-1] is back into the attack",
+   "bat": "Mark Chapman",
+   "bowl": "Tom Andrews",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798023398126
+  },
   {
    "k": "t-1798023141903",
    "innings": 2,
@@ -103,6 +114,70 @@
    "ts": 1798022052076
   },
   {
+   "k": "ov-11",
+   "innings": 2,
+   "over": 11.99,
+   "txt": "Over 11 — 1 2 1 2 1 2",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 9,
+   "ts": 1798023368764
+  },
+  {
+   "k": "2-11.5",
+   "innings": 2,
+   "over": 11.5,
+   "txt": "Tom Andrews to Mark Chapman, FOUR, to deep mid-wicket, the partnership between Mark Chapman and Liam Scott is now",
+   "bat": "Mark Chapman",
+   "bowl": "Tom Andrews",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798023522102
+  },
+  {
+   "k": "2-11.4",
+   "innings": 2,
+   "over": 11.4,
+   "txt": "Tom Andrews to Mark Chapman, 2 runs, to deep mid-wicket",
+   "bat": "Mark Chapman",
+   "bowl": "Tom Andrews",
+   "tags": [],
+   "ts": 1798023498543
+  },
+  {
+   "k": "2-11.3",
+   "innings": 2,
+   "over": 11.3,
+   "txt": "Tom Andrews to Mark Chapman, no run",
+   "bat": "Mark Chapman",
+   "bowl": "Tom Andrews",
+   "tags": [],
+   "ts": 1798023472417
+  },
+  {
+   "k": "2-11.2",
+   "innings": 2,
+   "over": 11.2,
+   "txt": "Tom Andrews to Liam Scott, 1 run, flatter and at the pads, whipped down to long-on for a single",
+   "bat": "Liam Scott",
+   "bowl": "Tom Andrews",
+   "tags": [],
+   "ts": 1798023455920
+  },
+  {
+   "k": "2-11.1",
+   "innings": 2,
+   "over": 11.1,
+   "txt": "Tom Andrews to Mark Chapman, 1 run, tossed up well outside off - Chapman bends down low and sweeps it past square leg for a single",
+   "bat": "Mark Chapman",
+   "bowl": "Tom Andrews",
+   "tags": [],
+   "ts": 1798023425534
+  },
+  {
    "k": "ov-10",
    "innings": 2,
    "over": 10.99,
@@ -113,6 +188,16 @@
    "kind": "over",
    "runs": 9,
    "ts": 1798022983338
+  },
+  {
+   "k": "2-10.6",
+   "innings": 2,
+   "over": 10.6,
+   "txt": "Daniel Sams to Liam Scott, 2 runs, another slower cutter from Sams - tucked into the pocket wide of mid-wicket and they race back for the second run",
+   "bat": "Liam Scott",
+   "bowl": "Daniel Sams",
+   "tags": [],
+   "ts": 1798023368762
   },
   {
    "k": "2-10.5",
@@ -725,10 +810,10 @@
   {
    "team": "Adelaide Strikers",
    "short": "ADS",
-   "runs": 75,
+   "runs": 85,
    "wickets": 3,
-   "overs": 10.5,
-   "rr": 6.92,
+   "overs": 11.5,
+   "rr": 7.18,
    "batting": [
     {
      "name": "Matthew Short",
@@ -760,20 +845,20 @@
     {
      "name": "Liam Scott",
      "out": "batting",
-     "runs": 19,
-     "balls": 16,
+     "runs": 22,
+     "balls": 18,
      "fours": 1,
      "sixes": 0,
-     "sr": 118.75
+     "sr": 122.22
     },
     {
      "name": "Mark Chapman",
      "out": "batting",
-     "runs": 23,
-     "balls": 21,
-     "fours": 1,
+     "runs": 30,
+     "balls": 25,
+     "fours": 2,
      "sixes": 0,
-     "sr": 109.52
+     "sr": 120
     }
    ],
    "bowling": [
@@ -795,19 +880,19 @@
     },
     {
      "name": "Daniel Sams",
-     "overs": 1.5,
+     "overs": 2,
      "maidens": 0,
-     "runs": 18,
+     "runs": 20,
      "wickets": 0,
-     "econ": 9.8
+     "econ": 10
     },
     {
      "name": "Tom Andrews",
-     "overs": 1,
+     "overs": 1.5,
      "maidens": 0,
-     "runs": 8,
+     "runs": 16,
      "wickets": 1,
-     "econ": 8
+     "econ": 8.7
     },
     {
      "name": "Chris Green",

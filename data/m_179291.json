@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-23T16:27:07+05:30",
- "generated_ist": "23 Dec, 04:27 PM IST",
+ "generated": "2026-12-23T16:30:04+05:30",
+ "generated_ist": "23 Dec, 04:30 PM IST",
  "match": {
   "id": "179291",
   "label": "JHV vs MPMR",
@@ -9,7 +9,7 @@
   "venue": "Acharya Stadium",
   "city": "Bengaluru",
   "state": "In Progress",
-  "status": "MP Malwa Royals need 58 runs in 31 balls",
+  "status": "MP Malwa Royals need 51 runs in 28 balls",
   "start": "3:00 PM",
   "day": "2026-12-23",
   "toss": {
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798023478619",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Rohit Kumar [1.0-0-9-0] is back into the attack",
+   "bat": "Himanshu Tailor",
+   "bowl": "Rohit Kumar",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798023478619
+  },
   {
    "k": "t-1798023166695",
    "innings": 2,
@@ -157,6 +168,28 @@
    "kind": "over",
    "runs": 10,
    "ts": 1798023391162
+  },
+  {
+   "k": "2-4.2",
+   "innings": 2,
+   "over": 4.2,
+   "txt": "Rohit Kumar to Himanshu Tailor, SIX",
+   "bat": "Himanshu Tailor",
+   "bowl": "Rohit Kumar",
+   "tags": [
+    "6"
+   ],
+   "ts": 1798023518901
+  },
+  {
+   "k": "2-4.1",
+   "innings": 2,
+   "over": 4.1,
+   "txt": "Rohit Kumar to Himanshu Tailor, no run",
+   "bat": "Himanshu Tailor",
+   "bowl": "Rohit Kumar",
+   "tags": [],
+   "ts": 1798023488794
   },
   {
    "k": "ov-3",
@@ -740,10 +773,10 @@
   {
    "team": "MP Malwa Royals",
    "short": "MPMR",
-   "runs": 35,
+   "runs": 36,
    "wickets": 1,
-   "overs": 3.2,
-   "rr": 10.5,
+   "overs": 3.3,
+   "rr": 10.29,
    "batting": [
     {
      "name": "Wasif Ahmed Shah",
@@ -766,11 +799,11 @@
     {
      "name": "Himanshu Tailor",
      "out": "batting",
-     "runs": 17,
-     "balls": 6,
+     "runs": 18,
+     "balls": 7,
      "fours": 2,
      "sixes": 1,
-     "sr": 283.33
+     "sr": 257.14
     }
    ],
    "bowling": [
@@ -800,11 +833,11 @@
     },
     {
      "name": "Rahul Nath Sahi",
-     "overs": 0.2,
+     "overs": 0.3,
      "maidens": 0,
-     "runs": 1,
+     "runs": 2,
      "wickets": 0,
-     "econ": 3
+     "econ": 4
     }
    ],
    "fow": [
