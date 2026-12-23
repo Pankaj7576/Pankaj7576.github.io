@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-23T18:24:09+05:30",
- "generated_ist": "23 Dec, 06:24 PM IST",
+ "generated": "2026-12-23T18:27:12+05:30",
+ "generated_ist": "23 Dec, 06:27 PM IST",
  "match": {
   "id": "179293",
   "label": "PGF vs RCBNG",
@@ -9,7 +9,7 @@
   "venue": "Acharya Stadium",
   "city": "Bengaluru",
   "state": "In Progress",
-  "status": "Real Challengers Bengaluru need 71 runs in 48 balls",
+  "status": "Real Challengers Bengaluru need 64 runs in 42 balls",
   "start": "5:00 PM",
   "day": "2026-12-23",
   "toss": {
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798030548243",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Feeroj Khan, right-arm medium, comes into the attack",
+   "bat": "C Riteesh",
+   "bowl": "Feeroj Khan",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798030548243
+  },
   {
    "k": "t-1798030285821",
    "innings": 2,
@@ -455,6 +466,58 @@
    "ts": 1797943342033
   },
   {
+   "k": "2-1.6",
+   "innings": 2,
+   "over": 1.6,
+   "txt": "Jashandeep Singh to Shabari, SIX",
+   "bat": "Shabari",
+   "bowl": "Jashandeep Singh",
+   "tags": [
+    "6"
+   ],
+   "ts": 1798030473091
+  },
+  {
+   "k": "2-1.5",
+   "innings": 2,
+   "over": 1.5,
+   "txt": "Jashandeep Singh to Shabari, no run",
+   "bat": "Shabari",
+   "bowl": "Jashandeep Singh",
+   "tags": [],
+   "ts": 1798030439070
+  },
+  {
+   "k": "2-1.4",
+   "innings": 2,
+   "over": 1.4,
+   "txt": "Jashandeep Singh to Shabari, no run",
+   "bat": "Shabari",
+   "bowl": "Jashandeep Singh",
+   "tags": [],
+   "ts": 1798030408040
+  },
+  {
+   "k": "2-1.3",
+   "innings": 2,
+   "over": 1.3,
+   "txt": "Jashandeep Singh to C Riteesh, 1 run",
+   "bat": "C Riteesh",
+   "bowl": "Jashandeep Singh",
+   "tags": [],
+   "ts": 1798030366702
+  },
+  {
+   "k": "2-1.2",
+   "innings": 2,
+   "over": 1.2,
+   "txt": "Jashandeep Singh to C Riteesh, no run",
+   "bat": "C Riteesh",
+   "bowl": "Jashandeep Singh",
+   "tags": [],
+   "ts": 1798030330479
+  },
+  {
    "k": "2-1.1",
    "innings": 2,
    "over": 1.1,
@@ -849,72 +912,6 @@
     "6"
    ],
    "ts": 1798028136600
-  },
-  {
-   "k": "ov-3",
-   "innings": 1,
-   "over": 3.99,
-   "txt": "Over 3 — 1 1 0 1 1 W",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 4,
-   "ts": 1798027643100
-  },
-  {
-   "k": "1-3.6",
-   "innings": 1,
-   "over": 3.6,
-   "txt": "Druva to Sahil Sharma, no run",
-   "bat": "Sahil Sharma",
-   "bowl": "Druva",
-   "tags": [],
-   "ts": 1798028030498
-  },
-  {
-   "k": "1-3.5",
-   "innings": 1,
-   "over": 3.5,
-   "txt": "Druva to Sahil Sharma, FOUR",
-   "bat": "Sahil Sharma",
-   "bowl": "Druva",
-   "tags": [
-    "4"
-   ],
-   "ts": 1798027961835
-  },
-  {
-   "k": "1-3.4",
-   "innings": 1,
-   "over": 3.4,
-   "txt": "Druva to Sahil Sharma, FOUR",
-   "bat": "Sahil Sharma",
-   "bowl": "Druva",
-   "tags": [
-    "4"
-   ],
-   "ts": 1798027919339
-  },
-  {
-   "k": "1-3.3",
-   "innings": 1,
-   "over": 3.3,
-   "txt": "Druva to Sahil Sharma, no run",
-   "bat": "Sahil Sharma",
-   "bowl": "Druva",
-   "tags": [],
-   "ts": 1798027887070
-  },
-  {
-   "k": "1-3.2",
-   "innings": 1,
-   "over": 3.2,
-   "txt": "Druva to Abdur Rehman, 1 run",
-   "bat": "Abdur Rehman",
-   "bowl": "Druva",
-   "tags": [],
-   "ts": 1798027843593
   }
  ],
  "posts": [],
@@ -1147,8 +1144,8 @@
    "short": "RCBNG",
    "runs": 2,
    "wickets": 1,
-   "overs": 0.4,
-   "rr": 3,
+   "overs": 1,
+   "rr": 2,
    "batting": [
     {
      "name": "Swasthik",
@@ -1167,16 +1164,25 @@
      "fours": 0,
      "sixes": 0,
      "sr": 100
+    },
+    {
+     "name": "Shabari",
+     "out": "batting",
+     "runs": 0,
+     "balls": 2,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 0
     }
    ],
    "bowling": [
     {
      "name": "Abdur Rehman",
-     "overs": 0.4,
+     "overs": 1,
      "maidens": 0,
      "runs": 2,
      "wickets": 1,
-     "econ": 3
+     "econ": 2
     }
    ],
    "fow": [
