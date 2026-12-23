@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-23T16:54:05+05:30",
- "generated_ist": "23 Dec, 04:54 PM IST",
+ "generated": "2026-12-23T16:57:07+05:30",
+ "generated_ist": "23 Dec, 04:57 PM IST",
  "match": {
   "id": "167491",
   "label": "SYT vs ADS",
@@ -8,8 +8,8 @@
   "series": "Big Bash League 2026-27",
   "venue": "Adelaide Oval",
   "city": "Adelaide",
-  "state": "In Progress",
-  "status": "Adelaide Strikers need 3 runs in 17 balls",
+  "state": "Complete",
+  "status": "Adelaide Strikers won by 4 wkts",
   "start": "1:45 PM",
   "day": "2026-12-23",
   "toss": {
@@ -17,7 +17,7 @@
    "tossWinnerName": "Adelaide Strikers",
    "decision": "Bowling"
   },
-  "result": "",
+  "result": "Adelaide Strikers won by 4 wkts",
   "team1": "Adelaide Strikers",
   "team2": "Sydney Thunder",
   "team1s": "ADS",
@@ -36,6 +36,28 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798025046958",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Lachlan Bangs, left handed bat, comes to the crease",
+   "bat": "Lachlan Bangs",
+   "bowl": "Daniel Sams",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798025046958
+  },
+  {
+   "k": "t-1798025020394",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Daniel Sams to Jerrssis Wadia, THATS OUT!! Lbw!!",
+   "bat": "Jerrssis Wadia",
+   "bowl": "Daniel Sams",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798025020394
+  },
   {
    "k": "t-1798024953446",
    "innings": 2,
@@ -146,6 +168,40 @@
    "kind": "over",
    "runs": 11,
    "ts": 1798024849957
+  },
+  {
+   "k": "2-17.4",
+   "innings": 2,
+   "over": 17.4,
+   "txt": "Daniel Sams to Lachlan Bangs, FOUR, to third man",
+   "bat": "Lachlan Bangs",
+   "bowl": "Daniel Sams",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798025134152
+  },
+  {
+   "k": "2-17.3",
+   "innings": 2,
+   "over": 17.3,
+   "txt": "Daniel Sams to Lachlan Bangs, no run",
+   "bat": "Lachlan Bangs",
+   "bowl": "Daniel Sams",
+   "tags": [],
+   "ts": 1798025092231
+  },
+  {
+   "k": "2-17.2",
+   "innings": 2,
+   "over": 17.2,
+   "txt": "Daniel Sams to Jerrssis Wadia, out Lbw!! Two in two balls for Sams, this looks plumb and Wadia walks off. Jerrssis Wadia lbw b Daniel Sams 0(1)",
+   "bat": "Jerrssis Wadia",
+   "bowl": "Daniel Sams",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798025022573
   },
   {
    "k": "2-17.1",
@@ -612,10 +668,10 @@
   {
    "team": "Adelaide Strikers",
    "short": "ADS",
-   "runs": 131,
-   "wickets": 5,
-   "overs": 17.1,
-   "rr": 7.63,
+   "runs": 135,
+   "wickets": 6,
+   "overs": 17.4,
+   "rr": 7.64,
    "batting": [
     {
      "name": "Matthew Short",
@@ -664,12 +720,30 @@
     },
     {
      "name": "Jason Sangha",
-     "out": "batting",
+     "out": "not out",
      "runs": 6,
      "balls": 4,
      "fours": 1,
      "sixes": 0,
      "sr": 150
+    },
+    {
+     "name": "Jerrssis Wadia",
+     "out": "lbw b Daniel Sams",
+     "runs": 0,
+     "balls": 1,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 0
+    },
+    {
+     "name": "Lachlan Bangs",
+     "out": "not out",
+     "runs": 4,
+     "balls": 2,
+     "fours": 1,
+     "sixes": 0,
+     "sr": 200
     }
    ],
    "bowling": [
@@ -691,11 +765,11 @@
     },
     {
      "name": "Daniel Sams",
-     "overs": 2.1,
+     "overs": 2.4,
      "maidens": 0,
-     "runs": 20,
-     "wickets": 1,
-     "econ": 9.2
+     "runs": 24,
+     "wickets": 2,
+     "econ": 9
     },
     {
      "name": "Tom Andrews",
@@ -752,6 +826,12 @@
      "over": 17.1,
      "runs": 131,
      "n": 5
+    },
+    {
+     "name": "Jerrssis Wadia",
+     "over": 17.2,
+     "runs": 131,
+     "n": 6
     }
    ],
    "extras": {
