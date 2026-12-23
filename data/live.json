@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-23T23:12:05+05:30",
- "generated_ist": "23 Dec, 11:12 PM IST",
+ "generated": "2026-12-23T23:15:03+05:30",
+ "generated_ist": "23 Dec, 11:15 PM IST",
  "match": {
   "id": "179313",
   "label": "MPMR vs SZP",
@@ -9,7 +9,7 @@
   "venue": "Acharya Stadium",
   "city": "Bengaluru",
   "state": "In Progress",
-  "status": "South Zone PDC need 30 runs in 11 balls",
+  "status": "South Zone PDC need 24 runs in 6 balls",
   "start": "9:00 PM",
   "day": "2026-12-23",
   "toss": {
@@ -169,6 +169,18 @@
    "ts": 1797960431517
   },
   {
+   "k": "ov-8",
+   "innings": 2,
+   "over": 8.99,
+   "txt": "Over 8 — 1 0 1 L1 0 4",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 7,
+   "ts": 1798047833300
+  },
+  {
    "k": "ov-7",
    "innings": 2,
    "over": 7.99,
@@ -179,6 +191,58 @@
    "kind": "over",
    "runs": 4,
    "ts": 1798047497009
+  },
+  {
+   "k": "2-7.6",
+   "innings": 2,
+   "over": 7.6,
+   "txt": "Rahul Choungad to Gokul, FOUR",
+   "bat": "Gokul",
+   "bowl": "Rahul Choungad",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798047833298
+  },
+  {
+   "k": "2-7.5",
+   "innings": 2,
+   "over": 7.5,
+   "txt": "Rahul Choungad to Gokul, no run",
+   "bat": "Gokul",
+   "bowl": "Rahul Choungad",
+   "tags": [],
+   "ts": 1798047797238
+  },
+  {
+   "k": "2-7.4",
+   "innings": 2,
+   "over": 7.4,
+   "txt": "Rahul Choungad to Sanjiv, leg byes, 1 run",
+   "bat": "Sanjiv",
+   "bowl": "Rahul Choungad",
+   "tags": [],
+   "ts": 1798047762734
+  },
+  {
+   "k": "2-7.3",
+   "innings": 2,
+   "over": 7.3,
+   "txt": "Rahul Choungad to Gokul, 1 run",
+   "bat": "Gokul",
+   "bowl": "Rahul Choungad",
+   "tags": [],
+   "ts": 1798047658160
+  },
+  {
+   "k": "2-7.2",
+   "innings": 2,
+   "over": 7.2,
+   "txt": "Rahul Choungad to Gokul, no run",
+   "bat": "Gokul",
+   "bowl": "Rahul Choungad",
+   "tags": [],
+   "ts": 1798047620533
   },
   {
    "k": "2-7.1",
@@ -478,10 +542,10 @@
   {
    "team": "South Zone PDC",
    "short": "SZP",
-   "runs": 45,
+   "runs": 51,
    "wickets": 6,
-   "overs": 7.1,
-   "rr": 6.28,
+   "overs": 8,
+   "rr": 6.38,
    "batting": [
     {
      "name": "Balakrishnan",
@@ -540,20 +604,20 @@
     {
      "name": "Gokul",
      "out": "batting",
-     "runs": 10,
-     "balls": 5,
-     "fours": 2,
+     "runs": 15,
+     "balls": 9,
+     "fours": 3,
      "sixes": 0,
-     "sr": 200
+     "sr": 166.67
     },
     {
      "name": "Sanjiv",
      "out": "batting",
      "runs": 2,
-     "balls": 3,
+     "balls": 4,
      "fours": 0,
      "sixes": 0,
-     "sr": 66.67
+     "sr": 50
     }
    ],
    "bowling": [
@@ -575,9 +639,9 @@
     },
     {
      "name": "Rahul Choungad",
-     "overs": 1.1,
+     "overs": 2,
      "maidens": 0,
-     "runs": 7,
+     "runs": 12,
      "wickets": 1,
      "econ": 6
     },
@@ -630,10 +694,10 @@
    ],
    "extras": {
     "byes": 0,
-    "legByes": 1,
+    "legByes": 2,
     "noBalls": 0,
     "penalty": 0,
-    "total": 2,
+    "total": 3,
     "wides": 1
    },
    "batting_team": true,
