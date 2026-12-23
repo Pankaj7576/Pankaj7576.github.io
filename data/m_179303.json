@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-23T21:00:07+05:30",
- "generated_ist": "23 Dec, 09:00 PM IST",
+ "generated": "2026-12-23T21:03:06+05:30",
+ "generated_ist": "23 Dec, 09:03 PM IST",
  "match": {
   "id": "179303",
   "label": "HHNE vs CSL",
@@ -9,7 +9,7 @@
   "venue": "Acharya Stadium",
   "city": "Bengaluru",
   "state": "In Progress",
-  "status": "Coral Strikers Lakshadweep need 7 runs in 17 balls",
+  "status": "Coral Strikers Lakshadweep need 4 runs in 11 balls",
   "start": "7:00 PM",
   "day": "2026-12-23",
   "toss": {
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798039690053",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "S M Sohail Ahmed, right-arm fast medium, comes into the attack",
+   "bat": "Mohammed irshad",
+   "bowl": "S M Sohail Ahmed",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798039690053
+  },
   {
    "k": "t-1798039572927",
    "innings": 2,
@@ -244,6 +255,16 @@
    "tags": [],
    "kind": "text",
    "ts": 1798036017849
+  },
+  {
+   "k": "2-7.1",
+   "innings": 2,
+   "over": 7.1,
+   "txt": "S M Sohail Ahmed to Mohammed irshad, wide",
+   "bat": "Mohammed irshad",
+   "bowl": "S M Sohail Ahmed",
+   "tags": [],
+   "ts": 1798039725723
   },
   {
    "k": "ov-6",
@@ -872,30 +893,6 @@
     "W"
    ],
    "ts": 1798036183897
-  },
-  {
-   "k": "1-7.4",
-   "innings": 1,
-   "over": 7.4,
-   "txt": "Mohammad Athab to Bishnu Mahato, FOUR",
-   "bat": "Bishnu Mahato",
-   "bowl": "Mohammad Athab",
-   "tags": [
-    "4"
-   ],
-   "ts": 1798036147217
-  },
-  {
-   "k": "1-7.3",
-   "innings": 1,
-   "over": 7.3,
-   "txt": "Mohammad Athab to Bishnu Mahato, SIX",
-   "bat": "Bishnu Mahato",
-   "bowl": "Mohammad Athab",
-   "tags": [
-    "6"
-   ],
-   "ts": 1798036109159
   }
  ],
  "posts": [],
@@ -1120,10 +1117,10 @@
   {
    "team": "Coral Strikers Lakshadweep",
    "short": "CSL",
-   "runs": 48,
+   "runs": 57,
    "wickets": 3,
-   "overs": 6.4,
-   "rr": 7.2,
+   "overs": 7.2,
+   "rr": 7.77,
    "batting": [
     {
      "name": "Sayyid Mohammed Junaid",
@@ -1155,11 +1152,20 @@
     {
      "name": "Mohammed irshad",
      "out": "batting",
-     "runs": 1,
-     "balls": 2,
+     "runs": 2,
+     "balls": 3,
      "fours": 0,
      "sixes": 0,
-     "sr": 50
+     "sr": 66.67
+    },
+    {
+     "name": "Mohammed Shambheel",
+     "out": "batting",
+     "runs": 6,
+     "balls": 4,
+     "fours": 0,
+     "sixes": 1,
+     "sr": 150
     }
    ],
    "bowling": [
@@ -1181,11 +1187,11 @@
     },
     {
      "name": "Ayan Khan",
-     "overs": 1.4,
+     "overs": 2,
      "maidens": 0,
      "runs": 6,
      "wickets": 2,
-     "econ": 3.6
+     "econ": 3
     },
     {
      "name": "Priyottam Das",
@@ -1194,6 +1200,14 @@
      "runs": 11,
      "wickets": 1,
      "econ": 11
+    },
+    {
+     "name": "S M Sohail Ahmed",
+     "overs": 0.2,
+     "maidens": 0,
+     "runs": 9,
+     "wickets": 0,
+     "econ": 27
     }
    ],
    "fow": [
@@ -1219,10 +1233,10 @@
    "extras": {
     "byes": 0,
     "legByes": 1,
-    "noBalls": 1,
+    "noBalls": 2,
     "penalty": 5,
-    "total": 9,
-    "wides": 2
+    "total": 11,
+    "wides": 3
    },
    "batting_team": true,
    "id": 3910
