@@ -1,832 +1,99 @@
 {
- "generated": "2026-12-23T17:06:09+05:30",
- "generated_ist": "23 Dec, 05:06 PM IST",
+ "generated": "2026-12-23T17:09:06+05:30",
+ "generated_ist": "23 Dec, 05:09 PM IST",
  "match": {
-  "id": "179291",
-  "label": "JHV vs MPMR",
-  "desc": "110th Match, Group D",
+  "id": "179293",
+  "label": "PGF vs RCBNG",
+  "desc": "111th Match, Group D",
   "series": "Indian Softball Cricket League 2026",
   "venue": "Acharya Stadium",
   "city": "Bengaluru",
-  "state": "In Progress",
-  "status": "Jharkhand Vanguard won by 14 runs",
-  "start": "3:00 PM",
+  "state": "Toss",
+  "status": "Real Challengers Bengaluru opt to bowl",
+  "start": "5:00 PM",
   "day": "2026-12-23",
   "toss": {
-   "tossWinnerId": 3883,
-   "tossWinnerName": "Jharkhand Vanguard",
-   "decision": "Batting"
+   "tossWinnerId": 3900,
+   "tossWinnerName": "Real Challengers Bengaluru",
+   "decision": "Bowling"
   },
   "result": "",
-  "team1": "Jharkhand Vanguard",
-  "team2": "MP Malwa Royals",
-  "team1s": "JHV",
-  "team2s": "MPMR",
+  "team1": "Real Challengers Bengaluru",
+  "team2": "Punjab Golden Fighters",
+  "team1s": "RCBNG",
+  "team2s": "PGF",
   "teams": [
    {
-    "id": "3883",
-    "name": "Jharkhand Vanguard",
-    "short": "JHV"
+    "id": "3900",
+    "name": "Real Challengers Bengaluru",
+    "short": "RCBNG"
    },
    {
-    "id": "3920",
-    "name": "MP Malwa Royals",
-    "short": "MPMR"
+    "id": "3923",
+    "name": "Punjab Golden Fighters",
+    "short": "PGF"
    }
   ]
  },
  "balls": [
   {
-   "k": "t-1798025516447",
-   "innings": 2,
+   "k": "t-1798025905052",
+   "innings": 1,
    "over": 0.0,
-   "txt": "17:01 Local Time, 11:31 GMT, 17:01 IST: Result- Jharkhand Vanguard won by 14 runs",
-   "bat": "MPMR",
-   "bowl": "",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798025516447
-  },
-  {
-   "k": "t-1798025492793",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Rahul Choungad, right handed bat, comes to the crease",
-   "bat": "Rahul Choungad",
-   "bowl": "Tushar Karan",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798025492793
-  },
-  {
-   "k": "t-1798025483659",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Tushar Karan to Himanshu Tailor, THATS OUT!! Run Out!!",
-   "bat": "Himanshu Tailor",
-   "bowl": "Tushar Karan",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798025483659
-  },
-  {
-   "k": "t-1798025312324",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Shubham Patel, right handed bat, comes to the crease",
-   "bat": "Himanshu Tailor",
-   "bowl": "Tushar Karan",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798025312324
-  },
-  {
-   "k": "t-1798025302953",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Tushar Karan to Himanshu Tailor, THATS OUT!! Run Out!!",
-   "bat": "Himanshu Tailor",
-   "bowl": "Tushar Karan",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798025302953
-  },
-  {
-   "k": "t-1798025194067",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Tushar Karan, right-arm medium, comes into the attack",
-   "bat": "Himanshu Tailor",
-   "bowl": "Tushar Karan",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798025194067
-  },
-  {
-   "k": "t-1798024747307",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Vivek Khalkho [1.0-0-11-0] is back into the attack",
-   "bat": "Himanshu Tailor",
-   "bowl": "Vivek Khalkho",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798024747307
-  },
-  {
-   "k": "t-1798024640247",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Jitendra Kumar Jaiswal, right handed bat, comes to the crease",
-   "bat": "Jitendra Kumar Jaiswal",
-   "bowl": "Pramod Tuddu",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798024640247
-  },
-  {
-   "k": "t-1798024539289",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Pramod Tuddu to Mahendra Kanare, THATS OUT!! Caught!!",
-   "bat": "Mahendra Kanare",
-   "bowl": "Pramod Tuddu",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798024539289
-  },
-  {
-   "k": "t-1798024237675",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Pramod Tuddu [1.0-0-13-1] is back into the attack",
-   "bat": "Mahendra Kanare",
-   "bowl": "Pramod Tuddu",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798024237675
-  },
-  {
-   "k": "t-1798024010460",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Mahendra Kanare, right handed bat, comes to the crease",
-   "bat": "Mahendra Kanare",
-   "bowl": "Rahul Nath Sahi",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798024010460
-  },
-  {
-   "k": "t-1798023939464",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Rahul Nath Sahi to Shubham Singh, THATS OUT!! Caught!!",
-   "bat": "Shubham Singh",
-   "bowl": "Rahul Nath Sahi",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798023939464
-  },
-  {
-   "k": "t-1798023920834",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Shubham Singh, right handed bat, comes to the crease",
-   "bat": "Shubham Singh",
-   "bowl": "Rahul Nath Sahi",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798023920834
-  },
-  {
-   "k": "t-1798023848341",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Rahul Nath Sahi to Rahul Nirmal, THATS OUT!! Caught!!",
-   "bat": "Rahul Nirmal",
-   "bowl": "Rahul Nath Sahi",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798023848341
-  },
-  {
-   "k": "ov-9",
-   "innings": 2,
-   "over": 9.99,
-   "txt": "Over 9 — Wd 1 1 0 4 1 0",
+   "txt": "Punjab Golden Fighters (Playing XI): Abdur Rehman(c), Ravinder Kumar(w), Sahil Sharma, Mohit Singh, Gurjot Singh, Sandeep Singh, Balwinder Singh, Ajay Sharma, Rohit Kalsi, Davinder Singh, Jashandeep Singh",
    "bat": "",
    "bowl": "",
    "tags": [],
-   "kind": "over",
-   "runs": 8,
-   "ts": 1798025513787
+   "kind": "text",
+   "ts": 1798025905052
   },
   {
-   "k": "ov-8",
-   "innings": 2,
-   "over": 8.99,
-   "txt": "Over 8 — Wd 1 1 0 4 1 0",
+   "k": "t-1798025216615",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Real Challengers Bengaluru have won the toss and have opted to field",
    "bat": "",
    "bowl": "",
    "tags": [],
-   "kind": "over",
-   "runs": 8,
-   "ts": 1798025163960
+   "kind": "text",
+   "ts": 1798025216615
   },
   {
-   "k": "2-8.6",
-   "innings": 2,
-   "over": 8.6,
-   "txt": "Tushar Karan to Rahul Choungad, no run",
-   "bat": "Rahul Choungad",
-   "bowl": "Tushar Karan",
-   "tags": [],
-   "ts": 1798025513785
-  },
-  {
-   "k": "2-8.5",
-   "innings": 2,
-   "over": 8.5,
-   "txt": "Tushar Karan to Himanshu Tailor, out Himanshu Tailor Run Out!! 1 run completed Himanshu Tailor run out (Pramod Tuddu/Sandeep Kumar Yadav) 48(26) [4s-3 6s-4]",
-   "bat": "Himanshu Tailor",
-   "bowl": "Tushar Karan",
-   "tags": [
-    "W"
-   ],
-   "ts": 1798025484339
-  },
-  {
-   "k": "2-8.4",
-   "innings": 2,
-   "over": 8.4,
-   "txt": "Tushar Karan to Himanshu Tailor, no run",
-   "bat": "Himanshu Tailor",
-   "bowl": "Tushar Karan",
-   "tags": [],
-   "ts": 1798025390577
-  },
-  {
-   "k": "2-8.3",
-   "innings": 2,
-   "over": 8.3,
-   "txt": "Tushar Karan to Himanshu Tailor, no run",
-   "bat": "Himanshu Tailor",
-   "bowl": "Tushar Karan",
-   "tags": [],
-   "ts": 1798025388216
-  },
-  {
-   "k": "2-8.2",
-   "innings": 2,
-   "over": 8.2,
-   "txt": "Tushar Karan to Himanshu Tailor, out Jitendra Kumar Jaiswal Run Out!! 1 run completed Jitendra Kumar Jaiswal run out (Krishn Kumar Dubey) 2(2)",
-   "bat": "Himanshu Tailor",
-   "bowl": "Tushar Karan",
-   "tags": [
-    "W"
-   ],
-   "ts": 1798025303794
-  },
-  {
-   "k": "2-8.1",
-   "innings": 2,
-   "over": 8.1,
-   "txt": "Tushar Karan to Himanshu Tailor, no run",
-   "bat": "Himanshu Tailor",
-   "bowl": "Tushar Karan",
-   "tags": [],
-   "ts": 1798025223896
-  },
-  {
-   "k": "ov-7",
-   "innings": 2,
-   "over": 7.99,
-   "txt": "Over 7 — 1 1 4 Wd W 1 1",
+   "k": "t-1797943454127",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "DISCLAIMER: The Indian Softball Cricket League (ISCL) is organised by the Indian Softball Cricket Foundation (ISCF) independently of the BCCI and state cricket associations. ISCF is responsible for obtaining any required approvals and ensuring the tournament complies with applicable Indian law. Cricbuzz provides scores and updates for information only, and its coverage does not imply endorsement of the tournament.",
    "bat": "",
    "bowl": "",
    "tags": [],
-   "kind": "over",
-   "runs": 9,
-   "ts": 1798024675759
+   "kind": "text",
+   "ts": 1797943454127
   },
   {
-   "k": "2-7.6",
-   "innings": 2,
-   "over": 7.6,
-   "txt": "Vivek Khalkho to Jitendra Kumar Jaiswal, wide",
-   "bat": "Jitendra Kumar Jaiswal",
-   "bowl": "Vivek Khalkho",
-   "tags": [],
-   "ts": 1798025050899
-  },
-  {
-   "k": "2-7.5",
-   "innings": 2,
-   "over": 7.5,
-   "txt": "Vivek Khalkho to Himanshu Tailor, 1 run",
-   "bat": "Himanshu Tailor",
-   "bowl": "Vivek Khalkho",
-   "tags": [],
-   "ts": 1798025016038
-  },
-  {
-   "k": "2-7.4",
-   "innings": 2,
-   "over": 7.4,
-   "txt": "Vivek Khalkho to Himanshu Tailor, FOUR",
-   "bat": "Himanshu Tailor",
-   "bowl": "Vivek Khalkho",
-   "tags": [
-    "4"
-   ],
-   "ts": 1798024892286
-  },
-  {
-   "k": "2-7.3",
-   "innings": 2,
-   "over": 7.3,
-   "txt": "Vivek Khalkho to Himanshu Tailor, no run",
-   "bat": "Himanshu Tailor",
-   "bowl": "Vivek Khalkho",
-   "tags": [],
-   "ts": 1798024864775
-  },
-  {
-   "k": "2-7.2",
-   "innings": 2,
-   "over": 7.2,
-   "txt": "Vivek Khalkho to Jitendra Kumar Jaiswal, 1 run",
-   "bat": "Jitendra Kumar Jaiswal",
-   "bowl": "Vivek Khalkho",
-   "tags": [],
-   "ts": 1798024828975
-  },
-  {
-   "k": "2-7.1",
-   "innings": 2,
-   "over": 7.1,
-   "txt": "Vivek Khalkho to Himanshu Tailor, 1 run",
-   "bat": "Himanshu Tailor",
-   "bowl": "Vivek Khalkho",
-   "tags": [],
-   "ts": 1798024800613
-  },
-  {
-   "k": "ov-6",
-   "innings": 2,
-   "over": 6.99,
-   "txt": "Over 6 — W W 4 0 1 0",
+   "k": "t-1797943421843",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Punjab Golden Fighters Squad: Abdur Rehman(c), Ravinder Kumar(w), Sahil Sharma, Mohit Singh, Gurjot Singh, Sandeep Singh, Balwinder Singh, Ajay Sharma, Rohit Kalsi, Davinder Singh, Feeroj Khan, Shivam Kohara Kumar, Pardeep lehal kalan Singh, Suraj Singla",
    "bat": "",
    "bowl": "",
    "tags": [],
-   "kind": "over",
-   "runs": 5,
-   "ts": 1798024167702
+   "kind": "text",
+   "ts": 1797943421843
   },
   {
-   "k": "2-6.6",
-   "innings": 2,
-   "over": 6.6,
-   "txt": "Pramod Tuddu to Himanshu Tailor, 1 run",
-   "bat": "Himanshu Tailor",
-   "bowl": "Pramod Tuddu",
+   "k": "t-1797943342033",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Real Challengers Bengaluru Squad: Swasthik(w/c), Pawan Warrior, Deepu, Shabari, C Riteesh, Mahesh Kumar N, Srinivas Prasad N, Druva, GM Atharva, Manjunath, Krishna MV, Imad Illu, Yashwanth B M, Pruthvi, Harsha",
+   "bat": "",
+   "bowl": "",
    "tags": [],
-   "ts": 1798024675757
-  },
-  {
-   "k": "2-6.5",
-   "innings": 2,
-   "over": 6.5,
-   "txt": "Pramod Tuddu to Jitendra Kumar Jaiswal, 1 run",
-   "bat": "Jitendra Kumar Jaiswal",
-   "bowl": "Pramod Tuddu",
-   "tags": [],
-   "ts": 1798024643969
-  },
-  {
-   "k": "2-6.4",
-   "innings": 2,
-   "over": 6.4,
-   "txt": "Pramod Tuddu to Mahendra Kanare, out Caught by Panchanand Kumar Singh!! Mahendra Kanare c Panchanand Kumar Singh b Pramod Tuddu 10(6) [4s-2]",
-   "bat": "Mahendra Kanare",
-   "bowl": "Pramod Tuddu",
-   "tags": [
-    "W"
-   ],
-   "ts": 1798024540168
-  },
-  {
-   "k": "2-6.3",
-   "innings": 2,
-   "over": 6.3,
-   "txt": "Pramod Tuddu to Mahendra Kanare, FOUR",
-   "bat": "Mahendra Kanare",
-   "bowl": "Pramod Tuddu",
-   "tags": [
-    "4"
-   ],
-   "ts": 1798024391336
-  },
-  {
-   "k": "2-6.2",
-   "innings": 2,
-   "over": 6.2,
-   "txt": "Pramod Tuddu to Himanshu Tailor, 1 run",
-   "bat": "Himanshu Tailor",
-   "bowl": "Pramod Tuddu",
-   "tags": [],
-   "ts": 1798024354741
-  },
-  {
-   "k": "2-6.1",
-   "innings": 2,
-   "over": 6.1,
-   "txt": "Pramod Tuddu to Mahendra Kanare, 1 run",
-   "bat": "Mahendra Kanare",
-   "bowl": "Pramod Tuddu",
-   "tags": [],
-   "ts": 1798024321698
-  },
-  {
-   "k": "2-5.6",
-   "innings": 2,
-   "over": 5.6,
-   "txt": "Rahul Nath Sahi to Himanshu Tailor, no run",
-   "bat": "Himanshu Tailor",
-   "bowl": "Rahul Nath Sahi",
-   "tags": [],
-   "ts": 1798024167700
-  },
-  {
-   "k": "2-5.5",
-   "innings": 2,
-   "over": 5.5,
-   "txt": "Rahul Nath Sahi to Mahendra Kanare, 1 run",
-   "bat": "Mahendra Kanare",
-   "bowl": "Rahul Nath Sahi",
-   "tags": [],
-   "ts": 1798024141245
-  },
-  {
-   "k": "2-5.4",
-   "innings": 2,
-   "over": 5.4,
-   "txt": "Rahul Nath Sahi to Mahendra Kanare, no run",
-   "bat": "Mahendra Kanare",
-   "bowl": "Rahul Nath Sahi",
-   "tags": [],
-   "ts": 1798024094747
-  },
-  {
-   "k": "2-5.3",
-   "innings": 2,
-   "over": 5.3,
-   "txt": "Rahul Nath Sahi to Mahendra Kanare, FOUR",
-   "bat": "Mahendra Kanare",
-   "bowl": "Rahul Nath Sahi",
-   "tags": [
-    "4"
-   ],
-   "ts": 1798024060242
-  },
-  {
-   "k": "2-5.2",
-   "innings": 2,
-   "over": 5.2,
-   "txt": "Rahul Nath Sahi to Shubham Singh, out Caught by Sandeep Kumar Yadav!! Shubham Singh c Sandeep Kumar Yadav b Rahul Nath Sahi 0(1)",
-   "bat": "Shubham Singh",
-   "bowl": "Rahul Nath Sahi",
-   "tags": [
-    "W"
-   ],
-   "ts": 1798023941252
-  },
-  {
-   "k": "2-5.1",
-   "innings": 2,
-   "over": 5.1,
-   "txt": "Rahul Nath Sahi to Rahul Nirmal, out Caught by Vivek Khalkho!! Rahul Nirmal c Vivek Khalkho b Rahul Nath Sahi 14(11) [4s-2]",
-   "bat": "Rahul Nirmal",
-   "bowl": "Rahul Nath Sahi",
-   "tags": [
-    "W"
-   ],
-   "ts": 1798023850002
+   "kind": "text",
+   "ts": 1797943342033
   }
  ],
  "posts": [],
- "innings": [
-  {
-   "team": "Jharkhand Vanguard",
-   "short": "JHV",
-   "runs": 100,
-   "wickets": 6,
-   "overs": 9,
-   "rr": 11.11,
-   "batting": [
-    {
-     "name": "Panchanand Kumar Singh",
-     "out": "c Himanshu Tailor b Jitendra Kumar Jaiswal",
-     "runs": 0,
-     "balls": 2,
-     "fours": 0,
-     "sixes": 0,
-     "sr": 0
-    },
-    {
-     "name": "Krishn Kumar Dubey",
-     "out": "c Ajay Parmar b Rahul Choungad",
-     "runs": 10,
-     "balls": 7,
-     "fours": 2,
-     "sixes": 0,
-     "sr": 142.86
-    },
-    {
-     "name": "Vivek Khalkho",
-     "out": "b Rahul Choungad",
-     "runs": 20,
-     "balls": 13,
-     "fours": 2,
-     "sixes": 1,
-     "sr": 153.85
-    },
-    {
-     "name": "Sonu Kumar",
-     "out": "c Himanshu Tailor b Jitendra Kumar Jaiswal",
-     "runs": 1,
-     "balls": 2,
-     "fours": 0,
-     "sixes": 0,
-     "sr": 50
-    },
-    {
-     "name": "Balram Nayk",
-     "out": "lbw b Ajay Parmar",
-     "runs": 2,
-     "balls": 6,
-     "fours": 0,
-     "sixes": 0,
-     "sr": 33.33
-    },
-    {
-     "name": "Pramod Tuddu",
-     "out": "not out",
-     "runs": 24,
-     "balls": 12,
-     "fours": 3,
-     "sixes": 1,
-     "sr": 200
-    },
-    {
-     "name": "Vineet Kumar Tanti",
-     "out": "c Rahul Nirmal b Ajay Parmar",
-     "runs": 20,
-     "balls": 9,
-     "fours": 1,
-     "sixes": 2,
-     "sr": 222.22
-    },
-    {
-     "name": "Sandeep Kumar Yadav",
-     "out": "not out",
-     "runs": 17,
-     "balls": 4,
-     "fours": 1,
-     "sixes": 2,
-     "sr": 425
-    }
-   ],
-   "bowling": [
-    {
-     "name": "Jitendra Kumar Jaiswal",
-     "overs": 2,
-     "maidens": 0,
-     "runs": 10,
-     "wickets": 2,
-     "econ": 5
-    },
-    {
-     "name": "Rakshak Tyagi",
-     "overs": 2,
-     "maidens": 0,
-     "runs": 33,
-     "wickets": 0,
-     "econ": 16.5
-    },
-    {
-     "name": "Rahul Choungad",
-     "overs": 2,
-     "maidens": 0,
-     "runs": 15,
-     "wickets": 2,
-     "econ": 7.5
-    },
-    {
-     "name": "Ajay Parmar",
-     "overs": 2,
-     "maidens": 0,
-     "runs": 22,
-     "wickets": 2,
-     "econ": 11
-    },
-    {
-     "name": "Himanshu Tailor",
-     "overs": 1,
-     "maidens": 0,
-     "runs": 17,
-     "wickets": 0,
-     "econ": 17
-    }
-   ],
-   "fow": [
-    {
-     "name": "Panchanand Kumar Singh",
-     "over": 0.2,
-     "runs": 0,
-     "n": 1
-    },
-    {
-     "name": "Krishn Kumar Dubey",
-     "over": 2.4,
-     "runs": 21,
-     "n": 2
-    },
-    {
-     "name": "Sonu Kumar",
-     "over": 3.1,
-     "runs": 22,
-     "n": 3
-    },
-    {
-     "name": "Balram Nayk",
-     "over": 4.4,
-     "runs": 31,
-     "n": 4
-    },
-    {
-     "name": "Vivek Khalkho",
-     "over": 5.2,
-     "runs": 37,
-     "n": 5
-    },
-    {
-     "name": "Vineet Kumar Tanti",
-     "over": 7.5,
-     "runs": 78,
-     "n": 6
-    }
-   ],
-   "extras": {
-    "byes": 0,
-    "legByes": 3,
-    "noBalls": 1,
-    "penalty": 0,
-    "total": 6,
-    "wides": 2
-   },
-   "batting_team": false,
-   "id": 3883
-  },
-  {
-   "team": "MP Malwa Royals",
-   "short": "MPMR",
-   "runs": 85,
-   "wickets": 5,
-   "overs": 8.4,
-   "rr": 9.81,
-   "batting": [
-    {
-     "name": "Wasif Ahmed Shah",
-     "out": "b Pramod Tuddu",
-     "runs": 9,
-     "balls": 7,
-     "fours": 0,
-     "sixes": 1,
-     "sr": 128.57
-    },
-    {
-     "name": "Rahul Nirmal",
-     "out": "c Vivek Khalkho b Rahul Nath Sahi",
-     "runs": 14,
-     "balls": 11,
-     "fours": 2,
-     "sixes": 0,
-     "sr": 127.27
-    },
-    {
-     "name": "Himanshu Tailor",
-     "out": "batting",
-     "runs": 47,
-     "balls": 25,
-     "fours": 3,
-     "sixes": 4,
-     "sr": 188
-    },
-    {
-     "name": "Shubham Singh",
-     "out": "c Sandeep Kumar Yadav b Rahul Nath Sahi",
-     "runs": 0,
-     "balls": 1,
-     "fours": 0,
-     "sixes": 0,
-     "sr": 0
-    },
-    {
-     "name": "Mahendra Kanare",
-     "out": "c Panchanand Kumar Singh b Pramod Tuddu",
-     "runs": 10,
-     "balls": 6,
-     "fours": 2,
-     "sixes": 0,
-     "sr": 166.67
-    },
-    {
-     "name": "Jitendra Kumar Jaiswal",
-     "out": "run out (Krishn Kumar Dubey)",
-     "runs": 2,
-     "balls": 2,
-     "fours": 0,
-     "sixes": 0,
-     "sr": 100
-    },
-    {
-     "name": "Shubham Patel",
-     "out": "batting",
-     "runs": 0,
-     "balls": 0,
-     "fours": 0,
-     "sixes": 0,
-     "sr": 0
-    }
-   ],
-   "bowling": [
-    {
-     "name": "Rohit Kumar",
-     "overs": 2,
-     "maidens": 0,
-     "runs": 27,
-     "wickets": 0,
-     "econ": 13.5
-    },
-    {
-     "name": "Pramod Tuddu",
-     "overs": 2,
-     "maidens": 0,
-     "runs": 22,
-     "wickets": 2,
-     "econ": 11
-    },
-    {
-     "name": "Vivek Khalkho",
-     "overs": 2,
-     "maidens": 0,
-     "runs": 19,
-     "wickets": 0,
-     "econ": 9.5
-    },
-    {
-     "name": "Rahul Nath Sahi",
-     "overs": 2,
-     "maidens": 0,
-     "runs": 15,
-     "wickets": 2,
-     "econ": 7.5
-    },
-    {
-     "name": "Tushar Karan",
-     "overs": 0.4,
-     "maidens": 0,
-     "runs": 1,
-     "wickets": 0,
-     "econ": 1.5
-    }
-   ],
-   "fow": [
-    {
-     "name": "Wasif Ahmed Shah",
-     "over": 1.4,
-     "runs": 15,
-     "n": 1
-    },
-    {
-     "name": "Rahul Nirmal",
-     "over": 5.1,
-     "runs": 62,
-     "n": 2
-    },
-    {
-     "name": "Shubham Singh",
-     "over": 5.2,
-     "runs": 62,
-     "n": 3
-    },
-    {
-     "name": "Mahendra Kanare",
-     "over": 6.4,
-     "runs": 74,
-     "n": 4
-    },
-    {
-     "name": "Jitendra Kumar Jaiswal",
-     "over": 8.2,
-     "runs": 85,
-     "n": 5
-    }
-   ],
-   "extras": {
-    "byes": 0,
-    "legByes": 1,
-    "noBalls": 0,
-    "penalty": 0,
-    "total": 3,
-    "wides": 2
-   },
-   "batting_team": true,
-   "id": 3920
-  }
- ],
+ "innings": [],
  "snap": {
   "striker": null,
   "nonstriker": null,
