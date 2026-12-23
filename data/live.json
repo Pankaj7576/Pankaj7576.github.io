@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-23T16:18:06+05:30",
- "generated_ist": "23 Dec, 04:18 PM IST",
+ "generated": "2026-12-23T16:21:06+05:30",
+ "generated_ist": "23 Dec, 04:21 PM IST",
  "match": {
   "id": "167491",
   "label": "SYT vs ADS",
@@ -9,7 +9,7 @@
   "venue": "Adelaide Oval",
   "city": "Adelaide",
   "state": "In Progress",
-  "status": "Adelaide Strikers need 75 runs in 65 balls",
+  "status": "Adelaide Strikers need 66 runs in 60 balls",
   "start": "1:45 PM",
   "day": "2026-12-23",
   "toss": {
@@ -81,6 +81,18 @@
    "ts": 1798022052076
   },
   {
+   "k": "ov-10",
+   "innings": 2,
+   "over": 10.99,
+   "txt": "Over 10 — 0 4 2 1 1 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 9,
+   "ts": 1798022983338
+  },
+  {
    "k": "ov-9",
    "innings": 2,
    "over": 9.99,
@@ -91,6 +103,58 @@
    "kind": "over",
    "runs": 5,
    "ts": 1798022739820
+  },
+  {
+   "k": "2-9.6",
+   "innings": 2,
+   "over": 9.6,
+   "txt": "Aidan O’Connor to Mark Chapman, 1 run, 134.2 km/h, short of length, Chapman looks to tuck it away and gets a leading edge. The ball rolls",
+   "bat": "Mark Chapman",
+   "bowl": "Aidan O’Connor",
+   "tags": [],
+   "ts": 1798022983336
+  },
+  {
+   "k": "2-9.5",
+   "innings": 2,
+   "over": 9.5,
+   "txt": "Aidan O’Connor to Liam Scott, 1 run, 133.6 km/h, flicked through midwicket. The call is for two but they settle for a single even as Bancroft fumbles a bit",
+   "bat": "Liam Scott",
+   "bowl": "Aidan O’Connor",
+   "tags": [],
+   "ts": 1798022951720
+  },
+  {
+   "k": "2-9.4",
+   "innings": 2,
+   "over": 9.4,
+   "txt": "Aidan O’Connor to Mark Chapman, 1 run, 135.2 km/h, wristily turns this length ball to deep midwicket. A slight fumble in the deep but the fielder recovers quickly to release the ball",
+   "bat": "Mark Chapman",
+   "bowl": "Aidan O’Connor",
+   "tags": [],
+   "ts": 1798022904521
+  },
+  {
+   "k": "2-9.3",
+   "innings": 2,
+   "over": 9.3,
+   "txt": "Aidan O’Connor to Mark Chapman, 2 runs, 133.7 km/h, tucked through midwicket and the batters run hard to take two. Applause from the Adelaide crowd",
+   "bat": "Mark Chapman",
+   "bowl": "Aidan O’Connor",
+   "tags": [],
+   "ts": 1798022874418
+  },
+  {
+   "k": "2-9.2",
+   "innings": 2,
+   "over": 9.2,
+   "txt": "Aidan O’Connor to Mark Chapman, FOUR, that's bulleted away to the fence. Not very short, but Chapman picks the length early and pulls this skiddy hip-high ball to the left of midwicket. Powerful stroke",
+   "bat": "Mark Chapman",
+   "bowl": "Aidan O’Connor",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798022836205
   },
   {
    "k": "2-9.1",
@@ -589,10 +653,10 @@
   {
    "team": "Adelaide Strikers",
    "short": "ADS",
-   "runs": 59,
+   "runs": 68,
    "wickets": 3,
-   "overs": 9.1,
-   "rr": 6.44,
+   "overs": 10,
+   "rr": 6.8,
    "batting": [
     {
      "name": "Matthew Short",
@@ -624,20 +688,20 @@
     {
      "name": "Liam Scott",
      "out": "batting",
-     "runs": 15,
-     "balls": 13,
+     "runs": 16,
+     "balls": 14,
      "fours": 1,
      "sixes": 0,
-     "sr": 115.38
+     "sr": 114.29
     },
     {
      "name": "Mark Chapman",
      "out": "batting",
-     "runs": 11,
-     "balls": 14,
-     "fours": 0,
+     "runs": 19,
+     "balls": 18,
+     "fours": 1,
      "sixes": 0,
-     "sr": 78.57
+     "sr": 105.56
     }
    ],
    "bowling": [
@@ -683,11 +747,11 @@
     },
     {
      "name": "Aidan O’Connor",
-     "overs": 0.1,
+     "overs": 1,
      "maidens": 0,
-     "runs": 0,
+     "runs": 9,
      "wickets": 0,
-     "econ": 0
+     "econ": 9
     }
    ],
    "fow": [
