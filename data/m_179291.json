@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-23T15:27:07+05:30",
- "generated_ist": "23 Dec, 03:27 PM IST",
+ "generated": "2026-12-23T15:30:05+05:30",
+ "generated_ist": "23 Dec, 03:30 PM IST",
  "match": {
   "id": "179291",
   "label": "JHV vs MPMR",
@@ -36,6 +36,28 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798019859114",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Pramod Tuddu, right handed bat, comes to the crease",
+   "bat": "Pramod Tuddu",
+   "bowl": "Ajay Parmar",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798019859114
+  },
+  {
+   "k": "t-1798019810457",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Ajay Parmar to Balram Nayk, THATS OUT!! Lbw!!",
+   "bat": "Balram Nayk",
+   "bowl": "Ajay Parmar",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798019810457
+  },
   {
    "k": "t-1798019604758",
    "innings": 1,
@@ -256,6 +278,18 @@
    "kind": "over",
    "runs": 5,
    "ts": 1798019499915
+  },
+  {
+   "k": "1-4.4",
+   "innings": 1,
+   "over": 4.4,
+   "txt": "Ajay Parmar to Balram Nayk, out Lbw!! Balram Nayk lbw b Ajay Parmar 2(6)",
+   "bat": "Balram Nayk",
+   "bowl": "Ajay Parmar",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798019812455
   },
   {
    "k": "1-4.3",
@@ -583,10 +617,10 @@
   {
    "team": "Jharkhand Vanguard",
    "short": "JHV",
-   "runs": 29,
-   "wickets": 3,
-   "overs": 4.2,
-   "rr": 6.69,
+   "runs": 31,
+   "wickets": 4,
+   "overs": 4.4,
+   "rr": 6.64,
    "batting": [
     {
      "name": "Panchanand Kumar Singh",
@@ -626,12 +660,12 @@
     },
     {
      "name": "Balram Nayk",
-     "out": "batting",
+     "out": "lbw b Ajay Parmar",
      "runs": 2,
-     "balls": 4,
+     "balls": 6,
      "fours": 0,
      "sixes": 0,
-     "sr": 50
+     "sr": 33.33
     }
    ],
    "bowling": [
@@ -661,11 +695,11 @@
     },
     {
      "name": "Ajay Parmar",
-     "overs": 0.2,
+     "overs": 0.4,
      "maidens": 0,
      "runs": 2,
-     "wickets": 0,
-     "econ": 6
+     "wickets": 1,
+     "econ": 3
     }
    ],
    "fow": [
@@ -686,14 +720,20 @@
      "over": 3.1,
      "runs": 22,
      "n": 3
+    },
+    {
+     "name": "Balram Nayk",
+     "over": 4.4,
+     "runs": 31,
+     "n": 4
     }
    ],
    "extras": {
     "byes": 0,
-    "legByes": 0,
+    "legByes": 2,
     "noBalls": 0,
     "penalty": 0,
-    "total": 0,
+    "total": 2,
     "wides": 0
    },
    "batting_team": true,
