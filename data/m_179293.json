@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-23T18:48:05+05:30",
- "generated_ist": "23 Dec, 06:48 PM IST",
+ "generated": "2026-12-23T18:51:07+05:30",
+ "generated_ist": "23 Dec, 06:51 PM IST",
  "match": {
   "id": "179293",
   "label": "PGF vs RCBNG",
@@ -9,7 +9,7 @@
   "venue": "Acharya Stadium",
   "city": "Bengaluru",
   "state": "In Progress",
-  "status": "Real Challengers Bengaluru need 35 runs in 17 balls",
+  "status": "Real Challengers Bengaluru need 35 runs in 16 balls",
   "start": "5:00 PM",
   "day": "2026-12-23",
   "toss": {
@@ -36,6 +36,28 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798031906505",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Harsha, right handed bat, comes to the crease",
+   "bat": "Harsha",
+   "bowl": "Balwinder Singh",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798031906505
+  },
+  {
+   "k": "t-1798031858975",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Balwinder Singh to Pawan Warrior, THATS OUT!! Caught!!",
+   "bat": "Pawan Warrior",
+   "bowl": "Balwinder Singh",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798031858975
+  },
   {
    "k": "t-1798031825235",
    "innings": 2,
@@ -510,6 +532,30 @@
    "ts": 1797943342033
   },
   {
+   "k": "2-6.3",
+   "innings": 2,
+   "over": 6.3,
+   "txt": "Balwinder Singh to Harsha, FOUR",
+   "bat": "Harsha",
+   "bowl": "Balwinder Singh",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798031932894
+  },
+  {
+   "k": "2-6.2",
+   "innings": 2,
+   "over": 6.2,
+   "txt": "Balwinder Singh to Pawan Warrior, out Caught by Rohit Kalsi!! Pawan Warrior c Rohit Kalsi b Balwinder Singh 0(1)",
+   "bat": "Pawan Warrior",
+   "bowl": "Balwinder Singh",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798031859880
+  },
+  {
    "k": "2-6.1",
    "innings": 2,
    "over": 6.1,
@@ -848,48 +894,6 @@
    "bowl": "Abdur Rehman",
    "tags": [],
    "ts": 1798030192094
-  },
-  {
-   "k": "2-0.4",
-   "innings": 2,
-   "over": 0.4,
-   "txt": "Abdur Rehman to Swasthik, out Bowled!! Swasthik b Abdur Rehman 1(3)",
-   "bat": "Swasthik",
-   "bowl": "Abdur Rehman",
-   "tags": [
-    "W"
-   ],
-   "ts": 1798030138131
-  },
-  {
-   "k": "2-0.3",
-   "innings": 2,
-   "over": 0.3,
-   "txt": "Abdur Rehman to C Riteesh, 1 run",
-   "bat": "C Riteesh",
-   "bowl": "Abdur Rehman",
-   "tags": [],
-   "ts": 1798030101459
-  },
-  {
-   "k": "2-0.2",
-   "innings": 2,
-   "over": 0.2,
-   "txt": "Abdur Rehman to Swasthik, 1 run",
-   "bat": "Swasthik",
-   "bowl": "Abdur Rehman",
-   "tags": [],
-   "ts": 1798030071736
-  },
-  {
-   "k": "2-0.1",
-   "innings": 2,
-   "over": 0.1,
-   "txt": "Abdur Rehman to Swasthik, no run",
-   "bat": "Swasthik",
-   "bowl": "Abdur Rehman",
-   "tags": [],
-   "ts": 1798030046594
   }
  ],
  "posts": [],
@@ -1121,9 +1125,9 @@
    "team": "Real Challengers Bengaluru",
    "short": "RCBNG",
    "runs": 38,
-   "wickets": 1,
-   "overs": 6,
-   "rr": 6.33,
+   "wickets": 3,
+   "overs": 6.2,
+   "rr": 6,
    "batting": [
     {
      "name": "Swasthik",
@@ -1145,12 +1149,21 @@
     },
     {
      "name": "Shabari",
-     "out": "batting",
+     "out": "c Gurjot Singh b Balwinder Singh",
      "runs": 26,
-     "balls": 21,
+     "balls": 22,
      "fours": 2,
      "sixes": 2,
-     "sr": 123.81
+     "sr": 118.18
+    },
+    {
+     "name": "Pawan Warrior",
+     "out": "c Rohit Kalsi b Balwinder Singh",
+     "runs": 0,
+     "balls": 1,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 0
     }
    ],
    "bowling": [
@@ -1188,11 +1201,11 @@
     },
     {
      "name": "Balwinder Singh",
-     "overs": 1,
+     "overs": 1.2,
      "maidens": 0,
      "runs": 5,
-     "wickets": 0,
-     "econ": 5
+     "wickets": 2,
+     "econ": 3.8
     }
    ],
    "fow": [
@@ -1201,6 +1214,18 @@
      "over": 0.4,
      "runs": 2,
      "n": 1
+    },
+    {
+     "name": "Shabari",
+     "over": 6.1,
+     "runs": 38,
+     "n": 2
+    },
+    {
+     "name": "Pawan Warrior",
+     "over": 6.2,
+     "runs": 38,
+     "n": 3
     }
    ],
    "extras": {
