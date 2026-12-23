@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-23T16:39:07+05:30",
- "generated_ist": "23 Dec, 04:39 PM IST",
+ "generated": "2026-12-23T16:42:05+05:30",
+ "generated_ist": "23 Dec, 04:42 PM IST",
  "match": {
   "id": "167491",
   "label": "SYT vs ADS",
@@ -9,7 +9,7 @@
   "venue": "Adelaide Oval",
   "city": "Adelaide",
   "state": "In Progress",
-  "status": "Adelaide Strikers need 33 runs in 37 balls",
+  "status": "Adelaide Strikers need 25 runs in 33 balls",
   "start": "1:45 PM",
   "day": "2026-12-23",
   "toss": {
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798024162959",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Change of gloves for Mark Chapman",
+   "bat": "ADS",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798024162959
+  },
   {
    "k": "t-1798024074060",
    "innings": 2,
@@ -113,6 +124,38 @@
    "kind": "over",
    "runs": 8,
    "ts": 1798024032006
+  },
+  {
+   "k": "2-14.3",
+   "innings": 2,
+   "over": 14.3,
+   "txt": "Aidan O’Connor to Mark Chapman, FOUR, to deep extra cover",
+   "bat": "Mark Chapman",
+   "bowl": "Aidan O’Connor",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798024230412
+  },
+  {
+   "k": "2-14.2",
+   "innings": 2,
+   "over": 14.2,
+   "txt": "Aidan O’Connor to Mark Chapman, 2 runs, slower ball on off, thumped off the back-foot and to the left of long-off, comes back for the second",
+   "bat": "Mark Chapman",
+   "bowl": "Aidan O’Connor",
+   "tags": [],
+   "ts": 1798024214914
+  },
+  {
+   "k": "2-14.1",
+   "innings": 2,
+   "over": 14.1,
+   "txt": "Aidan O’Connor to Liam Scott, 1 run, slower ball into the pitch, worked off the back-foot to long-on for a single",
+   "bat": "Liam Scott",
+   "bowl": "Aidan O’Connor",
+   "tags": [],
+   "ts": 1798024111005
   },
   {
    "k": "ov-13",

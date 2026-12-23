@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-23T16:39:06+05:30",
- "generated_ist": "23 Dec, 04:39 PM IST",
+ "generated": "2026-12-23T16:42:04+05:30",
+ "generated_ist": "23 Dec, 04:42 PM IST",
  "match": {
   "id": "179291",
   "label": "JHV vs MPMR",
@@ -9,7 +9,7 @@
   "venue": "Acharya Stadium",
   "city": "Bengaluru",
   "state": "In Progress",
-  "status": "MP Malwa Royals need 39 runs in 22 balls",
+  "status": "MP Malwa Royals need 34 runs in 18 balls",
   "start": "3:00 PM",
   "day": "2026-12-23",
   "toss": {
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798024237675",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Pramod Tuddu [1.0-0-13-1] is back into the attack",
+   "bat": "Mahendra Kanare",
+   "bowl": "Pramod Tuddu",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798024237675
+  },
   {
    "k": "t-1798024010460",
    "innings": 2,
@@ -114,6 +125,18 @@
    "ts": 1798022888218
   },
   {
+   "k": "ov-6",
+   "innings": 2,
+   "over": 6.99,
+   "txt": "Over 6 — W W 4 0 1 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 5,
+   "ts": 1798024167702
+  },
+  {
    "k": "ov-5",
    "innings": 2,
    "over": 5.99,
@@ -124,6 +147,48 @@
    "kind": "over",
    "runs": 18,
    "ts": 1798023740507
+  },
+  {
+   "k": "2-5.6",
+   "innings": 2,
+   "over": 5.6,
+   "txt": "Rahul Nath Sahi to Himanshu Tailor, no run",
+   "bat": "Himanshu Tailor",
+   "bowl": "Rahul Nath Sahi",
+   "tags": [],
+   "ts": 1798024167700
+  },
+  {
+   "k": "2-5.5",
+   "innings": 2,
+   "over": 5.5,
+   "txt": "Rahul Nath Sahi to Mahendra Kanare, 1 run",
+   "bat": "Mahendra Kanare",
+   "bowl": "Rahul Nath Sahi",
+   "tags": [],
+   "ts": 1798024141245
+  },
+  {
+   "k": "2-5.4",
+   "innings": 2,
+   "over": 5.4,
+   "txt": "Rahul Nath Sahi to Mahendra Kanare, no run",
+   "bat": "Mahendra Kanare",
+   "bowl": "Rahul Nath Sahi",
+   "tags": [],
+   "ts": 1798024094747
+  },
+  {
+   "k": "2-5.3",
+   "innings": 2,
+   "over": 5.3,
+   "txt": "Rahul Nath Sahi to Mahendra Kanare, FOUR",
+   "bat": "Mahendra Kanare",
+   "bowl": "Rahul Nath Sahi",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798024060242
   },
   {
    "k": "2-5.2",
@@ -541,10 +606,10 @@
   {
    "team": "MP Malwa Royals",
    "short": "MPMR",
-   "runs": 62,
+   "runs": 67,
    "wickets": 3,
-   "overs": 5.2,
-   "rr": 11.62,
+   "overs": 6,
+   "rr": 11.17,
    "batting": [
     {
      "name": "Wasif Ahmed Shah",
@@ -568,10 +633,10 @@
      "name": "Himanshu Tailor",
      "out": "batting",
      "runs": 38,
-     "balls": 13,
+     "balls": 14,
      "fours": 2,
      "sixes": 4,
-     "sr": 292.31
+     "sr": 271.43
     },
     {
      "name": "Shubham Singh",
@@ -585,11 +650,11 @@
     {
      "name": "Mahendra Kanare",
      "out": "batting",
-     "runs": 0,
-     "balls": 0,
-     "fours": 0,
+     "runs": 5,
+     "balls": 3,
+     "fours": 1,
      "sixes": 0,
-     "sr": 0
+     "sr": 166.67
     }
    ],
    "bowling": [
@@ -619,9 +684,9 @@
     },
     {
      "name": "Rahul Nath Sahi",
-     "overs": 1.2,
+     "overs": 2,
      "maidens": 0,
-     "runs": 10,
+     "runs": 15,
      "wickets": 2,
      "econ": 7.5
     }
