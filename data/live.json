@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-23T16:06:05+05:30",
- "generated_ist": "23 Dec, 04:06 PM IST",
+ "generated": "2026-12-23T16:09:07+05:30",
+ "generated_ist": "23 Dec, 04:09 PM IST",
  "match": {
   "id": "167491",
   "label": "SYT vs ADS",
@@ -9,7 +9,7 @@
   "venue": "Adelaide Oval",
   "city": "Adelaide",
   "state": "In Progress",
-  "status": "Adelaide Strikers need 99 runs in 86 balls",
+  "status": "Adelaide Strikers need 94 runs in 84 balls",
   "start": "1:45 PM",
   "day": "2026-12-23",
   "toss": {
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798022052076",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Chris Green, right-arm off break, comes into the attack",
+   "bat": "Liam Scott",
+   "bowl": "Chris Green",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798022052076
+  },
   {
    "k": "t-1798021862082",
    "innings": 2,
@@ -410,6 +421,46 @@
    "kind": "over",
    "runs": 8,
    "ts": 1798022032398
+  },
+  {
+   "k": "2-6.4",
+   "innings": 2,
+   "over": 6.4,
+   "txt": "Chris Green to Liam Scott, 2 runs, 90.9 km/h, leg-lined, worked through square leg",
+   "bat": "Liam Scott",
+   "bowl": "Chris Green",
+   "tags": [],
+   "ts": 1798022210508
+  },
+  {
+   "k": "2-6.3",
+   "innings": 2,
+   "over": 6.3,
+   "txt": "Chris Green to Mark Chapman, 1 run, 87.9 km/h, another cut off the back foot. Warner half-stops with a full length dive to his left in the cover region",
+   "bat": "Mark Chapman",
+   "bowl": "Chris Green",
+   "tags": [],
+   "ts": 1798022176129
+  },
+  {
+   "k": "2-6.2",
+   "innings": 2,
+   "over": 6.2,
+   "txt": "Chris Green to Mark Chapman, 2 runs, round the wicket to the left-hander. 93.9 km/h, quicker one, Chapman",
+   "bat": "Mark Chapman",
+   "bowl": "Chris Green",
+   "tags": [],
+   "ts": 1798022151080
+  },
+  {
+   "k": "2-6.1",
+   "innings": 2,
+   "over": 6.1,
+   "txt": "Chris Green to Liam Scott, 1 run, 85.3 km/h, over the wicket, off-break on a length, Scott stands tall to knock it to long-on",
+   "bat": "Liam Scott",
+   "bowl": "Chris Green",
+   "tags": [],
+   "ts": 1798022110510
   },
   {
    "k": "ov-5",
@@ -842,56 +893,6 @@
    "bowl": "Lachlan Bangs",
    "tags": [],
    "ts": 1798019253265
-  },
-  {
-   "k": "1-19.5",
-   "innings": 1,
-   "over": 19.5,
-   "txt": "Lachlan Bangs to Trent Boult, leg byes, 1 run, short and at the body - pops up off the thigh-pad and falls behind square on the on-side for a leg-bye",
-   "bat": "Trent Boult",
-   "bowl": "Lachlan Bangs",
-   "tags": [],
-   "ts": 1798019232885
-  },
-  {
-   "k": "1-19.4",
-   "innings": 1,
-   "over": 19.4,
-   "txt": "Lachlan Bangs to Trent Boult, 2 runs, fuller length delivery on off, was the slower ball from Bangs and Boult swung hard, miscuing it high over the bowler's head for a scouple",
-   "bat": "Trent Boult",
-   "bowl": "Lachlan Bangs",
-   "tags": [],
-   "ts": 1798019197553
-  },
-  {
-   "k": "1-19.3",
-   "innings": 1,
-   "over": 19.3,
-   "txt": "Lachlan Bangs to Tom Andrews, 1 run, on a good length and just outside off - carved away down to long-off for a single",
-   "bat": "Tom Andrews",
-   "bowl": "Lachlan Bangs",
-   "tags": [],
-   "ts": 1798019164583
-  },
-  {
-   "k": "1-19.2",
-   "innings": 1,
-   "over": 19.2,
-   "txt": "Lachlan Bangs to Tom Andrews, no run, slower short ball outside off - Andrews throws his hands on the drive",
-   "bat": "Tom Andrews",
-   "bowl": "Lachlan Bangs",
-   "tags": [],
-   "ts": 1798019135802
-  },
-  {
-   "k": "1-19.1",
-   "innings": 1,
-   "over": 19.1,
-   "txt": "Lachlan Bangs to Trent Boult, 1 run, to deep mid-wicket",
-   "bat": "Trent Boult",
-   "bowl": "Lachlan Bangs",
-   "tags": [],
-   "ts": 1798019102228
   }
  ],
  "posts": [],
@@ -1132,10 +1133,10 @@
   {
    "team": "Adelaide Strikers",
    "short": "ADS",
-   "runs": 33,
+   "runs": 40,
    "wickets": 3,
-   "overs": 5.2,
-   "rr": 6.19,
+   "overs": 6,
+   "rr": 6.67,
    "batting": [
     {
      "name": "Matthew Short",
@@ -1167,11 +1168,11 @@
     {
      "name": "Liam Scott",
      "out": "batting",
-     "runs": 0,
-     "balls": 2,
-     "fours": 0,
+     "runs": 7,
+     "balls": 6,
+     "fours": 1,
      "sixes": 0,
-     "sr": 0
+     "sr": 116.67
     },
     {
      "name": "Mark Chapman",
@@ -1210,11 +1211,11 @@
     },
     {
      "name": "Tom Andrews",
-     "overs": 0.2,
+     "overs": 1,
      "maidens": 0,
-     "runs": 1,
+     "runs": 8,
      "wickets": 1,
-     "econ": 3
+     "econ": 8
     }
    ],
    "fow": [

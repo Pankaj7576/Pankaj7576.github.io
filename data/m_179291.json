@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-23T16:06:04+05:30",
- "generated_ist": "23 Dec, 04:06 PM IST",
+ "generated": "2026-12-23T16:09:06+05:30",
+ "generated_ist": "23 Dec, 04:09 PM IST",
  "match": {
   "id": "179291",
   "label": "JHV vs MPMR",
@@ -8,8 +8,8 @@
   "series": "Indian Softball Cricket League 2026",
   "venue": "Acharya Stadium",
   "city": "Bengaluru",
-  "state": "Innings Break",
-  "status": "Innings Break",
+  "state": "In Progress",
+  "status": "MP Malwa Royals need 101 runs in 53 balls",
   "start": "3:00 PM",
   "day": "2026-12-23",
   "toss": {
@@ -17,7 +17,7 @@
    "tossWinnerName": "Jharkhand Vanguard",
    "decision": "Batting"
   },
-  "result": "Innings Break",
+  "result": "",
   "team1": "Jharkhand Vanguard",
   "team2": "MP Malwa Royals",
   "team1s": "JHV",
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798022248853",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Wasif Ahmed Shah and Rahul Nirmal are at the crease. Wasif Ahmed Shah is on strike. Rohit Kumar will open the attack",
+   "bat": "MPMR",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798022248853
+  },
   {
    "k": "t-1798021554099",
    "innings": 1,
@@ -365,6 +376,16 @@
    "tags": [],
    "kind": "text",
    "ts": 1797942917740
+  },
+  {
+   "k": "2-0.1",
+   "innings": 2,
+   "over": 0.1,
+   "txt": "Rohit Kumar to Wasif Ahmed Shah, no run",
+   "bat": "Wasif Ahmed Shah",
+   "bowl": "Rohit Kumar",
+   "tags": [],
+   "ts": 1798022259160
   },
   {
    "k": "ov-9",
@@ -893,26 +914,6 @@
    "bowl": "Rahul Choungad",
    "tags": [],
    "ts": 1798019243718
-  },
-  {
-   "k": "1-2.2",
-   "innings": 1,
-   "over": 2.2,
-   "txt": "Rahul Choungad to Krishn Kumar Dubey, 1 run",
-   "bat": "Krishn Kumar Dubey",
-   "bowl": "Rahul Choungad",
-   "tags": [],
-   "ts": 1798018830909
-  },
-  {
-   "k": "1-2.1",
-   "innings": 1,
-   "over": 2.1,
-   "txt": "Rahul Choungad to Deepak Toppo, 1 run",
-   "bat": "Deepak Toppo",
-   "bowl": "Rahul Choungad",
-   "tags": [],
-   "ts": 1798018792730
   }
  ],
  "posts": [],
@@ -1086,7 +1087,7 @@
     "total": 6,
     "wides": 2
    },
-   "batting_team": true,
+   "batting_team": false,
    "id": 3883
   }
  ],
