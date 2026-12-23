@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-23T15:33:07+05:30",
- "generated_ist": "23 Dec, 03:33 PM IST",
+ "generated": "2026-12-23T15:36:06+05:30",
+ "generated_ist": "23 Dec, 03:36 PM IST",
  "match": {
   "id": "179291",
   "label": "JHV vs MPMR",
@@ -36,6 +36,28 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798020164306",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Vineet Kumar Tanti, right handed bat, comes to the crease",
+   "bat": "Vineet Kumar Tanti",
+   "bowl": "Rahul Choungad",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798020164306
+  },
+  {
+   "k": "t-1798020103500",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Rahul Choungad to Vivek Khalkho, THATS OUT!! Bowled!!",
+   "bat": "Vivek Khalkho",
+   "bowl": "Rahul Choungad",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798020103500
+  },
   {
    "k": "t-1798020054133",
    "innings": 1,
@@ -289,6 +311,58 @@
    "kind": "over",
    "runs": 9,
    "ts": 1798019955813
+  },
+  {
+   "k": "1-5.5",
+   "innings": 1,
+   "over": 5.5,
+   "txt": "Rahul Choungad to Vineet Kumar Tanti, 2 runs",
+   "bat": "Vineet Kumar Tanti",
+   "bowl": "Rahul Choungad",
+   "tags": [],
+   "ts": 1798020273732
+  },
+  {
+   "k": "1-5.4",
+   "innings": 1,
+   "over": 5.4,
+   "txt": "Rahul Choungad to Pramod Tuddu, 1 run",
+   "bat": "Pramod Tuddu",
+   "bowl": "Rahul Choungad",
+   "tags": [],
+   "ts": 1798020237956
+  },
+  {
+   "k": "1-5.3",
+   "innings": 1,
+   "over": 5.3,
+   "txt": "Rahul Choungad to Vineet Kumar Tanti, 1 run",
+   "bat": "Vineet Kumar Tanti",
+   "bowl": "Rahul Choungad",
+   "tags": [],
+   "ts": 1798020195213
+  },
+  {
+   "k": "1-5.2",
+   "innings": 1,
+   "over": 5.2,
+   "txt": "Rahul Choungad to Vivek Khalkho, out Bowled!! Vivek Khalkho b Rahul Choungad 20(13) [4s-2 6s-1]",
+   "bat": "Vivek Khalkho",
+   "bowl": "Rahul Choungad",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798020104803
+  },
+  {
+   "k": "1-5.1",
+   "innings": 1,
+   "over": 5.1,
+   "txt": "Rahul Choungad to Pramod Tuddu, 1 run",
+   "bat": "Pramod Tuddu",
+   "bowl": "Rahul Choungad",
+   "tags": [],
+   "ts": 1798020072727
   },
   {
    "k": "ov-4",
@@ -662,10 +736,10 @@
   {
    "team": "Jharkhand Vanguard",
    "short": "JHV",
-   "runs": 31,
-   "wickets": 4,
-   "overs": 4.4,
-   "rr": 6.64,
+   "runs": 41,
+   "wickets": 5,
+   "overs": 5.5,
+   "rr": 7.03,
    "batting": [
     {
      "name": "Panchanand Kumar Singh",
@@ -687,12 +761,12 @@
     },
     {
      "name": "Vivek Khalkho",
-     "out": "batting",
-     "runs": 16,
-     "balls": 11,
-     "fours": 1,
+     "out": "b Rahul Choungad",
+     "runs": 20,
+     "balls": 13,
+     "fours": 2,
      "sixes": 1,
-     "sr": 145.45
+     "sr": 153.85
     },
     {
      "name": "Sonu Kumar",
@@ -715,11 +789,20 @@
     {
      "name": "Pramod Tuddu",
      "out": "batting",
-     "runs": 0,
-     "balls": 0,
+     "runs": 3,
+     "balls": 3,
      "fours": 0,
      "sixes": 0,
-     "sr": 0
+     "sr": 100
+    },
+    {
+     "name": "Vineet Kumar Tanti",
+     "out": "batting",
+     "runs": 3,
+     "balls": 2,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 150
     }
    ],
    "bowling": [
@@ -741,19 +824,19 @@
     },
     {
      "name": "Rahul Choungad",
-     "overs": 1,
+     "overs": 1.5,
      "maidens": 0,
-     "runs": 4,
-     "wickets": 1,
-     "econ": 4
+     "runs": 9,
+     "wickets": 2,
+     "econ": 4.9
     },
     {
      "name": "Ajay Parmar",
-     "overs": 0.4,
+     "overs": 1,
      "maidens": 0,
-     "runs": 2,
+     "runs": 7,
      "wickets": 1,
-     "econ": 3
+     "econ": 7
     }
    ],
    "fow": [
@@ -780,6 +863,12 @@
      "over": 4.4,
      "runs": 31,
      "n": 4
+    },
+    {
+     "name": "Vivek Khalkho",
+     "over": 5.2,
+     "runs": 37,
+     "n": 5
     }
    ],
    "extras": {

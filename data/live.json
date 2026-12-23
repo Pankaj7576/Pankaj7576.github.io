@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-23T15:33:08+05:30",
- "generated_ist": "23 Dec, 03:33 PM IST",
+ "generated": "2026-12-23T15:36:07+05:30",
+ "generated_ist": "23 Dec, 03:36 PM IST",
  "match": {
   "id": "167491",
   "label": "SYT vs ADS",
@@ -8,8 +8,8 @@
   "series": "Big Bash League 2026-27",
   "venue": "Adelaide Oval",
   "city": "Adelaide",
-  "state": "Innings Break",
-  "status": "Innings Break",
+  "state": "In Progress",
+  "status": "Adelaide Strikers need 134 runs",
   "start": "1:45 PM",
   "day": "2026-12-23",
   "toss": {
@@ -17,7 +17,7 @@
    "tossWinnerName": "Adelaide Strikers",
    "decision": "Bowling"
   },
-  "result": "Innings Break",
+  "result": "",
   "team1": "Adelaide Strikers",
   "team2": "Sydney Thunder",
   "team1s": "ADS",
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798020213799",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Matthew Short and Stokes are at the crease. Matthew Short is on strike. Trent Boult will open the attack",
+   "bat": "ADS",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798020213799
+  },
   {
    "k": "t-1798019802091",
    "innings": 1,
@@ -244,6 +255,36 @@
    "tags": [],
    "kind": "text",
    "ts": 1798013892646
+  },
+  {
+   "k": "2-0.3",
+   "innings": 2,
+   "over": 0.3,
+   "txt": "Trent Boult to Matthew Short, no run, 141 km/h, short of length, Short nudges it towards midwicket",
+   "bat": "Matthew Short",
+   "bowl": "Trent Boult",
+   "tags": [],
+   "ts": 1798020276783
+  },
+  {
+   "k": "2-0.2",
+   "innings": 2,
+   "over": 0.2,
+   "txt": "Trent Boult to Matthew Short, no run, skids off the deck, the ball shapes in as well, Short is stuck in the crease to defend. Beats the inside edge and hits him on the thigh pad",
+   "bat": "Matthew Short",
+   "bowl": "Trent Boult",
+   "tags": [],
+   "ts": 1798020240779
+  },
+  {
+   "k": "2-0.1",
+   "innings": 2,
+   "over": 0.1,
+   "txt": "Trent Boult to Matthew Short, no run, inswinger, extra bounce as well, Short stands tall and defends off the outer half of the bat. He was actually looking to work it into the leg-side",
+   "bat": "Matthew Short",
+   "bowl": "Trent Boult",
+   "tags": [],
+   "ts": 1798020216902
   },
   {
    "k": "ov-20",
@@ -1076,8 +1117,57 @@
     "total": 8,
     "wides": 5
    },
-   "batting_team": true,
+   "batting_team": false,
    "id": 192
+  },
+  {
+   "team": "Adelaide Strikers",
+   "short": "ADS",
+   "runs": 0,
+   "wickets": 0,
+   "overs": 0.2,
+   "rr": 0,
+   "batting": [
+    {
+     "name": "Matthew Short",
+     "out": "batting",
+     "runs": 0,
+     "balls": 2,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 0
+    },
+    {
+     "name": "Ben Stokes",
+     "out": "batting",
+     "runs": 0,
+     "balls": 0,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Trent Boult",
+     "overs": 0.2,
+     "maidens": 0,
+     "runs": 0,
+     "wickets": 0,
+     "econ": 0
+    }
+   ],
+   "fow": [],
+   "extras": {
+    "byes": 0,
+    "legByes": 0,
+    "noBalls": 0,
+    "penalty": 0,
+    "total": 0,
+    "wides": 0
+   },
+   "batting_team": true,
+   "id": 199
   }
  ],
  "snap": {
