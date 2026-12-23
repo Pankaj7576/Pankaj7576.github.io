@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-23T16:15:08+05:30",
- "generated_ist": "23 Dec, 04:15 PM IST",
+ "generated": "2026-12-23T16:18:04+05:30",
+ "generated_ist": "23 Dec, 04:18 PM IST",
  "match": {
   "id": "179291",
   "label": "JHV vs MPMR",
@@ -9,7 +9,7 @@
   "venue": "Acharya Stadium",
   "city": "Bengaluru",
   "state": "In Progress",
-  "status": "MP Malwa Royals need 87 runs in 46 balls",
+  "status": "MP Malwa Royals need 82 runs in 43 balls",
   "start": "3:00 PM",
   "day": "2026-12-23",
   "toss": {
@@ -36,6 +36,28 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798022754967",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Himanshu Tailor, right handed bat, comes to the crease",
+   "bat": "Himanshu Tailor",
+   "bowl": "Pramod Tuddu",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798022754967
+  },
+  {
+   "k": "t-1798022677961",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Pramod Tuddu to Wasif Ahmed Shah, THATS OUT!! Bowled!!",
+   "bat": "Wasif Ahmed Shah",
+   "bowl": "Pramod Tuddu",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798022677961
+  },
   {
    "k": "t-1798022534362",
    "innings": 2,
@@ -92,6 +114,17 @@
    "ts": 1798021142899
   },
   {
+   "k": "t-1798021094598",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Ajay Parmar to Vineet Kumar Tanti, THATS OUT!! Caught!!",
+   "bat": "Vineet Kumar Tanti",
+   "bowl": "Ajay Parmar",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798021094598
+  },
+  {
    "k": "ov-1",
    "innings": 2,
    "over": 1.99,
@@ -102,6 +135,40 @@
    "kind": "over",
    "runs": 9,
    "ts": 1798022446838
+  },
+  {
+   "k": "2-1.5",
+   "innings": 2,
+   "over": 1.5,
+   "txt": "Pramod Tuddu to Himanshu Tailor, FOUR",
+   "bat": "Himanshu Tailor",
+   "bowl": "Pramod Tuddu",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798022759115
+  },
+  {
+   "k": "2-1.4",
+   "innings": 2,
+   "over": 1.4,
+   "txt": "Pramod Tuddu to Wasif Ahmed Shah, out Bowled!! Wasif Ahmed Shah b Pramod Tuddu 9(7) [6s-1]",
+   "bat": "Wasif Ahmed Shah",
+   "bowl": "Pramod Tuddu",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798022679661
+  },
+  {
+   "k": "2-1.3",
+   "innings": 2,
+   "over": 1.3,
+   "txt": "Pramod Tuddu to Rahul Nirmal, leg byes, 1 run",
+   "bat": "Rahul Nirmal",
+   "bowl": "Pramod Tuddu",
+   "tags": [],
+   "ts": 1798022642174
   },
   {
    "k": "2-1.2",
@@ -288,6 +355,18 @@
     "4"
    ],
    "ts": 1798021266506
+  },
+  {
+   "k": "1-7.5",
+   "innings": 1,
+   "over": 7.5,
+   "txt": "Ajay Parmar to Vineet Kumar Tanti, out Caught by Rahul Nirmal!! Vineet Kumar Tanti c Rahul Nirmal b Ajay Parmar 20(9) [4s-1 6s-2]",
+   "bat": "Vineet Kumar Tanti",
+   "bowl": "Ajay Parmar",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798021096381
   }
  ],
  "posts": [],
@@ -467,28 +546,37 @@
   {
    "team": "MP Malwa Royals",
    "short": "MPMR",
-   "runs": 9,
-   "wickets": 0,
-   "overs": 1,
-   "rr": 9,
+   "runs": 23,
+   "wickets": 1,
+   "overs": 2,
+   "rr": 11.5,
    "batting": [
     {
      "name": "Wasif Ahmed Shah",
-     "out": "batting",
-     "runs": 8,
-     "balls": 5,
+     "out": "b Pramod Tuddu",
+     "runs": 9,
+     "balls": 7,
      "fours": 0,
      "sixes": 1,
-     "sr": 160
+     "sr": 128.57
     },
     {
      "name": "Rahul Nirmal",
      "out": "batting",
-     "runs": 1,
-     "balls": 1,
-     "fours": 0,
+     "runs": 5,
+     "balls": 3,
+     "fours": 1,
      "sixes": 0,
-     "sr": 100
+     "sr": 166.67
+    },
+    {
+     "name": "Himanshu Tailor",
+     "out": "batting",
+     "runs": 8,
+     "balls": 2,
+     "fours": 2,
+     "sixes": 0,
+     "sr": 400
     }
    ],
    "bowling": [
@@ -499,15 +587,30 @@
      "runs": 9,
      "wickets": 0,
      "econ": 9
+    },
+    {
+     "name": "Pramod Tuddu",
+     "overs": 1,
+     "maidens": 0,
+     "runs": 13,
+     "wickets": 1,
+     "econ": 13
     }
    ],
-   "fow": [],
+   "fow": [
+    {
+     "name": "Wasif Ahmed Shah",
+     "over": 1.4,
+     "runs": 15,
+     "n": 1
+    }
+   ],
    "extras": {
     "byes": 0,
-    "legByes": 0,
+    "legByes": 1,
     "noBalls": 0,
     "penalty": 0,
-    "total": 0,
+    "total": 1,
     "wides": 0
    },
    "batting_team": true,

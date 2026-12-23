@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-23T16:15:09+05:30",
- "generated_ist": "23 Dec, 04:15 PM IST",
+ "generated": "2026-12-23T16:18:06+05:30",
+ "generated_ist": "23 Dec, 04:18 PM IST",
  "match": {
   "id": "167491",
   "label": "SYT vs ADS",
@@ -9,7 +9,7 @@
   "venue": "Adelaide Oval",
   "city": "Adelaide",
   "state": "In Progress",
-  "status": "Adelaide Strikers need 79 runs in 70 balls",
+  "status": "Adelaide Strikers need 75 runs in 65 balls",
   "start": "1:45 PM",
   "day": "2026-12-23",
   "toss": {
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798022771370",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Aidan O’Connor, right-arm fast medium, comes into the attack",
+   "bat": "Mark Chapman",
+   "bowl": "Aidan O’Connor",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798022771370
+  },
   {
    "k": "t-1798022308443",
    "innings": 2,
@@ -70,6 +81,28 @@
    "ts": 1798022052076
   },
   {
+   "k": "ov-9",
+   "innings": 2,
+   "over": 9.99,
+   "txt": "Over 9 — 0 1 1 1 1 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 5,
+   "ts": 1798022739820
+  },
+  {
+   "k": "2-9.1",
+   "innings": 2,
+   "over": 9.1,
+   "txt": "Aidan O’Connor to Mark Chapman, no run, round the wicket, short of a good length, Chapman comes down the track and chops it to backward point",
+   "bat": "Mark Chapman",
+   "bowl": "Aidan O’Connor",
+   "tags": [],
+   "ts": 1798022801628
+  },
+  {
    "k": "ov-8",
    "innings": 2,
    "over": 8.99,
@@ -80,6 +113,46 @@
    "kind": "over",
    "runs": 6,
    "ts": 1798022527077
+  },
+  {
+   "k": "2-8.6",
+   "innings": 2,
+   "over": 8.6,
+   "txt": "Chris Green to Mark Chapman, 1 run, knocks this length ball down to long-on",
+   "bat": "Mark Chapman",
+   "bowl": "Chris Green",
+   "tags": [],
+   "ts": 1798022739818
+  },
+  {
+   "k": "2-8.5",
+   "innings": 2,
+   "over": 8.5,
+   "txt": "Chris Green to Liam Scott, 1 run, 91.6 km/h, leg-lined, flicked to deep square leg",
+   "bat": "Liam Scott",
+   "bowl": "Chris Green",
+   "tags": [],
+   "ts": 1798022712934
+  },
+  {
+   "k": "2-8.4",
+   "innings": 2,
+   "over": 8.4,
+   "txt": "Chris Green to Mark Chapman, 1 run, 92.1 km/h, darted in towards off, Chapman rocks back to cut and under-edges. The ball eludes the leg-stump and rolls to short fine leg",
+   "bat": "Mark Chapman",
+   "bowl": "Chris Green",
+   "tags": [],
+   "ts": 1798022686975
+  },
+  {
+   "k": "2-8.3",
+   "innings": 2,
+   "over": 8.3,
+   "txt": "Chris Green to Liam Scott, 1 run, 90.6 km/h, hint of spin from a length, pushed towards cover for a quick single",
+   "bat": "Liam Scott",
+   "bowl": "Chris Green",
+   "tags": [],
+   "ts": 1798022661090
   },
   {
    "k": "2-8.2",
@@ -266,6 +339,16 @@
     "4"
    ],
    "ts": 1798021997401
+  },
+  {
+   "k": "2-5.4",
+   "innings": 2,
+   "over": 5.4,
+   "txt": "Tom Andrews to Liam Scott, 2 runs, 87 km/h, slower through the air, the line is around off, Scott gets low and sweeps to fine leg to get off the mark",
+   "bat": "Liam Scott",
+   "bowl": "Tom Andrews",
+   "tags": [],
+   "ts": 1798021975229
   }
  ],
  "posts": [],
@@ -506,10 +589,10 @@
   {
    "team": "Adelaide Strikers",
    "short": "ADS",
-   "runs": 54,
+   "runs": 59,
    "wickets": 3,
-   "overs": 8.1,
-   "rr": 6.61,
+   "overs": 9.1,
+   "rr": 6.44,
    "batting": [
     {
      "name": "Matthew Short",
@@ -541,20 +624,20 @@
     {
      "name": "Liam Scott",
      "out": "batting",
-     "runs": 13,
-     "balls": 11,
+     "runs": 15,
+     "balls": 13,
      "fours": 1,
      "sixes": 0,
-     "sr": 118.18
+     "sr": 115.38
     },
     {
      "name": "Mark Chapman",
      "out": "batting",
-     "runs": 8,
-     "balls": 10,
+     "runs": 11,
+     "balls": 14,
      "fours": 0,
      "sixes": 0,
-     "sr": 80
+     "sr": 78.57
     }
    ],
    "bowling": [
@@ -592,11 +675,19 @@
     },
     {
      "name": "Chris Green",
-     "overs": 1.1,
+     "overs": 2,
      "maidens": 0,
-     "runs": 8,
+     "runs": 13,
      "wickets": 0,
-     "econ": 6.9
+     "econ": 6.5
+    },
+    {
+     "name": "Aidan O’Connor",
+     "overs": 0.1,
+     "maidens": 0,
+     "runs": 0,
+     "wickets": 0,
+     "econ": 0
     }
    ],
    "fow": [
