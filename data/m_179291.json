@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-23T16:42:04+05:30",
- "generated_ist": "23 Dec, 04:42 PM IST",
+ "generated": "2026-12-23T16:45:07+05:30",
+ "generated_ist": "23 Dec, 04:45 PM IST",
  "match": {
   "id": "179291",
   "label": "JHV vs MPMR",
@@ -9,7 +9,7 @@
   "venue": "Acharya Stadium",
   "city": "Bengaluru",
   "state": "In Progress",
-  "status": "MP Malwa Royals need 34 runs in 18 balls",
+  "status": "MP Malwa Royals need 27 runs in 15 balls",
   "start": "3:00 PM",
   "day": "2026-12-23",
   "toss": {
@@ -135,6 +135,48 @@
    "kind": "over",
    "runs": 5,
    "ts": 1798024167702
+  },
+  {
+   "k": "2-6.4",
+   "innings": 2,
+   "over": 6.4,
+   "txt": "Pramod Tuddu to Mahendra Kanare, wide",
+   "bat": "Mahendra Kanare",
+   "bowl": "Pramod Tuddu",
+   "tags": [],
+   "ts": 1798024421984
+  },
+  {
+   "k": "2-6.3",
+   "innings": 2,
+   "over": 6.3,
+   "txt": "Pramod Tuddu to Mahendra Kanare, FOUR",
+   "bat": "Mahendra Kanare",
+   "bowl": "Pramod Tuddu",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798024391336
+  },
+  {
+   "k": "2-6.2",
+   "innings": 2,
+   "over": 6.2,
+   "txt": "Pramod Tuddu to Himanshu Tailor, 1 run",
+   "bat": "Himanshu Tailor",
+   "bowl": "Pramod Tuddu",
+   "tags": [],
+   "ts": 1798024354741
+  },
+  {
+   "k": "2-6.1",
+   "innings": 2,
+   "over": 6.1,
+   "txt": "Pramod Tuddu to Mahendra Kanare, 1 run",
+   "bat": "Mahendra Kanare",
+   "bowl": "Pramod Tuddu",
+   "tags": [],
+   "ts": 1798024321698
   },
   {
    "k": "ov-5",
@@ -606,10 +648,10 @@
   {
    "team": "MP Malwa Royals",
    "short": "MPMR",
-   "runs": 67,
+   "runs": 74,
    "wickets": 3,
-   "overs": 6,
-   "rr": 11.17,
+   "overs": 6.3,
+   "rr": 11.38,
    "batting": [
     {
      "name": "Wasif Ahmed Shah",
@@ -632,11 +674,11 @@
     {
      "name": "Himanshu Tailor",
      "out": "batting",
-     "runs": 38,
-     "balls": 14,
+     "runs": 39,
+     "balls": 15,
      "fours": 2,
      "sixes": 4,
-     "sr": 271.43
+     "sr": 260
     },
     {
      "name": "Shubham Singh",
@@ -650,11 +692,11 @@
     {
      "name": "Mahendra Kanare",
      "out": "batting",
-     "runs": 5,
-     "balls": 3,
-     "fours": 1,
+     "runs": 10,
+     "balls": 5,
+     "fours": 2,
      "sixes": 0,
-     "sr": 166.67
+     "sr": 200
     }
    ],
    "bowling": [
@@ -668,11 +710,11 @@
     },
     {
      "name": "Pramod Tuddu",
-     "overs": 1,
+     "overs": 1.3,
      "maidens": 0,
-     "runs": 13,
+     "runs": 20,
      "wickets": 1,
-     "econ": 13
+     "econ": 13.3
     },
     {
      "name": "Vivek Khalkho",
@@ -716,8 +758,8 @@
     "legByes": 1,
     "noBalls": 0,
     "penalty": 0,
-    "total": 1,
-    "wides": 0
+    "total": 2,
+    "wides": 1
    },
    "batting_team": true,
    "id": 3920

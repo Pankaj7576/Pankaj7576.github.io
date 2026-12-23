@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-23T16:42:05+05:30",
- "generated_ist": "23 Dec, 04:42 PM IST",
+ "generated": "2026-12-23T16:45:08+05:30",
+ "generated_ist": "23 Dec, 04:45 PM IST",
  "match": {
   "id": "167491",
   "label": "SYT vs ADS",
@@ -9,7 +9,7 @@
   "venue": "Adelaide Oval",
   "city": "Adelaide",
   "state": "In Progress",
-  "status": "Adelaide Strikers need 25 runs in 33 balls",
+  "status": "Adelaide Strikers need 22 runs in 29 balls",
   "start": "1:45 PM",
   "day": "2026-12-23",
   "toss": {
@@ -37,6 +37,39 @@
  },
  "balls": [
   {
+   "k": "t-1798024436658",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Tom Andrews [2.0-0-17-1] is back into the attack",
+   "bat": "Liam Scott",
+   "bowl": "Tom Andrews",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798024436658
+  },
+  {
+   "k": "t-1798024382618",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Jason Sangha, right handed bat, comes to the crease",
+   "bat": "Liam Scott",
+   "bowl": "Lockie Ferguson",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798024382618
+  },
+  {
+   "k": "t-1798024343215",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Aidan O’Connor to Mark Chapman, THATS OUT!! Caught!!",
+   "bat": "Mark Chapman",
+   "bowl": "Aidan O’Connor",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798024343215
+  },
+  {
    "k": "t-1798024162959",
    "innings": 2,
    "over": 0.0,
@@ -46,6 +79,17 @@
    "tags": [],
    "kind": "text",
    "ts": 1798024162959
+  },
+  {
+   "k": "t-1798024154450",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Change of gloves for Mark Chapman",
+   "bat": "ADS",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798024154450
   },
   {
    "k": "t-1798024074060",
@@ -114,6 +158,28 @@
    "ts": 1798023009770
   },
   {
+   "k": "ov-15",
+   "innings": 2,
+   "over": 15.99,
+   "txt": "Over 15 — 1 2 4 1 1 W",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 9,
+   "ts": 1798024344655
+  },
+  {
+   "k": "2-15.1",
+   "innings": 2,
+   "over": 15.1,
+   "txt": "Tom Andrews to Liam Scott, 1 run, to mid-wicket",
+   "bat": "Liam Scott",
+   "bowl": "Tom Andrews",
+   "tags": [],
+   "ts": 1798024441894
+  },
+  {
    "k": "ov-14",
    "innings": 2,
    "over": 14.99,
@@ -124,6 +190,38 @@
    "kind": "over",
    "runs": 8,
    "ts": 1798024032006
+  },
+  {
+   "k": "2-14.6",
+   "innings": 2,
+   "over": 14.6,
+   "txt": "Aidan O’Connor to Mark Chapman, out Caught by Chris Green!! Another chance and it's not third time lucky for Mark Chapman - the change of pace does the trick for O’Connor, but it could be all to late for his team. Looked like this was a slower ball with a scrambled seam, didn't come onto the left-hander and Chapman was early into the lofted drive. Came right off the toe-end and Green does the rest, backtracking from mid-off. Mark Chapman c Chris Green b Aidan O’Connor 44(35) [4s-4]",
+   "bat": "Mark Chapman",
+   "bowl": "Aidan O’Connor",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798024344653
+  },
+  {
+   "k": "2-14.5",
+   "innings": 2,
+   "over": 14.5,
+   "txt": "Aidan O’Connor to Liam Scott, 1 run, on a good length and at the stumps, punched down to long-on for a single",
+   "bat": "Liam Scott",
+   "bowl": "Aidan O’Connor",
+   "tags": [],
+   "ts": 1798024304760
+  },
+  {
+   "k": "2-14.4",
+   "innings": 2,
+   "over": 14.4,
+   "txt": "Aidan O’Connor to Mark Chapman, 1 run, fuller length delivery and well wide of off - driven into the gap wide of cover for a single",
+   "bat": "Mark Chapman",
+   "bowl": "Aidan O’Connor",
+   "tags": [],
+   "ts": 1798024273769
   },
   {
    "k": "2-14.3",
@@ -708,10 +806,10 @@
   {
    "team": "Adelaide Strikers",
    "short": "ADS",
-   "runs": 103,
-   "wickets": 3,
-   "overs": 14.1,
-   "rr": 7.27,
+   "runs": 112,
+   "wickets": 4,
+   "overs": 15.1,
+   "rr": 7.38,
    "batting": [
     {
      "name": "Matthew Short",
@@ -743,20 +841,29 @@
     {
      "name": "Liam Scott",
      "out": "batting",
-     "runs": 31,
-     "balls": 26,
+     "runs": 33,
+     "balls": 28,
      "fours": 2,
      "sixes": 0,
-     "sr": 119.23
+     "sr": 117.86
     },
     {
      "name": "Mark Chapman",
-     "out": "batting",
-     "runs": 37,
-     "balls": 31,
-     "fours": 3,
+     "out": "c Chris Green b Aidan O’Connor",
+     "runs": 44,
+     "balls": 35,
+     "fours": 4,
      "sixes": 0,
-     "sr": 119.35
+     "sr": 125.71
+    },
+    {
+     "name": "Jason Sangha",
+     "out": "batting",
+     "runs": 0,
+     "balls": 0,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 0
     }
    ],
    "bowling": [
@@ -786,11 +893,11 @@
     },
     {
      "name": "Tom Andrews",
-     "overs": 2,
+     "overs": 2.1,
      "maidens": 0,
-     "runs": 17,
+     "runs": 18,
      "wickets": 1,
-     "econ": 8.5
+     "econ": 8.3
     },
     {
      "name": "Chris Green",
@@ -802,11 +909,11 @@
     },
     {
      "name": "Aidan O’Connor",
-     "overs": 1.1,
+     "overs": 2,
      "maidens": 0,
-     "runs": 10,
-     "wickets": 0,
-     "econ": 8.6
+     "runs": 18,
+     "wickets": 1,
+     "econ": 9
     }
    ],
    "fow": [
@@ -827,6 +934,12 @@
      "over": 5.1,
      "runs": 32,
      "n": 3
+    },
+    {
+     "name": "Mark Chapman",
+     "over": 14.6,
+     "runs": 111,
+     "n": 4
     }
    ],
    "extras": {
