@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-23T20:30:07+05:30",
- "generated_ist": "23 Dec, 08:30 PM IST",
+ "generated": "2026-12-23T20:33:05+05:30",
+ "generated_ist": "23 Dec, 08:33 PM IST",
  "match": {
   "id": "179303",
   "label": "HHNE vs CSL",
@@ -9,7 +9,7 @@
   "venue": "Acharya Stadium",
   "city": "Bengaluru",
   "state": "In Progress",
-  "status": "Coral Strikers Lakshadweep need 40 runs in 41 balls",
+  "status": "Coral Strikers Lakshadweep need 35 runs in 38 balls",
   "start": "7:00 PM",
   "day": "2026-12-23",
   "toss": {
@@ -135,6 +135,38 @@
    "kind": "over",
    "runs": 11,
    "ts": 1798037945286
+  },
+  {
+   "k": "2-2.4",
+   "innings": 2,
+   "over": 2.4,
+   "txt": "Omprakash Mahanta to Sayyid Mohammed Junaid, no run",
+   "bat": "Sayyid Mohammed Junaid",
+   "bowl": "Omprakash Mahanta",
+   "tags": [],
+   "ts": 1798038101975
+  },
+  {
+   "k": "2-2.3",
+   "innings": 2,
+   "over": 2.3,
+   "txt": "Omprakash Mahanta to Ali Akbar, 1 run",
+   "bat": "Ali Akbar",
+   "bowl": "Omprakash Mahanta",
+   "tags": [],
+   "ts": 1798038100021
+  },
+  {
+   "k": "2-2.2",
+   "innings": 2,
+   "over": 2.2,
+   "txt": "Omprakash Mahanta to Ali Akbar, FOUR",
+   "bat": "Ali Akbar",
+   "bowl": "Omprakash Mahanta",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798038096605
   },
   {
    "k": "2-2.1",
@@ -681,44 +713,44 @@
    "short": "CSL",
    "runs": 14,
    "wickets": 0,
-   "overs": 1.4,
-   "rr": 8.4,
+   "overs": 2.1,
+   "rr": 6.46,
    "batting": [
     {
      "name": "Sayyid Mohammed Junaid",
      "out": "batting",
      "runs": 6,
-     "balls": 7,
+     "balls": 9,
      "fours": 0,
      "sixes": 0,
-     "sr": 85.71
+     "sr": 66.67
     },
     {
      "name": "Ali Akbar",
      "out": "batting",
      "runs": 1,
-     "balls": 4,
+     "balls": 5,
      "fours": 0,
      "sixes": 0,
-     "sr": 25
+     "sr": 20
     }
    ],
    "bowling": [
     {
      "name": "Omprakash Mahanta",
-     "overs": 1,
+     "overs": 1.1,
      "maidens": 0,
      "runs": 3,
      "wickets": 0,
-     "econ": 3
+     "econ": 2.6
     },
     {
      "name": "Srimanta Saikia",
-     "overs": 0.4,
+     "overs": 1,
      "maidens": 0,
      "runs": 6,
      "wickets": 0,
-     "econ": 9
+     "econ": 6
     }
    ],
    "fow": [],
