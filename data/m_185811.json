@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-23T19:36:04+05:30",
- "generated_ist": "23 Dec, 07:36 PM IST",
+ "generated": "2026-12-23T19:39:05+05:30",
+ "generated_ist": "23 Dec, 07:39 PM IST",
  "match": {
   "id": "185811",
   "label": "THAI vs UZ",
@@ -8,8 +8,8 @@
   "series": "Uzbekistan tour of Thailand, 2026",
   "venue": "Terdthai Cricket Ground",
   "city": "Bangkok",
-  "state": "Innings Break",
-  "status": "Innings Break",
+  "state": "In Progress",
+  "status": "Uzbekistan need 215 runs",
   "start": "12:00 PM",
   "day": "2026-12-23",
   "toss": {
@@ -17,7 +17,7 @@
    "tossWinnerName": "Uzbekistan",
    "decision": "Bowling"
   },
-  "result": "Innings Break",
+  "result": "",
   "team1": "Thailand",
   "team2": "Uzbekistan",
   "team1s": "THAI",
@@ -36,6 +36,28 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798034796807",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Shermukhammad Shermatov and Ali Mumtaz are at the crease. Shermukhammad Shermatov is on strike. Wiraphan Ngowhuad will open the attack",
+   "bat": "UZ",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798034796807
+  },
+  {
+   "k": "t-1798034737831",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Innings Break- Thailand 216-5(20)",
+   "bat": "THAI",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798034737831
+  },
   {
    "k": "t-1798034618534",
    "innings": 1,
@@ -59,26 +81,76 @@
    "ts": 1798034605969
   },
   {
-   "k": "t-1798034601404",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Muhammad Adil to Coetzee, THATS OUT!! Bowled!!",
-   "bat": "J Coetzee",
-   "bowl": "Muhammad Adil",
+   "k": "ov-1",
+   "innings": 2,
+   "over": 1.99,
+   "txt": "Over 1 — Wd 0 0 1 0 0 0",
+   "bat": "",
+   "bowl": "",
    "tags": [],
-   "kind": "text",
-   "ts": 1798034601404
+   "kind": "over",
+   "runs": 2,
+   "ts": 1798034806336
   },
   {
-   "k": "t-1798034596172",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Muhammad Adil [2.0-0-17-0] is back into the attack",
-   "bat": "J Coetzee",
-   "bowl": "Muhammad Adil",
+   "k": "2-0.6",
+   "innings": 2,
+   "over": 0.6,
+   "txt": "Wiraphan Ngowhuad to Ali Mumtaz, no run",
+   "bat": "Ali Mumtaz",
+   "bowl": "Wiraphan Ngowhuad",
    "tags": [],
-   "kind": "text",
-   "ts": 1798034596172
+   "ts": 1798034806334
+  },
+  {
+   "k": "2-0.5",
+   "innings": 2,
+   "over": 0.5,
+   "txt": "Wiraphan Ngowhuad to Ali Mumtaz, no run",
+   "bat": "Ali Mumtaz",
+   "bowl": "Wiraphan Ngowhuad",
+   "tags": [],
+   "ts": 1798034804747
+  },
+  {
+   "k": "2-0.4",
+   "innings": 2,
+   "over": 0.4,
+   "txt": "Wiraphan Ngowhuad to Ali Mumtaz, no run",
+   "bat": "Ali Mumtaz",
+   "bowl": "Wiraphan Ngowhuad",
+   "tags": [],
+   "ts": 1798034804371
+  },
+  {
+   "k": "2-0.3",
+   "innings": 2,
+   "over": 0.3,
+   "txt": "Wiraphan Ngowhuad to Shermukhammad Shermatov, 1 run",
+   "bat": "Shermukhammad Shermatov",
+   "bowl": "Wiraphan Ngowhuad",
+   "tags": [],
+   "ts": 1798034803961
+  },
+  {
+   "k": "2-0.2",
+   "innings": 2,
+   "over": 0.2,
+   "txt": "Wiraphan Ngowhuad to Shermukhammad Shermatov, no run",
+   "bat": "Shermukhammad Shermatov",
+   "bowl": "Wiraphan Ngowhuad",
+   "tags": [],
+   "ts": 1798034801699
+  },
+  {
+   "k": "2-0.1",
+   "innings": 2,
+   "over": 0.1,
+   "txt": "Wiraphan Ngowhuad to Shermukhammad Shermatov, no run",
+   "bat": "Shermukhammad Shermatov",
+   "bowl": "Wiraphan Ngowhuad",
+   "tags": [],
+   "ts": 1798034801373
   },
   {
    "k": "ov-20",
@@ -169,18 +241,6 @@
    "ts": 1798034621342
   },
   {
-   "k": "ov-18",
-   "innings": 1,
-   "over": 18.99,
-   "txt": "Over 18 — 1 1 1 0 1 1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 5,
-   "ts": 1798034589006
-  },
-  {
    "k": "1-18.6",
    "innings": 1,
    "over": 18.6,
@@ -209,82 +269,6 @@
    "bowl": "Muhammad Adil",
    "tags": [],
    "ts": 1798034608442
-  },
-  {
-   "k": "1-18.3",
-   "innings": 1,
-   "over": 18.3,
-   "txt": "Muhammad Adil to Coetzee, out Bowled!! Coetzee b Muhammad Adil 41(28) [4s-6]",
-   "bat": "Jandre Coetzee",
-   "bowl": "Muhammad Adil",
-   "tags": [
-    "W"
-   ],
-   "ts": 1798034602566
-  },
-  {
-   "k": "1-18.2",
-   "innings": 1,
-   "over": 18.2,
-   "txt": "Muhammad Adil to Coetzee, FOUR",
-   "bat": "Jandre Coetzee",
-   "bowl": "Muhammad Adil",
-   "tags": [
-    "4"
-   ],
-   "ts": 1798034601170
-  },
-  {
-   "k": "1-18.1",
-   "innings": 1,
-   "over": 18.1,
-   "txt": "Muhammad Adil to Coetzee, FOUR",
-   "bat": "Jandre Coetzee",
-   "bowl": "Muhammad Adil",
-   "tags": [
-    "4"
-   ],
-   "ts": 1798034599513
-  },
-  {
-   "k": "1-17.6",
-   "innings": 1,
-   "over": 17.6,
-   "txt": "Asad Ullah to Coetzee, 1 run",
-   "bat": "Jandre Coetzee",
-   "bowl": "Asad Ullah",
-   "tags": [],
-   "ts": 1798034589004
-  },
-  {
-   "k": "1-17.5",
-   "innings": 1,
-   "over": 17.5,
-   "txt": "Asad Ullah to Chatphaisan, 1 run",
-   "bat": "Chaloemwong Chatphaisan",
-   "bowl": "Asad Ullah",
-   "tags": [],
-   "ts": 1798034587567
-  },
-  {
-   "k": "1-17.4",
-   "innings": 1,
-   "over": 17.4,
-   "txt": "Asad Ullah to Chatphaisan, no run",
-   "bat": "Chaloemwong Chatphaisan",
-   "bowl": "Asad Ullah",
-   "tags": [],
-   "ts": 1798034586415
-  },
-  {
-   "k": "1-17.3",
-   "innings": 1,
-   "over": 17.3,
-   "txt": "Asad Ullah to Coetzee, 1 run",
-   "bat": "Jandre Coetzee",
-   "bowl": "Asad Ullah",
-   "tags": [],
-   "ts": 1798034586015
   }
  ],
  "posts": [],
@@ -344,7 +328,7 @@
     },
     {
      "name": "Chaloemwong Chatphaisan",
-     "out": "batting",
+     "out": "not out",
      "runs": 37,
      "balls": 22,
      "fours": 4,
@@ -353,7 +337,7 @@
     },
     {
      "name": "Phatummakan Donkaew",
-     "out": "batting",
+     "out": "not out",
      "runs": 7,
      "balls": 5,
      "fours": 0,
@@ -451,8 +435,57 @@
     "total": 14,
     "wides": 6
    },
-   "batting_team": true,
+   "batting_team": false,
    "id": 384
+  },
+  {
+   "team": "Uzbekistan",
+   "short": "UZ",
+   "runs": 2,
+   "wickets": 0,
+   "overs": 1,
+   "rr": 2,
+   "batting": [
+    {
+     "name": "Shermukhammad Shermatov",
+     "out": "batting",
+     "runs": 1,
+     "balls": 3,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 33.33
+    },
+    {
+     "name": "Ali Mumtaz",
+     "out": "batting",
+     "runs": 0,
+     "balls": 3,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Wiraphan Ngowhuad",
+     "overs": 1,
+     "maidens": 0,
+     "runs": 2,
+     "wickets": 0,
+     "econ": 2
+    }
+   ],
+   "fow": [],
+   "extras": {
+    "byes": 0,
+    "legByes": 0,
+    "noBalls": 0,
+    "penalty": 0,
+    "total": 1,
+    "wides": 1
+   },
+   "batting_team": true,
+   "id": 3433
   }
  ],
  "snap": {
