@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-23T15:09:08+05:30",
- "generated_ist": "23 Dec, 03:09 PM IST",
+ "generated": "2026-12-23T15:12:06+05:30",
+ "generated_ist": "23 Dec, 03:12 PM IST",
  "match": {
   "id": "167491",
   "label": "SYT vs ADS",
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798018739569",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Haris Rauf [3.0-0-30-0] is back into the attack",
+   "bat": "Tom Andrews",
+   "bowl": "Haris Rauf",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798018739569
+  },
   {
    "k": "t-1798018637503",
    "innings": 1,
@@ -180,6 +191,28 @@
    "ts": 1798013892646
   },
   {
+   "k": "ov-18",
+   "innings": 1,
+   "over": 18.99,
+   "txt": "Over 18 — 1 W 1 W 0 4",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 6,
+   "ts": 1798018716613
+  },
+  {
+   "k": "1-18.1",
+   "innings": 1,
+   "over": 18.1,
+   "txt": "Haris Rauf to Tom Andrews, no run",
+   "bat": "Tom Andrews",
+   "bowl": "Haris Rauf",
+   "tags": [],
+   "ts": 1798018791053
+  },
+  {
    "k": "ov-17",
    "innings": 1,
    "over": 17.99,
@@ -190,6 +223,28 @@
    "kind": "over",
    "runs": 10,
    "ts": 1798018362625
+  },
+  {
+   "k": "1-17.6",
+   "innings": 1,
+   "over": 17.6,
+   "txt": "Liam Scott to Lockie Ferguson, FOUR, to third man",
+   "bat": "Lockie Ferguson",
+   "bowl": "Liam Scott",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798018716611
+  },
+  {
+   "k": "1-17.5",
+   "innings": 1,
+   "over": 17.5,
+   "txt": "Liam Scott to Lockie Ferguson, no run, fuller length delivery outside off - driven straight to the fielder at mid-off",
+   "bat": "Lockie Ferguson",
+   "bowl": "Liam Scott",
+   "tags": [],
+   "ts": 1798018683863
   },
   {
    "k": "1-17.4",
@@ -603,10 +658,10 @@
   {
    "team": "Sydney Thunder",
    "short": "SYT",
-   "runs": 118,
+   "runs": 122,
    "wickets": 8,
-   "overs": 17.4,
-   "rr": 6.68,
+   "overs": 18.1,
+   "rr": 6.72,
    "batting": [
     {
      "name": "Cameron Bancroft",
@@ -684,10 +739,19 @@
      "name": "Tom Andrews",
      "out": "batting",
      "runs": 1,
-     "balls": 1,
+     "balls": 2,
      "fours": 0,
      "sixes": 0,
-     "sr": 100
+     "sr": 50
+    },
+    {
+     "name": "Lockie Ferguson",
+     "out": "batting",
+     "runs": 4,
+     "balls": 2,
+     "fours": 1,
+     "sixes": 0,
+     "sr": 200
     }
    ],
    "bowling": [
@@ -709,19 +773,19 @@
     },
     {
      "name": "Liam Scott",
-     "overs": 2.4,
+     "overs": 3,
      "maidens": 0,
-     "runs": 11,
+     "runs": 15,
      "wickets": 3,
-     "econ": 4.1
+     "econ": 5
     },
     {
      "name": "Haris Rauf",
-     "overs": 3,
+     "overs": 3.1,
      "maidens": 0,
      "runs": 30,
      "wickets": 0,
-     "econ": 10
+     "econ": 9.5
     },
     {
      "name": "Lloyd Pope",

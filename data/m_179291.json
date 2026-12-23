@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-23T15:09:07+05:30",
- "generated_ist": "23 Dec, 03:09 PM IST",
+ "generated": "2026-12-23T15:12:05+05:30",
+ "generated_ist": "23 Dec, 03:12 PM IST",
  "match": {
   "id": "179291",
   "label": "JHV vs MPMR",
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798018766451",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Rahul Choungad, right-arm medium, comes into the attack",
+   "bat": "Deepak Toppo",
+   "bowl": "Rahul Choungad",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798018766451
+  },
   {
    "k": "t-1798018510676",
    "innings": 1,
@@ -146,6 +157,16 @@
    "kind": "over",
    "runs": 13,
    "ts": 1798018692549
+  },
+  {
+   "k": "1-2.1",
+   "innings": 1,
+   "over": 2.1,
+   "txt": "Rahul Choungad to Deepak Toppo, 1 run",
+   "bat": "Deepak Toppo",
+   "bowl": "Rahul Choungad",
+   "tags": [],
+   "ts": 1798018792730
   },
   {
    "k": "ov-1",
@@ -293,10 +314,10 @@
   {
    "team": "Jharkhand Vanguard",
    "short": "JHV",
-   "runs": 18,
+   "runs": 10,
    "wickets": 1,
-   "overs": 2,
-   "rr": 9,
+   "overs": 1.3,
+   "rr": 6.67,
    "batting": [
     {
      "name": "Panchanand Kumar Singh",
@@ -310,20 +331,20 @@
     {
      "name": "Krishn Kumar Dubey",
      "out": "batting",
-     "runs": 9,
-     "balls": 5,
+     "runs": 8,
+     "balls": 4,
      "fours": 2,
      "sixes": 0,
-     "sr": 180
+     "sr": 200
     },
     {
      "name": "Deepak Toppo",
      "out": "batting",
-     "runs": 9,
-     "balls": 5,
+     "runs": 2,
+     "balls": 3,
      "fours": 0,
-     "sixes": 1,
-     "sr": 180
+     "sixes": 0,
+     "sr": 66.67
     }
    ],
    "bowling": [
@@ -337,11 +358,11 @@
     },
     {
      "name": "Rakshak Tyagi",
-     "overs": 1,
+     "overs": 0.3,
      "maidens": 0,
-     "runs": 13,
+     "runs": 5,
      "wickets": 0,
-     "econ": 13
+     "econ": 10
     }
    ],
    "fow": [
