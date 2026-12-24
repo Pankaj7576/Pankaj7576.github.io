@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-24T14:39:23+05:30",
- "generated_ist": "24 Dec, 02:39 PM IST",
+ "generated": "2026-12-24T14:42:13+05:30",
+ "generated_ist": "24 Dec, 02:42 PM IST",
  "match": {
   "id": "166081",
   "label": "DEL vs CG",
@@ -9,7 +9,7 @@
   "venue": "Gujarat College Ground",
   "city": "Ahmedabad",
   "state": "In Progress",
-  "status": "Chhattisgarh need 276 runs",
+  "status": "Chhattisgarh need 257 runs",
   "start": "9:00 AM",
   "day": "2026-12-24",
   "toss": {
@@ -37,48 +37,103 @@
  },
  "balls": [
   {
-   "k": "t-1798102208552",
+   "k": "t-1798103373678",
    "innings": 2,
    "over": 0.0,
-   "txt": "Rahul Pradhan, left handed bat, comes to the crease",
-   "bat": "Ajay Mandal",
-   "bowl": "Digvesh Singh Rathi",
+   "txt": "Navdeep Saini [3.0-0-7-0] is back into the attack",
+   "bat": "Rahul Pradhan",
+   "bowl": "Navdeep Saini",
    "tags": [],
    "kind": "text",
-   "ts": 1798102208552
+   "ts": 1798103373678
   },
   {
-   "k": "t-1798102201479",
+   "k": "ov-16",
    "innings": 2,
-   "over": 0.0,
-   "txt": "Digvesh Singh Rathi to Ajay Mandal, THATS OUT!! Run Out!!",
-   "bat": "Ajay Mandal",
-   "bowl": "Digvesh Singh Rathi",
+   "over": 16.99,
+   "txt": "Over 16 — 1 0 4 4 0 1",
+   "bat": "",
+   "bowl": "",
    "tags": [],
-   "kind": "text",
-   "ts": 1798102201479
+   "kind": "over",
+   "runs": 10,
+   "ts": 1798103384069
   },
   {
-   "k": "t-1798102157442",
+   "k": "ov-15",
    "innings": 2,
-   "over": 0.0,
-   "txt": "Ajay Jadav Mandal, left handed bat, comes to the crease",
-   "bat": "Ajay Mandal",
-   "bowl": "Digvesh Singh Rathi",
+   "over": 15.99,
+   "txt": "Over 15 — 0 0 4 0 4 1",
+   "bat": "",
+   "bowl": "",
    "tags": [],
-   "kind": "text",
-   "ts": 1798102157442
+   "kind": "over",
+   "runs": 9,
+   "ts": 1798103365426
   },
   {
-   "k": "t-1798102141966",
+   "k": "2-15.6",
    "innings": 2,
-   "over": 0.0,
-   "txt": "Digvesh Singh Rathi to Sanjeet Desai, THATS OUT!! Lbw!!",
-   "bat": "Sanjeet Desai",
-   "bowl": "Digvesh Singh Rathi",
+   "over": 15.6,
+   "txt": "Navdeep Saini to Ajay Mandal, 1 run",
+   "bat": "Ajay Jadav Mandal",
+   "bowl": "Navdeep Saini",
    "tags": [],
-   "kind": "text",
-   "ts": 1798102141966
+   "ts": 1798103384067
+  },
+  {
+   "k": "2-15.5",
+   "innings": 2,
+   "over": 15.5,
+   "txt": "Navdeep Saini to Ajay Mandal, no run",
+   "bat": "Ajay Jadav Mandal",
+   "bowl": "Navdeep Saini",
+   "tags": [],
+   "ts": 1798103381970
+  },
+  {
+   "k": "2-15.4",
+   "innings": 2,
+   "over": 15.4,
+   "txt": "Navdeep Saini to Ajay Mandal, FOUR",
+   "bat": "Ajay Jadav Mandal",
+   "bowl": "Navdeep Saini",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798103381636
+  },
+  {
+   "k": "2-15.3",
+   "innings": 2,
+   "over": 15.3,
+   "txt": "Navdeep Saini to Ajay Mandal, FOUR",
+   "bat": "Ajay Jadav Mandal",
+   "bowl": "Navdeep Saini",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798103380159
+  },
+  {
+   "k": "2-15.2",
+   "innings": 2,
+   "over": 15.2,
+   "txt": "Navdeep Saini to Ajay Mandal, no run",
+   "bat": "Ajay Jadav Mandal",
+   "bowl": "Navdeep Saini",
+   "tags": [],
+   "ts": 1798103378575
+  },
+  {
+   "k": "2-15.1",
+   "innings": 2,
+   "over": 15.1,
+   "txt": "Navdeep Saini to Rahul Pradhan, 1 run",
+   "bat": "Rahul Pradhan",
+   "bowl": "Navdeep Saini",
+   "tags": [],
+   "ts": 1798103378192
   },
   {
    "k": "ov-14",
@@ -91,6 +146,50 @@
    "kind": "over",
    "runs": 15,
    "ts": 1798103351611
+  },
+  {
+   "k": "2-14.6",
+   "innings": 2,
+   "over": 14.6,
+   "txt": "Digvesh Singh Rathi to Rahul Pradhan, 1 run",
+   "bat": "Rahul Pradhan",
+   "bowl": "Digvesh Singh Rathi",
+   "tags": [],
+   "ts": 1798103365424
+  },
+  {
+   "k": "2-14.5",
+   "innings": 2,
+   "over": 14.5,
+   "txt": "Digvesh Singh Rathi to Rahul Pradhan, FOUR",
+   "bat": "Rahul Pradhan",
+   "bowl": "Digvesh Singh Rathi",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798103363967
+  },
+  {
+   "k": "2-14.4",
+   "innings": 2,
+   "over": 14.4,
+   "txt": "Digvesh Singh Rathi to Rahul Pradhan, no run",
+   "bat": "Rahul Pradhan",
+   "bowl": "Digvesh Singh Rathi",
+   "tags": [],
+   "ts": 1798103362036
+  },
+  {
+   "k": "2-14.3",
+   "innings": 2,
+   "over": 14.3,
+   "txt": "Digvesh Singh Rathi to Rahul Pradhan, FOUR",
+   "bat": "Rahul Pradhan",
+   "bowl": "Digvesh Singh Rathi",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798103361660
   },
   {
    "k": "2-14.2",
@@ -191,18 +290,6 @@
    "ts": 1798103345704
   },
   {
-   "k": "ov-12",
-   "innings": 2,
-   "over": 12.99,
-   "txt": "Over 12 — 0 1 0 0 0 1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 2,
-   "ts": 1798102343789
-  },
-  {
    "k": "2-12.6",
    "innings": 2,
    "over": 12.6,
@@ -211,236 +298,6 @@
    "bowl": "Digvesh Singh Rathi",
    "tags": [],
    "ts": 1798103340236
-  },
-  {
-   "k": "2-12.5",
-   "innings": 2,
-   "over": 12.5,
-   "txt": "Digvesh Singh Rathi to Ajay Mandal, no run",
-   "bat": "Ajay Jadav Mandal",
-   "bowl": "Digvesh Singh Rathi",
-   "tags": [],
-   "ts": 1798103339856
-  },
-  {
-   "k": "2-12.4",
-   "innings": 2,
-   "over": 12.4,
-   "txt": "Digvesh Singh Rathi to Ajay Mandal, no run",
-   "bat": "Ajay Jadav Mandal",
-   "bowl": "Digvesh Singh Rathi",
-   "tags": [],
-   "ts": 1798103339471
-  },
-  {
-   "k": "2-12.3",
-   "innings": 2,
-   "over": 12.3,
-   "txt": "Digvesh Singh Rathi to Rahul Pradhan, 1 run",
-   "bat": "Rahul Pradhan",
-   "bowl": "Digvesh Singh Rathi",
-   "tags": [],
-   "ts": 1798103328331
-  },
-  {
-   "k": "2-12.2",
-   "innings": 2,
-   "over": 12.2,
-   "txt": "Digvesh Singh Rathi to Rahul Pradhan, no run",
-   "bat": "Rahul Pradhan",
-   "bowl": "Digvesh Singh Rathi",
-   "tags": [],
-   "ts": 1798103323166
-  },
-  {
-   "k": "2-12.1",
-   "innings": 2,
-   "over": 12.1,
-   "txt": "Digvesh Singh Rathi to Rahul Pradhan, no run",
-   "bat": "Rahul Pradhan",
-   "bowl": "Digvesh Singh Rathi",
-   "tags": [],
-   "ts": 1798103322782
-  },
-  {
-   "k": "ov-11",
-   "innings": 2,
-   "over": 11.99,
-   "txt": "Over 11 — 0 Wd W 0 W 1 0",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 2,
-   "ts": 1798102216596
-  },
-  {
-   "k": "2-11.6",
-   "innings": 2,
-   "over": 11.6,
-   "txt": "Priyansh Arya to Rahul Pradhan, 1 run",
-   "bat": "Rahul Pradhan",
-   "bowl": "Priyansh Arya",
-   "tags": [],
-   "ts": 1798102343787
-  },
-  {
-   "k": "2-11.5",
-   "innings": 2,
-   "over": 11.5,
-   "txt": "Priyansh Arya to Rahul Pradhan, no run",
-   "bat": "Rahul Pradhan",
-   "bowl": "Priyansh Arya",
-   "tags": [],
-   "ts": 1798102341968
-  },
-  {
-   "k": "2-11.4",
-   "innings": 2,
-   "over": 11.4,
-   "txt": "Priyansh Arya to Rahul Pradhan, no run",
-   "bat": "Rahul Pradhan",
-   "bowl": "Priyansh Arya",
-   "tags": [],
-   "ts": 1798102340670
-  },
-  {
-   "k": "2-11.3",
-   "innings": 2,
-   "over": 11.3,
-   "txt": "Priyansh Arya to Rahul Pradhan, no run",
-   "bat": "Rahul Pradhan",
-   "bowl": "Priyansh Arya",
-   "tags": [],
-   "ts": 1798102340329
-  },
-  {
-   "k": "2-11.2",
-   "innings": 2,
-   "over": 11.2,
-   "txt": "Priyansh Arya to Ajay Mandal, 1 run",
-   "bat": "Ajay Jadav Mandal",
-   "bowl": "Priyansh Arya",
-   "tags": [],
-   "ts": 1798102339285
-  },
-  {
-   "k": "2-11.1",
-   "innings": 2,
-   "over": 11.1,
-   "txt": "Priyansh Arya to Ajay Mandal, no run",
-   "bat": "Ajay Jadav Mandal",
-   "bowl": "Priyansh Arya",
-   "tags": [],
-   "ts": 1798102337735
-  },
-  {
-   "k": "ov-10",
-   "innings": 2,
-   "over": 10.99,
-   "txt": "Over 10 — 0 1 1 4 0 0",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 6,
-   "ts": 1798101697743
-  },
-  {
-   "k": "2-10.6",
-   "innings": 2,
-   "over": 10.6,
-   "txt": "Digvesh Singh Rathi to Rahul Pradhan, no run",
-   "bat": "Rahul Pradhan",
-   "bowl": "Digvesh Singh Rathi",
-   "tags": [],
-   "ts": 1798102216594
-  },
-  {
-   "k": "2-10.5",
-   "innings": 2,
-   "over": 10.5,
-   "txt": "Digvesh Singh Rathi to Ajay Mandal, 1 run",
-   "bat": "Ajay Jadav Mandal",
-   "bowl": "Digvesh Singh Rathi",
-   "tags": [],
-   "ts": 1798102215107
-  },
-  {
-   "k": "2-10.4",
-   "innings": 2,
-   "over": 10.4,
-   "txt": "Digvesh Singh Rathi to Ajay Mandal, out Vikalp Tiwari Run Out!! Vikalp Tiwari run out (Yash Dhull) 28(20) [4s-6]",
-   "bat": "Ajay Jadav Mandal",
-   "bowl": "Digvesh Singh Rathi",
-   "tags": [
-    "W"
-   ],
-   "ts": 1798102202174
-  },
-  {
-   "k": "2-10.3",
-   "innings": 2,
-   "over": 10.3,
-   "txt": "Digvesh Singh Rathi to Ajay Mandal, no run",
-   "bat": "Ajay Jadav Mandal",
-   "bowl": "Digvesh Singh Rathi",
-   "tags": [],
-   "ts": 1798102159540
-  },
-  {
-   "k": "2-10.2",
-   "innings": 2,
-   "over": 10.2,
-   "txt": "Digvesh Singh Rathi to Sanjeet Desai, out Lbw!! Sanjeet Desai lbw b Digvesh Singh Rathi 1(4)",
-   "bat": "Sanjeet Desai",
-   "bowl": "Digvesh Singh Rathi",
-   "tags": [
-    "W"
-   ],
-   "ts": 1798102142690
-  },
-  {
-   "k": "2-10.1",
-   "innings": 2,
-   "over": 10.1,
-   "txt": "Digvesh Singh Rathi to Sanjeet Desai, no run",
-   "bat": "Sanjeet Desai",
-   "bowl": "Digvesh Singh Rathi",
-   "tags": [],
-   "ts": 1798102134417
-  },
-  {
-   "k": "2-9.6",
-   "innings": 2,
-   "over": 9.6,
-   "txt": "Priyansh Arya to Vikalp Tiwari, no run",
-   "bat": "Vikalp Tiwari",
-   "bowl": "Priyansh Arya",
-   "tags": [],
-   "ts": 1798101697741
-  },
-  {
-   "k": "2-9.5",
-   "innings": 2,
-   "over": 9.5,
-   "txt": "Priyansh Arya to Vikalp Tiwari, no run",
-   "bat": "Vikalp Tiwari",
-   "bowl": "Priyansh Arya",
-   "tags": [],
-   "ts": 1798101692353
-  },
-  {
-   "k": "2-9.4",
-   "innings": 2,
-   "over": 9.4,
-   "txt": "Priyansh Arya to Vikalp Tiwari, FOUR",
-   "bat": "Vikalp Tiwari",
-   "bowl": "Priyansh Arya",
-   "tags": [
-    "4"
-   ],
-   "ts": 1798101691285
   }
  ],
  "posts": [],
@@ -681,10 +538,10 @@
   {
    "team": "Chhattisgarh",
    "short": "CG",
-   "runs": 96,
+   "runs": 115,
    "wickets": 4,
-   "overs": 14,
-   "rr": 6.86,
+   "overs": 16,
+   "rr": 7.19,
    "batting": [
     {
      "name": "Aayush Pandey",
@@ -725,30 +582,30 @@
     {
      "name": "Ajay Jadav Mandal",
      "out": "batting",
-     "runs": 2,
-     "balls": 8,
-     "fours": 0,
+     "runs": 11,
+     "balls": 13,
+     "fours": 2,
      "sixes": 0,
-     "sr": 25
+     "sr": 84.62
     },
     {
      "name": "Rahul Pradhan",
      "out": "batting",
-     "runs": 17,
-     "balls": 14,
-     "fours": 2,
+     "runs": 27,
+     "balls": 21,
+     "fours": 4,
      "sixes": 1,
-     "sr": 121.43
+     "sr": 128.57
     }
    ],
    "bowling": [
     {
      "name": "Navdeep Saini",
-     "overs": 3,
+     "overs": 4,
      "maidens": 0,
-     "runs": 7,
+     "runs": 17,
      "wickets": 0,
-     "econ": 2.3
+     "econ": 4.2
     },
     {
      "name": "Dev Lakra",
@@ -776,11 +633,11 @@
     },
     {
      "name": "Digvesh Singh Rathi",
-     "overs": 3,
+     "overs": 4,
      "maidens": 0,
-     "runs": 7,
+     "runs": 16,
      "wickets": 2,
-     "econ": 2.3
+     "econ": 4
     },
     {
      "name": "Priyansh Arya",
