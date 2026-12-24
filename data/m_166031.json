@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-24T14:33:13+05:30",
- "generated_ist": "24 Dec, 02:33 PM IST",
+ "generated": "2026-12-24T14:36:14+05:30",
+ "generated_ist": "24 Dec, 02:36 PM IST",
  "match": {
   "id": "166031",
   "label": "TN vs RLYS",
@@ -9,7 +9,7 @@
   "venue": "Sanosara Cricket Ground B",
   "city": "Rajkot",
   "state": "In Progress",
-  "status": "Railways need 201 runs",
+  "status": "Railways need 200 runs",
   "start": "9:00 AM",
   "day": "2026-12-24",
   "toss": {
@@ -37,6 +37,39 @@
  },
  "balls": [
   {
+   "k": "t-1798103096404",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Harshal Jadhav, right handed bat, comes to the crease",
+   "bat": "Harshal Jadhav",
+   "bowl": "Jhathavedh Subramanyan",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798103096404
+  },
+  {
+   "k": "t-1798103082407",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Jhathavedh Subramanyan to Kush Marathe, THATS OUT!! Bowled!!",
+   "bat": "Kush Marathe",
+   "bowl": "Jhathavedh Subramanyan",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798103082407
+  },
+  {
+   "k": "t-1798103078923",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Jhathavedh Subramanyan, right-arm leg break, comes into the attack",
+   "bat": "Kush Marathe",
+   "bowl": "Jhathavedh Subramanyan",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798103078923
+  },
+  {
    "k": "ov-17",
    "innings": 2,
    "over": 17.99,
@@ -47,6 +80,38 @@
    "kind": "over",
    "runs": 3,
    "ts": 1798102843523
+  },
+  {
+   "k": "2-17.3",
+   "innings": 2,
+   "over": 17.3,
+   "txt": "Jhathavedh Subramanyan to Harshal Jadhav, 1 run",
+   "bat": "Harshal Jadhav",
+   "bowl": "Jhathavedh Subramanyan",
+   "tags": [],
+   "ts": 1798103100235
+  },
+  {
+   "k": "2-17.2",
+   "innings": 2,
+   "over": 17.2,
+   "txt": "Jhathavedh Subramanyan to Harshal Jadhav, no run",
+   "bat": "Harshal Jadhav",
+   "bowl": "Jhathavedh Subramanyan",
+   "tags": [],
+   "ts": 1798103098645
+  },
+  {
+   "k": "2-17.1",
+   "innings": 2,
+   "over": 17.1,
+   "txt": "Jhathavedh Subramanyan to Kush Marathe, out Bowled!! Kush Marathe b Jhathavedh Subramanyan 21(32) [4s-1 6s-1]",
+   "bat": "Kush Marathe",
+   "bowl": "Jhathavedh Subramanyan",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798103083144
   },
   {
    "k": "ov-16",
