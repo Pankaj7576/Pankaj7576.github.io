@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-24T14:03:42+05:30",
- "generated_ist": "24 Dec, 02:03 PM IST",
+ "generated": "2026-12-24T14:06:30+05:30",
+ "generated_ist": "24 Dec, 02:06 PM IST",
  "match": {
   "id": "167501",
   "label": "HBH vs MLR",
@@ -37,6 +37,17 @@
  },
  "balls": [
   {
+   "k": "t-1798101163053",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Callum Stow, comes into the attack",
+   "bat": "Beau Webster",
+   "bowl": "Callum Stow",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798101163053
+  },
+  {
    "k": "t-1798100649018",
    "innings": 1,
    "over": 0.0,
@@ -59,26 +70,26 @@
    "ts": 1798100439404
   },
   {
-   "k": "t-1798100395716",
+   "k": "ov-4",
    "innings": 1,
-   "over": 0.0,
-   "txt": "Tom Rogers to Will Prestwidge, THATS OUT!! Caught!!",
-   "bat": "Will Prestwidge",
-   "bowl": "Tom Rogers",
+   "over": 4.99,
+   "txt": "Over 4 — 4 0 4 1 1 0",
+   "bat": "",
+   "bowl": "",
    "tags": [],
-   "kind": "text",
-   "ts": 1798100395716
+   "kind": "over",
+   "runs": 10,
+   "ts": 1798101111293
   },
   {
-   "k": "t-1798100321448",
+   "k": "1-4.1",
    "innings": 1,
-   "over": 0.0,
-   "txt": "Thomas Stewart Rogers, right-arm fast medium, comes into the attack",
-   "bat": "Will Prestwidge",
-   "bowl": "Tom Rogers",
+   "over": 4.1,
+   "txt": "Callum Stow to Beau Webster, 1 run, fuller length delivery on off, Webster swings it down the ground to long-off",
+   "bat": "Beau Webster",
+   "bowl": "Callum Stow",
    "tags": [],
-   "kind": "text",
-   "ts": 1798100321448
+   "ts": 1798101188739
   },
   {
    "k": "ov-3",
@@ -91,6 +102,16 @@
    "kind": "over",
    "runs": 10,
    "ts": 1798100842758
+  },
+  {
+   "k": "1-3.6",
+   "innings": 1,
+   "over": 3.6,
+   "txt": "Tom Rogers to Shai Hope, no run, well bowled, the slow yorker right on middle, Hope digs it out back to the bowler",
+   "bat": "Shai Hope",
+   "bowl": "Thomas Stewart Rogers",
+   "tags": [],
+   "ts": 1798101111291
   },
   {
    "k": "1-3.5",
@@ -116,7 +137,7 @@
    "k": "1-3.3",
    "innings": 1,
    "over": 3.3,
-   "txt": "Tom Rogers to Shai Hope, FOUR, to deep extra cover",
+   "txt": "Tom Rogers to Shai Hope, FOUR, that is a lovely shot, slower and fuller, right in the slot. Hope frees his arm and drives it inside out to deep extra cover. The fielder got some hand to it, but that was timed to perfection!",
    "bat": "Shai Hope",
    "bowl": "Thomas Stewart Rogers",
    "tags": [
@@ -223,18 +244,6 @@
    "ts": 1798100663630
   },
   {
-   "k": "ov-1",
-   "innings": 1,
-   "over": 1.99,
-   "txt": "Over 1 — 6 1 2 1 0 0",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 10,
-   "ts": 1798100278152
-  },
-  {
    "k": "1-1.6",
    "innings": 1,
    "over": 1.6,
@@ -275,68 +284,6 @@
    "bowl": "Thomas Stewart Rogers",
    "tags": [],
    "ts": 1798100481458
-  },
-  {
-   "k": "1-1.2",
-   "innings": 1,
-   "over": 1.2,
-   "txt": "Tom Rogers to Will Prestwidge, out Caught by Matt Hennig!! There's the first strike, the slower off-cutter from Rogers. Prestwidge closed the bat-face early as he looked to play it through the leg side, but gets a leading edge that lobs towards mid-on and Hennig takes a comfortable catch. Will Prestwidge c Matt Hennig b Tom Rogers 3(4)",
-   "bat": "Will Prestwidge",
-   "bowl": "Thomas Stewart Rogers",
-   "tags": [
-    "W"
-   ],
-   "ts": 1798100396675
-  },
-  {
-   "k": "1-1.1",
-   "innings": 1,
-   "over": 1.1,
-   "txt": "Tom Rogers to Will Prestwidge, no run, fuller length delivery on off, Prestwidge digs it out towards covers",
-   "bat": "Will Prestwidge",
-   "bowl": "Thomas Stewart Rogers",
-   "tags": [],
-   "ts": 1798100347959
-  },
-  {
-   "k": "1-0.6",
-   "innings": 1,
-   "over": 0.6,
-   "txt": "Ben Manenti to Shai Hope, no run, full and drifting away, Hope slices it to short third",
-   "bat": "Shai Hope",
-   "bowl": "Ben Manenti",
-   "tags": [],
-   "ts": 1798100278150
-  },
-  {
-   "k": "1-0.5",
-   "innings": 1,
-   "over": 0.5,
-   "txt": "Ben Manenti to Shai Hope, no run, quicker and flatter outside off, curves away a bit, Hope plays it to point",
-   "bat": "Shai Hope",
-   "bowl": "Ben Manenti",
-   "tags": [],
-   "ts": 1798100259890
-  },
-  {
-   "k": "1-0.4",
-   "innings": 1,
-   "over": 0.4,
-   "txt": "Ben Manenti to Will Prestwidge, 1 run, full and drifting in, Prestwidge drives it to deep extra cover",
-   "bat": "Will Prestwidge",
-   "bowl": "Ben Manenti",
-   "tags": [],
-   "ts": 1798100235453
-  },
-  {
-   "k": "1-0.3",
-   "innings": 1,
-   "over": 0.3,
-   "txt": "Ben Manenti to Will Prestwidge, 2 runs, fired in full from round the wicket, Prestwidge drives it in the gap to deep mid-wicket and they come back for an easy couple",
-   "bat": "Will Prestwidge",
-   "bowl": "Ben Manenti",
-   "tags": [],
-   "ts": 1798100212587
   }
  ],
  "posts": [],
@@ -344,10 +291,10 @@
   {
    "team": "Hobart Hurricanes",
    "short": "HBH",
-   "runs": 35,
+   "runs": 36,
    "wickets": 1,
-   "overs": 4,
-   "rr": 8.75,
+   "overs": 4.1,
+   "rr": 8.64,
    "batting": [
     {
      "name": "Shai Hope",
@@ -370,11 +317,11 @@
     {
      "name": "Beau Webster",
      "out": "batting",
-     "runs": 15,
-     "balls": 9,
+     "runs": 16,
+     "balls": 10,
      "fours": 3,
      "sixes": 0,
-     "sr": 166.67
+     "sr": 160
     }
    ],
    "bowling": [
@@ -401,6 +348,14 @@
      "runs": 10,
      "wickets": 0,
      "econ": 10
+    },
+    {
+     "name": "Callum Stow",
+     "overs": 0.1,
+     "maidens": 0,
+     "runs": 1,
+     "wickets": 0,
+     "econ": 6
     }
    ],
    "fow": [

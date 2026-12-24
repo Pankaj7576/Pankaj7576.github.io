@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-24T14:03:20+05:30",
- "generated_ist": "24 Dec, 02:03 PM IST",
+ "generated": "2026-12-24T14:06:17+05:30",
+ "generated_ist": "24 Dec, 02:06 PM IST",
  "match": {
   "id": "166051",
   "label": "SER vs HAR",
@@ -91,6 +91,36 @@
    "kind": "over",
    "runs": 2,
    "ts": 1798101010186
+  },
+  {
+   "k": "2-8.3",
+   "innings": 2,
+   "over": 8.3,
+   "txt": "S Pandey to Nishant Sindhu, no run",
+   "bat": "Nishant Sindhu",
+   "bowl": "Sachidanand Pandey",
+   "tags": [],
+   "ts": 1798101125967
+  },
+  {
+   "k": "2-8.2",
+   "innings": 2,
+   "over": 8.2,
+   "txt": "S Pandey to Nishant Sindhu, no run",
+   "bat": "Nishant Sindhu",
+   "bowl": "Sachidanand Pandey",
+   "tags": [],
+   "ts": 1798101125554
+  },
+  {
+   "k": "2-8.1",
+   "innings": 2,
+   "over": 8.1,
+   "txt": "S Pandey to Nishant Sindhu, no run",
+   "bat": "Nishant Sindhu",
+   "bowl": "Sachidanand Pandey",
+   "tags": [],
+   "ts": 1798101076118
   },
   {
    "k": "ov-7",
@@ -526,8 +556,8 @@
    "short": "HAR",
    "runs": 47,
    "wickets": 2,
-   "overs": 8,
-   "rr": 5.88,
+   "overs": 8.1,
+   "rr": 5.76,
    "batting": [
     {
      "name": "Lakshya Dalal",
@@ -560,20 +590,20 @@
      "name": "Nishant Sindhu",
      "out": "batting",
      "runs": 1,
-     "balls": 2,
+     "balls": 3,
      "fours": 0,
      "sixes": 0,
-     "sr": 50
+     "sr": 33.33
     }
    ],
    "bowling": [
     {
      "name": "Sachidanand Pandey",
-     "overs": 4,
+     "overs": 4.1,
      "maidens": 1,
      "runs": 18,
      "wickets": 0,
-     "econ": 4.5
+     "econ": 4.3
     },
     {
      "name": "Gaurav Sharma",
