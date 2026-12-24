@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-24T18:03:06+05:30",
- "generated_ist": "24 Dec, 06:03 PM IST",
+ "generated": "2026-12-24T18:06:09+05:30",
+ "generated_ist": "24 Dec, 06:06 PM IST",
  "match": {
   "id": "179330",
   "label": "HHNE vs PGF",
@@ -1073,6 +1073,94 @@
    },
    "batting_team": false,
    "id": 3893
+  },
+  {
+   "team": "Punjab Golden Fighters",
+   "short": "PGF",
+   "runs": 13,
+   "wickets": 2,
+   "overs": 2,
+   "rr": 6.5,
+   "batting": [
+    {
+     "name": "Abdur Rehman",
+     "out": "c Anuj Chhetri b Ayan Khan",
+     "runs": 0,
+     "balls": 1,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 0
+    },
+    {
+     "name": "Sandeep Singh",
+     "out": "batting",
+     "runs": 1,
+     "balls": 1,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 100
+    },
+    {
+     "name": "Ravinder Kumar",
+     "out": "lbw b Ayan Khan",
+     "runs": 6,
+     "balls": 5,
+     "fours": 0,
+     "sixes": 1,
+     "sr": 120
+    },
+    {
+     "name": "Sahil Sharma",
+     "out": "batting",
+     "runs": 6,
+     "balls": 5,
+     "fours": 1,
+     "sixes": 0,
+     "sr": 120
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Ayan Khan",
+     "overs": 1,
+     "maidens": 0,
+     "runs": 6,
+     "wickets": 2,
+     "econ": 6
+    },
+    {
+     "name": "Omprakash Mahanta",
+     "overs": 1,
+     "maidens": 0,
+     "runs": 7,
+     "wickets": 0,
+     "econ": 7
+    }
+   ],
+   "fow": [
+    {
+     "name": "Abdur Rehman",
+     "over": 0.1,
+     "runs": 0,
+     "n": 1
+    },
+    {
+     "name": "Ravinder Kumar",
+     "over": 0.6,
+     "runs": 6,
+     "n": 2
+    }
+   ],
+   "extras": {
+    "byes": 0,
+    "legByes": 0,
+    "noBalls": 0,
+    "penalty": 0,
+    "total": 0,
+    "wides": 0
+   },
+   "batting_team": true,
+   "id": 3923
   }
  ],
  "snap": {
