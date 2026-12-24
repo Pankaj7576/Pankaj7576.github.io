@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-24T20:24:15+05:30",
- "generated_ist": "24 Dec, 08:24 PM IST",
+ "generated": "2026-12-24T20:27:06+05:30",
+ "generated_ist": "24 Dec, 08:27 PM IST",
  "match": {
   "id": "179333",
   "label": "JHV vs CSL",
@@ -9,7 +9,7 @@
   "venue": "Acharya Stadium",
   "city": "Bengaluru",
   "state": "In Progress",
-  "status": "Coral Strikers Lakshadweep need 59 runs in 30 balls",
+  "status": "Coral Strikers Lakshadweep need 57 runs in 26 balls",
   "start": "7:00 PM",
   "day": "2026-12-24",
   "toss": {
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798123997068",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Rahul Nath Sahi, right-arm medium, comes into the attack",
+   "bat": "Sayyid Afzal",
+   "bowl": "Rahul Nath Sahi",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798123997068
+  },
   {
    "k": "t-1798123908372",
    "innings": 2,
@@ -146,6 +157,46 @@
    "kind": "over",
    "runs": 9,
    "ts": 1798123920733
+  },
+  {
+   "k": "2-4.4",
+   "innings": 2,
+   "over": 4.4,
+   "txt": "Rahul Nath Sahi to Sayyid Afzal, 2 runs",
+   "bat": "Sayyid Afzal",
+   "bowl": "Rahul Nath Sahi",
+   "tags": [],
+   "ts": 1798124081012
+  },
+  {
+   "k": "2-4.3",
+   "innings": 2,
+   "over": 4.3,
+   "txt": "Rahul Nath Sahi to Sayyid Afzal, no run",
+   "bat": "Sayyid Afzal",
+   "bowl": "Rahul Nath Sahi",
+   "tags": [],
+   "ts": 1798124046225
+  },
+  {
+   "k": "2-4.2",
+   "innings": 2,
+   "over": 4.2,
+   "txt": "Rahul Nath Sahi to Sayyid Afzal, no run",
+   "bat": "Sayyid Afzal",
+   "bowl": "Rahul Nath Sahi",
+   "tags": [],
+   "ts": 1798124045541
+  },
+  {
+   "k": "2-4.1",
+   "innings": 2,
+   "over": 4.1,
+   "txt": "Rahul Nath Sahi to Sayyid Afzal, no run",
+   "bat": "Sayyid Afzal",
+   "bowl": "Rahul Nath Sahi",
+   "tags": [],
+   "ts": 1798123999608
   },
   {
    "k": "ov-3",
@@ -582,8 +633,8 @@
    "short": "CSL",
    "runs": 18,
    "wickets": 6,
-   "overs": 4.1,
-   "rr": 4.32,
+   "overs": 4,
+   "rr": 4.5,
    "batting": [
     {
      "name": "Mohammad Athab",
@@ -652,10 +703,10 @@
      "name": "Sayyid Afzal",
      "out": "batting",
      "runs": 1,
-     "balls": 2,
+     "balls": 1,
      "fours": 0,
      "sixes": 0,
-     "sr": 50
+     "sr": 100
     }
    ],
    "bowling": [
@@ -674,14 +725,6 @@
      "runs": 10,
      "wickets": 4,
      "econ": 5
-    },
-    {
-     "name": "Rahul Nath Sahi",
-     "overs": 0.1,
-     "maidens": 0,
-     "runs": 0,
-     "wickets": 0,
-     "econ": 0
     }
    ],
    "fow": [

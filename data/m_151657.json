@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-24T20:24:13+05:30",
- "generated_ist": "24 Dec, 08:24 PM IST",
+ "generated": "2026-12-24T20:27:05+05:30",
+ "generated_ist": "24 Dec, 08:27 PM IST",
  "match": {
   "id": "151657",
   "label": "IND vs SL",
@@ -36,6 +36,28 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798124164317",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Dushmantha Chameera [3.0-1-29-2] is back into the attack",
+   "bat": "Ishan Kishan",
+   "bowl": "Dushmantha Chameera",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798124164317
+  },
+  {
+   "k": "t-1798124026628",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Oh, the physio is out with the magic spray for Naman, who seems to have taken a blow around the groin area.",
+   "bat": "IND",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798124026628
+  },
   {
    "k": "t-1798123893703",
    "innings": 1,
@@ -92,6 +114,40 @@
    "ts": 1798123482232
   },
   {
+   "k": "ov-16",
+   "innings": 1,
+   "over": 16.99,
+   "txt": "Over 16 — W 6 L1 1 6 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 14,
+   "ts": 1798124112194
+  },
+  {
+   "k": "1-16.2",
+   "innings": 1,
+   "over": 16.2,
+   "txt": "Dushmantha Chameera to Ishan Kishan, 1 run, to cover",
+   "bat": "Ishan Kishan",
+   "bowl": "Dushmantha Chameera",
+   "tags": [],
+   "ts": 1798124217747
+  },
+  {
+   "k": "1-16.1",
+   "innings": 1,
+   "over": 16.1,
+   "txt": "Dushmantha Chameera to Ishan Kishan, FOUR, that's right in the arc, and with long-off inside the circle, Kishan is well set to launch it over the fielder for a boundary",
+   "bat": "Ishan Kishan",
+   "bowl": "Dushmantha Chameera",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798124176775
+  },
+  {
    "k": "ov-15",
    "innings": 1,
    "over": 15.99,
@@ -102,6 +158,38 @@
    "kind": "over",
    "runs": 18,
    "ts": 1798123642804
+  },
+  {
+   "k": "1-15.6",
+   "innings": 1,
+   "over": 15.6,
+   "txt": "Eshan Malinga to Naman Dhir, no run, 140.4kph, back of a length around off, Naman Dhir punches it neatly to cover and doesn't want a single",
+   "bat": "Naman Dhir",
+   "bowl": "Eshan Malinga",
+   "tags": [],
+   "ts": 1798124112192
+  },
+  {
+   "k": "1-15.5",
+   "innings": 1,
+   "over": 15.5,
+   "txt": "Eshan Malinga to Naman Dhir, SIX, to deep square leg",
+   "bat": "Naman Dhir",
+   "bowl": "Eshan Malinga",
+   "tags": [
+    "6"
+   ],
+   "ts": 1798124064054
+  },
+  {
+   "k": "1-15.4",
+   "innings": 1,
+   "over": 15.4,
+   "txt": "Eshan Malinga to Ishan Kishan, 1 run, to deep backward point",
+   "bat": "Ishan Kishan",
+   "bowl": "Eshan Malinga",
+   "tags": [],
+   "ts": 1798124027626
   },
   {
    "k": "1-15.3",
@@ -355,10 +443,10 @@
   {
    "team": "India",
    "short": "IND",
-   "runs": 147,
+   "runs": 154,
    "wickets": 5,
-   "overs": 15.3,
-   "rr": 9.48,
+   "overs": 15.5,
+   "rr": 9.73,
    "batting": [
     {
      "name": "Vaibhav Sooryavanshi",
@@ -381,11 +469,11 @@
     {
      "name": "Ishan Kishan",
      "out": "batting",
-     "runs": 53,
-     "balls": 37,
+     "runs": 54,
+     "balls": 38,
      "fours": 5,
      "sixes": 1,
-     "sr": 143.24
+     "sr": 142.11
     },
     {
      "name": "Shreyas Iyer",
@@ -417,11 +505,11 @@
     {
      "name": "Naman Dhir",
      "out": "batting",
-     "runs": 6,
-     "balls": 2,
+     "runs": 12,
+     "balls": 3,
      "fours": 0,
-     "sixes": 1,
-     "sr": 300
+     "sixes": 2,
+     "sr": 400
     }
    ],
    "bowling": [
@@ -451,11 +539,11 @@
     },
     {
      "name": "Eshan Malinga",
-     "overs": 2.3,
+     "overs": 2.5,
      "maidens": 0,
-     "runs": 18,
+     "runs": 25,
      "wickets": 1,
-     "econ": 7.2
+     "econ": 8.8
     },
     {
      "name": "Vijayakanth Viyaskanth",
