@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-24T14:51:13+05:30",
- "generated_ist": "24 Dec, 02:51 PM IST",
+ "generated": "2026-12-24T14:54:13+05:30",
+ "generated_ist": "24 Dec, 02:54 PM IST",
  "match": {
   "id": "166051",
   "label": "SER vs HAR",
@@ -9,7 +9,7 @@
   "venue": "KSCA Cricket (2) Ground",
   "city": "Alur",
   "state": "In Progress",
-  "status": "Haryana need 281 runs",
+  "status": "Haryana need 267 runs",
   "start": "9:00 AM",
   "day": "2026-12-24",
   "toss": {
@@ -37,6 +37,28 @@
  },
  "balls": [
   {
+   "k": "t-1798104015672",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Rahul Tewatia, left handed bat, comes to the crease",
+   "bat": "Rahul Tewatia",
+   "bowl": "Arjun Sharma",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798104015672
+  },
+  {
+   "k": "t-1798104006415",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Arjun Sharma to Kanishk Chouhan, THATS OUT!! Caught!!",
+   "bat": "Kanishk Chouhan",
+   "bowl": "Arjun Sharma",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798104006415
+  },
+  {
    "k": "t-1798103850240",
    "innings": 2,
    "over": 0.0,
@@ -48,15 +70,92 @@
    "ts": 1798103850240
   },
   {
-   "k": "t-1798102984752",
+   "k": "ov-19",
    "innings": 2,
-   "over": 0.0,
-   "txt": "Kanishk Chouhan, right handed bat, comes to the crease",
+   "over": 19.99,
+   "txt": "Over 19 — 1 0 0 W 0 4",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 5,
+   "ts": 1798104171907
+  },
+  {
+   "k": "ov-18",
+   "innings": 2,
+   "over": 18.99,
+   "txt": "Over 18 — 0 1 2 0 0 6",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 9,
+   "ts": 1798103976129
+  },
+  {
+   "k": "2-18.6",
+   "innings": 2,
+   "over": 18.6,
+   "txt": "Arjun Sharma to Rahul Tewatia, FOUR",
+   "bat": "Rahul Tewatia",
+   "bowl": "Arjun Sharma",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798104171905
+  },
+  {
+   "k": "2-18.5",
+   "innings": 2,
+   "over": 18.5,
+   "txt": "Arjun Sharma to Rahul Tewatia, no run",
+   "bat": "Rahul Tewatia",
+   "bowl": "Arjun Sharma",
+   "tags": [],
+   "ts": 1798104016793
+  },
+  {
+   "k": "2-18.4",
+   "innings": 2,
+   "over": 18.4,
+   "txt": "Arjun Sharma to Kanishk Chouhan, out Caught by Rohilla!! Kanishk Chouhan c Rohilla b Arjun Sharma 17(17) [6s-2]",
+   "bat": "Kanishk Chouhan",
+   "bowl": "Arjun Sharma",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798104007407
+  },
+  {
+   "k": "2-18.3",
+   "innings": 2,
+   "over": 18.3,
+   "txt": "Arjun Sharma to Kanishk Chouhan, no run",
+   "bat": "Kanishk Chouhan",
+   "bowl": "Arjun Sharma",
+   "tags": [],
+   "ts": 1798103986945
+  },
+  {
+   "k": "2-18.2",
+   "innings": 2,
+   "over": 18.2,
+   "txt": "Arjun Sharma to Kanishk Chouhan, no run",
+   "bat": "Kanishk Chouhan",
+   "bowl": "Arjun Sharma",
+   "tags": [],
+   "ts": 1798103986631
+  },
+  {
+   "k": "2-18.1",
+   "innings": 2,
+   "over": 18.1,
+   "txt": "Arjun Sharma to Lakshya Dalal, 1 run",
    "bat": "Lakshya Dalal",
    "bowl": "Arjun Sharma",
    "tags": [],
-   "kind": "text",
-   "ts": 1798102984752
+   "ts": 1798103986283
   },
   {
    "k": "ov-17",
@@ -69,6 +168,68 @@
    "kind": "over",
    "runs": 2,
    "ts": 1798103599849
+  },
+  {
+   "k": "2-17.6",
+   "innings": 2,
+   "over": 17.6,
+   "txt": "Shukla to Kanishk Chouhan, SIX",
+   "bat": "Kanishk Chouhan",
+   "bowl": "Amit Shukla",
+   "tags": [
+    "6"
+   ],
+   "ts": 1798103976127
+  },
+  {
+   "k": "2-17.5",
+   "innings": 2,
+   "over": 17.5,
+   "txt": "Shukla to Kanishk Chouhan, no run",
+   "bat": "Kanishk Chouhan",
+   "bowl": "Amit Shukla",
+   "tags": [],
+   "ts": 1798103974110
+  },
+  {
+   "k": "2-17.4",
+   "innings": 2,
+   "over": 17.4,
+   "txt": "Shukla to Kanishk Chouhan, no run",
+   "bat": "Kanishk Chouhan",
+   "bowl": "Amit Shukla",
+   "tags": [],
+   "ts": 1798103972909
+  },
+  {
+   "k": "2-17.3",
+   "innings": 2,
+   "over": 17.3,
+   "txt": "Shukla to Kanishk Chouhan, 2 runs",
+   "bat": "Kanishk Chouhan",
+   "bowl": "Amit Shukla",
+   "tags": [],
+   "ts": 1798103972552
+  },
+  {
+   "k": "2-17.2",
+   "innings": 2,
+   "over": 17.2,
+   "txt": "Shukla to Lakshya Dalal, 1 run",
+   "bat": "Lakshya Dalal",
+   "bowl": "Amit Shukla",
+   "tags": [],
+   "ts": 1798103971075
+  },
+  {
+   "k": "2-17.1",
+   "innings": 2,
+   "over": 17.1,
+   "txt": "Shukla to Lakshya Dalal, no run",
+   "bat": "Lakshya Dalal",
+   "bowl": "Amit Shukla",
+   "tags": [],
+   "ts": 1798103969294
   },
   {
    "k": "ov-16",
@@ -143,18 +304,6 @@
    "ts": 1798103596565
   },
   {
-   "k": "ov-15",
-   "innings": 2,
-   "over": 15.99,
-   "txt": "Over 15 — 1 1 0 1 0 0",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 3,
-   "ts": 1798103259276
-  },
-  {
    "k": "2-15.6",
    "innings": 2,
    "over": 15.6,
@@ -173,134 +322,6 @@
    "bowl": "Gaurav Sharma",
    "tags": [],
    "ts": 1798103456848
-  },
-  {
-   "k": "2-15.4",
-   "innings": 2,
-   "over": 15.4,
-   "txt": "Gaurav Sharma to Kanishk Chouhan, 1 run",
-   "bat": "Kanishk Chouhan",
-   "bowl": "Gaurav Sharma",
-   "tags": [],
-   "ts": 1798103267297
-  },
-  {
-   "k": "2-15.3",
-   "innings": 2,
-   "over": 15.3,
-   "txt": "Gaurav Sharma to Kanishk Chouhan, SIX",
-   "bat": "Kanishk Chouhan",
-   "bowl": "Gaurav Sharma",
-   "tags": [
-    "6"
-   ],
-   "ts": 1798103265697
-  },
-  {
-   "k": "2-15.2",
-   "innings": 2,
-   "over": 15.2,
-   "txt": "Gaurav Sharma to Lakshya Dalal, 1 run",
-   "bat": "Lakshya Dalal",
-   "bowl": "Gaurav Sharma",
-   "tags": [],
-   "ts": 1798103264159
-  },
-  {
-   "k": "2-15.1",
-   "innings": 2,
-   "over": 15.1,
-   "txt": "Gaurav Sharma to Lakshya Dalal, FOUR",
-   "bat": "Lakshya Dalal",
-   "bowl": "Gaurav Sharma",
-   "tags": [
-    "4"
-   ],
-   "ts": 1798103262374
-  },
-  {
-   "k": "ov-14",
-   "innings": 2,
-   "over": 14.99,
-   "txt": "Over 14 — 0 0 1 W 0 W",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 1,
-   "ts": 1798102979635
-  },
-  {
-   "k": "2-14.6",
-   "innings": 2,
-   "over": 14.6,
-   "txt": "Arjun Sharma to Kanishk Chouhan, no run",
-   "bat": "Kanishk Chouhan",
-   "bowl": "Arjun Sharma",
-   "tags": [],
-   "ts": 1798103259274
-  },
-  {
-   "k": "2-14.5",
-   "innings": 2,
-   "over": 14.5,
-   "txt": "Arjun Sharma to Kanishk Chouhan, no run",
-   "bat": "Kanishk Chouhan",
-   "bowl": "Arjun Sharma",
-   "tags": [],
-   "ts": 1798103258986
-  },
-  {
-   "k": "2-14.4",
-   "innings": 2,
-   "over": 14.4,
-   "txt": "Arjun Sharma to Lakshya Dalal, 1 run",
-   "bat": "Lakshya Dalal",
-   "bowl": "Arjun Sharma",
-   "tags": [],
-   "ts": 1798103258601
-  },
-  {
-   "k": "2-14.3",
-   "innings": 2,
-   "over": 14.3,
-   "txt": "Arjun Sharma to Lakshya Dalal, no run",
-   "bat": "Lakshya Dalal",
-   "bowl": "Arjun Sharma",
-   "tags": [],
-   "ts": 1798103257111
-  },
-  {
-   "k": "2-14.2",
-   "innings": 2,
-   "over": 14.2,
-   "txt": "Arjun Sharma to Kanishk Chouhan, 1 run",
-   "bat": "Kanishk Chouhan",
-   "bowl": "Arjun Sharma",
-   "tags": [],
-   "ts": 1798102995044
-  },
-  {
-   "k": "2-14.1",
-   "innings": 2,
-   "over": 14.1,
-   "txt": "Arjun Sharma to Lakshya Dalal, 1 run",
-   "bat": "Lakshya Dalal",
-   "bowl": "Arjun Sharma",
-   "tags": [],
-   "ts": 1798102993941
-  },
-  {
-   "k": "2-13.6",
-   "innings": 2,
-   "over": 13.6,
-   "txt": "Gaurav Sharma to Parth Vats, out Caught by S Pandey!! Parth Vats c S Pandey b Gaurav Sharma 0(2)",
-   "bat": "Parth Vats",
-   "bowl": "Gaurav Sharma",
-   "tags": [
-    "W"
-   ],
-   "ts": 1798102979633
   }
  ],
  "posts": [],
@@ -534,19 +555,19 @@
   {
    "team": "Haryana",
    "short": "HAR",
-   "runs": 87,
-   "wickets": 5,
-   "overs": 17,
-   "rr": 5.12,
+   "runs": 101,
+   "wickets": 6,
+   "overs": 19,
+   "rr": 5.32,
    "batting": [
     {
      "name": "Lakshya Dalal",
      "out": "batting",
-     "runs": 40,
-     "balls": 47,
+     "runs": 42,
+     "balls": 50,
      "fours": 6,
      "sixes": 0,
-     "sr": 85.11
+     "sr": 84
     },
     {
      "name": "Himanshu Rana",
@@ -595,12 +616,21 @@
     },
     {
      "name": "Kanishk Chouhan",
-     "out": "batting",
-     "runs": 9,
-     "balls": 10,
+     "out": "c Rohilla b Arjun Sharma",
+     "runs": 17,
+     "balls": 17,
      "fours": 0,
-     "sixes": 1,
-     "sr": 90
+     "sixes": 2,
+     "sr": 100
+    },
+    {
+     "name": "Rahul Tewatia",
+     "out": "batting",
+     "runs": 4,
+     "balls": 2,
+     "fours": 1,
+     "sixes": 0,
+     "sr": 200
     }
    ],
    "bowling": [
@@ -630,11 +660,19 @@
     },
     {
      "name": "Arjun Sharma",
-     "overs": 4,
+     "overs": 5,
      "maidens": 0,
-     "runs": 12,
+     "runs": 17,
+     "wickets": 1,
+     "econ": 3.4
+    },
+    {
+     "name": "Amit Shukla",
+     "overs": 1,
+     "maidens": 0,
+     "runs": 9,
      "wickets": 0,
-     "econ": 3
+     "econ": 9
     }
    ],
    "fow": [
@@ -667,6 +705,12 @@
      "over": 13.6,
      "runs": 70,
      "n": 5
+    },
+    {
+     "name": "Kanishk Chouhan",
+     "over": 18.4,
+     "runs": 97,
+     "n": 6
     }
    ],
    "extras": {

@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-24T14:51:27+05:30",
- "generated_ist": "24 Dec, 02:51 PM IST",
+ "generated": "2026-12-24T14:54:27+05:30",
+ "generated_ist": "24 Dec, 02:54 PM IST",
  "match": {
   "id": "167501",
   "label": "HBH vs MLR",
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798104028476",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Nick Hobson, left handed bat, comes to the crease",
+   "bat": "Nick Hobson",
+   "bowl": "Tom Rogers",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798104028476
+  },
   {
    "k": "t-1798103962306",
    "innings": 1,
@@ -81,17 +92,6 @@
    "ts": 1798103631980
   },
   {
-   "k": "t-1798103367281",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Will Sutherland [2.0-0-9-0] is back into the attack",
-   "bat": "Nikhil Chaudhary",
-   "bowl": "Sutherland",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798103367281
-  },
-  {
    "k": "ov-14",
    "innings": 1,
    "over": 14.99,
@@ -104,10 +104,40 @@
    "ts": 1798103844332
   },
   {
+   "k": "1-14.5",
+   "innings": 1,
+   "over": 14.5,
+   "txt": "Tom Rogers to Shai Hope, 1 run, to mid-on",
+   "bat": "Shai Hope",
+   "bowl": "Thomas Stewart Rogers",
+   "tags": [],
+   "ts": 1798104141544
+  },
+  {
+   "k": "1-14.4",
+   "innings": 1,
+   "over": 14.4,
+   "txt": "Tom Rogers to Nick Hobson, 1 run, on a good length and angling into the left-hander, pushed in front of mid-on for a quick single",
+   "bat": "Nick Hobson",
+   "bowl": "Thomas Stewart Rogers",
+   "tags": [],
+   "ts": 1798104102666
+  },
+  {
+   "k": "1-14.3",
+   "innings": 1,
+   "over": 14.3,
+   "txt": "Tom Rogers to Nick Hobson, 2 runs, nicely played, a half-volley outside off - Hobson leans forward, presents the full face of the bat and punches it into the gap wide of extra-cover, chase for the fielder and he's off the mark with a couple",
+   "bat": "Nick Hobson",
+   "bowl": "Thomas Stewart Rogers",
+   "tags": [],
+   "ts": 1798104063592
+  },
+  {
    "k": "1-14.2",
    "innings": 1,
    "over": 14.2,
-   "txt": "Tom Rogers to Nikhil Chaudhary, out Lbw!! Nikhil Chaudhary lbw b Tom Rogers 14(15) [4s-2]",
+   "txt": "Tom Rogers to Nikhil Chaudhary, out Lbw!! That's dead and Nikhil Chaudhary will not review this one. Rogers kept it very full and at the stumps - Nikhil shuffled right across on the flick and missed it completely, struck bang in front of middle and it would've crashed into the stumps, simple decision for the umpire. Nikhil Chaudhary has a chat with his partner, turns his back and walks off to the dug-out. Nikhil Chaudhary lbw b Tom Rogers 14(15) [4s-2]",
    "bat": "Nikhil Chaudhary",
    "bowl": "Thomas Stewart Rogers",
    "tags": [
@@ -204,18 +234,6 @@
    "ts": 1798103663199
   },
   {
-   "k": "ov-12",
-   "innings": 1,
-   "over": 12.99,
-   "txt": "Over 12 — 0 4 0 1 Wd 0 0",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 6,
-   "ts": 1798103339765
-  },
-  {
    "k": "1-12.6",
    "innings": 1,
    "over": 12.6,
@@ -256,36 +274,6 @@
    "bowl": "Will Sutherland",
    "tags": [],
    "ts": 1798103467886
-  },
-  {
-   "k": "1-12.2",
-   "innings": 1,
-   "over": 12.2,
-   "txt": "Sutherland to Shai Hope, 1 run, fraction fuller and just outside off - Hope's bottom-hand came off as he drove it to cover",
-   "bat": "Shai Hope",
-   "bowl": "Will Sutherland",
-   "tags": [],
-   "ts": 1798103445381
-  },
-  {
-   "k": "1-12.1",
-   "innings": 1,
-   "over": 12.1,
-   "txt": "Sutherland to Nikhil Chaudhary, leg byes, 1 run, length ball angling into the right-hander - Chaudhary comes down the pitch and misses the flick, off the thigh-pad and the ball drops to the on-side",
-   "bat": "Nikhil Chaudhary",
-   "bowl": "Will Sutherland",
-   "tags": [],
-   "ts": 1798103413055
-  },
-  {
-   "k": "1-11.6",
-   "innings": 1,
-   "over": 11.6,
-   "txt": "Mustafizur Rahman to Shai Hope, no run, short of a good length and angling across the right-hander, punched off the back-foot to cover",
-   "bat": "Shai Hope",
-   "bowl": "Mustafizur Rahman",
-   "tags": [],
-   "ts": 1798103339763
   }
  ],
  "posts": [],
@@ -293,19 +281,19 @@
   {
    "team": "Hobart Hurricanes",
    "short": "HBH",
-   "runs": 113,
-   "wickets": 4,
-   "overs": 14,
-   "rr": 8.07,
+   "runs": 122,
+   "wickets": 5,
+   "overs": 15,
+   "rr": 8.13,
    "batting": [
     {
      "name": "Shai Hope",
      "out": "batting",
-     "runs": 64,
-     "balls": 40,
+     "runs": 65,
+     "balls": 41,
      "fours": 4,
      "sixes": 5,
-     "sr": 160
+     "sr": 158.54
     },
     {
      "name": "Will Prestwidge",
@@ -345,12 +333,21 @@
     },
     {
      "name": "Nikhil Chaudhary",
-     "out": "batting",
-     "runs": 10,
-     "balls": 13,
-     "fours": 1,
+     "out": "lbw b Tom Rogers",
+     "runs": 14,
+     "balls": 15,
+     "fours": 2,
      "sixes": 0,
-     "sr": 76.92
+     "sr": 93.33
+    },
+    {
+     "name": "Nick Hobson",
+     "out": "batting",
+     "runs": 4,
+     "balls": 3,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 133.33
     }
    ],
    "bowling": [
@@ -364,11 +361,11 @@
     },
     {
      "name": "Thomas Stewart Rogers",
-     "overs": 2,
+     "overs": 3,
      "maidens": 0,
-     "runs": 15,
-     "wickets": 1,
-     "econ": 7.5
+     "runs": 24,
+     "wickets": 2,
+     "econ": 8
     },
     {
      "name": "Mustafizur Rahman",
@@ -435,6 +432,12 @@
      "over": 10.2,
      "runs": 84,
      "n": 4
+    },
+    {
+     "name": "Nikhil Chaudhary",
+     "over": 14.2,
+     "runs": 117,
+     "n": 5
     }
    ],
    "extras": {

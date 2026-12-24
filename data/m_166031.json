@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-24T14:51:09+05:30",
- "generated_ist": "24 Dec, 02:51 PM IST",
+ "generated": "2026-12-24T14:54:08+05:30",
+ "generated_ist": "24 Dec, 02:54 PM IST",
  "match": {
   "id": "166031",
   "label": "TN vs RLYS",
@@ -9,7 +9,7 @@
   "venue": "Sanosara Cricket Ground B",
   "city": "Rajkot",
   "state": "In Progress",
-  "status": "Railways need 180 runs",
+  "status": "Railways need 177 runs",
   "start": "9:00 AM",
   "day": "2026-12-24",
   "toss": {
@@ -37,6 +37,90 @@
  },
  "balls": [
   {
+   "k": "ov-22",
+   "innings": 2,
+   "over": 22.99,
+   "txt": "Over 22 — 1 0 0 0 0 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 2,
+   "ts": 1798104123501
+  },
+  {
+   "k": "ov-21",
+   "innings": 2,
+   "over": 21.99,
+   "txt": "Over 21 — 0 6 0 1 0 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 7,
+   "ts": 1798104112078
+  },
+  {
+   "k": "2-21.6",
+   "innings": 2,
+   "over": 21.6,
+   "txt": "Jhathavedh Subramanyan to Upendra Yadav, 1 run",
+   "bat": "Upendra Yadav",
+   "bowl": "Jhathavedh Subramanyan",
+   "tags": [],
+   "ts": 1798104123499
+  },
+  {
+   "k": "2-21.5",
+   "innings": 2,
+   "over": 21.5,
+   "txt": "Jhathavedh Subramanyan to Upendra Yadav, no run",
+   "bat": "Upendra Yadav",
+   "bowl": "Jhathavedh Subramanyan",
+   "tags": [],
+   "ts": 1798104121788
+  },
+  {
+   "k": "2-21.4",
+   "innings": 2,
+   "over": 21.4,
+   "txt": "Jhathavedh Subramanyan to Upendra Yadav, no run",
+   "bat": "Upendra Yadav",
+   "bowl": "Jhathavedh Subramanyan",
+   "tags": [],
+   "ts": 1798104121344
+  },
+  {
+   "k": "2-21.3",
+   "innings": 2,
+   "over": 21.3,
+   "txt": "Jhathavedh Subramanyan to Upendra Yadav, no run",
+   "bat": "Upendra Yadav",
+   "bowl": "Jhathavedh Subramanyan",
+   "tags": [],
+   "ts": 1798104120900
+  },
+  {
+   "k": "2-21.2",
+   "innings": 2,
+   "over": 21.2,
+   "txt": "Jhathavedh Subramanyan to Upendra Yadav, no run",
+   "bat": "Upendra Yadav",
+   "bowl": "Jhathavedh Subramanyan",
+   "tags": [],
+   "ts": 1798104120434
+  },
+  {
+   "k": "2-21.1",
+   "innings": 2,
+   "over": 21.1,
+   "txt": "Jhathavedh Subramanyan to Harshal Jadhav, 1 run",
+   "bat": "Harshal Jadhav",
+   "bowl": "Jhathavedh Subramanyan",
+   "tags": [],
+   "ts": 1798104119963
+  },
+  {
    "k": "ov-20",
    "innings": 2,
    "over": 20.99,
@@ -47,6 +131,36 @@
    "kind": "over",
    "runs": 8,
    "ts": 1798103726536
+  },
+  {
+   "k": "2-20.6",
+   "innings": 2,
+   "over": 20.6,
+   "txt": "Sai Kishore to Upendra Yadav, no run",
+   "bat": "Upendra Yadav",
+   "bowl": "Ravisrinivasan Sai Kishore",
+   "tags": [],
+   "ts": 1798104112076
+  },
+  {
+   "k": "2-20.5",
+   "innings": 2,
+   "over": 20.5,
+   "txt": "Sai Kishore to Upendra Yadav, no run",
+   "bat": "Upendra Yadav",
+   "bowl": "Ravisrinivasan Sai Kishore",
+   "tags": [],
+   "ts": 1798104111719
+  },
+  {
+   "k": "2-20.4",
+   "innings": 2,
+   "over": 20.4,
+   "txt": "Sai Kishore to Harshal Jadhav, 1 run",
+   "bat": "Harshal Jadhav",
+   "bowl": "Ravisrinivasan Sai Kishore",
+   "tags": [],
+   "ts": 1798104111270
   },
   {
    "k": "2-20.3",
@@ -464,10 +578,10 @@
   {
    "team": "Railways",
    "short": "RLYS",
-   "runs": 107,
+   "runs": 110,
    "wickets": 3,
-   "overs": 20.3,
-   "rr": 5.22,
+   "overs": 22,
+   "rr": 5,
    "batting": [
     {
      "name": "Eshaan Goyal",
@@ -499,20 +613,20 @@
     {
      "name": "Upendra Yadav",
      "out": "batting",
-     "runs": 41,
-     "balls": 53,
+     "runs": 42,
+     "balls": 60,
      "fours": 4,
      "sixes": 1,
-     "sr": 77.36
+     "sr": 70
     },
     {
      "name": "Harshal Jadhav",
      "out": "batting",
-     "runs": 10,
-     "balls": 11,
+     "runs": 12,
+     "balls": 13,
      "fours": 0,
      "sixes": 1,
-     "sr": 90.91
+     "sr": 92.31
     }
    ],
    "bowling": [
@@ -542,19 +656,19 @@
     },
     {
      "name": "Ravisrinivasan Sai Kishore",
-     "overs": 5.3,
+     "overs": 6,
      "maidens": 1,
-     "runs": 23,
+     "runs": 24,
      "wickets": 0,
-     "econ": 4.2
+     "econ": 4
     },
     {
      "name": "Jhathavedh Subramanyan",
-     "overs": 2,
+     "overs": 3,
      "maidens": 0,
-     "runs": 9,
+     "runs": 11,
      "wickets": 1,
-     "econ": 4.5
+     "econ": 3.7
     }
    ],
    "fow": [
