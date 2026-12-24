@@ -1,0 +1,474 @@
+{
+ "generated": "2026-12-24T13:00:09+05:30",
+ "generated_ist": "24 Dec, 01:00 PM IST",
+ "match": {
+  "id": "166020",
+  "label": "AP vs VID",
+  "desc": "Group A",
+  "series": "Vijay Hazare Trophy Elite 2026-27",
+  "venue": "Niranjan Shah Stadium C",
+  "city": "Rajkot",
+  "state": "Innings Break",
+  "status": "Innings Break",
+  "start": "9:00 AM",
+  "day": "2026-12-24",
+  "toss": {
+   "tossWinnerId": 241,
+   "tossWinnerName": "Andhra",
+   "decision": "Batting"
+  },
+  "result": "Innings Break",
+  "team1": "Andhra",
+  "team2": "Vidarbha",
+  "team1s": "AP",
+  "team2s": "VID",
+  "teams": [
+   {
+    "id": "241",
+    "name": "Andhra",
+    "short": "AP"
+   },
+   {
+    "id": "248",
+    "name": "Vidarbha",
+    "short": "VID"
+   }
+  ]
+ },
+ "balls": [
+  {
+   "k": "t-1798096504516",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "12:45 Local Time, 07:15 GMT, 12:45 IST: Innings break.",
+   "bat": "AP",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798096504516
+  },
+  {
+   "k": "t-1798096378275",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Saurabh Kumar, left handed bat, comes to the crease",
+   "bat": "Saurabh Kumar",
+   "bowl": "Yash Thakur",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798096378275
+  },
+  {
+   "k": "t-1798096374026",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Yash Thakur to K S Narasimha Raju, THATS OUT!! Caught&Bowled!!",
+   "bat": "K S Narasimha Raju",
+   "bowl": "Yash Thakur",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798096374026
+  },
+  {
+   "k": "t-1798096346217",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Tripurana Vijay, right handed bat, comes to the crease",
+   "bat": "Tripurana Vijay",
+   "bowl": "Yash Thakur",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798096346217
+  },
+  {
+   "k": "t-1798096339459",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Yash Thakur to SDNV Prasad, THATS OUT!! Caught!!",
+   "bat": "Singupuram Prasad",
+   "bowl": "Yash Thakur",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798096339459
+  },
+  {
+   "k": "t-1798096317012",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Yash Thakur [9.0-0-60-1] is back into the attack",
+   "bat": "Singupuram Prasad",
+   "bowl": "Yash Thakur",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798096317012
+  },
+  {
+   "k": "t-1798096293989",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "K S Narasimha Raju, right handed bat, comes to the crease",
+   "bat": "K S Narasimha Raju",
+   "bowl": "Nachiket Bhute",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798096293989
+  },
+  {
+   "k": "t-1798096289800",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Nachiket Bhute to Ashwin Hebbar, THATS OUT!! Caught!!",
+   "bat": "Ashwin Hebbar",
+   "bowl": "Nachiket Bhute",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798096289800
+  },
+  {
+   "k": "ov-50",
+   "innings": 1,
+   "over": 50.99,
+   "txt": "Over 50 — Wd Wd W 0 1 0 W 3",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 6,
+   "ts": 1798096384174
+  },
+  {
+   "k": "ov-49",
+   "innings": 1,
+   "over": 49.99,
+   "txt": "Over 49 — 1 2 W 1 1 4",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 9,
+   "ts": 1798096306802
+  },
+  {
+   "k": "1-49.6",
+   "innings": 1,
+   "over": 49.6,
+   "txt": "Yash Thakur to Saurabh Kumar, 3 runs",
+   "bat": "Saurabh Kumar",
+   "bowl": "Yash Thakur",
+   "tags": [],
+   "ts": 1798096384172
+  },
+  {
+   "k": "1-49.5",
+   "innings": 1,
+   "over": 49.5,
+   "txt": "Yash Thakur to K S Narasimha Raju, out Caught&Bowled!! K S Narasimha Raju c and b Yash Thakur 5(4) [4s-1]",
+   "bat": "K S Narasimha Raju",
+   "bowl": "Yash Thakur",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798096375211
+  },
+  {
+   "k": "1-49.4",
+   "innings": 1,
+   "over": 49.4,
+   "txt": "Yash Thakur to K S Narasimha Raju, no run",
+   "bat": "K S Narasimha Raju",
+   "bowl": "Yash Thakur",
+   "tags": [],
+   "ts": 1798096361059
+  },
+  {
+   "k": "1-49.3",
+   "innings": 1,
+   "over": 49.3,
+   "txt": "Yash Thakur to Tripurana Vijay, 1 run",
+   "bat": "Tripurana Vijay",
+   "bowl": "Yash Thakur",
+   "tags": [],
+   "ts": 1798096357745
+  },
+  {
+   "k": "1-49.2",
+   "innings": 1,
+   "over": 49.2,
+   "txt": "Yash Thakur to Tripurana Vijay, no run",
+   "bat": "Tripurana Vijay",
+   "bowl": "Yash Thakur",
+   "tags": [],
+   "ts": 1798096350832
+  },
+  {
+   "k": "1-49.1",
+   "innings": 1,
+   "over": 49.1,
+   "txt": "Yash Thakur to SDNV Prasad, out Caught by (sub)Mandar Mahale!! SDNV Prasad c (sub)Mandar Mahale b Yash Thakur 17(12) [4s-1]",
+   "bat": "SDNV Prasad",
+   "bowl": "Yash Thakur",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798096340707
+  },
+  {
+   "k": "1-48.6",
+   "innings": 1,
+   "over": 48.6,
+   "txt": "Nachiket Bhute to K S Narasimha Raju, FOUR",
+   "bat": "K S Narasimha Raju",
+   "bowl": "Nachiket Bhute",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798096306800
+  },
+  {
+   "k": "1-48.5",
+   "innings": 1,
+   "over": 48.5,
+   "txt": "Nachiket Bhute to SDNV Prasad, 1 run",
+   "bat": "SDNV Prasad",
+   "bowl": "Nachiket Bhute",
+   "tags": [],
+   "ts": 1798096302695
+  },
+  {
+   "k": "1-48.4",
+   "innings": 1,
+   "over": 48.4,
+   "txt": "Nachiket Bhute to K S Narasimha Raju, 1 run",
+   "bat": "K S Narasimha Raju",
+   "bowl": "Nachiket Bhute",
+   "tags": [],
+   "ts": 1798096300121
+  },
+  {
+   "k": "1-48.3",
+   "innings": 1,
+   "over": 48.3,
+   "txt": "Nachiket Bhute to Ashwin Hebbar, out Caught by Darshan Nalkande!! Ashwin Hebbar c Darshan Nalkande b Nachiket Bhute 91(72) [4s-10 6s-1]",
+   "bat": "Ashwin Hebbar",
+   "bowl": "Nachiket Bhute",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798096290844
+  }
+ ],
+ "posts": [],
+ "innings": [
+  {
+   "team": "Andhra",
+   "short": "AP",
+   "runs": 287,
+   "wickets": 8,
+   "overs": 50,
+   "rr": 5.74,
+   "batting": [
+    {
+     "name": "CR Gnaneshwar",
+     "out": "b Nachiket Bhute",
+     "runs": 1,
+     "balls": 6,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 16.67
+    },
+    {
+     "name": "Maramreddy Hemanth Reddy",
+     "out": "c Atharva Taide b Darshan Nalkande",
+     "runs": 34,
+     "balls": 45,
+     "fours": 5,
+     "sixes": 0,
+     "sr": 75.56
+    },
+    {
+     "name": "Shaik Rasheed",
+     "out": "b Darshan Nalkande",
+     "runs": 34,
+     "balls": 48,
+     "fours": 4,
+     "sixes": 0,
+     "sr": 70.83
+    },
+    {
+     "name": "Ricky Bhui",
+     "out": "c Yash Rathod b Yash Thakur",
+     "runs": 11,
+     "balls": 18,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 61.11
+    },
+    {
+     "name": "Nitish Kumar Reddy",
+     "out": "b Darshan Nalkande",
+     "runs": 76,
+     "balls": 92,
+     "fours": 2,
+     "sixes": 3,
+     "sr": 82.61
+    },
+    {
+     "name": "Ashwin Hebbar",
+     "out": "c Darshan Nalkande b Nachiket Bhute",
+     "runs": 91,
+     "balls": 72,
+     "fours": 10,
+     "sixes": 1,
+     "sr": 126.39
+    },
+    {
+     "name": "SDNV Prasad",
+     "out": "c (sub)Mandar Mahale b Yash Thakur",
+     "runs": 17,
+     "balls": 12,
+     "fours": 1,
+     "sixes": 0,
+     "sr": 141.67
+    },
+    {
+     "name": "K S Narasimha Raju",
+     "out": "c and b Yash Thakur",
+     "runs": 5,
+     "balls": 4,
+     "fours": 1,
+     "sixes": 0,
+     "sr": 125
+    },
+    {
+     "name": "Tripurana Vijay",
+     "out": "not out",
+     "runs": 1,
+     "balls": 2,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 50
+    },
+    {
+     "name": "Saurabh Kumar",
+     "out": "not out",
+     "runs": 3,
+     "balls": 1,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 300
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Yash Thakur",
+     "overs": 10,
+     "maidens": 0,
+     "runs": 66,
+     "wickets": 3,
+     "econ": 6.6
+    },
+    {
+     "name": "Nachiket Bhute",
+     "overs": 10,
+     "maidens": 0,
+     "runs": 67,
+     "wickets": 2,
+     "econ": 6.7
+    },
+    {
+     "name": "Harsh Dubey",
+     "overs": 10,
+     "maidens": 0,
+     "runs": 34,
+     "wickets": 0,
+     "econ": 3.4
+    },
+    {
+     "name": "Darshan Nalkande",
+     "overs": 10,
+     "maidens": 0,
+     "runs": 75,
+     "wickets": 3,
+     "econ": 7.5
+    },
+    {
+     "name": "Parth Rekhade",
+     "overs": 10,
+     "maidens": 0,
+     "runs": 36,
+     "wickets": 0,
+     "econ": 3.6
+    }
+   ],
+   "fow": [
+    {
+     "name": "CR Gnaneshwar",
+     "over": 1.1,
+     "runs": 1,
+     "n": 1
+    },
+    {
+     "name": "Maramreddy Hemanth Reddy",
+     "over": 15.2,
+     "runs": 62,
+     "n": 2
+    },
+    {
+     "name": "Shaik Rasheed",
+     "over": 17.3,
+     "runs": 77,
+     "n": 3
+    },
+    {
+     "name": "Ricky Bhui",
+     "over": 23.5,
+     "runs": 94,
+     "n": 4
+    },
+    {
+     "name": "Nitish Kumar Reddy",
+     "over": 45.5,
+     "runs": 251,
+     "n": 5
+    },
+    {
+     "name": "Ashwin Hebbar",
+     "over": 48.3,
+     "runs": 275,
+     "n": 6
+    },
+    {
+     "name": "SDNV Prasad",
+     "over": 49.1,
+     "runs": 283,
+     "n": 7
+    },
+    {
+     "name": "K S Narasimha Raju",
+     "over": 49.5,
+     "runs": 284,
+     "n": 8
+    }
+   ],
+   "extras": {
+    "byes": 4,
+    "legByes": 5,
+    "noBalls": 0,
+    "penalty": 0,
+    "total": 14,
+    "wides": 5
+   },
+   "batting_team": true,
+   "id": 241
+  }
+ ],
+ "snap": {
+  "striker": null,
+  "nonstriker": null,
+  "bowler": null,
+  "crr": null,
+  "rrr": null,
+  "target": null,
+  "partnership": null
+ }
+}

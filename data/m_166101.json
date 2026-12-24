@@ -1,0 +1,465 @@
+{
+ "generated": "2026-12-24T13:00:21+05:30",
+ "generated_ist": "24 Dec, 01:00 PM IST",
+ "match": {
+  "id": "166101",
+  "label": "PUN vs CDG",
+  "desc": "Group C",
+  "series": "Vijay Hazare Trophy Elite 2026-27",
+  "venue": "Narendra Modi Stadium A Ground",
+  "city": "Ahmedabad",
+  "state": "Innings Break",
+  "status": "Innings Break",
+  "start": "9:00 AM",
+  "day": "2026-12-24",
+  "toss": {
+   "tossWinnerId": 595,
+   "tossWinnerName": "Chandigarh",
+   "decision": "Bowling"
+  },
+  "result": "Innings Break",
+  "team1": "Punjab",
+  "team2": "Chandigarh",
+  "team1s": "PUN",
+  "team2s": "CDG",
+  "teams": [
+   {
+    "id": "245",
+    "name": "Punjab",
+    "short": "PUN"
+   },
+   {
+    "id": "595",
+    "name": "Chandigarh",
+    "short": "CDG"
+   }
+  ]
+ },
+ "balls": [
+  {
+   "k": "t-1798097111678",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "12:54 Local Time, 07:24 GMT: Innings Break",
+   "bat": "PUN",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798097111678
+  },
+  {
+   "k": "ov-50",
+   "innings": 1,
+   "over": 50.99,
+   "txt": "Over 50 — 1 4 2 Wd 0 6 B1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 15,
+   "ts": 1798097072612
+  },
+  {
+   "k": "ov-49",
+   "innings": 1,
+   "over": 49.99,
+   "txt": "Over 49 — 4 0 0 6 0 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 11,
+   "ts": 1798096691585
+  },
+  {
+   "k": "1-49.6",
+   "innings": 1,
+   "over": 49.6,
+   "txt": "Jagjit Singh to Harpreet Brar, byes, 1 run",
+   "bat": "Harpreet Brar",
+   "bowl": "Jagjit Singh",
+   "tags": [],
+   "ts": 1798097072610
+  },
+  {
+   "k": "1-49.5",
+   "innings": 1,
+   "over": 49.5,
+   "txt": "Jagjit Singh to Harpreet Brar, SIX",
+   "bat": "Harpreet Brar",
+   "bowl": "Jagjit Singh",
+   "tags": [
+    "6"
+   ],
+   "ts": 1798097017299
+  },
+  {
+   "k": "1-49.4",
+   "innings": 1,
+   "over": 49.4,
+   "txt": "Jagjit Singh to Harpreet Brar, no run",
+   "bat": "Harpreet Brar",
+   "bowl": "Jagjit Singh",
+   "tags": [],
+   "ts": 1798097015741
+  },
+  {
+   "k": "1-49.3",
+   "innings": 1,
+   "over": 49.3,
+   "txt": "Jagjit Singh to Harpreet Brar, 2 runs",
+   "bat": "Harpreet Brar",
+   "bowl": "Jagjit Singh",
+   "tags": [],
+   "ts": 1798097014083
+  },
+  {
+   "k": "1-49.2",
+   "innings": 1,
+   "over": 49.2,
+   "txt": "Jagjit Singh to Harpreet Brar, FOUR",
+   "bat": "Harpreet Brar",
+   "bowl": "Jagjit Singh",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798096762089
+  },
+  {
+   "k": "1-49.1",
+   "innings": 1,
+   "over": 49.1,
+   "txt": "Jagjit Singh to Anmol Malhotra, 1 run",
+   "bat": "Anmol Malhotra",
+   "bowl": "Jagjit Singh",
+   "tags": [],
+   "ts": 1798096756598
+  },
+  {
+   "k": "ov-48",
+   "innings": 1,
+   "over": 48.99,
+   "txt": "Over 48 — 0 Wd 1 1 1 1 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 6,
+   "ts": 1798096329628
+  },
+  {
+   "k": "1-48.6",
+   "innings": 1,
+   "over": 48.6,
+   "txt": "Mandeep Singh to Anmol Malhotra, 1 run",
+   "bat": "Anmol Malhotra",
+   "bowl": "Mandeep Singh",
+   "tags": [],
+   "ts": 1798096691583
+  },
+  {
+   "k": "1-48.5",
+   "innings": 1,
+   "over": 48.5,
+   "txt": "Mandeep Singh to Anmol Malhotra, no run",
+   "bat": "Anmol Malhotra",
+   "bowl": "Mandeep Singh",
+   "tags": [],
+   "ts": 1798096602175
+  },
+  {
+   "k": "1-48.4",
+   "innings": 1,
+   "over": 48.4,
+   "txt": "Mandeep Singh to Anmol Malhotra, SIX",
+   "bat": "Anmol Malhotra",
+   "bowl": "Mandeep Singh",
+   "tags": [
+    "6"
+   ],
+   "ts": 1798096601778
+  },
+  {
+   "k": "1-48.3",
+   "innings": 1,
+   "over": 48.3,
+   "txt": "Mandeep Singh to Anmol Malhotra, no run",
+   "bat": "Anmol Malhotra",
+   "bowl": "Mandeep Singh",
+   "tags": [],
+   "ts": 1798096550879
+  },
+  {
+   "k": "1-48.2",
+   "innings": 1,
+   "over": 48.2,
+   "txt": "Mandeep Singh to Anmol Malhotra, no run",
+   "bat": "Anmol Malhotra",
+   "bowl": "Mandeep Singh",
+   "tags": [],
+   "ts": 1798096550518
+  },
+  {
+   "k": "1-48.1",
+   "innings": 1,
+   "over": 48.1,
+   "txt": "Mandeep Singh to Anmol Malhotra, FOUR",
+   "bat": "Anmol Malhotra",
+   "bowl": "Mandeep Singh",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798096550154
+  },
+  {
+   "k": "1-47.6",
+   "innings": 1,
+   "over": 47.6,
+   "txt": "Jagjit Singh to Anmol Malhotra, 1 run",
+   "bat": "Anmol Malhotra",
+   "bowl": "Jagjit Singh",
+   "tags": [],
+   "ts": 1798096329626
+  },
+  {
+   "k": "1-47.5",
+   "innings": 1,
+   "over": 47.5,
+   "txt": "Jagjit Singh to Harpreet Brar, 1 run",
+   "bat": "Harpreet Brar",
+   "bowl": "Jagjit Singh",
+   "tags": [],
+   "ts": 1798096328196
+  },
+  {
+   "k": "1-47.4",
+   "innings": 1,
+   "over": 47.4,
+   "txt": "Jagjit Singh to Anmol Malhotra, 1 run",
+   "bat": "Anmol Malhotra",
+   "bowl": "Jagjit Singh",
+   "tags": [],
+   "ts": 1798096320519
+  },
+  {
+   "k": "1-47.3",
+   "innings": 1,
+   "over": 47.3,
+   "txt": "Jagjit Singh to Harpreet Brar, 1 run",
+   "bat": "Harpreet Brar",
+   "bowl": "Jagjit Singh",
+   "tags": [],
+   "ts": 1798096319038
+  },
+  {
+   "k": "1-47.2",
+   "innings": 1,
+   "over": 47.2,
+   "txt": "Jagjit Singh to Anmol Malhotra, 1 run",
+   "bat": "Anmol Malhotra",
+   "bowl": "Jagjit Singh",
+   "tags": [],
+   "ts": 1798096317623
+  }
+ ],
+ "posts": [],
+ "innings": [
+  {
+   "team": "Punjab",
+   "short": "PUN",
+   "runs": 269,
+   "wickets": 6,
+   "overs": 50,
+   "rr": 5.38,
+   "batting": [
+    {
+     "name": "Harnoor Singh",
+     "out": "c Manan Vohra b Raj Bawa",
+     "runs": 10,
+     "balls": 22,
+     "fours": 1,
+     "sixes": 0,
+     "sr": 45.45
+    },
+    {
+     "name": "Arjun Rajput",
+     "out": "c Raj Bawa b Jagjit Singh",
+     "runs": 14,
+     "balls": 29,
+     "fours": 1,
+     "sixes": 0,
+     "sr": 48.28
+    },
+    {
+     "name": "Anmolpreet Singh",
+     "out": "c Manan Vohra b Nishunk Birla",
+     "runs": 61,
+     "balls": 71,
+     "fours": 6,
+     "sixes": 0,
+     "sr": 85.92
+    },
+    {
+     "name": "Uday Saharan",
+     "out": "c Arjit Pannu b Mandeep Singh",
+     "runs": 92,
+     "balls": 93,
+     "fours": 7,
+     "sixes": 2,
+     "sr": 98.92
+    },
+    {
+     "name": "Ramandeep Singh",
+     "out": "c Devang Kaushik b Raj Bawa",
+     "runs": 35,
+     "balls": 36,
+     "fours": 1,
+     "sixes": 2,
+     "sr": 97.22
+    },
+    {
+     "name": "Sanvir Singh",
+     "out": "c Arjit Pannu b Mandeep Singh",
+     "runs": 2,
+     "balls": 3,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 66.67
+    },
+    {
+     "name": "Anmol Malhotra",
+     "out": "not out",
+     "runs": 27,
+     "balls": 35,
+     "fours": 1,
+     "sixes": 1,
+     "sr": 77.14
+    },
+    {
+     "name": "Harpreet Brar",
+     "out": "not out",
+     "runs": 17,
+     "balls": 11,
+     "fours": 1,
+     "sixes": 1,
+     "sr": 154.55
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Mandeep Singh",
+     "overs": 10,
+     "maidens": 0,
+     "runs": 44,
+     "wickets": 2,
+     "econ": 4.4
+    },
+    {
+     "name": "Jagjit Singh",
+     "overs": 10,
+     "maidens": 1,
+     "runs": 50,
+     "wickets": 1,
+     "econ": 5
+    },
+    {
+     "name": "Raj Bawa",
+     "overs": 7,
+     "maidens": 0,
+     "runs": 32,
+     "wickets": 2,
+     "econ": 4.6
+    },
+    {
+     "name": "Nishunk Birla",
+     "overs": 10,
+     "maidens": 0,
+     "runs": 40,
+     "wickets": 1,
+     "econ": 4
+    },
+    {
+     "name": "Somit",
+     "overs": 7,
+     "maidens": 0,
+     "runs": 55,
+     "wickets": 0,
+     "econ": 7.9
+    },
+    {
+     "name": "Chiragvir Dhindsa",
+     "overs": 3,
+     "maidens": 0,
+     "runs": 22,
+     "wickets": 0,
+     "econ": 7.3
+    },
+    {
+     "name": "Devang Kaushik",
+     "overs": 3,
+     "maidens": 0,
+     "runs": 23,
+     "wickets": 0,
+     "econ": 7.7
+    }
+   ],
+   "fow": [
+    {
+     "name": "Harnoor Singh",
+     "over": 8.1,
+     "runs": 21,
+     "n": 1
+    },
+    {
+     "name": "Arjun Rajput",
+     "over": 9.2,
+     "runs": 29,
+     "n": 2
+    },
+    {
+     "name": "Uday Saharan",
+     "over": 35.1,
+     "runs": 181,
+     "n": 3
+    },
+    {
+     "name": "Anmolpreet Singh",
+     "over": 36.3,
+     "runs": 183,
+     "n": 4
+    },
+    {
+     "name": "Sanvir Singh",
+     "over": 37.4,
+     "runs": 188,
+     "n": 5
+    },
+    {
+     "name": "Ramandeep Singh",
+     "over": 45.5,
+     "runs": 232,
+     "n": 6
+    }
+   ],
+   "extras": {
+    "byes": 1,
+    "legByes": 2,
+    "noBalls": 0,
+    "penalty": 0,
+    "total": 11,
+    "wides": 8
+   },
+   "batting_team": true,
+   "id": 245
+  }
+ ],
+ "snap": {
+  "striker": null,
+  "nonstriker": null,
+  "bowler": null,
+  "crr": null,
+  "rrr": null,
+  "target": null,
+  "partnership": null
+ }
+}
