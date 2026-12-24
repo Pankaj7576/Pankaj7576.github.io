@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-24T19:30:10+05:30",
- "generated_ist": "24 Dec, 07:30 PM IST",
+ "generated": "2026-12-24T19:33:11+05:30",
+ "generated_ist": "24 Dec, 07:33 PM IST",
  "match": {
   "id": "179333",
   "label": "JHV vs CSL",
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798120796058",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Vineet Kumar Tanti, right handed bat, comes to the crease",
+   "bat": "Vineet Kumar Tanti",
+   "bowl": "Naseem Sha",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798120796058
+  },
   {
    "k": "t-1798120723275",
    "innings": 1,
@@ -223,6 +234,26 @@
    "kind": "over",
    "runs": 12,
    "ts": 1798120577650
+  },
+  {
+   "k": "1-5.4",
+   "innings": 1,
+   "over": 5.4,
+   "txt": "Naseem Sha to Vineet Kumar Tanti, no run",
+   "bat": "Vineet Kumar Tanti",
+   "bowl": "Naseem Sha",
+   "tags": [],
+   "ts": 1798120825500
+  },
+  {
+   "k": "1-5.3",
+   "innings": 1,
+   "over": 5.3,
+   "txt": "Naseem Sha to Vineet Kumar Tanti, no run",
+   "bat": "Vineet Kumar Tanti",
+   "bowl": "Naseem Sha",
+   "tags": [],
+   "ts": 1798120799341
   },
   {
    "k": "1-5.2",
@@ -616,19 +647,19 @@
   {
    "team": "Jharkhand Vanguard",
    "short": "JHV",
-   "runs": 44,
-   "wickets": 2,
-   "overs": 5,
-   "rr": 8.8,
+   "runs": 45,
+   "wickets": 3,
+   "overs": 5.2,
+   "rr": 8.44,
    "batting": [
     {
      "name": "Sonu Kumar",
      "out": "batting",
-     "runs": 10,
-     "balls": 11,
+     "runs": 11,
+     "balls": 12,
      "fours": 0,
      "sixes": 1,
-     "sr": 90.91
+     "sr": 91.67
     },
     {
      "name": "Panchanand Kumar Singh",
@@ -650,12 +681,21 @@
     },
     {
      "name": "Krishn Kumar Dubey",
-     "out": "batting",
+     "out": "c Salman b Naseem Sha",
      "runs": 12,
-     "balls": 5,
+     "balls": 6,
      "fours": 2,
      "sixes": 0,
-     "sr": 240
+     "sr": 200
+    },
+    {
+     "name": "Vineet Kumar Tanti",
+     "out": "batting",
+     "runs": 0,
+     "balls": 0,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 0
     }
    ],
    "bowling": [
@@ -669,11 +709,11 @@
     },
     {
      "name": "Naseem Sha",
-     "overs": 1,
+     "overs": 1.2,
      "maidens": 0,
-     "runs": 6,
-     "wickets": 0,
-     "econ": 6
+     "runs": 7,
+     "wickets": 1,
+     "econ": 5.2
     },
     {
      "name": "Mohammed Madani",
@@ -704,6 +744,12 @@
      "over": 3.3,
      "runs": 25,
      "n": 2
+    },
+    {
+     "name": "Krishn Kumar Dubey",
+     "over": 5.2,
+     "runs": 45,
+     "n": 3
     }
    ],
    "extras": {

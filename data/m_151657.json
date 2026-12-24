@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-24T19:30:09+05:30",
- "generated_ist": "24 Dec, 07:30 PM IST",
+ "generated": "2026-12-24T19:33:10+05:30",
+ "generated_ist": "24 Dec, 07:33 PM IST",
  "match": {
   "id": "151657",
   "label": "IND vs SL",
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798120893700",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "First duck for Shreyas Iyer as captain in T20Is (28 innings).",
+   "bat": "IND",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798120893700
+  },
   {
    "k": "t-1798120655928",
    "innings": 1,
@@ -290,6 +301,30 @@
    "ts": 1798033195820
   },
   {
+   "k": "ov-5",
+   "innings": 1,
+   "over": 5.99,
+   "txt": "Over 5 — 1 0 1 1 0 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 4,
+   "ts": 1798120845225
+  },
+  {
+   "k": "1-5.1",
+   "innings": 1,
+   "over": 5.1,
+   "txt": "Dushmantha Chameera to Tilak Varma, SIX, to deep square leg",
+   "bat": "Tilak Varma",
+   "bowl": "Dushmantha Chameera",
+   "tags": [
+    "6"
+   ],
+   "ts": 1798120906450
+  },
+  {
    "k": "ov-4",
    "innings": 1,
    "over": 4.99,
@@ -300,6 +335,56 @@
    "kind": "over",
    "runs": 0,
    "ts": 1798120600072
+  },
+  {
+   "k": "1-4.6",
+   "innings": 1,
+   "over": 4.6,
+   "txt": "Eshan Malinga to Tilak Varma, 1 run, to mid-off",
+   "bat": "Tilak Varma",
+   "bowl": "Eshan Malinga",
+   "tags": [],
+   "ts": 1798120845223
+  },
+  {
+   "k": "1-4.5",
+   "innings": 1,
+   "over": 4.5,
+   "txt": "Eshan Malinga to Tilak Varma, no run, short and wide of off- Tilak throws his hands on the cut and is beaten by the extra bounce",
+   "bat": "Tilak Varma",
+   "bowl": "Eshan Malinga",
+   "tags": [],
+   "ts": 1798120810977
+  },
+  {
+   "k": "1-4.4",
+   "innings": 1,
+   "over": 4.4,
+   "txt": "Eshan Malinga to Ishan Kishan, 1 run, short of a good length and just outside off - Kishan waits on it and runs it behind square on the off-side for a single",
+   "bat": "Ishan Kishan",
+   "bowl": "Eshan Malinga",
+   "tags": [],
+   "ts": 1798120774906
+  },
+  {
+   "k": "1-4.3",
+   "innings": 1,
+   "over": 4.3,
+   "txt": "Eshan Malinga to Tilak Varma, 1 run, Malinga shortens the length outside off - Tilak rides the bounce and drops it in front of cover-point, off for a quick single",
+   "bat": "Tilak Varma",
+   "bowl": "Eshan Malinga",
+   "tags": [],
+   "ts": 1798120735648
+  },
+  {
+   "k": "1-4.2",
+   "innings": 1,
+   "over": 4.2,
+   "txt": "Eshan Malinga to Tilak Varma, no run, back of a length and pushed across the left-hander - Tilak plays from the crease and has a waft at that, beaten by Malinga's angle",
+   "bat": "Tilak Varma",
+   "bowl": "Eshan Malinga",
+   "tags": [],
+   "ts": 1798120699103
   },
   {
    "k": "1-4.1",
@@ -611,10 +696,10 @@
   {
    "team": "India",
    "short": "IND",
-   "runs": 39,
+   "runs": 46,
    "wickets": 3,
-   "overs": 4.4,
-   "rr": 8.36,
+   "overs": 5.1,
+   "rr": 8.9,
    "batting": [
     {
      "name": "Vaibhav Sooryavanshi",
@@ -655,11 +740,11 @@
     {
      "name": "Tilak Varma",
      "out": "batting",
-     "runs": 1,
-     "balls": 4,
+     "runs": 8,
+     "balls": 7,
      "fours": 0,
-     "sixes": 0,
-     "sr": 25
+     "sixes": 1,
+     "sr": 114.29
     }
    ],
    "bowling": [
@@ -673,11 +758,11 @@
     },
     {
      "name": "Dushmantha Chameera",
-     "overs": 2,
+     "overs": 2.1,
      "maidens": 1,
-     "runs": 14,
+     "runs": 20,
      "wickets": 2,
-     "econ": 7
+     "econ": 9.2
     },
     {
      "name": "Tharindu Ratnayake",
@@ -689,11 +774,11 @@
     },
     {
      "name": "Eshan Malinga",
-     "overs": 0.4,
+     "overs": 1,
      "maidens": 0,
-     "runs": 3,
+     "runs": 4,
      "wickets": 0,
-     "econ": 4.5
+     "econ": 4
     }
    ],
    "fow": [
