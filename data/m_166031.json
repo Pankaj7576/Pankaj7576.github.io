@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-24T14:45:11+05:30",
- "generated_ist": "24 Dec, 02:45 PM IST",
+ "generated": "2026-12-24T14:48:07+05:30",
+ "generated_ist": "24 Dec, 02:48 PM IST",
  "match": {
   "id": "166031",
   "label": "TN vs RLYS",
@@ -9,7 +9,7 @@
   "venue": "Sanosara Cricket Ground B",
   "city": "Rajkot",
   "state": "In Progress",
-  "status": "Railways need 190 runs",
+  "status": "Railways need 180 runs",
   "start": "9:00 AM",
   "day": "2026-12-24",
   "toss": {
@@ -37,37 +37,48 @@
  },
  "balls": [
   {
-   "k": "t-1798103096404",
+   "k": "ov-20",
    "innings": 2,
-   "over": 0.0,
-   "txt": "Harshal Jadhav, right handed bat, comes to the crease",
+   "over": 20.99,
+   "txt": "Over 20 — L1 1 1 1 0 4",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 8,
+   "ts": 1798103726536
+  },
+  {
+   "k": "2-20.3",
+   "innings": 2,
+   "over": 20.3,
+   "txt": "Sai Kishore to Harshal Jadhav, no run",
    "bat": "Harshal Jadhav",
-   "bowl": "Jhathavedh Subramanyan",
+   "bowl": "Ravisrinivasan Sai Kishore",
    "tags": [],
-   "kind": "text",
-   "ts": 1798103096404
+   "ts": 1798103736705
   },
   {
-   "k": "t-1798103082407",
+   "k": "2-20.2",
    "innings": 2,
-   "over": 0.0,
-   "txt": "Jhathavedh Subramanyan to Kush Marathe, THATS OUT!! Bowled!!",
-   "bat": "Kush Marathe",
-   "bowl": "Jhathavedh Subramanyan",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798103082407
+   "over": 20.2,
+   "txt": "Sai Kishore to Harshal Jadhav, SIX",
+   "bat": "Harshal Jadhav",
+   "bowl": "Ravisrinivasan Sai Kishore",
+   "tags": [
+    "6"
+   ],
+   "ts": 1798103736329
   },
   {
-   "k": "t-1798103078923",
+   "k": "2-20.1",
    "innings": 2,
-   "over": 0.0,
-   "txt": "Jhathavedh Subramanyan, right-arm leg break, comes into the attack",
-   "bat": "Kush Marathe",
-   "bowl": "Jhathavedh Subramanyan",
+   "over": 20.1,
+   "txt": "Sai Kishore to Harshal Jadhav, no run",
+   "bat": "Harshal Jadhav",
+   "bowl": "Ravisrinivasan Sai Kishore",
    "tags": [],
-   "kind": "text",
-   "ts": 1798103078923
+   "ts": 1798103733323
   },
   {
    "k": "ov-19",
@@ -80,6 +91,28 @@
    "kind": "over",
    "runs": 5,
    "ts": 1798103544907
+  },
+  {
+   "k": "2-19.6",
+   "innings": 2,
+   "over": 19.6,
+   "txt": "Jhathavedh Subramanyan to Upendra Yadav, FOUR",
+   "bat": "Upendra Yadav",
+   "bowl": "Jhathavedh Subramanyan",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798103726534
+  },
+  {
+   "k": "2-19.5",
+   "innings": 2,
+   "over": 19.5,
+   "txt": "Jhathavedh Subramanyan to Upendra Yadav, no run",
+   "bat": "Upendra Yadav",
+   "bowl": "Jhathavedh Subramanyan",
+   "tags": [],
+   "ts": 1798103725084
   },
   {
    "k": "2-19.4",
@@ -194,18 +227,6 @@
    "ts": 1798103302362
   },
   {
-   "k": "ov-17",
-   "innings": 2,
-   "over": 17.99,
-   "txt": "Over 17 — 0 1 1 0 1 0",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 3,
-   "ts": 1798102843523
-  },
-  {
    "k": "2-17.6",
    "innings": 2,
    "over": 17.6,
@@ -254,78 +275,6 @@
    "bowl": "Jhathavedh Subramanyan",
    "tags": [],
    "ts": 1798103098645
-  },
-  {
-   "k": "2-17.1",
-   "innings": 2,
-   "over": 17.1,
-   "txt": "Jhathavedh Subramanyan to Kush Marathe, out Bowled!! Kush Marathe b Jhathavedh Subramanyan 21(32) [4s-1 6s-1]",
-   "bat": "Kush Marathe",
-   "bowl": "Jhathavedh Subramanyan",
-   "tags": [
-    "W"
-   ],
-   "ts": 1798103083144
-  },
-  {
-   "k": "2-16.6",
-   "innings": 2,
-   "over": 16.6,
-   "txt": "Sai Kishore to Upendra Yadav, no run",
-   "bat": "Upendra Yadav",
-   "bowl": "Ravisrinivasan Sai Kishore",
-   "tags": [],
-   "ts": 1798102843521
-  },
-  {
-   "k": "2-16.5",
-   "innings": 2,
-   "over": 16.5,
-   "txt": "Sai Kishore to Kush Marathe, 1 run",
-   "bat": "Kush Marathe",
-   "bowl": "Ravisrinivasan Sai Kishore",
-   "tags": [],
-   "ts": 1798102843167
-  },
-  {
-   "k": "2-16.4",
-   "innings": 2,
-   "over": 16.4,
-   "txt": "Sai Kishore to Kush Marathe, no run",
-   "bat": "Kush Marathe",
-   "bowl": "Ravisrinivasan Sai Kishore",
-   "tags": [],
-   "ts": 1798102841425
-  },
-  {
-   "k": "2-16.3",
-   "innings": 2,
-   "over": 16.3,
-   "txt": "Sai Kishore to Upendra Yadav, 1 run",
-   "bat": "Upendra Yadav",
-   "bowl": "Ravisrinivasan Sai Kishore",
-   "tags": [],
-   "ts": 1798102651281
-  },
-  {
-   "k": "2-16.2",
-   "innings": 2,
-   "over": 16.2,
-   "txt": "Sai Kishore to Kush Marathe, 1 run",
-   "bat": "Kush Marathe",
-   "bowl": "Ravisrinivasan Sai Kishore",
-   "tags": [],
-   "ts": 1798102649498
-  },
-  {
-   "k": "2-16.1",
-   "innings": 2,
-   "over": 16.1,
-   "txt": "Sai Kishore to Kush Marathe, no run",
-   "bat": "Kush Marathe",
-   "bowl": "Ravisrinivasan Sai Kishore",
-   "tags": [],
-   "ts": 1798102647147
   }
  ],
  "posts": [],
@@ -515,10 +464,10 @@
   {
    "team": "Railways",
    "short": "RLYS",
-   "runs": 93,
+   "runs": 107,
    "wickets": 3,
-   "overs": 18.5,
-   "rr": 4.94,
+   "overs": 20.3,
+   "rr": 5.22,
    "batting": [
     {
      "name": "Eshaan Goyal",
@@ -550,20 +499,20 @@
     {
      "name": "Upendra Yadav",
      "out": "batting",
-     "runs": 36,
-     "balls": 49,
-     "fours": 3,
+     "runs": 41,
+     "balls": 53,
+     "fours": 4,
      "sixes": 1,
-     "sr": 73.47
+     "sr": 77.36
     },
     {
      "name": "Harshal Jadhav",
      "out": "batting",
-     "runs": 2,
-     "balls": 5,
+     "runs": 10,
+     "balls": 11,
      "fours": 0,
-     "sixes": 0,
-     "sr": 40
+     "sixes": 1,
+     "sr": 90.91
     }
    ],
    "bowling": [
@@ -593,19 +542,19 @@
     },
     {
      "name": "Ravisrinivasan Sai Kishore",
-     "overs": 4.5,
+     "overs": 5.3,
      "maidens": 1,
-     "runs": 17,
+     "runs": 23,
      "wickets": 0,
-     "econ": 3.5
+     "econ": 4.2
     },
     {
      "name": "Jhathavedh Subramanyan",
-     "overs": 1,
+     "overs": 2,
      "maidens": 0,
-     "runs": 2,
+     "runs": 9,
      "wickets": 1,
-     "econ": 2
+     "econ": 4.5
     }
    ],
    "fow": [
@@ -630,10 +579,10 @@
    ],
    "extras": {
     "byes": 0,
-    "legByes": 0,
+    "legByes": 1,
     "noBalls": 0,
     "penalty": 0,
-    "total": 4,
+    "total": 5,
     "wides": 4
    },
    "batting_team": true,

@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-24T14:45:13+05:30",
- "generated_ist": "24 Dec, 02:45 PM IST",
+ "generated": "2026-12-24T14:48:09+05:30",
+ "generated_ist": "24 Dec, 02:48 PM IST",
  "match": {
   "id": "166033",
   "label": "JHKD vs GUJ",
@@ -9,7 +9,7 @@
   "venue": "M. Chinnaswamy Stadium",
   "city": "Bengaluru",
   "state": "In Progress",
-  "status": "Gujarat need 200 runs",
+  "status": "Gujarat need 181 runs",
   "start": "9:00 AM",
   "day": "2026-12-24",
   "toss": {
@@ -37,6 +37,18 @@
  },
  "balls": [
   {
+   "k": "ov-20",
+   "innings": 2,
+   "over": 20.99,
+   "txt": "Over 20 — 1 6 4 0 0 N1 6",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 19,
+   "ts": 1798103766476
+  },
+  {
    "k": "ov-19",
    "innings": 2,
    "over": 19.99,
@@ -47,6 +59,72 @@
    "kind": "over",
    "runs": 3,
    "ts": 1798103577562
+  },
+  {
+   "k": "2-19.6",
+   "innings": 2,
+   "over": 19.6,
+   "txt": "Anukul Roy to Aarya Desai, SIX",
+   "bat": "Aarya Desai",
+   "bowl": "Anukul Roy",
+   "tags": [
+    "6"
+   ],
+   "ts": 1798103766474
+  },
+  {
+   "k": "2-19.5",
+   "innings": 2,
+   "over": 19.5,
+   "txt": "Anukul Roy to Urvil Patel, no run",
+   "bat": "Urvil Patel",
+   "bowl": "Anukul Roy",
+   "tags": [],
+   "ts": 1798103755867
+  },
+  {
+   "k": "2-19.4",
+   "innings": 2,
+   "over": 19.4,
+   "txt": "Anukul Roy to Urvil Patel, no run",
+   "bat": "Urvil Patel",
+   "bowl": "Anukul Roy",
+   "tags": [],
+   "ts": 1798103755465
+  },
+  {
+   "k": "2-19.3",
+   "innings": 2,
+   "over": 19.3,
+   "txt": "Anukul Roy to Urvil Patel, FOUR",
+   "bat": "Urvil Patel",
+   "bowl": "Anukul Roy",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798103754180
+  },
+  {
+   "k": "2-19.2",
+   "innings": 2,
+   "over": 19.2,
+   "txt": "Anukul Roy to Urvil Patel, SIX",
+   "bat": "Urvil Patel",
+   "bowl": "Anukul Roy",
+   "tags": [
+    "6"
+   ],
+   "ts": 1798103752666
+  },
+  {
+   "k": "2-19.1",
+   "innings": 2,
+   "over": 19.1,
+   "txt": "Anukul Roy to Aarya Desai, 1 run",
+   "bat": "Aarya Desai",
+   "bowl": "Anukul Roy",
+   "tags": [],
+   "ts": 1798103750969
   },
   {
    "k": "ov-18",
@@ -121,18 +199,6 @@
    "ts": 1798103404396
   },
   {
-   "k": "ov-17",
-   "innings": 2,
-   "over": 17.99,
-   "txt": "Over 17 — Wd 1 0 1 1 0 1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 5,
-   "ts": 1798103314995
-  },
-  {
    "k": "2-17.6",
    "innings": 2,
    "over": 17.6,
@@ -191,162 +257,6 @@
    "bowl": "Anukul Roy",
    "tags": [],
    "ts": 1798103323858
-  },
-  {
-   "k": "ov-16",
-   "innings": 2,
-   "over": 16.99,
-   "txt": "Over 16 — 0 1 0 B4 0 1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 6,
-   "ts": 1798102983802
-  },
-  {
-   "k": "2-16.6",
-   "innings": 2,
-   "over": 16.6,
-   "txt": "Utkarsh Singh to Aarya Desai, 1 run",
-   "bat": "Aarya Desai",
-   "bowl": "Utkarsh Singh",
-   "tags": [],
-   "ts": 1798103314993
-  },
-  {
-   "k": "2-16.5",
-   "innings": 2,
-   "over": 16.5,
-   "txt": "Utkarsh Singh to Aarya Desai, no run",
-   "bat": "Aarya Desai",
-   "bowl": "Utkarsh Singh",
-   "tags": [],
-   "ts": 1798103313116
-  },
-  {
-   "k": "2-16.4",
-   "innings": 2,
-   "over": 16.4,
-   "txt": "Utkarsh Singh to Urvil Patel, 1 run",
-   "bat": "Urvil Patel",
-   "bowl": "Utkarsh Singh",
-   "tags": [],
-   "ts": 1798103157687
-  },
-  {
-   "k": "2-16.3",
-   "innings": 2,
-   "over": 16.3,
-   "txt": "Utkarsh Singh to Aarya Desai, 1 run",
-   "bat": "Aarya Desai",
-   "bowl": "Utkarsh Singh",
-   "tags": [],
-   "ts": 1798103156367
-  },
-  {
-   "k": "2-16.2",
-   "innings": 2,
-   "over": 16.2,
-   "txt": "Utkarsh Singh to Aarya Desai, no run",
-   "bat": "Aarya Desai",
-   "bowl": "Utkarsh Singh",
-   "tags": [],
-   "ts": 1798103153489
-  },
-  {
-   "k": "2-16.1",
-   "innings": 2,
-   "over": 16.1,
-   "txt": "Utkarsh Singh to Urvil Patel, 1 run",
-   "bat": "Urvil Patel",
-   "bowl": "Utkarsh Singh",
-   "tags": [],
-   "ts": 1798103153114
-  },
-  {
-   "k": "ov-15",
-   "innings": 2,
-   "over": 15.99,
-   "txt": "Over 15 — 1 2 0 6 0 0",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 9,
-   "ts": 1798102887832
-  },
-  {
-   "k": "2-15.6",
-   "innings": 2,
-   "over": 15.6,
-   "txt": "Anukul Roy to Urvil Patel, 1 run",
-   "bat": "Urvil Patel",
-   "bowl": "Anukul Roy",
-   "tags": [],
-   "ts": 1798102983800
-  },
-  {
-   "k": "2-15.5",
-   "innings": 2,
-   "over": 15.5,
-   "txt": "Anukul Roy to Urvil Patel, no run",
-   "bat": "Urvil Patel",
-   "bowl": "Anukul Roy",
-   "tags": [],
-   "ts": 1798102982237
-  },
-  {
-   "k": "2-15.4",
-   "innings": 2,
-   "over": 15.4,
-   "txt": "Anukul Roy to Urvil Patel, byes, FOUR",
-   "bat": "Urvil Patel",
-   "bowl": "Anukul Roy",
-   "tags": [
-    "4"
-   ],
-   "ts": 1798102980745
-  },
-  {
-   "k": "2-15.3",
-   "innings": 2,
-   "over": 15.3,
-   "txt": "Anukul Roy to Urvil Patel, no run",
-   "bat": "Urvil Patel",
-   "bowl": "Anukul Roy",
-   "tags": [],
-   "ts": 1798102978781
-  },
-  {
-   "k": "2-15.2",
-   "innings": 2,
-   "over": 15.2,
-   "txt": "Anukul Roy to Aarya Desai, 1 run",
-   "bat": "Aarya Desai",
-   "bowl": "Anukul Roy",
-   "tags": [],
-   "ts": 1798102978406
-  },
-  {
-   "k": "2-15.1",
-   "innings": 2,
-   "over": 15.1,
-   "txt": "Anukul Roy to Aarya Desai, no run",
-   "bat": "Aarya Desai",
-   "bowl": "Anukul Roy",
-   "tags": [],
-   "ts": 1798102975160
-  },
-  {
-   "k": "2-14.6",
-   "innings": 2,
-   "over": 14.6,
-   "txt": "Utkarsh Singh to Urvil Patel, no run",
-   "bat": "Urvil Patel",
-   "bowl": "Utkarsh Singh",
-   "tags": [],
-   "ts": 1798102887830
   }
  ],
  "posts": [],
@@ -563,10 +473,10 @@
   {
    "team": "Gujarat",
    "short": "GUJ",
-   "runs": 111,
+   "runs": 130,
    "wickets": 1,
-   "overs": 19,
-   "rr": 5.84,
+   "overs": 20,
+   "rr": 6.5,
    "batting": [
     {
      "name": "Smit Patel",
@@ -580,20 +490,20 @@
     {
      "name": "Aarya Desai",
      "out": "batting",
-     "runs": 47,
-     "balls": 58,
+     "runs": 54,
+     "balls": 60,
      "fours": 6,
-     "sixes": 1,
-     "sr": 81.03
+     "sixes": 2,
+     "sr": 90
     },
     {
      "name": "Urvil Patel",
      "out": "batting",
-     "runs": 25,
-     "balls": 29,
-     "fours": 1,
-     "sixes": 1,
-     "sr": 86.21
+     "runs": 36,
+     "balls": 34,
+     "fours": 2,
+     "sixes": 2,
+     "sr": 105.88
     }
    ],
    "bowling": [
@@ -623,11 +533,11 @@
     },
     {
      "name": "Anukul Roy",
-     "overs": 4,
+     "overs": 5,
      "maidens": 0,
-     "runs": 14,
+     "runs": 33,
      "wickets": 0,
-     "econ": 3.5
+     "econ": 6.6
     },
     {
      "name": "Utkarsh Singh",
@@ -649,9 +559,9 @@
    "extras": {
     "byes": 4,
     "legByes": 2,
-    "noBalls": 1,
+    "noBalls": 2,
     "penalty": 0,
-    "total": 9,
+    "total": 10,
     "wides": 2
    },
    "batting_team": true,
