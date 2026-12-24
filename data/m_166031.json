@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-24T13:24:13+05:30",
- "generated_ist": "24 Dec, 01:24 PM IST",
+ "generated": "2026-12-24T13:27:26+05:30",
+ "generated_ist": "24 Dec, 01:27 PM IST",
  "match": {
   "id": "166031",
   "label": "TN vs RLYS",
@@ -8,8 +8,8 @@
   "series": "Vijay Hazare Trophy Elite 2026-27",
   "venue": "Sanosara Cricket Ground B",
   "city": "Rajkot",
-  "state": "Innings Break",
-  "status": "Innings Break",
+  "state": "In Progress",
+  "status": "Railways need 279 runs",
   "start": "9:00 AM",
   "day": "2026-12-24",
   "toss": {
@@ -17,7 +17,7 @@
    "tossWinnerName": "Railways",
    "decision": "Bowling"
   },
-  "result": "Innings Break",
+  "result": "",
   "team1": "Railways",
   "team2": "Tamil Nadu",
   "team1s": "RLYS",
@@ -213,18 +213,6 @@
    "ts": 1798095288678
   },
   {
-   "k": "ov-48",
-   "innings": 1,
-   "over": 48.99,
-   "txt": "Over 48 — Wd5 1 1 1 1 1 1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 11,
-   "ts": 1798094994019
-  },
-  {
    "k": "1-48.6",
    "innings": 1,
    "over": 48.6,
@@ -275,58 +263,6 @@
    "bowl": "Varun Chaman Lal",
    "tags": [],
    "ts": 1798095151494
-  },
-  {
-   "k": "1-48.1",
-   "innings": 1,
-   "over": 48.1,
-   "txt": "Varun Chaman Lal to Sai Kishore, SIX",
-   "bat": "Ravisrinivasan Sai Kishore",
-   "bowl": "Varun Chaman Lal",
-   "tags": [
-    "6"
-   ],
-   "ts": 1798095022417
-  },
-  {
-   "k": "1-47.6",
-   "innings": 1,
-   "over": 47.6,
-   "txt": "Jamshed Alam to Sai Kishore, 1 run",
-   "bat": "Ravisrinivasan Sai Kishore",
-   "bowl": "Jamshed Alam",
-   "tags": [],
-   "ts": 1798094994017
-  },
-  {
-   "k": "1-47.5",
-   "innings": 1,
-   "over": 47.5,
-   "txt": "Jamshed Alam to Pradosh Paul, 1 run",
-   "bat": "Pradosh Ranjan Paul",
-   "bowl": "Jamshed Alam",
-   "tags": [],
-   "ts": 1798094992284
-  },
-  {
-   "k": "1-47.4",
-   "innings": 1,
-   "over": 47.4,
-   "txt": "Jamshed Alam to Sai Kishore, 1 run",
-   "bat": "Ravisrinivasan Sai Kishore",
-   "bowl": "Jamshed Alam",
-   "tags": [],
-   "ts": 1798094990585
-  },
-  {
-   "k": "1-47.3",
-   "innings": 1,
-   "over": 47.3,
-   "txt": "Jamshed Alam to Pradosh Paul, 1 run",
-   "bat": "Pradosh Ranjan Paul",
-   "bowl": "Jamshed Alam",
-   "tags": [],
-   "ts": 1798094988810
   }
  ],
  "posts": [],
@@ -510,44 +446,52 @@
     "total": 8,
     "wides": 7
    },
-   "batting_team": true,
+   "batting_team": false,
    "id": 92
   },
   {
    "team": "Railways",
    "short": "RLYS",
-   "runs": 8,
+   "runs": 14,
    "wickets": 0,
-   "overs": 0.4,
-   "rr": 12,
+   "overs": 1.4,
+   "rr": 8.4,
    "batting": [
     {
      "name": "Eshaan Goyal",
      "out": "batting",
      "runs": 8,
-     "balls": 4,
+     "balls": 6,
      "fours": 2,
      "sixes": 0,
-     "sr": 200
+     "sr": 133.33
     },
     {
      "name": "Jayant Lakhan",
      "out": "batting",
-     "runs": 0,
-     "balls": 0,
-     "fours": 0,
+     "runs": 4,
+     "balls": 4,
+     "fours": 1,
      "sixes": 0,
-     "sr": 0
+     "sr": 100
     }
    ],
    "bowling": [
     {
      "name": "Sunny Sandhu",
-     "overs": 0.4,
+     "overs": 1,
      "maidens": 0,
      "runs": 8,
      "wickets": 0,
-     "econ": 12
+     "econ": 8
+    },
+    {
+     "name": "Sonu Yadav",
+     "overs": 0.4,
+     "maidens": 0,
+     "runs": 6,
+     "wickets": 0,
+     "econ": 9
     }
    ],
    "fow": [],
@@ -556,10 +500,10 @@
     "legByes": 0,
     "noBalls": 0,
     "penalty": 0,
-    "total": 0,
-    "wides": 0
+    "total": 2,
+    "wides": 2
    },
-   "batting_team": false,
+   "batting_team": true,
    "id": 246
   }
  ],
