@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-24T17:06:07+05:30",
- "generated_ist": "24 Dec, 05:06 PM IST",
+ "generated": "2026-12-24T17:09:16+05:30",
+ "generated_ist": "24 Dec, 05:09 PM IST",
  "match": {
   "id": "166033",
   "label": "JHKD vs GUJ",
@@ -9,7 +9,7 @@
   "venue": "M. Chinnaswamy Stadium",
   "city": "Bengaluru",
   "state": "In Progress",
-  "status": "Gujarat need 16 runs in 12 balls",
+  "status": "Gujarat need 10 runs in 5 balls",
   "start": "9:00 AM",
   "day": "2026-12-24",
   "toss": {
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798112178071",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Harsh Raj Harendrakumar [8.0-0-52-1] is back into the attack",
+   "bat": "Japagnya Bhatt",
+   "bowl": "Harsh Raj",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798112178071
+  },
   {
    "k": "t-1798111626962",
    "innings": 2,
@@ -103,6 +114,28 @@
    "ts": 1798109977096
   },
   {
+   "k": "ov-49",
+   "innings": 2,
+   "over": 49.99,
+   "txt": "Over 49 — 1 1 1 1 1 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 5,
+   "ts": 1798112199890
+  },
+  {
+   "k": "2-49.1",
+   "innings": 2,
+   "over": 49.1,
+   "txt": "Sushant Mishra to Japgyana Bhatt, 1 run",
+   "bat": "Japagnya Bhatt",
+   "bowl": "Sushant Mishra",
+   "tags": [],
+   "ts": 1798112283123
+  },
+  {
    "k": "ov-48",
    "innings": 2,
    "over": 48.99,
@@ -113,6 +146,66 @@
    "kind": "over",
    "runs": 4,
    "ts": 1798111883260
+  },
+  {
+   "k": "2-48.6",
+   "innings": 2,
+   "over": 48.6,
+   "txt": "Harsh Raj to Nagwaswalla, no run",
+   "bat": "Arzan Nagwaswalla",
+   "bowl": "Harsh Raj Harendrakumar",
+   "tags": [],
+   "ts": 1798112199888
+  },
+  {
+   "k": "2-48.5",
+   "innings": 2,
+   "over": 48.5,
+   "txt": "Harsh Raj to Japgyana Bhatt, 1 run",
+   "bat": "Japagnya Bhatt",
+   "bowl": "Harsh Raj Harendrakumar",
+   "tags": [],
+   "ts": 1798112199511
+  },
+  {
+   "k": "2-48.4",
+   "innings": 2,
+   "over": 48.4,
+   "txt": "Harsh Raj to Nagwaswalla, 1 run",
+   "bat": "Arzan Nagwaswalla",
+   "bowl": "Harsh Raj Harendrakumar",
+   "tags": [],
+   "ts": 1798112197034
+  },
+  {
+   "k": "2-48.3",
+   "innings": 2,
+   "over": 48.3,
+   "txt": "Harsh Raj to Japgyana Bhatt, 1 run",
+   "bat": "Japagnya Bhatt",
+   "bowl": "Harsh Raj Harendrakumar",
+   "tags": [],
+   "ts": 1798112195561
+  },
+  {
+   "k": "2-48.2",
+   "innings": 2,
+   "over": 48.2,
+   "txt": "Harsh Raj to Nagwaswalla, 1 run",
+   "bat": "Arzan Nagwaswalla",
+   "bowl": "Harsh Raj Harendrakumar",
+   "tags": [],
+   "ts": 1798112192987
+  },
+  {
+   "k": "2-48.1",
+   "innings": 2,
+   "over": 48.1,
+   "txt": "Harsh Raj to Japgyana Bhatt, 1 run",
+   "bat": "Japagnya Bhatt",
+   "bowl": "Harsh Raj Harendrakumar",
+   "tags": [],
+   "ts": 1798112191001
   },
   {
    "k": "ov-47",
@@ -779,10 +872,10 @@
   {
    "team": "Gujarat",
    "short": "GUJ",
-   "runs": 295,
+   "runs": 300,
    "wickets": 9,
-   "overs": 48,
-   "rr": 6.15,
+   "overs": 49,
+   "rr": 6.12,
    "batting": [
     {
      "name": "Smit Patel",
@@ -868,20 +961,20 @@
     {
      "name": "Japagnya Bhatt",
      "out": "batting",
-     "runs": 11,
-     "balls": 9,
+     "runs": 14,
+     "balls": 12,
      "fours": 0,
      "sixes": 1,
-     "sr": 122.22
+     "sr": 116.67
     },
     {
      "name": "Arzan Nagwaswalla",
      "out": "batting",
-     "runs": 3,
-     "balls": 9,
+     "runs": 5,
+     "balls": 12,
      "fours": 0,
      "sixes": 0,
-     "sr": 33.33
+     "sr": 41.67
     }
    ],
    "bowling": [
@@ -903,11 +996,11 @@
     },
     {
      "name": "Harsh Raj Harendrakumar",
-     "overs": 8,
+     "overs": 9,
      "maidens": 0,
-     "runs": 52,
+     "runs": 57,
      "wickets": 1,
-     "econ": 6.5
+     "econ": 6.3
     },
     {
      "name": "Anukul Roy",

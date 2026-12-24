@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-24T17:06:14+05:30",
- "generated_ist": "24 Dec, 05:06 PM IST",
+ "generated": "2026-12-24T17:09:28+05:30",
+ "generated_ist": "24 Dec, 05:09 PM IST",
  "match": {
   "id": "179330",
   "label": "HHNE vs PGF",
@@ -36,6 +36,50 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798112235160",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Jashandeep Singh to Basant Chetri, THATS OUT!! Caught&Bowled!!",
+   "bat": "Basant Chetri",
+   "bowl": "Jashandeep Singh",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798112235160
+  },
+  {
+   "k": "t-1798112214264",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Jashandeep Singh, right-arm medium, comes into the attack",
+   "bat": "Mahammad Wahid",
+   "bowl": "Jashandeep Singh",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798112214264
+  },
+  {
+   "k": "t-1798112129147",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Mahammad Wahid, right handed bat, comes to the crease",
+   "bat": "Mahammad Wahid",
+   "bowl": "Abdur Rehman",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798112129147
+  },
+  {
+   "k": "t-1798112103899",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Abdur Rehman to Anuj Chhetri, THATS OUT!! Caught!!",
+   "bat": "Anuj Chhetri",
+   "bowl": "Abdur Rehman",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798112103899
+  },
   {
    "k": "t-1798111982037",
    "innings": 1,
@@ -114,6 +158,62 @@
    "ts": 1798036282536
   },
   {
+   "k": "ov-1",
+   "innings": 1,
+   "over": 1.99,
+   "txt": "Over 1 — 0 6 1 1 W 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 9,
+   "ts": 1798112156515
+  },
+  {
+   "k": "1-1.2",
+   "innings": 1,
+   "over": 1.2,
+   "txt": "Jashandeep Singh to Basant Chetri, out Caught&Bowled!! Basant Chetri c and b Jashandeep Singh 1(2)",
+   "bat": "Basant Chetri",
+   "bowl": "Jashandeep Singh",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798112235951
+  },
+  {
+   "k": "1-1.1",
+   "innings": 1,
+   "over": 1.1,
+   "txt": "Jashandeep Singh to Mahammad Wahid, 1 run",
+   "bat": "Mahammad Wahid",
+   "bowl": "Jashandeep Singh",
+   "tags": [],
+   "ts": 1798112217218
+  },
+  {
+   "k": "1-0.6",
+   "innings": 1,
+   "over": 0.6,
+   "txt": "Abdur Rehman to Mahammad Wahid, 1 run",
+   "bat": "Mahammad Wahid",
+   "bowl": "Abdur Rehman",
+   "tags": [],
+   "ts": 1798112156513
+  },
+  {
+   "k": "1-0.5",
+   "innings": 1,
+   "over": 0.5,
+   "txt": "Abdur Rehman to Anuj Chhetri, out Caught by Rohit Kalsi!! Anuj Chhetri c Rohit Kalsi b Abdur Rehman 7(4) [6s-1]",
+   "bat": "Anuj Chhetri",
+   "bowl": "Abdur Rehman",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798112105120
+  },
+  {
    "k": "1-0.4",
    "innings": 1,
    "over": 0.4,
@@ -161,41 +261,80 @@
   {
    "team": "Hima Hawks North East",
    "short": "HHNE",
-   "runs": 6,
-   "wickets": 0,
-   "overs": 0.2,
-   "rr": 18,
+   "runs": 11,
+   "wickets": 2,
+   "overs": 1.4,
+   "rr": 6.6,
    "batting": [
     {
      "name": "Anuj Chhetri",
-     "out": "batting",
-     "runs": 6,
-     "balls": 2,
+     "out": "c Rohit Kalsi b Abdur Rehman",
+     "runs": 7,
+     "balls": 4,
      "fours": 0,
      "sixes": 1,
-     "sr": 300
+     "sr": 175
     },
     {
      "name": "Basant Chetri",
-     "out": "batting",
-     "runs": 0,
-     "balls": 0,
+     "out": "c and b Jashandeep Singh",
+     "runs": 1,
+     "balls": 2,
      "fours": 0,
      "sixes": 0,
-     "sr": 0
+     "sr": 50
+    },
+    {
+     "name": "Mahammad Wahid",
+     "out": "batting",
+     "runs": 2,
+     "balls": 3,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 66.67
+    },
+    {
+     "name": "Sagar Debbarma",
+     "out": "batting",
+     "runs": 1,
+     "balls": 1,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 100
     }
    ],
    "bowling": [
     {
      "name": "Abdur Rehman",
-     "overs": 0.2,
+     "overs": 1,
      "maidens": 0,
-     "runs": 6,
-     "wickets": 0,
-     "econ": 18
+     "runs": 9,
+     "wickets": 1,
+     "econ": 9
+    },
+    {
+     "name": "Jashandeep Singh",
+     "overs": 0.4,
+     "maidens": 0,
+     "runs": 2,
+     "wickets": 1,
+     "econ": 3
     }
    ],
-   "fow": [],
+   "fow": [
+    {
+     "name": "Anuj Chhetri",
+     "over": 0.5,
+     "runs": 8,
+     "n": 1
+    },
+    {
+     "name": "Basant Chetri",
+     "over": 1.2,
+     "runs": 10,
+     "n": 2
+    }
+   ],
    "extras": {
     "byes": 0,
     "legByes": 0,
