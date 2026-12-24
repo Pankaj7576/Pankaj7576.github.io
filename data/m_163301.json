@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-24T14:09:26+05:30",
- "generated_ist": "24 Dec, 02:09 PM IST",
+ "generated": "2026-12-24T14:12:26+05:30",
+ "generated_ist": "24 Dec, 02:12 PM IST",
  "match": {
   "id": "163301",
   "label": "MIZ vs NGL",
@@ -9,7 +9,7 @@
   "venue": "Neena Vinod Agarwal Sports Academy",
   "city": "Indore",
   "state": "In Progress",
-  "status": "Nagaland need 266 runs",
+  "status": "Nagaland need 256 runs",
   "start": "9:00 AM",
   "day": "2026-12-24",
   "toss": {
@@ -37,6 +37,17 @@
  },
  "balls": [
   {
+   "k": "t-1798101561644",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Omoma, comes into the attack",
+   "bat": "Hokaito Zhimomi",
+   "bowl": "Omoma",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798101561644
+  },
+  {
    "k": "t-1798101219794",
    "innings": 2,
    "over": 0.0,
@@ -46,6 +57,18 @@
    "tags": [],
    "kind": "text",
    "ts": 1798101219794
+  },
+  {
+   "k": "ov-11",
+   "innings": 2,
+   "over": 11.99,
+   "txt": "Over 11 — 6 1 1 0 0 2",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 10,
+   "ts": 1798101572002
   },
   {
    "k": "ov-10",
@@ -58,6 +81,68 @@
    "kind": "over",
    "runs": 13,
    "ts": 1798101229341
+  },
+  {
+   "k": "2-10.6",
+   "innings": 2,
+   "over": 10.6,
+   "txt": "Omoma to Hokaito Zhimomi, 2 runs",
+   "bat": "Hokaito Zhimomi",
+   "bowl": "Omoma",
+   "tags": [],
+   "ts": 1798101572000
+  },
+  {
+   "k": "2-10.5",
+   "innings": 2,
+   "over": 10.5,
+   "txt": "Omoma to Hokaito Zhimomi, no run",
+   "bat": "Hokaito Zhimomi",
+   "bowl": "Omoma",
+   "tags": [],
+   "ts": 1798101569729
+  },
+  {
+   "k": "2-10.4",
+   "innings": 2,
+   "over": 10.4,
+   "txt": "Omoma to Hokaito Zhimomi, no run",
+   "bat": "Hokaito Zhimomi",
+   "bowl": "Omoma",
+   "tags": [],
+   "ts": 1798101569431
+  },
+  {
+   "k": "2-10.3",
+   "innings": 2,
+   "over": 10.3,
+   "txt": "Omoma to Zipa Pohena, 1 run",
+   "bat": "Zipa Pohena",
+   "bowl": "Omoma",
+   "tags": [],
+   "ts": 1798101568036
+  },
+  {
+   "k": "2-10.2",
+   "innings": 2,
+   "over": 10.2,
+   "txt": "Omoma to Hokaito Zhimomi, 1 run",
+   "bat": "Hokaito Zhimomi",
+   "bowl": "Omoma",
+   "tags": [],
+   "ts": 1798101566829
+  },
+  {
+   "k": "2-10.1",
+   "innings": 2,
+   "over": 10.1,
+   "txt": "Omoma to Hokaito Zhimomi, SIX",
+   "bat": "Hokaito Zhimomi",
+   "bowl": "Omoma",
+   "tags": [
+    "6"
+   ],
+   "ts": 1798101564342
   },
   {
    "k": "ov-9",
@@ -136,18 +221,6 @@
    "ts": 1798101222164
   },
   {
-   "k": "ov-8",
-   "innings": 2,
-   "over": 8.99,
-   "txt": "Over 8 — 0 0 0 4 0 0",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 4,
-   "ts": 1798100914283
-  },
-  {
    "k": "2-8.6",
    "innings": 2,
    "over": 8.6,
@@ -210,172 +283,6 @@
    "bowl": "Khiangte Vanrotlinga",
    "tags": [],
    "ts": 1798100981711
-  },
-  {
-   "k": "ov-7",
-   "innings": 2,
-   "over": 7.99,
-   "txt": "Over 7 — 0 0 2 1 1 0",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 4,
-   "ts": 1798100904976
-  },
-  {
-   "k": "2-7.6",
-   "innings": 2,
-   "over": 7.6,
-   "txt": "Kuldip Yadav to Zipa Pohena, no run",
-   "bat": "Zipa Pohena",
-   "bowl": "Kuldip Yadav",
-   "tags": [],
-   "ts": 1798100914281
-  },
-  {
-   "k": "2-7.5",
-   "innings": 2,
-   "over": 7.5,
-   "txt": "Kuldip Yadav to Zipa Pohena, no run",
-   "bat": "Zipa Pohena",
-   "bowl": "Kuldip Yadav",
-   "tags": [],
-   "ts": 1798100914027
-  },
-  {
-   "k": "2-7.4",
-   "innings": 2,
-   "over": 7.4,
-   "txt": "Kuldip Yadav to Zipa Pohena, FOUR",
-   "bat": "Zipa Pohena",
-   "bowl": "Kuldip Yadav",
-   "tags": [
-    "4"
-   ],
-   "ts": 1798100913084
-  },
-  {
-   "k": "2-7.3",
-   "innings": 2,
-   "over": 7.3,
-   "txt": "Kuldip Yadav to Zipa Pohena, no run",
-   "bat": "Zipa Pohena",
-   "bowl": "Kuldip Yadav",
-   "tags": [],
-   "ts": 1798100911861
-  },
-  {
-   "k": "2-7.2",
-   "innings": 2,
-   "over": 7.2,
-   "txt": "Kuldip Yadav to Zipa Pohena, no run",
-   "bat": "Zipa Pohena",
-   "bowl": "Kuldip Yadav",
-   "tags": [],
-   "ts": 1798100911571
-  },
-  {
-   "k": "2-7.1",
-   "innings": 2,
-   "over": 7.1,
-   "txt": "Kuldip Yadav to Zipa Pohena, no run",
-   "bat": "Zipa Pohena",
-   "bowl": "Kuldip Yadav",
-   "tags": [],
-   "ts": 1798100911258
-  },
-  {
-   "k": "ov-6",
-   "innings": 2,
-   "over": 6.99,
-   "txt": "Over 6 — 0 0 4 0 0 0",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 4,
-   "ts": 1798100895392
-  },
-  {
-   "k": "2-6.6",
-   "innings": 2,
-   "over": 6.6,
-   "txt": "Khiangte Vanrotlinga to Hokaito Zhimomi, no run",
-   "bat": "Hokaito Zhimomi",
-   "bowl": "Khiangte Vanrotlinga",
-   "tags": [],
-   "ts": 1798100904974
-  },
-  {
-   "k": "2-6.5",
-   "innings": 2,
-   "over": 6.5,
-   "txt": "Khiangte Vanrotlinga to Zipa Pohena, 1 run",
-   "bat": "Zipa Pohena",
-   "bowl": "Khiangte Vanrotlinga",
-   "tags": [],
-   "ts": 1798100904660
-  },
-  {
-   "k": "2-6.4",
-   "innings": 2,
-   "over": 6.4,
-   "txt": "Khiangte Vanrotlinga to Hokaito Zhimomi, 1 run",
-   "bat": "Hokaito Zhimomi",
-   "bowl": "Khiangte Vanrotlinga",
-   "tags": [],
-   "ts": 1798100902520
-  },
-  {
-   "k": "2-6.3",
-   "innings": 2,
-   "over": 6.3,
-   "txt": "Khiangte Vanrotlinga to Hokaito Zhimomi, 2 runs",
-   "bat": "Hokaito Zhimomi",
-   "bowl": "Khiangte Vanrotlinga",
-   "tags": [],
-   "ts": 1798100901285
-  },
-  {
-   "k": "2-6.2",
-   "innings": 2,
-   "over": 6.2,
-   "txt": "Khiangte Vanrotlinga to Hokaito Zhimomi, no run",
-   "bat": "Hokaito Zhimomi",
-   "bowl": "Khiangte Vanrotlinga",
-   "tags": [],
-   "ts": 1798100899019
-  },
-  {
-   "k": "2-6.1",
-   "innings": 2,
-   "over": 6.1,
-   "txt": "Khiangte Vanrotlinga to Hokaito Zhimomi, no run",
-   "bat": "Hokaito Zhimomi",
-   "bowl": "Khiangte Vanrotlinga",
-   "tags": [],
-   "ts": 1798100898742
-  },
-  {
-   "k": "2-5.6",
-   "innings": 2,
-   "over": 5.6,
-   "txt": "Kuldip Yadav to Zipa Pohena, no run",
-   "bat": "Zipa Pohena",
-   "bowl": "Kuldip Yadav",
-   "tags": [],
-   "ts": 1798100895390
-  },
-  {
-   "k": "2-5.5",
-   "innings": 2,
-   "over": 5.5,
-   "txt": "Kuldip Yadav to Zipa Pohena, no run",
-   "bat": "Zipa Pohena",
-   "bowl": "Kuldip Yadav",
-   "tags": [],
-   "ts": 1798100895127
   }
  ],
  "posts": [],
@@ -578,10 +485,10 @@
   {
    "team": "Nagaland",
    "short": "NGL",
-   "runs": 56,
+   "runs": 43,
    "wickets": 1,
-   "overs": 10,
-   "rr": 5.6,
+   "overs": 9,
+   "rr": 4.78,
    "batting": [
     {
      "name": "Joshua Ozukum",
@@ -595,20 +502,20 @@
     {
      "name": "Hokaito Zhimomi",
      "out": "batting",
-     "runs": 22,
-     "balls": 23,
+     "runs": 20,
+     "balls": 21,
      "fours": 1,
      "sixes": 1,
-     "sr": 95.65
+     "sr": 95.24
     },
     {
      "name": "Zipa Pohena",
      "out": "batting",
-     "runs": 25,
-     "balls": 22,
-     "fours": 4,
-     "sixes": 1,
-     "sr": 113.64
+     "runs": 14,
+     "balls": 18,
+     "fours": 3,
+     "sixes": 0,
+     "sr": 77.78
     }
    ],
    "bowling": [
@@ -627,14 +534,6 @@
      "runs": 18,
      "wickets": 1,
      "econ": 4.5
-    },
-    {
-     "name": "Sahil Reza",
-     "overs": 1,
-     "maidens": 0,
-     "runs": 13,
-     "wickets": 0,
-     "econ": 13
     }
    ],
    "fow": [
