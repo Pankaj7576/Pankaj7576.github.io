@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-24T15:15:39+05:30",
- "generated_ist": "24 Dec, 03:15 PM IST",
+ "generated": "2026-12-24T15:18:33+05:30",
+ "generated_ist": "24 Dec, 03:18 PM IST",
  "match": {
   "id": "167501",
   "label": "HBH vs MLR",
@@ -104,10 +104,20 @@
    "ts": 1798105300985
   },
   {
+   "k": "1-19.4",
+   "innings": 1,
+   "over": 19.4,
+   "txt": "Tom Rogers to Adam Zampa, 1 run, slower ball on off- Zampa swings without any conviction and the top-edge falls in front of JFM at deep mid-wicket",
+   "bat": "Adam Zampa",
+   "bowl": "Thomas Stewart Rogers",
+   "tags": [],
+   "ts": 1798105505590
+  },
+  {
    "k": "1-19.3",
    "innings": 1,
    "over": 19.3,
-   "txt": "Tom Rogers to Billy Stanlake, 1 run, to cover",
+   "txt": "Tom Rogers to Billy Stanlake, 1 run, another slower ball on off, pushed into the gap wide of cover for a single",
    "bat": "Billy Stanlake",
    "bowl": "Thomas Stewart Rogers",
    "tags": [],
@@ -256,18 +266,6 @@
    "bowl": "Mustafizur Rahman",
    "tags": [],
    "ts": 1798104901999
-  },
-  {
-   "k": "1-17.1",
-   "innings": 1,
-   "over": 17.1,
-   "txt": "Mustafizur Rahman to Nick Hobson, out Bowled!! Cleaned up! An ugly swipe across the line and Nick Hobson has his stumps rattled - was the scrambled slower ball on off, angled across the left-hander and Hobson was on his knee as he went for the big slog, played completely down the wrong line and has his wickets in a mess, so are the Canes. Nick Hobson b Mustafizur Rahman 7(9)",
-   "bat": "Nick Hobson",
-   "bowl": "Mustafizur Rahman",
-   "tags": [
-    "W"
-   ],
-   "ts": 1798104818739
   }
  ],
  "posts": [],
@@ -275,10 +273,10 @@
   {
    "team": "Hobart Hurricanes",
    "short": "HBH",
-   "runs": 149,
-   "wickets": 7,
-   "overs": 19,
-   "rr": 7.84,
+   "runs": 153,
+   "wickets": 8,
+   "overs": 20,
+   "rr": 7.65,
    "batting": [
     {
      "name": "Shai Hope",
@@ -345,21 +343,30 @@
     },
     {
      "name": "Rishad Hossain",
-     "out": "batting",
+     "out": "c Bairstow b Tom Rogers",
      "runs": 9,
-     "balls": 10,
+     "balls": 11,
      "fours": 0,
      "sixes": 0,
-     "sr": 90
+     "sr": 81.82
     },
     {
      "name": "Adam Zampa",
-     "out": "batting",
-     "runs": 3,
-     "balls": 4,
+     "out": "not out",
+     "runs": 4,
+     "balls": 6,
      "fours": 0,
      "sixes": 0,
-     "sr": 75
+     "sr": 66.67
+    },
+    {
+     "name": "Billy Stanlake",
+     "out": "not out",
+     "runs": 2,
+     "balls": 3,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 66.67
     }
    ],
    "bowling": [
@@ -373,11 +380,11 @@
     },
     {
      "name": "Thomas Stewart Rogers",
-     "overs": 3,
+     "overs": 4,
      "maidens": 0,
-     "runs": 24,
-     "wickets": 2,
-     "econ": 8
+     "runs": 27,
+     "wickets": 3,
+     "econ": 6.8
     },
     {
      "name": "Mustafizur Rahman",
@@ -462,14 +469,20 @@
      "over": 17.1,
      "runs": 136,
      "n": 7
+    },
+    {
+     "name": "Rishad Hossain",
+     "over": 19.1,
+     "runs": 149,
+     "n": 8
     }
    ],
    "extras": {
-    "byes": 0,
+    "byes": 1,
     "legByes": 4,
     "noBalls": 0,
     "penalty": 0,
-    "total": 8,
+    "total": 9,
     "wides": 4
    },
    "batting_team": true,
