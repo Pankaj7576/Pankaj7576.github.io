@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-24T20:27:06+05:30",
- "generated_ist": "24 Dec, 08:27 PM IST",
+ "generated": "2026-12-24T20:30:10+05:30",
+ "generated_ist": "24 Dec, 08:30 PM IST",
  "match": {
   "id": "179333",
   "label": "JHV vs CSL",
@@ -9,7 +9,7 @@
   "venue": "Acharya Stadium",
   "city": "Bengaluru",
   "state": "In Progress",
-  "status": "Coral Strikers Lakshadweep need 57 runs in 26 balls",
+  "status": "Coral Strikers Lakshadweep need 54 runs in 23 balls",
   "start": "7:00 PM",
   "day": "2026-12-24",
   "toss": {
@@ -36,6 +36,39 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798124218842",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Tushar Karan, right-arm medium, comes into the attack",
+   "bat": "Mohammed irshad",
+   "bowl": "Tushar Karan",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798124218842
+  },
+  {
+   "k": "t-1798124180555",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Salman, right handed bat, comes to the crease",
+   "bat": "Mohammed irshad",
+   "bowl": "Vivek Khalkho",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798124180555
+  },
+  {
+   "k": "t-1798124129418",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Rahul Nath Sahi to Sayyid Afzal, THATS OUT!! Bowled!!",
+   "bat": "Sayyid Afzal",
+   "bowl": "Rahul Nath Sahi",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798124129418
+  },
   {
    "k": "t-1798123997068",
    "innings": 2,
@@ -147,6 +180,28 @@
    "ts": 1798123032481
   },
   {
+   "k": "ov-5",
+   "innings": 2,
+   "over": 5.99,
+   "txt": "Over 5 — 0 0 0 2 2 W",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 4,
+   "ts": 1798124133571
+  },
+  {
+   "k": "2-5.1",
+   "innings": 2,
+   "over": 5.1,
+   "txt": "Tushar Karan to Mohammed irshad, no run",
+   "bat": "Mohammed irshad",
+   "bowl": "Tushar Karan",
+   "tags": [],
+   "ts": 1798124264720
+  },
+  {
    "k": "ov-4",
    "innings": 2,
    "over": 4.99,
@@ -157,6 +212,28 @@
    "kind": "over",
    "runs": 9,
    "ts": 1798123920733
+  },
+  {
+   "k": "2-4.6",
+   "innings": 2,
+   "over": 4.6,
+   "txt": "Rahul Nath Sahi to Sayyid Afzal, out Bowled!! Sayyid Afzal b Rahul Nath Sahi 5(7)",
+   "bat": "Sayyid Afzal",
+   "bowl": "Rahul Nath Sahi",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798124133569
+  },
+  {
+   "k": "2-4.5",
+   "innings": 2,
+   "over": 4.5,
+   "txt": "Rahul Nath Sahi to Sayyid Afzal, 2 runs",
+   "bat": "Sayyid Afzal",
+   "bowl": "Rahul Nath Sahi",
+   "tags": [],
+   "ts": 1798124110504
   },
   {
    "k": "2-4.4",
@@ -631,10 +708,10 @@
   {
    "team": "Coral Strikers Lakshadweep",
    "short": "CSL",
-   "runs": 18,
-   "wickets": 6,
-   "overs": 4,
-   "rr": 4.5,
+   "runs": 23,
+   "wickets": 7,
+   "overs": 5.1,
+   "rr": 4.45,
    "batting": [
     {
      "name": "Mohammad Athab",
@@ -685,10 +762,10 @@
      "name": "Mohammed irshad",
      "out": "batting",
      "runs": 2,
-     "balls": 2,
+     "balls": 3,
      "fours": 0,
      "sixes": 0,
-     "sr": 100
+     "sr": 66.67
     },
     {
      "name": "Mohammed Madani",
@@ -701,12 +778,21 @@
     },
     {
      "name": "Sayyid Afzal",
-     "out": "batting",
-     "runs": 1,
-     "balls": 1,
+     "out": "b Rahul Nath Sahi",
+     "runs": 5,
+     "balls": 7,
      "fours": 0,
      "sixes": 0,
-     "sr": 100
+     "sr": 71.43
+    },
+    {
+     "name": "Salman",
+     "out": "batting",
+     "runs": 0,
+     "balls": 0,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 0
     }
    ],
    "bowling": [
@@ -725,6 +811,22 @@
      "runs": 10,
      "wickets": 4,
      "econ": 5
+    },
+    {
+     "name": "Rahul Nath Sahi",
+     "overs": 1,
+     "maidens": 0,
+     "runs": 4,
+     "wickets": 1,
+     "econ": 4
+    },
+    {
+     "name": "Tushar Karan",
+     "overs": 0.1,
+     "maidens": 0,
+     "runs": 1,
+     "wickets": 0,
+     "econ": 6
     }
    ],
    "fow": [
@@ -763,6 +865,12 @@
      "over": 3.5,
      "runs": 17,
      "n": 6
+    },
+    {
+     "name": "Sayyid Afzal",
+     "over": 4.6,
+     "runs": 22,
+     "n": 7
     }
    ],
    "extras": {
@@ -770,8 +878,8 @@
     "legByes": 0,
     "noBalls": 0,
     "penalty": 0,
-    "total": 1,
-    "wides": 1
+    "total": 2,
+    "wides": 2
    },
    "batting_team": true,
    "id": 3910
