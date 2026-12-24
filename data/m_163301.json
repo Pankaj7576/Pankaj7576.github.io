@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-24T14:18:17+05:30",
- "generated_ist": "24 Dec, 02:18 PM IST",
+ "generated": "2026-12-24T14:21:18+05:30",
+ "generated_ist": "24 Dec, 02:21 PM IST",
  "match": {
   "id": "163301",
   "label": "MIZ vs NGL",
@@ -9,7 +9,7 @@
   "venue": "Neena Vinod Agarwal Sports Academy",
   "city": "Indore",
   "state": "In Progress",
-  "status": "Nagaland need 251 runs",
+  "status": "Nagaland need 238 runs",
   "start": "9:00 AM",
   "day": "2026-12-24",
   "toss": {
@@ -81,6 +81,92 @@
    "ts": 1798101561644
   },
   {
+   "k": "ov-14",
+   "innings": 2,
+   "over": 14.99,
+   "txt": "Over 14 — 0 0 4 1 0 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 6,
+   "ts": 1798102128778
+  },
+  {
+   "k": "ov-13",
+   "innings": 2,
+   "over": 13.99,
+   "txt": "Over 13 — 0 1 4 1 1 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 8,
+   "ts": 1798101979172
+  },
+  {
+   "k": "2-13.6",
+   "innings": 2,
+   "over": 13.6,
+   "txt": "Johan Lalbiakkima to Hokaito Zhimomi, 1 run",
+   "bat": "Hokaito Zhimomi",
+   "bowl": "Johan Lalbiakkima",
+   "tags": [],
+   "ts": 1798102128776
+  },
+  {
+   "k": "2-13.5",
+   "innings": 2,
+   "over": 13.5,
+   "txt": "Johan Lalbiakkima to Hokaito Zhimomi, no run",
+   "bat": "Hokaito Zhimomi",
+   "bowl": "Johan Lalbiakkima",
+   "tags": [],
+   "ts": 1798102126778
+  },
+  {
+   "k": "2-13.4",
+   "innings": 2,
+   "over": 13.4,
+   "txt": "Johan Lalbiakkima to Rongsen Jonathan, 1 run",
+   "bat": "Rongsen Jonathan",
+   "bowl": "Johan Lalbiakkima",
+   "tags": [],
+   "ts": 1798102126234
+  },
+  {
+   "k": "2-13.3",
+   "innings": 2,
+   "over": 13.3,
+   "txt": "Johan Lalbiakkima to Rongsen Jonathan, FOUR",
+   "bat": "Rongsen Jonathan",
+   "bowl": "Johan Lalbiakkima",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798102123156
+  },
+  {
+   "k": "2-13.2",
+   "innings": 2,
+   "over": 13.2,
+   "txt": "Johan Lalbiakkima to Rongsen Jonathan, no run",
+   "bat": "Rongsen Jonathan",
+   "bowl": "Johan Lalbiakkima",
+   "tags": [],
+   "ts": 1798102121390
+  },
+  {
+   "k": "2-13.1",
+   "innings": 2,
+   "over": 13.1,
+   "txt": "Johan Lalbiakkima to Rongsen Jonathan, no run",
+   "bat": "Rongsen Jonathan",
+   "bowl": "Johan Lalbiakkima",
+   "tags": [],
+   "ts": 1798102121046
+  },
+  {
    "k": "ov-12",
    "innings": 2,
    "over": 12.99,
@@ -91,6 +177,48 @@
    "kind": "over",
    "runs": 4,
    "ts": 1798101965325
+  },
+  {
+   "k": "2-12.6",
+   "innings": 2,
+   "over": 12.6,
+   "txt": "Omoma to Rongsen Jonathan, 1 run",
+   "bat": "Rongsen Jonathan",
+   "bowl": "Omoma",
+   "tags": [],
+   "ts": 1798101979170
+  },
+  {
+   "k": "2-12.5",
+   "innings": 2,
+   "over": 12.5,
+   "txt": "Omoma to Hokaito Zhimomi, 1 run",
+   "bat": "Hokaito Zhimomi",
+   "bowl": "Omoma",
+   "tags": [],
+   "ts": 1798101978001
+  },
+  {
+   "k": "2-12.4",
+   "innings": 2,
+   "over": 12.4,
+   "txt": "Omoma to Rongsen Jonathan, 1 run",
+   "bat": "Rongsen Jonathan",
+   "bowl": "Omoma",
+   "tags": [],
+   "ts": 1798101976773
+  },
+  {
+   "k": "2-12.3",
+   "innings": 2,
+   "over": 12.3,
+   "txt": "Omoma to Rongsen Jonathan, FOUR",
+   "bat": "Rongsen Jonathan",
+   "bowl": "Omoma",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798101974239
   },
   {
    "k": "2-12.2",
@@ -483,9 +611,9 @@
   {
    "team": "Nagaland",
    "short": "NGL",
-   "runs": 66,
-   "wickets": 1,
-   "overs": 11,
+   "runs": 84,
+   "wickets": 2,
+   "overs": 14,
    "rr": 6,
    "batting": [
     {
@@ -500,20 +628,29 @@
     {
      "name": "Hokaito Zhimomi",
      "out": "batting",
-     "runs": 31,
-     "balls": 28,
+     "runs": 34,
+     "balls": 33,
      "fours": 1,
      "sixes": 2,
-     "sr": 110.71
+     "sr": 103.03
     },
     {
      "name": "Zipa Pohena",
-     "out": "batting",
+     "out": "c Kuldip Yadav b Johan Lalbiakkima",
      "runs": 26,
-     "balls": 23,
+     "balls": 24,
      "fours": 4,
      "sixes": 1,
-     "sr": 113.04
+     "sr": 108.33
+    },
+    {
+     "name": "Rongsen Jonathan",
+     "out": "batting",
+     "runs": 15,
+     "balls": 12,
+     "fours": 3,
+     "sixes": 0,
+     "sr": 125
     }
    ],
    "bowling": [
@@ -543,11 +680,19 @@
     },
     {
      "name": "Omoma",
-     "overs": 1,
+     "overs": 2,
+     "maidens": 0,
+     "runs": 18,
+     "wickets": 0,
+     "econ": 9
+    },
+    {
+     "name": "Johan Lalbiakkima",
+     "overs": 2,
      "maidens": 0,
      "runs": 10,
-     "wickets": 0,
-     "econ": 10
+     "wickets": 1,
+     "econ": 5
     }
    ],
    "fow": [
@@ -556,6 +701,12 @@
      "over": 3.5,
      "runs": 14,
      "n": 1
+    },
+    {
+     "name": "Zipa Pohena",
+     "over": 11.1,
+     "runs": 66,
+     "n": 2
     }
    ],
    "extras": {

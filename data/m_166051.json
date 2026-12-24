@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-24T14:18:06+05:30",
- "generated_ist": "24 Dec, 02:18 PM IST",
+ "generated": "2026-12-24T14:21:12+05:30",
+ "generated_ist": "24 Dec, 02:21 PM IST",
  "match": {
   "id": "166051",
   "label": "SER vs HAR",
@@ -9,7 +9,7 @@
   "venue": "KSCA Cricket (2) Ground",
   "city": "Alur",
   "state": "In Progress",
-  "status": "Haryana need 311 runs",
+  "status": "Haryana need 310 runs",
   "start": "9:00 AM",
   "day": "2026-12-24",
   "toss": {
@@ -81,28 +81,6 @@
    "ts": 1798101316780
   },
   {
-   "k": "t-1798100877222",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Nishant Sindhu, left handed bat, comes to the crease",
-   "bat": "Nishant Sindhu",
-   "bowl": "Amarjeet Singh",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798100877222
-  },
-  {
-   "k": "t-1798100871434",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Amarjeet Singh to Yashvardhan Dalal, THATS OUT!! Bowled!!",
-   "bat": "Yashvardhan Dalal",
-   "bowl": "Amarjeet Singh",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798100871434
-  },
-  {
    "k": "ov-11",
    "innings": 2,
    "over": 11.99,
@@ -113,6 +91,16 @@
    "kind": "over",
    "runs": 2,
    "ts": 1798101994893
+  },
+  {
+   "k": "2-11.4",
+   "innings": 2,
+   "over": 11.4,
+   "txt": "Gaurav Sharma to Lakshya Dalal, 1 run",
+   "bat": "Lakshya Dalal",
+   "bowl": "Gaurav Sharma",
+   "tags": [],
+   "ts": 1798102065195
   },
   {
    "k": "2-11.3",
@@ -365,18 +353,6 @@
    "ts": 1798101076118
   },
   {
-   "k": "ov-7",
-   "innings": 2,
-   "over": 7.99,
-   "txt": "Over 7 — 1 0 1 0 1 0",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 3,
-   "ts": 1798100807059
-  },
-  {
    "k": "2-7.6",
    "innings": 2,
    "over": 7.6,
@@ -405,48 +381,6 @@
    "bowl": "Amarjeet Singh",
    "tags": [],
    "ts": 1798100881079
-  },
-  {
-   "k": "2-7.3",
-   "innings": 2,
-   "over": 7.3,
-   "txt": "Amarjeet Singh to Yashvardhan Dalal, out Bowled!! Yashvardhan Dalal b Amarjeet Singh 1(4)",
-   "bat": "Yashvardhan Dalal",
-   "bowl": "Amarjeet Singh",
-   "tags": [
-    "W"
-   ],
-   "ts": 1798100872262
-  },
-  {
-   "k": "2-7.2",
-   "innings": 2,
-   "over": 7.2,
-   "txt": "Amarjeet Singh to Lakshya Dalal, 1 run",
-   "bat": "Lakshya Dalal",
-   "bowl": "Amarjeet Singh",
-   "tags": [],
-   "ts": 1798100863233
-  },
-  {
-   "k": "2-7.1",
-   "innings": 2,
-   "over": 7.1,
-   "txt": "Amarjeet Singh to Lakshya Dalal, no run",
-   "bat": "Lakshya Dalal",
-   "bowl": "Amarjeet Singh",
-   "tags": [],
-   "ts": 1798100860707
-  },
-  {
-   "k": "2-6.6",
-   "innings": 2,
-   "over": 6.6,
-   "txt": "S Pandey to Yashvardhan Dalal, no run",
-   "bat": "Yashvardhan Dalal",
-   "bowl": "Sachidanand Pandey",
-   "tags": [],
-   "ts": 1798100807057
   }
  ],
  "posts": [],
@@ -680,19 +614,19 @@
   {
    "team": "Haryana",
    "short": "HAR",
-   "runs": 53,
+   "runs": 58,
    "wickets": 3,
-   "overs": 10.2,
-   "rr": 5.13,
+   "overs": 11.4,
+   "rr": 4.97,
    "batting": [
     {
      "name": "Lakshya Dalal",
      "out": "batting",
-     "runs": 24,
-     "balls": 32,
+     "runs": 26,
+     "balls": 34,
      "fours": 4,
      "sixes": 0,
-     "sr": 75
+     "sr": 76.47
     },
     {
      "name": "Himanshu Rana",
@@ -724,11 +658,11 @@
     {
      "name": "Samant Jakhar",
      "out": "batting",
-     "runs": 0,
-     "balls": 4,
+     "runs": 3,
+     "balls": 10,
      "fours": 0,
      "sixes": 0,
-     "sr": 0
+     "sr": 30
     }
    ],
    "bowling": [
@@ -742,11 +676,11 @@
     },
     {
      "name": "Gaurav Sharma",
-     "overs": 1,
+     "overs": 1.4,
      "maidens": 0,
-     "runs": 18,
+     "runs": 22,
      "wickets": 0,
-     "econ": 18
+     "econ": 13.2
     },
     {
      "name": "Amarjeet Singh",
@@ -758,11 +692,11 @@
     },
     {
      "name": "Arjun Sharma",
-     "overs": 0.2,
+     "overs": 1,
      "maidens": 0,
-     "runs": 1,
+     "runs": 2,
      "wickets": 0,
-     "econ": 3
+     "econ": 2
     }
    ],
    "fow": [
