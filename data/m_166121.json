@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-24T14:48:23+05:30",
- "generated_ist": "24 Dec, 02:48 PM IST",
+ "generated": "2026-12-24T14:51:23+05:30",
+ "generated_ist": "24 Dec, 02:51 PM IST",
  "match": {
   "id": "166121",
   "label": "BEN vs KER",
@@ -491,10 +491,10 @@
   {
    "team": "Kerala",
    "short": "KER",
-   "runs": 102,
+   "runs": 120,
    "wickets": 3,
-   "overs": 13.5,
-   "rr": 7.37,
+   "overs": 15,
+   "rr": 8,
    "batting": [
     {
      "name": "Mohammed Azharuddeen",
@@ -526,11 +526,20 @@
     {
      "name": "Krishna Prasad",
      "out": "batting",
-     "runs": 11,
-     "balls": 15,
-     "fours": 1,
+     "runs": 27,
+     "balls": 21,
+     "fours": 4,
      "sixes": 0,
-     "sr": 73.33
+     "sr": 128.57
+    },
+    {
+     "name": "Salman Nizar",
+     "out": "batting",
+     "runs": 1,
+     "balls": 2,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 50
     }
    ],
    "bowling": [
@@ -544,19 +553,19 @@
     },
     {
      "name": "Soummyadip Mandal",
-     "overs": 3,
+     "overs": 4,
      "maidens": 0,
-     "runs": 33,
+     "runs": 51,
      "wickets": 0,
-     "econ": 11
+     "econ": 12.8
     },
     {
      "name": "Sayed Irfan Aftab",
-     "overs": 3.5,
+     "overs": 4,
      "maidens": 0,
      "runs": 26,
      "wickets": 3,
-     "econ": 6.8
+     "econ": 6.5
     },
     {
      "name": "Pradipta Pramanik",
@@ -590,9 +599,9 @@
    "extras": {
     "byes": 0,
     "legByes": 6,
-    "noBalls": 0,
+    "noBalls": 1,
     "penalty": 0,
-    "total": 7,
+    "total": 8,
     "wides": 1
    },
    "batting_team": true,
