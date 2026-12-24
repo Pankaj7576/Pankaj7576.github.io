@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-24T14:57:31+05:30",
- "generated_ist": "24 Dec, 02:57 PM IST",
+ "generated": "2026-12-24T15:00:30+05:30",
+ "generated_ist": "24 Dec, 03:00 PM IST",
  "match": {
   "id": "167501",
   "label": "HBH vs MLR",
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798104476518",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Will Sutherland [3.0-0-17-0] is back into the attack",
+   "bat": "Nick Hobson",
+   "bowl": "Sutherland",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798104476518
+  },
   {
    "k": "t-1798104211637",
    "innings": 1,
@@ -102,6 +113,26 @@
    "kind": "over",
    "runs": 11,
    "ts": 1798104425217
+  },
+  {
+   "k": "1-16.2",
+   "innings": 1,
+   "over": 16.2,
+   "txt": "Sutherland to Nick Hobson, 1 run, to long-on",
+   "bat": "Nick Hobson",
+   "bowl": "Will Sutherland",
+   "tags": [],
+   "ts": 1798104552401
+  },
+  {
+   "k": "1-16.1",
+   "innings": 1,
+   "over": 16.1,
+   "txt": "Sutherland to Nick Hobson, no run",
+   "bat": "Nick Hobson",
+   "bowl": "Will Sutherland",
+   "tags": [],
+   "ts": 1798104494251
   },
   {
    "k": "ov-15",
@@ -291,10 +322,10 @@
   {
    "team": "Hobart Hurricanes",
    "short": "HBH",
-   "runs": 133,
+   "runs": 135,
    "wickets": 5,
-   "overs": 16,
-   "rr": 8.31,
+   "overs": 16.2,
+   "rr": 8.27,
    "batting": [
     {
      "name": "Shai Hope",
@@ -353,11 +384,11 @@
     {
      "name": "Nick Hobson",
      "out": "batting",
-     "runs": 6,
-     "balls": 6,
+     "runs": 7,
+     "balls": 8,
      "fours": 0,
      "sixes": 0,
-     "sr": 100
+     "sr": 87.5
     }
    ],
    "bowling": [
@@ -395,9 +426,9 @@
     },
     {
      "name": "Will Sutherland",
-     "overs": 3,
+     "overs": 3.2,
      "maidens": 0,
-     "runs": 17,
+     "runs": 19,
      "wickets": 0,
      "econ": 5.7
     },
@@ -455,8 +486,8 @@
     "legByes": 3,
     "noBalls": 0,
     "penalty": 0,
-    "total": 5,
-    "wides": 2
+    "total": 6,
+    "wides": 3
    },
    "batting_team": true,
    "id": 194
