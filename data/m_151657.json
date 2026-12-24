@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-24T19:36:09+05:30",
- "generated_ist": "24 Dec, 07:36 PM IST",
+ "generated": "2026-12-24T19:39:10+05:30",
+ "generated_ist": "24 Dec, 07:39 PM IST",
  "match": {
   "id": "151657",
   "label": "IND vs SL",
@@ -36,6 +36,28 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798121279238",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Vijayakanth Viyaskanth, right-arm leg break, comes into the attack",
+   "bat": "Tilak Varma",
+   "bowl": "Vijay Viyaskanth",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798121279238
+  },
+  {
+   "k": "t-1798121251351",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Dushmantha Chameera becomes the second bowler to claim a double-wicket maiden in the powerplay against India in T20Is, after England’s Saqib Mahmood (triple-wicket maiden) at Pune in 2025.",
+   "bat": "IND",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798121251351
+  },
   {
    "k": "t-1798120893700",
    "innings": 1,
@@ -301,6 +323,28 @@
    "ts": 1798033195820
   },
   {
+   "k": "ov-6",
+   "innings": 1,
+   "over": 6.99,
+   "txt": "Over 6 — 6 0 6 2 0 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 15,
+   "ts": 1798121215438
+  },
+  {
+   "k": "1-6.1",
+   "innings": 1,
+   "over": 6.1,
+   "txt": "Vijay Viyaskanth to Tilak Varma, 1 run, to deep mid-wicket",
+   "bat": "Tilak Varma",
+   "bowl": "Vijayakanth Viyaskanth",
+   "tags": [],
+   "ts": 1798121284588
+  },
+  {
    "k": "ov-5",
    "innings": 1,
    "over": 5.99,
@@ -311,6 +355,48 @@
    "kind": "over",
    "runs": 4,
    "ts": 1798120845225
+  },
+  {
+   "k": "1-5.6",
+   "innings": 1,
+   "over": 5.6,
+   "txt": "Dushmantha Chameera to Tilak Varma, 1 run, to mid-wicket",
+   "bat": "Tilak Varma",
+   "bowl": "Dushmantha Chameera",
+   "tags": [],
+   "ts": 1798121215436
+  },
+  {
+   "k": "1-5.5",
+   "innings": 1,
+   "over": 5.5,
+   "txt": "Dushmantha Chameera to Tilak Varma, no run",
+   "bat": "Tilak Varma",
+   "bowl": "Dushmantha Chameera",
+   "tags": [],
+   "ts": 1798121155917
+  },
+  {
+   "k": "1-5.4",
+   "innings": 1,
+   "over": 5.4,
+   "txt": "Dushmantha Chameera to Tilak Varma, 2 runs, streaky, but Tilak gets away, a pre-empted charge and that allows Chameera to follow him slightly - was looking to whip it onto the on-side, closed the face of the bat and the leading edge lobs over cover-point",
+   "bat": "Tilak Varma",
+   "bowl": "Dushmantha Chameera",
+   "tags": [],
+   "ts": 1798121102694
+  },
+  {
+   "k": "1-5.3",
+   "innings": 1,
+   "over": 5.3,
+   "txt": "Dushmantha Chameera to Tilak Varma, SIX, nicely played, second six of the over, was the attempted slower ball from Chameera, but it's too short and too straight - allows Tilak to get inside the line and then thump the pull over long leg",
+   "bat": "Tilak Varma",
+   "bowl": "Dushmantha Chameera",
+   "tags": [
+    "6"
+   ],
+   "ts": 1798121049139
   },
   {
    "k": "1-5.2",
@@ -706,10 +792,10 @@
   {
    "team": "India",
    "short": "IND",
-   "runs": 38,
+   "runs": 55,
    "wickets": 3,
-   "overs": 4.3,
-   "rr": 8.44,
+   "overs": 6,
+   "rr": 9.17,
    "batting": [
     {
      "name": "Vaibhav Sooryavanshi",
@@ -732,11 +818,11 @@
     {
      "name": "Ishan Kishan",
      "out": "batting",
-     "runs": 7,
-     "balls": 5,
+     "runs": 8,
+     "balls": 6,
      "fours": 1,
      "sixes": 0,
-     "sr": 140
+     "sr": 133.33
     },
     {
      "name": "Shreyas Iyer",
@@ -750,11 +836,11 @@
     {
      "name": "Tilak Varma",
      "out": "batting",
-     "runs": 1,
-     "balls": 4,
+     "runs": 17,
+     "balls": 12,
      "fours": 0,
-     "sixes": 0,
-     "sr": 25
+     "sixes": 2,
+     "sr": 141.67
     }
    ],
    "bowling": [
@@ -768,11 +854,11 @@
     },
     {
      "name": "Dushmantha Chameera",
-     "overs": 2,
+     "overs": 3,
      "maidens": 1,
-     "runs": 14,
+     "runs": 29,
      "wickets": 2,
-     "econ": 7
+     "econ": 9.7
     },
     {
      "name": "Tharindu Ratnayake",
@@ -784,9 +870,9 @@
     },
     {
      "name": "Eshan Malinga",
-     "overs": 0.3,
+     "overs": 1,
      "maidens": 0,
-     "runs": 2,
+     "runs": 4,
      "wickets": 0,
      "econ": 4
     }
