@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-24T19:12:08+05:30",
- "generated_ist": "24 Dec, 07:12 PM IST",
+ "generated": "2026-12-24T19:15:07+05:30",
+ "generated_ist": "24 Dec, 07:15 PM IST",
  "match": {
   "id": "179333",
   "label": "JHV vs CSL",
@@ -147,6 +147,38 @@
    "ts": 1798036787630
   },
   {
+   "k": "ov-2",
+   "innings": 1,
+   "over": 2.99,
+   "txt": "Over 2 — 1 0 4 1 0 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 6,
+   "ts": 1798119685371
+  },
+  {
+   "k": "1-2.2",
+   "innings": 1,
+   "over": 2.2,
+   "txt": "Mohammed irshad to Sonu Kumar, 1 run",
+   "bat": "Sonu Kumar",
+   "bowl": "Mohammed irshad",
+   "tags": [],
+   "ts": 1798119813855
+  },
+  {
+   "k": "1-2.1",
+   "innings": 1,
+   "over": 2.1,
+   "txt": "Mohammed irshad to Balram Nayk, 1 run",
+   "bat": "Balram Nayk",
+   "bowl": "Mohammed irshad",
+   "tags": [],
+   "ts": 1798119810239
+  },
+  {
    "k": "ov-1",
    "innings": 1,
    "over": 1.99,
@@ -157,6 +189,36 @@
    "kind": "over",
    "runs": 7,
    "ts": 1798119431476
+  },
+  {
+   "k": "1-1.6",
+   "innings": 1,
+   "over": 1.6,
+   "txt": "Naseem Sha to Sonu Kumar, no run",
+   "bat": "Sonu Kumar",
+   "bowl": "Naseem Sha",
+   "tags": [],
+   "ts": 1798119685369
+  },
+  {
+   "k": "1-1.5",
+   "innings": 1,
+   "over": 1.5,
+   "txt": "Naseem Sha to Sonu Kumar, no run",
+   "bat": "Sonu Kumar",
+   "bowl": "Naseem Sha",
+   "tags": [],
+   "ts": 1798119654821
+  },
+  {
+   "k": "1-1.4",
+   "innings": 1,
+   "over": 1.4,
+   "txt": "Naseem Sha to Balram Nayk, 1 run",
+   "bat": "Balram Nayk",
+   "bowl": "Naseem Sha",
+   "tags": [],
+   "ts": 1798119619078
   },
   {
    "k": "1-1.3",
@@ -260,19 +322,19 @@
   {
    "team": "Jharkhand Vanguard",
    "short": "JHV",
-   "runs": 8,
+   "runs": 13,
    "wickets": 1,
-   "overs": 1.1,
-   "rr": 6.86,
+   "overs": 2,
+   "rr": 6.5,
    "batting": [
     {
      "name": "Sonu Kumar",
      "out": "batting",
      "runs": 2,
-     "balls": 3,
+     "balls": 5,
      "fours": 0,
      "sixes": 0,
-     "sr": 66.67
+     "sr": 40
     },
     {
      "name": "Panchanand Kumar Singh",
@@ -286,11 +348,11 @@
     {
      "name": "Balram Nayk",
      "out": "batting",
-     "runs": 6,
-     "balls": 3,
-     "fours": 0,
+     "runs": 11,
+     "balls": 6,
+     "fours": 1,
      "sixes": 1,
-     "sr": 200
+     "sr": 183.33
     }
    ],
    "bowling": [
@@ -304,9 +366,9 @@
     },
     {
      "name": "Naseem Sha",
-     "overs": 0.1,
+     "overs": 1,
      "maidens": 0,
-     "runs": 1,
+     "runs": 6,
      "wickets": 0,
      "econ": 6
     }
