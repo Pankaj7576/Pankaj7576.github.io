@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-24T16:30:12+05:30",
- "generated_ist": "24 Dec, 04:30 PM IST",
+ "generated": "2026-12-24T16:33:09+05:30",
+ "generated_ist": "24 Dec, 04:33 PM IST",
  "match": {
   "id": "166051",
   "label": "SER vs HAR",
@@ -9,7 +9,7 @@
   "venue": "KSCA Cricket (2) Ground",
   "city": "Alur",
   "state": "In Progress",
-  "status": "Haryana need 127 runs",
+  "status": "Haryana need 176 runs",
   "start": "9:00 AM",
   "day": "2026-12-24",
   "toss": {
@@ -57,6 +57,39 @@
    "tags": [],
    "kind": "text",
    "ts": 1798109911323
+  },
+  {
+   "k": "t-1798109878043",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Arjun Sharma [6.0-0-30-1] is back into the attack",
+   "bat": "Lakshya Dalal",
+   "bowl": "Arjun Sharma",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798109878043
+  },
+  {
+   "k": "t-1798109802132",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Gaurav Sharma [4.0-0-41-2] is back into the attack",
+   "bat": "Rahul Tewatia",
+   "bowl": "Gaurav Sharma",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798109802132
+  },
+  {
+   "k": "t-1798109786453",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Vineet Dhankhar, right-arm leg break, comes into the attack",
+   "bat": "Lakshya Dalal",
+   "bowl": "Vineet Dhankhar",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798109786453
   },
   {
    "k": "t-1798109636595",
@@ -349,6 +382,178 @@
    "ts": 1798109895168
   },
   {
+   "k": "ov-30",
+   "innings": 2,
+   "over": 30.99,
+   "txt": "Over 30 — Wd 0 0 4 1 1 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 7,
+   "ts": 1798109871802
+  },
+  {
+   "k": "2-30.1",
+   "innings": 2,
+   "over": 30.1,
+   "txt": "Arjun Sharma to Lakshya Dalal, 1 run",
+   "bat": "Lakshya Dalal",
+   "bowl": "Arjun Sharma",
+   "tags": [],
+   "ts": 1798109879678
+  },
+  {
+   "k": "ov-29",
+   "innings": 2,
+   "over": 29.99,
+   "txt": "Over 29 — 1 1 6 1 6 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 16,
+   "ts": 1798109794745
+  },
+  {
+   "k": "2-29.6",
+   "innings": 2,
+   "over": 29.6,
+   "txt": "Gaurav Sharma to Rahul Tewatia, no run",
+   "bat": "Rahul Tewatia",
+   "bowl": "Gaurav Sharma",
+   "tags": [],
+   "ts": 1798109871800
+  },
+  {
+   "k": "2-29.5",
+   "innings": 2,
+   "over": 29.5,
+   "txt": "Gaurav Sharma to Lakshya Dalal, 1 run",
+   "bat": "Lakshya Dalal",
+   "bowl": "Gaurav Sharma",
+   "tags": [],
+   "ts": 1798109809227
+  },
+  {
+   "k": "2-29.4",
+   "innings": 2,
+   "over": 29.4,
+   "txt": "Gaurav Sharma to Rahul Tewatia, 1 run",
+   "bat": "Rahul Tewatia",
+   "bowl": "Gaurav Sharma",
+   "tags": [],
+   "ts": 1798109808127
+  },
+  {
+   "k": "2-29.3",
+   "innings": 2,
+   "over": 29.3,
+   "txt": "Gaurav Sharma to Rahul Tewatia, FOUR, the partnership between Rahul Tewatia and Lakshya Dalal is now",
+   "bat": "Rahul Tewatia",
+   "bowl": "Gaurav Sharma",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798109806841
+  },
+  {
+   "k": "2-29.2",
+   "innings": 2,
+   "over": 29.2,
+   "txt": "Gaurav Sharma to Rahul Tewatia, no run",
+   "bat": "Rahul Tewatia",
+   "bowl": "Gaurav Sharma",
+   "tags": [],
+   "ts": 1798109804982
+  },
+  {
+   "k": "2-29.1",
+   "innings": 2,
+   "over": 29.1,
+   "txt": "Gaurav Sharma to Rahul Tewatia, no run",
+   "bat": "Rahul Tewatia",
+   "bowl": "Gaurav Sharma",
+   "tags": [],
+   "ts": 1798109804632
+  },
+  {
+   "k": "ov-28",
+   "innings": 2,
+   "over": 28.99,
+   "txt": "Over 28 — 6 0 0 1 6 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 13,
+   "ts": 1798109777529
+  },
+  {
+   "k": "2-28.6",
+   "innings": 2,
+   "over": 28.6,
+   "txt": "Vineet Dhankhar to Rahul Tewatia, 1 run",
+   "bat": "Rahul Tewatia",
+   "bowl": "Vineet Dhankhar",
+   "tags": [],
+   "ts": 1798109794743
+  },
+  {
+   "k": "2-28.5",
+   "innings": 2,
+   "over": 28.5,
+   "txt": "Vineet Dhankhar to Rahul Tewatia, SIX",
+   "bat": "Rahul Tewatia",
+   "bowl": "Vineet Dhankhar",
+   "tags": [
+    "6"
+   ],
+   "ts": 1798109793285
+  },
+  {
+   "k": "2-28.4",
+   "innings": 2,
+   "over": 28.4,
+   "txt": "Vineet Dhankhar to Lakshya Dalal, 1 run",
+   "bat": "Lakshya Dalal",
+   "bowl": "Vineet Dhankhar",
+   "tags": [],
+   "ts": 1798109792112
+  },
+  {
+   "k": "2-28.3",
+   "innings": 2,
+   "over": 28.3,
+   "txt": "Vineet Dhankhar to Lakshya Dalal, SIX",
+   "bat": "Lakshya Dalal",
+   "bowl": "Vineet Dhankhar",
+   "tags": [
+    "6"
+   ],
+   "ts": 1798109790684
+  },
+  {
+   "k": "2-28.2",
+   "innings": 2,
+   "over": 28.2,
+   "txt": "Vineet Dhankhar to Rahul Tewatia, 1 run",
+   "bat": "Rahul Tewatia",
+   "bowl": "Vineet Dhankhar",
+   "tags": [],
+   "ts": 1798109789400
+  },
+  {
+   "k": "2-28.1",
+   "innings": 2,
+   "over": 28.1,
+   "txt": "Vineet Dhankhar to Lakshya Dalal, 1 run",
+   "bat": "Lakshya Dalal",
+   "bowl": "Vineet Dhankhar",
+   "tags": [],
+   "ts": 1798109788217
+  },
+  {
    "k": "ov-27",
    "innings": 2,
    "over": 27.99,
@@ -359,6 +564,70 @@
    "kind": "over",
    "runs": 15,
    "ts": 1798109766016
+  },
+  {
+   "k": "2-27.6",
+   "innings": 2,
+   "over": 27.6,
+   "txt": "Shukla to Rahul Tewatia, no run",
+   "bat": "Rahul Tewatia",
+   "bowl": "Amit Shukla",
+   "tags": [],
+   "ts": 1798109777527
+  },
+  {
+   "k": "2-27.5",
+   "innings": 2,
+   "over": 27.5,
+   "txt": "Shukla to Rahul Tewatia, SIX",
+   "bat": "Rahul Tewatia",
+   "bowl": "Amit Shukla",
+   "tags": [
+    "6"
+   ],
+   "ts": 1798109776856
+  },
+  {
+   "k": "2-27.4",
+   "innings": 2,
+   "over": 27.4,
+   "txt": "Shukla to Lakshya Dalal, 1 run",
+   "bat": "Lakshya Dalal",
+   "bowl": "Amit Shukla",
+   "tags": [],
+   "ts": 1798109775327
+  },
+  {
+   "k": "2-27.3",
+   "innings": 2,
+   "over": 27.3,
+   "txt": "Shukla to Lakshya Dalal, no run",
+   "bat": "Lakshya Dalal",
+   "bowl": "Amit Shukla",
+   "tags": [],
+   "ts": 1798109773926
+  },
+  {
+   "k": "2-27.2",
+   "innings": 2,
+   "over": 27.2,
+   "txt": "Shukla to Lakshya Dalal, no run",
+   "bat": "Lakshya Dalal",
+   "bowl": "Amit Shukla",
+   "tags": [],
+   "ts": 1798109773634
+  },
+  {
+   "k": "2-27.1",
+   "innings": 2,
+   "over": 27.1,
+   "txt": "Shukla to Lakshya Dalal, SIX",
+   "bat": "Lakshya Dalal",
+   "bowl": "Amit Shukla",
+   "tags": [
+    "6"
+   ],
+   "ts": 1798109773320
   },
   {
    "k": "ov-26",
@@ -623,272 +892,6 @@
    "bowl": "Amit Shukla",
    "tags": [],
    "ts": 1798109650594
-  },
-  {
-   "k": "2-23.1",
-   "innings": 2,
-   "over": 23.1,
-   "txt": "Shukla to Lakshya Dalal, 1 run",
-   "bat": "Lakshya Dalal",
-   "bowl": "Amit Shukla",
-   "tags": [],
-   "ts": 1798109650242
-  },
-  {
-   "k": "ov-22",
-   "innings": 2,
-   "over": 22.99,
-   "txt": "Over 22 — 1 0 0 0 0 1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 2,
-   "ts": 1798109628645
-  },
-  {
-   "k": "2-22.6",
-   "innings": 2,
-   "over": 22.6,
-   "txt": "Amarjeet Singh to Lakshya Dalal, 1 run",
-   "bat": "Lakshya Dalal",
-   "bowl": "Amarjeet Singh",
-   "tags": [],
-   "ts": 1798109643297
-  },
-  {
-   "k": "2-22.5",
-   "innings": 2,
-   "over": 22.5,
-   "txt": "Amarjeet Singh to Lakshya Dalal, no run",
-   "bat": "Lakshya Dalal",
-   "bowl": "Amarjeet Singh",
-   "tags": [],
-   "ts": 1798109642062
-  },
-  {
-   "k": "2-22.4",
-   "innings": 2,
-   "over": 22.4,
-   "txt": "Amarjeet Singh to Lakshya Dalal, FOUR",
-   "bat": "Lakshya Dalal",
-   "bowl": "Amarjeet Singh",
-   "tags": [
-    "4"
-   ],
-   "ts": 1798109641661
-  },
-  {
-   "k": "2-22.3",
-   "innings": 2,
-   "over": 22.3,
-   "txt": "Amarjeet Singh to Lakshya Dalal, no run",
-   "bat": "Lakshya Dalal",
-   "bowl": "Amarjeet Singh",
-   "tags": [],
-   "ts": 1798109640051
-  },
-  {
-   "k": "2-22.2",
-   "innings": 2,
-   "over": 22.2,
-   "txt": "Amarjeet Singh to Lakshya Dalal, FOUR",
-   "bat": "Lakshya Dalal",
-   "bowl": "Amarjeet Singh",
-   "tags": [
-    "4"
-   ],
-   "ts": 1798109639619
-  },
-  {
-   "k": "2-22.1",
-   "innings": 2,
-   "over": 22.1,
-   "txt": "Amarjeet Singh to Rahul Tewatia, 1 run",
-   "bat": "Rahul Tewatia",
-   "bowl": "Amarjeet Singh",
-   "tags": [],
-   "ts": 1798109638373
-  },
-  {
-   "k": "ov-21",
-   "innings": 2,
-   "over": 21.99,
-   "txt": "Over 21 — 6 1 4 1 0 1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 13,
-   "ts": 1798109618513
-  },
-  {
-   "k": "2-21.6",
-   "innings": 2,
-   "over": 21.6,
-   "txt": "Shukla to Rahul Tewatia, 1 run",
-   "bat": "Rahul Tewatia",
-   "bowl": "Amit Shukla",
-   "tags": [],
-   "ts": 1798109628643
-  },
-  {
-   "k": "2-21.5",
-   "innings": 2,
-   "over": 21.5,
-   "txt": "Shukla to Rahul Tewatia, no run",
-   "bat": "Rahul Tewatia",
-   "bowl": "Amit Shukla",
-   "tags": [],
-   "ts": 1798109627022
-  },
-  {
-   "k": "2-21.4",
-   "innings": 2,
-   "over": 21.4,
-   "txt": "Shukla to Rahul Tewatia, no run",
-   "bat": "Rahul Tewatia",
-   "bowl": "Amit Shukla",
-   "tags": [],
-   "ts": 1798109626788
-  },
-  {
-   "k": "2-21.3",
-   "innings": 2,
-   "over": 21.3,
-   "txt": "Shukla to Rahul Tewatia, no run",
-   "bat": "Rahul Tewatia",
-   "bowl": "Amit Shukla",
-   "tags": [],
-   "ts": 1798109626535
-  },
-  {
-   "k": "2-21.2",
-   "innings": 2,
-   "over": 21.2,
-   "txt": "Shukla to Rahul Tewatia, no run",
-   "bat": "Rahul Tewatia",
-   "bowl": "Amit Shukla",
-   "tags": [],
-   "ts": 1798109626163
-  },
-  {
-   "k": "2-21.1",
-   "innings": 2,
-   "over": 21.1,
-   "txt": "Shukla to Lakshya Dalal, 1 run",
-   "bat": "Lakshya Dalal",
-   "bowl": "Amit Shukla",
-   "tags": [],
-   "ts": 1798109625881
-  },
-  {
-   "k": "ov-20",
-   "innings": 2,
-   "over": 20.99,
-   "txt": "Over 20 — 0 0 0 0 1 0",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 1,
-   "ts": 1798104305410
-  },
-  {
-   "k": "2-20.6",
-   "innings": 2,
-   "over": 20.6,
-   "txt": "Arjun Sharma to Lakshya Dalal, 1 run",
-   "bat": "Lakshya Dalal",
-   "bowl": "Arjun Sharma",
-   "tags": [],
-   "ts": 1798109618511
-  },
-  {
-   "k": "2-20.5",
-   "innings": 2,
-   "over": 20.5,
-   "txt": "Arjun Sharma to Lakshya Dalal, no run",
-   "bat": "Lakshya Dalal",
-   "bowl": "Arjun Sharma",
-   "tags": [],
-   "ts": 1798109617077
-  },
-  {
-   "k": "2-20.4",
-   "innings": 2,
-   "over": 20.4,
-   "txt": "Arjun Sharma to Rahul Tewatia, 1 run",
-   "bat": "Rahul Tewatia",
-   "bowl": "Arjun Sharma",
-   "tags": [],
-   "ts": 1798109615816
-  },
-  {
-   "k": "2-20.3",
-   "innings": 2,
-   "over": 20.3,
-   "txt": "Arjun Sharma to Rahul Tewatia, FOUR",
-   "bat": "Rahul Tewatia",
-   "bowl": "Arjun Sharma",
-   "tags": [
-    "4"
-   ],
-   "ts": 1798109614383
-  },
-  {
-   "k": "2-20.2",
-   "innings": 2,
-   "over": 20.2,
-   "txt": "Arjun Sharma to Lakshya Dalal, 1 run",
-   "bat": "Lakshya Dalal",
-   "bowl": "Arjun Sharma",
-   "tags": [],
-   "ts": 1798109612983
-  },
-  {
-   "k": "2-20.1",
-   "innings": 2,
-   "over": 20.1,
-   "txt": "Arjun Sharma to Lakshya Dalal, SIX",
-   "bat": "Lakshya Dalal",
-   "bowl": "Arjun Sharma",
-   "tags": [
-    "6"
-   ],
-   "ts": 1798109611760
-  },
-  {
-   "k": "ov-19",
-   "innings": 2,
-   "over": 19.99,
-   "txt": "Over 19 — 1 0 0 W 0 4",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 5,
-   "ts": 1798104171907
-  },
-  {
-   "k": "2-19.6",
-   "innings": 2,
-   "over": 19.6,
-   "txt": "Shukla to Rahul Tewatia, no run",
-   "bat": "Rahul Tewatia",
-   "bowl": "Amit Shukla",
-   "tags": [],
-   "ts": 1798104305408
-  },
-  {
-   "k": "2-19.5",
-   "innings": 2,
-   "over": 19.5,
-   "txt": "Shukla to Lakshya Dalal, 1 run",
-   "bat": "Lakshya Dalal",
-   "bowl": "Amit Shukla",
-   "tags": [],
-   "ts": 1798104304832
   }
  ],
  "posts": [],
@@ -1122,19 +1125,19 @@
   {
    "team": "Haryana",
    "short": "HAR",
-   "runs": 147,
+   "runs": 224,
    "wickets": 6,
-   "overs": 26,
-   "rr": 5.65,
+   "overs": 32,
+   "rr": 7,
    "batting": [
     {
      "name": "Lakshya Dalal",
      "out": "batting",
-     "runs": 75,
-     "balls": 75,
-     "fours": 8,
-     "sixes": 2,
-     "sr": 100
+     "runs": 127,
+     "balls": 96,
+     "fours": 11,
+     "sixes": 7,
+     "sr": 132.29
     },
     {
      "name": "Himanshu Rana",
@@ -1193,29 +1196,29 @@
     {
      "name": "Rahul Tewatia",
      "out": "batting",
-     "runs": 17,
-     "balls": 19,
-     "fours": 2,
-     "sixes": 0,
-     "sr": 89.47
+     "runs": 40,
+     "balls": 33,
+     "fours": 3,
+     "sixes": 2,
+     "sr": 121.21
     }
    ],
    "bowling": [
     {
      "name": "Sachidanand Pandey",
-     "overs": 6,
+     "overs": 7,
      "maidens": 2,
-     "runs": 24,
+     "runs": 39,
      "wickets": 1,
-     "econ": 4
+     "econ": 5.6
     },
     {
      "name": "Gaurav Sharma",
-     "overs": 4,
+     "overs": 6,
      "maidens": 0,
-     "runs": 41,
+     "runs": 59,
      "wickets": 2,
-     "econ": 10.2
+     "econ": 9.8
     },
     {
      "name": "Amarjeet Singh",
@@ -1227,19 +1230,27 @@
     },
     {
      "name": "Arjun Sharma",
-     "overs": 6,
+     "overs": 7,
      "maidens": 0,
-     "runs": 30,
+     "runs": 44,
      "wickets": 1,
-     "econ": 5
+     "econ": 6.3
     },
     {
      "name": "Amit Shukla",
-     "overs": 5,
+     "overs": 6,
      "maidens": 0,
-     "runs": 26,
+     "runs": 39,
      "wickets": 0,
-     "econ": 5.2
+     "econ": 6.5
+    },
+    {
+     "name": "Vineet Dhankhar",
+     "overs": 1,
+     "maidens": 0,
+     "runs": 16,
+     "wickets": 0,
+     "econ": 16
     }
    ],
    "fow": [
@@ -1285,8 +1296,8 @@
     "legByes": 0,
     "noBalls": 1,
     "penalty": 0,
-    "total": 2,
-    "wides": 1
+    "total": 4,
+    "wides": 3
    },
    "batting_team": true,
    "id": 200

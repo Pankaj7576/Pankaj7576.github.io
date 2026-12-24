@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-24T16:30:20+05:30",
- "generated_ist": "24 Dec, 04:30 PM IST",
+ "generated": "2026-12-24T16:33:14+05:30",
+ "generated_ist": "24 Dec, 04:33 PM IST",
  "match": {
   "id": "163287",
   "label": "MGLY vs MNP",
@@ -9,7 +9,7 @@
   "venue": "Holkar Stadium",
   "city": "Indore",
   "state": "In Progress",
-  "status": "Manipur need 61 runs in 38 balls",
+  "status": "Manipur need 59 runs in 36 balls",
   "start": "9:00 AM",
   "day": "2026-12-24",
   "toss": {
@@ -103,6 +103,18 @@
    "ts": 1798109091412
   },
   {
+   "k": "ov-44",
+   "innings": 2,
+   "over": 44.99,
+   "txt": "Over 44 — W 0 1 6 1 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 9,
+   "ts": 1798110088980
+  },
+  {
    "k": "ov-43",
    "innings": 2,
    "over": 43.99,
@@ -113,6 +125,26 @@
    "kind": "over",
    "runs": 5,
    "ts": 1798109667922
+  },
+  {
+   "k": "2-43.6",
+   "innings": 2,
+   "over": 43.6,
+   "txt": "Akash Choudhary to Sultan Karim, 1 run",
+   "bat": "Sultan Karim",
+   "bowl": "Akash Choudhary",
+   "tags": [],
+   "ts": 1798110088978
+  },
+  {
+   "k": "2-43.5",
+   "innings": 2,
+   "over": 43.5,
+   "txt": "Akash Choudhary to Jotin Pheiroijam, 1 run",
+   "bat": "Jotin Pheiroijam",
+   "bowl": "Akash Choudhary",
+   "tags": [],
+   "ts": 1798109949931
   },
   {
    "k": "2-43.4",
@@ -691,10 +723,10 @@
   {
    "team": "Manipur",
    "short": "MNP",
-   "runs": 209,
-   "wickets": 7,
-   "overs": 41,
-   "rr": 5.1,
+   "runs": 230,
+   "wickets": 8,
+   "overs": 44,
+   "rr": 5.23,
    "batting": [
     {
      "name": "Karnajit Yumnam",
@@ -744,11 +776,11 @@
     {
      "name": "Jotin Pheiroijam",
      "out": "batting",
-     "runs": 97,
-     "balls": 63,
+     "runs": 107,
+     "balls": 69,
      "fours": 14,
-     "sixes": 2,
-     "sr": 153.97
+     "sixes": 3,
+     "sr": 155.07
     },
     {
      "name": "Chingakham Bidash",
@@ -770,12 +802,21 @@
     },
     {
      "name": "Rex Rajkumar Singh",
-     "out": "batting",
-     "runs": 17,
-     "balls": 16,
-     "fours": 2,
+     "out": "c Chengkam Sangma b Akash Choudhary",
+     "runs": 26,
+     "balls": 25,
+     "fours": 3,
      "sixes": 0,
-     "sr": 106.25
+     "sr": 104
+    },
+    {
+     "name": "Sultan Karim",
+     "out": "batting",
+     "runs": 2,
+     "balls": 3,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 66.67
     }
    ],
    "bowling": [
@@ -789,11 +830,11 @@
     },
     {
      "name": "Swarajeet Das",
-     "overs": 8,
+     "overs": 9,
      "maidens": 0,
-     "runs": 36,
+     "runs": 41,
      "wickets": 0,
-     "econ": 4.5
+     "econ": 4.6
     },
     {
      "name": "Agreas Cham Cham Sangma",
@@ -805,11 +846,11 @@
     },
     {
      "name": "Akash Choudhary",
-     "overs": 7,
+     "overs": 9,
      "maidens": 0,
-     "runs": 39,
-     "wickets": 2,
-     "econ": 5.6
+     "runs": 55,
+     "wickets": 3,
+     "econ": 6.1
     },
     {
      "name": "Manish Sharma",
@@ -878,6 +919,12 @@
      "over": 35.5,
      "runs": 167,
      "n": 7
+    },
+    {
+     "name": "Rex Rajkumar Singh",
+     "over": 43.1,
+     "runs": 221,
+     "n": 8
     }
    ],
    "extras": {

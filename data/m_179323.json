@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-24T16:30:30+05:30",
- "generated_ist": "24 Dec, 04:30 PM IST",
+ "generated": "2026-12-24T16:33:21+05:30",
+ "generated_ist": "24 Dec, 04:33 PM IST",
  "match": {
   "id": "179323",
   "label": "JHV vs MSS",
@@ -9,7 +9,7 @@
   "venue": "Acharya Stadium",
   "city": "Bengaluru",
   "state": "In Progress",
-  "status": "Maharashtra Super Strikers need 24 runs in 28 balls",
+  "status": "Maharashtra Super Strikers need 14 runs in 24 balls",
   "start": "3:00 PM",
   "day": "2026-12-24",
   "toss": {
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798110065309",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Rahul Nath Sahi to Rohit Kharat, THATS OUT!! Bowled!!",
+   "bat": "Rohit Kharat",
+   "bowl": "Rahul Nath Sahi",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798110065309
+  },
   {
    "k": "t-1798109581777",
    "innings": 2,
@@ -114,6 +125,18 @@
    "ts": 1798108748120
   },
   {
+   "k": "ov-5",
+   "innings": 2,
+   "over": 5.99,
+   "txt": "Over 5 — 6 6 0 4 6 W",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 22,
+   "ts": 1798110066093
+  },
+  {
    "k": "ov-4",
    "innings": 2,
    "over": 4.99,
@@ -124,6 +147,52 @@
    "kind": "over",
    "runs": 6,
    "ts": 1798109761964
+  },
+  {
+   "k": "2-4.6",
+   "innings": 2,
+   "over": 4.6,
+   "txt": "Rahul Nath Sahi to Rohit Kharat, out Bowled!! Rohit Kharat b Rahul Nath Sahi 61(20) [4s-3 6s-7]",
+   "bat": "Rohit Kharat",
+   "bowl": "Rahul Nath Sahi",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798110066091
+  },
+  {
+   "k": "2-4.5",
+   "innings": 2,
+   "over": 4.5,
+   "txt": "Rahul Nath Sahi to Rohit Kharat, SIX",
+   "bat": "Rohit Kharat",
+   "bowl": "Rahul Nath Sahi",
+   "tags": [
+    "6"
+   ],
+   "ts": 1798110024961
+  },
+  {
+   "k": "2-4.4",
+   "innings": 2,
+   "over": 4.4,
+   "txt": "Rahul Nath Sahi to Rohit Kharat, FOUR",
+   "bat": "Rohit Kharat",
+   "bowl": "Rahul Nath Sahi",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798109981306
+  },
+  {
+   "k": "2-4.3",
+   "innings": 2,
+   "over": 4.3,
+   "txt": "Rahul Nath Sahi to Rohit Kharat, no run",
+   "bat": "Rohit Kharat",
+   "bowl": "Rahul Nath Sahi",
+   "tags": [],
+   "ts": 1798109976174
   },
   {
    "k": "2-4.2",
@@ -556,10 +625,10 @@
   {
    "team": "Maharashtra Super Strikers",
    "short": "MSS",
-   "runs": 64,
-   "wickets": 2,
-   "overs": 4.2,
-   "rr": 14.77,
+   "runs": 74,
+   "wickets": 3,
+   "overs": 5,
+   "rr": 14.8,
    "batting": [
     {
      "name": "Rahul Lohar",
@@ -572,12 +641,12 @@
     },
     {
      "name": "Rohit Kharat",
-     "out": "batting",
-     "runs": 51,
-     "balls": 16,
-     "fours": 2,
-     "sixes": 6,
-     "sr": 318.75
+     "out": "b Rahul Nath Sahi",
+     "runs": 61,
+     "balls": 20,
+     "fours": 3,
+     "sixes": 7,
+     "sr": 305
     },
     {
      "name": "Vishal Dharak",
@@ -617,11 +686,11 @@
     },
     {
      "name": "Rahul Nath Sahi",
-     "overs": 1.2,
+     "overs": 2,
      "maidens": 0,
-     "runs": 18,
-     "wickets": 1,
-     "econ": 13.5
+     "runs": 28,
+     "wickets": 2,
+     "econ": 14
     },
     {
      "name": "Vivek Khalkho",
@@ -644,6 +713,12 @@
      "over": 3.2,
      "runs": 47,
      "n": 2
+    },
+    {
+     "name": "Rohit Kharat",
+     "over": 4.6,
+     "runs": 74,
+     "n": 3
     }
    ],
    "extras": {

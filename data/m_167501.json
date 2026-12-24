@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-24T16:30:31+05:30",
- "generated_ist": "24 Dec, 04:30 PM IST",
+ "generated": "2026-12-24T16:33:22+05:30",
+ "generated_ist": "24 Dec, 04:33 PM IST",
  "match": {
   "id": "167501",
   "label": "HBH vs MLR",
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798109975881",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Rishad Hossain [1.0-0-10-0] is back into the attack",
+   "bat": "Michael Bracewell",
+   "bowl": "Rishad Hossain",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798109975881
+  },
   {
    "k": "t-1798109847188",
    "innings": 2,
@@ -103,6 +114,18 @@
    "ts": 1798108773656
   },
   {
+   "k": "ov-9",
+   "innings": 2,
+   "over": 9.99,
+   "txt": "Over 9 — 0 1 1 0 0 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 2,
+   "ts": 1798110116866
+  },
+  {
    "k": "ov-8",
    "innings": 2,
    "over": 8.99,
@@ -113,6 +136,66 @@
    "kind": "over",
    "runs": 12,
    "ts": 1798109813727
+  },
+  {
+   "k": "2-8.6",
+   "innings": 2,
+   "over": 8.6,
+   "txt": "Rishad Hossain to Michael Bracewell, no run, slower and spinning down leg, past Bracewell's flick - must've brushed the pad, not given as a wide",
+   "bat": "Michael Bracewell",
+   "bowl": "Rishad Hossain",
+   "tags": [],
+   "ts": 1798110116864
+  },
+  {
+   "k": "2-8.5",
+   "innings": 2,
+   "over": 8.5,
+   "txt": "Rishad Hossain to Michael Bracewell, no run, tossed up on middle and leg, driven straight to the fielder at mid-wicket",
+   "bat": "Michael Bracewell",
+   "bowl": "Rishad Hossain",
+   "tags": [],
+   "ts": 1798110095547
+  },
+  {
+   "k": "2-8.4",
+   "innings": 2,
+   "over": 8.4,
+   "txt": "Rishad Hossain to Michael Bracewell, no run",
+   "bat": "Michael Bracewell",
+   "bowl": "Rishad Hossain",
+   "tags": [],
+   "ts": 1798110077968
+  },
+  {
+   "k": "2-8.3",
+   "innings": 2,
+   "over": 8.3,
+   "txt": "Rishad Hossain to Bairstow, 1 run, fraction short and on off - Bairstow goes back and flicks it through mid-wicket for a single",
+   "bat": "Jonny Bairstow",
+   "bowl": "Rishad Hossain",
+   "tags": [],
+   "ts": 1798110041185
+  },
+  {
+   "k": "2-8.2",
+   "innings": 2,
+   "over": 8.2,
+   "txt": "Rishad Hossain to Michael Bracewell, 1 run, flighted on middle and leg, clipped off the back-foot through mid-wicket for a single",
+   "bat": "Michael Bracewell",
+   "bowl": "Rishad Hossain",
+   "tags": [],
+   "ts": 1798110009938
+  },
+  {
+   "k": "2-8.1",
+   "innings": 2,
+   "over": 8.1,
+   "txt": "Rishad Hossain to Michael Bracewell, no run, tossed up on off, punched back at the bowler",
+   "bat": "Michael Bracewell",
+   "bowl": "Rishad Hossain",
+   "tags": [],
+   "ts": 1798109986459
   },
   {
    "k": "ov-7",
@@ -624,10 +707,10 @@
   {
    "team": "Melbourne Renegades",
    "short": "MLR",
-   "runs": 77,
+   "runs": 88,
    "wickets": 3,
-   "overs": 7.2,
-   "rr": 10.5,
+   "overs": 8.2,
+   "rr": 10.56,
    "batting": [
     {
      "name": "Josh Brown",
@@ -659,20 +742,20 @@
     {
      "name": "Jonny Bairstow",
      "out": "batting",
-     "runs": 8,
-     "balls": 6,
-     "fours": 0,
+     "runs": 18,
+     "balls": 10,
+     "fours": 2,
      "sixes": 0,
-     "sr": 133.33
+     "sr": 180
     },
     {
      "name": "Michael Bracewell",
      "out": "batting",
-     "runs": 10,
-     "balls": 9,
+     "runs": 11,
+     "balls": 11,
      "fours": 1,
      "sixes": 0,
-     "sr": 111.11
+     "sr": 100
     }
    ],
    "bowling": [
@@ -702,11 +785,11 @@
     },
     {
      "name": "Beau Webster",
-     "overs": 1.2,
+     "overs": 2,
      "maidens": 0,
-     "runs": 7,
+     "runs": 17,
      "wickets": 1,
-     "econ": 5.2
+     "econ": 8.5
     },
     {
      "name": "Adam Zampa",
@@ -718,11 +801,11 @@
     },
     {
      "name": "Rishad Hossain",
-     "overs": 1,
+     "overs": 1.2,
      "maidens": 0,
-     "runs": 10,
+     "runs": 11,
      "wickets": 0,
-     "econ": 10
+     "econ": 8.2
     }
    ],
    "fow": [
