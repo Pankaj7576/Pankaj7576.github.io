@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-24T20:06:11+05:30",
- "generated_ist": "24 Dec, 08:06 PM IST",
+ "generated": "2026-12-24T20:09:11+05:30",
+ "generated_ist": "24 Dec, 08:09 PM IST",
  "match": {
   "id": "179333",
   "label": "JHV vs CSL",
@@ -9,7 +9,7 @@
   "venue": "Acharya Stadium",
   "city": "Bengaluru",
   "state": "In Progress",
-  "status": "Coral Strikers Lakshadweep need 75 runs in 52 balls",
+  "status": "Coral Strikers Lakshadweep need 73 runs in 47 balls",
   "start": "7:00 PM",
   "day": "2026-12-24",
   "toss": {
@@ -36,6 +36,39 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798122982498",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Vivek Khalkho to Shamzeer Ali, THATS OUT!! Caught!!",
+   "bat": "Shamzeer Ali",
+   "bowl": "Vivek Khalkho",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798122982498
+  },
+  {
+   "k": "t-1798122952074",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Vivek Khalkho, right-arm medium, comes into the attack",
+   "bat": "Shamzeer Ali",
+   "bowl": "Vivek Khalkho",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798122952074
+  },
+  {
+   "k": "t-1798122848481",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Shamzeer Ali, right handed bat, comes to the crease",
+   "bat": "Shamzeer Ali",
+   "bowl": "Rohit Kumar",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798122848481
+  },
   {
    "k": "t-1798122800790",
    "innings": 2,
@@ -431,6 +464,38 @@
    "tags": [],
    "kind": "text",
    "ts": 1798036787630
+  },
+  {
+   "k": "2-1.1",
+   "innings": 2,
+   "over": 1.1,
+   "txt": "Vivek Khalkho to Shamzeer Ali, out Caught by Tushar Karan!! Shamzeer Ali c Tushar Karan b Vivek Khalkho 1(3)",
+   "bat": "Shamzeer Ali",
+   "bowl": "Vivek Khalkho",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798122983985
+  },
+  {
+   "k": "2-0.6",
+   "innings": 2,
+   "over": 0.6,
+   "txt": "Rohit Kumar to Shamzeer Ali, 1 run",
+   "bat": "Shamzeer Ali",
+   "bowl": "Rohit Kumar",
+   "tags": [],
+   "ts": 1798122880714
+  },
+  {
+   "k": "2-0.5",
+   "innings": 2,
+   "over": 0.5,
+   "txt": "Rohit Kumar to Shamzeer Ali, no run",
+   "bat": "Shamzeer Ali",
+   "bowl": "Rohit Kumar",
+   "tags": [],
+   "ts": 1798122852357
   },
   {
    "k": "2-0.4",
@@ -847,72 +912,6 @@
    "bowl": "Salman",
    "tags": [],
    "ts": 1798120483120
-  },
-  {
-   "k": "1-4.2",
-   "innings": 1,
-   "over": 4.2,
-   "txt": "Salman to Krishn Kumar Dubey, 2 runs",
-   "bat": "Krishn Kumar Dubey",
-   "bowl": "Salman",
-   "tags": [],
-   "ts": 1798120458565
-  },
-  {
-   "k": "1-4.1",
-   "innings": 1,
-   "over": 4.1,
-   "txt": "Salman to Krishn Kumar Dubey, FOUR",
-   "bat": "Krishn Kumar Dubey",
-   "bowl": "Salman",
-   "tags": [
-    "4"
-   ],
-   "ts": 1798120410564
-  },
-  {
-   "k": "ov-3",
-   "innings": 1,
-   "over": 3.99,
-   "txt": "Over 3 — 1 1 6 Wd 0 1 0",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 10,
-   "ts": 1798119991051
-  },
-  {
-   "k": "1-3.6",
-   "innings": 1,
-   "over": 3.6,
-   "txt": "Mohammed Madani to Sonu Kumar, no run",
-   "bat": "Sonu Kumar",
-   "bowl": "Mohammed Madani",
-   "tags": [],
-   "ts": 1798120312762
-  },
-  {
-   "k": "1-3.5",
-   "innings": 1,
-   "over": 3.5,
-   "txt": "Mohammed Madani to Sonu Kumar, SIX",
-   "bat": "Sonu Kumar",
-   "bowl": "Mohammed Madani",
-   "tags": [
-    "6"
-   ],
-   "ts": 1798120253487
-  },
-  {
-   "k": "1-3.4",
-   "innings": 1,
-   "over": 3.4,
-   "txt": "Mohammed Madani to Krishn Kumar Dubey, 1 run",
-   "bat": "Krishn Kumar Dubey",
-   "bowl": "Mohammed Madani",
-   "tags": [],
-   "ts": 1798120209900
   }
  ],
  "posts": [],
@@ -1143,10 +1142,10 @@
   {
    "team": "Coral Strikers Lakshadweep",
    "short": "CSL",
-   "runs": 3,
-   "wickets": 1,
-   "overs": 0.4,
-   "rr": 4.5,
+   "runs": 4,
+   "wickets": 2,
+   "overs": 1.1,
+   "rr": 3.43,
    "batting": [
     {
      "name": "Mohammad Athab",
@@ -1165,16 +1164,33 @@
      "fours": 0,
      "sixes": 0,
      "sr": 50
+    },
+    {
+     "name": "Shamzeer Ali",
+     "out": "c Tushar Karan b Vivek Khalkho",
+     "runs": 1,
+     "balls": 3,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 33.33
     }
    ],
    "bowling": [
     {
      "name": "Rohit Kumar",
-     "overs": 0.4,
+     "overs": 1,
      "maidens": 0,
-     "runs": 3,
+     "runs": 4,
      "wickets": 1,
-     "econ": 4.5
+     "econ": 4
+    },
+    {
+     "name": "Vivek Khalkho",
+     "overs": 0.1,
+     "maidens": 0,
+     "runs": 0,
+     "wickets": 1,
+     "econ": 0
     }
    ],
    "fow": [
@@ -1183,6 +1199,12 @@
      "over": 0.4,
      "runs": 3,
      "n": 1
+    },
+    {
+     "name": "Shamzeer Ali",
+     "over": 1.1,
+     "runs": 4,
+     "n": 2
     }
    ],
    "extras": {
