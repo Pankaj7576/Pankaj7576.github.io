@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-24T14:00:12+05:30",
- "generated_ist": "24 Dec, 02:00 PM IST",
+ "generated": "2026-12-24T14:03:19+05:30",
+ "generated_ist": "24 Dec, 02:03 PM IST",
  "match": {
   "id": "166041",
   "label": "HYD vs MUM",
@@ -9,7 +9,7 @@
   "venue": "KSCA Cricket Ground",
   "city": "Alur",
   "state": "In Progress",
-  "status": "Mumbai need 170 runs",
+  "status": "Mumbai need 168 runs",
   "start": "9:00 AM",
   "day": "2026-12-24",
   "toss": {
@@ -58,6 +58,36 @@
    "kind": "over",
    "runs": 6,
    "ts": 1798100951587
+  },
+  {
+   "k": "2-9.3",
+   "innings": 2,
+   "over": 9.3,
+   "txt": "T Ravi Teja to Musheer Khan, 1 run",
+   "bat": "Musheer Khan",
+   "bowl": "Telukupalli Ravi Teja",
+   "tags": [],
+   "ts": 1798101194175
+  },
+  {
+   "k": "2-9.2",
+   "innings": 2,
+   "over": 9.2,
+   "txt": "T Ravi Teja to Musheer Khan, no run",
+   "bat": "Musheer Khan",
+   "bowl": "Telukupalli Ravi Teja",
+   "tags": [],
+   "ts": 1798101187032
+  },
+  {
+   "k": "2-9.1",
+   "innings": 2,
+   "over": 9.1,
+   "txt": "T Ravi Teja to Musheer Khan, no run",
+   "bat": "Musheer Khan",
+   "bowl": "Telukupalli Ravi Teja",
+   "tags": [],
+   "ts": 1798101173088
   },
   {
    "k": "ov-8",
@@ -508,19 +538,19 @@
   {
    "team": "Mumbai",
    "short": "MUM",
-   "runs": 60,
+   "runs": 40,
    "wickets": 1,
-   "overs": 8.4,
-   "rr": 6.92,
+   "overs": 7,
+   "rr": 5.71,
    "batting": [
     {
      "name": "Yashasvi Jaiswal",
      "out": "batting",
-     "runs": 30,
-     "balls": 26,
-     "fours": 4,
-     "sixes": 1,
-     "sr": 115.38
+     "runs": 19,
+     "balls": 18,
+     "fours": 3,
+     "sixes": 0,
+     "sr": 105.56
     },
     {
      "name": "Angkrish Raghuvanshi",
@@ -534,21 +564,21 @@
     {
      "name": "Musheer Khan",
      "out": "batting",
-     "runs": 8,
-     "balls": 12,
+     "runs": 5,
+     "balls": 10,
      "fours": 0,
      "sixes": 0,
-     "sr": 66.67
+     "sr": 50
     }
    ],
    "bowling": [
     {
      "name": "Chinntla Rakshan Readdi",
-     "overs": 4.4,
+     "overs": 4,
      "maidens": 0,
      "runs": 25,
      "wickets": 0,
-     "econ": 5.4
+     "econ": 6.2
     },
     {
      "name": "Chama V Milind",
@@ -557,14 +587,6 @@
      "runs": 14,
      "wickets": 1,
      "econ": 4.7
-    },
-    {
-     "name": "Telukupalli Ravi Teja",
-     "overs": 1,
-     "maidens": 0,
-     "runs": 15,
-     "wickets": 0,
-     "econ": 15
     }
    ],
    "fow": [
@@ -577,11 +599,11 @@
    ],
    "extras": {
     "byes": 0,
-    "legByes": 6,
+    "legByes": 1,
     "noBalls": 0,
     "penalty": 0,
-    "total": 7,
-    "wides": 1
+    "total": 1,
+    "wides": 0
    },
    "batting_team": true,
    "id": 95
