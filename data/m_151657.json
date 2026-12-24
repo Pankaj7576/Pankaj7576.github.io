@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-24T20:36:08+05:30",
- "generated_ist": "24 Dec, 08:36 PM IST",
+ "generated": "2026-12-24T20:39:04+05:30",
+ "generated_ist": "24 Dec, 08:39 PM IST",
  "match": {
   "id": "151657",
   "label": "IND vs SL",
@@ -36,6 +36,39 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798124779476",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Most T20I runs in a calendar year (FM teams)1327* - Ishan Kishan (2026)*1326 - Mohammad Rizwan (2021)1203 - Abhishek Sharma (2026)1164 - Suryakumar Yadav (2022) 996 - Mohammad Rizwan (2022)939 - Babar Azam (2021)",
+   "bat": "IND",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798124779476
+  },
+  {
+   "k": "t-1798124777380",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Eshan Malinga [3.0-0-25-1] is back into the attack",
+   "bat": "Ishan Kishan",
+   "bowl": "Eshan Malinga",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798124777380
+  },
+  {
+   "k": "t-1798124745991",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Prince Yadav, right handed bat, comes to the crease",
+   "bat": "Ishan Kishan",
+   "bowl": "Dushmantha Chameera",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798124745991
+  },
   {
    "k": "t-1798124691690",
    "innings": 1,
@@ -168,6 +201,26 @@
    "kind": "over",
    "runs": 3,
    "ts": 1798124692524
+  },
+  {
+   "k": "1-18.2",
+   "innings": 1,
+   "over": 18.2,
+   "txt": "Eshan Malinga to Ishan Kishan, 1 run, to long-off",
+   "bat": "Ishan Kishan",
+   "bowl": "Eshan Malinga",
+   "tags": [],
+   "ts": 1798124812177
+  },
+  {
+   "k": "1-18.1",
+   "innings": 1,
+   "over": 18.1,
+   "txt": "Eshan Malinga to Ishan Kishan, no run, full toss on the middle, Ishan Kishan swings across the line and sends it to deep nsquare leg but doesn't take a single",
+   "bat": "Ishan Kishan",
+   "bowl": "Eshan Malinga",
+   "tags": [],
+   "ts": 1798124781573
   },
   {
    "k": "ov-17",
@@ -618,9 +671,9 @@
    "team": "India",
    "short": "IND",
    "runs": 170,
-   "wickets": 6,
-   "overs": 17.5,
-   "rr": 9.53,
+   "wickets": 7,
+   "overs": 18,
+   "rr": 9.44,
    "batting": [
     {
      "name": "Vaibhav Sooryavanshi",
@@ -687,22 +740,31 @@
     },
     {
      "name": "Axar Patel",
-     "out": "batting",
+     "out": "b Nuwan Thushara",
      "runs": 1,
-     "balls": 1,
+     "balls": 2,
      "fours": 0,
      "sixes": 0,
-     "sr": 100
+     "sr": 50
+    },
+    {
+     "name": "Prince Yadav",
+     "out": "batting",
+     "runs": 0,
+     "balls": 0,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 0
     }
    ],
    "bowling": [
     {
      "name": "Nuwan Thushara",
-     "overs": 3.5,
+     "overs": 4,
      "maidens": 0,
      "runs": 31,
-     "wickets": 1,
-     "econ": 8.1
+     "wickets": 2,
+     "econ": 7.8
     },
     {
      "name": "Dushmantha Chameera",
@@ -781,6 +843,12 @@
      "over": 17.3,
      "runs": 168,
      "n": 6
+    },
+    {
+     "name": "Axar Patel",
+     "over": 17.6,
+     "runs": 170,
+     "n": 7
     }
    ],
    "extras": {
