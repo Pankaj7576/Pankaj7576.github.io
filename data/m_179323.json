@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-24T16:42:29+05:30",
- "generated_ist": "24 Dec, 04:42 PM IST",
+ "generated": "2026-12-24T17:03:34+05:30",
+ "generated_ist": "24 Dec, 05:03 PM IST",
  "match": {
   "id": "179323",
   "label": "JHV vs MSS",
@@ -8,7 +8,7 @@
   "series": "Indian Softball Cricket League 2026",
   "venue": "Acharya Stadium",
   "city": "Bengaluru",
-  "state": "In Progress",
+  "state": "Complete",
   "status": "Maharashtra Super Strikers won by 5 wkts",
   "start": "3:00 PM",
   "day": "2026-12-24",
@@ -17,7 +17,7 @@
    "tossWinnerName": "Jharkhand Vanguard",
    "decision": "Batting"
   },
-  "result": "",
+  "result": "Maharashtra Super Strikers won by 5 wkts",
   "team1": "Jharkhand Vanguard",
   "team2": "Maharashtra Super Strikers",
   "team1s": "JHV",
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798110627586",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "16:40 Local Time, 11:10 GMT, 16:40 IST: Result - Maharashtra Super Strikers won by 5 wkts",
+   "bat": "MSS",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798110627586
+  },
   {
    "k": "t-1798110598055",
    "innings": 2,
@@ -261,322 +272,7 @@
     "6"
    ],
    "ts": 1798110024961
-  },
-  {
-   "k": "2-4.4",
-   "innings": 2,
-   "over": 4.4,
-   "txt": "Rahul Nath Sahi to Rohit Kharat, FOUR",
-   "bat": "Rohit Kharat",
-   "bowl": "Rahul Nath Sahi",
-   "tags": [
-    "4"
-   ],
-   "ts": 1798109981306
   }
  ],
- "posts": [],
- "innings": [
-  {
-   "team": "Jharkhand Vanguard",
-   "short": "JHV",
-   "runs": 87,
-   "wickets": 3,
-   "overs": 9,
-   "rr": 9.67,
-   "batting": [
-    {
-     "name": "Krishn Kumar Dubey",
-     "out": "c Vishal Dharak b Asif Shaikh",
-     "runs": 27,
-     "balls": 21,
-     "fours": 1,
-     "sixes": 2,
-     "sr": 128.57
-    },
-    {
-     "name": "Panchanand Kumar Singh",
-     "out": "c Asif Shaikh b Jahid Pathan",
-     "runs": 23,
-     "balls": 11,
-     "fours": 3,
-     "sixes": 1,
-     "sr": 209.09
-    },
-    {
-     "name": "Vivek Khalkho",
-     "out": "not out",
-     "runs": 24,
-     "balls": 16,
-     "fours": 2,
-     "sixes": 1,
-     "sr": 150
-    },
-    {
-     "name": "Sonu Kumar",
-     "out": "c Vishal Dharak b Anurag Mishra",
-     "runs": 5,
-     "balls": 4,
-     "fours": 1,
-     "sixes": 0,
-     "sr": 125
-    },
-    {
-     "name": "Vineet Kumar Tanti",
-     "out": "not out",
-     "runs": 1,
-     "balls": 2,
-     "fours": 0,
-     "sixes": 0,
-     "sr": 50
-    }
-   ],
-   "bowling": [
-    {
-     "name": "Mayur Masal",
-     "overs": 2,
-     "maidens": 0,
-     "runs": 14,
-     "wickets": 0,
-     "econ": 7
-    },
-    {
-     "name": "Jahid Pathan",
-     "overs": 2,
-     "maidens": 0,
-     "runs": 24,
-     "wickets": 1,
-     "econ": 12
-    },
-    {
-     "name": "Najir Shaikh",
-     "overs": 2,
-     "maidens": 0,
-     "runs": 22,
-     "wickets": 0,
-     "econ": 11
-    },
-    {
-     "name": "Anurag Mishra",
-     "overs": 2,
-     "maidens": 0,
-     "runs": 9,
-     "wickets": 1,
-     "econ": 4.5
-    },
-    {
-     "name": "Asif Shaikh",
-     "overs": 1,
-     "maidens": 0,
-     "runs": 12,
-     "wickets": 1,
-     "econ": 12
-    }
-   ],
-   "fow": [
-    {
-     "name": "Panchanand Kumar Singh",
-     "over": 3.3,
-     "runs": 38,
-     "n": 1
-    },
-    {
-     "name": "Krishn Kumar Dubey",
-     "over": 7.2,
-     "runs": 73,
-     "n": 2
-    },
-    {
-     "name": "Sonu Kumar",
-     "over": 8.1,
-     "runs": 84,
-     "n": 3
-    }
-   ],
-   "extras": {
-    "byes": 1,
-    "legByes": 0,
-    "noBalls": 0,
-    "penalty": 5,
-    "total": 7,
-    "wides": 1
-   },
-   "batting_team": false,
-   "id": 3883
-  },
-  {
-   "team": "Maharashtra Super Strikers",
-   "short": "MSS",
-   "runs": 90,
-   "wickets": 5,
-   "overs": 6.2,
-   "rr": 14.21,
-   "batting": [
-    {
-     "name": "Rahul Lohar",
-     "out": "c Panchanand Kumar Singh b Rahul Nath Sahi",
-     "runs": 9,
-     "balls": 4,
-     "fours": 2,
-     "sixes": 0,
-     "sr": 225
-    },
-    {
-     "name": "Rohit Kharat",
-     "out": "b Rahul Nath Sahi",
-     "runs": 61,
-     "balls": 20,
-     "fours": 3,
-     "sixes": 7,
-     "sr": 305
-    },
-    {
-     "name": "Vishal Dharak",
-     "out": "c Krishn Kumar Dubey b Vivek Khalkho",
-     "runs": 1,
-     "balls": 4,
-     "fours": 0,
-     "sixes": 0,
-     "sr": 25
-    },
-    {
-     "name": "Narssing Palampalle",
-     "out": "c Vineet Kumar Tanti b Md Dastageer Ansari",
-     "runs": 2,
-     "balls": 3,
-     "fours": 0,
-     "sixes": 0,
-     "sr": 66.67
-    },
-    {
-     "name": "Sudhir Sabale",
-     "out": "batting",
-     "runs": 1,
-     "balls": 1,
-     "fours": 0,
-     "sixes": 0,
-     "sr": 100
-    },
-    {
-     "name": "Kunal Khond",
-     "out": "c Sudeep Paswan b Md Dastageer Ansari",
-     "runs": 4,
-     "balls": 2,
-     "fours": 1,
-     "sixes": 0,
-     "sr": 200
-    },
-    {
-     "name": "Asif Shaikh",
-     "out": "batting",
-     "runs": 10,
-     "balls": 4,
-     "fours": 1,
-     "sixes": 1,
-     "sr": 250
-    }
-   ],
-   "bowling": [
-    {
-     "name": "Pramod Tuddu",
-     "overs": 1,
-     "maidens": 0,
-     "runs": 20,
-     "wickets": 0,
-     "econ": 20
-    },
-    {
-     "name": "Rohit Kumar",
-     "overs": 1,
-     "maidens": 0,
-     "runs": 20,
-     "wickets": 0,
-     "econ": 20
-    },
-    {
-     "name": "Rahul Nath Sahi",
-     "overs": 2,
-     "maidens": 0,
-     "runs": 28,
-     "wickets": 2,
-     "econ": 14
-    },
-    {
-     "name": "Vivek Khalkho",
-     "overs": 1,
-     "maidens": 0,
-     "runs": 6,
-     "wickets": 1,
-     "econ": 6
-    },
-    {
-     "name": "Md Dastageer Ansari",
-     "overs": 1,
-     "maidens": 0,
-     "runs": 9,
-     "wickets": 2,
-     "econ": 9
-    },
-    {
-     "name": "Sudeep Paswan",
-     "overs": 0.2,
-     "maidens": 0,
-     "runs": 7,
-     "wickets": 0,
-     "econ": 21
-    }
-   ],
-   "fow": [
-    {
-     "name": "Rahul Lohar",
-     "over": 2.1,
-     "runs": 40,
-     "n": 1
-    },
-    {
-     "name": "Vishal Dharak",
-     "over": 3.2,
-     "runs": 47,
-     "n": 2
-    },
-    {
-     "name": "Rohit Kharat",
-     "over": 4.6,
-     "runs": 74,
-     "n": 3
-    },
-    {
-     "name": "Narssing Palampalle",
-     "over": 5.1,
-     "runs": 74,
-     "n": 4
-    },
-    {
-     "name": "Kunal Khond",
-     "over": 5.3,
-     "runs": 79,
-     "n": 5
-    }
-   ],
-   "extras": {
-    "byes": 0,
-    "legByes": 0,
-    "noBalls": 0,
-    "penalty": 0,
-    "total": 2,
-    "wides": 2
-   },
-   "batting_team": true,
-   "id": 3943
-  }
- ],
- "snap": {
-  "striker": null,
-  "nonstriker": null,
-  "bowler": null,
-  "crr": null,
-  "rrr": null,
-  "target": null,
-  "partnership": null
- }
+ "posts": []
 }

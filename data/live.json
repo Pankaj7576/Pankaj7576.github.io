@@ -1,656 +1,191 @@
 {
- "generated": "2026-12-24T16:42:32+05:30",
- "generated_ist": "24 Dec, 04:42 PM IST",
+ "generated": "2026-12-24T17:03:33+05:30",
+ "generated_ist": "24 Dec, 05:03 PM IST",
  "match": {
-  "id": "167501",
-  "label": "HBH vs MLR",
-  "desc": "11th Match",
-  "series": "Big Bash League 2026-27",
-  "venue": "Junction Oval",
-  "city": "Melbourne",
+  "id": "179330",
+  "label": "HHNE vs PGF",
+  "desc": "115th Match, Group D",
+  "series": "Indian Softball Cricket League 2026",
+  "venue": "Acharya Stadium",
+  "city": "Bengaluru",
   "state": "In Progress",
-  "status": "Melbourne Renegades need 38 runs in 36 balls - 2nd Innings reduced to 16 overs due to rain, Target 131",
-  "start": "1:45 PM",
+  "status": "Hima Hawks North East opt to bat",
+  "start": "5:00 PM",
   "day": "2026-12-24",
   "toss": {
-   "tossWinnerId": 195,
-   "tossWinnerName": "Melbourne Renegades",
-   "decision": "Bowling"
+   "tossWinnerId": 3893,
+   "tossWinnerName": "Hima Hawks North East",
+   "decision": "Batting"
   },
   "result": "",
-  "team1": "Melbourne Renegades",
-  "team2": "Hobart Hurricanes",
-  "team1s": "MLR",
-  "team2s": "HBH",
+  "team1": "Punjab Golden Fighters",
+  "team2": "Hima Hawks North East",
+  "team1s": "PGF",
+  "team2s": "HHNE",
   "teams": [
    {
-    "id": "195",
-    "name": "Melbourne Renegades",
-    "short": "MLR"
+    "id": "3923",
+    "name": "Punjab Golden Fighters",
+    "short": "PGF"
    },
    {
-    "id": "194",
-    "name": "Hobart Hurricanes",
-    "short": "HBH"
+    "id": "3893",
+    "name": "Hima Hawks North East",
+    "short": "HHNE"
    }
   ]
  },
  "balls": [
   {
-   "k": "t-1798110337472",
-   "innings": 2,
+   "k": "t-1798111982037",
+   "innings": 1,
    "over": 0.0,
-   "txt": "Will Sutherland, right handed bat, comes to the crease",
-   "bat": "Sutherland",
-   "bowl": "Adam Zampa",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798110337472
-  },
-  {
-   "k": "t-1798110299820",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Adam Zampa to Michael Bracewell, THATS OUT!! Bowled!!",
-   "bat": "Michael Bracewell",
-   "bowl": "Adam Zampa",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798110299820
-  },
-  {
-   "k": "t-1798110188546",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Adam Zampa [2.0-0-15-1] is back into the attack",
-   "bat": "Bairstow",
-   "bowl": "Adam Zampa",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798110188546
-  },
-  {
-   "k": "t-1798109975881",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Rishad Hossain [1.0-0-10-0] is back into the attack",
-   "bat": "Michael Bracewell",
-   "bowl": "Rishad Hossain",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798109975881
-  },
-  {
-   "k": "t-1798109847188",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Drinks on the field",
-   "bat": "MLR",
+   "txt": "Anuj Chhetri and Basant Chetri are at the crease. Anuj Chhetri is on strike. Abdur Rehman will open the attack",
+   "bat": "HHNE",
    "bowl": "",
    "tags": [],
    "kind": "text",
-   "ts": 1798109847188
+   "ts": 1798111982037
   },
   {
-   "k": "ov-10",
-   "innings": 2,
-   "over": 10.99,
-   "txt": "Over 10 — 1 L1 1 W 1 0",
+   "k": "t-1798111428026",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Hima Hawks North East (Playing XI): S M Sohail Ahmed(c), Krishna Thapa, Priyottam Das, Samir Shah, Rohit Rai(w), Anuj Chhetri, Sagar Debbarma, Mahammad Wahid, Bishnu Mahato, Ayan Khan, Basant Chetri",
    "bat": "",
    "bowl": "",
    "tags": [],
-   "kind": "over",
-   "runs": 4,
-   "ts": 1798110430275
+   "kind": "text",
+   "ts": 1798111428026
   },
   {
-   "k": "ov-9",
-   "innings": 2,
-   "over": 9.99,
-   "txt": "Over 9 — 0 1 1 0 0 0",
+   "k": "t-1798111325368",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Punjab Golden Fighters (Playing XI): Abdur Rehman(c), Ravinder Kumar(w), Mohit Singh, Sahil Sharma, Ajay Sharma, Pardeep lehal kalan Singh, Gurjot Singh, Rohit Kalsi, Feeroj Khan, Balwinder Singh, Jashandeep Singh",
    "bat": "",
    "bowl": "",
    "tags": [],
-   "kind": "over",
-   "runs": 2,
-   "ts": 1798110116866
+   "kind": "text",
+   "ts": 1798111325368
   },
   {
-   "k": "2-9.6",
-   "innings": 2,
-   "over": 9.6,
-   "txt": "Adam Zampa to Bairstow, no run, Zampa tosses one just outside off - a big stride forward as Bairstow defended",
-   "bat": "Jonny Bairstow",
-   "bowl": "Adam Zampa",
+   "k": "t-1798108547712",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Hima Hawks North East have won the toss and have opted to bat",
+   "bat": "",
+   "bowl": "",
    "tags": [],
-   "ts": 1798110430273
+   "kind": "text",
+   "ts": 1798108547712
   },
   {
-   "k": "2-9.5",
-   "innings": 2,
-   "over": 9.5,
-   "txt": "Adam Zampa to Sutherland, 1 run, almost another, nicely tossed up wide of off and lured Sutherland into the big drive - he played away from his body and the inside edge didn't miss the leg-stump by much",
-   "bat": "Will Sutherland",
-   "bowl": "Adam Zampa",
+   "k": "t-1798036460359",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "DISCLAIMER: The Indian Softball Cricket League (ISCL) is organised by the Indian Softball Cricket Foundation (ISCF) independently of the BCCI and state cricket associations. ISCF is responsible for obtaining any required approvals and ensuring the tournament complies with applicable Indian law. Cricbuzz provides scores and updates for information only, and its coverage does not imply endorsement of the tournament.",
+   "bat": "",
+   "bowl": "",
    "tags": [],
-   "ts": 1798110400324
+   "kind": "text",
+   "ts": 1798036460359
   },
   {
-   "k": "2-9.4",
-   "innings": 2,
-   "over": 9.4,
-   "txt": "Adam Zampa to Michael Bracewell, out Bowled!! Beauty and the bowlers are keeping Canes in the game - a lovely leg-break, drifts away and the spins back into the left-hander - lured Bracewell into the drive and spins past the inside edge, crashing into the off-stump. Superb delivery and Zampa certainly enjoyed that. Michael Bracewell b Adam Zampa 11(16) [4s-1]",
-   "bat": "Michael Bracewell",
-   "bowl": "Adam Zampa",
+   "k": "t-1798036413376",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Hima Hawks North East Squad: S M Sohail Ahmed(c), Krishna Thapa, Priyottam Das, Samir Shah, Rohit Rai(w), Anuj Chhetri, Sagar Debbarma, Mahammad Wahid, Bishnu Mahato, Ayan Khan, Omprakash Mahanta, Srimanta Saikia, Basant Chetri, Subrata Sinha",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798036413376
+  },
+  {
+   "k": "t-1798036282536",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Punjab Golden Fighters Squad: Abdur Rehman(c), Ravinder Kumar(w), Mohit Singh, Sahil Sharma, Sandeep Singh, Ajay Sharma, Jashandeep Singh, Gurjot Singh, Davinder Singh, Balwinder Singh, Rohit Kalsi, Shivam Kohara Kumar, Feeroj Khan, Pardeep lehal kalan Singh, Suraj Singla",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798036282536
+  },
+  {
+   "k": "1-0.2",
+   "innings": 1,
+   "over": 0.2,
+   "txt": "Abdur Rehman to Anuj Chhetri, SIX",
+   "bat": "Anuj Chhetri",
+   "bowl": "Abdur Rehman",
    "tags": [
-    "W"
+    "6"
    ],
-   "ts": 1798110300613
+   "ts": 1798111987716
   },
   {
-   "k": "2-9.3",
-   "innings": 2,
-   "over": 9.3,
-   "txt": "Adam Zampa to Bairstow, 1 run, the attempted wrong 'un, Bairstow doesn't get to the pitch of the ball as he drove and skews a thick inside edge past square leg",
-   "bat": "Jonny Bairstow",
-   "bowl": "Adam Zampa",
+   "k": "1-0.1",
+   "innings": 1,
+   "over": 0.1,
+   "txt": "Abdur Rehman to Anuj Chhetri, no run",
+   "bat": "Anuj Chhetri",
+   "bowl": "Abdur Rehman",
    "tags": [],
-   "ts": 1798110271845
-  },
-  {
-   "k": "2-9.2",
-   "innings": 2,
-   "over": 9.2,
-   "txt": "Adam Zampa to Michael Bracewell, leg byes, 1 run, dragged short and down leg, must've flicked the top of the pad as Bracewell went down on the sweep, lobs past the keeper and runs away for byes",
-   "bat": "Michael Bracewell",
-   "bowl": "Adam Zampa",
-   "tags": [],
-   "ts": 1798110242775
-  },
-  {
-   "k": "2-9.1",
-   "innings": 2,
-   "over": 9.1,
-   "txt": "Adam Zampa to Bairstow, 1 run, fraction short and wide of off, chopped in front of square on the off-side for a single",
-   "bat": "Jonny Bairstow",
-   "bowl": "Adam Zampa",
-   "tags": [],
-   "ts": 1798110190920
-  },
-  {
-   "k": "ov-8",
-   "innings": 2,
-   "over": 8.99,
-   "txt": "Over 8 — 1 1 4 4 0 2",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 12,
-   "ts": 1798109813727
-  },
-  {
-   "k": "2-8.6",
-   "innings": 2,
-   "over": 8.6,
-   "txt": "Rishad Hossain to Michael Bracewell, no run, slower and spinning down leg, past Bracewell's flick - must've brushed the pad, not given as a wide",
-   "bat": "Michael Bracewell",
-   "bowl": "Rishad Hossain",
-   "tags": [],
-   "ts": 1798110116864
-  },
-  {
-   "k": "2-8.5",
-   "innings": 2,
-   "over": 8.5,
-   "txt": "Rishad Hossain to Michael Bracewell, no run, tossed up on middle and leg, driven straight to the fielder at mid-wicket",
-   "bat": "Michael Bracewell",
-   "bowl": "Rishad Hossain",
-   "tags": [],
-   "ts": 1798110095547
-  },
-  {
-   "k": "2-8.4",
-   "innings": 2,
-   "over": 8.4,
-   "txt": "Rishad Hossain to Michael Bracewell, no run, tossed up and spinning back into the left-hander - Bracewell backs away and picks out cover with the punch",
-   "bat": "Michael Bracewell",
-   "bowl": "Rishad Hossain",
-   "tags": [],
-   "ts": 1798110077968
-  },
-  {
-   "k": "2-8.3",
-   "innings": 2,
-   "over": 8.3,
-   "txt": "Rishad Hossain to Bairstow, 1 run, fraction short and on off - Bairstow goes back and flicks it through mid-wicket for a single",
-   "bat": "Jonny Bairstow",
-   "bowl": "Rishad Hossain",
-   "tags": [],
-   "ts": 1798110041185
-  },
-  {
-   "k": "2-8.2",
-   "innings": 2,
-   "over": 8.2,
-   "txt": "Rishad Hossain to Michael Bracewell, 1 run, flighted on middle and leg, clipped off the back-foot through mid-wicket for a single",
-   "bat": "Michael Bracewell",
-   "bowl": "Rishad Hossain",
-   "tags": [],
-   "ts": 1798110009938
-  },
-  {
-   "k": "2-8.1",
-   "innings": 2,
-   "over": 8.1,
-   "txt": "Rishad Hossain to Michael Bracewell, no run, tossed up on off, punched back at the bowler",
-   "bat": "Michael Bracewell",
-   "bowl": "Rishad Hossain",
-   "tags": [],
-   "ts": 1798109986459
-  },
-  {
-   "k": "2-7.6",
-   "innings": 2,
-   "over": 7.6,
-   "txt": "Beau Webster to Bairstow, 2 runs, another shortish delivery, Bairstow hammers the pull in the gap at deep square leg. The deep fielder runs in and cuts it off",
-   "bat": "Jonny Bairstow",
-   "bowl": "Beau Webster",
-   "tags": [],
-   "ts": 1798109813725
-  },
-  {
-   "k": "2-7.5",
-   "innings": 2,
-   "over": 7.5,
-   "txt": "Beau Webster to Bairstow, no run, the slower short delivery dug into the pitch, Bairstow plays it late and taps it to point",
-   "bat": "Jonny Bairstow",
-   "bowl": "Beau Webster",
-   "tags": [],
-   "ts": 1798109773686
-  },
-  {
-   "k": "2-7.4",
-   "innings": 2,
-   "over": 7.4,
-   "txt": "Beau Webster to Bairstow, FOUR, another one, slower off-cutter, Bairstow walks down the track and lifts it over the bowler's head to long-off. It just went over the leaping fielder",
-   "bat": "Jonny Bairstow",
-   "bowl": "Beau Webster",
-   "tags": [
-    "4"
-   ],
-   "ts": 1798109739000
+   "ts": 1798111984323
   }
  ],
  "posts": [],
  "innings": [
   {
-   "team": "Hobart Hurricanes",
-   "short": "HBH",
-   "runs": 153,
-   "wickets": 8,
-   "overs": 20,
-   "rr": 7.65,
+   "team": "Hima Hawks North East",
+   "short": "HHNE",
+   "runs": 6,
+   "wickets": 0,
+   "overs": 0.2,
+   "rr": 18,
    "batting": [
     {
-     "name": "Shai Hope",
-     "out": "c Harry Dixon b Sutherland",
-     "runs": 74,
-     "balls": 45,
-     "fours": 4,
-     "sixes": 6,
-     "sr": 164.44
-    },
-    {
-     "name": "Will Prestwidge",
-     "out": "c Matt Hennig b Tom Rogers",
-     "runs": 3,
-     "balls": 4,
-     "fours": 0,
-     "sixes": 0,
-     "sr": 75
-    },
-    {
-     "name": "Beau Webster",
-     "out": "b Matt Hennig",
-     "runs": 25,
-     "balls": 16,
-     "fours": 3,
-     "sixes": 1,
-     "sr": 156.25
-    },
-    {
-     "name": "Ben McDermott",
-     "out": "c Bairstow b Matt Hennig",
+     "name": "Anuj Chhetri",
+     "out": "batting",
      "runs": 6,
-     "balls": 10,
-     "fours": 0,
-     "sixes": 0,
-     "sr": 60
-    },
-    {
-     "name": "Tim David",
-     "out": "c and b Matt Hennig",
-     "runs": 0,
-     "balls": 1,
-     "fours": 0,
-     "sixes": 0,
-     "sr": 0
-    },
-    {
-     "name": "Nikhil Chaudhary",
-     "out": "lbw b Tom Rogers",
-     "runs": 14,
-     "balls": 15,
-     "fours": 2,
-     "sixes": 0,
-     "sr": 93.33
-    },
-    {
-     "name": "Nick Hobson",
-     "out": "b Mustafizur Rahman",
-     "runs": 7,
-     "balls": 9,
-     "fours": 0,
-     "sixes": 0,
-     "sr": 77.78
-    },
-    {
-     "name": "Rishad Hossain",
-     "out": "c Bairstow b Tom Rogers",
-     "runs": 9,
-     "balls": 11,
-     "fours": 0,
-     "sixes": 0,
-     "sr": 81.82
-    },
-    {
-     "name": "Adam Zampa",
-     "out": "not out",
-     "runs": 4,
-     "balls": 6,
-     "fours": 0,
-     "sixes": 0,
-     "sr": 66.67
-    },
-    {
-     "name": "Billy Stanlake",
-     "out": "not out",
-     "runs": 2,
-     "balls": 3,
-     "fours": 0,
-     "sixes": 0,
-     "sr": 66.67
-    }
-   ],
-   "bowling": [
-    {
-     "name": "Ben Manenti",
-     "overs": 2,
-     "maidens": 0,
-     "runs": 17,
-     "wickets": 0,
-     "econ": 8.5
-    },
-    {
-     "name": "Thomas Stewart Rogers",
-     "overs": 4,
-     "maidens": 0,
-     "runs": 27,
-     "wickets": 3,
-     "econ": 6.8
-    },
-    {
-     "name": "Mustafizur Rahman",
-     "overs": 4,
-     "maidens": 0,
-     "runs": 32,
-     "wickets": 1,
-     "econ": 8
-    },
-    {
-     "name": "Callum Stow",
-     "overs": 1,
-     "maidens": 0,
-     "runs": 14,
-     "wickets": 0,
-     "econ": 14
-    },
-    {
-     "name": "Will Sutherland",
-     "overs": 4,
-     "maidens": 0,
-     "runs": 20,
-     "wickets": 1,
-     "econ": 5
-    },
-    {
-     "name": "Matt Hennig",
-     "overs": 4,
-     "maidens": 0,
-     "runs": 23,
-     "wickets": 3,
-     "econ": 5.8
-    },
-    {
-     "name": "Michael Bracewell",
-     "overs": 1,
-     "maidens": 0,
-     "runs": 15,
-     "wickets": 0,
-     "econ": 15
-    }
-   ],
-   "fow": [
-    {
-     "name": "Will Prestwidge",
-     "over": 1.2,
-     "runs": 10,
-     "n": 1
-    },
-    {
-     "name": "Beau Webster",
-     "over": 6.3,
-     "runs": 55,
-     "n": 2
-    },
-    {
-     "name": "Ben McDermott",
-     "over": 10.1,
-     "runs": 84,
-     "n": 3
-    },
-    {
-     "name": "Tim David",
-     "over": 10.2,
-     "runs": 84,
-     "n": 4
-    },
-    {
-     "name": "Nikhil Chaudhary",
-     "over": 14.2,
-     "runs": 117,
-     "n": 5
-    },
-    {
-     "name": "Shai Hope",
-     "over": 16.3,
-     "runs": 136,
-     "n": 6
-    },
-    {
-     "name": "Nick Hobson",
-     "over": 17.1,
-     "runs": 136,
-     "n": 7
-    },
-    {
-     "name": "Rishad Hossain",
-     "over": 19.1,
-     "runs": 149,
-     "n": 8
-    }
-   ],
-   "extras": {
-    "byes": 1,
-    "legByes": 4,
-    "noBalls": 0,
-    "penalty": 0,
-    "total": 9,
-    "wides": 4
-   },
-   "batting_team": false,
-   "id": 194
-  },
-  {
-   "team": "Melbourne Renegades",
-   "short": "MLR",
-   "runs": 96,
-   "wickets": 4,
-   "overs": 10.4,
-   "rr": 9,
-   "batting": [
-    {
-     "name": "Josh Brown",
-     "out": "c and b Nikhil Chaudhary",
-     "runs": 0,
      "balls": 2,
      "fours": 0,
-     "sixes": 0,
-     "sr": 0
-    },
-    {
-     "name": "Jake Fraser-McGurk",
-     "out": "c and b Beau Webster",
-     "runs": 35,
-     "balls": 11,
-     "fours": 2,
-     "sixes": 4,
-     "sr": 318.18
-    },
-    {
-     "name": "Harry Dixon",
-     "out": "c Rishad Hossain b Adam Zampa",
-     "runs": 22,
-     "balls": 16,
-     "fours": 2,
      "sixes": 1,
-     "sr": 137.5
+     "sr": 300
     },
     {
-     "name": "Jonny Bairstow",
+     "name": "Basant Chetri",
      "out": "batting",
-     "runs": 21,
-     "balls": 15,
-     "fours": 2,
-     "sixes": 0,
-     "sr": 140
-    },
-    {
-     "name": "Michael Bracewell",
-     "out": "b Adam Zampa",
-     "runs": 11,
-     "balls": 16,
-     "fours": 1,
-     "sixes": 0,
-     "sr": 68.75
-    },
-    {
-     "name": "Will Sutherland",
-     "out": "batting",
-     "runs": 4,
-     "balls": 4,
+     "runs": 0,
+     "balls": 0,
      "fours": 0,
      "sixes": 0,
-     "sr": 100
+     "sr": 0
     }
    ],
    "bowling": [
     {
-     "name": "Nikhil Chaudhary",
-     "overs": 1,
+     "name": "Abdur Rehman",
+     "overs": 0.2,
      "maidens": 0,
-     "runs": 4,
-     "wickets": 1,
-     "econ": 4
-    },
-    {
-     "name": "Billy Stanlake",
-     "overs": 1,
-     "maidens": 0,
-     "runs": 20,
+     "runs": 6,
      "wickets": 0,
-     "econ": 20
-    },
-    {
-     "name": "Marcus Bean",
-     "overs": 1,
-     "maidens": 0,
-     "runs": 21,
-     "wickets": 0,
-     "econ": 21
-    },
-    {
-     "name": "Beau Webster",
-     "overs": 2,
-     "maidens": 0,
-     "runs": 17,
-     "wickets": 1,
-     "econ": 8.5
-    },
-    {
-     "name": "Adam Zampa",
-     "overs": 3,
-     "maidens": 0,
-     "runs": 18,
-     "wickets": 2,
-     "econ": 6
-    },
-    {
-     "name": "Rishad Hossain",
-     "overs": 2.4,
-     "maidens": 0,
-     "runs": 15,
-     "wickets": 0,
-     "econ": 5.6
+     "econ": 18
     }
    ],
-   "fow": [
-    {
-     "name": "Josh Brown",
-     "over": 0.2,
-     "runs": 0,
-     "n": 1
-    },
-    {
-     "name": "Jake Fraser-McGurk",
-     "over": 3.4,
-     "runs": 48,
-     "n": 2
-    },
-    {
-     "name": "Harry Dixon",
-     "over": 4.6,
-     "runs": 58,
-     "n": 3
-    },
-    {
-     "name": "Michael Bracewell",
-     "over": 9.4,
-     "runs": 92,
-     "n": 4
-    }
-   ],
+   "fow": [],
    "extras": {
     "byes": 0,
-    "legByes": 1,
+    "legByes": 0,
     "noBalls": 0,
     "penalty": 0,
-    "total": 3,
-    "wides": 2
+    "total": 0,
+    "wides": 0
    },
    "batting_team": true,
-   "id": 195
+   "id": 3893
   }
  ],
  "snap": {

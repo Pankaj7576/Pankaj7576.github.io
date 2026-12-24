@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-24T16:42:22+05:30",
- "generated_ist": "24 Dec, 04:42 PM IST",
+ "generated": "2026-12-24T17:03:41+05:30",
+ "generated_ist": "24 Dec, 05:03 PM IST",
  "match": {
   "id": "166091",
   "label": "GOA vs MAH",
@@ -8,8 +8,8 @@
   "series": "Vijay Hazare Trophy Elite 2026-27",
   "venue": "ADSA Railways Cricket Ground",
   "city": "Ahmedabad",
-  "state": "In Progress",
-  "status": "Maharashtra need 15 runs in 12 balls",
+  "state": "Complete",
+  "status": "Goa won by 4 runs",
   "start": "9:00 AM",
   "day": "2026-12-24",
   "toss": {
@@ -17,7 +17,7 @@
    "tossWinnerName": "Goa",
    "decision": "Batting"
   },
-  "result": "",
+  "result": "Goa won by 4 runs",
   "team1": "Goa",
   "team2": "Maharashtra",
   "team1s": "GOA",
@@ -37,48 +37,162 @@
  },
  "balls": [
   {
-   "k": "t-1798110502057",
+   "k": "t-1798111152278",
    "innings": 2,
    "over": 0.0,
-   "txt": "Pradeep Dadhe, right handed bat, comes to the crease",
-   "bat": "Pradeep Dadhe",
-   "bowl": "V Koushik",
+   "txt": "16:49 Local Time, 11:19 GMT, 16:49 IST: Result- Goa won by 4 runs",
+   "bat": "MAH",
+   "bowl": "",
    "tags": [],
    "kind": "text",
-   "ts": 1798110502057
+   "ts": 1798111152278
   },
   {
-   "k": "t-1798110497221",
+   "k": "t-1798111137077",
    "innings": 2,
    "over": 0.0,
-   "txt": "V Koushik to Vicky Ostwal, THATS OUT!! Bowled!!",
-   "bat": "Vicky Ostwal",
-   "bowl": "V Koushik",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798110497221
-  },
-  {
-   "k": "t-1798110491371",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Vasuki Koushik [8.0-1-27-0] is back into the attack",
-   "bat": "Vicky Ostwal",
-   "bowl": "V Koushik",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798110491371
-  },
-  {
-   "k": "t-1798110466945",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Vicky Ostwal, right handed bat, comes to the crease",
-   "bat": "Vicky Ostwal",
+   "txt": "Ruthvik Naik to Rushikesh Sonawane, THATS OUT!! Caught!!",
+   "bat": "Rushikesh Sonawane",
    "bowl": "Ruthvik Naik",
    "tags": [],
    "kind": "text",
-   "ts": 1798110466945
+   "ts": 1798111137077
+  },
+  {
+   "k": "t-1798111114577",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Vivek Shelar, right handed bat, comes to the crease",
+   "bat": "Vivek Shelar",
+   "bowl": "Ruthvik Naik",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798111114577
+  },
+  {
+   "k": "t-1798111079778",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Ruthvik Naik to Vaibhav Darkunde, THATS OUT!! Run Out!!",
+   "bat": "Vaibhav Darkunde",
+   "bowl": "Ruthvik Naik",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798111079778
+  },
+  {
+   "k": "t-1798111063193",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Vaibhav Darkunde, left handed bat, comes to the crease",
+   "bat": "Vaibhav Darkunde",
+   "bowl": "Ruthvik Naik",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798111063193
+  },
+  {
+   "k": "t-1798111053093",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Ruthvik Naik to Pradeep Dadhe, THATS OUT!! Caught!!",
+   "bat": "Pradeep Dadhe",
+   "bowl": "Ruthvik Naik",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798111053093
+  },
+  {
+   "k": "ov-50",
+   "innings": 2,
+   "over": 50.99,
+   "txt": "Over 50 — W W 0 4 0 W",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 4,
+   "ts": 1798111137986
+  },
+  {
+   "k": "ov-49",
+   "innings": 2,
+   "over": 49.99,
+   "txt": "Over 49 — 0 4 0 0 1 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 6,
+   "ts": 1798111039666
+  },
+  {
+   "k": "2-49.6",
+   "innings": 2,
+   "over": 49.6,
+   "txt": "Ruthvik Naik to Rushikesh Sonawane, out Caught by Samar Dubhashi!! Rushikesh Sonawane c Samar Dubhashi b Ruthvik Naik 18(19) [4s-2]",
+   "bat": "Rushikesh Sonawane",
+   "bowl": "Ruthvik Naik",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798111137984
+  },
+  {
+   "k": "2-49.5",
+   "innings": 2,
+   "over": 49.5,
+   "txt": "Ruthvik Naik to Rushikesh Sonawane, no run",
+   "bat": "Rushikesh Sonawane",
+   "bowl": "Ruthvik Naik",
+   "tags": [],
+   "ts": 1798111120795
+  },
+  {
+   "k": "2-49.4",
+   "innings": 2,
+   "over": 49.4,
+   "txt": "Ruthvik Naik to Rushikesh Sonawane, FOUR",
+   "bat": "Rushikesh Sonawane",
+   "bowl": "Ruthvik Naik",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798111120429
+  },
+  {
+   "k": "2-49.3",
+   "innings": 2,
+   "over": 49.3,
+   "txt": "Ruthvik Naik to Rushikesh Sonawane, no run",
+   "bat": "Rushikesh Sonawane",
+   "bowl": "Ruthvik Naik",
+   "tags": [],
+   "ts": 1798111119050
+  },
+  {
+   "k": "2-49.2",
+   "innings": 2,
+   "over": 49.2,
+   "txt": "Ruthvik Naik to Vaibhav Darkunde, out Vaibhav Darkunde Run Out!! Vaibhav Darkunde run out (Samar Dubhashi) 0(1)",
+   "bat": "Vaibhav Darkunde",
+   "bowl": "Ruthvik Naik",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798111080776
+  },
+  {
+   "k": "2-49.1",
+   "innings": 2,
+   "over": 49.1,
+   "txt": "Ruthvik Naik to Pradeep Dadhe, out Caught by Lalit Yadav!! Pradeep Dadhe c Lalit Yadav b Ruthvik Naik 9(10) [6s-1]",
+   "bat": "Pradeep Dadhe",
+   "bowl": "Ruthvik Naik",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798111056002
   },
   {
    "k": "ov-48",
@@ -93,16 +207,66 @@
    "ts": 1798110514569
   },
   {
-   "k": "ov-47",
+   "k": "2-48.6",
    "innings": 2,
-   "over": 47.99,
-   "txt": "Over 47 — 1 Wd 1 W 0 0 1",
-   "bat": "",
-   "bowl": "",
+   "over": 48.6,
+   "txt": "V Koushik to Pradeep Dadhe, 1 run",
+   "bat": "Pradeep Dadhe",
+   "bowl": "Vasuki Koushik",
    "tags": [],
-   "kind": "over",
-   "runs": 4,
-   "ts": 1798110505648
+   "ts": 1798111039664
+  },
+  {
+   "k": "2-48.5",
+   "innings": 2,
+   "over": 48.5,
+   "txt": "V Koushik to Rushikesh Sonawane, 1 run",
+   "bat": "Rushikesh Sonawane",
+   "bowl": "Vasuki Koushik",
+   "tags": [],
+   "ts": 1798111037613
+  },
+  {
+   "k": "2-48.4",
+   "innings": 2,
+   "over": 48.4,
+   "txt": "V Koushik to Rushikesh Sonawane, no run",
+   "bat": "Rushikesh Sonawane",
+   "bowl": "Vasuki Koushik",
+   "tags": [],
+   "ts": 1798111035040
+  },
+  {
+   "k": "2-48.3",
+   "innings": 2,
+   "over": 48.3,
+   "txt": "V Koushik to Rushikesh Sonawane, no run",
+   "bat": "Rushikesh Sonawane",
+   "bowl": "Vasuki Koushik",
+   "tags": [],
+   "ts": 1798111034700
+  },
+  {
+   "k": "2-48.2",
+   "innings": 2,
+   "over": 48.2,
+   "txt": "V Koushik to Rushikesh Sonawane, FOUR",
+   "bat": "Rushikesh Sonawane",
+   "bowl": "Vasuki Koushik",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798111034358
+  },
+  {
+   "k": "2-48.1",
+   "innings": 2,
+   "over": 48.1,
+   "txt": "V Koushik to Rushikesh Sonawane, no run",
+   "bat": "Rushikesh Sonawane",
+   "bowl": "Vasuki Koushik",
+   "tags": [],
+   "ts": 1798111032704
   },
   {
    "k": "2-47.6",
@@ -123,598 +287,7 @@
    "bowl": "Ruthvik Naik",
    "tags": [],
    "ts": 1798110514227
-  },
-  {
-   "k": "2-47.4",
-   "innings": 2,
-   "over": 47.4,
-   "txt": "Ruthvik Naik to Pradeep Dadhe, 1 run",
-   "bat": "Pradeep Dadhe",
-   "bowl": "Ruthvik Naik",
-   "tags": [],
-   "ts": 1798110512518
-  },
-  {
-   "k": "2-47.3",
-   "innings": 2,
-   "over": 47.3,
-   "txt": "Ruthvik Naik to Pradeep Dadhe, SIX",
-   "bat": "Pradeep Dadhe",
-   "bowl": "Ruthvik Naik",
-   "tags": [
-    "6"
-   ],
-   "ts": 1798110511133
-  },
-  {
-   "k": "2-47.2",
-   "innings": 2,
-   "over": 47.2,
-   "txt": "Ruthvik Naik to Pradeep Dadhe, no run",
-   "bat": "Pradeep Dadhe",
-   "bowl": "Ruthvik Naik",
-   "tags": [],
-   "ts": 1798110509653
-  },
-  {
-   "k": "2-47.1",
-   "innings": 2,
-   "over": 47.1,
-   "txt": "Ruthvik Naik to Pradeep Dadhe, no run",
-   "bat": "Pradeep Dadhe",
-   "bowl": "Ruthvik Naik",
-   "tags": [],
-   "ts": 1798110509365
-  },
-  {
-   "k": "ov-46",
-   "innings": 2,
-   "over": 46.99,
-   "txt": "Over 46 — 1 4 W 0 0 1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 6,
-   "ts": 1798110484135
-  },
-  {
-   "k": "2-46.6",
-   "innings": 2,
-   "over": 46.6,
-   "txt": "V Koushik to Pradeep Dadhe, 1 run",
-   "bat": "Pradeep Dadhe",
-   "bowl": "Vasuki Koushik",
-   "tags": [],
-   "ts": 1798110505646
-  },
-  {
-   "k": "2-46.5",
-   "innings": 2,
-   "over": 46.5,
-   "txt": "V Koushik to Pradeep Dadhe, no run",
-   "bat": "Pradeep Dadhe",
-   "bowl": "Vasuki Koushik",
-   "tags": [],
-   "ts": 1798110503676
-  },
-  {
-   "k": "2-46.4",
-   "innings": 2,
-   "over": 46.4,
-   "txt": "V Koushik to Pradeep Dadhe, no run",
-   "bat": "Pradeep Dadhe",
-   "bowl": "Vasuki Koushik",
-   "tags": [],
-   "ts": 1798110503299
-  },
-  {
-   "k": "2-46.3",
-   "innings": 2,
-   "over": 46.3,
-   "txt": "V Koushik to Vicky Ostwal, out Bowled!! Vicky Ostwal b V Koushik 2(5)",
-   "bat": "Vicky Ostwal",
-   "bowl": "Vasuki Koushik",
-   "tags": [
-    "W"
-   ],
-   "ts": 1798110498171
-  },
-  {
-   "k": "2-46.2",
-   "innings": 2,
-   "over": 46.2,
-   "txt": "V Koushik to Rushikesh Sonawane, 1 run",
-   "bat": "Rushikesh Sonawane",
-   "bowl": "Vasuki Koushik",
-   "tags": [],
-   "ts": 1798110496298
-  },
-  {
-   "k": "2-46.1",
-   "innings": 2,
-   "over": 46.1,
-   "txt": "V Koushik to Vicky Ostwal, 1 run",
-   "bat": "Vicky Ostwal",
-   "bowl": "Vasuki Koushik",
-   "tags": [],
-   "ts": 1798110493615
-  },
-  {
-   "k": "2-45.6",
-   "innings": 2,
-   "over": 45.6,
-   "txt": "Ruthvik Naik to Vicky Ostwal, 1 run",
-   "bat": "Vicky Ostwal",
-   "bowl": "Ruthvik Naik",
-   "tags": [],
-   "ts": 1798110484133
-  },
-  {
-   "k": "2-45.5",
-   "innings": 2,
-   "over": 45.5,
-   "txt": "Ruthvik Naik to Vicky Ostwal, no run",
-   "bat": "Vicky Ostwal",
-   "bowl": "Ruthvik Naik",
-   "tags": [],
-   "ts": 1798110482537
-  },
-  {
-   "k": "2-45.4",
-   "innings": 2,
-   "over": 45.4,
-   "txt": "Ruthvik Naik to Vicky Ostwal, no run",
-   "bat": "Vicky Ostwal",
-   "bowl": "Ruthvik Naik",
-   "tags": [],
-   "ts": 1798110482241
   }
  ],
- "posts": [],
- "innings": [
-  {
-   "team": "Goa",
-   "short": "GOA",
-   "runs": 265,
-   "wickets": 10,
-   "overs": 49.4,
-   "rr": 5.34,
-   "batting": [
-    {
-     "name": "Manthan Khutkar",
-     "out": "c Arshin Kulkarni b Vivek Shelar",
-     "runs": 38,
-     "balls": 31,
-     "fours": 5,
-     "sixes": 0,
-     "sr": 122.58
-    },
-    {
-     "name": "Snehal Kauthankar",
-     "out": "c Rushikesh Sonawane b Vicky Ostwal",
-     "runs": 46,
-     "balls": 49,
-     "fours": 6,
-     "sixes": 0,
-     "sr": 93.88
-    },
-    {
-     "name": "Abhinav Tejrana",
-     "out": "c Prithvi Shaw b Vaibhav Darkunde",
-     "runs": 28,
-     "balls": 41,
-     "fours": 1,
-     "sixes": 0,
-     "sr": 68.29
-    },
-    {
-     "name": "Darshan Misal",
-     "out": "c Arshin Kulkarni b Niraj Joshi",
-     "runs": 26,
-     "balls": 38,
-     "fours": 1,
-     "sixes": 0,
-     "sr": 68.42
-    },
-    {
-     "name": "Lalit Yadav",
-     "out": "b Niraj Joshi",
-     "runs": 44,
-     "balls": 49,
-     "fours": 6,
-     "sixes": 0,
-     "sr": 89.8
-    },
-    {
-     "name": "Yash Kasvankar",
-     "out": "run out (Niraj Joshi)",
-     "runs": 11,
-     "balls": 12,
-     "fours": 0,
-     "sixes": 1,
-     "sr": 91.67
-    },
-    {
-     "name": "Deepraj Gaonkar",
-     "out": "c Rushikesh Sonawane b Vicky Ostwal",
-     "runs": 16,
-     "balls": 18,
-     "fours": 2,
-     "sixes": 0,
-     "sr": 88.89
-    },
-    {
-     "name": "Samar Shravan Dubhashi",
-     "out": "c Rushikesh Sonawane b Vaibhav Darkunde",
-     "runs": 19,
-     "balls": 36,
-     "fours": 0,
-     "sixes": 0,
-     "sr": 52.78
-    },
-    {
-     "name": "Amulya Pandrekar",
-     "out": "lbw b Vicky Ostwal",
-     "runs": 0,
-     "balls": 2,
-     "fours": 0,
-     "sixes": 0,
-     "sr": 0
-    },
-    {
-     "name": "Ruthvik Naik",
-     "out": "c Pradeep Dadhe b Vivek Shelar",
-     "runs": 24,
-     "balls": 19,
-     "fours": 3,
-     "sixes": 0,
-     "sr": 126.32
-    },
-    {
-     "name": "Vasuki Koushik",
-     "out": "not out",
-     "runs": 6,
-     "balls": 3,
-     "fours": 1,
-     "sixes": 0,
-     "sr": 200
-    }
-   ],
-   "bowling": [
-    {
-     "name": "Pradeep Dadhe",
-     "overs": 6,
-     "maidens": 0,
-     "runs": 37,
-     "wickets": 0,
-     "econ": 6.2
-    },
-    {
-     "name": "Vaibhav Darkunde",
-     "overs": 7.4,
-     "maidens": 0,
-     "runs": 43,
-     "wickets": 2,
-     "econ": 5.6
-    },
-    {
-     "name": "Vivek Shelar",
-     "overs": 8,
-     "maidens": 0,
-     "runs": 49,
-     "wickets": 2,
-     "econ": 6.1
-    },
-    {
-     "name": "Niraj Joshi",
-     "overs": 10,
-     "maidens": 0,
-     "runs": 48,
-     "wickets": 2,
-     "econ": 4.8
-    },
-    {
-     "name": "Siddhesh Veer",
-     "overs": 8,
-     "maidens": 0,
-     "runs": 47,
-     "wickets": 0,
-     "econ": 5.9
-    },
-    {
-     "name": "Vicky Ostwal",
-     "overs": 10,
-     "maidens": 0,
-     "runs": 39,
-     "wickets": 3,
-     "econ": 3.9
-    }
-   ],
-   "fow": [
-    {
-     "name": "Manthan Khutkar",
-     "over": 9.5,
-     "runs": 68,
-     "n": 1
-    },
-    {
-     "name": "Snehal Kauthankar",
-     "over": 16.2,
-     "runs": 96,
-     "n": 2
-    },
-    {
-     "name": "Abhinav Tejrana",
-     "over": 22.5,
-     "runs": 125,
-     "n": 3
-    },
-    {
-     "name": "Darshan Misal",
-     "over": 32.5,
-     "runs": 174,
-     "n": 4
-    },
-    {
-     "name": "Yash Kasvankar",
-     "over": 36.1,
-     "runs": 198,
-     "n": 5
-    },
-    {
-     "name": "Lalit Yadav",
-     "over": 37.2,
-     "runs": 200,
-     "n": 6
-    },
-    {
-     "name": "Deepraj Gaonkar",
-     "over": 42.3,
-     "runs": 223,
-     "n": 7
-    },
-    {
-     "name": "Amulya Pandrekar",
-     "over": 42.5,
-     "runs": 223,
-     "n": 8
-    },
-    {
-     "name": "Ruthvik Naik",
-     "over": 48.4,
-     "runs": 259,
-     "n": 9
-    },
-    {
-     "name": "Samar Shravan Dubhashi",
-     "over": 49.4,
-     "runs": 265,
-     "n": 10
-    }
-   ],
-   "extras": {
-    "byes": 0,
-    "legByes": 2,
-    "noBalls": 0,
-    "penalty": 0,
-    "total": 7,
-    "wides": 5
-   },
-   "batting_team": false,
-   "id": 253
-  },
-  {
-   "team": "Maharashtra",
-   "short": "MAH",
-   "runs": 251,
-   "wickets": 7,
-   "overs": 48,
-   "rr": 5.23,
-   "batting": [
-    {
-     "name": "Prithvi Shaw",
-     "out": "c Deepraj Gaonkar b Yash Kasvankar",
-     "runs": 53,
-     "balls": 58,
-     "fours": 7,
-     "sixes": 0,
-     "sr": 91.38
-    },
-    {
-     "name": "Ruturaj Gaikwad",
-     "out": "c Yash Kasvankar b Deepraj Gaonkar",
-     "runs": 42,
-     "balls": 65,
-     "fours": 6,
-     "sixes": 1,
-     "sr": 64.62
-    },
-    {
-     "name": "Siddhesh Veer",
-     "out": "run out (Abhinav Tejrana)",
-     "runs": 43,
-     "balls": 64,
-     "fours": 0,
-     "sixes": 2,
-     "sr": 67.19
-    },
-    {
-     "name": "Ankit Bawne",
-     "out": "c Snehal Kauthankar b Darshan Misal",
-     "runs": 63,
-     "balls": 60,
-     "fours": 4,
-     "sixes": 1,
-     "sr": 105
-    },
-    {
-     "name": "Arshin Kulkarni",
-     "out": "c Deepraj Gaonkar b Amulya Pandrekar",
-     "runs": 9,
-     "balls": 12,
-     "fours": 1,
-     "sixes": 0,
-     "sr": 75
-    },
-    {
-     "name": "Rushikesh Sonawane",
-     "out": "batting",
-     "runs": 9,
-     "balls": 10,
-     "fours": 0,
-     "sixes": 0,
-     "sr": 90
-    },
-    {
-     "name": "Niraj Joshi",
-     "out": "c Samar Dubhashi b Ruthvik Naik",
-     "runs": 19,
-     "balls": 6,
-     "fours": 1,
-     "sixes": 2,
-     "sr": 316.67
-    },
-    {
-     "name": "Vicky Ostwal",
-     "out": "b V Koushik",
-     "runs": 2,
-     "balls": 5,
-     "fours": 0,
-     "sixes": 0,
-     "sr": 40
-    },
-    {
-     "name": "Pradeep Dadhe",
-     "out": "batting",
-     "runs": 8,
-     "balls": 8,
-     "fours": 0,
-     "sixes": 1,
-     "sr": 100
-    }
-   ],
-   "bowling": [
-    {
-     "name": "Vasuki Koushik",
-     "overs": 9,
-     "maidens": 1,
-     "runs": 31,
-     "wickets": 1,
-     "econ": 3.4
-    },
-    {
-     "name": "Ruthvik Naik",
-     "overs": 7,
-     "maidens": 0,
-     "runs": 37,
-     "wickets": 1,
-     "econ": 5.3
-    },
-    {
-     "name": "Amulya Pandrekar",
-     "overs": 9,
-     "maidens": 0,
-     "runs": 55,
-     "wickets": 1,
-     "econ": 6.1
-    },
-    {
-     "name": "Deepraj Gaonkar",
-     "overs": 4,
-     "maidens": 0,
-     "runs": 22,
-     "wickets": 1,
-     "econ": 5.5
-    },
-    {
-     "name": "Yash Kasvankar",
-     "overs": 8,
-     "maidens": 0,
-     "runs": 41,
-     "wickets": 1,
-     "econ": 5.1
-    },
-    {
-     "name": "Lalit Yadav",
-     "overs": 7,
-     "maidens": 0,
-     "runs": 32,
-     "wickets": 0,
-     "econ": 4.6
-    },
-    {
-     "name": "Darshan Misal",
-     "overs": 4,
-     "maidens": 0,
-     "runs": 32,
-     "wickets": 1,
-     "econ": 8
-    }
-   ],
-   "fow": [
-    {
-     "name": "Ruturaj Gaikwad",
-     "over": 17.3,
-     "runs": 83,
-     "n": 1
-    },
-    {
-     "name": "Prithvi Shaw",
-     "over": 25.1,
-     "runs": 114,
-     "n": 2
-    },
-    {
-     "name": "Siddhesh Veer",
-     "over": 37.2,
-     "runs": 182,
-     "n": 3
-    },
-    {
-     "name": "Arshin Kulkarni",
-     "over": 41.6,
-     "runs": 207,
-     "n": 4
-    },
-    {
-     "name": "Ankit Bawne",
-     "over": 44.1,
-     "runs": 217,
-     "n": 5
-    },
-    {
-     "name": "Niraj Joshi",
-     "over": 45.3,
-     "runs": 238,
-     "n": 6
-    },
-    {
-     "name": "Vicky Ostwal",
-     "over": 46.3,
-     "runs": 242,
-     "n": 7
-    }
-   ],
-   "extras": {
-    "byes": 0,
-    "legByes": 1,
-    "noBalls": 0,
-    "penalty": 0,
-    "total": 3,
-    "wides": 2
-   },
-   "batting_team": true,
-   "id": 254
-  }
- ],
- "snap": {
-  "striker": null,
-  "nonstriker": null,
-  "bowler": null,
-  "crr": null,
-  "rrr": null,
-  "target": null,
-  "partnership": null
- }
+ "posts": []
 }

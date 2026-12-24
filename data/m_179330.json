@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-24T16:42:27+05:30",
- "generated_ist": "24 Dec, 04:42 PM IST",
+ "generated": "2026-12-24T17:03:33+05:30",
+ "generated_ist": "24 Dec, 05:03 PM IST",
  "match": {
   "id": "179330",
   "label": "HHNE vs PGF",
@@ -8,7 +8,7 @@
   "series": "Indian Softball Cricket League 2026",
   "venue": "Acharya Stadium",
   "city": "Bengaluru",
-  "state": "Toss",
+  "state": "In Progress",
   "status": "Hima Hawks North East opt to bat",
   "start": "5:00 PM",
   "day": "2026-12-24",
@@ -36,6 +36,39 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798111982037",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Anuj Chhetri and Basant Chetri are at the crease. Anuj Chhetri is on strike. Abdur Rehman will open the attack",
+   "bat": "HHNE",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798111982037
+  },
+  {
+   "k": "t-1798111428026",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Hima Hawks North East (Playing XI): S M Sohail Ahmed(c), Krishna Thapa, Priyottam Das, Samir Shah, Rohit Rai(w), Anuj Chhetri, Sagar Debbarma, Mahammad Wahid, Bishnu Mahato, Ayan Khan, Basant Chetri",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798111428026
+  },
+  {
+   "k": "t-1798111325368",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Punjab Golden Fighters (Playing XI): Abdur Rehman(c), Ravinder Kumar(w), Mohit Singh, Sahil Sharma, Ajay Sharma, Pardeep lehal kalan Singh, Gurjot Singh, Rohit Kalsi, Feeroj Khan, Balwinder Singh, Jashandeep Singh",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798111325368
+  },
   {
    "k": "t-1798108547712",
    "innings": 1,
@@ -79,10 +112,82 @@
    "tags": [],
    "kind": "text",
    "ts": 1798036282536
+  },
+  {
+   "k": "1-0.2",
+   "innings": 1,
+   "over": 0.2,
+   "txt": "Abdur Rehman to Anuj Chhetri, SIX",
+   "bat": "Anuj Chhetri",
+   "bowl": "Abdur Rehman",
+   "tags": [
+    "6"
+   ],
+   "ts": 1798111987716
+  },
+  {
+   "k": "1-0.1",
+   "innings": 1,
+   "over": 0.1,
+   "txt": "Abdur Rehman to Anuj Chhetri, no run",
+   "bat": "Anuj Chhetri",
+   "bowl": "Abdur Rehman",
+   "tags": [],
+   "ts": 1798111984323
   }
  ],
  "posts": [],
- "innings": [],
+ "innings": [
+  {
+   "team": "Hima Hawks North East",
+   "short": "HHNE",
+   "runs": 6,
+   "wickets": 0,
+   "overs": 0.2,
+   "rr": 18,
+   "batting": [
+    {
+     "name": "Anuj Chhetri",
+     "out": "batting",
+     "runs": 6,
+     "balls": 2,
+     "fours": 0,
+     "sixes": 1,
+     "sr": 300
+    },
+    {
+     "name": "Basant Chetri",
+     "out": "batting",
+     "runs": 0,
+     "balls": 0,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Abdur Rehman",
+     "overs": 0.2,
+     "maidens": 0,
+     "runs": 6,
+     "wickets": 0,
+     "econ": 18
+    }
+   ],
+   "fow": [],
+   "extras": {
+    "byes": 0,
+    "legByes": 0,
+    "noBalls": 0,
+    "penalty": 0,
+    "total": 0,
+    "wides": 0
+   },
+   "batting_team": true,
+   "id": 3893
+  }
+ ],
  "snap": {
   "striker": null,
   "nonstriker": null,
