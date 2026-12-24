@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-24T15:39:38+05:30",
- "generated_ist": "24 Dec, 03:39 PM IST",
+ "generated": "2026-12-24T15:42:38+05:30",
+ "generated_ist": "24 Dec, 03:42 PM IST",
  "match": {
   "id": "167501",
   "label": "HBH vs MLR",
@@ -9,7 +9,7 @@
   "venue": "Junction Oval",
   "city": "Melbourne",
   "state": "In Progress",
-  "status": "Melbourne Renegades need 143 runs",
+  "status": "Melbourne Renegades need 148 runs",
   "start": "1:45 PM",
   "day": "2026-12-24",
   "toss": {
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798107056301",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Marcus Bean, left-arm fast medium, comes into the attack",
+   "bat": "Harry Dixon",
+   "bowl": "Marcus Bean",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798107056301
+  },
   {
    "k": "t-1798106772217",
    "innings": 2,
@@ -103,6 +114,51 @@
    "ts": 1798105624089
   },
   {
+   "k": "t-1798105399939",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Billy Stanlake, left handed bat, comes to the crease",
+   "bat": "Billy Stanlake",
+   "bowl": "Tom Rogers",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798105399939
+  },
+  {
+   "k": "ov-2",
+   "innings": 2,
+   "over": 2.99,
+   "txt": "Over 2 — 2 1 4 1 6 6",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 20,
+   "ts": 1798106997436
+  },
+  {
+   "k": "2-2.2",
+   "innings": 2,
+   "over": 2.2,
+   "txt": "Marcus Bean to Fraser-McGurk, SIX, Fraser-McGurk is continuing from where he left in the previous match, mis-directed short delivery down the leg side, Fraser-McGurk just helps it around way into the grass banks over backward square leg",
+   "bat": "Jake Fraser-McGurk",
+   "bowl": "Marcus Bean",
+   "tags": [
+    "6"
+   ],
+   "ts": 1798107101782
+  },
+  {
+   "k": "2-2.1",
+   "innings": 2,
+   "over": 2.1,
+   "txt": "Marcus Bean to Harry Dixon, 1 run, slower short delivery, Dixon mistimes the pull to mid-on",
+   "bat": "Harry Dixon",
+   "bowl": "Marcus Bean",
+   "tags": [],
+   "ts": 1798107068697
+  },
+  {
    "k": "ov-1",
    "innings": 2,
    "over": 1.99,
@@ -113,6 +169,40 @@
    "kind": "over",
    "runs": 4,
    "ts": 1798106733425
+  },
+  {
+   "k": "2-1.6",
+   "innings": 2,
+   "over": 1.6,
+   "txt": "Billy Stanlake to Fraser-McGurk, SIX, to long-off",
+   "bat": "Jake Fraser-McGurk",
+   "bowl": "Billy Stanlake",
+   "tags": [
+    "6"
+   ],
+   "ts": 1798106997434
+  },
+  {
+   "k": "2-1.5",
+   "innings": 2,
+   "over": 1.5,
+   "txt": "Billy Stanlake to Fraser-McGurk, SIX, to fine leg",
+   "bat": "Jake Fraser-McGurk",
+   "bowl": "Billy Stanlake",
+   "tags": [
+    "6"
+   ],
+   "ts": 1798106962889
+  },
+  {
+   "k": "2-1.4",
+   "innings": 2,
+   "over": 1.4,
+   "txt": "Billy Stanlake to Harry Dixon, 1 run, full and wide outside off, Dixon drives it to sweeper cover",
+   "bat": "Harry Dixon",
+   "bowl": "Billy Stanlake",
+   "tags": [],
+   "ts": 1798106925924
   },
   {
    "k": "2-1.3",
@@ -271,6 +361,18 @@
    "bowl": "Thomas Stewart Rogers",
    "tags": [],
    "ts": 1798105429774
+  },
+  {
+   "k": "1-19.1",
+   "innings": 1,
+   "over": 19.1,
+   "txt": "Tom Rogers to Rishad Hossain, out Caught by Bairstow!! Another catch to Bairstow and Rishad's laboured stay comes to an end - slower short ball outside off, was bowled into the pitch and gave Rishad no pace to work with - he went hard on the drive, gets a thick outside edge and the keeper does the rest. Rishad Hossain c Bairstow b Tom Rogers 9(11)",
+   "bat": "Rishad Hossain",
+   "bowl": "Thomas Stewart Rogers",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798105358490
   }
  ],
  "posts": [],
@@ -496,10 +598,10 @@
   {
    "team": "Melbourne Renegades",
    "short": "MLR",
-   "runs": 11,
+   "runs": 4,
    "wickets": 1,
-   "overs": 1.3,
-   "rr": 7.33,
+   "overs": 1,
+   "rr": 4,
    "batting": [
     {
      "name": "Josh Brown",
@@ -513,20 +615,20 @@
     {
      "name": "Jake Fraser-McGurk",
      "out": "batting",
-     "runs": 3,
-     "balls": 2,
+     "runs": 0,
+     "balls": 0,
      "fours": 0,
      "sixes": 0,
-     "sr": 150
+     "sr": 0
     },
     {
      "name": "Harry Dixon",
      "out": "batting",
-     "runs": 8,
-     "balls": 5,
-     "fours": 2,
+     "runs": 4,
+     "balls": 4,
+     "fours": 1,
      "sixes": 0,
-     "sr": 160
+     "sr": 100
     }
    ],
    "bowling": [
@@ -537,14 +639,6 @@
      "runs": 4,
      "wickets": 1,
      "econ": 4
-    },
-    {
-     "name": "Billy Stanlake",
-     "overs": 0.3,
-     "maidens": 0,
-     "runs": 7,
-     "wickets": 0,
-     "econ": 14
     }
    ],
    "fow": [
