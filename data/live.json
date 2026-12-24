@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-24T16:28:24+05:30",
- "generated_ist": "24 Dec, 04:28 PM IST",
+ "generated": "2026-12-24T16:30:31+05:30",
+ "generated_ist": "24 Dec, 04:30 PM IST",
  "match": {
   "id": "167501",
   "label": "HBH vs MLR",
@@ -9,7 +9,7 @@
   "venue": "Junction Oval",
   "city": "Melbourne",
   "state": "In Progress",
-  "status": "Melbourne Renegades need 55 runs in 53 balls - 2nd Innings reduced to 16 overs due to rain, Target 131",
+  "status": "Melbourne Renegades need 44 runs in 48 balls - 2nd Innings reduced to 16 overs due to rain, Target 131",
   "start": "1:45 PM",
   "day": "2026-12-24",
   "toss": {
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798109847188",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Drinks on the field, with the Gades struggling after losing Jack Fraser.",
+   "bat": "MLR",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798109847188
+  },
   {
    "k": "t-1798109584515",
    "innings": 2,
@@ -92,6 +103,18 @@
    "ts": 1798108773656
   },
   {
+   "k": "ov-8",
+   "innings": 2,
+   "over": 8.99,
+   "txt": "Over 8 — 1 1 4 4 0 2",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 12,
+   "ts": 1798109813727
+  },
+  {
    "k": "ov-7",
    "innings": 2,
    "over": 7.99,
@@ -102,6 +125,50 @@
    "kind": "over",
    "runs": 7,
    "ts": 1798109523963
+  },
+  {
+   "k": "2-7.6",
+   "innings": 2,
+   "over": 7.6,
+   "txt": "Beau Webster to Bairstow, 2 runs, another shortish delivery, Bairstow hammers the pull in the gap at deep square leg. The deep fielder runs in and cuts it off",
+   "bat": "Jonny Bairstow",
+   "bowl": "Beau Webster",
+   "tags": [],
+   "ts": 1798109813725
+  },
+  {
+   "k": "2-7.5",
+   "innings": 2,
+   "over": 7.5,
+   "txt": "Beau Webster to Bairstow, no run, the slower short delivery dug into the pitch, Bairstow plays it late and taps it to point",
+   "bat": "Jonny Bairstow",
+   "bowl": "Beau Webster",
+   "tags": [],
+   "ts": 1798109773686
+  },
+  {
+   "k": "2-7.4",
+   "innings": 2,
+   "over": 7.4,
+   "txt": "Beau Webster to Bairstow, FOUR, another one, slower off-cutter, Bairstow walks down the track and lifts it over the bowler's head to long-off. It just went over the leaping fielder",
+   "bat": "Jonny Bairstow",
+   "bowl": "Beau Webster",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798109739000
+  },
+  {
+   "k": "2-7.3",
+   "innings": 2,
+   "over": 7.3,
+   "txt": "Beau Webster to Bairstow, FOUR, he's picked the slower one, slower short down on the stumps, Bairstow swivels and pulls it away over the fielder to fine leg",
+   "bat": "Jonny Bairstow",
+   "bowl": "Beau Webster",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798109699186
   },
   {
    "k": "2-7.2",
@@ -557,10 +624,10 @@
   {
    "team": "Melbourne Renegades",
    "short": "MLR",
-   "runs": 81,
+   "runs": 77,
    "wickets": 3,
-   "overs": 7.3,
-   "rr": 10.8,
+   "overs": 7.2,
+   "rr": 10.5,
    "batting": [
     {
      "name": "Josh Brown",
@@ -592,11 +659,11 @@
     {
      "name": "Jonny Bairstow",
      "out": "batting",
-     "runs": 12,
-     "balls": 7,
-     "fours": 1,
+     "runs": 8,
+     "balls": 6,
+     "fours": 0,
      "sixes": 0,
-     "sr": 171.43
+     "sr": 133.33
     },
     {
      "name": "Michael Bracewell",
@@ -635,11 +702,11 @@
     },
     {
      "name": "Beau Webster",
-     "overs": 1.3,
+     "overs": 1.2,
      "maidens": 0,
-     "runs": 11,
+     "runs": 7,
      "wickets": 1,
-     "econ": 7.3
+     "econ": 5.2
     },
     {
      "name": "Adam Zampa",

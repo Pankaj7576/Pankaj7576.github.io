@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-24T16:28:22+05:30",
- "generated_ist": "24 Dec, 04:28 PM IST",
+ "generated": "2026-12-24T16:30:30+05:30",
+ "generated_ist": "24 Dec, 04:30 PM IST",
  "match": {
   "id": "179323",
   "label": "JHV vs MSS",
@@ -9,7 +9,7 @@
   "venue": "Acharya Stadium",
   "city": "Bengaluru",
   "state": "In Progress",
-  "status": "Maharashtra Super Strikers need 42 runs in 36 balls",
+  "status": "Maharashtra Super Strikers need 24 runs in 28 balls",
   "start": "3:00 PM",
   "day": "2026-12-24",
   "toss": {
@@ -114,6 +114,42 @@
    "ts": 1798108748120
   },
   {
+   "k": "ov-4",
+   "innings": 2,
+   "over": 4.99,
+   "txt": "Over 4 — 1 W Wd 1 1 1 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 6,
+   "ts": 1798109761964
+  },
+  {
+   "k": "2-4.2",
+   "innings": 2,
+   "over": 4.2,
+   "txt": "Rahul Nath Sahi to Rohit Kharat, SIX",
+   "bat": "Rohit Kharat",
+   "bowl": "Rahul Nath Sahi",
+   "tags": [
+    "6"
+   ],
+   "ts": 1798109903501
+  },
+  {
+   "k": "2-4.1",
+   "innings": 2,
+   "over": 4.1,
+   "txt": "Rahul Nath Sahi to Rohit Kharat, SIX",
+   "bat": "Rohit Kharat",
+   "bowl": "Rahul Nath Sahi",
+   "tags": [
+    "6"
+   ],
+   "ts": 1798109848946
+  },
+  {
    "k": "ov-3",
    "innings": 2,
    "over": 3.99,
@@ -124,6 +160,36 @@
    "kind": "over",
    "runs": 6,
    "ts": 1798109352853
+  },
+  {
+   "k": "2-3.6",
+   "innings": 2,
+   "over": 3.6,
+   "txt": "Vivek Khalkho to Rohit Kharat, 1 run",
+   "bat": "Rohit Kharat",
+   "bowl": "Vivek Khalkho",
+   "tags": [],
+   "ts": 1798109761962
+  },
+  {
+   "k": "2-3.5",
+   "innings": 2,
+   "over": 3.5,
+   "txt": "Vivek Khalkho to Narssing Palampalle, 1 run",
+   "bat": "Narssing Palampalle",
+   "bowl": "Vivek Khalkho",
+   "tags": [],
+   "ts": 1798109760495
+  },
+  {
+   "k": "2-3.4",
+   "innings": 2,
+   "over": 3.4,
+   "txt": "Vivek Khalkho to Rohit Kharat, 1 run",
+   "bat": "Rohit Kharat",
+   "bowl": "Vivek Khalkho",
+   "tags": [],
+   "ts": 1798109677570
   },
   {
    "k": "2-3.3",
@@ -490,10 +556,10 @@
   {
    "team": "Maharashtra Super Strikers",
    "short": "MSS",
-   "runs": 47,
-   "wickets": 1,
-   "overs": 3.1,
-   "rr": 14.84,
+   "runs": 64,
+   "wickets": 2,
+   "overs": 4.2,
+   "rr": 14.77,
    "batting": [
     {
      "name": "Rahul Lohar",
@@ -507,20 +573,29 @@
     {
      "name": "Rohit Kharat",
      "out": "batting",
-     "runs": 37,
-     "balls": 12,
+     "runs": 51,
+     "balls": 16,
      "fours": 2,
-     "sixes": 4,
-     "sr": 308.33
+     "sixes": 6,
+     "sr": 318.75
     },
     {
      "name": "Vishal Dharak",
-     "out": "batting",
+     "out": "c Krishn Kumar Dubey b Vivek Khalkho",
      "runs": 1,
-     "balls": 3,
+     "balls": 4,
      "fours": 0,
      "sixes": 0,
-     "sr": 33.33
+     "sr": 25
+    },
+    {
+     "name": "Narssing Palampalle",
+     "out": "batting",
+     "runs": 2,
+     "balls": 2,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 100
     }
    ],
    "bowling": [
@@ -542,18 +617,18 @@
     },
     {
      "name": "Rahul Nath Sahi",
+     "overs": 1.2,
+     "maidens": 0,
+     "runs": 18,
+     "wickets": 1,
+     "econ": 13.5
+    },
+    {
+     "name": "Vivek Khalkho",
      "overs": 1,
      "maidens": 0,
      "runs": 6,
      "wickets": 1,
-     "econ": 6
-    },
-    {
-     "name": "Vivek Khalkho",
-     "overs": 0.1,
-     "maidens": 0,
-     "runs": 1,
-     "wickets": 0,
      "econ": 6
     }
    ],
@@ -563,6 +638,12 @@
      "over": 2.1,
      "runs": 40,
      "n": 1
+    },
+    {
+     "name": "Vishal Dharak",
+     "over": 3.2,
+     "runs": 47,
+     "n": 2
     }
    ],
    "extras": {
@@ -570,8 +651,8 @@
     "legByes": 0,
     "noBalls": 0,
     "penalty": 0,
-    "total": 0,
-    "wides": 0
+    "total": 1,
+    "wides": 1
    },
    "batting_team": true,
    "id": 3943

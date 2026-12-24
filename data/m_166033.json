@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-24T16:28:06+05:30",
- "generated_ist": "24 Dec, 04:28 PM IST",
+ "generated": "2026-12-24T16:30:11+05:30",
+ "generated_ist": "24 Dec, 04:30 PM IST",
  "match": {
   "id": "166033",
   "label": "JHKD vs GUJ",
@@ -9,7 +9,7 @@
   "venue": "M. Chinnaswamy Stadium",
   "city": "Bengaluru",
   "state": "In Progress",
-  "status": "Gujarat need 54 runs in 60 balls",
+  "status": "Gujarat need 46 runs in 54 balls",
   "start": "9:00 AM",
   "day": "2026-12-24",
   "toss": {
@@ -37,6 +37,51 @@
  },
  "balls": [
   {
+   "k": "t-1798109772557",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Vishal Jayswal, left handed bat, comes to the crease",
+   "bat": "Vishal Jayswal",
+   "bowl": "Anukul Roy",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798109772557
+  },
+  {
+   "k": "t-1798109762256",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Anukul Roy to Ashutosh Sharma, THATS OUT!! Caught!!",
+   "bat": "Ashutosh Sharma",
+   "bowl": "Anukul Roy",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798109762256
+  },
+  {
+   "k": "t-1798109749920",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Anukul Roy [5.0-0-33-0] is back into the attack",
+   "bat": "Ashutosh Sharma",
+   "bowl": "Anukul Roy",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798109749920
+  },
+  {
+   "k": "ov-41",
+   "innings": 2,
+   "over": 41.99,
+   "txt": "Over 41 — 0 W 0 1 1 6",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 8,
+   "ts": 1798109812143
+  },
+  {
    "k": "ov-40",
    "innings": 2,
    "over": 40.99,
@@ -47,6 +92,70 @@
    "kind": "over",
    "runs": 10,
    "ts": 1798109528270
+  },
+  {
+   "k": "2-40.6",
+   "innings": 2,
+   "over": 40.6,
+   "txt": "Anukul Roy to Vishal Jayswal, SIX",
+   "bat": "Vishal Jayswal",
+   "bowl": "Anukul Roy",
+   "tags": [
+    "6"
+   ],
+   "ts": 1798109812141
+  },
+  {
+   "k": "2-40.5",
+   "innings": 2,
+   "over": 40.5,
+   "txt": "Anukul Roy to Jaymeet Patel, 1 run",
+   "bat": "Jaymeet Patel",
+   "bowl": "Anukul Roy",
+   "tags": [],
+   "ts": 1798109780451
+  },
+  {
+   "k": "2-40.4",
+   "innings": 2,
+   "over": 40.4,
+   "txt": "Anukul Roy to Vishal Jayswal, 1 run",
+   "bat": "Vishal Jayswal",
+   "bowl": "Anukul Roy",
+   "tags": [],
+   "ts": 1798109778910
+  },
+  {
+   "k": "2-40.3",
+   "innings": 2,
+   "over": 40.3,
+   "txt": "Anukul Roy to Vishal Jayswal, no run",
+   "bat": "Vishal Jayswal",
+   "bowl": "Anukul Roy",
+   "tags": [],
+   "ts": 1798109775154
+  },
+  {
+   "k": "2-40.2",
+   "innings": 2,
+   "over": 40.2,
+   "txt": "Anukul Roy to Ashutosh Sharma, out Caught by Shubham Kumar Singh!! Ashutosh Sharma c Shubham Kumar Singh b Anukul Roy 21(20) [4s-2 6s-1]",
+   "bat": "Ashutosh Sharma",
+   "bowl": "Anukul Roy",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798109763007
+  },
+  {
+   "k": "2-40.1",
+   "innings": 2,
+   "over": 40.1,
+   "txt": "Anukul Roy to Ashutosh Sharma, no run",
+   "bat": "Ashutosh Sharma",
+   "bowl": "Anukul Roy",
+   "tags": [],
+   "ts": 1798109751857
   },
   {
    "k": "ov-39",
@@ -529,10 +638,10 @@
   {
    "team": "Gujarat",
    "short": "GUJ",
-   "runs": 257,
-   "wickets": 4,
-   "overs": 40,
-   "rr": 6.42,
+   "runs": 265,
+   "wickets": 5,
+   "overs": 41,
+   "rr": 6.46,
    "batting": [
     {
      "name": "Smit Patel",
@@ -564,11 +673,11 @@
     {
      "name": "Jaymeet Patel",
      "out": "batting",
-     "runs": 55,
-     "balls": 54,
+     "runs": 56,
+     "balls": 55,
      "fours": 4,
      "sixes": 1,
-     "sr": 101.85
+     "sr": 101.82
     },
     {
      "name": "Ahaan Poddar",
@@ -581,12 +690,21 @@
     },
     {
      "name": "Ashutosh Sharma",
-     "out": "batting",
+     "out": "c Shubham Kumar Singh b Anukul Roy",
      "runs": 21,
-     "balls": 18,
+     "balls": 20,
      "fours": 2,
      "sixes": 1,
-     "sr": 116.67
+     "sr": 105
+    },
+    {
+     "name": "Vishal Jayswal",
+     "out": "batting",
+     "runs": 7,
+     "balls": 3,
+     "fours": 0,
+     "sixes": 1,
+     "sr": 233.33
     }
    ],
    "bowling": [
@@ -616,11 +734,11 @@
     },
     {
      "name": "Anukul Roy",
-     "overs": 5,
+     "overs": 6,
      "maidens": 0,
-     "runs": 33,
-     "wickets": 0,
-     "econ": 6.6
+     "runs": 41,
+     "wickets": 1,
+     "econ": 6.8
     },
     {
      "name": "Utkarsh Singh",
@@ -663,6 +781,12 @@
      "over": 34.3,
      "runs": 215,
      "n": 4
+    },
+    {
+     "name": "Ashutosh Sharma",
+     "over": 40.2,
+     "runs": 257,
+     "n": 5
     }
    ],
    "extras": {
