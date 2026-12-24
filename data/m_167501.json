@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-24T16:36:29+05:30",
- "generated_ist": "24 Dec, 04:36 PM IST",
+ "generated": "2026-12-24T16:39:40+05:30",
+ "generated_ist": "24 Dec, 04:39 PM IST",
  "match": {
   "id": "167501",
   "label": "HBH vs MLR",
@@ -9,7 +9,7 @@
   "venue": "Junction Oval",
   "city": "Melbourne",
   "state": "In Progress",
-  "status": "Melbourne Renegades need 40 runs in 40 balls - 2nd Innings reduced to 16 overs due to rain, Target 131",
+  "status": "Melbourne Renegades need 38 runs in 36 balls - 2nd Innings reduced to 16 overs due to rain, Target 131",
   "start": "1:45 PM",
   "day": "2026-12-24",
   "toss": {
@@ -36,6 +36,28 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798110337472",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Will Sutherland, right handed bat, comes to the crease",
+   "bat": "Sutherland",
+   "bowl": "Adam Zampa",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798110337472
+  },
+  {
+   "k": "t-1798110299820",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Adam Zampa to Michael Bracewell, THATS OUT!! Bowled!!",
+   "bat": "Michael Bracewell",
+   "bowl": "Adam Zampa",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798110299820
+  },
   {
    "k": "t-1798110188546",
    "innings": 2,
@@ -81,6 +103,18 @@
    "ts": 1798109584515
   },
   {
+   "k": "ov-10",
+   "innings": 2,
+   "over": 10.99,
+   "txt": "Over 10 — 1 L1 1 W 1 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 4,
+   "ts": 1798110430275
+  },
+  {
    "k": "ov-9",
    "innings": 2,
    "over": 9.99,
@@ -91,6 +125,48 @@
    "kind": "over",
    "runs": 2,
    "ts": 1798110116866
+  },
+  {
+   "k": "2-9.6",
+   "innings": 2,
+   "over": 9.6,
+   "txt": "Adam Zampa to Bairstow, no run, Zampa tosses one just outside off - a big stride forward as Bairstow defended",
+   "bat": "Jonny Bairstow",
+   "bowl": "Adam Zampa",
+   "tags": [],
+   "ts": 1798110430273
+  },
+  {
+   "k": "2-9.5",
+   "innings": 2,
+   "over": 9.5,
+   "txt": "Adam Zampa to Sutherland, 1 run, almost another, nicely tossed up wide of off and lured Sutherland into the big drive - he played away from his body and the inside edge didn't miss the leg-stump by much",
+   "bat": "Will Sutherland",
+   "bowl": "Adam Zampa",
+   "tags": [],
+   "ts": 1798110400324
+  },
+  {
+   "k": "2-9.4",
+   "innings": 2,
+   "over": 9.4,
+   "txt": "Adam Zampa to Michael Bracewell, out Bowled!! Beauty and the bowlers are keeping Canes in the game - a lovely leg-break, drifts away and the spins back into the left-hander - lured Bracewell into the drive and spins past the inside edge, crashing into the off-stump. Superb delivery and Zampa certainly enjoyed that. Michael Bracewell b Adam Zampa 11(16) [4s-1]",
+   "bat": "Michael Bracewell",
+   "bowl": "Adam Zampa",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798110300613
+  },
+  {
+   "k": "2-9.3",
+   "innings": 2,
+   "over": 9.3,
+   "txt": "Adam Zampa to Bairstow, 1 run, the attempted wrong 'un, Bairstow doesn't get to the pitch of the ball as he drove and skews a thick inside edge past square leg",
+   "bat": "Jonny Bairstow",
+   "bowl": "Adam Zampa",
+   "tags": [],
+   "ts": 1798110271845
   },
   {
    "k": "2-9.2",
@@ -504,10 +580,10 @@
   {
    "team": "Melbourne Renegades",
    "short": "MLR",
-   "runs": 89,
-   "wickets": 3,
-   "overs": 9,
-   "rr": 9.89,
+   "runs": 93,
+   "wickets": 4,
+   "overs": 10,
+   "rr": 9.3,
    "batting": [
     {
      "name": "Josh Brown",
@@ -539,20 +615,29 @@
     {
      "name": "Jonny Bairstow",
      "out": "batting",
-     "runs": 19,
-     "balls": 11,
+     "runs": 21,
+     "balls": 14,
      "fours": 2,
      "sixes": 0,
-     "sr": 172.73
+     "sr": 150
     },
     {
      "name": "Michael Bracewell",
-     "out": "batting",
+     "out": "b Adam Zampa",
      "runs": 11,
-     "balls": 14,
+     "balls": 16,
      "fours": 1,
      "sixes": 0,
-     "sr": 78.57
+     "sr": 68.75
+    },
+    {
+     "name": "Will Sutherland",
+     "out": "batting",
+     "runs": 1,
+     "balls": 1,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 100
     }
    ],
    "bowling": [
@@ -590,11 +675,11 @@
     },
     {
      "name": "Adam Zampa",
-     "overs": 2,
+     "overs": 3,
      "maidens": 0,
-     "runs": 15,
-     "wickets": 1,
-     "econ": 7.5
+     "runs": 18,
+     "wickets": 2,
+     "econ": 6
     },
     {
      "name": "Rishad Hossain",
@@ -623,14 +708,20 @@
      "over": 4.6,
      "runs": 58,
      "n": 3
+    },
+    {
+     "name": "Michael Bracewell",
+     "over": 9.4,
+     "runs": 92,
+     "n": 4
     }
    ],
    "extras": {
     "byes": 0,
-    "legByes": 0,
+    "legByes": 1,
     "noBalls": 0,
     "penalty": 0,
-    "total": 2,
+    "total": 3,
     "wides": 2
    },
    "batting_team": true,

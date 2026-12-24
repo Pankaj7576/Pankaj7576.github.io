@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-24T16:36:20+05:30",
- "generated_ist": "24 Dec, 04:36 PM IST",
+ "generated": "2026-12-24T16:39:32+05:30",
+ "generated_ist": "24 Dec, 04:39 PM IST",
  "match": {
   "id": "163301",
   "label": "MIZ vs NGL",
@@ -9,7 +9,7 @@
   "venue": "Neena Vinod Agarwal Sports Academy",
   "city": "Indore",
   "state": "In Progress",
-  "status": "Nagaland need 30 runs in 18 balls",
+  "status": "Nagaland need 16 runs in 12 balls",
   "start": "9:00 AM",
   "day": "2026-12-24",
   "toss": {
@@ -48,6 +48,18 @@
    "ts": 1798110104593
   },
   {
+   "k": "ov-48",
+   "innings": 2,
+   "over": 48.99,
+   "txt": "Over 48 — 1 L1 4 6 2 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 14,
+   "ts": 1798110368646
+  },
+  {
    "k": "ov-47",
    "innings": 2,
    "over": 47.99,
@@ -58,6 +70,70 @@
    "kind": "over",
    "runs": 4,
    "ts": 1798110114479
+  },
+  {
+   "k": "2-47.6",
+   "innings": 2,
+   "over": 47.6,
+   "txt": "Chinmay Sutar to Sedezhalie Rupero, no run",
+   "bat": "Sedezhalie Rupero",
+   "bowl": "Chinmay Sutar",
+   "tags": [],
+   "ts": 1798110368644
+  },
+  {
+   "k": "2-47.5",
+   "innings": 2,
+   "over": 47.5,
+   "txt": "Chinmay Sutar to Sedezhalie Rupero, 2 runs",
+   "bat": "Sedezhalie Rupero",
+   "bowl": "Chinmay Sutar",
+   "tags": [],
+   "ts": 1798110368298
+  },
+  {
+   "k": "2-47.4",
+   "innings": 2,
+   "over": 47.4,
+   "txt": "Chinmay Sutar to Sedezhalie Rupero, SIX",
+   "bat": "Sedezhalie Rupero",
+   "bowl": "Chinmay Sutar",
+   "tags": [
+    "6"
+   ],
+   "ts": 1798110366000
+  },
+  {
+   "k": "2-47.3",
+   "innings": 2,
+   "over": 47.3,
+   "txt": "Chinmay Sutar to Sedezhalie Rupero, FOUR",
+   "bat": "Sedezhalie Rupero",
+   "bowl": "Chinmay Sutar",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798110364270
+  },
+  {
+   "k": "2-47.2",
+   "innings": 2,
+   "over": 47.2,
+   "txt": "Chinmay Sutar to Rongsen Jonathan, leg byes, 1 run",
+   "bat": "Rongsen Jonathan",
+   "bowl": "Chinmay Sutar",
+   "tags": [],
+   "ts": 1798110362017
+  },
+  {
+   "k": "2-47.1",
+   "innings": 2,
+   "over": 47.1,
+   "txt": "Chinmay Sutar to Sedezhalie Rupero, 1 run",
+   "bat": "Sedezhalie Rupero",
+   "bowl": "Chinmay Sutar",
+   "tags": [],
+   "ts": 1798110360477
   },
   {
    "k": "ov-46",
@@ -466,10 +542,10 @@
   {
    "team": "Nagaland",
    "short": "NGL",
-   "runs": 292,
+   "runs": 306,
    "wickets": 5,
-   "overs": 47,
-   "rr": 6.21,
+   "overs": 48,
+   "rr": 6.38,
    "batting": [
     {
      "name": "Joshua Ozukum",
@@ -502,10 +578,10 @@
      "name": "Rongsen Jonathan",
      "out": "batting",
      "runs": 99,
-     "balls": 109,
+     "balls": 110,
      "fours": 7,
      "sixes": 1,
-     "sr": 90.83
+     "sr": 90
     },
     {
      "name": "Chetan Bist",
@@ -528,11 +604,11 @@
     {
      "name": "Sedezhalie Rupero",
      "out": "batting",
-     "runs": 10,
-     "balls": 9,
-     "fours": 1,
-     "sixes": 0,
-     "sr": 111.11
+     "runs": 23,
+     "balls": 14,
+     "fours": 2,
+     "sixes": 1,
+     "sr": 164.29
     }
    ],
    "bowling": [
@@ -578,11 +654,11 @@
     },
     {
      "name": "Chinmay Sutar",
-     "overs": 9,
+     "overs": 10,
      "maidens": 0,
-     "runs": 39,
+     "runs": 52,
      "wickets": 2,
-     "econ": 4.3
+     "econ": 5.2
     },
     {
      "name": "B Lalnunfela",
@@ -627,10 +703,10 @@
    ],
    "extras": {
     "byes": 2,
-    "legByes": 2,
+    "legByes": 3,
     "noBalls": 1,
     "penalty": 0,
-    "total": 6,
+    "total": 7,
     "wides": 1
    },
    "batting_team": true,
