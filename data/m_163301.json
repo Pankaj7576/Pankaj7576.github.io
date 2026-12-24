@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-24T14:12:26+05:30",
- "generated_ist": "24 Dec, 02:12 PM IST",
+ "generated": "2026-12-24T14:15:18+05:30",
+ "generated_ist": "24 Dec, 02:15 PM IST",
  "match": {
   "id": "163301",
   "label": "MIZ vs NGL",
@@ -485,10 +485,10 @@
   {
    "team": "Nagaland",
    "short": "NGL",
-   "runs": 43,
+   "runs": 66,
    "wickets": 1,
-   "overs": 9,
-   "rr": 4.78,
+   "overs": 11,
+   "rr": 6,
    "batting": [
     {
      "name": "Joshua Ozukum",
@@ -502,20 +502,20 @@
     {
      "name": "Hokaito Zhimomi",
      "out": "batting",
-     "runs": 20,
-     "balls": 21,
+     "runs": 31,
+     "balls": 28,
      "fours": 1,
-     "sixes": 1,
-     "sr": 95.24
+     "sixes": 2,
+     "sr": 110.71
     },
     {
      "name": "Zipa Pohena",
      "out": "batting",
-     "runs": 14,
-     "balls": 18,
-     "fours": 3,
-     "sixes": 0,
-     "sr": 77.78
+     "runs": 26,
+     "balls": 23,
+     "fours": 4,
+     "sixes": 1,
+     "sr": 113.04
     }
    ],
    "bowling": [
@@ -534,6 +534,22 @@
      "runs": 18,
      "wickets": 1,
      "econ": 4.5
+    },
+    {
+     "name": "Sahil Reza",
+     "overs": 1,
+     "maidens": 0,
+     "runs": 13,
+     "wickets": 0,
+     "econ": 13
+    },
+    {
+     "name": "Omoma",
+     "overs": 1,
+     "maidens": 0,
+     "runs": 10,
+     "wickets": 0,
+     "econ": 10
     }
    ],
    "fow": [

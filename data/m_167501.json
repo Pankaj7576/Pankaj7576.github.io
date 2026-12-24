@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-24T14:12:32+05:30",
- "generated_ist": "24 Dec, 02:12 PM IST",
+ "generated": "2026-12-24T14:15:22+05:30",
+ "generated_ist": "24 Dec, 02:15 PM IST",
  "match": {
   "id": "167501",
   "label": "HBH vs MLR",
@@ -37,6 +37,28 @@
  },
  "balls": [
   {
+   "k": "t-1798101755267",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Ben McDermott, right handed bat, comes to the crease",
+   "bat": "Ben McDermott",
+   "bowl": "Matt Hennig",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798101755267
+  },
+  {
+   "k": "t-1798101697269",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Matt Hennig to Beau Webster, THATS OUT!! Bowled!!",
+   "bat": "Beau Webster",
+   "bowl": "Matt Hennig",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798101697269
+  },
+  {
    "k": "t-1798101626997",
    "innings": 1,
    "over": 0.0,
@@ -70,6 +92,18 @@
    "ts": 1798101163053
   },
   {
+   "k": "ov-7",
+   "innings": 1,
+   "over": 7.99,
+   "txt": "Over 7 — 1 1 W 0 1 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 4,
+   "ts": 1798101855928
+  },
+  {
    "k": "ov-6",
    "innings": 1,
    "over": 6.99,
@@ -80,6 +114,68 @@
    "kind": "over",
    "runs": 4,
    "ts": 1798101559964
+  },
+  {
+   "k": "1-6.6",
+   "innings": 1,
+   "over": 6.6,
+   "txt": "Matt Hennig to Shai Hope, 1 run, to sweeper cover",
+   "bat": "Shai Hope",
+   "bowl": "Matt Hennig",
+   "tags": [],
+   "ts": 1798101855926
+  },
+  {
+   "k": "1-6.5",
+   "innings": 1,
+   "over": 6.5,
+   "txt": "Matt Hennig to Ben McDermott, 1 run, full and angling in, McDermott goes hard and gets a thick outside edge to third man",
+   "bat": "Ben McDermott",
+   "bowl": "Matt Hennig",
+   "tags": [],
+   "ts": 1798101816174
+  },
+  {
+   "k": "1-6.4",
+   "innings": 1,
+   "over": 6.4,
+   "txt": "Matt Hennig to Ben McDermott, no run, this one jags back in with an extra bounce, McDermott does well to defend it with soft hands",
+   "bat": "Ben McDermott",
+   "bowl": "Matt Hennig",
+   "tags": [],
+   "ts": 1798101781951
+  },
+  {
+   "k": "1-6.3",
+   "innings": 1,
+   "over": 6.3,
+   "txt": "Matt Hennig to Beau Webster, out Bowled!! Beau Webster b Matt Hennig 25(16) [4s-3 6s-1]",
+   "bat": "Beau Webster",
+   "bowl": "Matt Hennig",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798101698317
+  },
+  {
+   "k": "1-6.2",
+   "innings": 1,
+   "over": 6.2,
+   "txt": "Matt Hennig to Shai Hope, 1 run, full and tailing in, Hope clips it off his pads to deep mid-wicket",
+   "bat": "Shai Hope",
+   "bowl": "Matt Hennig",
+   "tags": [],
+   "ts": 1798101664020
+  },
+  {
+   "k": "1-6.1",
+   "innings": 1,
+   "over": 6.1,
+   "txt": "Matt Hennig to Beau Webster, 1 run, angling in to the pads from a length, Webster tucks it away to mid-wicket",
+   "bat": "Beau Webster",
+   "bowl": "Matt Hennig",
+   "tags": [],
+   "ts": 1798101631038
   },
   {
    "k": "ov-5",
@@ -287,19 +383,19 @@
   {
    "team": "Hobart Hurricanes",
    "short": "HBH",
-   "runs": 53,
-   "wickets": 1,
-   "overs": 6,
-   "rr": 8.83,
+   "runs": 55,
+   "wickets": 2,
+   "overs": 6.3,
+   "rr": 8.46,
    "batting": [
     {
      "name": "Shai Hope",
      "out": "batting",
-     "runs": 26,
-     "balls": 18,
+     "runs": 27,
+     "balls": 19,
      "fours": 2,
      "sixes": 2,
-     "sr": 144.44
+     "sr": 142.11
     },
     {
      "name": "Will Prestwidge",
@@ -312,12 +408,12 @@
     },
     {
      "name": "Beau Webster",
-     "out": "batting",
-     "runs": 24,
-     "balls": 14,
+     "out": "b Matt Hennig",
+     "runs": 25,
+     "balls": 16,
      "fours": 3,
      "sixes": 1,
-     "sr": 171.43
+     "sr": 156.25
     }
    ],
    "bowling": [
@@ -360,6 +456,14 @@
      "runs": 4,
      "wickets": 0,
      "econ": 4
+    },
+    {
+     "name": "Matt Hennig",
+     "overs": 0.3,
+     "maidens": 0,
+     "runs": 2,
+     "wickets": 1,
+     "econ": 4
     }
    ],
    "fow": [
@@ -368,6 +472,12 @@
      "over": 1.2,
      "runs": 10,
      "n": 1
+    },
+    {
+     "name": "Beau Webster",
+     "over": 6.3,
+     "runs": 55,
+     "n": 2
     }
    ],
    "extras": {
