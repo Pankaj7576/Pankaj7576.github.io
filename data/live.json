@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-24T18:06:09+05:30",
- "generated_ist": "24 Dec, 06:06 PM IST",
+ "generated": "2026-12-24T18:09:07+05:30",
+ "generated_ist": "24 Dec, 06:09 PM IST",
  "match": {
   "id": "179330",
   "label": "HHNE vs PGF",
@@ -9,7 +9,7 @@
   "venue": "Acharya Stadium",
   "city": "Bengaluru",
   "state": "In Progress",
-  "status": "Punjab Golden Fighters need 35 runs in 42 balls",
+  "status": "Punjab Golden Fighters need 34 runs in 39 balls",
   "start": "5:00 PM",
   "day": "2026-12-24",
   "toss": {
@@ -36,6 +36,28 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798115804738",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Gurjot Singh, right handed bat, comes to the crease",
+   "bat": "Gurjot Singh",
+   "bowl": "Ayan Khan",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798115804738
+  },
+  {
+   "k": "t-1798115755504",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Ayan Khan to Sahil Sharma, THATS OUT!! Caught!!",
+   "bat": "Sahil Sharma",
+   "bowl": "Ayan Khan",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798115755504
+  },
   {
    "k": "t-1798115401268",
    "innings": 2,
@@ -366,6 +388,48 @@
    "kind": "over",
    "runs": 7,
    "ts": 1798115579679
+  },
+  {
+   "k": "2-2.4",
+   "innings": 2,
+   "over": 2.4,
+   "txt": "Ayan Khan to Gurjot Singh, 1 run",
+   "bat": "Gurjot Singh",
+   "bowl": "Ayan Khan",
+   "tags": [],
+   "ts": 1798115811122
+  },
+  {
+   "k": "2-2.3",
+   "innings": 2,
+   "over": 2.3,
+   "txt": "Ayan Khan to Sahil Sharma, out Caught by Bishnu Mahato!! Sahil Sharma c Bishnu Mahato b Ayan Khan 6(6) [4s-1]",
+   "bat": "Sahil Sharma",
+   "bowl": "Ayan Khan",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798115756169
+  },
+  {
+   "k": "2-2.2",
+   "innings": 2,
+   "over": 2.2,
+   "txt": "Ayan Khan to Sandeep Singh, 1 run",
+   "bat": "Sandeep Singh",
+   "bowl": "Ayan Khan",
+   "tags": [],
+   "ts": 1798115689720
+  },
+  {
+   "k": "2-2.1",
+   "innings": 2,
+   "over": 2.1,
+   "txt": "Ayan Khan to Sandeep Singh, no run",
+   "bat": "Sandeep Singh",
+   "bowl": "Ayan Khan",
+   "tags": [],
+   "ts": 1798115688274
   },
   {
    "k": "2-1.6",
@@ -838,28 +902,6 @@
    "bowl": "Abdur Rehman",
    "tags": [],
    "ts": 1798112024249
-  },
-  {
-   "k": "1-0.2",
-   "innings": 1,
-   "over": 0.2,
-   "txt": "Abdur Rehman to Anuj Chhetri, SIX",
-   "bat": "Anuj Chhetri",
-   "bowl": "Abdur Rehman",
-   "tags": [
-    "6"
-   ],
-   "ts": 1798111987716
-  },
-  {
-   "k": "1-0.1",
-   "innings": 1,
-   "over": 0.1,
-   "txt": "Abdur Rehman to Anuj Chhetri, no run",
-   "bat": "Anuj Chhetri",
-   "bowl": "Abdur Rehman",
-   "tags": [],
-   "ts": 1798111984323
   }
  ],
  "posts": [],
@@ -1077,10 +1119,10 @@
   {
    "team": "Punjab Golden Fighters",
    "short": "PGF",
-   "runs": 13,
-   "wickets": 2,
-   "overs": 2,
-   "rr": 6.5,
+   "runs": 14,
+   "wickets": 3,
+   "overs": 2.3,
+   "rr": 5.6,
    "batting": [
     {
      "name": "Abdur Rehman",
@@ -1094,11 +1136,11 @@
     {
      "name": "Sandeep Singh",
      "out": "batting",
-     "runs": 1,
-     "balls": 1,
+     "runs": 2,
+     "balls": 3,
      "fours": 0,
      "sixes": 0,
-     "sr": 100
+     "sr": 66.67
     },
     {
      "name": "Ravinder Kumar",
@@ -1111,22 +1153,22 @@
     },
     {
      "name": "Sahil Sharma",
-     "out": "batting",
+     "out": "c Bishnu Mahato b Ayan Khan",
      "runs": 6,
-     "balls": 5,
+     "balls": 6,
      "fours": 1,
      "sixes": 0,
-     "sr": 120
+     "sr": 100
     }
    ],
    "bowling": [
     {
      "name": "Ayan Khan",
-     "overs": 1,
+     "overs": 1.3,
      "maidens": 0,
-     "runs": 6,
-     "wickets": 2,
-     "econ": 6
+     "runs": 7,
+     "wickets": 3,
+     "econ": 4.7
     },
     {
      "name": "Omprakash Mahanta",
@@ -1149,6 +1191,12 @@
      "over": 0.6,
      "runs": 6,
      "n": 2
+    },
+    {
+     "name": "Sahil Sharma",
+     "over": 2.3,
+     "runs": 14,
+     "n": 3
     }
    ],
    "extras": {
