@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-24T14:21:10+05:30",
- "generated_ist": "24 Dec, 02:21 PM IST",
+ "generated": "2026-12-24T14:24:06+05:30",
+ "generated_ist": "24 Dec, 02:24 PM IST",
  "match": {
   "id": "166031",
   "label": "TN vs RLYS",
@@ -48,6 +48,18 @@
    "ts": 1798101375698
   },
   {
+   "k": "ov-15",
+   "innings": 2,
+   "over": 15.99,
+   "txt": "Over 15 — 0 0 0 0 0 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 0,
+   "ts": 1798102316039
+  },
+  {
    "k": "ov-14",
    "innings": 2,
    "over": 14.99,
@@ -58,6 +70,16 @@
    "kind": "over",
    "runs": 3,
    "ts": 1798102146919
+  },
+  {
+   "k": "2-14.6",
+   "innings": 2,
+   "over": 14.6,
+   "txt": "Sai Kishore to Upendra Yadav, no run",
+   "bat": "Upendra Yadav",
+   "bowl": "Ravisrinivasan Sai Kishore",
+   "tags": [],
+   "ts": 1798102316037
   },
   {
    "k": "2-14.5",
@@ -641,8 +663,8 @@
    "short": "RLYS",
    "runs": 72,
    "wickets": 2,
-   "overs": 14,
-   "rr": 5.14,
+   "overs": 14.5,
+   "rr": 4.85,
    "batting": [
     {
      "name": "Eshaan Goyal",
@@ -675,10 +697,10 @@
      "name": "Upendra Yadav",
      "out": "batting",
      "runs": 26,
-     "balls": 32,
+     "balls": 37,
      "fours": 2,
      "sixes": 1,
-     "sr": 81.25
+     "sr": 70.27
     }
    ],
    "bowling": [
@@ -708,11 +730,11 @@
     },
     {
      "name": "Ravisrinivasan Sai Kishore",
-     "overs": 2,
+     "overs": 2.5,
      "maidens": 0,
      "runs": 9,
      "wickets": 0,
-     "econ": 4.5
+     "econ": 3.2
     }
    ],
    "fow": [

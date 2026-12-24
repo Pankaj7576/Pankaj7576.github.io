@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-24T14:21:06+05:30",
- "generated_ist": "24 Dec, 02:21 PM IST",
+ "generated": "2026-12-24T14:24:14+05:30",
+ "generated_ist": "24 Dec, 02:24 PM IST",
  "match": {
   "id": "166101",
   "label": "PUN vs CDG",
@@ -9,7 +9,7 @@
   "venue": "Narendra Modi Stadium A Ground",
   "city": "Ahmedabad",
   "state": "In Progress",
-  "status": "Chandigarh need 221 runs",
+  "status": "Chandigarh need 214 runs",
   "start": "9:00 AM",
   "day": "2026-12-24",
   "toss": {
@@ -92,6 +92,18 @@
    "ts": 1798101129507
   },
   {
+   "k": "ov-11",
+   "innings": 2,
+   "over": 11.99,
+   "txt": "Over 11 — 1 0 0 1 0 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 3,
+   "ts": 1798102296567
+  },
+  {
    "k": "ov-10",
    "innings": 2,
    "over": 10.99,
@@ -102,6 +114,26 @@
    "kind": "over",
    "runs": 4,
    "ts": 1798102223851
+  },
+  {
+   "k": "2-10.6",
+   "innings": 2,
+   "over": 10.6,
+   "txt": "Gursimran Singh to Devang Kaushik, 1 run",
+   "bat": "Devang Kaushik",
+   "bowl": "Gursimran Singh",
+   "tags": [],
+   "ts": 1798102296565
+  },
+  {
+   "k": "2-10.5",
+   "innings": 2,
+   "over": 10.5,
+   "txt": "Gursimran Singh to Devang Kaushik, no run",
+   "bat": "Devang Kaushik",
+   "bowl": "Gursimran Singh",
+   "tags": [],
+   "ts": 1798102294592
   },
   {
    "k": "2-10.4",
@@ -643,19 +675,19 @@
   {
    "team": "Chandigarh",
    "short": "CDG",
-   "runs": 53,
-   "wickets": 1,
-   "overs": 9.2,
-   "rr": 5.68,
+   "runs": 56,
+   "wickets": 2,
+   "overs": 11,
+   "rr": 5.09,
    "batting": [
     {
      "name": "Gurneet Singh",
-     "out": "batting",
+     "out": "c Mayank Markande b Harpreet Brar",
      "runs": 15,
-     "balls": 23,
+     "balls": 26,
      "fours": 3,
      "sixes": 0,
-     "sr": 65.22
+     "sr": 57.69
     },
     {
      "name": "Manan Vohra",
@@ -669,29 +701,38 @@
     {
      "name": "Devang Kaushik",
      "out": "batting",
-     "runs": 33,
-     "balls": 31,
+     "runs": 35,
+     "balls": 34,
      "fours": 4,
      "sixes": 1,
-     "sr": 106.45
+     "sr": 102.94
+    },
+    {
+     "name": "Arjit Pannu",
+     "out": "batting",
+     "runs": 1,
+     "balls": 4,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 25
     }
    ],
    "bowling": [
     {
      "name": "Harpreet Brar",
-     "overs": 1.2,
+     "overs": 2,
      "maidens": 0,
      "runs": 8,
-     "wickets": 0,
-     "econ": 6
+     "wickets": 1,
+     "econ": 4
     },
     {
      "name": "Gursimran Singh",
-     "overs": 3,
+     "overs": 4,
      "maidens": 0,
-     "runs": 21,
+     "runs": 24,
      "wickets": 1,
-     "econ": 7
+     "econ": 6
     },
     {
      "name": "Jashan Jindal",
@@ -716,6 +757,12 @@
      "over": 1.2,
      "runs": 4,
      "n": 1
+    },
+    {
+     "name": "Gurneet Singh",
+     "over": 9.5,
+     "runs": 53,
+     "n": 2
     }
    ],
    "extras": {
