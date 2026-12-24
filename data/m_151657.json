@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-24T20:42:05+05:30",
- "generated_ist": "24 Dec, 08:42 PM IST",
+ "generated": "2026-12-24T20:45:08+05:30",
+ "generated_ist": "24 Dec, 08:45 PM IST",
  "match": {
   "id": "151657",
   "label": "IND vs SL",
@@ -36,6 +36,28 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798125089399",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Dasun Shanaka [2.0-0-23-0] is back into the attack",
+   "bat": "Ishan Kishan",
+   "bowl": "Dasun Shanaka",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798125089399
+  },
+  {
+   "k": "t-1798125082166",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Can Kishan find a couple of boundaries in the final over and take India to 190?",
+   "bat": "IND",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798125082166
+  },
   {
    "k": "t-1798125022298",
    "innings": 1,
@@ -212,6 +234,28 @@
    "kind": "over",
    "runs": 7,
    "ts": 1798125026544
+  },
+  {
+   "k": "1-19.2",
+   "innings": 1,
+   "over": 19.2,
+   "txt": "Dasun Shanaka to Ishan Kishan, 2 runs, to long-off",
+   "bat": "Ishan Kishan",
+   "bowl": "Dasun Shanaka",
+   "tags": [],
+   "ts": 1798125156836
+  },
+  {
+   "k": "1-19.1",
+   "innings": 1,
+   "over": 19.1,
+   "txt": "Dasun Shanaka to Ishan Kishan, SIX, not the delivery you want to bowl to someone batting on 74! Right in the slot outside off, and Kishan smokes it straight down the ground from deep in the crease. That's also his 100th six in T20Is",
+   "bat": "Ishan Kishan",
+   "bowl": "Dasun Shanaka",
+   "tags": [
+    "6"
+   ],
+   "ts": 1798125093541
   },
   {
    "k": "ov-18",
@@ -733,10 +777,10 @@
   {
    "team": "India",
    "short": "IND",
-   "runs": 177,
+   "runs": 185,
    "wickets": 7,
-   "overs": 19,
-   "rr": 9.32,
+   "overs": 19.2,
+   "rr": 9.57,
    "batting": [
     {
      "name": "Vaibhav Sooryavanshi",
@@ -759,11 +803,11 @@
     {
      "name": "Ishan Kishan",
      "out": "batting",
-     "runs": 74,
-     "balls": 51,
+     "runs": 82,
+     "balls": 53,
      "fours": 7,
-     "sixes": 1,
-     "sr": 145.1
+     "sixes": 2,
+     "sr": 154.72
     },
     {
      "name": "Shreyas Iyer",
@@ -863,11 +907,11 @@
     },
     {
      "name": "Dasun Shanaka",
-     "overs": 2,
+     "overs": 2.2,
      "maidens": 0,
-     "runs": 23,
+     "runs": 31,
      "wickets": 0,
-     "econ": 11.5
+     "econ": 13.3
     }
    ],
    "fow": [
