@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-24T13:33:26+05:30",
- "generated_ist": "24 Dec, 01:33 PM IST",
+ "generated": "2026-12-24T13:51:37+05:30",
+ "generated_ist": "24 Dec, 01:51 PM IST",
  "match": {
   "id": "166121",
   "label": "BEN vs KER",
@@ -8,8 +8,8 @@
   "series": "Vijay Hazare Trophy Elite 2026-27",
   "venue": "JSCA Oval Ground",
   "city": "Ranchi",
-  "state": "Innings Break",
-  "status": "Innings Break",
+  "state": "In Progress",
+  "status": "Kerala need 376 runs",
   "start": "8:45 AM",
   "day": "2026-12-24",
   "toss": {
@@ -17,7 +17,7 @@
    "tossWinnerName": "Kerala",
    "decision": "Bowling"
   },
-  "result": "Innings Break",
+  "result": "",
   "team1": "Bengal",
   "team2": "Kerala",
   "team1s": "BEN",
@@ -37,257 +37,264 @@
  },
  "balls": [
   {
-   "k": "t-1798096752109",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "12:49 Local Time, 07:19 GMT, 12:49 IST: Innings Break - 424/8 (50)",
-   "bat": "BEN",
-   "bowl": "",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798096752109
-  },
-  {
-   "k": "t-1798096415792",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Nikhil Muraleedharan [7.0-0-57-0] is back into the attack",
-   "bat": "Mukesh Kumar",
-   "bowl": "Nikhil Muraleedharan",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798096415792
-  },
-  {
-   "k": "t-1798096239400",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Mukesh Kumar, right handed bat, comes to the crease",
-   "bat": "Mukesh Kumar",
-   "bowl": "Akhil Scaria",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798096239400
-  },
-  {
-   "k": "t-1798096232370",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Akhil Scaria to Abishek Porel, THATS OUT!! Caught!!",
-   "bat": "Abishek Porel",
-   "bowl": "Akhil Scaria",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798096232370
-  },
-  {
-   "k": "t-1798096135130",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Sayed Irfan Aftab, right handed bat, comes to the crease",
-   "bat": "Sayed Irfan Aftab",
-   "bowl": "Akhil Scaria",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798096135130
-  },
-  {
-   "k": "ov-50",
-   "innings": 1,
-   "over": 50.99,
-   "txt": "Over 50 — 1 6 0 6 0 6",
+   "k": "ov-6",
+   "innings": 2,
+   "over": 6.99,
+   "txt": "Over 6 — 6 0 1 1 0 4",
    "bat": "",
    "bowl": "",
    "tags": [],
    "kind": "over",
-   "runs": 19,
-   "ts": 1798096746628
+   "runs": 12,
+   "ts": 1798100472625
   },
   {
-   "k": "ov-49",
-   "innings": 1,
-   "over": 49.99,
-   "txt": "Over 49 — 1 1 1 4 0 6",
+   "k": "ov-5",
+   "innings": 2,
+   "over": 5.99,
+   "txt": "Over 5 — 0 4 L1 1 1 0",
    "bat": "",
    "bowl": "",
    "tags": [],
    "kind": "over",
-   "runs": 13,
-   "ts": 1798096586035
+   "runs": 7,
+   "ts": 1798100460929
   },
   {
-   "k": "1-49.6",
-   "innings": 1,
-   "over": 49.6,
-   "txt": "Akhil Scaria to Sayed Irfan Aftab, SIX",
-   "bat": "Sayed Irfan Aftab",
-   "bowl": "Akhil Scaria",
-   "tags": [
-    "6"
-   ],
-   "ts": 1798096746626
-  },
-  {
-   "k": "1-49.5",
-   "innings": 1,
-   "over": 49.5,
-   "txt": "Akhil Scaria to Sayed Irfan Aftab, no run",
-   "bat": "Sayed Irfan Aftab",
-   "bowl": "Akhil Scaria",
-   "tags": [],
-   "ts": 1798096685914
-  },
-  {
-   "k": "1-49.4",
-   "innings": 1,
-   "over": 49.4,
-   "txt": "Akhil Scaria to Sayed Irfan Aftab, SIX",
-   "bat": "Sayed Irfan Aftab",
-   "bowl": "Akhil Scaria",
-   "tags": [
-    "6"
-   ],
-   "ts": 1798096685123
-  },
-  {
-   "k": "1-49.3",
-   "innings": 1,
-   "over": 49.3,
-   "txt": "Akhil Scaria to Sayed Irfan Aftab, no run",
-   "bat": "Sayed Irfan Aftab",
-   "bowl": "Akhil Scaria",
-   "tags": [],
-   "ts": 1798096595606
-  },
-  {
-   "k": "1-49.2",
-   "innings": 1,
-   "over": 49.2,
-   "txt": "Akhil Scaria to Sayed Irfan Aftab, SIX",
-   "bat": "Sayed Irfan Aftab",
-   "bowl": "Akhil Scaria",
-   "tags": [
-    "6"
-   ],
-   "ts": 1798096595087
-  },
-  {
-   "k": "1-49.1",
-   "innings": 1,
-   "over": 49.1,
-   "txt": "Akhil Scaria to Mukesh Kumar, 1 run",
-   "bat": "Mukesh Kumar",
-   "bowl": "Akhil Scaria",
-   "tags": [],
-   "ts": 1798096593570
-  },
-  {
-   "k": "ov-48",
-   "innings": 1,
-   "over": 48.99,
-   "txt": "Over 48 — 0 1 W 1 W 1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 3,
-   "ts": 1798096247708
-  },
-  {
-   "k": "1-48.6",
-   "innings": 1,
-   "over": 48.6,
-   "txt": "Nikhil Muraleedharan to Sayed Irfan Aftab, SIX",
-   "bat": "Sayed Irfan Aftab",
-   "bowl": "Nikhil Muraleedharan",
-   "tags": [
-    "6"
-   ],
-   "ts": 1798096586033
-  },
-  {
-   "k": "1-48.5",
-   "innings": 1,
-   "over": 48.5,
-   "txt": "Nikhil Muraleedharan to Sayed Irfan Aftab, no run",
-   "bat": "Sayed Irfan Aftab",
-   "bowl": "Nikhil Muraleedharan",
-   "tags": [],
-   "ts": 1798096583774
-  },
-  {
-   "k": "1-48.4",
-   "innings": 1,
-   "over": 48.4,
-   "txt": "Nikhil Muraleedharan to Sayed Irfan Aftab, FOUR",
-   "bat": "Sayed Irfan Aftab",
-   "bowl": "Nikhil Muraleedharan",
+   "k": "2-5.6",
+   "innings": 2,
+   "over": 5.6,
+   "txt": "Soummyadip Mandal to Jalaj Saxena, FOUR",
+   "bat": "Jalaj Saxena",
+   "bowl": "Soummyadip Mandal",
    "tags": [
     "4"
    ],
-   "ts": 1798096422765
+   "ts": 1798100472623
   },
   {
-   "k": "1-48.3",
-   "innings": 1,
-   "over": 48.3,
-   "txt": "Nikhil Muraleedharan to Mukesh Kumar, 1 run",
-   "bat": "Mukesh Kumar",
-   "bowl": "Nikhil Muraleedharan",
+   "k": "2-5.5",
+   "innings": 2,
+   "over": 5.5,
+   "txt": "Soummyadip Mandal to Jalaj Saxena, no run",
+   "bat": "Jalaj Saxena",
+   "bowl": "Soummyadip Mandal",
    "tags": [],
-   "ts": 1798096421374
+   "ts": 1798100471027
   },
   {
-   "k": "1-48.2",
-   "innings": 1,
-   "over": 48.2,
-   "txt": "Nikhil Muraleedharan to Sayed Irfan Aftab, 1 run",
-   "bat": "Sayed Irfan Aftab",
-   "bowl": "Nikhil Muraleedharan",
+   "k": "2-5.4",
+   "innings": 2,
+   "over": 5.4,
+   "txt": "Soummyadip Mandal to Mohammed Azharuddeen, 1 run",
+   "bat": "Mohammed Azharuddeen",
+   "bowl": "Soummyadip Mandal",
    "tags": [],
-   "ts": 1798096419874
+   "ts": 1798100470478
   },
   {
-   "k": "1-48.1",
-   "innings": 1,
-   "over": 48.1,
-   "txt": "Nikhil Muraleedharan to Mukesh Kumar, 1 run",
-   "bat": "Mukesh Kumar",
-   "bowl": "Nikhil Muraleedharan",
+   "k": "2-5.3",
+   "innings": 2,
+   "over": 5.3,
+   "txt": "Soummyadip Mandal to Jalaj Saxena, 1 run",
+   "bat": "Jalaj Saxena",
+   "bowl": "Soummyadip Mandal",
    "tags": [],
-   "ts": 1798096418167
+   "ts": 1798100468967
   },
   {
-   "k": "1-47.6",
-   "innings": 1,
-   "over": 47.6,
-   "txt": "Akhil Scaria to Mukesh Kumar, 1 run",
-   "bat": "Mukesh Kumar",
-   "bowl": "Akhil Scaria",
+   "k": "2-5.2",
+   "innings": 2,
+   "over": 5.2,
+   "txt": "Soummyadip Mandal to Jalaj Saxena, no run",
+   "bat": "Jalaj Saxena",
+   "bowl": "Soummyadip Mandal",
    "tags": [],
-   "ts": 1798096247706
+   "ts": 1798100467438
   },
   {
-   "k": "1-47.5",
-   "innings": 1,
-   "over": 47.5,
-   "txt": "Akhil Scaria to Abishek Porel, out Caught by (sub)Pavan Raj!! Abishek Porel c (sub)Pavan Raj b Akhil Scaria 182(141) [4s-18 6s-6]",
-   "bat": "Abishek Porel",
-   "bowl": "Akhil Scaria",
+   "k": "2-5.1",
+   "innings": 2,
+   "over": 5.1,
+   "txt": "Soummyadip Mandal to Jalaj Saxena, SIX",
+   "bat": "Jalaj Saxena",
+   "bowl": "Soummyadip Mandal",
    "tags": [
-    "W"
+    "6"
    ],
-   "ts": 1798096233366
+   "ts": 1798100466937
   },
   {
-   "k": "1-47.4",
-   "innings": 1,
-   "over": 47.4,
-   "txt": "Akhil Scaria to Sayed Irfan Aftab, 1 run",
-   "bat": "Sayed Irfan Aftab",
-   "bowl": "Akhil Scaria",
+   "k": "ov-4",
+   "innings": 2,
+   "over": 4.99,
+   "txt": "Over 4 — 4 4 2 4 1 0",
+   "bat": "",
+   "bowl": "",
    "tags": [],
-   "ts": 1798096141952
+   "kind": "over",
+   "runs": 15,
+   "ts": 1798100433792
+  },
+  {
+   "k": "2-4.6",
+   "innings": 2,
+   "over": 4.6,
+   "txt": "Mukesh Kumar to Mohammed Azharuddeen, no run",
+   "bat": "Mohammed Azharuddeen",
+   "bowl": "Mukesh Kumar",
+   "tags": [],
+   "ts": 1798100460927
+  },
+  {
+   "k": "2-4.5",
+   "innings": 2,
+   "over": 4.5,
+   "txt": "Mukesh Kumar to Jalaj Saxena, 1 run",
+   "bat": "Jalaj Saxena",
+   "bowl": "Mukesh Kumar",
+   "tags": [],
+   "ts": 1798100460427
+  },
+  {
+   "k": "2-4.4",
+   "innings": 2,
+   "over": 4.4,
+   "txt": "Mukesh Kumar to Mohammed Azharuddeen, 1 run",
+   "bat": "Mohammed Azharuddeen",
+   "bowl": "Mukesh Kumar",
+   "tags": [],
+   "ts": 1798100459202
+  },
+  {
+   "k": "2-4.3",
+   "innings": 2,
+   "over": 4.3,
+   "txt": "Mukesh Kumar to Jalaj Saxena, leg byes, 1 run",
+   "bat": "Jalaj Saxena",
+   "bowl": "Mukesh Kumar",
+   "tags": [],
+   "ts": 1798100457574
+  },
+  {
+   "k": "2-4.2",
+   "innings": 2,
+   "over": 4.2,
+   "txt": "Mukesh Kumar to Jalaj Saxena, FOUR",
+   "bat": "Jalaj Saxena",
+   "bowl": "Mukesh Kumar",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798100455703
+  },
+  {
+   "k": "2-4.1",
+   "innings": 2,
+   "over": 4.1,
+   "txt": "Mukesh Kumar to Jalaj Saxena, no run",
+   "bat": "Jalaj Saxena",
+   "bowl": "Mukesh Kumar",
+   "tags": [],
+   "ts": 1798100453693
+  },
+  {
+   "k": "ov-3",
+   "innings": 2,
+   "over": 3.99,
+   "txt": "Over 3 — 0 4 L1 0 L1 L1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 7,
+   "ts": 1798100419157
+  },
+  {
+   "k": "2-3.6",
+   "innings": 2,
+   "over": 3.6,
+   "txt": "Soummyadip Mandal to Mohammed Azharuddeen, no run",
+   "bat": "Mohammed Azharuddeen",
+   "bowl": "Soummyadip Mandal",
+   "tags": [],
+   "ts": 1798100433790
+  },
+  {
+   "k": "2-3.5",
+   "innings": 2,
+   "over": 3.5,
+   "txt": "Soummyadip Mandal to Jalaj Saxena, 1 run",
+   "bat": "Jalaj Saxena",
+   "bowl": "Soummyadip Mandal",
+   "tags": [],
+   "ts": 1798100433168
+  },
+  {
+   "k": "2-3.4",
+   "innings": 2,
+   "over": 3.4,
+   "txt": "Soummyadip Mandal to Jalaj Saxena, FOUR",
+   "bat": "Jalaj Saxena",
+   "bowl": "Soummyadip Mandal",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798100431367
+  },
+  {
+   "k": "2-3.3",
+   "innings": 2,
+   "over": 3.3,
+   "txt": "Soummyadip Mandal to Jalaj Saxena, 2 runs",
+   "bat": "Jalaj Saxena",
+   "bowl": "Soummyadip Mandal",
+   "tags": [],
+   "ts": 1798100429973
+  },
+  {
+   "k": "2-3.2",
+   "innings": 2,
+   "over": 3.2,
+   "txt": "Soummyadip Mandal to Jalaj Saxena, FOUR",
+   "bat": "Jalaj Saxena",
+   "bowl": "Soummyadip Mandal",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798100428120
+  },
+  {
+   "k": "2-3.1",
+   "innings": 2,
+   "over": 3.1,
+   "txt": "Soummyadip Mandal to Jalaj Saxena, FOUR",
+   "bat": "Jalaj Saxena",
+   "bowl": "Soummyadip Mandal",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798100426018
+  },
+  {
+   "k": "2-2.6",
+   "innings": 2,
+   "over": 2.6,
+   "txt": "Mukesh Kumar to Jalaj Saxena, leg byes, 1 run",
+   "bat": "Jalaj Saxena",
+   "bowl": "Mukesh Kumar",
+   "tags": [],
+   "ts": 1798100419155
+  },
+  {
+   "k": "2-2.5",
+   "innings": 2,
+   "over": 2.5,
+   "txt": "Mukesh Kumar to Mohammed Azharuddeen, leg byes, 1 run",
+   "bat": "Mohammed Azharuddeen",
+   "bowl": "Mukesh Kumar",
+   "tags": [],
+   "ts": 1798100416835
   }
  ],
  "posts": [],
@@ -499,8 +506,65 @@
     "total": 17,
     "wides": 11
    },
-   "batting_team": true,
+   "batting_team": false,
    "id": 232
+  },
+  {
+   "team": "Kerala",
+   "short": "KER",
+   "runs": 49,
+   "wickets": 0,
+   "overs": 6,
+   "rr": 8.17,
+   "batting": [
+    {
+     "name": "Mohammed Azharuddeen",
+     "out": "batting",
+     "runs": 8,
+     "balls": 12,
+     "fours": 1,
+     "sixes": 0,
+     "sr": 66.67
+    },
+    {
+     "name": "Jalaj Saxena",
+     "out": "batting",
+     "runs": 36,
+     "balls": 24,
+     "fours": 6,
+     "sixes": 1,
+     "sr": 150
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Mukesh Kumar",
+     "overs": 3,
+     "maidens": 0,
+     "runs": 12,
+     "wickets": 0,
+     "econ": 4
+    },
+    {
+     "name": "Soummyadip Mandal",
+     "overs": 3,
+     "maidens": 0,
+     "runs": 33,
+     "wickets": 0,
+     "econ": 11
+    }
+   ],
+   "fow": [],
+   "extras": {
+    "byes": 0,
+    "legByes": 4,
+    "noBalls": 0,
+    "penalty": 0,
+    "total": 5,
+    "wides": 1
+   },
+   "batting_team": true,
+   "id": 244
   }
  ],
  "snap": {

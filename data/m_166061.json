@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-24T13:33:16+05:30",
- "generated_ist": "24 Dec, 01:33 PM IST",
+ "generated": "2026-12-24T13:51:30+05:30",
+ "generated_ist": "24 Dec, 01:51 PM IST",
  "match": {
   "id": "166061",
   "label": "JK vs SAUR",
@@ -8,8 +8,8 @@
   "series": "Vijay Hazare Trophy Elite 2026-27",
   "venue": "KSCA Cricket (3) Ground",
   "city": "Alur",
-  "state": "Innings Break",
-  "status": "Innings Break",
+  "state": "In Progress",
+  "status": "Saurashtra need 247 runs",
   "start": "9:00 AM",
   "day": "2026-12-24",
   "toss": {
@@ -17,7 +17,7 @@
    "tossWinnerName": "Jammu and Kashmir",
    "decision": "Batting"
   },
-  "result": "Innings Break",
+  "result": "",
   "team1": "Jammu and Kashmir",
   "team2": "Saurashtra",
   "team1s": "JK",
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798100261305",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Vanshaj Sharma, comes into the attack",
+   "bat": "Harvik Desai",
+   "bowl": "Vanshaj Sharma",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798100261305
+  },
   {
    "k": "t-1798096437474",
    "innings": 1,
@@ -79,6 +90,228 @@
    "tags": [],
    "kind": "text",
    "ts": 1798096013686
+  },
+  {
+   "k": "ov-6",
+   "innings": 2,
+   "over": 6.99,
+   "txt": "Over 6 — 0 0 0 1 0 6",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 7,
+   "ts": 1798100254006
+  },
+  {
+   "k": "2-6.4",
+   "innings": 2,
+   "over": 6.4,
+   "txt": "Vanshaj Sharma to Harvik Desai, no run",
+   "bat": "Harvik Desai",
+   "bowl": "Vanshaj Sharma",
+   "tags": [],
+   "ts": 1798100297411
+  },
+  {
+   "k": "2-6.3",
+   "innings": 2,
+   "over": 6.3,
+   "txt": "Vanshaj Sharma to Harvik Desai, no run",
+   "bat": "Harvik Desai",
+   "bowl": "Vanshaj Sharma",
+   "tags": [],
+   "ts": 1798100297069
+  },
+  {
+   "k": "2-6.2",
+   "innings": 2,
+   "over": 6.2,
+   "txt": "Vanshaj Sharma to Harvik Desai, no run",
+   "bat": "Harvik Desai",
+   "bowl": "Vanshaj Sharma",
+   "tags": [],
+   "ts": 1798100272100
+  },
+  {
+   "k": "2-6.1",
+   "innings": 2,
+   "over": 6.1,
+   "txt": "Vanshaj Sharma to Harvik Desai, no run",
+   "bat": "Harvik Desai",
+   "bowl": "Vanshaj Sharma",
+   "tags": [],
+   "ts": 1798100271736
+  },
+  {
+   "k": "ov-5",
+   "innings": 2,
+   "over": 5.99,
+   "txt": "Over 5 — 0 1 0 0 6 Wd 6",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 14,
+   "ts": 1798100057996
+  },
+  {
+   "k": "2-5.6",
+   "innings": 2,
+   "over": 5.6,
+   "txt": "Waseem Khanday to Vishvaraj Jadeja, SIX",
+   "bat": "Vishvaraj Jadeja",
+   "bowl": "Waseem Khanday",
+   "tags": [
+    "6"
+   ],
+   "ts": 1798100254004
+  },
+  {
+   "k": "2-5.5",
+   "innings": 2,
+   "over": 5.5,
+   "txt": "Waseem Khanday to Vishvaraj Jadeja, no run",
+   "bat": "Vishvaraj Jadeja",
+   "bowl": "Waseem Khanday",
+   "tags": [],
+   "ts": 1798100250870
+  },
+  {
+   "k": "2-5.4",
+   "innings": 2,
+   "over": 5.4,
+   "txt": "Waseem Khanday to Harvik Desai, 1 run",
+   "bat": "Harvik Desai",
+   "bowl": "Waseem Khanday",
+   "tags": [],
+   "ts": 1798100249952
+  },
+  {
+   "k": "2-5.3",
+   "innings": 2,
+   "over": 5.3,
+   "txt": "Waseem Khanday to Harvik Desai, no run",
+   "bat": "Harvik Desai",
+   "bowl": "Waseem Khanday",
+   "tags": [],
+   "ts": 1798100247708
+  },
+  {
+   "k": "2-5.2",
+   "innings": 2,
+   "over": 5.2,
+   "txt": "Waseem Khanday to Harvik Desai, no run",
+   "bat": "Harvik Desai",
+   "bowl": "Waseem Khanday",
+   "tags": [],
+   "ts": 1798100155553
+  },
+  {
+   "k": "2-5.1",
+   "innings": 2,
+   "over": 5.1,
+   "txt": "Waseem Khanday to Harvik Desai, no run",
+   "bat": "Harvik Desai",
+   "bowl": "Waseem Khanday",
+   "tags": [],
+   "ts": 1798100063823
+  },
+  {
+   "k": "ov-4",
+   "innings": 2,
+   "over": 4.99,
+   "txt": "Over 4 — 4 1 0 0 1 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 6,
+   "ts": 1798099569948
+  },
+  {
+   "k": "2-4.6",
+   "innings": 2,
+   "over": 4.6,
+   "txt": "Auqib Nabi to Vishvaraj Jadeja, SIX",
+   "bat": "Vishvaraj Jadeja",
+   "bowl": "Auqib Nabi",
+   "tags": [
+    "6"
+   ],
+   "ts": 1798100057994
+  },
+  {
+   "k": "2-4.5",
+   "innings": 2,
+   "over": 4.5,
+   "txt": "Auqib Nabi to Vishvaraj Jadeja, SIX",
+   "bat": "Vishvaraj Jadeja",
+   "bowl": "Auqib Nabi",
+   "tags": [
+    "6"
+   ],
+   "ts": 1798100054356
+  },
+  {
+   "k": "2-4.4",
+   "innings": 2,
+   "over": 4.4,
+   "txt": "Auqib Nabi to Vishvaraj Jadeja, no run",
+   "bat": "Vishvaraj Jadeja",
+   "bowl": "Auqib Nabi",
+   "tags": [],
+   "ts": 1798099575983
+  },
+  {
+   "k": "2-4.3",
+   "innings": 2,
+   "over": 4.3,
+   "txt": "Auqib Nabi to Vishvaraj Jadeja, no run",
+   "bat": "Vishvaraj Jadeja",
+   "bowl": "Auqib Nabi",
+   "tags": [],
+   "ts": 1798099575726
+  },
+  {
+   "k": "2-4.2",
+   "innings": 2,
+   "over": 4.2,
+   "txt": "Auqib Nabi to Harvik Desai, 1 run",
+   "bat": "Harvik Desai",
+   "bowl": "Auqib Nabi",
+   "tags": [],
+   "ts": 1798099575396
+  },
+  {
+   "k": "2-4.1",
+   "innings": 2,
+   "over": 4.1,
+   "txt": "Auqib Nabi to Harvik Desai, no run",
+   "bat": "Harvik Desai",
+   "bowl": "Auqib Nabi",
+   "tags": [],
+   "ts": 1798099573881
+  },
+  {
+   "k": "2-3.6",
+   "innings": 2,
+   "over": 3.6,
+   "txt": "Waseem Khanday to Vishvaraj Jadeja, no run",
+   "bat": "Vishvaraj Jadeja",
+   "bowl": "Waseem Khanday",
+   "tags": [],
+   "ts": 1798099569946
+  },
+  {
+   "k": "2-3.5",
+   "innings": 2,
+   "over": 3.5,
+   "txt": "Waseem Khanday to Harvik Desai, 1 run",
+   "bat": "Harvik Desai",
+   "bowl": "Waseem Khanday",
+   "tags": [],
+   "ts": 1798099569530
   },
   {
    "k": "ov-50",
@@ -478,8 +711,73 @@
     "total": 18,
     "wides": 7
    },
-   "batting_team": true,
+   "batting_team": false,
    "id": 252
+  },
+  {
+   "team": "Saurashtra",
+   "short": "SAUR",
+   "runs": 44,
+   "wickets": 0,
+   "overs": 6.4,
+   "rr": 6.6,
+   "batting": [
+    {
+     "name": "Vishvaraj Jadeja",
+     "out": "batting",
+     "runs": 32,
+     "balls": 19,
+     "fours": 3,
+     "sixes": 3,
+     "sr": 168.42
+    },
+    {
+     "name": "Harvik Desai",
+     "out": "batting",
+     "runs": 11,
+     "balls": 21,
+     "fours": 2,
+     "sixes": 0,
+     "sr": 52.38
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Auqib Nabi",
+     "overs": 3,
+     "maidens": 0,
+     "runs": 23,
+     "wickets": 0,
+     "econ": 7.7
+    },
+    {
+     "name": "Waseem Khanday",
+     "overs": 3,
+     "maidens": 0,
+     "runs": 21,
+     "wickets": 0,
+     "econ": 7
+    },
+    {
+     "name": "Vanshaj Sharma",
+     "overs": 0.4,
+     "maidens": 0,
+     "runs": 0,
+     "wickets": 0,
+     "econ": 0
+    }
+   ],
+   "fow": [],
+   "extras": {
+    "byes": 0,
+    "legByes": 0,
+    "noBalls": 0,
+    "penalty": 0,
+    "total": 1,
+    "wides": 1
+   },
+   "batting_team": true,
+   "id": 94
   }
  ],
  "snap": {
