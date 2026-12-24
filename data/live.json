@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-24T19:00:17+05:30",
- "generated_ist": "24 Dec, 07:00 PM IST",
+ "generated": "2026-12-24T19:03:07+05:30",
+ "generated_ist": "24 Dec, 07:03 PM IST",
  "match": {
   "id": "179333",
   "label": "JHV vs CSL",
@@ -8,7 +8,7 @@
   "series": "Indian Softball Cricket League 2026",
   "venue": "Acharya Stadium",
   "city": "Bengaluru",
-  "state": "Toss",
+  "state": "In Progress",
   "status": "Coral Strikers Lakshadweep opt to bowl",
   "start": "7:00 PM",
   "day": "2026-12-24",
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798119052252",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Sonu Kumar and Panchanand Kumar Singh are at the crease. Sonu Kumar is on strike. Mohammed irshad will open the attack",
+   "bat": "JHV",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798119052252
+  },
   {
    "k": "t-1798117155300",
    "innings": 1,
@@ -101,6 +112,26 @@
    "tags": [],
    "kind": "text",
    "ts": 1798036787630
+  },
+  {
+   "k": "1-0.2",
+   "innings": 1,
+   "over": 0.2,
+   "txt": "Mohammed irshad to Sonu Kumar, 1 run",
+   "bat": "Sonu Kumar",
+   "bowl": "Mohammed irshad",
+   "tags": [],
+   "ts": 1798119080415
+  },
+  {
+   "k": "1-0.1",
+   "innings": 1,
+   "over": 0.1,
+   "txt": "Mohammed irshad to Sonu Kumar, no run",
+   "bat": "Sonu Kumar",
+   "bowl": "Mohammed irshad",
+   "tags": [],
+   "ts": 1798119068855
   }
  ],
  "posts": [],
