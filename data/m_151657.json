@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-24T19:54:08+05:30",
- "generated_ist": "24 Dec, 07:54 PM IST",
+ "generated": "2026-12-24T19:57:10+05:30",
+ "generated_ist": "24 Dec, 07:57 PM IST",
  "match": {
   "id": "151657",
   "label": "IND vs SL",
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798122198801",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "The players have taken drinks with India recovering through this pair. Chameera threatened to derail the innings with a double-wicket maiden, but Tilak Varma has batted with authority to wrest the initiative back. Not a high scoring venue, but dew could play an effect in the second innings",
+   "bat": "IND",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798122198801
+  },
   {
    "k": "t-1798121977820",
    "innings": 1,
@@ -884,18 +895,6 @@
    "bowl": "Dushmantha Chameera",
    "tags": [],
    "ts": 1798120378163
-  },
-  {
-   "k": "1-3.2",
-   "innings": 1,
-   "over": 3.2,
-   "txt": "Dushmantha Chameera to Abhishek Sharma, out Caught by Kusal Mendis!! Abhishek Sharma c Kusal Mendis b Dushmantha Chameera 2(5)",
-   "bat": "Abhishek Sharma",
-   "bowl": "Dushmantha Chameera",
-   "tags": [
-    "W"
-   ],
-   "ts": 1798120282614
   }
  ],
  "posts": [],
@@ -903,10 +902,10 @@
   {
    "team": "India",
    "short": "IND",
-   "runs": 80,
+   "runs": 89,
    "wickets": 3,
-   "overs": 9,
-   "rr": 8.89,
+   "overs": 10,
+   "rr": 8.9,
    "batting": [
     {
      "name": "Vaibhav Sooryavanshi",
@@ -929,11 +928,11 @@
     {
      "name": "Ishan Kishan",
      "out": "batting",
-     "runs": 21,
-     "balls": 18,
-     "fours": 2,
+     "runs": 28,
+     "balls": 22,
+     "fours": 3,
      "sixes": 0,
-     "sr": 116.67
+     "sr": 127.27
     },
     {
      "name": "Shreyas Iyer",
@@ -947,21 +946,21 @@
     {
      "name": "Tilak Varma",
      "out": "batting",
-     "runs": 28,
-     "balls": 18,
+     "runs": 30,
+     "balls": 20,
      "fours": 0,
      "sixes": 3,
-     "sr": 155.56
+     "sr": 150
     }
    ],
    "bowling": [
     {
      "name": "Nuwan Thushara",
-     "overs": 1,
+     "overs": 2,
      "maidens": 0,
-     "runs": 15,
+     "runs": 24,
      "wickets": 0,
-     "econ": 15
+     "econ": 12
     },
     {
      "name": "Dushmantha Chameera",
