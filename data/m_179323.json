@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-24T15:00:29+05:30",
- "generated_ist": "24 Dec, 03:00 PM IST",
+ "generated": "2026-12-24T15:03:29+05:30",
+ "generated_ist": "24 Dec, 03:03 PM IST",
  "match": {
   "id": "179323",
   "label": "JHV vs MSS",
@@ -8,7 +8,7 @@
   "series": "Indian Softball Cricket League 2026",
   "venue": "Acharya Stadium",
   "city": "Bengaluru",
-  "state": "Toss",
+  "state": "In Progress",
   "status": "Jharkhand Vanguard opt to bat",
   "start": "3:00 PM",
   "day": "2026-12-24",
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798104677934",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Krishn Kumar Dubey and Panchanand Kumar Singh are at the crease. Krishn Kumar Dubey is on strike. Mayur Masal will open the attack",
+   "bat": "JHV",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798104677934
+  },
   {
    "k": "t-1798103406922",
    "innings": 1,
@@ -101,6 +112,36 @@
    "tags": [],
    "kind": "text",
    "ts": 1798036071789
+  },
+  {
+   "k": "1-0.3",
+   "innings": 1,
+   "over": 0.3,
+   "txt": "Mayur Masal to Krishn Kumar Dubey, no run",
+   "bat": "Krishn Kumar Dubey",
+   "bowl": "Mayur Masal",
+   "tags": [],
+   "ts": 1798104734260
+  },
+  {
+   "k": "1-0.2",
+   "innings": 1,
+   "over": 0.2,
+   "txt": "Mayur Masal to Krishn Kumar Dubey, no run",
+   "bat": "Krishn Kumar Dubey",
+   "bowl": "Mayur Masal",
+   "tags": [],
+   "ts": 1798104705249
+  },
+  {
+   "k": "1-0.1",
+   "innings": 1,
+   "over": 0.1,
+   "txt": "Mayur Masal to Krishn Kumar Dubey, no run",
+   "bat": "Krishn Kumar Dubey",
+   "bowl": "Mayur Masal",
+   "tags": [],
+   "ts": 1798104688433
   }
  ],
  "posts": [],
