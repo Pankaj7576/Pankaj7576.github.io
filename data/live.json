@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-24T16:39:40+05:30",
- "generated_ist": "24 Dec, 04:39 PM IST",
+ "generated": "2026-12-24T16:42:32+05:30",
+ "generated_ist": "24 Dec, 04:42 PM IST",
  "match": {
   "id": "167501",
   "label": "HBH vs MLR",
@@ -90,17 +90,6 @@
    "tags": [],
    "kind": "text",
    "ts": 1798109847188
-  },
-  {
-   "k": "t-1798109584515",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Beau Webster [1.0-0-5-1] is back into the attack",
-   "bat": "Bairstow",
-   "bowl": "Beau Webster",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798109584515
   },
   {
    "k": "ov-10",
@@ -261,18 +250,6 @@
    "ts": 1798109986459
   },
   {
-   "k": "ov-7",
-   "innings": 2,
-   "over": 7.99,
-   "txt": "Over 7 — 1 Wd2 0 1 1 1 1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 7,
-   "ts": 1798109523963
-  },
-  {
    "k": "2-7.6",
    "innings": 2,
    "over": 7.6,
@@ -303,58 +280,6 @@
     "4"
    ],
    "ts": 1798109739000
-  },
-  {
-   "k": "2-7.3",
-   "innings": 2,
-   "over": 7.3,
-   "txt": "Beau Webster to Bairstow, FOUR, he's picked the slower one, slower short down on the stumps, Bairstow swivels and pulls it away over the fielder to fine leg",
-   "bat": "Jonny Bairstow",
-   "bowl": "Beau Webster",
-   "tags": [
-    "4"
-   ],
-   "ts": 1798109699186
-  },
-  {
-   "k": "2-7.2",
-   "innings": 2,
-   "over": 7.2,
-   "txt": "Beau Webster to Michael Bracewell, 1 run, slower short delivery, Bracewell pulls it straight to deep mid-wicket",
-   "bat": "Michael Bracewell",
-   "bowl": "Beau Webster",
-   "tags": [],
-   "ts": 1798109665027
-  },
-  {
-   "k": "2-7.1",
-   "innings": 2,
-   "over": 7.1,
-   "txt": "Beau Webster to Bairstow, 1 run, angling in from a length, Bairstow gets an inside edge onto the pads. They set off for a quick single",
-   "bat": "Jonny Bairstow",
-   "bowl": "Beau Webster",
-   "tags": [],
-   "ts": 1798109610929
-  },
-  {
-   "k": "2-6.6",
-   "innings": 2,
-   "over": 6.6,
-   "txt": "Adam Zampa to Bairstow, 1 run, speared in full on middle, Bairstow eases it down to long-off",
-   "bat": "Jonny Bairstow",
-   "bowl": "Adam Zampa",
-   "tags": [],
-   "ts": 1798109523961
-  },
-  {
-   "k": "2-6.5",
-   "innings": 2,
-   "over": 6.5,
-   "txt": "Adam Zampa to Michael Bracewell, 1 run, turning into the pads, Bracewell works it to deep square-leg",
-   "bat": "Michael Bracewell",
-   "bowl": "Adam Zampa",
-   "tags": [],
-   "ts": 1798109492484
   }
  ],
  "posts": [],
@@ -580,10 +505,10 @@
   {
    "team": "Melbourne Renegades",
    "short": "MLR",
-   "runs": 93,
+   "runs": 96,
    "wickets": 4,
-   "overs": 10,
-   "rr": 9.3,
+   "overs": 10.4,
+   "rr": 9,
    "batting": [
     {
      "name": "Josh Brown",
@@ -616,10 +541,10 @@
      "name": "Jonny Bairstow",
      "out": "batting",
      "runs": 21,
-     "balls": 14,
+     "balls": 15,
      "fours": 2,
      "sixes": 0,
-     "sr": 150
+     "sr": 140
     },
     {
      "name": "Michael Bracewell",
@@ -633,8 +558,8 @@
     {
      "name": "Will Sutherland",
      "out": "batting",
-     "runs": 1,
-     "balls": 1,
+     "runs": 4,
+     "balls": 4,
      "fours": 0,
      "sixes": 0,
      "sr": 100
@@ -683,11 +608,11 @@
     },
     {
      "name": "Rishad Hossain",
-     "overs": 2,
+     "overs": 2.4,
      "maidens": 0,
-     "runs": 12,
+     "runs": 15,
      "wickets": 0,
-     "econ": 6
+     "econ": 5.6
     }
    ],
    "fow": [

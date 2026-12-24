@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-24T16:39:24+05:30",
- "generated_ist": "24 Dec, 04:39 PM IST",
+ "generated": "2026-12-24T16:42:22+05:30",
+ "generated_ist": "24 Dec, 04:42 PM IST",
  "match": {
   "id": "166091",
   "label": "GOA vs MAH",
@@ -9,7 +9,7 @@
   "venue": "ADSA Railways Cricket Ground",
   "city": "Ahmedabad",
   "state": "In Progress",
-  "status": "Maharashtra need 24 runs in 22 balls",
+  "status": "Maharashtra need 15 runs in 12 balls",
   "start": "9:00 AM",
   "day": "2026-12-24",
   "toss": {
@@ -37,6 +37,28 @@
  },
  "balls": [
   {
+   "k": "t-1798110502057",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Pradeep Dadhe, right handed bat, comes to the crease",
+   "bat": "Pradeep Dadhe",
+   "bowl": "V Koushik",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798110502057
+  },
+  {
+   "k": "t-1798110497221",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "V Koushik to Vicky Ostwal, THATS OUT!! Bowled!!",
+   "bat": "Vicky Ostwal",
+   "bowl": "V Koushik",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798110497221
+  },
+  {
    "k": "t-1798110491371",
    "innings": 2,
    "over": 0.0,
@@ -59,59 +81,90 @@
    "ts": 1798110466945
   },
   {
-   "k": "t-1798110461915",
+   "k": "ov-48",
    "innings": 2,
-   "over": 0.0,
-   "txt": "Ruthvik Naik to Niraj Joshi, THATS OUT!! Caught!!",
-   "bat": "Niraj Joshi",
-   "bowl": "Ruthvik Naik",
+   "over": 48.99,
+   "txt": "Over 48 — 0 0 6 1 1 0",
+   "bat": "",
+   "bowl": "",
    "tags": [],
-   "kind": "text",
-   "ts": 1798110461915
+   "kind": "over",
+   "runs": 8,
+   "ts": 1798110514569
   },
   {
-   "k": "t-1798110435839",
+   "k": "ov-47",
    "innings": 2,
-   "over": 0.0,
-   "txt": "Ruthvik Naik [5.0-0-23-0] is back into the attack",
+   "over": 47.99,
+   "txt": "Over 47 — 1 Wd 1 W 0 0 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 4,
+   "ts": 1798110505648
+  },
+  {
+   "k": "2-47.6",
+   "innings": 2,
+   "over": 47.6,
+   "txt": "Ruthvik Naik to Pradeep Dadhe, no run",
+   "bat": "Pradeep Dadhe",
+   "bowl": "Ruthvik Naik",
+   "tags": [],
+   "ts": 1798110514567
+  },
+  {
+   "k": "2-47.5",
+   "innings": 2,
+   "over": 47.5,
+   "txt": "Ruthvik Naik to Rushikesh Sonawane, 1 run",
    "bat": "Rushikesh Sonawane",
    "bowl": "Ruthvik Naik",
    "tags": [],
-   "kind": "text",
-   "ts": 1798110435839
+   "ts": 1798110514227
   },
   {
-   "k": "t-1798109037988",
+   "k": "2-47.4",
    "innings": 2,
-   "over": 0.0,
-   "txt": "Niraj Joshi, right handed bat, comes to the crease",
-   "bat": "Niraj Joshi",
-   "bowl": "Darshan Misal",
+   "over": 47.4,
+   "txt": "Ruthvik Naik to Pradeep Dadhe, 1 run",
+   "bat": "Pradeep Dadhe",
+   "bowl": "Ruthvik Naik",
    "tags": [],
-   "kind": "text",
-   "ts": 1798109037988
+   "ts": 1798110512518
   },
   {
-   "k": "t-1798109024933",
+   "k": "2-47.3",
    "innings": 2,
-   "over": 0.0,
-   "txt": "Darshan Misal to Ankit Bawne, THATS OUT!! Caught!!",
-   "bat": "Ankit Bawne",
-   "bowl": "Darshan Misal",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798109024933
+   "over": 47.3,
+   "txt": "Ruthvik Naik to Pradeep Dadhe, SIX",
+   "bat": "Pradeep Dadhe",
+   "bowl": "Ruthvik Naik",
+   "tags": [
+    "6"
+   ],
+   "ts": 1798110511133
   },
   {
-   "k": "t-1798108713845",
+   "k": "2-47.2",
    "innings": 2,
-   "over": 0.0,
-   "txt": "Rushikesh Sonawane, right handed bat, comes to the crease",
-   "bat": "Ankit Bawne",
-   "bowl": "Darshan Misal",
+   "over": 47.2,
+   "txt": "Ruthvik Naik to Pradeep Dadhe, no run",
+   "bat": "Pradeep Dadhe",
+   "bowl": "Ruthvik Naik",
    "tags": [],
-   "kind": "text",
-   "ts": 1798108713845
+   "ts": 1798110509653
+  },
+  {
+   "k": "2-47.1",
+   "innings": 2,
+   "over": 47.1,
+   "txt": "Ruthvik Naik to Pradeep Dadhe, no run",
+   "bat": "Pradeep Dadhe",
+   "bowl": "Ruthvik Naik",
+   "tags": [],
+   "ts": 1798110509365
   },
   {
    "k": "ov-46",
@@ -124,6 +177,48 @@
    "kind": "over",
    "runs": 6,
    "ts": 1798110484135
+  },
+  {
+   "k": "2-46.6",
+   "innings": 2,
+   "over": 46.6,
+   "txt": "V Koushik to Pradeep Dadhe, 1 run",
+   "bat": "Pradeep Dadhe",
+   "bowl": "Vasuki Koushik",
+   "tags": [],
+   "ts": 1798110505646
+  },
+  {
+   "k": "2-46.5",
+   "innings": 2,
+   "over": 46.5,
+   "txt": "V Koushik to Pradeep Dadhe, no run",
+   "bat": "Pradeep Dadhe",
+   "bowl": "Vasuki Koushik",
+   "tags": [],
+   "ts": 1798110503676
+  },
+  {
+   "k": "2-46.4",
+   "innings": 2,
+   "over": 46.4,
+   "txt": "V Koushik to Pradeep Dadhe, no run",
+   "bat": "Pradeep Dadhe",
+   "bowl": "Vasuki Koushik",
+   "tags": [],
+   "ts": 1798110503299
+  },
+  {
+   "k": "2-46.3",
+   "innings": 2,
+   "over": 46.3,
+   "txt": "V Koushik to Vicky Ostwal, out Bowled!! Vicky Ostwal b V Koushik 2(5)",
+   "bat": "Vicky Ostwal",
+   "bowl": "Vasuki Koushik",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798110498171
   },
   {
    "k": "2-46.2",
@@ -144,18 +239,6 @@
    "bowl": "Vasuki Koushik",
    "tags": [],
    "ts": 1798110493615
-  },
-  {
-   "k": "ov-45",
-   "innings": 2,
-   "over": 45.99,
-   "txt": "Over 45 — W 6 6 1 1 2",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 16,
-   "ts": 1798110430665
   },
   {
    "k": "2-45.6",
@@ -186,274 +269,6 @@
    "bowl": "Ruthvik Naik",
    "tags": [],
    "ts": 1798110482241
-  },
-  {
-   "k": "2-45.3",
-   "innings": 2,
-   "over": 45.3,
-   "txt": "Ruthvik Naik to Niraj Joshi, out Caught by Samar Dubhashi!! Niraj Joshi c Samar Dubhashi b Ruthvik Naik 19(6) [4s-1 6s-2]",
-   "bat": "Niraj Joshi",
-   "bowl": "Ruthvik Naik",
-   "tags": [
-    "W"
-   ],
-   "ts": 1798110463110
-  },
-  {
-   "k": "2-45.2",
-   "innings": 2,
-   "over": 45.2,
-   "txt": "Ruthvik Naik to Niraj Joshi, FOUR",
-   "bat": "Niraj Joshi",
-   "bowl": "Ruthvik Naik",
-   "tags": [
-    "4"
-   ],
-   "ts": 1798110441775
-  },
-  {
-   "k": "2-45.1",
-   "innings": 2,
-   "over": 45.1,
-   "txt": "Ruthvik Naik to Rushikesh Sonawane, 1 run",
-   "bat": "Rushikesh Sonawane",
-   "bowl": "Ruthvik Naik",
-   "tags": [],
-   "ts": 1798110439073
-  },
-  {
-   "k": "ov-44",
-   "innings": 2,
-   "over": 44.99,
-   "txt": "Over 44 — 1 1 1 1 1 1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 6,
-   "ts": 1798109013094
-  },
-  {
-   "k": "2-44.6",
-   "innings": 2,
-   "over": 44.6,
-   "txt": "Darshan Misal to Niraj Joshi, 2 runs",
-   "bat": "Niraj Joshi",
-   "bowl": "Darshan Misal",
-   "tags": [],
-   "ts": 1798110430663
-  },
-  {
-   "k": "2-44.5",
-   "innings": 2,
-   "over": 44.5,
-   "txt": "Darshan Misal to Rushikesh Sonawane, 1 run",
-   "bat": "Rushikesh Sonawane",
-   "bowl": "Darshan Misal",
-   "tags": [],
-   "ts": 1798110429612
-  },
-  {
-   "k": "2-44.4",
-   "innings": 2,
-   "over": 44.4,
-   "txt": "Darshan Misal to Niraj Joshi, 1 run",
-   "bat": "Niraj Joshi",
-   "bowl": "Darshan Misal",
-   "tags": [],
-   "ts": 1798109246350
-  },
-  {
-   "k": "2-44.3",
-   "innings": 2,
-   "over": 44.3,
-   "txt": "Darshan Misal to Niraj Joshi, SIX",
-   "bat": "Niraj Joshi",
-   "bowl": "Darshan Misal",
-   "tags": [
-    "6"
-   ],
-   "ts": 1798109139995
-  },
-  {
-   "k": "2-44.2",
-   "innings": 2,
-   "over": 44.2,
-   "txt": "Darshan Misal to Niraj Joshi, SIX",
-   "bat": "Niraj Joshi",
-   "bowl": "Darshan Misal",
-   "tags": [
-    "6"
-   ],
-   "ts": 1798109041702
-  },
-  {
-   "k": "2-44.1",
-   "innings": 2,
-   "over": 44.1,
-   "txt": "Darshan Misal to Ankit Bawne, out Caught by Snehal Kauthankar!! Ankit Bawne c Snehal Kauthankar b Darshan Misal 63(60) [4s-4 6s-1]",
-   "bat": "Ankit Bawne",
-   "bowl": "Darshan Misal",
-   "tags": [
-    "W"
-   ],
-   "ts": 1798109025911
-  },
-  {
-   "k": "ov-43",
-   "innings": 2,
-   "over": 43.99,
-   "txt": "Over 43 — 1 1 0 1 0 1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 4,
-   "ts": 1798108722356
-  },
-  {
-   "k": "2-43.6",
-   "innings": 2,
-   "over": 43.6,
-   "txt": "Amulya Pandrekar to Ankit Bawne, 1 run",
-   "bat": "Ankit Bawne",
-   "bowl": "Amulya Pandrekar",
-   "tags": [],
-   "ts": 1798109013092
-  },
-  {
-   "k": "2-43.5",
-   "innings": 2,
-   "over": 43.5,
-   "txt": "Amulya Pandrekar to Rushikesh Sonawane, 1 run",
-   "bat": "Rushikesh Sonawane",
-   "bowl": "Amulya Pandrekar",
-   "tags": [],
-   "ts": 1798109011663
-  },
-  {
-   "k": "2-43.4",
-   "innings": 2,
-   "over": 43.4,
-   "txt": "Amulya Pandrekar to Ankit Bawne, 1 run",
-   "bat": "Ankit Bawne",
-   "bowl": "Amulya Pandrekar",
-   "tags": [],
-   "ts": 1798109010321
-  },
-  {
-   "k": "2-43.3",
-   "innings": 2,
-   "over": 43.3,
-   "txt": "Amulya Pandrekar to Rushikesh Sonawane, 1 run",
-   "bat": "Rushikesh Sonawane",
-   "bowl": "Amulya Pandrekar",
-   "tags": [],
-   "ts": 1798109008891
-  },
-  {
-   "k": "2-43.2",
-   "innings": 2,
-   "over": 43.2,
-   "txt": "Amulya Pandrekar to Ankit Bawne, 1 run",
-   "bat": "Ankit Bawne",
-   "bowl": "Amulya Pandrekar",
-   "tags": [],
-   "ts": 1798109007464
-  },
-  {
-   "k": "2-43.1",
-   "innings": 2,
-   "over": 43.1,
-   "txt": "Amulya Pandrekar to Rushikesh Sonawane, 1 run",
-   "bat": "Rushikesh Sonawane",
-   "bowl": "Amulya Pandrekar",
-   "tags": [],
-   "ts": 1798109006118
-  },
-  {
-   "k": "ov-42",
-   "innings": 2,
-   "over": 42.99,
-   "txt": "Over 42 — 0 1 1 6 1 W",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 9,
-   "ts": 1798108708468
-  },
-  {
-   "k": "2-42.6",
-   "innings": 2,
-   "over": 42.6,
-   "txt": "Darshan Misal to Rushikesh Sonawane, 1 run",
-   "bat": "Rushikesh Sonawane",
-   "bowl": "Darshan Misal",
-   "tags": [],
-   "ts": 1798108722354
-  },
-  {
-   "k": "2-42.5",
-   "innings": 2,
-   "over": 42.5,
-   "txt": "Darshan Misal to Rushikesh Sonawane, no run",
-   "bat": "Rushikesh Sonawane",
-   "bowl": "Darshan Misal",
-   "tags": [],
-   "ts": 1798108721066
-  },
-  {
-   "k": "2-42.4",
-   "innings": 2,
-   "over": 42.4,
-   "txt": "Darshan Misal to Ankit Bawne, 1 run",
-   "bat": "Ankit Bawne",
-   "bowl": "Darshan Misal",
-   "tags": [],
-   "ts": 1798108720695
-  },
-  {
-   "k": "2-42.3",
-   "innings": 2,
-   "over": 42.3,
-   "txt": "Darshan Misal to Ankit Bawne, no run",
-   "bat": "Ankit Bawne",
-   "bowl": "Darshan Misal",
-   "tags": [],
-   "ts": 1798108719235
-  },
-  {
-   "k": "2-42.2",
-   "innings": 2,
-   "over": 42.2,
-   "txt": "Darshan Misal to Rushikesh Sonawane, 1 run",
-   "bat": "Rushikesh Sonawane",
-   "bowl": "Darshan Misal",
-   "tags": [],
-   "ts": 1798108718900
-  },
-  {
-   "k": "2-42.1",
-   "innings": 2,
-   "over": 42.1,
-   "txt": "Darshan Misal to Ankit Bawne, 1 run",
-   "bat": "Ankit Bawne",
-   "bowl": "Darshan Misal",
-   "tags": [],
-   "ts": 1798108717575
-  },
-  {
-   "k": "2-41.6",
-   "innings": 2,
-   "over": 41.6,
-   "txt": "Amulya Pandrekar to Arshin Kulkarni, out Caught by Deepraj Gaonkar!! Arshin Kulkarni c Deepraj Gaonkar b Amulya Pandrekar 9(12) [4s-1]",
-   "bat": "Arshin Kulkarni",
-   "bowl": "Amulya Pandrekar",
-   "tags": [
-    "W"
-   ],
-   "ts": 1798108708466
   }
  ],
  "posts": [],
