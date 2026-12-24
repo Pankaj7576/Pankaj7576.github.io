@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-24T19:57:12+05:30",
- "generated_ist": "24 Dec, 07:57 PM IST",
+ "generated": "2026-12-24T20:00:15+05:30",
+ "generated_ist": "24 Dec, 08:00 PM IST",
  "match": {
   "id": "179333",
   "label": "JHV vs CSL",
@@ -920,10 +920,10 @@
   {
    "team": "Jharkhand Vanguard",
    "short": "JHV",
-   "runs": 75,
-   "wickets": 8,
-   "overs": 8.4,
-   "rr": 8.65,
+   "runs": 76,
+   "wickets": 10,
+   "overs": 9,
+   "rr": 8.44,
    "batting": [
     {
      "name": "Sonu Kumar",
@@ -999,7 +999,16 @@
     },
     {
      "name": "Rahul Nath Sahi",
-     "out": "batting",
+     "out": "not out",
+     "runs": 0,
+     "balls": 1,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 0
+    },
+    {
+     "name": "Tushar Karan",
+     "out": "run out (Sayyid Mohammed Junaid)",
      "runs": 0,
      "balls": 0,
      "fours": 0,
@@ -1007,13 +1016,13 @@
      "sr": 0
     },
     {
-     "name": "Tushar Karan",
-     "out": "batting",
-     "runs": 0,
-     "balls": 0,
+     "name": "Rohit Kumar",
+     "out": "run out (Mohammed Madani/Sayyid Mohammed Junaid)",
+     "runs": 1,
+     "balls": 1,
      "fours": 0,
      "sixes": 0,
-     "sr": 0
+     "sr": 100
     }
    ],
    "bowling": [
@@ -1051,11 +1060,11 @@
     },
     {
      "name": "Mohammed Shambheel",
-     "overs": 0.4,
+     "overs": 1,
      "maidens": 0,
-     "runs": 14,
+     "runs": 15,
      "wickets": 1,
-     "econ": 21
+     "econ": 15
     }
    ],
    "fow": [
@@ -1106,6 +1115,18 @@
      "over": 8.4,
      "runs": 75,
      "n": 8
+    },
+    {
+     "name": "Tushar Karan",
+     "over": 8.5,
+     "runs": 75,
+     "n": 9
+    },
+    {
+     "name": "Rohit Kumar",
+     "over": 9,
+     "runs": 76,
+     "n": 10
     }
    ],
    "extras": {
