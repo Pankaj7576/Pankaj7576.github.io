@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-24T13:27:20+05:30",
- "generated_ist": "24 Dec, 01:27 PM IST",
+ "generated": "2026-12-24T13:31:07+05:30",
+ "generated_ist": "24 Dec, 01:31 PM IST",
  "match": {
   "id": "166013",
   "label": "BIH vs UTK",
@@ -9,7 +9,7 @@
   "venue": "Niranjan Shah Stadium, Khandheri",
   "city": "Rajkot",
   "state": "In Progress",
-  "status": "Uttarakhand need 96 runs",
+  "status": "Uttarakhand need 95 runs",
   "start": "9:00 AM",
   "day": "2026-12-24",
   "toss": {
@@ -80,6 +80,26 @@
    "kind": "over",
    "runs": 6,
    "ts": 1798098904025
+  },
+  {
+   "k": "2-12.2",
+   "innings": 2,
+   "over": 12.2,
+   "txt": "Prashant Singh to Lakshya Raichandani, no run",
+   "bat": "Lakshya Rajesh Raichandani",
+   "bowl": "Prashant Singh",
+   "tags": [],
+   "ts": 1798098937675
+  },
+  {
+   "k": "2-12.1",
+   "innings": 2,
+   "over": 12.1,
+   "txt": "Prashant Singh to Kunal Chandela, 1 run",
+   "bat": "Kunal Chandela",
+   "bowl": "Prashant Singh",
+   "tags": [],
+   "ts": 1798098937334
   },
   {
    "k": "ov-11",
@@ -378,18 +398,6 @@
    "ts": 1798095267585
   },
   {
-   "k": "ov-7",
-   "innings": 2,
-   "over": 7.99,
-   "txt": "Over 7 — 4 0 1 0 0 0",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 5,
-   "ts": 1798095028475
-  },
-  {
    "k": "2-7.6",
    "innings": 2,
    "over": 7.6,
@@ -418,46 +426,6 @@
    "bowl": "Sakib Hussain",
    "tags": [],
    "ts": 1798095146013
-  },
-  {
-   "k": "2-7.3",
-   "innings": 2,
-   "over": 7.3,
-   "txt": "Sakib Hussain to Kunal Chandela, no run",
-   "bat": "Kunal Chandela",
-   "bowl": "Sakib Hussain",
-   "tags": [],
-   "ts": 1798095145585
-  },
-  {
-   "k": "2-7.2",
-   "innings": 2,
-   "over": 7.2,
-   "txt": "Sakib Hussain to Kunal Chandela, no run",
-   "bat": "Kunal Chandela",
-   "bowl": "Sakib Hussain",
-   "tags": [],
-   "ts": 1798095145087
-  },
-  {
-   "k": "2-7.1",
-   "innings": 2,
-   "over": 7.1,
-   "txt": "Sakib Hussain to Kunal Chandela, no run",
-   "bat": "Kunal Chandela",
-   "bowl": "Sakib Hussain",
-   "tags": [],
-   "ts": 1798095144598
-  },
-  {
-   "k": "2-6.6",
-   "innings": 2,
-   "over": 6.6,
-   "txt": "Vasudev Prasad Singh to Lakshya Raichandani, no run",
-   "bat": "Lakshya Rajesh Raichandani",
-   "bowl": "Vasudev Prasad Singh",
-   "tags": [],
-   "ts": 1798095028473
   }
  ],
  "posts": [],
@@ -696,28 +664,28 @@
   {
    "team": "Uttarakhand",
    "short": "UTK",
-   "runs": 48,
+   "runs": 60,
    "wickets": 0,
-   "overs": 10.3,
-   "rr": 4.57,
+   "overs": 13.3,
+   "rr": 4.44,
    "batting": [
     {
      "name": "Lakshya Rajesh Raichandani",
      "out": "batting",
-     "runs": 14,
-     "balls": 18,
-     "fours": 2,
+     "runs": 21,
+     "balls": 30,
+     "fours": 3,
      "sixes": 0,
-     "sr": 77.78
+     "sr": 70
     },
     {
      "name": "Kunal Chandela",
      "out": "batting",
-     "runs": 32,
-     "balls": 45,
+     "runs": 37,
+     "balls": 51,
      "fours": 6,
      "sixes": 0,
-     "sr": 71.11
+     "sr": 72.55
     }
    ],
    "bowling": [
@@ -731,11 +699,11 @@
     },
     {
      "name": "Prashant Singh",
-     "overs": 2.3,
+     "overs": 4,
      "maidens": 0,
-     "runs": 21,
+     "runs": 26,
      "wickets": 0,
-     "econ": 8.4
+     "econ": 6.5
     },
     {
      "name": "Sakib Hussain",
@@ -744,6 +712,14 @@
      "runs": 11,
      "wickets": 0,
      "econ": 3.7
+    },
+    {
+     "name": "Suraj Rathore",
+     "overs": 1.3,
+     "maidens": 0,
+     "runs": 7,
+     "wickets": 0,
+     "econ": 4.7
     }
    ],
    "fow": [],

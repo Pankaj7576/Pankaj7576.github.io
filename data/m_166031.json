@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-24T13:27:26+05:30",
- "generated_ist": "24 Dec, 01:27 PM IST",
+ "generated": "2026-12-24T13:30:40+05:30",
+ "generated_ist": "24 Dec, 01:30 PM IST",
  "match": {
   "id": "166031",
   "label": "TN vs RLYS",
@@ -9,7 +9,7 @@
   "venue": "Sanosara Cricket Ground B",
   "city": "Rajkot",
   "state": "In Progress",
-  "status": "Railways need 279 runs",
+  "status": "Railways need 265 runs",
   "start": "9:00 AM",
   "day": "2026-12-24",
   "toss": {
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798098861614",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Sonu Yadav, right-arm fast medium, comes into the attack",
+   "bat": "Jayant Lakhan",
+   "bowl": "Sonu Yadav",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798098861614
+  },
   {
    "k": "t-1798098548535",
    "innings": 2,
@@ -79,6 +90,116 @@
    "tags": [],
    "kind": "text",
    "ts": 1798095539475
+  },
+  {
+   "k": "ov-2",
+   "innings": 2,
+   "over": 2.99,
+   "txt": "Over 2 — Wd Wd 0 0 4 0 4 4",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 14,
+   "ts": 1798098955559
+  },
+  {
+   "k": "ov-1",
+   "innings": 2,
+   "over": 1.99,
+   "txt": "Over 1 — 4 0 4 0 0 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 8,
+   "ts": 1798098856331
+  },
+  {
+   "k": "2-1.6",
+   "innings": 2,
+   "over": 1.6,
+   "txt": "Sonu Yadav to Jayant Lakhan, FOUR",
+   "bat": "Jayant Lakhan",
+   "bowl": "Sonu Yadav",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798098955557
+  },
+  {
+   "k": "2-1.5",
+   "innings": 2,
+   "over": 1.5,
+   "txt": "Sonu Yadav to Jayant Lakhan, FOUR",
+   "bat": "Jayant Lakhan",
+   "bowl": "Sonu Yadav",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798098945500
+  },
+  {
+   "k": "2-1.4",
+   "innings": 2,
+   "over": 1.4,
+   "txt": "Sonu Yadav to Jayant Lakhan, no run",
+   "bat": "Jayant Lakhan",
+   "bowl": "Sonu Yadav",
+   "tags": [],
+   "ts": 1798098871594
+  },
+  {
+   "k": "2-1.3",
+   "innings": 2,
+   "over": 1.3,
+   "txt": "Sonu Yadav to Jayant Lakhan, FOUR",
+   "bat": "Jayant Lakhan",
+   "bowl": "Sonu Yadav",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798098871211
+  },
+  {
+   "k": "2-1.2",
+   "innings": 2,
+   "over": 1.2,
+   "txt": "Sonu Yadav to Jayant Lakhan, no run",
+   "bat": "Jayant Lakhan",
+   "bowl": "Sonu Yadav",
+   "tags": [],
+   "ts": 1798098868551
+  },
+  {
+   "k": "2-1.1",
+   "innings": 2,
+   "over": 1.1,
+   "txt": "Sonu Yadav to Jayant Lakhan, no run",
+   "bat": "Jayant Lakhan",
+   "bowl": "Sonu Yadav",
+   "tags": [],
+   "ts": 1798098868199
+  },
+  {
+   "k": "2-0.6",
+   "innings": 2,
+   "over": 0.6,
+   "txt": "Sunny Sandhu to Eshaan Goyal, no run",
+   "bat": "Eshaan Goyal",
+   "bowl": "Sunny Sandhu",
+   "tags": [],
+   "ts": 1798098856329
+  },
+  {
+   "k": "2-0.5",
+   "innings": 2,
+   "over": 0.5,
+   "txt": "Sunny Sandhu to Eshaan Goyal, no run",
+   "bat": "Eshaan Goyal",
+   "bowl": "Sunny Sandhu",
+   "tags": [],
+   "ts": 1798098855954
   },
   {
    "k": "2-0.4",
@@ -452,46 +573,38 @@
   {
    "team": "Railways",
    "short": "RLYS",
-   "runs": 14,
+   "runs": 8,
    "wickets": 0,
-   "overs": 1.4,
-   "rr": 8.4,
+   "overs": 0.4,
+   "rr": 12,
    "batting": [
     {
      "name": "Eshaan Goyal",
      "out": "batting",
      "runs": 8,
-     "balls": 6,
+     "balls": 4,
      "fours": 2,
      "sixes": 0,
-     "sr": 133.33
+     "sr": 200
     },
     {
      "name": "Jayant Lakhan",
      "out": "batting",
-     "runs": 4,
-     "balls": 4,
-     "fours": 1,
+     "runs": 0,
+     "balls": 0,
+     "fours": 0,
      "sixes": 0,
-     "sr": 100
+     "sr": 0
     }
    ],
    "bowling": [
     {
      "name": "Sunny Sandhu",
-     "overs": 1,
+     "overs": 0.4,
      "maidens": 0,
      "runs": 8,
      "wickets": 0,
-     "econ": 8
-    },
-    {
-     "name": "Sonu Yadav",
-     "overs": 0.4,
-     "maidens": 0,
-     "runs": 6,
-     "wickets": 0,
-     "econ": 9
+     "econ": 12
     }
    ],
    "fow": [],
@@ -500,8 +613,8 @@
     "legByes": 0,
     "noBalls": 0,
     "penalty": 0,
-    "total": 2,
-    "wides": 2
+    "total": 0,
+    "wides": 0
    },
    "batting_team": true,
    "id": 246
