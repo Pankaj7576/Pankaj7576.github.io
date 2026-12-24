@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-24T18:21:05+05:30",
- "generated_ist": "24 Dec, 06:21 PM IST",
+ "generated": "2026-12-24T18:24:07+05:30",
+ "generated_ist": "24 Dec, 06:24 PM IST",
  "match": {
   "id": "179330",
   "label": "HHNE vs PGF",
@@ -9,7 +9,7 @@
   "venue": "Acharya Stadium",
   "city": "Bengaluru",
   "state": "In Progress",
-  "status": "Punjab Golden Fighters need 1 run in 21 balls",
+  "status": "Punjab Golden Fighters need 6 runs in 22 balls",
   "start": "5:00 PM",
   "day": "2026-12-24",
   "toss": {
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798116679241",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "18:21 Local Time, 12:51 GMT, 18:21 IST: Result: Punjab Golden Fighters won by 6 wkts",
+   "bat": "PGF",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798116679241
+  },
   {
    "k": "t-1798116507395",
    "innings": 2,
@@ -432,6 +443,16 @@
    "kind": "over",
    "runs": 14,
    "ts": 1798116412983
+  },
+  {
+   "k": "2-5.4",
+   "innings": 2,
+   "over": 5.4,
+   "txt": "Sagar Debbarma to Mohit Singh, 1 run",
+   "bat": "Mohit Singh",
+   "bowl": "Sagar Debbarma",
+   "tags": [],
+   "ts": 1798116676136
   },
   {
    "k": "2-5.3",
@@ -886,26 +907,6 @@
     "4"
    ],
    "ts": 1798114323393
-  },
-  {
-   "k": "1-8.2",
-   "innings": 1,
-   "over": 8.2,
-   "txt": "Rohit Kalsi to Rohit Rai, no run",
-   "bat": "Rohit Rai",
-   "bowl": "Rohit Kalsi",
-   "tags": [],
-   "ts": 1798114265971
-  },
-  {
-   "k": "1-8.1",
-   "innings": 1,
-   "over": 8.1,
-   "txt": "Rohit Kalsi to Priyottam Das, 1 run",
-   "bat": "Priyottam Das",
-   "bowl": "Rohit Kalsi",
-   "tags": [],
-   "ts": 1798114242690
   }
  ],
  "posts": [],
@@ -1123,10 +1124,10 @@
   {
    "team": "Punjab Golden Fighters",
    "short": "PGF",
-   "runs": 42,
+   "runs": 47,
    "wickets": 4,
-   "overs": 5.2,
-   "rr": 7.88,
+   "overs": 5.3,
+   "rr": 8.55,
    "batting": [
     {
      "name": "Abdur Rehman",
@@ -1176,11 +1177,11 @@
     {
      "name": "Mohit Singh",
      "out": "batting",
-     "runs": 1,
-     "balls": 1,
+     "runs": 6,
+     "balls": 2,
      "fours": 0,
-     "sixes": 0,
-     "sr": 100
+     "sixes": 1,
+     "sr": 300
     }
    ],
    "bowling": [
@@ -1210,11 +1211,11 @@
     },
     {
      "name": "Sagar Debbarma",
-     "overs": 0.2,
+     "overs": 0.3,
      "maidens": 0,
-     "runs": 2,
+     "runs": 7,
      "wickets": 0,
-     "econ": 6
+     "econ": 14
     }
    ],
    "fow": [
