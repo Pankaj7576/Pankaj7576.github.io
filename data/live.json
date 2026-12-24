@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-24T16:09:44+05:30",
- "generated_ist": "24 Dec, 04:09 PM IST",
+ "generated": "2026-12-24T16:12:54+05:30",
+ "generated_ist": "24 Dec, 04:12 PM IST",
  "match": {
   "id": "167501",
   "label": "HBH vs MLR",
@@ -9,7 +9,7 @@
   "venue": "Junction Oval",
   "city": "Melbourne",
   "state": "In Progress",
-  "status": "Melbourne Renegades need 81 runs in 72 balls - 2nd Innings reduced to 16 overs due to rain, Target 131",
+  "status": "Melbourne Renegades need 79 runs in 69 balls - 2nd Innings reduced to 16 overs due to rain, Target 131",
   "start": "1:45 PM",
   "day": "2026-12-24",
   "toss": {
@@ -37,6 +37,17 @@
  },
  "balls": [
   {
+   "k": "t-1798108773656",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Adam Zampa, right-arm leg break, comes into the attack",
+   "bat": "Harry Dixon",
+   "bowl": "Adam Zampa",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798108773656
+  },
+  {
    "k": "t-1798108634516",
    "innings": 2,
    "over": 0.0,
@@ -51,7 +62,7 @@
    "k": "t-1798108576197",
    "innings": 2,
    "over": 0.0,
-   "txt": "Beau Webster to Fraser-McGurk, THATS OUT!! Caught!!",
+   "txt": "Beau Webster to Fraser-McGurk, THATS OUT!! Caught&Bowled!!!!",
    "bat": "Jake Fraser-McGurk",
    "bowl": "Beau Webster",
    "tags": [],
@@ -103,28 +114,6 @@
    "ts": 1798107395465
   },
   {
-   "k": "t-1798107153173",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "21:13 Local Time, 10:13 GMT, 15:43 IST: It has started to rain and the players rush back to the pavilion. The covers are being brought into protect the square.",
-   "bat": "MLR",
-   "bowl": "",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798107153173
-  },
-  {
-   "k": "t-1798107056301",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Marcus Bean, left-arm fast medium, comes into the attack",
-   "bat": "Harry Dixon",
-   "bowl": "Marcus Bean",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798107056301
-  },
-  {
    "k": "ov-4",
    "innings": 2,
    "over": 4.99,
@@ -135,6 +124,36 @@
    "kind": "over",
    "runs": 5,
    "ts": 1798108698074
+  },
+  {
+   "k": "2-4.3",
+   "innings": 2,
+   "over": 4.3,
+   "txt": "Adam Zampa to Harry Dixon, no run",
+   "bat": "Harry Dixon",
+   "bowl": "Adam Zampa",
+   "tags": [],
+   "ts": 1798108875342
+  },
+  {
+   "k": "2-4.2",
+   "innings": 2,
+   "over": 4.2,
+   "txt": "Adam Zampa to Harry Dixon, no run, flatter and quicker, Dixon punches it to covers and sets off for a single, sent back, but he was half way down the track. The throw at the batter's end was accurate, but Shai Hope was bit slow to get to the wicket",
+   "bat": "Harry Dixon",
+   "bowl": "Adam Zampa",
+   "tags": [],
+   "ts": 1798108815175
+  },
+  {
+   "k": "2-4.1",
+   "innings": 2,
+   "over": 4.1,
+   "txt": "Adam Zampa to Harry Dixon, 2 runs, spinning down the leg side, Dixon tucks it in the gap to deep mid-wicket, the fielder failed to pick it up and they come back for the second",
+   "bat": "Harry Dixon",
+   "bowl": "Adam Zampa",
+   "tags": [],
+   "ts": 1798108784904
   },
   {
    "k": "ov-3",
@@ -152,7 +171,7 @@
    "k": "2-3.6",
    "innings": 2,
    "over": 3.6,
-   "txt": "Beau Webster to Harry Dixon, 1 run, to backward point",
+   "txt": "Beau Webster to Harry Dixon, 1 run, slower off-cutter, Dixon guides it to backward point",
    "bat": "Harry Dixon",
    "bowl": "Beau Webster",
    "tags": [],
@@ -255,28 +274,6 @@
    "bowl": "Marcus Bean",
    "tags": [],
    "ts": 1798108237755
-  },
-  {
-   "k": "2-2.2",
-   "innings": 2,
-   "over": 2.2,
-   "txt": "Marcus Bean to Fraser-McGurk, SIX, Fraser-McGurk is continuing from where he left in the previous match, mis-directed short delivery down the leg side, Fraser-McGurk just helps it around way into the grass banks over backward square leg",
-   "bat": "Jake Fraser-McGurk",
-   "bowl": "Marcus Bean",
-   "tags": [
-    "6"
-   ],
-   "ts": 1798107101782
-  },
-  {
-   "k": "2-2.1",
-   "innings": 2,
-   "over": 2.1,
-   "txt": "Marcus Bean to Harry Dixon, 1 run, slower short delivery, Dixon mistimes the pull to mid-on",
-   "bat": "Harry Dixon",
-   "bowl": "Marcus Bean",
-   "tags": [],
-   "ts": 1798107068697
   }
  ],
  "posts": [],
@@ -502,10 +499,10 @@
   {
    "team": "Melbourne Renegades",
    "short": "MLR",
-   "runs": 50,
-   "wickets": 2,
-   "overs": 4,
-   "rr": 12.5,
+   "runs": 35,
+   "wickets": 1,
+   "overs": 2.4,
+   "rr": 13.12,
    "batting": [
     {
      "name": "Josh Brown",
@@ -518,30 +515,21 @@
     },
     {
      "name": "Jake Fraser-McGurk",
-     "out": "c and b Beau Webster",
-     "runs": 35,
-     "balls": 11,
-     "fours": 2,
-     "sixes": 4,
-     "sr": 318.18
+     "out": "batting",
+     "runs": 25,
+     "balls": 7,
+     "fours": 1,
+     "sixes": 3,
+     "sr": 357.14
     },
     {
      "name": "Harry Dixon",
      "out": "batting",
-     "runs": 14,
-     "balls": 10,
+     "runs": 10,
+     "balls": 7,
      "fours": 2,
      "sixes": 0,
-     "sr": 140
-    },
-    {
-     "name": "Jonny Bairstow",
-     "out": "batting",
-     "runs": 1,
-     "balls": 1,
-     "fours": 0,
-     "sixes": 0,
-     "sr": 100
+     "sr": 142.86
     }
    ],
    "bowling": [
@@ -563,19 +551,11 @@
     },
     {
      "name": "Marcus Bean",
-     "overs": 1,
+     "overs": 0.4,
      "maidens": 0,
-     "runs": 21,
+     "runs": 11,
      "wickets": 0,
-     "econ": 21
-    },
-    {
-     "name": "Beau Webster",
-     "overs": 1,
-     "maidens": 0,
-     "runs": 5,
-     "wickets": 1,
-     "econ": 5
+     "econ": 16.5
     }
    ],
    "fow": [
@@ -584,12 +564,6 @@
      "over": 0.2,
      "runs": 0,
      "n": 1
-    },
-    {
-     "name": "Jake Fraser-McGurk",
-     "over": 3.4,
-     "runs": 48,
-     "n": 2
     }
    ],
    "extras": {
