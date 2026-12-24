@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-24T17:03:22+05:30",
- "generated_ist": "24 Dec, 05:03 PM IST",
+ "generated": "2026-12-24T17:06:09+05:30",
+ "generated_ist": "24 Dec, 05:06 PM IST",
  "match": {
   "id": "166061",
   "label": "JK vs SAUR",
@@ -9,7 +9,7 @@
   "venue": "KSCA Cricket (3) Ground",
   "city": "Alur",
   "state": "In Progress",
-  "status": "Saurashtra need 2 runs in 12 balls",
+  "status": "Saurashtra won by 6 wkts",
   "start": "9:00 AM",
   "day": "2026-12-24",
   "toss": {
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798112016629",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "17:03 Local Time, 11:33 GMT, 17:03 IST: Result- Saurashtra won by 6 wkts",
+   "bat": "SAUR",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798112016629
+  },
   {
    "k": "t-1798110391167",
    "innings": 2,
@@ -91,6 +102,28 @@
    "kind": "over",
    "runs": 8,
    "ts": 1798111452729
+  },
+  {
+   "k": "2-48.2",
+   "innings": 2,
+   "over": 48.2,
+   "txt": "Brijesh Sharma to Chirag Jani, FOUR",
+   "bat": "Chirag Jani",
+   "bowl": "Brijesh Sharma",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798112014786
+  },
+  {
+   "k": "2-48.1",
+   "innings": 2,
+   "over": 48.1,
+   "txt": "Brijesh Sharma to Hetvik Kotak, 1 run",
+   "bat": "Hetvik Kotak",
+   "bowl": "Brijesh Sharma",
+   "tags": [],
+   "ts": 1798112013382
   },
   {
    "k": "ov-47",
@@ -688,10 +721,10 @@
   {
    "team": "Saurashtra",
    "short": "SAUR",
-   "runs": 289,
+   "runs": 294,
    "wickets": 4,
-   "overs": 48,
-   "rr": 6.02,
+   "overs": 48.2,
+   "rr": 6.08,
    "batting": [
     {
      "name": "Vishvaraj Jadeja",
@@ -731,21 +764,21 @@
     },
     {
      "name": "Chirag Jani",
-     "out": "batting",
-     "runs": 21,
-     "balls": 24,
-     "fours": 2,
+     "out": "not out",
+     "runs": 25,
+     "balls": 25,
+     "fours": 3,
      "sixes": 0,
-     "sr": 87.5
+     "sr": 100
     },
     {
      "name": "Hetvik Kotak",
-     "out": "batting",
-     "runs": 15,
-     "balls": 18,
+     "out": "not out",
+     "runs": 16,
+     "balls": 19,
      "fours": 2,
      "sixes": 0,
-     "sr": 83.33
+     "sr": 84.21
     }
    ],
    "bowling": [
@@ -775,11 +808,11 @@
     },
     {
      "name": "Brijesh Sharma",
-     "overs": 8,
+     "overs": 8.2,
      "maidens": 0,
-     "runs": 60,
+     "runs": 65,
      "wickets": 1,
-     "econ": 7.5
+     "econ": 7.8
     },
     {
      "name": "Vishal Kumar",
