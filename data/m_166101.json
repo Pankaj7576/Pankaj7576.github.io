@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-24T15:21:27+05:30",
- "generated_ist": "24 Dec, 03:21 PM IST",
+ "generated": "2026-12-24T15:24:22+05:30",
+ "generated_ist": "24 Dec, 03:24 PM IST",
  "match": {
   "id": "166101",
   "label": "PUN vs CDG",
@@ -9,7 +9,7 @@
   "venue": "Narendra Modi Stadium A Ground",
   "city": "Ahmedabad",
   "state": "In Progress",
-  "status": "Chandigarh need 137 runs",
+  "status": "Chandigarh need 136 runs",
   "start": "9:00 AM",
   "day": "2026-12-24",
   "toss": {
@@ -58,6 +58,26 @@
    "kind": "over",
    "runs": 12,
    "ts": 1798105822311
+  },
+  {
+   "k": "2-26.2",
+   "innings": 2,
+   "over": 26.2,
+   "txt": "Mayank Markande to Devang Kaushik, leg byes, 1 run",
+   "bat": "Devang Kaushik",
+   "bowl": "Mayank Markande",
+   "tags": [],
+   "ts": 1798105935774
+  },
+  {
+   "k": "2-26.1",
+   "innings": 2,
+   "over": 26.1,
+   "txt": "Mayank Markande to Devang Kaushik, no run",
+   "bat": "Devang Kaushik",
+   "bowl": "Mayank Markande",
+   "tags": [],
+   "ts": 1798105932493
   },
   {
    "k": "ov-25",
@@ -669,10 +689,10 @@
   {
    "team": "Chandigarh",
    "short": "CDG",
-   "runs": 133,
+   "runs": 134,
    "wickets": 2,
-   "overs": 26,
-   "rr": 5.12,
+   "overs": 26.2,
+   "rr": 5.09,
    "batting": [
     {
      "name": "Gurneet Singh",
@@ -696,10 +716,10 @@
      "name": "Devang Kaushik",
      "out": "batting",
      "runs": 75,
-     "balls": 78,
+     "balls": 80,
      "fours": 7,
      "sixes": 2,
-     "sr": 96.15
+     "sr": 93.75
     },
     {
      "name": "Arjit Pannu",
@@ -746,11 +766,11 @@
     },
     {
      "name": "Mayank Markande",
-     "overs": 4,
+     "overs": 4.2,
      "maidens": 0,
      "runs": 23,
      "wickets": 0,
-     "econ": 5.8
+     "econ": 5.3
     },
     {
      "name": "Arjun Rajput",
@@ -777,10 +797,10 @@
    ],
    "extras": {
     "byes": 0,
-    "legByes": 1,
+    "legByes": 2,
     "noBalls": 0,
     "penalty": 0,
-    "total": 9,
+    "total": 10,
     "wides": 8
    },
    "batting_team": true,
