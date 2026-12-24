@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-24T14:06:21+05:30",
- "generated_ist": "24 Dec, 02:06 PM IST",
+ "generated": "2026-12-24T14:09:25+05:30",
+ "generated_ist": "24 Dec, 02:09 PM IST",
  "match": {
   "id": "166101",
   "label": "PUN vs CDG",
@@ -9,7 +9,7 @@
   "venue": "Narendra Modi Stadium A Ground",
   "city": "Ahmedabad",
   "state": "In Progress",
-  "status": "Chandigarh need 236 runs",
+  "status": "Chandigarh need 231 runs",
   "start": "9:00 AM",
   "day": "2026-12-24",
   "toss": {
@@ -48,6 +48,18 @@
    "ts": 1798101129507
   },
   {
+   "k": "ov-8",
+   "innings": 2,
+   "over": 8.99,
+   "txt": "Over 8 — 0 0 0 0 1 4",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 5,
+   "ts": 1798101307498
+  },
+  {
    "k": "ov-7",
    "innings": 2,
    "over": 7.99,
@@ -58,6 +70,58 @@
    "kind": "over",
    "runs": 1,
    "ts": 1798101123674
+  },
+  {
+   "k": "2-7.6",
+   "innings": 2,
+   "over": 7.6,
+   "txt": "Sanvir Singh to Gurneet Singh, FOUR",
+   "bat": "Gurneet Singh",
+   "bowl": "Sanvir Singh",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798101307496
+  },
+  {
+   "k": "2-7.5",
+   "innings": 2,
+   "over": 7.5,
+   "txt": "Sanvir Singh to Devang Kaushik, 1 run",
+   "bat": "Devang Kaushik",
+   "bowl": "Sanvir Singh",
+   "tags": [],
+   "ts": 1798101304093
+  },
+  {
+   "k": "2-7.4",
+   "innings": 2,
+   "over": 7.4,
+   "txt": "Sanvir Singh to Devang Kaushik, no run",
+   "bat": "Devang Kaushik",
+   "bowl": "Sanvir Singh",
+   "tags": [],
+   "ts": 1798101301722
+  },
+  {
+   "k": "2-7.3",
+   "innings": 2,
+   "over": 7.3,
+   "txt": "Sanvir Singh to Devang Kaushik, no run",
+   "bat": "Devang Kaushik",
+   "bowl": "Sanvir Singh",
+   "tags": [],
+   "ts": 1798101301248
+  },
+  {
+   "k": "2-7.2",
+   "innings": 2,
+   "over": 7.2,
+   "txt": "Sanvir Singh to Devang Kaushik, no run",
+   "bat": "Devang Kaushik",
+   "bowl": "Sanvir Singh",
+   "tags": [],
+   "ts": 1798101300761
   },
   {
    "k": "2-7.1",
@@ -461,19 +525,19 @@
   {
    "team": "Chandigarh",
    "short": "CDG",
-   "runs": 34,
+   "runs": 39,
    "wickets": 1,
-   "overs": 7.1,
-   "rr": 4.74,
+   "overs": 8,
+   "rr": 4.88,
    "batting": [
     {
      "name": "Gurneet Singh",
      "out": "batting",
-     "runs": 7,
-     "balls": 20,
-     "fours": 1,
+     "runs": 11,
+     "balls": 21,
+     "fours": 2,
      "sixes": 0,
-     "sr": 35
+     "sr": 52.38
     },
     {
      "name": "Manan Vohra",
@@ -487,11 +551,11 @@
     {
      "name": "Devang Kaushik",
      "out": "batting",
-     "runs": 22,
-     "balls": 21,
+     "runs": 23,
+     "balls": 25,
      "fours": 4,
      "sixes": 0,
-     "sr": 104.76
+     "sr": 92
     }
    ],
    "bowling": [
@@ -521,11 +585,11 @@
     },
     {
      "name": "Sanvir Singh",
-     "overs": 0.1,
+     "overs": 1,
      "maidens": 0,
-     "runs": 0,
+     "runs": 5,
      "wickets": 0,
-     "econ": 0
+     "econ": 5
     }
    ],
    "fow": [

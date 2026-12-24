@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-24T14:06:30+05:30",
- "generated_ist": "24 Dec, 02:06 PM IST",
+ "generated": "2026-12-24T14:09:33+05:30",
+ "generated_ist": "24 Dec, 02:09 PM IST",
  "match": {
   "id": "167501",
   "label": "HBH vs MLR",
@@ -37,6 +37,17 @@
  },
  "balls": [
   {
+   "k": "t-1798101391104",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Will Sutherland, right-arm fast medium, comes into the attack",
+   "bat": "Shai Hope",
+   "bowl": "Sutherland",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798101391104
+  },
+  {
    "k": "t-1798101163053",
    "innings": 1,
    "over": 0.0,
@@ -70,6 +81,38 @@
    "ts": 1798100439404
   },
   {
+   "k": "ov-5",
+   "innings": 1,
+   "over": 5.99,
+   "txt": "Over 5 — 1 6 0 1 6 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 14,
+   "ts": 1798101342025
+  },
+  {
+   "k": "1-5.2",
+   "innings": 1,
+   "over": 5.2,
+   "txt": "Sutherland to Beau Webster, 1 run, to long-off",
+   "bat": "Beau Webster",
+   "bowl": "Will Sutherland",
+   "tags": [],
+   "ts": 1798101443523
+  },
+  {
+   "k": "1-5.1",
+   "innings": 1,
+   "over": 5.1,
+   "txt": "Sutherland to Shai Hope, 1 run, slower delivery on the pads, Hope tucks it away to mid-wicket",
+   "bat": "Shai Hope",
+   "bowl": "Will Sutherland",
+   "tags": [],
+   "ts": 1798101415040
+  },
+  {
    "k": "ov-4",
    "innings": 1,
    "over": 4.99,
@@ -80,6 +123,60 @@
    "kind": "over",
    "runs": 10,
    "ts": 1798101111293
+  },
+  {
+   "k": "1-4.6",
+   "innings": 1,
+   "over": 4.6,
+   "txt": "Callum Stow to Beau Webster, no run, tossed up and turning in, Webster plays it towards covers",
+   "bat": "Beau Webster",
+   "bowl": "Callum Stow",
+   "tags": [],
+   "ts": 1798101342023
+  },
+  {
+   "k": "1-4.5",
+   "innings": 1,
+   "over": 4.5,
+   "txt": "Callum Stow to Beau Webster, SIX, another half a dozen, well tossed up and in the slot. Webster picks it and launches it right over the sight screen over long-on",
+   "bat": "Beau Webster",
+   "bowl": "Callum Stow",
+   "tags": [
+    "6"
+   ],
+   "ts": 1798101316013
+  },
+  {
+   "k": "1-4.4",
+   "innings": 1,
+   "over": 4.4,
+   "txt": "Callum Stow to Shai Hope, 1 run, oh he could have easily left it, short and far too wide outside off, Hope reaches out and slaps it to covers",
+   "bat": "Shai Hope",
+   "bowl": "Callum Stow",
+   "tags": [],
+   "ts": 1798101290884
+  },
+  {
+   "k": "1-4.3",
+   "innings": 1,
+   "over": 4.3,
+   "txt": "Callum Stow to Shai Hope, no run, another full-toss, but Hope misses out this time and hits it straight to covers",
+   "bat": "Shai Hope",
+   "bowl": "Callum Stow",
+   "tags": [],
+   "ts": 1798101271650
+  },
+  {
+   "k": "1-4.2",
+   "innings": 1,
+   "over": 4.2,
+   "txt": "Callum Stow to Shai Hope, SIX, that is a terrible ball from Stow, a rank high full-toss, Hope picks it and muscles it right into the grass banks to deep mid-wicket. 88M on that!",
+   "bat": "Shai Hope",
+   "bowl": "Callum Stow",
+   "tags": [
+    "6"
+   ],
+   "ts": 1798101220274
   },
   {
    "k": "1-4.1",
@@ -291,19 +388,19 @@
   {
    "team": "Hobart Hurricanes",
    "short": "HBH",
-   "runs": 36,
+   "runs": 49,
    "wickets": 1,
-   "overs": 4.1,
-   "rr": 8.64,
+   "overs": 4.5,
+   "rr": 10.14,
    "batting": [
     {
      "name": "Shai Hope",
      "out": "batting",
-     "runs": 17,
-     "balls": 11,
+     "runs": 24,
+     "balls": 14,
      "fours": 2,
-     "sixes": 1,
-     "sr": 154.55
+     "sixes": 2,
+     "sr": 171.43
     },
     {
      "name": "Will Prestwidge",
@@ -317,11 +414,11 @@
     {
      "name": "Beau Webster",
      "out": "batting",
-     "runs": 16,
-     "balls": 10,
+     "runs": 22,
+     "balls": 11,
      "fours": 3,
-     "sixes": 0,
-     "sr": 160
+     "sixes": 1,
+     "sr": 200
     }
    ],
    "bowling": [
@@ -351,11 +448,11 @@
     },
     {
      "name": "Callum Stow",
-     "overs": 0.1,
+     "overs": 0.5,
      "maidens": 0,
-     "runs": 1,
+     "runs": 14,
      "wickets": 0,
-     "econ": 6
+     "econ": 16.8
     }
    ],
    "fow": [
