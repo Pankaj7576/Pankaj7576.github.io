@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-24T13:15:12+05:30",
- "generated_ist": "24 Dec, 01:15 PM IST",
+ "generated": "2026-12-24T13:19:09+05:30",
+ "generated_ist": "24 Dec, 01:19 PM IST",
  "match": {
   "id": "166021",
   "label": "MP vs BRD",
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798098462668",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Raj Limbani [9.0-0-64-1] is back into the attack",
+   "bat": "Arshad Khan",
+   "bowl": "Raj Limbani",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798098462668
+  },
   {
    "k": "t-1798096590954",
    "innings": 1,
@@ -91,6 +102,26 @@
    "kind": "over",
    "runs": 11,
    "ts": 1798096608882
+  },
+  {
+   "k": "1-48.2",
+   "innings": 1,
+   "over": 48.2,
+   "txt": "Raj Limbani to Rahul Batham, 1 run",
+   "bat": "Rahul Batham",
+   "bowl": "Raj Limbani",
+   "tags": [],
+   "ts": 1798098487154
+  },
+  {
+   "k": "1-48.1",
+   "innings": 1,
+   "over": 48.1,
+   "txt": "Raj Limbani to Arshad Khan, 1 run",
+   "bat": "Arshad Khan",
+   "bowl": "Raj Limbani",
+   "tags": [],
+   "ts": 1798098484425
   },
   {
    "k": "ov-47",
@@ -282,9 +313,9 @@
   {
    "team": "Madhya Pradesh",
    "short": "MP",
-   "runs": 301,
+   "runs": 303,
    "wickets": 6,
-   "overs": 48,
+   "overs": 48.2,
    "rr": 6.27,
    "batting": [
     {
@@ -344,17 +375,17 @@
     {
      "name": "Rahul Batham",
      "out": "batting",
-     "runs": 21,
-     "balls": 11,
+     "runs": 22,
+     "balls": 12,
      "fours": 1,
      "sixes": 2,
-     "sr": 190.91
+     "sr": 183.33
     },
     {
      "name": "Arshad Khan",
      "out": "batting",
-     "runs": 2,
-     "balls": 2,
+     "runs": 3,
+     "balls": 3,
      "fours": 0,
      "sixes": 0,
      "sr": 100
@@ -371,11 +402,11 @@
     },
     {
      "name": "Raj Limbani",
-     "overs": 10,
+     "overs": 9.2,
      "maidens": 0,
-     "runs": 64,
+     "runs": 66,
      "wickets": 1,
-     "econ": 6.4
+     "econ": 7.1
     },
     {
      "name": "Krunal Pandya",
@@ -387,11 +418,11 @@
     },
     {
      "name": "Atit Sheth",
-     "overs": 8,
+     "overs": 9,
      "maidens": 0,
      "runs": 41,
      "wickets": 0,
-     "econ": 5.1
+     "econ": 4.6
     },
     {
      "name": "Aryan Chavda",
