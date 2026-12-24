@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-24T13:30:54+05:30",
- "generated_ist": "24 Dec, 01:30 PM IST",
+ "generated": "2026-12-24T13:33:21+05:30",
+ "generated_ist": "24 Dec, 01:33 PM IST",
  "match": {
   "id": "166101",
   "label": "PUN vs CDG",
@@ -8,8 +8,8 @@
   "series": "Vijay Hazare Trophy Elite 2026-27",
   "venue": "Narendra Modi Stadium A Ground",
   "city": "Ahmedabad",
-  "state": "Innings Break",
-  "status": "Innings Break",
+  "state": "In Progress",
+  "status": "Chandigarh need 270 runs",
   "start": "9:00 AM",
   "day": "2026-12-24",
   "toss": {
@@ -17,7 +17,7 @@
    "tossWinnerName": "Chandigarh",
    "decision": "Bowling"
   },
-  "result": "Innings Break",
+  "result": "",
   "team1": "Punjab",
   "team2": "Chandigarh",
   "team1s": "PUN",
@@ -37,6 +37,17 @@
  },
  "balls": [
   {
+   "k": "t-1798099252066",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Gurneet Singh and Manan Vohra are at the crease. Gurneet Singh is on strike. Harpreet Brar will open the attack",
+   "bat": "CDG",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798099252066
+  },
+  {
    "k": "t-1798097111678",
    "innings": 1,
    "over": 0.0,
@@ -46,6 +57,26 @@
    "tags": [],
    "kind": "text",
    "ts": 1798097111678
+  },
+  {
+   "k": "2-0.2",
+   "innings": 2,
+   "over": 0.2,
+   "txt": "Harpreet Brar to Gurneet Singh, no run",
+   "bat": "Gurneet Singh",
+   "bowl": "Harpreet Brar",
+   "tags": [],
+   "ts": 1798099264428
+  },
+  {
+   "k": "2-0.1",
+   "innings": 2,
+   "over": 0.1,
+   "txt": "Harpreet Brar to Gurneet Singh, no run",
+   "bat": "Gurneet Singh",
+   "bowl": "Harpreet Brar",
+   "tags": [],
+   "ts": 1798099263980
   },
   {
    "k": "ov-50",
@@ -240,26 +271,6 @@
    "bowl": "Jagjit Singh",
    "tags": [],
    "ts": 1798096320519
-  },
-  {
-   "k": "1-47.3",
-   "innings": 1,
-   "over": 47.3,
-   "txt": "Jagjit Singh to Harpreet Brar, 1 run",
-   "bat": "Harpreet Brar",
-   "bowl": "Jagjit Singh",
-   "tags": [],
-   "ts": 1798096319038
-  },
-  {
-   "k": "1-47.2",
-   "innings": 1,
-   "over": 47.2,
-   "txt": "Jagjit Singh to Anmol Malhotra, 1 run",
-   "bat": "Anmol Malhotra",
-   "bowl": "Jagjit Singh",
-   "tags": [],
-   "ts": 1798096317623
   }
  ],
  "posts": [],
@@ -449,8 +460,48 @@
     "total": 11,
     "wides": 8
    },
-   "batting_team": true,
+   "batting_team": false,
    "id": 245
+  },
+  {
+   "team": "Chandigarh",
+   "short": "CDG",
+   "runs": 0,
+   "wickets": 0,
+   "overs": 0,
+   "rr": 0,
+   "batting": [
+    {
+     "name": "Gurneet Singh",
+     "out": "batting",
+     "runs": 0,
+     "balls": 0,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 0
+    },
+    {
+     "name": "Manan Vohra",
+     "out": "batting",
+     "runs": 0,
+     "balls": 0,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 0
+    }
+   ],
+   "bowling": [],
+   "fow": [],
+   "extras": {
+    "byes": 0,
+    "legByes": 0,
+    "noBalls": 0,
+    "penalty": 0,
+    "total": 0,
+    "wides": 0
+   },
+   "batting_team": true,
+   "id": 595
   }
  ],
  "snap": {

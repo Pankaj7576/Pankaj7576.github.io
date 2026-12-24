@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-24T13:30:55+05:30",
- "generated_ist": "24 Dec, 01:30 PM IST",
+ "generated": "2026-12-24T13:33:22+05:30",
+ "generated_ist": "24 Dec, 01:33 PM IST",
  "match": {
   "id": "163287",
   "label": "MGLY vs MNP",
@@ -9,7 +9,7 @@
   "venue": "Holkar Stadium",
   "city": "Indore",
   "state": "In Progress",
-  "status": "Manipur need 280 runs",
+  "status": "Manipur need 278 runs",
   "start": "9:00 AM",
   "day": "2026-12-24",
   "toss": {
@@ -37,6 +37,50 @@
  },
  "balls": [
   {
+   "k": "t-1798099266454",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Langlonyamba Keishangbam, right handed bat, comes to the crease",
+   "bat": "Langlonyamba Keishangbam",
+   "bowl": "Chengkam Sangma",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798099266454
+  },
+  {
+   "k": "t-1798099259912",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Chengkam Sangma to Al Bashid Muhammed, THATS OUT!! Run Out!!",
+   "bat": "Al Bashid Muhammed",
+   "bowl": "Chengkam Sangma",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798099259912
+  },
+  {
+   "k": "t-1798099220543",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Al Bashid Muhammed, right handed bat, comes to the crease",
+   "bat": "Al Bashid Muhammed",
+   "bowl": "Swarajeet Das",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798099220543
+  },
+  {
+   "k": "t-1798099213441",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Swarajeet Das to K Yumnam, THATS OUT!! Run Out!!",
+   "bat": "K Yumnam",
+   "bowl": "Swarajeet Das",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798099213441
+  },
+  {
    "k": "t-1798098576206",
    "innings": 2,
    "over": 0.0,
@@ -48,37 +92,48 @@
    "ts": 1798098576206
   },
   {
-   "k": "t-1798098550231",
+   "k": "ov-2",
    "innings": 2,
-   "over": 0.0,
-   "txt": "K Yumnam and Suresh Singh are at the crease. K Yumnam is on strike. Chengkam Sangma will open the attack",
-   "bat": "MNP",
+   "over": 2.99,
+   "txt": "Over 2 — 0 W 0 0 1 1",
+   "bat": "",
    "bowl": "",
    "tags": [],
-   "kind": "text",
-   "ts": 1798098550231
+   "kind": "over",
+   "runs": 2,
+   "ts": 1798099231252
   },
   {
-   "k": "t-1798095469593",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "12:27 Local Time, 06:57 GMT, 12:27 IST: Innings Break - Meghalaya 288-6 (50)",
-   "bat": "MGLY",
-   "bowl": "",
+   "k": "2-2.3",
+   "innings": 2,
+   "over": 2.3,
+   "txt": "Chengkam Sangma to Langlonyamba Keishangbam, no run",
+   "bat": "Langlonyamba Keishangbam",
+   "bowl": "Chengkam Sangma",
    "tags": [],
-   "kind": "text",
-   "ts": 1798095469593
+   "ts": 1798099270919
   },
   {
-   "k": "t-1798095441223",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Bishworjit Konthoujam to Akash Choudhary, THATS OUT!! Caught!!",
-   "bat": "Akash Choudhary",
-   "bowl": "Bishworjit Konthoujam",
+   "k": "2-2.2",
+   "innings": 2,
+   "over": 2.2,
+   "txt": "Chengkam Sangma to Al Bashid Muhammed, out Al Bashid Muhammed Run Out!! Al Bashid Muhammed run out (Amiangshu Sen) 1(3)",
+   "bat": "Al Bashid Muhammed",
+   "bowl": "Chengkam Sangma",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798099262979
+  },
+  {
+   "k": "2-2.1",
+   "innings": 2,
+   "over": 2.1,
+   "txt": "Chengkam Sangma to Al Bashid Muhammed, no run",
+   "bat": "Al Bashid Muhammed",
+   "bowl": "Chengkam Sangma",
    "tags": [],
-   "kind": "text",
-   "ts": 1798095441223
+   "ts": 1798099236024
   },
   {
    "k": "ov-1",
@@ -91,6 +146,68 @@
    "kind": "over",
    "runs": 9,
    "ts": 1798098570225
+  },
+  {
+   "k": "2-1.6",
+   "innings": 2,
+   "over": 1.6,
+   "txt": "Swarajeet Das to Al Bashid Muhammed, 1 run",
+   "bat": "Al Bashid Muhammed",
+   "bowl": "Swarajeet Das",
+   "tags": [],
+   "ts": 1798099231250
+  },
+  {
+   "k": "2-1.5",
+   "innings": 2,
+   "over": 1.5,
+   "txt": "Swarajeet Das to Suresh Singh, 1 run",
+   "bat": "Suresh Singh",
+   "bowl": "Swarajeet Das",
+   "tags": [],
+   "ts": 1798099230121
+  },
+  {
+   "k": "2-1.4",
+   "innings": 2,
+   "over": 1.4,
+   "txt": "Swarajeet Das to Suresh Singh, no run",
+   "bat": "Suresh Singh",
+   "bowl": "Swarajeet Das",
+   "tags": [],
+   "ts": 1798099227775
+  },
+  {
+   "k": "2-1.3",
+   "innings": 2,
+   "over": 1.3,
+   "txt": "Swarajeet Das to Suresh Singh, no run",
+   "bat": "Suresh Singh",
+   "bowl": "Swarajeet Das",
+   "tags": [],
+   "ts": 1798099225605
+  },
+  {
+   "k": "2-1.2",
+   "innings": 2,
+   "over": 1.2,
+   "txt": "Swarajeet Das to K Yumnam, out K Yumnam Run Out!! K Yumnam run out (Roshan Warbah) 0(3)",
+   "bat": "Karnajit Yumnam",
+   "bowl": "Swarajeet Das",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798099214080
+  },
+  {
+   "k": "2-1.1",
+   "innings": 2,
+   "over": 1.1,
+   "txt": "Swarajeet Das to K Yumnam, no run",
+   "bat": "Karnajit Yumnam",
+   "bowl": "Swarajeet Das",
+   "tags": [],
+   "ts": 1798099177785
   },
   {
    "k": "2-0.6",
@@ -155,138 +272,6 @@
    "bowl": "Chengkam Sangma",
    "tags": [],
    "ts": 1798098563475
-  },
-  {
-   "k": "ov-50",
-   "innings": 1,
-   "over": 50.99,
-   "txt": "Over 50 — 2 4 L1 6 2 W",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 15,
-   "ts": 1798095441858
-  },
-  {
-   "k": "ov-49",
-   "innings": 1,
-   "over": 49.99,
-   "txt": "Over 49 — 1 1 4 0 1 1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 8,
-   "ts": 1798095127613
-  },
-  {
-   "k": "1-49.6",
-   "innings": 1,
-   "over": 49.6,
-   "txt": "Bishworjit Konthoujam to Akash Choudhary, out Caught by Rex Rajkumar Singh!! Akash Choudhary c Rex Rajkumar Singh b Bishworjit Konthoujam 17(9) [4s-1 6s-1]",
-   "bat": "Akash Choudhary",
-   "bowl": "Bishworjit Konthoujam",
-   "tags": [
-    "W"
-   ],
-   "ts": 1798095441856
-  },
-  {
-   "k": "1-49.5",
-   "innings": 1,
-   "over": 49.5,
-   "txt": "Bishworjit Konthoujam to Akash Choudhary, 2 runs",
-   "bat": "Akash Choudhary",
-   "bowl": "Bishworjit Konthoujam",
-   "tags": [],
-   "ts": 1798095304599
-  },
-  {
-   "k": "1-49.4",
-   "innings": 1,
-   "over": 49.4,
-   "txt": "Bishworjit Konthoujam to Akash Choudhary, SIX",
-   "bat": "Akash Choudhary",
-   "bowl": "Bishworjit Konthoujam",
-   "tags": [
-    "6"
-   ],
-   "ts": 1798095301265
-  },
-  {
-   "k": "1-49.3",
-   "innings": 1,
-   "over": 49.3,
-   "txt": "Bishworjit Konthoujam to Roshan Warbah, leg byes, 1 run",
-   "bat": "Roshan Warbah",
-   "bowl": "Bishworjit Konthoujam",
-   "tags": [],
-   "ts": 1798095299957
-  },
-  {
-   "k": "1-49.2",
-   "innings": 1,
-   "over": 49.2,
-   "txt": "Bishworjit Konthoujam to Roshan Warbah, FOUR",
-   "bat": "Roshan Warbah",
-   "bowl": "Bishworjit Konthoujam",
-   "tags": [
-    "4"
-   ],
-   "ts": 1798095296748
-  },
-  {
-   "k": "1-49.1",
-   "innings": 1,
-   "over": 49.1,
-   "txt": "Bishworjit Konthoujam to Roshan Warbah, 2 runs",
-   "bat": "Roshan Warbah",
-   "bowl": "Bishworjit Konthoujam",
-   "tags": [],
-   "ts": 1798095295343
-  },
-  {
-   "k": "1-48.6",
-   "innings": 1,
-   "over": 48.6,
-   "txt": "Jotin Pheiroijam to Roshan Warbah, 1 run",
-   "bat": "Roshan Warbah",
-   "bowl": "Jotin Pheiroijam",
-   "tags": [],
-   "ts": 1798095127611
-  },
-  {
-   "k": "1-48.5",
-   "innings": 1,
-   "over": 48.5,
-   "txt": "Jotin Pheiroijam to Akash Choudhary, 1 run",
-   "bat": "Akash Choudhary",
-   "bowl": "Jotin Pheiroijam",
-   "tags": [],
-   "ts": 1798095103751
-  },
-  {
-   "k": "1-48.4",
-   "innings": 1,
-   "over": 48.4,
-   "txt": "Jotin Pheiroijam to Akash Choudhary, no run",
-   "bat": "Akash Choudhary",
-   "bowl": "Jotin Pheiroijam",
-   "tags": [],
-   "ts": 1798095102243
-  },
-  {
-   "k": "1-48.3",
-   "innings": 1,
-   "over": 48.3,
-   "txt": "Jotin Pheiroijam to Akash Choudhary, FOUR",
-   "bat": "Akash Choudhary",
-   "bowl": "Jotin Pheiroijam",
-   "tags": [
-    "4"
-   ],
-   "ts": 1798095101280
   }
  ],
  "posts": [],
@@ -465,16 +450,16 @@
   {
    "team": "Manipur",
    "short": "MNP",
-   "runs": 9,
-   "wickets": 0,
-   "overs": 1,
-   "rr": 9,
+   "runs": 12,
+   "wickets": 2,
+   "overs": 3.5,
+   "rr": 3.13,
    "batting": [
     {
      "name": "Karnajit Yumnam",
-     "out": "batting",
+     "out": "run out (Roshan Warbah)",
      "runs": 0,
-     "balls": 1,
+     "balls": 3,
      "fours": 0,
      "sixes": 0,
      "sr": 0
@@ -482,31 +467,70 @@
     {
      "name": "Suresh Singh",
      "out": "batting",
-     "runs": 8,
-     "balls": 5,
+     "runs": 9,
+     "balls": 13,
      "fours": 2,
      "sixes": 0,
-     "sr": 160
+     "sr": 69.23
+    },
+    {
+     "name": "Al Bashid Muhammed",
+     "out": "run out (Amiangshu Sen)",
+     "runs": 1,
+     "balls": 3,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 33.33
+    },
+    {
+     "name": "Langlonyamba Keishangbam",
+     "out": "batting",
+     "runs": 0,
+     "balls": 4,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 0
     }
    ],
    "bowling": [
     {
      "name": "Chengkam Sangma",
-     "overs": 1,
-     "maidens": 0,
+     "overs": 2,
+     "maidens": 1,
      "runs": 8,
      "wickets": 0,
-     "econ": 8
+     "econ": 4
+    },
+    {
+     "name": "Swarajeet Das",
+     "overs": 1.5,
+     "maidens": 0,
+     "runs": 3,
+     "wickets": 0,
+     "econ": 1.6
     }
    ],
-   "fow": [],
+   "fow": [
+    {
+     "name": "Karnajit Yumnam",
+     "over": 1.2,
+     "runs": 9,
+     "n": 1
+    },
+    {
+     "name": "Al Bashid Muhammed",
+     "over": 2.2,
+     "runs": 11,
+     "n": 2
+    }
+   ],
    "extras": {
     "byes": 1,
     "legByes": 0,
     "noBalls": 0,
     "penalty": 0,
-    "total": 1,
-    "wides": 0
+    "total": 2,
+    "wides": 1
    },
    "batting_team": true,
    "id": 461
