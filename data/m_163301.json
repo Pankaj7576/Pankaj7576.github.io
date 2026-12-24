@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-24T17:09:26+05:30",
- "generated_ist": "24 Dec, 05:09 PM IST",
+ "generated": "2026-12-24T17:38:22+05:30",
+ "generated_ist": "24 Dec, 05:38 PM IST",
  "match": {
   "id": "163301",
   "label": "MIZ vs NGL",
@@ -8,8 +8,8 @@
   "series": "Vijay Hazare Trophy Plate 2026",
   "venue": "Neena Vinod Agarwal Sports Academy",
   "city": "Indore",
-  "state": "In Progress",
-  "status": "Nagaland need 16 runs in 12 balls",
+  "state": "Complete",
+  "status": "Mizoram won by 4 runs",
   "start": "9:00 AM",
   "day": "2026-12-24",
   "toss": {
@@ -17,7 +17,7 @@
    "tossWinnerName": "Nagaland",
    "decision": "Bowling"
   },
-  "result": "",
+  "result": "Mizoram won by 4 runs",
   "team1": "Nagaland",
   "team2": "Mizoram",
   "team1s": "NGL",
@@ -37,81 +37,93 @@
  },
  "balls": [
   {
-   "k": "t-1798112108994",
+   "k": "t-1798112444597",
    "innings": 2,
    "over": 0.0,
-   "txt": "Khiangte Vanrotlinga [9.0-0-60-0] is back into the attack",
+   "txt": "Result - Mizoram won by 4 runs",
+   "bat": "NGL",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798112444597
+  },
+  {
+   "k": "t-1798112369846",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Saurav Kumar, right handed bat, comes to the crease",
+   "bat": "Saurav Kumar",
+   "bowl": "Khiangte Vanrotlinga",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798112369846
+  },
+  {
+   "k": "t-1798112362935",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Khiangte Vanrotlinga to Khrievitso Kense, THATS OUT!! Run Out!!",
+   "bat": "Khrievitso Kense",
+   "bowl": "Khiangte Vanrotlinga",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798112362935
+  },
+  {
+   "k": "t-1798112342685",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Khrievitso Kense, right handed bat, comes to the crease",
    "bat": "Imliwati Lemtur",
    "bowl": "Khiangte Vanrotlinga",
    "tags": [],
    "kind": "text",
-   "ts": 1798112108994
+   "ts": 1798112342685
   },
   {
-   "k": "t-1798112091215",
+   "k": "t-1798112333344",
    "innings": 2,
    "over": 0.0,
-   "txt": "Imliwati Lemtur, left handed bat, comes to the crease",
-   "bat": "Rongsen Jonathan",
-   "bowl": "Kuldip Yadav",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798112091215
-  },
-  {
-   "k": "t-1798112084697",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Kuldip Yadav to Rongsen Jonathan, THATS OUT!! Run Out!!",
-   "bat": "Rongsen Jonathan",
-   "bowl": "Kuldip Yadav",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798112084697
-  },
-  {
-   "k": "t-1798110104593",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Kuldip Yadav [7.0-0-31-1] is back into the attack",
-   "bat": "Rongsen Jonathan",
-   "bowl": "Kuldip Yadav",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798110104593
-  },
-  {
-   "k": "t-1798109787832",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Khiangte Vanrotlinga [8.0-0-51-0] is back into the attack",
-   "bat": "Rongsen Jonathan",
+   "txt": "Khiangte Vanrotlinga to Imliwati Lemtur, THATS OUT!! Run Out!!",
+   "bat": "Imliwati Lemtur",
    "bowl": "Khiangte Vanrotlinga",
    "tags": [],
    "kind": "text",
-   "ts": 1798109787832
+   "ts": 1798112333344
   },
   {
-   "k": "t-1798109413035",
+   "k": "t-1798112303546",
    "innings": 2,
    "over": 0.0,
-   "txt": "Sedezhalie Rupero, right handed bat, comes to the crease",
+   "txt": "Imliwati Lemtur, left handed bat, comes to the crease",
+   "bat": "Imliwati Lemtur",
+   "bowl": "Kuldip Yadav",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798112303546
+  },
+  {
+   "k": "t-1798112300834",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Kuldip Yadav to Rongsen Jonathan, THATS OUT!! Caught!!",
    "bat": "Rongsen Jonathan",
-   "bowl": "B Lalnunfela",
+   "bowl": "Kuldip Yadav",
    "tags": [],
    "kind": "text",
-   "ts": 1798109413035
+   "ts": 1798112300834
   },
   {
-   "k": "t-1798109399758",
+   "k": "ov-50",
    "innings": 2,
-   "over": 0.0,
-   "txt": "Chinmay Sutar to Nchumbemo Humtsoe, THATS OUT!! Caught!!",
-   "bat": "Nchumbemo Humtsoe",
-   "bowl": "Chinmay Sutar",
+   "over": 50.99,
+   "txt": "Over 50 — 2 W 6 W 1 1",
+   "bat": "",
+   "bowl": "",
    "tags": [],
-   "kind": "text",
-   "ts": 1798109399758
+   "kind": "over",
+   "runs": 10,
+   "ts": 1798112375351
   },
   {
    "k": "ov-49",
@@ -123,7 +135,63 @@
    "tags": [],
    "kind": "over",
    "runs": 1,
-   "ts": 1798112103983
+   "ts": 1798112311657
+  },
+  {
+   "k": "2-49.6",
+   "innings": 2,
+   "over": 49.6,
+   "txt": "Khiangte Vanrotlinga to Imliwati Lemtur, 1 run",
+   "bat": "Imliwati Lemtur",
+   "bowl": "Chinmay Sutar",
+   "tags": [],
+   "ts": 1798112375349
+  },
+  {
+   "k": "2-49.5",
+   "innings": 2,
+   "over": 49.5,
+   "txt": "Khiangte Vanrotlinga to Saurav Kumar, 1 run",
+   "bat": "Saurav Kumar",
+   "bowl": "Chinmay Sutar",
+   "tags": [],
+   "ts": 1798112374204
+  },
+  {
+   "k": "2-49.4",
+   "innings": 2,
+   "over": 49.4,
+   "txt": "Khiangte Vanrotlinga to Khrievitso Kense, out Khrievitso Kense Run Out!! Khrievitso Kense run out (Khiangte Vanrotlinga) 6(2) [6s-1]",
+   "bat": "Khrievitso Kense",
+   "bowl": "Chinmay Sutar",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798112363510
+  },
+  {
+   "k": "2-49.3",
+   "innings": 2,
+   "over": 49.3,
+   "txt": "Khiangte Vanrotlinga to Khrievitso Kense, SIX",
+   "bat": "Khrievitso Kense",
+   "bowl": "Chinmay Sutar",
+   "tags": [
+    "6"
+   ],
+   "ts": 1798112354044
+  },
+  {
+   "k": "2-49.2",
+   "innings": 2,
+   "over": 49.2,
+   "txt": "Khiangte Vanrotlinga to Imliwati Lemtur, out Sedezhalie Rupero Run Out!! Sedezhalie Rupero run out (Khiangte Vanrotlinga) 23(14) [4s-2 6s-1]",
+   "bat": "Imliwati Lemtur",
+   "bowl": "Chinmay Sutar",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798112334002
   },
   {
    "k": "2-49.1",
@@ -131,9 +199,9 @@
    "over": 49.1,
    "txt": "Khiangte Vanrotlinga to Imliwati Lemtur, 2 runs",
    "bat": "Imliwati Lemtur",
-   "bowl": "Khiangte Vanrotlinga",
+   "bowl": "Chinmay Sutar",
    "tags": [],
-   "ts": 1798112112047
+   "ts": 1798112316366
   },
   {
    "k": "ov-48",
@@ -145,7 +213,7 @@
    "tags": [],
    "kind": "over",
    "runs": 14,
-   "ts": 1798110368646
+   "ts": 1798112061885
   },
   {
    "k": "2-48.6",
@@ -155,7 +223,7 @@
    "bat": "Imliwati Lemtur",
    "bowl": "Kuldip Yadav",
    "tags": [],
-   "ts": 1798112103981
+   "ts": 1798112311655
   },
   {
    "k": "2-48.5",
@@ -165,19 +233,19 @@
    "bat": "Imliwati Lemtur",
    "bowl": "Kuldip Yadav",
    "tags": [],
-   "ts": 1798112101817
+   "ts": 1798112308519
   },
   {
    "k": "2-48.4",
    "innings": 2,
    "over": 48.4,
-   "txt": "Kuldip Yadav to Rongsen Jonathan, out Sedezhalie Rupero Run Out!! Sedezhalie Rupero run out (Khiangte Vanrotlinga) 23(14) [4s-2 6s-1]",
+   "txt": "Kuldip Yadav to Rongsen Jonathan, out Caught by Manender Singh!! Rongsen Jonathan c Manender Singh b Kuldip Yadav 99(114) [4s-7 6s-1]",
    "bat": "Rongsen Jonathan",
    "bowl": "Kuldip Yadav",
    "tags": [
     "W"
    ],
-   "ts": 1798112085329
+   "ts": 1798112301369
   },
   {
    "k": "2-48.3",
@@ -187,7 +255,7 @@
    "bat": "Rongsen Jonathan",
    "bowl": "Kuldip Yadav",
    "tags": [],
-   "ts": 1798112070283
+   "ts": 1798112272150
   },
   {
    "k": "2-48.2",
@@ -197,7 +265,7 @@
    "bat": "Rongsen Jonathan",
    "bowl": "Kuldip Yadav",
    "tags": [],
-   "ts": 1798112070029
+   "ts": 1798112271895
   },
   {
    "k": "2-48.1",
@@ -207,19 +275,7 @@
    "bat": "Rongsen Jonathan",
    "bowl": "Kuldip Yadav",
    "tags": [],
-   "ts": 1798112069770
-  },
-  {
-   "k": "ov-47",
-   "innings": 2,
-   "over": 47.99,
-   "txt": "Over 47 — 1 1 0 1 1 0",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 4,
-   "ts": 1798110114479
+   "ts": 1798112271620
   },
   {
    "k": "2-47.6",
@@ -229,706 +285,8 @@
    "bat": "Sedezhalie Rupero",
    "bowl": "Chinmay Sutar",
    "tags": [],
-   "ts": 1798110368644
-  },
-  {
-   "k": "2-47.5",
-   "innings": 2,
-   "over": 47.5,
-   "txt": "Chinmay Sutar to Sedezhalie Rupero, 2 runs",
-   "bat": "Sedezhalie Rupero",
-   "bowl": "Chinmay Sutar",
-   "tags": [],
-   "ts": 1798110368298
-  },
-  {
-   "k": "2-47.4",
-   "innings": 2,
-   "over": 47.4,
-   "txt": "Chinmay Sutar to Sedezhalie Rupero, SIX",
-   "bat": "Sedezhalie Rupero",
-   "bowl": "Chinmay Sutar",
-   "tags": [
-    "6"
-   ],
-   "ts": 1798110366000
-  },
-  {
-   "k": "2-47.3",
-   "innings": 2,
-   "over": 47.3,
-   "txt": "Chinmay Sutar to Sedezhalie Rupero, FOUR",
-   "bat": "Sedezhalie Rupero",
-   "bowl": "Chinmay Sutar",
-   "tags": [
-    "4"
-   ],
-   "ts": 1798110364270
-  },
-  {
-   "k": "2-47.2",
-   "innings": 2,
-   "over": 47.2,
-   "txt": "Chinmay Sutar to Rongsen Jonathan, leg byes, 1 run",
-   "bat": "Rongsen Jonathan",
-   "bowl": "Chinmay Sutar",
-   "tags": [],
-   "ts": 1798110362017
-  },
-  {
-   "k": "2-47.1",
-   "innings": 2,
-   "over": 47.1,
-   "txt": "Chinmay Sutar to Sedezhalie Rupero, 1 run",
-   "bat": "Sedezhalie Rupero",
-   "bowl": "Chinmay Sutar",
-   "tags": [],
-   "ts": 1798110360477
-  },
-  {
-   "k": "ov-46",
-   "innings": 2,
-   "over": 46.99,
-   "txt": "Over 46 — 6 1 0 1 1 2",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 11,
-   "ts": 1798109820831
-  },
-  {
-   "k": "2-46.6",
-   "innings": 2,
-   "over": 46.6,
-   "txt": "Kuldip Yadav to Rongsen Jonathan, no run",
-   "bat": "Rongsen Jonathan",
-   "bowl": "Kuldip Yadav",
-   "tags": [],
-   "ts": 1798110114477
-  },
-  {
-   "k": "2-46.5",
-   "innings": 2,
-   "over": 46.5,
-   "txt": "Kuldip Yadav to Sedezhalie Rupero, 1 run",
-   "bat": "Sedezhalie Rupero",
-   "bowl": "Kuldip Yadav",
-   "tags": [],
-   "ts": 1798110112919
-  },
-  {
-   "k": "2-46.4",
-   "innings": 2,
-   "over": 46.4,
-   "txt": "Kuldip Yadav to Rongsen Jonathan, 1 run",
-   "bat": "Rongsen Jonathan",
-   "bowl": "Kuldip Yadav",
-   "tags": [],
-   "ts": 1798110111731
-  },
-  {
-   "k": "2-46.3",
-   "innings": 2,
-   "over": 46.3,
-   "txt": "Kuldip Yadav to Rongsen Jonathan, no run",
-   "bat": "Rongsen Jonathan",
-   "bowl": "Kuldip Yadav",
-   "tags": [],
-   "ts": 1798110110332
-  },
-  {
-   "k": "2-46.2",
-   "innings": 2,
-   "over": 46.2,
-   "txt": "Kuldip Yadav to Sedezhalie Rupero, 1 run",
-   "bat": "Sedezhalie Rupero",
-   "bowl": "Kuldip Yadav",
-   "tags": [],
-   "ts": 1798110109181
-  },
-  {
-   "k": "2-46.1",
-   "innings": 2,
-   "over": 46.1,
-   "txt": "Kuldip Yadav to Rongsen Jonathan, 1 run",
-   "bat": "Rongsen Jonathan",
-   "bowl": "Kuldip Yadav",
-   "tags": [],
-   "ts": 1798110107754
-  },
-  {
-   "k": "ov-45",
-   "innings": 2,
-   "over": 45.99,
-   "txt": "Over 45 — 1 0 1 1 N4 B1 1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 10,
-   "ts": 1798109806272
-  },
-  {
-   "k": "2-45.6",
-   "innings": 2,
-   "over": 45.6,
-   "txt": "Chinmay Sutar to Sedezhalie Rupero, 2 runs",
-   "bat": "Sedezhalie Rupero",
-   "bowl": "Chinmay Sutar",
-   "tags": [],
-   "ts": 1798109820829
-  },
-  {
-   "k": "2-45.5",
-   "innings": 2,
-   "over": 45.5,
-   "txt": "Chinmay Sutar to Rongsen Jonathan, 1 run",
-   "bat": "Rongsen Jonathan",
-   "bowl": "Chinmay Sutar",
-   "tags": [],
-   "ts": 1798109818577
-  },
-  {
-   "k": "2-45.4",
-   "innings": 2,
-   "over": 45.4,
-   "txt": "Chinmay Sutar to Sedezhalie Rupero, 1 run",
-   "bat": "Sedezhalie Rupero",
-   "bowl": "Chinmay Sutar",
-   "tags": [],
-   "ts": 1798109817378
-  },
-  {
-   "k": "2-45.3",
-   "innings": 2,
-   "over": 45.3,
-   "txt": "Chinmay Sutar to Sedezhalie Rupero, no run",
-   "bat": "Sedezhalie Rupero",
-   "bowl": "Chinmay Sutar",
-   "tags": [],
-   "ts": 1798109815029
-  },
-  {
-   "k": "2-45.2",
-   "innings": 2,
-   "over": 45.2,
-   "txt": "Chinmay Sutar to Rongsen Jonathan, 1 run",
-   "bat": "Rongsen Jonathan",
-   "bowl": "Chinmay Sutar",
-   "tags": [],
-   "ts": 1798109813947
-  },
-  {
-   "k": "2-45.1",
-   "innings": 2,
-   "over": 45.1,
-   "txt": "Chinmay Sutar to Rongsen Jonathan, SIX",
-   "bat": "Rongsen Jonathan",
-   "bowl": "Chinmay Sutar",
-   "tags": [
-    "6"
-   ],
-   "ts": 1798109812814
-  },
-  {
-   "k": "ov-44",
-   "innings": 2,
-   "over": 44.99,
-   "txt": "Over 44 — 0 2 1 1 1 W",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 5,
-   "ts": 1798109400467
-  },
-  {
-   "k": "2-44.6",
-   "innings": 2,
-   "over": 44.6,
-   "txt": "Khiangte Vanrotlinga to Rongsen Jonathan, 1 run",
-   "bat": "Rongsen Jonathan",
-   "bowl": "Khiangte Vanrotlinga",
-   "tags": [],
-   "ts": 1798109806270
-  },
-  {
-   "k": "2-44.5",
-   "innings": 2,
-   "over": 44.5,
-   "txt": "Khiangte Vanrotlinga to Sedezhalie Rupero, byes, 1 run",
-   "bat": "Sedezhalie Rupero",
-   "bowl": "Khiangte Vanrotlinga",
-   "tags": [],
-   "ts": 1798109803916
-  },
-  {
-   "k": "2-44.4",
-   "innings": 2,
-   "over": 44.4,
-   "txt": "Khiangte Vanrotlinga to Rongsen Jonathan, 1 run",
-   "bat": "Rongsen Jonathan",
-   "bowl": "Khiangte Vanrotlinga",
-   "tags": [],
-   "ts": 1798109797303
-  },
-  {
-   "k": "2-44.3",
-   "innings": 2,
-   "over": 44.3,
-   "txt": "Khiangte Vanrotlinga to Sedezhalie Rupero, 1 run",
-   "bat": "Sedezhalie Rupero",
-   "bowl": "Khiangte Vanrotlinga",
-   "tags": [],
-   "ts": 1798109795908
-  },
-  {
-   "k": "2-44.2",
-   "innings": 2,
-   "over": 44.2,
-   "txt": "Khiangte Vanrotlinga to Sedezhalie Rupero, no run",
-   "bat": "Sedezhalie Rupero",
-   "bowl": "Khiangte Vanrotlinga",
-   "tags": [],
-   "ts": 1798109794550
-  },
-  {
-   "k": "2-44.1",
-   "innings": 2,
-   "over": 44.1,
-   "txt": "Khiangte Vanrotlinga to Rongsen Jonathan, 1 run",
-   "bat": "Rongsen Jonathan",
-   "bowl": "Khiangte Vanrotlinga",
-   "tags": [],
-   "ts": 1798109793562
-  },
-  {
-   "k": "2-43.6",
-   "innings": 2,
-   "over": 43.6,
-   "txt": "Chinmay Sutar to Nchumbemo Humtsoe, out Caught by Jehu Anderson!! Nchumbemo Humtsoe c Jehu Anderson b Chinmay Sutar 5(9)",
-   "bat": "Nchumbemo Humtsoe",
-   "bowl": "Chinmay Sutar",
-   "tags": [
-    "W"
-   ],
-   "ts": 1798109400465
-  },
-  {
-   "k": "2-43.5",
-   "innings": 2,
-   "over": 43.5,
-   "txt": "Chinmay Sutar to Rongsen Jonathan, 1 run",
-   "bat": "Rongsen Jonathan",
-   "bowl": "Chinmay Sutar",
-   "tags": [],
-   "ts": 1798109390942
-  },
-  {
-   "k": "2-43.4",
-   "innings": 2,
-   "over": 43.4,
-   "txt": "Chinmay Sutar to Nchumbemo Humtsoe, 1 run",
-   "bat": "Nchumbemo Humtsoe",
-   "bowl": "Chinmay Sutar",
-   "tags": [],
-   "ts": 1798109389893
+   "ts": 1798112061883
   }
  ],
- "posts": [],
- "innings": [
-  {
-   "team": "Mizoram",
-   "short": "MIZ",
-   "runs": 321,
-   "wickets": 7,
-   "overs": 50,
-   "rr": 6.42,
-   "batting": [
-    {
-     "name": "Manender Narender Singh",
-     "out": "c Chetan Bist b Saurav Kumar",
-     "runs": 1,
-     "balls": 3,
-     "fours": 0,
-     "sixes": 0,
-     "sr": 33.33
-    },
-    {
-     "name": "Sahil Reza",
-     "out": "c and b Khrievitso Kense",
-     "runs": 11,
-     "balls": 34,
-     "fours": 2,
-     "sixes": 0,
-     "sr": 32.35
-    },
-    {
-     "name": "Johan Lalbiakkima",
-     "out": "c Sedezhalie Rupero b Saurav Kumar",
-     "runs": 0,
-     "balls": 1,
-     "fours": 0,
-     "sixes": 0,
-     "sr": 0
-    },
-    {
-     "name": "Chinmay Sutar",
-     "out": "not out",
-     "runs": 214,
-     "balls": 156,
-     "fours": 21,
-     "sixes": 7,
-     "sr": 137.18
-    },
-    {
-     "name": "Vikash Kumar",
-     "out": "b Khrievitso Kense",
-     "runs": 26,
-     "balls": 45,
-     "fours": 0,
-     "sixes": 1,
-     "sr": 57.78
-    },
-    {
-     "name": "Joseph Lalthankhuma",
-     "out": "b Khrievitso Kense",
-     "runs": 0,
-     "balls": 3,
-     "fours": 0,
-     "sixes": 0,
-     "sr": 0
-    },
-    {
-     "name": "Khiangte Vanrotlinga",
-     "out": "lbw b Rongsen Jonathan",
-     "runs": 0,
-     "balls": 1,
-     "fours": 0,
-     "sixes": 0,
-     "sr": 0
-    },
-    {
-     "name": "Jehu Anderson",
-     "out": "c Joshua Ozukum b Saurav Kumar",
-     "runs": 48,
-     "balls": 57,
-     "fours": 2,
-     "sixes": 0,
-     "sr": 84.21
-    },
-    {
-     "name": "Kuldip Yadav",
-     "out": "not out",
-     "runs": 1,
-     "balls": 1,
-     "fours": 0,
-     "sixes": 0,
-     "sr": 100
-    }
-   ],
-   "bowling": [
-    {
-     "name": "Anil Gupta",
-     "overs": 9,
-     "maidens": 0,
-     "runs": 80,
-     "wickets": 0,
-     "econ": 8.9
-    },
-    {
-     "name": "Saurav Kumar",
-     "overs": 7,
-     "maidens": 0,
-     "runs": 42,
-     "wickets": 3,
-     "econ": 6
-    },
-    {
-     "name": "Khrievitso Kense",
-     "overs": 10,
-     "maidens": 0,
-     "runs": 63,
-     "wickets": 3,
-     "econ": 6.3
-    },
-    {
-     "name": "Imliwati Lemtur",
-     "overs": 10,
-     "maidens": 0,
-     "runs": 73,
-     "wickets": 0,
-     "econ": 7.3
-    },
-    {
-     "name": "Joshua Ozukum",
-     "overs": 4,
-     "maidens": 0,
-     "runs": 15,
-     "wickets": 0,
-     "econ": 3.8
-    },
-    {
-     "name": "Rongsen Jonathan",
-     "overs": 10,
-     "maidens": 0,
-     "runs": 43,
-     "wickets": 1,
-     "econ": 4.3
-    }
-   ],
-   "fow": [
-    {
-     "name": "Manender Narender Singh",
-     "over": 1.1,
-     "runs": 1,
-     "n": 1
-    },
-    {
-     "name": "Johan Lalbiakkima",
-     "over": 1.2,
-     "runs": 1,
-     "n": 2
-    },
-    {
-     "name": "Sahil Reza",
-     "over": 9.5,
-     "runs": 38,
-     "n": 3
-    },
-    {
-     "name": "Vikash Kumar",
-     "over": 25.3,
-     "runs": 116,
-     "n": 4
-    },
-    {
-     "name": "Joseph Lalthankhuma",
-     "over": 25.6,
-     "runs": 117,
-     "n": 5
-    },
-    {
-     "name": "Khiangte Vanrotlinga",
-     "over": 26.6,
-     "runs": 120,
-     "n": 6
-    },
-    {
-     "name": "Jehu Anderson",
-     "over": 48.2,
-     "runs": 289,
-     "n": 7
-    }
-   ],
-   "extras": {
-    "byes": 4,
-    "legByes": 1,
-    "noBalls": 1,
-    "penalty": 0,
-    "total": 20,
-    "wides": 14
-   },
-   "batting_team": false,
-   "id": 463
-  },
-  {
-   "team": "Nagaland",
-   "short": "NGL",
-   "runs": 307,
-   "wickets": 6,
-   "overs": 49,
-   "rr": 6.27,
-   "batting": [
-    {
-     "name": "Joshua Ozukum",
-     "out": "b Kuldip Yadav",
-     "runs": 7,
-     "balls": 15,
-     "fours": 1,
-     "sixes": 0,
-     "sr": 46.67
-    },
-    {
-     "name": "Hokaito Zhimomi",
-     "out": "run out (Khiangte Vanrotlinga)",
-     "runs": 111,
-     "balls": 92,
-     "fours": 7,
-     "sixes": 5,
-     "sr": 120.65
-    },
-    {
-     "name": "Zipa Pohena",
-     "out": "c Kuldip Yadav b Johan Lalbiakkima",
-     "runs": 26,
-     "balls": 24,
-     "fours": 4,
-     "sixes": 1,
-     "sr": 108.33
-    },
-    {
-     "name": "Rongsen Jonathan",
-     "out": "batting",
-     "runs": 99,
-     "balls": 114,
-     "fours": 7,
-     "sixes": 1,
-     "sr": 86.84
-    },
-    {
-     "name": "Chetan Bist",
-     "out": "c Khiangte Vanrotlinga b Chinmay Sutar",
-     "runs": 28,
-     "balls": 25,
-     "fours": 3,
-     "sixes": 0,
-     "sr": 112
-    },
-    {
-     "name": "Nchumbemo Humtsoe",
-     "out": "c Jehu Anderson b Chinmay Sutar",
-     "runs": 5,
-     "balls": 9,
-     "fours": 0,
-     "sixes": 0,
-     "sr": 55.56
-    },
-    {
-     "name": "Sedezhalie Rupero",
-     "out": "run out (Khiangte Vanrotlinga)",
-     "runs": 23,
-     "balls": 14,
-     "fours": 2,
-     "sixes": 1,
-     "sr": 164.29
-    },
-    {
-     "name": "Imliwati Lemtur",
-     "out": "batting",
-     "runs": 1,
-     "balls": 2,
-     "fours": 0,
-     "sixes": 0,
-     "sr": 50
-    }
-   ],
-   "bowling": [
-    {
-     "name": "Khiangte Vanrotlinga",
-     "overs": 9,
-     "maidens": 0,
-     "runs": 60,
-     "wickets": 0,
-     "econ": 6.7
-    },
-    {
-     "name": "Kuldip Yadav",
-     "overs": 9,
-     "maidens": 0,
-     "runs": 36,
-     "wickets": 1,
-     "econ": 4
-    },
-    {
-     "name": "Sahil Reza",
-     "overs": 1,
-     "maidens": 0,
-     "runs": 13,
-     "wickets": 0,
-     "econ": 13
-    },
-    {
-     "name": "Omoma",
-     "overs": 10,
-     "maidens": 0,
-     "runs": 76,
-     "wickets": 0,
-     "econ": 7.6
-    },
-    {
-     "name": "Johan Lalbiakkima",
-     "overs": 3,
-     "maidens": 0,
-     "runs": 23,
-     "wickets": 1,
-     "econ": 7.7
-    },
-    {
-     "name": "Chinmay Sutar",
-     "overs": 10,
-     "maidens": 0,
-     "runs": 52,
-     "wickets": 2,
-     "econ": 5.2
-    },
-    {
-     "name": "B Lalnunfela",
-     "overs": 7,
-     "maidens": 0,
-     "runs": 42,
-     "wickets": 0,
-     "econ": 6
-    }
-   ],
-   "fow": [
-    {
-     "name": "Joshua Ozukum",
-     "over": 3.5,
-     "runs": 14,
-     "n": 1
-    },
-    {
-     "name": "Zipa Pohena",
-     "over": 11.1,
-     "runs": 66,
-     "n": 2
-    },
-    {
-     "name": "Hokaito Zhimomi",
-     "over": 31.3,
-     "runs": 192,
-     "n": 3
-    },
-    {
-     "name": "Chetan Bist",
-     "over": 39.6,
-     "runs": 241,
-     "n": 4
-    },
-    {
-     "name": "Nchumbemo Humtsoe",
-     "over": 43.6,
-     "runs": 267,
-     "n": 5
-    },
-    {
-     "name": "Sedezhalie Rupero",
-     "over": 48.4,
-     "runs": 306,
-     "n": 6
-    }
-   ],
-   "extras": {
-    "byes": 2,
-    "legByes": 3,
-    "noBalls": 1,
-    "penalty": 0,
-    "total": 7,
-    "wides": 1
-   },
-   "batting_team": true,
-   "id": 464
-  }
- ],
- "snap": {
-  "striker": null,
-  "nonstriker": null,
-  "bowler": null,
-  "crr": null,
-  "rrr": null,
-  "target": null,
-  "partnership": null
- }
+ "posts": []
 }

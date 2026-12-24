@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-24T17:09:24+05:30",
- "generated_ist": "24 Dec, 05:09 PM IST",
+ "generated": "2026-12-24T17:38:21+05:30",
+ "generated_ist": "24 Dec, 05:38 PM IST",
  "match": {
   "id": "163293",
   "label": "SKM vs ARNP",
@@ -8,8 +8,8 @@
   "series": "Vijay Hazare Trophy Plate 2026",
   "venue": "Emerald High School Ground",
   "city": "Indore",
-  "state": "In Progress",
-  "status": "Arunachal Pradesh need 152 runs in 22 balls",
+  "state": "Complete",
+  "status": "Sikkim won by 151 runs",
   "start": "9:00 AM",
   "day": "2026-12-24",
   "toss": {
@@ -17,7 +17,7 @@
    "tossWinnerName": "Arunachal Pradesh",
    "decision": "Bowling"
   },
-  "result": "",
+  "result": "Sikkim won by 151 runs",
   "team1": "Arunachal Pradesh",
   "team2": "Sikkim",
   "team1s": "ARNP",
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798112639660",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Result - Sikkim won by 151 runs",
+   "bat": "ARNP",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798112639660
+  },
   {
    "k": "t-1798109751700",
    "innings": 2,
@@ -200,18 +211,6 @@
    "ts": 1798109698014
   },
   {
-   "k": "ov-44",
-   "innings": 2,
-   "over": 44.99,
-   "txt": "Over 44 — 0 0 1 1 0 0",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 2,
-   "ts": 1798109148722
-  },
-  {
    "k": "2-44.6",
    "innings": 2,
    "over": 44.6,
@@ -270,410 +269,7 @@
    "bowl": "Satyajeet Bachhav",
    "tags": [],
    "ts": 1798109370297
-  },
-  {
-   "k": "2-43.6",
-   "innings": 2,
-   "over": 43.6,
-   "txt": "Kranthi Kumar to Chandan Kumar Singh, no run",
-   "bat": "Chandan Kumar Singh",
-   "bowl": "Kranthi Kumar",
-   "tags": [],
-   "ts": 1798109148720
   }
  ],
- "posts": [],
- "innings": [
-  {
-   "team": "Sikkim",
-   "short": "SKM",
-   "runs": 358,
-   "wickets": 4,
-   "overs": 50,
-   "rr": 7.16,
-   "batting": [
-    {
-     "name": "Nilesh Lamichaney",
-     "out": "lbw b Chandan Kumar Singh",
-     "runs": 31,
-     "balls": 56,
-     "fours": 4,
-     "sixes": 0,
-     "sr": 55.36
-    },
-    {
-     "name": "Amit Rajera",
-     "out": "lbw b Darge Bagra",
-     "runs": 4,
-     "balls": 4,
-     "fours": 1,
-     "sixes": 0,
-     "sr": 100
-    },
-    {
-     "name": "Ashish Thapa",
-     "out": "c Myendung Singpho b Mibom Mosu",
-     "runs": 19,
-     "balls": 21,
-     "fours": 3,
-     "sixes": 0,
-     "sr": 90.48
-    },
-    {
-     "name": "Parth Palawat",
-     "out": "b Techi Neri",
-     "runs": 48,
-     "balls": 57,
-     "fours": 3,
-     "sixes": 2,
-     "sr": 84.21
-    },
-    {
-     "name": "Gurinder Singh",
-     "out": "not out",
-     "runs": 131,
-     "balls": 93,
-     "fours": 12,
-     "sixes": 5,
-     "sr": 140.86
-    },
-    {
-     "name": "Kranthi Kumar",
-     "out": "not out",
-     "runs": 110,
-     "balls": 72,
-     "fours": 11,
-     "sixes": 4,
-     "sr": 152.78
-    }
-   ],
-   "bowling": [
-    {
-     "name": "Darge Bagra",
-     "overs": 9,
-     "maidens": 0,
-     "runs": 46,
-     "wickets": 1,
-     "econ": 5.1
-    },
-    {
-     "name": "Mibom Mosu",
-     "overs": 10,
-     "maidens": 0,
-     "runs": 94,
-     "wickets": 1,
-     "econ": 9.4
-    },
-    {
-     "name": "Chandan Kumar Singh",
-     "overs": 9,
-     "maidens": 0,
-     "runs": 55,
-     "wickets": 1,
-     "econ": 6.1
-    },
-    {
-     "name": "Salil Malhotra",
-     "overs": 8,
-     "maidens": 0,
-     "runs": 38,
-     "wickets": 0,
-     "econ": 4.8
-    },
-    {
-     "name": "Techi Neri",
-     "overs": 6,
-     "maidens": 0,
-     "runs": 53,
-     "wickets": 1,
-     "econ": 8.8
-    },
-    {
-     "name": "Shuhel Ansari",
-     "overs": 6,
-     "maidens": 0,
-     "runs": 52,
-     "wickets": 0,
-     "econ": 8.7
-    },
-    {
-     "name": "Amarjeet Sharma",
-     "overs": 2,
-     "maidens": 0,
-     "runs": 16,
-     "wickets": 0,
-     "econ": 8
-    }
-   ],
-   "fow": [
-    {
-     "name": "Amit Rajera",
-     "over": 0.5,
-     "runs": 5,
-     "n": 1
-    },
-    {
-     "name": "Ashish Thapa",
-     "over": 7.6,
-     "runs": 39,
-     "n": 2
-    },
-    {
-     "name": "Nilesh Lamichaney",
-     "over": 18.2,
-     "runs": 81,
-     "n": 3
-    },
-    {
-     "name": "Parth Palawat",
-     "over": 26.3,
-     "runs": 122,
-     "n": 4
-    }
-   ],
-   "extras": {
-    "byes": 2,
-    "legByes": 2,
-    "noBalls": 3,
-    "penalty": 0,
-    "total": 15,
-    "wides": 8
-   },
-   "batting_team": false,
-   "id": 466
-  },
-  {
-   "team": "Arunachal Pradesh",
-   "short": "ARNP",
-   "runs": 207,
-   "wickets": 9,
-   "overs": 46.2,
-   "rr": 4.47,
-   "batting": [
-    {
-     "name": "Neelam Obi",
-     "out": "b Satyajeet Bachhav",
-     "runs": 30,
-     "balls": 33,
-     "fours": 3,
-     "sixes": 2,
-     "sr": 90.91
-    },
-    {
-     "name": "Myendung Singpho",
-     "out": "c Gurinder Singh b Palzor Tamang",
-     "runs": 11,
-     "balls": 10,
-     "fours": 2,
-     "sixes": 0,
-     "sr": 110
-    },
-    {
-     "name": "Salil Malhotra",
-     "out": "c Satyajeet Bachhav b Gurinder Singh",
-     "runs": 99,
-     "balls": 92,
-     "fours": 7,
-     "sixes": 2,
-     "sr": 107.61
-    },
-    {
-     "name": "Amarjeet Sharma",
-     "out": "c Ashish Thapa b Kranthi Kumar",
-     "runs": 4,
-     "balls": 9,
-     "fours": 0,
-     "sixes": 0,
-     "sr": 44.44
-    },
-    {
-     "name": "Takam Jacob",
-     "out": "c (sub)Robin Limboo b Palzor Tamang",
-     "runs": 5,
-     "balls": 28,
-     "fours": 0,
-     "sixes": 0,
-     "sr": 17.86
-    },
-    {
-     "name": "Shuhel Ansari",
-     "out": "c Abishek Kumar b Lee Yong Lepcha",
-     "runs": 21,
-     "balls": 32,
-     "fours": 2,
-     "sixes": 0,
-     "sr": 65.62
-    },
-    {
-     "name": "Mibom Mosu",
-     "out": "c Parth Palawat b Lee Yong Lepcha",
-     "runs": 0,
-     "balls": 2,
-     "fours": 0,
-     "sixes": 0,
-     "sr": 0
-    },
-    {
-     "name": "Kamsha Yangfo",
-     "out": "b Satyajeet Bachhav",
-     "runs": 13,
-     "balls": 41,
-     "fours": 0,
-     "sixes": 0,
-     "sr": 31.71
-    },
-    {
-     "name": "Chandan Kumar Singh",
-     "out": "c Ashish Thapa b Abishek Kumar",
-     "runs": 17,
-     "balls": 31,
-     "fours": 2,
-     "sixes": 0,
-     "sr": 54.84
-    },
-    {
-     "name": "Darge Bagra",
-     "out": "batting",
-     "runs": 0,
-     "balls": 0,
-     "fours": 0,
-     "sixes": 0,
-     "sr": 0
-    }
-   ],
-   "bowling": [
-    {
-     "name": "Palzor Tamang",
-     "overs": 6,
-     "maidens": 0,
-     "runs": 45,
-     "wickets": 2,
-     "econ": 7.5
-    },
-    {
-     "name": "Abishek Kumar",
-     "overs": 6,
-     "maidens": 0,
-     "runs": 20,
-     "wickets": 1,
-     "econ": 3.3
-    },
-    {
-     "name": "Satyajeet Bachhav",
-     "overs": 7.2,
-     "maidens": 1,
-     "runs": 29,
-     "wickets": 2,
-     "econ": 4
-    },
-    {
-     "name": "Kranthi Kumar",
-     "overs": 8,
-     "maidens": 0,
-     "runs": 36,
-     "wickets": 1,
-     "econ": 4.5
-    },
-    {
-     "name": "Ankur Malik",
-     "overs": 7,
-     "maidens": 0,
-     "runs": 35,
-     "wickets": 0,
-     "econ": 5
-    },
-    {
-     "name": "Lee Yong Lepcha",
-     "overs": 6,
-     "maidens": 0,
-     "runs": 21,
-     "wickets": 2,
-     "econ": 3.5
-    },
-    {
-     "name": "Gurinder Singh",
-     "overs": 6,
-     "maidens": 1,
-     "runs": 17,
-     "wickets": 1,
-     "econ": 2.8
-    }
-   ],
-   "fow": [
-    {
-     "name": "Myendung Singpho",
-     "over": 4.4,
-     "runs": 31,
-     "n": 1
-    },
-    {
-     "name": "Neelam Obi",
-     "over": 10.4,
-     "runs": 62,
-     "n": 2
-    },
-    {
-     "name": "Amarjeet Sharma",
-     "over": 13.1,
-     "runs": 71,
-     "n": 3
-    },
-    {
-     "name": "Takam Jacob",
-     "over": 21.2,
-     "runs": 101,
-     "n": 4
-    },
-    {
-     "name": "Shuhel Ansari",
-     "over": 31.3,
-     "runs": 161,
-     "n": 5
-    },
-    {
-     "name": "Mibom Mosu",
-     "over": 31.5,
-     "runs": 161,
-     "n": 6
-    },
-    {
-     "name": "Salil Malhotra",
-     "over": 38.3,
-     "runs": 181,
-     "n": 7
-    },
-    {
-     "name": "Chandan Kumar Singh",
-     "over": 45.6,
-     "runs": 207,
-     "n": 8
-    },
-    {
-     "name": "Kamsha Yangfo",
-     "over": 46.2,
-     "runs": 207,
-     "n": 9
-    }
-   ],
-   "extras": {
-    "byes": 0,
-    "legByes": 4,
-    "noBalls": 0,
-    "penalty": 0,
-    "total": 7,
-    "wides": 3
-   },
-   "batting_team": true,
-   "id": 468
-  }
- ],
- "snap": {
-  "striker": null,
-  "nonstriker": null,
-  "bowler": null,
-  "crr": null,
-  "rrr": null,
-  "target": null,
-  "partnership": null
- }
+ "posts": []
 }
