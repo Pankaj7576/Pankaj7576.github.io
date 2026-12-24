@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-24T19:51:10+05:30",
- "generated_ist": "24 Dec, 07:51 PM IST",
+ "generated": "2026-12-24T19:54:09+05:30",
+ "generated_ist": "24 Dec, 07:54 PM IST",
  "match": {
   "id": "179333",
   "label": "JHV vs CSL",
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798122086728",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Mohammed Shambheel to Rohit Kumar, THATS OUT!! Run Out!!",
+   "bat": "Rohit Kumar",
+   "bowl": "Mohammed Shambheel",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798122086728
+  },
   {
    "k": "t-1798121984712",
    "innings": 1,
@@ -389,6 +400,18 @@
    "ts": 1798036787630
   },
   {
+   "k": "ov-9",
+   "innings": 1,
+   "over": 9.99,
+   "txt": "Over 9 — 1 6 N4 1 W WWd W W1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 15,
+   "ts": 1798122088377
+  },
+  {
    "k": "ov-8",
    "innings": 1,
    "over": 8.99,
@@ -399,6 +422,18 @@
    "kind": "over",
    "runs": 12,
    "ts": 1798121589542
+  },
+  {
+   "k": "1-8.6",
+   "innings": 1,
+   "over": 8.6,
+   "txt": "Mohammed Shambheel to Rohit Kumar, out Rohit Kumar Run Out!! 1 run completed Rohit Kumar run out (Mohammed Madani/Sayyid Mohammed Junaid) 1(1)",
+   "bat": "Rohit Kumar",
+   "bowl": "Mohammed Shambheel",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798122088375
   },
   {
    "k": "1-8.5",
@@ -877,38 +912,6 @@
    "bowl": "Mohammed irshad",
    "tags": [],
    "ts": 1798119870954
-  },
-  {
-   "k": "1-2.3",
-   "innings": 1,
-   "over": 2.3,
-   "txt": "Mohammed irshad to Balram Nayk, SIX",
-   "bat": "Balram Nayk",
-   "bowl": "Mohammed irshad",
-   "tags": [
-    "6"
-   ],
-   "ts": 1798119865931
-  },
-  {
-   "k": "1-2.2",
-   "innings": 1,
-   "over": 2.2,
-   "txt": "Mohammed irshad to Sonu Kumar, 1 run",
-   "bat": "Sonu Kumar",
-   "bowl": "Mohammed irshad",
-   "tags": [],
-   "ts": 1798119813855
-  },
-  {
-   "k": "1-2.1",
-   "innings": 1,
-   "over": 2.1,
-   "txt": "Mohammed irshad to Balram Nayk, 1 run",
-   "bat": "Balram Nayk",
-   "bowl": "Mohammed irshad",
-   "tags": [],
-   "ts": 1798119810239
   }
  ],
  "posts": [],
