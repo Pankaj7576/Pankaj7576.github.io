@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-24T13:54:10+05:30",
- "generated_ist": "24 Dec, 01:54 PM IST",
+ "generated": "2026-12-24T13:57:21+05:30",
+ "generated_ist": "24 Dec, 01:57 PM IST",
  "match": {
   "id": "163287",
   "label": "MGLY vs MNP",
@@ -47,6 +47,46 @@
    "kind": "over",
    "runs": 1,
    "ts": 1798099848427
+  },
+  {
+   "k": "2-6.4",
+   "innings": 2,
+   "over": 6.4,
+   "txt": "Chengkam Sangma to Langlonyamba Keishangbam, no run",
+   "bat": "Langlonyamba Keishangbam",
+   "bowl": "Chengkam Sangma",
+   "tags": [],
+   "ts": 1798100759306
+  },
+  {
+   "k": "2-6.3",
+   "innings": 2,
+   "over": 6.3,
+   "txt": "Chengkam Sangma to Langlonyamba Keishangbam, no run",
+   "bat": "Langlonyamba Keishangbam",
+   "bowl": "Chengkam Sangma",
+   "tags": [],
+   "ts": 1798100759043
+  },
+  {
+   "k": "2-6.2",
+   "innings": 2,
+   "over": 6.2,
+   "txt": "Chengkam Sangma to Langlonyamba Keishangbam, no run",
+   "bat": "Langlonyamba Keishangbam",
+   "bowl": "Chengkam Sangma",
+   "tags": [],
+   "ts": 1798100758716
+  },
+  {
+   "k": "2-6.1",
+   "innings": 2,
+   "over": 6.1,
+   "txt": "Chengkam Sangma to Langlonyamba Keishangbam, no run",
+   "bat": "Langlonyamba Keishangbam",
+   "bowl": "Chengkam Sangma",
+   "tags": [],
+   "ts": 1798100758380
   },
   {
    "k": "ov-5",
@@ -453,10 +493,10 @@
   {
    "team": "Manipur",
    "short": "MNP",
-   "runs": 18,
-   "wickets": 2,
-   "overs": 6,
-   "rr": 3,
+   "runs": 26,
+   "wickets": 3,
+   "overs": 9,
+   "rr": 2.89,
    "batting": [
     {
      "name": "Karnajit Yumnam",
@@ -471,10 +511,10 @@
      "name": "Suresh Singh",
      "out": "batting",
      "runs": 13,
-     "balls": 19,
+     "balls": 20,
      "fours": 3,
      "sixes": 0,
-     "sr": 68.42
+     "sr": 65
     },
     {
      "name": "Al Bashid Muhammed",
@@ -487,30 +527,39 @@
     },
     {
      "name": "Langlonyamba Keishangbam",
-     "out": "batting",
+     "out": "c Srinivas Sharath b Chengkam Sangma",
      "runs": 2,
-     "balls": 11,
+     "balls": 16,
      "fours": 0,
      "sixes": 0,
-     "sr": 18.18
+     "sr": 12.5
+    },
+    {
+     "name": "Kangabam Priyojit Singh",
+     "out": "batting",
+     "runs": 8,
+     "balls": 12,
+     "fours": 1,
+     "sixes": 0,
+     "sr": 66.67
     }
    ],
    "bowling": [
     {
      "name": "Chengkam Sangma",
-     "overs": 3,
+     "overs": 5,
      "maidens": 1,
-     "runs": 13,
-     "wickets": 0,
-     "econ": 4.3
+     "runs": 18,
+     "wickets": 1,
+     "econ": 3.6
     },
     {
      "name": "Swarajeet Das",
-     "overs": 3,
+     "overs": 4,
      "maidens": 0,
-     "runs": 4,
+     "runs": 7,
      "wickets": 0,
-     "econ": 1.3
+     "econ": 1.8
     }
    ],
    "fow": [
@@ -525,6 +574,12 @@
      "over": 2.2,
      "runs": 11,
      "n": 2
+    },
+    {
+     "name": "Langlonyamba Keishangbam",
+     "over": 6.5,
+     "runs": 18,
+     "n": 3
     }
    ],
    "extras": {

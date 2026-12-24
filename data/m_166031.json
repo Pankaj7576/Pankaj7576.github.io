@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-24T13:54:06+05:30",
- "generated_ist": "24 Dec, 01:54 PM IST",
+ "generated": "2026-12-24T13:57:11+05:30",
+ "generated_ist": "24 Dec, 01:57 PM IST",
  "match": {
   "id": "166031",
   "label": "TN vs RLYS",
@@ -9,7 +9,7 @@
   "venue": "Sanosara Cricket Ground B",
   "city": "Rajkot",
   "state": "In Progress",
-  "status": "Railways need 253 runs",
+  "status": "Railways need 248 runs",
   "start": "9:00 AM",
   "day": "2026-12-24",
   "toss": {
@@ -48,28 +48,6 @@
    "ts": 1798100269050
   },
   {
-   "k": "t-1798100264367",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Sunny Sandhu to Eshaan Goyal, THATS OUT!! Caught!!",
-   "bat": "Eshaan Goyal",
-   "bowl": "Sunny Sandhu",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798100264367
-  },
-  {
-   "k": "t-1798099556305",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Kush Marathe, right handed bat, comes to the crease",
-   "bat": "Eshaan Goyal",
-   "bowl": "Sunny Sandhu",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798099556305
-  },
-  {
    "k": "ov-7",
    "innings": 2,
    "over": 7.99,
@@ -82,14 +60,24 @@
    "ts": 1798100576356
   },
   {
-   "k": "2-7.2",
+   "k": "2-7.3",
    "innings": 2,
-   "over": 7.2,
-   "txt": "Sonu Yadav to Upendra Yadav, wide",
+   "over": 7.3,
+   "txt": "Sonu Yadav to Upendra Yadav, no run",
    "bat": "Upendra Yadav",
    "bowl": "Sonu Yadav",
    "tags": [],
-   "ts": 1798100587262
+   "ts": 1798100588861
+  },
+  {
+   "k": "2-7.2",
+   "innings": 2,
+   "over": 7.2,
+   "txt": "Sonu Yadav to Upendra Yadav, no run",
+   "bat": "Upendra Yadav",
+   "bowl": "Sonu Yadav",
+   "tags": [],
+   "ts": 1798100588448
   },
   {
    "k": "2-7.1",
@@ -276,38 +264,6 @@
    "bowl": "Sunny Sandhu",
    "tags": [],
    "ts": 1798100271802
-  },
-  {
-   "k": "2-4.3",
-   "innings": 2,
-   "over": 4.3,
-   "txt": "Sunny Sandhu to Eshaan Goyal, out Caught by Narayan Jagadeesan!! Eshaan Goyal c Narayan Jagadeesan b Sunny Sandhu 14(15) [4s-3]",
-   "bat": "Eshaan Goyal",
-   "bowl": "Sunny Sandhu",
-   "tags": [
-    "W"
-   ],
-   "ts": 1798100265133
-  },
-  {
-   "k": "2-4.2",
-   "innings": 2,
-   "over": 4.2,
-   "txt": "Sunny Sandhu to Eshaan Goyal, no run",
-   "bat": "Eshaan Goyal",
-   "bowl": "Sunny Sandhu",
-   "tags": [],
-   "ts": 1798099764289
-  },
-  {
-   "k": "2-4.1",
-   "innings": 2,
-   "over": 4.1,
-   "txt": "Sunny Sandhu to Eshaan Goyal, no run",
-   "bat": "Eshaan Goyal",
-   "bowl": "Sunny Sandhu",
-   "tags": [],
-   "ts": 1798099564539
   }
  ],
  "posts": [],
@@ -497,10 +453,10 @@
   {
    "team": "Railways",
    "short": "RLYS",
-   "runs": 34,
+   "runs": 39,
    "wickets": 2,
-   "overs": 6.5,
-   "rr": 4.98,
+   "overs": 7.3,
+   "rr": 5.2,
    "batting": [
     {
      "name": "Eshaan Goyal",
@@ -524,37 +480,37 @@
      "name": "Kush Marathe",
      "out": "batting",
      "runs": 1,
-     "balls": 8,
+     "balls": 9,
      "fours": 0,
      "sixes": 0,
-     "sr": 12.5
+     "sr": 11.11
     },
     {
      "name": "Upendra Yadav",
      "out": "batting",
-     "runs": 0,
-     "balls": 6,
-     "fours": 0,
+     "runs": 4,
+     "balls": 9,
+     "fours": 1,
      "sixes": 0,
-     "sr": 0
+     "sr": 44.44
     }
    ],
    "bowling": [
     {
      "name": "Sunny Sandhu",
-     "overs": 3.5,
-     "maidens": 1,
+     "overs": 4,
+     "maidens": 2,
      "runs": 14,
      "wickets": 1,
-     "econ": 3.7
+     "econ": 3.5
     },
     {
      "name": "Sonu Yadav",
-     "overs": 3,
+     "overs": 3.3,
      "maidens": 0,
-     "runs": 20,
+     "runs": 25,
      "wickets": 1,
-     "econ": 6.7
+     "econ": 7.1
     }
    ],
    "fow": [
@@ -576,8 +532,8 @@
     "legByes": 0,
     "noBalls": 0,
     "penalty": 0,
-    "total": 3,
-    "wides": 3
+    "total": 4,
+    "wides": 4
    },
    "batting_team": true,
    "id": 246
