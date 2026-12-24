@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-24T15:42:38+05:30",
- "generated_ist": "24 Dec, 03:42 PM IST",
+ "generated": "2026-12-24T16:01:42+05:30",
+ "generated_ist": "24 Dec, 04:01 PM IST",
  "match": {
   "id": "167501",
   "label": "HBH vs MLR",
@@ -9,7 +9,7 @@
   "venue": "Junction Oval",
   "city": "Melbourne",
   "state": "In Progress",
-  "status": "Melbourne Renegades need 148 runs",
+  "status": "Melbourne Renegades need 96 runs in 80 balls - Match reduced to 16 overs due to rain, Target 131",
   "start": "1:45 PM",
   "day": "2026-12-24",
   "toss": {
@@ -37,6 +37,50 @@
  },
  "balls": [
   {
+   "k": "t-1798108008902",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "21:26 Local Time, 10:26 GMT, 15:56 IST: It has stopped raining and the stumps are being placed. The players are waiting to get on with the game... The umpires are having a word with Ben McDormett, the Hurricanes skipper. The revised playing conditions - Target - 131 in 16 overs. 4-over power-play and 1 Surge over. One bowler can bowl 4 overs and rest of them 3 each.",
+   "bat": "MLR",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798108008902
+  },
+  {
+   "k": "t-1798107640164",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "21:20 Local Time, 10:20 GMT, 15:50 IST: Ah no, the rain has returned back and so are the covers...",
+   "bat": "MLR",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798107640164
+  },
+  {
+   "k": "t-1798107395465",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "21:16 Local Time, 10:16 GMT, 15:46 IST: Some good news, the rain has stopped and the covers are being peeled off.",
+   "bat": "MLR",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798107395465
+  },
+  {
+   "k": "t-1798107153173",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "21:13 Local Time, 10:13 GMT, 15:43 IST: It has started to rain and the players rush back to the pavilion. The covers are being brought into protect the square.",
+   "bat": "MLR",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798107153173
+  },
+  {
    "k": "t-1798107056301",
    "innings": 2,
    "over": 0.0,
@@ -59,72 +103,6 @@
    "ts": 1798106772217
   },
   {
-   "k": "t-1798106593960",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Harry Dixon, left handed bat, comes to the crease",
-   "bat": "Harry Dixon",
-   "bowl": "Nikhil Chaudhary",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798106593960
-  },
-  {
-   "k": "t-1798106558084",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Nikhil Chaudhary to Josh Brown, THATS OUT!! Caught&Bowled!!",
-   "bat": "Josh Brown",
-   "bowl": "Nikhil Chaudhary",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798106558084
-  },
-  {
-   "k": "t-1798106542980",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Josh Brown and Fraser-McGurk are at the crease. Josh Brown is on strike. Nikhil Chaudhary will open the attack",
-   "bat": "MLR",
-   "bowl": "",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798106542980
-  },
-  {
-   "k": "t-1798106419647",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "We are all set for the chase and all eyes will be on Jack Fraser after his scintillating knock in the previous match.",
-   "bat": "HBH",
-   "bowl": "",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798106419647
-  },
-  {
-   "k": "t-1798105624089",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "20:47 Local Time, 09:47 GMT, 15:17 IST: The Gades will be thrilled to have restricted the Canes to just 153 on a good looking batting surface. At the halfway stage, the canes looked solid at 84/2 with Shai Hope poised to take them to at least 175, if not more. But Matt Henning struck twice immediately after the drinks break, removing Ben McDermott and Tim David, off consecutive balls and the Canes never recovered. Shai Hope held the innings firm with a 45-ball 74, but he hardly got support from the other end as the Gades took control. Three wickets each for Henning and Rogers as their bowlers lit up the stage. 154 shouldn't be a tough chase, but you never know. We have a firework display on Christmas Eve at the break and we'll be back shortly for the run-chase..",
-   "bat": "HBH",
-   "bowl": "",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798105624089
-  },
-  {
-   "k": "t-1798105399939",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Billy Stanlake, left handed bat, comes to the crease",
-   "bat": "Billy Stanlake",
-   "bowl": "Tom Rogers",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798105399939
-  },
-  {
    "k": "ov-2",
    "innings": 2,
    "over": 2.99,
@@ -135,6 +113,28 @@
    "kind": "over",
    "runs": 20,
    "ts": 1798106997436
+  },
+  {
+   "k": "2-2.4",
+   "innings": 2,
+   "over": 2.4,
+   "txt": "Marcus Bean to Fraser-McGurk, FOUR, to long-off",
+   "bat": "Jake Fraser-McGurk",
+   "bowl": "Marcus Bean",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798108274159
+  },
+  {
+   "k": "2-2.3",
+   "innings": 2,
+   "over": 2.3,
+   "txt": "Marcus Bean to Fraser-McGurk, no run, shotish outside off, Fraser-McGurk swings hard and misses it",
+   "bat": "Jake Fraser-McGurk",
+   "bowl": "Marcus Bean",
+   "tags": [],
+   "ts": 1798108237755
   },
   {
    "k": "2-2.2",
@@ -174,7 +174,7 @@
    "k": "2-1.6",
    "innings": 2,
    "over": 1.6,
-   "txt": "Billy Stanlake to Fraser-McGurk, SIX, to long-off",
+   "txt": "Billy Stanlake to Fraser-McGurk, SIX, fetch that, another full ball, right in the slot, Fraser-McGurk presents full face and lofts it through the line over long-off. That went a long way!",
    "bat": "Jake Fraser-McGurk",
    "bowl": "Billy Stanlake",
    "tags": [
@@ -186,7 +186,7 @@
    "k": "2-1.5",
    "innings": 2,
    "over": 1.5,
-   "txt": "Billy Stanlake to Fraser-McGurk, SIX, to fine leg",
+   "txt": "Billy Stanlake to Fraser-McGurk, SIX, Fraser-McGurk goes down town, poor ball from Stanlake. Half-volley on the leg stump, Fraser-McGurk picks it and flicks it miles up into the air over fine leg. It sailed into the grass banks",
    "bat": "Jake Fraser-McGurk",
    "bowl": "Billy Stanlake",
    "tags": [
@@ -208,7 +208,7 @@
    "k": "2-1.3",
    "innings": 2,
    "over": 1.3,
-   "txt": "Billy Stanlake to Harry Dixon, FOUR, to sweeper cover",
+   "txt": "Billy Stanlake to Harry Dixon, FOUR, crunched! Short and wide outside off, Dixon stands tall and flays it on the up over the fielder to deep extra cover. Beautifully timed!",
    "bat": "Harry Dixon",
    "bowl": "Billy Stanlake",
    "tags": [
@@ -277,102 +277,6 @@
    "bowl": "Nikhil Chaudhary",
    "tags": [],
    "ts": 1798106663738
-  },
-  {
-   "k": "2-0.2",
-   "innings": 2,
-   "over": 0.2,
-   "txt": "Nikhil Chaudhary to Josh Brown, out Caught&Bowled!! Third duck in a row and he walks back smiling, can't believe his luck, It was fired in full on off, Brown just lobs it back to the bowler, who takes a good overhead catch. The Hurricanes are off to a great start. Josh Brown c and b Nikhil Chaudhary 0(2)",
-   "bat": "Josh Brown",
-   "bowl": "Nikhil Chaudhary",
-   "tags": [
-    "W"
-   ],
-   "ts": 1798106560183
-  },
-  {
-   "k": "2-0.1",
-   "innings": 2,
-   "over": 0.1,
-   "txt": "Nikhil Chaudhary to Josh Brown, no run, oh full and drifting in, Brown was bit late to get his bat down and edges it onto the pads",
-   "bat": "Josh Brown",
-   "bowl": "Nikhil Chaudhary",
-   "tags": [],
-   "ts": 1798106546393
-  },
-  {
-   "k": "ov-20",
-   "innings": 1,
-   "over": 20.99,
-   "txt": "Over 20 — W 0 1 1 1 B1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 4,
-   "ts": 1798105575691
-  },
-  {
-   "k": "1-19.6",
-   "innings": 1,
-   "over": 19.6,
-   "txt": "Tom Rogers to Adam Zampa, byes, 1 run, slower ball outside off - Zampa swipes and misses, the ball bounces through to Bairstow and they look for a bye. The keeper has a shy at the stumps with Billy Stanlake labouring around, he misses and the Canes finish with 153",
-   "bat": "Adam Zampa",
-   "bowl": "Thomas Stewart Rogers",
-   "tags": [],
-   "ts": 1798105575689
-  },
-  {
-   "k": "1-19.5",
-   "innings": 1,
-   "over": 19.5,
-   "txt": "Tom Rogers to Billy Stanlake, 1 run, fuller length delivery outside off - driven down to long-off for a single",
-   "bat": "Billy Stanlake",
-   "bowl": "Thomas Stewart Rogers",
-   "tags": [],
-   "ts": 1798105537587
-  },
-  {
-   "k": "1-19.4",
-   "innings": 1,
-   "over": 19.4,
-   "txt": "Tom Rogers to Adam Zampa, 1 run, slower ball on off- Zampa swings without any conviction and the top-edge falls in front of JFM at deep mid-wicket",
-   "bat": "Adam Zampa",
-   "bowl": "Thomas Stewart Rogers",
-   "tags": [],
-   "ts": 1798105505590
-  },
-  {
-   "k": "1-19.3",
-   "innings": 1,
-   "over": 19.3,
-   "txt": "Tom Rogers to Billy Stanlake, 1 run, another slower ball on off, pushed into the gap wide of cover for a single",
-   "bat": "Billy Stanlake",
-   "bowl": "Thomas Stewart Rogers",
-   "tags": [],
-   "ts": 1798105464175
-  },
-  {
-   "k": "1-19.2",
-   "innings": 1,
-   "over": 19.2,
-   "txt": "Tom Rogers to Billy Stanlake, no run, another slower ball outside off - Stanlake has a poke at that and misses",
-   "bat": "Billy Stanlake",
-   "bowl": "Thomas Stewart Rogers",
-   "tags": [],
-   "ts": 1798105429774
-  },
-  {
-   "k": "1-19.1",
-   "innings": 1,
-   "over": 19.1,
-   "txt": "Tom Rogers to Rishad Hossain, out Caught by Bairstow!! Another catch to Bairstow and Rishad's laboured stay comes to an end - slower short ball outside off, was bowled into the pitch and gave Rishad no pace to work with - he went hard on the drive, gets a thick outside edge and the keeper does the rest. Rishad Hossain c Bairstow b Tom Rogers 9(11)",
-   "bat": "Rishad Hossain",
-   "bowl": "Thomas Stewart Rogers",
-   "tags": [
-    "W"
-   ],
-   "ts": 1798105358490
   }
  ],
  "posts": [],
@@ -598,10 +502,10 @@
   {
    "team": "Melbourne Renegades",
    "short": "MLR",
-   "runs": 4,
+   "runs": 35,
    "wickets": 1,
-   "overs": 1,
-   "rr": 4,
+   "overs": 2.4,
+   "rr": 13.12,
    "batting": [
     {
      "name": "Josh Brown",
@@ -615,20 +519,20 @@
     {
      "name": "Jake Fraser-McGurk",
      "out": "batting",
-     "runs": 0,
-     "balls": 0,
-     "fours": 0,
-     "sixes": 0,
-     "sr": 0
+     "runs": 25,
+     "balls": 7,
+     "fours": 1,
+     "sixes": 3,
+     "sr": 357.14
     },
     {
      "name": "Harry Dixon",
      "out": "batting",
-     "runs": 4,
-     "balls": 4,
-     "fours": 1,
+     "runs": 10,
+     "balls": 7,
+     "fours": 2,
      "sixes": 0,
-     "sr": 100
+     "sr": 142.86
     }
    ],
    "bowling": [
@@ -639,6 +543,22 @@
      "runs": 4,
      "wickets": 1,
      "econ": 4
+    },
+    {
+     "name": "Billy Stanlake",
+     "overs": 1,
+     "maidens": 0,
+     "runs": 20,
+     "wickets": 0,
+     "econ": 20
+    },
+    {
+     "name": "Marcus Bean",
+     "overs": 0.4,
+     "maidens": 0,
+     "runs": 11,
+     "wickets": 0,
+     "econ": 16.5
     }
    ],
    "fow": [

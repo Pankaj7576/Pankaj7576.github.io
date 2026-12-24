@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-24T15:42:15+05:30",
- "generated_ist": "24 Dec, 03:42 PM IST",
+ "generated": "2026-12-24T16:01:18+05:30",
+ "generated_ist": "24 Dec, 04:01 PM IST",
  "match": {
   "id": "166033",
   "label": "JHKD vs GUJ",
@@ -9,7 +9,7 @@
   "venue": "M. Chinnaswamy Stadium",
   "city": "Bengaluru",
   "state": "In Progress",
-  "status": "Gujarat need 112 runs",
+  "status": "Gujarat need 90 runs in 90 balls",
   "start": "9:00 AM",
   "day": "2026-12-24",
   "toss": {
@@ -37,6 +37,61 @@
  },
  "balls": [
   {
+   "k": "t-1798107990258",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Ashutosh Sharma, right handed bat, comes to the crease",
+   "bat": "Ashutosh Sharma",
+   "bowl": "Sushant Mishra",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798107990258
+  },
+  {
+   "k": "t-1798107982919",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Sushant Mishra to Ahaan Poddar, THATS OUT!! Caught!!",
+   "bat": "Ahaan Poddar",
+   "bowl": "Sushant Mishra",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798107982919
+  },
+  {
+   "k": "t-1798107605533",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Ahaan Poddar, right handed bat, comes to the crease",
+   "bat": "Ahaan Poddar",
+   "bowl": "Harsh Raj",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798107605533
+  },
+  {
+   "k": "t-1798107598717",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Harsh Raj to Aarya Desai, THATS OUT!! Lbw!!",
+   "bat": "Aarya Desai",
+   "bowl": "Harsh Raj",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798107598717
+  },
+  {
+   "k": "t-1798107584001",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Harsh Raj Harendrakumar [4.0-0-23-0] is back into the attack",
+   "bat": "Aarya Desai",
+   "bowl": "Harsh Raj",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798107584001
+  },
+  {
    "k": "t-1798106896686",
    "innings": 2,
    "over": 0.0,
@@ -59,6 +114,174 @@
    "ts": 1798106738226
   },
   {
+   "k": "ov-35",
+   "innings": 2,
+   "over": 35.99,
+   "txt": "Over 35 — 4 1 W 1 1 4",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 11,
+   "ts": 1798108139301
+  },
+  {
+   "k": "ov-34",
+   "innings": 2,
+   "over": 34.99,
+   "txt": "Over 34 — 0 0 4 W 0 4",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 8,
+   "ts": 1798107614661
+  },
+  {
+   "k": "2-34.6",
+   "innings": 2,
+   "over": 34.6,
+   "txt": "Sushant Mishra to Ashutosh Sharma, FOUR",
+   "bat": "Ashutosh Sharma",
+   "bowl": "Sushant Mishra",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798108139299
+  },
+  {
+   "k": "2-34.5",
+   "innings": 2,
+   "over": 34.5,
+   "txt": "Sushant Mishra to Jaymeet Patel, 1 run",
+   "bat": "Jaymeet Patel",
+   "bowl": "Sushant Mishra",
+   "tags": [],
+   "ts": 1798107999173
+  },
+  {
+   "k": "2-34.4",
+   "innings": 2,
+   "over": 34.4,
+   "txt": "Sushant Mishra to Ashutosh Sharma, 1 run",
+   "bat": "Ashutosh Sharma",
+   "bowl": "Sushant Mishra",
+   "tags": [],
+   "ts": 1798107997486
+  },
+  {
+   "k": "2-34.3",
+   "innings": 2,
+   "over": 34.3,
+   "txt": "Sushant Mishra to Ahaan Poddar, out Caught by (sub)Manishi!! Ahaan Poddar c (sub)Manishi b Sushant Mishra 4(3) [4s-1]",
+   "bat": "Ahaan Poddar",
+   "bowl": "Sushant Mishra",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798107983670
+  },
+  {
+   "k": "2-34.2",
+   "innings": 2,
+   "over": 34.2,
+   "txt": "Sushant Mishra to Jaymeet Patel, 1 run",
+   "bat": "Jaymeet Patel",
+   "bowl": "Sushant Mishra",
+   "tags": [],
+   "ts": 1798107969841
+  },
+  {
+   "k": "2-34.1",
+   "innings": 2,
+   "over": 34.1,
+   "txt": "Sushant Mishra to Jaymeet Patel, FOUR",
+   "bat": "Jaymeet Patel",
+   "bowl": "Sushant Mishra",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798107968514
+  },
+  {
+   "k": "ov-33",
+   "innings": 2,
+   "over": 33.99,
+   "txt": "Over 33 — 1 1 0 0 0 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 3,
+   "ts": 1798107574181
+  },
+  {
+   "k": "2-33.6",
+   "innings": 2,
+   "over": 33.6,
+   "txt": "Harsh Raj to Ahaan Poddar, FOUR",
+   "bat": "Ahaan Poddar",
+   "bowl": "Harsh Raj Harendrakumar",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798107614659
+  },
+  {
+   "k": "2-33.5",
+   "innings": 2,
+   "over": 33.5,
+   "txt": "Harsh Raj to Ahaan Poddar, no run",
+   "bat": "Ahaan Poddar",
+   "bowl": "Harsh Raj Harendrakumar",
+   "tags": [],
+   "ts": 1798107612953
+  },
+  {
+   "k": "2-33.4",
+   "innings": 2,
+   "over": 33.4,
+   "txt": "Harsh Raj to Aarya Desai, out Lbw!! Aarya Desai lbw b Harsh Raj 99(103) [4s-8 6s-4]",
+   "bat": "Aarya Desai",
+   "bowl": "Harsh Raj Harendrakumar",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798107599483
+  },
+  {
+   "k": "2-33.3",
+   "innings": 2,
+   "over": 33.3,
+   "txt": "Harsh Raj to Aarya Desai, FOUR",
+   "bat": "Aarya Desai",
+   "bowl": "Harsh Raj Harendrakumar",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798107593774
+  },
+  {
+   "k": "2-33.2",
+   "innings": 2,
+   "over": 33.2,
+   "txt": "Harsh Raj to Aarya Desai, no run",
+   "bat": "Aarya Desai",
+   "bowl": "Harsh Raj Harendrakumar",
+   "tags": [],
+   "ts": 1798107592265
+  },
+  {
+   "k": "2-33.1",
+   "innings": 2,
+   "over": 33.1,
+   "txt": "Harsh Raj to Aarya Desai, no run",
+   "bat": "Aarya Desai",
+   "bowl": "Harsh Raj Harendrakumar",
+   "tags": [],
+   "ts": 1798107591916
+  },
+  {
    "k": "ov-32",
    "innings": 2,
    "over": 32.99,
@@ -69,6 +292,36 @@
    "kind": "over",
    "runs": 4,
    "ts": 1798106888850
+  },
+  {
+   "k": "2-32.6",
+   "innings": 2,
+   "over": 32.6,
+   "txt": "Sushant Mishra to Aarya Desai, 1 run",
+   "bat": "Aarya Desai",
+   "bowl": "Sushant Mishra",
+   "tags": [],
+   "ts": 1798107574179
+  },
+  {
+   "k": "2-32.5",
+   "innings": 2,
+   "over": 32.5,
+   "txt": "Sushant Mishra to Aarya Desai, no run",
+   "bat": "Aarya Desai",
+   "bowl": "Sushant Mishra",
+   "tags": [],
+   "ts": 1798107571868
+  },
+  {
+   "k": "2-32.4",
+   "innings": 2,
+   "over": 32.4,
+   "txt": "Sushant Mishra to Aarya Desai, no run",
+   "bat": "Aarya Desai",
+   "bowl": "Sushant Mishra",
+   "tags": [],
+   "ts": 1798107571546
   },
   {
    "k": "ov-31",
@@ -671,10 +924,10 @@
   {
    "team": "Gujarat",
    "short": "GUJ",
-   "runs": 199,
-   "wickets": 2,
-   "overs": 32,
-   "rr": 6.22,
+   "runs": 221,
+   "wickets": 4,
+   "overs": 35,
+   "rr": 6.31,
    "batting": [
     {
      "name": "Smit Patel",
@@ -687,12 +940,12 @@
     },
     {
      "name": "Aarya Desai",
-     "out": "batting",
-     "runs": 93,
-     "balls": 94,
-     "fours": 7,
+     "out": "lbw b Harsh Raj",
+     "runs": 99,
+     "balls": 103,
+     "fours": 8,
      "sixes": 4,
-     "sr": 98.94
+     "sr": 96.12
     },
     {
      "name": "Urvil Patel",
@@ -706,21 +959,39 @@
     {
      "name": "Jaymeet Patel",
      "out": "batting",
-     "runs": 28,
-     "balls": 36,
+     "runs": 35,
+     "balls": 40,
+     "fours": 2,
+     "sixes": 0,
+     "sr": 87.5
+    },
+    {
+     "name": "Ahaan Poddar",
+     "out": "c (sub)Manishi b Sushant Mishra",
+     "runs": 4,
+     "balls": 3,
      "fours": 1,
      "sixes": 0,
-     "sr": 77.78
+     "sr": 133.33
+    },
+    {
+     "name": "Ashutosh Sharma",
+     "out": "batting",
+     "runs": 5,
+     "balls": 2,
+     "fours": 1,
+     "sixes": 0,
+     "sr": 250
     }
    ],
    "bowling": [
     {
      "name": "Sushant Mishra",
-     "overs": 4,
+     "overs": 6,
      "maidens": 0,
-     "runs": 15,
-     "wickets": 0,
-     "econ": 3.8
+     "runs": 29,
+     "wickets": 1,
+     "econ": 4.8
     },
     {
      "name": "Shubham Kumar Singh",
@@ -732,11 +1003,11 @@
     },
     {
      "name": "Harsh Raj Harendrakumar",
-     "overs": 4,
+     "overs": 5,
      "maidens": 0,
-     "runs": 23,
-     "wickets": 0,
-     "econ": 5.8
+     "runs": 31,
+     "wickets": 1,
+     "econ": 6.2
     },
     {
      "name": "Anukul Roy",
@@ -775,6 +1046,18 @@
      "over": 20.4,
      "runs": 132,
      "n": 2
+    },
+    {
+     "name": "Aarya Desai",
+     "over": 33.4,
+     "runs": 206,
+     "n": 3
+    },
+    {
+     "name": "Ahaan Poddar",
+     "over": 34.3,
+     "runs": 215,
+     "n": 4
     }
    ],
    "extras": {
