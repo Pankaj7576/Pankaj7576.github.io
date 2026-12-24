@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-24T20:33:04+05:30",
- "generated_ist": "24 Dec, 08:33 PM IST",
+ "generated": "2026-12-24T20:36:08+05:30",
+ "generated_ist": "24 Dec, 08:36 PM IST",
  "match": {
   "id": "151657",
   "label": "IND vs SL",
@@ -36,6 +36,39 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798124691690",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Nuwan Thushara to Axar Patel, THATS OUT!! Bowled!!",
+   "bat": "Axar Patel",
+   "bowl": "Nuwan Thushara",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798124691690
+  },
+  {
+   "k": "t-1798124577254",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Axar Patel, left handed bat, comes to the crease",
+   "bat": "Axar Patel",
+   "bowl": "Nuwan Thushara",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798124577254
+  },
+  {
+   "k": "t-1798124541213",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Nuwan Thushara to Naman Dhir, THATS OUT!! Caught!!",
+   "bat": "Naman Dhir",
+   "bowl": "Nuwan Thushara",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798124541213
+  },
   {
    "k": "t-1798124439496",
    "innings": 1,
@@ -125,6 +158,18 @@
    "ts": 1798123482232
   },
   {
+   "k": "ov-18",
+   "innings": 1,
+   "over": 18.99,
+   "txt": "Over 18 — 0 1 W 1 1 W",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 3,
+   "ts": 1798124692524
+  },
+  {
    "k": "ov-17",
    "innings": 1,
    "over": 17.99,
@@ -135,6 +180,50 @@
    "kind": "over",
    "runs": 13,
    "ts": 1798124387314
+  },
+  {
+   "k": "1-17.6",
+   "innings": 1,
+   "over": 17.6,
+   "txt": "Nuwan Thushara to Axar Patel, out Bowled!! Axar Patel b Nuwan Thushara 1(2)",
+   "bat": "Axar Patel",
+   "bowl": "Nuwan Thushara",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798124692522
+  },
+  {
+   "k": "1-17.5",
+   "innings": 1,
+   "over": 17.5,
+   "txt": "Nuwan Thushara to Ishan Kishan, 1 run, half volley outside off, Ishan Kishan drills it to long-off",
+   "bat": "Ishan Kishan",
+   "bowl": "Nuwan Thushara",
+   "tags": [],
+   "ts": 1798124658190
+  },
+  {
+   "k": "1-17.4",
+   "innings": 1,
+   "over": 17.4,
+   "txt": "Nuwan Thushara to Axar Patel, 1 run, to deep mid-wicket",
+   "bat": "Axar Patel",
+   "bowl": "Nuwan Thushara",
+   "tags": [],
+   "ts": 1798124623672
+  },
+  {
+   "k": "1-17.3",
+   "innings": 1,
+   "over": 17.3,
+   "txt": "Nuwan Thushara to Naman Dhir, out Caught by (sub)Wickramasinghe!! Thought that was going all the way, but Naman Dhir has been caught down the ground, just inside the ropes. Naman Dhir c (sub)Wickramasinghe b Nuwan Thushara 13(6) [6s-2]",
+   "bat": "Naman Dhir",
+   "bowl": "Nuwan Thushara",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798124541907
   },
   {
    "k": "1-17.2",
@@ -528,10 +617,10 @@
   {
    "team": "India",
    "short": "IND",
-   "runs": 160,
-   "wickets": 5,
-   "overs": 16.3,
-   "rr": 9.7,
+   "runs": 170,
+   "wickets": 6,
+   "overs": 17.5,
+   "rr": 9.53,
    "batting": [
     {
      "name": "Vaibhav Sooryavanshi",
@@ -554,11 +643,11 @@
     {
      "name": "Ishan Kishan",
      "out": "batting",
-     "runs": 59,
-     "balls": 40,
-     "fours": 6,
+     "runs": 68,
+     "balls": 46,
+     "fours": 7,
      "sixes": 1,
-     "sr": 147.5
+     "sr": 147.83
     },
     {
      "name": "Shreyas Iyer",
@@ -589,30 +678,39 @@
     },
     {
      "name": "Naman Dhir",
-     "out": "batting",
+     "out": "c (sub)Chamindu Wickramasinghe b Nuwan Thushara",
      "runs": 13,
-     "balls": 5,
+     "balls": 6,
      "fours": 0,
      "sixes": 2,
-     "sr": 260
+     "sr": 216.67
+    },
+    {
+     "name": "Axar Patel",
+     "out": "batting",
+     "runs": 1,
+     "balls": 1,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 100
     }
    ],
    "bowling": [
     {
      "name": "Nuwan Thushara",
-     "overs": 3,
+     "overs": 3.5,
      "maidens": 0,
-     "runs": 28,
-     "wickets": 0,
-     "econ": 9.3
+     "runs": 31,
+     "wickets": 1,
+     "econ": 8.1
     },
     {
      "name": "Dushmantha Chameera",
-     "overs": 3.3,
+     "overs": 4,
      "maidens": 1,
-     "runs": 35,
+     "runs": 42,
      "wickets": 2,
-     "econ": 10
+     "econ": 10.5
     },
     {
      "name": "Tharindu Ratnayake",
@@ -677,6 +775,12 @@
      "over": 15.1,
      "runs": 140,
      "n": 5
+    },
+    {
+     "name": "Naman Dhir",
+     "over": 17.3,
+     "runs": 168,
+     "n": 6
     }
    ],
    "extras": {
