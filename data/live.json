@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-24T17:42:08+05:30",
- "generated_ist": "24 Dec, 05:42 PM IST",
+ "generated": "2026-12-24T17:46:11+05:30",
+ "generated_ist": "24 Dec, 05:46 PM IST",
  "match": {
   "id": "179330",
   "label": "HHNE vs PGF",
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798114208304",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Rohit Kalsi [1.0-0-6-2] is back into the attack",
+   "bat": "Priyottam Das",
+   "bowl": "Rohit Kalsi",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798114208304
+  },
   {
    "k": "t-1798114022909",
    "innings": 1,
@@ -256,6 +267,48 @@
    "kind": "over",
    "runs": 2,
    "ts": 1798114200685
+  },
+  {
+   "k": "1-8.4",
+   "innings": 1,
+   "over": 8.4,
+   "txt": "Rohit Kalsi to Rohit Rai, leg byes, 1 run",
+   "bat": "Rohit Rai",
+   "bowl": "Rohit Kalsi",
+   "tags": [],
+   "ts": 1798114331467
+  },
+  {
+   "k": "1-8.3",
+   "innings": 1,
+   "over": 8.3,
+   "txt": "Rohit Kalsi to Rohit Rai, FOUR",
+   "bat": "Rohit Rai",
+   "bowl": "Rohit Kalsi",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798114323393
+  },
+  {
+   "k": "1-8.2",
+   "innings": 1,
+   "over": 8.2,
+   "txt": "Rohit Kalsi to Rohit Rai, no run",
+   "bat": "Rohit Rai",
+   "bowl": "Rohit Kalsi",
+   "tags": [],
+   "ts": 1798114265971
+  },
+  {
+   "k": "1-8.1",
+   "innings": 1,
+   "over": 8.1,
+   "txt": "Rohit Kalsi to Priyottam Das, 1 run",
+   "bat": "Priyottam Das",
+   "bowl": "Rohit Kalsi",
+   "tags": [],
+   "ts": 1798114242690
   },
   {
    "k": "ov-7",
@@ -541,10 +594,10 @@
   {
    "team": "Hima Hawks North East",
    "short": "HHNE",
-   "runs": 40,
+   "runs": 41,
    "wickets": 7,
-   "overs": 7.4,
-   "rr": 5.22,
+   "overs": 8.2,
+   "rr": 4.92,
    "batting": [
     {
      "name": "Anuj Chhetri",
@@ -595,10 +648,10 @@
      "name": "Rohit Rai",
      "out": "batting",
      "runs": 4,
-     "balls": 5,
+     "balls": 8,
      "fours": 0,
      "sixes": 0,
-     "sr": 80
+     "sr": 50
     },
     {
      "name": "Bishnu Mahato",
@@ -621,11 +674,11 @@
     {
      "name": "Priyottam Das",
      "out": "batting",
-     "runs": 1,
-     "balls": 2,
+     "runs": 2,
+     "balls": 3,
      "fours": 0,
      "sixes": 0,
-     "sr": 50
+     "sr": 66.67
     }
    ],
    "bowling": [
@@ -655,11 +708,11 @@
     },
     {
      "name": "Rohit Kalsi",
-     "overs": 1,
+     "overs": 1.2,
      "maidens": 0,
-     "runs": 6,
+     "runs": 7,
      "wickets": 2,
-     "econ": 6
+     "econ": 5.2
     },
     {
      "name": "Balwinder Singh",
@@ -671,11 +724,11 @@
     },
     {
      "name": "Pardeep lehal kalan Singh",
-     "overs": 0.4,
+     "overs": 1,
      "maidens": 0,
      "runs": 2,
      "wickets": 1,
-     "econ": 3
+     "econ": 2
     }
    ],
    "fow": [
