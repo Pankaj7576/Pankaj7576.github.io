@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-24T16:18:34+05:30",
- "generated_ist": "24 Dec, 04:18 PM IST",
+ "generated": "2026-12-24T16:21:29+05:30",
+ "generated_ist": "24 Dec, 04:21 PM IST",
  "match": {
   "id": "167501",
   "label": "HBH vs MLR",
@@ -9,7 +9,7 @@
   "venue": "Junction Oval",
   "city": "Melbourne",
   "state": "In Progress",
-  "status": "Melbourne Renegades need 67 runs in 62 balls - 2nd Innings reduced to 16 overs due to rain, Target 131",
+  "status": "Melbourne Renegades need 58 runs in 56 balls - 2nd Innings reduced to 16 overs due to rain, Target 131",
   "start": "1:45 PM",
   "day": "2026-12-24",
   "toss": {
@@ -136,6 +136,58 @@
    "ts": 1798107640164
   },
   {
+   "k": "ov-6",
+   "innings": 2,
+   "over": 6.99,
+   "txt": "Over 6 — 1 0 4 1 3 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 10,
+   "ts": 1798109238134
+  },
+  {
+   "k": "2-6.4",
+   "innings": 2,
+   "over": 6.4,
+   "txt": "Adam Zampa to Bairstow, 1 run, tossed up outside off, Bairstow gets forward and drives it to sweeper cover",
+   "bat": "Jonny Bairstow",
+   "bowl": "Adam Zampa",
+   "tags": [],
+   "ts": 1798109462171
+  },
+  {
+   "k": "2-6.3",
+   "innings": 2,
+   "over": 6.3,
+   "txt": "Adam Zampa to Michael Bracewell, 1 run, quicker and shorter, Bracewell goes back and punches it to long-off",
+   "bat": "Michael Bracewell",
+   "bowl": "Adam Zampa",
+   "tags": [],
+   "ts": 1798109413872
+  },
+  {
+   "k": "2-6.2",
+   "innings": 2,
+   "over": 6.2,
+   "txt": "Adam Zampa to Bairstow, 2 wides",
+   "bat": "Jonny Bairstow",
+   "bowl": "Adam Zampa",
+   "tags": [],
+   "ts": 1798109359773
+  },
+  {
+   "k": "2-6.1",
+   "innings": 2,
+   "over": 6.1,
+   "txt": "Adam Zampa to Michael Bracewell, 1 run, in the air, but Zampa can't get to it. Bracewell top edges a pull shot high in the air towards mid-wicket, Zampa runs towards it, but it falls in front of him",
+   "bat": "Michael Bracewell",
+   "bowl": "Adam Zampa",
+   "tags": [],
+   "ts": 1798109306265
+  },
+  {
    "k": "ov-5",
    "innings": 2,
    "over": 5.99,
@@ -146,6 +198,26 @@
    "kind": "over",
    "runs": 8,
    "ts": 1798108974141
+  },
+  {
+   "k": "2-5.6",
+   "innings": 2,
+   "over": 5.6,
+   "txt": "Rishad Hossain to Michael Bracewell, 1 run, turning into the pads, Bracewell works it to mid-wicket",
+   "bat": "Michael Bracewell",
+   "bowl": "Rishad Hossain",
+   "tags": [],
+   "ts": 1798109238132
+  },
+  {
+   "k": "2-5.5",
+   "innings": 2,
+   "over": 5.5,
+   "txt": "Rishad Hossain to Bairstow, 3 runs, tossed up and turning away, Bairstow gets down and plays the lap shot round the corner to fine leg. They run well for the third",
+   "bat": "Jonny Bairstow",
+   "bowl": "Rishad Hossain",
+   "tags": [],
+   "ts": 1798109204507
   },
   {
    "k": "2-5.4",
@@ -609,10 +681,10 @@
   {
    "team": "Melbourne Renegades",
    "short": "MLR",
-   "runs": 58,
+   "runs": 71,
    "wickets": 3,
-   "overs": 5,
-   "rr": 11.6,
+   "overs": 6.1,
+   "rr": 11.51,
    "batting": [
     {
      "name": "Josh Brown",
@@ -644,20 +716,20 @@
     {
      "name": "Jonny Bairstow",
      "out": "batting",
-     "runs": 1,
-     "balls": 1,
+     "runs": 5,
+     "balls": 3,
      "fours": 0,
      "sixes": 0,
-     "sr": 100
+     "sr": 166.67
     },
     {
      "name": "Michael Bracewell",
      "out": "batting",
-     "runs": 0,
-     "balls": 0,
-     "fours": 0,
+     "runs": 7,
+     "balls": 5,
+     "fours": 1,
      "sixes": 0,
-     "sr": 0
+     "sr": 140
     }
    ],
    "bowling": [
@@ -695,11 +767,19 @@
     },
     {
      "name": "Adam Zampa",
+     "overs": 1.1,
+     "maidens": 0,
+     "runs": 11,
+     "wickets": 1,
+     "econ": 9.4
+    },
+    {
+     "name": "Rishad Hossain",
      "overs": 1,
      "maidens": 0,
-     "runs": 8,
-     "wickets": 1,
-     "econ": 8
+     "runs": 10,
+     "wickets": 0,
+     "econ": 10
     }
    ],
    "fow": [
@@ -727,8 +807,8 @@
     "legByes": 0,
     "noBalls": 0,
     "penalty": 0,
-    "total": 0,
-    "wides": 0
+    "total": 2,
+    "wides": 2
    },
    "batting_team": true,
    "id": 195

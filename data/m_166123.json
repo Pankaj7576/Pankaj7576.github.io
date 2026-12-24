@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-24T16:18:27+05:30",
- "generated_ist": "24 Dec, 04:18 PM IST",
+ "generated": "2026-12-24T16:21:24+05:30",
+ "generated_ist": "24 Dec, 04:21 PM IST",
  "match": {
   "id": "166123",
   "label": "UP vs ASM",
@@ -9,7 +9,7 @@
   "venue": "Usha Martin Ground",
   "city": "Ranchi",
   "state": "In Progress",
-  "status": "Assam need 78 runs in 43 balls",
+  "status": "Assam need 70 runs in 38 balls",
   "start": "8:45 AM",
   "day": "2026-12-24",
   "toss": {
@@ -37,6 +37,17 @@
  },
  "balls": [
   {
+   "k": "t-1798109331188",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Kunal Tyagi [6.0-0-56-1] is back into the attack",
+   "bat": "Amlanjyoti Paresh Das",
+   "bowl": "Kunal Tyagi",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798109331188
+  },
+  {
    "k": "t-1798109003392",
    "innings": 2,
    "over": 0.0,
@@ -46,6 +57,60 @@
    "tags": [],
    "kind": "text",
    "ts": 1798109003392
+  },
+  {
+   "k": "ov-43",
+   "innings": 2,
+   "over": 43.99,
+   "txt": "Over 43 — 0 1 1 0 1 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 3,
+   "ts": 1798109326362
+  },
+  {
+   "k": "2-43.4",
+   "innings": 2,
+   "over": 43.4,
+   "txt": "Kunal Tyagi to Amlanjyoti Paresh Das, 1 run",
+   "bat": "Amlanjyoti Paresh Das",
+   "bowl": "Kunal Tyagi",
+   "tags": [],
+   "ts": 1798109339499
+  },
+  {
+   "k": "2-43.3",
+   "innings": 2,
+   "over": 43.3,
+   "txt": "Kunal Tyagi to Akash Sengupta, 1 run",
+   "bat": "Akash Sengupta",
+   "bowl": "Kunal Tyagi",
+   "tags": [],
+   "ts": 1798109336245
+  },
+  {
+   "k": "2-43.2",
+   "innings": 2,
+   "over": 43.2,
+   "txt": "Kunal Tyagi to Akash Sengupta, FOUR",
+   "bat": "Akash Sengupta",
+   "bowl": "Kunal Tyagi",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798109334865
+  },
+  {
+   "k": "2-43.1",
+   "innings": 2,
+   "over": 43.1,
+   "txt": "Kunal Tyagi to Amlanjyoti Paresh Das, 1 run",
+   "bat": "Amlanjyoti Paresh Das",
+   "bowl": "Kunal Tyagi",
+   "tags": [],
+   "ts": 1798109333307
   },
   {
    "k": "ov-42",
@@ -58,6 +123,16 @@
    "kind": "over",
    "runs": 10,
    "ts": 1798108994137
+  },
+  {
+   "k": "2-42.6",
+   "innings": 2,
+   "over": 42.6,
+   "txt": "Zeeshan Ansari to Akash Sengupta, no run",
+   "bat": "Akash Sengupta",
+   "bowl": "Zeeshan Ansari",
+   "tags": [],
+   "ts": 1798109326360
   },
   {
    "k": "2-42.5",
@@ -514,10 +589,10 @@
   {
    "team": "Assam",
    "short": "ASM",
-   "runs": 249,
+   "runs": 257,
    "wickets": 8,
-   "overs": 42.5,
-   "rr": 5.81,
+   "overs": 43.4,
+   "rr": 5.89,
    "batting": [
     {
      "name": "Nibir Deka",
@@ -585,11 +660,11 @@
     {
      "name": "Akash Sengupta",
      "out": "batting",
-     "runs": 38,
-     "balls": 38,
-     "fours": 3,
+     "runs": 43,
+     "balls": 41,
+     "fours": 4,
      "sixes": 2,
-     "sr": 100
+     "sr": 104.88
     },
     {
      "name": "Ayushman Malakar",
@@ -603,11 +678,11 @@
     {
      "name": "Amlanjyoti Paresh Das",
      "out": "batting",
-     "runs": 6,
-     "balls": 13,
+     "runs": 8,
+     "balls": 15,
      "fours": 0,
      "sixes": 0,
-     "sr": 46.15
+     "sr": 53.33
     }
    ],
    "bowling": [
@@ -621,11 +696,11 @@
     },
     {
      "name": "Kunal Tyagi",
-     "overs": 6,
+     "overs": 6.4,
      "maidens": 0,
-     "runs": 56,
+     "runs": 64,
      "wickets": 1,
-     "econ": 9.3
+     "econ": 9.6
     },
     {
      "name": "Kuldeep Yadav",
@@ -645,11 +720,11 @@
     },
     {
      "name": "Zeeshan Ansari",
-     "overs": 9.5,
+     "overs": 10,
      "maidens": 0,
      "runs": 64,
      "wickets": 1,
-     "econ": 6.5
+     "econ": 6.4
     }
    ],
    "fow": [
@@ -707,8 +782,8 @@
     "legByes": 0,
     "noBalls": 0,
     "penalty": 0,
-    "total": 6,
-    "wides": 6
+    "total": 7,
+    "wides": 7
    },
    "batting_team": true,
    "id": 162

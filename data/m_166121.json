@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-24T16:18:26+05:30",
- "generated_ist": "24 Dec, 04:18 PM IST",
+ "generated": "2026-12-24T16:21:22+05:30",
+ "generated_ist": "24 Dec, 04:21 PM IST",
  "match": {
   "id": "166121",
   "label": "BEN vs KER",
@@ -8,8 +8,8 @@
   "series": "Vijay Hazare Trophy Elite 2026-27",
   "venue": "JSCA Oval Ground",
   "city": "Ranchi",
-  "state": "In Progress",
-  "status": "Kerala need 149 runs in 92 balls",
+  "state": "Complete",
+  "status": "Bengal won by 148 runs",
   "start": "8:45 AM",
   "day": "2026-12-24",
   "toss": {
@@ -17,7 +17,7 @@
    "tossWinnerName": "Kerala",
    "decision": "Bowling"
   },
-  "result": "",
+  "result": "Bengal won by 148 runs",
   "team1": "Bengal",
   "team2": "Kerala",
   "team1s": "BEN",
@@ -36,6 +36,39 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798109264112",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "16:17 Local Time, 10:47 GMT, 16:17 IST: Result - Bengal won by 148 runs",
+   "bat": "KER",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798109264112
+  },
+  {
+   "k": "t-1798109260272",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Soummyadip Mandal to Krishna Devan, THATS OUT!! Caught!!",
+   "bat": "Krishna Devan",
+   "bowl": "Soummyadip Mandal",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798109260272
+  },
+  {
+   "k": "t-1798109255225",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Soummyadip Mandal [7.0-0-72-0] is back into the attack",
+   "bat": "Krishna Devan",
+   "bowl": "Soummyadip Mandal",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798109255225
+  },
   {
    "k": "t-1798108677238",
    "innings": 2,
@@ -91,6 +124,18 @@
    "kind": "over",
    "runs": 11,
    "ts": 1798109183421
+  },
+  {
+   "k": "2-35.1",
+   "innings": 2,
+   "over": 35.1,
+   "txt": "Soummyadip Mandal to Krishna Devan, out Caught by Habib Gandhi!! Krishna Devan c Habib Gandhi b Soummyadip Mandal 68(35) [4s-1 6s-8]",
+   "bat": "Krishna Devan",
+   "bowl": "Soummyadip Mandal",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798109261416
   },
   {
    "k": "ov-34",
@@ -576,10 +621,10 @@
   {
    "team": "Kerala",
    "short": "KER",
-   "runs": 265,
-   "wickets": 9,
-   "overs": 34,
-   "rr": 7.79,
+   "runs": 276,
+   "wickets": 10,
+   "overs": 35.1,
+   "rr": 7.85,
    "batting": [
     {
      "name": "Mohammed Azharuddeen",
@@ -646,12 +691,12 @@
     },
     {
      "name": "Krishna Devan",
-     "out": "batting",
-     "runs": 57,
-     "balls": 30,
-     "fours": 0,
-     "sixes": 7,
-     "sr": 190
+     "out": "c Shakir H Gandhi b Soummyadip Mandal",
+     "runs": 68,
+     "balls": 35,
+     "fours": 1,
+     "sixes": 8,
+     "sr": 194.29
     },
     {
      "name": "Nikhil Muraleedharan",
@@ -673,9 +718,9 @@
     },
     {
      "name": "Eden Apple Tom",
-     "out": "batting",
+     "out": "not out",
      "runs": 0,
-     "balls": 5,
+     "balls": 7,
      "fours": 0,
      "sixes": 0,
      "sr": 0
@@ -684,19 +729,19 @@
    "bowling": [
     {
      "name": "Mukesh Kumar",
-     "overs": 7,
+     "overs": 8,
      "maidens": 0,
-     "runs": 52,
+     "runs": 63,
      "wickets": 0,
-     "econ": 7.4
+     "econ": 7.9
     },
     {
      "name": "Soummyadip Mandal",
-     "overs": 7,
+     "overs": 7.1,
      "maidens": 0,
      "runs": 72,
-     "wickets": 0,
-     "econ": 10.3
+     "wickets": 1,
+     "econ": 10
     },
     {
      "name": "Sayed Irfan Aftab",
@@ -785,6 +830,12 @@
      "over": 33.1,
      "runs": 265,
      "n": 9
+    },
+    {
+     "name": "Krishna Devan",
+     "over": 35.1,
+     "runs": 276,
+     "n": 10
     }
    ],
    "extras": {

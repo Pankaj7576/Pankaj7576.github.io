@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-24T16:18:18+05:30",
- "generated_ist": "24 Dec, 04:18 PM IST",
+ "generated": "2026-12-24T16:21:17+05:30",
+ "generated_ist": "24 Dec, 04:21 PM IST",
  "match": {
   "id": "166091",
   "label": "GOA vs MAH",
@@ -9,7 +9,7 @@
   "venue": "ADSA Railways Cricket Ground",
   "city": "Ahmedabad",
   "state": "In Progress",
-  "status": "Maharashtra need 37 runs in 33 balls",
+  "status": "Maharashtra need 36 runs in 32 balls",
   "start": "9:00 AM",
   "day": "2026-12-24",
   "toss": {
@@ -102,6 +102,16 @@
    "kind": "over",
    "runs": 6,
    "ts": 1798109013094
+  },
+  {
+   "k": "2-44.4",
+   "innings": 2,
+   "over": 44.4,
+   "txt": "Darshan Misal to Niraj Joshi, 1 run",
+   "bat": "Niraj Joshi",
+   "bowl": "Darshan Misal",
+   "tags": [],
+   "ts": 1798109246350
   },
   {
    "k": "2-44.3",
@@ -646,10 +656,10 @@
   {
    "team": "Maharashtra",
    "short": "MAH",
-   "runs": 211,
-   "wickets": 4,
-   "overs": 43,
-   "rr": 4.91,
+   "runs": 230,
+   "wickets": 5,
+   "overs": 44.4,
+   "rr": 5.15,
    "batting": [
     {
      "name": "Prithvi Shaw",
@@ -680,12 +690,12 @@
     },
     {
      "name": "Ankit Bawne",
-     "out": "batting",
-     "runs": 60,
-     "balls": 56,
+     "out": "c Snehal Kauthankar b Darshan Misal",
+     "runs": 63,
+     "balls": 60,
      "fours": 4,
      "sixes": 1,
-     "sr": 107.14
+     "sr": 105
     },
     {
      "name": "Arshin Kulkarni",
@@ -699,11 +709,20 @@
     {
      "name": "Rushikesh Sonawane",
      "out": "batting",
-     "runs": 2,
-     "balls": 3,
+     "runs": 5,
+     "balls": 6,
      "fours": 0,
      "sixes": 0,
-     "sr": 66.67
+     "sr": 83.33
+    },
+    {
+     "name": "Niraj Joshi",
+     "out": "batting",
+     "runs": 13,
+     "balls": 3,
+     "fours": 0,
+     "sixes": 2,
+     "sr": 433.33
     }
    ],
    "bowling": [
@@ -725,9 +744,9 @@
     },
     {
      "name": "Amulya Pandrekar",
-     "overs": 8,
+     "overs": 9,
      "maidens": 0,
-     "runs": 49,
+     "runs": 55,
      "wickets": 1,
      "econ": 6.1
     },
@@ -757,11 +776,11 @@
     },
     {
      "name": "Darshan Misal",
-     "overs": 3,
+     "overs": 3.4,
      "maidens": 0,
-     "runs": 16,
-     "wickets": 0,
-     "econ": 5.3
+     "runs": 29,
+     "wickets": 1,
+     "econ": 7.9
     }
    ],
    "fow": [
@@ -788,6 +807,12 @@
      "over": 41.6,
      "runs": 207,
      "n": 4
+    },
+    {
+     "name": "Ankit Bawne",
+     "over": 44.1,
+     "runs": 217,
+     "n": 5
     }
    ],
    "extras": {

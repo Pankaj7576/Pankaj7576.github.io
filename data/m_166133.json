@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-24T16:18:28+05:30",
- "generated_ist": "24 Dec, 04:18 PM IST",
+ "generated": "2026-12-24T16:21:24+05:30",
+ "generated_ist": "24 Dec, 04:21 PM IST",
  "match": {
   "id": "166133",
   "label": "KAR vs PDC",
@@ -36,6 +36,28 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798109383581",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Karan Kannan, right handed bat, comes to the crease",
+   "bat": "Karan Kannan",
+   "bowl": "Nikin Jose",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798109383581
+  },
+  {
+   "k": "t-1798109378770",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Nikin Jose to Nitin Pranaav, THATS OUT!! Bowled!!",
+   "bat": "Nitin Pranaav",
+   "bowl": "Nikin Jose",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798109378770
+  },
   {
    "k": "t-1798109206789",
    "innings": 2,
@@ -81,6 +103,18 @@
    "ts": 1798108760589
   },
   {
+   "k": "ov-46",
+   "innings": 2,
+   "over": 46.99,
+   "txt": "Over 46 — 1 0 Wd 1 W 1 6",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 10,
+   "ts": 1798109387112
+  },
+  {
    "k": "ov-45",
    "innings": 2,
    "over": 45.99,
@@ -91,6 +125,40 @@
    "kind": "over",
    "runs": 8,
    "ts": 1798109219566
+  },
+  {
+   "k": "2-45.6",
+   "innings": 2,
+   "over": 45.6,
+   "txt": "Nikin Jose to Ankit Sharma, SIX",
+   "bat": "Ankit Sharma",
+   "bowl": "Nikin Jose",
+   "tags": [
+    "6"
+   ],
+   "ts": 1798109387110
+  },
+  {
+   "k": "2-45.5",
+   "innings": 2,
+   "over": 45.5,
+   "txt": "Nikin Jose to Karan Kannan, 1 run",
+   "bat": "Karan Kannan",
+   "bowl": "Nikin Jose",
+   "tags": [],
+   "ts": 1798109385750
+  },
+  {
+   "k": "2-45.4",
+   "innings": 2,
+   "over": 45.4,
+   "txt": "Nikin Jose to Nitin Pranaav, out Bowled!! Nitin Pranaav b Nikin Jose 7(6) [4s-1]",
+   "bat": "Nitin Pranaav",
+   "bowl": "Nikin Jose",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798109379606
   },
   {
    "k": "2-45.3",
@@ -559,10 +627,10 @@
   {
    "team": "Puducherry",
    "short": "PDC",
-   "runs": 219,
-   "wickets": 4,
-   "overs": 38,
-   "rr": 5.76,
+   "runs": 274,
+   "wickets": 6,
+   "overs": 45.3,
+   "rr": 6.02,
    "batting": [
     {
      "name": "Paras Santosh Ratnaparkhe",
@@ -584,12 +652,12 @@
     },
     {
      "name": "Prasad Pawar",
-     "out": "batting",
-     "runs": 63,
-     "balls": 62,
+     "out": "c Shreesha Achar b Nikin Jose",
+     "runs": 68,
+     "balls": 69,
      "fours": 8,
      "sixes": 0,
-     "sr": 101.61
+     "sr": 98.55
     },
     {
      "name": "Aman Khan",
@@ -612,21 +680,39 @@
     {
      "name": "Ankit Sharma",
      "out": "batting",
-     "runs": 29,
-     "balls": 21,
-     "fours": 4,
-     "sixes": 1,
-     "sr": 138.1
+     "runs": 53,
+     "balls": 45,
+     "fours": 5,
+     "sixes": 2,
+     "sr": 117.78
+    },
+    {
+     "name": "Sagar Trivedi",
+     "out": "c Anvay Dravid b Nikin Jose",
+     "runs": 15,
+     "balls": 9,
+     "fours": 0,
+     "sixes": 2,
+     "sr": 166.67
+    },
+    {
+     "name": "Nitin Pranaav",
+     "out": "batting",
+     "runs": 7,
+     "balls": 5,
+     "fours": 1,
+     "sixes": 0,
+     "sr": 140
     }
    ],
    "bowling": [
     {
      "name": "Prasidh Krishna",
-     "overs": 7,
+     "overs": 8,
      "maidens": 0,
-     "runs": 37,
+     "runs": 45,
      "wickets": 1,
-     "econ": 5.3
+     "econ": 5.6
     },
     {
      "name": "Vidwath Kaverappa",
@@ -638,11 +724,11 @@
     },
     {
      "name": "Shreesha Achar",
-     "overs": 7,
+     "overs": 10,
      "maidens": 0,
-     "runs": 29,
+     "runs": 59,
      "wickets": 1,
-     "econ": 4.1
+     "econ": 5.9
     },
     {
      "name": "Shreyas Gopal",
@@ -659,6 +745,14 @@
      "runs": 57,
      "wickets": 1,
      "econ": 7.1
+    },
+    {
+     "name": "Nikin Jose",
+     "overs": 3.3,
+     "maidens": 0,
+     "runs": 17,
+     "wickets": 2,
+     "econ": 4.9
     }
    ],
    "fow": [
@@ -685,6 +779,18 @@
      "over": 32.3,
      "runs": 177,
      "n": 4
+    },
+    {
+     "name": "Prasad Pawar",
+     "over": 41.4,
+     "runs": 236,
+     "n": 5
+    },
+    {
+     "name": "Sagar Trivedi",
+     "over": 43.6,
+     "runs": 263,
+     "n": 6
     }
    ],
    "extras": {
@@ -692,8 +798,8 @@
     "legByes": 2,
     "noBalls": 0,
     "penalty": 0,
-    "total": 9,
-    "wides": 5
+    "total": 13,
+    "wides": 9
    },
    "batting_team": true,
    "id": 465

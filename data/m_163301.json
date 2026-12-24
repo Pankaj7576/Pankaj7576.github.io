@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-24T16:18:23+05:30",
- "generated_ist": "24 Dec, 04:18 PM IST",
+ "generated": "2026-12-24T16:21:20+05:30",
+ "generated_ist": "24 Dec, 04:21 PM IST",
  "match": {
   "id": "163301",
   "label": "MIZ vs NGL",
@@ -9,7 +9,7 @@
   "venue": "Neena Vinod Agarwal Sports Academy",
   "city": "Indore",
   "state": "In Progress",
-  "status": "Nagaland need 60 runs in 42 balls",
+  "status": "Nagaland need 55 runs in 36 balls",
   "start": "9:00 AM",
   "day": "2026-12-24",
   "toss": {
@@ -37,6 +37,28 @@
  },
  "balls": [
   {
+   "k": "t-1798109413035",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Sedezhalie Rupero, right handed bat, comes to the crease",
+   "bat": "Rongsen Jonathan",
+   "bowl": "B Lalnunfela",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798109413035
+  },
+  {
+   "k": "t-1798109399758",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Chinmay Sutar to Nchumbemo Humtsoe, THATS OUT!! Caught!!",
+   "bat": "Nchumbemo Humtsoe",
+   "bowl": "Chinmay Sutar",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798109399758
+  },
+  {
    "k": "t-1798108860932",
    "innings": 2,
    "over": 0.0,
@@ -59,6 +81,18 @@
    "ts": 1798108718735
   },
   {
+   "k": "ov-44",
+   "innings": 2,
+   "over": 44.99,
+   "txt": "Over 44 — 0 2 1 1 1 W",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 5,
+   "ts": 1798109400467
+  },
+  {
    "k": "ov-43",
    "innings": 2,
    "over": 43.99,
@@ -69,6 +103,68 @@
    "kind": "over",
    "runs": 8,
    "ts": 1798108872242
+  },
+  {
+   "k": "2-43.6",
+   "innings": 2,
+   "over": 43.6,
+   "txt": "Chinmay Sutar to Nchumbemo Humtsoe, out Caught by Jehu Anderson!! Nchumbemo Humtsoe c Jehu Anderson b Chinmay Sutar 5(9)",
+   "bat": "Nchumbemo Humtsoe",
+   "bowl": "Chinmay Sutar",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798109400465
+  },
+  {
+   "k": "2-43.5",
+   "innings": 2,
+   "over": 43.5,
+   "txt": "Chinmay Sutar to Rongsen Jonathan, 1 run",
+   "bat": "Rongsen Jonathan",
+   "bowl": "Chinmay Sutar",
+   "tags": [],
+   "ts": 1798109390942
+  },
+  {
+   "k": "2-43.4",
+   "innings": 2,
+   "over": 43.4,
+   "txt": "Chinmay Sutar to Nchumbemo Humtsoe, 1 run",
+   "bat": "Nchumbemo Humtsoe",
+   "bowl": "Chinmay Sutar",
+   "tags": [],
+   "ts": 1798109389893
+  },
+  {
+   "k": "2-43.3",
+   "innings": 2,
+   "over": 43.3,
+   "txt": "Chinmay Sutar to Rongsen Jonathan, 1 run",
+   "bat": "Rongsen Jonathan",
+   "bowl": "Chinmay Sutar",
+   "tags": [],
+   "ts": 1798109388819
+  },
+  {
+   "k": "2-43.2",
+   "innings": 2,
+   "over": 43.2,
+   "txt": "Chinmay Sutar to Rongsen Jonathan, 2 runs",
+   "bat": "Rongsen Jonathan",
+   "bowl": "Chinmay Sutar",
+   "tags": [],
+   "ts": 1798109386362
+  },
+  {
+   "k": "2-43.1",
+   "innings": 2,
+   "over": 43.1,
+   "txt": "Chinmay Sutar to Rongsen Jonathan, no run",
+   "bat": "Rongsen Jonathan",
+   "bowl": "Chinmay Sutar",
+   "tags": [],
+   "ts": 1798109384985
   },
   {
    "k": "ov-42",
@@ -477,10 +573,10 @@
   {
    "team": "Nagaland",
    "short": "NGL",
-   "runs": 262,
-   "wickets": 4,
-   "overs": 43,
-   "rr": 6.09,
+   "runs": 267,
+   "wickets": 5,
+   "overs": 44,
+   "rr": 6.07,
    "batting": [
     {
      "name": "Joshua Ozukum",
@@ -512,11 +608,11 @@
     {
      "name": "Rongsen Jonathan",
      "out": "batting",
-     "runs": 82,
-     "balls": 95,
+     "runs": 86,
+     "balls": 99,
      "fours": 7,
      "sixes": 0,
-     "sr": 86.32
+     "sr": 86.87
     },
     {
      "name": "Chetan Bist",
@@ -529,12 +625,12 @@
     },
     {
      "name": "Nchumbemo Humtsoe",
-     "out": "batting",
-     "runs": 4,
-     "balls": 7,
+     "out": "c Jehu Anderson b Chinmay Sutar",
+     "runs": 5,
+     "balls": 9,
      "fours": 0,
      "sixes": 0,
-     "sr": 57.14
+     "sr": 55.56
     }
    ],
    "bowling": [
@@ -580,11 +676,11 @@
     },
     {
      "name": "Chinmay Sutar",
-     "overs": 7,
+     "overs": 8,
      "maidens": 0,
-     "runs": 23,
-     "wickets": 1,
-     "econ": 3.3
+     "runs": 28,
+     "wickets": 2,
+     "econ": 3.5
     },
     {
      "name": "B Lalnunfela",
@@ -619,6 +715,12 @@
      "over": 39.6,
      "runs": 241,
      "n": 4
+    },
+    {
+     "name": "Nchumbemo Humtsoe",
+     "over": 43.6,
+     "runs": 267,
+     "n": 5
     }
    ],
    "extras": {

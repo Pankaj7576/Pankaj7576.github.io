@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-24T16:18:31+05:30",
- "generated_ist": "24 Dec, 04:18 PM IST",
+ "generated": "2026-12-24T16:21:27+05:30",
+ "generated_ist": "24 Dec, 04:21 PM IST",
  "match": {
   "id": "179323",
   "label": "JHV vs MSS",
@@ -9,7 +9,7 @@
   "venue": "Acharya Stadium",
   "city": "Bengaluru",
   "state": "In Progress",
-  "status": "Maharashtra Super Strikers need 48 runs in 41 balls",
+  "status": "Maharashtra Super Strikers need 42 runs in 36 balls",
   "start": "3:00 PM",
   "day": "2026-12-24",
   "toss": {
@@ -114,6 +114,18 @@
    "ts": 1798107361211
   },
   {
+   "k": "ov-3",
+   "innings": 2,
+   "over": 3.99,
+   "txt": "Over 3 — W 0 0 1 4 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 6,
+   "ts": 1798109352853
+  },
+  {
    "k": "ov-2",
    "innings": 2,
    "over": 2.99,
@@ -124,6 +136,48 @@
    "kind": "over",
    "runs": 20,
    "ts": 1798108947063
+  },
+  {
+   "k": "2-2.6",
+   "innings": 2,
+   "over": 2.6,
+   "txt": "Rahul Nath Sahi to Rohit Kharat, 1 run",
+   "bat": "Rohit Kharat",
+   "bowl": "Rahul Nath Sahi",
+   "tags": [],
+   "ts": 1798109352851
+  },
+  {
+   "k": "2-2.5",
+   "innings": 2,
+   "over": 2.5,
+   "txt": "Rahul Nath Sahi to Rohit Kharat, FOUR",
+   "bat": "Rohit Kharat",
+   "bowl": "Rahul Nath Sahi",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798109320513
+  },
+  {
+   "k": "2-2.4",
+   "innings": 2,
+   "over": 2.4,
+   "txt": "Rahul Nath Sahi to Vishal Dharak, 1 run",
+   "bat": "Vishal Dharak",
+   "bowl": "Rahul Nath Sahi",
+   "tags": [],
+   "ts": 1798109246802
+  },
+  {
+   "k": "2-2.3",
+   "innings": 2,
+   "over": 2.3,
+   "txt": "Rahul Nath Sahi to Vishal Dharak, no run",
+   "bat": "Vishal Dharak",
+   "bowl": "Rahul Nath Sahi",
+   "tags": [],
+   "ts": 1798109237488
   },
   {
    "k": "2-2.2",
@@ -500,10 +554,10 @@
   {
    "team": "Maharashtra Super Strikers",
    "short": "MSS",
-   "runs": 40,
+   "runs": 46,
    "wickets": 1,
-   "overs": 2.1,
-   "rr": 18.46,
+   "overs": 3,
+   "rr": 15.33,
    "batting": [
     {
      "name": "Rahul Lohar",
@@ -517,20 +571,20 @@
     {
      "name": "Rohit Kharat",
      "out": "batting",
-     "runs": 31,
-     "balls": 9,
-     "fours": 1,
+     "runs": 36,
+     "balls": 11,
+     "fours": 2,
      "sixes": 4,
-     "sr": 344.44
+     "sr": 327.27
     },
     {
      "name": "Vishal Dharak",
      "out": "batting",
-     "runs": 0,
-     "balls": 0,
+     "runs": 1,
+     "balls": 3,
      "fours": 0,
      "sixes": 0,
-     "sr": 0
+     "sr": 33.33
     }
    ],
    "bowling": [
@@ -552,11 +606,11 @@
     },
     {
      "name": "Rahul Nath Sahi",
-     "overs": 0.1,
+     "overs": 1,
      "maidens": 0,
-     "runs": 0,
+     "runs": 6,
      "wickets": 1,
-     "econ": 0
+     "econ": 6
     }
    ],
    "fow": [
