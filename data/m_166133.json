@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-24T15:31:48+05:30",
- "generated_ist": "24 Dec, 03:31 PM IST",
+ "generated": "2026-12-24T15:33:21+05:30",
+ "generated_ist": "24 Dec, 03:33 PM IST",
  "match": {
   "id": "166133",
   "label": "KAR vs PDC",
@@ -9,7 +9,7 @@
   "venue": "Taurian World School Ground",
   "city": "Ranchi",
   "state": "In Progress",
-  "status": "Puducherry need 189 runs",
+  "status": "Puducherry need 188 runs in 93 balls",
   "start": "8:45 AM",
   "day": "2026-12-24",
   "toss": {
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798106262552",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Vidwath Kaverappa [5.0-0-24-0] is back into the attack",
+   "bat": "Ankit Sharma",
+   "bowl": "Vidwath Kaverappa",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798106262552
+  },
   {
    "k": "t-1798105939895",
    "innings": 2,
@@ -91,6 +102,36 @@
    "kind": "over",
    "runs": 2,
    "ts": 1798105959927
+  },
+  {
+   "k": "2-34.3",
+   "innings": 2,
+   "over": 34.3,
+   "txt": "Vidwath Kaverappa to Ankit Sharma, 1 run",
+   "bat": "Ankit Sharma",
+   "bowl": "Vidwath Kaverappa",
+   "tags": [],
+   "ts": 1798106265811
+  },
+  {
+   "k": "2-34.2",
+   "innings": 2,
+   "over": 34.2,
+   "txt": "Vidwath Kaverappa to Ankit Sharma, no run",
+   "bat": "Ankit Sharma",
+   "bowl": "Vidwath Kaverappa",
+   "tags": [],
+   "ts": 1798106263966
+  },
+  {
+   "k": "2-34.1",
+   "innings": 2,
+   "over": 34.1,
+   "txt": "Vidwath Kaverappa to Ankit Sharma, no run",
+   "bat": "Ankit Sharma",
+   "bowl": "Vidwath Kaverappa",
+   "tags": [],
+   "ts": 1798106263557
   },
   {
    "k": "ov-33",
@@ -461,10 +502,10 @@
   {
    "team": "Puducherry",
    "short": "PDC",
-   "runs": 183,
+   "runs": 184,
    "wickets": 4,
-   "overs": 34,
-   "rr": 5.38,
+   "overs": 34.3,
+   "rr": 5.33,
    "batting": [
     {
      "name": "Paras Santosh Ratnaparkhe",
@@ -514,11 +555,11 @@
     {
      "name": "Ankit Sharma",
      "out": "batting",
-     "runs": 5,
-     "balls": 5,
+     "runs": 6,
+     "balls": 8,
      "fours": 1,
      "sixes": 0,
-     "sr": 100
+     "sr": 75
     }
    ],
    "bowling": [
@@ -532,11 +573,11 @@
     },
     {
      "name": "Vidwath Kaverappa",
-     "overs": 5,
+     "overs": 5.3,
      "maidens": 0,
-     "runs": 24,
+     "runs": 25,
      "wickets": 0,
-     "econ": 4.8
+     "econ": 4.5
     },
     {
      "name": "Shreesha Achar",
