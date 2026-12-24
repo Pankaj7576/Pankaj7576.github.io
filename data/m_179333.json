@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-24T20:45:08+05:30",
- "generated_ist": "24 Dec, 08:45 PM IST",
+ "generated": "2026-12-24T20:48:12+05:30",
+ "generated_ist": "24 Dec, 08:48 PM IST",
  "match": {
   "id": "179333",
   "label": "JHV vs CSL",
@@ -8,8 +8,8 @@
   "series": "Indian Softball Cricket League 2026",
   "venue": "Acharya Stadium",
   "city": "Bengaluru",
-  "state": "In Progress",
-  "status": "Coral Strikers Lakshadweep need 39 runs in 7 balls",
+  "state": "Complete",
+  "status": "Jharkhand Vanguard won by 33 runs",
   "start": "7:00 PM",
   "day": "2026-12-24",
   "toss": {
@@ -17,7 +17,7 @@
    "tossWinnerName": "Coral Strikers Lakshadweep",
    "decision": "Bowling"
   },
-  "result": "",
+  "result": "Jharkhand Vanguard won by 33 runs",
   "team1": "Coral Strikers Lakshadweep",
   "team2": "Jharkhand Vanguard",
   "team1s": "CSL",
@@ -36,6 +36,28 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798125447282",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Mohammad Sahil, right handed bat, comes to the crease",
+   "bat": "Mohammad Sahil",
+   "bowl": "Md Dastageer Ansari",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798125447282
+  },
+  {
+   "k": "t-1798125426966",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Md Dastageer Ansari to Mohammed irshad, THATS OUT!! Run Out!!",
+   "bat": "Mohammed irshad",
+   "bowl": "Md Dastageer Ansari",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798125426966
+  },
   {
    "k": "t-1798125076562",
    "innings": 2,
@@ -59,158 +81,16 @@
    "ts": 1798125033232
   },
   {
-   "k": "t-1798124571086",
+   "k": "ov-9",
    "innings": 2,
-   "over": 0.0,
-   "txt": "Md Dastageer Ansari, right-arm medium, comes into the attack",
-   "bat": "Mohammed irshad",
-   "bowl": "Md Dastageer Ansari",
+   "over": 9.99,
+   "txt": "Over 9 — 1 0 2 0 W1 0",
+   "bat": "",
+   "bowl": "",
    "tags": [],
-   "kind": "text",
-   "ts": 1798124571086
-  },
-  {
-   "k": "t-1798124218842",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Tushar Karan, right-arm medium, comes into the attack",
-   "bat": "Mohammed irshad",
-   "bowl": "Tushar Karan",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798124218842
-  },
-  {
-   "k": "t-1798124180555",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Salman, right handed bat, comes to the crease",
-   "bat": "Mohammed irshad",
-   "bowl": "Vivek Khalkho",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798124180555
-  },
-  {
-   "k": "t-1798124129418",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Rahul Nath Sahi to Sayyid Afzal, THATS OUT!! Bowled!!",
-   "bat": "Sayyid Afzal",
-   "bowl": "Rahul Nath Sahi",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798124129418
-  },
-  {
-   "k": "t-1798123997068",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Rahul Nath Sahi, right-arm medium, comes into the attack",
-   "bat": "Sayyid Afzal",
-   "bowl": "Rahul Nath Sahi",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798123997068
-  },
-  {
-   "k": "t-1798123908372",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Sayyid Afzal, right handed bat, comes to the crease",
-   "bat": "Sayyid Afzal",
-   "bowl": "Vivek Khalkho",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798123908372
-  },
-  {
-   "k": "t-1798123843440",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Vivek Khalkho to Mohammed Madani, THATS OUT!! Bowled!!",
-   "bat": "Mohammed Madani",
-   "bowl": "Vivek Khalkho",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798123843440
-  },
-  {
-   "k": "t-1798123400842",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Mohammed Madani, right handed bat, comes to the crease",
-   "bat": "Mohammed Madani",
-   "bowl": "Rohit Kumar",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798123400842
-  },
-  {
-   "k": "t-1798123369027",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Rohit Kumar to Mohammed Shambheel, THATS OUT!! Bowled!!",
-   "bat": "Mohammed Shambheel",
-   "bowl": "Rohit Kumar",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798123369027
-  },
-  {
-   "k": "t-1798123302355",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Mohammed irshad, right handed bat, comes to the crease",
-   "bat": "Mohammed Shambheel",
-   "bowl": "Rohit Kumar",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798123302355
-  },
-  {
-   "k": "t-1798123251669",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Vivek Khalkho to Naseem Sha, THATS OUT!! Caught!!",
-   "bat": "Naseem Sha",
-   "bowl": "Vivek Khalkho",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798123251669
-  },
-  {
-   "k": "t-1798123191272",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Naseem Sha, right handed bat, comes to the crease",
-   "bat": "Naseem Sha",
-   "bowl": "Vivek Khalkho",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798123191272
-  },
-  {
-   "k": "t-1798123120404",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Vivek Khalkho to Mohammad Athab, THATS OUT!! Bowled!!",
-   "bat": "Mohammad Athab",
-   "bowl": "Vivek Khalkho",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798123120404
-  },
-  {
-   "k": "t-1798123032481",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Mohammed Shambheel, right handed bat, comes to the crease",
-   "bat": "Mohammed Shambheel",
-   "bowl": "Vivek Khalkho",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798123032481
+   "kind": "over",
+   "runs": 4,
+   "ts": 1798125457801
   },
   {
    "k": "ov-8",
@@ -223,6 +103,68 @@
    "kind": "over",
    "runs": 7,
    "ts": 1798125222551
+  },
+  {
+   "k": "2-8.6",
+   "innings": 2,
+   "over": 8.6,
+   "txt": "Md Dastageer Ansari to Mohammad Sahil, no run",
+   "bat": "Mohammad Sahil",
+   "bowl": "Md Dastageer Ansari",
+   "tags": [],
+   "ts": 1798125457799
+  },
+  {
+   "k": "2-8.5",
+   "innings": 2,
+   "over": 8.5,
+   "txt": "Md Dastageer Ansari to Mohammed irshad, out Mohammed irshad Run Out!! 1 run completed Mohammed irshad run out (Rohit Kumar) 15(21) [4s-1]",
+   "bat": "Mohammed irshad",
+   "bowl": "Md Dastageer Ansari",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798125428370
+  },
+  {
+   "k": "2-8.4",
+   "innings": 2,
+   "over": 8.4,
+   "txt": "Md Dastageer Ansari to Mohammed irshad, no run",
+   "bat": "Mohammed irshad",
+   "bowl": "Md Dastageer Ansari",
+   "tags": [],
+   "ts": 1798125368818
+  },
+  {
+   "k": "2-8.3",
+   "innings": 2,
+   "over": 8.3,
+   "txt": "Md Dastageer Ansari to Mohammed irshad, 2 runs",
+   "bat": "Mohammed irshad",
+   "bowl": "Md Dastageer Ansari",
+   "tags": [],
+   "ts": 1798125327695
+  },
+  {
+   "k": "2-8.2",
+   "innings": 2,
+   "over": 8.2,
+   "txt": "Md Dastageer Ansari to Mohammed irshad, no run",
+   "bat": "Mohammed irshad",
+   "bowl": "Md Dastageer Ansari",
+   "tags": [],
+   "ts": 1798125292468
+  },
+  {
+   "k": "2-8.1",
+   "innings": 2,
+   "over": 8.1,
+   "txt": "Md Dastageer Ansari to Adnan, 1 run",
+   "bat": "Adnan",
+   "bowl": "Md Dastageer Ansari",
+   "tags": [],
+   "ts": 1798125283028
   },
   {
    "k": "ov-7",
@@ -260,11 +202,11 @@
    "k": "2-7.4",
    "innings": 2,
    "over": 7.4,
-   "txt": "Tushar Karan to Mohammed irshad, wide",
+   "txt": "Tushar Karan to Mohammed irshad, 1 run",
    "bat": "Mohammed irshad",
    "bowl": "Tushar Karan",
    "tags": [],
-   "ts": 1798125107048
+   "ts": 1798125137095
   },
   {
    "k": "2-7.3",
@@ -290,25 +232,13 @@
    "k": "2-7.1",
    "innings": 2,
    "over": 7.1,
-   "txt": "Tushar Karan to Salman, out Salman Run Out!! Salman run out (Sandeep Kumar Yadav/Tushar Karan) 0(1)",
+   "txt": "Tushar Karan to Salman, out Salman Run Out!! Salman run out (Balram Nayk/Tushar Karan) 0(1)",
    "bat": "Salman",
    "bowl": "Tushar Karan",
    "tags": [
     "W"
    ],
    "ts": 1798125035866
-  },
-  {
-   "k": "ov-6",
-   "innings": 2,
-   "over": 6.99,
-   "txt": "Over 6 — Wd 0 Wd 0 Wd 0 0 0 1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 4,
-   "ts": 1798124509710
   },
   {
    "k": "2-6.6",
@@ -334,828 +264,14 @@
    "k": "2-6.4",
    "innings": 2,
    "over": 6.4,
-   "txt": "Md Dastageer Ansari to Mohammed irshad, 1 run",
+   "txt": "Md Dastageer Ansari to Mohammed irshad, FOUR",
    "bat": "Mohammed irshad",
    "bowl": "Md Dastageer Ansari",
-   "tags": [],
-   "ts": 1798124700713
-  },
-  {
-   "k": "2-6.3",
-   "innings": 2,
-   "over": 6.3,
-   "txt": "Md Dastageer Ansari to Mohammed irshad, 2 runs",
-   "bat": "Mohammed irshad",
-   "bowl": "Md Dastageer Ansari",
-   "tags": [],
-   "ts": 1798124675735
-  },
-  {
-   "k": "2-6.2",
-   "innings": 2,
-   "over": 6.2,
-   "txt": "Md Dastageer Ansari to Mohammed irshad, no run",
-   "bat": "Mohammed irshad",
-   "bowl": "Md Dastageer Ansari",
-   "tags": [],
-   "ts": 1798124642935
-  },
-  {
-   "k": "2-6.1",
-   "innings": 2,
-   "over": 6.1,
-   "txt": "Md Dastageer Ansari to Mohammed irshad, no run",
-   "bat": "Mohammed irshad",
-   "bowl": "Md Dastageer Ansari",
-   "tags": [],
-   "ts": 1798124611373
-  },
-  {
-   "k": "ov-5",
-   "innings": 2,
-   "over": 5.99,
-   "txt": "Over 5 — 0 0 0 2 2 W",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 4,
-   "ts": 1798124133571
-  },
-  {
-   "k": "2-5.6",
-   "innings": 2,
-   "over": 5.6,
-   "txt": "Tushar Karan to Mohammed irshad, 1 run",
-   "bat": "Mohammed irshad",
-   "bowl": "Tushar Karan",
-   "tags": [],
-   "ts": 1798124509708
-  },
-  {
-   "k": "2-5.5",
-   "innings": 2,
-   "over": 5.5,
-   "txt": "Tushar Karan to Mohammed irshad, no run",
-   "bat": "Mohammed irshad",
-   "bowl": "Tushar Karan",
-   "tags": [],
-   "ts": 1798124487669
-  },
-  {
-   "k": "2-5.4",
-   "innings": 2,
-   "over": 5.4,
-   "txt": "Tushar Karan to Mohammed irshad, no run",
-   "bat": "Mohammed irshad",
-   "bowl": "Tushar Karan",
-   "tags": [],
-   "ts": 1798124477357
-  },
-  {
-   "k": "2-5.3",
-   "innings": 2,
-   "over": 5.3,
-   "txt": "Tushar Karan to Mohammed irshad, wide",
-   "bat": "Mohammed irshad",
-   "bowl": "Tushar Karan",
-   "tags": [],
-   "ts": 1798124396922
-  },
-  {
-   "k": "2-5.2",
-   "innings": 2,
-   "over": 5.2,
-   "txt": "Tushar Karan to Mohammed irshad, no run",
-   "bat": "Mohammed irshad",
-   "bowl": "Tushar Karan",
-   "tags": [],
-   "ts": 1798124378068
-  },
-  {
-   "k": "2-5.1",
-   "innings": 2,
-   "over": 5.1,
-   "txt": "Tushar Karan to Mohammed irshad, no run",
-   "bat": "Mohammed irshad",
-   "bowl": "Tushar Karan",
-   "tags": [],
-   "ts": 1798124264720
-  },
-  {
-   "k": "ov-4",
-   "innings": 2,
-   "over": 4.99,
-   "txt": "Over 4 — 1 0 0 6 Wd W 1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 9,
-   "ts": 1798123920733
-  },
-  {
-   "k": "2-4.6",
-   "innings": 2,
-   "over": 4.6,
-   "txt": "Rahul Nath Sahi to Sayyid Afzal, out Bowled!! Sayyid Afzal b Rahul Nath Sahi 5(7)",
-   "bat": "Sayyid Afzal",
-   "bowl": "Rahul Nath Sahi",
    "tags": [
-    "W"
+    "4"
    ],
-   "ts": 1798124133569
-  },
-  {
-   "k": "2-4.5",
-   "innings": 2,
-   "over": 4.5,
-   "txt": "Rahul Nath Sahi to Sayyid Afzal, 2 runs",
-   "bat": "Sayyid Afzal",
-   "bowl": "Rahul Nath Sahi",
-   "tags": [],
-   "ts": 1798124110504
-  },
-  {
-   "k": "2-4.4",
-   "innings": 2,
-   "over": 4.4,
-   "txt": "Rahul Nath Sahi to Sayyid Afzal, 2 runs",
-   "bat": "Sayyid Afzal",
-   "bowl": "Rahul Nath Sahi",
-   "tags": [],
-   "ts": 1798124081012
-  },
-  {
-   "k": "2-4.3",
-   "innings": 2,
-   "over": 4.3,
-   "txt": "Rahul Nath Sahi to Sayyid Afzal, no run",
-   "bat": "Sayyid Afzal",
-   "bowl": "Rahul Nath Sahi",
-   "tags": [],
-   "ts": 1798124046225
-  },
-  {
-   "k": "2-4.2",
-   "innings": 2,
-   "over": 4.2,
-   "txt": "Rahul Nath Sahi to Sayyid Afzal, no run",
-   "bat": "Sayyid Afzal",
-   "bowl": "Rahul Nath Sahi",
-   "tags": [],
-   "ts": 1798124045541
-  },
-  {
-   "k": "2-4.1",
-   "innings": 2,
-   "over": 4.1,
-   "txt": "Rahul Nath Sahi to Sayyid Afzal, no run",
-   "bat": "Sayyid Afzal",
-   "bowl": "Rahul Nath Sahi",
-   "tags": [],
-   "ts": 1798123999608
-  },
-  {
-   "k": "ov-3",
-   "innings": 2,
-   "over": 3.99,
-   "txt": "Over 3 — W 0 0 2 1 1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 4,
-   "ts": 1798123550271
-  },
-  {
-   "k": "2-3.6",
-   "innings": 2,
-   "over": 3.6,
-   "txt": "Vivek Khalkho to Sayyid Afzal, 1 run",
-   "bat": "Sayyid Afzal",
-   "bowl": "Vivek Khalkho",
-   "tags": [],
-   "ts": 1798123920731
-  },
-  {
-   "k": "2-3.5",
-   "innings": 2,
-   "over": 3.5,
-   "txt": "Vivek Khalkho to Mohammed Madani, out Bowled!! Mohammed Madani b Vivek Khalkho 9(8) [6s-1]",
-   "bat": "Mohammed Madani",
-   "bowl": "Vivek Khalkho",
-   "tags": [
-    "W"
-   ],
-   "ts": 1798123845040
-  },
-  {
-   "k": "2-3.4",
-   "innings": 2,
-   "over": 3.4,
-   "txt": "Vivek Khalkho to Mohammed Madani, SIX",
-   "bat": "Mohammed Madani",
-   "bowl": "Vivek Khalkho",
-   "tags": [
-    "6"
-   ],
-   "ts": 1798123829759
-  },
-  {
-   "k": "2-3.3",
-   "innings": 2,
-   "over": 3.3,
-   "txt": "Vivek Khalkho to Mohammed Madani, no run",
-   "bat": "Mohammed Madani",
-   "bowl": "Vivek Khalkho",
-   "tags": [],
-   "ts": 1798123747828
-  },
-  {
-   "k": "2-3.2",
-   "innings": 2,
-   "over": 3.2,
-   "txt": "Vivek Khalkho to Mohammed Madani, no run",
-   "bat": "Mohammed Madani",
-   "bowl": "Vivek Khalkho",
-   "tags": [],
-   "ts": 1798123651186
-  },
-  {
-   "k": "2-3.1",
-   "innings": 2,
-   "over": 3.1,
-   "txt": "Vivek Khalkho to Mohammed irshad, 1 run",
-   "bat": "Mohammed irshad",
-   "bowl": "Vivek Khalkho",
-   "tags": [],
-   "ts": 1798123624847
-  },
-  {
-   "k": "ov-2",
-   "innings": 2,
-   "over": 2.99,
-   "txt": "Over 2 — W 1 0 0 W W",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 1,
-   "ts": 1798123253232
-  },
-  {
-   "k": "2-2.6",
-   "innings": 2,
-   "over": 2.6,
-   "txt": "Rohit Kumar to Mohammed irshad, 1 run",
-   "bat": "Mohammed irshad",
-   "bowl": "Rohit Kumar",
-   "tags": [],
-   "ts": 1798123550269
-  },
-  {
-   "k": "2-2.5",
-   "innings": 2,
-   "over": 2.5,
-   "txt": "Rohit Kumar to Mohammed Madani, 1 run",
-   "bat": "Mohammed Madani",
-   "bowl": "Rohit Kumar",
-   "tags": [],
-   "ts": 1798123520802
-  },
-  {
-   "k": "2-2.4",
-   "innings": 2,
-   "over": 2.4,
-   "txt": "Rohit Kumar to Mohammed Madani, 2 runs",
-   "bat": "Mohammed Madani",
-   "bowl": "Rohit Kumar",
-   "tags": [],
-   "ts": 1798123509130
-  },
-  {
-   "k": "2-2.3",
-   "innings": 2,
-   "over": 2.3,
-   "txt": "Rohit Kumar to Mohammed Madani, no run",
-   "bat": "Mohammed Madani",
-   "bowl": "Rohit Kumar",
-   "tags": [],
-   "ts": 1798123506208
-  },
-  {
-   "k": "2-2.2",
-   "innings": 2,
-   "over": 2.2,
-   "txt": "Rohit Kumar to Mohammed Madani, no run",
-   "bat": "Mohammed Madani",
-   "bowl": "Rohit Kumar",
-   "tags": [],
-   "ts": 1798123431850
-  },
-  {
-   "k": "2-2.1",
-   "innings": 2,
-   "over": 2.1,
-   "txt": "Rohit Kumar to Mohammed Shambheel, out Bowled!! Mohammed Shambheel b Rohit Kumar 1(2)",
-   "bat": "Mohammed Shambheel",
-   "bowl": "Rohit Kumar",
-   "tags": [
-    "W"
-   ],
-   "ts": 1798123370514
-  },
-  {
-   "k": "2-1.6",
-   "innings": 2,
-   "over": 1.6,
-   "txt": "Vivek Khalkho to Naseem Sha, out Caught by Krishn Kumar Dubey!! Naseem Sha c Krishn Kumar Dubey b Vivek Khalkho 0(1)",
-   "bat": "Naseem Sha",
-   "bowl": "Vivek Khalkho",
-   "tags": [
-    "W"
-   ],
-   "ts": 1798123253230
-  },
-  {
-   "k": "2-1.5",
-   "innings": 2,
-   "over": 1.5,
-   "txt": "Vivek Khalkho to Mohammad Athab, out Bowled!! Mohammad Athab b Vivek Khalkho 2(5)",
-   "bat": "Mohammad Athab",
-   "bowl": "Vivek Khalkho",
-   "tags": [
-    "W"
-   ],
-   "ts": 1798123121878
-  },
-  {
-   "k": "2-1.4",
-   "innings": 2,
-   "over": 1.4,
-   "txt": "Vivek Khalkho to Mohammad Athab, no run",
-   "bat": "Mohammad Athab",
-   "bowl": "Vivek Khalkho",
-   "tags": [],
-   "ts": 1798123092262
-  },
-  {
-   "k": "2-1.3",
-   "innings": 2,
-   "over": 1.3,
-   "txt": "Vivek Khalkho to Mohammad Athab, no run",
-   "bat": "Mohammad Athab",
-   "bowl": "Vivek Khalkho",
-   "tags": [],
-   "ts": 1798123065105
-  },
-  {
-   "k": "2-1.2",
-   "innings": 2,
-   "over": 1.2,
-   "txt": "Vivek Khalkho to Mohammed Shambheel, 1 run",
-   "bat": "Mohammed Shambheel",
-   "bowl": "Vivek Khalkho",
-   "tags": [],
-   "ts": 1798123039939
+   "ts": 1798124863311
   }
  ],
- "posts": [],
- "innings": [
-  {
-   "team": "Jharkhand Vanguard",
-   "short": "JHV",
-   "runs": 76,
-   "wickets": 10,
-   "overs": 9,
-   "rr": 8.44,
-   "batting": [
-    {
-     "name": "Sonu Kumar",
-     "out": "c Sayyid Mohammed Junaid b Mohammed Madani",
-     "runs": 13,
-     "balls": 18,
-     "fours": 0,
-     "sixes": 1,
-     "sr": 72.22
-    },
-    {
-     "name": "Panchanand Kumar Singh",
-     "out": "lbw b Mohammed irshad",
-     "runs": 0,
-     "balls": 1,
-     "fours": 0,
-     "sixes": 0,
-     "sr": 0
-    },
-    {
-     "name": "Balram Nayk",
-     "out": "c Sayyid Afzal b Mohammed Madani",
-     "runs": 21,
-     "balls": 13,
-     "fours": 1,
-     "sixes": 2,
-     "sr": 161.54
-    },
-    {
-     "name": "Krishn Kumar Dubey",
-     "out": "c Salman b Naseem Sha",
-     "runs": 12,
-     "balls": 6,
-     "fours": 2,
-     "sixes": 0,
-     "sr": 200
-    },
-    {
-     "name": "Vineet Kumar Tanti",
-     "out": "lbw b Salman",
-     "runs": 8,
-     "balls": 7,
-     "fours": 0,
-     "sixes": 1,
-     "sr": 114.29
-    },
-    {
-     "name": "Vivek Khalkho",
-     "out": "c and b Mohammed Shambheel",
-     "runs": 1,
-     "balls": 2,
-     "fours": 0,
-     "sixes": 0,
-     "sr": 50
-    },
-    {
-     "name": "Pramod Tuddu",
-     "out": "c Sayyid Mohammed Junaid b Salman",
-     "runs": 6,
-     "balls": 3,
-     "fours": 0,
-     "sixes": 1,
-     "sr": 200
-    },
-    {
-     "name": "Sandeep Kumar Yadav",
-     "out": "run out (Sayyid Mohammed Junaid/Mohammed Shambheel)",
-     "runs": 11,
-     "balls": 3,
-     "fours": 1,
-     "sixes": 1,
-     "sr": 366.67
-    },
-    {
-     "name": "Rahul Nath Sahi",
-     "out": "not out",
-     "runs": 0,
-     "balls": 1,
-     "fours": 0,
-     "sixes": 0,
-     "sr": 0
-    },
-    {
-     "name": "Tushar Karan",
-     "out": "run out (Sayyid Mohammed Junaid)",
-     "runs": 0,
-     "balls": 0,
-     "fours": 0,
-     "sixes": 0,
-     "sr": 0
-    },
-    {
-     "name": "Rohit Kumar",
-     "out": "run out (Mohammed Madani/Sayyid Mohammed Junaid)",
-     "runs": 1,
-     "balls": 1,
-     "fours": 0,
-     "sixes": 0,
-     "sr": 100
-    }
-   ],
-   "bowling": [
-    {
-     "name": "Mohammed irshad",
-     "overs": 2,
-     "maidens": 0,
-     "runs": 17,
-     "wickets": 1,
-     "econ": 8.5
-    },
-    {
-     "name": "Naseem Sha",
-     "overs": 2,
-     "maidens": 0,
-     "runs": 9,
-     "wickets": 1,
-     "econ": 4.5
-    },
-    {
-     "name": "Mohammed Madani",
-     "overs": 2,
-     "maidens": 0,
-     "runs": 11,
-     "wickets": 2,
-     "econ": 5.5
-    },
-    {
-     "name": "Salman",
-     "overs": 2,
-     "maidens": 0,
-     "runs": 24,
-     "wickets": 2,
-     "econ": 12
-    },
-    {
-     "name": "Mohammed Shambheel",
-     "overs": 1,
-     "maidens": 0,
-     "runs": 15,
-     "wickets": 1,
-     "econ": 15
-    }
-   ],
-   "fow": [
-    {
-     "name": "Panchanand Kumar Singh",
-     "over": 0.3,
-     "runs": 1,
-     "n": 1
-    },
-    {
-     "name": "Balram Nayk",
-     "over": 3.3,
-     "runs": 25,
-     "n": 2
-    },
-    {
-     "name": "Krishn Kumar Dubey",
-     "over": 5.2,
-     "runs": 45,
-     "n": 3
-    },
-    {
-     "name": "Sonu Kumar",
-     "over": 6.6,
-     "runs": 49,
-     "n": 4
-    },
-    {
-     "name": "Vineet Kumar Tanti",
-     "over": 7.3,
-     "runs": 55,
-     "n": 5
-    },
-    {
-     "name": "Pramod Tuddu",
-     "over": 7.6,
-     "runs": 61,
-     "n": 6
-    },
-    {
-     "name": "Vivek Khalkho",
-     "over": 8.4,
-     "runs": 74,
-     "n": 7
-    },
-    {
-     "name": "Sandeep Kumar Yadav",
-     "over": 8.4,
-     "runs": 75,
-     "n": 8
-    },
-    {
-     "name": "Tushar Karan",
-     "over": 8.5,
-     "runs": 75,
-     "n": 9
-    },
-    {
-     "name": "Rohit Kumar",
-     "over": 9,
-     "runs": 76,
-     "n": 10
-    }
-   ],
-   "extras": {
-    "byes": 0,
-    "legByes": 0,
-    "noBalls": 1,
-    "penalty": 0,
-    "total": 3,
-    "wides": 2
-   },
-   "batting_team": false,
-   "id": 3883
-  },
-  {
-   "team": "Coral Strikers Lakshadweep",
-   "short": "CSL",
-   "runs": 38,
-   "wickets": 8,
-   "overs": 7.5,
-   "rr": 4.85,
-   "batting": [
-    {
-     "name": "Mohammad Athab",
-     "out": "b Vivek Khalkho",
-     "runs": 2,
-     "balls": 5,
-     "fours": 0,
-     "sixes": 0,
-     "sr": 40
-    },
-    {
-     "name": "Sayyid Mohammed Junaid",
-     "out": "c Vineet Kumar Tanti b Rohit Kumar",
-     "runs": 1,
-     "balls": 2,
-     "fours": 0,
-     "sixes": 0,
-     "sr": 50
-    },
-    {
-     "name": "Shamzeer Ali",
-     "out": "c Tushar Karan b Vivek Khalkho",
-     "runs": 1,
-     "balls": 3,
-     "fours": 0,
-     "sixes": 0,
-     "sr": 33.33
-    },
-    {
-     "name": "Mohammed Shambheel",
-     "out": "b Rohit Kumar",
-     "runs": 1,
-     "balls": 2,
-     "fours": 0,
-     "sixes": 0,
-     "sr": 50
-    },
-    {
-     "name": "Naseem Sha",
-     "out": "c Krishn Kumar Dubey b Vivek Khalkho",
-     "runs": 0,
-     "balls": 1,
-     "fours": 0,
-     "sixes": 0,
-     "sr": 0
-    },
-    {
-     "name": "Mohammed irshad",
-     "out": "batting",
-     "runs": 12,
-     "balls": 17,
-     "fours": 1,
-     "sixes": 0,
-     "sr": 70.59
-    },
-    {
-     "name": "Mohammed Madani",
-     "out": "b Vivek Khalkho",
-     "runs": 9,
-     "balls": 8,
-     "fours": 0,
-     "sixes": 1,
-     "sr": 112.5
-    },
-    {
-     "name": "Sayyid Afzal",
-     "out": "b Rahul Nath Sahi",
-     "runs": 5,
-     "balls": 7,
-     "fours": 0,
-     "sixes": 0,
-     "sr": 71.43
-    },
-    {
-     "name": "Salman",
-     "out": "run out (Balram Nayk/Tushar Karan)",
-     "runs": 0,
-     "balls": 1,
-     "fours": 0,
-     "sixes": 0,
-     "sr": 0
-    },
-    {
-     "name": "Adnan",
-     "out": "batting",
-     "runs": 2,
-     "balls": 1,
-     "fours": 0,
-     "sixes": 0,
-     "sr": 200
-    }
-   ],
-   "bowling": [
-    {
-     "name": "Rohit Kumar",
-     "overs": 2,
-     "maidens": 0,
-     "runs": 8,
-     "wickets": 2,
-     "econ": 4
-    },
-    {
-     "name": "Vivek Khalkho",
-     "overs": 2,
-     "maidens": 0,
-     "runs": 10,
-     "wickets": 4,
-     "econ": 5
-    },
-    {
-     "name": "Rahul Nath Sahi",
-     "overs": 1,
-     "maidens": 0,
-     "runs": 4,
-     "wickets": 1,
-     "econ": 4
-    },
-    {
-     "name": "Tushar Karan",
-     "overs": 1.5,
-     "maidens": 0,
-     "runs": 10,
-     "wickets": 0,
-     "econ": 5.5
-    },
-    {
-     "name": "Md Dastageer Ansari",
-     "overs": 1,
-     "maidens": 0,
-     "runs": 6,
-     "wickets": 0,
-     "econ": 6
-    }
-   ],
-   "fow": [
-    {
-     "name": "Sayyid Mohammed Junaid",
-     "over": 0.4,
-     "runs": 3,
-     "n": 1
-    },
-    {
-     "name": "Shamzeer Ali",
-     "over": 1.1,
-     "runs": 4,
-     "n": 2
-    },
-    {
-     "name": "Mohammad Athab",
-     "over": 1.5,
-     "runs": 5,
-     "n": 3
-    },
-    {
-     "name": "Naseem Sha",
-     "over": 1.6,
-     "runs": 5,
-     "n": 4
-    },
-    {
-     "name": "Mohammed Shambheel",
-     "over": 2.1,
-     "runs": 5,
-     "n": 5
-    },
-    {
-     "name": "Mohammed Madani",
-     "over": 3.5,
-     "runs": 17,
-     "n": 6
-    },
-    {
-     "name": "Sayyid Afzal",
-     "over": 4.6,
-     "runs": 22,
-     "n": 7
-    },
-    {
-     "name": "Salman",
-     "over": 7.1,
-     "runs": 32,
-     "n": 8
-    }
-   ],
-   "extras": {
-    "byes": 0,
-    "legByes": 0,
-    "noBalls": 0,
-    "penalty": 0,
-    "total": 5,
-    "wides": 5
-   },
-   "batting_team": true,
-   "id": 3910
-  }
- ],
- "snap": {
-  "striker": null,
-  "nonstriker": null,
-  "bowler": null,
-  "crr": null,
-  "rrr": null,
-  "target": null,
-  "partnership": null
- }
+ "posts": []
 }
