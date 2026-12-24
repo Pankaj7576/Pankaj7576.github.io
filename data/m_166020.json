@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-24T14:27:09+05:30",
- "generated_ist": "24 Dec, 02:27 PM IST",
+ "generated": "2026-12-24T14:30:12+05:30",
+ "generated_ist": "24 Dec, 02:30 PM IST",
  "match": {
   "id": "166020",
   "label": "AP vs VID",
@@ -8,8 +8,8 @@
   "series": "Vijay Hazare Trophy Elite 2026-27",
   "venue": "Niranjan Shah Stadium C",
   "city": "Rajkot",
-  "state": "Innings Break",
-  "status": "Innings Break",
+  "state": "In Progress",
+  "status": "Vidarbha need 264 runs",
   "start": "9:00 AM",
   "day": "2026-12-24",
   "toss": {
@@ -17,7 +17,7 @@
    "tossWinnerName": "Andhra",
    "decision": "Batting"
   },
-  "result": "Innings Break",
+  "result": "",
   "team1": "Andhra",
   "team2": "Vidarbha",
   "team1s": "AP",
@@ -36,6 +36,28 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798102708997",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Satyanarayana Raju, right-arm fast medium, comes into the attack",
+   "bat": "Atharva Taide",
+   "bowl": "Satyanarayana Raju",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798102708997
+  },
+  {
+   "k": "t-1798102692343",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Atharva Taide and Danish Malewar are at the crease. Atharva Taide is on strike. Nitish Reddy will open the attack",
+   "bat": "VID",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798102692343
+  },
   {
    "k": "t-1798096504516",
    "innings": 1,
@@ -123,6 +145,232 @@
    "tags": [],
    "kind": "text",
    "ts": 1798096289800
+  },
+  {
+   "k": "ov-3",
+   "innings": 2,
+   "over": 3.99,
+   "txt": "Over 3 — 0 0 0 6 0 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 6,
+   "ts": 1798102740115
+  },
+  {
+   "k": "ov-2",
+   "innings": 2,
+   "over": 2.99,
+   "txt": "Over 2 — 0 1 4 4 0 4",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 13,
+   "ts": 1798102726913
+  },
+  {
+   "k": "2-2.6",
+   "innings": 2,
+   "over": 2.6,
+   "txt": "Nitish Reddy to Atharva Taide, no run",
+   "bat": "Atharva Taide",
+   "bowl": "Nitish Kumar Reddy",
+   "tags": [],
+   "ts": 1798102740113
+  },
+  {
+   "k": "2-2.5",
+   "innings": 2,
+   "over": 2.5,
+   "txt": "Nitish Reddy to Atharva Taide, no run",
+   "bat": "Atharva Taide",
+   "bowl": "Nitish Kumar Reddy",
+   "tags": [],
+   "ts": 1798102739495
+  },
+  {
+   "k": "2-2.4",
+   "innings": 2,
+   "over": 2.4,
+   "txt": "Nitish Reddy to Atharva Taide, SIX",
+   "bat": "Atharva Taide",
+   "bowl": "Nitish Kumar Reddy",
+   "tags": [
+    "6"
+   ],
+   "ts": 1798102738592
+  },
+  {
+   "k": "2-2.3",
+   "innings": 2,
+   "over": 2.3,
+   "txt": "Nitish Reddy to Atharva Taide, no run",
+   "bat": "Atharva Taide",
+   "bowl": "Nitish Kumar Reddy",
+   "tags": [],
+   "ts": 1798102735215
+  },
+  {
+   "k": "2-2.2",
+   "innings": 2,
+   "over": 2.2,
+   "txt": "Nitish Reddy to Atharva Taide, no run",
+   "bat": "Atharva Taide",
+   "bowl": "Nitish Kumar Reddy",
+   "tags": [],
+   "ts": 1798102734520
+  },
+  {
+   "k": "2-2.1",
+   "innings": 2,
+   "over": 2.1,
+   "txt": "Nitish Reddy to Atharva Taide, no run",
+   "bat": "Atharva Taide",
+   "bowl": "Nitish Kumar Reddy",
+   "tags": [],
+   "ts": 1798102733813
+  },
+  {
+   "k": "ov-1",
+   "innings": 2,
+   "over": 1.99,
+   "txt": "Over 1 — 4 0 0 1 0 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 5,
+   "ts": 1798102704606
+  },
+  {
+   "k": "2-1.6",
+   "innings": 2,
+   "over": 1.6,
+   "txt": "Satyanarayana Raju to Danish Malewar, FOUR",
+   "bat": "Danish Malewar",
+   "bowl": "Satyanarayana Raju",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798102726911
+  },
+  {
+   "k": "2-1.5",
+   "innings": 2,
+   "over": 1.5,
+   "txt": "Satyanarayana Raju to Danish Malewar, no run",
+   "bat": "Danish Malewar",
+   "bowl": "Satyanarayana Raju",
+   "tags": [],
+   "ts": 1798102724283
+  },
+  {
+   "k": "2-1.4",
+   "innings": 2,
+   "over": 1.4,
+   "txt": "Satyanarayana Raju to Danish Malewar, FOUR",
+   "bat": "Danish Malewar",
+   "bowl": "Satyanarayana Raju",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798102723036
+  },
+  {
+   "k": "2-1.3",
+   "innings": 2,
+   "over": 1.3,
+   "txt": "Satyanarayana Raju to Danish Malewar, FOUR",
+   "bat": "Danish Malewar",
+   "bowl": "Satyanarayana Raju",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798102720415
+  },
+  {
+   "k": "2-1.2",
+   "innings": 2,
+   "over": 1.2,
+   "txt": "Satyanarayana Raju to Atharva Taide, 1 run",
+   "bat": "Atharva Taide",
+   "bowl": "Satyanarayana Raju",
+   "tags": [],
+   "ts": 1798102717641
+  },
+  {
+   "k": "2-1.1",
+   "innings": 2,
+   "over": 1.1,
+   "txt": "Satyanarayana Raju to Atharva Taide, no run",
+   "bat": "Atharva Taide",
+   "bowl": "Satyanarayana Raju",
+   "tags": [],
+   "ts": 1798102714998
+  },
+  {
+   "k": "2-0.6",
+   "innings": 2,
+   "over": 0.6,
+   "txt": "Nitish Reddy to Danish Malewar, no run",
+   "bat": "Danish Malewar",
+   "bowl": "Nitish Kumar Reddy",
+   "tags": [],
+   "ts": 1798102704604
+  },
+  {
+   "k": "2-0.5",
+   "innings": 2,
+   "over": 0.5,
+   "txt": "Nitish Reddy to Danish Malewar, no run",
+   "bat": "Danish Malewar",
+   "bowl": "Nitish Kumar Reddy",
+   "tags": [],
+   "ts": 1798102703927
+  },
+  {
+   "k": "2-0.4",
+   "innings": 2,
+   "over": 0.4,
+   "txt": "Nitish Reddy to Atharva Taide, 1 run",
+   "bat": "Atharva Taide",
+   "bowl": "Nitish Kumar Reddy",
+   "tags": [],
+   "ts": 1798102703191
+  },
+  {
+   "k": "2-0.3",
+   "innings": 2,
+   "over": 0.3,
+   "txt": "Nitish Reddy to Atharva Taide, no run",
+   "bat": "Atharva Taide",
+   "bowl": "Nitish Kumar Reddy",
+   "tags": [],
+   "ts": 1798102699465
+  },
+  {
+   "k": "2-0.2",
+   "innings": 2,
+   "over": 0.2,
+   "txt": "Nitish Reddy to Atharva Taide, no run",
+   "bat": "Atharva Taide",
+   "bowl": "Nitish Kumar Reddy",
+   "tags": [],
+   "ts": 1798102699005
+  },
+  {
+   "k": "2-0.1",
+   "innings": 2,
+   "over": 0.1,
+   "txt": "Nitish Reddy to Atharva Taide, FOUR",
+   "bat": "Atharva Taide",
+   "bowl": "Nitish Kumar Reddy",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798102696239
   },
   {
    "k": "ov-50",
@@ -458,7 +706,7 @@
     "total": 14,
     "wides": 5
    },
-   "batting_team": true,
+   "batting_team": false,
    "id": 241
   }
  ],
