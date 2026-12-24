@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-24T16:12:40+05:30",
- "generated_ist": "24 Dec, 04:12 PM IST",
+ "generated": "2026-12-24T16:15:22+05:30",
+ "generated_ist": "24 Dec, 04:15 PM IST",
  "match": {
   "id": "166091",
   "label": "GOA vs MAH",
@@ -9,7 +9,7 @@
   "venue": "ADSA Railways Cricket Ground",
   "city": "Ahmedabad",
   "state": "In Progress",
-  "status": "Maharashtra need 55 runs in 42 balls",
+  "status": "Maharashtra need 43 runs in 34 balls",
   "start": "9:00 AM",
   "day": "2026-12-24",
   "toss": {
@@ -37,6 +37,28 @@
  },
  "balls": [
   {
+   "k": "t-1798109037988",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Niraj Joshi, right handed bat, comes to the crease",
+   "bat": "Niraj Joshi",
+   "bowl": "Darshan Misal",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798109037988
+  },
+  {
+   "k": "t-1798109024933",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Darshan Misal to Ankit Bawne, THATS OUT!! Caught!!",
+   "bat": "Ankit Bawne",
+   "bowl": "Darshan Misal",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798109024933
+  },
+  {
    "k": "t-1798108713845",
    "innings": 2,
    "over": 0.0,
@@ -59,15 +81,40 @@
    "ts": 1798108707724
   },
   {
-   "k": "t-1798108691254",
+   "k": "ov-44",
    "innings": 2,
-   "over": 0.0,
-   "txt": "Amulya Pandrekar [7.0-0-40-0] is back into the attack",
-   "bat": "Ankit Bawne",
-   "bowl": "Amulya Pandrekar",
+   "over": 44.99,
+   "txt": "Over 44 — 1 1 1 1 1 1",
+   "bat": "",
+   "bowl": "",
    "tags": [],
-   "kind": "text",
-   "ts": 1798108691254
+   "kind": "over",
+   "runs": 6,
+   "ts": 1798109013094
+  },
+  {
+   "k": "2-44.2",
+   "innings": 2,
+   "over": 44.2,
+   "txt": "Darshan Misal to Niraj Joshi, SIX",
+   "bat": "Niraj Joshi",
+   "bowl": "Darshan Misal",
+   "tags": [
+    "6"
+   ],
+   "ts": 1798109041702
+  },
+  {
+   "k": "2-44.1",
+   "innings": 2,
+   "over": 44.1,
+   "txt": "Darshan Misal to Ankit Bawne, out Caught by Snehal Kauthankar!! Ankit Bawne c Snehal Kauthankar b Darshan Misal 63(60) [4s-4 6s-1]",
+   "bat": "Ankit Bawne",
+   "bowl": "Darshan Misal",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798109025911
   },
   {
    "k": "ov-43",
@@ -80,6 +127,66 @@
    "kind": "over",
    "runs": 4,
    "ts": 1798108722356
+  },
+  {
+   "k": "2-43.6",
+   "innings": 2,
+   "over": 43.6,
+   "txt": "Amulya Pandrekar to Ankit Bawne, 1 run",
+   "bat": "Ankit Bawne",
+   "bowl": "Amulya Pandrekar",
+   "tags": [],
+   "ts": 1798109013092
+  },
+  {
+   "k": "2-43.5",
+   "innings": 2,
+   "over": 43.5,
+   "txt": "Amulya Pandrekar to Rushikesh Sonawane, 1 run",
+   "bat": "Rushikesh Sonawane",
+   "bowl": "Amulya Pandrekar",
+   "tags": [],
+   "ts": 1798109011663
+  },
+  {
+   "k": "2-43.4",
+   "innings": 2,
+   "over": 43.4,
+   "txt": "Amulya Pandrekar to Ankit Bawne, 1 run",
+   "bat": "Ankit Bawne",
+   "bowl": "Amulya Pandrekar",
+   "tags": [],
+   "ts": 1798109010321
+  },
+  {
+   "k": "2-43.3",
+   "innings": 2,
+   "over": 43.3,
+   "txt": "Amulya Pandrekar to Rushikesh Sonawane, 1 run",
+   "bat": "Rushikesh Sonawane",
+   "bowl": "Amulya Pandrekar",
+   "tags": [],
+   "ts": 1798109008891
+  },
+  {
+   "k": "2-43.2",
+   "innings": 2,
+   "over": 43.2,
+   "txt": "Amulya Pandrekar to Ankit Bawne, 1 run",
+   "bat": "Ankit Bawne",
+   "bowl": "Amulya Pandrekar",
+   "tags": [],
+   "ts": 1798109007464
+  },
+  {
+   "k": "2-43.1",
+   "innings": 2,
+   "over": 43.1,
+   "txt": "Amulya Pandrekar to Rushikesh Sonawane, 1 run",
+   "bat": "Rushikesh Sonawane",
+   "bowl": "Amulya Pandrekar",
+   "tags": [],
+   "ts": 1798109006118
   },
   {
    "k": "ov-42",
@@ -154,18 +261,6 @@
    "ts": 1798108717575
   },
   {
-   "k": "ov-41",
-   "innings": 2,
-   "over": 41.99,
-   "txt": "Over 41 — 1 1 1 1 1 0",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 5,
-   "ts": 1798108684686
-  },
-  {
    "k": "2-41.6",
    "innings": 2,
    "over": 41.6,
@@ -186,98 +281,6 @@
    "bowl": "Amulya Pandrekar",
    "tags": [],
    "ts": 1798108699240
-  },
-  {
-   "k": "2-41.4",
-   "innings": 2,
-   "over": 41.4,
-   "txt": "Amulya Pandrekar to Ankit Bawne, SIX",
-   "bat": "Ankit Bawne",
-   "bowl": "Amulya Pandrekar",
-   "tags": [
-    "6"
-   ],
-   "ts": 1798108697924
-  },
-  {
-   "k": "2-41.3",
-   "innings": 2,
-   "over": 41.3,
-   "txt": "Amulya Pandrekar to Arshin Kulkarni, 1 run",
-   "bat": "Arshin Kulkarni",
-   "bowl": "Amulya Pandrekar",
-   "tags": [],
-   "ts": 1798108696323
-  },
-  {
-   "k": "2-41.2",
-   "innings": 2,
-   "over": 41.2,
-   "txt": "Amulya Pandrekar to Ankit Bawne, 1 run",
-   "bat": "Ankit Bawne",
-   "bowl": "Amulya Pandrekar",
-   "tags": [],
-   "ts": 1798108694341
-  },
-  {
-   "k": "2-41.1",
-   "innings": 2,
-   "over": 41.1,
-   "txt": "Amulya Pandrekar to Ankit Bawne, no run",
-   "bat": "Ankit Bawne",
-   "bowl": "Amulya Pandrekar",
-   "tags": [],
-   "ts": 1798108692540
-  },
-  {
-   "k": "2-40.6",
-   "innings": 2,
-   "over": 40.6,
-   "txt": "Darshan Misal to Arshin Kulkarni, no run",
-   "bat": "Arshin Kulkarni",
-   "bowl": "Darshan Misal",
-   "tags": [],
-   "ts": 1798108684684
-  },
-  {
-   "k": "2-40.5",
-   "innings": 2,
-   "over": 40.5,
-   "txt": "Darshan Misal to Ankit Bawne, 1 run",
-   "bat": "Ankit Bawne",
-   "bowl": "Darshan Misal",
-   "tags": [],
-   "ts": 1798108684181
-  },
-  {
-   "k": "2-40.4",
-   "innings": 2,
-   "over": 40.4,
-   "txt": "Darshan Misal to Arshin Kulkarni, 1 run",
-   "bat": "Arshin Kulkarni",
-   "bowl": "Darshan Misal",
-   "tags": [],
-   "ts": 1798108682867
-  },
-  {
-   "k": "2-40.3",
-   "innings": 2,
-   "over": 40.3,
-   "txt": "Darshan Misal to Ankit Bawne, 1 run",
-   "bat": "Ankit Bawne",
-   "bowl": "Darshan Misal",
-   "tags": [],
-   "ts": 1798108681648
-  },
-  {
-   "k": "2-40.2",
-   "innings": 2,
-   "over": 40.2,
-   "txt": "Darshan Misal to Arshin Kulkarni, 1 run",
-   "bat": "Arshin Kulkarni",
-   "bowl": "Darshan Misal",
-   "tags": [],
-   "ts": 1798108680309
   }
  ],
  "posts": [],
@@ -516,10 +519,10 @@
   {
    "team": "Maharashtra",
    "short": "MAH",
-   "runs": 211,
-   "wickets": 4,
-   "overs": 43,
-   "rr": 4.91,
+   "runs": 223,
+   "wickets": 5,
+   "overs": 44.2,
+   "rr": 5.03,
    "batting": [
     {
      "name": "Prithvi Shaw",
@@ -550,12 +553,12 @@
     },
     {
      "name": "Ankit Bawne",
-     "out": "batting",
-     "runs": 60,
-     "balls": 56,
+     "out": "c Snehal Kauthankar b Darshan Misal",
+     "runs": 63,
+     "balls": 60,
      "fours": 4,
      "sixes": 1,
-     "sr": 107.14
+     "sr": 105
     },
     {
      "name": "Arshin Kulkarni",
@@ -569,11 +572,20 @@
     {
      "name": "Rushikesh Sonawane",
      "out": "batting",
-     "runs": 2,
-     "balls": 3,
+     "runs": 5,
+     "balls": 6,
      "fours": 0,
      "sixes": 0,
-     "sr": 66.67
+     "sr": 83.33
+    },
+    {
+     "name": "Niraj Joshi",
+     "out": "batting",
+     "runs": 6,
+     "balls": 1,
+     "fours": 0,
+     "sixes": 1,
+     "sr": 600
     }
    ],
    "bowling": [
@@ -595,9 +607,9 @@
     },
     {
      "name": "Amulya Pandrekar",
-     "overs": 8,
+     "overs": 9,
      "maidens": 0,
-     "runs": 49,
+     "runs": 55,
      "wickets": 1,
      "econ": 6.1
     },
@@ -627,11 +639,11 @@
     },
     {
      "name": "Darshan Misal",
-     "overs": 3,
+     "overs": 3.2,
      "maidens": 0,
-     "runs": 16,
-     "wickets": 0,
-     "econ": 5.3
+     "runs": 22,
+     "wickets": 1,
+     "econ": 6.6
     }
    ],
    "fow": [
@@ -658,6 +670,12 @@
      "over": 41.6,
      "runs": 207,
      "n": 4
+    },
+    {
+     "name": "Ankit Bawne",
+     "over": 44.1,
+     "runs": 217,
+     "n": 5
     }
    ],
    "extras": {

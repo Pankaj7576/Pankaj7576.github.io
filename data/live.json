@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-24T16:12:54+05:30",
- "generated_ist": "24 Dec, 04:12 PM IST",
+ "generated": "2026-12-24T16:15:38+05:30",
+ "generated_ist": "24 Dec, 04:15 PM IST",
  "match": {
   "id": "167501",
   "label": "HBH vs MLR",
@@ -9,7 +9,7 @@
   "venue": "Junction Oval",
   "city": "Melbourne",
   "state": "In Progress",
-  "status": "Melbourne Renegades need 79 runs in 69 balls - 2nd Innings reduced to 16 overs due to rain, Target 131",
+  "status": "Melbourne Renegades need 73 runs in 66 balls - 2nd Innings reduced to 16 overs due to rain, Target 131",
   "start": "1:45 PM",
   "day": "2026-12-24",
   "toss": {
@@ -36,6 +36,39 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798109050700",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Rishad Hossain, right-arm leg break, comes into the attack",
+   "bat": "Bairstow",
+   "bowl": "Rishad Hossain",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798109050700
+  },
+  {
+   "k": "t-1798109041497",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Michael Bracewell, left handed bat, comes to the crease",
+   "bat": "Bairstow",
+   "bowl": "Beau Webster",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798109041497
+  },
+  {
+   "k": "t-1798108973155",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Adam Zampa to Harry Dixon, THATS OUT!! Caught!!",
+   "bat": "Harry Dixon",
+   "bowl": "Adam Zampa",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798108973155
+  },
   {
    "k": "t-1798108773656",
    "innings": 2,
@@ -81,37 +114,16 @@
    "ts": 1798108442121
   },
   {
-   "k": "t-1798108008902",
+   "k": "ov-5",
    "innings": 2,
-   "over": 0.0,
-   "txt": "21:26 Local Time, 10:26 GMT, 15:56 IST: It has stopped raining and the stumps are being placed. The players are waiting to get on with the game... The umpires are having a word with Ben McDormett, the Hurricanes skipper. The revised playing conditions - Target - 131 in 16 overs. 4-over power-play and 1 Surge over. One bowler can bowl 4 overs and rest of them 3 each.",
-   "bat": "MLR",
+   "over": 5.99,
+   "txt": "Over 5 — 2 0 0 6 0 W",
+   "bat": "",
    "bowl": "",
    "tags": [],
-   "kind": "text",
-   "ts": 1798108008902
-  },
-  {
-   "k": "t-1798107640164",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "21:20 Local Time, 10:20 GMT, 15:50 IST: Ah no, the rain has returned back and so are the covers...",
-   "bat": "MLR",
-   "bowl": "",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798107640164
-  },
-  {
-   "k": "t-1798107395465",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "21:16 Local Time, 10:16 GMT, 15:46 IST: Some good news, the rain has stopped and the covers are being peeled off.",
-   "bat": "MLR",
-   "bowl": "",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798107395465
+   "kind": "over",
+   "runs": 8,
+   "ts": 1798108974141
   },
   {
    "k": "ov-4",
@@ -126,10 +138,44 @@
    "ts": 1798108698074
   },
   {
+   "k": "2-4.6",
+   "innings": 2,
+   "over": 4.6,
+   "txt": "Adam Zampa to Harry Dixon, out Caught by Rishad Hossain!! Zampa breaks through, his 1st wicket in this season. WEll tossed up on middle, Dixon gets down to sweep, but didn't get enough elevation and hits it straight down the throat of Rishad at deep backward square-leg. Harry Dixon c Rishad Hossain b Adam Zampa 22(16) [4s-2 6s-1]",
+   "bat": "Harry Dixon",
+   "bowl": "Adam Zampa",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798108974139
+  },
+  {
+   "k": "2-4.5",
+   "innings": 2,
+   "over": 4.5,
+   "txt": "Adam Zampa to Harry Dixon, no run, flatter and shorter, Dixon cuts it towards short third, can't find the gap",
+   "bat": "Harry Dixon",
+   "bowl": "Adam Zampa",
+   "tags": [],
+   "ts": 1798108938928
+  },
+  {
+   "k": "2-4.4",
+   "innings": 2,
+   "over": 4.4,
+   "txt": "Adam Zampa to Harry Dixon, SIX, he's latched onto it in a flash, rank long hop on middle, Dixon goes deep into the crease and pulls it handsomely over deep mid-wicket",
+   "bat": "Harry Dixon",
+   "bowl": "Adam Zampa",
+   "tags": [
+    "6"
+   ],
+   "ts": 1798108898545
+  },
+  {
    "k": "2-4.3",
    "innings": 2,
    "over": 4.3,
-   "txt": "Adam Zampa to Harry Dixon, no run",
+   "txt": "Adam Zampa to Harry Dixon, no run, tossed up and slower through the air, Dixon goes back and pushes it to covers",
    "bat": "Harry Dixon",
    "bowl": "Adam Zampa",
    "tags": [],
@@ -240,40 +286,6 @@
     "6"
    ],
    "ts": 1798108387390
-  },
-  {
-   "k": "2-2.5",
-   "innings": 2,
-   "over": 2.5,
-   "txt": "Marcus Bean to Fraser-McGurk, FOUR, now on the leg side, short and down the leg stump, Fraser-McGurk swivels and pulls it past the fielder to backward square leg",
-   "bat": "Jake Fraser-McGurk",
-   "bowl": "Marcus Bean",
-   "tags": [
-    "4"
-   ],
-   "ts": 1798108324899
-  },
-  {
-   "k": "2-2.4",
-   "innings": 2,
-   "over": 2.4,
-   "txt": "Marcus Bean to Fraser-McGurk, FOUR, that has been smashed down the ground, length delivery slanting across. Fraser-McGurk picks it and flat-bats it over the in-field, one bounce over the ropes",
-   "bat": "Jake Fraser-McGurk",
-   "bowl": "Marcus Bean",
-   "tags": [
-    "4"
-   ],
-   "ts": 1798108274159
-  },
-  {
-   "k": "2-2.3",
-   "innings": 2,
-   "over": 2.3,
-   "txt": "Marcus Bean to Fraser-McGurk, no run, shotish outside off, Fraser-McGurk swings hard and misses it",
-   "bat": "Jake Fraser-McGurk",
-   "bowl": "Marcus Bean",
-   "tags": [],
-   "ts": 1798108237755
   }
  ],
  "posts": [],
@@ -499,10 +511,10 @@
   {
    "team": "Melbourne Renegades",
    "short": "MLR",
-   "runs": 35,
-   "wickets": 1,
-   "overs": 2.4,
-   "rr": 13.12,
+   "runs": 58,
+   "wickets": 3,
+   "overs": 5,
+   "rr": 11.6,
    "batting": [
     {
      "name": "Josh Brown",
@@ -515,21 +527,30 @@
     },
     {
      "name": "Jake Fraser-McGurk",
-     "out": "batting",
-     "runs": 25,
-     "balls": 7,
-     "fours": 1,
-     "sixes": 3,
-     "sr": 357.14
+     "out": "c and b Beau Webster",
+     "runs": 35,
+     "balls": 11,
+     "fours": 2,
+     "sixes": 4,
+     "sr": 318.18
     },
     {
      "name": "Harry Dixon",
-     "out": "batting",
-     "runs": 10,
-     "balls": 7,
+     "out": "c Rishad Hossain b Adam Zampa",
+     "runs": 22,
+     "balls": 16,
      "fours": 2,
+     "sixes": 1,
+     "sr": 137.5
+    },
+    {
+     "name": "Jonny Bairstow",
+     "out": "batting",
+     "runs": 1,
+     "balls": 1,
+     "fours": 0,
      "sixes": 0,
-     "sr": 142.86
+     "sr": 100
     }
    ],
    "bowling": [
@@ -551,11 +572,27 @@
     },
     {
      "name": "Marcus Bean",
-     "overs": 0.4,
+     "overs": 1,
      "maidens": 0,
-     "runs": 11,
+     "runs": 21,
      "wickets": 0,
-     "econ": 16.5
+     "econ": 21
+    },
+    {
+     "name": "Beau Webster",
+     "overs": 1,
+     "maidens": 0,
+     "runs": 5,
+     "wickets": 1,
+     "econ": 5
+    },
+    {
+     "name": "Adam Zampa",
+     "overs": 1,
+     "maidens": 0,
+     "runs": 8,
+     "wickets": 1,
+     "econ": 8
     }
    ],
    "fow": [
@@ -564,6 +601,18 @@
      "over": 0.2,
      "runs": 0,
      "n": 1
+    },
+    {
+     "name": "Jake Fraser-McGurk",
+     "over": 3.4,
+     "runs": 48,
+     "n": 2
+    },
+    {
+     "name": "Harry Dixon",
+     "over": 4.6,
+     "runs": 58,
+     "n": 3
     }
    ],
    "extras": {

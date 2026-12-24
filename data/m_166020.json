@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-24T16:12:32+05:30",
- "generated_ist": "24 Dec, 04:12 PM IST",
+ "generated": "2026-12-24T16:15:09+05:30",
+ "generated_ist": "24 Dec, 04:15 PM IST",
  "match": {
   "id": "166020",
   "label": "AP vs VID",
@@ -9,7 +9,7 @@
   "venue": "Niranjan Shah Stadium C",
   "city": "Rajkot",
   "state": "In Progress",
-  "status": "Vidarbha need 167 runs",
+  "status": "Vidarbha need 98 runs in 80 balls",
   "start": "9:00 AM",
   "day": "2026-12-24",
   "toss": {
@@ -37,242 +37,236 @@
  },
  "balls": [
   {
-   "k": "t-1798108673162",
+   "k": "t-1798109038203",
    "innings": 2,
    "over": 0.0,
-   "txt": "Saurabh Kumar [4.0-0-23-0] is back into the attack",
+   "txt": "Darshan Nalkande, right handed bat, comes to the crease",
+   "bat": "Darshan Nalkande",
+   "bowl": "Satyanarayana Raju",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798109038203
+  },
+  {
+   "k": "t-1798109034951",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Satyanarayana Raju to Vaibhav Chouksey, THATS OUT!! Caught!!",
+   "bat": "Vaibhav Chouksey",
+   "bowl": "Satyanarayana Raju",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798109034951
+  },
+  {
+   "k": "t-1798109009182",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Harsh Dubey, left handed bat, comes to the crease",
+   "bat": "Vaibhav Chouksey",
+   "bowl": "Nitish Reddy",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798109009182
+  },
+  {
+   "k": "t-1798109002350",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Satyanarayana Raju to Samarth R, THATS OUT!! Bowled!!",
    "bat": "Samarth R",
-   "bowl": "Saurabh Kumar",
+   "bowl": "Satyanarayana Raju",
    "tags": [],
    "kind": "text",
-   "ts": 1798108673162
+   "ts": 1798109002350
   },
   {
-   "k": "t-1798108627401",
+   "k": "ov-36",
    "innings": 2,
-   "over": 0.0,
-   "txt": "Maramreddy Hemanth Reddy [2.0-0-9-0] is back into the attack",
-   "bat": "Vaibhav Chouksey",
-   "bowl": "Maramreddy Hemanth Reddy",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798108627401
-  },
-  {
-   "k": "ov-23",
-   "innings": 2,
-   "over": 23.99,
-   "txt": "Over 23 — 1 1 0 0 2 0",
+   "over": 36.99,
+   "txt": "Over 36 — 0 1 0 0 0 1",
    "bat": "",
    "bowl": "",
    "tags": [],
    "kind": "over",
-   "runs": 4,
-   "ts": 1798108666613
+   "runs": 2,
+   "ts": 1798109023953
   },
   {
-   "k": "2-23.3",
+   "k": "2-36.4",
    "innings": 2,
-   "over": 23.3,
-   "txt": "Saurabh Kumar to Vaibhav Chouksey, no run",
+   "over": 36.4,
+   "txt": "Satyanarayana Raju to Darshan Nalkande, no run",
+   "bat": "Darshan Nalkande",
+   "bowl": "Satyanarayana Raju",
+   "tags": [],
+   "ts": 1798109042889
+  },
+  {
+   "k": "2-36.3",
+   "innings": 2,
+   "over": 36.3,
+   "txt": "Satyanarayana Raju to Darshan Nalkande, no run",
+   "bat": "Darshan Nalkande",
+   "bowl": "Satyanarayana Raju",
+   "tags": [],
+   "ts": 1798109042176
+  },
+  {
+   "k": "2-36.2",
+   "innings": 2,
+   "over": 36.2,
+   "txt": "Satyanarayana Raju to Vaibhav Chouksey, out Caught by K S Narasimha Raju!! Vaibhav Chouksey c K S Narasimha Raju b Satyanarayana Raju 61(80) [4s-3 6s-1]",
    "bat": "Vaibhav Chouksey",
-   "bowl": "Saurabh Kumar",
-   "tags": [],
-   "ts": 1798108681894
+   "bowl": "Satyanarayana Raju",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798109035888
   },
   {
-   "k": "2-23.2",
+   "k": "2-36.1",
    "innings": 2,
-   "over": 23.2,
-   "txt": "Saurabh Kumar to Samarth R, 1 run",
-   "bat": "Ravikumar Samarth",
-   "bowl": "Saurabh Kumar",
+   "over": 36.1,
+   "txt": "Satyanarayana Raju to Harsh Dubey, 1 run",
+   "bat": "Harsh Dubey",
+   "bowl": "Satyanarayana Raju",
    "tags": [],
-   "ts": 1798108680951
+   "ts": 1798109030884
   },
   {
-   "k": "2-23.1",
+   "k": "ov-35",
    "innings": 2,
-   "over": 23.1,
-   "txt": "Saurabh Kumar to Samarth R, no run",
-   "bat": "Ravikumar Samarth",
-   "bowl": "Saurabh Kumar",
-   "tags": [],
-   "ts": 1798108678472
-  },
-  {
-   "k": "ov-22",
-   "innings": 2,
-   "over": 22.99,
-   "txt": "Over 22 — 1 0 1 1 1 1",
+   "over": 35.99,
+   "txt": "Over 35 — 2 2 0 1 2 W",
    "bat": "",
    "bowl": "",
    "tags": [],
    "kind": "over",
-   "runs": 5,
-   "ts": 1798108643338
+   "runs": 7,
+   "ts": 1798109004397
   },
   {
-   "k": "2-22.6",
+   "k": "2-35.6",
    "innings": 2,
-   "over": 22.6,
-   "txt": "Tripurana Vijay to Vaibhav Chouksey, no run",
-   "bat": "Vaibhav Chouksey",
-   "bowl": "Tripurana Vijay",
+   "over": 35.6,
+   "txt": "Nitish Reddy to Harsh Dubey, 1 run",
+   "bat": "Harsh Dubey",
+   "bowl": "Nitish Kumar Reddy",
    "tags": [],
-   "ts": 1798108666611
+   "ts": 1798109023951
   },
   {
-   "k": "2-22.5",
+   "k": "2-35.5",
    "innings": 2,
-   "over": 22.5,
-   "txt": "Tripurana Vijay to Vaibhav Chouksey, 2 runs",
-   "bat": "Vaibhav Chouksey",
-   "bowl": "Tripurana Vijay",
+   "over": 35.5,
+   "txt": "Nitish Reddy to Harsh Dubey, no run",
+   "bat": "Harsh Dubey",
+   "bowl": "Nitish Kumar Reddy",
    "tags": [],
-   "ts": 1798108665768
+   "ts": 1798109021248
   },
   {
-   "k": "2-22.4",
+   "k": "2-35.4",
    "innings": 2,
-   "over": 22.4,
-   "txt": "Tripurana Vijay to Vaibhav Chouksey, no run",
-   "bat": "Vaibhav Chouksey",
-   "bowl": "Tripurana Vijay",
+   "over": 35.4,
+   "txt": "Nitish Reddy to Harsh Dubey, no run",
+   "bat": "Harsh Dubey",
+   "bowl": "Nitish Kumar Reddy",
    "tags": [],
-   "ts": 1798108663037
+   "ts": 1798109020865
   },
   {
-   "k": "2-22.3",
+   "k": "2-35.3",
    "innings": 2,
-   "over": 22.3,
-   "txt": "Tripurana Vijay to Vaibhav Chouksey, no run",
-   "bat": "Vaibhav Chouksey",
-   "bowl": "Tripurana Vijay",
+   "over": 35.3,
+   "txt": "Nitish Reddy to Harsh Dubey, no run",
+   "bat": "Harsh Dubey",
+   "bowl": "Nitish Kumar Reddy",
    "tags": [],
-   "ts": 1798108662175
+   "ts": 1798109020467
   },
   {
-   "k": "2-22.2",
+   "k": "2-35.2",
    "innings": 2,
-   "over": 22.2,
-   "txt": "Tripurana Vijay to Samarth R, 1 run",
+   "over": 35.2,
+   "txt": "Nitish Reddy to Vaibhav Chouksey, 1 run",
+   "bat": "Vaibhav Chouksey",
+   "bowl": "Nitish Kumar Reddy",
+   "tags": [],
+   "ts": 1798109019818
+  },
+  {
+   "k": "2-35.1",
+   "innings": 2,
+   "over": 35.1,
+   "txt": "Nitish Reddy to Vaibhav Chouksey, no run",
+   "bat": "Vaibhav Chouksey",
+   "bowl": "Nitish Kumar Reddy",
+   "tags": [],
+   "ts": 1798109017608
+  },
+  {
+   "k": "2-34.6",
+   "innings": 2,
+   "over": 34.6,
+   "txt": "Satyanarayana Raju to Samarth R, out Bowled!! Samarth R b Satyanarayana Raju 64(75) [4s-3]",
    "bat": "Ravikumar Samarth",
-   "bowl": "Tripurana Vijay",
-   "tags": [],
-   "ts": 1798108661276
+   "bowl": "Satyanarayana Raju",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798109004395
   },
   {
-   "k": "2-22.1",
+   "k": "2-34.5",
    "innings": 2,
-   "over": 22.1,
-   "txt": "Tripurana Vijay to Vaibhav Chouksey, 1 run",
-   "bat": "Vaibhav Chouksey",
-   "bowl": "Tripurana Vijay",
-   "tags": [],
-   "ts": 1798108658578
-  },
-  {
-   "k": "ov-21",
-   "innings": 2,
-   "over": 21.99,
-   "txt": "Over 21 — 1 4 1 0 3 2",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 11,
-   "ts": 1798108617122
-  },
-  {
-   "k": "2-21.6",
-   "innings": 2,
-   "over": 21.6,
-   "txt": "Maramreddy Hemanth Reddy to Vaibhav Chouksey, 1 run",
-   "bat": "Vaibhav Chouksey",
-   "bowl": "Maramreddy Hemanth Reddy",
-   "tags": [],
-   "ts": 1798108643336
-  },
-  {
-   "k": "2-21.5",
-   "innings": 2,
-   "over": 21.5,
-   "txt": "Maramreddy Hemanth Reddy to Samarth R, 1 run",
+   "over": 34.5,
+   "txt": "Satyanarayana Raju to Samarth R, 2 runs",
    "bat": "Ravikumar Samarth",
-   "bowl": "Maramreddy Hemanth Reddy",
+   "bowl": "Satyanarayana Raju",
    "tags": [],
-   "ts": 1798108641080
+   "ts": 1798108965596
   },
   {
-   "k": "2-21.4",
+   "k": "2-34.4",
    "innings": 2,
-   "over": 21.4,
-   "txt": "Maramreddy Hemanth Reddy to Vaibhav Chouksey, 1 run",
+   "over": 34.4,
+   "txt": "Satyanarayana Raju to Vaibhav Chouksey, 1 run",
    "bat": "Vaibhav Chouksey",
-   "bowl": "Maramreddy Hemanth Reddy",
+   "bowl": "Satyanarayana Raju",
    "tags": [],
-   "ts": 1798108638073
+   "ts": 1798108962801
   },
   {
-   "k": "2-21.3",
+   "k": "2-34.3",
    "innings": 2,
-   "over": 21.3,
-   "txt": "Maramreddy Hemanth Reddy to Samarth R, 1 run",
-   "bat": "Ravikumar Samarth",
-   "bowl": "Maramreddy Hemanth Reddy",
-   "tags": [],
-   "ts": 1798108635585
-  },
-  {
-   "k": "2-21.2",
-   "innings": 2,
-   "over": 21.2,
-   "txt": "Maramreddy Hemanth Reddy to Samarth R, no run",
-   "bat": "Ravikumar Samarth",
-   "bowl": "Maramreddy Hemanth Reddy",
-   "tags": [],
-   "ts": 1798108633162
-  },
-  {
-   "k": "2-21.1",
-   "innings": 2,
-   "over": 21.1,
-   "txt": "Maramreddy Hemanth Reddy to Vaibhav Chouksey, 1 run",
+   "over": 34.3,
+   "txt": "Satyanarayana Raju to Vaibhav Chouksey, no run",
    "bat": "Vaibhav Chouksey",
-   "bowl": "Maramreddy Hemanth Reddy",
+   "bowl": "Satyanarayana Raju",
    "tags": [],
-   "ts": 1798108632305
+   "ts": 1798108960344
   },
   {
-   "k": "2-20.6",
+   "k": "2-34.2",
    "innings": 2,
-   "over": 20.6,
-   "txt": "Tripurana Vijay to Samarth R, 2 runs",
-   "bat": "Ravikumar Samarth",
-   "bowl": "Tripurana Vijay",
-   "tags": [],
-   "ts": 1798108617120
-  },
-  {
-   "k": "2-20.5",
-   "innings": 2,
-   "over": 20.5,
-   "txt": "Tripurana Vijay to Vaibhav Chouksey, 3 runs",
+   "over": 34.2,
+   "txt": "Satyanarayana Raju to Vaibhav Chouksey, 2 runs",
    "bat": "Vaibhav Chouksey",
-   "bowl": "Tripurana Vijay",
+   "bowl": "Satyanarayana Raju",
    "tags": [],
-   "ts": 1798108614765
+   "ts": 1798108959277
   },
   {
-   "k": "2-20.4",
+   "k": "2-34.1",
    "innings": 2,
-   "over": 20.4,
-   "txt": "Tripurana Vijay to Vaibhav Chouksey, no run",
+   "over": 34.1,
+   "txt": "Satyanarayana Raju to Vaibhav Chouksey, 2 runs",
    "bat": "Vaibhav Chouksey",
-   "bowl": "Tripurana Vijay",
+   "bowl": "Satyanarayana Raju",
    "tags": [],
-   "ts": 1798108611751
+   "ts": 1798108956991
   }
  ],
  "posts": [],
@@ -482,9 +476,9 @@
   {
    "team": "Vidarbha",
    "short": "VID",
-   "runs": 121,
-   "wickets": 4,
-   "overs": 23.2,
+   "runs": 191,
+   "wickets": 6,
+   "overs": 36.5,
    "rr": 5.19,
    "batting": [
     {
@@ -525,55 +519,73 @@
     },
     {
      "name": "Ravikumar Samarth",
-     "out": "batting",
-     "runs": 33,
-     "balls": 37,
-     "fours": 2,
+     "out": "b Satyanarayana Raju",
+     "runs": 64,
+     "balls": 75,
+     "fours": 3,
      "sixes": 0,
-     "sr": 89.19
+     "sr": 85.33
     },
     {
      "name": "Vaibhav Chouksey",
+     "out": "c K S Narasimha Raju b Satyanarayana Raju",
+     "runs": 61,
+     "balls": 80,
+     "fours": 3,
+     "sixes": 1,
+     "sr": 76.25
+    },
+    {
+     "name": "Harsh Dubey",
      "out": "batting",
-     "runs": 28,
-     "balls": 45,
-     "fours": 2,
+     "runs": 2,
+     "balls": 5,
+     "fours": 0,
      "sixes": 0,
-     "sr": 62.22
+     "sr": 40
+    },
+    {
+     "name": "Darshan Nalkande",
+     "out": "batting",
+     "runs": 1,
+     "balls": 3,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 33.33
     }
    ],
    "bowling": [
     {
      "name": "Nitish Kumar Reddy",
-     "overs": 6,
+     "overs": 9,
      "maidens": 1,
-     "runs": 28,
+     "runs": 43,
      "wickets": 3,
-     "econ": 4.7
+     "econ": 4.8
     },
     {
      "name": "Satyanarayana Raju",
-     "overs": 4,
+     "overs": 5.5,
      "maidens": 0,
-     "runs": 29,
-     "wickets": 0,
-     "econ": 7.2
+     "runs": 38,
+     "wickets": 2,
+     "econ": 6.5
     },
     {
      "name": "K S Narasimha Raju",
-     "overs": 4,
+     "overs": 6,
      "maidens": 0,
-     "runs": 10,
+     "runs": 27,
      "wickets": 1,
-     "econ": 2.5
+     "econ": 4.5
     },
     {
      "name": "Saurabh Kumar",
-     "overs": 4.2,
+     "overs": 8,
      "maidens": 0,
-     "runs": 24,
+     "runs": 35,
      "wickets": 0,
-     "econ": 5.5
+     "econ": 4.4
     },
     {
      "name": "Maramreddy Hemanth Reddy",
@@ -585,11 +597,11 @@
     },
     {
      "name": "Tripurana Vijay",
-     "overs": 2,
+     "overs": 5,
      "maidens": 0,
-     "runs": 15,
+     "runs": 32,
      "wickets": 0,
-     "econ": 7.5
+     "econ": 6.4
     }
    ],
    "fow": [
@@ -616,15 +628,27 @@
      "over": 10.1,
      "runs": 60,
      "n": 4
+    },
+    {
+     "name": "Ravikumar Samarth",
+     "over": 34.6,
+     "runs": 187,
+     "n": 5
+    },
+    {
+     "name": "Vaibhav Chouksey",
+     "over": 36.2,
+     "runs": 190,
+     "n": 6
     }
    ],
    "extras": {
     "byes": 0,
-    "legByes": 1,
+    "legByes": 2,
     "noBalls": 0,
     "penalty": 0,
-    "total": 1,
-    "wides": 0
+    "total": 4,
+    "wides": 2
    },
    "batting_team": true,
    "id": 248

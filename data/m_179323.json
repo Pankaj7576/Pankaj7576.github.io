@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-24T16:12:52+05:30",
- "generated_ist": "24 Dec, 04:12 PM IST",
+ "generated": "2026-12-24T16:15:37+05:30",
+ "generated_ist": "24 Dec, 04:15 PM IST",
  "match": {
   "id": "179323",
   "label": "JHV vs MSS",
@@ -9,7 +9,7 @@
   "venue": "Acharya Stadium",
   "city": "Bengaluru",
   "state": "In Progress",
-  "status": "Maharashtra Super Strikers need 62 runs in 47 balls",
+  "status": "Maharashtra Super Strikers need 48 runs in 42 balls",
   "start": "3:00 PM",
   "day": "2026-12-24",
   "toss": {
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798109027239",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Rahul Nath Sahi, right-arm medium, comes into the attack",
+   "bat": "Rahul Lohar",
+   "bowl": "Rahul Nath Sahi",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798109027239
+  },
   {
    "k": "t-1798108748120",
    "innings": 2,
@@ -70,37 +81,16 @@
    "ts": 1798107711719
   },
   {
-   "k": "t-1798107361211",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Vineet Kumar Tanti, right handed bat, comes to the crease",
-   "bat": "Vineet Kumar Tanti",
-   "bowl": "Anurag Mishra",
+   "k": "ov-2",
+   "innings": 2,
+   "over": 2.99,
+   "txt": "Over 2 — 6 0 6 0 2 6",
+   "bat": "",
+   "bowl": "",
    "tags": [],
-   "kind": "text",
-   "ts": 1798107361211
-  },
-  {
-   "k": "t-1798107333374",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Anurag Mishra to Sonu Kumar, THATS OUT!! Caught!!",
-   "bat": "Sonu Kumar",
-   "bowl": "Anurag Mishra",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798107333374
-  },
-  {
-   "k": "t-1798107321300",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Anurag Mishra [1.0-0-7-0] is back into the attack",
-   "bat": "Sonu Kumar",
-   "bowl": "Anurag Mishra",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798107321300
+   "kind": "over",
+   "runs": 20,
+   "ts": 1798108947063
   },
   {
    "k": "ov-1",
@@ -113,6 +103,60 @@
    "kind": "over",
    "runs": 20,
    "ts": 1798108618665
+  },
+  {
+   "k": "2-1.6",
+   "innings": 2,
+   "over": 1.6,
+   "txt": "Rohit Kumar to Rohit Kharat, SIX",
+   "bat": "Rohit Kharat",
+   "bowl": "Rohit Kumar",
+   "tags": [
+    "6"
+   ],
+   "ts": 1798108947061
+  },
+  {
+   "k": "2-1.5",
+   "innings": 2,
+   "over": 1.5,
+   "txt": "Rohit Kumar to Rohit Kharat, 2 runs",
+   "bat": "Rohit Kharat",
+   "bowl": "Rohit Kumar",
+   "tags": [],
+   "ts": 1798108913840
+  },
+  {
+   "k": "2-1.4",
+   "innings": 2,
+   "over": 1.4,
+   "txt": "Rohit Kumar to Rohit Kharat, no run",
+   "bat": "Rohit Kharat",
+   "bowl": "Rohit Kumar",
+   "tags": [],
+   "ts": 1798108878079
+  },
+  {
+   "k": "2-1.3",
+   "innings": 2,
+   "over": 1.3,
+   "txt": "Rohit Kumar to Rohit Kharat, SIX",
+   "bat": "Rohit Kharat",
+   "bowl": "Rohit Kumar",
+   "tags": [
+    "6"
+   ],
+   "ts": 1798108832959
+  },
+  {
+   "k": "2-1.2",
+   "innings": 2,
+   "over": 1.2,
+   "txt": "Rohit Kumar to Rohit Kharat, no run",
+   "bat": "Rohit Kharat",
+   "bowl": "Rohit Kumar",
+   "tags": [],
+   "ts": 1798108800441
   },
   {
    "k": "2-1.1",
@@ -207,18 +251,6 @@
    "ts": 1798107706602
   },
   {
-   "k": "ov-8",
-   "innings": 1,
-   "over": 8.99,
-   "txt": "Over 8 — 1 W 0 4 1 6",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 12,
-   "ts": 1798107246728
-  },
-  {
    "k": "1-8.6",
    "innings": 1,
    "over": 8.6,
@@ -257,40 +289,6 @@
    "bowl": "Anurag Mishra",
    "tags": [],
    "ts": 1798107524684
-  },
-  {
-   "k": "1-8.2",
-   "innings": 1,
-   "over": 8.2,
-   "txt": "Anurag Mishra to Vineet Kumar Tanti, byes, 1 run",
-   "bat": "Vineet Kumar Tanti",
-   "bowl": "Anurag Mishra",
-   "tags": [],
-   "ts": 1798107401044
-  },
-  {
-   "k": "1-8.1",
-   "innings": 1,
-   "over": 8.1,
-   "txt": "Anurag Mishra to Sonu Kumar, out Caught by Vishal Dharak!! Sonu Kumar c Vishal Dharak b Anurag Mishra 5(4) [4s-1]",
-   "bat": "Sonu Kumar",
-   "bowl": "Anurag Mishra",
-   "tags": [
-    "W"
-   ],
-   "ts": 1798107333988
-  },
-  {
-   "k": "1-7.6",
-   "innings": 1,
-   "over": 7.6,
-   "txt": "Asif Shaikh to Vivek Khalkho, SIX",
-   "bat": "Vivek Khalkho",
-   "bowl": "Asif Shaikh",
-   "tags": [
-    "6"
-   ],
-   "ts": 1798107246726
   }
  ],
  "posts": [],
@@ -425,10 +423,10 @@
   {
    "team": "Maharashtra Super Strikers",
    "short": "MSS",
-   "runs": 26,
+   "runs": 40,
    "wickets": 0,
-   "overs": 1.1,
-   "rr": 22.29,
+   "overs": 2,
+   "rr": 20,
    "batting": [
     {
      "name": "Rahul Lohar",
@@ -442,11 +440,11 @@
     {
      "name": "Rohit Kharat",
      "out": "batting",
-     "runs": 17,
-     "balls": 4,
+     "runs": 31,
+     "balls": 9,
      "fours": 1,
-     "sixes": 2,
-     "sr": 425
+     "sixes": 4,
+     "sr": 344.44
     }
    ],
    "bowling": [
@@ -460,11 +458,11 @@
     },
     {
      "name": "Rohit Kumar",
-     "overs": 0.1,
+     "overs": 1,
      "maidens": 0,
-     "runs": 6,
+     "runs": 20,
      "wickets": 0,
-     "econ": 36
+     "econ": 20
     }
    ],
    "fow": [],
