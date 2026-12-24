@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-24T16:06:29+05:30",
- "generated_ist": "24 Dec, 04:06 PM IST",
+ "generated": "2026-12-24T16:09:44+05:30",
+ "generated_ist": "24 Dec, 04:09 PM IST",
  "match": {
   "id": "167501",
   "label": "HBH vs MLR",
@@ -9,7 +9,7 @@
   "venue": "Junction Oval",
   "city": "Melbourne",
   "state": "In Progress",
-  "status": "Melbourne Renegades need 83 runs in 75 balls - 2nd Innings reduced to 16 overs due to rain, Target 131",
+  "status": "Melbourne Renegades need 81 runs in 72 balls - 2nd Innings reduced to 16 overs due to rain, Target 131",
   "start": "1:45 PM",
   "day": "2026-12-24",
   "toss": {
@@ -36,6 +36,28 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798108634516",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Jonny Bairstow, right handed bat, comes to the crease",
+   "bat": "Bairstow",
+   "bowl": "Beau Webster",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798108634516
+  },
+  {
+   "k": "t-1798108576197",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Beau Webster to Fraser-McGurk, THATS OUT!! Caught!!",
+   "bat": "Jake Fraser-McGurk",
+   "bowl": "Beau Webster",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798108576197
+  },
   {
    "k": "t-1798108442121",
    "innings": 2,
@@ -103,15 +125,16 @@
    "ts": 1798107056301
   },
   {
-   "k": "t-1798106772217",
+   "k": "ov-4",
    "innings": 2,
-   "over": 0.0,
-   "txt": "Billy Stanlake, right-arm fast, comes into the attack",
-   "bat": "Jake Fraser-McGurk",
-   "bowl": "Billy Stanlake",
+   "over": 4.99,
+   "txt": "Over 4 — 2 1 0 W 1 1",
+   "bat": "",
+   "bowl": "",
    "tags": [],
-   "kind": "text",
-   "ts": 1798106772217
+   "kind": "over",
+   "runs": 5,
+   "ts": 1798108698074
   },
   {
    "k": "ov-3",
@@ -126,10 +149,42 @@
    "ts": 1798108387392
   },
   {
+   "k": "2-3.6",
+   "innings": 2,
+   "over": 3.6,
+   "txt": "Beau Webster to Harry Dixon, 1 run, to backward point",
+   "bat": "Harry Dixon",
+   "bowl": "Beau Webster",
+   "tags": [],
+   "ts": 1798108698072
+  },
+  {
+   "k": "2-3.5",
+   "innings": 2,
+   "over": 3.5,
+   "txt": "Beau Webster to Bairstow, 1 run, angling in from outside off, Bairstow drives it to sweeper cover",
+   "bat": "Jonny Bairstow",
+   "bowl": "Beau Webster",
+   "tags": [],
+   "ts": 1798108661745
+  },
+  {
+   "k": "2-3.4",
+   "innings": 2,
+   "over": 3.4,
+   "txt": "Beau Webster to Fraser-McGurk, out Caught by Beau Webster!! Webster has nipped out the dangerous Fraser-McGurk. Well disguised slower short delivery from Webster. Fraser-McGurk was foxed by the lack of pace, but still went through with the pull shot, the ball lobs off the top edge towards the leg side, where Webster settles under it comfortably. the Gades are in trouble. Fraser-McGurk c&b Beau Webster 35(11) [4s-2 6s-4]",
+   "bat": "Jake Fraser-McGurk",
+   "bowl": "Beau Webster",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798108577312
+  },
+  {
    "k": "2-3.3",
    "innings": 2,
    "over": 3.3,
-   "txt": "Beau Webster to Fraser-McGurk, no run",
+   "txt": "Beau Webster to Fraser-McGurk, no run, right on the money, angling in from wide of the crease, Fraser-McGurk punches it to covers",
    "bat": "Jake Fraser-McGurk",
    "bowl": "Beau Webster",
    "tags": [],
@@ -156,22 +211,10 @@
    "ts": 1798108456927
   },
   {
-   "k": "ov-2",
-   "innings": 2,
-   "over": 2.99,
-   "txt": "Over 2 — 2 1 4 1 6 6",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 20,
-   "ts": 1798106997436
-  },
-  {
    "k": "2-2.6",
    "innings": 2,
    "over": 2.6,
-   "txt": "Marcus Bean to Fraser-McGurk, SIX, to backward square leg",
+   "txt": "Marcus Bean to Fraser-McGurk, SIX, excellent effort in the deep, but he falls over the ropes. Full and on the pads, Fraser-McGurk clips it miles up in the air towards backward square leg. The fielder judges it well, but it just went over the ropes as he falls backwards",
    "bat": "Jake Fraser-McGurk",
    "bowl": "Marcus Bean",
    "tags": [
@@ -234,116 +277,6 @@
    "bowl": "Marcus Bean",
    "tags": [],
    "ts": 1798107068697
-  },
-  {
-   "k": "ov-1",
-   "innings": 2,
-   "over": 1.99,
-   "txt": "Over 1 — 0 W 0 4 0 0",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 4,
-   "ts": 1798106733425
-  },
-  {
-   "k": "2-1.6",
-   "innings": 2,
-   "over": 1.6,
-   "txt": "Billy Stanlake to Fraser-McGurk, SIX, fetch that, another full ball, right in the slot, Fraser-McGurk presents full face and lofts it through the line over long-off. That went a long way!",
-   "bat": "Jake Fraser-McGurk",
-   "bowl": "Billy Stanlake",
-   "tags": [
-    "6"
-   ],
-   "ts": 1798106997434
-  },
-  {
-   "k": "2-1.5",
-   "innings": 2,
-   "over": 1.5,
-   "txt": "Billy Stanlake to Fraser-McGurk, SIX, Fraser-McGurk goes down town, poor ball from Stanlake. Half-volley on the leg stump, Fraser-McGurk picks it and flicks it miles up into the air over fine leg. It sailed into the grass banks",
-   "bat": "Jake Fraser-McGurk",
-   "bowl": "Billy Stanlake",
-   "tags": [
-    "6"
-   ],
-   "ts": 1798106962889
-  },
-  {
-   "k": "2-1.4",
-   "innings": 2,
-   "over": 1.4,
-   "txt": "Billy Stanlake to Harry Dixon, 1 run, full and wide outside off, Dixon drives it to sweeper cover",
-   "bat": "Harry Dixon",
-   "bowl": "Billy Stanlake",
-   "tags": [],
-   "ts": 1798106925924
-  },
-  {
-   "k": "2-1.3",
-   "innings": 2,
-   "over": 1.3,
-   "txt": "Billy Stanlake to Harry Dixon, FOUR, crunched! Short and wide outside off, Dixon stands tall and flays it on the up over the fielder to deep extra cover. Beautifully timed!",
-   "bat": "Harry Dixon",
-   "bowl": "Billy Stanlake",
-   "tags": [
-    "4"
-   ],
-   "ts": 1798106893916
-  },
-  {
-   "k": "2-1.2",
-   "innings": 2,
-   "over": 1.2,
-   "txt": "Billy Stanlake to Fraser-McGurk, 1 run, slower and fuller on the pads, Fraser-McGurk clips it to deep mid-wicket",
-   "bat": "Jake Fraser-McGurk",
-   "bowl": "Billy Stanlake",
-   "tags": [],
-   "ts": 1798106854375
-  },
-  {
-   "k": "2-1.1",
-   "innings": 2,
-   "over": 1.1,
-   "txt": "Billy Stanlake to Fraser-McGurk, 2 runs, length delivery outside off and moving away, Fraser-McGurk chips it in the air to sweeper cover for a couple",
-   "bat": "Jake Fraser-McGurk",
-   "bowl": "Billy Stanlake",
-   "tags": [],
-   "ts": 1798106812222
-  },
-  {
-   "k": "2-0.6",
-   "innings": 2,
-   "over": 0.6,
-   "txt": "Nikhil Chaudhary to Harry Dixon, no run, quicker and shorter outside off, Dixon misses out and mistimes a cut to covers",
-   "bat": "Harry Dixon",
-   "bowl": "Nikhil Chaudhary",
-   "tags": [],
-   "ts": 1798106733423
-  },
-  {
-   "k": "2-0.5",
-   "innings": 2,
-   "over": 0.5,
-   "txt": "Nikhil Chaudhary to Harry Dixon, no run, the quicker one, it skids through. Dixon goes back to cut and misses",
-   "bat": "Harry Dixon",
-   "bowl": "Nikhil Chaudhary",
-   "tags": [],
-   "ts": 1798106710065
-  },
-  {
-   "k": "2-0.4",
-   "innings": 2,
-   "over": 0.4,
-   "txt": "Nikhil Chaudhary to Harry Dixon, FOUR, overpitched and he's off the mark with a boundary, just outside off full from Chaudhary and Dixon gets to the pitch of the ball and drills it down the ground",
-   "bat": "Harry Dixon",
-   "bowl": "Nikhil Chaudhary",
-   "tags": [
-    "4"
-   ],
-   "ts": 1798106687663
   }
  ],
  "posts": [],
@@ -569,10 +502,10 @@
   {
    "team": "Melbourne Renegades",
    "short": "MLR",
-   "runs": 45,
-   "wickets": 1,
-   "overs": 3,
-   "rr": 15,
+   "runs": 50,
+   "wickets": 2,
+   "overs": 4,
+   "rr": 12.5,
    "batting": [
     {
      "name": "Josh Brown",
@@ -585,21 +518,30 @@
     },
     {
      "name": "Jake Fraser-McGurk",
-     "out": "batting",
+     "out": "c and b Beau Webster",
      "runs": 35,
-     "balls": 9,
+     "balls": 11,
      "fours": 2,
      "sixes": 4,
-     "sr": 388.89
+     "sr": 318.18
     },
     {
      "name": "Harry Dixon",
      "out": "batting",
-     "runs": 10,
-     "balls": 7,
+     "runs": 14,
+     "balls": 10,
      "fours": 2,
      "sixes": 0,
-     "sr": 142.86
+     "sr": 140
+    },
+    {
+     "name": "Jonny Bairstow",
+     "out": "batting",
+     "runs": 1,
+     "balls": 1,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 100
     }
    ],
    "bowling": [
@@ -626,6 +568,14 @@
      "runs": 21,
      "wickets": 0,
      "econ": 21
+    },
+    {
+     "name": "Beau Webster",
+     "overs": 1,
+     "maidens": 0,
+     "runs": 5,
+     "wickets": 1,
+     "econ": 5
     }
    ],
    "fow": [
@@ -634,6 +584,12 @@
      "over": 0.2,
      "runs": 0,
      "n": 1
+    },
+    {
+     "name": "Jake Fraser-McGurk",
+     "over": 3.4,
+     "runs": 48,
+     "n": 2
     }
    ],
    "extras": {
