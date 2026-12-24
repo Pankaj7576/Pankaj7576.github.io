@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-24T16:01:30+05:30",
- "generated_ist": "24 Dec, 04:01 PM IST",
+ "generated": "2026-12-24T16:03:27+05:30",
+ "generated_ist": "24 Dec, 04:03 PM IST",
  "match": {
   "id": "163293",
   "label": "SKM vs ARNP",
@@ -9,7 +9,7 @@
   "venue": "Emerald High School Ground",
   "city": "Indore",
   "state": "In Progress",
-  "status": "Arunachal Pradesh need 178 runs in 66 balls",
+  "status": "Arunachal Pradesh need 177 runs in 64 balls",
   "start": "9:00 AM",
   "day": "2026-12-24",
   "toss": {
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798108330252",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Kranthi Kumar [5.0-0-25-1] is back into the attack",
+   "bat": "Kamsha Yangfo",
+   "bowl": "Kranthi Kumar",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798108330252
+  },
   {
    "k": "t-1798108009882",
    "innings": 2,
@@ -69,6 +80,26 @@
    "kind": "over",
    "runs": 2,
    "ts": 1798108012612
+  },
+  {
+   "k": "2-39.2",
+   "innings": 2,
+   "over": 39.2,
+   "txt": "Kranthi Kumar to Chandan Kumar Singh, no run",
+   "bat": "Chandan Kumar Singh",
+   "bowl": "Kranthi Kumar",
+   "tags": [],
+   "ts": 1798108333791
+  },
+  {
+   "k": "2-39.1",
+   "innings": 2,
+   "over": 39.1,
+   "txt": "Kranthi Kumar to Kamsha Yangfo, 1 run",
+   "bat": "Kamsha Yangfo",
+   "bowl": "Kranthi Kumar",
+   "tags": [],
+   "ts": 1798108332836
   },
   {
    "k": "ov-38",
@@ -247,36 +278,6 @@
    "bowl": "Gurinder Singh",
    "tags": [],
    "ts": 1798107726004
-  },
-  {
-   "k": "2-36.3",
-   "innings": 2,
-   "over": 36.3,
-   "txt": "Gurinder Singh to Kamsha Yangfo, no run",
-   "bat": "Kamsha Yangfo",
-   "bowl": "Gurinder Singh",
-   "tags": [],
-   "ts": 1798107725616
-  },
-  {
-   "k": "2-36.2",
-   "innings": 2,
-   "over": 36.2,
-   "txt": "Gurinder Singh to Kamsha Yangfo, no run",
-   "bat": "Kamsha Yangfo",
-   "bowl": "Gurinder Singh",
-   "tags": [],
-   "ts": 1798107725327
-  },
-  {
-   "k": "2-36.1",
-   "innings": 2,
-   "over": 36.1,
-   "txt": "Gurinder Singh to Kamsha Yangfo, no run",
-   "bat": "Kamsha Yangfo",
-   "bowl": "Gurinder Singh",
-   "tags": [],
-   "ts": 1798107725017
   }
  ],
  "posts": [],
@@ -442,10 +443,10 @@
   {
    "team": "Arunachal Pradesh",
    "short": "ARNP",
-   "runs": 181,
+   "runs": 182,
    "wickets": 7,
-   "overs": 39,
-   "rr": 4.64,
+   "overs": 39.1,
+   "rr": 4.65,
    "batting": [
     {
      "name": "Neelam Obi",
@@ -513,11 +514,11 @@
     {
      "name": "Kamsha Yangfo",
      "out": "batting",
-     "runs": 6,
-     "balls": 25,
+     "runs": 7,
+     "balls": 26,
      "fours": 0,
      "sixes": 0,
-     "sr": 24
+     "sr": 26.92
     },
     {
      "name": "Chandan Kumar Singh",
@@ -556,9 +557,9 @@
     },
     {
      "name": "Kranthi Kumar",
-     "overs": 5,
+     "overs": 5.1,
      "maidens": 0,
-     "runs": 25,
+     "runs": 26,
      "wickets": 1,
      "econ": 5
     },
