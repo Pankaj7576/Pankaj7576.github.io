@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-24T19:03:07+05:30",
- "generated_ist": "24 Dec, 07:03 PM IST",
+ "generated": "2026-12-24T19:06:12+05:30",
+ "generated_ist": "24 Dec, 07:06 PM IST",
  "match": {
   "id": "151657",
   "label": "IND vs SL",
@@ -8,7 +8,7 @@
   "series": "Sri Lanka tour of India, 2026",
   "venue": "Barabati Stadium",
   "city": "Cuttack",
-  "state": "Toss",
+  "state": "In Progress",
   "status": "Sri Lanka opt to bowl",
   "start": "7:00 PM",
   "day": "2026-12-24",
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798119148040",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Vaibhav Sooryavanshi and Abhishek Sharma are at the crease. Vaibhav Sooryavanshi is on strike. Nuwan Thushara will open the attack",
+   "bat": "IND",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798119148040
+  },
   {
    "k": "t-1798118777623",
    "innings": 1,
@@ -123,6 +134,40 @@
    "tags": [],
    "kind": "text",
    "ts": 1798033195820
+  },
+  {
+   "k": "1-0.3",
+   "innings": 1,
+   "over": 0.3,
+   "txt": "Nuwan Thushara to Vaibhav Sooryavanshi, FOUR, to long-on",
+   "bat": "Vaibhav Sooryavanshi",
+   "bowl": "Nuwan Thushara",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798119277991
+  },
+  {
+   "k": "1-0.2",
+   "innings": 1,
+   "over": 0.2,
+   "txt": "Nuwan Thushara to Vaibhav Sooryavanshi, FOUR, to long-on",
+   "bat": "Vaibhav Sooryavanshi",
+   "bowl": "Nuwan Thushara",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798119233841
+  },
+  {
+   "k": "1-0.1",
+   "innings": 1,
+   "over": 0.1,
+   "txt": "Nuwan Thushara to Vaibhav Sooryavanshi, wide, short of a good length and angling down leg, past Sooryavanshi's flick and has been called as a wide. India off and running with an extra",
+   "bat": "Vaibhav Sooryavanshi",
+   "bowl": "Nuwan Thushara",
+   "tags": [],
+   "ts": 1798119157904
   }
  ],
  "posts": [],
