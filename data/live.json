@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-24T15:36:29+05:30",
- "generated_ist": "24 Dec, 03:36 PM IST",
+ "generated": "2026-12-24T15:39:38+05:30",
+ "generated_ist": "24 Dec, 03:39 PM IST",
  "match": {
   "id": "167501",
   "label": "HBH vs MLR",
@@ -9,7 +9,7 @@
   "venue": "Junction Oval",
   "city": "Melbourne",
   "state": "In Progress",
-  "status": "Melbourne Renegades need 150 runs",
+  "status": "Melbourne Renegades need 143 runs",
   "start": "1:45 PM",
   "day": "2026-12-24",
   "toss": {
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798106772217",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Billy Stanlake, right-arm fast, comes into the attack",
+   "bat": "Jake Fraser-McGurk",
+   "bowl": "Billy Stanlake",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798106772217
+  },
   {
    "k": "t-1798106593960",
    "innings": 2,
@@ -92,43 +103,64 @@
    "ts": 1798105624089
   },
   {
-   "k": "t-1798105399939",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Billy Stanlake, left handed bat, comes to the crease",
-   "bat": "Billy Stanlake",
-   "bowl": "Tom Rogers",
+   "k": "ov-1",
+   "innings": 2,
+   "over": 1.99,
+   "txt": "Over 1 — 0 W 0 4 0 0",
+   "bat": "",
+   "bowl": "",
    "tags": [],
-   "kind": "text",
-   "ts": 1798105399939
+   "kind": "over",
+   "runs": 4,
+   "ts": 1798106733425
   },
   {
-   "k": "t-1798105357518",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Tom Rogers to Rishad Hossain, THATS OUT!! Caught!!",
-   "bat": "Rishad Hossain",
-   "bowl": "Tom Rogers",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798105357518
+   "k": "2-1.3",
+   "innings": 2,
+   "over": 1.3,
+   "txt": "Billy Stanlake to Harry Dixon, FOUR, to sweeper cover",
+   "bat": "Harry Dixon",
+   "bowl": "Billy Stanlake",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798106893916
   },
   {
-   "k": "t-1798105347503",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Thomas Stewart Rogers [3.0-0-24-2] is back into the attack",
-   "bat": "Rishad Hossain",
-   "bowl": "Tom Rogers",
+   "k": "2-1.2",
+   "innings": 2,
+   "over": 1.2,
+   "txt": "Billy Stanlake to Fraser-McGurk, 1 run, slower and fuller on the pads, Fraser-McGurk clips it to deep mid-wicket",
+   "bat": "Jake Fraser-McGurk",
+   "bowl": "Billy Stanlake",
    "tags": [],
-   "kind": "text",
-   "ts": 1798105347503
+   "ts": 1798106854375
+  },
+  {
+   "k": "2-1.1",
+   "innings": 2,
+   "over": 1.1,
+   "txt": "Billy Stanlake to Fraser-McGurk, 2 runs, length delivery outside off and moving away, Fraser-McGurk chips it in the air to sweeper cover for a couple",
+   "bat": "Jake Fraser-McGurk",
+   "bowl": "Billy Stanlake",
+   "tags": [],
+   "ts": 1798106812222
+  },
+  {
+   "k": "2-0.6",
+   "innings": 2,
+   "over": 0.6,
+   "txt": "Nikhil Chaudhary to Harry Dixon, no run, quicker and shorter outside off, Dixon misses out and mistimes a cut to covers",
+   "bat": "Harry Dixon",
+   "bowl": "Nikhil Chaudhary",
+   "tags": [],
+   "ts": 1798106733423
   },
   {
    "k": "2-0.5",
    "innings": 2,
    "over": 0.5,
-   "txt": "Nikhil Chaudhary to Harry Dixon, no run",
+   "txt": "Nikhil Chaudhary to Harry Dixon, no run, the quicker one, it skids through. Dixon goes back to cut and misses",
    "bat": "Harry Dixon",
    "bowl": "Nikhil Chaudhary",
    "tags": [],
@@ -191,18 +223,6 @@
    "ts": 1798105575691
   },
   {
-   "k": "ov-19",
-   "innings": 1,
-   "over": 19.99,
-   "txt": "Over 19 — 2 1 1 1 1 1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 7,
-   "ts": 1798105300985
-  },
-  {
    "k": "1-19.6",
    "innings": 1,
    "over": 19.6,
@@ -251,28 +271,6 @@
    "bowl": "Thomas Stewart Rogers",
    "tags": [],
    "ts": 1798105429774
-  },
-  {
-   "k": "1-19.1",
-   "innings": 1,
-   "over": 19.1,
-   "txt": "Tom Rogers to Rishad Hossain, out Caught by Bairstow!! Another catch to Bairstow and Rishad's laboured stay comes to an end - slower short ball outside off, was bowled into the pitch and gave Rishad no pace to work with - he went hard on the drive, gets a thick outside edge and the keeper does the rest. Rishad Hossain c Bairstow b Tom Rogers 9(11)",
-   "bat": "Rishad Hossain",
-   "bowl": "Thomas Stewart Rogers",
-   "tags": [
-    "W"
-   ],
-   "ts": 1798105358490
-  },
-  {
-   "k": "1-18.6",
-   "innings": 1,
-   "over": 18.6,
-   "txt": "Ben Manenti to Rishad Hossain, 1 run, loopy delivery outside off and Rishad drives it with an open face past point",
-   "bat": "Rishad Hossain",
-   "bowl": "Ben Manenti",
-   "tags": [],
-   "ts": 1798105300983
   }
  ],
  "posts": [],
@@ -494,6 +492,79 @@
    },
    "batting_team": false,
    "id": 194
+  },
+  {
+   "team": "Melbourne Renegades",
+   "short": "MLR",
+   "runs": 11,
+   "wickets": 1,
+   "overs": 1.3,
+   "rr": 7.33,
+   "batting": [
+    {
+     "name": "Josh Brown",
+     "out": "c and b Nikhil Chaudhary",
+     "runs": 0,
+     "balls": 2,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 0
+    },
+    {
+     "name": "Jake Fraser-McGurk",
+     "out": "batting",
+     "runs": 3,
+     "balls": 2,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 150
+    },
+    {
+     "name": "Harry Dixon",
+     "out": "batting",
+     "runs": 8,
+     "balls": 5,
+     "fours": 2,
+     "sixes": 0,
+     "sr": 160
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Nikhil Chaudhary",
+     "overs": 1,
+     "maidens": 0,
+     "runs": 4,
+     "wickets": 1,
+     "econ": 4
+    },
+    {
+     "name": "Billy Stanlake",
+     "overs": 0.3,
+     "maidens": 0,
+     "runs": 7,
+     "wickets": 0,
+     "econ": 14
+    }
+   ],
+   "fow": [
+    {
+     "name": "Josh Brown",
+     "over": 0.2,
+     "runs": 0,
+     "n": 1
+    }
+   ],
+   "extras": {
+    "byes": 0,
+    "legByes": 0,
+    "noBalls": 0,
+    "penalty": 0,
+    "total": 0,
+    "wides": 0
+   },
+   "batting_team": true,
+   "id": 195
   }
  ],
  "snap": {
