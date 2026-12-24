@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-24T17:46:11+05:30",
- "generated_ist": "24 Dec, 05:46 PM IST",
+ "generated": "2026-12-24T17:48:08+05:30",
+ "generated_ist": "24 Dec, 05:48 PM IST",
  "match": {
   "id": "179330",
   "label": "HHNE vs PGF",
@@ -8,8 +8,8 @@
   "series": "Indian Softball Cricket League 2026",
   "venue": "Acharya Stadium",
   "city": "Bengaluru",
-  "state": "In Progress",
-  "status": "Hima Hawks North East opt to bat",
+  "state": "Innings Break",
+  "status": "Innings Break",
   "start": "5:00 PM",
   "day": "2026-12-24",
   "toss": {
@@ -17,7 +17,7 @@
    "tossWinnerName": "Hima Hawks North East",
    "decision": "Batting"
   },
-  "result": "",
+  "result": "Innings Break",
   "team1": "Punjab Golden Fighters",
   "team2": "Hima Hawks North East",
   "team1s": "PGF",
@@ -36,6 +36,39 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798114439919",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "17:44 Local Time, 12:14 GMT: Innings break",
+   "bat": "HHNE",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798114439919
+  },
+  {
+   "k": "t-1798114418608",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Ayan Khan, right handed bat, comes to the crease",
+   "bat": "Ayan Khan",
+   "bowl": "Rohit Kalsi",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798114418608
+  },
+  {
+   "k": "t-1798114392014",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Rohit Kalsi to Priyottam Das, THATS OUT!! Caught!!",
+   "bat": "Priyottam Das",
+   "bowl": "Rohit Kalsi",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798114392014
+  },
   {
    "k": "t-1798114208304",
    "innings": 1,
@@ -257,6 +290,18 @@
    "ts": 1798036282536
   },
   {
+   "k": "ov-9",
+   "innings": 1,
+   "over": 9.99,
+   "txt": "Over 9 — 1 0 4 L1 W B1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 7,
+   "ts": 1798114433289
+  },
+  {
    "k": "ov-8",
    "innings": 1,
    "over": 8.99,
@@ -267,6 +312,28 @@
    "kind": "over",
    "runs": 2,
    "ts": 1798114200685
+  },
+  {
+   "k": "1-8.6",
+   "innings": 1,
+   "over": 8.6,
+   "txt": "Rohit Kalsi to Ayan Khan, byes, 1 run",
+   "bat": "Ayan Khan",
+   "bowl": "Rohit Kalsi",
+   "tags": [],
+   "ts": 1798114433287
+  },
+  {
+   "k": "1-8.5",
+   "innings": 1,
+   "over": 8.5,
+   "txt": "Rohit Kalsi to Priyottam Das, out Caught by Balwinder Singh!! Priyottam Das c Balwinder Singh b Rohit Kalsi 2(4)",
+   "bat": "Priyottam Das",
+   "bowl": "Rohit Kalsi",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798114392684
   },
   {
    "k": "1-8.4",
@@ -594,10 +661,10 @@
   {
    "team": "Hima Hawks North East",
    "short": "HHNE",
-   "runs": 41,
-   "wickets": 7,
-   "overs": 8.2,
-   "rr": 4.92,
+   "runs": 47,
+   "wickets": 8,
+   "overs": 9,
+   "rr": 5.22,
    "batting": [
     {
      "name": "Anuj Chhetri",
@@ -646,12 +713,12 @@
     },
     {
      "name": "Rohit Rai",
-     "out": "batting",
-     "runs": 4,
-     "balls": 8,
-     "fours": 0,
+     "out": "not out",
+     "runs": 8,
+     "balls": 10,
+     "fours": 1,
      "sixes": 0,
-     "sr": 50
+     "sr": 80
     },
     {
      "name": "Bishnu Mahato",
@@ -673,12 +740,21 @@
     },
     {
      "name": "Priyottam Das",
-     "out": "batting",
+     "out": "c Balwinder Singh b Rohit Kalsi",
      "runs": 2,
-     "balls": 3,
+     "balls": 4,
      "fours": 0,
      "sixes": 0,
-     "sr": 66.67
+     "sr": 50
+    },
+    {
+     "name": "Ayan Khan",
+     "out": "not out",
+     "runs": 0,
+     "balls": 1,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 0
     }
    ],
    "bowling": [
@@ -708,11 +784,11 @@
     },
     {
      "name": "Rohit Kalsi",
-     "overs": 1.2,
+     "overs": 2,
      "maidens": 0,
-     "runs": 7,
-     "wickets": 2,
-     "econ": 5.2
+     "runs": 11,
+     "wickets": 3,
+     "econ": 5.5
     },
     {
      "name": "Balwinder Singh",
@@ -773,14 +849,20 @@
      "over": 7.2,
      "runs": 39,
      "n": 7
+    },
+    {
+     "name": "Priyottam Das",
+     "over": 8.5,
+     "runs": 46,
+     "n": 8
     }
    ],
    "extras": {
-    "byes": 0,
-    "legByes": 0,
+    "byes": 1,
+    "legByes": 1,
     "noBalls": 1,
     "penalty": 0,
-    "total": 1,
+    "total": 3,
     "wides": 0
    },
    "batting_team": true,
