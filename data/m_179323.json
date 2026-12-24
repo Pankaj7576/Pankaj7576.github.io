@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-24T15:09:39+05:30",
- "generated_ist": "24 Dec, 03:09 PM IST",
+ "generated": "2026-12-24T15:12:35+05:30",
+ "generated_ist": "24 Dec, 03:12 PM IST",
  "match": {
   "id": "179323",
   "label": "JHV vs MSS",
@@ -250,7 +250,65 @@
   }
  ],
  "posts": [],
- "innings": [],
+ "innings": [
+  {
+   "team": "Jharkhand Vanguard",
+   "short": "JHV",
+   "runs": 5,
+   "wickets": 0,
+   "overs": 1.2,
+   "rr": 3.75,
+   "batting": [
+    {
+     "name": "Krishn Kumar Dubey",
+     "out": "batting",
+     "runs": 2,
+     "balls": 5,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 40
+    },
+    {
+     "name": "Panchanand Kumar Singh",
+     "out": "batting",
+     "runs": 2,
+     "balls": 3,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 66.67
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Mayur Masal",
+     "overs": 1,
+     "maidens": 0,
+     "runs": 4,
+     "wickets": 0,
+     "econ": 4
+    },
+    {
+     "name": "Jahid Pathan",
+     "overs": 0.2,
+     "maidens": 0,
+     "runs": 1,
+     "wickets": 0,
+     "econ": 3
+    }
+   ],
+   "fow": [],
+   "extras": {
+    "byes": 0,
+    "legByes": 0,
+    "noBalls": 0,
+    "penalty": 0,
+    "total": 1,
+    "wides": 1
+   },
+   "batting_team": true,
+   "id": 3883
+  }
+ ],
  "snap": {
   "striker": null,
   "nonstriker": null,

@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-24T15:09:28+05:30",
- "generated_ist": "24 Dec, 03:09 PM IST",
+ "generated": "2026-12-24T15:12:27+05:30",
+ "generated_ist": "24 Dec, 03:12 PM IST",
  "match": {
   "id": "163301",
   "label": "MIZ vs NGL",
@@ -9,7 +9,7 @@
   "venue": "Neena Vinod Agarwal Sports Academy",
   "city": "Indore",
   "state": "In Progress",
-  "status": "Nagaland need 162 runs",
+  "status": "Nagaland need 151 runs",
   "start": "9:00 AM",
   "day": "2026-12-24",
   "toss": {
@@ -37,6 +37,17 @@
  },
  "balls": [
   {
+   "k": "t-1798105148789",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "B Lalnunfela, right-arm off break, comes into the attack",
+   "bat": "Rongsen Jonathan",
+   "bowl": "B Lalnunfela",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798105148789
+  },
+  {
    "k": "t-1798104480425",
    "innings": 2,
    "over": 0.0,
@@ -59,6 +70,18 @@
    "ts": 1798104311913
   },
   {
+   "k": "ov-28",
+   "innings": 2,
+   "over": 28.99,
+   "txt": "Over 28 — 1 1 4 4 0 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 11,
+   "ts": 1798105157092
+  },
+  {
    "k": "ov-27",
    "innings": 2,
    "over": 27.99,
@@ -69,6 +92,70 @@
    "kind": "over",
    "runs": 4,
    "ts": 1798104898083
+  },
+  {
+   "k": "2-27.6",
+   "innings": 2,
+   "over": 27.6,
+   "txt": "B Lalnunfela to Rongsen Jonathan, 1 run",
+   "bat": "Rongsen Jonathan",
+   "bowl": "B Lalnunfela",
+   "tags": [],
+   "ts": 1798105157090
+  },
+  {
+   "k": "2-27.5",
+   "innings": 2,
+   "over": 27.5,
+   "txt": "B Lalnunfela to Rongsen Jonathan, no run",
+   "bat": "Rongsen Jonathan",
+   "bowl": "B Lalnunfela",
+   "tags": [],
+   "ts": 1798105155888
+  },
+  {
+   "k": "2-27.4",
+   "innings": 2,
+   "over": 27.4,
+   "txt": "B Lalnunfela to Rongsen Jonathan, FOUR",
+   "bat": "Rongsen Jonathan",
+   "bowl": "B Lalnunfela",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798105154727
+  },
+  {
+   "k": "2-27.3",
+   "innings": 2,
+   "over": 27.3,
+   "txt": "B Lalnunfela to Rongsen Jonathan, FOUR, the partnership between Rongsen Jonathan and Hokaito Zhimomi is now",
+   "bat": "Rongsen Jonathan",
+   "bowl": "B Lalnunfela",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798105153446
+  },
+  {
+   "k": "2-27.2",
+   "innings": 2,
+   "over": 27.2,
+   "txt": "B Lalnunfela to Hokaito Zhimomi, 1 run",
+   "bat": "Hokaito Zhimomi",
+   "bowl": "B Lalnunfela",
+   "tags": [],
+   "ts": 1798105152065
+  },
+  {
+   "k": "2-27.1",
+   "innings": 2,
+   "over": 27.1,
+   "txt": "B Lalnunfela to Rongsen Jonathan, 1 run",
+   "bat": "Rongsen Jonathan",
+   "bowl": "B Lalnunfela",
+   "tags": [],
+   "ts": 1798105150931
   },
   {
    "k": "ov-26",
@@ -625,10 +712,10 @@
   {
    "team": "Nagaland",
    "short": "NGL",
-   "runs": 153,
+   "runs": 171,
    "wickets": 2,
-   "overs": 25,
-   "rr": 6.12,
+   "overs": 28,
+   "rr": 6.11,
    "batting": [
     {
      "name": "Joshua Ozukum",
@@ -642,11 +729,11 @@
     {
      "name": "Hokaito Zhimomi",
      "out": "batting",
-     "runs": 91,
-     "balls": 75,
+     "runs": 96,
+     "balls": 82,
      "fours": 7,
      "sixes": 4,
-     "sr": 121.33
+     "sr": 117.07
     },
     {
      "name": "Zipa Pohena",
@@ -660,11 +747,11 @@
     {
      "name": "Rongsen Jonathan",
      "out": "batting",
-     "runs": 27,
-     "balls": 36,
-     "fours": 3,
+     "runs": 40,
+     "balls": 47,
+     "fours": 5,
      "sixes": 0,
-     "sr": 75
+     "sr": 85.11
     }
    ],
    "bowling": [
@@ -678,11 +765,11 @@
     },
     {
      "name": "Kuldip Yadav",
-     "overs": 5,
+     "overs": 6,
      "maidens": 0,
-     "runs": 23,
+     "runs": 27,
      "wickets": 1,
-     "econ": 4.6
+     "econ": 4.5
     },
     {
      "name": "Sahil Reza",
@@ -710,11 +797,19 @@
     },
     {
      "name": "Chinmay Sutar",
-     "overs": 4,
+     "overs": 5,
      "maidens": 0,
-     "runs": 12,
+     "runs": 15,
      "wickets": 0,
      "econ": 3
+    },
+    {
+     "name": "B Lalnunfela",
+     "overs": 1,
+     "maidens": 0,
+     "runs": 11,
+     "wickets": 0,
+     "econ": 11
     }
    ],
    "fow": [
