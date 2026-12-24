@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-24T19:09:07+05:30",
- "generated_ist": "24 Dec, 07:09 PM IST",
+ "generated": "2026-12-24T19:12:07+05:30",
+ "generated_ist": "24 Dec, 07:12 PM IST",
  "match": {
   "id": "151657",
   "label": "IND vs SL",
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798119551602",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Dushmantha Chameera, right-arm fast, comes into the attack",
+   "bat": "Vaibhav Sooryavanshi",
+   "bowl": "Dushmantha Chameera",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798119551602
+  },
   {
    "k": "t-1798119148040",
    "innings": 1,
@@ -148,6 +159,26 @@
    "ts": 1798119479405
   },
   {
+   "k": "1-1.2",
+   "innings": 1,
+   "over": 1.2,
+   "txt": "Dushmantha Chameera to Abhishek Sharma, 1 run, tad fuller and around off, Abhishek looks to stylishly whip and inside halves it towards mid-on",
+   "bat": "Abhishek Sharma",
+   "bowl": "Dushmantha Chameera",
+   "tags": [],
+   "ts": 1798119639738
+  },
+  {
+   "k": "1-1.1",
+   "innings": 1,
+   "over": 1.1,
+   "txt": "Dushmantha Chameera to Vaibhav Sooryavanshi, 1 run, slower ball at the stumps, nudged behind square on the on-side for a single",
+   "bat": "Vaibhav Sooryavanshi",
+   "bowl": "Dushmantha Chameera",
+   "tags": [],
+   "ts": 1798119588867
+  },
+  {
    "k": "1-0.6",
    "innings": 1,
    "over": 0.6,
@@ -219,28 +250,28 @@
   {
    "team": "India",
    "short": "IND",
-   "runs": 15,
+   "runs": 17,
    "wickets": 0,
-   "overs": 1,
-   "rr": 15,
+   "overs": 1.2,
+   "rr": 12.75,
    "batting": [
     {
      "name": "Vaibhav Sooryavanshi",
      "out": "batting",
-     "runs": 13,
-     "balls": 5,
+     "runs": 14,
+     "balls": 6,
      "fours": 3,
      "sixes": 0,
-     "sr": 260
+     "sr": 233.33
     },
     {
      "name": "Abhishek Sharma",
      "out": "batting",
-     "runs": 0,
-     "balls": 1,
+     "runs": 1,
+     "balls": 2,
      "fours": 0,
      "sixes": 0,
-     "sr": 0
+     "sr": 50
     }
    ],
    "bowling": [
@@ -251,6 +282,14 @@
      "runs": 15,
      "wickets": 0,
      "econ": 15
+    },
+    {
+     "name": "Dushmantha Chameera",
+     "overs": 0.2,
+     "maidens": 0,
+     "runs": 2,
+     "wickets": 0,
+     "econ": 6
     }
    ],
    "fow": [],
