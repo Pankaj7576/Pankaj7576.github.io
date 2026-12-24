@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-24T14:30:29+05:30",
- "generated_ist": "24 Dec, 02:30 PM IST",
+ "generated": "2026-12-24T14:33:30+05:30",
+ "generated_ist": "24 Dec, 02:33 PM IST",
  "match": {
   "id": "167501",
   "label": "HBH vs MLR",
@@ -36,6 +36,39 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798102908969",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Nikhil Chaudhary, right handed bat, comes to the crease",
+   "bat": "Nikhil Chaudhary",
+   "bowl": "Matt Hennig",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798102908969
+  },
+  {
+   "k": "t-1798102848061",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Matt Hennig to Tim David, THATS OUT!! Caught&Bowled!!",
+   "bat": "Tim David",
+   "bowl": "Matt Hennig",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798102848061
+  },
+  {
+   "k": "t-1798102846359",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Tim David, right handed bat, comes to the crease",
+   "bat": "Tim David",
+   "bowl": "Matt Hennig",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798102846359
+  },
   {
    "k": "t-1798102755247",
    "innings": 1,
@@ -80,6 +113,28 @@
    "kind": "over",
    "runs": 5,
    "ts": 1798102574695
+  },
+  {
+   "k": "1-10.3",
+   "innings": 1,
+   "over": 10.3,
+   "txt": "Matt Hennig to Nikhil Chaudhary, no run",
+   "bat": "Nikhil Chaudhary",
+   "bowl": "Matt Hennig",
+   "tags": [],
+   "ts": 1798102923872
+  },
+  {
+   "k": "1-10.2",
+   "innings": 1,
+   "over": 10.2,
+   "txt": "Matt Hennig to Tim David, out Caught&Bowled!! Two in two and David falls for a duck - on a good length and angling back into the right-hander, David prods across on the tuck and gets into an awkward position in doing so - the bat is caught in a slanting position and he lobs back a simple return catch to the bowler. Hennig finds himself on a hat-trick as the dangerous David departs. Tim David c and b Matt Hennig 0(1)",
+   "bat": "Tim David",
+   "bowl": "Matt Hennig",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798102849750
   },
   {
    "k": "1-10.1",
@@ -278,6 +333,28 @@
    "bowl": "Michael Bracewell",
    "tags": [],
    "ts": 1798101998514
+  },
+  {
+   "k": "1-7.2",
+   "innings": 1,
+   "over": 7.2,
+   "txt": "Michael Bracewell to Shai Hope, 1 run, flatter delivery outside off, Hope plays it to sweeper cover",
+   "bat": "Shai Hope",
+   "bowl": "Michael Bracewell",
+   "tags": [],
+   "ts": 1798101967839
+  },
+  {
+   "k": "1-7.1",
+   "innings": 1,
+   "over": 7.1,
+   "txt": "Michael Bracewell to Shai Hope, SIX, tossed up and turning in, Hope targets the shorter side of the ground and slogs sweeps it right into the grass bank over deep mid-wicket. 77M on that",
+   "bat": "Shai Hope",
+   "bowl": "Michael Bracewell",
+   "tags": [
+    "6"
+   ],
+   "ts": 1798101941144
   }
  ],
  "posts": [],
@@ -285,19 +362,19 @@
   {
    "team": "Hobart Hurricanes",
    "short": "HBH",
-   "runs": 82,
-   "wickets": 2,
-   "overs": 9.4,
-   "rr": 8.48,
+   "runs": 84,
+   "wickets": 4,
+   "overs": 10.2,
+   "rr": 8.13,
    "batting": [
     {
      "name": "Shai Hope",
      "out": "batting",
-     "runs": 45,
-     "balls": 29,
+     "runs": 47,
+     "balls": 31,
      "fours": 2,
      "sixes": 4,
-     "sr": 155.17
+     "sr": 151.61
     },
     {
      "name": "Will Prestwidge",
@@ -319,12 +396,21 @@
     },
     {
      "name": "Ben McDermott",
-     "out": "batting",
+     "out": "c Bairstow b Matt Hennig",
      "runs": 6,
-     "balls": 9,
+     "balls": 10,
      "fours": 0,
      "sixes": 0,
-     "sr": 66.67
+     "sr": 60
+    },
+    {
+     "name": "Tim David",
+     "out": "c and b Matt Hennig",
+     "runs": 0,
+     "balls": 1,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 0
     }
    ],
    "bowling": [
@@ -362,19 +448,19 @@
     },
     {
      "name": "Will Sutherland",
-     "overs": 1.4,
-     "maidens": 0,
-     "runs": 7,
-     "wickets": 0,
-     "econ": 4.2
-    },
-    {
-     "name": "Matt Hennig",
      "overs": 2,
      "maidens": 0,
      "runs": 9,
-     "wickets": 1,
+     "wickets": 0,
      "econ": 4.5
+    },
+    {
+     "name": "Matt Hennig",
+     "overs": 2.2,
+     "maidens": 0,
+     "runs": 9,
+     "wickets": 3,
+     "econ": 3.9
     },
     {
      "name": "Michael Bracewell",
@@ -397,6 +483,18 @@
      "over": 6.3,
      "runs": 55,
      "n": 2
+    },
+    {
+     "name": "Ben McDermott",
+     "over": 10.1,
+     "runs": 84,
+     "n": 3
+    },
+    {
+     "name": "Tim David",
+     "over": 10.2,
+     "runs": 84,
+     "n": 4
     }
    ],
    "extras": {

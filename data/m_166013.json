@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-24T14:30:11+05:30",
- "generated_ist": "24 Dec, 02:30 PM IST",
+ "generated": "2026-12-24T14:33:07+05:30",
+ "generated_ist": "24 Dec, 02:33 PM IST",
  "match": {
   "id": "166013",
   "label": "BIH vs UTK",
@@ -9,7 +9,7 @@
   "venue": "Niranjan Shah Stadium, Khandheri",
   "city": "Rajkot",
   "state": "In Progress",
-  "status": "Uttarakhand need 21 runs",
+  "status": "Uttarakhand need 17 runs",
   "start": "9:00 AM",
   "day": "2026-12-24",
   "toss": {
@@ -215,18 +215,6 @@
    "ts": 1798102255274
   },
   {
-   "k": "ov-24",
-   "innings": 2,
-   "over": 24.99,
-   "txt": "Over 24 — 4 0 0 1 Wd 0 0",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 6,
-   "ts": 1798101746051
-  },
-  {
    "k": "2-24.6",
    "innings": 2,
    "over": 24.6,
@@ -287,56 +275,6 @@
    "bowl": "Sakib Hussain",
    "tags": [],
    "ts": 1798102159258
-  },
-  {
-   "k": "2-23.6",
-   "innings": 2,
-   "over": 23.6,
-   "txt": "Suraj Rathore to Vaibhav Kandpal, no run",
-   "bat": "Vaibhav Kandpal",
-   "bowl": "Suraj Rathore",
-   "tags": [],
-   "ts": 1798101746049
-  },
-  {
-   "k": "2-23.5",
-   "innings": 2,
-   "over": 23.5,
-   "txt": "Suraj Rathore to Vaibhav Kandpal, no run",
-   "bat": "Vaibhav Kandpal",
-   "bowl": "Suraj Rathore",
-   "tags": [],
-   "ts": 1798101668098
-  },
-  {
-   "k": "2-23.4",
-   "innings": 2,
-   "over": 23.4,
-   "txt": "Suraj Rathore to Avneesh Sudha, 1 run",
-   "bat": "Avneesh Sudha",
-   "bowl": "Suraj Rathore",
-   "tags": [],
-   "ts": 1798101659469
-  },
-  {
-   "k": "2-23.3",
-   "innings": 2,
-   "over": 23.3,
-   "txt": "Suraj Rathore to Avneesh Sudha, no run",
-   "bat": "Avneesh Sudha",
-   "bowl": "Suraj Rathore",
-   "tags": [],
-   "ts": 1798101657178
-  },
-  {
-   "k": "2-23.2",
-   "innings": 2,
-   "over": 23.2,
-   "txt": "Suraj Rathore to Avneesh Sudha, no run",
-   "bat": "Avneesh Sudha",
-   "bowl": "Suraj Rathore",
-   "tags": [],
-   "ts": 1798101656844
   }
  ],
  "posts": [],
@@ -575,10 +513,10 @@
   {
    "team": "Uttarakhand",
    "short": "UTK",
-   "runs": 131,
+   "runs": 135,
    "wickets": 3,
-   "overs": 26,
-   "rr": 5.04,
+   "overs": 27,
+   "rr": 5,
    "batting": [
     {
      "name": "Lakshya Rajesh Raichandani",
@@ -610,20 +548,20 @@
     {
      "name": "Vaibhav Kandpal",
      "out": "batting",
-     "runs": 5,
-     "balls": 9,
+     "runs": 7,
+     "balls": 13,
      "fours": 0,
      "sixes": 0,
-     "sr": 55.56
+     "sr": 53.85
     },
     {
      "name": "Harsh Rana",
      "out": "batting",
-     "runs": 2,
-     "balls": 4,
+     "runs": 4,
+     "balls": 6,
      "fours": 0,
      "sixes": 0,
-     "sr": 50
+     "sr": 66.67
     }
    ],
    "bowling": [
@@ -645,11 +583,11 @@
     },
     {
      "name": "Sakib Hussain",
-     "overs": 5,
+     "overs": 6,
      "maidens": 0,
-     "runs": 18,
+     "runs": 22,
      "wickets": 2,
-     "econ": 3.6
+     "econ": 3.7
     },
     {
      "name": "Suraj Rathore",
