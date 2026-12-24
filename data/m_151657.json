@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-24T19:15:05+05:30",
- "generated_ist": "24 Dec, 07:15 PM IST",
+ "generated": "2026-12-24T19:18:07+05:30",
+ "generated_ist": "24 Dec, 07:18 PM IST",
  "match": {
   "id": "151657",
   "label": "IND vs SL",
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798119916856",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Tharindu Ratnayake, right-arm off break, comes into the attack",
+   "bat": "Abhishek Sharma",
+   "bowl": "Tharindu Ratnayake",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798119916856
+  },
   {
    "k": "t-1798119737196",
    "innings": 1,
@@ -158,6 +169,28 @@
    "ts": 1798033195820
   },
   {
+   "k": "ov-2",
+   "innings": 1,
+   "over": 2.99,
+   "txt": "Over 2 — 1 1 0 6 0 6",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 14,
+   "ts": 1798119842906
+  },
+  {
+   "k": "1-2.1",
+   "innings": 1,
+   "over": 2.1,
+   "txt": "Tharindu Ratnayake to Abhishek Sharma, 1 run, tossed up on middle and leg, punched down to deep mid-off for a single",
+   "bat": "Abhishek Sharma",
+   "bowl": "Tharindu Ratnayake",
+   "tags": [],
+   "ts": 1798119932319
+  },
+  {
    "k": "ov-1",
    "innings": 1,
    "over": 1.99,
@@ -168,6 +201,18 @@
    "kind": "over",
    "runs": 15,
    "ts": 1798119479405
+  },
+  {
+   "k": "1-1.6",
+   "innings": 1,
+   "over": 1.6,
+   "txt": "Dushmantha Chameera to Vaibhav Sooryavanshi, SIX, beautifully played, fuller length delivery outside off - Sooryavanshi clears his front-leg and then carves it high over cover, used Chameera's angle and then brought his power into play",
+   "bat": "Vaibhav Sooryavanshi",
+   "bowl": "Dushmantha Chameera",
+   "tags": [
+    "6"
+   ],
+   "ts": 1798119842904
   },
   {
    "k": "1-1.5",
@@ -293,19 +338,19 @@
   {
    "team": "India",
    "short": "IND",
-   "runs": 23,
+   "runs": 17,
    "wickets": 0,
-   "overs": 1.5,
-   "rr": 12.55,
+   "overs": 1.2,
+   "rr": 12.75,
    "batting": [
     {
      "name": "Vaibhav Sooryavanshi",
      "out": "batting",
-     "runs": 20,
-     "balls": 9,
+     "runs": 14,
+     "balls": 6,
      "fours": 3,
-     "sixes": 1,
-     "sr": 222.22
+     "sixes": 0,
+     "sr": 233.33
     },
     {
      "name": "Abhishek Sharma",
@@ -328,11 +373,11 @@
     },
     {
      "name": "Dushmantha Chameera",
-     "overs": 0.5,
+     "overs": 0.2,
      "maidens": 0,
-     "runs": 8,
+     "runs": 2,
      "wickets": 0,
-     "econ": 9.6
+     "econ": 6
     }
    ],
    "fow": [],
