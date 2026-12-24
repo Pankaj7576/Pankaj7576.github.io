@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-24T13:51:42+05:30",
- "generated_ist": "24 Dec, 01:51 PM IST",
+ "generated": "2026-12-24T13:54:15+05:30",
+ "generated_ist": "24 Dec, 01:54 PM IST",
  "match": {
   "id": "167501",
   "label": "HBH vs MLR",
@@ -159,6 +159,18 @@
    "ts": 1798100278152
   },
   {
+   "k": "1-1.4",
+   "innings": 1,
+   "over": 1.4,
+   "txt": "Tom Rogers to Beau Webster, FOUR, to deep extra cover",
+   "bat": "Beau Webster",
+   "bowl": "Thomas Stewart Rogers",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798100515358
+  },
+  {
    "k": "1-1.3",
    "innings": 1,
    "over": 1.3,
@@ -258,19 +270,19 @@
   {
    "team": "Hobart Hurricanes",
    "short": "HBH",
-   "runs": 10,
+   "runs": 15,
    "wickets": 1,
-   "overs": 1.3,
-   "rr": 6.67,
+   "overs": 2,
+   "rr": 7.5,
    "batting": [
     {
      "name": "Shai Hope",
      "out": "batting",
      "runs": 7,
-     "balls": 4,
+     "balls": 5,
      "fours": 0,
      "sixes": 1,
-     "sr": 175
+     "sr": 140
     },
     {
      "name": "Will Prestwidge",
@@ -284,11 +296,11 @@
     {
      "name": "Beau Webster",
      "out": "batting",
-     "runs": 0,
-     "balls": 1,
-     "fours": 0,
+     "runs": 5,
+     "balls": 3,
+     "fours": 1,
      "sixes": 0,
-     "sr": 0
+     "sr": 166.67
     }
    ],
    "bowling": [
@@ -302,11 +314,11 @@
     },
     {
      "name": "Thomas Stewart Rogers",
-     "overs": 0.3,
+     "overs": 1,
      "maidens": 0,
-     "runs": 0,
+     "runs": 5,
      "wickets": 1,
-     "econ": 0
+     "econ": 5
     }
    ],
    "fow": [
