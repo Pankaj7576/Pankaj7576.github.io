@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-24T15:18:11+05:30",
- "generated_ist": "24 Dec, 03:18 PM IST",
+ "generated": "2026-12-24T15:21:16+05:30",
+ "generated_ist": "24 Dec, 03:21 PM IST",
  "match": {
   "id": "166031",
   "label": "TN vs RLYS",
@@ -9,7 +9,7 @@
   "venue": "Sanosara Cricket Ground B",
   "city": "Rajkot",
   "state": "In Progress",
-  "status": "Railways need 145 runs",
+  "status": "Railways need 141 runs",
   "start": "9:00 AM",
   "day": "2026-12-24",
   "toss": {
@@ -37,6 +37,93 @@
  },
  "balls": [
   {
+   "k": "t-1798105782431",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Shivam Chaudhary, right handed bat, comes to the crease",
+   "bat": "Shivam Chaudhary",
+   "bowl": "Deepesh Devendran",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798105782431
+  },
+  {
+   "k": "t-1798105773310",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Deepesh Devendran to Harshal Jadhav, THATS OUT!! Caught!!",
+   "bat": "Harshal Jadhav",
+   "bowl": "Deepesh Devendran",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798105773310
+  },
+  {
+   "k": "t-1798105747858",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "S Ajith Ram [4.0-0-24-0] is back into the attack",
+   "bat": "Harshal Jadhav",
+   "bowl": "S Ajith Ram",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798105747858
+  },
+  {
+   "k": "ov-28",
+   "innings": 2,
+   "over": 28.99,
+   "txt": "Over 28 — 0 0 1 1 1 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 3,
+   "ts": 1798105758422
+  },
+  {
+   "k": "2-28.4",
+   "innings": 2,
+   "over": 28.4,
+   "txt": "Deepesh Devendran to Shivam Chaudhary, 1 run",
+   "bat": "Shivam Chaudhary",
+   "bowl": "Deepesh Devendran",
+   "tags": [],
+   "ts": 1798105793700
+  },
+  {
+   "k": "2-28.3",
+   "innings": 2,
+   "over": 28.3,
+   "txt": "Deepesh Devendran to Shivam Chaudhary, no run",
+   "bat": "Shivam Chaudhary",
+   "bowl": "Deepesh Devendran",
+   "tags": [],
+   "ts": 1798105791391
+  },
+  {
+   "k": "2-28.2",
+   "innings": 2,
+   "over": 28.2,
+   "txt": "Deepesh Devendran to Shivam Chaudhary, no run",
+   "bat": "Shivam Chaudhary",
+   "bowl": "Deepesh Devendran",
+   "tags": [],
+   "ts": 1798105790970
+  },
+  {
+   "k": "2-28.1",
+   "innings": 2,
+   "over": 28.1,
+   "txt": "Deepesh Devendran to Harshal Jadhav, out Caught by Sonu Yadav!! Harshal Jadhav c Sonu Yadav b Deepesh Devendran 31(32) [4s-3 6s-1]",
+   "bat": "Harshal Jadhav",
+   "bowl": "Deepesh Devendran",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798105773929
+  },
+  {
    "k": "ov-27",
    "innings": 2,
    "over": 27.99,
@@ -47,6 +134,66 @@
    "kind": "over",
    "runs": 4,
    "ts": 1798105414792
+  },
+  {
+   "k": "2-27.6",
+   "innings": 2,
+   "over": 27.6,
+   "txt": "S Ajith Ram to Upendra Yadav, no run",
+   "bat": "Upendra Yadav",
+   "bowl": "S Ajith Ram",
+   "tags": [],
+   "ts": 1798105758420
+  },
+  {
+   "k": "2-27.5",
+   "innings": 2,
+   "over": 27.5,
+   "txt": "S Ajith Ram to Harshal Jadhav, 1 run",
+   "bat": "Harshal Jadhav",
+   "bowl": "S Ajith Ram",
+   "tags": [],
+   "ts": 1798105757394
+  },
+  {
+   "k": "2-27.4",
+   "innings": 2,
+   "over": 27.4,
+   "txt": "S Ajith Ram to Upendra Yadav, 1 run",
+   "bat": "Upendra Yadav",
+   "bowl": "S Ajith Ram",
+   "tags": [],
+   "ts": 1798105755991
+  },
+  {
+   "k": "2-27.3",
+   "innings": 2,
+   "over": 27.3,
+   "txt": "S Ajith Ram to Harshal Jadhav, 1 run",
+   "bat": "Harshal Jadhav",
+   "bowl": "S Ajith Ram",
+   "tags": [],
+   "ts": 1798105753729
+  },
+  {
+   "k": "2-27.2",
+   "innings": 2,
+   "over": 27.2,
+   "txt": "S Ajith Ram to Harshal Jadhav, no run",
+   "bat": "Harshal Jadhav",
+   "bowl": "S Ajith Ram",
+   "tags": [],
+   "ts": 1798105750651
+  },
+  {
+   "k": "2-27.1",
+   "innings": 2,
+   "over": 27.1,
+   "txt": "S Ajith Ram to Harshal Jadhav, no run",
+   "bat": "Harshal Jadhav",
+   "bowl": "S Ajith Ram",
+   "tags": [],
+   "ts": 1798105750282
   },
   {
    "k": "ov-26",
@@ -498,10 +645,10 @@
   {
    "team": "Railways",
    "short": "RLYS",
-   "runs": 142,
-   "wickets": 3,
-   "overs": 27,
-   "rr": 5.26,
+   "runs": 146,
+   "wickets": 4,
+   "overs": 28.4,
+   "rr": 5.09,
    "batting": [
     {
      "name": "Eshaan Goyal",
@@ -533,20 +680,29 @@
     {
      "name": "Upendra Yadav",
      "out": "batting",
-     "runs": 57,
-     "balls": 76,
+     "runs": 58,
+     "balls": 78,
      "fours": 5,
      "sixes": 1,
-     "sr": 75
+     "sr": 74.36
     },
     {
      "name": "Harshal Jadhav",
-     "out": "batting",
-     "runs": 29,
-     "balls": 27,
+     "out": "c Sonu Yadav b Deepesh Devendran",
+     "runs": 31,
+     "balls": 32,
      "fours": 3,
      "sixes": 1,
-     "sr": 107.41
+     "sr": 96.88
+    },
+    {
+     "name": "Shivam Chaudhary",
+     "out": "batting",
+     "runs": 1,
+     "balls": 3,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 33.33
     }
    ],
    "bowling": [
@@ -568,11 +724,11 @@
     },
     {
      "name": "S Ajith Ram",
-     "overs": 4,
+     "overs": 5,
      "maidens": 0,
-     "runs": 24,
+     "runs": 27,
      "wickets": 0,
-     "econ": 6
+     "econ": 5.4
     },
     {
      "name": "Ravisrinivasan Sai Kishore",
@@ -592,11 +748,11 @@
     },
     {
      "name": "Deepesh Devendran",
-     "overs": 3,
+     "overs": 3.4,
      "maidens": 0,
-     "runs": 17,
-     "wickets": 0,
-     "econ": 5.7
+     "runs": 18,
+     "wickets": 1,
+     "econ": 4.9
     }
    ],
    "fow": [
@@ -617,6 +773,12 @@
      "over": 17.1,
      "runs": 86,
      "n": 3
+    },
+    {
+     "name": "Harshal Jadhav",
+     "over": 28.1,
+     "runs": 145,
+     "n": 4
     }
    ],
    "extras": {
