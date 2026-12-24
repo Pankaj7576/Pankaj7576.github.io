@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-24T16:03:28+05:30",
- "generated_ist": "24 Dec, 04:03 PM IST",
+ "generated": "2026-12-24T16:06:20+05:30",
+ "generated_ist": "24 Dec, 04:06 PM IST",
  "match": {
   "id": "163301",
   "label": "MIZ vs NGL",
@@ -9,7 +9,7 @@
   "venue": "Neena Vinod Agarwal Sports Academy",
   "city": "Indore",
   "state": "In Progress",
-  "status": "Nagaland need 98 runs in 78 balls",
+  "status": "Nagaland need 87 runs in 66 balls",
   "start": "9:00 AM",
   "day": "2026-12-24",
   "toss": {
@@ -37,6 +37,81 @@
  },
  "balls": [
   {
+   "k": "t-1798108305881",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Khiangte Vanrotlinga [6.0-0-38-0] is back into the attack",
+   "bat": "Chetan Bist",
+   "bowl": "Khiangte Vanrotlinga",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798108305881
+  },
+  {
+   "k": "ov-38",
+   "innings": 2,
+   "over": 38.99,
+   "txt": "Over 38 — 0 1 1 0 4 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 7,
+   "ts": 1798108301058
+  },
+  {
+   "k": "2-38.5",
+   "innings": 2,
+   "over": 38.5,
+   "txt": "Khiangte Vanrotlinga to Rongsen Jonathan, 1 run",
+   "bat": "Rongsen Jonathan",
+   "bowl": "Khiangte Vanrotlinga",
+   "tags": [],
+   "ts": 1798108350668
+  },
+  {
+   "k": "2-38.4",
+   "innings": 2,
+   "over": 38.4,
+   "txt": "Khiangte Vanrotlinga to Rongsen Jonathan, no run",
+   "bat": "Rongsen Jonathan",
+   "bowl": "Khiangte Vanrotlinga",
+   "tags": [],
+   "ts": 1798108349305
+  },
+  {
+   "k": "2-38.3",
+   "innings": 2,
+   "over": 38.3,
+   "txt": "Khiangte Vanrotlinga to Chetan Bist, 1 run",
+   "bat": "Chetan Bist",
+   "bowl": "Khiangte Vanrotlinga",
+   "tags": [],
+   "ts": 1798108348168
+  },
+  {
+   "k": "2-38.2",
+   "innings": 2,
+   "over": 38.2,
+   "txt": "Khiangte Vanrotlinga to Chetan Bist, FOUR",
+   "bat": "Chetan Bist",
+   "bowl": "Khiangte Vanrotlinga",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798108346875
+  },
+  {
+   "k": "2-38.1",
+   "innings": 2,
+   "over": 38.1,
+   "txt": "Khiangte Vanrotlinga to Chetan Bist, no run",
+   "bat": "Chetan Bist",
+   "bowl": "Khiangte Vanrotlinga",
+   "tags": [],
+   "ts": 1798108345454
+  },
+  {
    "k": "ov-37",
    "innings": 2,
    "over": 37.99,
@@ -47,6 +122,68 @@
    "kind": "over",
    "runs": 9,
    "ts": 1798108284169
+  },
+  {
+   "k": "2-37.6",
+   "innings": 2,
+   "over": 37.6,
+   "txt": "B Lalnunfela to Chetan Bist, 1 run",
+   "bat": "Chetan Bist",
+   "bowl": "B Lalnunfela",
+   "tags": [],
+   "ts": 1798108301056
+  },
+  {
+   "k": "2-37.5",
+   "innings": 2,
+   "over": 37.5,
+   "txt": "B Lalnunfela to Chetan Bist, FOUR",
+   "bat": "Chetan Bist",
+   "bowl": "B Lalnunfela",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798108299669
+  },
+  {
+   "k": "2-37.4",
+   "innings": 2,
+   "over": 37.4,
+   "txt": "B Lalnunfela to Chetan Bist, no run",
+   "bat": "Chetan Bist",
+   "bowl": "B Lalnunfela",
+   "tags": [],
+   "ts": 1798108297313
+  },
+  {
+   "k": "2-37.3",
+   "innings": 2,
+   "over": 37.3,
+   "txt": "B Lalnunfela to Rongsen Jonathan, 1 run",
+   "bat": "Rongsen Jonathan",
+   "bowl": "B Lalnunfela",
+   "tags": [],
+   "ts": 1798108296996
+  },
+  {
+   "k": "2-37.2",
+   "innings": 2,
+   "over": 37.2,
+   "txt": "B Lalnunfela to Chetan Bist, 1 run",
+   "bat": "Chetan Bist",
+   "bowl": "B Lalnunfela",
+   "tags": [],
+   "ts": 1798108295811
+  },
+  {
+   "k": "2-37.1",
+   "innings": 2,
+   "over": 37.1,
+   "txt": "B Lalnunfela to Chetan Bist, no run",
+   "bat": "Chetan Bist",
+   "bowl": "B Lalnunfela",
+   "tags": [],
+   "ts": 1798108293896
   },
   {
    "k": "ov-36",
@@ -477,10 +614,10 @@
   {
    "team": "Nagaland",
    "short": "NGL",
-   "runs": 215,
+   "runs": 231,
    "wickets": 3,
-   "overs": 36,
-   "rr": 5.97,
+   "overs": 38,
+   "rr": 6.08,
    "batting": [
     {
      "name": "Joshua Ozukum",
@@ -512,20 +649,20 @@
     {
      "name": "Rongsen Jonathan",
      "out": "batting",
-     "runs": 56,
-     "balls": 74,
+     "runs": 59,
+     "balls": 77,
      "fours": 5,
      "sixes": 0,
-     "sr": 75.68
+     "sr": 76.62
     },
     {
      "name": "Chetan Bist",
      "out": "batting",
-     "runs": 13,
-     "balls": 11,
-     "fours": 1,
+     "runs": 26,
+     "balls": 20,
+     "fours": 3,
      "sixes": 0,
-     "sr": 118.18
+     "sr": 130
     }
    ],
    "bowling": [
@@ -555,11 +692,11 @@
     },
     {
      "name": "Omoma",
-     "overs": 9,
+     "overs": 10,
      "maidens": 0,
-     "runs": 67,
+     "runs": 76,
      "wickets": 0,
-     "econ": 7.4
+     "econ": 7.6
     },
     {
      "name": "Johan Lalbiakkima",
@@ -579,11 +716,11 @@
     },
     {
      "name": "B Lalnunfela",
-     "overs": 5,
+     "overs": 6,
      "maidens": 0,
-     "runs": 27,
+     "runs": 34,
      "wickets": 0,
-     "econ": 5.4
+     "econ": 5.7
     }
    ],
    "fow": [
