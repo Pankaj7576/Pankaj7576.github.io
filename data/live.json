@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-24T20:48:10+05:30",
- "generated_ist": "24 Dec, 08:48 PM IST",
+ "generated": "2026-12-24T20:51:10+05:30",
+ "generated_ist": "24 Dec, 08:51 PM IST",
  "match": {
   "id": "151657",
   "label": "IND vs SL",
@@ -36,6 +36,39 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798125508828",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Arshdeep Singh, left handed bat, comes to the crease",
+   "bat": "Arshdeep Singh",
+   "bowl": "Dasun Shanaka",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798125508828
+  },
+  {
+   "k": "t-1798125416828",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Dasun Shanaka to Ishan Kishan, THATS OUT!! Caught!!",
+   "bat": "Ishan Kishan",
+   "bowl": "Dasun Shanaka",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798125416828
+  },
+  {
+   "k": "t-1798125377704",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "100 T20I sixes for Ishan Kishan - eighth Indian to reach there.",
+   "bat": "IND",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798125377704
+  },
   {
    "k": "t-1798125257003",
    "innings": 1,
@@ -245,6 +278,38 @@
    "kind": "over",
    "runs": 7,
    "ts": 1798125026544
+  },
+  {
+   "k": "1-19.5",
+   "innings": 1,
+   "over": 19.5,
+   "txt": "Dasun Shanaka to Prince Yadav, 3 runs, to backward square leg",
+   "bat": "Prince Yadav",
+   "bowl": "Dasun Shanaka",
+   "tags": [],
+   "ts": 1798125573804
+  },
+  {
+   "k": "1-19.4",
+   "innings": 1,
+   "over": 19.4,
+   "txt": "Dasun Shanaka to Arshdeep Singh, 1 run, to extra cover",
+   "bat": "Arshdeep Singh",
+   "bowl": "Dasun Shanaka",
+   "tags": [],
+   "ts": 1798125526602
+  },
+  {
+   "k": "1-19.3",
+   "innings": 1,
+   "over": 19.3,
+   "txt": "Dasun Shanaka to Ishan Kishan, out Caught by Sineth Jayawardena!! Ishan Kishan c Sineth Jayawardena b Dasun Shanaka 82(54) [4s-7 6s-2]",
+   "bat": "Ishan Kishan",
+   "bowl": "Dasun Shanaka",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798125417550
   },
   {
    "k": "1-19.2",
@@ -788,10 +853,10 @@
   {
    "team": "India",
    "short": "IND",
-   "runs": 185,
-   "wickets": 7,
-   "overs": 19.2,
-   "rr": 9.57,
+   "runs": 187,
+   "wickets": 8,
+   "overs": 19.4,
+   "rr": 9.51,
    "batting": [
     {
      "name": "Vaibhav Sooryavanshi",
@@ -813,12 +878,12 @@
     },
     {
      "name": "Ishan Kishan",
-     "out": "batting",
+     "out": "c Sineth Jayawardena b Dasun Shanaka",
      "runs": 82,
-     "balls": 53,
+     "balls": 54,
      "fours": 7,
      "sixes": 2,
-     "sr": 154.72
+     "sr": 151.85
     },
     {
      "name": "Shreyas Iyer",
@@ -873,6 +938,15 @@
      "fours": 0,
      "sixes": 0,
      "sr": 100
+    },
+    {
+     "name": "Arshdeep Singh",
+     "out": "batting",
+     "runs": 1,
+     "balls": 1,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 100
     }
    ],
    "bowling": [
@@ -918,11 +992,11 @@
     },
     {
      "name": "Dasun Shanaka",
-     "overs": 2.2,
+     "overs": 2.4,
      "maidens": 0,
-     "runs": 31,
-     "wickets": 0,
-     "econ": 13.3
+     "runs": 33,
+     "wickets": 1,
+     "econ": 12.4
     }
    ],
    "fow": [
@@ -967,6 +1041,12 @@
      "over": 17.6,
      "runs": 170,
      "n": 7
+    },
+    {
+     "name": "Ishan Kishan",
+     "over": 19.3,
+     "runs": 186,
+     "n": 8
     }
    ],
    "extras": {
@@ -974,8 +1054,8 @@
     "legByes": 2,
     "noBalls": 0,
     "penalty": 0,
-    "total": 7,
-    "wides": 5
+    "total": 8,
+    "wides": 6
    },
    "batting_team": true,
    "id": 2
