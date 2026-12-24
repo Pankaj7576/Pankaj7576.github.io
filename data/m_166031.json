@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-24T15:12:13+05:30",
- "generated_ist": "24 Dec, 03:12 PM IST",
+ "generated": "2026-12-24T15:15:14+05:30",
+ "generated_ist": "24 Dec, 03:15 PM IST",
  "match": {
   "id": "166031",
   "label": "TN vs RLYS",
@@ -9,7 +9,7 @@
   "venue": "Sanosara Cricket Ground B",
   "city": "Rajkot",
   "state": "In Progress",
-  "status": "Railways need 149 runs",
+  "status": "Railways need 145 runs",
   "start": "9:00 AM",
   "day": "2026-12-24",
   "toss": {
@@ -48,6 +48,18 @@
    "ts": 1798104894354
   },
   {
+   "k": "ov-27",
+   "innings": 2,
+   "over": 27.99,
+   "txt": "Over 27 — 1 0 1 0 1 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 4,
+   "ts": 1798105414792
+  },
+  {
    "k": "ov-26",
    "innings": 2,
    "over": 26.99,
@@ -58,6 +70,66 @@
    "kind": "over",
    "runs": 10,
    "ts": 1798105056533
+  },
+  {
+   "k": "2-26.6",
+   "innings": 2,
+   "over": 26.6,
+   "txt": "Deepesh Devendran to Harshal Jadhav, 1 run",
+   "bat": "Harshal Jadhav",
+   "bowl": "Deepesh Devendran",
+   "tags": [],
+   "ts": 1798105414790
+  },
+  {
+   "k": "2-26.5",
+   "innings": 2,
+   "over": 26.5,
+   "txt": "Deepesh Devendran to Upendra Yadav, 1 run",
+   "bat": "Upendra Yadav",
+   "bowl": "Deepesh Devendran",
+   "tags": [],
+   "ts": 1798105413291
+  },
+  {
+   "k": "2-26.4",
+   "innings": 2,
+   "over": 26.4,
+   "txt": "Deepesh Devendran to Upendra Yadav, no run",
+   "bat": "Upendra Yadav",
+   "bowl": "Deepesh Devendran",
+   "tags": [],
+   "ts": 1798105285622
+  },
+  {
+   "k": "2-26.3",
+   "innings": 2,
+   "over": 26.3,
+   "txt": "Deepesh Devendran to Harshal Jadhav, 1 run",
+   "bat": "Harshal Jadhav",
+   "bowl": "Deepesh Devendran",
+   "tags": [],
+   "ts": 1798105285147
+  },
+  {
+   "k": "2-26.2",
+   "innings": 2,
+   "over": 26.2,
+   "txt": "Deepesh Devendran to Harshal Jadhav, no run",
+   "bat": "Harshal Jadhav",
+   "bowl": "Deepesh Devendran",
+   "tags": [],
+   "ts": 1798105250687
+  },
+  {
+   "k": "2-26.1",
+   "innings": 2,
+   "over": 26.1,
+   "txt": "Deepesh Devendran to Upendra Yadav, 1 run",
+   "bat": "Upendra Yadav",
+   "bowl": "Deepesh Devendran",
+   "tags": [],
+   "ts": 1798105215895
   },
   {
    "k": "ov-25",
@@ -625,10 +697,10 @@
   {
    "team": "Railways",
    "short": "RLYS",
-   "runs": 138,
+   "runs": 140,
    "wickets": 3,
-   "overs": 26,
-   "rr": 5.31,
+   "overs": 26.4,
+   "rr": 5.25,
    "batting": [
     {
      "name": "Eshaan Goyal",
@@ -660,20 +732,20 @@
     {
      "name": "Upendra Yadav",
      "out": "batting",
-     "runs": 55,
-     "balls": 73,
+     "runs": 56,
+     "balls": 75,
      "fours": 5,
      "sixes": 1,
-     "sr": 75.34
+     "sr": 74.67
     },
     {
      "name": "Harshal Jadhav",
      "out": "batting",
-     "runs": 27,
-     "balls": 24,
+     "runs": 28,
+     "balls": 26,
      "fours": 3,
      "sixes": 1,
-     "sr": 112.5
+     "sr": 107.69
     }
    ],
    "bowling": [
@@ -719,11 +791,11 @@
     },
     {
      "name": "Deepesh Devendran",
-     "overs": 2,
+     "overs": 2.4,
      "maidens": 0,
-     "runs": 13,
+     "runs": 15,
      "wickets": 0,
-     "econ": 6.5
+     "econ": 5.6
     }
    ],
    "fow": [
