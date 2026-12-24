@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-24T15:24:34+05:30",
- "generated_ist": "24 Dec, 03:24 PM IST",
+ "generated": "2026-12-24T15:31:50+05:30",
+ "generated_ist": "24 Dec, 03:31 PM IST",
  "match": {
   "id": "179323",
   "label": "JHV vs MSS",
@@ -37,6 +37,17 @@
  },
  "balls": [
   {
+   "k": "t-1798106109561",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Najir Shaikh, right-arm fast, comes into the attack",
+   "bat": "Krishn Kumar Dubey",
+   "bowl": "Najir Shaikh",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798106109561
+  },
+  {
    "k": "t-1798105771259",
    "innings": 1,
    "over": 0.0,
@@ -70,48 +81,36 @@
    "ts": 1798104677934
   },
   {
-   "k": "t-1798103406922",
+   "k": "ov-2",
    "innings": 1,
-   "over": 0.0,
-   "txt": "Maharashtra Super Strikers (Playing XI): Rahul Lohar(w), Rohit Kharat, Mayur Masal, Rutik Gajar, Narssing Palampalle(c), Najir Shaikh, Asif Shaikh, Jahid Pathan, Kunal Khond, Anurag Mishra, Vishal Dharak",
+   "over": 2.99,
+   "txt": "Over 2 — 1 0 0 6 P2 0 4",
    "bat": "",
    "bowl": "",
    "tags": [],
-   "kind": "text",
-   "ts": 1798103406922
+   "kind": "over",
+   "runs": 18,
+   "ts": 1798105951658
   },
   {
-   "k": "t-1798103271002",
+   "k": "1-2.2",
    "innings": 1,
-   "over": 0.0,
-   "txt": "Jharkhand Vanguard (Playing XI): Panchanand Kumar Singh, Krishn Kumar Dubey, Vivek Khalkho, Sonu Kumar, Vineet Kumar Tanti, Sudeep Paswan, Sandeep Kumar Yadav(w), Pramod Tuddu, Rahul Nath Sahi(c), Deepak Toppo, Rohit Kumar",
-   "bat": "",
-   "bowl": "",
+   "over": 2.2,
+   "txt": "Najir Shaikh to Krishn Kumar Dubey, 1 run",
+   "bat": "Krishn Kumar Dubey",
+   "bowl": "Najir Shaikh",
    "tags": [],
-   "kind": "text",
-   "ts": 1798103271002
+   "ts": 1798106123527
   },
   {
-   "k": "t-1798102973839",
+   "k": "1-2.1",
    "innings": 1,
-   "over": 0.0,
-   "txt": "Jharkhand Vanguard have won the toss and have opted to bat",
-   "bat": "",
-   "bowl": "",
+   "over": 2.1,
+   "txt": "Najir Shaikh to Krishn Kumar Dubey, no run",
+   "bat": "Krishn Kumar Dubey",
+   "bowl": "Najir Shaikh",
    "tags": [],
-   "kind": "text",
-   "ts": 1798102973839
-  },
-  {
-   "k": "t-1798036471375",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "DISCLAIMER: The Indian Softball Cricket League (ISCL) is organised by the Indian Softball Cricket Foundation (ISCF) independently of the BCCI and state cricket associations. ISCF is responsible for obtaining any required approvals and ensuring the tournament complies with applicable Indian law. Cricbuzz provides scores and updates for information only, and its coverage does not imply endorsement of the tournament.",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798036471375
+   "ts": 1798106115029
   },
   {
    "k": "ov-1",
@@ -124,6 +123,28 @@
    "kind": "over",
    "runs": 4,
    "ts": 1798104874681
+  },
+  {
+   "k": "1-1.6",
+   "innings": 1,
+   "over": 1.6,
+   "txt": "Jahid Pathan to Panchanand Kumar Singh, FOUR",
+   "bat": "Panchanand Kumar Singh",
+   "bowl": "Jahid Pathan",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798105951656
+  },
+  {
+   "k": "1-1.5",
+   "innings": 1,
+   "over": 1.5,
+   "txt": "Jahid Pathan to Panchanand Kumar Singh, no run",
+   "bat": "Panchanand Kumar Singh",
+   "bowl": "Jahid Pathan",
+   "tags": [],
+   "ts": 1798105910253
   },
   {
    "k": "1-1.4",
@@ -233,28 +254,37 @@
   {
    "team": "Jharkhand Vanguard",
    "short": "JHV",
-   "runs": 11,
-   "wickets": 0,
-   "overs": 1.4,
-   "rr": 6.6,
+   "runs": 56,
+   "wickets": 1,
+   "overs": 5.1,
+   "rr": 10.84,
    "batting": [
     {
      "name": "Krishn Kumar Dubey",
      "out": "batting",
-     "runs": 2,
-     "balls": 5,
-     "fours": 0,
-     "sixes": 0,
-     "sr": 40
+     "runs": 18,
+     "balls": 15,
+     "fours": 1,
+     "sixes": 1,
+     "sr": 120
     },
     {
      "name": "Panchanand Kumar Singh",
-     "out": "batting",
-     "runs": 8,
-     "balls": 5,
-     "fours": 0,
+     "out": "c Asif Shaikh b Jahid Pathan",
+     "runs": 23,
+     "balls": 11,
+     "fours": 3,
      "sixes": 1,
-     "sr": 160
+     "sr": 209.09
+    },
+    {
+     "name": "Vivek Khalkho",
+     "out": "batting",
+     "runs": 9,
+     "balls": 5,
+     "fours": 1,
+     "sixes": 0,
+     "sr": 180
     }
    ],
    "bowling": [
@@ -268,20 +298,43 @@
     },
     {
      "name": "Jahid Pathan",
-     "overs": 0.4,
+     "overs": 2,
      "maidens": 0,
-     "runs": 7,
+     "runs": 24,
+     "wickets": 1,
+     "econ": 12
+    },
+    {
+     "name": "Najir Shaikh",
+     "overs": 2,
+     "maidens": 0,
+     "runs": 22,
      "wickets": 0,
-     "econ": 10.5
+     "econ": 11
+    },
+    {
+     "name": "Anurag Mishra",
+     "overs": 0.1,
+     "maidens": 0,
+     "runs": 1,
+     "wickets": 0,
+     "econ": 6
     }
    ],
-   "fow": [],
+   "fow": [
+    {
+     "name": "Panchanand Kumar Singh",
+     "over": 3.3,
+     "runs": 38,
+     "n": 1
+    }
+   ],
    "extras": {
     "byes": 0,
     "legByes": 0,
     "noBalls": 0,
-    "penalty": 0,
-    "total": 1,
+    "penalty": 5,
+    "total": 6,
     "wides": 1
    },
    "batting_team": true,
