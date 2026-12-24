@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-24T20:39:04+05:30",
- "generated_ist": "24 Dec, 08:39 PM IST",
+ "generated": "2026-12-24T20:42:05+05:30",
+ "generated_ist": "24 Dec, 08:42 PM IST",
  "match": {
   "id": "151657",
   "label": "IND vs SL",
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798125022298",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Ishan Kishan is down on his knees, holding and stretching his back. But he will continue.",
+   "bat": "IND",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798125022298
+  },
   {
    "k": "t-1798124779476",
    "innings": 1,
@@ -191,6 +202,18 @@
    "ts": 1798123482232
   },
   {
+   "k": "ov-19",
+   "innings": 1,
+   "over": 19.99,
+   "txt": "Over 19 — 0 1 1 2 2 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 7,
+   "ts": 1798125026544
+  },
+  {
    "k": "ov-18",
    "innings": 1,
    "over": 18.99,
@@ -201,6 +224,46 @@
    "kind": "over",
    "runs": 3,
    "ts": 1798124692524
+  },
+  {
+   "k": "1-18.6",
+   "innings": 1,
+   "over": 18.6,
+   "txt": "Eshan Malinga to Ishan Kishan, 1 run, pace off and very full outside off, Ishan Kishan reaches out with the drive to sweeper cover",
+   "bat": "Ishan Kishan",
+   "bowl": "Eshan Malinga",
+   "tags": [],
+   "ts": 1798125026542
+  },
+  {
+   "k": "1-18.5",
+   "innings": 1,
+   "over": 18.5,
+   "txt": "Eshan Malinga to Ishan Kishan, 2 runs, very full once again, and Kishan plays the helicopter whip towards deep mid-wicket for two more. Still no boundaries, and this is excellent death bowling from Malinga",
+   "bat": "Ishan Kishan",
+   "bowl": "Eshan Malinga",
+   "tags": [],
+   "ts": 1798124955011
+  },
+  {
+   "k": "1-18.4",
+   "innings": 1,
+   "over": 18.4,
+   "txt": "Eshan Malinga to Ishan Kishan, 2 runs, full toss on leg, and Kishan whips it towards deep mid-wicket. There's a fumble in the deep, allowing them to come back for two",
+   "bat": "Ishan Kishan",
+   "bowl": "Eshan Malinga",
+   "tags": [],
+   "ts": 1798124913644
+  },
+  {
+   "k": "1-18.3",
+   "innings": 1,
+   "over": 18.3,
+   "txt": "Eshan Malinga to Prince Yadav, 1 run, very full outside off, Prince Yadav backs away for the drive to the right of cover for a single",
+   "bat": "Prince Yadav",
+   "bowl": "Eshan Malinga",
+   "tags": [],
+   "ts": 1798124858486
   },
   {
    "k": "1-18.2",
@@ -670,10 +733,10 @@
   {
    "team": "India",
    "short": "IND",
-   "runs": 170,
+   "runs": 177,
    "wickets": 7,
-   "overs": 18,
-   "rr": 9.44,
+   "overs": 19,
+   "rr": 9.32,
    "batting": [
     {
      "name": "Vaibhav Sooryavanshi",
@@ -696,11 +759,11 @@
     {
      "name": "Ishan Kishan",
      "out": "batting",
-     "runs": 68,
-     "balls": 46,
+     "runs": 74,
+     "balls": 51,
      "fours": 7,
      "sixes": 1,
-     "sr": 147.83
+     "sr": 145.1
     },
     {
      "name": "Shreyas Iyer",
@@ -750,11 +813,11 @@
     {
      "name": "Prince Yadav",
      "out": "batting",
-     "runs": 0,
-     "balls": 0,
+     "runs": 1,
+     "balls": 1,
      "fours": 0,
      "sixes": 0,
-     "sr": 0
+     "sr": 100
     }
    ],
    "bowling": [
@@ -784,11 +847,11 @@
     },
     {
      "name": "Eshan Malinga",
-     "overs": 3,
+     "overs": 4,
      "maidens": 0,
-     "runs": 25,
+     "runs": 32,
      "wickets": 1,
-     "econ": 8.3
+     "econ": 8
     },
     {
      "name": "Vijayakanth Viyaskanth",
