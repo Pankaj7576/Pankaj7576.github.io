@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-24T15:03:29+05:30",
- "generated_ist": "24 Dec, 03:03 PM IST",
+ "generated": "2026-12-24T15:07:27+05:30",
+ "generated_ist": "24 Dec, 03:07 PM IST",
  "match": {
   "id": "179323",
   "label": "JHV vs MSS",
@@ -114,26 +114,6 @@
    "ts": 1798036071789
   },
   {
-   "k": "1-0.3",
-   "innings": 1,
-   "over": 0.3,
-   "txt": "Mayur Masal to Krishn Kumar Dubey, no run",
-   "bat": "Krishn Kumar Dubey",
-   "bowl": "Mayur Masal",
-   "tags": [],
-   "ts": 1798104734260
-  },
-  {
-   "k": "1-0.2",
-   "innings": 1,
-   "over": 0.2,
-   "txt": "Mayur Masal to Krishn Kumar Dubey, no run",
-   "bat": "Krishn Kumar Dubey",
-   "bowl": "Mayur Masal",
-   "tags": [],
-   "ts": 1798104705249
-  },
-  {
    "k": "1-0.1",
    "innings": 1,
    "over": 0.1,
@@ -145,7 +125,57 @@
   }
  ],
  "posts": [],
- "innings": [],
+ "innings": [
+  {
+   "team": "Jharkhand Vanguard",
+   "short": "JHV",
+   "runs": 2,
+   "wickets": 0,
+   "overs": 0.5,
+   "rr": 2.4,
+   "batting": [
+    {
+     "name": "Krishn Kumar Dubey",
+     "out": "batting",
+     "runs": 1,
+     "balls": 4,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 25
+    },
+    {
+     "name": "Panchanand Kumar Singh",
+     "out": "batting",
+     "runs": 0,
+     "balls": 1,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Mayur Masal",
+     "overs": 0.5,
+     "maidens": 0,
+     "runs": 2,
+     "wickets": 0,
+     "econ": 2.4
+    }
+   ],
+   "fow": [],
+   "extras": {
+    "byes": 0,
+    "legByes": 0,
+    "noBalls": 0,
+    "penalty": 0,
+    "total": 1,
+    "wides": 1
+   },
+   "batting_team": true,
+   "id": 3883
+  }
+ ],
  "snap": {
   "striker": null,
   "nonstriker": null,

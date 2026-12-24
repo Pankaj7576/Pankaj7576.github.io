@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-24T15:03:26+05:30",
- "generated_ist": "24 Dec, 03:03 PM IST",
+ "generated": "2026-12-24T15:07:22+05:30",
+ "generated_ist": "24 Dec, 03:07 PM IST",
  "match": {
   "id": "166121",
   "label": "BEN vs KER",
@@ -70,6 +70,18 @@
    "ts": 1798104563271
   },
   {
+   "k": "ov-19",
+   "innings": 2,
+   "over": 19.99,
+   "txt": "Over 19 — 1 1 1 1 0 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 4,
+   "ts": 1798104646335
+  },
+  {
    "k": "ov-18",
    "innings": 2,
    "over": 18.99,
@@ -80,6 +92,16 @@
    "kind": "over",
    "runs": 2,
    "ts": 1798104590420
+  },
+  {
+   "k": "2-18.6",
+   "innings": 2,
+   "over": 18.6,
+   "txt": "Soummyadip Mandal to Abhijith Praveen V, no run",
+   "bat": "Abhijith Praveen V",
+   "bowl": "Soummyadip Mandal",
+   "tags": [],
+   "ts": 1798104646333
   },
   {
    "k": "2-18.5",
@@ -254,16 +276,6 @@
    "bowl": "Soummyadip Mandal",
    "tags": [],
    "ts": 1798104549837
-  },
-  {
-   "k": "2-16.1",
-   "innings": 2,
-   "over": 16.1,
-   "txt": "Soummyadip Mandal to Krishna Prasad, 1 run",
-   "bat": "Krishna Prasad",
-   "bowl": "Soummyadip Mandal",
-   "tags": [],
-   "ts": 1798104549470
   }
  ],
  "posts": [],
@@ -481,10 +493,10 @@
   {
    "team": "Kerala",
    "short": "KER",
-   "runs": 131,
-   "wickets": 3,
-   "overs": 17,
-   "rr": 7.71,
+   "runs": 137,
+   "wickets": 4,
+   "overs": 19,
+   "rr": 7.21,
    "batting": [
     {
      "name": "Mohammed Azharuddeen",
@@ -515,21 +527,30 @@
     },
     {
      "name": "Krishna Prasad",
-     "out": "batting",
+     "out": "c Abishek Porel b Karan Lal",
      "runs": 31,
-     "balls": 26,
+     "balls": 29,
      "fours": 4,
      "sixes": 0,
-     "sr": 119.23
+     "sr": 106.9
     },
     {
      "name": "Salman Nizar",
      "out": "batting",
-     "runs": 8,
-     "balls": 9,
+     "runs": 11,
+     "balls": 12,
      "fours": 1,
      "sixes": 0,
-     "sr": 88.89
+     "sr": 91.67
+    },
+    {
+     "name": "Abhijith Praveen V",
+     "out": "batting",
+     "runs": 3,
+     "balls": 6,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 50
     }
    ],
    "bowling": [
@@ -543,11 +564,11 @@
     },
     {
      "name": "Soummyadip Mandal",
-     "overs": 5,
+     "overs": 6,
      "maidens": 0,
-     "runs": 55,
+     "runs": 59,
      "wickets": 0,
-     "econ": 11
+     "econ": 9.8
     },
     {
      "name": "Sayed Irfan Aftab",
@@ -564,6 +585,14 @@
      "runs": 7,
      "wickets": 0,
      "econ": 3.5
+    },
+    {
+     "name": "Karan Lal",
+     "overs": 1,
+     "maidens": 0,
+     "runs": 2,
+     "wickets": 1,
+     "econ": 2
     }
    ],
    "fow": [
@@ -584,6 +613,12 @@
      "over": 13.5,
      "runs": 102,
      "n": 3
+    },
+    {
+     "name": "Krishna Prasad",
+     "over": 17.4,
+     "runs": 132,
+     "n": 4
     }
    ],
    "extras": {
