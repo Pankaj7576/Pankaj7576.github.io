@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-24T19:48:15+05:30",
- "generated_ist": "24 Dec, 07:48 PM IST",
+ "generated": "2026-12-24T19:51:09+05:30",
+ "generated_ist": "24 Dec, 07:51 PM IST",
  "match": {
   "id": "151657",
   "label": "IND vs SL",
@@ -367,6 +367,18 @@
    "ts": 1798033195820
   },
   {
+   "k": "ov-9",
+   "innings": 1,
+   "over": 9.99,
+   "txt": "Over 9 — 1 1 1 1 2 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 7,
+   "ts": 1798121908484
+  },
+  {
    "k": "ov-8",
    "innings": 1,
    "over": 8.99,
@@ -377,6 +389,36 @@
    "kind": "over",
    "runs": 8,
    "ts": 1798121691465
+  },
+  {
+   "k": "1-8.6",
+   "innings": 1,
+   "over": 8.6,
+   "txt": "Tharindu Ratnayake to Ishan Kishan, 1 run, tossed up on off, worked off the back-foot to long-on for a single",
+   "bat": "Ishan Kishan",
+   "bowl": "Tharindu Ratnayake",
+   "tags": [],
+   "ts": 1798121908482
+  },
+  {
+   "k": "1-8.5",
+   "innings": 1,
+   "over": 8.5,
+   "txt": "Tharindu Ratnayake to Ishan Kishan, 2 runs, to deep backward point",
+   "bat": "Ishan Kishan",
+   "bowl": "Tharindu Ratnayake",
+   "tags": [],
+   "ts": 1798121878019
+  },
+  {
+   "k": "1-8.4",
+   "innings": 1,
+   "over": 8.4,
+   "txt": "Tharindu Ratnayake to Tilak Varma, 1 run, tossed up on middle and leg, tucked behind square on the on-side for a single",
+   "bat": "Tilak Varma",
+   "bowl": "Tharindu Ratnayake",
+   "tags": [],
+   "ts": 1798121849381
   },
   {
    "k": "1-8.3",
@@ -855,52 +897,6 @@
    "bowl": "Tharindu Ratnayake",
    "tags": [],
    "ts": 1798119932319
-  },
-  {
-   "k": "ov-1",
-   "innings": 1,
-   "over": 1.99,
-   "txt": "Over 1 — Wd 0 4 4 Wd 4 1 0",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 15,
-   "ts": 1798119479405
-  },
-  {
-   "k": "1-1.6",
-   "innings": 1,
-   "over": 1.6,
-   "txt": "Dushmantha Chameera to Vaibhav Sooryavanshi, SIX, beautifully played, fuller length delivery outside off - Sooryavanshi clears his front-leg and then carves it high over cover, used Chameera's angle and then brought his power into play",
-   "bat": "Vaibhav Sooryavanshi",
-   "bowl": "Dushmantha Chameera",
-   "tags": [
-    "6"
-   ],
-   "ts": 1798119842904
-  },
-  {
-   "k": "1-1.5",
-   "innings": 1,
-   "over": 1.5,
-   "txt": "Dushmantha Chameera to Vaibhav Sooryavanshi, no run, banged in short and pushed across the left-hander - Sooryavanshi arched back and trhen tried to run it over the keeper's head, beaten by Chameera's pace",
-   "bat": "Vaibhav Sooryavanshi",
-   "bowl": "Dushmantha Chameera",
-   "tags": [],
-   "ts": 1798119801131
-  },
-  {
-   "k": "1-1.4",
-   "innings": 1,
-   "over": 1.4,
-   "txt": "Dushmantha Chameera to Vaibhav Sooryavanshi, SIX, thumped, Sooryavanshi is off and running with the sixes count - picks the slower back of a length delivery on off, swivels across and then hammers the pull, high and deep into the stands at backward square leg",
-   "bat": "Vaibhav Sooryavanshi",
-   "bowl": "Dushmantha Chameera",
-   "tags": [
-    "6"
-   ],
-   "ts": 1798119737146
   }
  ],
  "posts": [],
@@ -908,10 +904,10 @@
   {
    "team": "India",
    "short": "IND",
-   "runs": 73,
+   "runs": 81,
    "wickets": 3,
-   "overs": 8,
-   "rr": 9.12,
+   "overs": 9.1,
+   "rr": 8.84,
    "batting": [
     {
      "name": "Vaibhav Sooryavanshi",
@@ -934,11 +930,11 @@
     {
      "name": "Ishan Kishan",
      "out": "batting",
-     "runs": 16,
-     "balls": 14,
+     "runs": 22,
+     "balls": 19,
      "fours": 2,
      "sixes": 0,
-     "sr": 114.29
+     "sr": 115.79
     },
     {
      "name": "Shreyas Iyer",
@@ -952,21 +948,21 @@
     {
      "name": "Tilak Varma",
      "out": "batting",
-     "runs": 26,
-     "balls": 16,
+     "runs": 28,
+     "balls": 18,
      "fours": 0,
      "sixes": 3,
-     "sr": 162.5
+     "sr": 155.56
     }
    ],
    "bowling": [
     {
      "name": "Nuwan Thushara",
-     "overs": 1,
+     "overs": 1.1,
      "maidens": 0,
-     "runs": 15,
+     "runs": 16,
      "wickets": 0,
-     "econ": 15
+     "econ": 13.7
     },
     {
      "name": "Dushmantha Chameera",
@@ -978,9 +974,9 @@
     },
     {
      "name": "Tharindu Ratnayake",
-     "overs": 1,
+     "overs": 2,
      "maidens": 0,
-     "runs": 7,
+     "runs": 14,
      "wickets": 1,
      "econ": 7
     },
