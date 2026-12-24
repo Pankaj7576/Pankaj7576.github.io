@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-24T16:15:18+05:30",
- "generated_ist": "24 Dec, 04:15 PM IST",
+ "generated": "2026-12-24T16:18:15+05:30",
+ "generated_ist": "24 Dec, 04:18 PM IST",
  "match": {
   "id": "166061",
   "label": "JK vs SAUR",
@@ -9,7 +9,7 @@
   "venue": "KSCA Cricket (3) Ground",
   "city": "Alur",
   "state": "In Progress",
-  "status": "Saurashtra need 52 runs in 60 balls",
+  "status": "Saurashtra need 41 runs in 53 balls",
   "start": "9:00 AM",
   "day": "2026-12-24",
   "toss": {
@@ -59,6 +59,30 @@
    "ts": 1798108816247
   },
   {
+   "k": "ov-41",
+   "innings": 2,
+   "over": 41.99,
+   "txt": "Over 41 — 0 0 1 4 1 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 7,
+   "ts": 1798109153715
+  },
+  {
+   "k": "2-41.1",
+   "innings": 2,
+   "over": 41.1,
+   "txt": "Waseem Khanday to Prerak Mankad, FOUR",
+   "bat": "Prerak Mankad",
+   "bowl": "Waseem Khanday",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798109235961
+  },
+  {
    "k": "ov-40",
    "innings": 2,
    "over": 40.99,
@@ -69,6 +93,68 @@
    "kind": "over",
    "runs": 3,
    "ts": 1798108837537
+  },
+  {
+   "k": "2-40.6",
+   "innings": 2,
+   "over": 40.6,
+   "txt": "Vishal Kumar to Prerak Mankad, 1 run",
+   "bat": "Prerak Mankad",
+   "bowl": "Vishal Kumar",
+   "tags": [],
+   "ts": 1798109153713
+  },
+  {
+   "k": "2-40.5",
+   "innings": 2,
+   "over": 40.5,
+   "txt": "Vishal Kumar to Chirag Jani, 1 run",
+   "bat": "Chirag Jani",
+   "bowl": "Vishal Kumar",
+   "tags": [],
+   "ts": 1798109152342
+  },
+  {
+   "k": "2-40.4",
+   "innings": 2,
+   "over": 40.4,
+   "txt": "Vishal Kumar to Chirag Jani, FOUR",
+   "bat": "Chirag Jani",
+   "bowl": "Vishal Kumar",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798109150839
+  },
+  {
+   "k": "2-40.3",
+   "innings": 2,
+   "over": 40.3,
+   "txt": "Vishal Kumar to Prerak Mankad, 1 run",
+   "bat": "Prerak Mankad",
+   "bowl": "Vishal Kumar",
+   "tags": [],
+   "ts": 1798109149384
+  },
+  {
+   "k": "2-40.2",
+   "innings": 2,
+   "over": 40.2,
+   "txt": "Vishal Kumar to Prerak Mankad, no run",
+   "bat": "Prerak Mankad",
+   "bowl": "Vishal Kumar",
+   "tags": [],
+   "ts": 1798109147697
+  },
+  {
+   "k": "2-40.1",
+   "innings": 2,
+   "over": 40.1,
+   "txt": "Vishal Kumar to Prerak Mankad, no run",
+   "bat": "Prerak Mankad",
+   "bowl": "Vishal Kumar",
+   "tags": [],
+   "ts": 1798109147391
   },
   {
    "k": "ov-39",
@@ -492,10 +578,10 @@
   {
    "team": "Saurashtra",
    "short": "SAUR",
-   "runs": 239,
+   "runs": 252,
    "wickets": 3,
-   "overs": 40,
-   "rr": 5.97,
+   "overs": 41.4,
+   "rr": 6.05,
    "batting": [
     {
      "name": "Vishvaraj Jadeja",
@@ -518,11 +604,11 @@
     {
      "name": "Prerak Mankad",
      "out": "batting",
-     "runs": 53,
-     "balls": 51,
-     "fours": 3,
+     "runs": 60,
+     "balls": 57,
+     "fours": 4,
      "sixes": 2,
-     "sr": 103.92
+     "sr": 105.26
     },
     {
      "name": "Sammar Gajjar",
@@ -536,11 +622,11 @@
     {
      "name": "Chirag Jani",
      "out": "batting",
-     "runs": 1,
-     "balls": 5,
-     "fours": 0,
+     "runs": 7,
+     "balls": 9,
+     "fours": 1,
      "sixes": 0,
-     "sr": 20
+     "sr": 77.78
     }
    ],
    "bowling": [
@@ -554,11 +640,11 @@
     },
     {
      "name": "Waseem Khanday",
-     "overs": 8,
+     "overs": 8.4,
      "maidens": 1,
-     "runs": 45,
+     "runs": 51,
      "wickets": 0,
-     "econ": 5.6
+     "econ": 5.9
     },
     {
      "name": "Vanshaj Sharma",
@@ -578,11 +664,11 @@
     },
     {
      "name": "Vishal Kumar",
-     "overs": 9,
+     "overs": 10,
      "maidens": 0,
-     "runs": 51,
+     "runs": 58,
      "wickets": 1,
-     "econ": 5.7
+     "econ": 5.8
     }
    ],
    "fow": [

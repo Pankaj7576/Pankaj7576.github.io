@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-24T16:15:24+05:30",
- "generated_ist": "24 Dec, 04:15 PM IST",
+ "generated": "2026-12-24T16:18:19+05:30",
+ "generated_ist": "24 Dec, 04:18 PM IST",
  "match": {
   "id": "166101",
   "label": "PUN vs CDG",
@@ -9,7 +9,7 @@
   "venue": "Narendra Modi Stadium A Ground",
   "city": "Ahmedabad",
   "state": "In Progress",
-  "status": "Chandigarh need 87 runs in 77 balls",
+  "status": "Chandigarh need 89 runs in 81 balls",
   "start": "9:00 AM",
   "day": "2026-12-24",
   "toss": {
@@ -58,6 +58,26 @@
    "kind": "over",
    "runs": 11,
    "ts": 1798109008906
+  },
+  {
+   "k": "2-37.3",
+   "innings": 2,
+   "over": 37.3,
+   "txt": "Sanvir Singh to Raj Bawa, 1 run",
+   "bat": "Raj Bawa",
+   "bowl": "Sanvir Singh",
+   "tags": [],
+   "ts": 1798109100726
+  },
+  {
+   "k": "2-37.2",
+   "innings": 2,
+   "over": 37.2,
+   "txt": "Sanvir Singh to Arjit Pannu, 1 run",
+   "bat": "Arjit Pannu",
+   "bowl": "Sanvir Singh",
+   "tags": [],
+   "ts": 1798109099048
   },
   {
    "k": "2-37.1",
@@ -218,6 +238,18 @@
    "ts": 1798108682563
   },
   {
+   "k": "ov-34",
+   "innings": 2,
+   "over": 34.99,
+   "txt": "Over 34 — 0 0 1 0 0 4",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 5,
+   "ts": 1798108652330
+  },
+  {
    "k": "2-34.6",
    "innings": 2,
    "over": 34.6,
@@ -276,6 +308,48 @@
    "bowl": "Uday Saharan",
    "tags": [],
    "ts": 1798108665161
+  },
+  {
+   "k": "2-33.6",
+   "innings": 2,
+   "over": 33.6,
+   "txt": "Sanvir Singh to Arjit Pannu, FOUR",
+   "bat": "Arjit Pannu",
+   "bowl": "Sanvir Singh",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798108652328
+  },
+  {
+   "k": "2-33.5",
+   "innings": 2,
+   "over": 33.5,
+   "txt": "Sanvir Singh to Arjit Pannu, no run",
+   "bat": "Arjit Pannu",
+   "bowl": "Sanvir Singh",
+   "tags": [],
+   "ts": 1798108117420
+  },
+  {
+   "k": "2-33.4",
+   "innings": 2,
+   "over": 33.4,
+   "txt": "Sanvir Singh to Arjit Pannu, no run",
+   "bat": "Arjit Pannu",
+   "bowl": "Sanvir Singh",
+   "tags": [],
+   "ts": 1798108117100
+  },
+  {
+   "k": "2-33.3",
+   "innings": 2,
+   "over": 33.3,
+   "txt": "Sanvir Singh to Raj Bawa, 1 run",
+   "bat": "Raj Bawa",
+   "bowl": "Sanvir Singh",
+   "tags": [],
+   "ts": 1798108116784
   }
  ],
  "posts": [],
@@ -471,10 +545,10 @@
   {
    "team": "Chandigarh",
    "short": "CDG",
-   "runs": 185,
+   "runs": 181,
    "wickets": 4,
-   "overs": 37.3,
-   "rr": 4.93,
+   "overs": 36.3,
+   "rr": 4.96,
    "batting": [
     {
      "name": "Gurneet Singh",
@@ -506,11 +580,11 @@
     {
      "name": "Arjit Pannu",
      "out": "batting",
-     "runs": 55,
-     "balls": 72,
+     "runs": 54,
+     "balls": 71,
      "fours": 4,
      "sixes": 1,
-     "sr": 76.39
+     "sr": 76.06
     },
     {
      "name": "Sanyam Saini",
@@ -524,11 +598,11 @@
     {
      "name": "Raj Bawa",
      "out": "batting",
-     "runs": 24,
-     "balls": 29,
+     "runs": 21,
+     "balls": 24,
      "fours": 1,
      "sixes": 1,
-     "sr": 82.76
+     "sr": 87.5
     }
    ],
    "bowling": [
@@ -558,11 +632,11 @@
     },
     {
      "name": "Sanvir Singh",
-     "overs": 6.3,
+     "overs": 6,
      "maidens": 0,
-     "runs": 28,
+     "runs": 25,
      "wickets": 0,
-     "econ": 4.3
+     "econ": 4.2
     },
     {
      "name": "Mayank Markande",
@@ -582,11 +656,11 @@
     },
     {
      "name": "Uday Saharan",
-     "overs": 2,
+     "overs": 1.3,
      "maidens": 0,
-     "runs": 15,
+     "runs": 14,
      "wickets": 0,
-     "econ": 7.5
+     "econ": 9.3
     }
    ],
    "fow": [

@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-24T16:15:37+05:30",
- "generated_ist": "24 Dec, 04:15 PM IST",
+ "generated": "2026-12-24T16:18:31+05:30",
+ "generated_ist": "24 Dec, 04:18 PM IST",
  "match": {
   "id": "179323",
   "label": "JHV vs MSS",
@@ -9,7 +9,7 @@
   "venue": "Acharya Stadium",
   "city": "Bengaluru",
   "state": "In Progress",
-  "status": "Maharashtra Super Strikers need 48 runs in 42 balls",
+  "status": "Maharashtra Super Strikers need 48 runs in 41 balls",
   "start": "3:00 PM",
   "day": "2026-12-24",
   "toss": {
@@ -36,6 +36,28 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798109177929",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Vishal Dharak, right handed bat, comes to the crease",
+   "bat": "Vishal Dharak",
+   "bowl": "Rahul Nath Sahi",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798109177929
+  },
+  {
+   "k": "t-1798109124940",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Rahul Nath Sahi to Rahul Lohar, THATS OUT!! Caught!!",
+   "bat": "Rahul Lohar",
+   "bowl": "Rahul Nath Sahi",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798109124940
+  },
   {
    "k": "t-1798109027239",
    "innings": 2,
@@ -81,6 +103,17 @@
    "ts": 1798107711719
   },
   {
+   "k": "t-1798107361211",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Vineet Kumar Tanti, right handed bat, comes to the crease",
+   "bat": "Vineet Kumar Tanti",
+   "bowl": "Anurag Mishra",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798107361211
+  },
+  {
    "k": "ov-2",
    "innings": 2,
    "over": 2.99,
@@ -91,6 +124,28 @@
    "kind": "over",
    "runs": 20,
    "ts": 1798108947063
+  },
+  {
+   "k": "2-2.2",
+   "innings": 2,
+   "over": 2.2,
+   "txt": "Rahul Nath Sahi to Vishal Dharak, no run",
+   "bat": "Vishal Dharak",
+   "bowl": "Rahul Nath Sahi",
+   "tags": [],
+   "ts": 1798109182723
+  },
+  {
+   "k": "2-2.1",
+   "innings": 2,
+   "over": 2.1,
+   "txt": "Rahul Nath Sahi to Rahul Lohar, out Caught by Panchanand Kumar Singh!! Rahul Lohar c Panchanand Kumar Singh b Rahul Nath Sahi 9(4) [4s-2]",
+   "bat": "Rahul Lohar",
+   "bowl": "Rahul Nath Sahi",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798109125545
   },
   {
    "k": "ov-1",
@@ -289,6 +344,28 @@
    "bowl": "Anurag Mishra",
    "tags": [],
    "ts": 1798107524684
+  },
+  {
+   "k": "1-8.2",
+   "innings": 1,
+   "over": 8.2,
+   "txt": "Anurag Mishra to Vineet Kumar Tanti, byes, 1 run",
+   "bat": "Vineet Kumar Tanti",
+   "bowl": "Anurag Mishra",
+   "tags": [],
+   "ts": 1798107401044
+  },
+  {
+   "k": "1-8.1",
+   "innings": 1,
+   "over": 8.1,
+   "txt": "Anurag Mishra to Sonu Kumar, out Caught by Vishal Dharak!! Sonu Kumar c Vishal Dharak b Anurag Mishra 5(4) [4s-1]",
+   "bat": "Sonu Kumar",
+   "bowl": "Anurag Mishra",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798107333988
   }
  ],
  "posts": [],
@@ -424,18 +501,18 @@
    "team": "Maharashtra Super Strikers",
    "short": "MSS",
    "runs": 40,
-   "wickets": 0,
-   "overs": 2,
-   "rr": 20,
+   "wickets": 1,
+   "overs": 2.1,
+   "rr": 18.46,
    "batting": [
     {
      "name": "Rahul Lohar",
-     "out": "batting",
+     "out": "c Panchanand Kumar Singh b Rahul Nath Sahi",
      "runs": 9,
-     "balls": 3,
+     "balls": 4,
      "fours": 2,
      "sixes": 0,
-     "sr": 300
+     "sr": 225
     },
     {
      "name": "Rohit Kharat",
@@ -445,6 +522,15 @@
      "fours": 1,
      "sixes": 4,
      "sr": 344.44
+    },
+    {
+     "name": "Vishal Dharak",
+     "out": "batting",
+     "runs": 0,
+     "balls": 0,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 0
     }
    ],
    "bowling": [
@@ -463,9 +549,24 @@
      "runs": 20,
      "wickets": 0,
      "econ": 20
+    },
+    {
+     "name": "Rahul Nath Sahi",
+     "overs": 0.1,
+     "maidens": 0,
+     "runs": 0,
+     "wickets": 1,
+     "econ": 0
     }
    ],
-   "fow": [],
+   "fow": [
+    {
+     "name": "Rahul Lohar",
+     "over": 2.1,
+     "runs": 40,
+     "n": 1
+    }
+   ],
    "extras": {
     "byes": 0,
     "legByes": 0,
