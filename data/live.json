@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-24T19:21:07+05:30",
- "generated_ist": "24 Dec, 07:21 PM IST",
+ "generated": "2026-12-24T19:24:09+05:30",
+ "generated_ist": "24 Dec, 07:24 PM IST",
  "match": {
   "id": "179333",
   "label": "JHV vs CSL",
@@ -180,6 +180,18 @@
    "ts": 1798036787630
   },
   {
+   "k": "ov-4",
+   "innings": 1,
+   "over": 4.99,
+   "txt": "Over 4 — 0 2 W 1 6 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 9,
+   "ts": 1798120312764
+  },
+  {
    "k": "ov-3",
    "innings": 1,
    "over": 3.99,
@@ -190,6 +202,38 @@
    "kind": "over",
    "runs": 10,
    "ts": 1798119991051
+  },
+  {
+   "k": "1-3.6",
+   "innings": 1,
+   "over": 3.6,
+   "txt": "Mohammed Madani to Sonu Kumar, no run",
+   "bat": "Sonu Kumar",
+   "bowl": "Mohammed Madani",
+   "tags": [],
+   "ts": 1798120312762
+  },
+  {
+   "k": "1-3.5",
+   "innings": 1,
+   "over": 3.5,
+   "txt": "Mohammed Madani to Sonu Kumar, SIX",
+   "bat": "Sonu Kumar",
+   "bowl": "Mohammed Madani",
+   "tags": [
+    "6"
+   ],
+   "ts": 1798120253487
+  },
+  {
+   "k": "1-3.4",
+   "innings": 1,
+   "over": 3.4,
+   "txt": "Mohammed Madani to Krishn Kumar Dubey, 1 run",
+   "bat": "Krishn Kumar Dubey",
+   "bowl": "Mohammed Madani",
+   "tags": [],
+   "ts": 1798120209900
   },
   {
    "k": "1-3.3",
@@ -441,19 +485,19 @@
   {
    "team": "Jharkhand Vanguard",
    "short": "JHV",
-   "runs": 25,
+   "runs": 32,
    "wickets": 2,
-   "overs": 3.3,
-   "rr": 7.14,
+   "overs": 3.5,
+   "rr": 8.35,
    "batting": [
     {
      "name": "Sonu Kumar",
      "out": "batting",
-     "runs": 3,
-     "balls": 7,
+     "runs": 9,
+     "balls": 8,
      "fours": 0,
-     "sixes": 0,
-     "sr": 42.86
+     "sixes": 1,
+     "sr": 112.5
     },
     {
      "name": "Panchanand Kumar Singh",
@@ -472,6 +516,15 @@
      "fours": 1,
      "sixes": 2,
      "sr": 161.54
+    },
+    {
+     "name": "Krishn Kumar Dubey",
+     "out": "batting",
+     "runs": 1,
+     "balls": 1,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 100
     }
    ],
    "bowling": [
@@ -493,11 +546,11 @@
     },
     {
      "name": "Mohammed Madani",
-     "overs": 0.3,
+     "overs": 0.5,
      "maidens": 0,
-     "runs": 2,
+     "runs": 9,
      "wickets": 1,
-     "econ": 4
+     "econ": 10.8
     }
    ],
    "fow": [
