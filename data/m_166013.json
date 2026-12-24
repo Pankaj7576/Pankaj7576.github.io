@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-24T13:21:04+05:30",
- "generated_ist": "24 Dec, 01:21 PM IST",
+ "generated": "2026-12-24T13:24:08+05:30",
+ "generated_ist": "24 Dec, 01:24 PM IST",
  "match": {
   "id": "166013",
   "label": "BIH vs UTK",
@@ -9,7 +9,7 @@
   "venue": "Niranjan Shah Stadium, Khandheri",
   "city": "Rajkot",
   "state": "In Progress",
-  "status": "Uttarakhand need 105 runs",
+  "status": "Uttarakhand need 104 runs",
   "start": "9:00 AM",
   "day": "2026-12-24",
   "toss": {
@@ -37,6 +37,17 @@
  },
  "balls": [
   {
+   "k": "t-1798098585230",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Prashant Singh [2.0-0-20-0] is back into the attack",
+   "bat": "Lakshya Raichandani",
+   "bowl": "Prashant Singh",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798098585230
+  },
+  {
    "k": "t-1798095842067",
    "innings": 2,
    "over": 0.0,
@@ -58,6 +69,36 @@
    "kind": "over",
    "runs": 5,
    "ts": 1798095838751
+  },
+  {
+   "k": "2-10.3",
+   "innings": 2,
+   "over": 10.3,
+   "txt": "Prashant Singh to Kunal Chandela, no run",
+   "bat": "Kunal Chandela",
+   "bowl": "Prashant Singh",
+   "tags": [],
+   "ts": 1798098590134
+  },
+  {
+   "k": "2-10.2",
+   "innings": 2,
+   "over": 10.2,
+   "txt": "Prashant Singh to Lakshya Raichandani, 1 run",
+   "bat": "Lakshya Rajesh Raichandani",
+   "bowl": "Prashant Singh",
+   "tags": [],
+   "ts": 1798098589758
+  },
+  {
+   "k": "2-10.1",
+   "innings": 2,
+   "over": 10.1,
+   "txt": "Prashant Singh to Lakshya Raichandani, no run",
+   "bat": "Lakshya Rajesh Raichandani",
+   "bowl": "Prashant Singh",
+   "tags": [],
+   "ts": 1798098587428
   },
   {
    "k": "ov-9",
@@ -528,28 +569,28 @@
   {
    "team": "Uttarakhand",
    "short": "UTK",
-   "runs": 47,
+   "runs": 48,
    "wickets": 0,
-   "overs": 10,
-   "rr": 4.7,
+   "overs": 10.3,
+   "rr": 4.57,
    "batting": [
     {
      "name": "Lakshya Rajesh Raichandani",
      "out": "batting",
-     "runs": 13,
-     "balls": 16,
+     "runs": 14,
+     "balls": 18,
      "fours": 2,
      "sixes": 0,
-     "sr": 81.25
+     "sr": 77.78
     },
     {
      "name": "Kunal Chandela",
      "out": "batting",
      "runs": 32,
-     "balls": 44,
+     "balls": 45,
      "fours": 6,
      "sixes": 0,
-     "sr": 72.73
+     "sr": 71.11
     }
    ],
    "bowling": [
@@ -563,11 +604,11 @@
     },
     {
      "name": "Prashant Singh",
-     "overs": 2,
+     "overs": 2.3,
      "maidens": 0,
-     "runs": 20,
+     "runs": 21,
      "wickets": 0,
-     "econ": 10
+     "econ": 8.4
     },
     {
      "name": "Sakib Hussain",

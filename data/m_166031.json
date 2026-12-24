@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-24T13:21:06+05:30",
- "generated_ist": "24 Dec, 01:21 PM IST",
+ "generated": "2026-12-24T13:24:13+05:30",
+ "generated_ist": "24 Dec, 01:24 PM IST",
  "match": {
   "id": "166031",
   "label": "TN vs RLYS",
@@ -8,8 +8,8 @@
   "series": "Vijay Hazare Trophy Elite 2026-27",
   "venue": "Sanosara Cricket Ground B",
   "city": "Rajkot",
-  "state": "In Progress",
-  "status": "Railways need 279 runs",
+  "state": "Innings Break",
+  "status": "Innings Break",
   "start": "9:00 AM",
   "day": "2026-12-24",
   "toss": {
@@ -17,7 +17,7 @@
    "tossWinnerName": "Railways",
    "decision": "Bowling"
   },
-  "result": "",
+  "result": "Innings Break",
   "team1": "Railways",
   "team2": "Tamil Nadu",
   "team1s": "RLYS",
@@ -510,8 +510,57 @@
     "total": 8,
     "wides": 7
    },
-   "batting_team": false,
+   "batting_team": true,
    "id": 92
+  },
+  {
+   "team": "Railways",
+   "short": "RLYS",
+   "runs": 8,
+   "wickets": 0,
+   "overs": 0.4,
+   "rr": 12,
+   "batting": [
+    {
+     "name": "Eshaan Goyal",
+     "out": "batting",
+     "runs": 8,
+     "balls": 4,
+     "fours": 2,
+     "sixes": 0,
+     "sr": 200
+    },
+    {
+     "name": "Jayant Lakhan",
+     "out": "batting",
+     "runs": 0,
+     "balls": 0,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Sunny Sandhu",
+     "overs": 0.4,
+     "maidens": 0,
+     "runs": 8,
+     "wickets": 0,
+     "econ": 12
+    }
+   ],
+   "fow": [],
+   "extras": {
+    "byes": 0,
+    "legByes": 0,
+    "noBalls": 0,
+    "penalty": 0,
+    "total": 0,
+    "wides": 0
+   },
+   "batting_team": false,
+   "id": 246
   }
  ],
  "snap": {
