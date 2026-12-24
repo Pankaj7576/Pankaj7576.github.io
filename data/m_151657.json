@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-24T19:33:10+05:30",
- "generated_ist": "24 Dec, 07:33 PM IST",
+ "generated": "2026-12-24T19:36:09+05:30",
+ "generated_ist": "24 Dec, 07:36 PM IST",
  "match": {
   "id": "151657",
   "label": "IND vs SL",
@@ -311,6 +311,16 @@
    "kind": "over",
    "runs": 4,
    "ts": 1798120845225
+  },
+  {
+   "k": "1-5.2",
+   "innings": 1,
+   "over": 5.2,
+   "txt": "Dushmantha Chameera to Tilak Varma, no run, change of pace from Chameera - Tilak was backing away, comes back into line and defends it with soft hands at his feet",
+   "bat": "Tilak Varma",
+   "bowl": "Dushmantha Chameera",
+   "tags": [],
+   "ts": 1798120999339
   },
   {
    "k": "1-5.1",
@@ -696,10 +706,10 @@
   {
    "team": "India",
    "short": "IND",
-   "runs": 46,
+   "runs": 38,
    "wickets": 3,
-   "overs": 5.1,
-   "rr": 8.9,
+   "overs": 4.3,
+   "rr": 8.44,
    "batting": [
     {
      "name": "Vaibhav Sooryavanshi",
@@ -722,11 +732,11 @@
     {
      "name": "Ishan Kishan",
      "out": "batting",
-     "runs": 8,
-     "balls": 6,
+     "runs": 7,
+     "balls": 5,
      "fours": 1,
      "sixes": 0,
-     "sr": 133.33
+     "sr": 140
     },
     {
      "name": "Shreyas Iyer",
@@ -740,11 +750,11 @@
     {
      "name": "Tilak Varma",
      "out": "batting",
-     "runs": 8,
-     "balls": 7,
+     "runs": 1,
+     "balls": 4,
      "fours": 0,
-     "sixes": 1,
-     "sr": 114.29
+     "sixes": 0,
+     "sr": 25
     }
    ],
    "bowling": [
@@ -758,11 +768,11 @@
     },
     {
      "name": "Dushmantha Chameera",
-     "overs": 2.1,
+     "overs": 2,
      "maidens": 1,
-     "runs": 20,
+     "runs": 14,
      "wickets": 2,
-     "econ": 9.2
+     "econ": 7
     },
     {
      "name": "Tharindu Ratnayake",
@@ -774,9 +784,9 @@
     },
     {
      "name": "Eshan Malinga",
-     "overs": 1,
+     "overs": 0.3,
      "maidens": 0,
-     "runs": 4,
+     "runs": 2,
      "wickets": 0,
      "econ": 4
     }
