@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-24T15:33:23+05:30",
- "generated_ist": "24 Dec, 03:33 PM IST",
+ "generated": "2026-12-24T15:36:29+05:30",
+ "generated_ist": "24 Dec, 03:36 PM IST",
  "match": {
   "id": "167501",
   "label": "HBH vs MLR",
@@ -8,8 +8,8 @@
   "series": "Big Bash League 2026-27",
   "venue": "Junction Oval",
   "city": "Melbourne",
-  "state": "Innings Break",
-  "status": "Innings Break",
+  "state": "In Progress",
+  "status": "Melbourne Renegades need 150 runs",
   "start": "1:45 PM",
   "day": "2026-12-24",
   "toss": {
@@ -17,7 +17,7 @@
    "tossWinnerName": "Melbourne Renegades",
    "decision": "Bowling"
   },
-  "result": "Innings Break",
+  "result": "",
   "team1": "Melbourne Renegades",
   "team2": "Hobart Hurricanes",
   "team1s": "MLR",
@@ -36,6 +36,39 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798106593960",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Harry Dixon, left handed bat, comes to the crease",
+   "bat": "Harry Dixon",
+   "bowl": "Nikhil Chaudhary",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798106593960
+  },
+  {
+   "k": "t-1798106558084",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Nikhil Chaudhary to Josh Brown, THATS OUT!! Caught&Bowled!!",
+   "bat": "Josh Brown",
+   "bowl": "Nikhil Chaudhary",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798106558084
+  },
+  {
+   "k": "t-1798106542980",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Josh Brown and Fraser-McGurk are at the crease. Josh Brown is on strike. Nikhil Chaudhary will open the attack",
+   "bat": "MLR",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798106542980
+  },
   {
    "k": "t-1798106419647",
    "innings": 1,
@@ -92,15 +125,58 @@
    "ts": 1798105347503
   },
   {
-   "k": "t-1798105102246",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Ben Manenti [1.0-0-10-0] is back into the attack",
-   "bat": "Rishad Hossain",
-   "bowl": "Ben Manenti",
+   "k": "2-0.5",
+   "innings": 2,
+   "over": 0.5,
+   "txt": "Nikhil Chaudhary to Harry Dixon, no run",
+   "bat": "Harry Dixon",
+   "bowl": "Nikhil Chaudhary",
    "tags": [],
-   "kind": "text",
-   "ts": 1798105102246
+   "ts": 1798106710065
+  },
+  {
+   "k": "2-0.4",
+   "innings": 2,
+   "over": 0.4,
+   "txt": "Nikhil Chaudhary to Harry Dixon, FOUR, overpitched and he's off the mark with a boundary, just outside off full from Chaudhary and Dixon gets to the pitch of the ball and drills it down the ground",
+   "bat": "Harry Dixon",
+   "bowl": "Nikhil Chaudhary",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798106687663
+  },
+  {
+   "k": "2-0.3",
+   "innings": 2,
+   "over": 0.3,
+   "txt": "Nikhil Chaudhary to Harry Dixon, no run, fired in full again, Dixon drives it to covers, can't find the gap",
+   "bat": "Harry Dixon",
+   "bowl": "Nikhil Chaudhary",
+   "tags": [],
+   "ts": 1798106663738
+  },
+  {
+   "k": "2-0.2",
+   "innings": 2,
+   "over": 0.2,
+   "txt": "Nikhil Chaudhary to Josh Brown, out Caught&Bowled!! Third duck in a row and he walks back smiling, can't believe his luck, It was fired in full on off, Brown just lobs it back to the bowler, who takes a good overhead catch. The Hurricanes are off to a great start. Josh Brown c and b Nikhil Chaudhary 0(2)",
+   "bat": "Josh Brown",
+   "bowl": "Nikhil Chaudhary",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798106560183
+  },
+  {
+   "k": "2-0.1",
+   "innings": 2,
+   "over": 0.1,
+   "txt": "Nikhil Chaudhary to Josh Brown, no run, oh full and drifting in, Brown was bit late to get his bat down and edges it onto the pads",
+   "bat": "Josh Brown",
+   "bowl": "Nikhil Chaudhary",
+   "tags": [],
+   "ts": 1798106546393
   },
   {
    "k": "ov-20",
@@ -189,18 +265,6 @@
    "ts": 1798105358490
   },
   {
-   "k": "ov-18",
-   "innings": 1,
-   "over": 18.99,
-   "txt": "Over 18 — W L1 1 1 2 1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 6,
-   "ts": 1798105059928
-  },
-  {
    "k": "1-18.6",
    "innings": 1,
    "over": 18.6,
@@ -209,86 +273,6 @@
    "bowl": "Ben Manenti",
    "tags": [],
    "ts": 1798105300983
-  },
-  {
-   "k": "1-18.5",
-   "innings": 1,
-   "over": 18.5,
-   "txt": "Ben Manenti to Adam Zampa, 1 run, flighted delivery outside off - driven straight to the fielder at cover for a single",
-   "bat": "Adam Zampa",
-   "bowl": "Ben Manenti",
-   "tags": [],
-   "ts": 1798105283712
-  },
-  {
-   "k": "1-18.4",
-   "innings": 1,
-   "over": 18.4,
-   "txt": "Ben Manenti to Rishad Hossain, 1 run, pushed through outside off - slapped square on the off-side for a single",
-   "bat": "Rishad Hossain",
-   "bowl": "Ben Manenti",
-   "tags": [],
-   "ts": 1798105260063
-  },
-  {
-   "k": "1-18.3",
-   "innings": 1,
-   "over": 18.3,
-   "txt": "Ben Manenti to Adam Zampa, 1 run, tossed up just outside off - Zampa swings and inside halves it wide of mid-wicket for a single",
-   "bat": "Adam Zampa",
-   "bowl": "Ben Manenti",
-   "tags": [],
-   "ts": 1798105233569
-  },
-  {
-   "k": "1-18.2",
-   "innings": 1,
-   "over": 18.2,
-   "txt": "Ben Manenti to Rishad Hossain, 1 run, tad fuller and just outside off - Rishad came down the pitch and lifted it back over the bowler's head, long-off sprints across and pushes the ball back in play. Poor running as the batters settle for a single",
-   "bat": "Rishad Hossain",
-   "bowl": "Ben Manenti",
-   "tags": [],
-   "ts": 1798105187835
-  },
-  {
-   "k": "1-18.1",
-   "innings": 1,
-   "over": 18.1,
-   "txt": "Ben Manenti to Rishad Hossain, 2 runs, an ugly slog and Rishad gets away once again - swung across the line, gets a huge top-edge and the ball dropped in front of long-on. They were looking for a second and the throw came to the striker's end - Rishad was struggling, but Bairstow breaks the stumps after dropping the ball. The third umpire has a look and NOT OUT is the call",
-   "bat": "Rishad Hossain",
-   "bowl": "Ben Manenti",
-   "tags": [],
-   "ts": 1798105138606
-  },
-  {
-   "k": "1-17.6",
-   "innings": 1,
-   "over": 17.6,
-   "txt": "Mustafizur Rahman to Rishad Hossain, 1 run, fuller length delivery outside off - Hossain slices the drive wide of cover-point for a single",
-   "bat": "Rishad Hossain",
-   "bowl": "Mustafizur Rahman",
-   "tags": [],
-   "ts": 1798105059926
-  },
-  {
-   "k": "1-17.5",
-   "innings": 1,
-   "over": 17.5,
-   "txt": "Mustafizur Rahman to Rishad Hossain, 2 runs, Rishad Hossain takes on the short ball, doesn't get hold of the pull and the huge top-edge lobs over backward square leg - lobs high and Rishad is back for the second",
-   "bat": "Rishad Hossain",
-   "bowl": "Mustafizur Rahman",
-   "tags": [],
-   "ts": 1798105014181
-  },
-  {
-   "k": "1-17.4",
-   "innings": 1,
-   "over": 17.4,
-   "txt": "Mustafizur Rahman to Adam Zampa, 1 run, tad fuller and at the stumps, Zampa inside halves it behind square on the on-side for a single",
-   "bat": "Adam Zampa",
-   "bowl": "Mustafizur Rahman",
-   "tags": [],
-   "ts": 1798104974780
   }
  ],
  "posts": [],
@@ -508,7 +492,7 @@
     "total": 9,
     "wides": 4
    },
-   "batting_team": true,
+   "batting_team": false,
    "id": 194
   }
  ],

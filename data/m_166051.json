@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-24T15:33:09+05:30",
- "generated_ist": "24 Dec, 03:33 PM IST",
+ "generated": "2026-12-24T15:36:13+05:30",
+ "generated_ist": "24 Dec, 03:36 PM IST",
  "match": {
   "id": "166051",
   "label": "SER vs HAR",
@@ -9,7 +9,7 @@
   "venue": "KSCA Cricket (2) Ground",
   "city": "Alur",
   "state": "In Progress",
-  "status": "Haryana need 193 runs",
+  "status": "Haryana need 240 runs",
   "start": "9:00 AM",
   "day": "2026-12-24",
   "toss": {
@@ -37,280 +37,247 @@
  },
  "balls": [
   {
-   "k": "ov-27",
+   "k": "t-1798105080499",
    "innings": 2,
-   "over": 27.99,
-   "txt": "Over 27 — 2 4 1 1 6 1",
+   "over": 0.0,
+   "txt": "Amarjeet Singh [4.0-0-16-2] is back into the attack",
+   "bat": "Rahul Tewatia",
+   "bowl": "Amarjeet Singh",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798105080499
+  },
+  {
+   "k": "ov-23",
+   "innings": 2,
+   "over": 23.99,
+   "txt": "Over 23 — 1 4 0 4 0 1",
    "bat": "",
    "bowl": "",
    "tags": [],
    "kind": "over",
-   "runs": 15,
-   "ts": 1798106427173
+   "runs": 10,
+   "ts": 1798105221633
   },
   {
-   "k": "2-27.5",
+   "k": "2-23.2",
    "innings": 2,
-   "over": 27.5,
-   "txt": "Shukla to Lakshya Dalal, SIX",
-   "bat": "Lakshya Dalal",
-   "bowl": "Amit Shukla",
-   "tags": [
-    "6"
-   ],
-   "ts": 1798106514650
-  },
-  {
-   "k": "2-27.4",
-   "innings": 2,
-   "over": 27.4,
-   "txt": "Shukla to Rahul Tewatia, 1 run",
-   "bat": "Rahul Tewatia",
-   "bowl": "Amit Shukla",
-   "tags": [],
-   "ts": 1798106513202
-  },
-  {
-   "k": "2-27.3",
-   "innings": 2,
-   "over": 27.3,
+   "over": 23.2,
    "txt": "Shukla to Rahul Tewatia, no run",
    "bat": "Rahul Tewatia",
    "bowl": "Amit Shukla",
    "tags": [],
-   "ts": 1798106511556
+   "ts": 1798105252567
   },
   {
-   "k": "2-27.2",
+   "k": "2-23.1",
    "innings": 2,
-   "over": 27.2,
-   "txt": "Shukla to Rahul Tewatia, no run",
-   "bat": "Rahul Tewatia",
-   "bowl": "Amit Shukla",
-   "tags": [],
-   "ts": 1798106433306
-  },
-  {
-   "k": "2-27.1",
-   "innings": 2,
-   "over": 27.1,
-   "txt": "Shukla to Rahul Tewatia, SIX",
-   "bat": "Rahul Tewatia",
-   "bowl": "Amit Shukla",
-   "tags": [
-    "6"
-   ],
-   "ts": 1798106432476
-  },
-  {
-   "k": "ov-26",
-   "innings": 2,
-   "over": 26.99,
-   "txt": "Over 26 — 6 1 1 0 1 0",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 9,
-   "ts": 1798106159870
-  },
-  {
-   "k": "2-26.6",
-   "innings": 2,
-   "over": 26.6,
-   "txt": "S Pandey to Rahul Tewatia, 1 run",
-   "bat": "Rahul Tewatia",
-   "bowl": "Sachidanand Pandey",
-   "tags": [],
-   "ts": 1798106427171
-  },
-  {
-   "k": "2-26.5",
-   "innings": 2,
-   "over": 26.5,
-   "txt": "S Pandey to Rahul Tewatia, SIX",
-   "bat": "Rahul Tewatia",
-   "bowl": "Sachidanand Pandey",
-   "tags": [
-    "6"
-   ],
-   "ts": 1798106425559
-  },
-  {
-   "k": "2-26.4",
-   "innings": 2,
-   "over": 26.4,
-   "txt": "S Pandey to Lakshya Dalal, 1 run",
-   "bat": "Lakshya Dalal",
-   "bowl": "Sachidanand Pandey",
-   "tags": [],
-   "ts": 1798106423912
-  },
-  {
-   "k": "2-26.3",
-   "innings": 2,
-   "over": 26.3,
-   "txt": "S Pandey to Rahul Tewatia, 1 run",
-   "bat": "Rahul Tewatia",
-   "bowl": "Sachidanand Pandey",
-   "tags": [],
-   "ts": 1798106169299
-  },
-  {
-   "k": "2-26.2",
-   "innings": 2,
-   "over": 26.2,
-   "txt": "S Pandey to Rahul Tewatia, FOUR",
-   "bat": "Rahul Tewatia",
-   "bowl": "Sachidanand Pandey",
-   "tags": [
-    "4"
-   ],
-   "ts": 1798106167274
-  },
-  {
-   "k": "2-26.1",
-   "innings": 2,
-   "over": 26.1,
-   "txt": "S Pandey to Rahul Tewatia, 2 runs",
-   "bat": "Rahul Tewatia",
-   "bowl": "Sachidanand Pandey",
-   "tags": [],
-   "ts": 1798106165842
-  },
-  {
-   "k": "ov-25",
-   "innings": 2,
-   "over": 25.99,
-   "txt": "Over 25 — 1 1 1 2 0 1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 6,
-   "ts": 1798106149576
-  },
-  {
-   "k": "2-25.6",
-   "innings": 2,
-   "over": 25.6,
-   "txt": "Shukla to Lakshya Dalal, no run",
-   "bat": "Lakshya Dalal",
-   "bowl": "Amit Shukla",
-   "tags": [],
-   "ts": 1798106159868
-  },
-  {
-   "k": "2-25.5",
-   "innings": 2,
-   "over": 25.5,
-   "txt": "Shukla to Rahul Tewatia, 1 run",
-   "bat": "Rahul Tewatia",
-   "bowl": "Amit Shukla",
-   "tags": [],
-   "ts": 1798106159519
-  },
-  {
-   "k": "2-25.4",
-   "innings": 2,
-   "over": 25.4,
-   "txt": "Shukla to Rahul Tewatia, no run",
-   "bat": "Rahul Tewatia",
-   "bowl": "Amit Shukla",
-   "tags": [],
-   "ts": 1798106158049
-  },
-  {
-   "k": "2-25.3",
-   "innings": 2,
-   "over": 25.3,
+   "over": 23.1,
    "txt": "Shukla to Lakshya Dalal, 1 run",
    "bat": "Lakshya Dalal",
    "bowl": "Amit Shukla",
    "tags": [],
-   "ts": 1798106157641
+   "ts": 1798105251892
   },
   {
-   "k": "2-25.2",
+   "k": "ov-22",
    "innings": 2,
-   "over": 25.2,
+   "over": 22.99,
+   "txt": "Over 22 — 1 0 0 0 0 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 2,
+   "ts": 1798104903548
+  },
+  {
+   "k": "2-22.6",
+   "innings": 2,
+   "over": 22.6,
+   "txt": "Amarjeet Singh to Lakshya Dalal, 1 run",
+   "bat": "Lakshya Dalal",
+   "bowl": "Amarjeet Singh",
+   "tags": [],
+   "ts": 1798105221631
+  },
+  {
+   "k": "2-22.5",
+   "innings": 2,
+   "over": 22.5,
+   "txt": "Amarjeet Singh to Lakshya Dalal, no run",
+   "bat": "Lakshya Dalal",
+   "bowl": "Amarjeet Singh",
+   "tags": [],
+   "ts": 1798105090210
+  },
+  {
+   "k": "2-22.4",
+   "innings": 2,
+   "over": 22.4,
+   "txt": "Amarjeet Singh to Lakshya Dalal, FOUR",
+   "bat": "Lakshya Dalal",
+   "bowl": "Amarjeet Singh",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798105089848
+  },
+  {
+   "k": "2-22.3",
+   "innings": 2,
+   "over": 22.3,
+   "txt": "Amarjeet Singh to Lakshya Dalal, no run",
+   "bat": "Lakshya Dalal",
+   "bowl": "Amarjeet Singh",
+   "tags": [],
+   "ts": 1798105088496
+  },
+  {
+   "k": "2-22.2",
+   "innings": 2,
+   "over": 22.2,
+   "txt": "Amarjeet Singh to Lakshya Dalal, FOUR",
+   "bat": "Lakshya Dalal",
+   "bowl": "Amarjeet Singh",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798105087914
+  },
+  {
+   "k": "2-22.1",
+   "innings": 2,
+   "over": 22.1,
+   "txt": "Amarjeet Singh to Rahul Tewatia, 1 run",
+   "bat": "Rahul Tewatia",
+   "bowl": "Amarjeet Singh",
+   "tags": [],
+   "ts": 1798105086500
+  },
+  {
+   "k": "ov-21",
+   "innings": 2,
+   "over": 21.99,
+   "txt": "Over 21 — 6 1 4 1 0 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 13,
+   "ts": 1798104629125
+  },
+  {
+   "k": "2-21.6",
+   "innings": 2,
+   "over": 21.6,
    "txt": "Shukla to Rahul Tewatia, 1 run",
    "bat": "Rahul Tewatia",
    "bowl": "Amit Shukla",
    "tags": [],
-   "ts": 1798106156242
+   "ts": 1798104903546
   },
   {
-   "k": "2-25.1",
+   "k": "2-21.5",
    "innings": 2,
-   "over": 25.1,
-   "txt": "Shukla to Rahul Tewatia, SIX",
+   "over": 21.5,
+   "txt": "Shukla to Rahul Tewatia, no run",
    "bat": "Rahul Tewatia",
    "bowl": "Amit Shukla",
+   "tags": [],
+   "ts": 1798104901432
+  },
+  {
+   "k": "2-21.4",
+   "innings": 2,
+   "over": 21.4,
+   "txt": "Shukla to Rahul Tewatia, no run",
+   "bat": "Rahul Tewatia",
+   "bowl": "Amit Shukla",
+   "tags": [],
+   "ts": 1798104901188
+  },
+  {
+   "k": "2-21.3",
+   "innings": 2,
+   "over": 21.3,
+   "txt": "Shukla to Rahul Tewatia, no run",
+   "bat": "Rahul Tewatia",
+   "bowl": "Amit Shukla",
+   "tags": [],
+   "ts": 1798104900922
+  },
+  {
+   "k": "2-21.2",
+   "innings": 2,
+   "over": 21.2,
+   "txt": "Shukla to Rahul Tewatia, no run",
+   "bat": "Rahul Tewatia",
+   "bowl": "Amit Shukla",
+   "tags": [],
+   "ts": 1798104900633
+  },
+  {
+   "k": "2-21.1",
+   "innings": 2,
+   "over": 21.1,
+   "txt": "Shukla to Lakshya Dalal, 1 run",
+   "bat": "Lakshya Dalal",
+   "bowl": "Amit Shukla",
+   "tags": [],
+   "ts": 1798104900310
+  },
+  {
+   "k": "2-20.6",
+   "innings": 2,
+   "over": 20.6,
+   "txt": "Arjun Sharma to Lakshya Dalal, 1 run",
+   "bat": "Lakshya Dalal",
+   "bowl": "Arjun Sharma",
+   "tags": [],
+   "ts": 1798104629123
+  },
+  {
+   "k": "2-20.5",
+   "innings": 2,
+   "over": 20.5,
+   "txt": "Arjun Sharma to Lakshya Dalal, no run",
+   "bat": "Lakshya Dalal",
+   "bowl": "Arjun Sharma",
+   "tags": [],
+   "ts": 1798104627405
+  },
+  {
+   "k": "2-20.4",
+   "innings": 2,
+   "over": 20.4,
+   "txt": "Arjun Sharma to Rahul Tewatia, 1 run",
+   "bat": "Rahul Tewatia",
+   "bowl": "Arjun Sharma",
+   "tags": [],
+   "ts": 1798104626399
+  },
+  {
+   "k": "2-20.3",
+   "innings": 2,
+   "over": 20.3,
+   "txt": "Arjun Sharma to Rahul Tewatia, FOUR",
+   "bat": "Rahul Tewatia",
+   "bowl": "Arjun Sharma",
    "tags": [
-    "6"
+    "4"
    ],
-   "ts": 1798106154590
+   "ts": 1798104624765
   },
   {
-   "k": "2-24.6",
+   "k": "2-20.2",
    "innings": 2,
-   "over": 24.6,
-   "txt": "S Pandey to Rahul Tewatia, 1 run",
-   "bat": "Rahul Tewatia",
-   "bowl": "Sachidanand Pandey",
-   "tags": [],
-   "ts": 1798106149574
-  },
-  {
-   "k": "2-24.5",
-   "innings": 2,
-   "over": 24.5,
-   "txt": "S Pandey to Rahul Tewatia, no run",
-   "bat": "Rahul Tewatia",
-   "bowl": "Sachidanand Pandey",
-   "tags": [],
-   "ts": 1798106147634
-  },
-  {
-   "k": "2-24.4",
-   "innings": 2,
-   "over": 24.4,
-   "txt": "S Pandey to Rahul Tewatia, 2 runs",
-   "bat": "Rahul Tewatia",
-   "bowl": "Sachidanand Pandey",
-   "tags": [],
-   "ts": 1798106147205
-  },
-  {
-   "k": "2-24.3",
-   "innings": 2,
-   "over": 24.3,
-   "txt": "S Pandey to Lakshya Dalal, 1 run",
+   "over": 20.2,
+   "txt": "Arjun Sharma to Lakshya Dalal, 1 run",
    "bat": "Lakshya Dalal",
-   "bowl": "Sachidanand Pandey",
+   "bowl": "Arjun Sharma",
    "tags": [],
-   "ts": 1798106145128
-  },
-  {
-   "k": "2-24.2",
-   "innings": 2,
-   "over": 24.2,
-   "txt": "S Pandey to Rahul Tewatia, 1 run",
-   "bat": "Rahul Tewatia",
-   "bowl": "Sachidanand Pandey",
-   "tags": [],
-   "ts": 1798106143723
-  },
-  {
-   "k": "2-24.1",
-   "innings": 2,
-   "over": 24.1,
-   "txt": "S Pandey to Lakshya Dalal, 1 run",
-   "bat": "Lakshya Dalal",
-   "bowl": "Sachidanand Pandey",
-   "tags": [],
-   "ts": 1798106142347
+   "ts": 1798104508318
   }
  ],
  "posts": [],
