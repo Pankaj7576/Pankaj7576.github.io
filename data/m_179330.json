@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-24T17:54:08+05:30",
- "generated_ist": "24 Dec, 05:54 PM IST",
+ "generated": "2026-12-24T17:57:07+05:30",
+ "generated_ist": "24 Dec, 05:57 PM IST",
  "match": {
   "id": "179330",
   "label": "HHNE vs PGF",
@@ -8,8 +8,8 @@
   "series": "Indian Softball Cricket League 2026",
   "venue": "Acharya Stadium",
   "city": "Bengaluru",
-  "state": "Innings Break",
-  "status": "Innings Break",
+  "state": "In Progress",
+  "status": "Punjab Golden Fighters need 42 runs in 52 balls",
   "start": "5:00 PM",
   "day": "2026-12-24",
   "toss": {
@@ -17,7 +17,7 @@
    "tossWinnerName": "Hima Hawks North East",
    "decision": "Batting"
   },
-  "result": "Innings Break",
+  "result": "",
   "team1": "Punjab Golden Fighters",
   "team2": "Hima Hawks North East",
   "team1s": "PGF",
@@ -36,6 +36,39 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798115126942",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Ravinder Kumar, right handed bat, comes to the crease",
+   "bat": "Ravinder Kumar",
+   "bowl": "Ayan Khan",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798115126942
+  },
+  {
+   "k": "t-1798115080189",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Ayan Khan to Abdur Rehman, THATS OUT!! Caught!!",
+   "bat": "Abdur Rehman",
+   "bowl": "Ayan Khan",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798115080189
+  },
+  {
+   "k": "t-1798115048849",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Abdur Rehman and Sandeep Singh are at the crease. Abdur Rehman is on strike. Ayan Khan will open the attack",
+   "bat": "PGF",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798115048849
+  },
   {
    "k": "t-1798114439919",
    "innings": 1,
@@ -288,6 +321,30 @@
    "tags": [],
    "kind": "text",
    "ts": 1798036282536
+  },
+  {
+   "k": "2-0.2",
+   "innings": 2,
+   "over": 0.2,
+   "txt": "Ayan Khan to Ravinder Kumar, SIX",
+   "bat": "Ravinder Kumar",
+   "bowl": "Ayan Khan",
+   "tags": [
+    "6"
+   ],
+   "ts": 1798115141941
+  },
+  {
+   "k": "2-0.1",
+   "innings": 2,
+   "over": 0.1,
+   "txt": "Ayan Khan to Abdur Rehman, out Caught by Anuj Chhetri!! Abdur Rehman c Anuj Chhetri b Ayan Khan 0(1)",
+   "bat": "Abdur Rehman",
+   "bowl": "Ayan Khan",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798115080943
   },
   {
    "k": "ov-9",
@@ -865,8 +922,64 @@
     "total": 3,
     "wides": 0
    },
-   "batting_team": true,
+   "batting_team": false,
    "id": 3893
+  },
+  {
+   "team": "Punjab Golden Fighters",
+   "short": "PGF",
+   "runs": 0,
+   "wickets": 1,
+   "overs": 0.1,
+   "rr": 0,
+   "batting": [
+    {
+     "name": "Abdur Rehman",
+     "out": "c Anuj Chhetri b Ayan Khan",
+     "runs": 0,
+     "balls": 1,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 0
+    },
+    {
+     "name": "Sandeep Singh",
+     "out": "batting",
+     "runs": 0,
+     "balls": 0,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Ayan Khan",
+     "overs": 0.1,
+     "maidens": 0,
+     "runs": 0,
+     "wickets": 1,
+     "econ": 0
+    }
+   ],
+   "fow": [
+    {
+     "name": "Abdur Rehman",
+     "over": 0.1,
+     "runs": 0,
+     "n": 1
+    }
+   ],
+   "extras": {
+    "byes": 0,
+    "legByes": 0,
+    "noBalls": 0,
+    "penalty": 0,
+    "total": 0,
+    "wides": 0
+   },
+   "batting_team": true,
+   "id": 3923
   }
  ],
  "snap": {
