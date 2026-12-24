@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-24T13:19:10+05:30",
- "generated_ist": "24 Dec, 01:19 PM IST",
+ "generated": "2026-12-24T13:21:06+05:30",
+ "generated_ist": "24 Dec, 01:21 PM IST",
  "match": {
   "id": "166031",
   "label": "TN vs RLYS",
@@ -8,8 +8,8 @@
   "series": "Vijay Hazare Trophy Elite 2026-27",
   "venue": "Sanosara Cricket Ground B",
   "city": "Rajkot",
-  "state": "Innings Break",
-  "status": "Innings Break",
+  "state": "In Progress",
+  "status": "Railways need 279 runs",
   "start": "9:00 AM",
   "day": "2026-12-24",
   "toss": {
@@ -17,7 +17,7 @@
    "tossWinnerName": "Railways",
    "decision": "Bowling"
   },
-  "result": "Innings Break",
+  "result": "",
   "team1": "Railways",
   "team2": "Tamil Nadu",
   "team1s": "RLYS",
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798098548535",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Eshaan Goyal and Jayant Lakhan are at the crease. Eshaan Goyal is on strike. Sunny Sandhu will open the attack",
+   "bat": "RLYS",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798098548535
+  },
   {
    "k": "t-1798095636899",
    "innings": 1,
@@ -68,6 +79,50 @@
    "tags": [],
    "kind": "text",
    "ts": 1798095539475
+  },
+  {
+   "k": "2-0.4",
+   "innings": 2,
+   "over": 0.4,
+   "txt": "Sunny Sandhu to Eshaan Goyal, no run",
+   "bat": "Eshaan Goyal",
+   "bowl": "Sunny Sandhu",
+   "tags": [],
+   "ts": 1798098560917
+  },
+  {
+   "k": "2-0.3",
+   "innings": 2,
+   "over": 0.3,
+   "txt": "Sunny Sandhu to Eshaan Goyal, FOUR",
+   "bat": "Eshaan Goyal",
+   "bowl": "Sunny Sandhu",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798098560575
+  },
+  {
+   "k": "2-0.2",
+   "innings": 2,
+   "over": 0.2,
+   "txt": "Sunny Sandhu to Eshaan Goyal, no run",
+   "bat": "Eshaan Goyal",
+   "bowl": "Sunny Sandhu",
+   "tags": [],
+   "ts": 1798098558337
+  },
+  {
+   "k": "2-0.1",
+   "innings": 2,
+   "over": 0.1,
+   "txt": "Sunny Sandhu to Eshaan Goyal, FOUR",
+   "bat": "Eshaan Goyal",
+   "bowl": "Sunny Sandhu",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798098557994
   },
   {
    "k": "ov-50",
@@ -455,7 +510,7 @@
     "total": 8,
     "wides": 7
    },
-   "batting_team": true,
+   "batting_team": false,
    "id": 92
   }
  ],
