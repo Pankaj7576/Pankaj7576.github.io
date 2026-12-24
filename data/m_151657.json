@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-24T19:27:05+05:30",
- "generated_ist": "24 Dec, 07:27 PM IST",
+ "generated": "2026-12-24T19:30:09+05:30",
+ "generated_ist": "24 Dec, 07:30 PM IST",
  "match": {
   "id": "151657",
   "label": "IND vs SL",
@@ -36,6 +36,50 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798120655928",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Eshan Malinga, right-arm fast medium, comes into the attack",
+   "bat": "Ishan Kishan",
+   "bowl": "Eshan Malinga",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798120655928
+  },
+  {
+   "k": "t-1798120642928",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Clear signs of some variable bounce. The delivery before Iyer's dismissal stayed a touch low from a shortish length, and then the next ball came around shoulder height.",
+   "bat": "IND",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798120642928
+  },
+  {
+   "k": "t-1798120602070",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Ratnayake vs Sooryavanshi in this series Inngs: 2Balls: 6 Runs: 14 Dismissals: 2",
+   "bat": "IND",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798120602070
+  },
+  {
+   "k": "t-1798120564959",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "A slip in place for Chameera",
+   "bat": "IND",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798120564959
+  },
   {
    "k": "t-1798120495896",
    "innings": 1,
@@ -246,6 +290,28 @@
    "ts": 1798033195820
   },
   {
+   "k": "ov-4",
+   "innings": 1,
+   "over": 4.99,
+   "txt": "Over 4 — 0 W 0 W 0 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 0,
+   "ts": 1798120600072
+  },
+  {
+   "k": "1-4.1",
+   "innings": 1,
+   "over": 4.1,
+   "txt": "Eshan Malinga to Ishan Kishan, 1 run, short of a good length and just outside off, steered behind square on the off-side for a single",
+   "bat": "Ishan Kishan",
+   "bowl": "Eshan Malinga",
+   "tags": [],
+   "ts": 1798120658635
+  },
+  {
    "k": "ov-3",
    "innings": 1,
    "over": 3.99,
@@ -256,6 +322,16 @@
    "kind": "over",
    "runs": 7,
    "ts": 1798120170011
+  },
+  {
+   "k": "1-3.6",
+   "innings": 1,
+   "over": 3.6,
+   "txt": "Dushmantha Chameera to Tilak Varma, no run",
+   "bat": "Tilak Varma",
+   "bowl": "Dushmantha Chameera",
+   "tags": [],
+   "ts": 1798120600070
   },
   {
    "k": "1-3.5",
@@ -535,10 +611,10 @@
   {
    "team": "India",
    "short": "IND",
-   "runs": 36,
+   "runs": 39,
    "wickets": 3,
-   "overs": 3.4,
-   "rr": 9.82,
+   "overs": 4.4,
+   "rr": 8.36,
    "batting": [
     {
      "name": "Vaibhav Sooryavanshi",
@@ -561,11 +637,11 @@
     {
      "name": "Ishan Kishan",
      "out": "batting",
-     "runs": 6,
-     "balls": 4,
+     "runs": 8,
+     "balls": 6,
      "fours": 1,
      "sixes": 0,
-     "sr": 150
+     "sr": 133.33
     },
     {
      "name": "Shreyas Iyer",
@@ -579,11 +655,11 @@
     {
      "name": "Tilak Varma",
      "out": "batting",
-     "runs": 0,
-     "balls": 0,
+     "runs": 1,
+     "balls": 4,
      "fours": 0,
      "sixes": 0,
-     "sr": 0
+     "sr": 25
     }
    ],
    "bowling": [
@@ -597,11 +673,11 @@
     },
     {
      "name": "Dushmantha Chameera",
-     "overs": 1.4,
-     "maidens": 0,
+     "overs": 2,
+     "maidens": 1,
      "runs": 14,
      "wickets": 2,
-     "econ": 8.4
+     "econ": 7
     },
     {
      "name": "Tharindu Ratnayake",
@@ -610,6 +686,14 @@
      "runs": 7,
      "wickets": 1,
      "econ": 7
+    },
+    {
+     "name": "Eshan Malinga",
+     "overs": 0.4,
+     "maidens": 0,
+     "runs": 3,
+     "wickets": 0,
+     "econ": 4.5
     }
    ],
    "fow": [
