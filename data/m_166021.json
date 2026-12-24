@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-24T16:21:09+05:30",
- "generated_ist": "24 Dec, 04:21 PM IST",
+ "generated": "2026-12-24T16:24:10+05:30",
+ "generated_ist": "24 Dec, 04:24 PM IST",
  "match": {
   "id": "166021",
   "label": "MP vs BRD",
@@ -9,7 +9,7 @@
   "venue": "Sanosara Cricket Ground A",
   "city": "Rajkot",
   "state": "In Progress",
-  "status": "Baroda need 216 runs",
+  "status": "Baroda need 168 runs",
   "start": "9:00 AM",
   "day": "2026-12-24",
   "toss": {
@@ -37,348 +37,243 @@
  },
  "balls": [
   {
-   "k": "t-1798109373360",
+   "k": "t-1798109601070",
    "innings": 2,
    "over": 0.0,
-   "txt": "Bhanu Pania, right handed bat, comes to the crease",
-   "bat": "Bhanu Pania",
-   "bowl": "Shivang Kumar",
+   "txt": "Kumar Kartikeya [5.0-0-20-0] is back into the attack",
+   "bat": "Atit Sheth",
+   "bowl": "Kumar Kartikeya",
    "tags": [],
    "kind": "text",
-   "ts": 1798109373360
+   "ts": 1798109601070
   },
   {
-   "k": "t-1798109368581",
+   "k": "ov-30",
    "innings": 2,
-   "over": 0.0,
-   "txt": "Shivang Kumar to Jitesh Sharma, THATS OUT!! Caught!!",
-   "bat": "Jitesh Sharma",
-   "bowl": "Shivang Kumar",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798109368581
-  },
-  {
-   "k": "t-1798103705444",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Saransh Jain [5.0-0-24-2] is back into the attack",
-   "bat": "Krunal Pandya",
-   "bowl": "Saransh Jain",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798103705444
-  },
-  {
-   "k": "t-1798103682784",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Krunal Pandya, left handed bat, comes to the crease",
-   "bat": "Krunal Pandya",
-   "bowl": "Shivang Kumar",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798103682784
-  },
-  {
-   "k": "t-1798103679096",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Shivang Kumar to Vishnu Solanki, THATS OUT!! Caught!!",
-   "bat": "V Solanki",
-   "bowl": "Shivang Kumar",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798103679096
-  },
-  {
-   "k": "t-1798103642991",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Shivang Kumar, comes into the attack",
-   "bat": "V Solanki",
-   "bowl": "Shivang Kumar",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798103642991
-  },
-  {
-   "k": "ov-20",
-   "innings": 2,
-   "over": 20.99,
-   "txt": "Over 20 — W 4 0 0 1 0",
+   "over": 30.99,
+   "txt": "Over 30 — 0 1 1 0 0 1",
    "bat": "",
    "bowl": "",
    "tags": [],
    "kind": "over",
-   "runs": 5,
-   "ts": 1798109388499
+   "runs": 3,
+   "ts": 1798109633923
   },
   {
-   "k": "ov-19",
+   "k": "2-30.2",
    "innings": 2,
-   "over": 19.99,
-   "txt": "Over 19 — 0 0 0 0 0 0",
+   "over": 30.2,
+   "txt": "Kartikeya to Atit Sheth, no run",
+   "bat": "Atit Sheth",
+   "bowl": "Kumar Kartikeya",
+   "tags": [],
+   "ts": 1798109642777
+  },
+  {
+   "k": "2-30.1",
+   "innings": 2,
+   "over": 30.1,
+   "txt": "Kartikeya to Atit Sheth, no run",
+   "bat": "Atit Sheth",
+   "bowl": "Kumar Kartikeya",
+   "tags": [],
+   "ts": 1798109641963
+  },
+  {
+   "k": "ov-29",
+   "innings": 2,
+   "over": 29.99,
+   "txt": "Over 29 — 1 0 1 0 0 1",
    "bat": "",
    "bowl": "",
    "tags": [],
    "kind": "over",
-   "runs": 0,
-   "ts": 1798103717105
+   "runs": 3,
+   "ts": 1798109614322
   },
   {
-   "k": "2-19.6",
+   "k": "2-29.6",
    "innings": 2,
-   "over": 19.6,
-   "txt": "Shivang Kumar to Krunal Pandya, no run",
+   "over": 29.6,
+   "txt": "Shubham Sharma to Atit Sheth, 1 run",
+   "bat": "Atit Sheth",
+   "bowl": "Shubham Sharma",
+   "tags": [],
+   "ts": 1798109633921
+  },
+  {
+   "k": "2-29.5",
+   "innings": 2,
+   "over": 29.5,
+   "txt": "Shubham Sharma to Atit Sheth, no run",
+   "bat": "Atit Sheth",
+   "bowl": "Shubham Sharma",
+   "tags": [],
+   "ts": 1798109631292
+  },
+  {
+   "k": "2-29.4",
+   "innings": 2,
+   "over": 29.4,
+   "txt": "Shubham Sharma to Atit Sheth, no run",
+   "bat": "Atit Sheth",
+   "bowl": "Shubham Sharma",
+   "tags": [],
+   "ts": 1798109630512
+  },
+  {
+   "k": "2-29.3",
+   "innings": 2,
+   "over": 29.3,
+   "txt": "Shubham Sharma to Krunal Pandya, 1 run",
    "bat": "Krunal Pandya",
-   "bowl": "Shivang Kumar",
+   "bowl": "Shubham Sharma",
    "tags": [],
-   "ts": 1798109388497
+   "ts": 1798109629632
   },
   {
-   "k": "2-19.5",
+   "k": "2-29.2",
    "innings": 2,
-   "over": 19.5,
-   "txt": "Shivang Kumar to Bhanu Pania, 1 run",
-   "bat": "Bhanu Pania",
-   "bowl": "Shivang Kumar",
+   "over": 29.2,
+   "txt": "Shubham Sharma to Atit Sheth, 1 run",
+   "bat": "Atit Sheth",
+   "bowl": "Shubham Sharma",
    "tags": [],
-   "ts": 1798109386580
+   "ts": 1798109627231
   },
   {
-   "k": "2-19.4",
+   "k": "2-29.1",
    "innings": 2,
-   "over": 19.4,
-   "txt": "Shivang Kumar to Bhanu Pania, no run",
-   "bat": "Bhanu Pania",
-   "bowl": "Shivang Kumar",
+   "over": 29.1,
+   "txt": "Shubham Sharma to Atit Sheth, no run",
+   "bat": "Atit Sheth",
+   "bowl": "Shubham Sharma",
    "tags": [],
-   "ts": 1798109382298
+   "ts": 1798109624871
   },
   {
-   "k": "2-19.3",
+   "k": "ov-28",
    "innings": 2,
-   "over": 19.3,
-   "txt": "Shivang Kumar to Bhanu Pania, no run",
-   "bat": "Bhanu Pania",
-   "bowl": "Shivang Kumar",
+   "over": 28.99,
+   "txt": "Over 28 — 1 0 1 4 0 1",
+   "bat": "",
+   "bowl": "",
    "tags": [],
-   "ts": 1798109381620
+   "kind": "over",
+   "runs": 7,
+   "ts": 1798109592592
   },
   {
-   "k": "2-19.2",
+   "k": "2-28.6",
    "innings": 2,
-   "over": 19.2,
-   "txt": "Shivang Kumar to Bhanu Pania, FOUR",
-   "bat": "Bhanu Pania",
-   "bowl": "Shivang Kumar",
+   "over": 28.6,
+   "txt": "Kartikeya to Atit Sheth, 1 run",
+   "bat": "Atit Sheth",
+   "bowl": "Kumar Kartikeya",
+   "tags": [],
+   "ts": 1798109614320
+  },
+  {
+   "k": "2-28.5",
+   "innings": 2,
+   "over": 28.5,
+   "txt": "Kartikeya to Atit Sheth, no run",
+   "bat": "Atit Sheth",
+   "bowl": "Kumar Kartikeya",
+   "tags": [],
+   "ts": 1798109611836
+  },
+  {
+   "k": "2-28.4",
+   "innings": 2,
+   "over": 28.4,
+   "txt": "Kartikeya to Atit Sheth, no run",
+   "bat": "Atit Sheth",
+   "bowl": "Kumar Kartikeya",
+   "tags": [],
+   "ts": 1798109611188
+  },
+  {
+   "k": "2-28.3",
+   "innings": 2,
+   "over": 28.3,
+   "txt": "Kartikeya to Krunal Pandya, 1 run",
+   "bat": "Krunal Pandya",
+   "bowl": "Kumar Kartikeya",
+   "tags": [],
+   "ts": 1798109610519
+  },
+  {
+   "k": "2-28.2",
+   "innings": 2,
+   "over": 28.2,
+   "txt": "Kartikeya to Krunal Pandya, no run",
+   "bat": "Krunal Pandya",
+   "bowl": "Kumar Kartikeya",
+   "tags": [],
+   "ts": 1798109608128
+  },
+  {
+   "k": "2-28.1",
+   "innings": 2,
+   "over": 28.1,
+   "txt": "Kartikeya to Atit Sheth, 1 run",
+   "bat": "Atit Sheth",
+   "bowl": "Kumar Kartikeya",
+   "tags": [],
+   "ts": 1798109607376
+  },
+  {
+   "k": "2-27.6",
+   "innings": 2,
+   "over": 27.6,
+   "txt": "Shubham Sharma to Atit Sheth, 1 run",
+   "bat": "Atit Sheth",
+   "bowl": "Shubham Sharma",
+   "tags": [],
+   "ts": 1798109592590
+  },
+  {
+   "k": "2-27.5",
+   "innings": 2,
+   "over": 27.5,
+   "txt": "Shubham Sharma to Atit Sheth, no run",
+   "bat": "Atit Sheth",
+   "bowl": "Shubham Sharma",
+   "tags": [],
+   "ts": 1798109588622
+  },
+  {
+   "k": "2-27.4",
+   "innings": 2,
+   "over": 27.4,
+   "txt": "Shubham Sharma to Atit Sheth, FOUR",
+   "bat": "Atit Sheth",
+   "bowl": "Shubham Sharma",
    "tags": [
     "4"
    ],
-   "ts": 1798109378340
+   "ts": 1798109585889
   },
   {
-   "k": "2-19.1",
+   "k": "2-27.3",
    "innings": 2,
-   "over": 19.1,
-   "txt": "Shivang Kumar to Jitesh Sharma, out Caught by (sub)Mantri!! Jitesh Sharma c (sub)Mantri b Shivang Kumar 13(18) [6s-1]",
-   "bat": "Jitesh Sharma",
-   "bowl": "Shivang Kumar",
-   "tags": [
-    "W"
-   ],
-   "ts": 1798109370379
-  },
-  {
-   "k": "ov-18",
-   "innings": 2,
-   "over": 18.99,
-   "txt": "Over 18 — 0 1 6 1 W 1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 9,
-   "ts": 1798103690238
-  },
-  {
-   "k": "2-18.6",
-   "innings": 2,
-   "over": 18.6,
-   "txt": "Saransh Jain to Krunal Pandya, no run",
+   "over": 27.3,
+   "txt": "Shubham Sharma to Krunal Pandya, 1 run",
    "bat": "Krunal Pandya",
-   "bowl": "Saransh Jain",
+   "bowl": "Shubham Sharma",
    "tags": [],
-   "ts": 1798103717103
+   "ts": 1798109583361
   },
   {
-   "k": "2-18.5",
+   "k": "2-27.2",
    "innings": 2,
-   "over": 18.5,
-   "txt": "Saransh Jain to Krunal Pandya, no run",
+   "over": 27.2,
+   "txt": "Shubham Sharma to Krunal Pandya, no run",
    "bat": "Krunal Pandya",
-   "bowl": "Saransh Jain",
+   "bowl": "Shubham Sharma",
    "tags": [],
-   "ts": 1798103716187
-  },
-  {
-   "k": "2-18.4",
-   "innings": 2,
-   "over": 18.4,
-   "txt": "Saransh Jain to Krunal Pandya, no run",
-   "bat": "Krunal Pandya",
-   "bowl": "Saransh Jain",
-   "tags": [],
-   "ts": 1798103715771
-  },
-  {
-   "k": "2-18.3",
-   "innings": 2,
-   "over": 18.3,
-   "txt": "Saransh Jain to Krunal Pandya, no run",
-   "bat": "Krunal Pandya",
-   "bowl": "Saransh Jain",
-   "tags": [],
-   "ts": 1798103715337
-  },
-  {
-   "k": "2-18.2",
-   "innings": 2,
-   "over": 18.2,
-   "txt": "Saransh Jain to Krunal Pandya, no run",
-   "bat": "Krunal Pandya",
-   "bowl": "Saransh Jain",
-   "tags": [],
-   "ts": 1798103714907
-  },
-  {
-   "k": "2-18.1",
-   "innings": 2,
-   "over": 18.1,
-   "txt": "Saransh Jain to Krunal Pandya, no run",
-   "bat": "Krunal Pandya",
-   "bowl": "Saransh Jain",
-   "tags": [],
-   "ts": 1798103714252
-  },
-  {
-   "k": "ov-17",
-   "innings": 2,
-   "over": 17.99,
-   "txt": "Over 17 — 1 0 4 0 1 0",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 6,
-   "ts": 1798103633190
-  },
-  {
-   "k": "2-17.6",
-   "innings": 2,
-   "over": 17.6,
-   "txt": "Shivang Kumar to Krunal Pandya, 1 run",
-   "bat": "Krunal Pandya",
-   "bowl": "Shivang Kumar",
-   "tags": [],
-   "ts": 1798103690236
-  },
-  {
-   "k": "2-17.5",
-   "innings": 2,
-   "over": 17.5,
-   "txt": "Shivang Kumar to Vishnu Solanki, out Caught by Rahul Batham!! Vishnu Solanki c Rahul Batham b Shivang Kumar 12(19) [4s-1]",
-   "bat": "Vishnu Solanki",
-   "bowl": "Shivang Kumar",
-   "tags": [
-    "W"
-   ],
-   "ts": 1798103680018
-  },
-  {
-   "k": "2-17.4",
-   "innings": 2,
-   "over": 17.4,
-   "txt": "Shivang Kumar to Jitesh Sharma, 1 run",
-   "bat": "Jitesh Sharma",
-   "bowl": "Shivang Kumar",
-   "tags": [],
-   "ts": 1798103658037
-  },
-  {
-   "k": "2-17.3",
-   "innings": 2,
-   "over": 17.3,
-   "txt": "Shivang Kumar to Jitesh Sharma, SIX",
-   "bat": "Jitesh Sharma",
-   "bowl": "Shivang Kumar",
-   "tags": [
-    "6"
-   ],
-   "ts": 1798103654028
-  },
-  {
-   "k": "2-17.2",
-   "innings": 2,
-   "over": 17.2,
-   "txt": "Shivang Kumar to Vishnu Solanki, 1 run",
-   "bat": "Vishnu Solanki",
-   "bowl": "Shivang Kumar",
-   "tags": [],
-   "ts": 1798103651291
-  },
-  {
-   "k": "2-17.1",
-   "innings": 2,
-   "over": 17.1,
-   "txt": "Shivang Kumar to Vishnu Solanki, no run",
-   "bat": "Vishnu Solanki",
-   "bowl": "Shivang Kumar",
-   "tags": [],
-   "ts": 1798103648660
-  },
-  {
-   "k": "2-16.6",
-   "innings": 2,
-   "over": 16.6,
-   "txt": "Kartikeya to Jitesh Sharma, no run",
-   "bat": "Jitesh Sharma",
-   "bowl": "Kumar Kartikeya",
-   "tags": [],
-   "ts": 1798103633188
-  },
-  {
-   "k": "2-16.5",
-   "innings": 2,
-   "over": 16.5,
-   "txt": "Kartikeya to Vishnu Solanki, 1 run",
-   "bat": "Vishnu Solanki",
-   "bowl": "Kumar Kartikeya",
-   "tags": [],
-   "ts": 1798103632315
-  },
-  {
-   "k": "2-16.4",
-   "innings": 2,
-   "over": 16.4,
-   "txt": "Kartikeya to Vishnu Solanki, no run",
-   "bat": "Vishnu Solanki",
-   "bowl": "Kumar Kartikeya",
-   "tags": [],
-   "ts": 1798103629756
-  },
-  {
-   "k": "2-16.3",
-   "innings": 2,
-   "over": 16.3,
-   "txt": "Kartikeya to Vishnu Solanki, FOUR",
-   "bat": "Vishnu Solanki",
-   "bowl": "Kumar Kartikeya",
-   "tags": [
-    "4"
-   ],
-   "ts": 1798103628733
+   "ts": 1798109580476
   }
  ],
  "posts": [],
@@ -611,10 +506,10 @@
   {
    "team": "Baroda",
    "short": "BRD",
-   "runs": 102,
-   "wickets": 5,
-   "overs": 20,
-   "rr": 5.1,
+   "runs": 121,
+   "wickets": 6,
+   "overs": 24.5,
+   "rr": 4.87,
    "batting": [
     {
      "name": "Shivalik Sharma",
@@ -664,20 +559,29 @@
     {
      "name": "Krunal Pandya",
      "out": "batting",
-     "runs": 1,
-     "balls": 8,
-     "fours": 0,
+     "runs": 12,
+     "balls": 24,
+     "fours": 2,
      "sixes": 0,
-     "sr": 12.5
+     "sr": 50
     },
     {
      "name": "Bhanu Pania",
-     "out": "batting",
-     "runs": 5,
-     "balls": 4,
-     "fours": 1,
+     "out": "b Shivang Kumar",
+     "runs": 12,
+     "balls": 14,
+     "fours": 2,
      "sixes": 0,
-     "sr": 125
+     "sr": 85.71
+    },
+    {
+     "name": "Atit Sheth",
+     "out": "batting",
+     "runs": 1,
+     "balls": 3,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 33.33
     }
    ],
    "bowling": [
@@ -699,27 +603,27 @@
     },
     {
      "name": "Saransh Jain",
-     "overs": 6,
+     "overs": 7.5,
      "maidens": 1,
-     "runs": 24,
+     "runs": 26,
      "wickets": 2,
-     "econ": 4
+     "econ": 3.3
     },
     {
      "name": "Kumar Kartikeya",
-     "overs": 4,
+     "overs": 5,
      "maidens": 0,
-     "runs": 18,
+     "runs": 20,
      "wickets": 0,
-     "econ": 4.5
+     "econ": 4
     },
     {
      "name": "Shivang Kumar",
-     "overs": 2,
+     "overs": 4,
      "maidens": 0,
-     "runs": 14,
-     "wickets": 2,
-     "econ": 7
+     "runs": 29,
+     "wickets": 3,
+     "econ": 7.2
     }
    ],
    "fow": [
@@ -752,6 +656,12 @@
      "over": 19.1,
      "runs": 97,
      "n": 5
+    },
+    {
+     "name": "Bhanu Pania",
+     "over": 23.1,
+     "runs": 115,
+     "n": 6
     }
    ],
    "extras": {
