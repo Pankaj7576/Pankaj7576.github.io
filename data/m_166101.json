@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-24T16:33:13+05:30",
- "generated_ist": "24 Dec, 04:33 PM IST",
+ "generated": "2026-12-24T16:36:15+05:30",
+ "generated_ist": "24 Dec, 04:36 PM IST",
  "match": {
   "id": "166101",
   "label": "PUN vs CDG",
@@ -9,7 +9,7 @@
   "venue": "Narendra Modi Stadium A Ground",
   "city": "Ahmedabad",
   "state": "In Progress",
-  "status": "Chandigarh need 68 runs in 51 balls",
+  "status": "Chandigarh need 67 runs in 46 balls",
   "start": "9:00 AM",
   "day": "2026-12-24",
   "toss": {
@@ -48,26 +48,36 @@
    "ts": 1798110040339
   },
   {
-   "k": "t-1798109492076",
+   "k": "ov-42",
    "innings": 2,
-   "over": 0.0,
-   "txt": "Jashan Jindal [5.0-0-23-0] is back into the attack",
-   "bat": "Arjit Pannu",
-   "bowl": "Jashan Jindal",
+   "over": 42.99,
+   "txt": "Over 42 — 1 1 1 0 0 0",
+   "bat": "",
+   "bowl": "",
    "tags": [],
-   "kind": "text",
-   "ts": 1798109492076
+   "kind": "over",
+   "runs": 3,
+   "ts": 1798110158986
   },
   {
-   "k": "t-1798109313656",
+   "k": "2-42.2",
    "innings": 2,
-   "over": 0.0,
-   "txt": "Harpreet Brar [6.0-0-18-1] is back into the attack",
-   "bat": "Raj Bawa",
+   "over": 42.2,
+   "txt": "Harpreet Brar to Arjit Pannu, 1 run",
+   "bat": "Arjit Pannu",
    "bowl": "Harpreet Brar",
    "tags": [],
-   "kind": "text",
-   "ts": 1798109313656
+   "ts": 1798110278706
+  },
+  {
+   "k": "2-42.1",
+   "innings": 2,
+   "over": 42.1,
+   "txt": "Harpreet Brar to Arjit Pannu, no run",
+   "bat": "Arjit Pannu",
+   "bowl": "Harpreet Brar",
+   "tags": [],
+   "ts": 1798110276422
   },
   {
    "k": "ov-41",
@@ -80,6 +90,36 @@
    "kind": "over",
    "runs": 1,
    "ts": 1798110035477
+  },
+  {
+   "k": "2-41.6",
+   "innings": 2,
+   "over": 41.6,
+   "txt": "Mayank Markande to Raj Bawa, no run",
+   "bat": "Raj Bawa",
+   "bowl": "Mayank Markande",
+   "tags": [],
+   "ts": 1798110158984
+  },
+  {
+   "k": "2-41.5",
+   "innings": 2,
+   "over": 41.5,
+   "txt": "Mayank Markande to Raj Bawa, no run",
+   "bat": "Raj Bawa",
+   "bowl": "Mayank Markande",
+   "tags": [],
+   "ts": 1798110158471
+  },
+  {
+   "k": "2-41.4",
+   "innings": 2,
+   "over": 41.4,
+   "txt": "Mayank Markande to Raj Bawa, no run",
+   "bat": "Raj Bawa",
+   "bowl": "Mayank Markande",
+   "tags": [],
+   "ts": 1798110157942
   },
   {
    "k": "2-41.3",
@@ -184,18 +224,6 @@
    "ts": 1798109789210
   },
   {
-   "k": "ov-39",
-   "innings": 2,
-   "over": 39.99,
-   "txt": "Over 39 — 2 1 1 0 0 0",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 4,
-   "ts": 1798109421104
-  },
-  {
    "k": "2-39.6",
    "innings": 2,
    "over": 39.6,
@@ -246,190 +274,6 @@
    "bowl": "Jashan Jindal",
    "tags": [],
    "ts": 1798109498056
-  },
-  {
-   "k": "2-39.1",
-   "innings": 2,
-   "over": 39.1,
-   "txt": "Jashan Jindal to Arjit Pannu, 1 run",
-   "bat": "Arjit Pannu",
-   "bowl": "Jashan Jindal",
-   "tags": [],
-   "ts": 1798109496521
-  },
-  {
-   "k": "ov-38",
-   "innings": 2,
-   "over": 38.99,
-   "txt": "Over 38 — 1 1 1 1 1 0",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 5,
-   "ts": 1798109197126
-  },
-  {
-   "k": "2-38.6",
-   "innings": 2,
-   "over": 38.6,
-   "txt": "Harpreet Brar to Raj Bawa, no run",
-   "bat": "Raj Bawa",
-   "bowl": "Harpreet Brar",
-   "tags": [],
-   "ts": 1798109421102
-  },
-  {
-   "k": "2-38.5",
-   "innings": 2,
-   "over": 38.5,
-   "txt": "Harpreet Brar to Raj Bawa, no run",
-   "bat": "Raj Bawa",
-   "bowl": "Harpreet Brar",
-   "tags": [],
-   "ts": 1798109420541
-  },
-  {
-   "k": "2-38.4",
-   "innings": 2,
-   "over": 38.4,
-   "txt": "Harpreet Brar to Raj Bawa, no run",
-   "bat": "Raj Bawa",
-   "bowl": "Harpreet Brar",
-   "tags": [],
-   "ts": 1798109419985
-  },
-  {
-   "k": "2-38.3",
-   "innings": 2,
-   "over": 38.3,
-   "txt": "Harpreet Brar to Arjit Pannu, 1 run",
-   "bat": "Arjit Pannu",
-   "bowl": "Harpreet Brar",
-   "tags": [],
-   "ts": 1798109320693
-  },
-  {
-   "k": "2-38.2",
-   "innings": 2,
-   "over": 38.2,
-   "txt": "Harpreet Brar to Raj Bawa, 1 run",
-   "bat": "Raj Bawa",
-   "bowl": "Harpreet Brar",
-   "tags": [],
-   "ts": 1798109319300
-  },
-  {
-   "k": "2-38.1",
-   "innings": 2,
-   "over": 38.1,
-   "txt": "Harpreet Brar to Raj Bawa, 2 runs",
-   "bat": "Raj Bawa",
-   "bowl": "Harpreet Brar",
-   "tags": [],
-   "ts": 1798109317555
-  },
-  {
-   "k": "ov-37",
-   "innings": 2,
-   "over": 37.99,
-   "txt": "Over 37 — 4 0 6 0 0 1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 11,
-   "ts": 1798109008906
-  },
-  {
-   "k": "2-37.6",
-   "innings": 2,
-   "over": 37.6,
-   "txt": "Sanvir Singh to Arjit Pannu, no run",
-   "bat": "Arjit Pannu",
-   "bowl": "Sanvir Singh",
-   "tags": [],
-   "ts": 1798109197124
-  },
-  {
-   "k": "2-37.5",
-   "innings": 2,
-   "over": 37.5,
-   "txt": "Sanvir Singh to Raj Bawa, 1 run",
-   "bat": "Raj Bawa",
-   "bowl": "Sanvir Singh",
-   "tags": [],
-   "ts": 1798109196757
-  },
-  {
-   "k": "2-37.4",
-   "innings": 2,
-   "over": 37.4,
-   "txt": "Sanvir Singh to Arjit Pannu, 1 run",
-   "bat": "Arjit Pannu",
-   "bowl": "Sanvir Singh",
-   "tags": [],
-   "ts": 1798109195368
-  },
-  {
-   "k": "2-37.3",
-   "innings": 2,
-   "over": 37.3,
-   "txt": "Sanvir Singh to Raj Bawa, 1 run",
-   "bat": "Raj Bawa",
-   "bowl": "Sanvir Singh",
-   "tags": [],
-   "ts": 1798109100726
-  },
-  {
-   "k": "2-37.2",
-   "innings": 2,
-   "over": 37.2,
-   "txt": "Sanvir Singh to Arjit Pannu, 1 run",
-   "bat": "Arjit Pannu",
-   "bowl": "Sanvir Singh",
-   "tags": [],
-   "ts": 1798109099048
-  },
-  {
-   "k": "2-37.1",
-   "innings": 2,
-   "over": 37.1,
-   "txt": "Sanvir Singh to Raj Bawa, 1 run",
-   "bat": "Raj Bawa",
-   "bowl": "Sanvir Singh",
-   "tags": [],
-   "ts": 1798109018553
-  },
-  {
-   "k": "2-36.6",
-   "innings": 2,
-   "over": 36.6,
-   "txt": "Uday Saharan to Raj Bawa, 1 run",
-   "bat": "Raj Bawa",
-   "bowl": "Uday Saharan",
-   "tags": [],
-   "ts": 1798109008904
-  },
-  {
-   "k": "2-36.5",
-   "innings": 2,
-   "over": 36.5,
-   "txt": "Uday Saharan to Raj Bawa, no run",
-   "bat": "Raj Bawa",
-   "bowl": "Uday Saharan",
-   "tags": [],
-   "ts": 1798109006340
-  },
-  {
-   "k": "2-36.4",
-   "innings": 2,
-   "over": 36.4,
-   "txt": "Uday Saharan to Raj Bawa, no run",
-   "bat": "Raj Bawa",
-   "bowl": "Uday Saharan",
-   "tags": [],
-   "ts": 1798109005308
   }
  ],
  "posts": [],
@@ -625,9 +469,9 @@
   {
    "team": "Chandigarh",
    "short": "CDG",
-   "runs": 199,
+   "runs": 202,
    "wickets": 4,
-   "overs": 40.5,
+   "overs": 41.3,
    "rr": 4.87,
    "batting": [
     {
@@ -660,11 +504,11 @@
     {
      "name": "Arjit Pannu",
      "out": "batting",
-     "runs": 59,
-     "balls": 80,
+     "runs": 61,
+     "balls": 82,
      "fours": 4,
      "sixes": 1,
-     "sr": 73.75
+     "sr": 74.39
     },
     {
      "name": "Sanyam Saini",
@@ -678,17 +522,17 @@
     {
      "name": "Raj Bawa",
      "out": "batting",
-     "runs": 34,
-     "balls": 41,
+     "runs": 35,
+     "balls": 43,
      "fours": 2,
      "sixes": 1,
-     "sr": 82.93
+     "sr": 81.4
     }
    ],
    "bowling": [
     {
      "name": "Harpreet Brar",
-     "overs": 7.5,
+     "overs": 8,
      "maidens": 0,
      "runs": 23,
      "wickets": 1,
@@ -720,11 +564,11 @@
     },
     {
      "name": "Mayank Markande",
-     "overs": 8,
+     "overs": 8.3,
      "maidens": 0,
-     "runs": 36,
+     "runs": 39,
      "wickets": 2,
-     "econ": 4.5
+     "econ": 4.6
     },
     {
      "name": "Arjun Rajput",
