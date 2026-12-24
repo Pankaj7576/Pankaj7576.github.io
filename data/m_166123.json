@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-24T14:24:18+05:30",
- "generated_ist": "24 Dec, 02:24 PM IST",
+ "generated": "2026-12-24T14:27:29+05:30",
+ "generated_ist": "24 Dec, 02:27 PM IST",
  "match": {
   "id": "166123",
   "label": "UP vs ASM",
@@ -9,7 +9,7 @@
   "venue": "Usha Martin Ground",
   "city": "Ranchi",
   "state": "In Progress",
-  "status": "Assam need 236 runs",
+  "status": "Assam need 235 runs",
   "start": "8:45 AM",
   "day": "2026-12-24",
   "toss": {
@@ -80,6 +80,26 @@
    "kind": "over",
    "runs": 5,
    "ts": 1798102164736
+  },
+  {
+   "k": "2-16.2",
+   "innings": 2,
+   "over": 16.2,
+   "txt": "Vipraj Nigam to Denish Das, 1 run",
+   "bat": "Denish Das",
+   "bowl": "Vipraj Nigam",
+   "tags": [],
+   "ts": 1798102347941
+  },
+  {
+   "k": "2-16.1",
+   "innings": 2,
+   "over": 16.1,
+   "txt": "Vipraj Nigam to Denish Das, no run",
+   "bat": "Denish Das",
+   "bowl": "Vipraj Nigam",
+   "tags": [],
+   "ts": 1798102346049
   },
   {
    "k": "ov-15",
@@ -488,10 +508,10 @@
   {
    "team": "Assam",
    "short": "ASM",
-   "runs": 91,
+   "runs": 92,
    "wickets": 3,
-   "overs": 16,
-   "rr": 5.69,
+   "overs": 16.2,
+   "rr": 5.63,
    "batting": [
     {
      "name": "Nibir Deka",
@@ -523,11 +543,11 @@
     {
      "name": "Denish Das",
      "out": "batting",
-     "runs": 13,
-     "balls": 19,
+     "runs": 14,
+     "balls": 21,
      "fours": 0,
      "sixes": 0,
-     "sr": 68.42
+     "sr": 66.67
     },
     {
      "name": "Sumit Ghadigaonkar",
@@ -566,11 +586,11 @@
     },
     {
      "name": "Vipraj Nigam",
-     "overs": 2,
+     "overs": 2.2,
      "maidens": 0,
-     "runs": 9,
+     "runs": 10,
      "wickets": 0,
-     "econ": 4.5
+     "econ": 4.3
     },
     {
      "name": "Zeeshan Ansari",

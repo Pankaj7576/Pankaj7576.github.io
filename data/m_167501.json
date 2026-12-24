@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-24T14:24:21+05:30",
- "generated_ist": "24 Dec, 02:24 PM IST",
+ "generated": "2026-12-24T14:27:32+05:30",
+ "generated_ist": "24 Dec, 02:27 PM IST",
  "match": {
   "id": "167501",
   "label": "HBH vs MLR",
@@ -70,6 +70,28 @@
    "ts": 1798101755267
   },
   {
+   "k": "t-1798101697269",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Matt Hennig to Beau Webster, THATS OUT!! Bowled!!",
+   "bat": "Beau Webster",
+   "bowl": "Matt Hennig",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798101697269
+  },
+  {
+   "k": "t-1798101626997",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Matt Hennig, right-arm medium, comes into the attack",
+   "bat": "Beau Webster",
+   "bowl": "Matt Hennig",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798101626997
+  },
+  {
    "k": "ov-9",
    "innings": 1,
    "over": 9.99,
@@ -80,6 +102,46 @@
    "kind": "over",
    "runs": 7,
    "ts": 1798102352842
+  },
+  {
+   "k": "1-9.4",
+   "innings": 1,
+   "over": 9.4,
+   "txt": "Sutherland to Ben McDermott, 1 run, length delivery angling in, McDermott drives it to sweeper cover",
+   "bat": "Ben McDermott",
+   "bowl": "Will Sutherland",
+   "tags": [],
+   "ts": 1798102508126
+  },
+  {
+   "k": "1-9.3",
+   "innings": 1,
+   "over": 9.3,
+   "txt": "Sutherland to Shai Hope, 1 run, short and wide outside off, Hope cuts it away to sweeper cover",
+   "bat": "Shai Hope",
+   "bowl": "Will Sutherland",
+   "tags": [],
+   "ts": 1798102484133
+  },
+  {
+   "k": "1-9.2",
+   "innings": 1,
+   "over": 9.2,
+   "txt": "Sutherland to Ben McDermott, 1 run, to mid-wicket",
+   "bat": "Ben McDermott",
+   "bowl": "Will Sutherland",
+   "tags": [],
+   "ts": 1798102454775
+  },
+  {
+   "k": "1-9.1",
+   "innings": 1,
+   "over": 9.1,
+   "txt": "Sutherland to Ben McDermott, no run, back of a length and outside off, McDermott punches it to covers",
+   "bat": "Ben McDermott",
+   "bowl": "Will Sutherland",
+   "tags": [],
+   "ts": 1798102428073
   },
   {
    "k": "ov-8",
@@ -270,6 +332,26 @@
     "W"
    ],
    "ts": 1798101698317
+  },
+  {
+   "k": "1-6.2",
+   "innings": 1,
+   "over": 6.2,
+   "txt": "Matt Hennig to Shai Hope, 1 run, full and tailing in, Hope clips it off his pads to deep mid-wicket",
+   "bat": "Shai Hope",
+   "bowl": "Matt Hennig",
+   "tags": [],
+   "ts": 1798101664020
+  },
+  {
+   "k": "1-6.1",
+   "innings": 1,
+   "over": 6.1,
+   "txt": "Matt Hennig to Beau Webster, 1 run, angling in to the pads from a length, Webster tucks it away to mid-wicket",
+   "bat": "Beau Webster",
+   "bowl": "Matt Hennig",
+   "tags": [],
+   "ts": 1798101631038
   }
  ],
  "posts": [],
@@ -277,19 +359,19 @@
   {
    "team": "Hobart Hurricanes",
    "short": "HBH",
-   "runs": 79,
+   "runs": 84,
    "wickets": 2,
-   "overs": 9,
-   "rr": 8.78,
+   "overs": 9.5,
+   "rr": 8.54,
    "batting": [
     {
      "name": "Shai Hope",
      "out": "batting",
-     "runs": 44,
-     "balls": 28,
+     "runs": 47,
+     "balls": 30,
      "fours": 2,
      "sixes": 4,
-     "sr": 157.14
+     "sr": 156.67
     },
     {
      "name": "Will Prestwidge",
@@ -312,8 +394,8 @@
     {
      "name": "Ben McDermott",
      "out": "batting",
-     "runs": 4,
-     "balls": 6,
+     "runs": 6,
+     "balls": 9,
      "fours": 0,
      "sixes": 0,
      "sr": 66.67
@@ -354,11 +436,11 @@
     },
     {
      "name": "Will Sutherland",
-     "overs": 1,
+     "overs": 1.5,
      "maidens": 0,
-     "runs": 4,
+     "runs": 9,
      "wickets": 0,
-     "econ": 4
+     "econ": 4.9
     },
     {
      "name": "Matt Hennig",
