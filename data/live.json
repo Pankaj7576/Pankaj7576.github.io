@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-25T18:15:05+05:30",
- "generated_ist": "25 Dec, 06:15 PM IST",
+ "generated": "2026-12-25T18:18:11+05:30",
+ "generated_ist": "25 Dec, 06:18 PM IST",
  "match": {
   "id": "179351",
   "label": "SZP vs RCBNG",
@@ -9,7 +9,7 @@
   "venue": "Acharya Stadium",
   "city": "Bengaluru",
   "state": "In Progress",
-  "status": "Real Challengers Bengaluru need 23 runs in 30 balls",
+  "status": "Real Challengers Bengaluru need 17 runs in 26 balls",
   "start": "5:00 PM",
   "day": "2026-12-25",
   "toss": {
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798202727065",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Suraj Singh, right-arm medium, comes into the attack",
+   "bat": "Druva",
+   "bowl": "Suraj Singh",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798202727065
+  },
   {
    "k": "t-1798202428965",
    "innings": 2,
@@ -256,6 +267,48 @@
    "kind": "over",
    "runs": 7,
    "ts": 1798202653910
+  },
+  {
+   "k": "2-4.4",
+   "innings": 2,
+   "over": 4.4,
+   "txt": "Suraj Singh to Druva, FOUR",
+   "bat": "Druva",
+   "bowl": "Suraj Singh",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798202851168
+  },
+  {
+   "k": "2-4.3",
+   "innings": 2,
+   "over": 4.3,
+   "txt": "Suraj Singh to Druva, no run",
+   "bat": "Druva",
+   "bowl": "Suraj Singh",
+   "tags": [],
+   "ts": 1798202790745
+  },
+  {
+   "k": "2-4.2",
+   "innings": 2,
+   "over": 4.2,
+   "txt": "Suraj Singh to Mahesh Kumar N, 1 run",
+   "bat": "Mahesh Kumar N",
+   "bowl": "Suraj Singh",
+   "tags": [],
+   "ts": 1798202769426
+  },
+  {
+   "k": "2-4.1",
+   "innings": 2,
+   "over": 4.1,
+   "txt": "Suraj Singh to Druva, byes, 1 run",
+   "bat": "Druva",
+   "bowl": "Suraj Singh",
+   "tags": [],
+   "ts": 1798202745294
   },
   {
    "k": "ov-3",
@@ -888,10 +941,10 @@
   {
    "team": "Real Challengers Bengaluru",
    "short": "RCBNG",
-   "runs": 44,
+   "runs": 50,
    "wickets": 2,
-   "overs": 4,
-   "rr": 11,
+   "overs": 4.4,
+   "rr": 10.71,
    "batting": [
     {
      "name": "Pawan Warrior",
@@ -914,20 +967,20 @@
     {
      "name": "Druva",
      "out": "batting",
-     "runs": 2,
-     "balls": 3,
-     "fours": 0,
+     "runs": 6,
+     "balls": 6,
+     "fours": 1,
      "sixes": 0,
-     "sr": 66.67
+     "sr": 100
     },
     {
      "name": "Mahesh Kumar N",
      "out": "batting",
-     "runs": 4,
-     "balls": 3,
+     "runs": 5,
+     "balls": 4,
      "fours": 0,
      "sixes": 0,
-     "sr": 133.33
+     "sr": 125
     }
    ],
    "bowling": [
@@ -962,6 +1015,14 @@
      "runs": 7,
      "wickets": 1,
      "econ": 7
+    },
+    {
+     "name": "Suraj Singh",
+     "overs": 0.4,
+     "maidens": 0,
+     "runs": 5,
+     "wickets": 0,
+     "econ": 7.5
     }
    ],
    "fow": [
@@ -979,11 +1040,11 @@
     }
    ],
    "extras": {
-    "byes": 0,
+    "byes": 1,
     "legByes": 2,
     "noBalls": 1,
     "penalty": 0,
-    "total": 4,
+    "total": 5,
     "wides": 1
    },
    "batting_team": true,
