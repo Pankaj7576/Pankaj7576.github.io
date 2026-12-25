@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-25T18:09:14+05:30",
- "generated_ist": "25 Dec, 06:09 PM IST",
+ "generated": "2026-12-25T18:14:58+05:30",
+ "generated_ist": "25 Dec, 06:14 PM IST",
  "match": {
   "id": "179351",
   "label": "SZP vs RCBNG",
@@ -9,7 +9,7 @@
   "venue": "Acharya Stadium",
   "city": "Bengaluru",
   "state": "In Progress",
-  "status": "Real Challengers Bengaluru need 30 runs in 37 balls",
+  "status": "Real Challengers Bengaluru need 30 runs in 36 balls",
   "start": "5:00 PM",
   "day": "2026-12-25",
   "toss": {
@@ -36,6 +36,28 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798202402174",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Yousuf Khan to C Riteesh, THATS OUT!! Caught!!",
+   "bat": "C Riteesh",
+   "bowl": "Yousuf Khan",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798202402174
+  },
+  {
+   "k": "t-1798202359001",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Yousuf Khan, right-arm fast, comes into the attack",
+   "bat": "C Riteesh",
+   "bowl": "Yousuf Khan",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798202359001
+  },
   {
    "k": "t-1798202067573",
    "innings": 2,
@@ -213,6 +235,30 @@
    "ts": 1798113611787
   },
   {
+   "k": "ov-3",
+   "innings": 2,
+   "over": 3.99,
+   "txt": "Over 3 — 0 4 L1 0 6 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 11,
+   "ts": 1798202253363
+  },
+  {
+   "k": "2-3.1",
+   "innings": 2,
+   "over": 3.1,
+   "txt": "Yousuf Khan to C Riteesh, out Caught by Abhijit!! C Riteesh c Abhijit b Yousuf Khan 12(9) [4s-1 6s-1]",
+   "bat": "C Riteesh",
+   "bowl": "Yousuf Khan",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798202403070
+  },
+  {
    "k": "ov-2",
    "innings": 2,
    "over": 2.99,
@@ -223,6 +269,16 @@
    "kind": "over",
    "runs": 11,
    "ts": 1798201985410
+  },
+  {
+   "k": "2-2.6",
+   "innings": 2,
+   "over": 2.6,
+   "txt": "Raunak Jaiswal to Pawan Warrior, no run",
+   "bat": "Pawan Warrior",
+   "bowl": "Raunak Jaiswal",
+   "tags": [],
+   "ts": 1798202253361
   },
   {
    "k": "2-2.5",
@@ -760,27 +816,36 @@
    "team": "Real Challengers Bengaluru",
    "short": "RCBNG",
    "runs": 37,
-   "wickets": 0,
-   "overs": 2.5,
-   "rr": 13.06,
+   "wickets": 2,
+   "overs": 3.1,
+   "rr": 11.68,
    "batting": [
     {
      "name": "Pawan Warrior",
-     "out": "batting",
+     "out": "retd out",
      "runs": 22,
-     "balls": 9,
+     "balls": 10,
      "fours": 2,
      "sixes": 2,
-     "sr": 244.44
+     "sr": 220
     },
     {
      "name": "C Riteesh",
-     "out": "batting",
+     "out": "c Abhijit b Yousuf Khan",
      "runs": 12,
-     "balls": 8,
+     "balls": 9,
      "fours": 1,
      "sixes": 1,
-     "sr": 150
+     "sr": 133.33
+    },
+    {
+     "name": "Druva",
+     "out": "batting",
+     "runs": 0,
+     "balls": 0,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 0
     }
    ],
    "bowling": [
@@ -802,14 +867,35 @@
     },
     {
      "name": "Raunak Jaiswal",
-     "overs": 0.5,
+     "overs": 1,
      "maidens": 0,
      "runs": 10,
      "wickets": 0,
-     "econ": 12
+     "econ": 10
+    },
+    {
+     "name": "Yousuf Khan",
+     "overs": 0.1,
+     "maidens": 0,
+     "runs": 0,
+     "wickets": 1,
+     "econ": 0
     }
    ],
-   "fow": [],
+   "fow": [
+    {
+     "name": "Pawan Warrior",
+     "over": 3,
+     "runs": 37,
+     "n": 1
+    },
+    {
+     "name": "C Riteesh",
+     "over": 3.1,
+     "runs": 37,
+     "n": 2
+    }
+   ],
    "extras": {
     "byes": 0,
     "legByes": 2,
