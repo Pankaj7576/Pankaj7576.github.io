@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-25T19:24:06+05:30",
- "generated_ist": "25 Dec, 07:24 PM IST",
+ "generated": "2026-12-25T19:27:06+05:30",
+ "generated_ist": "25 Dec, 07:27 PM IST",
  "match": {
   "id": "179353",
   "label": "PGF vs MSS",
@@ -36,6 +36,39 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798206932316",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Anurag Mishra, comes into the attack",
+   "bat": "Ravinder Kumar",
+   "bowl": "Anurag Mishra",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798206932316
+  },
+  {
+   "k": "t-1798206859961",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Mohit Singh, right handed bat, comes to the crease",
+   "bat": "Ravinder Kumar",
+   "bowl": "Mayur Masal",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798206859961
+  },
+  {
+   "k": "t-1798206815085",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Asif Shaikh to Sahil Sharma, THATS OUT!! Caught!!",
+   "bat": "Sahil Sharma",
+   "bowl": "Asif Shaikh",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798206815085
+  },
   {
    "k": "t-1798206656894",
    "innings": 1,
@@ -158,6 +191,52 @@
    "ts": 1798134048922
   },
   {
+   "k": "ov-5",
+   "innings": 1,
+   "over": 5.99,
+   "txt": "Over 5 — 1 1 0 0 1 W",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 3,
+   "ts": 1798206816251
+  },
+  {
+   "k": "1-5.3",
+   "innings": 1,
+   "over": 5.3,
+   "txt": "Anurag Mishra to Ravinder Kumar, FOUR",
+   "bat": "Ravinder Kumar",
+   "bowl": "Anurag Mishra",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798206993611
+  },
+  {
+   "k": "1-5.2",
+   "innings": 1,
+   "over": 5.2,
+   "txt": "Anurag Mishra to Ravinder Kumar, no run",
+   "bat": "Ravinder Kumar",
+   "bowl": "Anurag Mishra",
+   "tags": [],
+   "ts": 1798206961633
+  },
+  {
+   "k": "1-5.1",
+   "innings": 1,
+   "over": 5.1,
+   "txt": "Anurag Mishra to Ravinder Kumar, FOUR",
+   "bat": "Ravinder Kumar",
+   "bowl": "Anurag Mishra",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798206936667
+  },
+  {
    "k": "ov-4",
    "innings": 1,
    "over": 4.99,
@@ -168,6 +247,18 @@
    "kind": "over",
    "runs": 4,
    "ts": 1798206570653
+  },
+  {
+   "k": "1-4.6",
+   "innings": 1,
+   "over": 4.6,
+   "txt": "Asif Shaikh to Sahil Sharma, out Caught by Rahul Lohar!! Sahil Sharma c Rahul Lohar b Asif Shaikh 6(10) [4s-1]",
+   "bat": "Sahil Sharma",
+   "bowl": "Asif Shaikh",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798206816249
   },
   {
    "k": "1-4.5",
@@ -513,10 +604,10 @@
   {
    "team": "Punjab Golden Fighters",
    "short": "PGF",
-   "runs": 33,
-   "wickets": 1,
-   "overs": 4.5,
-   "rr": 6.83,
+   "runs": 37,
+   "wickets": 2,
+   "overs": 5.1,
+   "rr": 7.16,
    "batting": [
     {
      "name": "Abdur Rehman",
@@ -530,20 +621,29 @@
     {
      "name": "Ravinder Kumar",
      "out": "batting",
-     "runs": 9,
-     "balls": 11,
-     "fours": 1,
+     "runs": 13,
+     "balls": 12,
+     "fours": 2,
      "sixes": 0,
-     "sr": 81.82
+     "sr": 108.33
     },
     {
      "name": "Sahil Sharma",
-     "out": "batting",
+     "out": "c Rahul Lohar b Asif Shaikh",
      "runs": 6,
-     "balls": 9,
+     "balls": 10,
      "fours": 1,
      "sixes": 0,
-     "sr": 66.67
+     "sr": 60
+    },
+    {
+     "name": "Mohit Singh",
+     "out": "batting",
+     "runs": 0,
+     "balls": 0,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 0
     }
    ],
    "bowling": [
@@ -565,11 +665,19 @@
     },
     {
      "name": "Asif Shaikh",
-     "overs": 0.5,
+     "overs": 1,
      "maidens": 0,
      "runs": 3,
+     "wickets": 1,
+     "econ": 3
+    },
+    {
+     "name": "Anurag Mishra",
+     "overs": 0.1,
+     "maidens": 0,
+     "runs": 4,
      "wickets": 0,
-     "econ": 3.6
+     "econ": 24
     }
    ],
    "fow": [
@@ -578,6 +686,12 @@
      "over": 2.3,
      "runs": 25,
      "n": 1
+    },
+    {
+     "name": "Sahil Sharma",
+     "over": 4.6,
+     "runs": 33,
+     "n": 2
     }
    ],
    "extras": {
