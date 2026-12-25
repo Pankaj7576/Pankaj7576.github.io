@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-25T13:03:07+05:30",
- "generated_ist": "25 Dec, 01:03 PM IST",
+ "generated": "2026-12-25T13:05:04+05:30",
+ "generated_ist": "25 Dec, 01:05 PM IST",
  "match": {
   "id": "185812",
   "label": "THAI vs UZ",
@@ -8,8 +8,8 @@
   "series": "Uzbekistan tour of Thailand, 2026",
   "venue": "Terdthai Cricket Ground",
   "city": "Bangkok",
-  "state": "In Progress",
-  "status": "Uzbekistan need 78 runs in 20 balls",
+  "state": "Complete",
+  "status": "Thailand won by 77 runs",
   "start": "8:00 AM",
   "day": "2026-12-25",
   "toss": {
@@ -17,7 +17,7 @@
    "tossWinnerName": "Uzbekistan",
    "decision": "Bowling"
   },
-  "result": "",
+  "result": "Thailand won by 77 runs",
   "team1": "Thailand",
   "team2": "Uzbekistan",
   "team1s": "THAI",
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798183806197",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Result: Thailand won by 77 runs",
+   "bat": "UZ",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798183806197
+  },
   {
    "k": "t-1798183804582",
    "innings": 2,
@@ -101,28 +112,6 @@
    "tags": [],
    "kind": "text",
    "ts": 1798183668587
-  },
-  {
-   "k": "t-1798183658495",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Asadbek Musaev, right handed bat, comes to the crease",
-   "bat": "Asadbek Musaev",
-   "bowl": "Nopphon Senamontree",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798183658495
-  },
-  {
-   "k": "t-1798183653817",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Nopphon Senamontree to Nikhil, THATS OUT!! Caught!!",
-   "bat": "Nikhil",
-   "bowl": "Nopphon Senamontree",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798183653817
   },
   {
    "k": "ov-16",
@@ -285,456 +274,7 @@
    "bowl": "Nopphon Senamontree",
    "tags": [],
    "ts": 1798183660886
-  },
-  {
-   "k": "2-14.4",
-   "innings": 2,
-   "over": 14.4,
-   "txt": "Nopphon Senamontree to Nikhil, out Caught by Austin Lazarus!! Nikhil c Austin Lazarus b Nopphon Senamontree 0(1)",
-   "bat": "Nikhil",
-   "bowl": "Nopphon Senamontree",
-   "tags": [
-    "W"
-   ],
-   "ts": 1798183654530
   }
  ],
- "posts": [],
- "innings": [
-  {
-   "team": "Thailand",
-   "short": "THAI",
-   "runs": 138,
-   "wickets": 7,
-   "overs": 20,
-   "rr": 6.9,
-   "batting": [
-    {
-     "name": "Jirapol Jirapatananukul",
-     "out": "b Oybek Qudratov",
-     "runs": 26,
-     "balls": 24,
-     "fours": 3,
-     "sixes": 1,
-     "sr": 108.33
-    },
-    {
-     "name": "Aekkachai Khamphut",
-     "out": "b Asad Ullah",
-     "runs": 0,
-     "balls": 3,
-     "fours": 0,
-     "sixes": 0,
-     "sr": 0
-    },
-    {
-     "name": "Phiriyapong Suanchuai",
-     "out": "b Asad Ullah",
-     "runs": 0,
-     "balls": 1,
-     "fours": 0,
-     "sixes": 0,
-     "sr": 0
-    },
-    {
-     "name": "Jandre Coetzee",
-     "out": "not out",
-     "runs": 58,
-     "balls": 58,
-     "fours": 8,
-     "sixes": 1,
-     "sr": 100
-    },
-    {
-     "name": "Austin Lazarus",
-     "out": "c Prakash Ujjwal b Luqman Hussan",
-     "runs": 11,
-     "balls": 9,
-     "fours": 2,
-     "sixes": 0,
-     "sr": 122.22
-    },
-    {
-     "name": "Yodsak Saranonnakkun",
-     "out": "c Jamshid Mamarasulov b Luqman Hussan",
-     "runs": 0,
-     "balls": 1,
-     "fours": 0,
-     "sixes": 0,
-     "sr": 0
-    },
-    {
-     "name": "Chaloemwong Chatphaisan",
-     "out": "c Asad Ullah b Muhammad Adil",
-     "runs": 11,
-     "balls": 10,
-     "fours": 0,
-     "sixes": 1,
-     "sr": 110
-    },
-    {
-     "name": "Photsawat Chanhom",
-     "out": "c Asad Ullah b Muhammad Adil",
-     "runs": 7,
-     "balls": 10,
-     "fours": 1,
-     "sixes": 0,
-     "sr": 70
-    },
-    {
-     "name": "Nopphon Senamontree",
-     "out": "not out",
-     "runs": 4,
-     "balls": 4,
-     "fours": 0,
-     "sixes": 0,
-     "sr": 100
-    }
-   ],
-   "bowling": [
-    {
-     "name": "Asad Ullah",
-     "overs": 4,
-     "maidens": 0,
-     "runs": 23,
-     "wickets": 2,
-     "econ": 5.8
-    },
-    {
-     "name": "Luqman Hussan",
-     "overs": 4,
-     "maidens": 0,
-     "runs": 33,
-     "wickets": 2,
-     "econ": 8.2
-    },
-    {
-     "name": "Asadbek Musaev",
-     "overs": 4,
-     "maidens": 0,
-     "runs": 16,
-     "wickets": 0,
-     "econ": 4
-    },
-    {
-     "name": "Muhammad Adil",
-     "overs": 4,
-     "maidens": 0,
-     "runs": 20,
-     "wickets": 2,
-     "econ": 5
-    },
-    {
-     "name": "Nikhil",
-     "overs": 1,
-     "maidens": 0,
-     "runs": 12,
-     "wickets": 0,
-     "econ": 12
-    },
-    {
-     "name": "Oybek Qudratov",
-     "overs": 3,
-     "maidens": 0,
-     "runs": 29,
-     "wickets": 1,
-     "econ": 9.7
-    }
-   ],
-   "fow": [
-    {
-     "name": "Aekkachai Khamphut",
-     "over": 0.5,
-     "runs": 2,
-     "n": 1
-    },
-    {
-     "name": "Phiriyapong Suanchuai",
-     "over": 0.6,
-     "runs": 2,
-     "n": 2
-    },
-    {
-     "name": "Jirapol Jirapatananukul",
-     "over": 9.4,
-     "runs": 64,
-     "n": 3
-    },
-    {
-     "name": "Austin Lazarus",
-     "over": 12.5,
-     "runs": 86,
-     "n": 4
-    },
-    {
-     "name": "Yodsak Saranonnakkun",
-     "over": 12.6,
-     "runs": 86,
-     "n": 5
-    },
-    {
-     "name": "Chaloemwong Chatphaisan",
-     "over": 16.1,
-     "runs": 104,
-     "n": 6
-    },
-    {
-     "name": "Photsawat Chanhom",
-     "over": 18.1,
-     "runs": 115,
-     "n": 7
-    }
-   ],
-   "extras": {
-    "byes": 0,
-    "legByes": 5,
-    "noBalls": 0,
-    "penalty": 0,
-    "total": 21,
-    "wides": 16
-   },
-   "batting_team": false,
-   "id": 384
-  },
-  {
-   "team": "Uzbekistan",
-   "short": "UZ",
-   "runs": 61,
-   "wickets": 10,
-   "overs": 16.5,
-   "rr": 3.62,
-   "batting": [
-    {
-     "name": "Shermukhammad Shermatov",
-     "out": "b Nopphon Senamontree",
-     "runs": 25,
-     "balls": 46,
-     "fours": 1,
-     "sixes": 1,
-     "sr": 54.35
-    },
-    {
-     "name": "Ali Mumtaz",
-     "out": "lbw b Nopphon Senamontree",
-     "runs": 17,
-     "balls": 12,
-     "fours": 4,
-     "sixes": 0,
-     "sr": 141.67
-    },
-    {
-     "name": "Sayed Mansoor",
-     "out": "c Austin Lazarus b Wiraphan Ngowhuad",
-     "runs": 0,
-     "balls": 4,
-     "fours": 0,
-     "sixes": 0,
-     "sr": 0
-    },
-    {
-     "name": "Jamshid Mamarasulov",
-     "out": "run out (Nopphon Senamontree/Photsawat Chanhom)",
-     "runs": 5,
-     "balls": 18,
-     "fours": 0,
-     "sixes": 0,
-     "sr": 27.78
-    },
-    {
-     "name": "Prakash Ujjwal",
-     "out": "st Aekkachai Khamphut b Photsawat Chanhom",
-     "runs": 5,
-     "balls": 6,
-     "fours": 0,
-     "sixes": 0,
-     "sr": 83.33
-    },
-    {
-     "name": "Asad Ullah",
-     "out": "c Chaloemwong Chatphaisan b Nopphon Senamontree",
-     "runs": 2,
-     "balls": 4,
-     "fours": 0,
-     "sixes": 0,
-     "sr": 50
-    },
-    {
-     "name": "Luqman Hussan",
-     "out": "b Nopphon Senamontree",
-     "runs": 0,
-     "balls": 2,
-     "fours": 0,
-     "sixes": 0,
-     "sr": 0
-    },
-    {
-     "name": "Nikhil",
-     "out": "c Austin Lazarus b Nopphon Senamontree",
-     "runs": 0,
-     "balls": 1,
-     "fours": 0,
-     "sixes": 0,
-     "sr": 0
-    },
-    {
-     "name": "Asadbek Musaev",
-     "out": "lbw b Austin Lazarus",
-     "runs": 2,
-     "balls": 5,
-     "fours": 0,
-     "sixes": 0,
-     "sr": 40
-    },
-    {
-     "name": "Muhammad Adil",
-     "out": "not out",
-     "runs": 0,
-     "balls": 0,
-     "fours": 0,
-     "sixes": 0,
-     "sr": 0
-    },
-    {
-     "name": "Oybek Qudratov",
-     "out": "st Aekkachai Khamphut b Nopphon Senamontree",
-     "runs": 0,
-     "balls": 3,
-     "fours": 0,
-     "sixes": 0,
-     "sr": 0
-    }
-   ],
-   "bowling": [
-    {
-     "name": "Wiraphan Ngowhuad",
-     "overs": 2,
-     "maidens": 1,
-     "runs": 13,
-     "wickets": 1,
-     "econ": 6.5
-    },
-    {
-     "name": "Jirapol Jirapatananukul",
-     "overs": 2,
-     "maidens": 0,
-     "runs": 7,
-     "wickets": 0,
-     "econ": 3.5
-    },
-    {
-     "name": "Nopphon Senamontree",
-     "overs": 3.5,
-     "maidens": 1,
-     "runs": 12,
-     "wickets": 6,
-     "econ": 3.1
-    },
-    {
-     "name": "Sarawut Maliwan",
-     "overs": 4,
-     "maidens": 0,
-     "runs": 11,
-     "wickets": 0,
-     "econ": 2.8
-    },
-    {
-     "name": "Photsawat Chanhom",
-     "overs": 4,
-     "maidens": 0,
-     "runs": 15,
-     "wickets": 1,
-     "econ": 3.8
-    },
-    {
-     "name": "Austin Lazarus",
-     "overs": 1,
-     "maidens": 0,
-     "runs": 3,
-     "wickets": 1,
-     "econ": 3
-    }
-   ],
-   "fow": [
-    {
-     "name": "Ali Mumtaz",
-     "over": 2.4,
-     "runs": 23,
-     "n": 1
-    },
-    {
-     "name": "Sayed Mansoor",
-     "over": 5.2,
-     "runs": 24,
-     "n": 2
-    },
-    {
-     "name": "Jamshid Mamarasulov",
-     "over": 11.1,
-     "runs": 38,
-     "n": 3
-    },
-    {
-     "name": "Prakash Ujjwal",
-     "over": 13.2,
-     "runs": 47,
-     "n": 4
-    },
-    {
-     "name": "Asad Ullah",
-     "over": 14.1,
-     "runs": 50,
-     "n": 5
-    },
-    {
-     "name": "Luqman Hussan",
-     "over": 14.3,
-     "runs": 50,
-     "n": 6
-    },
-    {
-     "name": "Nikhil",
-     "over": 14.4,
-     "runs": 50,
-     "n": 7
-    },
-    {
-     "name": "Asadbek Musaev",
-     "over": 15.6,
-     "runs": 55,
-     "n": 8
-    },
-    {
-     "name": "Shermukhammad Shermatov",
-     "over": 16.2,
-     "runs": 61,
-     "n": 9
-    },
-    {
-     "name": "Oybek Qudratov",
-     "over": 16.5,
-     "runs": 61,
-     "n": 10
-    }
-   ],
-   "extras": {
-    "byes": 0,
-    "legByes": 0,
-    "noBalls": 0,
-    "penalty": 0,
-    "total": 5,
-    "wides": 5
-   },
-   "batting_team": true,
-   "id": 3433
-  }
- ],
- "snap": {
-  "striker": null,
-  "nonstriker": null,
-  "bowler": null,
-  "crr": null,
-  "rrr": null,
-  "target": null,
-  "partnership": null
- }
+ "posts": []
 }
