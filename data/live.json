@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-25T20:24:07+05:30",
- "generated_ist": "25 Dec, 08:24 PM IST",
+ "generated": "2026-12-25T20:27:11+05:30",
+ "generated_ist": "25 Dec, 08:27 PM IST",
  "match": {
   "id": "179353",
   "label": "PGF vs MSS",
@@ -9,7 +9,7 @@
   "venue": "Acharya Stadium",
   "city": "Bengaluru",
   "state": "In Progress",
-  "status": "Maharashtra Super Strikers need 25 runs in 34 balls",
+  "status": "Maharashtra Super Strikers need 15 runs in 25 balls",
   "start": "7:00 PM",
   "day": "2026-12-25",
   "toss": {
@@ -36,6 +36,39 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798210584481",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Narssing Palampalle, right handed bat, comes to the crease",
+   "bat": "Narssing Palampalle",
+   "bowl": "Balwinder Singh",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798210584481
+  },
+  {
+   "k": "t-1798210556737",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Balwinder Singh to Ajit Bagadi, THATS OUT!! Lbw!!",
+   "bat": "Ajit Bagadi",
+   "bowl": "Balwinder Singh",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798210556737
+  },
+  {
+   "k": "t-1798210456299",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Balwinder Singh, right-arm medium, comes into the attack",
+   "bat": "Ajit Bagadi",
+   "bowl": "Balwinder Singh",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798210456299
+  },
   {
    "k": "t-1798210147193",
    "innings": 2,
@@ -70,202 +103,100 @@
    "ts": 1798209920810
   },
   {
-   "k": "t-1798209364192",
+   "k": "ov-4",
    "innings": 2,
-   "over": 0.0,
-   "txt": "Rutik Gajar, left handed bat, comes to the crease",
-   "bat": "Rutik Gajar",
-   "bowl": "Jashandeep Singh",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798209364192
-  },
-  {
-   "k": "t-1798209301225",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Jashandeep Singh to Vishal Dharak, THATS OUT!! Lbw!!",
-   "bat": "Vishal Dharak",
-   "bowl": "Jashandeep Singh",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798209301225
-  },
-  {
-   "k": "t-1798209233121",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Jashandeep Singh, right-arm medium, comes into the attack",
-   "bat": "Vishal Dharak",
-   "bowl": "Jashandeep Singh",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798209233121
-  },
-  {
-   "k": "t-1798209126778",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Vishal Dharak, right handed bat, comes to the crease",
-   "bat": "Vishal Dharak",
-   "bowl": "Abdur Rehman",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798209126778
-  },
-  {
-   "k": "t-1798209056023",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Abdur Rehman to Rahul Lohar, THATS OUT!! Caught!!",
-   "bat": "Rahul Lohar",
-   "bowl": "Abdur Rehman",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798209056023
-  },
-  {
-   "k": "t-1798208950972",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Rahul Lohar and Rohit Kharat are at the crease. Rahul Lohar is on strike. Abdur Rehman will open the attack",
-   "bat": "MSS",
+   "over": 4.99,
+   "txt": "Over 4 — 6 4 N2 4 6 0 0",
+   "bat": "",
    "bowl": "",
    "tags": [],
-   "kind": "text",
-   "ts": 1798208950972
+   "kind": "over",
+   "runs": 23,
+   "ts": 1798210380753
   },
   {
-   "k": "t-1798208302247",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "19:48 Local Time, 14:18 GMT, 19:48 IST: Innings Break - Punjab Golden Fighters - 62/9 (9)",
-   "bat": "PGF",
+   "k": "2-4.5",
+   "innings": 2,
+   "over": 4.5,
+   "txt": "Balwinder Singh to Narssing Palampalle, no run",
+   "bat": "Narssing Palampalle",
+   "bowl": "Balwinder Singh",
+   "tags": [],
+   "ts": 1798210620018
+  },
+  {
+   "k": "2-4.4",
+   "innings": 2,
+   "over": 4.4,
+   "txt": "Balwinder Singh to Narssing Palampalle, no run",
+   "bat": "Narssing Palampalle",
+   "bowl": "Balwinder Singh",
+   "tags": [],
+   "ts": 1798210590492
+  },
+  {
+   "k": "2-4.3",
+   "innings": 2,
+   "over": 4.3,
+   "txt": "Balwinder Singh to Ajit Bagadi, out Lbw!! Ajit Bagadi lbw b Balwinder Singh 0(4)",
+   "bat": "Ajit Bagadi",
+   "bowl": "Balwinder Singh",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798210558210
+  },
+  {
+   "k": "2-4.2",
+   "innings": 2,
+   "over": 4.2,
+   "txt": "Balwinder Singh to Ajit Bagadi, no run",
+   "bat": "Ajit Bagadi",
+   "bowl": "Balwinder Singh",
+   "tags": [],
+   "ts": 1798210481522
+  },
+  {
+   "k": "2-4.1",
+   "innings": 2,
+   "over": 4.1,
+   "txt": "Balwinder Singh to Ajit Bagadi, no run",
+   "bat": "Ajit Bagadi",
+   "bowl": "Balwinder Singh",
+   "tags": [],
+   "ts": 1798210459713
+  },
+  {
+   "k": "ov-3",
+   "innings": 2,
+   "over": 3.99,
+   "txt": "Over 3 — 0 L1 6 1 W 0",
+   "bat": "",
    "bowl": "",
    "tags": [],
-   "kind": "text",
-   "ts": 1798208302247
+   "kind": "over",
+   "runs": 8,
+   "ts": 1798210046001
   },
   {
-   "k": "t-1798207759440",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Anurag Mishra to Sandeep Singh, THATS OUT!! Caught!!",
-   "bat": "Sandeep Singh",
-   "bowl": "Anurag Mishra",
+   "k": "2-3.6",
+   "innings": 2,
+   "over": 3.6,
+   "txt": "Feeroj Khan to Rohit Kharat, no run",
+   "bat": "Rohit Kharat",
+   "bowl": "Feeroj Khan",
    "tags": [],
-   "kind": "text",
-   "ts": 1798207759440
+   "ts": 1798210380751
   },
   {
-   "k": "t-1798207620124",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Ajay Sharma, right handed bat, comes to the crease",
-   "bat": "Sandeep Singh",
-   "bowl": "Anurag Mishra",
+   "k": "2-3.5",
+   "innings": 2,
+   "over": 3.5,
+   "txt": "Feeroj Khan to Rohit Kharat, no run",
+   "bat": "Rohit Kharat",
+   "bowl": "Feeroj Khan",
    "tags": [],
-   "kind": "text",
-   "ts": 1798207620124
-  },
-  {
-   "k": "t-1798207561403",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Asif Shaikh to Jashandeep Singh, THATS OUT!! Caught!!",
-   "bat": "Jashandeep Singh",
-   "bowl": "Asif Shaikh",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798207561403
-  },
-  {
-   "k": "t-1798207450486",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Sandeep Singh, right handed bat, comes to the crease",
-   "bat": "Sandeep Singh",
-   "bowl": "Asif Shaikh",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798207450486
-  },
-  {
-   "k": "t-1798207355205",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Asif Shaikh to Mohit Singh, THATS OUT!! Caught!!",
-   "bat": "Mohit Singh",
-   "bowl": "Asif Shaikh",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798207355205
-  },
-  {
-   "k": "t-1798207307369",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Jashandeep Singh, left handed bat, comes to the crease",
-   "bat": "Jashandeep Singh",
-   "bowl": "Asif Shaikh",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798207307369
-  },
-  {
-   "k": "t-1798207249535",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Asif Shaikh to Ravinder Kumar, THATS OUT!! Bowled!!",
-   "bat": "Ravinder Kumar",
-   "bowl": "Asif Shaikh",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798207249535
-  },
-  {
-   "k": "t-1798206932316",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Anurag Mishra, comes into the attack",
-   "bat": "Ravinder Kumar",
-   "bowl": "Anurag Mishra",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798206932316
-  },
-  {
-   "k": "t-1798206859961",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Mohit Singh, right handed bat, comes to the crease",
-   "bat": "Ravinder Kumar",
-   "bowl": "Mayur Masal",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798206859961
-  },
-  {
-   "k": "t-1798206815085",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Asif Shaikh to Sahil Sharma, THATS OUT!! Caught!!",
-   "bat": "Sahil Sharma",
-   "bowl": "Asif Shaikh",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798206815085
-  },
-  {
-   "k": "t-1798206656894",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Asif Shaikh, right-arm fast, comes into the attack",
-   "bat": "Ravinder Kumar",
-   "bowl": "Asif Shaikh",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798206656894
+   "ts": 1798210347147
   },
   {
    "k": "2-3.4",
@@ -316,18 +247,6 @@
    "ts": 1798210150716
   },
   {
-   "k": "ov-2",
-   "innings": 2,
-   "over": 2.99,
-   "txt": "Over 2 — W Wd 1 1 4 6 1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 14,
-   "ts": 1798209630941
-  },
-  {
    "k": "2-2.6",
    "innings": 2,
    "over": 2.6,
@@ -348,570 +267,6 @@
     "W"
    ],
    "ts": 1798209921797
-  },
-  {
-   "k": "2-2.4",
-   "innings": 2,
-   "over": 2.4,
-   "txt": "Abdur Rehman to Rohit Kharat, 1 run",
-   "bat": "Rohit Kharat",
-   "bowl": "Abdur Rehman",
-   "tags": [],
-   "ts": 1798209893572
-  },
-  {
-   "k": "2-2.3",
-   "innings": 2,
-   "over": 2.3,
-   "txt": "Abdur Rehman to Rohit Kharat, SIX",
-   "bat": "Rohit Kharat",
-   "bowl": "Abdur Rehman",
-   "tags": [
-    "6"
-   ],
-   "ts": 1798209835676
-  },
-  {
-   "k": "2-2.2",
-   "innings": 2,
-   "over": 2.2,
-   "txt": "Abdur Rehman to Rutik Gajar, leg byes, 1 run",
-   "bat": "Rutik Gajar",
-   "bowl": "Abdur Rehman",
-   "tags": [],
-   "ts": 1798209793803
-  },
-  {
-   "k": "2-2.1",
-   "innings": 2,
-   "over": 2.1,
-   "txt": "Abdur Rehman to Rutik Gajar, no run",
-   "bat": "Rutik Gajar",
-   "bowl": "Abdur Rehman",
-   "tags": [],
-   "ts": 1798209728081
-  },
-  {
-   "k": "ov-1",
-   "innings": 2,
-   "over": 1.99,
-   "txt": "Over 1 — 1 0 1 W 0 1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 3,
-   "ts": 1798209152613
-  },
-  {
-   "k": "2-1.6",
-   "innings": 2,
-   "over": 1.6,
-   "txt": "Jashandeep Singh to Rutik Gajar, 1 run",
-   "bat": "Rutik Gajar",
-   "bowl": "Jashandeep Singh",
-   "tags": [],
-   "ts": 1798209630939
-  },
-  {
-   "k": "2-1.5",
-   "innings": 2,
-   "over": 1.5,
-   "txt": "Jashandeep Singh to Rutik Gajar, SIX",
-   "bat": "Rutik Gajar",
-   "bowl": "Jashandeep Singh",
-   "tags": [
-    "6"
-   ],
-   "ts": 1798209586896
-  },
-  {
-   "k": "2-1.4",
-   "innings": 2,
-   "over": 1.4,
-   "txt": "Jashandeep Singh to Rutik Gajar, FOUR",
-   "bat": "Rutik Gajar",
-   "bowl": "Jashandeep Singh",
-   "tags": [
-    "4"
-   ],
-   "ts": 1798209528808
-  },
-  {
-   "k": "2-1.3",
-   "innings": 2,
-   "over": 1.3,
-   "txt": "Jashandeep Singh to Rohit Kharat, 1 run",
-   "bat": "Rohit Kharat",
-   "bowl": "Jashandeep Singh",
-   "tags": [],
-   "ts": 1798209522692
-  },
-  {
-   "k": "2-1.2",
-   "innings": 2,
-   "over": 1.2,
-   "txt": "Jashandeep Singh to Rutik Gajar, 1 run",
-   "bat": "Rutik Gajar",
-   "bowl": "Jashandeep Singh",
-   "tags": [],
-   "ts": 1798209520896
-  },
-  {
-   "k": "2-1.1",
-   "innings": 2,
-   "over": 1.1,
-   "txt": "Jashandeep Singh to Vishal Dharak, out Lbw!! Vishal Dharak lbw b Jashandeep Singh 1(3)",
-   "bat": "Vishal Dharak",
-   "bowl": "Jashandeep Singh",
-   "tags": [
-    "W"
-   ],
-   "ts": 1798209302686
-  },
-  {
-   "k": "2-0.6",
-   "innings": 2,
-   "over": 0.6,
-   "txt": "Abdur Rehman to Vishal Dharak, 1 run",
-   "bat": "Vishal Dharak",
-   "bowl": "Abdur Rehman",
-   "tags": [],
-   "ts": 1798209152611
-  },
-  {
-   "k": "2-0.5",
-   "innings": 2,
-   "over": 0.5,
-   "txt": "Abdur Rehman to Vishal Dharak, no run",
-   "bat": "Vishal Dharak",
-   "bowl": "Abdur Rehman",
-   "tags": [],
-   "ts": 1798209150630
-  },
-  {
-   "k": "2-0.4",
-   "innings": 2,
-   "over": 0.4,
-   "txt": "Abdur Rehman to Rahul Lohar, out Caught by Ravinder Kumar!! Rahul Lohar c Ravinder Kumar b Abdur Rehman 1(2)",
-   "bat": "Rahul Lohar",
-   "bowl": "Abdur Rehman",
-   "tags": [
-    "W"
-   ],
-   "ts": 1798209056894
-  },
-  {
-   "k": "2-0.3",
-   "innings": 2,
-   "over": 0.3,
-   "txt": "Abdur Rehman to Rohit Kharat, 1 run",
-   "bat": "Rohit Kharat",
-   "bowl": "Abdur Rehman",
-   "tags": [],
-   "ts": 1798209039597
-  },
-  {
-   "k": "2-0.2",
-   "innings": 2,
-   "over": 0.2,
-   "txt": "Abdur Rehman to Rohit Kharat, no run",
-   "bat": "Rohit Kharat",
-   "bowl": "Abdur Rehman",
-   "tags": [],
-   "ts": 1798209037985
-  },
-  {
-   "k": "2-0.1",
-   "innings": 2,
-   "over": 0.1,
-   "txt": "Abdur Rehman to Rahul Lohar, 1 run",
-   "bat": "Rahul Lohar",
-   "bowl": "Abdur Rehman",
-   "tags": [],
-   "ts": 1798208953409
-  },
-  {
-   "k": "ov-9",
-   "innings": 1,
-   "over": 9.99,
-   "txt": "Over 9 — W 4 0 W 0 0",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 4,
-   "ts": 1798208299189
-  },
-  {
-   "k": "1-8.6",
-   "innings": 1,
-   "over": 8.6,
-   "txt": "Jahid Pathan to Pardeep lehal kalan Singh, no run",
-   "bat": "Pardeep lehal kalan Singh",
-   "bowl": "Jahid Pathan",
-   "tags": [],
-   "ts": 1798208299187
-  },
-  {
-   "k": "1-8.5",
-   "innings": 1,
-   "over": 8.5,
-   "txt": "Jahid Pathan to Pardeep lehal kalan Singh, no run",
-   "bat": "Pardeep lehal kalan Singh",
-   "bowl": "Jahid Pathan",
-   "tags": [],
-   "ts": 1798208221774
-  },
-  {
-   "k": "ov-7",
-   "innings": 1,
-   "over": 7.99,
-   "txt": "Over 7 — W B1 W 1 4 W",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 6,
-   "ts": 1798207562201
-  },
-  {
-   "k": "1-7.4",
-   "innings": 1,
-   "over": 7.4,
-   "txt": "Anurag Mishra to Sandeep Singh, out Caught by Asif Shaikh!! Sandeep Singh c Asif Shaikh b Anurag Mishra 2(3)",
-   "bat": "Sandeep Singh",
-   "bowl": "Anurag Mishra",
-   "tags": [
-    "W"
-   ],
-   "ts": 1798207760349
-  },
-  {
-   "k": "1-7.3",
-   "innings": 1,
-   "over": 7.3,
-   "txt": "Anurag Mishra to Ajay Sharma, 1 run",
-   "bat": "Ajay Sharma",
-   "bowl": "Anurag Mishra",
-   "tags": [],
-   "ts": 1798207722934
-  },
-  {
-   "k": "1-7.2",
-   "innings": 1,
-   "over": 7.2,
-   "txt": "Anurag Mishra to Ajay Sharma, no run",
-   "bat": "Ajay Sharma",
-   "bowl": "Anurag Mishra",
-   "tags": [],
-   "ts": 1798207667361
-  },
-  {
-   "k": "1-7.1",
-   "innings": 1,
-   "over": 7.1,
-   "txt": "Anurag Mishra to Sandeep Singh, 1 run",
-   "bat": "Sandeep Singh",
-   "bowl": "Anurag Mishra",
-   "tags": [],
-   "ts": 1798207659951
-  },
-  {
-   "k": "ov-6",
-   "innings": 1,
-   "over": 6.99,
-   "txt": "Over 6 — 4 0 4 2 3 4",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 17,
-   "ts": 1798207157388
-  },
-  {
-   "k": "1-6.6",
-   "innings": 1,
-   "over": 6.6,
-   "txt": "Asif Shaikh to Jashandeep Singh, out Caught by Rutik Gajar!! Jashandeep Singh c Rutik Gajar b Asif Shaikh 4(3) [4s-1]",
-   "bat": "Jashandeep Singh",
-   "bowl": "Asif Shaikh",
-   "tags": [
-    "W"
-   ],
-   "ts": 1798207562199
-  },
-  {
-   "k": "1-6.5",
-   "innings": 1,
-   "over": 6.5,
-   "txt": "Asif Shaikh to Jashandeep Singh, FOUR",
-   "bat": "Jashandeep Singh",
-   "bowl": "Asif Shaikh",
-   "tags": [
-    "4"
-   ],
-   "ts": 1798207509486
-  },
-  {
-   "k": "1-6.4",
-   "innings": 1,
-   "over": 6.4,
-   "txt": "Asif Shaikh to Sandeep Singh, 1 run",
-   "bat": "Sandeep Singh",
-   "bowl": "Asif Shaikh",
-   "tags": [],
-   "ts": 1798207481268
-  },
-  {
-   "k": "1-6.3",
-   "innings": 1,
-   "over": 6.3,
-   "txt": "Asif Shaikh to Mohit Singh, out Caught by Rahul Lohar!! Mohit Singh c Rahul Lohar b Asif Shaikh 4(2) [4s-1]",
-   "bat": "Mohit Singh",
-   "bowl": "Asif Shaikh",
-   "tags": [
-    "W"
-   ],
-   "ts": 1798207356175
-  },
-  {
-   "k": "1-6.2",
-   "innings": 1,
-   "over": 6.2,
-   "txt": "Asif Shaikh to Jashandeep Singh, byes, 1 run",
-   "bat": "Jashandeep Singh",
-   "bowl": "Asif Shaikh",
-   "tags": [],
-   "ts": 1798207336256
-  },
-  {
-   "k": "1-6.1",
-   "innings": 1,
-   "over": 6.1,
-   "txt": "Asif Shaikh to Ravinder Kumar, out Bowled!! Ravinder Kumar b Asif Shaikh 22(17) [4s-3]",
-   "bat": "Ravinder Kumar",
-   "bowl": "Asif Shaikh",
-   "tags": [
-    "W"
-   ],
-   "ts": 1798207252155
-  },
-  {
-   "k": "ov-5",
-   "innings": 1,
-   "over": 5.99,
-   "txt": "Over 5 — 1 1 0 0 1 W",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 3,
-   "ts": 1798206816251
-  },
-  {
-   "k": "1-5.6",
-   "innings": 1,
-   "over": 5.6,
-   "txt": "Anurag Mishra to Mohit Singh, FOUR",
-   "bat": "Mohit Singh",
-   "bowl": "Anurag Mishra",
-   "tags": [
-    "4"
-   ],
-   "ts": 1798207157386
-  },
-  {
-   "k": "1-5.5",
-   "innings": 1,
-   "over": 5.5,
-   "txt": "Anurag Mishra to Ravinder Kumar, 3 runs",
-   "bat": "Ravinder Kumar",
-   "bowl": "Anurag Mishra",
-   "tags": [],
-   "ts": 1798207104433
-  },
-  {
-   "k": "1-5.4",
-   "innings": 1,
-   "over": 5.4,
-   "txt": "Anurag Mishra to Ravinder Kumar, 2 runs",
-   "bat": "Ravinder Kumar",
-   "bowl": "Anurag Mishra",
-   "tags": [],
-   "ts": 1798207050181
-  },
-  {
-   "k": "1-5.3",
-   "innings": 1,
-   "over": 5.3,
-   "txt": "Anurag Mishra to Ravinder Kumar, FOUR",
-   "bat": "Ravinder Kumar",
-   "bowl": "Anurag Mishra",
-   "tags": [
-    "4"
-   ],
-   "ts": 1798206993611
-  },
-  {
-   "k": "1-5.2",
-   "innings": 1,
-   "over": 5.2,
-   "txt": "Anurag Mishra to Ravinder Kumar, no run",
-   "bat": "Ravinder Kumar",
-   "bowl": "Anurag Mishra",
-   "tags": [],
-   "ts": 1798206961633
-  },
-  {
-   "k": "1-5.1",
-   "innings": 1,
-   "over": 5.1,
-   "txt": "Anurag Mishra to Ravinder Kumar, FOUR",
-   "bat": "Ravinder Kumar",
-   "bowl": "Anurag Mishra",
-   "tags": [
-    "4"
-   ],
-   "ts": 1798206936667
-  },
-  {
-   "k": "ov-4",
-   "innings": 1,
-   "over": 4.99,
-   "txt": "Over 4 — 0 0 4 0 0 0",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 4,
-   "ts": 1798206570653
-  },
-  {
-   "k": "1-4.6",
-   "innings": 1,
-   "over": 4.6,
-   "txt": "Asif Shaikh to Sahil Sharma, out Caught by Rahul Lohar!! Sahil Sharma c Rahul Lohar b Asif Shaikh 6(10) [4s-1]",
-   "bat": "Sahil Sharma",
-   "bowl": "Asif Shaikh",
-   "tags": [
-    "W"
-   ],
-   "ts": 1798206816249
-  },
-  {
-   "k": "1-4.5",
-   "innings": 1,
-   "over": 4.5,
-   "txt": "Asif Shaikh to Ravinder Kumar, 1 run",
-   "bat": "Ravinder Kumar",
-   "bowl": "Asif Shaikh",
-   "tags": [],
-   "ts": 1798206768750
-  },
-  {
-   "k": "1-4.4",
-   "innings": 1,
-   "over": 4.4,
-   "txt": "Asif Shaikh to Ravinder Kumar, no run",
-   "bat": "Ravinder Kumar",
-   "bowl": "Asif Shaikh",
-   "tags": [],
-   "ts": 1798206763690
-  },
-  {
-   "k": "1-4.3",
-   "innings": 1,
-   "over": 4.3,
-   "txt": "Asif Shaikh to Ravinder Kumar, no run",
-   "bat": "Ravinder Kumar",
-   "bowl": "Asif Shaikh",
-   "tags": [],
-   "ts": 1798206757158
-  },
-  {
-   "k": "1-4.2",
-   "innings": 1,
-   "over": 4.2,
-   "txt": "Asif Shaikh to Sahil Sharma, 1 run",
-   "bat": "Sahil Sharma",
-   "bowl": "Asif Shaikh",
-   "tags": [],
-   "ts": 1798206706475
-  },
-  {
-   "k": "1-4.1",
-   "innings": 1,
-   "over": 4.1,
-   "txt": "Asif Shaikh to Ravinder Kumar, 1 run",
-   "bat": "Ravinder Kumar",
-   "bowl": "Asif Shaikh",
-   "tags": [],
-   "ts": 1798206684421
-  },
-  {
-   "k": "ov-3",
-   "innings": 1,
-   "over": 3.99,
-   "txt": "Over 3 — 0 1 W 0 1 0",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 2,
-   "ts": 1798206311880
-  },
-  {
-   "k": "1-3.6",
-   "innings": 1,
-   "over": 3.6,
-   "txt": "Mayur Masal to Sahil Sharma, no run",
-   "bat": "Sahil Sharma",
-   "bowl": "Mayur Masal",
-   "tags": [],
-   "ts": 1798206570651
-  },
-  {
-   "k": "1-3.5",
-   "innings": 1,
-   "over": 3.5,
-   "txt": "Mayur Masal to Sahil Sharma, no run",
-   "bat": "Sahil Sharma",
-   "bowl": "Mayur Masal",
-   "tags": [],
-   "ts": 1798206546729
-  },
-  {
-   "k": "1-3.4",
-   "innings": 1,
-   "over": 3.4,
-   "txt": "Mayur Masal to Sahil Sharma, no run",
-   "bat": "Sahil Sharma",
-   "bowl": "Mayur Masal",
-   "tags": [],
-   "ts": 1798206522635
-  },
-  {
-   "k": "1-3.3",
-   "innings": 1,
-   "over": 3.3,
-   "txt": "Mayur Masal to Sahil Sharma, FOUR",
-   "bat": "Sahil Sharma",
-   "bowl": "Mayur Masal",
-   "tags": [
-    "4"
-   ],
-   "ts": 1798206483827
-  },
-  {
-   "k": "1-3.2",
-   "innings": 1,
-   "over": 3.2,
-   "txt": "Mayur Masal to Sahil Sharma, no run",
-   "bat": "Sahil Sharma",
-   "bowl": "Mayur Masal",
-   "tags": [],
-   "ts": 1798206480873
   }
  ],
  "posts": [],
@@ -1136,10 +491,10 @@
   {
    "team": "Maharashtra Super Strikers",
    "short": "MSS",
-   "runs": 38,
-   "wickets": 3,
-   "overs": 3.2,
-   "rr": 11.4,
+   "runs": 48,
+   "wickets": 4,
+   "overs": 4.5,
+   "rr": 9.93,
    "batting": [
     {
      "name": "Rahul Lohar",
@@ -1153,11 +508,11 @@
     {
      "name": "Rohit Kharat",
      "out": "batting",
-     "runs": 21,
-     "balls": 8,
-     "fours": 1,
-     "sixes": 2,
-     "sr": 262.5
+     "runs": 31,
+     "balls": 12,
+     "fours": 2,
+     "sixes": 3,
+     "sr": 258.33
     },
     {
      "name": "Vishal Dharak",
@@ -1179,9 +534,18 @@
     },
     {
      "name": "Ajit Bagadi",
+     "out": "lbw b Balwinder Singh",
+     "runs": 0,
+     "balls": 4,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 0
+    },
+    {
+     "name": "Narssing Palampalle",
      "out": "batting",
      "runs": 0,
-     "balls": 1,
+     "balls": 2,
      "fours": 0,
      "sixes": 0,
      "sr": 0
@@ -1206,11 +570,19 @@
     },
     {
      "name": "Feeroj Khan",
-     "overs": 0.2,
+     "overs": 1,
      "maidens": 0,
-     "runs": 13,
+     "runs": 23,
      "wickets": 0,
-     "econ": 39
+     "econ": 23
+    },
+    {
+     "name": "Balwinder Singh",
+     "overs": 0.5,
+     "maidens": 0,
+     "runs": 0,
+     "wickets": 1,
+     "econ": 0
     }
    ],
    "fow": [
@@ -1231,6 +603,12 @@
      "over": 2.5,
      "runs": 25,
      "n": 3
+    },
+    {
+     "name": "Ajit Bagadi",
+     "over": 4.3,
+     "runs": 48,
+     "n": 4
     }
    ],
    "extras": {
