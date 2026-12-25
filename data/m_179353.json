@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-25T19:03:09+05:30",
- "generated_ist": "25 Dec, 07:03 PM IST",
+ "generated": "2026-12-25T19:06:09+05:30",
+ "generated_ist": "25 Dec, 07:06 PM IST",
  "match": {
   "id": "179353",
   "label": "PGF vs MSS",
@@ -114,6 +114,48 @@
    "ts": 1798134048922
   },
   {
+   "k": "ov-1",
+   "innings": 1,
+   "over": 1.99,
+   "txt": "Over 1 — 0 1 0 1 0 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 2,
+   "ts": 1798205614316
+  },
+  {
+   "k": "1-0.6",
+   "innings": 1,
+   "over": 0.6,
+   "txt": "Najir Shaikh to Abdur Rehman, no run",
+   "bat": "Abdur Rehman",
+   "bowl": "Najir Shaikh",
+   "tags": [],
+   "ts": 1798205614314
+  },
+  {
+   "k": "1-0.5",
+   "innings": 1,
+   "over": 0.5,
+   "txt": "Najir Shaikh to Abdur Rehman, no run",
+   "bat": "Abdur Rehman",
+   "bowl": "Najir Shaikh",
+   "tags": [],
+   "ts": 1798205585884
+  },
+  {
+   "k": "1-0.4",
+   "innings": 1,
+   "over": 0.4,
+   "txt": "Najir Shaikh to Ravinder Kumar, 1 run",
+   "bat": "Ravinder Kumar",
+   "bowl": "Najir Shaikh",
+   "tags": [],
+   "ts": 1798205553233
+  },
+  {
    "k": "1-0.3",
    "innings": 1,
    "over": 0.3,
@@ -145,7 +187,57 @@
   }
  ],
  "posts": [],
- "innings": [],
+ "innings": [
+  {
+   "team": "Punjab Golden Fighters",
+   "short": "PGF",
+   "runs": 2,
+   "wickets": 0,
+   "overs": 1,
+   "rr": 2,
+   "batting": [
+    {
+     "name": "Abdur Rehman",
+     "out": "batting",
+     "runs": 1,
+     "balls": 4,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 25
+    },
+    {
+     "name": "Ravinder Kumar",
+     "out": "batting",
+     "runs": 1,
+     "balls": 2,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 50
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Najir Shaikh",
+     "overs": 1,
+     "maidens": 0,
+     "runs": 2,
+     "wickets": 0,
+     "econ": 2
+    }
+   ],
+   "fow": [],
+   "extras": {
+    "byes": 0,
+    "legByes": 0,
+    "noBalls": 0,
+    "penalty": 0,
+    "total": 0,
+    "wides": 0
+   },
+   "batting_team": true,
+   "id": 3923
+  }
+ ],
  "snap": {
   "striker": null,
   "nonstriker": null,
