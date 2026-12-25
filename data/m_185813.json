@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-25T13:06:05+05:30",
- "generated_ist": "25 Dec, 01:06 PM IST",
+ "generated": "2026-12-25T13:09:06+05:30",
+ "generated_ist": "25 Dec, 01:09 PM IST",
  "match": {
   "id": "185813",
   "label": "UZ vs THAI",
@@ -37,6 +37,39 @@
  },
  "balls": [
   {
+   "k": "t-1798184176081",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Aziz Moiz Ul, right handed bat, comes to the crease",
+   "bat": "Aziz Moiz Ul",
+   "bowl": "Sarawut Maliwan",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798184176081
+  },
+  {
+   "k": "t-1798184169567",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Sarawut Maliwan to Ali Mumtaz, THATS OUT!! Lbw!!",
+   "bat": "Ali Mumtaz",
+   "bowl": "Sarawut Maliwan",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798184169567
+  },
+  {
+   "k": "t-1798184103179",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Photsawat Chanhom, right-arm medium, comes into the attack",
+   "bat": "Shermukhammad Shermatov",
+   "bowl": "Photsawat Chanhom",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798184103179
+  },
+  {
    "k": "t-1798183957325",
    "innings": 1,
    "over": 0.0,
@@ -70,6 +103,94 @@
    "ts": 1798183721631
   },
   {
+   "k": "ov-15",
+   "innings": 1,
+   "over": 15.99,
+   "txt": "Over 15 — 0 0 W 0 4 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 4,
+   "ts": 1798184182886
+  },
+  {
+   "k": "ov-14",
+   "innings": 1,
+   "over": 14.99,
+   "txt": "Over 14 — 2 1 0 1 0 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 4,
+   "ts": 1798184117472
+  },
+  {
+   "k": "1-14.6",
+   "innings": 1,
+   "over": 14.6,
+   "txt": "Sarawut Maliwan to Aziz Moiz Ul, no run",
+   "bat": "Aziz Moiz Ul",
+   "bowl": "Sarawut Maliwan",
+   "tags": [],
+   "ts": 1798184182884
+  },
+  {
+   "k": "1-14.5",
+   "innings": 1,
+   "over": 14.5,
+   "txt": "Sarawut Maliwan to Aziz Moiz Ul, FOUR",
+   "bat": "Aziz Moiz Ul",
+   "bowl": "Sarawut Maliwan",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798184182507
+  },
+  {
+   "k": "1-14.4",
+   "innings": 1,
+   "over": 14.4,
+   "txt": "Sarawut Maliwan to Aziz Moiz Ul, no run",
+   "bat": "Aziz Moiz Ul",
+   "bowl": "Sarawut Maliwan",
+   "tags": [],
+   "ts": 1798184180607
+  },
+  {
+   "k": "1-14.3",
+   "innings": 1,
+   "over": 14.3,
+   "txt": "Sarawut Maliwan to Ali Mumtaz, out Lbw!! Ali Mumtaz lbw b Sarawut Maliwan 47(51) [4s-7 6s-1]",
+   "bat": "Ali Mumtaz",
+   "bowl": "Sarawut Maliwan",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798184170346
+  },
+  {
+   "k": "1-14.2",
+   "innings": 1,
+   "over": 14.2,
+   "txt": "Sarawut Maliwan to Ali Mumtaz, no run",
+   "bat": "Ali Mumtaz",
+   "bowl": "Sarawut Maliwan",
+   "tags": [],
+   "ts": 1798184166607
+  },
+  {
+   "k": "1-14.1",
+   "innings": 1,
+   "over": 14.1,
+   "txt": "Sarawut Maliwan to Ali Mumtaz, no run",
+   "bat": "Ali Mumtaz",
+   "bowl": "Sarawut Maliwan",
+   "tags": [],
+   "ts": 1798184166279
+  },
+  {
    "k": "ov-13",
    "innings": 1,
    "over": 13.99,
@@ -80,6 +201,66 @@
    "kind": "over",
    "runs": 2,
    "ts": 1798184094774
+  },
+  {
+   "k": "1-13.6",
+   "innings": 1,
+   "over": 13.6,
+   "txt": "Photsawat Chanhom to Shermukhammad Shermatov, no run",
+   "bat": "Shermukhammad Shermatov",
+   "bowl": "Photsawat Chanhom",
+   "tags": [],
+   "ts": 1798184117470
+  },
+  {
+   "k": "1-13.5",
+   "innings": 1,
+   "over": 13.5,
+   "txt": "Photsawat Chanhom to Shermukhammad Shermatov, no run",
+   "bat": "Shermukhammad Shermatov",
+   "bowl": "Photsawat Chanhom",
+   "tags": [],
+   "ts": 1798184117142
+  },
+  {
+   "k": "1-13.4",
+   "innings": 1,
+   "over": 13.4,
+   "txt": "Photsawat Chanhom to Ali Mumtaz, 1 run",
+   "bat": "Ali Mumtaz",
+   "bowl": "Photsawat Chanhom",
+   "tags": [],
+   "ts": 1798184116844
+  },
+  {
+   "k": "1-13.3",
+   "innings": 1,
+   "over": 13.3,
+   "txt": "Photsawat Chanhom to Ali Mumtaz, no run",
+   "bat": "Ali Mumtaz",
+   "bowl": "Photsawat Chanhom",
+   "tags": [],
+   "ts": 1798184114134
+  },
+  {
+   "k": "1-13.2",
+   "innings": 1,
+   "over": 13.2,
+   "txt": "Photsawat Chanhom to Shermukhammad Shermatov, 1 run",
+   "bat": "Shermukhammad Shermatov",
+   "bowl": "Photsawat Chanhom",
+   "tags": [],
+   "ts": 1798184113743
+  },
+  {
+   "k": "1-13.1",
+   "innings": 1,
+   "over": 13.1,
+   "txt": "Photsawat Chanhom to Shermukhammad Shermatov, 2 runs",
+   "bat": "Shermukhammad Shermatov",
+   "bowl": "Photsawat Chanhom",
+   "tags": [],
+   "ts": 1798184112248
   },
   {
    "k": "ov-12",
@@ -601,19 +782,19 @@
   {
    "team": "Uzbekistan",
    "short": "UZ",
-   "runs": 75,
-   "wickets": 1,
-   "overs": 14,
-   "rr": 5.36,
+   "runs": 79,
+   "wickets": 2,
+   "overs": 15,
+   "rr": 5.27,
    "batting": [
     {
      "name": "Ali Mumtaz",
-     "out": "batting",
+     "out": "lbw b Sarawut Maliwan",
      "runs": 47,
-     "balls": 48,
+     "balls": 51,
      "fours": 7,
      "sixes": 1,
-     "sr": 97.92
+     "sr": 92.16
     },
     {
      "name": "Luqman Hussan",
@@ -632,6 +813,15 @@
      "fours": 0,
      "sixes": 0,
      "sr": 60
+    },
+    {
+     "name": "Aziz Moiz Ul",
+     "out": "batting",
+     "runs": 4,
+     "balls": 3,
+     "fours": 1,
+     "sixes": 0,
+     "sr": 133.33
     }
    ],
    "bowling": [
@@ -661,10 +851,10 @@
     },
     {
      "name": "Sarawut Maliwan",
-     "overs": 3,
+     "overs": 4,
      "maidens": 0,
-     "runs": 12,
-     "wickets": 0,
+     "runs": 16,
+     "wickets": 1,
      "econ": 4
     },
     {
@@ -698,6 +888,12 @@
      "over": 9.1,
      "runs": 55,
      "n": 1
+    },
+    {
+     "name": "Ali Mumtaz",
+     "over": 14.3,
+     "runs": 75,
+     "n": 2
     }
    ],
    "extras": {
