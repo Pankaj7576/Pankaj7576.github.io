@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-25T20:15:09+05:30",
- "generated_ist": "25 Dec, 08:15 PM IST",
+ "generated": "2026-12-25T20:18:07+05:30",
+ "generated_ist": "25 Dec, 08:18 PM IST",
  "match": {
   "id": "179353",
   "label": "PGF vs MSS",
@@ -9,7 +9,7 @@
   "venue": "Acharya Stadium",
   "city": "Bengaluru",
   "state": "In Progress",
-  "status": "Maharashtra Super Strikers need 39 runs in 39 balls",
+  "status": "Maharashtra Super Strikers need 38 runs in 37 balls",
   "start": "7:00 PM",
   "day": "2026-12-25",
   "toss": {
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798209920810",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Abdur Rehman to Rutik Gajar, THATS OUT!! Bowled!!",
+   "bat": "Rutik Gajar",
+   "bowl": "Abdur Rehman",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798209920810
+  },
   {
    "k": "t-1798209364192",
    "innings": 2,
@@ -245,6 +256,28 @@
    "kind": "over",
    "runs": 14,
    "ts": 1798209630941
+  },
+  {
+   "k": "2-2.5",
+   "innings": 2,
+   "over": 2.5,
+   "txt": "Abdur Rehman to Rutik Gajar, out Bowled!! Rutik Gajar b Abdur Rehman 12(7) [4s-1 6s-1]",
+   "bat": "Rutik Gajar",
+   "bowl": "Abdur Rehman",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798209921797
+  },
+  {
+   "k": "2-2.4",
+   "innings": 2,
+   "over": 2.4,
+   "txt": "Abdur Rehman to Rohit Kharat, 1 run",
+   "bat": "Rohit Kharat",
+   "bowl": "Abdur Rehman",
+   "tags": [],
+   "ts": 1798209893572
   },
   {
    "k": "2-2.3",
@@ -1043,10 +1076,10 @@
   {
    "team": "Maharashtra Super Strikers",
    "short": "MSS",
-   "runs": 17,
-   "wickets": 2,
-   "overs": 2,
-   "rr": 8.5,
+   "runs": 25,
+   "wickets": 3,
+   "overs": 2.5,
+   "rr": 8.82,
    "batting": [
     {
      "name": "Rahul Lohar",
@@ -1060,11 +1093,11 @@
     {
      "name": "Rohit Kharat",
      "out": "batting",
-     "runs": 2,
-     "balls": 3,
+     "runs": 9,
+     "balls": 5,
      "fours": 0,
-     "sixes": 0,
-     "sr": 66.67
+     "sixes": 1,
+     "sr": 180
     },
     {
      "name": "Vishal Dharak",
@@ -1077,22 +1110,22 @@
     },
     {
      "name": "Rutik Gajar",
-     "out": "batting",
+     "out": "b Abdur Rehman",
      "runs": 12,
-     "balls": 4,
+     "balls": 7,
      "fours": 1,
      "sixes": 1,
-     "sr": 300
+     "sr": 171.43
     }
    ],
    "bowling": [
     {
      "name": "Abdur Rehman",
-     "overs": 1,
+     "overs": 1.5,
      "maidens": 0,
-     "runs": 3,
-     "wickets": 1,
-     "econ": 3
+     "runs": 10,
+     "wickets": 2,
+     "econ": 5.5
     },
     {
      "name": "Jashandeep Singh",
@@ -1115,14 +1148,20 @@
      "over": 1.1,
      "runs": 3,
      "n": 2
+    },
+    {
+     "name": "Rutik Gajar",
+     "over": 2.5,
+     "runs": 25,
+     "n": 3
     }
    ],
    "extras": {
     "byes": 0,
-    "legByes": 0,
+    "legByes": 1,
     "noBalls": 0,
     "penalty": 0,
-    "total": 1,
+    "total": 2,
     "wides": 1
    },
    "batting_team": true,
