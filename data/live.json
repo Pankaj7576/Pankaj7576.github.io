@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-25T20:36:16+05:30",
- "generated_ist": "25 Dec, 08:36 PM IST",
+ "generated": "2026-12-25T20:39:17+05:30",
+ "generated_ist": "25 Dec, 08:39 PM IST",
  "match": {
   "id": "179353",
   "label": "PGF vs MSS",
@@ -9,7 +9,7 @@
   "venue": "Acharya Stadium",
   "city": "Bengaluru",
   "state": "In Progress",
-  "status": "Maharashtra Super Strikers need 7 runs in 16 balls",
+  "status": "Maharashtra Super Strikers need 7 runs in 15 balls",
   "start": "7:00 PM",
   "day": "2026-12-25",
   "toss": {
@@ -36,6 +36,28 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798211188725",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Kunal Khond, right handed bat, comes to the crease",
+   "bat": "Kunal Khond",
+   "bowl": "Balwinder Singh",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798211188725
+  },
+  {
+   "k": "t-1798211147956",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Balwinder Singh to Asif Shaikh, THATS OUT!! Bowled!!",
+   "bat": "Asif Shaikh",
+   "bowl": "Balwinder Singh",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798211147956
+  },
   {
    "k": "t-1798210880063",
    "innings": 2,
@@ -146,6 +168,18 @@
    "kind": "over",
    "runs": 2,
    "ts": 1798210982508
+  },
+  {
+   "k": "2-6.3",
+   "innings": 2,
+   "over": 6.3,
+   "txt": "Balwinder Singh to Asif Shaikh, out Bowled!! Asif Shaikh b Balwinder Singh 5(4) [4s-1]",
+   "bat": "Asif Shaikh",
+   "bowl": "Balwinder Singh",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798211148862
   },
   {
    "k": "2-6.2",
@@ -642,10 +676,10 @@
   {
    "team": "Maharashtra Super Strikers",
    "short": "MSS",
-   "runs": 52,
-   "wickets": 5,
-   "overs": 6.1,
-   "rr": 8.43,
+   "runs": 56,
+   "wickets": 6,
+   "overs": 6.3,
+   "rr": 8.62,
    "batting": [
     {
      "name": "Rahul Lohar",
@@ -703,12 +737,21 @@
     },
     {
      "name": "Asif Shaikh",
+     "out": "b Balwinder Singh",
+     "runs": 5,
+     "balls": 4,
+     "fours": 1,
+     "sixes": 0,
+     "sr": 125
+    },
+    {
+     "name": "Kunal Khond",
      "out": "batting",
-     "runs": 1,
-     "balls": 2,
+     "runs": 0,
+     "balls": 0,
      "fours": 0,
      "sixes": 0,
-     "sr": 50
+     "sr": 0
     }
    ],
    "bowling": [
@@ -738,11 +781,11 @@
     },
     {
      "name": "Balwinder Singh",
-     "overs": 1.1,
+     "overs": 1.3,
      "maidens": 1,
-     "runs": 2,
-     "wickets": 1,
-     "econ": 1.7
+     "runs": 6,
+     "wickets": 2,
+     "econ": 4
     },
     {
      "name": "Rohit Kalsi",
@@ -783,6 +826,12 @@
      "over": 5.3,
      "runs": 48,
      "n": 5
+    },
+    {
+     "name": "Asif Shaikh",
+     "over": 6.3,
+     "runs": 56,
+     "n": 6
     }
    ],
    "extras": {
