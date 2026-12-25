@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-25T18:14:58+05:30",
- "generated_ist": "25 Dec, 06:14 PM IST",
+ "generated": "2026-12-25T18:15:05+05:30",
+ "generated_ist": "25 Dec, 06:15 PM IST",
  "match": {
   "id": "179351",
   "label": "SZP vs RCBNG",
@@ -9,7 +9,7 @@
   "venue": "Acharya Stadium",
   "city": "Bengaluru",
   "state": "In Progress",
-  "status": "Real Challengers Bengaluru need 30 runs in 36 balls",
+  "status": "Real Challengers Bengaluru need 23 runs in 30 balls",
   "start": "5:00 PM",
   "day": "2026-12-25",
   "toss": {
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798202428965",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Mahesh Kumar N, right handed bat, comes to the crease",
+   "bat": "Mahesh Kumar N",
+   "bowl": "Yousuf Khan",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798202428965
+  },
   {
    "k": "t-1798202402174",
    "innings": 2,
@@ -235,6 +246,18 @@
    "ts": 1798113611787
   },
   {
+   "k": "ov-4",
+   "innings": 2,
+   "over": 4.99,
+   "txt": "Over 4 — W 1 1 2 1 N 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 7,
+   "ts": 1798202653910
+  },
+  {
    "k": "ov-3",
    "innings": 2,
    "over": 3.99,
@@ -245,6 +268,56 @@
    "kind": "over",
    "runs": 11,
    "ts": 1798202253363
+  },
+  {
+   "k": "2-3.6",
+   "innings": 2,
+   "over": 3.6,
+   "txt": "Yousuf Khan to Druva, 1 run",
+   "bat": "Druva",
+   "bowl": "Yousuf Khan",
+   "tags": [],
+   "ts": 1798202653908
+  },
+  {
+   "k": "2-3.5",
+   "innings": 2,
+   "over": 3.5,
+   "txt": "Yousuf Khan to Mahesh Kumar N, 1 run",
+   "bat": "Mahesh Kumar N",
+   "bowl": "Yousuf Khan",
+   "tags": [],
+   "ts": 1798202564373
+  },
+  {
+   "k": "2-3.4",
+   "innings": 2,
+   "over": 3.4,
+   "txt": "Yousuf Khan to Mahesh Kumar N, 2 runs",
+   "bat": "Mahesh Kumar N",
+   "bowl": "Yousuf Khan",
+   "tags": [],
+   "ts": 1798202509534
+  },
+  {
+   "k": "2-3.3",
+   "innings": 2,
+   "over": 3.3,
+   "txt": "Yousuf Khan to Druva, 1 run",
+   "bat": "Druva",
+   "bowl": "Yousuf Khan",
+   "tags": [],
+   "ts": 1798202490417
+  },
+  {
+   "k": "2-3.2",
+   "innings": 2,
+   "over": 3.2,
+   "txt": "Yousuf Khan to Mahesh Kumar N, 1 run",
+   "bat": "Mahesh Kumar N",
+   "bowl": "Yousuf Khan",
+   "tags": [],
+   "ts": 1798202460371
   },
   {
    "k": "2-3.1",
@@ -815,10 +888,10 @@
   {
    "team": "Real Challengers Bengaluru",
    "short": "RCBNG",
-   "runs": 37,
+   "runs": 44,
    "wickets": 2,
-   "overs": 3.1,
-   "rr": 11.68,
+   "overs": 4,
+   "rr": 11,
    "batting": [
     {
      "name": "Pawan Warrior",
@@ -841,11 +914,20 @@
     {
      "name": "Druva",
      "out": "batting",
-     "runs": 0,
-     "balls": 0,
+     "runs": 2,
+     "balls": 3,
      "fours": 0,
      "sixes": 0,
-     "sr": 0
+     "sr": 66.67
+    },
+    {
+     "name": "Mahesh Kumar N",
+     "out": "batting",
+     "runs": 4,
+     "balls": 3,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 133.33
     }
    ],
    "bowling": [
@@ -875,11 +957,11 @@
     },
     {
      "name": "Yousuf Khan",
-     "overs": 0.1,
+     "overs": 1,
      "maidens": 0,
-     "runs": 0,
+     "runs": 7,
      "wickets": 1,
-     "econ": 0
+     "econ": 7
     }
    ],
    "fow": [
@@ -899,9 +981,9 @@
    "extras": {
     "byes": 0,
     "legByes": 2,
-    "noBalls": 0,
+    "noBalls": 1,
     "penalty": 0,
-    "total": 3,
+    "total": 4,
     "wides": 1
    },
    "batting_team": true,
