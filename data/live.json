@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-25T13:00:06+05:30",
- "generated_ist": "25 Dec, 01:00 PM IST",
+ "generated": "2026-12-25T13:03:07+05:30",
+ "generated_ist": "25 Dec, 01:03 PM IST",
  "match": {
   "id": "185812",
   "label": "THAI vs UZ",
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798183804582",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Nopphon Senamontree to Oybek Qudratov, THATS OUT!! Stumped!!",
+   "bat": "Oybek Qudratov",
+   "bowl": "Nopphon Senamontree",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798183804582
+  },
   {
    "k": "t-1798183795811",
    "innings": 2,
@@ -124,6 +135,18 @@
    "kind": "over",
    "runs": 3,
    "ts": 1798183740844
+  },
+  {
+   "k": "2-16.5",
+   "innings": 2,
+   "over": 16.5,
+   "txt": "Nopphon Senamontree to Oybek Qudratov, out Stumped!! Oybek Qudratov st Aekkachai Khamphut b Nopphon Senamontree 0(3)",
+   "bat": "Oybek Qudratov",
+   "bowl": "Nopphon Senamontree",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798183805183
   },
   {
    "k": "2-16.4",
@@ -477,9 +500,9 @@
    "team": "Uzbekistan",
    "short": "UZ",
    "runs": 61,
-   "wickets": 9,
-   "overs": 16.3,
-   "rr": 3.7,
+   "wickets": 10,
+   "overs": 16.5,
+   "rr": 3.62,
    "batting": [
     {
      "name": "Shermukhammad Shermatov",
@@ -564,7 +587,7 @@
     },
     {
      "name": "Muhammad Adil",
-     "out": "batting",
+     "out": "not out",
      "runs": 0,
      "balls": 0,
      "fours": 0,
@@ -573,9 +596,9 @@
     },
     {
      "name": "Oybek Qudratov",
-     "out": "batting",
+     "out": "st Aekkachai Khamphut b Nopphon Senamontree",
      "runs": 0,
-     "balls": 1,
+     "balls": 3,
      "fours": 0,
      "sixes": 0,
      "sr": 0
@@ -600,11 +623,11 @@
     },
     {
      "name": "Nopphon Senamontree",
-     "overs": 3.3,
+     "overs": 3.5,
      "maidens": 1,
      "runs": 12,
-     "wickets": 5,
-     "econ": 3.4
+     "wickets": 6,
+     "econ": 3.1
     },
     {
      "name": "Sarawut Maliwan",
@@ -685,6 +708,12 @@
      "over": 16.2,
      "runs": 61,
      "n": 9
+    },
+    {
+     "name": "Oybek Qudratov",
+     "over": 16.5,
+     "runs": 61,
+     "n": 10
     }
    ],
    "extras": {
