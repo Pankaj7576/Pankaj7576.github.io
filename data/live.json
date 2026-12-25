@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-25T13:30:08+05:30",
- "generated_ist": "25 Dec, 01:30 PM IST",
+ "generated": "2026-12-25T13:33:03+05:30",
+ "generated_ist": "25 Dec, 01:33 PM IST",
  "match": {
   "id": "185813",
   "label": "UZ vs THAI",
@@ -8,8 +8,8 @@
   "series": "Uzbekistan tour of Thailand, 2026",
   "venue": "Terdthai Cricket Ground",
   "city": "Bangkok",
-  "state": "In Progress",
-  "status": "Uzbekistan opt to bat",
+  "state": "Innings Break",
+  "status": "Innings Break",
   "start": "12:00 PM",
   "day": "2026-12-25",
   "toss": {
@@ -17,7 +17,7 @@
    "tossWinnerName": "Uzbekistan",
    "decision": "Batting"
   },
-  "result": "",
+  "result": "Innings Break",
   "team1": "Thailand",
   "team2": "Uzbekistan",
   "team1s": "THAI",
@@ -59,6 +59,73 @@
    "ts": 1798185505144
   },
   {
+   "k": "t-1798185460230",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Photsawat Chanhom [1.0-0-4-0] is back into the attack",
+   "bat": "Aziz Moiz Ul",
+   "bowl": "Photsawat Chanhom",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798185460230
+  },
+  {
+   "k": "t-1798185451117",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Nikhil, right handed bat, comes to the crease",
+   "bat": "Aziz Moiz Ul",
+   "bowl": "Sarawut Maliwan",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798185451117
+  },
+  {
+   "k": "t-1798185441777",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Anucha Kalasi to Shermukhammad Shermatov, THATS OUT!! Caught!!",
+   "bat": "Shermukhammad Shermatov",
+   "bowl": "Anucha Kalasi",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798185441777
+  },
+  {
+   "k": "t-1798185426435",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Anucha Kalasi [1.0-0-6-0] is back into the attack",
+   "bat": "Shermukhammad Shermatov",
+   "bowl": "Anucha Kalasi",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798185426435
+  },
+  {
+   "k": "t-1798184176081",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Aziz Moiz Ul, right handed bat, comes to the crease",
+   "bat": "Aziz Moiz Ul",
+   "bowl": "Sarawut Maliwan",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798184176081
+  },
+  {
+   "k": "ov-20",
+   "innings": 1,
+   "over": 20.99,
+   "txt": "Over 20 — 1 1 0 4 6 2",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 14,
+   "ts": 1798185564232
+  },
+  {
    "k": "ov-19",
    "innings": 1,
    "over": 19.99,
@@ -69,6 +136,70 @@
    "kind": "over",
    "runs": 11,
    "ts": 1798185523912
+  },
+  {
+   "k": "1-19.6",
+   "innings": 1,
+   "over": 19.6,
+   "txt": "Nopphon Senamontree to Nikhil, 2 runs",
+   "bat": "Nikhil",
+   "bowl": "Nopphon Senamontree",
+   "tags": [],
+   "ts": 1798185564230
+  },
+  {
+   "k": "1-19.5",
+   "innings": 1,
+   "over": 19.5,
+   "txt": "Nopphon Senamontree to Nikhil, SIX",
+   "bat": "Nikhil",
+   "bowl": "Nopphon Senamontree",
+   "tags": [
+    "6"
+   ],
+   "ts": 1798185562124
+  },
+  {
+   "k": "1-19.4",
+   "innings": 1,
+   "over": 19.4,
+   "txt": "Nopphon Senamontree to Nikhil, FOUR",
+   "bat": "Nikhil",
+   "bowl": "Nopphon Senamontree",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798185557151
+  },
+  {
+   "k": "1-19.3",
+   "innings": 1,
+   "over": 19.3,
+   "txt": "Nopphon Senamontree to Nikhil, no run",
+   "bat": "Nikhil",
+   "bowl": "Nopphon Senamontree",
+   "tags": [],
+   "ts": 1798185554536
+  },
+  {
+   "k": "1-19.2",
+   "innings": 1,
+   "over": 19.2,
+   "txt": "Nopphon Senamontree to Aziz Moiz Ul, 1 run",
+   "bat": "Aziz Moiz Ul",
+   "bowl": "Nopphon Senamontree",
+   "tags": [],
+   "ts": 1798185554119
+  },
+  {
+   "k": "1-19.1",
+   "innings": 1,
+   "over": 19.1,
+   "txt": "Nopphon Senamontree to Nikhil, 1 run",
+   "bat": "Nikhil",
+   "bowl": "Nopphon Senamontree",
+   "tags": [],
+   "ts": 1798185552723
   },
   {
    "k": "ov-18",
@@ -221,6 +352,18 @@
    "ts": 1798185488151
   },
   {
+   "k": "ov-16",
+   "innings": 1,
+   "over": 16.99,
+   "txt": "Over 16 — 0 1 0 0 1 W",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 2,
+   "ts": 1798185442445
+  },
+  {
    "k": "1-16.6",
    "innings": 1,
    "over": 16.6,
@@ -271,6 +414,122 @@
    "bowl": "Photsawat Chanhom",
    "tags": [],
    "ts": 1798185470717
+  },
+  {
+   "k": "1-16.1",
+   "innings": 1,
+   "over": 16.1,
+   "txt": "Photsawat Chanhom to Aziz Moiz Ul, 1 run",
+   "bat": "Aziz Moiz Ul",
+   "bowl": "Photsawat Chanhom",
+   "tags": [],
+   "ts": 1798185467703
+  },
+  {
+   "k": "ov-15",
+   "innings": 1,
+   "over": 15.99,
+   "txt": "Over 15 — 0 0 W 0 4 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 4,
+   "ts": 1798184182886
+  },
+  {
+   "k": "1-15.6",
+   "innings": 1,
+   "over": 15.6,
+   "txt": "Anucha Kalasi to Shermukhammad Shermatov, out Caught by Jirapol Jirapatananukul!! Shermukhammad Shermatov c Jirapol Jirapatananukul b Anucha Kalasi 10(18)",
+   "bat": "Shermukhammad Shermatov",
+   "bowl": "Anucha Kalasi",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798185442443
+  },
+  {
+   "k": "1-15.5",
+   "innings": 1,
+   "over": 15.5,
+   "txt": "Anucha Kalasi to Aziz Moiz Ul, 1 run",
+   "bat": "Aziz Moiz Ul",
+   "bowl": "Anucha Kalasi",
+   "tags": [],
+   "ts": 1798185434466
+  },
+  {
+   "k": "1-15.4",
+   "innings": 1,
+   "over": 15.4,
+   "txt": "Anucha Kalasi to Aziz Moiz Ul, no run",
+   "bat": "Aziz Moiz Ul",
+   "bowl": "Anucha Kalasi",
+   "tags": [],
+   "ts": 1798185432328
+  },
+  {
+   "k": "1-15.3",
+   "innings": 1,
+   "over": 15.3,
+   "txt": "Anucha Kalasi to Aziz Moiz Ul, no run",
+   "bat": "Aziz Moiz Ul",
+   "bowl": "Anucha Kalasi",
+   "tags": [],
+   "ts": 1798185432025
+  },
+  {
+   "k": "1-15.2",
+   "innings": 1,
+   "over": 15.2,
+   "txt": "Anucha Kalasi to Shermukhammad Shermatov, 1 run",
+   "bat": "Shermukhammad Shermatov",
+   "bowl": "Anucha Kalasi",
+   "tags": [],
+   "ts": 1798185431728
+  },
+  {
+   "k": "1-15.1",
+   "innings": 1,
+   "over": 15.1,
+   "txt": "Anucha Kalasi to Shermukhammad Shermatov, no run",
+   "bat": "Shermukhammad Shermatov",
+   "bowl": "Anucha Kalasi",
+   "tags": [],
+   "ts": 1798185428987
+  },
+  {
+   "k": "1-14.6",
+   "innings": 1,
+   "over": 14.6,
+   "txt": "Sarawut Maliwan to Aziz Moiz Ul, no run",
+   "bat": "Aziz Moiz Ul",
+   "bowl": "Sarawut Maliwan",
+   "tags": [],
+   "ts": 1798184182884
+  },
+  {
+   "k": "1-14.5",
+   "innings": 1,
+   "over": 14.5,
+   "txt": "Sarawut Maliwan to Aziz Moiz Ul, FOUR",
+   "bat": "Aziz Moiz Ul",
+   "bowl": "Sarawut Maliwan",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798184182507
+  },
+  {
+   "k": "1-14.4",
+   "innings": 1,
+   "over": 14.4,
+   "txt": "Sarawut Maliwan to Aziz Moiz Ul, no run",
+   "bat": "Aziz Moiz Ul",
+   "bowl": "Sarawut Maliwan",
+   "tags": [],
+   "ts": 1798184180607
   }
  ],
  "posts": [],
@@ -278,10 +537,10 @@
   {
    "team": "Uzbekistan",
    "short": "UZ",
-   "runs": 79,
-   "wickets": 2,
-   "overs": 15,
-   "rr": 5.27,
+   "runs": 130,
+   "wickets": 3,
+   "overs": 20,
+   "rr": 6.5,
    "batting": [
     {
      "name": "Ali Mumtaz",
@@ -303,21 +562,30 @@
     },
     {
      "name": "Shermukhammad Shermatov",
-     "out": "batting",
-     "runs": 9,
-     "balls": 15,
+     "out": "c Jirapol Jirapatananukul b Anucha Kalasi",
+     "runs": 10,
+     "balls": 18,
      "fours": 0,
      "sixes": 0,
-     "sr": 60
+     "sr": 55.56
     },
     {
      "name": "Aziz Moiz Ul",
-     "out": "batting",
-     "runs": 4,
-     "balls": 3,
+     "out": "not out",
+     "runs": 11,
+     "balls": 12,
      "fours": 1,
      "sixes": 0,
-     "sr": 133.33
+     "sr": 91.67
+    },
+    {
+     "name": "Nikhil",
+     "out": "not out",
+     "runs": 41,
+     "balls": 18,
+     "fours": 1,
+     "sixes": 5,
+     "sr": 227.78
     }
    ],
    "bowling": [
@@ -339,11 +607,11 @@
     },
     {
      "name": "Anucha Kalasi",
-     "overs": 1,
+     "overs": 3,
      "maidens": 0,
-     "runs": 6,
-     "wickets": 0,
-     "econ": 6
+     "runs": 21,
+     "wickets": 1,
+     "econ": 7
     },
     {
      "name": "Sarawut Maliwan",
@@ -355,27 +623,27 @@
     },
     {
      "name": "Mukesh Thakur",
-     "overs": 2,
+     "overs": 3,
      "maidens": 0,
-     "runs": 14,
+     "runs": 24,
      "wickets": 0,
-     "econ": 7
+     "econ": 8
     },
     {
      "name": "Nopphon Senamontree",
-     "overs": 3,
+     "overs": 4,
      "maidens": 0,
-     "runs": 15,
+     "runs": 29,
      "wickets": 1,
-     "econ": 5
+     "econ": 7.2
     },
     {
      "name": "Photsawat Chanhom",
-     "overs": 1,
+     "overs": 2,
      "maidens": 0,
-     "runs": 4,
+     "runs": 15,
      "wickets": 0,
-     "econ": 4
+     "econ": 7.5
     }
    ],
    "fow": [
@@ -390,15 +658,21 @@
      "over": 14.3,
      "runs": 75,
      "n": 2
+    },
+    {
+     "name": "Shermukhammad Shermatov",
+     "over": 15.6,
+     "runs": 81,
+     "n": 3
     }
    ],
    "extras": {
-    "byes": 0,
+    "byes": 1,
     "legByes": 0,
     "noBalls": 1,
     "penalty": 0,
-    "total": 7,
-    "wides": 6
+    "total": 9,
+    "wides": 7
    },
    "batting_team": true,
    "id": 3433
