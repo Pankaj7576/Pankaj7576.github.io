@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-25T19:36:12+05:30",
- "generated_ist": "25 Dec, 07:36 PM IST",
+ "generated": "2026-12-25T19:39:12+05:30",
+ "generated_ist": "25 Dec, 07:39 PM IST",
  "match": {
   "id": "179353",
   "label": "PGF vs MSS",
@@ -36,6 +36,28 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798207620124",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Ajay Sharma, right handed bat, comes to the crease",
+   "bat": "Sandeep Singh",
+   "bowl": "Anurag Mishra",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798207620124
+  },
+  {
+   "k": "t-1798207561403",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Asif Shaikh to Jashandeep Singh, THATS OUT!! Caught!!",
+   "bat": "Jashandeep Singh",
+   "bowl": "Asif Shaikh",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798207561403
+  },
   {
    "k": "t-1798207450486",
    "innings": 1,
@@ -125,6 +147,38 @@
    "ts": 1798206656894
   },
   {
+   "k": "ov-7",
+   "innings": 1,
+   "over": 7.99,
+   "txt": "Over 7 — W B1 W 1 4 W",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 6,
+   "ts": 1798207562201
+  },
+  {
+   "k": "1-7.2",
+   "innings": 1,
+   "over": 7.2,
+   "txt": "Anurag Mishra to Ajay Sharma, no run",
+   "bat": "Ajay Sharma",
+   "bowl": "Anurag Mishra",
+   "tags": [],
+   "ts": 1798207667361
+  },
+  {
+   "k": "1-7.1",
+   "innings": 1,
+   "over": 7.1,
+   "txt": "Anurag Mishra to Sandeep Singh, 1 run",
+   "bat": "Sandeep Singh",
+   "bowl": "Anurag Mishra",
+   "tags": [],
+   "ts": 1798207659951
+  },
+  {
    "k": "ov-6",
    "innings": 1,
    "over": 6.99,
@@ -135,6 +189,18 @@
    "kind": "over",
    "runs": 17,
    "ts": 1798207157388
+  },
+  {
+   "k": "1-6.6",
+   "innings": 1,
+   "over": 6.6,
+   "txt": "Asif Shaikh to Jashandeep Singh, out Caught by Rutik Gajar!! Jashandeep Singh c Rutik Gajar b Asif Shaikh 4(3) [4s-1]",
+   "bat": "Jashandeep Singh",
+   "bowl": "Asif Shaikh",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798207562199
   },
   {
    "k": "1-6.5",
@@ -434,10 +500,10 @@
   {
    "team": "Punjab Golden Fighters",
    "short": "PGF",
-   "runs": 56,
-   "wickets": 4,
-   "overs": 6.5,
-   "rr": 8.2,
+   "runs": 50,
+   "wickets": 2,
+   "overs": 6,
+   "rr": 8.33,
    "batting": [
     {
      "name": "Abdur Rehman",
@@ -450,12 +516,12 @@
     },
     {
      "name": "Ravinder Kumar",
-     "out": "b Asif Shaikh",
+     "out": "batting",
      "runs": 22,
-     "balls": 17,
+     "balls": 16,
      "fours": 3,
      "sixes": 0,
-     "sr": 129.41
+     "sr": 137.5
     },
     {
      "name": "Sahil Sharma",
@@ -468,30 +534,12 @@
     },
     {
      "name": "Mohit Singh",
-     "out": "c Rahul Lohar b Asif Shaikh",
-     "runs": 4,
-     "balls": 2,
-     "fours": 1,
-     "sixes": 0,
-     "sr": 200
-    },
-    {
-     "name": "Jashandeep Singh",
      "out": "batting",
      "runs": 4,
-     "balls": 2,
-     "fours": 1,
-     "sixes": 0,
-     "sr": 200
-    },
-    {
-     "name": "Sandeep Singh",
-     "out": "batting",
-     "runs": 1,
      "balls": 1,
-     "fours": 0,
+     "fours": 1,
      "sixes": 0,
-     "sr": 100
+     "sr": 400
     }
    ],
    "bowling": [
@@ -513,11 +561,11 @@
     },
     {
      "name": "Asif Shaikh",
-     "overs": 1.5,
+     "overs": 1,
      "maidens": 0,
-     "runs": 8,
-     "wickets": 3,
-     "econ": 4.4
+     "runs": 3,
+     "wickets": 1,
+     "econ": 3
     },
     {
      "name": "Anurag Mishra",
@@ -540,26 +588,14 @@
      "over": 4.6,
      "runs": 33,
      "n": 2
-    },
-    {
-     "name": "Ravinder Kumar",
-     "over": 6.1,
-     "runs": 50,
-     "n": 3
-    },
-    {
-     "name": "Mohit Singh",
-     "over": 6.3,
-     "runs": 51,
-     "n": 4
     }
    ],
    "extras": {
-    "byes": 1,
+    "byes": 0,
     "legByes": 0,
     "noBalls": 0,
     "penalty": 0,
-    "total": 2,
+    "total": 1,
     "wides": 1
    },
    "batting_team": true,
