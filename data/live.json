@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-25T19:00:12+05:30",
- "generated_ist": "25 Dec, 07:00 PM IST",
+ "generated": "2026-12-25T19:03:09+05:30",
+ "generated_ist": "25 Dec, 07:03 PM IST",
  "match": {
   "id": "179353",
   "label": "PGF vs MSS",
@@ -8,7 +8,7 @@
   "series": "Indian Softball Cricket League 2026",
   "venue": "Acharya Stadium",
   "city": "Bengaluru",
-  "state": "Toss",
+  "state": "In Progress",
   "status": "Punjab Golden Fighters opt to bat",
   "start": "7:00 PM",
   "day": "2026-12-25",
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798205470765",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Abdur Rehman and Ravinder Kumar are at the crease. Abdur Rehman is on strike. Najir Shaikh will open the attack",
+   "bat": "PGF",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798205470765
+  },
   {
    "k": "t-1798203592767",
    "innings": 1,
@@ -101,6 +112,36 @@
    "tags": [],
    "kind": "text",
    "ts": 1798134048922
+  },
+  {
+   "k": "1-0.3",
+   "innings": 1,
+   "over": 0.3,
+   "txt": "Najir Shaikh to Ravinder Kumar, no run",
+   "bat": "Ravinder Kumar",
+   "bowl": "Najir Shaikh",
+   "tags": [],
+   "ts": 1798205503862
+  },
+  {
+   "k": "1-0.2",
+   "innings": 1,
+   "over": 0.2,
+   "txt": "Najir Shaikh to Abdur Rehman, 1 run",
+   "bat": "Abdur Rehman",
+   "bowl": "Najir Shaikh",
+   "tags": [],
+   "ts": 1798205491547
+  },
+  {
+   "k": "1-0.1",
+   "innings": 1,
+   "over": 0.1,
+   "txt": "Najir Shaikh to Abdur Rehman, no run",
+   "bat": "Abdur Rehman",
+   "bowl": "Najir Shaikh",
+   "tags": [],
+   "ts": 1798205472813
   }
  ],
  "posts": [],
