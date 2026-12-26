@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-26T19:00:29+05:30",
- "generated_ist": "26 Dec, 07:00 PM IST",
+ "generated": "2026-12-26T19:03:07+05:30",
+ "generated_ist": "26 Dec, 07:03 PM IST",
  "match": {
   "id": "148041",
   "label": "RSA vs ENG",
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798291834521",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Dan Lawrence [5.0-1-15-0] is back into the attack",
+   "bat": "Temba Bavuma",
+   "bowl": "Dan Lawrence",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798291834521
+  },
   {
    "k": "t-1798291610792",
    "innings": 1,
@@ -81,6 +92,68 @@
    "ts": 1798291122933
   },
   {
+   "k": "ov-57",
+   "innings": 1,
+   "over": 57.99,
+   "txt": "Over 57 — 4 1 0 1 L1 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 8,
+   "ts": 1798291766867
+  },
+  {
+   "k": "1-57.5",
+   "innings": 1,
+   "over": 57.5,
+   "txt": "Dan Lawrence to Wiaan Mulder, no run",
+   "bat": "Wiaan Mulder",
+   "bowl": "Dan Lawrence",
+   "tags": [],
+   "ts": 1798291962686
+  },
+  {
+   "k": "1-57.4",
+   "innings": 1,
+   "over": 57.4,
+   "txt": "Dan Lawrence to Temba Bavuma, 1 run, floated up on off. Bavuma gets forward and pushes it to cover",
+   "bat": "Temba Bavuma",
+   "bowl": "Dan Lawrence",
+   "tags": [],
+   "ts": 1798291932178
+  },
+  {
+   "k": "1-57.3",
+   "innings": 1,
+   "over": 57.3,
+   "txt": "Dan Lawrence to Wiaan Mulder, 1 run, turning in from outside off, Mulder works it to deep mid-wicket",
+   "bat": "Wiaan Mulder",
+   "bowl": "Dan Lawrence",
+   "tags": [],
+   "ts": 1798291905781
+  },
+  {
+   "k": "1-57.2",
+   "innings": 1,
+   "over": 57.2,
+   "txt": "Dan Lawrence to Wiaan Mulder, 2 runs, the quicker off-break. Mulder was rooted to the crease and is hit high on the pads, runs given and he might have got some bat on it as it raced away to fine leg",
+   "bat": "Wiaan Mulder",
+   "bowl": "Dan Lawrence",
+   "tags": [],
+   "ts": 1798291901590
+  },
+  {
+   "k": "1-57.1",
+   "innings": 1,
+   "over": 57.1,
+   "txt": "Dan Lawrence to Temba Bavuma, 1 run, tossed up on off, Bavuma eases it down to long-on",
+   "bat": "Temba Bavuma",
+   "bowl": "Dan Lawrence",
+   "tags": [],
+   "ts": 1798291842246
+  },
+  {
    "k": "ov-56",
    "innings": 1,
    "over": 56.99,
@@ -91,6 +164,26 @@
    "kind": "over",
    "runs": 0,
    "ts": 1798291479551
+  },
+  {
+   "k": "1-56.6",
+   "innings": 1,
+   "over": 56.6,
+   "txt": "Jofra Archer to Temba Bavuma, 1 run, this is needless from the skipper, full and angling in. Bavuma pushes it to mid-on and calls for a risky single, luckily for him, Robinson was bit deep",
+   "bat": "Temba Bavuma",
+   "bowl": "Jofra Archer",
+   "tags": [],
+   "ts": 1798291766865
+  },
+  {
+   "k": "1-56.5",
+   "innings": 1,
+   "over": 56.5,
+   "txt": "Jofra Archer to Wiaan Mulder, leg byes, 1 run, full and tailing into the pads, 140ks. Mulder is undone by the extra swing and misses out on the clip shot, they sneak a leg bye",
+   "bat": "Wiaan Mulder",
+   "bowl": "Jofra Archer",
+   "tags": [],
+   "ts": 1798291719936
   },
   {
    "k": "1-56.4",
@@ -408,10 +501,10 @@
   {
    "team": "South Africa",
    "short": "RSA",
-   "runs": 169,
+   "runs": 176,
    "wickets": 5,
-   "overs": 56.4,
-   "rr": 2.98,
+   "overs": 57.5,
+   "rr": 3.04,
    "batting": [
     {
      "name": "Aiden Markram",
@@ -443,11 +536,11 @@
     {
      "name": "Temba Bavuma",
      "out": "batting",
-     "runs": 66,
-     "balls": 161,
+     "runs": 69,
+     "balls": 164,
      "fours": 8,
      "sixes": 0,
-     "sr": 40.99
+     "sr": 42.07
     },
     {
      "name": "Tony de Zorzi",
@@ -470,11 +563,11 @@
     {
      "name": "Wiaan Mulder",
      "out": "batting",
-     "runs": 13,
-     "balls": 20,
+     "runs": 16,
+     "balls": 24,
      "fours": 2,
      "sixes": 0,
-     "sr": 65
+     "sr": 66.67
     }
    ],
    "bowling": [
@@ -496,9 +589,9 @@
     },
     {
      "name": "Jofra Archer",
-     "overs": 11.4,
+     "overs": 12,
      "maidens": 3,
-     "runs": 46,
+     "runs": 47,
      "wickets": 1,
      "econ": 3.9
     },
@@ -520,11 +613,11 @@
     },
     {
      "name": "Dan Lawrence",
-     "overs": 5,
+     "overs": 5.5,
      "maidens": 1,
-     "runs": 15,
+     "runs": 20,
      "wickets": 0,
-     "econ": 3
+     "econ": 3.4
     }
    ],
    "fow": [
@@ -561,10 +654,10 @@
    ],
    "extras": {
     "byes": 0,
-    "legByes": 2,
+    "legByes": 3,
     "noBalls": 0,
     "penalty": 0,
-    "total": 2,
+    "total": 3,
     "wides": 0
    },
    "batting_team": true,

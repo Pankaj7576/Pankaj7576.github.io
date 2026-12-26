@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-26T19:00:28+05:30",
- "generated_ist": "26 Dec, 07:00 PM IST",
+ "generated": "2026-12-26T19:03:07+05:30",
+ "generated_ist": "26 Dec, 07:03 PM IST",
  "match": {
   "id": "167520",
   "label": "MLS vs PRS",
@@ -9,7 +9,7 @@
   "venue": "Perth Stadium",
   "city": "Perth",
   "state": "In Progress",
-  "status": "Perth Scorchers need 79 runs in 35 balls",
+  "status": "Perth Scorchers need 71 runs in 27 balls",
   "start": "3:45 PM",
   "day": "2026-12-26",
   "toss": {
@@ -36,6 +36,28 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798291862763",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Peter Siddle [2.0-0-9-1] is back into the attack",
+   "bat": "Jhye Richardson",
+   "bowl": "Peter Siddle",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798291862763
+  },
+  {
+   "k": "t-1798291701214",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Jhye Richardson, right handed bat, comes to the crease",
+   "bat": "Jhye Richardson",
+   "bowl": "Glenn Maxwell",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798291701214
+  },
   {
    "k": "t-1798291659710",
    "innings": 2,
@@ -136,6 +158,48 @@
    "ts": 1798290770261
   },
   {
+   "k": "ov-15",
+   "innings": 2,
+   "over": 15.99,
+   "txt": "Over 15 — W 0 1 0 6 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 7,
+   "ts": 1798291825706
+  },
+  {
+   "k": "2-15.3",
+   "innings": 2,
+   "over": 15.3,
+   "txt": "Peter Siddle to Ashton Agar, no run",
+   "bat": "Ashton Agar",
+   "bowl": "Peter Siddle",
+   "tags": [],
+   "ts": 1798291975021
+  },
+  {
+   "k": "2-15.2",
+   "innings": 2,
+   "over": 15.2,
+   "txt": "Peter Siddle to Jhye Richardson, 1 run, good length on the stumps, Richardson opens the bat face and pushes it wide of cover for a quick single",
+   "bat": "Jhye Richardson",
+   "bowl": "Peter Siddle",
+   "tags": [],
+   "ts": 1798291926000
+  },
+  {
+   "k": "2-15.1",
+   "innings": 2,
+   "over": 15.1,
+   "txt": "Peter Siddle to Jhye Richardson, no run, back of a length outside off, Richardson tries to cut and gets beaten on the top-edge",
+   "bat": "Jhye Richardson",
+   "bowl": "Peter Siddle",
+   "tags": [],
+   "ts": 1798291890570
+  },
+  {
    "k": "ov-14",
    "innings": 2,
    "over": 14.99,
@@ -146,6 +210,58 @@
    "kind": "over",
    "runs": 4,
    "ts": 1798291591134
+  },
+  {
+   "k": "2-14.6",
+   "innings": 2,
+   "over": 14.6,
+   "txt": "Glenn Maxwell to Ashton Agar, no run, drifting into middle and leg, Agar nudges it to the right of short mid-wicket",
+   "bat": "Ashton Agar",
+   "bowl": "Glenn Maxwell",
+   "tags": [],
+   "ts": 1798291825704
+  },
+  {
+   "k": "2-14.5",
+   "innings": 2,
+   "over": 14.5,
+   "txt": "Glenn Maxwell to Ashton Agar, SIX, to deep extra cover",
+   "bat": "Ashton Agar",
+   "bowl": "Glenn Maxwell",
+   "tags": [
+    "6"
+   ],
+   "ts": 1798291802687
+  },
+  {
+   "k": "2-14.4",
+   "innings": 2,
+   "over": 14.4,
+   "txt": "Glenn Maxwell to Ashton Agar, no run",
+   "bat": "Ashton Agar",
+   "bowl": "Glenn Maxwell",
+   "tags": [],
+   "ts": 1798291784911
+  },
+  {
+   "k": "2-14.3",
+   "innings": 2,
+   "over": 14.3,
+   "txt": "Glenn Maxwell to Jhye Richardson, 1 run, quicker and drifting away outside off, Richardson cuts to the right of sweeper cover",
+   "bat": "Jhye Richardson",
+   "bowl": "Glenn Maxwell",
+   "tags": [],
+   "ts": 1798291765793
+  },
+  {
+   "k": "2-14.2",
+   "innings": 2,
+   "over": 14.2,
+   "txt": "Glenn Maxwell to Jhye Richardson, no run, quicker on the stumps, Richardson looks to flick and gets a leading edge rolling to backward point",
+   "bat": "Jhye Richardson",
+   "bowl": "Glenn Maxwell",
+   "tags": [],
+   "ts": 1798291746191
   },
   {
    "k": "2-14.1",
@@ -611,10 +727,10 @@
   {
    "team": "Perth Scorchers",
    "short": "PRS",
-   "runs": 101,
+   "runs": 108,
    "wickets": 7,
-   "overs": 14.1,
-   "rr": 7.13,
+   "overs": 14.5,
+   "rr": 7.28,
    "batting": [
     {
      "name": "Mitchell Marsh",
@@ -682,11 +798,20 @@
     {
      "name": "Ashton Agar",
      "out": "batting",
-     "runs": 3,
-     "balls": 7,
+     "runs": 9,
+     "balls": 9,
+     "fours": 0,
+     "sixes": 1,
+     "sr": 100
+    },
+    {
+     "name": "Jhye Richardson",
+     "out": "batting",
+     "runs": 1,
+     "balls": 2,
      "fours": 0,
      "sixes": 0,
-     "sr": 42.86
+     "sr": 50
     }
    ],
    "bowling": [
@@ -716,11 +841,11 @@
     },
     {
      "name": "Glenn Maxwell",
-     "overs": 2.1,
+     "overs": 2.5,
      "maidens": 0,
-     "runs": 10,
+     "runs": 17,
      "wickets": 3,
-     "econ": 4.6
+     "econ": 6
     },
     {
      "name": "Peter Siddle",
