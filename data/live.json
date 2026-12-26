@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-26T20:30:11+05:30",
- "generated_ist": "26 Dec, 08:30 PM IST",
+ "generated": "2026-12-26T20:33:07+05:30",
+ "generated_ist": "26 Dec, 08:33 PM IST",
  "match": {
   "id": "148041",
   "label": "RSA vs ENG",
@@ -36,6 +36,28 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798297234927",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Dane Paterson, right handed bat, comes to the crease",
+   "bat": "Dane Paterson",
+   "bowl": "Dan Lawrence",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798297234927
+  },
+  {
+   "k": "t-1798297228358",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Dan Lawrence to Marco Jansen, THATS OUT!! Caught!!",
+   "bat": "Marco Jansen",
+   "bowl": "Dan Lawrence",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798297228358
+  },
   {
    "k": "t-1798297108065",
    "innings": 1,
@@ -81,6 +103,30 @@
    "ts": 1798296312705
   },
   {
+   "k": "ov-75",
+   "innings": 1,
+   "over": 75.99,
+   "txt": "Over 75 — 0 0 N 0 4 1 4",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 10,
+   "ts": 1798297149169
+  },
+  {
+   "k": "1-75.1",
+   "innings": 1,
+   "over": 75.1,
+   "txt": "Dan Lawrence to Marco Jansen, out Caught by Ben Duckett!! Marco Jansen finds mid-wicket and Duckett takes it, suggests he didn't pick it from the background. A flat good length delivery outside off, turns inMarco Jansen c Ben Duckett b Dan Lawrence 36(53) [4s-7]",
+   "bat": "Marco Jansen",
+   "bowl": "Dan Lawrence",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798297230732
+  },
+  {
    "k": "ov-74",
    "innings": 1,
    "over": 74.99,
@@ -91,6 +137,18 @@
    "kind": "over",
    "runs": 1,
    "ts": 1798296824566
+  },
+  {
+   "k": "1-74.6",
+   "innings": 1,
+   "over": 74.6,
+   "txt": "Jofra Archer to Anrich Nortje, FOUR, the field is set for the short ball and that's a half-volley outside off, Anrich Nortje gets forward and lofts it clean and straight down the ground for four. Root with a wry smile on his face. Jofra Archer went against the plan and got punished",
+   "bat": "Anrich Nortje",
+   "bowl": "Jofra Archer",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798297149167
   },
   {
    "k": "1-74.5",
@@ -259,6 +317,16 @@
     "W"
    ],
    "ts": 1798296314143
+  },
+  {
+   "k": "1-72.2",
+   "innings": 1,
+   "over": 72.2,
+   "txt": "Jofra Archer to Kagiso Rabada, no run, fullish just outside off, Kagiso Rabada gets forward to drive it back. Finds Jofra Archer",
+   "bat": "Kagiso Rabada",
+   "bowl": "Jofra Archer",
+   "tags": [],
+   "ts": 1798296277097
   }
  ],
  "posts": [],
@@ -266,10 +334,10 @@
   {
    "team": "South Africa",
    "short": "RSA",
-   "runs": 243,
-   "wickets": 8,
-   "overs": 74.5,
-   "rr": 3.25,
+   "runs": 247,
+   "wickets": 9,
+   "overs": 75.1,
+   "rr": 3.29,
    "batting": [
     {
      "name": "Aiden Markram",
@@ -336,12 +404,12 @@
     },
     {
      "name": "Marco Jansen",
-     "out": "batting",
+     "out": "c Ben Duckett b Dan Lawrence",
      "runs": 36,
-     "balls": 52,
+     "balls": 53,
      "fours": 7,
      "sixes": 0,
-     "sr": 69.23
+     "sr": 67.92
     },
     {
      "name": "Kagiso Rabada",
@@ -355,11 +423,20 @@
     {
      "name": "Anrich Nortje",
      "out": "batting",
-     "runs": 4,
-     "balls": 8,
-     "fours": 1,
+     "runs": 8,
+     "balls": 9,
+     "fours": 2,
      "sixes": 0,
-     "sr": 50
+     "sr": 88.89
+    },
+    {
+     "name": "Dane Paterson",
+     "out": "batting",
+     "runs": 0,
+     "balls": 0,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 0
     }
    ],
    "bowling": [
@@ -381,11 +458,11 @@
     },
     {
      "name": "Jofra Archer",
-     "overs": 16.5,
+     "overs": 17,
      "maidens": 3,
-     "runs": 70,
+     "runs": 74,
      "wickets": 2,
-     "econ": 4.2
+     "econ": 4.4
     },
     {
      "name": "Sonny Baker",
@@ -405,11 +482,11 @@
     },
     {
      "name": "Dan Lawrence",
-     "overs": 9,
+     "overs": 9.1,
      "maidens": 1,
      "runs": 24,
-     "wickets": 1,
-     "econ": 2.7
+     "wickets": 2,
+     "econ": 2.6
     }
    ],
    "fow": [
@@ -460,6 +537,12 @@
      "over": 72.3,
      "runs": 232,
      "n": 8
+    },
+    {
+     "name": "Marco Jansen",
+     "over": 75.1,
+     "runs": 247,
+     "n": 9
     }
    ],
    "extras": {
