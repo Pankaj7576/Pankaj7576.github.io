@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-26T15:06:09+05:30",
- "generated_ist": "26 Dec, 03:06 PM IST",
+ "generated": "2026-12-26T15:09:05+05:30",
+ "generated_ist": "26 Dec, 03:09 PM IST",
  "match": {
   "id": "148041",
   "label": "RSA vs ENG",
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798277882644",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Gus Atkinson to Tony de Zorzi, THATS OUT!! Caught!!",
+   "bat": "Tony de Zorzi",
+   "bowl": "Gus Atkinson",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798277882644
+  },
   {
    "k": "t-1798277069501",
    "innings": 1,
@@ -81,6 +92,40 @@
    "ts": 1798276266581
   },
   {
+   "k": "ov-20",
+   "innings": 1,
+   "over": 20.99,
+   "txt": "Over 20 — 0 0 0 1 0 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 2,
+   "ts": 1798277769150
+  },
+  {
+   "k": "1-20.2",
+   "innings": 1,
+   "over": 20.2,
+   "txt": "Gus Atkinson to Tony de Zorzi, out Caught by Harry Brook!! Edged and caught! Atkinson's natural angle has worked a charm and South Africa slip further on the first day. Tony de Zorzi c Harry Brook b Gus Atkinson 14(35) [4s-2]",
+   "bat": "Tony de Zorzi",
+   "bowl": "Gus Atkinson",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798277883163
+  },
+  {
+   "k": "1-20.1",
+   "innings": 1,
+   "over": 20.1,
+   "txt": "Gus Atkinson to Tony de Zorzi, no run, fuller length delivery outside off - de Zorzi leans forward and push-drives it to mid-off",
+   "bat": "Tony de Zorzi",
+   "bowl": "Gus Atkinson",
+   "tags": [],
+   "ts": 1798277844207
+  },
+  {
    "k": "ov-19",
    "innings": 1,
    "over": 19.99,
@@ -91,6 +136,16 @@
    "kind": "over",
    "runs": 0,
    "ts": 1798277485618
+  },
+  {
+   "k": "1-19.6",
+   "innings": 1,
+   "over": 19.6,
+   "txt": "Sonny Baker to Tony de Zorzi, 1 run, Baker shortens the length outside off - de Zorzi plays with soft hands and stabs it in front of cover for a quick single",
+   "bat": "Tony de Zorzi",
+   "bowl": "Sonny Baker",
+   "tags": [],
+   "ts": 1798277769148
   },
   {
    "k": "1-19.5",
@@ -522,10 +577,10 @@
   {
    "team": "South Africa",
    "short": "RSA",
-   "runs": 53,
-   "wickets": 3,
-   "overs": 18.1,
-   "rr": 2.92,
+   "runs": 55,
+   "wickets": 4,
+   "overs": 20.2,
+   "rr": 2.7,
    "batting": [
     {
      "name": "Aiden Markram",
@@ -557,20 +612,20 @@
     {
      "name": "Temba Bavuma",
      "out": "batting",
-     "runs": 7,
-     "balls": 40,
+     "runs": 8,
+     "balls": 44,
      "fours": 1,
      "sixes": 0,
-     "sr": 17.5
+     "sr": 18.18
     },
     {
      "name": "Tony de Zorzi",
-     "out": "batting",
-     "runs": 13,
-     "balls": 26,
+     "out": "c Harry Brook b Gus Atkinson",
+     "runs": 14,
+     "balls": 35,
      "fours": 2,
      "sixes": 0,
-     "sr": 50
+     "sr": 40
     }
    ],
    "bowling": [
@@ -584,11 +639,11 @@
     },
     {
      "name": "Gus Atkinson",
-     "overs": 5.1,
-     "maidens": 1,
+     "overs": 6.2,
+     "maidens": 2,
      "runs": 20,
-     "wickets": 0,
-     "econ": 3.9
+     "wickets": 1,
+     "econ": 3.2
     },
     {
      "name": "Jofra Archer",
@@ -600,11 +655,11 @@
     },
     {
      "name": "Sonny Baker",
-     "overs": 1,
+     "overs": 2,
      "maidens": 1,
-     "runs": 0,
+     "runs": 2,
      "wickets": 0,
-     "econ": 0
+     "econ": 1
     }
    ],
    "fow": [
@@ -625,6 +680,12 @@
      "over": 9.3,
      "runs": 32,
      "n": 3
+    },
+    {
+     "name": "Tony de Zorzi",
+     "over": 20.2,
+     "runs": 55,
+     "n": 4
     }
    ],
    "extras": {

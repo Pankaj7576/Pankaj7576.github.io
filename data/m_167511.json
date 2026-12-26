@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-26T15:06:07+05:30",
- "generated_ist": "26 Dec, 03:06 PM IST",
+ "generated": "2026-12-26T15:09:03+05:30",
+ "generated_ist": "26 Dec, 03:09 PM IST",
  "match": {
   "id": "167511",
   "label": "SYS vs BRH",
@@ -9,7 +9,7 @@
   "venue": "Sydney Cricket Ground",
   "city": "Sydney",
   "state": "In Progress",
-  "status": "Brisbane Heat need 99 runs in 60 balls",
+  "status": "Brisbane Heat need 98 runs in 59 balls",
   "start": "12:35 PM",
   "day": "2026-12-26",
   "toss": {
@@ -36,6 +36,28 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798277850929",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Ben Dwarshuis [1.0-0-8-0] is back into the attack",
+   "bat": "Nathan McSweeney",
+   "bowl": "Ben Dwarshuis",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798277850929
+  },
+  {
+   "k": "t-1798277797802",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Time for Drinks!",
+   "bat": "BRH",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798277797802
+  },
   {
    "k": "t-1798277550061",
    "innings": 2,
@@ -91,6 +113,16 @@
    "kind": "over",
    "runs": 7,
    "ts": 1798277676952
+  },
+  {
+   "k": "2-10.1",
+   "innings": 2,
+   "over": 10.1,
+   "txt": "Ben Dwarshuis to Nathan McSweeney, 1 run, to deep square leg",
+   "bat": "Nathan McSweeney",
+   "bowl": "Ben Dwarshuis",
+   "tags": [],
+   "ts": 1798277859075
   },
   {
    "k": "ov-9",
@@ -729,10 +761,10 @@
   {
    "team": "Brisbane Heat",
    "short": "BRH",
-   "runs": 71,
+   "runs": 72,
    "wickets": 2,
-   "overs": 10,
-   "rr": 7.1,
+   "overs": 10.1,
+   "rr": 7.08,
    "batting": [
     {
      "name": "Hugh Weibgen",
@@ -764,11 +796,11 @@
     {
      "name": "Nathan McSweeney",
      "out": "batting",
-     "runs": 38,
-     "balls": 31,
+     "runs": 39,
+     "balls": 32,
      "fours": 4,
      "sixes": 0,
-     "sr": 122.58
+     "sr": 121.88
     }
    ],
    "bowling": [
@@ -798,11 +830,11 @@
     },
     {
      "name": "Ben Dwarshuis",
-     "overs": 1,
+     "overs": 1.1,
      "maidens": 0,
-     "runs": 8,
+     "runs": 9,
      "wickets": 0,
-     "econ": 8
+     "econ": 7.7
     },
     {
      "name": "Jafer Chohan",
