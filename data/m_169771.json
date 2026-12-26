@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-26T22:21:09+05:30",
- "generated_ist": "26 Dec, 10:21 PM IST",
+ "generated": "2026-12-26T22:24:19+05:30",
+ "generated_ist": "26 Dec, 10:24 PM IST",
  "match": {
   "id": "169771",
   "label": "RSAW vs INDW",
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798303827023",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Renuka Singh Thakur [2.0-0-14-1] is back into the attack",
+   "bat": "Annerie Dercksen",
+   "bowl": "Renuka Singh",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798303827023
+  },
   {
    "k": "t-1798303777363",
    "innings": 1,
@@ -80,6 +91,46 @@
    "kind": "over",
    "runs": 10,
    "ts": 1798303636703
+  },
+  {
+   "k": "1-10.4",
+   "innings": 1,
+   "over": 10.4,
+   "txt": "Renuka Singh to Annerie Dercksen, no run",
+   "bat": "Annerie Dercksen",
+   "bowl": "Renuka Singh Thakur",
+   "tags": [],
+   "ts": 1798303930621
+  },
+  {
+   "k": "1-10.3",
+   "innings": 1,
+   "over": 10.3,
+   "txt": "Renuka Singh to Annerie Dercksen, no run",
+   "bat": "Annerie Dercksen",
+   "bowl": "Renuka Singh",
+   "tags": [],
+   "ts": 1798303898227
+  },
+  {
+   "k": "1-10.2",
+   "innings": 1,
+   "over": 10.2,
+   "txt": "Renuka Singh to Tazmin Brits, 1 run, another run added to the tally. Low full toss, dipping, outside off, sliced down to long-on for a single",
+   "bat": "Tazmin Brits",
+   "bowl": "Renuka Singh Thakur",
+   "tags": [],
+   "ts": 1798303869538
+  },
+  {
+   "k": "1-10.1",
+   "innings": 1,
+   "over": 10.1,
+   "txt": "Renuka Singh to Annerie Dercksen, 1 run, very full, angled in, jammed down to long-on for a single",
+   "bat": "Annerie Dercksen",
+   "bowl": "Renuka Singh Thakur",
+   "tags": [],
+   "ts": 1798303837044
   },
   {
    "k": "ov-9",
@@ -373,10 +424,10 @@
   {
    "team": "South Africa Women",
    "short": "RSAW",
-   "runs": 84,
+   "runs": 86,
    "wickets": 3,
-   "overs": 10,
-   "rr": 8.4,
+   "overs": 10.4,
+   "rr": 8.06,
    "batting": [
     {
      "name": "Laura Wolvaardt",
@@ -390,11 +441,11 @@
     {
      "name": "Tazmin Brits",
      "out": "batting",
-     "runs": 36,
-     "balls": 28,
+     "runs": 37,
+     "balls": 29,
      "fours": 5,
      "sixes": 1,
-     "sr": 128.57
+     "sr": 127.59
     },
     {
      "name": "Faye Tunnicliffe",
@@ -417,21 +468,21 @@
     {
      "name": "Annerie Dercksen",
      "out": "batting",
-     "runs": 15,
-     "balls": 11,
+     "runs": 16,
+     "balls": 14,
      "fours": 1,
      "sixes": 1,
-     "sr": 136.36
+     "sr": 114.29
     }
    ],
    "bowling": [
     {
      "name": "Renuka Singh Thakur",
-     "overs": 2,
+     "overs": 2.4,
      "maidens": 0,
-     "runs": 14,
+     "runs": 16,
      "wickets": 1,
-     "econ": 7
+     "econ": 6
     },
     {
      "name": "Amanjot Kaur",
