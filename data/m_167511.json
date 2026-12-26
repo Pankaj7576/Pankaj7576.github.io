@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-26T14:51:03+05:30",
- "generated_ist": "26 Dec, 02:51 PM IST",
+ "generated": "2026-12-26T14:54:05+05:30",
+ "generated_ist": "26 Dec, 02:54 PM IST",
  "match": {
   "id": "167511",
   "label": "SYS vs BRH",
@@ -9,7 +9,7 @@
   "venue": "Sydney Cricket Ground",
   "city": "Sydney",
   "state": "In Progress",
-  "status": "Brisbane Heat need 134 runs in 84 balls",
+  "status": "Brisbane Heat need 124 runs in 77 balls",
   "start": "12:35 PM",
   "day": "2026-12-26",
   "toss": {
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798276764274",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Sean Abbott [1.0-0-7-0] is back into the attack",
+   "bat": "Nathan McSweeney",
+   "bowl": "Sean Abbott",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798276764274
+  },
   {
    "k": "t-1798276571178",
    "innings": 2,
@@ -81,6 +92,28 @@
    "ts": 1798276132880
   },
   {
+   "k": "ov-7",
+   "innings": 2,
+   "over": 7.99,
+   "txt": "Over 7 — 2 1 2 1 4 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 10,
+   "ts": 1798276956813
+  },
+  {
+   "k": "2-7.1",
+   "innings": 2,
+   "over": 7.1,
+   "txt": "Jafer Chohan to Jack Wildermuth, no run",
+   "bat": "Jack Wildermuth",
+   "bowl": "Jafer Chohan",
+   "tags": [],
+   "ts": 1798277030216
+  },
+  {
    "k": "ov-6",
    "innings": 2,
    "over": 6.99,
@@ -91,6 +124,68 @@
    "kind": "over",
    "runs": 2,
    "ts": 1798276724435
+  },
+  {
+   "k": "2-6.6",
+   "innings": 2,
+   "over": 6.6,
+   "txt": "Sean Abbott to Nathan McSweeney, no run, short of length outside off, McSweeney punches it crisply but finds backward point",
+   "bat": "Nathan McSweeney",
+   "bowl": "Sean Abbott",
+   "tags": [],
+   "ts": 1798276956811
+  },
+  {
+   "k": "2-6.5",
+   "innings": 2,
+   "over": 6.5,
+   "txt": "Sean Abbott to Nathan McSweeney, FOUR, superb shot! McSweeney advances down the track, gets close the the pitch of it and drills it through wide mid-off. That was struck powerfully",
+   "bat": "Nathan McSweeney",
+   "bowl": "Sean Abbott",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798276927062
+  },
+  {
+   "k": "2-6.4",
+   "innings": 2,
+   "over": 6.4,
+   "txt": "Sean Abbott to Jack Wildermuth, 1 run, to long-on",
+   "bat": "Jack Wildermuth",
+   "bowl": "Sean Abbott",
+   "tags": [],
+   "ts": 1798276892254
+  },
+  {
+   "k": "2-6.3",
+   "innings": 2,
+   "over": 6.3,
+   "txt": "Sean Abbott to Jack Wildermuth, 2 runs, length delivery outside off, Wildermuth mishits it over the bowler's head and manages to come back for the second run",
+   "bat": "Jack Wildermuth",
+   "bowl": "Sean Abbott",
+   "tags": [],
+   "ts": 1798276863542
+  },
+  {
+   "k": "2-6.2",
+   "innings": 2,
+   "over": 6.2,
+   "txt": "Sean Abbott to Nathan McSweeney, 1 run, back of a length outside off, punched to sweeper cover",
+   "bat": "Nathan McSweeney",
+   "bowl": "Sean Abbott",
+   "tags": [],
+   "ts": 1798276824593
+  },
+  {
+   "k": "2-6.1",
+   "innings": 2,
+   "over": 6.1,
+   "txt": "Sean Abbott to Nathan McSweeney, 2 runs, short of length outside off, McSweeney opens his bat-face and punches it to the right of third man. The throw is a flat and accurate one but McSweeney is quick and beats it on the second run",
+   "bat": "Nathan McSweeney",
+   "bowl": "Sean Abbott",
+   "tags": [],
+   "ts": 1798276794088
   },
   {
    "k": "ov-5",
@@ -543,10 +638,10 @@
   {
    "team": "Brisbane Heat",
    "short": "BRH",
-   "runs": 36,
+   "runs": 42,
    "wickets": 2,
-   "overs": 6,
-   "rr": 6,
+   "overs": 6.4,
+   "rr": 6.3,
    "batting": [
     {
      "name": "Hugh Weibgen",
@@ -560,11 +655,11 @@
     {
      "name": "Jack Wildermuth",
      "out": "batting",
-     "runs": 16,
-     "balls": 15,
+     "runs": 19,
+     "balls": 17,
      "fours": 2,
      "sixes": 0,
-     "sr": 106.67
+     "sr": 111.76
     },
     {
      "name": "Tim Robinson",
@@ -578,11 +673,11 @@
     {
      "name": "Nathan McSweeney",
      "out": "batting",
-     "runs": 19,
-     "balls": 18,
+     "runs": 22,
+     "balls": 20,
      "fours": 2,
      "sixes": 0,
-     "sr": 105.56
+     "sr": 110
     }
    ],
    "bowling": [
@@ -596,11 +691,11 @@
     },
     {
      "name": "Sean Abbott",
-     "overs": 1,
+     "overs": 1.4,
      "maidens": 0,
-     "runs": 7,
+     "runs": 13,
      "wickets": 0,
-     "econ": 7
+     "econ": 7.8
     },
     {
      "name": "Jack Edwards",
