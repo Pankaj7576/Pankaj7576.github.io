@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-26T13:48:05+05:30",
- "generated_ist": "26 Dec, 01:48 PM IST",
+ "generated": "2026-12-26T13:51:04+05:30",
+ "generated_ist": "26 Dec, 01:51 PM IST",
  "match": {
   "id": "167511",
   "label": "SYS vs BRH",
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798273063978",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Spencer Johnson [2.0-0-21-0] is back into the attack",
+   "bat": "Lachlan Shaw",
+   "bowl": "Spencer Johnson",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798273063978
+  },
   {
    "k": "t-1798272955086",
    "innings": 1,
@@ -136,6 +147,58 @@
    "ts": 1798271808782
   },
   {
+   "k": "ov-16",
+   "innings": 1,
+   "over": 16.99,
+   "txt": "Over 16 — 2 1 Wd 1 W 1 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 7,
+   "ts": 1798273035179
+  },
+  {
+   "k": "1-16.4",
+   "innings": 1,
+   "over": 16.4,
+   "txt": "Spencer Johnson to Lachlan Shaw, no run",
+   "bat": "Lachlan Shaw",
+   "bowl": "Spencer Johnson",
+   "tags": [],
+   "ts": 1798273198211
+  },
+  {
+   "k": "1-16.3",
+   "innings": 1,
+   "over": 16.3,
+   "txt": "Spencer Johnson to Lachlan Shaw, no run, three dots in a row! A low full-toss wide outside off, Shaw throws his bat at it but can't connect",
+   "bat": "Lachlan Shaw",
+   "bowl": "Spencer Johnson",
+   "tags": [],
+   "ts": 1798273165075
+  },
+  {
+   "k": "1-16.2",
+   "innings": 1,
+   "over": 16.2,
+   "txt": "Spencer Johnson to Lachlan Shaw, no run",
+   "bat": "Lachlan Shaw",
+   "bowl": "Spencer Johnson",
+   "tags": [],
+   "ts": 1798273134224
+  },
+  {
+   "k": "1-16.1",
+   "innings": 1,
+   "over": 16.1,
+   "txt": "Spencer Johnson to Lachlan Shaw, no run, back of a length delivery angling away from Shaw. He",
+   "bat": "Lachlan Shaw",
+   "bowl": "Spencer Johnson",
+   "tags": [],
+   "ts": 1798273105378
+  },
+  {
    "k": "ov-15",
    "innings": 1,
    "over": 15.99,
@@ -146,6 +209,16 @@
    "kind": "over",
    "runs": 15,
    "ts": 1798272716617
+  },
+  {
+   "k": "1-15.6",
+   "innings": 1,
+   "over": 15.6,
+   "txt": "Gurinder Sandhu to Lachlan Shaw, 1 run, slower back of a length delivery on off, cutting away, Shaw punches it to long-on to retain strike",
+   "bat": "Lachlan Shaw",
+   "bowl": "Gurinder Sandhu",
+   "tags": [],
+   "ts": 1798273035177
   },
   {
    "k": "1-15.5",
@@ -495,10 +568,10 @@
   {
    "team": "Sydney Sixers",
    "short": "SYS",
-   "runs": 129,
+   "runs": 131,
    "wickets": 5,
-   "overs": 15.4,
-   "rr": 8.23,
+   "overs": 16,
+   "rr": 8.19,
    "batting": [
     {
      "name": "Oliver Davies",
@@ -530,11 +603,11 @@
     {
      "name": "Lachlan Shaw",
      "out": "batting",
-     "runs": 35,
-     "balls": 22,
+     "runs": 36,
+     "balls": 23,
      "fours": 3,
      "sixes": 1,
-     "sr": 159.09
+     "sr": 156.52
     },
     {
      "name": "Joel Davies",
@@ -557,21 +630,21 @@
     {
      "name": "Jack Edwards",
      "out": "batting",
-     "runs": 0,
-     "balls": 0,
+     "runs": 1,
+     "balls": 1,
      "fours": 0,
      "sixes": 0,
-     "sr": 0
+     "sr": 100
     }
    ],
    "bowling": [
     {
      "name": "Gurinder Sandhu",
-     "overs": 2.4,
+     "overs": 3,
      "maidens": 1,
-     "runs": 17,
+     "runs": 19,
      "wickets": 2,
-     "econ": 6.4
+     "econ": 6.3
     },
     {
      "name": "Spencer Johnson",
