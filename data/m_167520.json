@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-26T19:21:09+05:30",
- "generated_ist": "26 Dec, 07:21 PM IST",
+ "generated": "2026-12-26T19:24:10+05:30",
+ "generated_ist": "26 Dec, 07:24 PM IST",
  "match": {
   "id": "167520",
   "label": "MLS vs PRS",
@@ -9,7 +9,7 @@
   "venue": "Perth Stadium",
   "city": "Perth",
   "state": "In Progress",
-  "status": "Perth Scorchers need 38 runs in 4 balls",
+  "status": "Melbourne Stars won by 31 runs",
   "start": "3:45 PM",
   "day": "2026-12-26",
   "toss": {
@@ -81,6 +81,18 @@
    "ts": 1798292521041
   },
   {
+   "k": "ov-20",
+   "innings": 2,
+   "over": 20.99,
+   "txt": "Over 20 — 1 6 4 1 1 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 13,
+   "ts": 1798293120632
+  },
+  {
    "k": "ov-19",
    "innings": 2,
    "over": 19.99,
@@ -91,6 +103,48 @@
    "kind": "over",
    "runs": 17,
    "ts": 1798292883214
+  },
+  {
+   "k": "2-19.6",
+   "innings": 2,
+   "over": 19.6,
+   "txt": "Craig Overton to Lance Morris, no run",
+   "bat": "Lance Morris",
+   "bowl": "Craig Overton",
+   "tags": [],
+   "ts": 1798293120630
+  },
+  {
+   "k": "2-19.5",
+   "innings": 2,
+   "over": 19.5,
+   "txt": "Craig Overton to Jhye Richardson, 1 run, to long-on",
+   "bat": "Jhye Richardson",
+   "bowl": "Craig Overton",
+   "tags": [],
+   "ts": 1798293088227
+  },
+  {
+   "k": "2-19.4",
+   "innings": 2,
+   "over": 19.4,
+   "txt": "Craig Overton to Lance Morris, 1 run, to mid-off",
+   "bat": "Lance Morris",
+   "bowl": "Craig Overton",
+   "tags": [],
+   "ts": 1798293062109
+  },
+  {
+   "k": "2-19.3",
+   "innings": 2,
+   "over": 19.3,
+   "txt": "Craig Overton to Lance Morris, FOUR, put down once again.",
+   "bat": "Lance Morris",
+   "bowl": "Craig Overton",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798293030217
   },
   {
    "k": "2-19.2",
@@ -273,6 +327,16 @@
    "bowl": "Jamie Overton",
    "tags": [],
    "ts": 1798292313022
+  },
+  {
+   "k": "2-16.5",
+   "innings": 2,
+   "over": 16.5,
+   "txt": "Jamie Overton to Jhye Richardson, no run, short of length on the stumps, Richardson looks to guide it fine past short third and gets beaten on the outside edge",
+   "bat": "Jhye Richardson",
+   "bowl": "Jamie Overton",
+   "tags": [],
+   "ts": 1798292272905
   }
  ],
  "posts": [],
@@ -496,10 +560,10 @@
   {
    "team": "Perth Scorchers",
    "short": "PRS",
-   "runs": 142,
+   "runs": 148,
    "wickets": 8,
-   "overs": 19.2,
-   "rr": 7.34,
+   "overs": 20,
+   "rr": 7.4,
    "batting": [
     {
      "name": "Mitchell Marsh",
@@ -576,30 +640,30 @@
     {
      "name": "Jhye Richardson",
      "out": "batting",
-     "runs": 26,
-     "balls": 21,
+     "runs": 27,
+     "balls": 22,
      "fours": 1,
      "sixes": 1,
-     "sr": 123.81
+     "sr": 122.73
     },
     {
      "name": "Lance Morris",
      "out": "batting",
-     "runs": 6,
-     "balls": 3,
-     "fours": 0,
+     "runs": 11,
+     "balls": 6,
+     "fours": 1,
      "sixes": 1,
-     "sr": 200
+     "sr": 183.33
     }
    ],
    "bowling": [
     {
      "name": "Craig Overton",
-     "overs": 3.2,
+     "overs": 4,
      "maidens": 0,
-     "runs": 28,
+     "runs": 34,
      "wickets": 0,
-     "econ": 8.4
+     "econ": 8.5
     },
     {
      "name": "Liam Hatcher",

@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-26T19:21:13+05:30",
- "generated_ist": "26 Dec, 07:21 PM IST",
+ "generated": "2026-12-26T19:24:11+05:30",
+ "generated_ist": "26 Dec, 07:24 PM IST",
  "match": {
   "id": "148041",
   "label": "RSA vs ENG",
@@ -70,15 +70,16 @@
    "ts": 1798292461748
   },
   {
-   "k": "t-1798292306134",
+   "k": "ov-62",
    "innings": 1,
-   "over": 0.0,
-   "txt": "Dan Lawrence to Wiaan Mulder, THATS OUT!! Caught!!",
-   "bat": "Wiaan Mulder",
-   "bowl": "Dan Lawrence",
+   "over": 62.99,
+   "txt": "Over 62 — 1 0 0 0 4 0",
+   "bat": "",
+   "bowl": "",
    "tags": [],
-   "kind": "text",
-   "ts": 1798292306134
+   "kind": "over",
+   "runs": 5,
+   "ts": 1798293140751
   },
   {
    "k": "ov-61",
@@ -93,10 +94,52 @@
    "ts": 1798292863332
   },
   {
+   "k": "1-61.6",
+   "innings": 1,
+   "over": 61.6,
+   "txt": "Ollie Robinson to Marco Jansen, no run, full and tailing into the stumps. Jansen gets forward and blocks it solidly",
+   "bat": "Marco Jansen",
+   "bowl": "Ollie Robinson",
+   "tags": [],
+   "ts": 1798293140749
+  },
+  {
+   "k": "1-61.5",
+   "innings": 1,
+   "over": 61.5,
+   "txt": "Ollie Robinson to Marco Jansen, FOUR, that is a pleasing drive from Jansen, overpitched and in the slot. Jansen just jams it down to long-off. Archer at mid-off dived over the ball as it raced away to the fence",
+   "bat": "Marco Jansen",
+   "bowl": "Ollie Robinson",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798293105545
+  },
+  {
+   "k": "1-61.4",
+   "innings": 1,
+   "over": 61.4,
+   "txt": "Ollie Robinson to Marco Jansen, no run, length delivery in channel just outside off. Jansen defends it watchfully to the off-side",
+   "bat": "Marco Jansen",
+   "bowl": "Ollie Robinson",
+   "tags": [],
+   "ts": 1798293064880
+  },
+  {
+   "k": "1-61.3",
+   "innings": 1,
+   "over": 61.3,
+   "txt": "Ollie Robinson to Marco Jansen, no run, back of a length outside off and moving away. Jansen lifts his bat and lets it go",
+   "bat": "Marco Jansen",
+   "bowl": "Ollie Robinson",
+   "tags": [],
+   "ts": 1798293022385
+  },
+  {
    "k": "1-61.2",
    "innings": 1,
    "over": 61.2,
-   "txt": "Ollie Robinson to Marco Jansen, no run",
+   "txt": "Ollie Robinson to Marco Jansen, no run, full on off and moving away late. Jansen prods forward, but gets an outside edge towards gully",
    "bat": "Marco Jansen",
    "bowl": "Ollie Robinson",
    "tags": [],
@@ -187,18 +230,6 @@
    "ts": 1798292648689
   },
   {
-   "k": "ov-59",
-   "innings": 1,
-   "over": 59.99,
-   "txt": "Over 59 — 0 0 0 0 4 0",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 4,
-   "ts": 1798292256098
-  },
-  {
    "k": "1-59.6",
    "innings": 1,
    "over": 59.6,
@@ -247,40 +278,6 @@
    "bowl": "Dan Lawrence",
    "tags": [],
    "ts": 1798292484067
-  },
-  {
-   "k": "1-59.1",
-   "innings": 1,
-   "over": 59.1,
-   "txt": "Dan Lawrence to Wiaan Mulder, out Caught by Jordan Cox!! That's a soft dismissal and Mulder has been strangled down the leg side. It was flatter and quicker down the leg side, which bounces a bit more than expected. Mulder flicks and gets an edge towards the left of the keeper, who moves to his left quickly and takes a sharp catch. Wicket-keeping of the highest quality from Jordan Cox as it was a healthy edge. Wiaan Mulder c Jordan Cox b Dan Lawrence 16(26) [4s-2]",
-   "bat": "Wiaan Mulder",
-   "bowl": "Dan Lawrence",
-   "tags": [
-    "W"
-   ],
-   "ts": 1798292307373
-  },
-  {
-   "k": "1-58.6",
-   "innings": 1,
-   "over": 58.6,
-   "txt": "Jofra Archer to Temba Bavuma, no run, well directed short delivery again. Bavuma stays back and defends it down on the track",
-   "bat": "Temba Bavuma",
-   "bowl": "Jofra Archer",
-   "tags": [],
-   "ts": 1798292256096
-  },
-  {
-   "k": "1-58.5",
-   "innings": 1,
-   "over": 58.5,
-   "txt": "Jofra Archer to Temba Bavuma, FOUR, Archer draws the outside edge, but it went wide of gully, fraction short closer to the off stump and it moves away late. Bavuma is squared up and the outside edge goes away to third man",
-   "bat": "Temba Bavuma",
-   "bowl": "Jofra Archer",
-   "tags": [
-    "4"
-   ],
-   "ts": 1798292206805
   }
  ],
  "posts": [],
@@ -288,10 +285,10 @@
   {
    "team": "South Africa",
    "short": "RSA",
-   "runs": 187,
+   "runs": 192,
    "wickets": 6,
-   "overs": 61,
-   "rr": 3.07,
+   "overs": 62,
+   "rr": 3.1,
    "batting": [
     {
      "name": "Aiden Markram",
@@ -323,11 +320,11 @@
     {
      "name": "Temba Bavuma",
      "out": "batting",
-     "runs": 75,
-     "balls": 174,
+     "runs": 76,
+     "balls": 175,
      "fours": 9,
      "sixes": 0,
-     "sr": 43.1
+     "sr": 43.43
     },
     {
      "name": "Tony de Zorzi",
@@ -359,21 +356,21 @@
     {
      "name": "Marco Jansen",
      "out": "batting",
-     "runs": 5,
-     "balls": 7,
-     "fours": 1,
+     "runs": 9,
+     "balls": 12,
+     "fours": 2,
      "sixes": 0,
-     "sr": 71.43
+     "sr": 75
     }
    ],
    "bowling": [
     {
      "name": "Ollie Robinson",
-     "overs": 16,
+     "overs": 17,
      "maidens": 6,
-     "runs": 22,
+     "runs": 27,
      "wickets": 2,
-     "econ": 1.4
+     "econ": 1.6
     },
     {
      "name": "Gus Atkinson",
