@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-26T15:18:09+05:30",
- "generated_ist": "26 Dec, 03:18 PM IST",
+ "generated": "2026-12-26T15:21:06+05:30",
+ "generated_ist": "26 Dec, 03:21 PM IST",
  "match": {
   "id": "167511",
   "label": "SYS vs BRH",
@@ -9,7 +9,7 @@
   "venue": "Sydney Cricket Ground",
   "city": "Sydney",
   "state": "In Progress",
-  "status": "Brisbane Heat need 90 runs in 46 balls",
+  "status": "Brisbane Heat need 89 runs in 43 balls",
   "start": "12:35 PM",
   "day": "2026-12-26",
   "toss": {
@@ -36,6 +36,39 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798278532005",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Labuschagne has been trapped in front but he reviews it immediately. Looked adjacent to the naked eye. Was a fullish delivery in the tight off-stump channel,",
+   "bat": "BRH",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798278532005
+  },
+  {
+   "k": "t-1798278458453",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Marnus Labuschagne, right handed bat, comes to the crease",
+   "bat": "Marnus Labuschagne",
+   "bowl": "Jack Edwards",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798278458453
+  },
+  {
+   "k": "t-1798278423525",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Jack Edwards to Nathan McSweeney, THATS OUT!! Lbw!!",
+   "bat": "Nathan McSweeney",
+   "bowl": "Jack Edwards",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798278423525
+  },
   {
    "k": "t-1798278309614",
    "innings": 2,
@@ -157,6 +190,38 @@
    "kind": "over",
    "runs": 7,
    "ts": 1798278252870
+  },
+  {
+   "k": "2-12.5",
+   "innings": 2,
+   "over": 12.5,
+   "txt": "Jack Edwards to Marnus Labuschagne, no run",
+   "bat": "Marnus Labuschagne",
+   "bowl": "Jack Edwards",
+   "tags": [],
+   "ts": 1798278586469
+  },
+  {
+   "k": "2-12.4",
+   "innings": 2,
+   "over": 12.4,
+   "txt": "Jack Edwards to Nathan McSweeney, out Lbw!! That's plumb! Slower fullish delivery shaping in on middle and leg, McSweeney shuffles across his stumps and tries to flick it across the line but gets beaten on the inside Nathan McSweeney lbw b Jack Edwards 43(37) [4s-4]",
+   "bat": "Nathan McSweeney",
+   "bowl": "Jack Edwards",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798278424465
+  },
+  {
+   "k": "2-12.3",
+   "innings": 2,
+   "over": 12.3,
+   "txt": "Jack Edwards to Bevon Jacobs, 1 run, a good length delivery around off, Jacobs trie to hit it downtown but gets an inside edge through backward square leg",
+   "bat": "Bevon Jacobs",
+   "bowl": "Jack Edwards",
+   "tags": [],
+   "ts": 1798278375260
   },
   {
    "k": "2-12.2",
@@ -961,10 +1026,10 @@
   {
    "team": "Brisbane Heat",
    "short": "BRH",
-   "runs": 79,
-   "wickets": 3,
-   "overs": 12,
-   "rr": 6.58,
+   "runs": 82,
+   "wickets": 4,
+   "overs": 12.5,
+   "rr": 6.39,
    "batting": [
     {
      "name": "Hugh Weibgen",
@@ -995,21 +1060,30 @@
     },
     {
      "name": "Nathan McSweeney",
-     "out": "batting",
-     "runs": 42,
-     "balls": 35,
+     "out": "lbw b Jack Edwards",
+     "runs": 43,
+     "balls": 37,
      "fours": 4,
      "sixes": 0,
-     "sr": 120
+     "sr": 116.22
     },
     {
      "name": "Bevon Jacobs",
      "out": "batting",
-     "runs": 4,
-     "balls": 7,
+     "runs": 5,
+     "balls": 9,
      "fours": 0,
      "sixes": 0,
-     "sr": 57.14
+     "sr": 55.56
+    },
+    {
+     "name": "Marnus Labuschagne",
+     "out": "batting",
+     "runs": 0,
+     "balls": 1,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 0
     }
    ],
    "bowling": [
@@ -1031,11 +1105,11 @@
     },
     {
      "name": "Jack Edwards",
-     "overs": 1,
+     "overs": 1.5,
      "maidens": 0,
-     "runs": 11,
-     "wickets": 0,
-     "econ": 11
+     "runs": 14,
+     "wickets": 1,
+     "econ": 7.6
     },
     {
      "name": "Ben Dwarshuis",
@@ -1080,6 +1154,12 @@
      "over": 10.2,
      "runs": 72,
      "n": 3
+    },
+    {
+     "name": "Nathan McSweeney",
+     "over": 12.4,
+     "runs": 81,
+     "n": 4
     }
    ],
    "extras": {
@@ -1087,8 +1167,8 @@
     "legByes": 0,
     "noBalls": 0,
     "penalty": 0,
-    "total": 1,
-    "wides": 1
+    "total": 2,
+    "wides": 2
    },
    "batting_team": true,
    "id": 193
