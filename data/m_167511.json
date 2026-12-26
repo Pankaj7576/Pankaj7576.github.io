@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-26T13:42:06+05:30",
- "generated_ist": "26 Dec, 01:42 PM IST",
+ "generated": "2026-12-26T13:45:04+05:30",
+ "generated_ist": "26 Dec, 01:45 PM IST",
  "match": {
   "id": "167511",
   "label": "SYS vs BRH",
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798272745525",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Gurinder Sandhu [2.0-1-12-1] is back into the attack",
+   "bat": "Jordan Silk",
+   "bowl": "Gurinder Sandhu",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798272745525
+  },
   {
    "k": "t-1798272492525",
    "innings": 1,
@@ -103,6 +114,38 @@
    "ts": 1798271808782
   },
   {
+   "k": "ov-15",
+   "innings": 1,
+   "over": 15.99,
+   "txt": "Over 15 — 1 6 4 2 1 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 15,
+   "ts": 1798272716617
+  },
+  {
+   "k": "1-15.2",
+   "innings": 1,
+   "over": 15.2,
+   "txt": "Gurinder Sandhu to Jordan Silk, 1 run, to long-on",
+   "bat": "Jordan Silk",
+   "bowl": "Gurinder Sandhu",
+   "tags": [],
+   "ts": 1798272812916
+  },
+  {
+   "k": "1-15.1",
+   "innings": 1,
+   "over": 15.1,
+   "txt": "Gurinder Sandhu to Jordan Silk, 2 runs, slower back of a length delivery outside off, Silk shuffles across his stumps and toe-ends the scoop but manages to get it past the dive of Jimmy Peirson to fine leg. A couple taken",
+   "bat": "Jordan Silk",
+   "bowl": "Gurinder Sandhu",
+   "tags": [],
+   "ts": 1798272783997
+  },
+  {
    "k": "ov-14",
    "innings": 1,
    "over": 14.99,
@@ -113,6 +156,26 @@
    "kind": "over",
    "runs": 9,
    "ts": 1798272439579
+  },
+  {
+   "k": "1-14.6",
+   "innings": 1,
+   "over": 14.6,
+   "txt": "Thomas Balkin to Jordan Silk, 1 run, a length delivery on off, Silk backs away and chops it to deep point. 15 runs off the over, the best one of the innings so far",
+   "bat": "Jordan Silk",
+   "bowl": "Thomas Balkin",
+   "tags": [],
+   "ts": 1798272716615
+  },
+  {
+   "k": "1-14.5",
+   "innings": 1,
+   "over": 14.5,
+   "txt": "Thomas Balkin to Lachlan Shaw, 1 run, slower short delivery outside off, Shaw reaches out and pulls it to deep mid-wicket",
+   "bat": "Lachlan Shaw",
+   "bowl": "Thomas Balkin",
+   "tags": [],
+   "ts": 1798272664339
   },
   {
    "k": "1-14.4",
@@ -378,10 +441,10 @@
   {
    "team": "Sydney Sixers",
    "short": "SYS",
-   "runs": 120,
+   "runs": 124,
    "wickets": 4,
-   "overs": 14.3,
-   "rr": 8.28,
+   "overs": 15,
+   "rr": 8.27,
    "batting": [
     {
      "name": "Oliver Davies",
@@ -413,11 +476,11 @@
     {
      "name": "Lachlan Shaw",
      "out": "batting",
-     "runs": 31,
-     "balls": 19,
+     "runs": 34,
+     "balls": 21,
      "fours": 3,
      "sixes": 1,
-     "sr": 163.16
+     "sr": 161.9
     },
     {
      "name": "Joel Davies",
@@ -431,8 +494,8 @@
     {
      "name": "Jordan Silk",
      "out": "batting",
-     "runs": 8,
-     "balls": 8,
+     "runs": 9,
+     "balls": 9,
      "fours": 0,
      "sixes": 0,
      "sr": 100
@@ -473,11 +536,11 @@
     },
     {
      "name": "Thomas Balkin",
-     "overs": 3.3,
+     "overs": 4,
      "maidens": 0,
-     "runs": 30,
+     "runs": 34,
      "wickets": 1,
-     "econ": 8.6
+     "econ": 8.5
     },
     {
      "name": "Jack Wildermuth",

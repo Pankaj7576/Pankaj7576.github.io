@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-26T13:42:07+05:30",
- "generated_ist": "26 Dec, 01:42 PM IST",
+ "generated": "2026-12-26T13:45:05+05:30",
+ "generated_ist": "26 Dec, 01:45 PM IST",
  "match": {
   "id": "148041",
   "label": "RSA vs ENG",
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798272756201",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Keeper is upto the stumps.",
+   "bat": "RSA",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798272756201
+  },
   {
    "k": "t-1798272387652",
    "innings": 1,
@@ -169,6 +180,18 @@
    "ts": 1798268069235
   },
   {
+   "k": "ov-3",
+   "innings": 1,
+   "over": 3.99,
+   "txt": "Over 3 — 0 0 0 0 0 2",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 2,
+   "ts": 1798272837287
+  },
+  {
    "k": "ov-2",
    "innings": 1,
    "over": 2.99,
@@ -179,6 +202,56 @@
    "kind": "over",
    "runs": 4,
    "ts": 1798272592022
+  },
+  {
+   "k": "1-2.6",
+   "innings": 1,
+   "over": 2.6,
+   "txt": "Ollie Robinson to David Bedingham, 2 runs, to deep backward point",
+   "bat": "David Bedingham",
+   "bowl": "Ollie Robinson",
+   "tags": [],
+   "ts": 1798272837285
+  },
+  {
+   "k": "1-2.5",
+   "innings": 1,
+   "over": 2.5,
+   "txt": "Ollie Robinson to David Bedingham, no run, David Bedingham wanted a single. He is turned down by Ackerman, rightly so. This was guided to the left of backward point, who moves to his left and stops it in time",
+   "bat": "David Bedingham",
+   "bowl": "Ollie Robinson",
+   "tags": [],
+   "ts": 1798272795733
+  },
+  {
+   "k": "1-2.4",
+   "innings": 1,
+   "over": 2.4,
+   "txt": "Ollie Robinson to David Bedingham, no run, Robinson goes fuller and gets the ball to swing away.",
+   "bat": "David Bedingham",
+   "bowl": "Ollie Robinson",
+   "tags": [],
+   "ts": 1798272755536
+  },
+  {
+   "k": "1-2.3",
+   "innings": 1,
+   "over": 2.3,
+   "txt": "Ollie Robinson to David Bedingham, no run, length delivery that swings in around off-stump. David Bedingham is on the front foot to defend. Gets an inside edge that rolls to short leg",
+   "bat": "David Bedingham",
+   "bowl": "Ollie Robinson",
+   "tags": [],
+   "ts": 1798272717336
+  },
+  {
+   "k": "1-2.2",
+   "innings": 1,
+   "over": 2.2,
+   "txt": "Ollie Robinson to David Bedingham, no run, good length delivery outside off, blocked off the front foot to covers",
+   "bat": "David Bedingham",
+   "bowl": "Ollie Robinson",
+   "tags": [],
+   "ts": 1798272679629
   },
   {
    "k": "1-2.1",
@@ -334,10 +407,10 @@
   {
    "team": "South Africa",
    "short": "RSA",
-   "runs": 8,
+   "runs": 10,
    "wickets": 1,
-   "overs": 1.3,
-   "rr": 5.33,
+   "overs": 3.1,
+   "rr": 3.16,
    "batting": [
     {
      "name": "Aiden Markram",
@@ -352,37 +425,37 @@
      "name": "Marques Ackerman",
      "out": "batting",
      "runs": 4,
-     "balls": 3,
+     "balls": 7,
      "fours": 1,
      "sixes": 0,
-     "sr": 133.33
+     "sr": 57.14
     },
     {
      "name": "David Bedingham",
      "out": "batting",
-     "runs": 4,
-     "balls": 2,
+     "runs": 6,
+     "balls": 8,
      "fours": 1,
      "sixes": 0,
-     "sr": 200
+     "sr": 75
     }
    ],
    "bowling": [
     {
      "name": "Ollie Robinson",
-     "overs": 1,
+     "overs": 2,
      "maidens": 0,
-     "runs": 4,
+     "runs": 6,
      "wickets": 1,
-     "econ": 4
+     "econ": 3
     },
     {
      "name": "Gus Atkinson",
-     "overs": 0.3,
+     "overs": 1.1,
      "maidens": 0,
      "runs": 4,
      "wickets": 0,
-     "econ": 8
+     "econ": 3.4
     }
    ],
    "fow": [
