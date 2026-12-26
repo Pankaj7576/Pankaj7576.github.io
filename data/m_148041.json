@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-26T18:54:15+05:30",
- "generated_ist": "26 Dec, 06:54 PM IST",
+ "generated": "2026-12-26T18:57:14+05:30",
+ "generated_ist": "26 Dec, 06:57 PM IST",
  "match": {
   "id": "148041",
   "label": "RSA vs ENG",
@@ -37,6 +37,28 @@
  },
  "balls": [
   {
+   "k": "t-1798291404076",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Back to over the wicket now",
+   "bat": "RSA",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798291404076
+  },
+  {
+   "k": "t-1798291383523",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Back to over the wicket now",
+   "bat": "RSA",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798291383523
+  },
+  {
    "k": "t-1798291122933",
    "innings": 1,
    "over": 0.0,
@@ -46,6 +68,18 @@
    "tags": [],
    "kind": "text",
    "ts": 1798291122933
+  },
+  {
+   "k": "ov-56",
+   "innings": 1,
+   "over": 56.99,
+   "txt": "Over 56 — 0 0 0 0 0 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 0,
+   "ts": 1798291479551
   },
   {
    "k": "ov-55",
@@ -58,6 +92,36 @@
    "kind": "over",
    "runs": 3,
    "ts": 1798291231370
+  },
+  {
+   "k": "1-55.6",
+   "innings": 1,
+   "over": 55.6,
+   "txt": "Ollie Robinson to Temba Bavuma, no run, full and pushed across him from round the wicket. Bavuma gets forward and leaves it alone",
+   "bat": "Temba Bavuma",
+   "bowl": "Ollie Robinson",
+   "tags": [],
+   "ts": 1798291479549
+  },
+  {
+   "k": "1-55.5",
+   "innings": 1,
+   "over": 55.5,
+   "txt": "Ollie Robinson to Temba Bavuma, no run",
+   "bat": "Temba Bavuma",
+   "bowl": "Ollie Robinson",
+   "tags": [],
+   "ts": 1798291442105
+  },
+  {
+   "k": "1-55.4",
+   "innings": 1,
+   "over": 55.4,
+   "txt": "Ollie Robinson to Temba Bavuma, no run, he immediately draws the outside edge, full and it moves away late. Bavuma prods forward away from the body and gets an outside edge, which falls short of gully",
+   "bat": "Temba Bavuma",
+   "bowl": "Ollie Robinson",
+   "tags": [],
+   "ts": 1798291403348
   },
   {
    "k": "1-55.3",
@@ -291,9 +355,9 @@
   {
    "team": "South Africa",
    "short": "RSA",
-   "runs": 162,
+   "runs": 163,
    "wickets": 5,
-   "overs": 54.5,
+   "overs": 55.2,
    "rr": 2.95,
    "batting": [
     {
@@ -326,11 +390,11 @@
     {
      "name": "Temba Bavuma",
      "out": "batting",
-     "runs": 64,
-     "balls": 152,
+     "runs": 65,
+     "balls": 155,
      "fours": 8,
      "sixes": 0,
-     "sr": 42.11
+     "sr": 41.94
     },
     {
      "name": "Tony de Zorzi",
@@ -363,11 +427,11 @@
    "bowling": [
     {
      "name": "Ollie Robinson",
-     "overs": 15,
+     "overs": 15.2,
      "maidens": 5,
      "runs": 22,
      "wickets": 2,
-     "econ": 1.5
+     "econ": 1.4
     },
     {
      "name": "Gus Atkinson",
@@ -379,9 +443,9 @@
     },
     {
      "name": "Jofra Archer",
-     "overs": 10.5,
+     "overs": 11,
      "maidens": 3,
-     "runs": 39,
+     "runs": 40,
      "wickets": 1,
      "econ": 3.6
     },
