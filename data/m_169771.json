@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-26T22:06:21+05:30",
- "generated_ist": "26 Dec, 10:06 PM IST",
+ "generated": "2026-12-26T22:09:12+05:30",
+ "generated_ist": "26 Dec, 10:09 PM IST",
  "match": {
   "id": "169771",
   "label": "RSAW vs INDW",
@@ -157,6 +157,26 @@
    "kind": "over",
    "runs": 8,
    "ts": 1798302798722
+  },
+  {
+   "k": "1-7.4",
+   "innings": 1,
+   "over": 7.4,
+   "txt": "Nandani Sharma to Annerie Dercksen, 1 run, sends that down to deep cover for a single as that was dropped short outside off",
+   "bat": "Annerie Dercksen",
+   "bowl": "Nandani Sharma",
+   "tags": [],
+   "ts": 1798303035366
+  },
+  {
+   "k": "1-7.3",
+   "innings": 1,
+   "over": 7.3,
+   "txt": "Nandani Sharma to Annerie Dercksen, no run, Nandani Sharma needs to string in more dot balls. Annerie Dercksen looks to cut and misses",
+   "bat": "Annerie Dercksen",
+   "bowl": "Nandani Sharma",
+   "tags": [],
+   "ts": 1798302997064
   },
   {
    "k": "1-7.2",
@@ -522,10 +542,10 @@
   {
    "team": "South Africa Women",
    "short": "RSAW",
-   "runs": 53,
+   "runs": 62,
    "wickets": 3,
-   "overs": 6.5,
-   "rr": 7.76,
+   "overs": 7.4,
+   "rr": 8.09,
    "batting": [
     {
      "name": "Laura Wolvaardt",
@@ -539,11 +559,11 @@
     {
      "name": "Tazmin Brits",
      "out": "batting",
-     "runs": 18,
-     "balls": 18,
-     "fours": 2,
+     "runs": 23,
+     "balls": 20,
+     "fours": 3,
      "sixes": 1,
-     "sr": 100
+     "sr": 115
     },
     {
      "name": "Faye Tunnicliffe",
@@ -566,11 +586,11 @@
     {
      "name": "Annerie Dercksen",
      "out": "batting",
-     "runs": 5,
-     "balls": 2,
+     "runs": 6,
+     "balls": 5,
      "fours": 1,
      "sixes": 0,
-     "sr": 250
+     "sr": 120
     }
    ],
    "bowling": [
@@ -600,19 +620,19 @@
     },
     {
      "name": "Nandani Sharma",
+     "overs": 1.4,
+     "maidens": 0,
+     "runs": 13,
+     "wickets": 0,
+     "econ": 7.8
+    },
+    {
+     "name": "Prema Rawat",
      "overs": 1,
      "maidens": 0,
      "runs": 6,
      "wickets": 0,
      "econ": 6
-    },
-    {
-     "name": "Prema Rawat",
-     "overs": 0.5,
-     "maidens": 0,
-     "runs": 6,
-     "wickets": 0,
-     "econ": 7.2
     }
    ],
    "fow": [
@@ -636,12 +656,12 @@
     }
    ],
    "extras": {
-    "byes": 0,
+    "byes": 2,
     "legByes": 0,
     "noBalls": 0,
     "penalty": 0,
-    "total": 1,
-    "wides": 1
+    "total": 4,
+    "wides": 2
    },
    "batting_team": true,
    "id": 260
