@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-26T15:00:05+05:30",
- "generated_ist": "26 Dec, 03:00 PM IST",
+ "generated": "2026-12-26T15:03:06+05:30",
+ "generated_ist": "26 Dec, 03:03 PM IST",
  "match": {
   "id": "167511",
   "label": "SYS vs BRH",
@@ -9,7 +9,7 @@
   "venue": "Sydney Cricket Ground",
   "city": "Sydney",
   "state": "In Progress",
-  "status": "Brisbane Heat need 120 runs in 73 balls",
+  "status": "Brisbane Heat need 106 runs in 67 balls",
   "start": "12:35 PM",
   "day": "2026-12-26",
   "toss": {
@@ -80,6 +80,38 @@
    "kind": "over",
    "runs": 6,
    "ts": 1798277174637
+  },
+  {
+   "k": "2-8.5",
+   "innings": 2,
+   "over": 8.5,
+   "txt": "Chris Jordan to Jack Wildermuth, FOUR, to third man",
+   "bat": "Jack Wildermuth",
+   "bowl": "Chris Jordan",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798277455842
+  },
+  {
+   "k": "2-8.4",
+   "innings": 2,
+   "over": 8.4,
+   "txt": "Chris Jordan to Nathan McSweeney, 1 run, good length delivery angling in from outside off, McSweeney drags the swipe to long leg",
+   "bat": "Nathan McSweeney",
+   "bowl": "Chris Jordan",
+   "tags": [],
+   "ts": 1798277361864
+  },
+  {
+   "k": "2-8.3",
+   "innings": 2,
+   "over": 8.3,
+   "txt": "Chris Jordan to Nathan McSweeney, no run, 141kph hard length delivery angling in on off, McSweeney tries to swipe it across but gets beaten for pace and is struck on the pads",
+   "bat": "Nathan McSweeney",
+   "bowl": "Chris Jordan",
+   "tags": [],
+   "ts": 1798277318018
   },
   {
    "k": "2-8.2",
@@ -592,10 +624,10 @@
   {
    "team": "Brisbane Heat",
    "short": "BRH",
-   "runs": 50,
+   "runs": 64,
    "wickets": 2,
-   "overs": 7.5,
-   "rr": 6.38,
+   "overs": 9,
+   "rr": 7.11,
    "batting": [
     {
      "name": "Hugh Weibgen",
@@ -609,11 +641,11 @@
     {
      "name": "Jack Wildermuth",
      "out": "batting",
-     "runs": 21,
-     "balls": 20,
-     "fours": 2,
+     "runs": 27,
+     "balls": 23,
+     "fours": 3,
      "sixes": 0,
-     "sr": 105
+     "sr": 117.39
     },
     {
      "name": "Tim Robinson",
@@ -627,11 +659,11 @@
     {
      "name": "Nathan McSweeney",
      "out": "batting",
-     "runs": 28,
-     "balls": 24,
-     "fours": 3,
+     "runs": 35,
+     "balls": 28,
+     "fours": 4,
      "sixes": 0,
-     "sr": 116.67
+     "sr": 125
     }
    ],
    "bowling": [
@@ -669,11 +701,19 @@
     },
     {
      "name": "Jafer Chohan",
-     "overs": 1.5,
+     "overs": 2,
      "maidens": 0,
-     "runs": 6,
+     "runs": 8,
      "wickets": 0,
-     "econ": 3.3
+     "econ": 4
+    },
+    {
+     "name": "Chris Jordan",
+     "overs": 1,
+     "maidens": 0,
+     "runs": 12,
+     "wickets": 0,
+     "econ": 12
     }
    ],
    "fow": [
@@ -695,8 +735,8 @@
     "legByes": 0,
     "noBalls": 0,
     "penalty": 0,
-    "total": 0,
-    "wides": 0
+    "total": 1,
+    "wides": 1
    },
    "batting_team": true,
    "id": 193
