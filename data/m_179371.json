@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-26T20:39:04+05:30",
- "generated_ist": "26 Dec, 08:39 PM IST",
+ "generated": "2026-12-26T20:42:08+05:30",
+ "generated_ist": "26 Dec, 08:42 PM IST",
  "match": {
   "id": "179371",
   "label": "UPK vs RCBNG",
@@ -36,6 +36,28 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798297728796",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Adil khan to Imad Illu, THATS OUT!! Caught!!",
+   "bat": "Imad Illu",
+   "bowl": "Adil khan",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798297728796
+  },
+  {
+   "k": "t-1798297725553",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Imad Illu, right handed bat, comes to the crease",
+   "bat": "Imad Illu",
+   "bowl": "Adil khan",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798297725553
+  },
   {
    "k": "t-1798297646779",
    "innings": 2,
@@ -113,6 +135,18 @@
    "kind": "over",
    "runs": 11,
    "ts": 1798297538603
+  },
+  {
+   "k": "2-6.3",
+   "innings": 2,
+   "over": 6.3,
+   "txt": "Adil khan to Imad Illu, out Caught by Yash Tiwari!! Imad Illu c Yash Tiwari b Adil khan 0(1)",
+   "bat": "Imad Illu",
+   "bowl": "Adil khan",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798297729619
   },
   {
    "k": "2-6.2",
@@ -445,10 +479,10 @@
   {
    "team": "Real Challengers Bengaluru",
    "short": "RCBNG",
-   "runs": 50,
-   "wickets": 3,
-   "overs": 6,
-   "rr": 8.33,
+   "runs": 51,
+   "wickets": 4,
+   "overs": 6.2,
+   "rr": 8.05,
    "batting": [
     {
      "name": "Swasthik",
@@ -470,12 +504,12 @@
     },
     {
      "name": "C Riteesh",
-     "out": "batting",
+     "out": "c Akhil Dwivedi b Adil khan",
      "runs": 8,
-     "balls": 7,
+     "balls": 8,
      "fours": 1,
      "sixes": 0,
-     "sr": 114.29
+     "sr": 100
     },
     {
      "name": "Shabari",
@@ -489,11 +523,20 @@
     {
      "name": "Harsha",
      "out": "batting",
-     "runs": 12,
-     "balls": 7,
+     "runs": 13,
+     "balls": 8,
      "fours": 1,
      "sixes": 1,
-     "sr": 171.43
+     "sr": 162.5
+    },
+    {
+     "name": "Imad Illu",
+     "out": "batting",
+     "runs": 0,
+     "balls": 0,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 0
     }
    ],
    "bowling": [
@@ -528,6 +571,14 @@
      "runs": 11,
      "wickets": 0,
      "econ": 11
+    },
+    {
+     "name": "Adil khan",
+     "overs": 0.2,
+     "maidens": 0,
+     "runs": 1,
+     "wickets": 1,
+     "econ": 3
     }
    ],
    "fow": [
@@ -548,6 +599,12 @@
      "over": 4.4,
      "runs": 38,
      "n": 3
+    },
+    {
+     "name": "C Riteesh",
+     "over": 6.2,
+     "runs": 51,
+     "n": 4
     }
    ],
    "extras": {
