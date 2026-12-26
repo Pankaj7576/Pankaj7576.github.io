@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-26T13:12:05+05:30",
- "generated_ist": "26 Dec, 01:12 PM IST",
+ "generated": "2026-12-26T13:15:06+05:30",
+ "generated_ist": "26 Dec, 01:15 PM IST",
  "match": {
   "id": "167511",
   "label": "SYS vs BRH",
@@ -124,6 +124,56 @@
    "kind": "over",
    "runs": 3,
    "ts": 1798270831186
+  },
+  {
+   "k": "1-8.5",
+   "innings": 1,
+   "over": 8.5,
+   "txt": "Thomas Balkin to Lachlan Shaw, 2 runs, to third man",
+   "bat": "Lachlan Shaw",
+   "bowl": "Thomas Balkin",
+   "tags": [],
+   "ts": 1798271084150
+  },
+  {
+   "k": "1-8.4",
+   "innings": 1,
+   "over": 8.4,
+   "txt": "Thomas Balkin to Tim Seifert, 1 run, to long-on",
+   "bat": "Tim Seifert",
+   "bowl": "Thomas Balkin",
+   "tags": [],
+   "ts": 1798271014585
+  },
+  {
+   "k": "1-8.3",
+   "innings": 1,
+   "over": 8.3,
+   "txt": "Thomas Balkin to Lachlan Shaw, 1 run, skiddy short of length delivery outside off, Shaw chops it to point. An overthrow at the bowler's end allows the batters to sneak in a single",
+   "bat": "Lachlan Shaw",
+   "bowl": "Thomas Balkin",
+   "tags": [],
+   "ts": 1798270987460
+  },
+  {
+   "k": "1-8.2",
+   "innings": 1,
+   "over": 8.2,
+   "txt": "Thomas Balkin to Tim Seifert, 1 run, fullish delivery shaping in from around off, Seifert whips it to deep mid-wicket",
+   "bat": "Tim Seifert",
+   "bowl": "Thomas Balkin",
+   "tags": [],
+   "ts": 1798270933047
+  },
+  {
+   "k": "1-8.1",
+   "innings": 1,
+   "over": 8.1,
+   "txt": "Thomas Balkin to Lachlan Shaw, 1 run, back of a length delivery angling",
+   "bat": "Lachlan Shaw",
+   "bowl": "Thomas Balkin",
+   "tags": [],
+   "ts": 1798270897150
   },
   {
    "k": "ov-7",
@@ -513,10 +563,10 @@
   {
    "team": "Sydney Sixers",
    "short": "SYS",
-   "runs": 58,
-   "wickets": 1,
-   "overs": 7.1,
-   "rr": 8.09,
+   "runs": 62,
+   "wickets": 2,
+   "overs": 8.1,
+   "rr": 7.59,
    "batting": [
     {
      "name": "Oliver Davies",
@@ -530,20 +580,29 @@
     {
      "name": "Tim Seifert",
      "out": "batting",
-     "runs": 30,
-     "balls": 17,
+     "runs": 31,
+     "balls": 18,
      "fours": 2,
      "sixes": 1,
-     "sr": 176.47
+     "sr": 172.22
     },
     {
      "name": "Josh Philippe",
-     "out": "batting",
-     "runs": 27,
-     "balls": 23,
+     "out": "c Nathan McSweeney b Tom Curran",
+     "runs": 28,
+     "balls": 25,
      "fours": 2,
      "sixes": 1,
-     "sr": 117.39
+     "sr": 112
+    },
+    {
+     "name": "Lachlan Shaw",
+     "out": "batting",
+     "runs": 2,
+     "balls": 3,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 66.67
     }
    ],
    "bowling": [
@@ -565,11 +624,11 @@
     },
     {
      "name": "Tom Curran",
-     "overs": 1.1,
+     "overs": 2,
      "maidens": 0,
-     "runs": 9,
-     "wickets": 0,
-     "econ": 7.7
+     "runs": 12,
+     "wickets": 1,
+     "econ": 6
     },
     {
      "name": "Marnus Labuschagne",
@@ -581,11 +640,11 @@
     },
     {
      "name": "Thomas Balkin",
-     "overs": 1,
+     "overs": 1.1,
      "maidens": 0,
-     "runs": 10,
+     "runs": 11,
      "wickets": 0,
-     "econ": 10
+     "econ": 9.4
     }
    ],
    "fow": [
@@ -594,6 +653,12 @@
      "over": 0.3,
      "runs": 0,
      "n": 1
+    },
+    {
+     "name": "Josh Philippe",
+     "over": 7.4,
+     "runs": 60,
+     "n": 2
     }
    ],
    "extras": {
