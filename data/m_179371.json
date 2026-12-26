@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-26T20:33:05+05:30",
- "generated_ist": "26 Dec, 08:33 PM IST",
+ "generated": "2026-12-26T20:36:05+05:30",
+ "generated_ist": "26 Dec, 08:36 PM IST",
  "match": {
   "id": "179371",
   "label": "UPK vs RCBNG",
@@ -113,6 +113,50 @@
    "kind": "over",
    "runs": 5,
    "ts": 1798297203481
+  },
+  {
+   "k": "2-5.4",
+   "innings": 2,
+   "over": 5.4,
+   "txt": "Ratnesh Singh to Harsha, SIX",
+   "bat": "Harsha",
+   "bowl": "Ratnesh Singh",
+   "tags": [
+    "6"
+   ],
+   "ts": 1798297414552
+  },
+  {
+   "k": "2-5.3",
+   "innings": 2,
+   "over": 5.3,
+   "txt": "Ratnesh Singh to Harsha, no run",
+   "bat": "Harsha",
+   "bowl": "Ratnesh Singh",
+   "tags": [],
+   "ts": 1798297411721
+  },
+  {
+   "k": "2-5.2",
+   "innings": 2,
+   "over": 5.2,
+   "txt": "Ratnesh Singh to Harsha, FOUR",
+   "bat": "Harsha",
+   "bowl": "Ratnesh Singh",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798297334770
+  },
+  {
+   "k": "2-5.1",
+   "innings": 2,
+   "over": 5.1,
+   "txt": "Ratnesh Singh to Harsha, no run",
+   "bat": "Harsha",
+   "bowl": "Ratnesh Singh",
+   "tags": [],
+   "ts": 1798297332754
   },
   {
    "k": "ov-4",
@@ -487,10 +531,10 @@
   {
    "team": "Real Challengers Bengaluru",
    "short": "RCBNG",
-   "runs": 39,
+   "runs": 49,
    "wickets": 3,
-   "overs": 5,
-   "rr": 7.8,
+   "overs": 5.5,
+   "rr": 8.4,
    "batting": [
     {
      "name": "Swasthik",
@@ -531,11 +575,11 @@
     {
      "name": "Harsha",
      "out": "batting",
-     "runs": 1,
-     "balls": 1,
-     "fours": 0,
-     "sixes": 0,
-     "sr": 100
+     "runs": 11,
+     "balls": 6,
+     "fours": 1,
+     "sixes": 1,
+     "sr": 183.33
     }
    ],
    "bowling": [
@@ -562,6 +606,14 @@
      "runs": 5,
      "wickets": 1,
      "econ": 5
+    },
+    {
+     "name": "Ratnesh Singh",
+     "overs": 0.5,
+     "maidens": 0,
+     "runs": 10,
+     "wickets": 0,
+     "econ": 12
     }
    ],
    "fow": [

@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-26T20:33:07+05:30",
- "generated_ist": "26 Dec, 08:33 PM IST",
+ "generated": "2026-12-26T20:36:08+05:30",
+ "generated_ist": "26 Dec, 08:36 PM IST",
  "match": {
   "id": "148041",
   "label": "RSA vs ENG",
@@ -8,8 +8,8 @@
   "series": "England tour of South Africa, 2026-27",
   "venue": "SuperSport Park",
   "city": "Centurion",
-  "state": "In Progress",
-  "status": "Day 1: 3rd Session",
+  "state": "Innings Break",
+  "status": "Day 1: Innings Break",
   "start": "1:30 PM",
   "day": "2026-12-26",
   "toss": {
@@ -17,7 +17,7 @@
    "tossWinnerName": "South Africa",
    "decision": "Batting"
   },
-  "result": "",
+  "result": "Day 1: Innings Break",
   "team1": "South Africa",
   "team2": "England",
   "team1s": "RSA",
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798297386723",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Dan Lawrence to Paterson, THATS OUT!! Bowled!!",
+   "bat": "Dane Paterson",
+   "bowl": "Dan Lawrence",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798297386723
+  },
   {
    "k": "t-1798297234927",
    "innings": 1,
@@ -113,6 +124,38 @@
    "kind": "over",
    "runs": 10,
    "ts": 1798297149169
+  },
+  {
+   "k": "1-75.4",
+   "innings": 1,
+   "over": 75.4,
+   "txt": "Dan Lawrence to Paterson, out Bowled!! Wild slog and the leg-stump is found as Dane Paterson misses. A flat length delivery and turns in, Dane Paterson gets forward to slog and misses. South Africa are bowled out for 247. Paterson b Dan Lawrence 0(3)",
+   "bat": "Dane Paterson",
+   "bowl": "Dan Lawrence",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798297389455
+  },
+  {
+   "k": "1-75.3",
+   "innings": 1,
+   "over": 75.3,
+   "txt": "Dan Lawrence to Paterson, no run, on a length on middle, Dane Paterson comes down the track to flick and is not to the pitch of the ball, finds mid-wicket",
+   "bat": "Dane Paterson",
+   "bowl": "Dan Lawrence",
+   "tags": [],
+   "ts": 1798297361731
+  },
+  {
+   "k": "1-75.2",
+   "innings": 1,
+   "over": 75.2,
+   "txt": "Dan Lawrence to Paterson, no run, tossed up full on middle, Dane Paterson gets forward to flick to mid-wicket",
+   "bat": "Dane Paterson",
+   "bowl": "Dan Lawrence",
+   "tags": [],
+   "ts": 1798297341261
   },
   {
    "k": "1-75.1",
@@ -335,9 +378,9 @@
    "team": "South Africa",
    "short": "RSA",
    "runs": 247,
-   "wickets": 9,
-   "overs": 75.1,
-   "rr": 3.29,
+   "wickets": 10,
+   "overs": 75.4,
+   "rr": 3.26,
    "batting": [
     {
      "name": "Aiden Markram",
@@ -422,7 +465,7 @@
     },
     {
      "name": "Anrich Nortje",
-     "out": "batting",
+     "out": "not out",
      "runs": 8,
      "balls": 9,
      "fours": 2,
@@ -431,9 +474,9 @@
     },
     {
      "name": "Dane Paterson",
-     "out": "batting",
+     "out": "b Dan Lawrence",
      "runs": 0,
-     "balls": 0,
+     "balls": 3,
      "fours": 0,
      "sixes": 0,
      "sr": 0
@@ -482,11 +525,11 @@
     },
     {
      "name": "Dan Lawrence",
-     "overs": 9.1,
+     "overs": 9.4,
      "maidens": 1,
      "runs": 24,
-     "wickets": 2,
-     "econ": 2.6
+     "wickets": 3,
+     "econ": 2.5
     }
    ],
    "fow": [
@@ -543,6 +586,12 @@
      "over": 75.1,
      "runs": 247,
      "n": 9
+    },
+    {
+     "name": "Dane Paterson",
+     "over": 75.4,
+     "runs": 247,
+     "n": 10
     }
    ],
    "extras": {
