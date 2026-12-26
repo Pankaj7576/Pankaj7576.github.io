@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-26T13:51:04+05:30",
- "generated_ist": "26 Dec, 01:51 PM IST",
+ "generated": "2026-12-26T13:54:05+05:30",
+ "generated_ist": "26 Dec, 01:54 PM IST",
  "match": {
   "id": "167511",
   "label": "SYS vs BRH",
@@ -36,6 +36,28 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798273302046",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Spencer Johnson to Lachlan Shaw, THATS OUT!! Caught!!",
+   "bat": "Lachlan Shaw",
+   "bowl": "Spencer Johnson",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798273302046
+  },
+  {
+   "k": "t-1798273259435",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "The Heat review for a caught behind. Johnson is extremely confident that there's an edge and signals for the review.",
+   "bat": "SYS",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798273259435
+  },
   {
    "k": "t-1798273063978",
    "innings": 1,
@@ -157,6 +179,18 @@
    "kind": "over",
    "runs": 7,
    "ts": 1798273035179
+  },
+  {
+   "k": "1-16.5",
+   "innings": 1,
+   "over": 16.5,
+   "txt": "Spencer Johnson to Lachlan Shaw, out Caught by Jimmy Peirson!! Lachlan Shaw c Jimmy Peirson b Spencer Johnson 36(28) [4s-3 6s-1]",
+   "bat": "Lachlan Shaw",
+   "bowl": "Spencer Johnson",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798273303561
   },
   {
    "k": "1-16.4",
@@ -570,8 +604,8 @@
    "short": "SYS",
    "runs": 131,
    "wickets": 5,
-   "overs": 16,
-   "rr": 8.19,
+   "overs": 16.2,
+   "rr": 8.02,
    "batting": [
     {
      "name": "Oliver Davies",
@@ -604,10 +638,10 @@
      "name": "Lachlan Shaw",
      "out": "batting",
      "runs": 36,
-     "balls": 23,
+     "balls": 25,
      "fours": 3,
      "sixes": 1,
-     "sr": 156.52
+     "sr": 144
     },
     {
      "name": "Joel Davies",
@@ -648,11 +682,11 @@
     },
     {
      "name": "Spencer Johnson",
-     "overs": 2,
+     "overs": 2.2,
      "maidens": 0,
      "runs": 21,
      "wickets": 0,
-     "econ": 10.5
+     "econ": 9
     },
     {
      "name": "Tom Curran",

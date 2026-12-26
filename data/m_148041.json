@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-26T13:51:04+05:30",
- "generated_ist": "26 Dec, 01:51 PM IST",
+ "generated": "2026-12-26T13:54:07+05:30",
+ "generated_ist": "26 Dec, 01:54 PM IST",
  "match": {
   "id": "148041",
   "label": "RSA vs ENG",
@@ -36,6 +36,50 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798273325096",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Temba Bavuma, right handed bat, comes to the crease",
+   "bat": "Temba Bavuma",
+   "bowl": "Ollie Robinson",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798273325096
+  },
+  {
+   "k": "t-1798273245155",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "David Bedingham is given out caught behind. There was a sound.",
+   "bat": "RSA",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798273245155
+  },
+  {
+   "k": "t-1798273235227",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Ollie Robinson to David Bedingham, THATS OUT!! Caught!!",
+   "bat": "RSA",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798273235227
+  },
+  {
+   "k": "t-1798273214970",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "David Bedingham is given out caught behind. There was a sound. He takes the review straightaway. UltraEdge confirms a spike and South Africa lose their another wicket.",
+   "bat": "RSA",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798273214970
+  },
   {
    "k": "t-1798272756201",
    "innings": 1,
@@ -190,6 +234,38 @@
    "kind": "over",
    "runs": 8,
    "ts": 1798273098430
+  },
+  {
+   "k": "1-4.3",
+   "innings": 1,
+   "over": 4.3,
+   "txt": "Ollie Robinson to David Bedingham, out Caught by Jordan Cox!! David Bedingham c Jordan Cox b Ollie Robinson 6(11) [4s-1]",
+   "bat": "David Bedingham",
+   "bowl": "Ollie Robinson",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798273279813
+  },
+  {
+   "k": "1-4.2",
+   "innings": 1,
+   "over": 4.2,
+   "txt": "Ollie Robinson to David Bedingham, no run, good length delivery on off and middle. Blocked to mid-on",
+   "bat": "David Bedingham",
+   "bowl": "Ollie Robinson",
+   "tags": [],
+   "ts": 1798273194713
+  },
+  {
+   "k": "1-4.1",
+   "innings": 1,
+   "over": 4.1,
+   "txt": "Ollie Robinson to David Bedingham, no run, swings in and gets the ball to bounce extra. David Bedingham gets across to defend. The ball beats the inside edge and hits David Bedingham on the box and rolls to the off-side",
+   "bat": "David Bedingham",
+   "bowl": "Ollie Robinson",
+   "tags": [],
+   "ts": 1798273155411
   },
   {
    "k": "ov-3",
@@ -484,9 +560,9 @@
    "team": "South Africa",
    "short": "RSA",
    "runs": 18,
-   "wickets": 1,
-   "overs": 4,
-   "rr": 4.5,
+   "wickets": 2,
+   "overs": 4.3,
+   "rr": 4,
    "batting": [
     {
      "name": "Aiden Markram",
@@ -508,22 +584,22 @@
     },
     {
      "name": "David Bedingham",
-     "out": "batting",
+     "out": "c Jordan Cox b Ollie Robinson",
      "runs": 6,
-     "balls": 8,
+     "balls": 11,
      "fours": 1,
      "sixes": 0,
-     "sr": 75
+     "sr": 54.55
     }
    ],
    "bowling": [
     {
      "name": "Ollie Robinson",
-     "overs": 2,
+     "overs": 2.3,
      "maidens": 0,
      "runs": 6,
-     "wickets": 1,
-     "econ": 3
+     "wickets": 2,
+     "econ": 2.4
     },
     {
      "name": "Gus Atkinson",
@@ -540,6 +616,12 @@
      "over": 0.4,
      "runs": 0,
      "n": 1
+    },
+    {
+     "name": "David Bedingham",
+     "over": 4.3,
+     "runs": 18,
+     "n": 2
     }
    ],
    "extras": {
