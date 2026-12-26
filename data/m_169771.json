@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-26T22:00:16+05:30",
- "generated_ist": "26 Dec, 10:00 PM IST",
+ "generated": "2026-12-26T22:03:14+05:30",
+ "generated_ist": "26 Dec, 10:03 PM IST",
  "match": {
   "id": "169771",
   "label": "RSAW vs INDW",
@@ -36,6 +36,39 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798302640535",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Prema Rawat, right-arm leg break, comes into the attack",
+   "bat": "Annerie Dercksen",
+   "bowl": "Prema Rawat",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798302640535
+  },
+  {
+   "k": "t-1798302637041",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Interesting powerplay. South Africa unwilling to slow down despite wickets and India have had 3 wickets already/",
+   "bat": "RSAW",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798302637041
+  },
+  {
+   "k": "t-1798302550996",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Annerie Dercksen, right handed bat, comes to the crease",
+   "bat": "Tazmin Brits",
+   "bowl": "Shree Charani",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798302550996
+  },
   {
    "k": "t-1798302467927",
    "innings": 1,
@@ -103,6 +136,58 @@
    "ts": 1798301827535
   },
   {
+   "k": "ov-6",
+   "innings": 1,
+   "over": 6.99,
+   "txt": "Over 6 — 0 4 1 0 W 4",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 9,
+   "ts": 1798302556956
+  },
+  {
+   "k": "1-6.4",
+   "innings": 1,
+   "over": 6.4,
+   "txt": "Prema Rawat to Tazmin Brits, 1 run, to mid-wicket",
+   "bat": "Tazmin Brits",
+   "bowl": "Prema Rawat",
+   "tags": [],
+   "ts": 1798302718433
+  },
+  {
+   "k": "1-6.3",
+   "innings": 1,
+   "over": 6.3,
+   "txt": "Prema Rawat to Tazmin Brits, no run, beaten on the cut as the ball jumps from good length. Was hanging back to cut but missed the ball",
+   "bat": "Tazmin Brits",
+   "bowl": "Prema Rawat",
+   "tags": [],
+   "ts": 1798302693731
+  },
+  {
+   "k": "1-6.2",
+   "innings": 1,
+   "over": 6.2,
+   "txt": "Prema Rawat to Tazmin Brits, no run, defended off the back foot",
+   "bat": "Tazmin Brits",
+   "bowl": "Prema Rawat",
+   "tags": [],
+   "ts": 1798302671665
+  },
+  {
+   "k": "1-6.1",
+   "innings": 1,
+   "over": 6.1,
+   "txt": "Prema Rawat to Annerie Dercksen, 1 run, to square leg",
+   "bat": "Annerie Dercksen",
+   "bowl": "Prema Rawat",
+   "tags": [],
+   "ts": 1798302643583
+  },
+  {
    "k": "ov-5",
    "innings": 1,
    "over": 5.99,
@@ -113,6 +198,18 @@
    "kind": "over",
    "runs": 6,
    "ts": 1798302269210
+  },
+  {
+   "k": "1-5.6",
+   "innings": 1,
+   "over": 5.6,
+   "txt": "Shree Charani to Tazmin Brits, FOUR, now she lofts this full delivery over cover for a lovely four to round off the powerplay",
+   "bat": "Tazmin Brits",
+   "bowl": "Shree Charani",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798302556954
   },
   {
    "k": "1-5.5",
@@ -329,6 +426,28 @@
     "4"
    ],
    "ts": 1798301765344
+  },
+  {
+   "k": "1-2.5",
+   "innings": 1,
+   "over": 2.5,
+   "txt": "Renuka Singh to Tunnicliffe, 1 run, knocked to mid-on",
+   "bat": "Faye Tunnicliffe",
+   "bowl": "Renuka Singh Thakur",
+   "tags": [],
+   "ts": 1798301730842
+  },
+  {
+   "k": "1-2.4",
+   "innings": 1,
+   "over": 2.4,
+   "txt": "Renuka Singh to Tunnicliffe, FOUR, this is good positive batting from Tunnicliffe. Not willing to bog down, plays the pull to this short of length delivery and sends it through mid-wicket for back-to-back fours again, just like the last over",
+   "bat": "Faye Tunnicliffe",
+   "bowl": "Renuka Singh Thakur",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798301680268
   }
  ],
  "posts": [],
@@ -336,10 +455,10 @@
   {
    "team": "South Africa Women",
    "short": "RSAW",
-   "runs": 43,
+   "runs": 48,
    "wickets": 3,
-   "overs": 5.5,
-   "rr": 7.37,
+   "overs": 6.1,
+   "rr": 7.78,
    "batting": [
     {
      "name": "Laura Wolvaardt",
@@ -353,11 +472,11 @@
     {
      "name": "Tazmin Brits",
      "out": "batting",
-     "runs": 13,
-     "balls": 14,
-     "fours": 1,
+     "runs": 17,
+     "balls": 15,
+     "fours": 2,
      "sixes": 1,
-     "sr": 92.86
+     "sr": 113.33
     },
     {
      "name": "Faye Tunnicliffe",
@@ -376,6 +495,15 @@
      "fours": 1,
      "sixes": 0,
      "sr": 166.67
+    },
+    {
+     "name": "Annerie Dercksen",
+     "out": "batting",
+     "runs": 1,
+     "balls": 1,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 100
     }
    ],
    "bowling": [
@@ -397,17 +525,25 @@
     },
     {
      "name": "Shree Charani",
-     "overs": 1.5,
+     "overs": 2,
      "maidens": 0,
-     "runs": 11,
+     "runs": 15,
      "wickets": 0,
-     "econ": 6
+     "econ": 7.5
     },
     {
      "name": "Nandani Sharma",
      "overs": 1,
      "maidens": 0,
      "runs": 6,
+     "wickets": 0,
+     "econ": 6
+    },
+    {
+     "name": "Prema Rawat",
+     "overs": 0.1,
+     "maidens": 0,
+     "runs": 1,
      "wickets": 0,
      "econ": 6
     }
