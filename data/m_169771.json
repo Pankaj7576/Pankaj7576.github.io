@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-26T23:24:04+05:30",
- "generated_ist": "26 Dec, 11:24 PM IST",
+ "generated": "2026-12-26T23:27:05+05:30",
+ "generated_ist": "26 Dec, 11:27 PM IST",
  "match": {
   "id": "169771",
   "label": "RSAW vs INDW",
@@ -36,6 +36,28 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798307697816",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Jemimah Rodrigues, right handed bat, comes to the crease",
+   "bat": "Shafali Verma",
+   "bowl": "Marizanne Kapp",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798307697816
+  },
+  {
+   "k": "t-1798307649116",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Marizanne Kapp to Smriti Mandhana, THATS OUT!! Caught!!",
+   "bat": "Smriti Mandhana",
+   "bowl": "Marizanne Kapp",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798307649116
+  },
   {
    "k": "t-1798307447385",
    "innings": 2,
@@ -156,6 +178,31 @@
    "tags": [],
    "kind": "text",
    "ts": 1798306097157
+  },
+  {
+   "k": "ov-1",
+   "innings": 2,
+   "over": 1.99,
+   "txt": "Over 1 — 0 0 4 0 4 W",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 8,
+   "ts": 1798307650442
+  },
+  {
+   "k": "2-0.6",
+   "innings": 2,
+   "over": 0.6,
+   "txt": "Marizanne Kapp to Smriti Mandhana, out Caught by Chloe Tryon!! Edgedddd and gone! Marizanne Kapp is absolutely charged up. She is screaming after taking that wicket. Didn't like getting hit for fourss. Smriti Mandhana c Chloe Tryon b Marizanne Kapp 8(6) [4s-2]",
+   "bat": "Smriti Mandhana",
+   "bowl": "Marizanne Kapp",
+   "tags": [
+    "W",
+    "4"
+   ],
+   "ts": 1798307650440
   },
   {
    "k": "2-0.5",
@@ -576,6 +623,79 @@
    },
    "batting_team": false,
    "id": 260
+  },
+  {
+   "team": "India Women",
+   "short": "INDW",
+   "runs": 12,
+   "wickets": 1,
+   "overs": 1.1,
+   "rr": 10.29,
+   "batting": [
+    {
+     "name": "Smriti Mandhana",
+     "out": "c Chloe Tryon b Marizanne Kapp",
+     "runs": 8,
+     "balls": 6,
+     "fours": 2,
+     "sixes": 0,
+     "sr": 133.33
+    },
+    {
+     "name": "Shafali Verma",
+     "out": "batting",
+     "runs": 4,
+     "balls": 1,
+     "fours": 1,
+     "sixes": 0,
+     "sr": 400
+    },
+    {
+     "name": "Jemimah Rodrigues",
+     "out": "batting",
+     "runs": 0,
+     "balls": 0,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Marizanne Kapp",
+     "overs": 1,
+     "maidens": 0,
+     "runs": 8,
+     "wickets": 1,
+     "econ": 8
+    },
+    {
+     "name": "Chloe Tryon",
+     "overs": 0.1,
+     "maidens": 0,
+     "runs": 4,
+     "wickets": 0,
+     "econ": 24
+    }
+   ],
+   "fow": [
+    {
+     "name": "Smriti Mandhana",
+     "over": 0.6,
+     "runs": 8,
+     "n": 1
+    }
+   ],
+   "extras": {
+    "byes": 0,
+    "legByes": 0,
+    "noBalls": 0,
+    "penalty": 0,
+    "total": 0,
+    "wides": 0
+   },
+   "batting_team": true,
+   "id": 97
   }
  ],
  "snap": {
