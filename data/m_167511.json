@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-26T14:36:09+05:30",
- "generated_ist": "26 Dec, 02:36 PM IST",
+ "generated": "2026-12-26T14:39:04+05:30",
+ "generated_ist": "26 Dec, 02:39 PM IST",
  "match": {
   "id": "167511",
   "label": "SYS vs BRH",
@@ -9,7 +9,7 @@
   "venue": "Sydney Cricket Ground",
   "city": "Sydney",
   "state": "In Progress",
-  "status": "Brisbane Heat need 160 runs",
+  "status": "Brisbane Heat need 155 runs",
   "start": "12:35 PM",
   "day": "2026-12-26",
   "toss": {
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798276132880",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Jack Edwards, right-arm medium, comes into the attack",
+   "bat": "Nathan McSweeney",
+   "bowl": "Jack Edwards",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798276132880
+  },
   {
    "k": "t-1798275682130",
    "innings": 2,
@@ -312,6 +323,90 @@
    "ts": 1798271808782
   },
   {
+   "k": "ov-3",
+   "innings": 2,
+   "over": 3.99,
+   "txt": "Over 3 — 1 0 0 0 1 2",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 4,
+   "ts": 1798276073478
+  },
+  {
+   "k": "ov-2",
+   "innings": 2,
+   "over": 2.99,
+   "txt": "Over 2 — 0 1 1 4 1 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 7,
+   "ts": 1798275891185
+  },
+  {
+   "k": "2-2.6",
+   "innings": 2,
+   "over": 2.6,
+   "txt": "Joel Davies to Jack Wildermuth, 2 runs, full delivery drifting in on middle, Wildermuth clears his front leg and slices it over extra cover. A couple results. Another brilliant over from Joel Davies",
+   "bat": "Jack Wildermuth",
+   "bowl": "Joel Davies",
+   "tags": [],
+   "ts": 1798276073476
+  },
+  {
+   "k": "2-2.5",
+   "innings": 2,
+   "over": 2.5,
+   "txt": "Joel Davies to Nathan McSweeney, 1 run, quicker and flatter on middle and off, McSweeney works it through mid-wicket",
+   "bat": "Nathan McSweeney",
+   "bowl": "Joel Davies",
+   "tags": [],
+   "ts": 1798276041948
+  },
+  {
+   "k": "2-2.4",
+   "innings": 2,
+   "over": 2.4,
+   "txt": "Joel Davies to Nathan McSweeney, no run, on a back of a length on off, the slider, punched to extra cover",
+   "bat": "Nathan McSweeney",
+   "bowl": "Joel Davies",
+   "tags": [],
+   "ts": 1798276024921
+  },
+  {
+   "k": "2-2.3",
+   "innings": 2,
+   "over": 2.3,
+   "txt": "Joel Davies to Nathan McSweeney, no run",
+   "bat": "Nathan McSweeney",
+   "bowl": "Joel Davies",
+   "tags": [],
+   "ts": 1798275993394
+  },
+  {
+   "k": "2-2.2",
+   "innings": 2,
+   "over": 2.2,
+   "txt": "Joel Davies to Nathan McSweeney, no run, oh, almost a return catch! Quick and flat and on a back of a length on off, sticks on the surface a bit. McSweeney is early into the tuck and gets a leading edge. Joel Davies dives to his right on his followthrough but it's just out of his grasp",
+   "bat": "Nathan McSweeney",
+   "bowl": "Joel Davies",
+   "tags": [],
+   "ts": 1798275971164
+  },
+  {
+   "k": "2-2.1",
+   "innings": 2,
+   "over": 2.1,
+   "txt": "Joel Davies to Jack Wildermuth, 1 run, the slider on a back of a length on middle, Wildermuth tucks it through mid-wicket",
+   "bat": "Jack Wildermuth",
+   "bowl": "Joel Davies",
+   "tags": [],
+   "ts": 1798275951030
+  },
+  {
    "k": "ov-1",
    "innings": 2,
    "over": 1.99,
@@ -322,6 +417,26 @@
    "kind": "over",
    "runs": 4,
    "ts": 1798275643340
+  },
+  {
+   "k": "2-1.6",
+   "innings": 2,
+   "over": 1.6,
+   "txt": "Sean Abbott to Nathan McSweeney, no run, back of a length around off, punched on the up to covers",
+   "bat": "Nathan McSweeney",
+   "bowl": "Sean Abbott",
+   "tags": [],
+   "ts": 1798275891183
+  },
+  {
+   "k": "2-1.5",
+   "innings": 2,
+   "over": 1.5,
+   "txt": "Sean Abbott to Jack Wildermuth, 1 run, short of length on off, Wildermuth glides it to the left of backward point. Scott dives to his left to make a great stop. Wildermuth was struggling to make it to the other end but the throw was a bit wide. Saved a certain boundary there",
+   "bat": "Jack Wildermuth",
+   "bowl": "Sean Abbott",
+   "tags": [],
+   "ts": 1798275860710
   },
   {
    "k": "2-1.4",
@@ -789,124 +904,6 @@
     "W"
    ],
    "ts": 1798272915415
-  },
-  {
-   "k": "1-15.3",
-   "innings": 1,
-   "over": 15.3,
-   "txt": "Gurinder Sandhu to Lachlan Shaw, 1 run, to deep backward point",
-   "bat": "Lachlan Shaw",
-   "bowl": "Gurinder Sandhu",
-   "tags": [],
-   "ts": 1798272877573
-  },
-  {
-   "k": "1-15.2",
-   "innings": 1,
-   "over": 15.2,
-   "txt": "Gurinder Sandhu to Jordan Silk, 1 run, to long-on",
-   "bat": "Jordan Silk",
-   "bowl": "Gurinder Sandhu",
-   "tags": [],
-   "ts": 1798272812916
-  },
-  {
-   "k": "1-15.1",
-   "innings": 1,
-   "over": 15.1,
-   "txt": "Gurinder Sandhu to Jordan Silk, 2 runs, slower back of a length delivery outside off, Silk shuffles across his stumps and toe-ends the scoop but manages to get it past the dive of Jimmy Peirson to fine leg. A couple taken",
-   "bat": "Jordan Silk",
-   "bowl": "Gurinder Sandhu",
-   "tags": [],
-   "ts": 1798272783997
-  },
-  {
-   "k": "ov-14",
-   "innings": 1,
-   "over": 14.99,
-   "txt": "Over 14 — 0 2 1 4 0 2",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 9,
-   "ts": 1798272439579
-  },
-  {
-   "k": "1-14.6",
-   "innings": 1,
-   "over": 14.6,
-   "txt": "Thomas Balkin to Jordan Silk, 1 run, a length delivery on off, Silk backs away and chops it to deep point. 15 runs off the over, the best one of the innings so far",
-   "bat": "Jordan Silk",
-   "bowl": "Thomas Balkin",
-   "tags": [],
-   "ts": 1798272716615
-  },
-  {
-   "k": "1-14.5",
-   "innings": 1,
-   "over": 14.5,
-   "txt": "Thomas Balkin to Lachlan Shaw, 1 run, slower short delivery outside off, Shaw reaches out and pulls it to deep mid-wicket",
-   "bat": "Lachlan Shaw",
-   "bowl": "Thomas Balkin",
-   "tags": [],
-   "ts": 1798272664339
-  },
-  {
-   "k": "1-14.4",
-   "innings": 1,
-   "over": 14.4,
-   "txt": "Thomas Balkin to Lachlan Shaw, 2 runs, to deep backward point",
-   "bat": "Lachlan Shaw",
-   "bowl": "Thomas Balkin",
-   "tags": [],
-   "ts": 1798272632259
-  },
-  {
-   "k": "1-14.3",
-   "innings": 1,
-   "over": 14.3,
-   "txt": "Thomas Balkin to Lachlan Shaw, FOUR, to deep extra cover",
-   "bat": "Lachlan Shaw",
-   "bowl": "Thomas Balkin",
-   "tags": [
-    "4"
-   ],
-   "ts": 1798272582600
-  },
-  {
-   "k": "1-14.2",
-   "innings": 1,
-   "over": 14.2,
-   "txt": "Thomas Balkin to Lachlan Shaw, SIX, to backward square leg",
-   "bat": "Lachlan Shaw",
-   "bowl": "Thomas Balkin",
-   "tags": [
-    "6"
-   ],
-   "ts": 1798272536974
-  },
-  {
-   "k": "1-14.1",
-   "innings": 1,
-   "over": 14.1,
-   "txt": "Thomas Balkin to Jordan Silk, 1 run, to point",
-   "bat": "Jordan Silk",
-   "bowl": "Thomas Balkin",
-   "tags": [],
-   "ts": 1798272500864
-  },
-  {
-   "k": "ov-13",
-   "innings": 1,
-   "over": 13.99,
-   "txt": "Over 13 — Wd 1 1 1 0 1 4",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 9,
-   "ts": 1798272254137
   }
  ],
  "posts": [],
@@ -1117,10 +1114,10 @@
   {
    "team": "Brisbane Heat",
    "short": "BRH",
-   "runs": 11,
+   "runs": 12,
    "wickets": 2,
-   "overs": 2,
-   "rr": 5.5,
+   "overs": 2.3,
+   "rr": 4.8,
    "batting": [
     {
      "name": "Hugh Weibgen",
@@ -1134,11 +1131,11 @@
     {
      "name": "Jack Wildermuth",
      "out": "batting",
-     "runs": 7,
-     "balls": 5,
+     "runs": 8,
+     "balls": 6,
      "fours": 1,
      "sixes": 0,
-     "sr": 140
+     "sr": 133.33
     },
     {
      "name": "Tim Robinson",
@@ -1153,20 +1150,20 @@
      "name": "Nathan McSweeney",
      "out": "batting",
      "runs": 3,
-     "balls": 4,
+     "balls": 6,
      "fours": 0,
      "sixes": 0,
-     "sr": 75
+     "sr": 50
     }
    ],
    "bowling": [
     {
      "name": "Joel Davies",
-     "overs": 1,
+     "overs": 1.3,
      "maidens": 0,
-     "runs": 4,
+     "runs": 5,
      "wickets": 2,
-     "econ": 4
+     "econ": 3.3
     },
     {
      "name": "Sean Abbott",

@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-26T14:36:11+05:30",
- "generated_ist": "26 Dec, 02:36 PM IST",
+ "generated": "2026-12-26T14:39:06+05:30",
+ "generated_ist": "26 Dec, 02:39 PM IST",
  "match": {
   "id": "148041",
   "label": "RSA vs ENG",
@@ -322,6 +322,16 @@
    "kind": "over",
    "runs": 4,
    "ts": 1798275740092
+  },
+  {
+   "k": "1-13.1",
+   "innings": 1,
+   "over": 13.1,
+   "txt": "Jofra Archer to Tony de Zorzi, 2 runs, to mid-on",
+   "bat": "Tony de Zorzi",
+   "bowl": "Jofra Archer",
+   "tags": [],
+   "ts": 1798276005895
   },
   {
    "k": "ov-12",
@@ -876,16 +886,6 @@
    "bowl": "Gus Atkinson",
    "tags": [],
    "ts": 1798273655294
-  },
-  {
-   "k": "1-5.3",
-   "innings": 1,
-   "over": 5.3,
-   "txt": "Gus Atkinson to MJ Ackerman, no run",
-   "bat": "Marques Ackerman",
-   "bowl": "Gus Atkinson",
-   "tags": [],
-   "ts": 1798273619691
   }
  ],
  "posts": [],
@@ -893,10 +893,10 @@
   {
    "team": "South Africa",
    "short": "RSA",
-   "runs": 40,
+   "runs": 42,
    "wickets": 3,
-   "overs": 13,
-   "rr": 3.08,
+   "overs": 13.1,
+   "rr": 3.19,
    "batting": [
     {
      "name": "Aiden Markram",
@@ -937,11 +937,11 @@
     {
      "name": "Tony de Zorzi",
      "out": "batting",
-     "runs": 1,
-     "balls": 11,
+     "runs": 3,
+     "balls": 12,
      "fours": 0,
      "sixes": 0,
-     "sr": 9.09
+     "sr": 25
     }
    ],
    "bowling": [
@@ -963,11 +963,11 @@
     },
     {
      "name": "Jofra Archer",
-     "overs": 3,
+     "overs": 3.1,
      "maidens": 1,
-     "runs": 11,
+     "runs": 13,
      "wickets": 1,
-     "econ": 3.7
+     "econ": 4.1
     }
    ],
    "fow": [
