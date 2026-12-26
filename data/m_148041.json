@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-26T20:45:09+05:30",
- "generated_ist": "26 Dec, 08:45 PM IST",
+ "generated": "2026-12-26T20:48:17+05:30",
+ "generated_ist": "26 Dec, 08:48 PM IST",
  "match": {
   "id": "148041",
   "label": "RSA vs ENG",
@@ -8,8 +8,8 @@
   "series": "England tour of South Africa, 2026-27",
   "venue": "SuperSport Park",
   "city": "Centurion",
-  "state": "Innings Break",
-  "status": "Day 1: Innings Break",
+  "state": "In Progress",
+  "status": "Day 1: 3rd Session - England trail by 246 runs",
   "start": "1:30 PM",
   "day": "2026-12-26",
   "toss": {
@@ -17,7 +17,7 @@
    "tossWinnerName": "South Africa",
    "decision": "Batting"
   },
-  "result": "Day 1: Innings Break",
+  "result": "",
   "team1": "South Africa",
   "team2": "England",
   "team1s": "RSA",
@@ -36,6 +36,28 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798298125146",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Emilio Gay and Ben Duckett are at the crease. Emilio Gay is on strike. Kagiso Rabada will open the attack",
+   "bat": "ENG",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798298125146
+  },
+  {
+   "k": "t-1798297459212",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Welcome back. South Africa wait for Dane Paterson to join them in their huddle. Out walk the England openers. It will be around 16 minutes of play left in the day. Rabada will start off. Gay takes guard. Three slips and a gully.",
+   "bat": "RSA",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798297459212
+  },
   {
    "k": "t-1798297455212",
    "innings": 1,
@@ -101,6 +123,36 @@
    "tags": [],
    "kind": "text",
    "ts": 1798297013931
+  },
+  {
+   "k": "2-0.3",
+   "innings": 2,
+   "over": 0.3,
+   "txt": "Kagiso Rabada to Ben Duckett, no run",
+   "bat": "Ben Duckett",
+   "bowl": "Kagiso Rabada",
+   "tags": [],
+   "ts": 1798298212320
+  },
+  {
+   "k": "2-0.2",
+   "innings": 2,
+   "over": 0.2,
+   "txt": "Kagiso Rabada to Emilio Gay, 1 run, Emilio Gay off the mark. Full on off, Emilio Gay gets forward to defend to the vacant cover region. Easy run to get off the mark",
+   "bat": "Emilio Gay",
+   "bowl": "Kagiso Rabada",
+   "tags": [],
+   "ts": 1798298174958
+  },
+  {
+   "k": "2-0.1",
+   "innings": 2,
+   "over": 0.1,
+   "txt": "Kagiso Rabada to Emilio Gay, no run, that's a rising short of length delivery outside off, early sighter for Emilio Gay as he leaves. Moved away a hint",
+   "bat": "Emilio Gay",
+   "bowl": "Kagiso Rabada",
+   "tags": [],
+   "ts": 1798298141815
   },
   {
    "k": "ov-75",
@@ -495,7 +547,7 @@
     "total": 8,
     "wides": 0
    },
-   "batting_team": true,
+   "batting_team": false,
    "id": 11
   }
  ],

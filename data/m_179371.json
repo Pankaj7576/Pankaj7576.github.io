@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-26T20:45:06+05:30",
- "generated_ist": "26 Dec, 08:45 PM IST",
+ "generated": "2026-12-26T20:48:13+05:30",
+ "generated_ist": "26 Dec, 08:48 PM IST",
  "match": {
   "id": "179371",
   "label": "UPK vs RCBNG",
@@ -9,7 +9,7 @@
   "venue": "Acharya Stadium",
   "city": "Bengaluru",
   "state": "In Progress",
-  "status": "Real Challengers Bengaluru need 37 runs in 13 balls",
+  "status": "Real Challengers Bengaluru need 32 runs in 11 balls",
   "start": "7:00 PM",
   "day": "2026-12-26",
   "toss": {
@@ -136,6 +136,30 @@
    "ts": 1798296992871
   },
   {
+   "k": "ov-7",
+   "innings": 2,
+   "over": 7.99,
+   "txt": "Over 7 — 1 W W 0 1 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 3,
+   "ts": 1798298066241
+  },
+  {
+   "k": "2-7.1",
+   "innings": 2,
+   "over": 7.1,
+   "txt": "Ratnesh Singh to Harsha, FOUR",
+   "bat": "Harsha",
+   "bowl": "Ratnesh Singh",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798298150814
+  },
+  {
    "k": "ov-6",
    "innings": 2,
    "over": 6.99,
@@ -146,6 +170,16 @@
    "kind": "over",
    "runs": 11,
    "ts": 1798297538603
+  },
+  {
+   "k": "2-6.6",
+   "innings": 2,
+   "over": 6.6,
+   "txt": "Adil khan to Harsha, 1 run",
+   "bat": "Harsha",
+   "bowl": "Adil khan",
+   "tags": [],
+   "ts": 1798298066239
   },
   {
    "k": "2-6.5",
@@ -510,10 +544,10 @@
   {
    "team": "Real Challengers Bengaluru",
    "short": "RCBNG",
-   "runs": 52,
+   "runs": 57,
    "wickets": 5,
-   "overs": 6.5,
-   "rr": 7.61,
+   "overs": 7.1,
+   "rr": 7.95,
    "batting": [
     {
      "name": "Swasthik",
@@ -554,11 +588,11 @@
     {
      "name": "Harsha",
      "out": "batting",
-     "runs": 13,
-     "balls": 8,
-     "fours": 1,
+     "runs": 18,
+     "balls": 10,
+     "fours": 2,
      "sixes": 1,
-     "sr": 162.5
+     "sr": 180
     },
     {
      "name": "Imad Illu",
@@ -606,19 +640,19 @@
     },
     {
      "name": "Ratnesh Singh",
-     "overs": 1,
+     "overs": 1.1,
      "maidens": 0,
-     "runs": 11,
+     "runs": 15,
      "wickets": 0,
-     "econ": 11
+     "econ": 12.9
     },
     {
      "name": "Adil khan",
-     "overs": 0.5,
+     "overs": 1,
      "maidens": 0,
-     "runs": 2,
+     "runs": 3,
      "wickets": 2,
-     "econ": 2.4
+     "econ": 3
     }
    ],
    "fow": [
