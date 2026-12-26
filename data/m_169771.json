@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-26T22:57:06+05:30",
- "generated_ist": "26 Dec, 10:57 PM IST",
+ "generated": "2026-12-26T23:00:05+05:30",
+ "generated_ist": "26 Dec, 11:00 PM IST",
  "match": {
   "id": "169771",
   "label": "RSAW vs INDW",
@@ -36,6 +36,28 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798306097157",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Renuka Singh to Nadine de Klerk, THATS OUT!! Bowled!!",
+   "bat": "Nadine de Klerk",
+   "bowl": "Renuka Singh",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798306097157
+  },
+  {
+   "k": "t-1798305995390",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Renuka Singh Thakur [3.0-0-18-1] is back into the attack",
+   "bat": "Nadine de Klerk",
+   "bowl": "Renuka Singh",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798305995390
+  },
   {
    "k": "t-1798305760366",
    "innings": 1,
@@ -168,6 +190,50 @@
    "kind": "over",
    "runs": 9,
    "ts": 1798305943376
+  },
+  {
+   "k": "1-18.4",
+   "innings": 1,
+   "over": 18.4,
+   "txt": "Renuka Singh to Nadine de Klerk, out Bowled!! Nadine de Klerk b Renuka Singh 18(16) [4s-4]",
+   "bat": "Nadine de Klerk",
+   "bowl": "Renuka Singh Thakur",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798306098447
+  },
+  {
+   "k": "1-18.3",
+   "innings": 1,
+   "over": 18.3,
+   "txt": "Renuka Singh to Nadine de Klerk, FOUR, four more. Nadine de Klerk walks across, gets under the length delivery and flays that over short fine and backward square",
+   "bat": "Nadine de Klerk",
+   "bowl": "Renuka Singh Thakur",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798306060484
+  },
+  {
+   "k": "1-18.2",
+   "innings": 1,
+   "over": 18.2,
+   "txt": "Renuka Singh to Nadine de Klerk, no run, full toss, paddled down to short fine. That was a highish one, dipping though",
+   "bat": "Nadine de Klerk",
+   "bowl": "Renuka Singh Thakur",
+   "tags": [],
+   "ts": 1798306038544
+  },
+  {
+   "k": "1-18.1",
+   "innings": 1,
+   "over": 18.1,
+   "txt": "Renuka Singh to Nadine de Klerk, no run",
+   "bat": "Nadine de Klerk",
+   "bowl": "Renuka Singh Thakur",
+   "tags": [],
+   "ts": 1798306005421
   },
   {
    "k": "ov-17",
@@ -467,10 +533,10 @@
   {
    "team": "South Africa Women",
    "short": "RSAW",
-   "runs": 145,
+   "runs": 153,
    "wickets": 7,
-   "overs": 17.4,
-   "rr": 8.21,
+   "overs": 18.3,
+   "rr": 8.27,
    "batting": [
     {
      "name": "Laura Wolvaardt",
@@ -529,11 +595,11 @@
     {
      "name": "Nadine de Klerk",
      "out": "batting",
-     "runs": 14,
-     "balls": 12,
-     "fours": 3,
+     "runs": 18,
+     "balls": 15,
+     "fours": 4,
      "sixes": 0,
-     "sr": 116.67
+     "sr": 120
     },
     {
      "name": "Sinalo Jafta",
@@ -547,29 +613,29 @@
     {
      "name": "Caitlin Wyngaard",
      "out": "batting",
-     "runs": 0,
-     "balls": 1,
-     "fours": 0,
+     "runs": 4,
+     "balls": 3,
+     "fours": 1,
      "sixes": 0,
-     "sr": 0
+     "sr": 133.33
     }
    ],
    "bowling": [
     {
      "name": "Renuka Singh Thakur",
-     "overs": 3,
-     "maidens": 0,
-     "runs": 18,
-     "wickets": 1,
-     "econ": 6
-    },
-    {
-     "name": "Amanjot Kaur",
-     "overs": 2.4,
+     "overs": 3.3,
      "maidens": 0,
      "runs": 22,
      "wickets": 1,
-     "econ": 8.2
+     "econ": 6.3
+    },
+    {
+     "name": "Amanjot Kaur",
+     "overs": 3,
+     "maidens": 0,
+     "runs": 26,
+     "wickets": 1,
+     "econ": 8.7
     },
     {
      "name": "Shree Charani",

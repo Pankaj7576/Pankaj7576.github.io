@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-26T22:57:08+05:30",
- "generated_ist": "26 Dec, 10:57 PM IST",
+ "generated": "2026-12-26T23:00:06+05:30",
+ "generated_ist": "26 Dec, 11:00 PM IST",
  "match": {
   "id": "179373",
   "label": "ANDW vs MSS",
@@ -9,7 +9,7 @@
   "venue": "Acharya Stadium",
   "city": "Bengaluru",
   "state": "In Progress",
-  "status": "Maharashtra Super Strikers need 31 runs in 30 balls",
+  "status": "Maharashtra Super Strikers need 24 runs in 26 balls",
   "start": "9:00 PM",
   "day": "2026-12-26",
   "toss": {
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798306010134",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Budi Nagaraju, comes into the attack",
+   "bat": "Rahul Lohar",
+   "bowl": "Budi Nagaraju",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798306010134
+  },
   {
    "k": "t-1798305689009",
    "innings": 2,
@@ -124,6 +135,48 @@
    "kind": "over",
    "runs": 10,
    "ts": 1798305886281
+  },
+  {
+   "k": "2-4.4",
+   "innings": 2,
+   "over": 4.4,
+   "txt": "Budi Nagaraju to Rahul Lohar, 1 run",
+   "bat": "Rahul Lohar",
+   "bowl": "Budi Nagaraju",
+   "tags": [],
+   "ts": 1798306118579
+  },
+  {
+   "k": "2-4.3",
+   "innings": 2,
+   "over": 4.3,
+   "txt": "Budi Nagaraju to Rahul Lohar, FOUR",
+   "bat": "Rahul Lohar",
+   "bowl": "Budi Nagaraju",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798306058425
+  },
+  {
+   "k": "2-4.2",
+   "innings": 2,
+   "over": 4.2,
+   "txt": "Budi Nagaraju to Asif Shaikh, 1 run",
+   "bat": "Asif Shaikh",
+   "bowl": "Budi Nagaraju",
+   "tags": [],
+   "ts": 1798306055454
+  },
+  {
+   "k": "2-4.1",
+   "innings": 2,
+   "over": 4.1,
+   "txt": "Budi Nagaraju to Rahul Lohar, 1 run",
+   "bat": "Rahul Lohar",
+   "bowl": "Budi Nagaraju",
+   "tags": [],
+   "ts": 1798306012419
   },
   {
    "k": "ov-3",
@@ -583,19 +636,19 @@
   {
    "team": "Maharashtra Super Strikers",
    "short": "MSS",
-   "runs": 40,
+   "runs": 47,
    "wickets": 4,
-   "overs": 4,
-   "rr": 10,
+   "overs": 4.4,
+   "rr": 10.07,
    "batting": [
     {
      "name": "Rahul Lohar",
      "out": "batting",
-     "runs": 15,
-     "balls": 9,
-     "fours": 1,
+     "runs": 21,
+     "balls": 12,
+     "fours": 2,
      "sixes": 1,
-     "sr": 166.67
+     "sr": 175
     },
     {
      "name": "Rohit Kharat",
@@ -636,8 +689,8 @@
     {
      "name": "Asif Shaikh",
      "out": "batting",
-     "runs": 1,
-     "balls": 1,
+     "runs": 2,
+     "balls": 2,
      "fours": 0,
      "sixes": 0,
      "sr": 100
@@ -659,6 +712,14 @@
      "runs": 16,
      "wickets": 2,
      "econ": 8
+    },
+    {
+     "name": "Budi Nagaraju",
+     "overs": 0.4,
+     "maidens": 0,
+     "runs": 7,
+     "wickets": 0,
+     "econ": 10.5
     }
    ],
    "fow": [
