@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-26T14:15:04+05:30",
- "generated_ist": "26 Dec, 02:15 PM IST",
+ "generated": "2026-12-26T14:18:05+05:30",
+ "generated_ist": "26 Dec, 02:18 PM IST",
  "match": {
   "id": "167511",
   "label": "SYS vs BRH",
@@ -8,8 +8,8 @@
   "series": "Big Bash League 2026-27",
   "venue": "Sydney Cricket Ground",
   "city": "Sydney",
-  "state": "In Progress",
-  "status": "Sydney Sixers opt to bat",
+  "state": "Innings Break",
+  "status": "Innings Break",
   "start": "12:35 PM",
   "day": "2026-12-26",
   "toss": {
@@ -17,7 +17,7 @@
    "tossWinnerName": "Sydney Sixers",
    "decision": "Batting"
   },
-  "result": "",
+  "result": "Innings Break",
   "team1": "Sydney Sixers",
   "team2": "Brisbane Heat",
   "team1s": "SYS",
@@ -909,10 +909,10 @@
   {
    "team": "Sydney Sixers",
    "short": "SYS",
-   "runs": 167,
+   "runs": 169,
    "wickets": 7,
-   "overs": 19.4,
-   "rr": 8.49,
+   "overs": 20,
+   "rr": 8.45,
    "batting": [
     {
      "name": "Oliver Davies",
@@ -979,21 +979,21 @@
     },
     {
      "name": "Ben Dwarshuis",
-     "out": "batting",
+     "out": "not out",
      "runs": 22,
-     "balls": 9,
+     "balls": 10,
      "fours": 2,
      "sixes": 2,
-     "sr": 244.44
+     "sr": 220
     },
     {
      "name": "Chris Jordan",
-     "out": "batting",
-     "runs": 2,
-     "balls": 3,
+     "out": "not out",
+     "runs": 3,
+     "balls": 4,
      "fours": 0,
      "sixes": 0,
-     "sr": 66.67
+     "sr": 75
     }
    ],
    "bowling": [
@@ -1015,11 +1015,11 @@
     },
     {
      "name": "Tom Curran",
-     "overs": 3.4,
+     "overs": 4,
      "maidens": 0,
-     "runs": 36,
+     "runs": 37,
      "wickets": 1,
-     "econ": 9.8
+     "econ": 9.2
     },
     {
      "name": "Marnus Labuschagne",
@@ -1099,11 +1099,11 @@
     }
    ],
    "extras": {
-    "byes": 0,
+    "byes": 1,
     "legByes": 3,
     "noBalls": 1,
     "penalty": 0,
-    "total": 12,
+    "total": 13,
     "wides": 8
    },
    "batting_team": true,
