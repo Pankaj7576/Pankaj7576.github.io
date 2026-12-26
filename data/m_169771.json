@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-26T22:18:12+05:30",
- "generated_ist": "26 Dec, 10:18 PM IST",
+ "generated": "2026-12-26T22:21:09+05:30",
+ "generated_ist": "26 Dec, 10:21 PM IST",
  "match": {
   "id": "169771",
   "label": "RSAW vs INDW",
@@ -37,6 +37,17 @@
  },
  "balls": [
   {
+   "k": "t-1798303777363",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Half way mark into this innings.",
+   "bat": "RSAW",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798303777363
+  },
+  {
    "k": "t-1798303467410",
    "innings": 1,
    "over": 0.0,
@@ -59,6 +70,18 @@
    "ts": 1798302842528
   },
   {
+   "k": "ov-10",
+   "innings": 1,
+   "over": 10.99,
+   "txt": "Over 10 — 2 0 1 0 6 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 10,
+   "ts": 1798303636703
+  },
+  {
    "k": "ov-9",
    "innings": 1,
    "over": 9.99,
@@ -69,6 +92,28 @@
    "kind": "over",
    "runs": 8,
    "ts": 1798303408799
+  },
+  {
+   "k": "1-9.6",
+   "innings": 1,
+   "over": 9.6,
+   "txt": "Deepti Sharma to Annerie Dercksen, 1 run, another full toss, angled across, sliced down to deep cover for a single",
+   "bat": "Annerie Dercksen",
+   "bowl": "Deepti Sharma",
+   "tags": [],
+   "ts": 1798303636701
+  },
+  {
+   "k": "1-9.5",
+   "innings": 1,
+   "over": 9.5,
+   "txt": "Deepti Sharma to Annerie Dercksen, SIX",
+   "bat": "Annerie Dercksen",
+   "bowl": "Deepti Sharma",
+   "tags": [
+    "6"
+   ],
+   "ts": 1798303588664
   },
   {
    "k": "1-9.4",
@@ -328,10 +373,10 @@
   {
    "team": "South Africa Women",
    "short": "RSAW",
-   "runs": 77,
+   "runs": 84,
    "wickets": 3,
-   "overs": 9.4,
-   "rr": 7.97,
+   "overs": 10,
+   "rr": 8.4,
    "batting": [
     {
      "name": "Laura Wolvaardt",
@@ -372,11 +417,11 @@
     {
      "name": "Annerie Dercksen",
      "out": "batting",
-     "runs": 8,
-     "balls": 9,
+     "runs": 15,
+     "balls": 11,
      "fours": 1,
-     "sixes": 0,
-     "sr": 88.89
+     "sixes": 1,
+     "sr": 136.36
     }
    ],
    "bowling": [
@@ -422,11 +467,11 @@
     },
     {
      "name": "Deepti Sharma",
-     "overs": 0.4,
+     "overs": 1,
      "maidens": 0,
-     "runs": 3,
+     "runs": 10,
      "wickets": 0,
-     "econ": 4.5
+     "econ": 10
     }
    ],
    "fow": [
