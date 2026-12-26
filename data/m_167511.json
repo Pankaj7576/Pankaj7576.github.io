@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-26T15:15:03+05:30",
- "generated_ist": "26 Dec, 03:15 PM IST",
+ "generated": "2026-12-26T15:18:09+05:30",
+ "generated_ist": "26 Dec, 03:18 PM IST",
  "match": {
   "id": "167511",
   "label": "SYS vs BRH",
@@ -9,7 +9,7 @@
   "venue": "Sydney Cricket Ground",
   "city": "Sydney",
   "state": "In Progress",
-  "status": "Brisbane Heat need 94 runs in 51 balls",
+  "status": "Brisbane Heat need 90 runs in 46 balls",
   "start": "12:35 PM",
   "day": "2026-12-26",
   "toss": {
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798278309614",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Jack Edwards [1.0-0-11-0] is back into the attack",
+   "bat": "Nathan McSweeney",
+   "bowl": "Jack Edwards",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798278309614
+  },
   {
    "k": "t-1798278115398",
    "innings": 2,
@@ -136,6 +147,38 @@
    "ts": 1798276571178
   },
   {
+   "k": "ov-12",
+   "innings": 2,
+   "over": 12.99,
+   "txt": "Over 12 — 1 2 1 1 1 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 7,
+   "ts": 1798278252870
+  },
+  {
+   "k": "2-12.2",
+   "innings": 2,
+   "over": 12.2,
+   "txt": "Jack Edwards to Bevon Jacobs, no run",
+   "bat": "Bevon Jacobs",
+   "bowl": "Jack Edwards",
+   "tags": [],
+   "ts": 1798278344059
+  },
+  {
+   "k": "2-12.1",
+   "innings": 2,
+   "over": 12.1,
+   "txt": "Jack Edwards to Nathan McSweeney, 1 run, slower fullish delivery cutting in, flicked to long-on",
+   "bat": "Nathan McSweeney",
+   "bowl": "Jack Edwards",
+   "tags": [],
+   "ts": 1798278315277
+  },
+  {
    "k": "ov-11",
    "innings": 2,
    "over": 11.99,
@@ -146,6 +189,36 @@
    "kind": "over",
    "runs": 1,
    "ts": 1798278058990
+  },
+  {
+   "k": "2-11.6",
+   "innings": 2,
+   "over": 11.6,
+   "txt": "Jafer Chohan to Nathan McSweeney, 1 run, flighted delivery drifting in on middle, McSweeney clears his front leg and whips it to deep mid-wicket",
+   "bat": "Nathan McSweeney",
+   "bowl": "Jafer Chohan",
+   "tags": [],
+   "ts": 1798278252868
+  },
+  {
+   "k": "2-11.5",
+   "innings": 2,
+   "over": 11.5,
+   "txt": "Jafer Chohan to Bevon Jacobs, 1 run, full delivery drifting towards the pads, Jacobs flicks it to backward square leg",
+   "bat": "Bevon Jacobs",
+   "bowl": "Jafer Chohan",
+   "tags": [],
+   "ts": 1798278231331
+  },
+  {
+   "k": "2-11.4",
+   "innings": 2,
+   "over": 11.4,
+   "txt": "Jafer Chohan to Nathan McSweeney, 1 run, on a length on off, turning away, McSweeney punches it past the left side of Jafer Chohan towards long-off. Got it off the toe-end",
+   "bat": "Nathan McSweeney",
+   "bowl": "Jafer Chohan",
+   "tags": [],
+   "ts": 1798278200571
   },
   {
    "k": "2-11.3",
@@ -888,10 +961,10 @@
   {
    "team": "Brisbane Heat",
    "short": "BRH",
-   "runs": 76,
+   "runs": 79,
    "wickets": 3,
-   "overs": 11.3,
-   "rr": 6.61,
+   "overs": 12,
+   "rr": 6.58,
    "batting": [
     {
      "name": "Hugh Weibgen",
@@ -923,20 +996,20 @@
     {
      "name": "Nathan McSweeney",
      "out": "batting",
-     "runs": 40,
-     "balls": 33,
+     "runs": 42,
+     "balls": 35,
      "fours": 4,
      "sixes": 0,
-     "sr": 121.21
+     "sr": 120
     },
     {
      "name": "Bevon Jacobs",
      "out": "batting",
-     "runs": 3,
-     "balls": 6,
+     "runs": 4,
+     "balls": 7,
      "fours": 0,
      "sixes": 0,
-     "sr": 50
+     "sr": 57.14
     }
    ],
    "bowling": [
@@ -974,11 +1047,11 @@
     },
     {
      "name": "Jafer Chohan",
-     "overs": 2.3,
+     "overs": 3,
      "maidens": 0,
-     "runs": 12,
+     "runs": 15,
      "wickets": 0,
-     "econ": 4.8
+     "econ": 5
     },
     {
      "name": "Chris Jordan",

@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-26T15:15:05+05:30",
- "generated_ist": "26 Dec, 03:15 PM IST",
+ "generated": "2026-12-26T15:18:12+05:30",
+ "generated_ist": "26 Dec, 03:18 PM IST",
  "match": {
   "id": "148041",
   "label": "RSA vs ENG",
@@ -135,6 +135,36 @@
    "kind": "over",
    "runs": 0,
    "ts": 1798278144031
+  },
+  {
+   "k": "1-21.4",
+   "innings": 1,
+   "over": 21.4,
+   "txt": "Sonny Baker to Temba Bavuma, no run, on a good length and angling across the right-hander, left alone",
+   "bat": "Temba Bavuma",
+   "bowl": "Sonny Baker",
+   "tags": [],
+   "ts": 1798278332705
+  },
+  {
+   "k": "1-21.3",
+   "innings": 1,
+   "over": 21.3,
+   "txt": "Sonny Baker to Temba Bavuma, 2 runs, to sweeper cover",
+   "bat": "Temba Bavuma",
+   "bowl": "Sonny Baker",
+   "tags": [],
+   "ts": 1798278289426
+  },
+  {
+   "k": "1-21.2",
+   "innings": 1,
+   "over": 21.2,
+   "txt": "Sonny Baker to Temba Bavuma, no run, tad fuller and just outside off - Bavuma prods forward and defends it to the off-side",
+   "bat": "Temba Bavuma",
+   "bowl": "Sonny Baker",
+   "tags": [],
+   "ts": 1798278243779
   },
   {
    "k": "1-21.1",
@@ -672,10 +702,10 @@
   {
    "team": "South Africa",
    "short": "RSA",
-   "runs": 55,
+   "runs": 57,
    "wickets": 4,
-   "overs": 21,
-   "rr": 2.62,
+   "overs": 21.4,
+   "rr": 2.63,
    "batting": [
     {
      "name": "Aiden Markram",
@@ -707,11 +737,11 @@
     {
      "name": "Temba Bavuma",
      "out": "batting",
-     "runs": 8,
-     "balls": 44,
+     "runs": 10,
+     "balls": 48,
      "fours": 1,
      "sixes": 0,
-     "sr": 18.18
+     "sr": 20.83
     },
     {
      "name": "Tony de Zorzi",
@@ -759,11 +789,11 @@
     },
     {
      "name": "Sonny Baker",
-     "overs": 2,
+     "overs": 2.4,
      "maidens": 1,
-     "runs": 2,
+     "runs": 4,
      "wickets": 0,
-     "econ": 1
+     "econ": 1.5
     }
    ],
    "fow": [
