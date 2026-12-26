@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-26T15:24:07+05:30",
- "generated_ist": "26 Dec, 03:24 PM IST",
+ "generated": "2026-12-26T15:27:07+05:30",
+ "generated_ist": "26 Dec, 03:27 PM IST",
  "match": {
   "id": "148041",
   "label": "RSA vs ENG",
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798278799909",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Brook is bowling medium-pace and has the keeper standing up - two slips and a gully as well",
+   "bat": "RSA",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798278799909
+  },
   {
    "k": "t-1798278781724",
    "innings": 1,
@@ -146,6 +157,48 @@
    "kind": "over",
    "runs": 5,
    "ts": 1798278712475
+  },
+  {
+   "k": "1-23.4",
+   "innings": 1,
+   "over": 23.4,
+   "txt": "Harry Brook to Temba Bavuma, FOUR, to deep backward point",
+   "bat": "Temba Bavuma",
+   "bowl": "Harry Brook",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798278869225
+  },
+  {
+   "k": "1-23.3",
+   "innings": 1,
+   "over": 23.3,
+   "txt": "Harry Brook to Temba Bavuma, no run, short of a good length and just outside off - Bavuma gets right behind the line and defends it to the off-side",
+   "bat": "Temba Bavuma",
+   "bowl": "Harry Brook",
+   "tags": [],
+   "ts": 1798278838898
+  },
+  {
+   "k": "1-23.2",
+   "innings": 1,
+   "over": 23.2,
+   "txt": "Harry Brook to Temba Bavuma, no run, on a good length and shaping away from outside off, another leave from Bavuma",
+   "bat": "Temba Bavuma",
+   "bowl": "Harry Brook",
+   "tags": [],
+   "ts": 1798278812146
+  },
+  {
+   "k": "1-23.1",
+   "innings": 1,
+   "over": 23.1,
+   "txt": "Harry Brook to Temba Bavuma, no run, a gentle loosener from Brook - short of a good length and well wide of off, left alone",
+   "bat": "Temba Bavuma",
+   "bowl": "Harry Brook",
+   "tags": [],
+   "ts": 1798278782913
   },
   {
    "k": "ov-22",
@@ -821,8 +874,8 @@
    "short": "RSA",
    "runs": 63,
    "wickets": 4,
-   "overs": 23,
-   "rr": 2.74,
+   "overs": 23.3,
+   "rr": 2.68,
    "batting": [
     {
      "name": "Aiden Markram",
@@ -855,10 +908,10 @@
      "name": "Temba Bavuma",
      "out": "batting",
      "runs": 16,
-     "balls": 54,
+     "balls": 57,
      "fours": 2,
      "sixes": 0,
-     "sr": 29.63
+     "sr": 28.07
     },
     {
      "name": "Tony de Zorzi",
@@ -911,6 +964,14 @@
      "runs": 5,
      "wickets": 0,
      "econ": 1.7
+    },
+    {
+     "name": "Harry Brook",
+     "overs": 0.3,
+     "maidens": 0,
+     "runs": 0,
+     "wickets": 0,
+     "econ": 0
     }
    ],
    "fow": [

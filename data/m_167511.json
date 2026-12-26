@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-26T15:24:04+05:30",
- "generated_ist": "26 Dec, 03:24 PM IST",
+ "generated": "2026-12-26T15:27:06+05:30",
+ "generated_ist": "26 Dec, 03:27 PM IST",
  "match": {
   "id": "167511",
   "label": "SYS vs BRH",
@@ -9,7 +9,7 @@
   "venue": "Sydney Cricket Ground",
   "city": "Sydney",
   "state": "In Progress",
-  "status": "Brisbane Heat need 87 runs in 42 balls",
+  "status": "Brisbane Heat need 78 runs in 37 balls",
   "start": "12:35 PM",
   "day": "2026-12-26",
   "toss": {
@@ -201,6 +201,48 @@
    "kind": "over",
    "runs": 4,
    "ts": 1798278673514
+  },
+  {
+   "k": "2-13.5",
+   "innings": 2,
+   "over": 13.5,
+   "txt": "Joel Davies to Marnus Labuschagne, 1 run, to cover",
+   "bat": "Marnus Labuschagne",
+   "bowl": "Joel Davies",
+   "tags": [],
+   "ts": 1798278869857
+  },
+  {
+   "k": "2-13.4",
+   "innings": 2,
+   "over": 13.4,
+   "txt": "Joel Davies to Marnus Labuschagne, FOUR, to square third man",
+   "bat": "Marnus Labuschagne",
+   "bowl": "Joel Davies",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798278835197
+  },
+  {
+   "k": "2-13.3",
+   "innings": 2,
+   "over": 13.3,
+   "txt": "Joel Davies to Marnus Labuschagne, no run",
+   "bat": "Marnus Labuschagne",
+   "bowl": "Joel Davies",
+   "tags": [],
+   "ts": 1798278814999
+  },
+  {
+   "k": "2-13.2",
+   "innings": 2,
+   "over": 13.2,
+   "txt": "Joel Davies to Marnus Labuschagne, no run, on a length in line of the stumps, kept out",
+   "bat": "Marnus Labuschagne",
+   "bowl": "Joel Davies",
+   "tags": [],
+   "ts": 1798278786908
   },
   {
    "k": "2-13.1",
@@ -841,26 +883,6 @@
     "4"
    ],
    "ts": 1798276430099
-  },
-  {
-   "k": "2-4.2",
-   "innings": 2,
-   "over": 4.2,
-   "txt": "Ben Dwarshuis to Jack Wildermuth, no run, short of length delivery angling away from Wildermuth and keeps low. Wildermuth goes for the cut but gets beaten on the under-edge",
-   "bat": "Jack Wildermuth",
-   "bowl": "Ben Dwarshuis",
-   "tags": [],
-   "ts": 1798276401761
-  },
-  {
-   "k": "2-4.1",
-   "innings": 2,
-   "over": 4.1,
-   "txt": "Ben Dwarshuis to Nathan McSweeney, 1 run, back of a length delivery on middle and leg, shaping away and squaring McSweeney up. He pushes at it and gets it off the outer half through point",
-   "bat": "Nathan McSweeney",
-   "bowl": "Ben Dwarshuis",
-   "tags": [],
-   "ts": 1798276374233
   }
  ],
  "posts": [],
@@ -1071,10 +1093,10 @@
   {
    "team": "Brisbane Heat",
    "short": "BRH",
-   "runs": 83,
+   "runs": 92,
    "wickets": 4,
-   "overs": 13,
-   "rr": 6.38,
+   "overs": 13.5,
+   "rr": 6.65,
    "batting": [
     {
      "name": "Hugh Weibgen",
@@ -1124,21 +1146,21 @@
     {
      "name": "Marnus Labuschagne",
      "out": "batting",
-     "runs": 1,
-     "balls": 2,
-     "fours": 0,
+     "runs": 10,
+     "balls": 7,
+     "fours": 2,
      "sixes": 0,
-     "sr": 50
+     "sr": 142.86
     }
    ],
    "bowling": [
     {
      "name": "Joel Davies",
-     "overs": 3,
+     "overs": 3.5,
      "maidens": 0,
-     "runs": 15,
+     "runs": 24,
      "wickets": 2,
-     "econ": 5
+     "econ": 6.3
     },
     {
      "name": "Sean Abbott",
