@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-26T19:24:11+05:30",
- "generated_ist": "26 Dec, 07:24 PM IST",
+ "generated": "2026-12-26T19:27:14+05:30",
+ "generated_ist": "26 Dec, 07:27 PM IST",
  "match": {
   "id": "148041",
   "label": "RSA vs ENG",
@@ -37,6 +37,28 @@
  },
  "balls": [
   {
+   "k": "t-1798293331498",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Joe Root checks with his mates and goes up for the DRS. For an LBW against Marco Jansen. This looks quite adjacent.",
+   "bat": "RSA",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798293331498
+  },
+  {
+   "k": "t-1798293203006",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Sonny Baker [11.0-2-37-1] is back into the attack",
+   "bat": "Temba Bavuma",
+   "bowl": "Sonny Baker",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798293203006
+  },
+  {
    "k": "t-1798292975586",
    "innings": 1,
    "over": 0.0,
@@ -70,6 +92,17 @@
    "ts": 1798292461748
   },
   {
+   "k": "t-1798292306134",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Dan Lawrence to Wiaan Mulder, THATS OUT!! Caught!!",
+   "bat": "Wiaan Mulder",
+   "bowl": "Dan Lawrence",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798292306134
+  },
+  {
    "k": "ov-62",
    "innings": 1,
    "over": 62.99,
@@ -80,6 +113,36 @@
    "kind": "over",
    "runs": 5,
    "ts": 1798293140751
+  },
+  {
+   "k": "1-62.3",
+   "innings": 1,
+   "over": 62.3,
+   "txt": "Sonny Baker to Temba Bavuma, 1 run, full just outside off, Temba Bavuma gets forward to defend to the cover region",
+   "bat": "Temba Bavuma",
+   "bowl": "Sonny Baker",
+   "tags": [],
+   "ts": 1798293274026
+  },
+  {
+   "k": "1-62.2",
+   "innings": 1,
+   "over": 62.2,
+   "txt": "Sonny Baker to Temba Bavuma, no run, full just outside off, Temba Bavuma gets forward to defend it back",
+   "bat": "Temba Bavuma",
+   "bowl": "Sonny Baker",
+   "tags": [],
+   "ts": 1798293233281
+  },
+  {
+   "k": "1-62.1",
+   "innings": 1,
+   "over": 62.1,
+   "txt": "Sonny Baker to Temba Bavuma, no run, full and angled in on off, Temba Bavuma gets forward and shows the full face of the bat to on-drive to mid-on",
+   "bat": "Temba Bavuma",
+   "bowl": "Sonny Baker",
+   "tags": [],
+   "ts": 1798293209794
   },
   {
    "k": "ov-61",
@@ -278,6 +341,18 @@
    "bowl": "Dan Lawrence",
    "tags": [],
    "ts": 1798292484067
+  },
+  {
+   "k": "1-59.1",
+   "innings": 1,
+   "over": 59.1,
+   "txt": "Dan Lawrence to Wiaan Mulder, out Caught by Jordan Cox!! That's a soft dismissal and Mulder has been strangled down the leg side. It was flatter and quicker down the leg side, which bounces a bit more than expected. Mulder flicks and gets an edge towards the left of the keeper, who moves to his left quickly and takes a sharp catch. Wicket-keeping of the highest quality from Jordan Cox as it was a healthy edge. Wiaan Mulder c Jordan Cox b Dan Lawrence 16(26) [4s-2]",
+   "bat": "Wiaan Mulder",
+   "bowl": "Dan Lawrence",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798292307373
   }
  ],
  "posts": [],
@@ -285,10 +360,10 @@
   {
    "team": "South Africa",
    "short": "RSA",
-   "runs": 192,
+   "runs": 193,
    "wickets": 6,
-   "overs": 62,
-   "rr": 3.1,
+   "overs": 62.3,
+   "rr": 3.09,
    "batting": [
     {
      "name": "Aiden Markram",
@@ -320,11 +395,11 @@
     {
      "name": "Temba Bavuma",
      "out": "batting",
-     "runs": 76,
-     "balls": 175,
+     "runs": 77,
+     "balls": 178,
      "fours": 9,
      "sixes": 0,
-     "sr": 43.43
+     "sr": 43.26
     },
     {
      "name": "Tony de Zorzi",
@@ -390,11 +465,11 @@
     },
     {
      "name": "Sonny Baker",
-     "overs": 11,
+     "overs": 11.3,
      "maidens": 2,
-     "runs": 37,
+     "runs": 38,
      "wickets": 1,
-     "econ": 3.4
+     "econ": 3.3
     },
     {
      "name": "Harry Brook",

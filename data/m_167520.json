@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-26T19:24:10+05:30",
- "generated_ist": "26 Dec, 07:24 PM IST",
+ "generated": "2026-12-26T19:26:21+05:30",
+ "generated_ist": "26 Dec, 07:26 PM IST",
  "match": {
   "id": "167520",
   "label": "MLS vs PRS",
@@ -8,7 +8,7 @@
   "series": "Big Bash League 2026-27",
   "venue": "Perth Stadium",
   "city": "Perth",
-  "state": "In Progress",
+  "state": "Complete",
   "status": "Melbourne Stars won by 31 runs",
   "start": "3:45 PM",
   "day": "2026-12-26",
@@ -17,7 +17,7 @@
    "tossWinnerName": "Perth Scorchers",
    "decision": "Bowling"
   },
-  "result": "",
+  "result": "Melbourne Stars won by 31 runs",
   "team1": "Perth Scorchers",
   "team2": "Melbourne Stars",
   "team1s": "PRS",
@@ -108,7 +108,7 @@
    "k": "2-19.6",
    "innings": 2,
    "over": 19.6,
-   "txt": "Craig Overton to Lance Morris, no run",
+   "txt": "Craig Overton to Lance Morris, no run, full and wide of off, Morris drills on one knee and the outside edge drops just short of the keeper to his right. Game over - Melbourne Stars win by 31 runs - only their second win at the Perth Stadium.",
    "bat": "Lance Morris",
    "bowl": "Craig Overton",
    "tags": [],
@@ -118,7 +118,7 @@
    "k": "2-19.5",
    "innings": 2,
    "over": 19.5,
-   "txt": "Craig Overton to Jhye Richardson, 1 run, to long-on",
+   "txt": "Craig Overton to Jhye Richardson, 1 run, makes room and heaves the short of length delivery towards long-on",
    "bat": "Jhye Richardson",
    "bowl": "Craig Overton",
    "tags": [],
@@ -128,7 +128,7 @@
    "k": "2-19.4",
    "innings": 2,
    "over": 19.4,
-   "txt": "Craig Overton to Lance Morris, 1 run, to mid-off",
+   "txt": "Craig Overton to Lance Morris, 1 run, slower short of length delivery outside off, Morris makes room and flat bats the drive to the right of mid-off",
    "bat": "Lance Morris",
    "bowl": "Craig Overton",
    "tags": [],
@@ -138,7 +138,7 @@
    "k": "2-19.3",
    "innings": 2,
    "over": 19.3,
-   "txt": "Craig Overton to Lance Morris, FOUR, put down once again.",
+   "txt": "Craig Overton to Lance Morris, FOUR, put down once again. Morris pulls flat and staight to deep square, the fielder jumps up and ends up parrying it through his palms. He looked a little hurried and lost his balance in the end",
    "bat": "Lance Morris",
    "bowl": "Craig Overton",
    "tags": [
@@ -150,7 +150,7 @@
    "k": "2-19.2",
    "innings": 2,
    "over": 19.2,
-   "txt": "Craig Overton to Lance Morris, SIX, to long-on",
+   "txt": "Craig Overton to Lance Morris, SIX, nailed! Short and wide of off stump, Morris stands tall and clobbers the pull over the leaping fielder at long-on",
    "bat": "Lance Morris",
    "bowl": "Craig Overton",
    "tags": [
@@ -245,18 +245,6 @@
    "ts": 1798292702502
   },
   {
-   "k": "ov-17",
-   "innings": 2,
-   "over": 17.99,
-   "txt": "Over 17 — 1 2 0 2 0 1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 6,
-   "ts": 1798292313024
-  },
-  {
    "k": "2-17.6",
    "innings": 2,
    "over": 17.6,
@@ -287,494 +275,7 @@
     "W"
    ],
    "ts": 1798292522326
-  },
-  {
-   "k": "2-17.3",
-   "innings": 2,
-   "over": 17.3,
-   "txt": "Peter Siddle to Jhye Richardson, 1 run, short of length outside off, Richardson pulls off the toe end to the left of long-on",
-   "bat": "Jhye Richardson",
-   "bowl": "Peter Siddle",
-   "tags": [],
-   "ts": 1798292444626
-  },
-  {
-   "k": "2-17.2",
-   "innings": 2,
-   "over": 17.2,
-   "txt": "Peter Siddle to Jhye Richardson, no run, slower length delivery angling down leg, Richardson makes room and fails to get bat on the attempted slog. Past the under edge",
-   "bat": "Jhye Richardson",
-   "bowl": "Peter Siddle",
-   "tags": [],
-   "ts": 1798292405533
-  },
-  {
-   "k": "2-17.1",
-   "innings": 2,
-   "over": 17.1,
-   "txt": "Peter Siddle to Jhye Richardson, no run, full on the stumps, Richardson looks to slog and gets a thick inside edge onto his pad",
-   "bat": "Jhye Richardson",
-   "bowl": "Peter Siddle",
-   "tags": [],
-   "ts": 1798292373110
-  },
-  {
-   "k": "2-16.6",
-   "innings": 2,
-   "over": 16.6,
-   "txt": "Jamie Overton to Jhye Richardson, 1 run, heaves the short of length delivery off the toe end to the left of mid-on",
-   "bat": "Jhye Richardson",
-   "bowl": "Jamie Overton",
-   "tags": [],
-   "ts": 1798292313022
-  },
-  {
-   "k": "2-16.5",
-   "innings": 2,
-   "over": 16.5,
-   "txt": "Jamie Overton to Jhye Richardson, no run, short of length on the stumps, Richardson looks to guide it fine past short third and gets beaten on the outside edge",
-   "bat": "Jhye Richardson",
-   "bowl": "Jamie Overton",
-   "tags": [],
-   "ts": 1798292272905
   }
  ],
- "posts": [],
- "innings": [
-  {
-   "team": "Melbourne Stars",
-   "short": "MLS",
-   "runs": 179,
-   "wickets": 9,
-   "overs": 20,
-   "rr": 8.95,
-   "batting": [
-    {
-     "name": "Sam Harper",
-     "out": "c Jhye Richardson b Lance Morris",
-     "runs": 34,
-     "balls": 25,
-     "fours": 3,
-     "sixes": 2,
-     "sr": 136
-    },
-    {
-     "name": "Finn Allen",
-     "out": "c Jhye Richardson b Mahli Beardman",
-     "runs": 52,
-     "balls": 36,
-     "fours": 7,
-     "sixes": 1,
-     "sr": 144.44
-    },
-    {
-     "name": "Thomas Fraser Rogers",
-     "out": "c Jhye Richardson b Lance Morris",
-     "runs": 44,
-     "balls": 23,
-     "fours": 4,
-     "sixes": 3,
-     "sr": 191.3
-    },
-    {
-     "name": "Hilton Cartwright",
-     "out": "c Lance Morris b Ashton Agar",
-     "runs": 24,
-     "balls": 19,
-     "fours": 1,
-     "sixes": 1,
-     "sr": 126.32
-    },
-    {
-     "name": "Glenn Maxwell",
-     "out": "c Will Malajczuk b Mahli Beardman",
-     "runs": 5,
-     "balls": 3,
-     "fours": 1,
-     "sixes": 0,
-     "sr": 166.67
-    },
-    {
-     "name": "Jamie Overton",
-     "out": "b Lance Morris",
-     "runs": 6,
-     "balls": 5,
-     "fours": 1,
-     "sixes": 0,
-     "sr": 120
-    },
-    {
-     "name": "Blake Macdonald",
-     "out": "c Mitchell Marsh b Lance Morris",
-     "runs": 1,
-     "balls": 2,
-     "fours": 0,
-     "sixes": 0,
-     "sr": 50
-    },
-    {
-     "name": "Matthew Spoors",
-     "out": "c Will Malajczuk b Jhye Richardson",
-     "runs": 1,
-     "balls": 3,
-     "fours": 0,
-     "sixes": 0,
-     "sr": 33.33
-    },
-    {
-     "name": "Craig Overton",
-     "out": "not out",
-     "runs": 2,
-     "balls": 2,
-     "fours": 0,
-     "sixes": 0,
-     "sr": 100
-    },
-    {
-     "name": "Liam Hatcher",
-     "out": "run out (Aaron Hardie/Joel Curtis)",
-     "runs": 5,
-     "balls": 2,
-     "fours": 1,
-     "sixes": 0,
-     "sr": 250
-    }
-   ],
-   "bowling": [
-    {
-     "name": "Cooper Connolly",
-     "overs": 1,
-     "maidens": 0,
-     "runs": 4,
-     "wickets": 0,
-     "econ": 4
-    },
-    {
-     "name": "Jhye Richardson",
-     "overs": 4,
-     "maidens": 0,
-     "runs": 35,
-     "wickets": 1,
-     "econ": 8.8
-    },
-    {
-     "name": "Lance Morris",
-     "overs": 4,
-     "maidens": 0,
-     "runs": 42,
-     "wickets": 4,
-     "econ": 10.5
-    },
-    {
-     "name": "Mahli Beardman",
-     "overs": 4,
-     "maidens": 0,
-     "runs": 21,
-     "wickets": 2,
-     "econ": 5.2
-    },
-    {
-     "name": "Aaron Hardie",
-     "overs": 3,
-     "maidens": 0,
-     "runs": 41,
-     "wickets": 0,
-     "econ": 13.7
-    },
-    {
-     "name": "Ashton Agar",
-     "overs": 4,
-     "maidens": 0,
-     "runs": 34,
-     "wickets": 1,
-     "econ": 8.5
-    }
-   ],
-   "fow": [
-    {
-     "name": "Sam Harper",
-     "over": 8.6,
-     "runs": 78,
-     "n": 1
-    },
-    {
-     "name": "Finn Allen",
-     "over": 11.3,
-     "runs": 96,
-     "n": 2
-    },
-    {
-     "name": "Hilton Cartwright",
-     "over": 16.5,
-     "runs": 155,
-     "n": 3
-    },
-    {
-     "name": "Glenn Maxwell",
-     "over": 17.2,
-     "runs": 160,
-     "n": 4
-    },
-    {
-     "name": "Jamie Overton",
-     "over": 18.2,
-     "runs": 168,
-     "n": 5
-    },
-    {
-     "name": "Thomas Fraser Rogers",
-     "over": 18.4,
-     "runs": 169,
-     "n": 6
-    },
-    {
-     "name": "Blake Macdonald",
-     "over": 18.6,
-     "runs": 170,
-     "n": 7
-    },
-    {
-     "name": "Matthew Spoors",
-     "over": 19.4,
-     "runs": 174,
-     "n": 8
-    },
-    {
-     "name": "Liam Hatcher",
-     "over": 20,
-     "runs": 179,
-     "n": 9
-    }
-   ],
-   "extras": {
-    "byes": 0,
-    "legByes": 2,
-    "noBalls": 0,
-    "penalty": 0,
-    "total": 5,
-    "wides": 3
-   },
-   "batting_team": false,
-   "id": 196
-  },
-  {
-   "team": "Perth Scorchers",
-   "short": "PRS",
-   "runs": 148,
-   "wickets": 8,
-   "overs": 20,
-   "rr": 7.4,
-   "batting": [
-    {
-     "name": "Mitchell Marsh",
-     "out": "c Liam Hatcher b Jamie Overton",
-     "runs": 46,
-     "balls": 32,
-     "fours": 4,
-     "sixes": 3,
-     "sr": 143.75
-    },
-    {
-     "name": "Aneurin Donald",
-     "out": "c Craig Overton b Liam Hatcher",
-     "runs": 1,
-     "balls": 2,
-     "fours": 0,
-     "sixes": 0,
-     "sr": 50
-    },
-    {
-     "name": "Cooper Connolly",
-     "out": "c Hilton Cartwright b Peter Siddle",
-     "runs": 27,
-     "balls": 20,
-     "fours": 2,
-     "sixes": 1,
-     "sr": 135
-    },
-    {
-     "name": "Zak Crawley",
-     "out": "c Macalister Wright b Liam Hatcher",
-     "runs": 0,
-     "balls": 1,
-     "fours": 0,
-     "sixes": 0,
-     "sr": 0
-    },
-    {
-     "name": "Aaron Hardie",
-     "out": "c Craig Overton b Glenn Maxwell",
-     "runs": 10,
-     "balls": 15,
-     "fours": 0,
-     "sixes": 0,
-     "sr": 66.67
-    },
-    {
-     "name": "Will Malajczuk",
-     "out": "c Craig Overton b Glenn Maxwell",
-     "runs": 10,
-     "balls": 7,
-     "fours": 2,
-     "sixes": 0,
-     "sr": 142.86
-    },
-    {
-     "name": "Ashton Turner",
-     "out": "b Glenn Maxwell",
-     "runs": 0,
-     "balls": 1,
-     "fours": 0,
-     "sixes": 0,
-     "sr": 0
-    },
-    {
-     "name": "Ashton Agar",
-     "out": "c Matthew Spoors b Peter Siddle",
-     "runs": 11,
-     "balls": 14,
-     "fours": 0,
-     "sixes": 1,
-     "sr": 78.57
-    },
-    {
-     "name": "Jhye Richardson",
-     "out": "batting",
-     "runs": 27,
-     "balls": 22,
-     "fours": 1,
-     "sixes": 1,
-     "sr": 122.73
-    },
-    {
-     "name": "Lance Morris",
-     "out": "batting",
-     "runs": 11,
-     "balls": 6,
-     "fours": 1,
-     "sixes": 1,
-     "sr": 183.33
-    }
-   ],
-   "bowling": [
-    {
-     "name": "Craig Overton",
-     "overs": 4,
-     "maidens": 0,
-     "runs": 34,
-     "wickets": 0,
-     "econ": 8.5
-    },
-    {
-     "name": "Liam Hatcher",
-     "overs": 4,
-     "maidens": 0,
-     "runs": 46,
-     "wickets": 2,
-     "econ": 11.5
-    },
-    {
-     "name": "Jamie Overton",
-     "overs": 4,
-     "maidens": 0,
-     "runs": 31,
-     "wickets": 1,
-     "econ": 7.8
-    },
-    {
-     "name": "Glenn Maxwell",
-     "overs": 3,
-     "maidens": 0,
-     "runs": 17,
-     "wickets": 3,
-     "econ": 5.7
-    },
-    {
-     "name": "Peter Siddle",
-     "overs": 4,
-     "maidens": 0,
-     "runs": 13,
-     "wickets": 2,
-     "econ": 3.2
-    },
-    {
-     "name": "Matthew Spoors",
-     "overs": 1,
-     "maidens": 0,
-     "runs": 5,
-     "wickets": 0,
-     "econ": 5
-    }
-   ],
-   "fow": [
-    {
-     "name": "Aneurin Donald",
-     "over": 1.4,
-     "runs": 7,
-     "n": 1
-    },
-    {
-     "name": "Cooper Connolly",
-     "over": 7.6,
-     "runs": 67,
-     "n": 2
-    },
-    {
-     "name": "Zak Crawley",
-     "over": 8.3,
-     "runs": 74,
-     "n": 3
-    },
-    {
-     "name": "Mitchell Marsh",
-     "over": 10.2,
-     "runs": 84,
-     "n": 4
-    },
-    {
-     "name": "Will Malajczuk",
-     "over": 12.2,
-     "runs": 96,
-     "n": 5
-    },
-    {
-     "name": "Ashton Turner",
-     "over": 12.3,
-     "runs": 96,
-     "n": 6
-    },
-    {
-     "name": "Aaron Hardie",
-     "over": 14.1,
-     "runs": 101,
-     "n": 7
-    },
-    {
-     "name": "Ashton Agar",
-     "over": 17.4,
-     "runs": 118,
-     "n": 8
-    }
-   ],
-   "extras": {
-    "byes": 0,
-    "legByes": 2,
-    "noBalls": 0,
-    "penalty": 0,
-    "total": 5,
-    "wides": 3
-   },
-   "batting_team": true,
-   "id": 197
-  }
- ],
- "snap": {
-  "striker": null,
-  "nonstriker": null,
-  "bowler": null,
-  "crr": null,
-  "rrr": null,
-  "target": null,
-  "partnership": null
- }
+ "posts": []
 }
