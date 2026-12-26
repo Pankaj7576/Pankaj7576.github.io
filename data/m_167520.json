@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-26T19:15:12+05:30",
- "generated_ist": "26 Dec, 07:15 PM IST",
+ "generated": "2026-12-26T19:18:11+05:30",
+ "generated_ist": "26 Dec, 07:18 PM IST",
  "match": {
   "id": "167520",
   "label": "MLS vs PRS",
@@ -9,7 +9,7 @@
   "venue": "Perth Stadium",
   "city": "Perth",
   "state": "In Progress",
-  "status": "Perth Scorchers need 62 runs in 13 balls",
+  "status": "Perth Scorchers need 48 runs in 8 balls",
   "start": "3:45 PM",
   "day": "2026-12-26",
   "toss": {
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798292671117",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Liam Hatcher [3.0-0-29-2] is back into the attack",
+   "bat": "Jhye Richardson",
+   "bowl": "Liam Hatcher",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798292671117
+  },
   {
    "k": "t-1798292570426",
    "innings": 2,
@@ -70,6 +81,62 @@
    "ts": 1798292123428
   },
   {
+   "k": "ov-18",
+   "innings": 2,
+   "over": 18.99,
+   "txt": "Over 18 — 0 0 1 Wd W 0 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 2,
+   "ts": 1798292645650
+  },
+  {
+   "k": "2-18.4",
+   "innings": 2,
+   "over": 18.4,
+   "txt": "Liam Hatcher to Jhye Richardson, 2 runs, to mid-wicket",
+   "bat": "Jhye Richardson",
+   "bowl": "Liam Hatcher",
+   "tags": [],
+   "ts": 1798292810861
+  },
+  {
+   "k": "2-18.3",
+   "innings": 2,
+   "over": 18.3,
+   "txt": "Liam Hatcher to Jhye Richardson, 2 runs, length ball on middle and leg, Richardson tucks it away to the right of deep mid-wicket and comes rushing back to complete the second",
+   "bat": "Jhye Richardson",
+   "bowl": "Liam Hatcher",
+   "tags": [],
+   "ts": 1798292774388
+  },
+  {
+   "k": "2-18.2",
+   "innings": 2,
+   "over": 18.2,
+   "txt": "Liam Hatcher to Jhye Richardson, SIX, to long-on",
+   "bat": "Jhye Richardson",
+   "bowl": "Liam Hatcher",
+   "tags": [
+    "6"
+   ],
+   "ts": 1798292734728
+  },
+  {
+   "k": "2-18.1",
+   "innings": 2,
+   "over": 18.1,
+   "txt": "Liam Hatcher to Jhye Richardson, FOUR, shots like these will help reduce the defeat margin you'd think? Full and slow on leg stump, Richardson makes room and lifts the drive over mid-on",
+   "bat": "Jhye Richardson",
+   "bowl": "Liam Hatcher",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798292702502
+  },
+  {
    "k": "ov-17",
    "innings": 2,
    "over": 17.99,
@@ -82,10 +149,20 @@
    "ts": 1798292313024
   },
   {
+   "k": "2-17.6",
+   "innings": 2,
+   "over": 17.6,
+   "txt": "Peter Siddle to Lance Morris, no run, good length on middle and leg, Morris punches but can't get it past the fielder at mid-on",
+   "bat": "Lance Morris",
+   "bowl": "Peter Siddle",
+   "tags": [],
+   "ts": 1798292645648
+  },
+  {
    "k": "2-17.5",
    "innings": 2,
    "over": 17.5,
-   "txt": "Peter Siddle to Lance Morris, no run",
+   "txt": "Peter Siddle to Lance Morris, no run, short of length on the stumps, Morris looks to pull and gets beaten on the under edge",
    "bat": "Lance Morris",
    "bowl": "Peter Siddle",
    "tags": [],
@@ -214,46 +291,6 @@
    "bowl": "Peter Siddle",
    "tags": [],
    "ts": 1798292074973
-  },
-  {
-   "k": "2-15.5",
-   "innings": 2,
-   "over": 15.5,
-   "txt": "Peter Siddle to Jhye Richardson, no run, short and wide of off, Richardson drags the pull to the left of mid-on",
-   "bat": "Jhye Richardson",
-   "bowl": "Peter Siddle",
-   "tags": [],
-   "ts": 1798292041908
-  },
-  {
-   "k": "2-15.4",
-   "innings": 2,
-   "over": 15.4,
-   "txt": "Peter Siddle to Ashton Agar, 1 run, makes room and biffs the 139ks full ball to the left of the sliding fielder at mid-off",
-   "bat": "Ashton Agar",
-   "bowl": "Peter Siddle",
-   "tags": [],
-   "ts": 1798292009405
-  },
-  {
-   "k": "2-15.3",
-   "innings": 2,
-   "over": 15.3,
-   "txt": "Peter Siddle to Ashton Agar, no run, banged in short, no room for Ashton Agar as he mistimes the pull towards cover off the leading edge",
-   "bat": "Ashton Agar",
-   "bowl": "Peter Siddle",
-   "tags": [],
-   "ts": 1798291975021
-  },
-  {
-   "k": "2-15.2",
-   "innings": 2,
-   "over": 15.2,
-   "txt": "Peter Siddle to Jhye Richardson, 1 run, good length on the stumps, Richardson opens the bat face and pushes it wide of cover for a quick single",
-   "bat": "Jhye Richardson",
-   "bowl": "Peter Siddle",
-   "tags": [],
-   "ts": 1798291926000
   }
  ],
  "posts": [],
@@ -477,10 +514,10 @@
   {
    "team": "Perth Scorchers",
    "short": "PRS",
-   "runs": 118,
+   "runs": 128,
    "wickets": 8,
-   "overs": 17.4,
-   "rr": 6.68,
+   "overs": 18.2,
+   "rr": 6.98,
    "batting": [
     {
      "name": "Mitchell Marsh",
@@ -557,17 +594,17 @@
     {
      "name": "Jhye Richardson",
      "out": "batting",
-     "runs": 8,
-     "balls": 14,
-     "fours": 0,
-     "sixes": 0,
-     "sr": 57.14
+     "runs": 18,
+     "balls": 16,
+     "fours": 1,
+     "sixes": 1,
+     "sr": 112.5
     },
     {
      "name": "Lance Morris",
      "out": "batting",
      "runs": 0,
-     "balls": 0,
+     "balls": 2,
      "fours": 0,
      "sixes": 0,
      "sr": 0
@@ -584,11 +621,11 @@
     },
     {
      "name": "Liam Hatcher",
-     "overs": 3,
+     "overs": 3.2,
      "maidens": 0,
-     "runs": 29,
+     "runs": 39,
      "wickets": 2,
-     "econ": 9.7
+     "econ": 11.7
     },
     {
      "name": "Jamie Overton",
@@ -608,11 +645,11 @@
     },
     {
      "name": "Peter Siddle",
-     "overs": 3.4,
+     "overs": 4,
      "maidens": 0,
      "runs": 13,
      "wickets": 2,
-     "econ": 3.5
+     "econ": 3.2
     },
     {
      "name": "Matthew Spoors",
