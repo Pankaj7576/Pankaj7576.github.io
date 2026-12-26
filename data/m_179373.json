@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-26T21:27:08+05:30",
- "generated_ist": "26 Dec, 09:27 PM IST",
+ "generated": "2026-12-26T21:30:14+05:30",
+ "generated_ist": "26 Dec, 09:30 PM IST",
  "match": {
   "id": "179373",
   "label": "ANDW vs MSS",
@@ -8,7 +8,7 @@
   "series": "Indian Softball Cricket League 2026",
   "venue": "Acharya Stadium",
   "city": "Bengaluru",
-  "state": "Toss",
+  "state": "In Progress",
   "status": "Maharashtra Super Strikers opt to bowl",
   "start": "9:00 PM",
   "day": "2026-12-26",
@@ -36,6 +36,28 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798300747148",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Najir Shaikh to Madhu, THATS OUT!! Bowled!!",
+   "bat": "Madhu",
+   "bowl": "Najir Shaikh",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798300747148
+  },
+  {
+   "k": "t-1798300684820",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Madhu and Kummara Thippeswami are at the crease. Madhu is on strike. Najir Shaikh will open the attack",
+   "bat": "ANDW",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798300684820
+  },
   {
    "k": "t-1798300569165",
    "innings": 1,
@@ -114,6 +136,26 @@
    "ts": 1798249054525
   },
   {
+   "k": "1-0.3",
+   "innings": 1,
+   "over": 0.3,
+   "txt": "Najir Shaikh to Kummara Thippeswami, 1 run",
+   "bat": "Kummara Thippeswami",
+   "bowl": "Najir Shaikh",
+   "tags": [],
+   "ts": 1798300691891
+  },
+  {
+   "k": "1-0.2",
+   "innings": 1,
+   "over": 0.2,
+   "txt": "Najir Shaikh to Kummara Thippeswami, no run",
+   "bat": "Kummara Thippeswami",
+   "bowl": "Najir Shaikh",
+   "tags": [],
+   "ts": 1798300688639
+  },
+  {
    "k": "1-0.1",
    "innings": 1,
    "over": 0.1,
@@ -125,7 +167,57 @@
   }
  ],
  "posts": [],
- "innings": [],
+ "innings": [
+  {
+   "team": "Andhra Warriors",
+   "short": "ANDW",
+   "runs": 2,
+   "wickets": 0,
+   "overs": 0.3,
+   "rr": 4,
+   "batting": [
+    {
+     "name": "Madhu",
+     "out": "batting",
+     "runs": 1,
+     "balls": 1,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 100
+    },
+    {
+     "name": "Kummara Thippeswami",
+     "out": "batting",
+     "runs": 1,
+     "balls": 2,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 50
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Najir Shaikh",
+     "overs": 0.3,
+     "maidens": 0,
+     "runs": 2,
+     "wickets": 0,
+     "econ": 4
+    }
+   ],
+   "fow": [],
+   "extras": {
+    "byes": 0,
+    "legByes": 0,
+    "noBalls": 0,
+    "penalty": 0,
+    "total": 0,
+    "wides": 0
+   },
+   "batting_team": true,
+   "id": 3693
+  }
+ ],
  "snap": {
   "striker": null,
   "nonstriker": null,
