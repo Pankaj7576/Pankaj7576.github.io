@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-26T21:30:11+05:30",
- "generated_ist": "26 Dec, 09:30 PM IST",
+ "generated": "2026-12-26T21:33:15+05:30",
+ "generated_ist": "26 Dec, 09:33 PM IST",
  "match": {
   "id": "169771",
   "label": "RSAW vs INDW",
@@ -8,7 +8,7 @@
   "series": "India Women tour of South Africa, 2026",
   "venue": "Willowmoore Park",
   "city": "Benoni",
-  "state": "Toss",
+  "state": "In Progress",
   "status": "India Women opt to bowl",
   "start": "9:30 PM",
   "day": "2026-12-26",
@@ -36,6 +36,39 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798300924894",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Renuka Singh to Laura Wolvaardt, THATS OUT!! Bowled!!",
+   "bat": "Laura Wolvaardt",
+   "bowl": "Renuka Singh",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798300924894
+  },
+  {
+   "k": "t-1798300904585",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Laura Wolvaardt and Tazmin Brits are at the crease. Laura Wolvaardt is on strike. Renuka Singh will open the attack",
+   "bat": "RSAW",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798300904585
+  },
+  {
+   "k": "t-1798300886572",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Out come the players under some overcast skies...",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798300886572
+  },
   {
    "k": "t-1798300604161",
    "innings": 1,
@@ -156,10 +189,89 @@
    "tags": [],
    "kind": "text",
    "ts": 1798218210529
+  },
+  {
+   "k": "1-0.2",
+   "innings": 1,
+   "over": 0.2,
+   "txt": "Renuka Singh to Laura Wolvaardt, out Bowled!! Laura Wolvaardt b Renuka Singh 0(2)",
+   "bat": "Laura Wolvaardt",
+   "bowl": "Renuka Singh Thakur",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798300925803
+  },
+  {
+   "k": "1-0.1",
+   "innings": 1,
+   "over": 0.1,
+   "txt": "Renuka Singh to Laura Wolvaardt, no run",
+   "bat": "Laura Wolvaardt",
+   "bowl": "Renuka Singh Thakur",
+   "tags": [],
+   "ts": 1798300914742
   }
  ],
  "posts": [],
- "innings": [],
+ "innings": [
+  {
+   "team": "South Africa Women",
+   "short": "RSAW",
+   "runs": 0,
+   "wickets": 1,
+   "overs": 0.2,
+   "rr": 0,
+   "batting": [
+    {
+     "name": "Laura Wolvaardt",
+     "out": "b Renuka Singh",
+     "runs": 0,
+     "balls": 2,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 0
+    },
+    {
+     "name": "Tazmin Brits",
+     "out": "batting",
+     "runs": 0,
+     "balls": 0,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Renuka Singh Thakur",
+     "overs": 0.2,
+     "maidens": 0,
+     "runs": 0,
+     "wickets": 1,
+     "econ": 0
+    }
+   ],
+   "fow": [
+    {
+     "name": "Laura Wolvaardt",
+     "over": 0.2,
+     "runs": 0,
+     "n": 1
+    }
+   ],
+   "extras": {
+    "byes": 0,
+    "legByes": 0,
+    "noBalls": 0,
+    "penalty": 0,
+    "total": 0,
+    "wides": 0
+   },
+   "batting_team": true,
+   "id": 260
+  }
+ ],
  "snap": {
   "striker": null,
   "nonstriker": null,

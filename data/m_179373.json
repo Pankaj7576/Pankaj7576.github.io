@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-26T21:30:14+05:30",
- "generated_ist": "26 Dec, 09:30 PM IST",
+ "generated": "2026-12-26T21:33:18+05:30",
+ "generated_ist": "26 Dec, 09:33 PM IST",
  "match": {
   "id": "179373",
   "label": "ANDW vs MSS",
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798300753912",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Mohammed Khaif, right handed bat, comes to the crease",
+   "bat": "Mohammed Khaif",
+   "bowl": "Najir Shaikh",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798300753912
+  },
   {
    "k": "t-1798300747148",
    "innings": 1,
@@ -136,6 +147,28 @@
    "ts": 1798249054525
   },
   {
+   "k": "1-0.5",
+   "innings": 1,
+   "over": 0.5,
+   "txt": "Najir Shaikh to Mohammed Khaif, no run",
+   "bat": "Mohammed Khaif",
+   "bowl": "Najir Shaikh",
+   "tags": [],
+   "ts": 1798300760748
+  },
+  {
+   "k": "1-0.4",
+   "innings": 1,
+   "over": 0.4,
+   "txt": "Najir Shaikh to Madhu, out Bowled!! Madhu b Najir Shaikh 1(2)",
+   "bat": "Madhu",
+   "bowl": "Najir Shaikh",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798300749117
+  },
+  {
    "k": "1-0.3",
    "innings": 1,
    "over": 0.3,
@@ -172,18 +205,18 @@
    "team": "Andhra Warriors",
    "short": "ANDW",
    "runs": 2,
-   "wickets": 0,
-   "overs": 0.3,
-   "rr": 4,
+   "wickets": 2,
+   "overs": 1,
+   "rr": 2,
    "batting": [
     {
      "name": "Madhu",
-     "out": "batting",
+     "out": "b Najir Shaikh",
      "runs": 1,
-     "balls": 1,
+     "balls": 2,
      "fours": 0,
      "sixes": 0,
-     "sr": 100
+     "sr": 50
     },
     {
      "name": "Kummara Thippeswami",
@@ -193,19 +226,41 @@
      "fours": 0,
      "sixes": 0,
      "sr": 50
+    },
+    {
+     "name": "Mohammed Khaif",
+     "out": "c Rahul Lohar b Najir Shaikh",
+     "runs": 0,
+     "balls": 2,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 0
     }
    ],
    "bowling": [
     {
      "name": "Najir Shaikh",
-     "overs": 0.3,
+     "overs": 1,
      "maidens": 0,
      "runs": 2,
-     "wickets": 0,
-     "econ": 4
+     "wickets": 2,
+     "econ": 2
     }
    ],
-   "fow": [],
+   "fow": [
+    {
+     "name": "Madhu",
+     "over": 0.4,
+     "runs": 2,
+     "n": 1
+    },
+    {
+     "name": "Mohammed Khaif",
+     "over": 0.6,
+     "runs": 2,
+     "n": 2
+    }
+   ],
    "extras": {
     "byes": 0,
     "legByes": 0,
