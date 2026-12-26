@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-26T15:03:06+05:30",
- "generated_ist": "26 Dec, 03:03 PM IST",
+ "generated": "2026-12-26T15:06:07+05:30",
+ "generated_ist": "26 Dec, 03:06 PM IST",
  "match": {
   "id": "167511",
   "label": "SYS vs BRH",
@@ -9,7 +9,7 @@
   "venue": "Sydney Cricket Ground",
   "city": "Sydney",
   "state": "In Progress",
-  "status": "Brisbane Heat need 106 runs in 67 balls",
+  "status": "Brisbane Heat need 99 runs in 60 balls",
   "start": "12:35 PM",
   "day": "2026-12-26",
   "toss": {
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798277550061",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Joel Davies [2.0-0-8-2] is back into the attack",
+   "bat": "Nathan McSweeney",
+   "bowl": "Joel Davies",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798277550061
+  },
   {
    "k": "t-1798277213339",
    "innings": 2,
@@ -70,6 +81,90 @@
    "ts": 1798276571178
   },
   {
+   "k": "ov-10",
+   "innings": 2,
+   "over": 10.99,
+   "txt": "Over 10 — 1 1 1 1 1 2",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 7,
+   "ts": 1798277676952
+  },
+  {
+   "k": "ov-9",
+   "innings": 2,
+   "over": 9.99,
+   "txt": "Over 9 — 2 4 0 1 Wd 4 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 12,
+   "ts": 1798277499367
+  },
+  {
+   "k": "2-9.6",
+   "innings": 2,
+   "over": 9.6,
+   "txt": "Joel Davies to Jack Wildermuth, 2 runs, the arm delivery on a length and sliding towards the pads, Wildermuth works it through square leg and rushes back for the second run",
+   "bat": "Jack Wildermuth",
+   "bowl": "Joel Davies",
+   "tags": [],
+   "ts": 1798277676950
+  },
+  {
+   "k": "2-9.5",
+   "innings": 2,
+   "over": 9.5,
+   "txt": "Joel Davies to Nathan McSweeney, 1 run, on the shorter side on middle and off, McSweeney tucks it round the corner",
+   "bat": "Nathan McSweeney",
+   "bowl": "Joel Davies",
+   "tags": [],
+   "ts": 1798277651968
+  },
+  {
+   "k": "2-9.4",
+   "innings": 2,
+   "over": 9.4,
+   "txt": "Joel Davies to Jack Wildermuth, 1 run, to long-on",
+   "bat": "Jack Wildermuth",
+   "bowl": "Joel Davies",
+   "tags": [],
+   "ts": 1798277632447
+  },
+  {
+   "k": "2-9.3",
+   "innings": 2,
+   "over": 9.3,
+   "txt": "Joel Davies to Nathan McSweeney, 1 run, coming in with the arm and on the shorter side on middle, punched down to long-on",
+   "bat": "Nathan McSweeney",
+   "bowl": "Joel Davies",
+   "tags": [],
+   "ts": 1798277610823
+  },
+  {
+   "k": "2-9.2",
+   "innings": 2,
+   "over": 9.2,
+   "txt": "Joel Davies to Jack Wildermuth, 1 run, on the shorter side on middle and leg, Wildermuth flat-bats it to long-on",
+   "bat": "Jack Wildermuth",
+   "bowl": "Joel Davies",
+   "tags": [],
+   "ts": 1798277586399
+  },
+  {
+   "k": "2-9.1",
+   "innings": 2,
+   "over": 9.1,
+   "txt": "Joel Davies to Nathan McSweeney, 1 run, floaty full delivery on off and it drifts in from round the wicket, McSweeney plays it inside out over extra cover",
+   "bat": "Nathan McSweeney",
+   "bowl": "Joel Davies",
+   "tags": [],
+   "ts": 1798277563796
+  },
+  {
    "k": "ov-8",
    "innings": 2,
    "over": 8.99,
@@ -80,6 +175,16 @@
    "kind": "over",
    "runs": 6,
    "ts": 1798277174637
+  },
+  {
+   "k": "2-8.6",
+   "innings": 2,
+   "over": 8.6,
+   "txt": "Chris Jordan to Jack Wildermuth, no run",
+   "bat": "Jack Wildermuth",
+   "bowl": "Chris Jordan",
+   "tags": [],
+   "ts": 1798277499365
   },
   {
    "k": "2-8.5",
@@ -624,10 +729,10 @@
   {
    "team": "Brisbane Heat",
    "short": "BRH",
-   "runs": 64,
+   "runs": 71,
    "wickets": 2,
-   "overs": 9,
-   "rr": 7.11,
+   "overs": 10,
+   "rr": 7.1,
    "batting": [
     {
      "name": "Hugh Weibgen",
@@ -641,11 +746,11 @@
     {
      "name": "Jack Wildermuth",
      "out": "batting",
-     "runs": 27,
-     "balls": 23,
+     "runs": 31,
+     "balls": 26,
      "fours": 3,
      "sixes": 0,
-     "sr": 117.39
+     "sr": 119.23
     },
     {
      "name": "Tim Robinson",
@@ -659,21 +764,21 @@
     {
      "name": "Nathan McSweeney",
      "out": "batting",
-     "runs": 35,
-     "balls": 28,
+     "runs": 38,
+     "balls": 31,
      "fours": 4,
      "sixes": 0,
-     "sr": 125
+     "sr": 122.58
     }
    ],
    "bowling": [
     {
      "name": "Joel Davies",
-     "overs": 2,
+     "overs": 3,
      "maidens": 0,
-     "runs": 8,
+     "runs": 15,
      "wickets": 2,
-     "econ": 4
+     "econ": 5
     },
     {
      "name": "Sean Abbott",
