@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-26T21:57:16+05:30",
- "generated_ist": "26 Dec, 09:57 PM IST",
+ "generated": "2026-12-26T22:00:16+05:30",
+ "generated_ist": "26 Dec, 10:00 PM IST",
  "match": {
   "id": "169771",
   "label": "RSAW vs INDW",
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798302467927",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Shree Charani to Tazmin Brits, THATS OUT!! Run Out!!",
+   "bat": "Tazmin Brits",
+   "bowl": "Shree Charani",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798302467927
+  },
   {
    "k": "t-1798302302860",
    "innings": 1,
@@ -102,6 +113,38 @@
    "kind": "over",
    "runs": 6,
    "ts": 1798302269210
+  },
+  {
+   "k": "1-5.5",
+   "innings": 1,
+   "over": 5.5,
+   "txt": "Shree Charani to Tazmin Brits, out Marizanne Kapp Run Out!! Marizanne Kapp run out (Nandani Sharma) 5(3) [4s-1]",
+   "bat": "Tazmin Brits",
+   "bowl": "Shree Charani",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798302469047
+  },
+  {
+   "k": "1-5.4",
+   "innings": 1,
+   "over": 5.4,
+   "txt": "Shree Charani to Tazmin Brits, no run",
+   "bat": "Tazmin Brits",
+   "bowl": "Shree Charani",
+   "tags": [],
+   "ts": 1798302419306
+  },
+  {
+   "k": "1-5.3",
+   "innings": 1,
+   "over": 5.3,
+   "txt": "Shree Charani to Marizanne Kapp, 1 run, to mid-on",
+   "bat": "Marizanne Kapp",
+   "bowl": "Shree Charani",
+   "tags": [],
+   "ts": 1798302397440
   },
   {
    "k": "1-5.2",
@@ -293,10 +336,10 @@
   {
    "team": "South Africa Women",
    "short": "RSAW",
-   "runs": 38,
-   "wickets": 1,
-   "overs": 4.5,
-   "rr": 7.86,
+   "runs": 43,
+   "wickets": 3,
+   "overs": 5.5,
+   "rr": 7.37,
    "batting": [
     {
      "name": "Laura Wolvaardt",
@@ -311,19 +354,28 @@
      "name": "Tazmin Brits",
      "out": "batting",
      "runs": 13,
-     "balls": 11,
+     "balls": 14,
      "fours": 1,
      "sixes": 1,
-     "sr": 118.18
+     "sr": 92.86
     },
     {
      "name": "Faye Tunnicliffe",
-     "out": "batting",
+     "out": "run out (Shafali Verma/Nandani Sharma)",
      "runs": 24,
      "balls": 16,
      "fours": 5,
      "sixes": 0,
      "sr": 150
+    },
+    {
+     "name": "Marizanne Kapp",
+     "out": "run out (Nandani Sharma)",
+     "runs": 5,
+     "balls": 3,
+     "fours": 1,
+     "sixes": 0,
+     "sr": 166.67
     }
    ],
    "bowling": [
@@ -345,19 +397,19 @@
     },
     {
      "name": "Shree Charani",
-     "overs": 1,
+     "overs": 1.5,
      "maidens": 0,
-     "runs": 6,
+     "runs": 11,
      "wickets": 0,
      "econ": 6
     },
     {
      "name": "Nandani Sharma",
-     "overs": 0.5,
+     "overs": 1,
      "maidens": 0,
      "runs": 6,
      "wickets": 0,
-     "econ": 7.2
+     "econ": 6
     }
    ],
    "fow": [
@@ -366,6 +418,18 @@
      "over": 0.2,
      "runs": 0,
      "n": 1
+    },
+    {
+     "name": "Faye Tunnicliffe",
+     "over": 5,
+     "runs": 38,
+     "n": 2
+    },
+    {
+     "name": "Marizanne Kapp",
+     "over": 5.5,
+     "runs": 43,
+     "n": 3
     }
    ],
    "extras": {
