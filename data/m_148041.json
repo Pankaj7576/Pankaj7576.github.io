@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-26T13:57:06+05:30",
- "generated_ist": "26 Dec, 01:57 PM IST",
+ "generated": "2026-12-26T14:00:12+05:30",
+ "generated_ist": "26 Dec, 02:00 PM IST",
  "match": {
   "id": "148041",
   "label": "RSA vs ENG",
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798273707203",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Delay in play as Marques Ackerman gets the sightscreen adjusted.",
+   "bat": "RSA",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798273707203
+  },
   {
    "k": "t-1798273425222",
    "innings": 1,
@@ -256,6 +267,36 @@
    "kind": "over",
    "runs": 0,
    "ts": 1798273494710
+  },
+  {
+   "k": "1-5.4",
+   "innings": 1,
+   "over": 5.4,
+   "txt": "Gus Atkinson to MJ Ackerman, no run, back of a length delivery outside off again. Marques Ackerman lets it go to the keeper",
+   "bat": "Marques Ackerman",
+   "bowl": "Gus Atkinson",
+   "tags": [],
+   "ts": 1798273655294
+  },
+  {
+   "k": "1-5.3",
+   "innings": 1,
+   "over": 5.3,
+   "txt": "Gus Atkinson to MJ Ackerman, no run",
+   "bat": "Marques Ackerman",
+   "bowl": "Gus Atkinson",
+   "tags": [],
+   "ts": 1798273619691
+  },
+  {
+   "k": "1-5.2",
+   "innings": 1,
+   "over": 5.2,
+   "txt": "Gus Atkinson to MJ Ackerman, no run, swings into the left-hander. Marques Ackerman covers the line and defends it under his eyes",
+   "bat": "Marques Ackerman",
+   "bowl": "Gus Atkinson",
+   "tags": [],
+   "ts": 1798273582957
   },
   {
    "k": "1-5.1",
@@ -635,8 +676,8 @@
    "short": "RSA",
    "runs": 18,
    "wickets": 2,
-   "overs": 4.4,
-   "rr": 3.86,
+   "overs": 5.1,
+   "rr": 3.48,
    "batting": [
     {
      "name": "Aiden Markram",
@@ -651,10 +692,10 @@
      "name": "Marques Ackerman",
      "out": "batting",
      "runs": 12,
-     "balls": 12,
+     "balls": 13,
      "fours": 3,
      "sixes": 0,
-     "sr": 100
+     "sr": 92.31
     },
     {
      "name": "David Bedingham",
@@ -669,7 +710,7 @@
      "name": "Temba Bavuma",
      "out": "batting",
      "runs": 0,
-     "balls": 1,
+     "balls": 3,
      "fours": 0,
      "sixes": 0,
      "sr": 0
@@ -678,19 +719,19 @@
    "bowling": [
     {
      "name": "Ollie Robinson",
-     "overs": 2.4,
-     "maidens": 0,
+     "overs": 3,
+     "maidens": 1,
      "runs": 6,
      "wickets": 2,
-     "econ": 2.2
+     "econ": 2
     },
     {
      "name": "Gus Atkinson",
-     "overs": 2,
+     "overs": 2.1,
      "maidens": 0,
      "runs": 12,
      "wickets": 0,
-     "econ": 6
+     "econ": 5.5
     }
    ],
    "fow": [
