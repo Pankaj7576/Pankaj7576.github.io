@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-26T22:03:17+05:30",
- "generated_ist": "26 Dec, 10:03 PM IST",
+ "generated": "2026-12-26T22:06:23+05:30",
+ "generated_ist": "26 Dec, 10:06 PM IST",
  "match": {
   "id": "179373",
   "label": "ANDW vs MSS",
@@ -36,6 +36,28 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798302892845",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "P Sathish, right handed bat, comes to the crease",
+   "bat": "P Sathish",
+   "bowl": "Anurag Mishra",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798302892845
+  },
+  {
+   "k": "t-1798302796401",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Asif Shaikh to Paneti Mallikarjuna, THATS OUT!! Run Out!!",
+   "bat": "Paneti Mallikarjuna",
+   "bowl": "Asif Shaikh",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798302796401
+  },
   {
    "k": "t-1798302227815",
    "innings": 1,
@@ -92,6 +114,18 @@
    "ts": 1798301728225
   },
   {
+   "k": "ov-7",
+   "innings": 1,
+   "over": 7.99,
+   "txt": "Over 7 — 6 1 L1 1 1 W",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 10,
+   "ts": 1798302797794
+  },
+  {
    "k": "ov-6",
    "innings": 1,
    "over": 6.99,
@@ -102,6 +136,48 @@
    "kind": "over",
    "runs": 5,
    "ts": 1798302526494
+  },
+  {
+   "k": "1-6.6",
+   "innings": 1,
+   "over": 6.6,
+   "txt": "Asif Shaikh to Paneti Mallikarjuna, out Vanka Sathish Run Out!! Vanka Sathish run out (Rahul Lohar) 8(11) [4s-1]",
+   "bat": "Paneti Mallikarjuna",
+   "bowl": "Asif Shaikh",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798302797792
+  },
+  {
+   "k": "1-6.5",
+   "innings": 1,
+   "over": 6.5,
+   "txt": "Asif Shaikh to Vanka Sathish, 1 run",
+   "bat": "Vanka Sathish",
+   "bowl": "Asif Shaikh",
+   "tags": [],
+   "ts": 1798302743597
+  },
+  {
+   "k": "1-6.4",
+   "innings": 1,
+   "over": 6.4,
+   "txt": "Asif Shaikh to Paneti Mallikarjuna, 1 run",
+   "bat": "Paneti Mallikarjuna",
+   "bowl": "Asif Shaikh",
+   "tags": [],
+   "ts": 1798302742027
+  },
+  {
+   "k": "1-6.3",
+   "innings": 1,
+   "over": 6.3,
+   "txt": "Asif Shaikh to Vanka Sathish, leg byes, 1 run",
+   "bat": "Vanka Sathish",
+   "bowl": "Asif Shaikh",
+   "tags": [],
+   "ts": 1798302690700
   },
   {
    "k": "1-6.2",
@@ -331,10 +407,10 @@
   {
    "team": "Andhra Warriors",
    "short": "ANDW",
-   "runs": 46,
-   "wickets": 4,
-   "overs": 6.3,
-   "rr": 7.08,
+   "runs": 48,
+   "wickets": 5,
+   "overs": 7,
+   "rr": 6.86,
    "batting": [
     {
      "name": "Madhu",
@@ -366,11 +442,11 @@
     {
      "name": "Paneti Mallikarjuna",
      "out": "batting",
-     "runs": 16,
-     "balls": 9,
+     "runs": 17,
+     "balls": 11,
      "fours": 0,
      "sixes": 2,
-     "sr": 177.78
+     "sr": 154.55
     },
     {
      "name": "Annapureddy Kranthi kiran",
@@ -383,12 +459,21 @@
     },
     {
      "name": "Vanka Sathish",
-     "out": "batting",
-     "runs": 7,
-     "balls": 10,
+     "out": "run out (Rahul Lohar)",
+     "runs": 8,
+     "balls": 11,
      "fours": 1,
      "sixes": 0,
-     "sr": 70
+     "sr": 72.73
+    },
+    {
+     "name": "P Sathish",
+     "out": "batting",
+     "runs": 0,
+     "balls": 0,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 0
     }
    ],
    "bowling": [
@@ -410,11 +495,11 @@
     },
     {
      "name": "Asif Shaikh",
-     "overs": 1.3,
+     "overs": 2,
      "maidens": 0,
-     "runs": 12,
+     "runs": 14,
      "wickets": 1,
-     "econ": 8
+     "econ": 7
     },
     {
      "name": "Anurag Mishra",
@@ -449,6 +534,12 @@
      "over": 4.1,
      "runs": 28,
      "n": 4
+    },
+    {
+     "name": "Vanka Sathish",
+     "over": 7,
+     "runs": 48,
+     "n": 5
     }
    ],
    "extras": {

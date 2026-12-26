@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-26T22:03:14+05:30",
- "generated_ist": "26 Dec, 10:03 PM IST",
+ "generated": "2026-12-26T22:06:21+05:30",
+ "generated_ist": "26 Dec, 10:06 PM IST",
  "match": {
   "id": "169771",
   "label": "RSAW vs INDW",
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798302842528",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Nandani Sharma [1.0-0-6-0] is back into the attack",
+   "bat": "Tazmin Brits",
+   "bowl": "Nandani Sharma",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798302842528
+  },
   {
    "k": "t-1798302640535",
    "innings": 1,
@@ -136,6 +147,40 @@
    "ts": 1798301827535
   },
   {
+   "k": "ov-7",
+   "innings": 1,
+   "over": 7.99,
+   "txt": "Over 7 — 1 0 0 1 4 B2",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 8,
+   "ts": 1798302798722
+  },
+  {
+   "k": "1-7.2",
+   "innings": 1,
+   "over": 7.2,
+   "txt": "Nandani Sharma to Tazmin Brits, 1 run, to long-on, \\",
+   "bat": "Tazmin Brits",
+   "bowl": "Nandani Sharma",
+   "tags": [],
+   "ts": 1798302952077
+  },
+  {
+   "k": "1-7.1",
+   "innings": 1,
+   "over": 7.1,
+   "txt": "Nandani Sharma to Tazmin Brits, FOUR, four more. Tazmin Brits looking to push the run rate upwards. Fuller ball, outside off, Tazmin Brits gets under the ball and lofts it over mid-off for a four. That was hit hard as that was in the slot",
+   "bat": "Tazmin Brits",
+   "bowl": "Nandani Sharma",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798302913973
+  },
+  {
    "k": "ov-6",
    "innings": 1,
    "over": 6.99,
@@ -146,6 +191,28 @@
    "kind": "over",
    "runs": 9,
    "ts": 1798302556956
+  },
+  {
+   "k": "1-6.6",
+   "innings": 1,
+   "over": 6.6,
+   "txt": "Prema Rawat to Annerie Dercksen, byes, 2 runs, and a couple of byes. Down leg, Annerie Dercksen looks to nudge it and misses. The keeper missed the ball as well and they get a brace",
+   "bat": "Annerie Dercksen",
+   "bowl": "Prema Rawat",
+   "tags": [],
+   "ts": 1798302798720
+  },
+  {
+   "k": "1-6.5",
+   "innings": 1,
+   "over": 6.5,
+   "txt": "Prema Rawat to Annerie Dercksen, FOUR, overpitched and Dercksen gets her first boundary by getting under it and lofting over mid-off",
+   "bat": "Annerie Dercksen",
+   "bowl": "Prema Rawat",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798302747255
   },
   {
    "k": "1-6.4",
@@ -455,10 +522,10 @@
   {
    "team": "South Africa Women",
    "short": "RSAW",
-   "runs": 48,
+   "runs": 53,
    "wickets": 3,
-   "overs": 6.1,
-   "rr": 7.78,
+   "overs": 6.5,
+   "rr": 7.76,
    "batting": [
     {
      "name": "Laura Wolvaardt",
@@ -472,11 +539,11 @@
     {
      "name": "Tazmin Brits",
      "out": "batting",
-     "runs": 17,
-     "balls": 15,
+     "runs": 18,
+     "balls": 18,
      "fours": 2,
      "sixes": 1,
-     "sr": 113.33
+     "sr": 100
     },
     {
      "name": "Faye Tunnicliffe",
@@ -499,11 +566,11 @@
     {
      "name": "Annerie Dercksen",
      "out": "batting",
-     "runs": 1,
-     "balls": 1,
-     "fours": 0,
+     "runs": 5,
+     "balls": 2,
+     "fours": 1,
      "sixes": 0,
-     "sr": 100
+     "sr": 250
     }
    ],
    "bowling": [
@@ -541,11 +608,11 @@
     },
     {
      "name": "Prema Rawat",
-     "overs": 0.1,
+     "overs": 0.5,
      "maidens": 0,
-     "runs": 1,
+     "runs": 6,
      "wickets": 0,
-     "econ": 6
+     "econ": 7.2
     }
    ],
    "fow": [
