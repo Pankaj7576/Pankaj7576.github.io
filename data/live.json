@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-26T19:51:13+05:30",
- "generated_ist": "26 Dec, 07:51 PM IST",
+ "generated": "2026-12-26T19:54:14+05:30",
+ "generated_ist": "26 Dec, 07:54 PM IST",
  "match": {
   "id": "148041",
   "label": "RSA vs ENG",
@@ -36,6 +36,28 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798295036504",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Kagiso Rabada, left handed bat, comes to the crease",
+   "bat": "Kagiso Rabada",
+   "bowl": "Gus Atkinson",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798295036504
+  },
+  {
+   "k": "t-1798294964663",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Gus Atkinson to Temba Bavuma, THATS OUT!! Caught!!",
+   "bat": "Temba Bavuma",
+   "bowl": "Gus Atkinson",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798294964663
+  },
   {
    "k": "t-1798294657680",
    "innings": 1,
@@ -146,6 +168,48 @@
    "kind": "over",
    "runs": 5,
    "ts": 1798294590065
+  },
+  {
+   "k": "1-67.4",
+   "innings": 1,
+   "over": 67.4,
+   "txt": "Gus Atkinson to Temba Bavuma, out Caught by Ben Duckett!! No 100 for Temba Bavuma. He gets into an awkward position and the short ball gets him. He wanted to duck at this one, but is late and then decides to hang the bat out as he fends. It's chest-high this ball and he can only offer a simple catch to gully as the ball pops up off the shoulder of the bat. Temba Bavuma c Ben Duckett b Gus Atkinson 84(193) [4s-10]",
+   "bat": "Temba Bavuma",
+   "bowl": "Gus Atkinson",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798294965214
+  },
+  {
+   "k": "1-67.3",
+   "innings": 1,
+   "over": 67.3,
+   "txt": "Gus Atkinson to Marco Jansen, 1 run, to deep mid-wicket",
+   "bat": "Marco Jansen",
+   "bowl": "Gus Atkinson",
+   "tags": [],
+   "ts": 1798294918935
+  },
+  {
+   "k": "1-67.2",
+   "innings": 1,
+   "over": 67.2,
+   "txt": "Gus Atkinson to Temba Bavuma, 1 run, short of length and on middle, Temba Bavuma goes on the back foot and tucks it with a closed-face to deep backward square-leg",
+   "bat": "Temba Bavuma",
+   "bowl": "Gus Atkinson",
+   "tags": [],
+   "ts": 1798294878070
+  },
+  {
+   "k": "1-67.1",
+   "innings": 1,
+   "over": 67.1,
+   "txt": "Gus Atkinson to Temba Bavuma, no run, full just outside off, Temba Bavuma gets forward to defend to cover",
+   "bat": "Temba Bavuma",
+   "bowl": "Gus Atkinson",
+   "tags": [],
+   "ts": 1798294833633
   },
   {
    "k": "ov-66",
@@ -733,9 +797,9 @@
   {
    "team": "South Africa",
    "short": "RSA",
-   "runs": 211,
-   "wickets": 6,
-   "overs": 67,
+   "runs": 213,
+   "wickets": 7,
+   "overs": 67.4,
    "rr": 3.15,
    "batting": [
     {
@@ -767,12 +831,12 @@
     },
     {
      "name": "Temba Bavuma",
-     "out": "batting",
-     "runs": 83,
-     "balls": 190,
+     "out": "c Ben Duckett b Gus Atkinson",
+     "runs": 84,
+     "balls": 193,
      "fours": 10,
      "sixes": 0,
-     "sr": 43.68
+     "sr": 43.52
     },
     {
      "name": "Tony de Zorzi",
@@ -804,11 +868,11 @@
     {
      "name": "Marco Jansen",
      "out": "batting",
-     "runs": 21,
-     "balls": 27,
+     "runs": 22,
+     "balls": 28,
      "fours": 5,
      "sixes": 0,
-     "sr": 77.78
+     "sr": 78.57
     }
    ],
    "bowling": [
@@ -822,10 +886,10 @@
     },
     {
      "name": "Gus Atkinson",
-     "overs": 13,
+     "overs": 13.4,
      "maidens": 4,
-     "runs": 43,
-     "wickets": 1,
+     "runs": 45,
+     "wickets": 2,
      "econ": 3.3
     },
     {
@@ -897,6 +961,12 @@
      "over": 59.1,
      "runs": 180,
      "n": 6
+    },
+    {
+     "name": "Temba Bavuma",
+     "over": 67.4,
+     "runs": 213,
+     "n": 7
     }
    ],
    "extras": {
