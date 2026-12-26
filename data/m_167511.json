@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-26T15:21:06+05:30",
- "generated_ist": "26 Dec, 03:21 PM IST",
+ "generated": "2026-12-26T15:24:04+05:30",
+ "generated_ist": "26 Dec, 03:24 PM IST",
  "match": {
   "id": "167511",
   "label": "SYS vs BRH",
@@ -9,7 +9,7 @@
   "venue": "Sydney Cricket Ground",
   "city": "Sydney",
   "state": "In Progress",
-  "status": "Brisbane Heat need 89 runs in 43 balls",
+  "status": "Brisbane Heat need 87 runs in 42 balls",
   "start": "12:35 PM",
   "day": "2026-12-26",
   "toss": {
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798278737522",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Joel Davies [3.0-0-15-2] is back into the attack",
+   "bat": "Marnus Labuschagne",
+   "bowl": "Joel Davies",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798278737522
+  },
   {
    "k": "t-1798278532005",
    "innings": 2,
@@ -180,6 +191,30 @@
    "ts": 1798276571178
   },
   {
+   "k": "ov-13",
+   "innings": 2,
+   "over": 13.99,
+   "txt": "Over 13 — 1 0 1 W 0 Wd 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 4,
+   "ts": 1798278673514
+  },
+  {
+   "k": "2-13.1",
+   "innings": 2,
+   "over": 13.1,
+   "txt": "Joel Davies to Marnus Labuschagne, FOUR, to deep extra cover",
+   "bat": "Marnus Labuschagne",
+   "bowl": "Joel Davies",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798278767038
+  },
+  {
    "k": "ov-12",
    "innings": 2,
    "over": 12.99,
@@ -190,6 +225,16 @@
    "kind": "over",
    "runs": 7,
    "ts": 1798278252870
+  },
+  {
+   "k": "2-12.6",
+   "innings": 2,
+   "over": 12.6,
+   "txt": "Jack Edwards to Marnus Labuschagne, 1 run, to mid-wicket",
+   "bat": "Marnus Labuschagne",
+   "bowl": "Jack Edwards",
+   "tags": [],
+   "ts": 1798278673512
   },
   {
    "k": "2-12.5",
@@ -1026,10 +1071,10 @@
   {
    "team": "Brisbane Heat",
    "short": "BRH",
-   "runs": 82,
+   "runs": 83,
    "wickets": 4,
-   "overs": 12.5,
-   "rr": 6.39,
+   "overs": 13,
+   "rr": 6.38,
    "batting": [
     {
      "name": "Hugh Weibgen",
@@ -1079,11 +1124,11 @@
     {
      "name": "Marnus Labuschagne",
      "out": "batting",
-     "runs": 0,
-     "balls": 1,
+     "runs": 1,
+     "balls": 2,
      "fours": 0,
      "sixes": 0,
-     "sr": 0
+     "sr": 50
     }
    ],
    "bowling": [
@@ -1105,11 +1150,11 @@
     },
     {
      "name": "Jack Edwards",
-     "overs": 1.5,
+     "overs": 2,
      "maidens": 0,
-     "runs": 14,
+     "runs": 15,
      "wickets": 1,
-     "econ": 7.6
+     "econ": 7.5
     },
     {
      "name": "Ben Dwarshuis",

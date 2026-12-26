@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-26T15:21:08+05:30",
- "generated_ist": "26 Dec, 03:21 PM IST",
+ "generated": "2026-12-26T15:24:07+05:30",
+ "generated_ist": "26 Dec, 03:24 PM IST",
  "match": {
   "id": "148041",
   "label": "RSA vs ENG",
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798278781724",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Harry Brook, right-arm medium, comes into the attack",
+   "bat": "Temba Bavuma",
+   "bowl": "Harry Brook",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798278781724
+  },
   {
    "k": "t-1798278049314",
    "innings": 1,
@@ -125,6 +136,18 @@
    "ts": 1798276266581
   },
   {
+   "k": "ov-23",
+   "innings": 1,
+   "over": 23.99,
+   "txt": "Over 23 — 4 0 0 1 0 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 5,
+   "ts": 1798278712475
+  },
+  {
    "k": "ov-22",
    "innings": 1,
    "over": 22.99,
@@ -135,6 +158,56 @@
    "kind": "over",
    "runs": 3,
    "ts": 1798278462455
+  },
+  {
+   "k": "1-22.6",
+   "innings": 1,
+   "over": 22.6,
+   "txt": "Gus Atkinson to Ryan Rickelton, no run",
+   "bat": "Ryan Rickelton",
+   "bowl": "Gus Atkinson",
+   "tags": [],
+   "ts": 1798278712473
+  },
+  {
+   "k": "1-22.5",
+   "innings": 1,
+   "over": 22.5,
+   "txt": "Gus Atkinson to Ryan Rickelton, no run, on a good length and just outside off - Rickelton lets the ball come and defends it to the off-side",
+   "bat": "Ryan Rickelton",
+   "bowl": "Gus Atkinson",
+   "tags": [],
+   "ts": 1798278674454
+  },
+  {
+   "k": "1-22.4",
+   "innings": 1,
+   "over": 22.4,
+   "txt": "Gus Atkinson to Temba Bavuma, 1 run, tad fuller and just outside off - Bavuma plays with soft hands and drops it wide of cover-point for a single",
+   "bat": "Temba Bavuma",
+   "bowl": "Gus Atkinson",
+   "tags": [],
+   "ts": 1798278637139
+  },
+  {
+   "k": "1-22.3",
+   "innings": 1,
+   "over": 22.3,
+   "txt": "Gus Atkinson to Temba Bavuma, no run, on a good length and around off, Bavuma gets right behind the line as he defended",
+   "bat": "Temba Bavuma",
+   "bowl": "Gus Atkinson",
+   "tags": [],
+   "ts": 1798278596943
+  },
+  {
+   "k": "1-22.2",
+   "innings": 1,
+   "over": 22.2,
+   "txt": "Gus Atkinson to Temba Bavuma, no run, Atkinson shortens the length and gets some extra bounce - Bavuma drops the bottom-hand and defends it to the off-side",
+   "bat": "Temba Bavuma",
+   "bowl": "Gus Atkinson",
+   "tags": [],
+   "ts": 1798278560261
   },
   {
    "k": "1-22.1",
@@ -746,10 +819,10 @@
   {
    "team": "South Africa",
    "short": "RSA",
-   "runs": 58,
+   "runs": 63,
    "wickets": 4,
-   "overs": 22,
-   "rr": 2.64,
+   "overs": 23,
+   "rr": 2.74,
    "batting": [
     {
      "name": "Aiden Markram",
@@ -781,11 +854,11 @@
     {
      "name": "Temba Bavuma",
      "out": "batting",
-     "runs": 11,
-     "balls": 50,
-     "fours": 1,
+     "runs": 16,
+     "balls": 54,
+     "fours": 2,
      "sixes": 0,
-     "sr": 22
+     "sr": 29.63
     },
     {
      "name": "Tony de Zorzi",
@@ -800,7 +873,7 @@
      "name": "Ryan Rickelton",
      "out": "batting",
      "runs": 0,
-     "balls": 4,
+     "balls": 6,
      "fours": 0,
      "sixes": 0,
      "sr": 0
@@ -817,11 +890,11 @@
     },
     {
      "name": "Gus Atkinson",
-     "overs": 7,
+     "overs": 8,
      "maidens": 3,
-     "runs": 20,
+     "runs": 25,
      "wickets": 1,
-     "econ": 2.9
+     "econ": 3.1
     },
     {
      "name": "Jofra Archer",
