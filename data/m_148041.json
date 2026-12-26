@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-26T14:18:07+05:30",
- "generated_ist": "26 Dec, 02:18 PM IST",
+ "generated": "2026-12-26T14:21:04+05:30",
+ "generated_ist": "26 Dec, 02:21 PM IST",
  "match": {
   "id": "148041",
   "label": "RSA vs ENG",
@@ -290,6 +290,28 @@
    "ts": 1798268069235
   },
   {
+   "k": "ov-10",
+   "innings": 1,
+   "over": 10.99,
+   "txt": "Over 10 — 0 6 W 1 1 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 8,
+   "ts": 1798274979246
+  },
+  {
+   "k": "1-10.1",
+   "innings": 1,
+   "over": 10.1,
+   "txt": "Ollie Robinson to Temba Bavuma, 1 run",
+   "bat": "Temba Bavuma",
+   "bowl": "Ollie Robinson",
+   "tags": [],
+   "ts": 1798275041893
+  },
+  {
    "k": "ov-9",
    "innings": 1,
    "over": 9.99,
@@ -300,6 +322,36 @@
    "kind": "over",
    "runs": 1,
    "ts": 1798274596390
+  },
+  {
+   "k": "1-9.6",
+   "innings": 1,
+   "over": 9.6,
+   "txt": "Jofra Archer to Tony de Zorzi, no run",
+   "bat": "Tony de Zorzi",
+   "bowl": "Jofra Archer",
+   "tags": [],
+   "ts": 1798274979244
+  },
+  {
+   "k": "1-9.5",
+   "innings": 1,
+   "over": 9.5,
+   "txt": "Jofra Archer to Temba Bavuma, 1 run, back of a length delivery around off-stump at 140.2ks. Temba Bavuma pushes it wide of cover for a quick single",
+   "bat": "Temba Bavuma",
+   "bowl": "Jofra Archer",
+   "tags": [],
+   "ts": 1798274941861
+  },
+  {
+   "k": "1-9.4",
+   "innings": 1,
+   "over": 9.4,
+   "txt": "Jofra Archer to Tony de Zorzi, 1 run, yorker on middle. Tony de Zorzi jams it out of the inside edge to deep square leg",
+   "bat": "Tony de Zorzi",
+   "bowl": "Jofra Archer",
+   "tags": [],
+   "ts": 1798274885574
   },
   {
    "k": "1-9.3",
@@ -836,58 +888,6 @@
    "bowl": "Ollie Robinson",
    "tags": [],
    "ts": 1798272679629
-  },
-  {
-   "k": "1-2.1",
-   "innings": 1,
-   "over": 2.1,
-   "txt": "Ollie Robinson to David Bedingham, no run, was there an edge? Don't think so.",
-   "bat": "David Bedingham",
-   "bowl": "Ollie Robinson",
-   "tags": [],
-   "ts": 1798272645767
-  },
-  {
-   "k": "ov-1",
-   "innings": 1,
-   "over": 1.99,
-   "txt": "Over 1 — 0 0 0 W 4 0",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 4,
-   "ts": 1798272322340
-  },
-  {
-   "k": "1-1.6",
-   "innings": 1,
-   "over": 1.6,
-   "txt": "Gus Atkinson to MJ Ackerman, no run, in the channel outside off, Marques Ackerman plays inside the line of the ball and gets beaten on the outside edge",
-   "bat": "Marques Ackerman",
-   "bowl": "Gus Atkinson",
-   "tags": [],
-   "ts": 1798272592020
-  },
-  {
-   "k": "1-1.5",
-   "innings": 1,
-   "over": 1.5,
-   "txt": "Gus Atkinson to MJ Ackerman, no run, good length delivery outside off, Marques Ackerman gets a big stride forward and shoulders arms",
-   "bat": "Marques Ackerman",
-   "bowl": "Gus Atkinson",
-   "tags": [],
-   "ts": 1798272555295
-  },
-  {
-   "k": "1-1.4",
-   "innings": 1,
-   "over": 1.4,
-   "txt": "Gus Atkinson to MJ Ackerman, no run, peach of a delivery by Atkinson.",
-   "bat": "Marques Ackerman",
-   "bowl": "Gus Atkinson",
-   "tags": [],
-   "ts": 1798272518058
   }
  ],
  "posts": [],
@@ -895,10 +895,10 @@
   {
    "team": "South Africa",
    "short": "RSA",
-   "runs": 26,
-   "wickets": 2,
-   "overs": 8.3,
-   "rr": 3.06,
+   "runs": 35,
+   "wickets": 3,
+   "overs": 10.1,
+   "rr": 3.44,
    "batting": [
     {
      "name": "Aiden Markram",
@@ -911,12 +911,12 @@
     },
     {
      "name": "Marques Ackerman",
-     "out": "batting",
-     "runs": 19,
-     "balls": 25,
+     "out": "c Emilio Gay b Jofra Archer",
+     "runs": 25,
+     "balls": 28,
      "fours": 4,
-     "sixes": 0,
-     "sr": 76
+     "sixes": 1,
+     "sr": 89.29
     },
     {
      "name": "David Bedingham",
@@ -930,21 +930,30 @@
     {
      "name": "Temba Bavuma",
      "out": "batting",
-     "runs": 1,
-     "balls": 11,
+     "runs": 3,
+     "balls": 16,
      "fours": 0,
      "sixes": 0,
-     "sr": 9.09
+     "sr": 18.75
+    },
+    {
+     "name": "Tony de Zorzi",
+     "out": "batting",
+     "runs": 1,
+     "balls": 2,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 50
     }
    ],
    "bowling": [
     {
      "name": "Ollie Robinson",
-     "overs": 4.3,
+     "overs": 5.1,
      "maidens": 2,
-     "runs": 7,
+     "runs": 8,
      "wickets": 2,
-     "econ": 1.6
+     "econ": 1.5
     },
     {
      "name": "Gus Atkinson",
@@ -956,11 +965,11 @@
     },
     {
      "name": "Jofra Archer",
-     "overs": 1,
+     "overs": 2,
      "maidens": 0,
-     "runs": 3,
-     "wickets": 0,
-     "econ": 3
+     "runs": 11,
+     "wickets": 1,
+     "econ": 5.5
     }
    ],
    "fow": [
@@ -975,6 +984,12 @@
      "over": 4.3,
      "runs": 18,
      "n": 2
+    },
+    {
+     "name": "Marques Ackerman",
+     "over": 9.3,
+     "runs": 32,
+     "n": 3
     }
    ],
    "extras": {
