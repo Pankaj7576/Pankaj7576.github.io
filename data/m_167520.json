@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-26T17:57:05+05:30",
- "generated_ist": "26 Dec, 05:57 PM IST",
+ "generated": "2026-12-26T18:00:07+05:30",
+ "generated_ist": "26 Dec, 06:00 PM IST",
  "match": {
   "id": "167520",
   "label": "MLS vs PRS",
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798288018094",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Liam Hatcher, right-arm fast, comes into the attack",
+   "bat": "Aneurin Donald",
+   "bowl": "Liam Hatcher",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798288018094
+  },
   {
    "k": "t-1798287763026",
    "innings": 2,
@@ -189,6 +200,38 @@
    "tags": [],
    "kind": "text",
    "ts": 1798194666330
+  },
+  {
+   "k": "ov-1",
+   "innings": 2,
+   "over": 1.99,
+   "txt": "Over 1 — 0 4 0 0 0 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 4,
+   "ts": 1798287983014
+  },
+  {
+   "k": "2-1.1",
+   "innings": 2,
+   "over": 1.1,
+   "txt": "Liam Hatcher to Aneurin Donald, 1 run, to deep backward point",
+   "bat": "Aneurin Donald",
+   "bowl": "Liam Hatcher",
+   "tags": [],
+   "ts": 1798288077743
+  },
+  {
+   "k": "2-0.6",
+   "innings": 2,
+   "over": 0.6,
+   "txt": "Craig Overton to Mitchell Marsh, no run",
+   "bat": "Mitchell Marsh",
+   "bowl": "Craig Overton",
+   "tags": [],
+   "ts": 1798287983012
   },
   {
    "k": "2-0.5",
@@ -566,38 +609,46 @@
   {
    "team": "Perth Scorchers",
    "short": "PRS",
-   "runs": 4,
+   "runs": 6,
    "wickets": 0,
-   "overs": 0.4,
-   "rr": 6,
+   "overs": 1.1,
+   "rr": 5.14,
    "batting": [
     {
      "name": "Mitchell Marsh",
      "out": "batting",
      "runs": 4,
-     "balls": 4,
+     "balls": 6,
      "fours": 1,
      "sixes": 0,
-     "sr": 100
+     "sr": 66.67
     },
     {
      "name": "Aneurin Donald",
      "out": "batting",
-     "runs": 0,
-     "balls": 0,
+     "runs": 1,
+     "balls": 1,
      "fours": 0,
      "sixes": 0,
-     "sr": 0
+     "sr": 100
     }
    ],
    "bowling": [
     {
      "name": "Craig Overton",
-     "overs": 0.4,
+     "overs": 1,
      "maidens": 0,
      "runs": 4,
      "wickets": 0,
-     "econ": 6
+     "econ": 4
+    },
+    {
+     "name": "Liam Hatcher",
+     "overs": 0.1,
+     "maidens": 0,
+     "runs": 2,
+     "wickets": 0,
+     "econ": 12
     }
    ],
    "fow": [],
@@ -606,8 +657,8 @@
     "legByes": 0,
     "noBalls": 0,
     "penalty": 0,
-    "total": 0,
-    "wides": 0
+    "total": 1,
+    "wides": 1
    },
    "batting_team": true,
    "id": 197

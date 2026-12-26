@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-26T17:57:06+05:30",
- "generated_ist": "26 Dec, 05:57 PM IST",
+ "generated": "2026-12-26T18:00:08+05:30",
+ "generated_ist": "26 Dec, 06:00 PM IST",
  "match": {
   "id": "148041",
   "label": "RSA vs ENG",
@@ -157,6 +157,36 @@
    "kind": "over",
    "runs": 2,
    "ts": 1798287905322
+  },
+  {
+   "k": "1-48.3",
+   "innings": 1,
+   "over": 48.3,
+   "txt": "Sonny Baker to Temba Bavuma, 3 runs, to deep extra cover",
+   "bat": "Temba Bavuma",
+   "bowl": "Sonny Baker",
+   "tags": [],
+   "ts": 1798288076457
+  },
+  {
+   "k": "1-48.2",
+   "innings": 1,
+   "over": 48.2,
+   "txt": "Sonny Baker to Temba Bavuma, no run",
+   "bat": "Temba Bavuma",
+   "bowl": "Sonny Baker",
+   "tags": [],
+   "ts": 1798288023197
+  },
+  {
+   "k": "1-48.1",
+   "innings": 1,
+   "over": 48.1,
+   "txt": "Sonny Baker to Temba Bavuma, no run, good half-stop by Sonny Baker to his left. Full on off, Temba Bavuma gets forward and shows the full face of the bat to drive and Baker saved runs with that effort",
+   "bat": "Temba Bavuma",
+   "bowl": "Sonny Baker",
+   "tags": [],
+   "ts": 1798287981599
   },
   {
    "k": "ov-47",
@@ -847,36 +877,6 @@
    "bowl": "Sonny Baker",
    "tags": [],
    "ts": 1798277205868
-  },
-  {
-   "k": "1-17.4",
-   "innings": 1,
-   "over": 17.4,
-   "txt": "Sonny Baker to Temba Bavuma, no run",
-   "bat": "Temba Bavuma",
-   "bowl": "Sonny Baker",
-   "tags": [],
-   "ts": 1798277160619
-  },
-  {
-   "k": "1-17.3",
-   "innings": 1,
-   "over": 17.3,
-   "txt": "Sonny Baker to Temba Bavuma, no run, short of a good length and angling into the right-hander - Bavuma presses across on the clip and misses, off the thigh-pad and onto the on-side",
-   "bat": "Temba Bavuma",
-   "bowl": "Sonny Baker",
-   "tags": [],
-   "ts": 1798277119439
-  },
-  {
-   "k": "1-17.2",
-   "innings": 1,
-   "over": 17.2,
-   "txt": "Sonny Baker to Temba Bavuma, no run, short of a good length and on off - Bavuma hops across and defends it to the on-side",
-   "bat": "Temba Bavuma",
-   "bowl": "Sonny Baker",
-   "tags": [],
-   "ts": 1798277081012
   }
  ],
  "posts": [],
@@ -884,10 +884,10 @@
   {
    "team": "South Africa",
    "short": "RSA",
-   "runs": 144,
+   "runs": 147,
    "wickets": 4,
-   "overs": 48,
-   "rr": 3,
+   "overs": 48.3,
+   "rr": 3.03,
    "batting": [
     {
      "name": "Aiden Markram",
@@ -919,11 +919,11 @@
     {
      "name": "Temba Bavuma",
      "out": "batting",
-     "runs": 56,
-     "balls": 132,
+     "runs": 59,
+     "balls": 135,
      "fours": 8,
      "sixes": 0,
-     "sr": 42.42
+     "sr": 43.7
     },
     {
      "name": "Tony de Zorzi",
@@ -971,11 +971,11 @@
     },
     {
      "name": "Sonny Baker",
-     "overs": 9,
+     "overs": 9.3,
      "maidens": 2,
-     "runs": 30,
+     "runs": 33,
      "wickets": 0,
-     "econ": 3.3
+     "econ": 3.5
     },
     {
      "name": "Harry Brook",
