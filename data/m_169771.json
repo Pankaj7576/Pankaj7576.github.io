@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-26T23:18:06+05:30",
- "generated_ist": "26 Dec, 11:18 PM IST",
+ "generated": "2026-12-26T23:21:03+05:30",
+ "generated_ist": "26 Dec, 11:21 PM IST",
  "match": {
   "id": "169771",
   "label": "RSAW vs INDW",
@@ -8,8 +8,8 @@
   "series": "India Women tour of South Africa, 2026",
   "venue": "Willowmoore Park",
   "city": "Benoni",
-  "state": "Innings Break",
-  "status": "Innings Break",
+  "state": "In Progress",
+  "status": "India Women need 158 runs",
   "start": "9:30 PM",
   "day": "2026-12-26",
   "toss": {
@@ -17,7 +17,7 @@
    "tossWinnerName": "India Women",
    "decision": "Bowling"
   },
-  "result": "Innings Break",
+  "result": "",
   "team1": "South Africa Women",
   "team2": "India Women",
   "team1s": "RSAW",
@@ -36,6 +36,28 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798307447385",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Smriti Mandhana and Shafali Verma are at the crease. Smriti Mandhana is on strike. Marizanne Kapp will open the attack",
+   "bat": "INDW",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798307447385
+  },
+  {
+   "k": "t-1798307404130",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Welcome back for the chase. The Indian bowlers have done a decent job. Can the batters pull it off? Or will South Africa record their first win of the tour?",
+   "bat": "RSAW",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798307404130
+  },
   {
    "k": "t-1798306731968",
    "innings": 1,
@@ -59,17 +81,6 @@
    "ts": 1798306729968
   },
   {
-   "k": "t-1798306727968",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "SA-W inningsOvers 1-6: 47/3 at 7.83 RPOOvers 7-15: 82/3 at 9.11 RPOOvers 16-20: 28/3 at 5.6 RPO",
-   "bat": "RSAW",
-   "bowl": "",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798306727968
-  },
-  {
    "k": "t-1798306725968",
    "innings": 1,
    "over": 0.0,
@@ -84,7 +95,7 @@
    "k": "t-1798306621842",
    "innings": 1,
    "over": 0.0,
-   "txt": "19:37 Local Time, 17:37 GMT, 23:07 IST: India have come back very well. This is a superb performance despite some dropped chances. At one time, SA seemed to be threatening to score 180 and beyond. But Indian fielders with a plethora of run-outs came back. The wicket of Dercksen after a 76-run partnership for the 4th wicket triggered the collapse.",
+   "txt": "19:37 Local Time, 17:37 GMT, 23:07 IST: India have come back very well. This is a superb performance despite some dropped chances. At one time, SA seemed to be threatening to score 180 and beyond. But Indian fielders with a plethora of run-outs came back. The wicket of Dercksen after a 76-run partnership for the 4th wicket triggered the collapse. India executed their death over plans really well and SA were too desperate at one time. Brits got a fifty, Dercksen got 40 and both needed to continue if SA had to topple the 180 mark. This is certainly a below par score. India will back themselves to win this and take a 1-0 lead.",
    "bat": "RSAW",
    "bowl": "",
    "tags": [],
@@ -134,17 +145,6 @@
    "tags": [],
    "kind": "text",
    "ts": 1798306146960
-  },
-  {
-   "k": "t-1798306097157",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Renuka Singh to Nadine de Klerk, THATS OUT!! Bowled!!",
-   "bat": "Nadine de Klerk",
-   "bowl": "Renuka Singh",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798306097157
   },
   {
    "k": "ov-20",
@@ -263,38 +263,6 @@
     "W"
    ],
    "ts": 1798306098447
-  },
-  {
-   "k": "1-18.3",
-   "innings": 1,
-   "over": 18.3,
-   "txt": "Renuka Singh to Nadine de Klerk, FOUR, four more. Nadine de Klerk walks across, gets under the length delivery and flays that over short fine and backward square",
-   "bat": "Nadine de Klerk",
-   "bowl": "Renuka Singh Thakur",
-   "tags": [
-    "4"
-   ],
-   "ts": 1798306060484
-  },
-  {
-   "k": "1-18.2",
-   "innings": 1,
-   "over": 18.2,
-   "txt": "Renuka Singh to Nadine de Klerk, no run, full toss, paddled down to short fine. That was a highish one, dipping though",
-   "bat": "Nadine de Klerk",
-   "bowl": "Renuka Singh Thakur",
-   "tags": [],
-   "ts": 1798306038544
-  },
-  {
-   "k": "1-18.1",
-   "innings": 1,
-   "over": 18.1,
-   "txt": "Renuka Singh to Nadine de Klerk, no run, fuller length delivery, well outside off, Nadine de Klerk walks across, exposes her sticks but fails to drag the sweep down wide of short fine",
-   "bat": "Nadine de Klerk",
-   "bowl": "Renuka Singh Thakur",
-   "tags": [],
-   "ts": 1798306005421
   }
  ],
  "posts": [],
@@ -529,7 +497,7 @@
     "total": 11,
     "wides": 4
    },
-   "batting_team": true,
+   "batting_team": false,
    "id": 260
   }
  ],
