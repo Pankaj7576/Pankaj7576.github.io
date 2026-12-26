@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-26T20:27:04+05:30",
- "generated_ist": "26 Dec, 08:27 PM IST",
+ "generated": "2026-12-26T20:30:09+05:30",
+ "generated_ist": "26 Dec, 08:30 PM IST",
  "match": {
   "id": "179371",
   "label": "UPK vs RCBNG",
@@ -9,7 +9,7 @@
   "venue": "Acharya Stadium",
   "city": "Bengaluru",
   "state": "In Progress",
-  "status": "Real Challengers Bengaluru need 56 runs in 32 balls",
+  "status": "Real Challengers Bengaluru need 51 runs in 27 balls",
   "start": "7:00 PM",
   "day": "2026-12-26",
   "toss": {
@@ -37,6 +37,28 @@
  },
  "balls": [
   {
+   "k": "t-1798296992871",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Aniket Tiwari, right-arm off break, comes into the attack",
+   "bat": "Shabari",
+   "bowl": "Aniket Tiwari",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798296992871
+  },
+  {
+   "k": "t-1798296974428",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Shabari, right handed bat, comes to the crease",
+   "bat": "Shabari",
+   "bowl": "Tushar Verma",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798296974428
+  },
+  {
    "k": "t-1798296620656",
    "innings": 2,
    "over": 0.0,
@@ -59,213 +81,80 @@
    "ts": 1798296232007
   },
   {
-   "k": "t-1798296155293",
+   "k": "ov-4",
    "innings": 2,
-   "over": 0.0,
-   "txt": "Tavish Ahmad to Pawan Warrior, THATS OUT!! Bowled!!",
-   "bat": "Pawan Warrior",
-   "bowl": "Tavish Ahmad",
+   "over": 4.99,
+   "txt": "Over 4 — Wd 4 1 4 W 1 0",
+   "bat": "",
+   "bowl": "",
    "tags": [],
-   "kind": "text",
-   "ts": 1798296155293
+   "kind": "over",
+   "runs": 11,
+   "ts": 1798296979687
   },
   {
-   "k": "t-1798295830480",
+   "k": "2-4.3",
    "innings": 2,
-   "over": 0.0,
-   "txt": "Tushar Verma, right-arm medium, comes into the attack",
-   "bat": "Pawan Warrior",
+   "over": 4.3,
+   "txt": "Aniket Tiwari to Shabari, no run",
+   "bat": "Shabari",
+   "bowl": "Aniket Tiwari",
+   "tags": [],
+   "ts": 1798297017912
+  },
+  {
+   "k": "2-4.2",
+   "innings": 2,
+   "over": 4.2,
+   "txt": "Aniket Tiwari to Shabari, no run",
+   "bat": "Shabari",
+   "bowl": "Aniket Tiwari",
+   "tags": [],
+   "ts": 1798297017208
+  },
+  {
+   "k": "2-4.1",
+   "innings": 2,
+   "over": 4.1,
+   "txt": "Aniket Tiwari to Shabari, FOUR",
+   "bat": "Shabari",
+   "bowl": "Aniket Tiwari",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798297016147
+  },
+  {
+   "k": "ov-3",
+   "innings": 2,
+   "over": 3.99,
+   "txt": "Over 3 — W 1 1 1 1 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 5,
+   "ts": 1798296382144
+  },
+  {
+   "k": "2-3.6",
+   "innings": 2,
+   "over": 3.6,
+   "txt": "Tushar Verma to C Riteesh, no run",
+   "bat": "C Riteesh",
    "bowl": "Tushar Verma",
    "tags": [],
-   "kind": "text",
-   "ts": 1798295830480
+   "ts": 1798296979685
   },
   {
-   "k": "t-1798295515703",
+   "k": "2-3.5",
    "innings": 2,
-   "over": 0.0,
-   "txt": "Swasthik and Pawan Warrior are at the crease. Swasthik is on strike. Tavish Ahmad will open the attack",
-   "bat": "RCBNG",
-   "bowl": "",
+   "over": 3.5,
+   "txt": "Tushar Verma to Shabari, 1 run",
+   "bat": "Shabari",
+   "bowl": "Tushar Verma",
    "tags": [],
-   "kind": "text",
-   "ts": 1798295515703
-  },
-  {
-   "k": "t-1798294950002",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "19:50 Local Time, 14:20 GMT, 19:50 IST: Innings Break - UP Kings - 88/6 (9)",
-   "bat": "UPK",
-   "bowl": "",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798294950002
-  },
-  {
-   "k": "t-1798294940411",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "GM Atharva to Harshit Yadav, THATS OUT!! Run Out!!",
-   "bat": "Harshit Yadav",
-   "bowl": "GM Atharva",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798294940411
-  },
-  {
-   "k": "t-1798294829312",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Akhil Dwivedi, right handed bat, comes to the crease",
-   "bat": "Harshit Yadav",
-   "bowl": "GM Atharva",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798294829312
-  },
-  {
-   "k": "t-1798294762220",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "GM Atharva to Harshit Yadav, THATS OUT!! Run Out!!",
-   "bat": "Harshit Yadav",
-   "bowl": "GM Atharva",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798294762220
-  },
-  {
-   "k": "t-1798294193654",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "C Riteesh [1.0-0-23-0] is back into the attack",
-   "bat": "Shubham Todiwal",
-   "bowl": "C Riteesh",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798294193654
-  },
-  {
-   "k": "t-1798294013094",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Shubham Todiwal, left handed bat, comes to the crease",
-   "bat": "Shubham Todiwal",
-   "bowl": "GM Atharva",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798294013094
-  },
-  {
-   "k": "t-1798293914851",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "GM Atharva to Tushar Verma, THATS OUT!! Caught!!",
-   "bat": "Tushar Verma",
-   "bowl": "GM Atharva",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798293914851
-  },
-  {
-   "k": "t-1798293873090",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "GM Atharva, right-arm fast, comes into the attack",
-   "bat": "Harshit Yadav",
-   "bowl": "GM Atharva",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798293873090
-  },
-  {
-   "k": "t-1798293594612",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Tushar Verma, left handed bat, comes to the crease",
-   "bat": "Tushar Verma",
-   "bowl": "Imad Illu",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798293594612
-  },
-  {
-   "k": "t-1798293522273",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Imad Illu to Shivam bansal, THATS OUT!! Caught!!",
-   "bat": "Shivam bansal",
-   "bowl": "Imad Illu",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798293522273
-  },
-  {
-   "k": "t-1798293427120",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Harshit Yadav, left handed bat, comes to the crease",
-   "bat": "Harshit Yadav",
-   "bowl": "Druva",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798293427120
-  },
-  {
-   "k": "t-1798293400386",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Druva to Shreyash Bajpai, THATS OUT!! Caught!!",
-   "bat": "Shreyash Bajpai",
-   "bowl": "Druva",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798293400386
-  },
-  {
-   "k": "t-1798292988366",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Shivam bansal, left handed bat, comes to the crease",
-   "bat": "Shivam bansal",
-   "bowl": "Imad Illu",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798292988366
-  },
-  {
-   "k": "t-1798292899049",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Imad Illu to Sonu Yadav, THATS OUT!! Bowled!!",
-   "bat": "Sonu Yadav",
-   "bowl": "Imad Illu",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798292899049
-  },
-  {
-   "k": "t-1798292838194",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Imad Illu, right-arm fast, comes into the attack",
-   "bat": "Shreyash Bajpai",
-   "bowl": "Imad Illu",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798292838194
-  },
-  {
-   "k": "t-1798292471697",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Druva, right-arm fast, comes into the attack",
-   "bat": "Sonu Yadav",
-   "bowl": "Druva",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798292471697
+   "ts": 1798296977264
   },
   {
    "k": "2-3.4",
@@ -374,530 +263,6 @@
     "W"
    ],
    "ts": 1798296156386
-  },
-  {
-   "k": "ov-1",
-   "innings": 2,
-   "over": 1.99,
-   "txt": "Over 1 — 0 0 4 N 1 0 1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 7,
-   "ts": 1798295753107
-  },
-  {
-   "k": "2-1.6",
-   "innings": 2,
-   "over": 1.6,
-   "txt": "Tushar Verma to Pawan Warrior, 1 run",
-   "bat": "Pawan Warrior",
-   "bowl": "Tushar Verma",
-   "tags": [],
-   "ts": 1798296014573
-  },
-  {
-   "k": "2-1.5",
-   "innings": 2,
-   "over": 1.5,
-   "txt": "Tushar Verma to Swasthik, 1 run",
-   "bat": "Swasthik",
-   "bowl": "Tushar Verma",
-   "tags": [],
-   "ts": 1798295976355
-  },
-  {
-   "k": "2-1.4",
-   "innings": 2,
-   "over": 1.4,
-   "txt": "Tushar Verma to Swasthik, 2 runs",
-   "bat": "Swasthik",
-   "bowl": "Tushar Verma",
-   "tags": [],
-   "ts": 1798295937544
-  },
-  {
-   "k": "2-1.3",
-   "innings": 2,
-   "over": 1.3,
-   "txt": "Tushar Verma to Swasthik, no run",
-   "bat": "Swasthik",
-   "bowl": "Tushar Verma",
-   "tags": [],
-   "ts": 1798295901261
-  },
-  {
-   "k": "2-1.2",
-   "innings": 2,
-   "over": 1.2,
-   "txt": "Tushar Verma to Swasthik, SIX",
-   "bat": "Swasthik",
-   "bowl": "Tushar Verma",
-   "tags": [
-    "6"
-   ],
-   "ts": 1798295835751
-  },
-  {
-   "k": "2-1.1",
-   "innings": 2,
-   "over": 1.1,
-   "txt": "Tushar Verma to Pawan Warrior, 1 run",
-   "bat": "Pawan Warrior",
-   "bowl": "Tushar Verma",
-   "tags": [],
-   "ts": 1798295833291
-  },
-  {
-   "k": "2-0.6",
-   "innings": 2,
-   "over": 0.6,
-   "txt": "Tavish Ahmad to Pawan Warrior, 1 run",
-   "bat": "Pawan Warrior",
-   "bowl": "Tavish Ahmad",
-   "tags": [],
-   "ts": 1798295753105
-  },
-  {
-   "k": "2-0.5",
-   "innings": 2,
-   "over": 0.5,
-   "txt": "Tavish Ahmad to Pawan Warrior, no run",
-   "bat": "Pawan Warrior",
-   "bowl": "Tavish Ahmad",
-   "tags": [],
-   "ts": 1798295697921
-  },
-  {
-   "k": "2-0.4",
-   "innings": 2,
-   "over": 0.4,
-   "txt": "Tavish Ahmad to Swasthik, 1 run",
-   "bat": "Swasthik",
-   "bowl": "Tavish Ahmad",
-   "tags": [],
-   "ts": 1798295696405
-  },
-  {
-   "k": "2-0.3",
-   "innings": 2,
-   "over": 0.3,
-   "txt": "Tavish Ahmad to Swasthik, FOUR",
-   "bat": "Swasthik",
-   "bowl": "Tavish Ahmad",
-   "tags": [
-    "4"
-   ],
-   "ts": 1798295548126
-  },
-  {
-   "k": "2-0.2",
-   "innings": 2,
-   "over": 0.2,
-   "txt": "Tavish Ahmad to Swasthik, no run",
-   "bat": "Swasthik",
-   "bowl": "Tavish Ahmad",
-   "tags": [],
-   "ts": 1798295545855
-  },
-  {
-   "k": "2-0.1",
-   "innings": 2,
-   "over": 0.1,
-   "txt": "Tavish Ahmad to Swasthik, no run",
-   "bat": "Swasthik",
-   "bowl": "Tavish Ahmad",
-   "tags": [],
-   "ts": 1798295518127
-  },
-  {
-   "k": "ov-9",
-   "innings": 1,
-   "over": 9.99,
-   "txt": "Over 9 — Wd 0 0 Wd 1 1 W W",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 4,
-   "ts": 1798294941252
-  },
-  {
-   "k": "ov-8",
-   "innings": 1,
-   "over": 8.99,
-   "txt": "Over 8 — 1 4 2 0 4 1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 12,
-   "ts": 1798294387977
-  },
-  {
-   "k": "1-8.6",
-   "innings": 1,
-   "over": 8.6,
-   "txt": "GM Atharva to Harshit Yadav, out Harshit Yadav Run Out!! Harshit Yadav run out (GM Atharva) 15(14) [4s-2]",
-   "bat": "Harshit Yadav",
-   "bowl": "GM Atharva",
-   "tags": [
-    "W"
-   ],
-   "ts": 1798294941250
-  },
-  {
-   "k": "1-8.5",
-   "innings": 1,
-   "over": 8.5,
-   "txt": "GM Atharva to Harshit Yadav, out Shubham Todiwal Run Out!! Shubham Todiwal run out (Swasthik/GM Atharva) 4(5)",
-   "bat": "Harshit Yadav",
-   "bowl": "GM Atharva",
-   "tags": [
-    "W"
-   ],
-   "ts": 1798294763411
-  },
-  {
-   "k": "1-8.4",
-   "innings": 1,
-   "over": 8.4,
-   "txt": "GM Atharva to Shubham Todiwal, 1 run",
-   "bat": "Shubham Todiwal",
-   "bowl": "GM Atharva",
-   "tags": [],
-   "ts": 1798294665529
-  },
-  {
-   "k": "1-8.3",
-   "innings": 1,
-   "over": 8.3,
-   "txt": "GM Atharva to Harshit Yadav, wide",
-   "bat": "Harshit Yadav",
-   "bowl": "GM Atharva",
-   "tags": [],
-   "ts": 1798294600654
-  },
-  {
-   "k": "1-8.2",
-   "innings": 1,
-   "over": 8.2,
-   "txt": "GM Atharva to Harshit Yadav, no run",
-   "bat": "Harshit Yadav",
-   "bowl": "GM Atharva",
-   "tags": [],
-   "ts": 1798294554862
-  },
-  {
-   "k": "1-8.1",
-   "innings": 1,
-   "over": 8.1,
-   "txt": "GM Atharva to Harshit Yadav, wide",
-   "bat": "Harshit Yadav",
-   "bowl": "GM Atharva",
-   "tags": [],
-   "ts": 1798294463064
-  },
-  {
-   "k": "ov-7",
-   "innings": 1,
-   "over": 7.99,
-   "txt": "Over 7 — Wd 1 W 1 1 0 1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 5,
-   "ts": 1798294083977
-  },
-  {
-   "k": "1-7.6",
-   "innings": 1,
-   "over": 7.6,
-   "txt": "C Riteesh to Harshit Yadav, 1 run",
-   "bat": "Harshit Yadav",
-   "bowl": "C Riteesh",
-   "tags": [],
-   "ts": 1798294387975
-  },
-  {
-   "k": "1-7.5",
-   "innings": 1,
-   "over": 7.5,
-   "txt": "C Riteesh to Harshit Yadav, FOUR",
-   "bat": "Harshit Yadav",
-   "bowl": "C Riteesh",
-   "tags": [
-    "4"
-   ],
-   "ts": 1798294363841
-  },
-  {
-   "k": "1-7.4",
-   "innings": 1,
-   "over": 7.4,
-   "txt": "C Riteesh to Harshit Yadav, no run",
-   "bat": "Harshit Yadav",
-   "bowl": "C Riteesh",
-   "tags": [],
-   "ts": 1798294320815
-  },
-  {
-   "k": "1-7.3",
-   "innings": 1,
-   "over": 7.3,
-   "txt": "C Riteesh to Harshit Yadav, 2 runs",
-   "bat": "Harshit Yadav",
-   "bowl": "C Riteesh",
-   "tags": [],
-   "ts": 1798294283280
-  },
-  {
-   "k": "1-7.2",
-   "innings": 1,
-   "over": 7.2,
-   "txt": "C Riteesh to Harshit Yadav, FOUR",
-   "bat": "Harshit Yadav",
-   "bowl": "C Riteesh",
-   "tags": [
-    "4"
-   ],
-   "ts": 1798294229919
-  },
-  {
-   "k": "1-7.1",
-   "innings": 1,
-   "over": 7.1,
-   "txt": "C Riteesh to Shubham Todiwal, 1 run",
-   "bat": "Shubham Todiwal",
-   "bowl": "C Riteesh",
-   "tags": [],
-   "ts": 1798294197231
-  },
-  {
-   "k": "ov-6",
-   "innings": 1,
-   "over": 6.99,
-   "txt": "Over 6 — 0 W 0 2 1 1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 4,
-   "ts": 1798293696548
-  },
-  {
-   "k": "1-6.6",
-   "innings": 1,
-   "over": 6.6,
-   "txt": "GM Atharva to Shubham Todiwal, 1 run",
-   "bat": "Shubham Todiwal",
-   "bowl": "GM Atharva",
-   "tags": [],
-   "ts": 1798294083975
-  },
-  {
-   "k": "1-6.5",
-   "innings": 1,
-   "over": 6.5,
-   "txt": "GM Atharva to Shubham Todiwal, no run",
-   "bat": "Shubham Todiwal",
-   "bowl": "GM Atharva",
-   "tags": [],
-   "ts": 1798294077475
-  },
-  {
-   "k": "1-6.4",
-   "innings": 1,
-   "over": 6.4,
-   "txt": "GM Atharva to Harshit Yadav, 1 run",
-   "bat": "Harshit Yadav",
-   "bowl": "GM Atharva",
-   "tags": [],
-   "ts": 1798294023184
-  },
-  {
-   "k": "1-6.3",
-   "innings": 1,
-   "over": 6.3,
-   "txt": "GM Atharva to Shubham Todiwal, 1 run",
-   "bat": "Shubham Todiwal",
-   "bowl": "GM Atharva",
-   "tags": [],
-   "ts": 1798294019986
-  },
-  {
-   "k": "1-6.2",
-   "innings": 1,
-   "over": 6.2,
-   "txt": "GM Atharva to Tushar Verma, out Caught by Pawan Warrior!! Tushar Verma c Pawan Warrior b GM Atharva 3(4)",
-   "bat": "Tushar Verma",
-   "bowl": "GM Atharva",
-   "tags": [
-    "W"
-   ],
-   "ts": 1798293916625
-  },
-  {
-   "k": "1-6.1",
-   "innings": 1,
-   "over": 6.1,
-   "txt": "GM Atharva to Harshit Yadav, 1 run",
-   "bat": "Harshit Yadav",
-   "bowl": "GM Atharva",
-   "tags": [],
-   "ts": 1798293885170
-  },
-  {
-   "k": "ov-5",
-   "innings": 1,
-   "over": 5.99,
-   "txt": "Over 5 — 0 0 0 4 W 0",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 4,
-   "ts": 1798293432798
-  },
-  {
-   "k": "1-5.6",
-   "innings": 1,
-   "over": 5.6,
-   "txt": "Imad Illu to Harshit Yadav, 1 run",
-   "bat": "Harshit Yadav",
-   "bowl": "Imad Illu",
-   "tags": [],
-   "ts": 1798293696546
-  },
-  {
-   "k": "1-5.5",
-   "innings": 1,
-   "over": 5.5,
-   "txt": "Imad Illu to Tushar Verma, 1 run",
-   "bat": "Tushar Verma",
-   "bowl": "Imad Illu",
-   "tags": [],
-   "ts": 1798293679297
-  },
-  {
-   "k": "1-5.4",
-   "innings": 1,
-   "over": 5.4,
-   "txt": "Imad Illu to Tushar Verma, 2 runs",
-   "bat": "Tushar Verma",
-   "bowl": "Imad Illu",
-   "tags": [],
-   "ts": 1798293649120
-  },
-  {
-   "k": "1-5.3",
-   "innings": 1,
-   "over": 5.3,
-   "txt": "Imad Illu to Tushar Verma, no run",
-   "bat": "Tushar Verma",
-   "bowl": "Imad Illu",
-   "tags": [],
-   "ts": 1798293601467
-  },
-  {
-   "k": "1-5.2",
-   "innings": 1,
-   "over": 5.2,
-   "txt": "Imad Illu to Shivam bansal, out Caught by Mahesh Kumar N!! Shivam bansal c Mahesh Kumar N b Imad Illu 2(4)",
-   "bat": "Shivam bansal",
-   "bowl": "Imad Illu",
-   "tags": [
-    "W"
-   ],
-   "ts": 1798293523175
-  },
-  {
-   "k": "1-5.1",
-   "innings": 1,
-   "over": 5.1,
-   "txt": "Imad Illu to Shivam bansal, no run",
-   "bat": "Shivam bansal",
-   "bowl": "Imad Illu",
-   "tags": [],
-   "ts": 1798293514219
-  },
-  {
-   "k": "ov-4",
-   "innings": 1,
-   "over": 4.99,
-   "txt": "Over 4 — 1 W 1 1 1 1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 5,
-   "ts": 1798293131815
-  },
-  {
-   "k": "1-4.6",
-   "innings": 1,
-   "over": 4.6,
-   "txt": "Druva to Harshit Yadav, no run",
-   "bat": "Harshit Yadav",
-   "bowl": "Druva",
-   "tags": [],
-   "ts": 1798293432796
-  },
-  {
-   "k": "1-4.5",
-   "innings": 1,
-   "over": 4.5,
-   "txt": "Druva to Shreyash Bajpai, out Caught by Shabari!! Shreyash Bajpai c Shabari b Druva 31(17) [4s-2 6s-3]",
-   "bat": "Shreyash Bajpai",
-   "bowl": "Druva",
-   "tags": [
-    "W"
-   ],
-   "ts": 1798293401558
-  },
-  {
-   "k": "1-4.4",
-   "innings": 1,
-   "over": 4.4,
-   "txt": "Druva to Shreyash Bajpai, FOUR",
-   "bat": "Shreyash Bajpai",
-   "bowl": "Druva",
-   "tags": [
-    "4"
-   ],
-   "ts": 1798293302798
-  },
-  {
-   "k": "1-4.3",
-   "innings": 1,
-   "over": 4.3,
-   "txt": "Druva to Shreyash Bajpai, no run",
-   "bat": "Shreyash Bajpai",
-   "bowl": "Druva",
-   "tags": [],
-   "ts": 1798293251653
-  },
-  {
-   "k": "1-4.2",
-   "innings": 1,
-   "over": 4.2,
-   "txt": "Druva to Shreyash Bajpai, no run",
-   "bat": "Shreyash Bajpai",
-   "bowl": "Druva",
-   "tags": [],
-   "ts": 1798293237435
-  },
-  {
-   "k": "1-4.1",
-   "innings": 1,
-   "over": 4.1,
-   "txt": "Druva to Shreyash Bajpai, no run",
-   "bat": "Shreyash Bajpai",
-   "bowl": "Druva",
-   "tags": [],
-   "ts": 1798293236526
   }
  ],
  "posts": [],
