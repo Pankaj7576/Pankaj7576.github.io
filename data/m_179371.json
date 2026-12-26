@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-26T19:03:03+05:30",
- "generated_ist": "26 Dec, 07:03 PM IST",
+ "generated": "2026-12-26T19:06:05+05:30",
+ "generated_ist": "26 Dec, 07:06 PM IST",
  "match": {
   "id": "179371",
   "label": "UPK vs RCBNG",
@@ -8,7 +8,7 @@
   "series": "Indian Softball Cricket League 2026",
   "venue": "Acharya Stadium",
   "city": "Bengaluru",
-  "state": "Toss",
+  "state": "In Progress",
   "status": "UP Kings opt to bat",
   "start": "7:00 PM",
   "day": "2026-12-26",
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798291923836",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Sonu Yadav and Shreyash Bajpai are at the crease. Sonu Yadav is on strike. Krishna MV will open the attack",
+   "bat": "UPK",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798291923836
+  },
   {
    "k": "t-1798291201243",
    "innings": 1,
@@ -101,10 +112,166 @@
    "tags": [],
    "kind": "text",
    "ts": 1798248392177
+  },
+  {
+   "k": "ov-1",
+   "innings": 1,
+   "over": 1.99,
+   "txt": "Over 1 — 1 0 1 6 4 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 12,
+   "ts": 1798292048620
+  },
+  {
+   "k": "1-1.2",
+   "innings": 1,
+   "over": 1.2,
+   "txt": "C Riteesh to Shreyash Bajpai, SIX",
+   "bat": "Shreyash Bajpai",
+   "bowl": "C Riteesh",
+   "tags": [
+    "6"
+   ],
+   "ts": 1798292136046
+  },
+  {
+   "k": "1-1.1",
+   "innings": 1,
+   "over": 1.1,
+   "txt": "C Riteesh to Shreyash Bajpai, no run",
+   "bat": "Shreyash Bajpai",
+   "bowl": "C Riteesh",
+   "tags": [],
+   "ts": 1798292131790
+  },
+  {
+   "k": "1-0.6",
+   "innings": 1,
+   "over": 0.6,
+   "txt": "Krishna MV to Sonu Yadav, no run",
+   "bat": "Sonu Yadav",
+   "bowl": "Krishna MV",
+   "tags": [],
+   "ts": 1798292048618
+  },
+  {
+   "k": "1-0.5",
+   "innings": 1,
+   "over": 0.5,
+   "txt": "Krishna MV to Sonu Yadav, FOUR",
+   "bat": "Sonu Yadav",
+   "bowl": "Krishna MV",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798292016527
+  },
+  {
+   "k": "1-0.4",
+   "innings": 1,
+   "over": 0.4,
+   "txt": "Krishna MV to Sonu Yadav, SIX",
+   "bat": "Sonu Yadav",
+   "bowl": "Krishna MV",
+   "tags": [
+    "6"
+   ],
+   "ts": 1798291972113
+  },
+  {
+   "k": "1-0.3",
+   "innings": 1,
+   "over": 0.3,
+   "txt": "Krishna MV to Shreyash Bajpai, 1 run",
+   "bat": "Shreyash Bajpai",
+   "bowl": "Krishna MV",
+   "tags": [],
+   "ts": 1798291942488
+  },
+  {
+   "k": "1-0.2",
+   "innings": 1,
+   "over": 0.2,
+   "txt": "Krishna MV to Shreyash Bajpai, no run",
+   "bat": "Shreyash Bajpai",
+   "bowl": "Krishna MV",
+   "tags": [],
+   "ts": 1798291929107
+  },
+  {
+   "k": "1-0.1",
+   "innings": 1,
+   "over": 0.1,
+   "txt": "Krishna MV to Sonu Yadav, 1 run",
+   "bat": "Sonu Yadav",
+   "bowl": "Krishna MV",
+   "tags": [],
+   "ts": 1798291927385
   }
  ],
  "posts": [],
- "innings": [],
+ "innings": [
+  {
+   "team": "UP Kings",
+   "short": "UPK",
+   "runs": 18,
+   "wickets": 0,
+   "overs": 1.2,
+   "rr": 13.5,
+   "batting": [
+    {
+     "name": "Sonu Yadav",
+     "out": "batting",
+     "runs": 11,
+     "balls": 4,
+     "fours": 1,
+     "sixes": 1,
+     "sr": 275
+    },
+    {
+     "name": "Shreyash Bajpai",
+     "out": "batting",
+     "runs": 7,
+     "balls": 4,
+     "fours": 0,
+     "sixes": 1,
+     "sr": 175
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Krishna MV",
+     "overs": 1,
+     "maidens": 0,
+     "runs": 12,
+     "wickets": 0,
+     "econ": 12
+    },
+    {
+     "name": "C Riteesh",
+     "overs": 0.2,
+     "maidens": 0,
+     "runs": 6,
+     "wickets": 0,
+     "econ": 18
+    }
+   ],
+   "fow": [],
+   "extras": {
+    "byes": 0,
+    "legByes": 0,
+    "noBalls": 0,
+    "penalty": 0,
+    "total": 0,
+    "wides": 0
+   },
+   "batting_team": true,
+   "id": 3713
+  }
+ ],
  "snap": {
   "striker": null,
   "nonstriker": null,

@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-26T19:03:07+05:30",
- "generated_ist": "26 Dec, 07:03 PM IST",
+ "generated": "2026-12-26T19:06:06+05:30",
+ "generated_ist": "26 Dec, 07:06 PM IST",
  "match": {
   "id": "167520",
   "label": "MLS vs PRS",
@@ -9,7 +9,7 @@
   "venue": "Perth Stadium",
   "city": "Perth",
   "state": "In Progress",
-  "status": "Perth Scorchers need 71 runs in 27 balls",
+  "status": "Perth Scorchers need 70 runs in 24 balls",
   "start": "3:45 PM",
   "day": "2026-12-26",
   "toss": {
@@ -158,6 +158,18 @@
    "ts": 1798290770261
   },
   {
+   "k": "ov-16",
+   "innings": 2,
+   "over": 16.99,
+   "txt": "Over 16 — 0 1 0 1 0 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 2,
+   "ts": 1798292074975
+  },
+  {
    "k": "ov-15",
    "innings": 2,
    "over": 15.99,
@@ -168,6 +180,36 @@
    "kind": "over",
    "runs": 7,
    "ts": 1798291825706
+  },
+  {
+   "k": "2-15.6",
+   "innings": 2,
+   "over": 15.6,
+   "txt": "Peter Siddle to Jhye Richardson, no run",
+   "bat": "Jhye Richardson",
+   "bowl": "Peter Siddle",
+   "tags": [],
+   "ts": 1798292074973
+  },
+  {
+   "k": "2-15.5",
+   "innings": 2,
+   "over": 15.5,
+   "txt": "Peter Siddle to Jhye Richardson, no run",
+   "bat": "Jhye Richardson",
+   "bowl": "Peter Siddle",
+   "tags": [],
+   "ts": 1798292041908
+  },
+  {
+   "k": "2-15.4",
+   "innings": 2,
+   "over": 15.4,
+   "txt": "Peter Siddle to Ashton Agar, 1 run, to mid-off",
+   "bat": "Ashton Agar",
+   "bowl": "Peter Siddle",
+   "tags": [],
+   "ts": 1798292009405
   },
   {
    "k": "2-15.3",
@@ -727,10 +769,10 @@
   {
    "team": "Perth Scorchers",
    "short": "PRS",
-   "runs": 108,
+   "runs": 110,
    "wickets": 7,
-   "overs": 14.5,
-   "rr": 7.28,
+   "overs": 15.5,
+   "rr": 6.95,
    "batting": [
     {
      "name": "Mitchell Marsh",
@@ -798,20 +840,20 @@
     {
      "name": "Ashton Agar",
      "out": "batting",
-     "runs": 9,
-     "balls": 9,
+     "runs": 10,
+     "balls": 12,
      "fours": 0,
      "sixes": 1,
-     "sr": 100
+     "sr": 83.33
     },
     {
      "name": "Jhye Richardson",
      "out": "batting",
-     "runs": 1,
-     "balls": 2,
+     "runs": 2,
+     "balls": 5,
      "fours": 0,
      "sixes": 0,
-     "sr": 50
+     "sr": 40
     }
    ],
    "bowling": [
@@ -841,19 +883,19 @@
     },
     {
      "name": "Glenn Maxwell",
-     "overs": 2.5,
+     "overs": 3,
      "maidens": 0,
      "runs": 17,
      "wickets": 3,
-     "econ": 6
+     "econ": 5.7
     },
     {
      "name": "Peter Siddle",
-     "overs": 2,
+     "overs": 2.5,
      "maidens": 0,
-     "runs": 9,
+     "runs": 11,
      "wickets": 1,
-     "econ": 4.5
+     "econ": 3.9
     },
     {
      "name": "Matthew Spoors",
