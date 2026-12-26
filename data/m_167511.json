@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-26T14:33:04+05:30",
- "generated_ist": "26 Dec, 02:33 PM IST",
+ "generated": "2026-12-26T14:36:09+05:30",
+ "generated_ist": "26 Dec, 02:36 PM IST",
  "match": {
   "id": "167511",
   "label": "SYS vs BRH",
@@ -9,7 +9,7 @@
   "venue": "Sydney Cricket Ground",
   "city": "Sydney",
   "state": "In Progress",
-  "status": "Brisbane Heat need 166 runs",
+  "status": "Brisbane Heat need 160 runs",
   "start": "12:35 PM",
   "day": "2026-12-26",
   "toss": {
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798275682130",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Sean Abbott, right-arm fast medium, comes into the attack",
+   "bat": "Jack Wildermuth",
+   "bowl": "Sean Abbott",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798275682130
+  },
   {
    "k": "t-1798275583451",
    "innings": 2,
@@ -311,6 +322,48 @@
    "kind": "over",
    "runs": 4,
    "ts": 1798275643340
+  },
+  {
+   "k": "2-1.4",
+   "innings": 2,
+   "over": 1.4,
+   "txt": "Sean Abbott to Jack Wildermuth, FOUR, full delivery angling",
+   "bat": "Jack Wildermuth",
+   "bowl": "Sean Abbott",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798275820475
+  },
+  {
+   "k": "2-1.3",
+   "innings": 2,
+   "over": 1.3,
+   "txt": "Sean Abbott to Nathan McSweeney, 1 run, back of a length on off, shapes away a bit, McSweeney pushes at it and gets it off the outer half to squarish third man",
+   "bat": "Nathan McSweeney",
+   "bowl": "Sean Abbott",
+   "tags": [],
+   "ts": 1798275787514
+  },
+  {
+   "k": "2-1.2",
+   "innings": 2,
+   "over": 1.2,
+   "txt": "Sean Abbott to Jack Wildermuth, 1 run, Wildermuth uses his feet and",
+   "bat": "Jack Wildermuth",
+   "bowl": "Sean Abbott",
+   "tags": [],
+   "ts": 1798275755099
+  },
+  {
+   "k": "2-1.1",
+   "innings": 2,
+   "over": 1.1,
+   "txt": "Sean Abbott to Jack Wildermuth, no run",
+   "bat": "Jack Wildermuth",
+   "bowl": "Sean Abbott",
+   "tags": [],
+   "ts": 1798275711605
   },
   {
    "k": "2-0.6",
@@ -854,58 +907,6 @@
    "kind": "over",
    "runs": 9,
    "ts": 1798272254137
-  },
-  {
-   "k": "1-13.6",
-   "innings": 1,
-   "over": 13.6,
-   "txt": "Marnus Labuschagne to Lachlan Shaw, 2 runs, on the shorter side on off, Shaw pulls it to wide long-on and the batters hare across for the second run",
-   "bat": "Lachlan Shaw",
-   "bowl": "Marnus Labuschagne",
-   "tags": [],
-   "ts": 1798272439577
-  },
-  {
-   "k": "1-13.5",
-   "innings": 1,
-   "over": 13.5,
-   "txt": "Marnus Labuschagne to Lachlan Shaw, no run",
-   "bat": "Lachlan Shaw",
-   "bowl": "Marnus Labuschagne",
-   "tags": [],
-   "ts": 1798272417828
-  },
-  {
-   "k": "1-13.4",
-   "innings": 1,
-   "over": 13.4,
-   "txt": "Marnus Labuschagne to Lachlan Shaw, FOUR, a dragdown on off, turning away",
-   "bat": "Lachlan Shaw",
-   "bowl": "Marnus Labuschagne",
-   "tags": [
-    "4"
-   ],
-   "ts": 1798272393674
-  },
-  {
-   "k": "1-13.3",
-   "innings": 1,
-   "over": 13.3,
-   "txt": "Marnus Labuschagne to Jordan Silk, 1 run, the slider on middle and leg, Silk flat-bats it to long-on",
-   "bat": "Jordan Silk",
-   "bowl": "Marnus Labuschagne",
-   "tags": [],
-   "ts": 1798272368150
-  },
-  {
-   "k": "1-13.2",
-   "innings": 1,
-   "over": 13.2,
-   "txt": "Marnus Labuschagne to Jordan Silk, 2 runs, to long-off",
-   "bat": "Jordan Silk",
-   "bowl": "Marnus Labuschagne",
-   "tags": [],
-   "ts": 1798272349102
   }
  ],
  "posts": [],
@@ -1116,10 +1117,10 @@
   {
    "team": "Brisbane Heat",
    "short": "BRH",
-   "runs": 4,
+   "runs": 11,
    "wickets": 2,
-   "overs": 1.1,
-   "rr": 3.43,
+   "overs": 2,
+   "rr": 5.5,
    "batting": [
     {
      "name": "Hugh Weibgen",
@@ -1133,11 +1134,11 @@
     {
      "name": "Jack Wildermuth",
      "out": "batting",
-     "runs": 1,
-     "balls": 2,
-     "fours": 0,
+     "runs": 7,
+     "balls": 5,
+     "fours": 1,
      "sixes": 0,
-     "sr": 50
+     "sr": 140
     },
     {
      "name": "Tim Robinson",
@@ -1151,11 +1152,11 @@
     {
      "name": "Nathan McSweeney",
      "out": "batting",
-     "runs": 2,
-     "balls": 2,
+     "runs": 3,
+     "balls": 4,
      "fours": 0,
      "sixes": 0,
-     "sr": 100
+     "sr": 75
     }
    ],
    "bowling": [
@@ -1169,11 +1170,11 @@
     },
     {
      "name": "Sean Abbott",
-     "overs": 0.1,
+     "overs": 1,
      "maidens": 0,
-     "runs": 0,
+     "runs": 7,
      "wickets": 0,
-     "econ": 0
+     "econ": 7
     }
    ],
    "fow": [
