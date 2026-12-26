@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-26T20:55:24+05:30",
- "generated_ist": "26 Dec, 08:55 PM IST",
+ "generated": "2026-12-26T20:58:01+05:30",
+ "generated_ist": "26 Dec, 08:58 PM IST",
  "match": {
   "id": "148041",
   "label": "RSA vs ENG",
@@ -9,7 +9,7 @@
   "venue": "SuperSport Park",
   "city": "Centurion",
   "state": "In Progress",
-  "status": "Day 1: 3rd Session - England trail by 242 runs",
+  "status": "Day 1: 3rd Session - England trail by 240 runs",
   "start": "1:30 PM",
   "day": "2026-12-26",
   "toss": {
@@ -103,6 +103,18 @@
    "ts": 1798297234927
   },
   {
+   "k": "ov-3",
+   "innings": 2,
+   "over": 3.99,
+   "txt": "Over 3 — 2 0 0 0 0 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 2,
+   "ts": 1798298824606
+  },
+  {
    "k": "ov-2",
    "innings": 2,
    "over": 2.99,
@@ -113,6 +125,66 @@
    "kind": "over",
    "runs": 1,
    "ts": 1798298584446
+  },
+  {
+   "k": "2-2.6",
+   "innings": 2,
+   "over": 2.6,
+   "txt": "Kagiso Rabada to Ben Duckett, no run, full just outside off, Ben Duckett gets forward to defend to mid-off",
+   "bat": "Ben Duckett",
+   "bowl": "Kagiso Rabada",
+   "tags": [],
+   "ts": 1798298824604
+  },
+  {
+   "k": "2-2.5",
+   "innings": 2,
+   "over": 2.5,
+   "txt": "Kagiso Rabada to Ben Duckett, no run, short of length outside off, angled away, left alone",
+   "bat": "Ben Duckett",
+   "bowl": "Kagiso Rabada",
+   "tags": [],
+   "ts": 1798298789059
+  },
+  {
+   "k": "2-2.4",
+   "innings": 2,
+   "over": 2.4,
+   "txt": "Kagiso Rabada to Ben Duckett, no run, full on middle, Ben Duckett gets forward and closes the face of the bat to flick to mid-wicket",
+   "bat": "Ben Duckett",
+   "bowl": "Kagiso Rabada",
+   "tags": [],
+   "ts": 1798298753871
+  },
+  {
+   "k": "2-2.3",
+   "innings": 2,
+   "over": 2.3,
+   "txt": "Kagiso Rabada to Ben Duckett, no run, full outside off, Ben Duckett gets forward and defends to backward point, with an open-face. The fielder shies at the batter's end and Kagiso Rabada is not happy with him. Asks what the throw was all about",
+   "bat": "Ben Duckett",
+   "bowl": "Kagiso Rabada",
+   "tags": [],
+   "ts": 1798298722959
+  },
+  {
+   "k": "2-2.2",
+   "innings": 2,
+   "over": 2.2,
+   "txt": "Kagiso Rabada to Ben Duckett, no run, short of length and rising on the thigh pad, Ben Duckett goes on the back foot to handle. Hit on the body and rolls away to his left",
+   "bat": "Ben Duckett",
+   "bowl": "Kagiso Rabada",
+   "tags": [],
+   "ts": 1798298690980
+  },
+  {
+   "k": "2-2.1",
+   "innings": 2,
+   "over": 2.1,
+   "txt": "Kagiso Rabada to Ben Duckett, 2 runs, full on leg and middle, Ben Duckett gets forward and with a straight bat, nudges wide of Bavuma at mid-on for two",
+   "bat": "Ben Duckett",
+   "bowl": "Kagiso Rabada",
+   "tags": [],
+   "ts": 1798298656137
   },
   {
    "k": "ov-1",
@@ -515,10 +587,10 @@
   {
    "team": "England",
    "short": "ENG",
-   "runs": 5,
+   "runs": 7,
    "wickets": 0,
-   "overs": 2,
-   "rr": 2.5,
+   "overs": 3,
+   "rr": 2.33,
    "batting": [
     {
      "name": "Emilio Gay",
@@ -532,21 +604,21 @@
     {
      "name": "Ben Duckett",
      "out": "batting",
-     "runs": 4,
-     "balls": 5,
+     "runs": 6,
+     "balls": 11,
      "fours": 0,
      "sixes": 0,
-     "sr": 80
+     "sr": 54.55
     }
    ],
    "bowling": [
     {
      "name": "Kagiso Rabada",
-     "overs": 1,
+     "overs": 2,
      "maidens": 0,
-     "runs": 4,
+     "runs": 6,
      "wickets": 0,
-     "econ": 4
+     "econ": 3
     },
     {
      "name": "Dane Paterson",

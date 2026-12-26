@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-26T20:55:14+05:30",
- "generated_ist": "26 Dec, 08:55 PM IST",
+ "generated": "2026-12-26T20:57:38+05:30",
+ "generated_ist": "26 Dec, 08:57 PM IST",
  "match": {
   "id": "179371",
   "label": "UPK vs RCBNG",
@@ -9,7 +9,7 @@
   "venue": "Acharya Stadium",
   "city": "Bengaluru",
   "state": "In Progress",
-  "status": "Real Challengers Bengaluru need 19 runs in 4 balls",
+  "status": "Real Challengers Bengaluru need 18 runs in 1 ball",
   "start": "7:00 PM",
   "day": "2026-12-26",
   "toss": {
@@ -36,6 +36,28 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798298765808",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Srinivas Prasad N, right handed bat, comes to the crease",
+   "bat": "Srinivas Prasad N",
+   "bowl": "Adil khan",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798298765808
+  },
+  {
+   "k": "t-1798298707574",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Adil khan to Harsha, THATS OUT!! Caught!!",
+   "bat": "Harsha",
+   "bowl": "Adil khan",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798298707574
+  },
   {
    "k": "t-1798298453487",
    "innings": 2,
@@ -146,6 +168,38 @@
    "kind": "over",
    "runs": 7,
    "ts": 1798298512125
+  },
+  {
+   "k": "2-8.5",
+   "innings": 2,
+   "over": 8.5,
+   "txt": "Adil khan to Srinivas Prasad N, 1 run",
+   "bat": "Srinivas Prasad N",
+   "bowl": "Adil khan",
+   "tags": [],
+   "ts": 1798298772240
+  },
+  {
+   "k": "2-8.4",
+   "innings": 2,
+   "over": 8.4,
+   "txt": "Adil khan to Harsha, out Caught by Harshit Yadav!! Harsha c Harshit Yadav b Adil khan 30(16) [4s-3 6s-2]",
+   "bat": "Harsha",
+   "bowl": "Adil khan",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798298708410
+  },
+  {
+   "k": "2-8.3",
+   "innings": 2,
+   "over": 8.3,
+   "txt": "Adil khan to Harsha, no run",
+   "bat": "Harsha",
+   "bowl": "Adil khan",
+   "tags": [],
+   "ts": 1798298656733
   },
   {
    "k": "2-8.2",
@@ -602,10 +656,10 @@
   {
    "team": "Real Challengers Bengaluru",
    "short": "RCBNG",
-   "runs": 70,
-   "wickets": 7,
-   "overs": 8.2,
-   "rr": 8.4,
+   "runs": 71,
+   "wickets": 8,
+   "overs": 8.5,
+   "rr": 8.04,
    "batting": [
     {
      "name": "Swasthik",
@@ -645,12 +699,12 @@
     },
     {
      "name": "Harsha",
-     "out": "batting",
+     "out": "c Harshit Yadav b Adil khan",
      "runs": 30,
-     "balls": 14,
+     "balls": 16,
      "fours": 3,
      "sixes": 2,
-     "sr": 214.29
+     "sr": 187.5
     },
     {
      "name": "Imad Illu",
@@ -681,6 +735,15 @@
     },
     {
      "name": "Deepu",
+     "out": "batting",
+     "runs": 1,
+     "balls": 1,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 100
+    },
+    {
+     "name": "Srinivas Prasad N",
      "out": "batting",
      "runs": 1,
      "balls": 1,
@@ -724,11 +787,11 @@
     },
     {
      "name": "Adil khan",
-     "overs": 1.2,
+     "overs": 1.5,
      "maidens": 0,
-     "runs": 13,
-     "wickets": 2,
-     "econ": 9.8
+     "runs": 14,
+     "wickets": 3,
+     "econ": 7.6
     }
    ],
    "fow": [
@@ -773,6 +836,12 @@
      "over": 7.4,
      "runs": 58,
      "n": 7
+    },
+    {
+     "name": "Harsha",
+     "over": 8.4,
+     "runs": 70,
+     "n": 8
     }
    ],
    "extras": {
