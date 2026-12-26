@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-26T19:42:14+05:30",
- "generated_ist": "26 Dec, 07:42 PM IST",
+ "generated": "2026-12-26T19:45:09+05:30",
+ "generated_ist": "26 Dec, 07:45 PM IST",
  "match": {
   "id": "179371",
   "label": "UPK vs RCBNG",
@@ -169,6 +169,28 @@
    "ts": 1798292471697
   },
   {
+   "k": "ov-8",
+   "innings": 1,
+   "over": 8.99,
+   "txt": "Over 8 — 1 4 2 0 4 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 12,
+   "ts": 1798294387977
+  },
+  {
+   "k": "1-8.1",
+   "innings": 1,
+   "over": 8.1,
+   "txt": "GM Atharva to Harshit Yadav, wide",
+   "bat": "Harshit Yadav",
+   "bowl": "GM Atharva",
+   "tags": [],
+   "ts": 1798294463064
+  },
+  {
    "k": "ov-7",
    "innings": 1,
    "over": 7.99,
@@ -179,6 +201,48 @@
    "kind": "over",
    "runs": 5,
    "ts": 1798294083977
+  },
+  {
+   "k": "1-7.6",
+   "innings": 1,
+   "over": 7.6,
+   "txt": "C Riteesh to Harshit Yadav, 1 run",
+   "bat": "Harshit Yadav",
+   "bowl": "C Riteesh",
+   "tags": [],
+   "ts": 1798294387975
+  },
+  {
+   "k": "1-7.5",
+   "innings": 1,
+   "over": 7.5,
+   "txt": "C Riteesh to Harshit Yadav, FOUR",
+   "bat": "Harshit Yadav",
+   "bowl": "C Riteesh",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798294363841
+  },
+  {
+   "k": "1-7.4",
+   "innings": 1,
+   "over": 7.4,
+   "txt": "C Riteesh to Harshit Yadav, no run",
+   "bat": "Harshit Yadav",
+   "bowl": "C Riteesh",
+   "tags": [],
+   "ts": 1798294320815
+  },
+  {
+   "k": "1-7.3",
+   "innings": 1,
+   "over": 7.3,
+   "txt": "C Riteesh to Harshit Yadav, 2 runs",
+   "bat": "Harshit Yadav",
+   "bowl": "C Riteesh",
+   "tags": [],
+   "ts": 1798294283280
   },
   {
    "k": "1-7.2",
@@ -642,10 +706,10 @@
   {
    "team": "UP Kings",
    "short": "UPK",
-   "runs": 71,
+   "runs": 83,
    "wickets": 4,
-   "overs": 6.5,
-   "rr": 10.39,
+   "overs": 7.5,
+   "rr": 10.6,
    "batting": [
     {
      "name": "Sonu Yadav",
@@ -677,11 +741,11 @@
     {
      "name": "Harshit Yadav",
      "out": "batting",
-     "runs": 3,
-     "balls": 4,
-     "fours": 0,
+     "runs": 13,
+     "balls": 8,
+     "fours": 2,
      "sixes": 0,
-     "sr": 75
+     "sr": 162.5
     },
     {
      "name": "Tushar Verma",
@@ -695,11 +759,11 @@
     {
      "name": "Shubham Todiwal",
      "out": "batting",
-     "runs": 1,
-     "balls": 2,
+     "runs": 3,
+     "balls": 4,
      "fours": 0,
      "sixes": 0,
-     "sr": 50
+     "sr": 75
     }
    ],
    "bowling": [
@@ -713,11 +777,11 @@
     },
     {
      "name": "C Riteesh",
-     "overs": 1,
+     "overs": 1.5,
      "maidens": 0,
-     "runs": 23,
+     "runs": 34,
      "wickets": 0,
-     "econ": 23
+     "econ": 18.5
     },
     {
      "name": "Druva",
@@ -737,11 +801,11 @@
     },
     {
      "name": "GM Atharva",
-     "overs": 0.5,
+     "overs": 1,
      "maidens": 0,
-     "runs": 4,
+     "runs": 5,
      "wickets": 1,
-     "econ": 4.8
+     "econ": 5
     }
    ],
    "fow": [

@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-26T19:42:15+05:30",
- "generated_ist": "26 Dec, 07:42 PM IST",
+ "generated": "2026-12-26T19:45:13+05:30",
+ "generated_ist": "26 Dec, 07:45 PM IST",
  "match": {
   "id": "148041",
   "label": "RSA vs ENG",
@@ -125,6 +125,60 @@
    "ts": 1798292306134
   },
   {
+   "k": "ov-66",
+   "innings": 1,
+   "over": 66.99,
+   "txt": "Over 66 — 0 0 0 0 0 4",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 4,
+   "ts": 1798294297115
+  },
+  {
+   "k": "1-66.4",
+   "innings": 1,
+   "over": 66.4,
+   "txt": "Sonny Baker to Temba Bavuma, no run",
+   "bat": "Temba Bavuma",
+   "bowl": "Sonny Baker",
+   "tags": [],
+   "ts": 1798294478385
+  },
+  {
+   "k": "1-66.3",
+   "innings": 1,
+   "over": 66.3,
+   "txt": "Sonny Baker to Temba Bavuma, no run, that's a loose shot and Temba Bavuma knows it. Walks away trying to gather his thoughts. Sonny Baker with a wry smile as he focusses on Bavuma. It's short outside off, Bavuma goes on the back foot to pull and misses. The ball moves away after beating the top-edge. Bavuma really went for the pull and was aiming to get six",
+   "bat": "Temba Bavuma",
+   "bowl": "Sonny Baker",
+   "tags": [
+    "6"
+   ],
+   "ts": 1798294432059
+  },
+  {
+   "k": "1-66.2",
+   "innings": 1,
+   "over": 66.2,
+   "txt": "Sonny Baker to Temba Bavuma, no run, full just outside off, Temba Bavuma gets forward and drives, sweet timing but mid-on tumbles to his left to stop. Saved runs",
+   "bat": "Temba Bavuma",
+   "bowl": "Sonny Baker",
+   "tags": [],
+   "ts": 1798294393775
+  },
+  {
+   "k": "1-66.1",
+   "innings": 1,
+   "over": 66.1,
+   "txt": "Sonny Baker to Temba Bavuma, no run, full just outside off, Temba Bavuma gets forward and shows the full face of the bat to drive, Sonny Baker dives to his left to parry it away",
+   "bat": "Temba Bavuma",
+   "bowl": "Sonny Baker",
+   "tags": [],
+   "ts": 1798294354632
+  },
+  {
    "k": "ov-65",
    "innings": 1,
    "over": 65.99,
@@ -135,6 +189,18 @@
    "kind": "over",
    "runs": 4,
    "ts": 1798294032689
+  },
+  {
+   "k": "1-65.6",
+   "innings": 1,
+   "over": 65.6,
+   "txt": "Gus Atkinson to Marco Jansen, FOUR, to sweeper cover",
+   "bat": "Marco Jansen",
+   "bowl": "Gus Atkinson",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798294297113
   },
   {
    "k": "1-65.5",
@@ -622,10 +688,10 @@
   {
    "team": "South Africa",
    "short": "RSA",
-   "runs": 202,
+   "runs": 206,
    "wickets": 6,
-   "overs": 65,
-   "rr": 3.11,
+   "overs": 66.4,
+   "rr": 3.09,
    "batting": [
     {
      "name": "Aiden Markram",
@@ -658,10 +724,10 @@
      "name": "Temba Bavuma",
      "out": "batting",
      "runs": 82,
-     "balls": 185,
+     "balls": 189,
      "fours": 10,
      "sixes": 0,
-     "sr": 44.32
+     "sr": 43.39
     },
     {
      "name": "Tony de Zorzi",
@@ -693,11 +759,11 @@
     {
      "name": "Marco Jansen",
      "out": "batting",
-     "runs": 13,
-     "balls": 20,
-     "fours": 3,
+     "runs": 17,
+     "balls": 26,
+     "fours": 4,
      "sixes": 0,
-     "sr": 65
+     "sr": 65.38
     }
    ],
    "bowling": [
@@ -711,11 +777,11 @@
     },
     {
      "name": "Gus Atkinson",
-     "overs": 12,
+     "overs": 13,
      "maidens": 4,
-     "runs": 39,
+     "runs": 43,
      "wickets": 1,
-     "econ": 3.2
+     "econ": 3.3
     },
     {
      "name": "Jofra Archer",
@@ -727,11 +793,11 @@
     },
     {
      "name": "Sonny Baker",
-     "overs": 13,
+     "overs": 13.4,
      "maidens": 2,
      "runs": 42,
      "wickets": 1,
-     "econ": 3.2
+     "econ": 3.1
     },
     {
      "name": "Harry Brook",
