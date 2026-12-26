@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-26T14:54:06+05:30",
- "generated_ist": "26 Dec, 02:54 PM IST",
+ "generated": "2026-12-26T14:57:04+05:30",
+ "generated_ist": "26 Dec, 02:57 PM IST",
  "match": {
   "id": "148041",
   "label": "RSA vs ENG",
@@ -37,6 +37,17 @@
  },
  "balls": [
   {
+   "k": "t-1798277069501",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Three slips and a gully in place",
+   "bat": "RSA",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798277069501
+  },
+  {
    "k": "t-1798277039233",
    "innings": 1,
    "over": 0.0,
@@ -46,6 +57,17 @@
    "tags": [],
    "kind": "text",
    "ts": 1798277039233
+  },
+  {
+   "k": "t-1798277034957",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Time for England's 4th pacer - Sonny Baker",
+   "bat": "RSA",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798277034957
   },
   {
    "k": "t-1798276266581",
@@ -69,6 +91,46 @@
    "kind": "over",
    "runs": 5,
    "ts": 1798276970923
+  },
+  {
+   "k": "1-17.4",
+   "innings": 1,
+   "over": 17.4,
+   "txt": "Sonny Baker to Temba Bavuma, no run",
+   "bat": "Temba Bavuma",
+   "bowl": "Sonny Baker",
+   "tags": [],
+   "ts": 1798277160619
+  },
+  {
+   "k": "1-17.3",
+   "innings": 1,
+   "over": 17.3,
+   "txt": "Sonny Baker to Temba Bavuma, no run, short of a good length and angling into the right-hander - Bavuma presses across on the clip and misses, off the thigh-pad and onto the on-side",
+   "bat": "Temba Bavuma",
+   "bowl": "Sonny Baker",
+   "tags": [],
+   "ts": 1798277119439
+  },
+  {
+   "k": "1-17.2",
+   "innings": 1,
+   "over": 17.2,
+   "txt": "Sonny Baker to Temba Bavuma, no run, short of a good length and on off - Bavuma hops across and defends it to the on-side",
+   "bat": "Temba Bavuma",
+   "bowl": "Sonny Baker",
+   "tags": [],
+   "ts": 1798277081012
+  },
+  {
+   "k": "1-17.1",
+   "innings": 1,
+   "over": 17.1,
+   "txt": "Sonny Baker to Temba Bavuma, no run",
+   "bat": "Temba Bavuma",
+   "bowl": "Sonny Baker",
+   "tags": [],
+   "ts": 1798277042802
   },
   {
    "k": "ov-16",
@@ -308,8 +370,8 @@
    "short": "RSA",
    "runs": 53,
    "wickets": 3,
-   "overs": 17,
-   "rr": 3.12,
+   "overs": 17.2,
+   "rr": 3.06,
    "batting": [
     {
      "name": "Aiden Markram",
@@ -342,10 +404,10 @@
      "name": "Temba Bavuma",
      "out": "batting",
      "runs": 7,
-     "balls": 34,
+     "balls": 36,
      "fours": 1,
      "sixes": 0,
-     "sr": 20.59
+     "sr": 19.44
     },
     {
      "name": "Tony de Zorzi",
@@ -381,6 +443,14 @@
      "runs": 19,
      "wickets": 1,
      "econ": 3.8
+    },
+    {
+     "name": "Sonny Baker",
+     "overs": 0.2,
+     "maidens": 0,
+     "runs": 0,
+     "wickets": 0,
+     "econ": 0
     }
    ],
    "fow": [
