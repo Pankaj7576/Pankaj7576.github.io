@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-26T19:54:08+05:30",
- "generated_ist": "26 Dec, 07:54 PM IST",
+ "generated": "2026-12-26T19:57:10+05:30",
+ "generated_ist": "26 Dec, 07:57 PM IST",
  "match": {
   "id": "179371",
   "label": "UPK vs RCBNG",
@@ -8,8 +8,8 @@
   "series": "Indian Softball Cricket League 2026",
   "venue": "Acharya Stadium",
   "city": "Bengaluru",
-  "state": "In Progress",
-  "status": "UP Kings opt to bat",
+  "state": "Innings Break",
+  "status": "Innings Break",
   "start": "7:00 PM",
   "day": "2026-12-26",
   "toss": {
@@ -17,7 +17,7 @@
    "tossWinnerName": "UP Kings",
    "decision": "Batting"
   },
-  "result": "",
+  "result": "Innings Break",
   "team1": "UP Kings",
   "team2": "Real Challengers Bengaluru",
   "team1s": "UPK",
@@ -36,6 +36,28 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798294950002",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "19:50 Local Time, 14:20 GMT, 19:50 IST: Innings Break - UP Kings - 88/6 (9)",
+   "bat": "UPK",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798294950002
+  },
+  {
+   "k": "t-1798294940411",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "GM Atharva to Harshit Yadav, THATS OUT!! Run Out!!",
+   "bat": "Harshit Yadav",
+   "bowl": "GM Atharva",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798294940411
+  },
   {
    "k": "t-1798294829312",
    "innings": 1,
@@ -191,6 +213,18 @@
    "ts": 1798292471697
   },
   {
+   "k": "ov-9",
+   "innings": 1,
+   "over": 9.99,
+   "txt": "Over 9 — Wd 0 0 Wd 1 1 W W",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 4,
+   "ts": 1798294941252
+  },
+  {
    "k": "ov-8",
    "innings": 1,
    "over": 8.99,
@@ -201,6 +235,18 @@
    "kind": "over",
    "runs": 12,
    "ts": 1798294387977
+  },
+  {
+   "k": "1-8.6",
+   "innings": 1,
+   "over": 8.6,
+   "txt": "GM Atharva to Harshit Yadav, out Harshit Yadav Run Out!! Harshit Yadav run out (GM Atharva) 15(14) [4s-2]",
+   "bat": "Harshit Yadav",
+   "bowl": "GM Atharva",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798294941250
   },
   {
    "k": "1-8.5",
@@ -771,9 +817,9 @@
    "team": "UP Kings",
    "short": "UPK",
    "runs": 88,
-   "wickets": 5,
-   "overs": 8.5,
-   "rr": 9.96,
+   "wickets": 6,
+   "overs": 9,
+   "rr": 9.78,
    "batting": [
     {
      "name": "Sonu Yadav",
@@ -804,12 +850,12 @@
     },
     {
      "name": "Harshit Yadav",
-     "out": "batting",
+     "out": "run out (GM Atharva)",
      "runs": 15,
-     "balls": 13,
+     "balls": 14,
      "fours": 2,
      "sixes": 0,
-     "sr": 115.38
+     "sr": 107.14
     },
     {
      "name": "Tushar Verma",
@@ -831,7 +877,7 @@
     },
     {
      "name": "Akhil Dwivedi",
-     "out": "batting",
+     "out": "not out",
      "runs": 0,
      "balls": 0,
      "fours": 0,
@@ -874,11 +920,11 @@
     },
     {
      "name": "GM Atharva",
-     "overs": 1.5,
+     "overs": 2,
      "maidens": 0,
      "runs": 9,
      "wickets": 1,
-     "econ": 4.9
+     "econ": 4.5
     }
    ],
    "fow": [
@@ -911,6 +957,12 @@
      "over": 8.5,
      "runs": 88,
      "n": 5
+    },
+    {
+     "name": "Harshit Yadav",
+     "over": 9,
+     "runs": 88,
+     "n": 6
     }
    ],
    "extras": {
