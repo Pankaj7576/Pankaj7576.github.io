@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-26T20:03:08+05:30",
- "generated_ist": "26 Dec, 08:03 PM IST",
+ "generated": "2026-12-26T20:06:17+05:30",
+ "generated_ist": "26 Dec, 08:06 PM IST",
  "match": {
   "id": "148041",
   "label": "RSA vs ENG",
@@ -158,6 +158,18 @@
    "ts": 1798292306134
   },
   {
+   "k": "ov-70",
+   "innings": 1,
+   "over": 70.99,
+   "txt": "Over 70 — 0 0 4 1 0 4",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 9,
+   "ts": 1798295696576
+  },
+  {
    "k": "ov-69",
    "innings": 1,
    "over": 69.99,
@@ -168,6 +180,60 @@
    "kind": "over",
    "runs": 1,
    "ts": 1798295429162
+  },
+  {
+   "k": "1-69.6",
+   "innings": 1,
+   "over": 69.6,
+   "txt": "Gus Atkinson to Kagiso Rabada, FOUR, to third man",
+   "bat": "Kagiso Rabada",
+   "bowl": "Gus Atkinson",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798295696574
+  },
+  {
+   "k": "1-69.5",
+   "innings": 1,
+   "over": 69.5,
+   "txt": "Gus Atkinson to Kagiso Rabada, no run, low full-toss on off, Kagiso Rabada gets forward to drive it back, Gus Atkinson gets a hand to it and deflects it to mid-off. Was the attempted yorker",
+   "bat": "Kagiso Rabada",
+   "bowl": "Gus Atkinson",
+   "tags": [],
+   "ts": 1798295654371
+  },
+  {
+   "k": "1-69.4",
+   "innings": 1,
+   "over": 69.4,
+   "txt": "Gus Atkinson to Marco Jansen, 1 run, full and shapes away outside off, Marco Jansen gets forward and leans to drive to sweeper cover",
+   "bat": "Marco Jansen",
+   "bowl": "Gus Atkinson",
+   "tags": [],
+   "ts": 1798295611398
+  },
+  {
+   "k": "1-69.3",
+   "innings": 1,
+   "over": 69.3,
+   "txt": "Gus Atkinson to Marco Jansen, FOUR, full and down leg, Marco Jansen gets forward to flick and he plays it fine and gets four to the fine-leg fence",
+   "bat": "Marco Jansen",
+   "bowl": "Gus Atkinson",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798295562087
+  },
+  {
+   "k": "1-69.2",
+   "innings": 1,
+   "over": 69.2,
+   "txt": "Gus Atkinson to Marco Jansen, no run, short and leg-side again, Marco Jansen happy to duck",
+   "bat": "Marco Jansen",
+   "bowl": "Gus Atkinson",
+   "tags": [],
+   "ts": 1798295522932
   },
   {
    "k": "1-69.1",
@@ -822,66 +888,6 @@
    "bowl": "Jofra Archer",
    "tags": [],
    "ts": 1798292735273
-  },
-  {
-   "k": "1-60.2",
-   "innings": 1,
-   "over": 60.2,
-   "txt": "Jofra Archer to Temba Bavuma, no run, short and rising outside off stump. Bavuma lifts his bat and lets it go",
-   "bat": "Temba Bavuma",
-   "bowl": "Jofra Archer",
-   "tags": [],
-   "ts": 1798292682781
-  },
-  {
-   "k": "1-60.1",
-   "innings": 1,
-   "over": 60.1,
-   "txt": "Jofra Archer to Temba Bavuma, no run, back of a length closer to the off stump. probing line. Bavuma gets right behind the line and defends it",
-   "bat": "Temba Bavuma",
-   "bowl": "Jofra Archer",
-   "tags": [],
-   "ts": 1798292648689
-  },
-  {
-   "k": "1-59.6",
-   "innings": 1,
-   "over": 59.6,
-   "txt": "Dan Lawrence to Temba Bavuma, 1 run, too full on the pads. Bavuma clips it wide of the fielder to mid-wicket",
-   "bat": "Temba Bavuma",
-   "bowl": "Dan Lawrence",
-   "tags": [],
-   "ts": 1798292584520
-  },
-  {
-   "k": "1-59.5",
-   "innings": 1,
-   "over": 59.5,
-   "txt": "Dan Lawrence to Marco Jansen, 1 run, drags it short and turning in. Jansen rocks back and cuts it to deep extra cover",
-   "bat": "Marco Jansen",
-   "bowl": "Dan Lawrence",
-   "tags": [],
-   "ts": 1798292549801
-  },
-  {
-   "k": "1-59.4",
-   "innings": 1,
-   "over": 59.4,
-   "txt": "Dan Lawrence to Marco Jansen, no run, tossed up and turning in. Jansen gets a good stride forward and defends it",
-   "bat": "Marco Jansen",
-   "bowl": "Dan Lawrence",
-   "tags": [],
-   "ts": 1798292526051
-  },
-  {
-   "k": "1-59.3",
-   "innings": 1,
-   "over": 59.3,
-   "txt": "Dan Lawrence to Marco Jansen, no run, turning in from outside off. Jansen stays back and defends it",
-   "bat": "Marco Jansen",
-   "bowl": "Dan Lawrence",
-   "tags": [],
-   "ts": 1798292506274
   }
  ],
  "posts": [],
@@ -889,10 +895,10 @@
   {
    "team": "South Africa",
    "short": "RSA",
-   "runs": 214,
+   "runs": 223,
    "wickets": 7,
-   "overs": 69.1,
-   "rr": 3.09,
+   "overs": 70,
+   "rr": 3.19,
    "batting": [
     {
      "name": "Aiden Markram",
@@ -960,20 +966,20 @@
     {
      "name": "Marco Jansen",
      "out": "batting",
-     "runs": 23,
-     "balls": 34,
-     "fours": 5,
+     "runs": 28,
+     "balls": 37,
+     "fours": 6,
      "sixes": 0,
-     "sr": 67.65
+     "sr": 75.68
     },
     {
      "name": "Kagiso Rabada",
      "out": "batting",
-     "runs": 0,
-     "balls": 3,
-     "fours": 0,
+     "runs": 4,
+     "balls": 5,
+     "fours": 1,
      "sixes": 0,
-     "sr": 0
+     "sr": 80
     }
    ],
    "bowling": [
@@ -987,11 +993,11 @@
     },
     {
      "name": "Gus Atkinson",
-     "overs": 14.1,
+     "overs": 15,
      "maidens": 4,
-     "runs": 45,
+     "runs": 54,
      "wickets": 2,
-     "econ": 3.2
+     "econ": 3.6
     },
     {
      "name": "Jofra Archer",
