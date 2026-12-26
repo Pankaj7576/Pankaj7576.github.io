@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-26T21:45:28+05:30",
- "generated_ist": "26 Dec, 09:45 PM IST",
+ "generated": "2026-12-26T21:48:20+05:30",
+ "generated_ist": "26 Dec, 09:48 PM IST",
  "match": {
   "id": "179373",
   "label": "ANDW vs MSS",
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798301728225",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Annapureddy Kranthi kiran, right handed bat, comes to the crease",
+   "bat": "Annapureddy Kranthi kiran",
+   "bowl": "Mayur Masal",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798301728225
+  },
   {
    "k": "t-1798301624605",
    "innings": 1,
@@ -201,6 +212,46 @@
    "kind": "over",
    "runs": 9,
    "ts": 1798301557921
+  },
+  {
+   "k": "1-3.5",
+   "innings": 1,
+   "over": 3.5,
+   "txt": "Mayur Masal to Annapureddy Kranthi kiran, 1 run",
+   "bat": "Annapureddy Kranthi kiran",
+   "bowl": "Mayur Masal",
+   "tags": [],
+   "ts": 1798301785394
+  },
+  {
+   "k": "1-3.4",
+   "innings": 1,
+   "over": 3.4,
+   "txt": "Mayur Masal to Annapureddy Kranthi kiran, no run",
+   "bat": "Annapureddy Kranthi kiran",
+   "bowl": "Mayur Masal",
+   "tags": [],
+   "ts": 1798301780889
+  },
+  {
+   "k": "1-3.3",
+   "innings": 1,
+   "over": 3.3,
+   "txt": "Mayur Masal to Paneti Mallikarjuna, 1 run",
+   "bat": "Paneti Mallikarjuna",
+   "bowl": "Mayur Masal",
+   "tags": [],
+   "ts": 1798301737241
+  },
+  {
+   "k": "1-3.2",
+   "innings": 1,
+   "over": 3.2,
+   "txt": "Mayur Masal to Annapureddy Kranthi kiran, 1 run",
+   "bat": "Annapureddy Kranthi kiran",
+   "bowl": "Mayur Masal",
+   "tags": [],
+   "ts": 1798301732995
   },
   {
    "k": "1-3.1",
@@ -432,10 +483,10 @@
   {
    "team": "Andhra Warriors",
    "short": "ANDW",
-   "runs": 18,
-   "wickets": 2,
-   "overs": 3,
-   "rr": 6,
+   "runs": 21,
+   "wickets": 3,
+   "overs": 3.5,
+   "rr": 5.48,
    "batting": [
     {
      "name": "Madhu",
@@ -448,12 +499,12 @@
     },
     {
      "name": "Kummara Thippeswami",
-     "out": "batting",
+     "out": "c Rahul Lohar b Mayur Masal",
      "runs": 15,
-     "balls": 12,
+     "balls": 13,
      "fours": 0,
      "sixes": 2,
-     "sr": 125
+     "sr": 115.38
     },
     {
      "name": "Mohammed Khaif",
@@ -467,11 +518,20 @@
     {
      "name": "Paneti Mallikarjuna",
      "out": "batting",
-     "runs": 0,
+     "runs": 1,
+     "balls": 4,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 25
+    },
+    {
+     "name": "Annapureddy Kranthi kiran",
+     "out": "batting",
+     "runs": 2,
      "balls": 3,
      "fours": 0,
      "sixes": 0,
-     "sr": 0
+     "sr": 66.67
     }
    ],
    "bowling": [
@@ -485,11 +545,11 @@
     },
     {
      "name": "Mayur Masal",
-     "overs": 1,
+     "overs": 1.5,
      "maidens": 0,
-     "runs": 7,
-     "wickets": 0,
-     "econ": 7
+     "runs": 10,
+     "wickets": 1,
+     "econ": 5.5
     }
    ],
    "fow": [
@@ -504,6 +564,12 @@
      "over": 0.6,
      "runs": 2,
      "n": 2
+    },
+    {
+     "name": "Kummara Thippeswami",
+     "over": 3.1,
+     "runs": 18,
+     "n": 3
     }
    ],
    "extras": {

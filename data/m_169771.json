@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-26T21:45:20+05:30",
- "generated_ist": "26 Dec, 09:45 PM IST",
+ "generated": "2026-12-26T21:48:17+05:30",
+ "generated_ist": "26 Dec, 09:48 PM IST",
  "match": {
   "id": "169771",
   "label": "RSAW vs INDW",
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798301827535",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Shree Charani, Left arm orthodox, comes into the attack",
+   "bat": "Tunnicliffe",
+   "bowl": "Shree Charani",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798301827535
+  },
   {
    "k": "t-1798301535053",
    "innings": 1,
@@ -235,6 +246,18 @@
    "ts": 1798218210529
   },
   {
+   "k": "ov-3",
+   "innings": 1,
+   "over": 3.99,
+   "txt": "Over 3 — 0 0 4 4 1 4",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 13,
+   "ts": 1798301765346
+  },
+  {
    "k": "ov-2",
    "innings": 1,
    "over": 2.99,
@@ -245,6 +268,40 @@
    "kind": "over",
    "runs": 12,
    "ts": 1798301432309
+  },
+  {
+   "k": "1-2.6",
+   "innings": 1,
+   "over": 2.6,
+   "txt": "Renuka Singh to Tazmin Brits, FOUR, and it will immensely help that even Brits gets into the act. Full and outside off stump, Brits leans forward and",
+   "bat": "Tazmin Brits",
+   "bowl": "Renuka Singh Thakur",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798301765344
+  },
+  {
+   "k": "1-2.5",
+   "innings": 1,
+   "over": 2.5,
+   "txt": "Renuka Singh to Tunnicliffe, 1 run, knocked to mid-on",
+   "bat": "Faye Tunnicliffe",
+   "bowl": "Renuka Singh Thakur",
+   "tags": [],
+   "ts": 1798301730842
+  },
+  {
+   "k": "1-2.4",
+   "innings": 1,
+   "over": 2.4,
+   "txt": "Renuka Singh to Tunnicliffe, FOUR, this is good positive batting from Tunnicliffe. Not willing to bog down, plays the pull to this short of length delivery and sends it through mid-wicket for back-to-back fours again, just like the last over",
+   "bat": "Faye Tunnicliffe",
+   "bowl": "Renuka Singh Thakur",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798301680268
   },
   {
    "k": "1-2.3",
@@ -422,10 +479,10 @@
   {
    "team": "South Africa Women",
    "short": "RSAW",
-   "runs": 10,
+   "runs": 26,
    "wickets": 1,
-   "overs": 1.3,
-   "rr": 6.67,
+   "overs": 3.1,
+   "rr": 8.21,
    "batting": [
     {
      "name": "Laura Wolvaardt",
@@ -439,38 +496,46 @@
     {
      "name": "Tazmin Brits",
      "out": "batting",
-     "runs": 0,
-     "balls": 3,
-     "fours": 0,
+     "runs": 6,
+     "balls": 5,
+     "fours": 1,
      "sixes": 0,
-     "sr": 0
+     "sr": 120
     },
     {
      "name": "Faye Tunnicliffe",
      "out": "batting",
-     "runs": 9,
-     "balls": 4,
-     "fours": 2,
+     "runs": 19,
+     "balls": 12,
+     "fours": 4,
      "sixes": 0,
-     "sr": 225
+     "sr": 158.33
     }
    ],
    "bowling": [
     {
      "name": "Renuka Singh Thakur",
-     "overs": 1,
+     "overs": 2,
      "maidens": 0,
-     "runs": 1,
+     "runs": 14,
      "wickets": 1,
-     "econ": 1
+     "econ": 7
     },
     {
      "name": "Amanjot Kaur",
-     "overs": 0.3,
+     "overs": 1,
      "maidens": 0,
-     "runs": 9,
+     "runs": 12,
      "wickets": 0,
-     "econ": 18
+     "econ": 12
+    },
+    {
+     "name": "Shree Charani",
+     "overs": 0.1,
+     "maidens": 0,
+     "runs": 0,
+     "wickets": 0,
+     "econ": 0
     }
    ],
    "fow": [
