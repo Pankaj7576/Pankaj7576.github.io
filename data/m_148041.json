@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-26T14:21:04+05:30",
- "generated_ist": "26 Dec, 02:21 PM IST",
+ "generated": "2026-12-26T14:24:06+05:30",
+ "generated_ist": "26 Dec, 02:24 PM IST",
  "match": {
   "id": "148041",
   "label": "RSA vs ENG",
@@ -300,6 +300,36 @@
    "kind": "over",
    "runs": 8,
    "ts": 1798274979246
+  },
+  {
+   "k": "1-10.4",
+   "innings": 1,
+   "over": 10.4,
+   "txt": "Ollie Robinson to Tony de Zorzi, no run",
+   "bat": "Tony de Zorzi",
+   "bowl": "Ollie Robinson",
+   "tags": [],
+   "ts": 1798275159463
+  },
+  {
+   "k": "1-10.3",
+   "innings": 1,
+   "over": 10.3,
+   "txt": "Ollie Robinson to Tony de Zorzi, no run, good length delivery just outside off. Left alone",
+   "bat": "Tony de Zorzi",
+   "bowl": "Ollie Robinson",
+   "tags": [],
+   "ts": 1798275117680
+  },
+  {
+   "k": "1-10.2",
+   "innings": 1,
+   "over": 10.2,
+   "txt": "Ollie Robinson to Tony de Zorzi, no run, good length delivery outside off. Solid front foot defence to the off-side",
+   "bat": "Tony de Zorzi",
+   "bowl": "Ollie Robinson",
+   "tags": [],
+   "ts": 1798275081823
   },
   {
    "k": "1-10.1",
@@ -858,36 +888,6 @@
    "bowl": "Ollie Robinson",
    "tags": [],
    "ts": 1798272795733
-  },
-  {
-   "k": "1-2.4",
-   "innings": 1,
-   "over": 2.4,
-   "txt": "Ollie Robinson to David Bedingham, no run, Robinson goes fuller and gets the ball to swing away.",
-   "bat": "David Bedingham",
-   "bowl": "Ollie Robinson",
-   "tags": [],
-   "ts": 1798272755536
-  },
-  {
-   "k": "1-2.3",
-   "innings": 1,
-   "over": 2.3,
-   "txt": "Ollie Robinson to David Bedingham, no run, length delivery that swings in around off-stump. David Bedingham is on the front foot to defend. Gets an inside edge that rolls to short leg",
-   "bat": "David Bedingham",
-   "bowl": "Ollie Robinson",
-   "tags": [],
-   "ts": 1798272717336
-  },
-  {
-   "k": "1-2.2",
-   "innings": 1,
-   "over": 2.2,
-   "txt": "Ollie Robinson to David Bedingham, no run, good length delivery outside off, blocked off the front foot to covers",
-   "bat": "David Bedingham",
-   "bowl": "Ollie Robinson",
-   "tags": [],
-   "ts": 1798272679629
   }
  ],
  "posts": [],
@@ -897,8 +897,8 @@
    "short": "RSA",
    "runs": 35,
    "wickets": 3,
-   "overs": 10.1,
-   "rr": 3.44,
+   "overs": 10.3,
+   "rr": 3.33,
    "batting": [
     {
      "name": "Aiden Markram",
@@ -940,16 +940,16 @@
      "name": "Tony de Zorzi",
      "out": "batting",
      "runs": 1,
-     "balls": 2,
+     "balls": 4,
      "fours": 0,
      "sixes": 0,
-     "sr": 50
+     "sr": 25
     }
    ],
    "bowling": [
     {
      "name": "Ollie Robinson",
-     "overs": 5.1,
+     "overs": 5.3,
      "maidens": 2,
      "runs": 8,
      "wickets": 2,
