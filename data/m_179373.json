@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-26T22:45:06+05:30",
- "generated_ist": "26 Dec, 10:45 PM IST",
+ "generated": "2026-12-26T22:48:21+05:30",
+ "generated_ist": "26 Dec, 10:48 PM IST",
  "match": {
   "id": "179373",
   "label": "ANDW vs MSS",
@@ -9,7 +9,7 @@
   "venue": "Acharya Stadium",
   "city": "Bengaluru",
   "state": "In Progress",
-  "status": "Maharashtra Super Strikers need 51 runs in 42 balls",
+  "status": "Maharashtra Super Strikers need 43 runs in 38 balls",
   "start": "9:00 PM",
   "day": "2026-12-26",
   "toss": {
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798305276782",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Shaik Baji to Kunal Khond, THATS OUT!! Caught!!",
+   "bat": "Kunal Khond",
+   "bowl": "Shaik Baji",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798305276782
+  },
   {
    "k": "t-1798304832401",
    "innings": 2,
@@ -223,6 +234,18 @@
    "kind": "over",
    "runs": 6,
    "ts": 1798305043698
+  },
+  {
+   "k": "2-2.4",
+   "innings": 2,
+   "over": 2.4,
+   "txt": "Shaik Baji to Kunal Khond, out Caught by Shaik Hafeezulla!! Kunal Khond c Shaik Hafeezulla b Shaik Baji 8(6) [6s-1]",
+   "bat": "Kunal Khond",
+   "bowl": "Shaik Baji",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798305277959
   },
   {
    "k": "2-2.3",
@@ -840,19 +863,19 @@
   {
    "team": "Maharashtra Super Strikers",
    "short": "MSS",
-   "runs": 15,
-   "wickets": 2,
-   "overs": 1.2,
-   "rr": 11.25,
+   "runs": 28,
+   "wickets": 3,
+   "overs": 2.4,
+   "rr": 10.5,
    "batting": [
     {
      "name": "Rahul Lohar",
      "out": "batting",
-     "runs": 1,
-     "balls": 1,
-     "fours": 0,
+     "runs": 6,
+     "balls": 4,
+     "fours": 1,
      "sixes": 0,
-     "sr": 100
+     "sr": 150
     },
     {
      "name": "Rohit Kharat",
@@ -874,30 +897,30 @@
     },
     {
      "name": "Kunal Khond",
-     "out": "batting",
-     "runs": 0,
-     "balls": 1,
+     "out": "c Shaik Hafeezulla b Shaik Baji",
+     "runs": 8,
+     "balls": 6,
      "fours": 0,
-     "sixes": 0,
-     "sr": 0
+     "sixes": 1,
+     "sr": 133.33
     }
    ],
    "bowling": [
     {
      "name": "Shaik Baji",
-     "overs": 1,
+     "overs": 1.4,
      "maidens": 0,
-     "runs": 14,
-     "wickets": 1,
-     "econ": 14
+     "runs": 22,
+     "wickets": 2,
+     "econ": 13.2
     },
     {
      "name": "Vanka Sathish",
-     "overs": 0.2,
+     "overs": 1,
      "maidens": 0,
-     "runs": 1,
+     "runs": 6,
      "wickets": 1,
-     "econ": 3
+     "econ": 6
     }
    ],
    "fow": [
@@ -912,6 +935,12 @@
      "over": 1.1,
      "runs": 14,
      "n": 2
+    },
+    {
+     "name": "Kunal Khond",
+     "over": 2.4,
+     "runs": 28,
+     "n": 3
     }
    ],
    "extras": {
