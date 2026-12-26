@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-26T14:03:07+05:30",
- "generated_ist": "26 Dec, 02:03 PM IST",
+ "generated": "2026-12-26T14:06:07+05:30",
+ "generated_ist": "26 Dec, 02:06 PM IST",
  "match": {
   "id": "167511",
   "label": "SYS vs BRH",
@@ -213,6 +213,18 @@
    "ts": 1798271808782
   },
   {
+   "k": "ov-19",
+   "innings": 1,
+   "over": 19.99,
+   "txt": "Over 19 — 1 L1 Wd 0 W Wd 2 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 6,
+   "ts": 1798274068768
+  },
+  {
    "k": "ov-18",
    "innings": 1,
    "over": 18.99,
@@ -223,6 +235,16 @@
    "kind": "over",
    "runs": 13,
    "ts": 1798273703638
+  },
+  {
+   "k": "1-18.6",
+   "innings": 1,
+   "over": 18.6,
+   "txt": "Spencer Johnson to Chris Jordan, no run, brilliant way to end his spell from Johnson!",
+   "bat": "Chris Jordan",
+   "bowl": "Spencer Johnson",
+   "tags": [],
+   "ts": 1798274068766
   },
   {
    "k": "1-18.5",
@@ -797,10 +819,10 @@
   {
    "team": "Sydney Sixers",
    "short": "SYS",
-   "runs": 148,
+   "runs": 150,
    "wickets": 7,
-   "overs": 18.4,
-   "rr": 7.93,
+   "overs": 19,
+   "rr": 7.89,
    "batting": [
     {
      "name": "Oliver Davies",
@@ -877,11 +899,11 @@
     {
      "name": "Chris Jordan",
      "out": "batting",
-     "runs": 0,
-     "balls": 0,
+     "runs": 2,
+     "balls": 2,
      "fours": 0,
      "sixes": 0,
-     "sr": 0
+     "sr": 100
     }
    ],
    "bowling": [
@@ -895,9 +917,9 @@
     },
     {
      "name": "Spencer Johnson",
-     "overs": 3.4,
+     "overs": 4,
      "maidens": 1,
-     "runs": 24,
+     "runs": 26,
      "wickets": 2,
      "econ": 6.5
     },

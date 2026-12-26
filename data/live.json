@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-26T14:03:08+05:30",
- "generated_ist": "26 Dec, 02:03 PM IST",
+ "generated": "2026-12-26T14:06:08+05:30",
+ "generated_ist": "26 Dec, 02:06 PM IST",
  "match": {
   "id": "148041",
   "label": "RSA vs ENG",
@@ -257,6 +257,18 @@
    "ts": 1798268069235
   },
   {
+   "k": "ov-7",
+   "innings": 1,
+   "over": 7.99,
+   "txt": "Over 7 — 0 0 0 0 0 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 0,
+   "ts": 1798274026983
+  },
+  {
    "k": "ov-6",
    "innings": 1,
    "over": 6.99,
@@ -267,6 +279,36 @@
    "kind": "over",
    "runs": 4,
    "ts": 1798273781437
+  },
+  {
+   "k": "1-6.6",
+   "innings": 1,
+   "over": 6.6,
+   "txt": "Ollie Robinson to Temba Bavuma, no run",
+   "bat": "Temba Bavuma",
+   "bowl": "Ollie Robinson",
+   "tags": [],
+   "ts": 1798274026981
+  },
+  {
+   "k": "1-6.5",
+   "innings": 1,
+   "over": 6.5,
+   "txt": "Ollie Robinson to Temba Bavuma, no run, swings it into the right-hander and keeps going further down the leg-stump. Temba Bavuma raises his bat and lets it go. Keeper did well to move across and stop it",
+   "bat": "Temba Bavuma",
+   "bowl": "Ollie Robinson",
+   "tags": [],
+   "ts": 1798273992854
+  },
+  {
+   "k": "1-6.4",
+   "innings": 1,
+   "over": 6.4,
+   "txt": "Ollie Robinson to Temba Bavuma, no run, good seam presentation as Robinson swings the ball away from the right-hander. Beats the front foot push and goes to the keeper",
+   "bat": "Temba Bavuma",
+   "bowl": "Ollie Robinson",
+   "tags": [],
+   "ts": 1798273952796
   },
   {
    "k": "1-6.3",
@@ -738,10 +780,10 @@
   {
    "team": "South Africa",
    "short": "RSA",
-   "runs": 22,
+   "runs": 23,
    "wickets": 2,
-   "overs": 6.3,
-   "rr": 3.38,
+   "overs": 7.2,
+   "rr": 3.14,
    "batting": [
     {
      "name": "Aiden Markram",
@@ -755,11 +797,11 @@
     {
      "name": "Marques Ackerman",
      "out": "batting",
-     "runs": 16,
-     "balls": 18,
+     "runs": 17,
+     "balls": 20,
      "fours": 4,
      "sixes": 0,
-     "sr": 88.89
+     "sr": 85
     },
     {
      "name": "David Bedingham",
@@ -774,7 +816,7 @@
      "name": "Temba Bavuma",
      "out": "batting",
      "runs": 0,
-     "balls": 6,
+     "balls": 9,
      "fours": 0,
      "sixes": 0,
      "sr": 0
@@ -783,11 +825,11 @@
    "bowling": [
     {
      "name": "Ollie Robinson",
-     "overs": 3.3,
-     "maidens": 1,
+     "overs": 4,
+     "maidens": 2,
      "runs": 6,
      "wickets": 2,
-     "econ": 1.7
+     "econ": 1.5
     },
     {
      "name": "Gus Atkinson",
@@ -796,6 +838,14 @@
      "runs": 16,
      "wickets": 0,
      "econ": 5.3
+    },
+    {
+     "name": "Jofra Archer",
+     "overs": 0.2,
+     "maidens": 0,
+     "runs": 1,
+     "wickets": 0,
+     "econ": 3
     }
    ],
    "fow": [
