@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-26T21:39:25+05:30",
- "generated_ist": "26 Dec, 09:39 PM IST",
+ "generated": "2026-12-26T21:42:11+05:30",
+ "generated_ist": "26 Dec, 09:42 PM IST",
  "match": {
   "id": "179373",
   "label": "ANDW vs MSS",
@@ -192,6 +192,38 @@
    "ts": 1798301188318
   },
   {
+   "k": "1-2.4",
+   "innings": 1,
+   "over": 2.4,
+   "txt": "Najir Shaikh to Kummara Thippeswami, no ball, SIX",
+   "bat": "Kummara Thippeswami",
+   "bowl": "Najir Shaikh",
+   "tags": [
+    "6"
+   ],
+   "ts": 1798301425424
+  },
+  {
+   "k": "1-2.3",
+   "innings": 1,
+   "over": 2.3,
+   "txt": "Najir Shaikh to Kummara Thippeswami, no run",
+   "bat": "Kummara Thippeswami",
+   "bowl": "Najir Shaikh",
+   "tags": [],
+   "ts": 1798301356591
+  },
+  {
+   "k": "1-2.2",
+   "innings": 1,
+   "over": 2.2,
+   "txt": "Najir Shaikh to Kummara Thippeswami, no run",
+   "bat": "Kummara Thippeswami",
+   "bowl": "Najir Shaikh",
+   "tags": [],
+   "ts": 1798301353237
+  },
+  {
    "k": "1-2.1",
    "innings": 1,
    "over": 2.1,
@@ -345,10 +377,10 @@
   {
    "team": "Andhra Warriors",
    "short": "ANDW",
-   "runs": 9,
+   "runs": 17,
    "wickets": 2,
-   "overs": 2,
-   "rr": 4.5,
+   "overs": 2.3,
+   "rr": 6.8,
    "batting": [
     {
      "name": "Madhu",
@@ -362,11 +394,11 @@
     {
      "name": "Kummara Thippeswami",
      "out": "batting",
-     "runs": 8,
-     "balls": 7,
+     "runs": 14,
+     "balls": 11,
      "fours": 0,
-     "sixes": 1,
-     "sr": 114.29
+     "sixes": 2,
+     "sr": 127.27
     },
     {
      "name": "Mohammed Khaif",
@@ -390,11 +422,11 @@
    "bowling": [
     {
      "name": "Najir Shaikh",
-     "overs": 1,
+     "overs": 1.3,
      "maidens": 0,
-     "runs": 2,
+     "runs": 10,
      "wickets": 2,
-     "econ": 2
+     "econ": 6.7
     },
     {
      "name": "Mayur Masal",
@@ -422,10 +454,10 @@
    "extras": {
     "byes": 0,
     "legByes": 0,
-    "noBalls": 0,
+    "noBalls": 1,
     "penalty": 0,
-    "total": 0,
-    "wides": 0
+    "total": 2,
+    "wides": 1
    },
    "batting_team": true,
    "id": 3693
