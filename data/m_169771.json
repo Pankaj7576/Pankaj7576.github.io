@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-26T22:51:05+05:30",
- "generated_ist": "26 Dec, 10:51 PM IST",
+ "generated": "2026-12-26T22:54:07+05:30",
+ "generated_ist": "26 Dec, 10:54 PM IST",
  "match": {
   "id": "169771",
   "label": "RSAW vs INDW",
@@ -36,6 +36,50 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798305760366",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Amanjot Kaur [2.0-0-17-1] is back into the attack",
+   "bat": "Nadine de Klerk",
+   "bowl": "Amanjot Kaur",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798305760366
+  },
+  {
+   "k": "t-1798305611283",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Caitlin Wyngaard, right handed bat, comes to the crease",
+   "bat": "Caitlin Wyngaard",
+   "bowl": "Nandani Sharma",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798305611283
+  },
+  {
+   "k": "t-1798305588892",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Nandani Sharma to Sinalo Jafta, THATS OUT!! Run Out!!",
+   "bat": "Sinalo Jafta",
+   "bowl": "Nandani Sharma",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798305588892
+  },
+  {
+   "k": "t-1798305555649",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Direct hit. Another close one. Played down to wide mid-off, the throw came in and the batter running to the bowler's end is well short.",
+   "bat": "RSAW",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798305555649
+  },
   {
    "k": "t-1798305412603",
    "innings": 1,
@@ -114,6 +158,30 @@
    "ts": 1798304811417
   },
   {
+   "k": "ov-17",
+   "innings": 1,
+   "over": 17.99,
+   "txt": "Over 17 — 0 0 Wd W 0 0 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 2,
+   "ts": 1798305741168
+  },
+  {
+   "k": "1-17.1",
+   "innings": 1,
+   "over": 17.1,
+   "txt": "Amanjot Kaur to Nadine de Klerk, FOUR, to long-off",
+   "bat": "Nadine de Klerk",
+   "bowl": "Amanjot Kaur",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798305768794
+  },
+  {
    "k": "ov-16",
    "innings": 1,
    "over": 16.99,
@@ -124,6 +192,58 @@
    "kind": "over",
    "runs": 9,
    "ts": 1798305347937
+  },
+  {
+   "k": "1-16.6",
+   "innings": 1,
+   "over": 16.6,
+   "txt": "Nandani Sharma to Nadine de Klerk, 1 run, this time the batter is in. Needed a direct hit as that was chopped down into the off-side",
+   "bat": "Nadine de Klerk",
+   "bowl": "Nandani Sharma",
+   "tags": [],
+   "ts": 1798305741166
+  },
+  {
+   "k": "1-16.5",
+   "innings": 1,
+   "over": 16.5,
+   "txt": "Nandani Sharma to Nadine de Klerk, no run, very full, angled in, pushed back to the bowler",
+   "bat": "Nadine de Klerk",
+   "bowl": "Nandani Sharma",
+   "tags": [],
+   "ts": 1798305653403
+  },
+  {
+   "k": "1-16.4",
+   "innings": 1,
+   "over": 16.4,
+   "txt": "Nandani Sharma to Nadine de Klerk, no run, short, wide, chopped down to point",
+   "bat": "Nadine de Klerk",
+   "bowl": "Nandani Sharma",
+   "tags": [],
+   "ts": 1798305627993
+  },
+  {
+   "k": "1-16.3",
+   "innings": 1,
+   "over": 16.3,
+   "txt": "Nandani Sharma to Sinalo Jafta, out Sinalo Jafta Run Out!! Sinalo Jafta run out (Smriti Mandhana) 1(4)",
+   "bat": "Sinalo Jafta",
+   "bowl": "Nandani Sharma",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798305589855
+  },
+  {
+   "k": "1-16.2",
+   "innings": 1,
+   "over": 16.2,
+   "txt": "Nandani Sharma to Sinalo Jafta, no run, beaten outside off! The ball missed the outer-edge again as she was backing away",
+   "bat": "Sinalo Jafta",
+   "bowl": "Nandani Sharma",
+   "tags": [],
+   "ts": 1798305443842
   },
   {
    "k": "1-16.1",
@@ -284,9 +404,9 @@
    "team": "South Africa Women",
    "short": "RSAW",
    "runs": 139,
-   "wickets": 6,
-   "overs": 16.2,
-   "rr": 8.51,
+   "wickets": 7,
+   "overs": 16.3,
+   "rr": 8.42,
    "batting": [
     {
      "name": "Laura Wolvaardt",
@@ -353,12 +473,12 @@
     },
     {
      "name": "Sinalo Jafta",
-     "out": "batting",
+     "out": "run out (Smriti Mandhana)",
      "runs": 1,
-     "balls": 3,
+     "balls": 4,
      "fours": 0,
      "sixes": 0,
-     "sr": 33.33
+     "sr": 25
     }
    ],
    "bowling": [
@@ -388,11 +508,11 @@
     },
     {
      "name": "Nandani Sharma",
-     "overs": 2.2,
+     "overs": 2.3,
      "maidens": 0,
      "runs": 18,
      "wickets": 0,
-     "econ": 7.7
+     "econ": 7.2
     },
     {
      "name": "Prema Rawat",
@@ -455,6 +575,12 @@
      "over": 15,
      "runs": 129,
      "n": 6
+    },
+    {
+     "name": "Sinalo Jafta",
+     "over": 16.3,
+     "runs": 139,
+     "n": 7
     }
    ],
    "extras": {
