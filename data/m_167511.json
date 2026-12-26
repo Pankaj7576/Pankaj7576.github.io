@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-26T13:03:06+05:30",
- "generated_ist": "26 Dec, 01:03 PM IST",
+ "generated": "2026-12-26T13:06:04+05:30",
+ "generated_ist": "26 Dec, 01:06 PM IST",
  "match": {
   "id": "167511",
   "label": "SYS vs BRH",
@@ -91,6 +91,58 @@
    "kind": "over",
    "runs": 6,
    "ts": 1798270253276
+  },
+  {
+   "k": "1-6.5",
+   "innings": 1,
+   "over": 6.5,
+   "txt": "Thomas Balkin to Josh Philippe, 1 run, to deep mid-wicket",
+   "bat": "Josh Philippe",
+   "bowl": "Thomas Balkin",
+   "tags": [],
+   "ts": 1798270488430
+  },
+  {
+   "k": "1-6.4",
+   "innings": 1,
+   "over": 6.4,
+   "txt": "Thomas Balkin to Tim Seifert, 1 run, on a length around off, Seifert drives it on the up to mid-off for a single. The throw at the bowler's end is a bit wayward but there's backward square leg backing up",
+   "bat": "Tim Seifert",
+   "bowl": "Thomas Balkin",
+   "tags": [],
+   "ts": 1798270446108
+  },
+  {
+   "k": "1-6.3",
+   "innings": 1,
+   "over": 6.3,
+   "txt": "Thomas Balkin to Josh Philippe, 1 run, pitched up delivery swinging in on off, Philippe hits it on the up to wide long-off",
+   "bat": "Josh Philippe",
+   "bowl": "Thomas Balkin",
+   "tags": [],
+   "ts": 1798270401252
+  },
+  {
+   "k": "1-6.2",
+   "innings": 1,
+   "over": 6.2,
+   "txt": "Thomas Balkin to Tim Seifert, 1 run, back of a length delivery angling in on off, Seifert punches it to mid-off for a brisk single",
+   "bat": "Tim Seifert",
+   "bowl": "Thomas Balkin",
+   "tags": [],
+   "ts": 1798270363261
+  },
+  {
+   "k": "1-6.1",
+   "innings": 1,
+   "over": 6.1,
+   "txt": "Thomas Balkin to Tim Seifert, FOUR, a hard length delivery angling towards leg-stump, Seifert moves inside the line and tries to swipe it behind square but gets a top-edge. One bounce and over the ropes. Fifty partnership",
+   "bat": "Tim Seifert",
+   "bowl": "Thomas Balkin",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798270322638
   },
   {
    "k": "ov-5",
@@ -332,10 +384,10 @@
   {
    "team": "Sydney Sixers",
    "short": "SYS",
-   "runs": 48,
+   "runs": 56,
    "wickets": 1,
-   "overs": 6,
-   "rr": 8,
+   "overs": 6.5,
+   "rr": 8.2,
    "batting": [
     {
      "name": "Oliver Davies",
@@ -349,20 +401,20 @@
     {
      "name": "Tim Seifert",
      "out": "batting",
-     "runs": 22,
-     "balls": 13,
-     "fours": 1,
+     "runs": 28,
+     "balls": 16,
+     "fours": 2,
      "sixes": 1,
-     "sr": 169.23
+     "sr": 175
     },
     {
      "name": "Josh Philippe",
      "out": "batting",
-     "runs": 25,
-     "balls": 20,
+     "runs": 27,
+     "balls": 22,
      "fours": 2,
      "sixes": 1,
-     "sr": 125
+     "sr": 122.73
     }
    ],
    "bowling": [
@@ -397,6 +449,14 @@
      "runs": 6,
      "wickets": 0,
      "econ": 6
+    },
+    {
+     "name": "Thomas Balkin",
+     "overs": 0.5,
+     "maidens": 0,
+     "runs": 8,
+     "wickets": 0,
+     "econ": 9.6
     }
    ],
    "fow": [
