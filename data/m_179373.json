@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-26T22:15:11+05:30",
- "generated_ist": "26 Dec, 10:15 PM IST",
+ "generated": "2026-12-26T22:18:15+05:30",
+ "generated_ist": "26 Dec, 10:18 PM IST",
  "match": {
   "id": "179373",
   "label": "ANDW vs MSS",
@@ -8,8 +8,8 @@
   "series": "Indian Softball Cricket League 2026",
   "venue": "Acharya Stadium",
   "city": "Bengaluru",
-  "state": "In Progress",
-  "status": "Maharashtra Super Strikers opt to bowl",
+  "state": "Innings Break",
+  "status": "Innings Break",
   "start": "9:00 PM",
   "day": "2026-12-26",
   "toss": {
@@ -17,7 +17,7 @@
    "tossWinnerName": "Maharashtra Super Strikers",
    "decision": "Bowling"
   },
-  "result": "",
+  "result": "Innings Break",
   "team1": "Andhra Warriors",
   "team2": "Maharashtra Super Strikers",
   "team1s": "ANDW",
@@ -36,6 +36,61 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798303607812",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "22:16 Local Time, 16:46 GMT, 22:16 IST: Innings Break - Andhra Warriors - 70/8 (9)",
+   "bat": "ANDW",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798303607812
+  },
+  {
+   "k": "t-1798303561525",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Paluri Veeru, right handed bat, comes to the crease",
+   "bat": "Paluri Veeru",
+   "bowl": "Jahid Pathan",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798303561525
+  },
+  {
+   "k": "t-1798303489736",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Jahid Pathan to Shaik Hafeezulla, THATS OUT!! Caught!!",
+   "bat": "Shaik Hafeezulla",
+   "bowl": "Jahid Pathan",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798303489736
+  },
+  {
+   "k": "t-1798303478775",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Budi Nagaraju, right handed bat, comes to the crease",
+   "bat": "Budi Nagaraju",
+   "bowl": "Jahid Pathan",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798303478775
+  },
+  {
+   "k": "t-1798303466752",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Jahid Pathan to Paneti Mallikarjuna, THATS OUT!! Run Out!!",
+   "bat": "Paneti Mallikarjuna",
+   "bowl": "Jahid Pathan",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798303466752
+  },
   {
    "k": "t-1798303207214",
    "innings": 1,
@@ -92,59 +147,16 @@
    "ts": 1798302796401
   },
   {
-   "k": "t-1798302227815",
+   "k": "ov-9",
    "innings": 1,
-   "over": 0.0,
-   "txt": "Anurag Mishra, comes into the attack",
-   "bat": "Vanka Sathish",
-   "bowl": "Anurag Mishra",
+   "over": 9.99,
+   "txt": "Over 9 — 2 6 6 W1 W 0",
+   "bat": "",
+   "bowl": "",
    "tags": [],
-   "kind": "text",
-   "ts": 1798302227815
-  },
-  {
-   "k": "t-1798301997729",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Vanka Sathish, right handed bat, comes to the crease",
-   "bat": "Vanka Sathish",
-   "bowl": "Asif Shaikh",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798301997729
-  },
-  {
-   "k": "t-1798301934989",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Asif Shaikh to Annapureddy Kranthi kiran, THATS OUT!! Caught!!",
-   "bat": "Annapureddy Kranthi kiran",
-   "bowl": "Asif Shaikh",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798301934989
-  },
-  {
-   "k": "t-1798301930115",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Asif Shaikh, right-arm fast, comes into the attack",
-   "bat": "Annapureddy Kranthi kiran",
-   "bowl": "Asif Shaikh",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798301930115
-  },
-  {
-   "k": "t-1798301728225",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Annapureddy Kranthi kiran, right handed bat, comes to the crease",
-   "bat": "Annapureddy Kranthi kiran",
-   "bowl": "Mayur Masal",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798301728225
+   "kind": "over",
+   "runs": 15,
+   "ts": 1798303563539
   },
   {
    "k": "ov-8",
@@ -157,6 +169,40 @@
    "kind": "over",
    "runs": 7,
    "ts": 1798303121700
+  },
+  {
+   "k": "1-8.6",
+   "innings": 1,
+   "over": 8.6,
+   "txt": "Jahid Pathan to Paluri Veeru, no run",
+   "bat": "Paluri Veeru",
+   "bowl": "Jahid Pathan",
+   "tags": [],
+   "ts": 1798303563537
+  },
+  {
+   "k": "1-8.5",
+   "innings": 1,
+   "over": 8.5,
+   "txt": "Jahid Pathan to Shaik Hafeezulla, out Caught by Rahul Lohar!! Shaik Hafeezulla c Rahul Lohar b Jahid Pathan 1(3)",
+   "bat": "Shaik Hafeezulla",
+   "bowl": "Jahid Pathan",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798303491119
+  },
+  {
+   "k": "1-8.4",
+   "innings": 1,
+   "over": 8.4,
+   "txt": "Jahid Pathan to Paneti Mallikarjuna, out Paneti Mallikarjuna Run Out!! 1 run completed Paneti Mallikarjuna run out (Vishal Dharak/Jahid Pathan) 34(17) [6s-4]",
+   "bat": "Paneti Mallikarjuna",
+   "bowl": "Jahid Pathan",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798303470664
   },
   {
    "k": "1-8.3",
@@ -269,18 +315,6 @@
    "ts": 1798302909779
   },
   {
-   "k": "ov-6",
-   "innings": 1,
-   "over": 6.99,
-   "txt": "Over 6 — Wd 0 4 0 0 0 0",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 5,
-   "ts": 1798302526494
-  },
-  {
    "k": "1-6.6",
    "innings": 1,
    "over": 6.6,
@@ -343,206 +377,6 @@
     "6"
    ],
    "ts": 1798302606560
-  },
-  {
-   "k": "ov-5",
-   "innings": 1,
-   "over": 5.99,
-   "txt": "Over 5 — W 1 1 1 1 1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 5,
-   "ts": 1798302129705
-  },
-  {
-   "k": "1-5.6",
-   "innings": 1,
-   "over": 5.6,
-   "txt": "Anurag Mishra to Vanka Sathish, no run",
-   "bat": "Vanka Sathish",
-   "bowl": "Anurag Mishra",
-   "tags": [],
-   "ts": 1798302526492
-  },
-  {
-   "k": "1-5.5",
-   "innings": 1,
-   "over": 5.5,
-   "txt": "Anurag Mishra to Vanka Sathish, no run",
-   "bat": "Vanka Sathish",
-   "bowl": "Anurag Mishra",
-   "tags": [],
-   "ts": 1798302526032
-  },
-  {
-   "k": "1-5.4",
-   "innings": 1,
-   "over": 5.4,
-   "txt": "Anurag Mishra to Vanka Sathish, no run",
-   "bat": "Vanka Sathish",
-   "bowl": "Anurag Mishra",
-   "tags": [],
-   "ts": 1798302473645
-  },
-  {
-   "k": "1-5.3",
-   "innings": 1,
-   "over": 5.3,
-   "txt": "Anurag Mishra to Vanka Sathish, no run",
-   "bat": "Vanka Sathish",
-   "bowl": "Anurag Mishra",
-   "tags": [],
-   "ts": 1798302380798
-  },
-  {
-   "k": "1-5.2",
-   "innings": 1,
-   "over": 5.2,
-   "txt": "Anurag Mishra to Vanka Sathish, FOUR",
-   "bat": "Vanka Sathish",
-   "bowl": "Anurag Mishra",
-   "tags": [
-    "4"
-   ],
-   "ts": 1798302298404
-  },
-  {
-   "k": "1-5.1",
-   "innings": 1,
-   "over": 5.1,
-   "txt": "Anurag Mishra to Vanka Sathish, no run",
-   "bat": "Vanka Sathish",
-   "bowl": "Anurag Mishra",
-   "tags": [],
-   "ts": 1798302258675
-  },
-  {
-   "k": "ov-4",
-   "innings": 1,
-   "over": 4.99,
-   "txt": "Over 4 — W 1 1 0 1 Wd 6",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 10,
-   "ts": 1798301851004
-  },
-  {
-   "k": "1-4.6",
-   "innings": 1,
-   "over": 4.6,
-   "txt": "Asif Shaikh to Vanka Sathish, 1 run",
-   "bat": "Vanka Sathish",
-   "bowl": "Asif Shaikh",
-   "tags": [],
-   "ts": 1798302129703
-  },
-  {
-   "k": "1-4.5",
-   "innings": 1,
-   "over": 4.5,
-   "txt": "Asif Shaikh to Paneti Mallikarjuna, 1 run",
-   "bat": "Paneti Mallikarjuna",
-   "bowl": "Asif Shaikh",
-   "tags": [],
-   "ts": 1798302105547
-  },
-  {
-   "k": "1-4.4",
-   "innings": 1,
-   "over": 4.4,
-   "txt": "Asif Shaikh to Vanka Sathish, 1 run",
-   "bat": "Vanka Sathish",
-   "bowl": "Asif Shaikh",
-   "tags": [],
-   "ts": 1798302071568
-  },
-  {
-   "k": "1-4.3",
-   "innings": 1,
-   "over": 4.3,
-   "txt": "Asif Shaikh to Paneti Mallikarjuna, 1 run",
-   "bat": "Paneti Mallikarjuna",
-   "bowl": "Asif Shaikh",
-   "tags": [],
-   "ts": 1798302056453
-  },
-  {
-   "k": "1-4.2",
-   "innings": 1,
-   "over": 4.2,
-   "txt": "Asif Shaikh to Vanka Sathish, 1 run",
-   "bat": "Vanka Sathish",
-   "bowl": "Asif Shaikh",
-   "tags": [],
-   "ts": 1798302002987
-  },
-  {
-   "k": "1-4.1",
-   "innings": 1,
-   "over": 4.1,
-   "txt": "Asif Shaikh to Annapureddy Kranthi kiran, out Caught by Rahul Lohar!! Annapureddy Kranthi kiran c Rahul Lohar b Asif Shaikh 2(4)",
-   "bat": "Annapureddy Kranthi kiran",
-   "bowl": "Asif Shaikh",
-   "tags": [
-    "W"
-   ],
-   "ts": 1798301936374
-  },
-  {
-   "k": "1-3.6",
-   "innings": 1,
-   "over": 3.6,
-   "txt": "Mayur Masal to Paneti Mallikarjuna, SIX",
-   "bat": "Paneti Mallikarjuna",
-   "bowl": "Mayur Masal",
-   "tags": [
-    "6"
-   ],
-   "ts": 1798301851002
-  },
-  {
-   "k": "1-3.5",
-   "innings": 1,
-   "over": 3.5,
-   "txt": "Mayur Masal to Annapureddy Kranthi kiran, 1 run",
-   "bat": "Annapureddy Kranthi kiran",
-   "bowl": "Mayur Masal",
-   "tags": [],
-   "ts": 1798301785394
-  },
-  {
-   "k": "1-3.4",
-   "innings": 1,
-   "over": 3.4,
-   "txt": "Mayur Masal to Annapureddy Kranthi kiran, no run",
-   "bat": "Annapureddy Kranthi kiran",
-   "bowl": "Mayur Masal",
-   "tags": [],
-   "ts": 1798301780889
-  },
-  {
-   "k": "1-3.3",
-   "innings": 1,
-   "over": 3.3,
-   "txt": "Mayur Masal to Paneti Mallikarjuna, 1 run",
-   "bat": "Paneti Mallikarjuna",
-   "bowl": "Mayur Masal",
-   "tags": [],
-   "ts": 1798301737241
-  },
-  {
-   "k": "1-3.2",
-   "innings": 1,
-   "over": 3.2,
-   "txt": "Mayur Masal to Annapureddy Kranthi kiran, 1 run",
-   "bat": "Annapureddy Kranthi kiran",
-   "bowl": "Mayur Masal",
-   "tags": [],
-   "ts": 1798301732995
   }
  ],
  "posts": [],
@@ -550,10 +384,10 @@
   {
    "team": "Andhra Warriors",
    "short": "ANDW",
-   "runs": 69,
-   "wickets": 6,
-   "overs": 8.3,
-   "rr": 8.12,
+   "runs": 70,
+   "wickets": 8,
+   "overs": 8.5,
+   "rr": 7.92,
    "batting": [
     {
      "name": "Madhu",
@@ -584,12 +418,12 @@
     },
     {
      "name": "Paneti Mallikarjuna",
-     "out": "batting",
-     "runs": 33,
-     "balls": 16,
+     "out": "run out (Vishal Dharak/Jahid Pathan)",
+     "runs": 34,
+     "balls": 17,
      "fours": 0,
      "sixes": 4,
-     "sr": 206.25
+     "sr": 200
     },
     {
      "name": "Annapureddy Kranthi kiran",
@@ -620,12 +454,21 @@
     },
     {
      "name": "Shaik Hafeezulla",
-     "out": "batting",
+     "out": "c Rahul Lohar b Jahid Pathan",
      "runs": 1,
-     "balls": 2,
+     "balls": 3,
      "fours": 0,
      "sixes": 0,
-     "sr": 50
+     "sr": 33.33
+    },
+    {
+     "name": "Budi Nagaraju",
+     "out": "batting",
+     "runs": 0,
+     "balls": 0,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 0
     }
    ],
    "bowling": [
@@ -663,11 +506,11 @@
     },
     {
      "name": "Jahid Pathan",
-     "overs": 0.3,
+     "overs": 0.5,
      "maidens": 0,
-     "runs": 14,
-     "wickets": 0,
-     "econ": 28
+     "runs": 15,
+     "wickets": 1,
+     "econ": 18
     }
    ],
    "fow": [
@@ -706,6 +549,18 @@
      "over": 7.3,
      "runs": 53,
      "n": 6
+    },
+    {
+     "name": "Paneti Mallikarjuna",
+     "over": 8.4,
+     "runs": 70,
+     "n": 7
+    },
+    {
+     "name": "Shaik Hafeezulla",
+     "over": 8.5,
+     "runs": 70,
+     "n": 8
     }
    ],
    "extras": {
