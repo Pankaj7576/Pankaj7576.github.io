@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-26T18:57:14+05:30",
- "generated_ist": "26 Dec, 06:57 PM IST",
+ "generated": "2026-12-26T19:00:29+05:30",
+ "generated_ist": "26 Dec, 07:00 PM IST",
  "match": {
   "id": "148041",
   "label": "RSA vs ENG",
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798291610792",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Joe Root is being assessed for the injury to his right hand. He will not take the field in this session.",
+   "bat": "RSA",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798291610792
+  },
   {
    "k": "t-1798291404076",
    "innings": 1,
@@ -80,6 +91,48 @@
    "kind": "over",
    "runs": 0,
    "ts": 1798291479551
+  },
+  {
+   "k": "1-56.4",
+   "innings": 1,
+   "over": 56.4,
+   "txt": "Jofra Archer to Temba Bavuma, 1 run",
+   "bat": "Temba Bavuma",
+   "bowl": "Jofra Archer",
+   "tags": [],
+   "ts": 1798291679883
+  },
+  {
+   "k": "1-56.3",
+   "innings": 1,
+   "over": 56.3,
+   "txt": "Jofra Archer to Temba Bavuma, no run",
+   "bat": "Temba Bavuma",
+   "bowl": "Jofra Archer",
+   "tags": [],
+   "ts": 1798291619464
+  },
+  {
+   "k": "1-56.2",
+   "innings": 1,
+   "over": 56.2,
+   "txt": "Jofra Archer to Wiaan Mulder, 1 run, short again, aimed at his ribs. Mulder stands tall and works it to mid-wicket",
+   "bat": "Wiaan Mulder",
+   "bowl": "Jofra Archer",
+   "tags": [],
+   "ts": 1798291579115
+  },
+  {
+   "k": "1-56.1",
+   "innings": 1,
+   "over": 56.1,
+   "txt": "Jofra Archer to Wiaan Mulder, FOUR, a freebie on offer and Mulder accepts his gleefully, short and wide outside off. Mulder stands tall and punches it off the abck foot square of the wicket on the off-side",
+   "bat": "Wiaan Mulder",
+   "bowl": "Jofra Archer",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798291539438
   },
   {
    "k": "ov-55",
@@ -355,10 +408,10 @@
   {
    "team": "South Africa",
    "short": "RSA",
-   "runs": 163,
+   "runs": 169,
    "wickets": 5,
-   "overs": 55.2,
-   "rr": 2.95,
+   "overs": 56.4,
+   "rr": 2.98,
    "batting": [
     {
      "name": "Aiden Markram",
@@ -390,11 +443,11 @@
     {
      "name": "Temba Bavuma",
      "out": "batting",
-     "runs": 65,
-     "balls": 155,
+     "runs": 66,
+     "balls": 161,
      "fours": 8,
      "sixes": 0,
-     "sr": 41.94
+     "sr": 40.99
     },
     {
      "name": "Tony de Zorzi",
@@ -417,18 +470,18 @@
     {
      "name": "Wiaan Mulder",
      "out": "batting",
-     "runs": 8,
-     "balls": 18,
-     "fours": 1,
+     "runs": 13,
+     "balls": 20,
+     "fours": 2,
      "sixes": 0,
-     "sr": 44.44
+     "sr": 65
     }
    ],
    "bowling": [
     {
      "name": "Ollie Robinson",
-     "overs": 15.2,
-     "maidens": 5,
+     "overs": 16,
+     "maidens": 6,
      "runs": 22,
      "wickets": 2,
      "econ": 1.4
@@ -443,11 +496,11 @@
     },
     {
      "name": "Jofra Archer",
-     "overs": 11,
+     "overs": 11.4,
      "maidens": 3,
-     "runs": 40,
+     "runs": 46,
      "wickets": 1,
-     "econ": 3.6
+     "econ": 3.9
     },
     {
      "name": "Sonny Baker",
