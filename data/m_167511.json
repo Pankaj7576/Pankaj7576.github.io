@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-26T13:39:03+05:30",
- "generated_ist": "26 Dec, 01:39 PM IST",
+ "generated": "2026-12-26T13:42:06+05:30",
+ "generated_ist": "26 Dec, 01:42 PM IST",
  "match": {
   "id": "167511",
   "label": "SYS vs BRH",
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798272492525",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Thomas Balkin [3.0-0-19-1] is back into the attack",
+   "bat": "Jordan Silk",
+   "bowl": "Thomas Balkin",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798272492525
+  },
   {
    "k": "t-1798272312879",
    "innings": 1,
@@ -102,6 +113,50 @@
    "kind": "over",
    "runs": 9,
    "ts": 1798272439579
+  },
+  {
+   "k": "1-14.4",
+   "innings": 1,
+   "over": 14.4,
+   "txt": "Thomas Balkin to Lachlan Shaw, 2 runs, to deep backward point",
+   "bat": "Lachlan Shaw",
+   "bowl": "Thomas Balkin",
+   "tags": [],
+   "ts": 1798272632259
+  },
+  {
+   "k": "1-14.3",
+   "innings": 1,
+   "over": 14.3,
+   "txt": "Thomas Balkin to Lachlan Shaw, FOUR, to deep extra cover",
+   "bat": "Lachlan Shaw",
+   "bowl": "Thomas Balkin",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798272582600
+  },
+  {
+   "k": "1-14.2",
+   "innings": 1,
+   "over": 14.2,
+   "txt": "Thomas Balkin to Lachlan Shaw, SIX, to backward square leg",
+   "bat": "Lachlan Shaw",
+   "bowl": "Thomas Balkin",
+   "tags": [
+    "6"
+   ],
+   "ts": 1798272536974
+  },
+  {
+   "k": "1-14.1",
+   "innings": 1,
+   "over": 14.1,
+   "txt": "Thomas Balkin to Jordan Silk, 1 run, to point",
+   "bat": "Jordan Silk",
+   "bowl": "Thomas Balkin",
+   "tags": [],
+   "ts": 1798272500864
   },
   {
    "k": "ov-13",
@@ -323,10 +378,10 @@
   {
    "team": "Sydney Sixers",
    "short": "SYS",
-   "runs": 109,
+   "runs": 120,
    "wickets": 4,
-   "overs": 14,
-   "rr": 7.79,
+   "overs": 14.3,
+   "rr": 8.28,
    "batting": [
     {
      "name": "Oliver Davies",
@@ -358,11 +413,11 @@
     {
      "name": "Lachlan Shaw",
      "out": "batting",
-     "runs": 21,
-     "balls": 17,
-     "fours": 2,
-     "sixes": 0,
-     "sr": 123.53
+     "runs": 31,
+     "balls": 19,
+     "fours": 3,
+     "sixes": 1,
+     "sr": 163.16
     },
     {
      "name": "Joel Davies",
@@ -376,8 +431,8 @@
     {
      "name": "Jordan Silk",
      "out": "batting",
-     "runs": 7,
-     "balls": 7,
+     "runs": 8,
+     "balls": 8,
      "fours": 0,
      "sixes": 0,
      "sr": 100
@@ -418,11 +473,11 @@
     },
     {
      "name": "Thomas Balkin",
-     "overs": 3,
+     "overs": 3.3,
      "maidens": 0,
-     "runs": 19,
+     "runs": 30,
      "wickets": 1,
-     "econ": 6.3
+     "econ": 8.6
     },
     {
      "name": "Jack Wildermuth",

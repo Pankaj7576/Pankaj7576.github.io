@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-26T13:39:05+05:30",
- "generated_ist": "26 Dec, 01:39 PM IST",
+ "generated": "2026-12-26T13:42:07+05:30",
+ "generated_ist": "26 Dec, 01:42 PM IST",
  "match": {
   "id": "148041",
   "label": "RSA vs ENG",
@@ -169,6 +169,28 @@
    "ts": 1798268069235
   },
   {
+   "k": "ov-2",
+   "innings": 1,
+   "over": 2.99,
+   "txt": "Over 2 — 4 0 0 0 0 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 4,
+   "ts": 1798272592022
+  },
+  {
+   "k": "1-2.1",
+   "innings": 1,
+   "over": 2.1,
+   "txt": "Ollie Robinson to David Bedingham, no run, was there an edge? Don't think so.",
+   "bat": "David Bedingham",
+   "bowl": "Ollie Robinson",
+   "tags": [],
+   "ts": 1798272645767
+  },
+  {
    "k": "ov-1",
    "innings": 1,
    "over": 1.99,
@@ -179,6 +201,36 @@
    "kind": "over",
    "runs": 4,
    "ts": 1798272322340
+  },
+  {
+   "k": "1-1.6",
+   "innings": 1,
+   "over": 1.6,
+   "txt": "Gus Atkinson to MJ Ackerman, no run, in the channel outside off, Marques Ackerman plays inside the line of the ball and gets beaten on the outside edge",
+   "bat": "Marques Ackerman",
+   "bowl": "Gus Atkinson",
+   "tags": [],
+   "ts": 1798272592020
+  },
+  {
+   "k": "1-1.5",
+   "innings": 1,
+   "over": 1.5,
+   "txt": "Gus Atkinson to MJ Ackerman, no run, good length delivery outside off, Marques Ackerman gets a big stride forward and shoulders arms",
+   "bat": "Marques Ackerman",
+   "bowl": "Gus Atkinson",
+   "tags": [],
+   "ts": 1798272555295
+  },
+  {
+   "k": "1-1.4",
+   "innings": 1,
+   "over": 1.4,
+   "txt": "Gus Atkinson to MJ Ackerman, no run, peach of a delivery by Atkinson.",
+   "bat": "Marques Ackerman",
+   "bowl": "Gus Atkinson",
+   "tags": [],
+   "ts": 1798272518058
   },
   {
    "k": "1-1.3",
@@ -282,10 +334,10 @@
   {
    "team": "South Africa",
    "short": "RSA",
-   "runs": 4,
+   "runs": 8,
    "wickets": 1,
-   "overs": 0.5,
-   "rr": 4.8,
+   "overs": 1.3,
+   "rr": 5.33,
    "batting": [
     {
      "name": "Aiden Markram",
@@ -299,30 +351,38 @@
     {
      "name": "Marques Ackerman",
      "out": "batting",
-     "runs": 0,
-     "balls": 0,
-     "fours": 0,
+     "runs": 4,
+     "balls": 3,
+     "fours": 1,
      "sixes": 0,
-     "sr": 0
+     "sr": 133.33
     },
     {
      "name": "David Bedingham",
      "out": "batting",
      "runs": 4,
-     "balls": 1,
+     "balls": 2,
      "fours": 1,
      "sixes": 0,
-     "sr": 400
+     "sr": 200
     }
    ],
    "bowling": [
     {
      "name": "Ollie Robinson",
-     "overs": 0.5,
+     "overs": 1,
      "maidens": 0,
      "runs": 4,
      "wickets": 1,
-     "econ": 4.8
+     "econ": 4
+    },
+    {
+     "name": "Gus Atkinson",
+     "overs": 0.3,
+     "maidens": 0,
+     "runs": 4,
+     "wickets": 0,
+     "econ": 8
     }
    ],
    "fow": [
