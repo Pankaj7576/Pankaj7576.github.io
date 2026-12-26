@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-26T19:09:09+05:30",
- "generated_ist": "26 Dec, 07:09 PM IST",
+ "generated": "2026-12-26T19:12:10+05:30",
+ "generated_ist": "26 Dec, 07:12 PM IST",
  "match": {
   "id": "148041",
   "label": "RSA vs ENG",
@@ -36,6 +36,28 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798292461748",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Marco Jansen, right handed bat, comes to the crease",
+   "bat": "Marco Jansen",
+   "bowl": "Dan Lawrence",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798292461748
+  },
+  {
+   "k": "t-1798292306134",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Dan Lawrence to Wiaan Mulder, THATS OUT!! Caught!!",
+   "bat": "Wiaan Mulder",
+   "bowl": "Dan Lawrence",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798292306134
+  },
   {
    "k": "t-1798291834521",
    "innings": 1,
@@ -92,6 +114,30 @@
    "ts": 1798291122933
   },
   {
+   "k": "ov-59",
+   "innings": 1,
+   "over": 59.99,
+   "txt": "Over 59 — 0 0 0 0 4 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 4,
+   "ts": 1798292256098
+  },
+  {
+   "k": "1-59.1",
+   "innings": 1,
+   "over": 59.1,
+   "txt": "Dan Lawrence to Wiaan Mulder, out Caught by Jordan Cox!! Wiaan Mulder c Jordan Cox b Dan Lawrence 16(26) [4s-2]",
+   "bat": "Wiaan Mulder",
+   "bowl": "Dan Lawrence",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798292307373
+  },
+  {
    "k": "ov-58",
    "innings": 1,
    "over": 58.99,
@@ -102,6 +148,16 @@
    "kind": "over",
    "runs": 5,
    "ts": 1798291986438
+  },
+  {
+   "k": "1-58.6",
+   "innings": 1,
+   "over": 58.6,
+   "txt": "Jofra Archer to Temba Bavuma, no run, well directed short delivery again. Bavuma stays back and defends it down on the track",
+   "bat": "Temba Bavuma",
+   "bowl": "Jofra Archer",
+   "tags": [],
+   "ts": 1798292256096
   },
   {
    "k": "1-58.5",
@@ -576,9 +632,9 @@
    "team": "South Africa",
    "short": "RSA",
    "runs": 180,
-   "wickets": 5,
-   "overs": 59,
-   "rr": 3.05,
+   "wickets": 6,
+   "overs": 59.1,
+   "rr": 3.04,
    "batting": [
     {
      "name": "Aiden Markram",
@@ -636,12 +692,12 @@
     },
     {
      "name": "Wiaan Mulder",
-     "out": "batting",
+     "out": "c Jordan Cox b Dan Lawrence",
      "runs": 16,
-     "balls": 25,
+     "balls": 26,
      "fours": 2,
      "sixes": 0,
-     "sr": 64
+     "sr": 61.54
     }
    ],
    "bowling": [
@@ -687,11 +743,11 @@
     },
     {
      "name": "Dan Lawrence",
-     "overs": 6,
+     "overs": 6.1,
      "maidens": 1,
      "runs": 20,
-     "wickets": 0,
-     "econ": 3.3
+     "wickets": 1,
+     "econ": 3.2
     }
    ],
    "fow": [
@@ -724,6 +780,12 @@
      "over": 48.6,
      "runs": 149,
      "n": 5
+    },
+    {
+     "name": "Wiaan Mulder",
+     "over": 59.1,
+     "runs": 180,
+     "n": 6
     }
    ],
    "extras": {

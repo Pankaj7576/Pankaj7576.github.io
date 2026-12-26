@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-26T19:09:07+05:30",
- "generated_ist": "26 Dec, 07:09 PM IST",
+ "generated": "2026-12-26T19:12:09+05:30",
+ "generated_ist": "26 Dec, 07:12 PM IST",
  "match": {
   "id": "167520",
   "label": "MLS vs PRS",
@@ -9,7 +9,7 @@
   "venue": "Perth Stadium",
   "city": "Perth",
   "state": "In Progress",
-  "status": "Perth Scorchers need 65 runs in 19 balls",
+  "status": "Perth Scorchers need 63 runs in 15 balls",
   "start": "3:45 PM",
   "day": "2026-12-26",
   "toss": {
@@ -169,6 +169,48 @@
    "ts": 1798290770261
   },
   {
+   "k": "ov-17",
+   "innings": 2,
+   "over": 17.99,
+   "txt": "Over 17 — 1 2 0 2 0 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 6,
+   "ts": 1798292313024
+  },
+  {
+   "k": "2-17.3",
+   "innings": 2,
+   "over": 17.3,
+   "txt": "Peter Siddle to Jhye Richardson, 1 run, to long-on",
+   "bat": "Jhye Richardson",
+   "bowl": "Peter Siddle",
+   "tags": [],
+   "ts": 1798292444626
+  },
+  {
+   "k": "2-17.2",
+   "innings": 2,
+   "over": 17.2,
+   "txt": "Peter Siddle to Jhye Richardson, no run, slower length delivery angling down leg, Richardson makes room and fails to get bat on the attempted slog. Past the under edge",
+   "bat": "Jhye Richardson",
+   "bowl": "Peter Siddle",
+   "tags": [],
+   "ts": 1798292405533
+  },
+  {
+   "k": "2-17.1",
+   "innings": 2,
+   "over": 17.1,
+   "txt": "Peter Siddle to Jhye Richardson, no run",
+   "bat": "Jhye Richardson",
+   "bowl": "Peter Siddle",
+   "tags": [],
+   "ts": 1798292373110
+  },
+  {
    "k": "ov-16",
    "innings": 2,
    "over": 16.99,
@@ -179,6 +221,16 @@
    "kind": "over",
    "runs": 2,
    "ts": 1798292074975
+  },
+  {
+   "k": "2-16.6",
+   "innings": 2,
+   "over": 16.6,
+   "txt": "Jamie Overton to Jhye Richardson, 1 run, heaves the short of length delivery off the toe end to the left of mid-on",
+   "bat": "Jhye Richardson",
+   "bowl": "Jamie Overton",
+   "tags": [],
+   "ts": 1798292313022
   },
   {
    "k": "2-16.5",
@@ -830,10 +882,10 @@
   {
    "team": "Perth Scorchers",
    "short": "PRS",
-   "runs": 115,
+   "runs": 117,
    "wickets": 7,
-   "overs": 16.5,
-   "rr": 6.83,
+   "overs": 17.3,
+   "rr": 6.69,
    "batting": [
     {
      "name": "Mitchell Marsh",
@@ -910,11 +962,11 @@
     {
      "name": "Jhye Richardson",
      "out": "batting",
-     "runs": 6,
-     "balls": 10,
+     "runs": 8,
+     "balls": 14,
      "fours": 0,
      "sixes": 0,
-     "sr": 60
+     "sr": 57.14
     }
    ],
    "bowling": [
@@ -936,9 +988,9 @@
     },
     {
      "name": "Jamie Overton",
-     "overs": 3.5,
+     "overs": 4,
      "maidens": 0,
-     "runs": 30,
+     "runs": 31,
      "wickets": 1,
      "econ": 7.8
     },
@@ -952,11 +1004,11 @@
     },
     {
      "name": "Peter Siddle",
-     "overs": 3,
+     "overs": 3.3,
      "maidens": 0,
-     "runs": 11,
+     "runs": 12,
      "wickets": 1,
-     "econ": 3.7
+     "econ": 3.4
     },
     {
      "name": "Matthew Spoors",
