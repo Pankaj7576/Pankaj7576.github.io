@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-26T20:15:17+05:30",
- "generated_ist": "26 Dec, 08:15 PM IST",
+ "generated": "2026-12-26T20:18:10+05:30",
+ "generated_ist": "26 Dec, 08:18 PM IST",
  "match": {
   "id": "148041",
   "label": "RSA vs ENG",
@@ -36,6 +36,28 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798296377640",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Anrich Nortje, right handed bat, comes to the crease",
+   "bat": "Anrich Nortje",
+   "bowl": "Jofra Archer",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798296377640
+  },
+  {
+   "k": "t-1798296312705",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Jofra Archer to Kagiso Rabada, THATS OUT!! Caught&Bowled!!",
+   "bat": "Kagiso Rabada",
+   "bowl": "Jofra Archer",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798296312705
+  },
   {
    "k": "t-1798296068995",
    "innings": 1,
@@ -190,6 +212,28 @@
    "kind": "over",
    "runs": 1,
    "ts": 1798296186248
+  },
+  {
+   "k": "1-72.3",
+   "innings": 1,
+   "over": 72.3,
+   "txt": "Jofra Archer to Kagiso Rabada, out Caught&Bowled!! Kagiso Rabada c and b Jofra Archer 7(12) [4s-1]",
+   "bat": "Kagiso Rabada",
+   "bowl": "Jofra Archer",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798296314143
+  },
+  {
+   "k": "1-72.2",
+   "innings": 1,
+   "over": 72.2,
+   "txt": "Jofra Archer to Kagiso Rabada, no run, fullish just outside off, Kagiso Rabada gets forward to drive it back. Finds Jofra Archer",
+   "bat": "Kagiso Rabada",
+   "bowl": "Jofra Archer",
+   "tags": [],
+   "ts": 1798296277097
   },
   {
    "k": "1-72.1",
@@ -846,48 +890,6 @@
    "bowl": "Ollie Robinson",
    "tags": [],
    "ts": 1798293610993
-  },
-  {
-   "k": "1-63.2",
-   "innings": 1,
-   "over": 63.2,
-   "txt": "Ollie Robinson to Marco Jansen, no run, Jordan Cox up. Full and on the fifth-stump line, Marco Jansen gets forward to defend, the ball holds its line to beat the outside edge",
-   "bat": "Marco Jansen",
-   "bowl": "Ollie Robinson",
-   "tags": [],
-   "ts": 1798293574099
-  },
-  {
-   "k": "1-63.1",
-   "innings": 1,
-   "over": 63.1,
-   "txt": "Ollie Robinson to Temba Bavuma, 1 run, to sweeper cover",
-   "bat": "Temba Bavuma",
-   "bowl": "Ollie Robinson",
-   "tags": [],
-   "ts": 1798293533229
-  },
-  {
-   "k": "ov-62",
-   "innings": 1,
-   "over": 62.99,
-   "txt": "Over 62 — 1 0 0 0 4 0",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 5,
-   "ts": 1798293140751
-  },
-  {
-   "k": "1-62.6",
-   "innings": 1,
-   "over": 62.6,
-   "txt": "Sonny Baker to Marco Jansen, no run, short on the stumps, Marco Jansen bends his head to leave. It swungs away to Jordan Cox",
-   "bat": "Marco Jansen",
-   "bowl": "Sonny Baker",
-   "tags": [],
-   "ts": 1798293470305
   }
  ],
  "posts": [],
@@ -895,9 +897,9 @@
   {
    "team": "South Africa",
    "short": "RSA",
-   "runs": 228,
-   "wickets": 7,
-   "overs": 71.2,
+   "runs": 232,
+   "wickets": 8,
+   "overs": 72.3,
    "rr": 3.2,
    "batting": [
     {
@@ -967,19 +969,28 @@
      "name": "Marco Jansen",
      "out": "batting",
      "runs": 30,
-     "balls": 41,
+     "balls": 45,
      "fours": 6,
      "sixes": 0,
-     "sr": 73.17
+     "sr": 66.67
     },
     {
      "name": "Kagiso Rabada",
-     "out": "batting",
+     "out": "c and b Jofra Archer",
      "runs": 7,
-     "balls": 9,
+     "balls": 12,
      "fours": 1,
      "sixes": 0,
-     "sr": 77.78
+     "sr": 58.33
+    },
+    {
+     "name": "Anrich Nortje",
+     "out": "batting",
+     "runs": 0,
+     "balls": 0,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 0
     }
    ],
    "bowling": [
@@ -1001,11 +1012,11 @@
     },
     {
      "name": "Jofra Archer",
-     "overs": 15,
+     "overs": 15.3,
      "maidens": 3,
      "runs": 60,
-     "wickets": 1,
-     "econ": 4
+     "wickets": 2,
+     "econ": 3.9
     },
     {
      "name": "Sonny Baker",
@@ -1025,11 +1036,11 @@
     },
     {
      "name": "Dan Lawrence",
-     "overs": 7.2,
+     "overs": 8,
      "maidens": 1,
      "runs": 23,
      "wickets": 1,
-     "econ": 3.1
+     "econ": 2.9
     }
    ],
    "fow": [
@@ -1074,14 +1085,20 @@
      "over": 67.4,
      "runs": 213,
      "n": 7
+    },
+    {
+     "name": "Kagiso Rabada",
+     "over": 72.3,
+     "runs": 232,
+     "n": 8
     }
    ],
    "extras": {
     "byes": 0,
-    "legByes": 3,
+    "legByes": 7,
     "noBalls": 0,
     "penalty": 0,
-    "total": 3,
+    "total": 7,
     "wides": 0
    },
    "batting_team": true,
