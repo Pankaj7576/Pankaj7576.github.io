@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-26T23:36:05+05:30",
- "generated_ist": "26 Dec, 11:36 PM IST",
+ "generated": "2026-12-26T23:39:07+05:30",
+ "generated_ist": "26 Dec, 11:39 PM IST",
  "match": {
   "id": "169771",
   "label": "RSAW vs INDW",
@@ -9,7 +9,7 @@
   "venue": "Willowmoore Park",
   "city": "Benoni",
   "state": "In Progress",
-  "status": "India Women need 136 runs",
+  "status": "India Women need 133 runs",
   "start": "9:30 PM",
   "day": "2026-12-26",
   "toss": {
@@ -36,6 +36,39 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798308429758",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Rodrigues vs Kapp in all T20s: 33(28), three dismissals, Avg: 11, SR: 117.85",
+   "bat": "INDW",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798308429758
+  },
+  {
+   "k": "t-1798308377812",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Caitlin Wyngaard, right-arm medium, comes into the attack",
+   "bat": "Shafali Verma",
+   "bowl": "Caitlin Wyngaard",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798308377812
+  },
+  {
+   "k": "t-1798308368353",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Harmanpreet Kaur, right handed bat, comes to the crease",
+   "bat": "Shafali Verma",
+   "bowl": "Chloe Tryon",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798308368353
+  },
   {
    "k": "t-1798308277986",
    "innings": 2,
@@ -113,6 +146,46 @@
    "kind": "over",
    "runs": 5,
    "ts": 1798308279493
+  },
+  {
+   "k": "2-3.4",
+   "innings": 2,
+   "over": 3.4,
+   "txt": "Caitlin Wyngaard to Shafali Verma, 1 run, to third man",
+   "bat": "Shafali Verma",
+   "bowl": "Caitlin Wyngaard",
+   "tags": [],
+   "ts": 1798308483039
+  },
+  {
+   "k": "2-3.3",
+   "innings": 2,
+   "over": 3.3,
+   "txt": "Caitlin Wyngaard to Shafali Verma, 2 runs, to fine leg",
+   "bat": "Shafali Verma",
+   "bowl": "Caitlin Wyngaard",
+   "tags": [],
+   "ts": 1798308450076
+  },
+  {
+   "k": "2-3.2",
+   "innings": 2,
+   "over": 3.2,
+   "txt": "Caitlin Wyngaard to Shafali Verma, no run",
+   "bat": "Shafali Verma",
+   "bowl": "Caitlin Wyngaard",
+   "tags": [],
+   "ts": 1798308408221
+  },
+  {
+   "k": "2-3.1",
+   "innings": 2,
+   "over": 3.1,
+   "txt": "Caitlin Wyngaard to Shafali Verma, no run",
+   "bat": "Shafali Verma",
+   "bowl": "Caitlin Wyngaard",
+   "tags": [],
+   "ts": 1798308379859
   },
   {
    "k": "ov-2",
@@ -564,8 +637,8 @@
    "short": "INDW",
    "runs": 22,
    "wickets": 2,
-   "overs": 3,
-   "rr": 7.33,
+   "overs": 3.2,
+   "rr": 6.6,
    "batting": [
     {
      "name": "Smriti Mandhana",
@@ -580,10 +653,10 @@
      "name": "Shafali Verma",
      "out": "batting",
      "runs": 6,
-     "balls": 4,
+     "balls": 6,
      "fours": 1,
      "sixes": 0,
-     "sr": 150
+     "sr": 100
     },
     {
      "name": "Jemimah Rodrigues",
@@ -593,6 +666,15 @@
      "fours": 2,
      "sixes": 0,
      "sr": 100
+    },
+    {
+     "name": "Harmanpreet Kaur",
+     "out": "batting",
+     "runs": 0,
+     "balls": 0,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 0
     }
    ],
    "bowling": [
@@ -611,6 +693,14 @@
      "runs": 9,
      "wickets": 0,
      "econ": 9
+    },
+    {
+     "name": "Caitlin Wyngaard",
+     "overs": 0.2,
+     "maidens": 0,
+     "runs": 0,
+     "wickets": 0,
+     "econ": 0
     }
    ],
    "fow": [
