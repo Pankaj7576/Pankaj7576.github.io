@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-26T19:36:13+05:30",
- "generated_ist": "26 Dec, 07:36 PM IST",
+ "generated": "2026-12-26T19:39:12+05:30",
+ "generated_ist": "26 Dec, 07:39 PM IST",
  "match": {
   "id": "179371",
   "label": "UPK vs RCBNG",
@@ -36,6 +36,39 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798294013094",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Shubham Todiwal, left handed bat, comes to the crease",
+   "bat": "Shubham Todiwal",
+   "bowl": "GM Atharva",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798294013094
+  },
+  {
+   "k": "t-1798293914851",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "GM Atharva to Tushar Verma, THATS OUT!! Caught!!",
+   "bat": "Tushar Verma",
+   "bowl": "GM Atharva",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798293914851
+  },
+  {
+   "k": "t-1798293873090",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "GM Atharva, right-arm fast, comes into the attack",
+   "bat": "Harshit Yadav",
+   "bowl": "GM Atharva",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798293873090
+  },
   {
    "k": "t-1798293594612",
    "innings": 1,
@@ -135,6 +168,58 @@
    "kind": "over",
    "runs": 4,
    "ts": 1798293696548
+  },
+  {
+   "k": "1-6.5",
+   "innings": 1,
+   "over": 6.5,
+   "txt": "GM Atharva to Shubham Todiwal, no run",
+   "bat": "Shubham Todiwal",
+   "bowl": "GM Atharva",
+   "tags": [],
+   "ts": 1798294077475
+  },
+  {
+   "k": "1-6.4",
+   "innings": 1,
+   "over": 6.4,
+   "txt": "GM Atharva to Harshit Yadav, 1 run",
+   "bat": "Harshit Yadav",
+   "bowl": "GM Atharva",
+   "tags": [],
+   "ts": 1798294023184
+  },
+  {
+   "k": "1-6.3",
+   "innings": 1,
+   "over": 6.3,
+   "txt": "GM Atharva to Shubham Todiwal, 1 run",
+   "bat": "Shubham Todiwal",
+   "bowl": "GM Atharva",
+   "tags": [],
+   "ts": 1798294019986
+  },
+  {
+   "k": "1-6.2",
+   "innings": 1,
+   "over": 6.2,
+   "txt": "GM Atharva to Tushar Verma, out Caught by Pawan Warrior!! Tushar Verma c Pawan Warrior b GM Atharva 3(4)",
+   "bat": "Tushar Verma",
+   "bowl": "GM Atharva",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798293916625
+  },
+  {
+   "k": "1-6.1",
+   "innings": 1,
+   "over": 6.1,
+   "txt": "GM Atharva to Harshit Yadav, 1 run",
+   "bat": "Harshit Yadav",
+   "bowl": "GM Atharva",
+   "tags": [],
+   "ts": 1798293885170
   },
   {
    "k": "ov-5",
@@ -502,10 +587,10 @@
   {
    "team": "UP Kings",
    "short": "UPK",
-   "runs": 67,
-   "wickets": 3,
-   "overs": 6,
-   "rr": 11.17,
+   "runs": 71,
+   "wickets": 4,
+   "overs": 6.4,
+   "rr": 10.65,
    "batting": [
     {
      "name": "Sonu Yadav",
@@ -537,17 +622,26 @@
     {
      "name": "Harshit Yadav",
      "out": "batting",
-     "runs": 1,
-     "balls": 2,
+     "runs": 3,
+     "balls": 4,
      "fours": 0,
      "sixes": 0,
-     "sr": 50
+     "sr": 75
     },
     {
      "name": "Tushar Verma",
-     "out": "batting",
+     "out": "c Pawan Warrior b GM Atharva",
      "runs": 3,
-     "balls": 3,
+     "balls": 4,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 75
+    },
+    {
+     "name": "Shubham Todiwal",
+     "out": "batting",
+     "runs": 1,
+     "balls": 1,
      "fours": 0,
      "sixes": 0,
      "sr": 100
@@ -585,6 +679,14 @@
      "runs": 9,
      "wickets": 2,
      "econ": 4.5
+    },
+    {
+     "name": "GM Atharva",
+     "overs": 0.4,
+     "maidens": 0,
+     "runs": 4,
+     "wickets": 1,
+     "econ": 6
     }
    ],
    "fow": [
@@ -605,6 +707,12 @@
      "over": 5.2,
      "runs": 63,
      "n": 3
+    },
+    {
+     "name": "Tushar Verma",
+     "over": 6.2,
+     "runs": 69,
+     "n": 4
     }
    ],
    "extras": {
@@ -612,8 +720,8 @@
     "legByes": 0,
     "noBalls": 0,
     "penalty": 0,
-    "total": 2,
-    "wides": 2
+    "total": 3,
+    "wides": 3
    },
    "batting_team": true,
    "id": 3713
