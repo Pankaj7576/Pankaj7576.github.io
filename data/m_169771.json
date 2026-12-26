@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-26T23:45:06+05:30",
- "generated_ist": "26 Dec, 11:45 PM IST",
+ "generated": "2026-12-26T23:48:11+05:30",
+ "generated_ist": "26 Dec, 11:48 PM IST",
  "match": {
   "id": "169771",
   "label": "RSAW vs INDW",
@@ -9,7 +9,7 @@
   "venue": "Willowmoore Park",
   "city": "Benoni",
   "state": "In Progress",
-  "status": "India Women need 133 runs",
+  "status": "India Women need 111 runs in 87 balls",
   "start": "9:30 PM",
   "day": "2026-12-26",
   "toss": {
@@ -36,6 +36,28 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798308767743",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Kapp and Wolvaardt discuss strategy. The last time she did changed the field, she got a wicket next ball",
+   "bat": "INDW",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798308767743
+  },
+  {
+   "k": "t-1798308732331",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Most runs in a calendar year in Women’s T20Is1001* - Shafali Verma (IND-W) in 2026 (SR: 166)829 - Smriti Mandhana (IND-W) in 2026 (SR: 149.9)829 - Nannapat Koncharoenkai (THA-W) in 2026 (SR: 101.59)824 - Laura Wolvaardt (SA-W) in 2026 (SR: 138.25)800 - Natasha Miles (HKG-W) in 2026 (SR: 95.46)",
+   "bat": "INDW",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798308732331
+  },
   {
    "k": "t-1798308429758",
    "innings": 2,
@@ -136,6 +158,50 @@
    "ts": 1798307649116
   },
   {
+   "k": "ov-5",
+   "innings": 2,
+   "over": 5.99,
+   "txt": "Over 5 — 1 4 4 4 1 L1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 15,
+   "ts": 1798308862947
+  },
+  {
+   "k": "2-5.3",
+   "innings": 2,
+   "over": 5.3,
+   "txt": "Caitlin Wyngaard to Harmanpreet Kaur, no run",
+   "bat": "Harmanpreet Kaur",
+   "bowl": "Caitlin Wyngaard",
+   "tags": [],
+   "ts": 1798308999071
+  },
+  {
+   "k": "2-5.2",
+   "innings": 2,
+   "over": 5.2,
+   "txt": "Caitlin Wyngaard to Harmanpreet Kaur, SIX, to deep mid-wicket",
+   "bat": "Harmanpreet Kaur",
+   "bowl": "Caitlin Wyngaard",
+   "tags": [
+    "6"
+   ],
+   "ts": 1798308947071
+  },
+  {
+   "k": "2-5.1",
+   "innings": 2,
+   "over": 5.1,
+   "txt": "Caitlin Wyngaard to Shafali Verma, 1 run, short of length delivery on the off stump, Shafali dabs to third man",
+   "bat": "Shafali Verma",
+   "bowl": "Caitlin Wyngaard",
+   "tags": [],
+   "ts": 1798308913028
+  },
+  {
    "k": "ov-4",
    "innings": 2,
    "over": 4.99,
@@ -146,6 +212,26 @@
    "kind": "over",
    "runs": 3,
    "ts": 1798308560057
+  },
+  {
+   "k": "2-4.6",
+   "innings": 2,
+   "over": 4.6,
+   "txt": "Marizanne Kapp to Shafali Verma, leg byes, 1 run, on the pads, Shafali misses the tickle and it rolls behind square off the pad. This 15-run over has lifted the mood in the Indian camp",
+   "bat": "Shafali Verma",
+   "bowl": "Marizanne Kapp",
+   "tags": [],
+   "ts": 1798308862945
+  },
+  {
+   "k": "2-4.5",
+   "innings": 2,
+   "over": 4.5,
+   "txt": "Marizanne Kapp to Harmanpreet Kaur, 1 run, shortish delivery, Harmanpreet pulls to mid-wicket",
+   "bat": "Harmanpreet Kaur",
+   "bowl": "Marizanne Kapp",
+   "tags": [],
+   "ts": 1798308813727
   },
   {
    "k": "2-4.4",
@@ -713,10 +799,10 @@
   {
    "team": "India Women",
    "short": "INDW",
-   "runs": 34,
+   "runs": 47,
    "wickets": 2,
-   "overs": 4.3,
-   "rr": 7.56,
+   "overs": 5.2,
+   "rr": 8.81,
    "batting": [
     {
      "name": "Smriti Mandhana",
@@ -730,11 +816,11 @@
     {
      "name": "Shafali Verma",
      "out": "batting",
-     "runs": 10,
-     "balls": 9,
+     "runs": 11,
+     "balls": 11,
      "fours": 1,
      "sixes": 0,
-     "sr": 111.11
+     "sr": 100
     },
     {
      "name": "Jemimah Rodrigues",
@@ -748,21 +834,21 @@
     {
      "name": "Harmanpreet Kaur",
      "out": "batting",
-     "runs": 8,
-     "balls": 4,
-     "fours": 2,
-     "sixes": 0,
-     "sr": 200
+     "runs": 19,
+     "balls": 7,
+     "fours": 3,
+     "sixes": 1,
+     "sr": 271.43
     }
    ],
    "bowling": [
     {
      "name": "Marizanne Kapp",
-     "overs": 2.3,
+     "overs": 3,
      "maidens": 0,
-     "runs": 22,
+     "runs": 27,
      "wickets": 2,
-     "econ": 8.8
+     "econ": 9
     },
     {
      "name": "Chloe Tryon",
@@ -774,11 +860,11 @@
     },
     {
      "name": "Caitlin Wyngaard",
-     "overs": 1,
+     "overs": 1.2,
      "maidens": 0,
-     "runs": 3,
+     "runs": 10,
      "wickets": 0,
-     "econ": 3
+     "econ": 7.5
     }
    ],
    "fow": [
@@ -797,10 +883,10 @@
    ],
    "extras": {
     "byes": 0,
-    "legByes": 0,
+    "legByes": 1,
     "noBalls": 0,
     "penalty": 0,
-    "total": 0,
+    "total": 1,
     "wides": 0
    },
    "batting_team": true,
