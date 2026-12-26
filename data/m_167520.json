@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-26T18:39:04+05:30",
- "generated_ist": "26 Dec, 06:39 PM IST",
+ "generated": "2026-12-26T18:42:08+05:30",
+ "generated_ist": "26 Dec, 06:42 PM IST",
  "match": {
   "id": "167520",
   "label": "MLS vs PRS",
@@ -9,7 +9,7 @@
   "venue": "Perth Stadium",
   "city": "Perth",
   "state": "In Progress",
-  "status": "Perth Scorchers need 96 runs in 58 balls",
+  "status": "Perth Scorchers need 88 runs in 56 balls",
   "start": "3:45 PM",
   "day": "2026-12-26",
   "toss": {
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798290585936",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Will Malajczuk, left handed bat, comes to the crease",
+   "bat": "Will Malajczuk",
+   "bowl": "Jamie Overton",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798290585936
+  },
   {
    "k": "t-1798290526243",
    "innings": 2,
@@ -289,6 +300,30 @@
    "kind": "over",
    "runs": 5,
    "ts": 1798290312269
+  },
+  {
+   "k": "2-10.4",
+   "innings": 2,
+   "over": 10.4,
+   "txt": "Jamie Overton to Will Malajczuk, FOUR, to fine leg",
+   "bat": "Will Malajczuk",
+   "bowl": "Jamie Overton",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798290657437
+  },
+  {
+   "k": "2-10.3",
+   "innings": 2,
+   "over": 10.3,
+   "txt": "Jamie Overton to Will Malajczuk, FOUR, need no sighters says Will Malajczuk",
+   "bat": "Will Malajczuk",
+   "bowl": "Jamie Overton",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798290624646
   },
   {
    "k": "2-10.2",
@@ -869,36 +904,6 @@
    "bowl": "Craig Overton",
    "tags": [],
    "ts": 1798288533244
-  },
-  {
-   "k": "2-2.4",
-   "innings": 2,
-   "over": 2.4,
-   "txt": "Craig Overton to Mitchell Marsh, 1 run, pitched up around off, Marsh drives it on the up to mid-off for a quick single",
-   "bat": "Mitchell Marsh",
-   "bowl": "Craig Overton",
-   "tags": [],
-   "ts": 1798288496535
-  },
-  {
-   "k": "2-2.3",
-   "innings": 2,
-   "over": 2.3,
-   "txt": "Craig Overton to Cooper Connolly, 1 run, fuller length delivery angling away from Connolly. He square drives it to deep point",
-   "bat": "Cooper Connolly",
-   "bowl": "Craig Overton",
-   "tags": [],
-   "ts": 1798288449824
-  },
-  {
-   "k": "2-2.2",
-   "innings": 2,
-   "over": 2.2,
-   "txt": "Craig Overton to Cooper Connolly, 2 runs, to deep backward point",
-   "bat": "Cooper Connolly",
-   "bowl": "Craig Overton",
-   "tags": [],
-   "ts": 1798288423097
   }
  ],
  "posts": [],
@@ -1122,10 +1127,10 @@
   {
    "team": "Perth Scorchers",
    "short": "PRS",
-   "runs": 84,
+   "runs": 92,
    "wickets": 4,
-   "overs": 10.2,
-   "rr": 8.13,
+   "overs": 10.4,
+   "rr": 8.62,
    "batting": [
     {
      "name": "Mitchell Marsh",
@@ -1171,6 +1176,15 @@
      "fours": 0,
      "sixes": 0,
      "sr": 85.71
+    },
+    {
+     "name": "Will Malajczuk",
+     "out": "batting",
+     "runs": 8,
+     "balls": 2,
+     "fours": 2,
+     "sixes": 0,
+     "sr": 400
     }
    ],
    "bowling": [
@@ -1192,11 +1206,11 @@
     },
     {
      "name": "Jamie Overton",
-     "overs": 1.2,
+     "overs": 1.4,
      "maidens": 0,
-     "runs": 13,
+     "runs": 21,
      "wickets": 1,
-     "econ": 9.8
+     "econ": 12.6
     },
     {
      "name": "Glenn Maxwell",
