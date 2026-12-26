@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-26T14:06:07+05:30",
- "generated_ist": "26 Dec, 02:06 PM IST",
+ "generated": "2026-12-26T14:09:04+05:30",
+ "generated_ist": "26 Dec, 02:09 PM IST",
  "match": {
   "id": "167511",
   "label": "SYS vs BRH",
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798274100727",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Tom Curran [3.0-0-21-1] is back into the attack",
+   "bat": "Ben Dwarshuis",
+   "bowl": "Tom Curran",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798274100727
+  },
   {
    "k": "t-1798273945744",
    "innings": 1,
@@ -223,6 +234,50 @@
    "kind": "over",
    "runs": 6,
    "ts": 1798274068768
+  },
+  {
+   "k": "1-19.4",
+   "innings": 1,
+   "over": 19.4,
+   "txt": "Tom Curran to Ben Dwarshuis, wide",
+   "bat": "Ben Dwarshuis",
+   "bowl": "Tom Curran",
+   "tags": [],
+   "ts": 1798274253026
+  },
+  {
+   "k": "1-19.3",
+   "innings": 1,
+   "over": 19.3,
+   "txt": "Tom Curran to Ben Dwarshuis, SIX, going, going and gone! Slower short delivery outside off, Dwarshuis fancies it. He uses his long reach and smacks it over deep mid-wicket for another six",
+   "bat": "Ben Dwarshuis",
+   "bowl": "Tom Curran",
+   "tags": [
+    "6"
+   ],
+   "ts": 1798274219412
+  },
+  {
+   "k": "1-19.2",
+   "innings": 1,
+   "over": 19.2,
+   "txt": "Tom Curran to Ben Dwarshuis, leg byes, 2 runs, slower full delivery around off, Dwarshuis tries to hit it across but it deflects off his pads towards third man. There was a lbw appeal but the impact was outside off",
+   "bat": "Ben Dwarshuis",
+   "bowl": "Tom Curran",
+   "tags": [],
+   "ts": 1798274203123
+  },
+  {
+   "k": "1-19.1",
+   "innings": 1,
+   "over": 19.1,
+   "txt": "Tom Curran to Ben Dwarshuis, SIX, clubbed! That came right off the screws!",
+   "bat": "Ben Dwarshuis",
+   "bowl": "Tom Curran",
+   "tags": [
+    "6"
+   ],
+   "ts": 1798274129726
   },
   {
    "k": "ov-18",
@@ -819,10 +874,10 @@
   {
    "team": "Sydney Sixers",
    "short": "SYS",
-   "runs": 150,
+   "runs": 156,
    "wickets": 7,
-   "overs": 19,
-   "rr": 7.89,
+   "overs": 19.1,
+   "rr": 8.14,
    "batting": [
     {
      "name": "Oliver Davies",
@@ -890,11 +945,11 @@
     {
      "name": "Ben Dwarshuis",
      "out": "batting",
-     "runs": 9,
-     "balls": 5,
+     "runs": 15,
+     "balls": 6,
      "fours": 2,
-     "sixes": 0,
-     "sr": 180
+     "sixes": 1,
+     "sr": 250
     },
     {
      "name": "Chris Jordan",
@@ -925,11 +980,11 @@
     },
     {
      "name": "Tom Curran",
-     "overs": 3,
+     "overs": 3.1,
      "maidens": 0,
-     "runs": 21,
+     "runs": 27,
      "wickets": 1,
-     "econ": 7
+     "econ": 8.5
     },
     {
      "name": "Marnus Labuschagne",

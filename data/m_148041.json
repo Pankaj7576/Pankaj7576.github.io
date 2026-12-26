@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-26T14:06:08+05:30",
- "generated_ist": "26 Dec, 02:06 PM IST",
+ "generated": "2026-12-26T14:09:05+05:30",
+ "generated_ist": "26 Dec, 02:09 PM IST",
  "match": {
   "id": "148041",
   "label": "RSA vs ENG",
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798274095412",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Jofra Archer, right-arm fast, comes into the attack",
+   "bat": "MJ Ackerman",
+   "bowl": "Jofra Archer",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798274095412
+  },
   {
    "k": "t-1798273707203",
    "innings": 1,
@@ -267,6 +278,46 @@
    "kind": "over",
    "runs": 0,
    "ts": 1798274026983
+  },
+  {
+   "k": "1-7.4",
+   "innings": 1,
+   "over": 7.4,
+   "txt": "Jofra Archer to MJ Ackerman, no run, shortish and across the left-hander. Marques Ackerman lets it go to the keeper",
+   "bat": "Marques Ackerman",
+   "bowl": "Jofra Archer",
+   "tags": [],
+   "ts": 1798274243381
+  },
+  {
+   "k": "1-7.3",
+   "innings": 1,
+   "over": 7.3,
+   "txt": "Jofra Archer to Temba Bavuma, 1 run, to square leg",
+   "bat": "Temba Bavuma",
+   "bowl": "Jofra Archer",
+   "tags": [],
+   "ts": 1798274208165
+  },
+  {
+   "k": "1-7.2",
+   "innings": 1,
+   "over": 7.2,
+   "txt": "Jofra Archer to MJ Ackerman, 1 run, Marques Ackerman checks his drive and the ball pops wide of Archer's reach in is followthrough. Mid-off gives chase and keeps it down to a single",
+   "bat": "Marques Ackerman",
+   "bowl": "Jofra Archer",
+   "tags": [],
+   "ts": 1798274135260
+  },
+  {
+   "k": "1-7.1",
+   "innings": 1,
+   "over": 7.1,
+   "txt": "Jofra Archer to MJ Ackerman, no run",
+   "bat": "Marques Ackerman",
+   "bowl": "Jofra Archer",
+   "tags": [],
+   "ts": 1798274096222
   },
   {
    "k": "ov-6",
@@ -780,10 +831,10 @@
   {
    "team": "South Africa",
    "short": "RSA",
-   "runs": 23,
+   "runs": 24,
    "wickets": 2,
-   "overs": 7.2,
-   "rr": 3.14,
+   "overs": 7.4,
+   "rr": 3.13,
    "batting": [
     {
      "name": "Aiden Markram",
@@ -798,10 +849,10 @@
      "name": "Marques Ackerman",
      "out": "batting",
      "runs": 17,
-     "balls": 20,
+     "balls": 21,
      "fours": 4,
      "sixes": 0,
-     "sr": 85
+     "sr": 80.95
     },
     {
      "name": "David Bedingham",
@@ -815,11 +866,11 @@
     {
      "name": "Temba Bavuma",
      "out": "batting",
-     "runs": 0,
-     "balls": 9,
+     "runs": 1,
+     "balls": 10,
      "fours": 0,
      "sixes": 0,
-     "sr": 0
+     "sr": 10
     }
    ],
    "bowling": [
@@ -841,9 +892,9 @@
     },
     {
      "name": "Jofra Archer",
-     "overs": 0.2,
+     "overs": 0.4,
      "maidens": 0,
-     "runs": 1,
+     "runs": 2,
      "wickets": 0,
      "econ": 3
     }
