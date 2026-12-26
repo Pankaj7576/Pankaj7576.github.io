@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-26T18:48:11+05:30",
- "generated_ist": "26 Dec, 06:48 PM IST",
+ "generated": "2026-12-26T18:51:09+05:30",
+ "generated_ist": "26 Dec, 06:51 PM IST",
  "match": {
   "id": "167520",
   "label": "MLS vs PRS",
@@ -9,7 +9,7 @@
   "venue": "Perth Stadium",
   "city": "Perth",
   "state": "In Progress",
-  "status": "Perth Scorchers need 87 runs in 50 balls",
+  "status": "Perth Scorchers need 84 runs in 46 balls",
   "start": "3:45 PM",
   "day": "2026-12-26",
   "toss": {
@@ -36,6 +36,50 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798291195973",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Ashton Turner, right handed bat, comes to the crease",
+   "bat": "Ashton Turner",
+   "bowl": "Glenn Maxwell",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798291195973
+  },
+  {
+   "k": "t-1798291162562",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Glenn Maxwell to Will Malajczuk, THATS OUT!! Caught!!",
+   "bat": "Will Malajczuk",
+   "bowl": "Glenn Maxwell",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798291162562
+  },
+  {
+   "k": "t-1798291125085",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Looks like Craig Overton has pulled off a blinder of a catch here. One of those boundary-rope-flirting catches. The soft signal is out and the replays confirm it's a clean catch.",
+   "bat": "PRS",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798291125085
+  },
+  {
+   "k": "t-1798291033767",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Glenn Maxwell [1.0-0-8-0] is back into the attack",
+   "bat": "Aaron Hardie",
+   "bowl": "Glenn Maxwell",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798291033767
+  },
   {
    "k": "t-1798290770261",
    "innings": 2,
@@ -103,6 +147,40 @@
    "ts": 1798290204038
   },
   {
+   "k": "ov-12",
+   "innings": 2,
+   "over": 12.99,
+   "txt": "Over 12 — 0 0 0 1 2 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 3,
+   "ts": 1798290988170
+  },
+  {
+   "k": "2-12.2",
+   "innings": 2,
+   "over": 12.2,
+   "txt": "Glenn Maxwell to Will Malajczuk, out Caught by Craig Overton!! Will Malajczuk c Craig Overton b Glenn Maxwell 10(7) [4s-2]",
+   "bat": "Will Malajczuk",
+   "bowl": "Glenn Maxwell",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798291164209
+  },
+  {
+   "k": "2-12.1",
+   "innings": 2,
+   "over": 12.1,
+   "txt": "Glenn Maxwell to Aaron Hardie, 1 run, to long-on",
+   "bat": "Aaron Hardie",
+   "bowl": "Glenn Maxwell",
+   "tags": [],
+   "ts": 1798291056013
+  },
+  {
    "k": "ov-11",
    "innings": 2,
    "over": 11.99,
@@ -113,6 +191,16 @@
    "kind": "over",
    "runs": 9,
    "ts": 1798290727379
+  },
+  {
+   "k": "2-11.6",
+   "innings": 2,
+   "over": 11.6,
+   "txt": "Peter Siddle to Will Malajczuk, no run, bumper on middle and leg, Malajczuk looks to help it with a pull and gets beaten due to extra bounce",
+   "bat": "Will Malajczuk",
+   "bowl": "Peter Siddle",
+   "tags": [],
+   "ts": 1798290988168
   },
   {
    "k": "2-11.5",
@@ -566,10 +654,10 @@
   {
    "team": "Perth Scorchers",
    "short": "PRS",
-   "runs": 93,
-   "wickets": 4,
-   "overs": 11.4,
-   "rr": 7.97,
+   "runs": 96,
+   "wickets": 5,
+   "overs": 12.2,
+   "rr": 7.78,
    "batting": [
     {
      "name": "Mitchell Marsh",
@@ -610,20 +698,29 @@
     {
      "name": "Aaron Hardie",
      "out": "batting",
-     "runs": 7,
-     "balls": 11,
+     "runs": 8,
+     "balls": 12,
      "fours": 0,
      "sixes": 0,
-     "sr": 63.64
+     "sr": 66.67
     },
     {
      "name": "Will Malajczuk",
-     "out": "batting",
-     "runs": 8,
-     "balls": 4,
+     "out": "c Craig Overton b Glenn Maxwell",
+     "runs": 10,
+     "balls": 7,
      "fours": 2,
      "sixes": 0,
-     "sr": 200
+     "sr": 142.86
+    },
+    {
+     "name": "Ashton Turner",
+     "out": "batting",
+     "runs": 0,
+     "balls": 0,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 0
     }
    ],
    "bowling": [
@@ -653,19 +750,19 @@
     },
     {
      "name": "Glenn Maxwell",
-     "overs": 1,
+     "overs": 1.2,
      "maidens": 0,
-     "runs": 8,
-     "wickets": 0,
-     "econ": 8
+     "runs": 9,
+     "wickets": 1,
+     "econ": 6.8
     },
     {
      "name": "Peter Siddle",
-     "overs": 1.4,
+     "overs": 2,
      "maidens": 0,
-     "runs": 7,
+     "runs": 9,
      "wickets": 1,
-     "econ": 4.2
+     "econ": 4.5
     },
     {
      "name": "Matthew Spoors",
@@ -700,6 +797,12 @@
      "over": 10.2,
      "runs": 84,
      "n": 4
+    },
+    {
+     "name": "Will Malajczuk",
+     "over": 12.2,
+     "runs": 96,
+     "n": 5
     }
    ],
    "extras": {

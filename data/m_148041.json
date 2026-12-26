@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-26T18:48:12+05:30",
- "generated_ist": "26 Dec, 06:48 PM IST",
+ "generated": "2026-12-26T18:51:10+05:30",
+ "generated_ist": "26 Dec, 06:51 PM IST",
  "match": {
   "id": "148041",
   "label": "RSA vs ENG",
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798291122933",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Joe Root still off the field.",
+   "bat": "RSA",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798291122933
+  },
   {
    "k": "t-1798290534176",
    "innings": 1,
@@ -81,6 +92,18 @@
    "ts": 1798289110788
   },
   {
+   "k": "ov-55",
+   "innings": 1,
+   "over": 55.99,
+   "txt": "Over 55 — 0 0 0 1 1 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 3,
+   "ts": 1798291231370
+  },
+  {
    "k": "ov-54",
    "innings": 1,
    "over": 54.99,
@@ -91,6 +114,66 @@
    "kind": "over",
    "runs": 2,
    "ts": 1798290979792
+  },
+  {
+   "k": "1-54.6",
+   "innings": 1,
+   "over": 54.6,
+   "txt": "Jofra Archer to Temba Bavuma, 1 run, short from closer to the stumps again, Bavuma hops and cuts it square of the wicket on the off-side",
+   "bat": "Temba Bavuma",
+   "bowl": "Jofra Archer",
+   "tags": [],
+   "ts": 1798291231368
+  },
+  {
+   "k": "1-54.5",
+   "innings": 1,
+   "over": 54.5,
+   "txt": "Jofra Archer to Wiaan Mulder, 1 run, short again, but from closer to the stumps. Mulder swivels and pulls it away to fine leg",
+   "bat": "Wiaan Mulder",
+   "bowl": "Jofra Archer",
+   "tags": [],
+   "ts": 1798291186086
+  },
+  {
+   "k": "1-54.4",
+   "innings": 1,
+   "over": 54.4,
+   "txt": "Jofra Archer to Temba Bavuma, 1 run, well directed short delivery, Bavuma stands tall and works it to square leg",
+   "bat": "Temba Bavuma",
+   "bowl": "Jofra Archer",
+   "tags": [],
+   "ts": 1798291147870
+  },
+  {
+   "k": "1-54.3",
+   "innings": 1,
+   "over": 54.3,
+   "txt": "Jofra Archer to Temba Bavuma, no run, shortish delivery on the stumps, Bavuma hops and defends it off the crease",
+   "bat": "Temba Bavuma",
+   "bowl": "Jofra Archer",
+   "tags": [],
+   "ts": 1798291109094
+  },
+  {
+   "k": "1-54.2",
+   "innings": 1,
+   "over": 54.2,
+   "txt": "Jofra Archer to Temba Bavuma, no run",
+   "bat": "Temba Bavuma",
+   "bowl": "Jofra Archer",
+   "tags": [],
+   "ts": 1798291071972
+  },
+  {
+   "k": "1-54.1",
+   "innings": 1,
+   "over": 54.1,
+   "txt": "Jofra Archer to Temba Bavuma, no run, length delivery closer to the off-stump and moving away, Bavuma stays back and defends it watchfully",
+   "bat": "Temba Bavuma",
+   "bowl": "Jofra Archer",
+   "tags": [],
+   "ts": 1798291035554
   },
   {
    "k": "ov-53",
@@ -358,10 +441,10 @@
   {
    "team": "South Africa",
    "short": "RSA",
-   "runs": 160,
+   "runs": 163,
    "wickets": 5,
-   "overs": 53.3,
-   "rr": 2.99,
+   "overs": 55,
+   "rr": 2.96,
    "batting": [
     {
      "name": "Aiden Markram",
@@ -393,11 +476,11 @@
     {
      "name": "Temba Bavuma",
      "out": "batting",
-     "runs": 63,
-     "balls": 148,
+     "runs": 65,
+     "balls": 153,
      "fours": 8,
      "sixes": 0,
-     "sr": 42.57
+     "sr": 42.48
     },
     {
      "name": "Tony de Zorzi",
@@ -420,17 +503,17 @@
     {
      "name": "Wiaan Mulder",
      "out": "batting",
-     "runs": 7,
-     "balls": 14,
+     "runs": 8,
+     "balls": 18,
      "fours": 1,
      "sixes": 0,
-     "sr": 50
+     "sr": 44.44
     }
    ],
    "bowling": [
     {
      "name": "Ollie Robinson",
-     "overs": 14.3,
+     "overs": 15,
      "maidens": 5,
      "runs": 22,
      "wickets": 2,
@@ -446,11 +529,11 @@
     },
     {
      "name": "Jofra Archer",
-     "overs": 10,
+     "overs": 11,
      "maidens": 3,
-     "runs": 37,
+     "runs": 40,
      "wickets": 1,
-     "econ": 3.7
+     "econ": 3.6
     },
     {
      "name": "Sonny Baker",
