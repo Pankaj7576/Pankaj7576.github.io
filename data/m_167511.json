@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-26T14:48:04+05:30",
- "generated_ist": "26 Dec, 02:48 PM IST",
+ "generated": "2026-12-26T14:51:03+05:30",
+ "generated_ist": "26 Dec, 02:51 PM IST",
  "match": {
   "id": "167511",
   "label": "SYS vs BRH",
@@ -9,7 +9,7 @@
   "venue": "Sydney Cricket Ground",
   "city": "Sydney",
   "state": "In Progress",
-  "status": "Brisbane Heat need 138 runs in 91 balls",
+  "status": "Brisbane Heat need 134 runs in 84 balls",
   "start": "12:35 PM",
   "day": "2026-12-26",
   "toss": {
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798276571178",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Jafer Chohan, right-arm leg break, comes into the attack",
+   "bat": "Jack Wildermuth",
+   "bowl": "Jafer Chohan",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798276571178
+  },
   {
    "k": "t-1798276344548",
    "innings": 2,
@@ -70,6 +81,18 @@
    "ts": 1798276132880
   },
   {
+   "k": "ov-6",
+   "innings": 2,
+   "over": 6.99,
+   "txt": "Over 6 — 0 0 0 0 1 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 2,
+   "ts": 1798276724435
+  },
+  {
    "k": "ov-5",
    "innings": 2,
    "over": 5.99,
@@ -80,6 +103,66 @@
    "kind": "over",
    "runs": 8,
    "ts": 1798276522156
+  },
+  {
+   "k": "2-5.6",
+   "innings": 2,
+   "over": 5.6,
+   "txt": "Jafer Chohan to Nathan McSweeney, 1 run, to long-on",
+   "bat": "Nathan McSweeney",
+   "bowl": "Jafer Chohan",
+   "tags": [],
+   "ts": 1798276724433
+  },
+  {
+   "k": "2-5.5",
+   "innings": 2,
+   "over": 5.5,
+   "txt": "Jafer Chohan to Jack Wildermuth, 1 run, on the shorter side, cut with the spin to deep extra cover",
+   "bat": "Jack Wildermuth",
+   "bowl": "Jafer Chohan",
+   "tags": [],
+   "ts": 1798276699181
+  },
+  {
+   "k": "2-5.4",
+   "innings": 2,
+   "over": 5.4,
+   "txt": "Jafer Chohan to Jack Wildermuth, no run",
+   "bat": "Jack Wildermuth",
+   "bowl": "Jafer Chohan",
+   "tags": [],
+   "ts": 1798276662933
+  },
+  {
+   "k": "2-5.3",
+   "innings": 2,
+   "over": 5.3,
+   "txt": "Jafer Chohan to Jack Wildermuth, no run, tossed up on off, pushed tentatively back to the bowler",
+   "bat": "Jack Wildermuth",
+   "bowl": "Jafer Chohan",
+   "tags": [],
+   "ts": 1798276635605
+  },
+  {
+   "k": "2-5.2",
+   "innings": 2,
+   "over": 5.2,
+   "txt": "Jafer Chohan to Jack Wildermuth, no run",
+   "bat": "Jack Wildermuth",
+   "bowl": "Jafer Chohan",
+   "tags": [],
+   "ts": 1798276611998
+  },
+  {
+   "k": "2-5.1",
+   "innings": 2,
+   "over": 5.1,
+   "txt": "Jafer Chohan to Jack Wildermuth, no run, tossed up full delivery just outside off, driven off the inner half towards short mid-wicket",
+   "bat": "Jack Wildermuth",
+   "bowl": "Jafer Chohan",
+   "tags": [],
+   "ts": 1798276585001
   },
   {
    "k": "ov-4",
@@ -127,7 +210,7 @@
    "k": "2-4.3",
    "innings": 2,
    "over": 4.3,
-   "txt": "Ben Dwarshuis to Jack Wildermuth, FOUR, to deep backward point",
+   "txt": "Ben Dwarshuis to Jack Wildermuth, FOUR, struck with authority! Shortish delivery and some room to play with. Wildermuth stays well-balanced and slaps it aerially to get it past the right side of backward point for a boundary",
    "bat": "Jack Wildermuth",
    "bowl": "Ben Dwarshuis",
    "tags": [
@@ -149,7 +232,7 @@
    "k": "2-4.1",
    "innings": 2,
    "over": 4.1,
-   "txt": "Ben Dwarshuis to Nathan McSweeney, 1 run, square of the wicket",
+   "txt": "Ben Dwarshuis to Nathan McSweeney, 1 run, back of a length delivery on middle and leg, shaping away and squaring McSweeney up. He pushes at it and gets it off the outer half through point",
    "bat": "Nathan McSweeney",
    "bowl": "Ben Dwarshuis",
    "tags": [],
@@ -232,18 +315,6 @@
    "ts": 1798276146494
   },
   {
-   "k": "ov-2",
-   "innings": 2,
-   "over": 2.99,
-   "txt": "Over 2 — 0 1 1 4 1 0",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 7,
-   "ts": 1798275891185
-  },
-  {
    "k": "2-2.6",
    "innings": 2,
    "over": 2.6,
@@ -262,88 +333,6 @@
    "bowl": "Joel Davies",
    "tags": [],
    "ts": 1798276041948
-  },
-  {
-   "k": "2-2.4",
-   "innings": 2,
-   "over": 2.4,
-   "txt": "Joel Davies to Nathan McSweeney, no run, on a back of a length on off, the slider, punched to extra cover",
-   "bat": "Nathan McSweeney",
-   "bowl": "Joel Davies",
-   "tags": [],
-   "ts": 1798276024921
-  },
-  {
-   "k": "2-2.3",
-   "innings": 2,
-   "over": 2.3,
-   "txt": "Joel Davies to Nathan McSweeney, no run, on a length around off, chopped to backward point",
-   "bat": "Nathan McSweeney",
-   "bowl": "Joel Davies",
-   "tags": [],
-   "ts": 1798275993394
-  },
-  {
-   "k": "2-2.2",
-   "innings": 2,
-   "over": 2.2,
-   "txt": "Joel Davies to Nathan McSweeney, no run, oh, almost a return catch! Quick and flat and on a back of a length on middle and off, sticks on the surface a bit. McSweeney is early into the tuck and gets a leading edge. Joel Davies dives to his right on his followthrough but it's just out of his grasp",
-   "bat": "Nathan McSweeney",
-   "bowl": "Joel Davies",
-   "tags": [],
-   "ts": 1798275971164
-  },
-  {
-   "k": "2-2.1",
-   "innings": 2,
-   "over": 2.1,
-   "txt": "Joel Davies to Jack Wildermuth, 1 run, the slider on a back of a length on middle, Wildermuth tucks it through mid-wicket",
-   "bat": "Jack Wildermuth",
-   "bowl": "Joel Davies",
-   "tags": [],
-   "ts": 1798275951030
-  },
-  {
-   "k": "2-1.6",
-   "innings": 2,
-   "over": 1.6,
-   "txt": "Sean Abbott to Nathan McSweeney, no run, back of a length around off, punched on the up to covers",
-   "bat": "Nathan McSweeney",
-   "bowl": "Sean Abbott",
-   "tags": [],
-   "ts": 1798275891183
-  },
-  {
-   "k": "2-1.5",
-   "innings": 2,
-   "over": 1.5,
-   "txt": "Sean Abbott to Jack Wildermuth, 1 run, short of length on off, Wildermuth glides it to the left of backward point. Scott dives to his left to make a great stop. Wildermuth was struggling to make it to the other end but the throw was a bit wide. Saved a certain boundary there",
-   "bat": "Jack Wildermuth",
-   "bowl": "Sean Abbott",
-   "tags": [],
-   "ts": 1798275860710
-  },
-  {
-   "k": "2-1.4",
-   "innings": 2,
-   "over": 1.4,
-   "txt": "Sean Abbott to Jack Wildermuth, FOUR, full delivery angling towards the pads, Wildermuth stays well-balanced and flicks it over mid-wicket to find the fence",
-   "bat": "Jack Wildermuth",
-   "bowl": "Sean Abbott",
-   "tags": [
-    "4"
-   ],
-   "ts": 1798275820475
-  },
-  {
-   "k": "2-1.3",
-   "innings": 2,
-   "over": 1.3,
-   "txt": "Sean Abbott to Nathan McSweeney, 1 run, back of a length on off, shapes away a bit, McSweeney pushes at it and gets it off the outer half to squarish third man",
-   "bat": "Nathan McSweeney",
-   "bowl": "Sean Abbott",
-   "tags": [],
-   "ts": 1798275787514
   }
  ],
  "posts": [],
@@ -554,10 +543,10 @@
   {
    "team": "Brisbane Heat",
    "short": "BRH",
-   "runs": 31,
+   "runs": 36,
    "wickets": 2,
-   "overs": 4.3,
-   "rr": 6.89,
+   "overs": 6,
+   "rr": 6,
    "batting": [
     {
      "name": "Hugh Weibgen",
@@ -571,11 +560,11 @@
     {
      "name": "Jack Wildermuth",
      "out": "batting",
-     "runs": 14,
-     "balls": 9,
+     "runs": 16,
+     "balls": 15,
      "fours": 2,
      "sixes": 0,
-     "sr": 155.56
+     "sr": 106.67
     },
     {
      "name": "Tim Robinson",
@@ -589,11 +578,11 @@
     {
      "name": "Nathan McSweeney",
      "out": "batting",
-     "runs": 16,
-     "balls": 15,
+     "runs": 19,
+     "balls": 18,
      "fours": 2,
      "sixes": 0,
-     "sr": 106.67
+     "sr": 105.56
     }
    ],
    "bowling": [
@@ -623,11 +612,19 @@
     },
     {
      "name": "Ben Dwarshuis",
-     "overs": 0.3,
+     "overs": 1,
      "maidens": 0,
-     "runs": 5,
+     "runs": 8,
      "wickets": 0,
-     "econ": 10
+     "econ": 8
+    },
+    {
+     "name": "Jafer Chohan",
+     "overs": 1,
+     "maidens": 0,
+     "runs": 2,
+     "wickets": 0,
+     "econ": 2
     }
    ],
    "fow": [
