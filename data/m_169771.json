@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-26T21:51:22+05:30",
- "generated_ist": "26 Dec, 09:51 PM IST",
+ "generated": "2026-12-26T21:54:26+05:30",
+ "generated_ist": "26 Dec, 09:54 PM IST",
  "match": {
   "id": "169771",
   "label": "RSAW vs INDW",
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798302046074",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Nandani Sharma, right-arm fast medium, comes into the attack",
+   "bat": "Tazmin Brits",
+   "bowl": "Nandani Sharma",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798302046074
+  },
   {
    "k": "t-1798301827535",
    "innings": 1,
@@ -256,6 +267,48 @@
    "kind": "over",
    "runs": 6,
    "ts": 1798301987126
+  },
+  {
+   "k": "1-4.4",
+   "innings": 1,
+   "over": 4.4,
+   "txt": "Nandani Sharma to Tazmin Brits, no run",
+   "bat": "Tazmin Brits",
+   "bowl": "Nandani Sharma",
+   "tags": [],
+   "ts": 1798302166071
+  },
+  {
+   "k": "1-4.3",
+   "innings": 1,
+   "over": 4.3,
+   "txt": "Nandani Sharma to Tazmin Brits, no run, now she bowls short and outside off stump as a surprise, Brits lets it go and Richa does well to collect",
+   "bat": "Tazmin Brits",
+   "bowl": "Nandani Sharma",
+   "tags": [],
+   "ts": 1798302135013
+  },
+  {
+   "k": "1-4.2",
+   "innings": 1,
+   "over": 4.2,
+   "txt": "Nandani Sharma to Tazmin Brits, SIX, the first well hit shot of the game. Lot of power behind this loft and she's muscled it flat over mid-on. The idea was to bowl the inswinger, but she ended up offering a slot ball right in the arc",
+   "bat": "Tazmin Brits",
+   "bowl": "Nandani Sharma",
+   "tags": [
+    "6"
+   ],
+   "ts": 1798302090193
+  },
+  {
+   "k": "1-4.1",
+   "innings": 1,
+   "over": 4.1,
+   "txt": "Nandani Sharma to Tazmin Brits, no run",
+   "bat": "Tazmin Brits",
+   "bowl": "Nandani Sharma",
+   "tags": [],
+   "ts": 1798302058657
   },
   {
    "k": "ov-3",
@@ -553,10 +606,10 @@
   {
    "team": "South Africa Women",
    "short": "RSAW",
-   "runs": 28,
+   "runs": 32,
    "wickets": 1,
-   "overs": 3.4,
-   "rr": 7.64,
+   "overs": 4.1,
+   "rr": 7.68,
    "batting": [
     {
      "name": "Laura Wolvaardt",
@@ -571,19 +624,19 @@
      "name": "Tazmin Brits",
      "out": "batting",
      "runs": 7,
-     "balls": 6,
+     "balls": 7,
      "fours": 1,
      "sixes": 0,
-     "sr": 116.67
+     "sr": 100
     },
     {
      "name": "Faye Tunnicliffe",
      "out": "batting",
-     "runs": 20,
-     "balls": 14,
-     "fours": 4,
+     "runs": 24,
+     "balls": 16,
+     "fours": 5,
      "sixes": 0,
-     "sr": 142.86
+     "sr": 150
     }
    ],
    "bowling": [
@@ -605,11 +658,19 @@
     },
     {
      "name": "Shree Charani",
-     "overs": 0.4,
+     "overs": 1,
      "maidens": 0,
-     "runs": 2,
+     "runs": 6,
      "wickets": 0,
-     "econ": 3
+     "econ": 6
+    },
+    {
+     "name": "Nandani Sharma",
+     "overs": 0.1,
+     "maidens": 0,
+     "runs": 0,
+     "wickets": 0,
+     "econ": 0
     }
    ],
    "fow": [

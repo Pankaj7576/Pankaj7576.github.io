@@ -1,386 +1,772 @@
 {
- "generated": "2026-12-26T21:51:30+05:30",
- "generated_ist": "26 Dec, 09:51 PM IST",
+ "generated": "2026-12-26T21:54:36+05:30",
+ "generated_ist": "26 Dec, 09:54 PM IST",
  "match": {
-  "id": "151239",
-  "label": "AUS vs NZ",
-  "desc": "3rd Test",
-  "series": "New Zealand tour of Australia, 2026-27",
-  "venue": "Melbourne Cricket Ground",
-  "city": "Melbourne",
+  "id": "148041",
+  "label": "RSA vs ENG",
+  "desc": "2nd Test",
+  "series": "England tour of South Africa, 2026-27",
+  "venue": "SuperSport Park",
+  "city": "Centurion",
   "state": "Stumps",
-  "status": "Day 1: Stumps",
-  "start": "5:00 AM",
+  "status": "Day 1: Stumps - England trail by 239 runs",
+  "start": "1:30 PM",
   "day": "2026-12-26",
   "toss": {
-   "tossWinnerId": 13,
-   "tossWinnerName": "New Zealand",
-   "decision": "Bowling"
+   "tossWinnerId": 11,
+   "tossWinnerName": "South Africa",
+   "decision": "Batting"
   },
   "result": "",
-  "team1": "Australia",
-  "team2": "New Zealand",
-  "team1s": "AUS",
-  "team2s": "NZ",
+  "team1": "South Africa",
+  "team2": "England",
+  "team1s": "RSA",
+  "team2s": "ENG",
   "teams": [
    {
-    "id": "4",
-    "name": "Australia",
-    "short": "AUS"
+    "id": "11",
+    "name": "South Africa",
+    "short": "RSA"
    },
    {
-    "id": "13",
-    "name": "New Zealand",
-    "short": "NZ"
+    "id": "9",
+    "name": "England",
+    "short": "ENG"
    }
   ]
  },
  "balls": [
   {
-   "k": "t-1798263650314",
-   "innings": 1,
+   "k": "t-1798299454108",
+   "innings": 2,
    "over": 0.0,
-   "txt": "16:40 Local Time, 05:40 GMT, 11:10 IST: Rain has definitely stopped, but there's no movement from the groundstaff. Not sure any of these signs are encouraging. Play needs to start before 5:30 pm else the day is off.",
-   "bat": "AUS",
+   "txt": "The pitch is expected to get quicker and pacier on days 2 and 3. It all is set up for a brilliant game. We will be back nice and early for day 2. For now this is it. Bye bye from all of us here.",
+   "bat": "ENG",
    "bowl": "",
    "tags": [],
    "kind": "text",
-   "ts": 1798263650314
+   "ts": 1798299454108
   },
   {
-   "k": "t-1798262709088",
-   "innings": 1,
+   "k": "t-1798299148726",
+   "innings": 2,
    "over": 0.0,
-   "txt": "16:25 Local Time, 05:25 GMT, 10:55 IST: They've started to remove the water off the sheets. It's taken beyond the boundary ropes, rinsed and then put back into place. Think rain has stopped, but it'll still take a while for the ground to be match-ready",
-   "bat": "AUS",
+   "txt": "17:32 Local Time, 15:32 GMT, 21:02 IST: Have to say England will be the happier side going into stumps on day 1.",
+   "bat": "ENG",
    "bowl": "",
    "tags": [],
    "kind": "text",
-   "ts": 1798262709088
+   "ts": 1798299148726
   },
   {
-   "k": "t-1798262410421",
-   "innings": 1,
+   "k": "t-1798299089950",
+   "innings": 2,
    "over": 0.0,
-   "txt": "16:20 Local Time, 05:20 GMT, 10:50 IST: Nothing new to report - the skies are still dark and grey and there's no action at all in the middle. Hang on! As I type, the groundstaff are out in the middle for the first time in a while and they're heading towards the covers. Cheers from the 'G', they'll hope to get some more cricket today.",
-   "bat": "AUS",
+   "txt": "Dane Paterson round the wicket for the last ball of the day. Two slips and a gully.",
+   "bat": "ENG",
    "bowl": "",
    "tags": [],
    "kind": "text",
-   "ts": 1798262410421
+   "ts": 1798299089950
   },
   {
-   "k": "t-1798260688149",
-   "innings": 1,
+   "k": "t-1798298980175",
+   "innings": 2,
    "over": 0.0,
-   "txt": "15:50 Local Time, 04:50 GMT, 10:20 IST: It's 3:50 pm at the'G' - 350 is symbolic with Shane Warne and the crowd join in doffing their hats off to the late great. However, things still look bleak. The entire square still remains covered and we continue to wait",
-   "bat": "AUS",
+   "txt": "A helmet brought out for Ryan Rickelton. He might stand up. And he does so.",
+   "bat": "ENG",
    "bowl": "",
    "tags": [],
    "kind": "text",
-   "ts": 1798260688149
+   "ts": 1798298980175
   },
   {
-   "k": "t-1798259454467",
-   "innings": 1,
+   "k": "t-1798298883704",
+   "innings": 2,
    "over": 0.0,
-   "txt": "15:30 Local Time, 04:30 GMT, 10:00 IST: Not much has changed out there. The covers remain firmly on the ground and we are into the final session of the day now as the wait goes on.",
-   "bat": "AUS",
+   "txt": "This will be the last over of the day.",
+   "bat": "ENG",
    "bowl": "",
    "tags": [],
    "kind": "text",
-   "ts": 1798259454467
+   "ts": 1798298883704
   },
   {
-   "k": "t-1798257548020",
-   "innings": 1,
+   "k": "t-1798298359726",
+   "innings": 2,
    "over": 0.0,
-   "txt": "15:00 Local Time, 04:00 GMT, 09:30 IST: We're hearing that tea has been taken now. The pitch remains covered, but it's still drizzling and the super soppers haven't been called into action as yet.",
-   "bat": "AUS",
+   "txt": "Dane Paterson, right-arm fast, comes into the attack",
+   "bat": "Ben Duckett",
+   "bowl": "Dane Paterson",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798298359726
+  },
+  {
+   "k": "t-1798298125146",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Emilio Gay and Ben Duckett are at the crease. Emilio Gay is on strike. Kagiso Rabada will open the attack",
+   "bat": "ENG",
    "bowl": "",
    "tags": [],
    "kind": "text",
-   "ts": 1798257548020
+   "ts": 1798298125146
   },
   {
-   "k": "t-1798256457001",
+   "k": "t-1798297459212",
    "innings": 1,
    "over": 0.0,
-   "txt": "14:40 Local Time, 03:40 GMT, 09:10 IST: They're bringing in more covers to cover the bowler run-ups on both sides of the pitch. It's not very heavy, but rain has remained steady and we'll continue to wait",
-   "bat": "AUS",
+   "txt": "Welcome back. South Africa wait for Dane Paterson to join them in their huddle. Out walk the England openers. It will be around 16 minutes of play left in the day. Rabada will start off. Gay takes guard. Three slips and a gully.",
+   "bat": "RSA",
    "bowl": "",
    "tags": [],
    "kind": "text",
-   "ts": 1798256457001
+   "ts": 1798297459212
   },
   {
-   "k": "t-1798255230874",
+   "k": "t-1798297455212",
    "innings": 1,
    "over": 0.0,
-   "txt": "Travis Head innings today vs Jamieson: 31 off 31 balls, SR: 100.0 vs others: 17 off 37, SR: 45.94",
-   "bat": "AUS",
+   "txt": "17:04 Local Time, 15:04 GMT, 20:34 IST: That's the first time South Africa have been bowled out on day 1 in a Test at SuperSport Park. England will be pleased. The top-order of South Africa once again failed and it was up to their crisis man - their skipper, Temba Bavuma to bail them out. His partnership with Rickelton steadied the innings after four wickets fell in the first session. The partnership was looking increasingly comfortable till Rickelton found mid-wicket with a pull. Another stand ensued between Bavuma and Jansen before a short ball forced a rare misjudgement from the former as he fell. The remaining wickets didn't add many as England closed it out. Once again Robinson was metronomic and got good support from the others. The spin of Dan Lawrence proving to be quite handy as he ended with three wickets. A tricky 15 minutes or so awaits the England openers. Back for their reply shortly...",
+   "bat": "RSA",
    "bowl": "",
    "tags": [],
    "kind": "text",
-   "ts": 1798255230874
+   "ts": 1798297455212
   },
   {
-   "k": "t-1798255228874",
+   "k": "t-1798297386723",
    "innings": 1,
    "over": 0.0,
-   "txt": "14:20 Local Time, 03:20 GMT, 08:50 IST: It looks gloomy out there with the covers staying firm on the pitch as the rain continues to fall. There's no sign of a quick break just yet.",
-   "bat": "AUS",
-   "bowl": "",
+   "txt": "Dan Lawrence to Paterson, THATS OUT!! Bowled!!",
+   "bat": "Dane Paterson",
+   "bowl": "Dan Lawrence",
    "tags": [],
    "kind": "text",
-   "ts": 1798255228874
+   "ts": 1798297386723
   },
   {
-   "k": "t-1798254186905",
+   "k": "t-1798297234927",
    "innings": 1,
    "over": 0.0,
-   "txt": "14:03 Local Time, 03:03 GMT, 08:33 IST: Rain stops play. It's hard to tell if it's heavy enough, but the umpires have called for the covers. Rae is still out there, he was already set in his run-up, while the rest have headed back to the pavilion. Hopefully, it's just a passing shower and the ground staff have covered the square now. Live visuals show the rain has gotten a bit heavier.",
-   "bat": "AUS",
-   "bowl": "",
+   "txt": "Dane Paterson, right handed bat, comes to the crease",
+   "bat": "Dane Paterson",
+   "bowl": "Dan Lawrence",
    "tags": [],
    "kind": "text",
-   "ts": 1798254186905
+   "ts": 1798297234927
   },
   {
-   "k": "ov-29",
-   "innings": 1,
-   "over": 29.99,
-   "txt": "Over 29 — 0 0 0 0 0 3",
+   "k": "ov-4",
+   "innings": 2,
+   "over": 4.99,
+   "txt": "Over 4 — 0 0 0 1 0 0",
    "bat": "",
    "bowl": "",
    "tags": [],
    "kind": "over",
-   "runs": 3,
-   "ts": 1798254123084
+   "runs": 1,
+   "ts": 1798299110864
   },
   {
-   "k": "ov-28",
-   "innings": 1,
-   "over": 28.99,
-   "txt": "Over 28 — 0 0 0 0 0 0",
+   "k": "ov-3",
+   "innings": 2,
+   "over": 3.99,
+   "txt": "Over 3 — 2 0 0 0 0 0",
    "bat": "",
    "bowl": "",
    "tags": [],
    "kind": "over",
-   "runs": 0,
-   "ts": 1798253880004
+   "runs": 2,
+   "ts": 1798298824606
   },
   {
-   "k": "1-28.6",
-   "innings": 1,
-   "over": 28.6,
-   "txt": "Matt Henry to Steven Smith, 3 runs, finally Smith gets it through. He was trying this for a while now. Fuller and outside off. Steven Smith leans onto the front foot and drills it through the covers. The outfield isn't as quick as it would be and the ball plugs inside the ropes",
-   "bat": "Steven Smith",
-   "bowl": "Matt Henry",
+   "k": "2-3.6",
+   "innings": 2,
+   "over": 3.6,
+   "txt": "Paterson to Ben Duckett, no run, fullish outside off, Ben Duckett gets forward and opens the face of the bat to push to a deepish backward point. The bottom-hand came off, but it went down. It's stumps as well",
+   "bat": "Ben Duckett",
+   "bowl": "Dane Paterson",
    "tags": [],
-   "ts": 1798254123082
+   "ts": 1798299110862
   },
   {
-   "k": "1-28.5",
-   "innings": 1,
-   "over": 28.5,
-   "txt": "Matt Henry to Steven Smith, no run, nips into the right-hander. Steven Smith hops across his stumps and fails to get bat on ball. Gets pinged on the back thigh guard",
-   "bat": "Steven Smith",
-   "bowl": "Matt Henry",
+   "k": "2-3.5",
+   "innings": 2,
+   "over": 3.5,
+   "txt": "Paterson to Ben Duckett, no run, short of length and rising on off, Ben Duckett goes on the back foot and defends it back",
+   "bat": "Ben Duckett",
+   "bowl": "Dane Paterson",
    "tags": [],
-   "ts": 1798254075784
+   "ts": 1798299052521
   },
   {
-   "k": "1-28.4",
-   "innings": 1,
-   "over": 28.4,
-   "txt": "Matt Henry to Steven Smith, no run, blocked off the front foot to a good length delivery on middle",
-   "bat": "Steven Smith",
-   "bowl": "Matt Henry",
+   "k": "2-3.4",
+   "innings": 2,
+   "over": 3.4,
+   "txt": "Paterson to Emilio Gay, 1 run, to extra cover",
+   "bat": "Emilio Gay",
+   "bowl": "Dane Paterson",
    "tags": [],
-   "ts": 1798254044352
+   "ts": 1798299012297
   },
   {
-   "k": "1-28.3",
-   "innings": 1,
-   "over": 28.3,
-   "txt": "Matt Henry to Steven Smith, no run, driven again. This time towards mid-off. Still can't find the gap",
-   "bat": "Steven Smith",
-   "bowl": "Matt Henry",
+   "k": "2-3.3",
+   "innings": 2,
+   "over": 3.3,
+   "txt": "Paterson to Emilio Gay, no run, full on leg-stump, Emilio Gay gets forward and shows the full face of the bat to push to mid-on",
+   "bat": "Emilio Gay",
+   "bowl": "Dane Paterson",
    "tags": [],
-   "ts": 1798254013164
+   "ts": 1798298953916
   },
   {
-   "k": "1-28.2",
-   "innings": 1,
-   "over": 28.2,
-   "txt": "Matt Henry to Steven Smith, no run, very full and on off-stump. Smith drives it hard down the ground, but can't get past the bowler. Henry sticks his hand out and stops in his followthrough",
-   "bat": "Steven Smith",
-   "bowl": "Matt Henry",
+   "k": "2-3.2",
+   "innings": 2,
+   "over": 3.2,
+   "txt": "Paterson to Emilio Gay, no run, short of length on middle, Emilio Gay goes on the back foot and nudges to mid-wicket",
+   "bat": "Emilio Gay",
+   "bowl": "Dane Paterson",
    "tags": [],
-   "ts": 1798253983931
+   "ts": 1798298914231
   },
   {
-   "k": "1-28.1",
-   "innings": 1,
-   "over": 28.1,
-   "txt": "Matt Henry to Steven Smith, no run, good length delivery just outside off. Solid defence back to Henry",
-   "bat": "Steven Smith",
-   "bowl": "Matt Henry",
+   "k": "2-3.1",
+   "innings": 2,
+   "over": 3.1,
+   "txt": "Paterson to Emilio Gay, no run, short of length outside off, shapes away, left alone",
+   "bat": "Emilio Gay",
+   "bowl": "Dane Paterson",
    "tags": [],
-   "ts": 1798253952533
+   "ts": 1798298877230
   },
   {
-   "k": "1-27.6",
-   "innings": 1,
-   "over": 27.6,
-   "txt": "Michael Rae to Cameron Green, no run, in the channel outside off. Cameron Green plays down the wrong line and gets beaten on the outside edge. Wasn't far from the bat",
-   "bat": "Cameron Green",
-   "bowl": "Michael Rae",
+   "k": "ov-2",
+   "innings": 2,
+   "over": 2.99,
+   "txt": "Over 2 — 0 1 0 0 0 0",
+   "bat": "",
+   "bowl": "",
    "tags": [],
-   "ts": 1798253880002
+   "kind": "over",
+   "runs": 1,
+   "ts": 1798298584446
   },
   {
-   "k": "1-27.5",
-   "innings": 1,
-   "over": 27.5,
-   "txt": "Michael Rae to Cameron Green, no run, very full on middle and leg. Cameron Green drives it to mid-on. Green is starting to time the ball better now",
-   "bat": "Cameron Green",
-   "bowl": "Michael Rae",
+   "k": "2-2.6",
+   "innings": 2,
+   "over": 2.6,
+   "txt": "Kagiso Rabada to Ben Duckett, no run, full just outside off, Ben Duckett gets forward to defend to mid-off",
+   "bat": "Ben Duckett",
+   "bowl": "Kagiso Rabada",
    "tags": [],
-   "ts": 1798253846111
+   "ts": 1798298824604
   },
   {
-   "k": "1-27.4",
-   "innings": 1,
-   "over": 27.4,
-   "txt": "Michael Rae to Cameron Green, no run, pitched up outside off, driven to mid-off, who fumbles but stops it",
-   "bat": "Cameron Green",
-   "bowl": "Michael Rae",
+   "k": "2-2.5",
+   "innings": 2,
+   "over": 2.5,
+   "txt": "Kagiso Rabada to Ben Duckett, no run, short of length outside off, angled away, left alone",
+   "bat": "Ben Duckett",
+   "bowl": "Kagiso Rabada",
    "tags": [],
-   "ts": 1798253811173
+   "ts": 1798298789059
+  },
+  {
+   "k": "2-2.4",
+   "innings": 2,
+   "over": 2.4,
+   "txt": "Kagiso Rabada to Ben Duckett, no run, full on middle, Ben Duckett gets forward and closes the face of the bat to flick to mid-wicket",
+   "bat": "Ben Duckett",
+   "bowl": "Kagiso Rabada",
+   "tags": [],
+   "ts": 1798298753871
+  },
+  {
+   "k": "2-2.3",
+   "innings": 2,
+   "over": 2.3,
+   "txt": "Kagiso Rabada to Ben Duckett, no run, full outside off, Ben Duckett gets forward and defends to backward point, with an open-face. The fielder shies at the batter's end and Kagiso Rabada is not happy with him. Asks what the throw was all about",
+   "bat": "Ben Duckett",
+   "bowl": "Kagiso Rabada",
+   "tags": [],
+   "ts": 1798298722959
+  },
+  {
+   "k": "2-2.2",
+   "innings": 2,
+   "over": 2.2,
+   "txt": "Kagiso Rabada to Ben Duckett, no run, short of length and rising on the thigh pad, Ben Duckett goes on the back foot to handle. Hit on the body and rolls away to his left",
+   "bat": "Ben Duckett",
+   "bowl": "Kagiso Rabada",
+   "tags": [],
+   "ts": 1798298690980
+  },
+  {
+   "k": "2-2.1",
+   "innings": 2,
+   "over": 2.1,
+   "txt": "Kagiso Rabada to Ben Duckett, 2 runs, full on leg and middle, Ben Duckett gets forward and with a straight bat, nudges wide of Bavuma at mid-on for two",
+   "bat": "Ben Duckett",
+   "bowl": "Kagiso Rabada",
+   "tags": [],
+   "ts": 1798298656137
+  },
+  {
+   "k": "ov-1",
+   "innings": 2,
+   "over": 1.99,
+   "txt": "Over 1 — 0 1 0 0 3 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 4,
+   "ts": 1798298317224
+  },
+  {
+   "k": "2-1.6",
+   "innings": 2,
+   "over": 1.6,
+   "txt": "Paterson to Emilio Gay, no run, good length on leg-stump, squares Emilio Gay up a tad there, off the thick outer half of the bat to backward point. Rolled to the fielder",
+   "bat": "Emilio Gay",
+   "bowl": "Dane Paterson",
+   "tags": [],
+   "ts": 1798298584444
+  },
+  {
+   "k": "2-1.5",
+   "innings": 2,
+   "over": 1.5,
+   "txt": "Paterson to Emilio Gay, no run, full outside off, shapes away slightly, left alone",
+   "bat": "Emilio Gay",
+   "bowl": "Dane Paterson",
+   "tags": [],
+   "ts": 1798298547381
+  },
+  {
+   "k": "2-1.4",
+   "innings": 2,
+   "over": 1.4,
+   "txt": "Paterson to Emilio Gay, no run, good length on off, tight delivery and Emilio Gay goes on the back foot to defend it back. Got right behind the line",
+   "bat": "Emilio Gay",
+   "bowl": "Dane Paterson",
+   "tags": [],
+   "ts": 1798298508530
+  },
+  {
+   "k": "2-1.3",
+   "innings": 2,
+   "over": 1.3,
+   "txt": "Paterson to Emilio Gay, no run, short of length outside off, Emilio Gay goes on the back foot and defends solidly to backward point",
+   "bat": "Emilio Gay",
+   "bowl": "Dane Paterson",
+   "tags": [],
+   "ts": 1798298471402
+  },
+  {
+   "k": "2-1.2",
+   "innings": 2,
+   "over": 1.2,
+   "txt": "Paterson to Ben Duckett, 1 run, Ackerman dives to his left and then puts his right hand up to parry it away. Saves three. Was a short of length delivery outside off, Ben Duckett goes on the back foot and punches hard into the ground. Ackerman at backward point does a fine job",
+   "bat": "Ben Duckett",
+   "bowl": "Dane Paterson",
+   "tags": [],
+   "ts": 1798298435363
+  },
+  {
+   "k": "2-1.1",
+   "innings": 2,
+   "over": 1.1,
+   "txt": "Paterson to Ben Duckett, no run, fullish just outside off, Ben Duckett gets forward to defend it back",
+   "bat": "Ben Duckett",
+   "bowl": "Dane Paterson",
+   "tags": [],
+   "ts": 1798298393625
+  },
+  {
+   "k": "2-0.6",
+   "innings": 2,
+   "over": 0.6,
+   "txt": "Kagiso Rabada to Emilio Gay, no run, full on middle and off, Emilio Gay with a solid forward defence in front of TdZ at mid-off. First the call was yes, then a no to Ben Duckett",
+   "bat": "Emilio Gay",
+   "bowl": "Kagiso Rabada",
+   "tags": [],
+   "ts": 1798298317222
+  },
+  {
+   "k": "2-0.5",
+   "innings": 2,
+   "over": 0.5,
+   "txt": "Kagiso Rabada to Ben Duckett, 3 runs, a bit too straight and Ben Duckett gets forward to flick it away. Closed-face and wide of Nortje at square leg. They take three as the pacers takes his time to run and slide to pull it back",
+   "bat": "Ben Duckett",
+   "bowl": "Kagiso Rabada",
+   "tags": [],
+   "ts": 1798298289482
+  },
+  {
+   "k": "2-0.4",
+   "innings": 2,
+   "over": 0.4,
+   "txt": "Kagiso Rabada to Ben Duckett, no run, this is too much movement. Another wobble-seam delivery, starts around leg and middle, then shapes away late, Ben Duckett is late in getting forward and the ball passes the bat. A wry smile from Duckett follows at the bowler",
+   "bat": "Ben Duckett",
+   "bowl": "Kagiso Rabada",
+   "tags": [],
+   "ts": 1798298246865
+  },
+  {
+   "k": "2-0.3",
+   "innings": 2,
+   "over": 0.3,
+   "txt": "Kagiso Rabada to Ben Duckett, no run, that's a screamer. Full outside off, wobble-seam delivery and it goes away with the angle to beat the forward defence of Ben Duckett. That flew past the bat",
+   "bat": "Ben Duckett",
+   "bowl": "Kagiso Rabada",
+   "tags": [],
+   "ts": 1798298212320
+  },
+  {
+   "k": "2-0.2",
+   "innings": 2,
+   "over": 0.2,
+   "txt": "Kagiso Rabada to Emilio Gay, 1 run, Emilio Gay off the mark. Full on off, Emilio Gay gets forward to defend to the vacant cover region. Easy run to get off the mark",
+   "bat": "Emilio Gay",
+   "bowl": "Kagiso Rabada",
+   "tags": [],
+   "ts": 1798298174958
+  },
+  {
+   "k": "2-0.1",
+   "innings": 2,
+   "over": 0.1,
+   "txt": "Kagiso Rabada to Emilio Gay, no run, that's a rising short of length delivery outside off, early sighter for Emilio Gay as he leaves. Moved away a hint",
+   "bat": "Emilio Gay",
+   "bowl": "Kagiso Rabada",
+   "tags": [],
+   "ts": 1798298141815
+  },
+  {
+   "k": "1-75.4",
+   "innings": 1,
+   "over": 75.4,
+   "txt": "Dan Lawrence to Paterson, out Bowled!! Wild slog and the leg-stump is found as Dane Paterson misses. A flat length delivery and turns in, Dane Paterson gets forward to slog and misses. South Africa are bowled out for 247. Paterson b Dan Lawrence 0(3)",
+   "bat": "Dane Paterson",
+   "bowl": "Dan Lawrence",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798297389455
+  },
+  {
+   "k": "1-75.3",
+   "innings": 1,
+   "over": 75.3,
+   "txt": "Dan Lawrence to Paterson, no run, on a length on middle, Dane Paterson comes down the track to flick and is not to the pitch of the ball, finds mid-wicket",
+   "bat": "Dane Paterson",
+   "bowl": "Dan Lawrence",
+   "tags": [],
+   "ts": 1798297361731
+  },
+  {
+   "k": "1-75.2",
+   "innings": 1,
+   "over": 75.2,
+   "txt": "Dan Lawrence to Paterson, no run, tossed up full on middle, Dane Paterson gets forward to flick to mid-wicket",
+   "bat": "Dane Paterson",
+   "bowl": "Dan Lawrence",
+   "tags": [],
+   "ts": 1798297341261
   }
  ],
  "posts": [],
  "innings": [
   {
-   "team": "Australia",
-   "short": "AUS",
-   "runs": 81,
-   "wickets": 3,
-   "overs": 29,
-   "rr": 2.79,
+   "team": "South Africa",
+   "short": "RSA",
+   "runs": 247,
+   "wickets": 10,
+   "overs": 75.4,
+   "rr": 3.26,
    "batting": [
     {
-     "name": "Travis Head",
-     "out": "c Tom Latham b Kyle Jamieson",
-     "runs": 48,
-     "balls": 68,
-     "fours": 5,
-     "sixes": 0,
-     "sr": 70.59
-    },
-    {
-     "name": "Jake Weatherald",
-     "out": "c Michael Rae b Kyle Jamieson",
-     "runs": 4,
-     "balls": 17,
+     "name": "Aiden Markram",
+     "out": "b Ollie Robinson",
+     "runs": 0,
+     "balls": 4,
      "fours": 0,
      "sixes": 0,
-     "sr": 23.53
+     "sr": 0
     },
     {
-     "name": "Jack Clayton",
-     "out": "c Tom Latham b Matt Henry",
-     "runs": 1,
-     "balls": 12,
-     "fours": 0,
-     "sixes": 0,
-     "sr": 8.33
+     "name": "Marques Ackerman",
+     "out": "c Emilio Gay b Jofra Archer",
+     "runs": 25,
+     "balls": 28,
+     "fours": 4,
+     "sixes": 1,
+     "sr": 89.29
     },
     {
-     "name": "Steven Smith",
-     "out": "batting",
-     "runs": 14,
-     "balls": 61,
+     "name": "David Bedingham",
+     "out": "c Jordan Cox b Ollie Robinson",
+     "runs": 6,
+     "balls": 11,
      "fours": 1,
      "sixes": 0,
-     "sr": 22.95
+     "sr": 54.55
     },
     {
-     "name": "Cameron Green",
-     "out": "batting",
-     "runs": 4,
-     "balls": 17,
+     "name": "Temba Bavuma",
+     "out": "c Ben Duckett b Gus Atkinson",
+     "runs": 84,
+     "balls": 193,
+     "fours": 10,
+     "sixes": 0,
+     "sr": 43.52
+    },
+    {
+     "name": "Tony de Zorzi",
+     "out": "c Harry Brook b Gus Atkinson",
+     "runs": 14,
+     "balls": 35,
+     "fours": 2,
+     "sixes": 0,
+     "sr": 40
+    },
+    {
+     "name": "Ryan Rickelton",
+     "out": "c Jamie Smith b Sonny Baker",
+     "runs": 43,
+     "balls": 81,
+     "fours": 5,
+     "sixes": 0,
+     "sr": 53.09
+    },
+    {
+     "name": "Wiaan Mulder",
+     "out": "c Jordan Cox b Dan Lawrence",
+     "runs": 16,
+     "balls": 26,
+     "fours": 2,
+     "sixes": 0,
+     "sr": 61.54
+    },
+    {
+     "name": "Marco Jansen",
+     "out": "c Ben Duckett b Dan Lawrence",
+     "runs": 36,
+     "balls": 53,
+     "fours": 7,
+     "sixes": 0,
+     "sr": 67.92
+    },
+    {
+     "name": "Kagiso Rabada",
+     "out": "c and b Jofra Archer",
+     "runs": 7,
+     "balls": 12,
+     "fours": 1,
+     "sixes": 0,
+     "sr": 58.33
+    },
+    {
+     "name": "Anrich Nortje",
+     "out": "not out",
+     "runs": 8,
+     "balls": 9,
+     "fours": 2,
+     "sixes": 0,
+     "sr": 88.89
+    },
+    {
+     "name": "Dane Paterson",
+     "out": "b Dan Lawrence",
+     "runs": 0,
+     "balls": 3,
      "fours": 0,
      "sixes": 0,
-     "sr": 23.53
+     "sr": 0
     }
    ],
    "bowling": [
     {
-     "name": "Matt Henry",
-     "overs": 8,
-     "maidens": 1,
-     "runs": 20,
-     "wickets": 1,
-     "econ": 2.5
-    },
-    {
-     "name": "Kyle Jamieson",
-     "overs": 11,
-     "maidens": 2,
-     "runs": 37,
+     "name": "Ollie Robinson",
+     "overs": 18,
+     "maidens": 6,
+     "runs": 32,
      "wickets": 2,
-     "econ": 3.4
+     "econ": 1.8
     },
     {
-     "name": "Nathan Smith",
-     "overs": 6,
-     "maidens": 2,
-     "runs": 9,
-     "wickets": 0,
-     "econ": 1.5
+     "name": "Gus Atkinson",
+     "overs": 15,
+     "maidens": 4,
+     "runs": 54,
+     "wickets": 2,
+     "econ": 3.6
     },
     {
-     "name": "Michael Rae",
-     "overs": 4,
+     "name": "Jofra Archer",
+     "overs": 17,
      "maidens": 3,
-     "runs": 6,
+     "runs": 74,
+     "wickets": 2,
+     "econ": 4.4
+    },
+    {
+     "name": "Sonny Baker",
+     "overs": 15,
+     "maidens": 2,
+     "runs": 48,
+     "wickets": 1,
+     "econ": 3.2
+    },
+    {
+     "name": "Harry Brook",
+     "overs": 1,
+     "maidens": 0,
+     "runs": 8,
      "wickets": 0,
-     "econ": 1.5
+     "econ": 8
+    },
+    {
+     "name": "Dan Lawrence",
+     "overs": 9.4,
+     "maidens": 1,
+     "runs": 24,
+     "wickets": 3,
+     "econ": 2.5
     }
    ],
    "fow": [
     {
-     "name": "Jake Weatherald",
-     "over": 5.4,
-     "runs": 27,
+     "name": "Aiden Markram",
+     "over": 0.4,
+     "runs": 0,
      "n": 1
     },
     {
-     "name": "Jack Clayton",
-     "over": 8.4,
-     "runs": 40,
+     "name": "David Bedingham",
+     "over": 4.3,
+     "runs": 18,
      "n": 2
     },
     {
-     "name": "Travis Head",
-     "over": 22.3,
-     "runs": 67,
+     "name": "Marques Ackerman",
+     "over": 9.3,
+     "runs": 32,
      "n": 3
+    },
+    {
+     "name": "Tony de Zorzi",
+     "over": 20.2,
+     "runs": 55,
+     "n": 4
+    },
+    {
+     "name": "Ryan Rickelton",
+     "over": 48.6,
+     "runs": 149,
+     "n": 5
+    },
+    {
+     "name": "Wiaan Mulder",
+     "over": 59.1,
+     "runs": 180,
+     "n": 6
+    },
+    {
+     "name": "Temba Bavuma",
+     "over": 67.4,
+     "runs": 213,
+     "n": 7
+    },
+    {
+     "name": "Kagiso Rabada",
+     "over": 72.3,
+     "runs": 232,
+     "n": 8
+    },
+    {
+     "name": "Marco Jansen",
+     "over": 75.1,
+     "runs": 247,
+     "n": 9
+    },
+    {
+     "name": "Dane Paterson",
+     "over": 75.4,
+     "runs": 247,
+     "n": 10
     }
    ],
    "extras": {
-    "byes": 4,
-    "legByes": 5,
+    "byes": 0,
+    "legByes": 7,
     "noBalls": 1,
     "penalty": 0,
-    "total": 10,
+    "total": 8,
+    "wides": 0
+   },
+   "batting_team": false,
+   "id": 11
+  },
+  {
+   "team": "England",
+   "short": "ENG",
+   "runs": 8,
+   "wickets": 0,
+   "overs": 4,
+   "rr": 2,
+   "batting": [
+    {
+     "name": "Emilio Gay",
+     "out": "batting",
+     "runs": 2,
+     "balls": 11,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 18.18
+    },
+    {
+     "name": "Ben Duckett",
+     "out": "batting",
+     "runs": 6,
+     "balls": 13,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 46.15
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Kagiso Rabada",
+     "overs": 2,
+     "maidens": 0,
+     "runs": 6,
+     "wickets": 0,
+     "econ": 3
+    },
+    {
+     "name": "Dane Paterson",
+     "overs": 2,
+     "maidens": 0,
+     "runs": 2,
+     "wickets": 0,
+     "econ": 1
+    }
+   ],
+   "fow": [],
+   "extras": {
+    "byes": 0,
+    "legByes": 0,
+    "noBalls": 0,
+    "penalty": 0,
+    "total": 0,
     "wides": 0
    },
    "batting_team": true,
-   "id": 4
+   "id": 9
   }
  ],
  "snap": {

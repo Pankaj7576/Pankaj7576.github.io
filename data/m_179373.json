@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-26T21:51:26+05:30",
- "generated_ist": "26 Dec, 09:51 PM IST",
+ "generated": "2026-12-26T21:54:29+05:30",
+ "generated_ist": "26 Dec, 09:54 PM IST",
  "match": {
   "id": "179373",
   "label": "ANDW vs MSS",
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798301997729",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Vanka Sathish, right handed bat, comes to the crease",
+   "bat": "Vanka Sathish",
+   "bowl": "Asif Shaikh",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798301997729
+  },
   {
    "k": "t-1798301934989",
    "innings": 1,
@@ -224,6 +235,18 @@
    "ts": 1798249054525
   },
   {
+   "k": "ov-5",
+   "innings": 1,
+   "over": 5.99,
+   "txt": "Over 5 — W 1 1 1 1 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 5,
+   "ts": 1798302129705
+  },
+  {
    "k": "ov-4",
    "innings": 1,
    "over": 4.99,
@@ -234,6 +257,56 @@
    "kind": "over",
    "runs": 10,
    "ts": 1798301851004
+  },
+  {
+   "k": "1-4.6",
+   "innings": 1,
+   "over": 4.6,
+   "txt": "Asif Shaikh to Vanka Sathish, 1 run",
+   "bat": "Vanka Sathish",
+   "bowl": "Asif Shaikh",
+   "tags": [],
+   "ts": 1798302129703
+  },
+  {
+   "k": "1-4.5",
+   "innings": 1,
+   "over": 4.5,
+   "txt": "Asif Shaikh to Paneti Mallikarjuna, 1 run",
+   "bat": "Paneti Mallikarjuna",
+   "bowl": "Asif Shaikh",
+   "tags": [],
+   "ts": 1798302105547
+  },
+  {
+   "k": "1-4.4",
+   "innings": 1,
+   "over": 4.4,
+   "txt": "Asif Shaikh to Vanka Sathish, 1 run",
+   "bat": "Vanka Sathish",
+   "bowl": "Asif Shaikh",
+   "tags": [],
+   "ts": 1798302071568
+  },
+  {
+   "k": "1-4.3",
+   "innings": 1,
+   "over": 4.3,
+   "txt": "Asif Shaikh to Paneti Mallikarjuna, 1 run",
+   "bat": "Paneti Mallikarjuna",
+   "bowl": "Asif Shaikh",
+   "tags": [],
+   "ts": 1798302056453
+  },
+  {
+   "k": "1-4.2",
+   "innings": 1,
+   "over": 4.2,
+   "txt": "Asif Shaikh to Vanka Sathish, 1 run",
+   "bat": "Vanka Sathish",
+   "bowl": "Asif Shaikh",
+   "tags": [],
+   "ts": 1798302002987
   },
   {
    "k": "1-4.1",
@@ -541,10 +614,10 @@
   {
    "team": "Andhra Warriors",
    "short": "ANDW",
-   "runs": 28,
+   "runs": 33,
    "wickets": 4,
-   "overs": 4.1,
-   "rr": 6.72,
+   "overs": 5,
+   "rr": 6.6,
    "batting": [
     {
      "name": "Madhu",
@@ -576,11 +649,11 @@
     {
      "name": "Paneti Mallikarjuna",
      "out": "batting",
-     "runs": 7,
-     "balls": 5,
+     "runs": 9,
+     "balls": 7,
      "fours": 0,
      "sixes": 1,
-     "sr": 140
+     "sr": 128.57
     },
     {
      "name": "Annapureddy Kranthi kiran",
@@ -590,6 +663,15 @@
      "fours": 0,
      "sixes": 0,
      "sr": 50
+    },
+    {
+     "name": "Vanka Sathish",
+     "out": "batting",
+     "runs": 3,
+     "balls": 3,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 100
     }
    ],
    "bowling": [
@@ -611,11 +693,11 @@
     },
     {
      "name": "Asif Shaikh",
-     "overs": 0.1,
+     "overs": 1,
      "maidens": 0,
-     "runs": 0,
+     "runs": 5,
      "wickets": 1,
-     "econ": 0
+     "econ": 5
     }
    ],
    "fow": [
