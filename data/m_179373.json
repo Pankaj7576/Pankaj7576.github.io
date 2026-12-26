@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-26T22:09:17+05:30",
- "generated_ist": "26 Dec, 10:09 PM IST",
+ "generated": "2026-12-26T22:12:11+05:30",
+ "generated_ist": "26 Dec, 10:12 PM IST",
  "match": {
   "id": "179373",
   "label": "ANDW vs MSS",
@@ -136,6 +136,18 @@
    "ts": 1798301728225
   },
   {
+   "k": "ov-8",
+   "innings": 1,
+   "over": 8.99,
+   "txt": "Over 8 — 1 4 W 0 1 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 7,
+   "ts": 1798303121700
+  },
+  {
    "k": "ov-7",
    "innings": 1,
    "over": 7.99,
@@ -146,6 +158,16 @@
    "kind": "over",
    "runs": 10,
    "ts": 1798302797794
+  },
+  {
+   "k": "1-7.6",
+   "innings": 1,
+   "over": 7.6,
+   "txt": "Anurag Mishra to Paneti Mallikarjuna, 1 run",
+   "bat": "Paneti Mallikarjuna",
+   "bowl": "Anurag Mishra",
+   "tags": [],
+   "ts": 1798303121698
   },
   {
    "k": "1-7.5",
@@ -483,10 +505,10 @@
   {
    "team": "Andhra Warriors",
    "short": "ANDW",
-   "runs": 53,
+   "runs": 55,
    "wickets": 6,
-   "overs": 7.4,
-   "rr": 6.91,
+   "overs": 8,
+   "rr": 6.88,
    "batting": [
     {
      "name": "Madhu",
@@ -518,11 +540,11 @@
     {
      "name": "Paneti Mallikarjuna",
      "out": "batting",
-     "runs": 18,
-     "balls": 12,
+     "runs": 19,
+     "balls": 13,
      "fours": 0,
      "sixes": 2,
-     "sr": 150
+     "sr": 146.15
     },
     {
      "name": "Annapureddy Kranthi kiran",
@@ -554,11 +576,11 @@
     {
      "name": "Shaik Hafeezulla",
      "out": "batting",
-     "runs": 0,
-     "balls": 1,
+     "runs": 1,
+     "balls": 2,
      "fours": 0,
      "sixes": 0,
-     "sr": 0
+     "sr": 50
     }
    ],
    "bowling": [
@@ -588,9 +610,9 @@
     },
     {
      "name": "Anurag Mishra",
-     "overs": 1.4,
+     "overs": 2,
      "maidens": 0,
-     "runs": 10,
+     "runs": 12,
      "wickets": 1,
      "econ": 6
     }
