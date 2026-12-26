@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-26T21:48:17+05:30",
- "generated_ist": "26 Dec, 09:48 PM IST",
+ "generated": "2026-12-26T21:51:22+05:30",
+ "generated_ist": "26 Dec, 09:51 PM IST",
  "match": {
   "id": "169771",
   "label": "RSAW vs INDW",
@@ -246,6 +246,18 @@
    "ts": 1798218210529
   },
   {
+   "k": "ov-4",
+   "innings": 1,
+   "over": 4.99,
+   "txt": "Over 4 — 0 1 1 0 0 4",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 6,
+   "ts": 1798301987126
+  },
+  {
    "k": "ov-3",
    "innings": 1,
    "over": 3.99,
@@ -256,6 +268,68 @@
    "kind": "over",
    "runs": 13,
    "ts": 1798301765346
+  },
+  {
+   "k": "1-3.6",
+   "innings": 1,
+   "over": 3.6,
+   "txt": "Shree Charani to Tunnicliffe, FOUR, square of the wicket",
+   "bat": "Faye Tunnicliffe",
+   "bowl": "Shree Charani",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798301987124
+  },
+  {
+   "k": "1-3.5",
+   "innings": 1,
+   "over": 3.5,
+   "txt": "Shree Charani to Tunnicliffe, no run, pushed back to the bowler",
+   "bat": "Faye Tunnicliffe",
+   "bowl": "Shree Charani",
+   "tags": [],
+   "ts": 1798301961275
+  },
+  {
+   "k": "1-3.4",
+   "innings": 1,
+   "over": 3.4,
+   "txt": "Shree Charani to Tunnicliffe, no run",
+   "bat": "Faye Tunnicliffe",
+   "bowl": "Shree Charani",
+   "tags": [],
+   "ts": 1798301934001
+  },
+  {
+   "k": "1-3.3",
+   "innings": 1,
+   "over": 3.3,
+   "txt": "Shree Charani to Tazmin Brits, 1 run, oh smashed it hard back to Charani, who gets a hand on it and it stings.",
+   "bat": "Tazmin Brits",
+   "bowl": "Shree Charani",
+   "tags": [],
+   "ts": 1798301903745
+  },
+  {
+   "k": "1-3.2",
+   "innings": 1,
+   "over": 3.2,
+   "txt": "Shree Charani to Tunnicliffe, 1 run, to mid-on",
+   "bat": "Faye Tunnicliffe",
+   "bowl": "Shree Charani",
+   "tags": [],
+   "ts": 1798301867266
+  },
+  {
+   "k": "1-3.1",
+   "innings": 1,
+   "over": 3.1,
+   "txt": "Shree Charani to Tunnicliffe, no run, oh rushed defence as Shree Charani gets the slider on the stumps, Tunnicliffe brought get bat down in time to get an inside edge and save her stumps",
+   "bat": "Faye Tunnicliffe",
+   "bowl": "Shree Charani",
+   "tags": [],
+   "ts": 1798301840122
   },
   {
    "k": "ov-2",
@@ -479,10 +553,10 @@
   {
    "team": "South Africa Women",
    "short": "RSAW",
-   "runs": 26,
+   "runs": 28,
    "wickets": 1,
-   "overs": 3.1,
-   "rr": 8.21,
+   "overs": 3.4,
+   "rr": 7.64,
    "batting": [
     {
      "name": "Laura Wolvaardt",
@@ -496,20 +570,20 @@
     {
      "name": "Tazmin Brits",
      "out": "batting",
-     "runs": 6,
-     "balls": 5,
+     "runs": 7,
+     "balls": 6,
      "fours": 1,
      "sixes": 0,
-     "sr": 120
+     "sr": 116.67
     },
     {
      "name": "Faye Tunnicliffe",
      "out": "batting",
-     "runs": 19,
-     "balls": 12,
+     "runs": 20,
+     "balls": 14,
      "fours": 4,
      "sixes": 0,
-     "sr": 158.33
+     "sr": 142.86
     }
    ],
    "bowling": [
@@ -531,11 +605,11 @@
     },
     {
      "name": "Shree Charani",
-     "overs": 0.1,
+     "overs": 0.4,
      "maidens": 0,
-     "runs": 0,
+     "runs": 2,
      "wickets": 0,
-     "econ": 0
+     "econ": 3
     }
    ],
    "fow": [
