@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-26T19:48:12+05:30",
- "generated_ist": "26 Dec, 07:48 PM IST",
+ "generated": "2026-12-26T19:51:10+05:30",
+ "generated_ist": "26 Dec, 07:51 PM IST",
  "match": {
   "id": "179371",
   "label": "UPK vs RCBNG",
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798294762220",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "GM Atharva to Harshit Yadav, THATS OUT!! Run Out!!",
+   "bat": "Harshit Yadav",
+   "bowl": "GM Atharva",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798294762220
+  },
   {
    "k": "t-1798294193654",
    "innings": 1,
@@ -179,6 +190,28 @@
    "kind": "over",
    "runs": 12,
    "ts": 1798294387977
+  },
+  {
+   "k": "1-8.5",
+   "innings": 1,
+   "over": 8.5,
+   "txt": "GM Atharva to Harshit Yadav, out Shubham Todiwal Run Out!! Shubham Todiwal run out (Swasthik/GM Atharva) 4(5)",
+   "bat": "Harshit Yadav",
+   "bowl": "GM Atharva",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798294763411
+  },
+  {
+   "k": "1-8.4",
+   "innings": 1,
+   "over": 8.4,
+   "txt": "GM Atharva to Shubham Todiwal, 1 run",
+   "bat": "Shubham Todiwal",
+   "bowl": "GM Atharva",
+   "tags": [],
+   "ts": 1798294665529
   },
   {
    "k": "1-8.3",
@@ -726,10 +759,10 @@
   {
    "team": "UP Kings",
    "short": "UPK",
-   "runs": 85,
-   "wickets": 4,
-   "overs": 8.1,
-   "rr": 10.41,
+   "runs": 88,
+   "wickets": 5,
+   "overs": 8.5,
+   "rr": 9.96,
    "batting": [
     {
      "name": "Sonu Yadav",
@@ -761,11 +794,11 @@
     {
      "name": "Harshit Yadav",
      "out": "batting",
-     "runs": 14,
-     "balls": 10,
+     "runs": 15,
+     "balls": 13,
      "fours": 2,
      "sixes": 0,
-     "sr": 140
+     "sr": 115.38
     },
     {
      "name": "Tushar Verma",
@@ -778,12 +811,12 @@
     },
     {
      "name": "Shubham Todiwal",
-     "out": "batting",
-     "runs": 3,
-     "balls": 4,
+     "out": "run out (Swasthik/GM Atharva)",
+     "runs": 4,
+     "balls": 5,
      "fours": 0,
      "sixes": 0,
-     "sr": 75
+     "sr": 80
     }
    ],
    "bowling": [
@@ -821,11 +854,11 @@
     },
     {
      "name": "GM Atharva",
-     "overs": 1.1,
+     "overs": 1.5,
      "maidens": 0,
-     "runs": 6,
+     "runs": 9,
      "wickets": 1,
-     "econ": 5.1
+     "econ": 4.9
     }
    ],
    "fow": [
@@ -852,6 +885,12 @@
      "over": 6.2,
      "runs": 69,
      "n": 4
+    },
+    {
+     "name": "Shubham Todiwal",
+     "over": 8.5,
+     "runs": 88,
+     "n": 5
     }
    ],
    "extras": {
@@ -859,8 +898,8 @@
     "legByes": 0,
     "noBalls": 0,
     "penalty": 0,
-    "total": 4,
-    "wides": 4
+    "total": 5,
+    "wides": 5
    },
    "batting_team": true,
    "id": 3713
