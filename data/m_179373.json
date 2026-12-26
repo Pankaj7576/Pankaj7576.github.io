@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-26T22:42:08+05:30",
- "generated_ist": "26 Dec, 10:42 PM IST",
+ "generated": "2026-12-26T22:45:06+05:30",
+ "generated_ist": "26 Dec, 10:45 PM IST",
  "match": {
   "id": "179373",
   "label": "ANDW vs MSS",
@@ -9,7 +9,7 @@
   "venue": "Acharya Stadium",
   "city": "Bengaluru",
   "state": "In Progress",
-  "status": "Maharashtra Super Strikers need 51 runs in 43 balls",
+  "status": "Maharashtra Super Strikers need 51 runs in 42 balls",
   "start": "9:00 PM",
   "day": "2026-12-26",
   "toss": {
@@ -223,6 +223,38 @@
    "kind": "over",
    "runs": 6,
    "ts": 1798305043698
+  },
+  {
+   "k": "2-2.3",
+   "innings": 2,
+   "over": 2.3,
+   "txt": "Shaik Baji to Kunal Khond, SIX",
+   "bat": "Kunal Khond",
+   "bowl": "Shaik Baji",
+   "tags": [
+    "6"
+   ],
+   "ts": 1798305236847
+  },
+  {
+   "k": "2-2.2",
+   "innings": 2,
+   "over": 2.2,
+   "txt": "Shaik Baji to Rahul Lohar, 1 run",
+   "bat": "Rahul Lohar",
+   "bowl": "Shaik Baji",
+   "tags": [],
+   "ts": 1798305203262
+  },
+  {
+   "k": "2-2.1",
+   "innings": 2,
+   "over": 2.1,
+   "txt": "Shaik Baji to Kunal Khond, 1 run",
+   "bat": "Kunal Khond",
+   "bowl": "Shaik Baji",
+   "tags": [],
+   "ts": 1798305200481
   },
   {
    "k": "ov-1",
@@ -808,19 +840,19 @@
   {
    "team": "Maharashtra Super Strikers",
    "short": "MSS",
-   "runs": 20,
+   "runs": 15,
    "wickets": 2,
-   "overs": 2,
-   "rr": 10,
+   "overs": 1.2,
+   "rr": 11.25,
    "batting": [
     {
      "name": "Rahul Lohar",
      "out": "batting",
-     "runs": 5,
-     "balls": 3,
-     "fours": 1,
+     "runs": 1,
+     "balls": 1,
+     "fours": 0,
      "sixes": 0,
-     "sr": 166.67
+     "sr": 100
     },
     {
      "name": "Rohit Kharat",
@@ -843,11 +875,11 @@
     {
      "name": "Kunal Khond",
      "out": "batting",
-     "runs": 1,
-     "balls": 3,
+     "runs": 0,
+     "balls": 1,
      "fours": 0,
      "sixes": 0,
-     "sr": 33.33
+     "sr": 0
     }
    ],
    "bowling": [
@@ -861,11 +893,11 @@
     },
     {
      "name": "Vanka Sathish",
-     "overs": 1,
+     "overs": 0.2,
      "maidens": 0,
-     "runs": 6,
+     "runs": 1,
      "wickets": 1,
-     "econ": 6
+     "econ": 3
     }
    ],
    "fow": [

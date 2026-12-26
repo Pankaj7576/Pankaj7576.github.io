@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-26T22:42:06+05:30",
- "generated_ist": "26 Dec, 10:42 PM IST",
+ "generated": "2026-12-26T22:45:04+05:30",
+ "generated_ist": "26 Dec, 10:45 PM IST",
  "match": {
   "id": "169771",
   "label": "RSAW vs INDW",
@@ -36,6 +36,39 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798305188918",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Sinalo Jafta, right handed bat, comes to the crease",
+   "bat": "Sinalo Jafta",
+   "bowl": "Prema Rawat",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798305188918
+  },
+  {
+   "k": "t-1798305134270",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Amanjot Kaur to Nadine de Klerk, THATS OUT!! Run Out!!",
+   "bat": "Nadine de Klerk",
+   "bowl": "Amanjot Kaur",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798305134270
+  },
+  {
+   "k": "t-1798305114039",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Nadine de Klerk, right handed bat, comes to the crease",
+   "bat": "Nadine de Klerk",
+   "bowl": "Amanjot Kaur",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798305114039
+  },
   {
    "k": "t-1798305055872",
    "innings": 1,
@@ -169,6 +202,28 @@
    "ts": 1798302842528
   },
   {
+   "k": "ov-15",
+   "innings": 1,
+   "over": 15.99,
+   "txt": "Over 15 — 4 1 0 L1 W W",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 6,
+   "ts": 1798305135175
+  },
+  {
+   "k": "1-15.1",
+   "innings": 1,
+   "over": 15.1,
+   "txt": "Prema Rawat to Sinalo Jafta, 1 run, to short third man",
+   "bat": "Sinalo Jafta",
+   "bowl": "Prema Rawat",
+   "tags": [],
+   "ts": 1798305223502
+  },
+  {
    "k": "ov-14",
    "innings": 1,
    "over": 14.99,
@@ -179,6 +234,18 @@
    "kind": "over",
    "runs": 4,
    "ts": 1798304753753
+  },
+  {
+   "k": "1-14.6",
+   "innings": 1,
+   "over": 14.6,
+   "txt": "Amanjot Kaur to Nadine de Klerk, out Chloe Tryon Run Out!! Direct hit from the bowler at the bowler's end. Amanjot Kaur grabbed hold of the ball and aimed and got the direct hit in. Chloe Tryon run out (Amanjot Kaur) 1(5)",
+   "bat": "Nadine de Klerk",
+   "bowl": "Amanjot Kaur",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798305135173
   },
   {
    "k": "1-14.5",
@@ -824,10 +891,10 @@
   {
    "team": "South Africa Women",
    "short": "RSAW",
-   "runs": 129,
-   "wickets": 5,
-   "overs": 14.5,
-   "rr": 8.7,
+   "runs": 130,
+   "wickets": 6,
+   "overs": 15.1,
+   "rr": 8.57,
    "batting": [
     {
      "name": "Laura Wolvaardt",
@@ -876,12 +943,30 @@
     },
     {
      "name": "Chloe Tryon",
-     "out": "batting",
+     "out": "run out (Amanjot Kaur)",
      "runs": 1,
      "balls": 5,
      "fours": 0,
      "sixes": 0,
      "sr": 20
+    },
+    {
+     "name": "Nadine de Klerk",
+     "out": "batting",
+     "runs": 0,
+     "balls": 1,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 0
+    },
+    {
+     "name": "Sinalo Jafta",
+     "out": "batting",
+     "runs": 1,
+     "balls": 1,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 100
     }
    ],
    "bowling": [
@@ -895,11 +980,11 @@
     },
     {
      "name": "Amanjot Kaur",
-     "overs": 1.5,
+     "overs": 2,
      "maidens": 0,
      "runs": 17,
      "wickets": 1,
-     "econ": 9.3
+     "econ": 8.5
     },
     {
      "name": "Shree Charani",
@@ -919,11 +1004,11 @@
     },
     {
      "name": "Prema Rawat",
-     "overs": 3,
+     "overs": 3.1,
      "maidens": 0,
-     "runs": 16,
+     "runs": 17,
      "wickets": 1,
-     "econ": 5.3
+     "econ": 5.4
     },
     {
      "name": "Deepti Sharma",
@@ -972,6 +1057,12 @@
      "over": 14.5,
      "runs": 129,
      "n": 5
+    },
+    {
+     "name": "Chloe Tryon",
+     "over": 15,
+     "runs": 129,
+     "n": 6
     }
    ],
    "extras": {
