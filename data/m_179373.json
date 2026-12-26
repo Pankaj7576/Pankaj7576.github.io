@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-26T22:36:10+05:30",
- "generated_ist": "26 Dec, 10:36 PM IST",
+ "generated": "2026-12-26T22:39:14+05:30",
+ "generated_ist": "26 Dec, 10:39 PM IST",
  "match": {
   "id": "179373",
   "label": "ANDW vs MSS",
@@ -9,7 +9,7 @@
   "venue": "Acharya Stadium",
   "city": "Bengaluru",
   "state": "In Progress",
-  "status": "Maharashtra Super Strikers need 57 runs in 48 balls",
+  "status": "Maharashtra Super Strikers need 57 runs in 47 balls",
   "start": "9:00 PM",
   "day": "2026-12-26",
   "toss": {
@@ -36,6 +36,28 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798304823182",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Vanka Sathish to Rutik Gajar, THATS OUT!! Caught!!",
+   "bat": "Rutik Gajar",
+   "bowl": "Vanka Sathish",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798304823182
+  },
+  {
+   "k": "t-1798304815637",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Vanka Sathish, comes into the attack",
+   "bat": "Rutik Gajar",
+   "bowl": "Vanka Sathish",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798304815637
+  },
   {
    "k": "t-1798304473869",
    "innings": 2,
@@ -190,6 +212,18 @@
    "kind": "over",
    "runs": 14,
    "ts": 1798304624427
+  },
+  {
+   "k": "2-1.1",
+   "innings": 2,
+   "over": 1.1,
+   "txt": "Vanka Sathish to Rutik Gajar, out Caught by Rajoli Muni Swamy!! Rutik Gajar c Rajoli Muni Swamy b Vanka Sathish 9(4) [4s-2]",
+   "bat": "Rutik Gajar",
+   "bowl": "Vanka Sathish",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798304824079
   },
   {
    "k": "2-0.6",
@@ -699,10 +733,10 @@
   {
    "team": "Maharashtra Super Strikers",
    "short": "MSS",
-   "runs": 14,
-   "wickets": 1,
-   "overs": 1,
-   "rr": 14,
+   "runs": 15,
+   "wickets": 2,
+   "overs": 1.2,
+   "rr": 11.25,
    "batting": [
     {
      "name": "Rahul Lohar",
@@ -724,12 +758,21 @@
     },
     {
      "name": "Rutik Gajar",
-     "out": "batting",
+     "out": "c Rajoli Muni Swamy b Vanka Sathish",
      "runs": 9,
-     "balls": 3,
+     "balls": 4,
      "fours": 2,
      "sixes": 0,
-     "sr": 300
+     "sr": 225
+    },
+    {
+     "name": "Kunal Khond",
+     "out": "batting",
+     "runs": 0,
+     "balls": 1,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 0
     }
    ],
    "bowling": [
@@ -740,6 +783,14 @@
      "runs": 14,
      "wickets": 1,
      "econ": 14
+    },
+    {
+     "name": "Vanka Sathish",
+     "overs": 0.2,
+     "maidens": 0,
+     "runs": 1,
+     "wickets": 1,
+     "econ": 3
     }
    ],
    "fow": [
@@ -748,6 +799,12 @@
      "over": 0.3,
      "runs": 5,
      "n": 1
+    },
+    {
+     "name": "Rutik Gajar",
+     "over": 1.1,
+     "runs": 14,
+     "n": 2
     }
    ],
    "extras": {
@@ -755,8 +812,8 @@
     "legByes": 0,
     "noBalls": 0,
     "penalty": 0,
-    "total": 0,
-    "wides": 0
+    "total": 1,
+    "wides": 1
    },
    "batting_team": true,
    "id": 3943
