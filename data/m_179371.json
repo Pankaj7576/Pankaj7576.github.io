@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-26T20:42:08+05:30",
- "generated_ist": "26 Dec, 08:42 PM IST",
+ "generated": "2026-12-26T20:45:06+05:30",
+ "generated_ist": "26 Dec, 08:45 PM IST",
  "match": {
   "id": "179371",
   "label": "UPK vs RCBNG",
@@ -9,7 +9,7 @@
   "venue": "Acharya Stadium",
   "city": "Bengaluru",
   "state": "In Progress",
-  "status": "Real Challengers Bengaluru need 38 runs in 16 balls",
+  "status": "Real Challengers Bengaluru need 37 runs in 13 balls",
   "start": "7:00 PM",
   "day": "2026-12-26",
   "toss": {
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798297951289",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Adil khan to Imad Illu, THATS OUT!! Caught!!",
+   "bat": "Imad Illu",
+   "bowl": "Adil khan",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798297951289
+  },
   {
    "k": "t-1798297728796",
    "innings": 2,
@@ -135,6 +146,26 @@
    "kind": "over",
    "runs": 11,
    "ts": 1798297538603
+  },
+  {
+   "k": "2-6.5",
+   "innings": 2,
+   "over": 6.5,
+   "txt": "Adil khan to Mahesh Kumar N, 1 run",
+   "bat": "Mahesh Kumar N",
+   "bowl": "Adil khan",
+   "tags": [],
+   "ts": 1798298040978
+  },
+  {
+   "k": "2-6.4",
+   "innings": 2,
+   "over": 6.4,
+   "txt": "Adil khan to Mahesh Kumar N, no run",
+   "bat": "Mahesh Kumar N",
+   "bowl": "Adil khan",
+   "tags": [],
+   "ts": 1798298039245
   },
   {
    "k": "2-6.3",
@@ -479,10 +510,10 @@
   {
    "team": "Real Challengers Bengaluru",
    "short": "RCBNG",
-   "runs": 51,
-   "wickets": 4,
-   "overs": 6.2,
-   "rr": 8.05,
+   "runs": 52,
+   "wickets": 5,
+   "overs": 6.5,
+   "rr": 7.61,
    "batting": [
     {
      "name": "Swasthik",
@@ -531,12 +562,21 @@
     },
     {
      "name": "Imad Illu",
-     "out": "batting",
+     "out": "c Sonu Yadav b Adil khan",
      "runs": 0,
-     "balls": 0,
+     "balls": 1,
      "fours": 0,
      "sixes": 0,
      "sr": 0
+    },
+    {
+     "name": "Mahesh Kumar N",
+     "out": "batting",
+     "runs": 1,
+     "balls": 2,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 50
     }
    ],
    "bowling": [
@@ -574,11 +614,11 @@
     },
     {
      "name": "Adil khan",
-     "overs": 0.2,
+     "overs": 0.5,
      "maidens": 0,
-     "runs": 1,
-     "wickets": 1,
-     "econ": 3
+     "runs": 2,
+     "wickets": 2,
+     "econ": 2.4
     }
    ],
    "fow": [
@@ -605,6 +645,12 @@
      "over": 6.2,
      "runs": 51,
      "n": 4
+    },
+    {
+     "name": "Imad Illu",
+     "over": 6.3,
+     "runs": 51,
+     "n": 5
     }
    ],
    "extras": {
