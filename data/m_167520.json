@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-26T19:12:09+05:30",
- "generated_ist": "26 Dec, 07:12 PM IST",
+ "generated": "2026-12-26T19:15:12+05:30",
+ "generated_ist": "26 Dec, 07:15 PM IST",
  "match": {
   "id": "167520",
   "label": "MLS vs PRS",
@@ -9,7 +9,7 @@
   "venue": "Perth Stadium",
   "city": "Perth",
   "state": "In Progress",
-  "status": "Perth Scorchers need 63 runs in 15 balls",
+  "status": "Perth Scorchers need 62 runs in 13 balls",
   "start": "3:45 PM",
   "day": "2026-12-26",
   "toss": {
@@ -37,6 +37,28 @@
  },
  "balls": [
   {
+   "k": "t-1798292570426",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Lance Morris, right handed bat, comes to the crease",
+   "bat": "Lance Morris",
+   "bowl": "Peter Siddle",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798292570426
+  },
+  {
+   "k": "t-1798292521041",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Peter Siddle to Ashton Agar, THATS OUT!! Caught!!",
+   "bat": "Ashton Agar",
+   "bowl": "Peter Siddle",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798292521041
+  },
+  {
    "k": "t-1798292123428",
    "innings": 2,
    "over": 0.0,
@@ -46,127 +68,6 @@
    "tags": [],
    "kind": "text",
    "ts": 1798292123428
-  },
-  {
-   "k": "t-1798291862763",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Peter Siddle [2.0-0-9-1] is back into the attack",
-   "bat": "Jhye Richardson",
-   "bowl": "Peter Siddle",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798291862763
-  },
-  {
-   "k": "t-1798291701214",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Jhye Richardson, right handed bat, comes to the crease",
-   "bat": "Jhye Richardson",
-   "bowl": "Glenn Maxwell",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798291701214
-  },
-  {
-   "k": "t-1798291659710",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Glenn Maxwell to Aaron Hardie, THATS OUT!! Caught!!",
-   "bat": "Aaron Hardie",
-   "bowl": "Glenn Maxwell",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798291659710
-  },
-  {
-   "k": "t-1798291427321",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Jamie Overton [2.0-0-21-1] is back into the attack",
-   "bat": "Ashton Agar",
-   "bowl": "Jamie Overton",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798291427321
-  },
-  {
-   "k": "t-1798291297609",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Ashton Agar, left handed bat, comes to the crease",
-   "bat": "Ashton Agar",
-   "bowl": "Glenn Maxwell",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798291297609
-  },
-  {
-   "k": "t-1798291246271",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Glenn Maxwell to Ashton Turner, THATS OUT!! Bowled!!",
-   "bat": "Ashton Turner",
-   "bowl": "Glenn Maxwell",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798291246271
-  },
-  {
-   "k": "t-1798291195973",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Ashton Turner, right handed bat, comes to the crease",
-   "bat": "Ashton Turner",
-   "bowl": "Glenn Maxwell",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798291195973
-  },
-  {
-   "k": "t-1798291162562",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Glenn Maxwell to Will Malajczuk, THATS OUT!! Caught!!",
-   "bat": "Will Malajczuk",
-   "bowl": "Glenn Maxwell",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798291162562
-  },
-  {
-   "k": "t-1798291125085",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Looks like Craig Overton has pulled off a blinder of a catch here. One of those boundary-rope-flirting catches. The soft signal is out and the replays confirm it's a clean catch.",
-   "bat": "PRS",
-   "bowl": "",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798291125085
-  },
-  {
-   "k": "t-1798291033767",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Glenn Maxwell [1.0-0-8-0] is back into the attack",
-   "bat": "Aaron Hardie",
-   "bowl": "Glenn Maxwell",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798291033767
-  },
-  {
-   "k": "t-1798290770261",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Peter Siddle [1.0-0-6-1] is back into the attack",
-   "bat": "Aaron Hardie",
-   "bowl": "Peter Siddle",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798290770261
   },
   {
    "k": "ov-17",
@@ -181,10 +82,32 @@
    "ts": 1798292313024
   },
   {
+   "k": "2-17.5",
+   "innings": 2,
+   "over": 17.5,
+   "txt": "Peter Siddle to Lance Morris, no run",
+   "bat": "Lance Morris",
+   "bowl": "Peter Siddle",
+   "tags": [],
+   "ts": 1798292609507
+  },
+  {
+   "k": "2-17.4",
+   "innings": 2,
+   "over": 17.4,
+   "txt": "Peter Siddle to Ashton Agar, out Caught by Matthew Spoors!! Short ball angled in at the ribcage. Agar went for the pull and smashed it flat and to the left of the fielder at deep square. Not enough timing on that and the home team are staring at a huge defeat here. Ashton Agar c Matthew Spoors b Peter Siddle 11(14) [6s-1]",
+   "bat": "Ashton Agar",
+   "bowl": "Peter Siddle",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798292522326
+  },
+  {
    "k": "2-17.3",
    "innings": 2,
    "over": 17.3,
-   "txt": "Peter Siddle to Jhye Richardson, 1 run, to long-on",
+   "txt": "Peter Siddle to Jhye Richardson, 1 run, short of length outside off, Richardson pulls off the toe end to the left of long-on",
    "bat": "Jhye Richardson",
    "bowl": "Peter Siddle",
    "tags": [],
@@ -204,7 +127,7 @@
    "k": "2-17.1",
    "innings": 2,
    "over": 17.1,
-   "txt": "Peter Siddle to Jhye Richardson, no run",
+   "txt": "Peter Siddle to Jhye Richardson, no run, full on the stumps, Richardson looks to slog and gets a thick inside edge onto his pad",
    "bat": "Jhye Richardson",
    "bowl": "Peter Siddle",
    "tags": [],
@@ -236,7 +159,7 @@
    "k": "2-16.5",
    "innings": 2,
    "over": 16.5,
-   "txt": "Jamie Overton to Jhye Richardson, no run",
+   "txt": "Jamie Overton to Jhye Richardson, no run, short of length on the stumps, Richardson looks to guide it fine past short third and gets beaten on the outside edge",
    "bat": "Jhye Richardson",
    "bowl": "Jamie Overton",
    "tags": [],
@@ -246,7 +169,7 @@
    "k": "2-16.4",
    "innings": 2,
    "over": 16.4,
-   "txt": "Jamie Overton to Jhye Richardson, 2 runs, to long-on",
+   "txt": "Jamie Overton to Jhye Richardson, 2 runs, in the air and safe! Short on the stumps, Richardson pulls and gets it off the top-edge to the left of long-on",
    "bat": "Jhye Richardson",
    "bowl": "Jamie Overton",
    "tags": [],
@@ -256,7 +179,7 @@
    "k": "2-16.3",
    "innings": 2,
    "over": 16.3,
-   "txt": "Jamie Overton to Jhye Richardson, no run",
+   "txt": "Jamie Overton to Jhye Richardson, no run, short of length just outside off, Richardson looks to slog and gets it off the toe end to the right of cover",
    "bat": "Jhye Richardson",
    "bowl": "Jamie Overton",
    "tags": [],
@@ -283,22 +206,10 @@
    "ts": 1798292146987
   },
   {
-   "k": "ov-15",
-   "innings": 2,
-   "over": 15.99,
-   "txt": "Over 15 — W 0 1 0 6 0",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 7,
-   "ts": 1798291825706
-  },
-  {
    "k": "2-15.6",
    "innings": 2,
    "over": 15.6,
-   "txt": "Peter Siddle to Jhye Richardson, no run",
+   "txt": "Peter Siddle to Jhye Richardson, no run, makes room and toe-ends the 140ks full ball to the right of the bowler",
    "bat": "Jhye Richardson",
    "bowl": "Peter Siddle",
    "tags": [],
@@ -308,7 +219,7 @@
    "k": "2-15.5",
    "innings": 2,
    "over": 15.5,
-   "txt": "Peter Siddle to Jhye Richardson, no run",
+   "txt": "Peter Siddle to Jhye Richardson, no run, short and wide of off, Richardson drags the pull to the left of mid-on",
    "bat": "Jhye Richardson",
    "bowl": "Peter Siddle",
    "tags": [],
@@ -318,7 +229,7 @@
    "k": "2-15.4",
    "innings": 2,
    "over": 15.4,
-   "txt": "Peter Siddle to Ashton Agar, 1 run, to mid-off",
+   "txt": "Peter Siddle to Ashton Agar, 1 run, makes room and biffs the 139ks full ball to the left of the sliding fielder at mid-off",
    "bat": "Ashton Agar",
    "bowl": "Peter Siddle",
    "tags": [],
@@ -328,7 +239,7 @@
    "k": "2-15.3",
    "innings": 2,
    "over": 15.3,
-   "txt": "Peter Siddle to Ashton Agar, no run",
+   "txt": "Peter Siddle to Ashton Agar, no run, banged in short, no room for Ashton Agar as he mistimes the pull towards cover off the leading edge",
    "bat": "Ashton Agar",
    "bowl": "Peter Siddle",
    "tags": [],
@@ -343,322 +254,6 @@
    "bowl": "Peter Siddle",
    "tags": [],
    "ts": 1798291926000
-  },
-  {
-   "k": "2-15.1",
-   "innings": 2,
-   "over": 15.1,
-   "txt": "Peter Siddle to Jhye Richardson, no run, back of a length outside off, Richardson tries to cut and gets beaten on the top-edge",
-   "bat": "Jhye Richardson",
-   "bowl": "Peter Siddle",
-   "tags": [],
-   "ts": 1798291890570
-  },
-  {
-   "k": "ov-14",
-   "innings": 2,
-   "over": 14.99,
-   "txt": "Over 14 — 0 0 1 1 1 1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 4,
-   "ts": 1798291591134
-  },
-  {
-   "k": "2-14.6",
-   "innings": 2,
-   "over": 14.6,
-   "txt": "Glenn Maxwell to Ashton Agar, no run, drifting into middle and leg, Agar nudges it to the right of short mid-wicket",
-   "bat": "Ashton Agar",
-   "bowl": "Glenn Maxwell",
-   "tags": [],
-   "ts": 1798291825704
-  },
-  {
-   "k": "2-14.5",
-   "innings": 2,
-   "over": 14.5,
-   "txt": "Glenn Maxwell to Ashton Agar, SIX, to deep extra cover",
-   "bat": "Ashton Agar",
-   "bowl": "Glenn Maxwell",
-   "tags": [
-    "6"
-   ],
-   "ts": 1798291802687
-  },
-  {
-   "k": "2-14.4",
-   "innings": 2,
-   "over": 14.4,
-   "txt": "Glenn Maxwell to Ashton Agar, no run",
-   "bat": "Ashton Agar",
-   "bowl": "Glenn Maxwell",
-   "tags": [],
-   "ts": 1798291784911
-  },
-  {
-   "k": "2-14.3",
-   "innings": 2,
-   "over": 14.3,
-   "txt": "Glenn Maxwell to Jhye Richardson, 1 run, quicker and drifting away outside off, Richardson cuts to the right of sweeper cover",
-   "bat": "Jhye Richardson",
-   "bowl": "Glenn Maxwell",
-   "tags": [],
-   "ts": 1798291765793
-  },
-  {
-   "k": "2-14.2",
-   "innings": 2,
-   "over": 14.2,
-   "txt": "Glenn Maxwell to Jhye Richardson, no run, quicker on the stumps, Richardson looks to flick and gets a leading edge rolling to backward point",
-   "bat": "Jhye Richardson",
-   "bowl": "Glenn Maxwell",
-   "tags": [],
-   "ts": 1798291746191
-  },
-  {
-   "k": "2-14.1",
-   "innings": 2,
-   "over": 14.1,
-   "txt": "Glenn Maxwell to Aaron Hardie, out Caught by Craig Overton!! Aaron Hardie c Craig Overton b Glenn Maxwell 10(15)",
-   "bat": "Aaron Hardie",
-   "bowl": "Glenn Maxwell",
-   "tags": [
-    "W"
-   ],
-   "ts": 1798291660416
-  },
-  {
-   "k": "ov-13",
-   "innings": 2,
-   "over": 13.99,
-   "txt": "Over 13 — 1 W W 0 0 1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 2,
-   "ts": 1798291358146
-  },
-  {
-   "k": "2-13.6",
-   "innings": 2,
-   "over": 13.6,
-   "txt": "Jamie Overton to Aaron Hardie, 1 run, length delivery on the stumps, Hardie drags the pull to the right of deep square",
-   "bat": "Aaron Hardie",
-   "bowl": "Jamie Overton",
-   "tags": [],
-   "ts": 1798291591132
-  },
-  {
-   "k": "2-13.5",
-   "innings": 2,
-   "over": 13.5,
-   "txt": "Jamie Overton to Ashton Agar, 1 run, square of the wicket",
-   "bat": "Ashton Agar",
-   "bowl": "Jamie Overton",
-   "tags": [],
-   "ts": 1798291560972
-  },
-  {
-   "k": "2-13.4",
-   "innings": 2,
-   "over": 13.4,
-   "txt": "Jamie Overton to Aaron Hardie, 1 run, full on the stumps, Hardie heaves and gets it off the thick inside half to the right of deep mid-wicket",
-   "bat": "Aaron Hardie",
-   "bowl": "Jamie Overton",
-   "tags": [],
-   "ts": 1798291524236
-  },
-  {
-   "k": "2-13.3",
-   "innings": 2,
-   "over": 13.3,
-   "txt": "Jamie Overton to Ashton Agar, 1 run, to mid-on",
-   "bat": "Ashton Agar",
-   "bowl": "Jamie Overton",
-   "tags": [],
-   "ts": 1798291492865
-  },
-  {
-   "k": "2-13.2",
-   "innings": 2,
-   "over": 13.2,
-   "txt": "Jamie Overton to Ashton Agar, no run, very full on the stumps, Agar toe-ends the drive back to the bowler",
-   "bat": "Ashton Agar",
-   "bowl": "Jamie Overton",
-   "tags": [],
-   "ts": 1798291455356
-  },
-  {
-   "k": "2-13.1",
-   "innings": 2,
-   "over": 13.1,
-   "txt": "Jamie Overton to Ashton Agar, no run, short of length outside off, Agar stands tall and cuts straight to backward point",
-   "bat": "Ashton Agar",
-   "bowl": "Jamie Overton",
-   "tags": [],
-   "ts": 1798291431276
-  },
-  {
-   "k": "ov-12",
-   "innings": 2,
-   "over": 12.99,
-   "txt": "Over 12 — 0 0 0 1 2 0",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 3,
-   "ts": 1798290988170
-  },
-  {
-   "k": "2-12.6",
-   "innings": 2,
-   "over": 12.6,
-   "txt": "Glenn Maxwell to Ashton Agar, 1 run, to short mid-wicket",
-   "bat": "Ashton Agar",
-   "bowl": "Glenn Maxwell",
-   "tags": [],
-   "ts": 1798291358144
-  },
-  {
-   "k": "2-12.5",
-   "innings": 2,
-   "over": 12.5,
-   "txt": "Glenn Maxwell to Ashton Agar, no run, attacking the stumps once again, Agar prods across and blocks it back to the bowler",
-   "bat": "Ashton Agar",
-   "bowl": "Glenn Maxwell",
-   "tags": [],
-   "ts": 1798291340962
-  },
-  {
-   "k": "2-12.4",
-   "innings": 2,
-   "over": 12.4,
-   "txt": "Glenn Maxwell to Ashton Agar, no run, no hat-trick for Maxi. He fires a full ball in on the stumps and Agar has pushed it back with soft hands",
-   "bat": "Ashton Agar",
-   "bowl": "Glenn Maxwell",
-   "tags": [],
-   "ts": 1798291322746
-  },
-  {
-   "k": "2-12.3",
-   "innings": 2,
-   "over": 12.3,
-   "txt": "Glenn Maxwell to Ashton Turner, out Bowled!! Glenn Maxwell is on fire. He is on a hat-trick. Ashton Turner for some reason tries to attempt an ambitious reverse sweep and ends up showing his cards a bit too early. The ball arrives later than expected, rips in to hit the top of off. Might have grazed his glove, but it matters not for the Stars. Ashton Turner b Glenn Maxwell 0(1)",
-   "bat": "Ashton Turner",
-   "bowl": "Glenn Maxwell",
-   "tags": [
-    "W"
-   ],
-   "ts": 1798291247178
-  },
-  {
-   "k": "2-12.2",
-   "innings": 2,
-   "over": 12.2,
-   "txt": "Glenn Maxwell to Will Malajczuk, out Caught by Craig Overton!! Full ball on the stumps and Malajczuk has lofted that hard down the ground towards long-on. Overton ran to his left, stuck his left mitt out and plucked it out of thin air before performing the theatrics. Tossed the ball into the air as the momentum flung him backwards and then, jumped inside to catch the rebound. Well in control of that catch is the big man. Will Malajczuk c Craig Overton b Glenn Maxwell 10(7) [4s-2]",
-   "bat": "Will Malajczuk",
-   "bowl": "Glenn Maxwell",
-   "tags": [
-    "W"
-   ],
-   "ts": 1798291164209
-  },
-  {
-   "k": "2-12.1",
-   "innings": 2,
-   "over": 12.1,
-   "txt": "Glenn Maxwell to Aaron Hardie, 1 run, flat outside off, Hardie camps back and knocks it down to long-on",
-   "bat": "Aaron Hardie",
-   "bowl": "Glenn Maxwell",
-   "tags": [],
-   "ts": 1798291056013
-  },
-  {
-   "k": "ov-11",
-   "innings": 2,
-   "over": 11.99,
-   "txt": "Over 11 — 1 W 4 4 0 0",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 9,
-   "ts": 1798290727379
-  },
-  {
-   "k": "2-11.6",
-   "innings": 2,
-   "over": 11.6,
-   "txt": "Peter Siddle to Will Malajczuk, no run, bumper on middle and leg, Malajczuk looks to help it with a pull and gets beaten due to extra bounce",
-   "bat": "Will Malajczuk",
-   "bowl": "Peter Siddle",
-   "tags": [],
-   "ts": 1798290988168
-  },
-  {
-   "k": "2-11.5",
-   "innings": 2,
-   "over": 11.5,
-   "txt": "Peter Siddle to Will Malajczuk, 2 runs, length ball on the stumps, Malajczuk clears his front leg and slogs to the left of deep mid-wicket",
-   "bat": "Will Malajczuk",
-   "bowl": "Peter Siddle",
-   "tags": [],
-   "ts": 1798290941688
-  },
-  {
-   "k": "2-11.4",
-   "innings": 2,
-   "over": 11.4,
-   "txt": "Peter Siddle to Aaron Hardie, 1 run, fuller on the stumps, Hardie tries to flick leg-side and gets an inside edge onto pad that rolls to cover for a quick single",
-   "bat": "Aaron Hardie",
-   "bowl": "Peter Siddle",
-   "tags": [],
-   "ts": 1798290894051
-  },
-  {
-   "k": "2-11.3",
-   "innings": 2,
-   "over": 11.3,
-   "txt": "Peter Siddle to Aaron Hardie, no run, three dots in a row! Hardie shuffles across looking to scoop a bumper and gets beaten completely outside the off stump",
-   "bat": "Aaron Hardie",
-   "bowl": "Peter Siddle",
-   "tags": [],
-   "ts": 1798290858192
-  },
-  {
-   "k": "2-11.2",
-   "innings": 2,
-   "over": 11.2,
-   "txt": "Peter Siddle to Aaron Hardie, no run, short of length on off, Hardie looks to play the cut and ends up stabbing it off the inside edge back to Siddle",
-   "bat": "Aaron Hardie",
-   "bowl": "Peter Siddle",
-   "tags": [],
-   "ts": 1798290822328
-  },
-  {
-   "k": "2-11.1",
-   "innings": 2,
-   "over": 11.1,
-   "txt": "Peter Siddle to Aaron Hardie, no run, full and just outside off, Hardie drives it straight back to the bowler",
-   "bat": "Aaron Hardie",
-   "bowl": "Peter Siddle",
-   "tags": [],
-   "ts": 1798290790165
-  },
-  {
-   "k": "2-10.6",
-   "innings": 2,
-   "over": 10.6,
-   "txt": "Jamie Overton to Will Malajczuk, no run, pitched up on off stump, Malajczuk looks to drill it down the ground and gets it off the cue end back to the bowler",
-   "bat": "Will Malajczuk",
-   "bowl": "Jamie Overton",
-   "tags": [],
-   "ts": 1798290727377
   }
  ],
  "posts": [],
@@ -882,10 +477,10 @@
   {
    "team": "Perth Scorchers",
    "short": "PRS",
-   "runs": 117,
-   "wickets": 7,
-   "overs": 17.3,
-   "rr": 6.69,
+   "runs": 118,
+   "wickets": 8,
+   "overs": 17.4,
+   "rr": 6.68,
    "batting": [
     {
      "name": "Mitchell Marsh",
@@ -952,12 +547,12 @@
     },
     {
      "name": "Ashton Agar",
-     "out": "batting",
+     "out": "c Matthew Spoors b Peter Siddle",
      "runs": 11,
-     "balls": 13,
+     "balls": 14,
      "fours": 0,
      "sixes": 1,
-     "sr": 84.62
+     "sr": 78.57
     },
     {
      "name": "Jhye Richardson",
@@ -967,6 +562,15 @@
      "fours": 0,
      "sixes": 0,
      "sr": 57.14
+    },
+    {
+     "name": "Lance Morris",
+     "out": "batting",
+     "runs": 0,
+     "balls": 0,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 0
     }
    ],
    "bowling": [
@@ -1004,11 +608,11 @@
     },
     {
      "name": "Peter Siddle",
-     "overs": 3.3,
+     "overs": 3.4,
      "maidens": 0,
-     "runs": 12,
-     "wickets": 1,
-     "econ": 3.4
+     "runs": 13,
+     "wickets": 2,
+     "econ": 3.5
     },
     {
      "name": "Matthew Spoors",
@@ -1061,6 +665,12 @@
      "over": 14.1,
      "runs": 101,
      "n": 7
+    },
+    {
+     "name": "Ashton Agar",
+     "over": 17.4,
+     "runs": 118,
+     "n": 8
     }
    ],
    "extras": {
@@ -1068,8 +678,8 @@
     "legByes": 2,
     "noBalls": 0,
     "penalty": 0,
-    "total": 4,
-    "wides": 2
+    "total": 5,
+    "wides": 3
    },
    "batting_team": true,
    "id": 197
