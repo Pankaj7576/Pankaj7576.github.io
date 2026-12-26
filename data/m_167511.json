@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-26T14:12:05+05:30",
- "generated_ist": "26 Dec, 02:12 PM IST",
+ "generated": "2026-12-26T14:15:04+05:30",
+ "generated_ist": "26 Dec, 02:15 PM IST",
  "match": {
   "id": "167511",
   "label": "SYS vs BRH",
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798274496107",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "19:41 Local Time, 08:41 GMT, 14:11 IST: A good bowling performance from",
+   "bat": "SYS",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798274496107
+  },
   {
    "k": "t-1798274100727",
    "innings": 1,
@@ -224,6 +235,18 @@
    "ts": 1798271808782
   },
   {
+   "k": "ov-20",
+   "innings": 1,
+   "over": 20.99,
+   "txt": "Over 20 — 6 L2 6 Wd 1 N 1 B1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 19,
+   "ts": 1798274462796
+  },
+  {
    "k": "ov-19",
    "innings": 1,
    "over": 19.99,
@@ -234,6 +257,18 @@
    "kind": "over",
    "runs": 6,
    "ts": 1798274068768
+  },
+  {
+   "k": "1-19.6",
+   "innings": 1,
+   "over": 19.6,
+   "txt": "Tom Curran to Ben Dwarshuis, byes, 1 run, a superb yorker just outside off, Dwarshuis tries to dig it out but misses. The batters sneak in a bye. The Sixers finish with 169/7",
+   "bat": "Ben Dwarshuis",
+   "bowl": "Tom Curran",
+   "tags": [
+    "6"
+   ],
+   "ts": 1798274462794
   },
   {
    "k": "1-19.5",
@@ -867,16 +902,6 @@
     "6"
    ],
    "ts": 1798271837647
-  },
-  {
-   "k": "1-11.1",
-   "innings": 1,
-   "over": 11.1,
-   "txt": "Nathan McSweeney to Joel Davies, 1 run, full delivery, swept to deep square leg",
-   "bat": "Lachlan Shaw",
-   "bowl": "Nathan McSweeney",
-   "tags": [],
-   "ts": 1798271815416
   }
  ],
  "posts": [],
@@ -884,10 +909,10 @@
   {
    "team": "Sydney Sixers",
    "short": "SYS",
-   "runs": 168,
+   "runs": 167,
    "wickets": 7,
-   "overs": 19.5,
-   "rr": 8.47,
+   "overs": 19.4,
+   "rr": 8.49,
    "batting": [
     {
      "name": "Oliver Davies",
@@ -964,11 +989,11 @@
     {
      "name": "Chris Jordan",
      "out": "batting",
-     "runs": 3,
-     "balls": 4,
+     "runs": 2,
+     "balls": 3,
      "fours": 0,
      "sixes": 0,
-     "sr": 75
+     "sr": 66.67
     }
    ],
    "bowling": [
@@ -990,11 +1015,11 @@
     },
     {
      "name": "Tom Curran",
-     "overs": 3.5,
+     "overs": 3.4,
      "maidens": 0,
-     "runs": 37,
+     "runs": 36,
      "wickets": 1,
-     "econ": 9.7
+     "econ": 9.8
     },
     {
      "name": "Marnus Labuschagne",

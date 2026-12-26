@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-26T14:12:07+05:30",
- "generated_ist": "26 Dec, 02:12 PM IST",
+ "generated": "2026-12-26T14:15:05+05:30",
+ "generated_ist": "26 Dec, 02:15 PM IST",
  "match": {
   "id": "148041",
   "label": "RSA vs ENG",
@@ -278,6 +278,46 @@
    "kind": "over",
    "runs": 3,
    "ts": 1798274326079
+  },
+  {
+   "k": "1-8.5",
+   "innings": 1,
+   "over": 8.5,
+   "txt": "Ollie Robinson to Temba Bavuma, no run",
+   "bat": "Temba Bavuma",
+   "bowl": "Ollie Robinson",
+   "tags": [],
+   "ts": 1798274556655
+  },
+  {
+   "k": "1-8.4",
+   "innings": 1,
+   "over": 8.4,
+   "txt": "Ollie Robinson to Temba Bavuma, no run, 130ks length delivery on middle. Troubles Bavuma as it kicks off the surface and hits high on the sticker. Temba Bavuma did well to keep the ball down. He took his bottom hand of the bat and ensured the ball dropped in front of him",
+   "bat": "Temba Bavuma",
+   "bowl": "Ollie Robinson",
+   "tags": [],
+   "ts": 1798274517191
+  },
+  {
+   "k": "1-8.3",
+   "innings": 1,
+   "over": 8.3,
+   "txt": "Ollie Robinson to MJ Ackerman, 1 run, fuller and swinging into the left-hander. Marques Ackerman flicks it of the inside edge to fine leg",
+   "bat": "Marques Ackerman",
+   "bowl": "Ollie Robinson",
+   "tags": [],
+   "ts": 1798274477472
+  },
+  {
+   "k": "1-8.2",
+   "innings": 1,
+   "over": 8.2,
+   "txt": "Ollie Robinson to MJ Ackerman, no run, tad fuller and across the left-hander. Marques Ackerman is happy to let it go",
+   "bat": "Marques Ackerman",
+   "bowl": "Ollie Robinson",
+   "tags": [],
+   "ts": 1798274435621
   },
   {
    "k": "1-8.1",
@@ -846,26 +886,6 @@
    "bowl": "Ollie Robinson",
    "tags": [],
    "ts": 1798272089758
-  },
-  {
-   "k": "1-0.2",
-   "innings": 1,
-   "over": 0.2,
-   "txt": "Ollie Robinson to Aiden Markram, no run, Ollie Robinson gets it to swing away outside off. Aiden Markram has enough time to let that go as it was bowled at 123.1ks",
-   "bat": "Aiden Markram",
-   "bowl": "Ollie Robinson",
-   "tags": [],
-   "ts": 1798272052787
-  },
-  {
-   "k": "1-0.1",
-   "innings": 1,
-   "over": 0.1,
-   "txt": "Ollie Robinson to Aiden Markram, no run, gentle length delivery outside off at 120.1ks. Doesn't swing either. Aiden Markram covers his line and shoulders arms",
-   "bat": "Aiden Markram",
-   "bowl": "Ollie Robinson",
-   "tags": [],
-   "ts": 1798272041519
   }
  ],
  "posts": [],
@@ -873,10 +893,10 @@
   {
    "team": "South Africa",
    "short": "RSA",
-   "runs": 24,
+   "runs": 26,
    "wickets": 2,
-   "overs": 7.3,
-   "rr": 3.2,
+   "overs": 8.5,
+   "rr": 2.94,
    "batting": [
     {
      "name": "Aiden Markram",
@@ -890,11 +910,11 @@
     {
      "name": "Marques Ackerman",
      "out": "batting",
-     "runs": 17,
-     "balls": 20,
+     "runs": 19,
+     "balls": 25,
      "fours": 4,
      "sixes": 0,
-     "sr": 85
+     "sr": 76
     },
     {
      "name": "David Bedingham",
@@ -909,20 +929,20 @@
      "name": "Temba Bavuma",
      "out": "batting",
      "runs": 1,
-     "balls": 10,
+     "balls": 13,
      "fours": 0,
      "sixes": 0,
-     "sr": 10
+     "sr": 7.69
     }
    ],
    "bowling": [
     {
      "name": "Ollie Robinson",
-     "overs": 4,
+     "overs": 4.5,
      "maidens": 2,
-     "runs": 6,
+     "runs": 7,
      "wickets": 2,
-     "econ": 1.5
+     "econ": 1.4
     },
     {
      "name": "Gus Atkinson",
@@ -934,11 +954,11 @@
     },
     {
      "name": "Jofra Archer",
-     "overs": 0.3,
+     "overs": 1,
      "maidens": 0,
-     "runs": 2,
+     "runs": 3,
      "wickets": 0,
-     "econ": 4
+     "econ": 3
     }
    ],
    "fow": [
