@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-26T14:42:06+05:30",
- "generated_ist": "26 Dec, 02:42 PM IST",
+ "generated": "2026-12-26T14:45:07+05:30",
+ "generated_ist": "26 Dec, 02:45 PM IST",
  "match": {
   "id": "167511",
   "label": "SYS vs BRH",
@@ -9,7 +9,7 @@
   "venue": "Sydney Cricket Ground",
   "city": "Sydney",
   "state": "In Progress",
-  "status": "Brisbane Heat need 149 runs",
+  "status": "Brisbane Heat need 143 runs in 95 balls",
   "start": "12:35 PM",
   "day": "2026-12-26",
   "toss": {
@@ -37,6 +37,28 @@
  },
  "balls": [
   {
+   "k": "t-1798276344548",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Ben Dwarshuis, left-arm fast medium, comes into the attack",
+   "bat": "Nathan McSweeney",
+   "bowl": "Ben Dwarshuis",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798276344548
+  },
+  {
+   "k": "t-1798276332487",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "A really good powerplay for the hosts. The visitors have some catch up to do.",
+   "bat": "BRH",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798276332487
+  },
+  {
    "k": "t-1798276132880",
    "innings": 2,
    "over": 0.0,
@@ -48,279 +70,26 @@
    "ts": 1798276132880
   },
   {
-   "k": "t-1798275682130",
+   "k": "ov-4",
    "innings": 2,
-   "over": 0.0,
-   "txt": "Sean Abbott, right-arm fast medium, comes into the attack",
-   "bat": "Jack Wildermuth",
-   "bowl": "Sean Abbott",
+   "over": 4.99,
+   "txt": "Over 4 — 2 0 4 0 4 1",
+   "bat": "",
+   "bowl": "",
    "tags": [],
-   "kind": "text",
-   "ts": 1798275682130
+   "kind": "over",
+   "runs": 11,
+   "ts": 1798276303786
   },
   {
-   "k": "t-1798275583451",
+   "k": "2-4.1",
    "innings": 2,
-   "over": 0.0,
-   "txt": "Nathan McSweeney, right handed bat, comes to the crease",
+   "over": 4.1,
+   "txt": "Ben Dwarshuis to Nathan McSweeney, 1 run, square of the wicket",
    "bat": "Nathan McSweeney",
-   "bowl": "Joel Davies",
+   "bowl": "Ben Dwarshuis",
    "tags": [],
-   "kind": "text",
-   "ts": 1798275583451
-  },
-  {
-   "k": "t-1798275537909",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Joel Davies to Tim Robinson, THATS OUT!! Bowled!!",
-   "bat": "Tim Robinson",
-   "bowl": "Joel Davies",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798275537909
-  },
-  {
-   "k": "t-1798275451118",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Tim Robinson, right handed bat, comes to the crease",
-   "bat": "Tim Robinson",
-   "bowl": "Joel Davies",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798275451118
-  },
-  {
-   "k": "t-1798275430894",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Joel Davies to Hugh Weibgen, THATS OUT!! Caught!!",
-   "bat": "Hugh Weibgen",
-   "bowl": "Joel Davies",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798275430894
-  },
-  {
-   "k": "t-1798275395692",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Hugh Weibgen and Jack Wildermuth are at the crease. Hugh Weibgen is on strike. Joel Davies will open the attack",
-   "bat": "BRH",
-   "bowl": "",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798275395692
-  },
-  {
-   "k": "t-1798275344961",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Welcome back for the run-chase!",
-   "bat": "SYS",
-   "bowl": "",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798275344961
-  },
-  {
-   "k": "t-1798274496107",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "19:41 Local Time, 08:41 GMT, 14:11 IST: A good bowling performance from",
-   "bat": "SYS",
-   "bowl": "",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798274496107
-  },
-  {
-   "k": "t-1798274100727",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Tom Curran [3.0-0-21-1] is back into the attack",
-   "bat": "Ben Dwarshuis",
-   "bowl": "Tom Curran",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798274100727
-  },
-  {
-   "k": "t-1798273945744",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Chris Jordan, right handed bat, comes to the crease",
-   "bat": "Chris Jordan",
-   "bowl": "Spencer Johnson",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798273945744
-  },
-  {
-   "k": "t-1798273905982",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Spencer Johnson to Jack Edwards, THATS OUT!! Caught&Bowled!!",
-   "bat": "Jack Edwards",
-   "bowl": "Spencer Johnson",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798273905982
-  },
-  {
-   "k": "t-1798273451886",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Time for the Power Surge!",
-   "bat": "SYS",
-   "bowl": "",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798273451886
-  },
-  {
-   "k": "t-1798273338456",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Ben Dwarshuis, left handed bat, comes to the crease",
-   "bat": "Ben Dwarshuis",
-   "bowl": "Spencer Johnson",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798273338456
-  },
-  {
-   "k": "t-1798273302046",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Spencer Johnson to Lachlan Shaw, THATS OUT!! Caught!!",
-   "bat": "Lachlan Shaw",
-   "bowl": "Spencer Johnson",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798273302046
-  },
-  {
-   "k": "t-1798273259435",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "The Heat review for a caught behind. Johnson is extremely confident that there's an edge and signals for the review.",
-   "bat": "SYS",
-   "bowl": "",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798273259435
-  },
-  {
-   "k": "t-1798273063978",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Spencer Johnson [2.0-0-21-0] is back into the attack",
-   "bat": "Lachlan Shaw",
-   "bowl": "Spencer Johnson",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798273063978
-  },
-  {
-   "k": "t-1798272955086",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Jack Edwards, right handed bat, comes to the crease",
-   "bat": "Jack Edwards",
-   "bowl": "Gurinder Sandhu",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798272955086
-  },
-  {
-   "k": "t-1798272914675",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Gurinder Sandhu to Jordan Silk, THATS OUT!! Caught!!",
-   "bat": "Jordan Silk",
-   "bowl": "Gurinder Sandhu",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798272914675
-  },
-  {
-   "k": "t-1798272745525",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Gurinder Sandhu [2.0-1-12-1] is back into the attack",
-   "bat": "Jordan Silk",
-   "bowl": "Gurinder Sandhu",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798272745525
-  },
-  {
-   "k": "t-1798272492525",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Thomas Balkin [3.0-0-19-1] is back into the attack",
-   "bat": "Jordan Silk",
-   "bowl": "Thomas Balkin",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798272492525
-  },
-  {
-   "k": "t-1798272312879",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Marnus Labuschagne [1.0-0-6-0] is back into the attack",
-   "bat": "Jordan Silk",
-   "bowl": "Marnus Labuschagne",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798272312879
-  },
-  {
-   "k": "t-1798272019967",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Tom Curran [2.0-0-12-1] is back into the attack",
-   "bat": "Lachlan Shaw",
-   "bowl": "Tom Curran",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798272019967
-  },
-  {
-   "k": "t-1798271959795",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Jordan Silk, right handed bat, comes to the crease",
-   "bat": "Jordan Silk",
-   "bowl": "Nathan McSweeney",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798271959795
-  },
-  {
-   "k": "t-1798271914570",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Nathan McSweeney to Joel Davies, THATS OUT!! Caught!!",
-   "bat": "Joel Davies",
-   "bowl": "Nathan McSweeney",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798271914570
-  },
-  {
-   "k": "t-1798271808782",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Nathan McSweeney, right-arm off break, comes into the attack",
-   "bat": "Lachlan Shaw",
-   "bowl": "Nathan McSweeney",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798271808782
+   "ts": 1798276374233
   },
   {
    "k": "ov-3",
@@ -335,10 +104,32 @@
    "ts": 1798276073478
   },
   {
+   "k": "2-3.6",
+   "innings": 2,
+   "over": 3.6,
+   "txt": "Jack Edwards to Nathan McSweeney, 1 run, hard length delivery outside off, McSweeney cuts it to deep point to retain strike",
+   "bat": "Nathan McSweeney",
+   "bowl": "Jack Edwards",
+   "tags": [],
+   "ts": 1798276303784
+  },
+  {
+   "k": "2-3.5",
+   "innings": 2,
+   "over": 3.5,
+   "txt": "Jack Edwards to Nathan McSweeney, FOUR, full delivery swinging towards leg-stump, McSweeney moves inside the line and times the flick through backward square leg to perfection. That was played nicely",
+   "bat": "Nathan McSweeney",
+   "bowl": "Jack Edwards",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798276271965
+  },
+  {
    "k": "2-3.4",
    "innings": 2,
    "over": 3.4,
-   "txt": "Jack Edwards to Nathan McSweeney, no run, short of length on off, McSweeney blocks it",
+   "txt": "Jack Edwards to Nathan McSweeney, no run, short of length on off, McSweeney blocks it towards mid-wicket",
    "bat": "Nathan McSweeney",
    "bowl": "Jack Edwards",
    "tags": [],
@@ -422,7 +213,7 @@
    "k": "2-2.3",
    "innings": 2,
    "over": 2.3,
-   "txt": "Joel Davies to Nathan McSweeney, no run",
+   "txt": "Joel Davies to Nathan McSweeney, no run, on a length around off, chopped to backward point",
    "bat": "Nathan McSweeney",
    "bowl": "Joel Davies",
    "tags": [],
@@ -432,7 +223,7 @@
    "k": "2-2.2",
    "innings": 2,
    "over": 2.2,
-   "txt": "Joel Davies to Nathan McSweeney, no run, oh, almost a return catch! Quick and flat and on a back of a length on off, sticks on the surface a bit. McSweeney is early into the tuck and gets a leading edge. Joel Davies dives to his right on his followthrough but it's just out of his grasp",
+   "txt": "Joel Davies to Nathan McSweeney, no run, oh, almost a return catch! Quick and flat and on a back of a length on middle and off, sticks on the surface a bit. McSweeney is early into the tuck and gets a leading edge. Joel Davies dives to his right on his followthrough but it's just out of his grasp",
    "bat": "Nathan McSweeney",
    "bowl": "Joel Davies",
    "tags": [],
@@ -447,18 +238,6 @@
    "bowl": "Joel Davies",
    "tags": [],
    "ts": 1798275951030
-  },
-  {
-   "k": "ov-1",
-   "innings": 2,
-   "over": 1.99,
-   "txt": "Over 1 — W 1 1 W 0 2",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 4,
-   "ts": 1798275643340
   },
   {
    "k": "2-1.6",
@@ -484,7 +263,7 @@
    "k": "2-1.4",
    "innings": 2,
    "over": 1.4,
-   "txt": "Sean Abbott to Jack Wildermuth, FOUR, full delivery angling",
+   "txt": "Sean Abbott to Jack Wildermuth, FOUR, full delivery angling towards the pads, Wildermuth stays well-balanced and flicks it over mid-wicket to find the fence",
    "bat": "Jack Wildermuth",
    "bowl": "Sean Abbott",
    "tags": [
@@ -501,407 +280,6 @@
    "bowl": "Sean Abbott",
    "tags": [],
    "ts": 1798275787514
-  },
-  {
-   "k": "2-1.2",
-   "innings": 2,
-   "over": 1.2,
-   "txt": "Sean Abbott to Jack Wildermuth, 1 run, Wildermuth uses his feet and",
-   "bat": "Jack Wildermuth",
-   "bowl": "Sean Abbott",
-   "tags": [],
-   "ts": 1798275755099
-  },
-  {
-   "k": "2-1.1",
-   "innings": 2,
-   "over": 1.1,
-   "txt": "Sean Abbott to Jack Wildermuth, no run",
-   "bat": "Jack Wildermuth",
-   "bowl": "Sean Abbott",
-   "tags": [],
-   "ts": 1798275711605
-  },
-  {
-   "k": "2-0.6",
-   "innings": 2,
-   "over": 0.6,
-   "txt": "Joel Davies to Nathan McSweeney, 2 runs, to short mid-wicket",
-   "bat": "Nathan McSweeney",
-   "bowl": "Joel Davies",
-   "tags": [],
-   "ts": 1798275643338
-  },
-  {
-   "k": "2-0.5",
-   "innings": 2,
-   "over": 0.5,
-   "txt": "Joel Davies to Nathan McSweeney, no run, lovely bowling! On a back of a length just outside off, pitches and turns away sharply. McSweeney plays inside",
-   "bat": "Nathan McSweeney",
-   "bowl": "Joel Davies",
-   "tags": [],
-   "ts": 1798275617045
-  },
-  {
-   "k": "2-0.4",
-   "innings": 2,
-   "over": 0.4,
-   "txt": "Joel Davies to Tim Robinson, out Bowled!! Two wickets in a space of four balls for Davies! He is cock-a-hoop. On a length outside off and coming in with the arm, perhaps keeps a but low. Robinson hardly movesTim Robinson b Joel Davies 1(2)",
-   "bat": "Tim Robinson",
-   "bowl": "Joel Davies",
-   "tags": [
-    "W",
-    "4"
-   ],
-   "ts": 1798275538777
-  },
-  {
-   "k": "2-0.3",
-   "innings": 2,
-   "over": 0.3,
-   "txt": "Joel Davies to Jack Wildermuth, 1 run, tossed up full delivery on off, Wildermuth drives it down to long-off",
-   "bat": "Jack Wildermuth",
-   "bowl": "Joel Davies",
-   "tags": [],
-   "ts": 1798275520399
-  },
-  {
-   "k": "2-0.2",
-   "innings": 2,
-   "over": 0.2,
-   "txt": "Joel Davies to Tim Robinson, 1 run, quicker and flatter on middle, Robinson works it round the corner to get off the mark",
-   "bat": "Tim Robinson",
-   "bowl": "Joel Davies",
-   "tags": [],
-   "ts": 1798275493702
-  },
-  {
-   "k": "2-0.1",
-   "innings": 2,
-   "over": 0.1,
-   "txt": "Joel Davies to Hugh Weibgen, out Caught by Lachlan Shaw!! The Sixers strike immediately! Weibgen departs for a golden duck. Was a dragdown to be honest and it came in with the arm towards leg-stump.Hugh Weibgen c Lachlan Shaw b Joel Davies 0(1)",
-   "bat": "Hugh Weibgen",
-   "bowl": "Joel Davies",
-   "tags": [
-    "W",
-    "6"
-   ],
-   "ts": 1798275432497
-  },
-  {
-   "k": "ov-20",
-   "innings": 1,
-   "over": 20.99,
-   "txt": "Over 20 — 6 L2 6 Wd 1 N 1 B1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 19,
-   "ts": 1798274462796
-  },
-  {
-   "k": "ov-19",
-   "innings": 1,
-   "over": 19.99,
-   "txt": "Over 19 — 1 L1 Wd 0 W Wd 2 0",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 6,
-   "ts": 1798274068768
-  },
-  {
-   "k": "1-19.6",
-   "innings": 1,
-   "over": 19.6,
-   "txt": "Tom Curran to Ben Dwarshuis, byes, 1 run, a superb yorker just outside off, Dwarshuis tries to dig it out but misses. The batters sneak in a bye. The Sixers finish with 169/7",
-   "bat": "Ben Dwarshuis",
-   "bowl": "Tom Curran",
-   "tags": [
-    "6"
-   ],
-   "ts": 1798274462794
-  },
-  {
-   "k": "1-19.5",
-   "innings": 1,
-   "over": 19.5,
-   "txt": "Tom Curran to Chris Jordan, no ball",
-   "bat": "Chris Jordan",
-   "bowl": "Tom Curran",
-   "tags": [],
-   "ts": 1798274332204
-  },
-  {
-   "k": "1-19.4",
-   "innings": 1,
-   "over": 19.4,
-   "txt": "Tom Curran to Ben Dwarshuis, wide",
-   "bat": "Ben Dwarshuis",
-   "bowl": "Tom Curran",
-   "tags": [],
-   "ts": 1798274253026
-  },
-  {
-   "k": "1-19.3",
-   "innings": 1,
-   "over": 19.3,
-   "txt": "Tom Curran to Ben Dwarshuis, SIX, going, going and gone! Slower short delivery outside off, Dwarshuis fancies it. He uses his long reach and smacks it over deep mid-wicket for another six",
-   "bat": "Ben Dwarshuis",
-   "bowl": "Tom Curran",
-   "tags": [
-    "6"
-   ],
-   "ts": 1798274219412
-  },
-  {
-   "k": "1-19.2",
-   "innings": 1,
-   "over": 19.2,
-   "txt": "Tom Curran to Ben Dwarshuis, leg byes, 2 runs, slower full delivery around off, Dwarshuis tries to hit it across but it deflects off his pads towards third man. There was a lbw appeal but the impact was outside off",
-   "bat": "Ben Dwarshuis",
-   "bowl": "Tom Curran",
-   "tags": [],
-   "ts": 1798274203123
-  },
-  {
-   "k": "1-19.1",
-   "innings": 1,
-   "over": 19.1,
-   "txt": "Tom Curran to Ben Dwarshuis, SIX, clubbed! That came right off the screws!",
-   "bat": "Ben Dwarshuis",
-   "bowl": "Tom Curran",
-   "tags": [
-    "6"
-   ],
-   "ts": 1798274129726
-  },
-  {
-   "k": "ov-18",
-   "innings": 1,
-   "over": 18.99,
-   "txt": "Over 18 — 0 1 4 Wd Wd 1 1 4",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 13,
-   "ts": 1798273703638
-  },
-  {
-   "k": "1-18.6",
-   "innings": 1,
-   "over": 18.6,
-   "txt": "Spencer Johnson to Chris Jordan, no run, brilliant way to end his spell from Johnson!",
-   "bat": "Chris Jordan",
-   "bowl": "Spencer Johnson",
-   "tags": [],
-   "ts": 1798274068766
-  },
-  {
-   "k": "1-18.5",
-   "innings": 1,
-   "over": 18.5,
-   "txt": "Spencer Johnson to Chris Jordan, wide",
-   "bat": "Chris Jordan",
-   "bowl": "Spencer Johnson",
-   "tags": [],
-   "ts": 1798273977382
-  },
-  {
-   "k": "1-18.4",
-   "innings": 1,
-   "over": 18.4,
-   "txt": "Spencer Johnson to Jack Edwards, out Caught&Bowled!! Jack Edwards c and b Spencer Johnson 4(7)",
-   "bat": "Jack Edwards",
-   "bowl": "Spencer Johnson",
-   "tags": [
-    "W"
-   ],
-   "ts": 1798273907339
-  },
-  {
-   "k": "1-18.3",
-   "innings": 1,
-   "over": 18.3,
-   "txt": "Spencer Johnson to Jack Edwards, no run",
-   "bat": "Jack Edwards",
-   "bowl": "Spencer Johnson",
-   "tags": [],
-   "ts": 1798273883486
-  },
-  {
-   "k": "1-18.2",
-   "innings": 1,
-   "over": 18.2,
-   "txt": "Spencer Johnson to Ben Dwarshuis, leg byes, 1 run, yorker length delivery swinging in on middle, Dwarshuis backs away and tries to open up the off-side but gets it off the toe-end to mid-wicket. Given as a leg bye by the umpire though",
-   "bat": "Ben Dwarshuis",
-   "bowl": "Spencer Johnson",
-   "tags": [],
-   "ts": 1798273876169
-  },
-  {
-   "k": "1-18.1",
-   "innings": 1,
-   "over": 18.1,
-   "txt": "Spencer Johnson to Jack Edwards, 1 run, very full on off, Edwards drills it to the left of mid-off who dives to make a good stop. Just a single",
-   "bat": "Jack Edwards",
-   "bowl": "Spencer Johnson",
-   "tags": [],
-   "ts": 1798273759826
-  },
-  {
-   "k": "ov-17",
-   "innings": 1,
-   "over": 17.99,
-   "txt": "Over 17 — 0 0 0 0 W 0",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 0,
-   "ts": 1798273381128
-  },
-  {
-   "k": "1-17.6",
-   "innings": 1,
-   "over": 17.6,
-   "txt": "Gurinder Sandhu to Ben Dwarshuis, FOUR, a low ful-toss outside off",
-   "bat": "Ben Dwarshuis",
-   "bowl": "Gurinder Sandhu",
-   "tags": [
-    "4"
-   ],
-   "ts": 1798273703636
-  },
-  {
-   "k": "1-17.5",
-   "innings": 1,
-   "over": 17.5,
-   "txt": "Gurinder Sandhu to Jack Edwards, 1 run, 116.1kph slower length delivery angling towards leg-stump, Edwards tries to swipe it across but gets an under-edge onto his pads. The batters sneak in a run",
-   "bat": "Jack Edwards",
-   "bowl": "Gurinder Sandhu",
-   "tags": [],
-   "ts": 1798273677413
-  },
-  {
-   "k": "1-17.4",
-   "innings": 1,
-   "over": 17.4,
-   "txt": "Gurinder Sandhu to Ben Dwarshuis, wide",
-   "bat": "Ben Dwarshuis",
-   "bowl": "Gurinder Sandhu",
-   "tags": [],
-   "ts": 1798273593272
-  },
-  {
-   "k": "1-17.3",
-   "innings": 1,
-   "over": 17.3,
-   "txt": "Gurinder Sandhu to Ben Dwarshuis, FOUR, much-needed boundary for the Sixers! Slower short delivery outside off, Dwarshuis reaches out and hits it over mid-off to get the desired result",
-   "bat": "Ben Dwarshuis",
-   "bowl": "Gurinder Sandhu",
-   "tags": [
-    "6",
-    "4"
-   ],
-   "ts": 1798273527651
-  },
-  {
-   "k": "1-17.2",
-   "innings": 1,
-   "over": 17.2,
-   "txt": "Gurinder Sandhu to Jack Edwards, 1 run, to mid-on",
-   "bat": "Jack Edwards",
-   "bowl": "Gurinder Sandhu",
-   "tags": [],
-   "ts": 1798273490985
-  },
-  {
-   "k": "1-17.1",
-   "innings": 1,
-   "over": 17.1,
-   "txt": "Gurinder Sandhu to Jack Edwards, no run, brilliantly bowled! Slower full delivery outside off, Edwards tries to drill it through covers but is through his shot too early and gets beaten",
-   "bat": "Jack Edwards",
-   "bowl": "Gurinder Sandhu",
-   "tags": [],
-   "ts": 1798273461150
-  },
-  {
-   "k": "ov-16",
-   "innings": 1,
-   "over": 16.99,
-   "txt": "Over 16 — 2 1 Wd 1 W 1 1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 7,
-   "ts": 1798273035179
-  },
-  {
-   "k": "1-16.6",
-   "innings": 1,
-   "over": 16.6,
-   "txt": "Spencer Johnson to Ben Dwarshuis, no run",
-   "bat": "Ben Dwarshuis",
-   "bowl": "Spencer Johnson",
-   "tags": [],
-   "ts": 1798273381126
-  },
-  {
-   "k": "1-16.5",
-   "innings": 1,
-   "over": 16.5,
-   "txt": "Spencer Johnson to Lachlan Shaw, out Caught by Jimmy Peirson!! Lachlan Shaw c Jimmy Peirson b Spencer Johnson 36(28) [4s-3 6s-1]",
-   "bat": "Lachlan Shaw",
-   "bowl": "Spencer Johnson",
-   "tags": [
-    "W"
-   ],
-   "ts": 1798273303561
-  },
-  {
-   "k": "1-16.4",
-   "innings": 1,
-   "over": 16.4,
-   "txt": "Spencer Johnson to Lachlan Shaw, no run",
-   "bat": "Lachlan Shaw",
-   "bowl": "Spencer Johnson",
-   "tags": [],
-   "ts": 1798273198211
-  },
-  {
-   "k": "1-16.3",
-   "innings": 1,
-   "over": 16.3,
-   "txt": "Spencer Johnson to Lachlan Shaw, no run, three dots in a row! A low full-toss wide outside off, Shaw throws his bat at it but can't connect",
-   "bat": "Lachlan Shaw",
-   "bowl": "Spencer Johnson",
-   "tags": [],
-   "ts": 1798273165075
-  },
-  {
-   "k": "1-16.2",
-   "innings": 1,
-   "over": 16.2,
-   "txt": "Spencer Johnson to Lachlan Shaw, no run",
-   "bat": "Lachlan Shaw",
-   "bowl": "Spencer Johnson",
-   "tags": [],
-   "ts": 1798273134224
-  },
-  {
-   "k": "1-16.1",
-   "innings": 1,
-   "over": 16.1,
-   "txt": "Spencer Johnson to Lachlan Shaw, no run, back of a length delivery angling away from Shaw. He",
-   "bat": "Lachlan Shaw",
-   "bowl": "Spencer Johnson",
-   "tags": [],
-   "ts": 1798273105378
   }
  ],
  "posts": [],
