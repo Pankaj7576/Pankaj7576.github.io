@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-26T21:36:20+05:30",
- "generated_ist": "26 Dec, 09:36 PM IST",
+ "generated": "2026-12-26T21:39:25+05:30",
+ "generated_ist": "26 Dec, 09:39 PM IST",
  "match": {
   "id": "179373",
   "label": "ANDW vs MSS",
@@ -180,6 +180,28 @@
    "ts": 1798249054525
   },
   {
+   "k": "ov-2",
+   "innings": 1,
+   "over": 2.99,
+   "txt": "Over 2 — 0 0 0 6 1 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 7,
+   "ts": 1798301188318
+  },
+  {
+   "k": "1-2.1",
+   "innings": 1,
+   "over": 2.1,
+   "txt": "Najir Shaikh to Kummara Thippeswami, no run",
+   "bat": "Kummara Thippeswami",
+   "bowl": "Najir Shaikh",
+   "tags": [],
+   "ts": 1798301290930
+  },
+  {
    "k": "ov-1",
    "innings": 1,
    "over": 1.99,
@@ -190,6 +212,16 @@
    "kind": "over",
    "runs": 2,
    "ts": 1798300951157
+  },
+  {
+   "k": "1-1.6",
+   "innings": 1,
+   "over": 1.6,
+   "txt": "Mayur Masal to Paneti Mallikarjuna, no run",
+   "bat": "Paneti Mallikarjuna",
+   "bowl": "Mayur Masal",
+   "tags": [],
+   "ts": 1798301188316
   },
   {
    "k": "1-1.5",
@@ -313,10 +345,10 @@
   {
    "team": "Andhra Warriors",
    "short": "ANDW",
-   "runs": 2,
+   "runs": 9,
    "wickets": 2,
-   "overs": 1.2,
-   "rr": 1.5,
+   "overs": 2,
+   "rr": 4.5,
    "batting": [
     {
      "name": "Madhu",
@@ -330,11 +362,11 @@
     {
      "name": "Kummara Thippeswami",
      "out": "batting",
-     "runs": 1,
-     "balls": 4,
+     "runs": 8,
+     "balls": 7,
      "fours": 0,
-     "sixes": 0,
-     "sr": 25
+     "sixes": 1,
+     "sr": 114.29
     },
     {
      "name": "Mohammed Khaif",
@@ -349,7 +381,7 @@
      "name": "Paneti Mallikarjuna",
      "out": "batting",
      "runs": 0,
-     "balls": 0,
+     "balls": 1,
      "fours": 0,
      "sixes": 0,
      "sr": 0
@@ -366,11 +398,11 @@
     },
     {
      "name": "Mayur Masal",
-     "overs": 0.2,
+     "overs": 1,
      "maidens": 0,
-     "runs": 0,
+     "runs": 7,
      "wickets": 0,
-     "econ": 0
+     "econ": 7
     }
    ],
    "fow": [

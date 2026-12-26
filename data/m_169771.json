@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-26T21:36:18+05:30",
- "generated_ist": "26 Dec, 09:36 PM IST",
+ "generated": "2026-12-26T21:39:22+05:30",
+ "generated_ist": "26 Dec, 09:39 PM IST",
  "match": {
   "id": "169771",
   "label": "RSAW vs INDW",
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798301179301",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Amanjot Kaur, right-arm fast medium, comes into the attack",
+   "bat": "Tunnicliffe",
+   "bowl": "Amanjot Kaur",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798301179301
+  },
   {
    "k": "t-1798300999330",
    "innings": 1,
@@ -202,6 +213,38 @@
    "ts": 1798218210529
   },
   {
+   "k": "ov-1",
+   "innings": 1,
+   "over": 1.99,
+   "txt": "Over 1 — 0 W 1 0 0 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 1,
+   "ts": 1798301111124
+  },
+  {
+   "k": "1-1.1",
+   "innings": 1,
+   "over": 1.1,
+   "txt": "Amanjot Kaur to Tunnicliffe, no run",
+   "bat": "Faye Tunnicliffe",
+   "bowl": "Amanjot Kaur",
+   "tags": [],
+   "ts": 1798301219078
+  },
+  {
+   "k": "1-0.6",
+   "innings": 1,
+   "over": 0.6,
+   "txt": "Renuka Singh to Tazmin Brits, no run, fullish and on the stumps, Brits drives it back to the bowler",
+   "bat": "Tazmin Brits",
+   "bowl": "Renuka Singh Thakur",
+   "tags": [],
+   "ts": 1798301111122
+  },
+  {
    "k": "1-0.5",
    "innings": 1,
    "over": 0.5,
@@ -259,10 +302,10 @@
   {
    "team": "South Africa Women",
    "short": "RSAW",
-   "runs": 1,
+   "runs": 10,
    "wickets": 1,
-   "overs": 0.3,
-   "rr": 2,
+   "overs": 1.3,
+   "rr": 6.67,
    "batting": [
     {
      "name": "Laura Wolvaardt",
@@ -277,7 +320,7 @@
      "name": "Tazmin Brits",
      "out": "batting",
      "runs": 0,
-     "balls": 0,
+     "balls": 3,
      "fours": 0,
      "sixes": 0,
      "sr": 0
@@ -285,21 +328,29 @@
     {
      "name": "Faye Tunnicliffe",
      "out": "batting",
-     "runs": 1,
-     "balls": 1,
-     "fours": 0,
+     "runs": 9,
+     "balls": 4,
+     "fours": 2,
      "sixes": 0,
-     "sr": 100
+     "sr": 225
     }
    ],
    "bowling": [
     {
      "name": "Renuka Singh Thakur",
-     "overs": 0.3,
+     "overs": 1,
      "maidens": 0,
      "runs": 1,
      "wickets": 1,
-     "econ": 2
+     "econ": 1
+    },
+    {
+     "name": "Amanjot Kaur",
+     "overs": 0.3,
+     "maidens": 0,
+     "runs": 9,
+     "wickets": 0,
+     "econ": 18
     }
    ],
    "fow": [
@@ -315,8 +366,8 @@
     "legByes": 0,
     "noBalls": 0,
     "penalty": 0,
-    "total": 0,
-    "wides": 0
+    "total": 1,
+    "wides": 1
    },
    "batting_team": true,
    "id": 260
