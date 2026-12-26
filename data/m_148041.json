@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-26T18:06:09+05:30",
- "generated_ist": "26 Dec, 06:06 PM IST",
+ "generated": "2026-12-26T18:09:11+05:30",
+ "generated_ist": "26 Dec, 06:09 PM IST",
  "match": {
   "id": "148041",
   "label": "RSA vs ENG",
@@ -81,6 +81,28 @@
    "ts": 1798288306009
   },
   {
+   "k": "ov-50",
+   "innings": 1,
+   "over": 50.99,
+   "txt": "Over 50 — 0 0 0 0 0 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 1,
+   "ts": 1798288656741
+  },
+  {
+   "k": "1-50.1",
+   "innings": 1,
+   "over": 50.1,
+   "txt": "Sonny Baker to Temba Bavuma, no run, short of length and around off, Temba Bavuma goes on the back foot and turns it to mid-wicket",
+   "bat": "Temba Bavuma",
+   "bowl": "Sonny Baker",
+   "tags": [],
+   "ts": 1798288727187
+  },
+  {
    "k": "ov-49",
    "innings": 1,
    "over": 49.99,
@@ -91,6 +113,46 @@
    "kind": "over",
    "runs": 5,
    "ts": 1798288306758
+  },
+  {
+   "k": "1-49.6",
+   "innings": 1,
+   "over": 49.6,
+   "txt": "Ollie Robinson to Temba Bavuma, 1 run, full on off, Temba Bavuma gets forward and drives, didn't time it, but gets it wide of cover",
+   "bat": "Temba Bavuma",
+   "bowl": "Ollie Robinson",
+   "tags": [],
+   "ts": 1798288656739
+  },
+  {
+   "k": "1-49.5",
+   "innings": 1,
+   "over": 49.5,
+   "txt": "Ollie Robinson to Temba Bavuma, no run, fullish outside off, Temba Bavuma leaves",
+   "bat": "Temba Bavuma",
+   "bowl": "Ollie Robinson",
+   "tags": [],
+   "ts": 1798288610767
+  },
+  {
+   "k": "1-49.4",
+   "innings": 1,
+   "over": 49.4,
+   "txt": "Ollie Robinson to Temba Bavuma, no run, fullish and way outside off, easy leave",
+   "bat": "Temba Bavuma",
+   "bowl": "Ollie Robinson",
+   "tags": [],
+   "ts": 1798288573916
+  },
+  {
+   "k": "1-49.3",
+   "innings": 1,
+   "over": 49.3,
+   "txt": "Ollie Robinson to Temba Bavuma, no run, short outside off, Temba Bavuma lets it go late. Suggested that he would play the shot and then dropped his gloves",
+   "bat": "Temba Bavuma",
+   "bowl": "Ollie Robinson",
+   "tags": [],
+   "ts": 1798288539147
   },
   {
    "k": "1-49.2",
@@ -390,10 +452,10 @@
   {
    "team": "South Africa",
    "short": "RSA",
-   "runs": 149,
+   "runs": 150,
    "wickets": 5,
-   "overs": 49,
-   "rr": 3.04,
+   "overs": 50,
+   "rr": 3,
    "batting": [
     {
      "name": "Aiden Markram",
@@ -425,11 +487,11 @@
     {
      "name": "Temba Bavuma",
      "out": "batting",
-     "runs": 59,
-     "balls": 135,
+     "runs": 60,
+     "balls": 141,
      "fours": 8,
      "sixes": 0,
-     "sr": 43.7
+     "sr": 42.55
     },
     {
      "name": "Tony de Zorzi",
@@ -448,16 +510,25 @@
      "fours": 5,
      "sixes": 0,
      "sr": 53.09
+    },
+    {
+     "name": "Wiaan Mulder",
+     "out": "batting",
+     "runs": 0,
+     "balls": 0,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 0
     }
    ],
    "bowling": [
     {
      "name": "Ollie Robinson",
-     "overs": 12,
+     "overs": 13,
      "maidens": 4,
-     "runs": 19,
+     "runs": 20,
      "wickets": 2,
-     "econ": 1.6
+     "econ": 1.5
     },
     {
      "name": "Gus Atkinson",

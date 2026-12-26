@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-26T18:06:08+05:30",
- "generated_ist": "26 Dec, 06:06 PM IST",
+ "generated": "2026-12-26T18:09:10+05:30",
+ "generated_ist": "26 Dec, 06:09 PM IST",
  "match": {
   "id": "167520",
   "label": "MLS vs PRS",
@@ -9,7 +9,7 @@
   "venue": "Perth Stadium",
   "city": "Perth",
   "state": "In Progress",
-  "status": "Perth Scorchers need 168 runs",
+  "status": "Perth Scorchers need 156 runs",
   "start": "3:45 PM",
   "day": "2026-12-26",
   "toss": {
@@ -125,6 +125,60 @@
    "ts": 1798286710946
   },
   {
+   "k": "ov-3",
+   "innings": 2,
+   "over": 3.99,
+   "txt": "Over 3 — 0 2 1 1 1 2",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 7,
+   "ts": 1798288566805
+  },
+  {
+   "k": "2-3.4",
+   "innings": 2,
+   "over": 3.4,
+   "txt": "Liam Hatcher to Mitchell Marsh, no run",
+   "bat": "Mitchell Marsh",
+   "bowl": "Liam Hatcher",
+   "tags": [],
+   "ts": 1798288732681
+  },
+  {
+   "k": "2-3.3",
+   "innings": 2,
+   "over": 3.3,
+   "txt": "Liam Hatcher to Cooper Connolly, leg byes, 1 run, to backward point",
+   "bat": "Cooper Connolly",
+   "bowl": "Liam Hatcher",
+   "tags": [],
+   "ts": 1798288713939
+  },
+  {
+   "k": "2-3.2",
+   "innings": 2,
+   "over": 3.2,
+   "txt": "Liam Hatcher to Cooper Connolly, FOUR, to deep extra cover",
+   "bat": "Cooper Connolly",
+   "bowl": "Liam Hatcher",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798288665784
+  },
+  {
+   "k": "2-3.1",
+   "innings": 2,
+   "over": 3.1,
+   "txt": "Liam Hatcher to Cooper Connolly, no run, yorker length delivery just outside off, Connolly tries to dig it out but misses. Was beaten for pace there",
+   "bat": "Cooper Connolly",
+   "bowl": "Liam Hatcher",
+   "tags": [],
+   "ts": 1798288632150
+  },
+  {
    "k": "ov-2",
    "innings": 2,
    "over": 2.99,
@@ -135,6 +189,46 @@
    "kind": "over",
    "runs": 8,
    "ts": 1798288323489
+  },
+  {
+   "k": "2-2.6",
+   "innings": 2,
+   "over": 2.6,
+   "txt": "Craig Overton to Mitchell Marsh, 2 runs, short of length delivery angling in, Marsh swipes off the inner half through backward square leg and comes back for the second run",
+   "bat": "Mitchell Marsh",
+   "bowl": "Craig Overton",
+   "tags": [],
+   "ts": 1798288566803
+  },
+  {
+   "k": "2-2.5",
+   "innings": 2,
+   "over": 2.5,
+   "txt": "Craig Overton to Cooper Connolly, 1 run, to backward point",
+   "bat": "Cooper Connolly",
+   "bowl": "Craig Overton",
+   "tags": [],
+   "ts": 1798288533244
+  },
+  {
+   "k": "2-2.4",
+   "innings": 2,
+   "over": 2.4,
+   "txt": "Craig Overton to Mitchell Marsh, 1 run, pitched up around off, Marsh drives it on the up to mid-off for a quick single",
+   "bat": "Mitchell Marsh",
+   "bowl": "Craig Overton",
+   "tags": [],
+   "ts": 1798288496535
+  },
+  {
+   "k": "2-2.3",
+   "innings": 2,
+   "over": 2.3,
+   "txt": "Craig Overton to Cooper Connolly, 1 run, fuller length delivery angling away from Connolly. He square drives it to deep point",
+   "bat": "Cooper Connolly",
+   "bowl": "Craig Overton",
+   "tags": [],
+   "ts": 1798288449824
   },
   {
    "k": "2-2.2",
@@ -550,19 +644,19 @@
   {
    "team": "Perth Scorchers",
    "short": "PRS",
-   "runs": 16,
+   "runs": 24,
    "wickets": 1,
-   "overs": 2.4,
-   "rr": 6,
+   "overs": 3.4,
+   "rr": 6.55,
    "batting": [
     {
      "name": "Mitchell Marsh",
      "out": "batting",
-     "runs": 6,
-     "balls": 9,
+     "runs": 8,
+     "balls": 11,
      "fours": 1,
      "sixes": 0,
-     "sr": 66.67
+     "sr": 72.73
     },
     {
      "name": "Aneurin Donald",
@@ -576,29 +670,29 @@
     {
      "name": "Cooper Connolly",
      "out": "batting",
-     "runs": 8,
-     "balls": 5,
-     "fours": 0,
+     "runs": 13,
+     "balls": 9,
+     "fours": 1,
      "sixes": 0,
-     "sr": 160
+     "sr": 144.44
     }
    ],
    "bowling": [
     {
      "name": "Craig Overton",
-     "overs": 1.4,
+     "overs": 2,
      "maidens": 0,
-     "runs": 8,
+     "runs": 11,
      "wickets": 0,
-     "econ": 4.8
+     "econ": 5.5
     },
     {
      "name": "Liam Hatcher",
-     "overs": 1,
+     "overs": 1.4,
      "maidens": 0,
-     "runs": 8,
+     "runs": 12,
      "wickets": 1,
-     "econ": 8
+     "econ": 7.2
     }
    ],
    "fow": [
@@ -611,10 +705,10 @@
    ],
    "extras": {
     "byes": 0,
-    "legByes": 0,
+    "legByes": 1,
     "noBalls": 0,
     "penalty": 0,
-    "total": 1,
+    "total": 2,
     "wides": 1
    },
    "batting_team": true,
