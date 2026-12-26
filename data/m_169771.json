@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-26T22:33:05+05:30",
- "generated_ist": "26 Dec, 10:33 PM IST",
+ "generated": "2026-12-26T22:36:09+05:30",
+ "generated_ist": "26 Dec, 10:36 PM IST",
  "match": {
   "id": "169771",
   "label": "RSAW vs INDW",
@@ -36,6 +36,39 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798304601015",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Chloe Tryon, right handed bat, comes to the crease",
+   "bat": "Chloe Tryon",
+   "bowl": "Prema Rawat",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798304601015
+  },
+  {
+   "k": "t-1798304542412",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Prema Rawat to Annerie Dercksen, THATS OUT!! Caught!!",
+   "bat": "Annerie Dercksen",
+   "bowl": "Prema Rawat",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798304542412
+  },
+  {
+   "k": "t-1798304508214",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Prema Rawat [2.0-0-14-0] is back into the attack",
+   "bat": "Annerie Dercksen",
+   "bowl": "Prema Rawat",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798304508214
+  },
   {
    "k": "t-1798304299742",
    "innings": 1,
@@ -113,6 +146,38 @@
    "kind": "over",
    "runs": 15,
    "ts": 1798304459020
+  },
+  {
+   "k": "1-13.3",
+   "innings": 1,
+   "over": 13.3,
+   "txt": "Prema Rawat to Chloe Tryon, leg byes, 2 runs",
+   "bat": "Chloe Tryon",
+   "bowl": "Prema Rawat",
+   "tags": [],
+   "ts": 1798304635094
+  },
+  {
+   "k": "1-13.2",
+   "innings": 1,
+   "over": 13.2,
+   "txt": "Prema Rawat to Annerie Dercksen, out Caught by Shafali Verma!! Annerie Dercksen c Shafali Verma b Prema Rawat 40(25) [4s-1 6s-4]",
+   "bat": "Annerie Dercksen",
+   "bowl": "Prema Rawat",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798304543902
+  },
+  {
+   "k": "1-13.1",
+   "innings": 1,
+   "over": 13.1,
+   "txt": "Prema Rawat to Annerie Dercksen, no run, paddles the ball down to short fine as that was down on to the pads",
+   "bat": "Annerie Dercksen",
+   "bowl": "Prema Rawat",
+   "tags": [],
+   "ts": 1798304516852
   },
   {
    "k": "ov-12",
@@ -631,9 +696,9 @@
    "team": "South Africa Women",
    "short": "RSAW",
    "runs": 119,
-   "wickets": 3,
-   "overs": 13.1,
-   "rr": 9.04,
+   "wickets": 4,
+   "overs": 13.2,
+   "rr": 8.93,
    "batting": [
     {
      "name": "Laura Wolvaardt",
@@ -673,12 +738,12 @@
     },
     {
      "name": "Annerie Dercksen",
-     "out": "batting",
+     "out": "c Shafali Verma b Prema Rawat",
      "runs": 40,
-     "balls": 24,
+     "balls": 25,
      "fours": 1,
      "sixes": 4,
-     "sr": 166.67
+     "sr": 160
     }
    ],
    "bowling": [
@@ -716,11 +781,11 @@
     },
     {
      "name": "Prema Rawat",
-     "overs": 2.1,
+     "overs": 2.2,
      "maidens": 0,
      "runs": 14,
-     "wickets": 0,
-     "econ": 6.5
+     "wickets": 1,
+     "econ": 6
     },
     {
      "name": "Deepti Sharma",
@@ -757,6 +822,12 @@
      "over": 5.5,
      "runs": 43,
      "n": 3
+    },
+    {
+     "name": "Annerie Dercksen",
+     "over": 13.2,
+     "runs": 119,
+     "n": 4
     }
    ],
    "extras": {
