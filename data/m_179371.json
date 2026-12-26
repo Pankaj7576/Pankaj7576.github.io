@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-26T20:48:13+05:30",
- "generated_ist": "26 Dec, 08:48 PM IST",
+ "generated": "2026-12-26T20:51:26+05:30",
+ "generated_ist": "26 Dec, 08:51 PM IST",
  "match": {
   "id": "179371",
   "label": "UPK vs RCBNG",
@@ -9,7 +9,7 @@
   "venue": "Acharya Stadium",
   "city": "Bengaluru",
   "state": "In Progress",
-  "status": "Real Challengers Bengaluru need 32 runs in 11 balls",
+  "status": "Real Challengers Bengaluru need 31 runs in 8 balls",
   "start": "7:00 PM",
   "day": "2026-12-26",
   "toss": {
@@ -36,6 +36,50 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798298453487",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Deepu, right handed bat, comes to the crease",
+   "bat": "Deepu",
+   "bowl": "Ratnesh Singh",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798298453487
+  },
+  {
+   "k": "t-1798298392635",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Ratnesh Singh to GM Atharva, THATS OUT!! Caught!!",
+   "bat": "GM Atharva",
+   "bowl": "Ratnesh Singh",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798298392635
+  },
+  {
+   "k": "t-1798298378029",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "GM Atharva, right handed bat, comes to the crease",
+   "bat": "GM Atharva",
+   "bowl": "Ratnesh Singh",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798298378029
+  },
+  {
+   "k": "t-1798298323679",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Ratnesh Singh to Mahesh Kumar N, THATS OUT!! Caught!!",
+   "bat": "Mahesh Kumar N",
+   "bowl": "Ratnesh Singh",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798298323679
+  },
   {
    "k": "t-1798297951289",
    "innings": 2,
@@ -146,6 +190,40 @@
    "kind": "over",
    "runs": 3,
    "ts": 1798298066241
+  },
+  {
+   "k": "2-7.4",
+   "innings": 2,
+   "over": 7.4,
+   "txt": "Ratnesh Singh to GM Atharva, out Caught by Akhil Dwivedi!! GM Atharva c Akhil Dwivedi b Ratnesh Singh 0(1)",
+   "bat": "GM Atharva",
+   "bowl": "Ratnesh Singh",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798298393412
+  },
+  {
+   "k": "2-7.3",
+   "innings": 2,
+   "over": 7.3,
+   "txt": "Ratnesh Singh to Mahesh Kumar N, out Caught by Sonu Yadav!! Mahesh Kumar N c Sonu Yadav b Ratnesh Singh 1(3)",
+   "bat": "Mahesh Kumar N",
+   "bowl": "Ratnesh Singh",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798298324584
+  },
+  {
+   "k": "2-7.2",
+   "innings": 2,
+   "over": 7.2,
+   "txt": "Ratnesh Singh to Harsha, 1 run",
+   "bat": "Harsha",
+   "bowl": "Ratnesh Singh",
+   "tags": [],
+   "ts": 1798298265224
   },
   {
    "k": "2-7.1",
@@ -544,10 +622,10 @@
   {
    "team": "Real Challengers Bengaluru",
    "short": "RCBNG",
-   "runs": 57,
-   "wickets": 5,
-   "overs": 7.1,
-   "rr": 7.95,
+   "runs": 58,
+   "wickets": 7,
+   "overs": 7.4,
+   "rr": 7.57,
    "batting": [
     {
      "name": "Swasthik",
@@ -588,11 +666,11 @@
     {
      "name": "Harsha",
      "out": "batting",
-     "runs": 18,
-     "balls": 10,
+     "runs": 19,
+     "balls": 11,
      "fours": 2,
      "sixes": 1,
-     "sr": 180
+     "sr": 172.73
     },
     {
      "name": "Imad Illu",
@@ -605,12 +683,30 @@
     },
     {
      "name": "Mahesh Kumar N",
-     "out": "batting",
+     "out": "c Sonu Yadav b Ratnesh Singh",
      "runs": 1,
-     "balls": 2,
+     "balls": 3,
      "fours": 0,
      "sixes": 0,
-     "sr": 50
+     "sr": 33.33
+    },
+    {
+     "name": "GM Atharva",
+     "out": "c Akhil Dwivedi b Ratnesh Singh",
+     "runs": 0,
+     "balls": 1,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 0
+    },
+    {
+     "name": "Deepu",
+     "out": "batting",
+     "runs": 0,
+     "balls": 0,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 0
     }
    ],
    "bowling": [
@@ -640,11 +736,11 @@
     },
     {
      "name": "Ratnesh Singh",
-     "overs": 1.1,
+     "overs": 1.4,
      "maidens": 0,
-     "runs": 15,
-     "wickets": 0,
-     "econ": 12.9
+     "runs": 16,
+     "wickets": 2,
+     "econ": 9.6
     },
     {
      "name": "Adil khan",
@@ -685,6 +781,18 @@
      "over": 6.3,
      "runs": 51,
      "n": 5
+    },
+    {
+     "name": "Mahesh Kumar N",
+     "over": 7.3,
+     "runs": 58,
+     "n": 6
+    },
+    {
+     "name": "GM Atharva",
+     "over": 7.4,
+     "runs": 58,
+     "n": 7
     }
    ],
    "extras": {
