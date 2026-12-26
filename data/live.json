@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-26T18:12:08+05:30",
- "generated_ist": "26 Dec, 06:12 PM IST",
+ "generated": "2026-12-26T18:15:09+05:30",
+ "generated_ist": "26 Dec, 06:15 PM IST",
  "match": {
   "id": "148041",
   "label": "RSA vs ENG",
@@ -8,8 +8,8 @@
   "series": "England tour of South Africa, 2026-27",
   "venue": "SuperSport Park",
   "city": "Centurion",
-  "state": "In Progress",
-  "status": "Day 1: 2nd Session",
+  "state": "Tea",
+  "status": "Day 1: Tea Break",
   "start": "1:30 PM",
   "day": "2026-12-26",
   "toss": {
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798288896681",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "This will be the last over before tea.",
+   "bat": "RSA",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798288896681
+  },
   {
    "k": "t-1798288788795",
    "innings": 1,
@@ -92,6 +103,18 @@
    "ts": 1798288306009
   },
   {
+   "k": "ov-51",
+   "innings": 1,
+   "over": 51.99,
+   "txt": "Over 51 — 0 0 1 0 1 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 2,
+   "ts": 1798289020040
+  },
+  {
    "k": "ov-50",
    "innings": 1,
    "over": 50.99,
@@ -102,6 +125,46 @@
    "kind": "over",
    "runs": 1,
    "ts": 1798288656741
+  },
+  {
+   "k": "1-50.6",
+   "innings": 1,
+   "over": 50.6,
+   "txt": "Sonny Baker to Temba Bavuma, no run",
+   "bat": "Temba Bavuma",
+   "bowl": "Sonny Baker",
+   "tags": [],
+   "ts": 1798289020038
+  },
+  {
+   "k": "1-50.5",
+   "innings": 1,
+   "over": 50.5,
+   "txt": "Sonny Baker to Wiaan Mulder, 1 run, short of length on off, Wiaan Mulder turns it to the right of square leg and that's a quick single taken as Temba Bavuma responds",
+   "bat": "Wiaan Mulder",
+   "bowl": "Sonny Baker",
+   "tags": [],
+   "ts": 1798288946309
+  },
+  {
+   "k": "1-50.4",
+   "innings": 1,
+   "over": 50.4,
+   "txt": "Sonny Baker to Wiaan Mulder, no run",
+   "bat": "Wiaan Mulder",
+   "bowl": "Sonny Baker",
+   "tags": [],
+   "ts": 1798288901877
+  },
+  {
+   "k": "1-50.3",
+   "innings": 1,
+   "over": 50.3,
+   "txt": "Sonny Baker to Temba Bavuma, 2 runs, to sweeper cover",
+   "bat": "Temba Bavuma",
+   "bowl": "Sonny Baker",
+   "tags": [],
+   "ts": 1798288833741
   },
   {
    "k": "1-50.2",
@@ -473,10 +536,10 @@
   {
    "team": "South Africa",
    "short": "RSA",
-   "runs": 150,
+   "runs": 152,
    "wickets": 5,
-   "overs": 50,
-   "rr": 3,
+   "overs": 51,
+   "rr": 2.98,
    "batting": [
     {
      "name": "Aiden Markram",
@@ -508,11 +571,11 @@
     {
      "name": "Temba Bavuma",
      "out": "batting",
-     "runs": 60,
-     "balls": 141,
+     "runs": 61,
+     "balls": 145,
      "fours": 8,
      "sixes": 0,
-     "sr": 42.55
+     "sr": 42.07
     },
     {
      "name": "Tony de Zorzi",
@@ -535,11 +598,11 @@
     {
      "name": "Wiaan Mulder",
      "out": "batting",
-     "runs": 0,
-     "balls": 0,
+     "runs": 1,
+     "balls": 2,
      "fours": 0,
      "sixes": 0,
-     "sr": 0
+     "sr": 50
     }
    ],
    "bowling": [
@@ -569,11 +632,11 @@
     },
     {
      "name": "Sonny Baker",
-     "overs": 10,
+     "overs": 11,
      "maidens": 2,
-     "runs": 35,
+     "runs": 37,
      "wickets": 1,
-     "econ": 3.5
+     "econ": 3.4
     },
     {
      "name": "Harry Brook",
