@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-26T14:57:03+05:30",
- "generated_ist": "26 Dec, 02:57 PM IST",
+ "generated": "2026-12-26T15:00:05+05:30",
+ "generated_ist": "26 Dec, 03:00 PM IST",
  "match": {
   "id": "167511",
   "label": "SYS vs BRH",
@@ -9,7 +9,7 @@
   "venue": "Sydney Cricket Ground",
   "city": "Sydney",
   "state": "In Progress",
-  "status": "Brisbane Heat need 124 runs in 77 balls",
+  "status": "Brisbane Heat need 120 runs in 73 balls",
   "start": "12:35 PM",
   "day": "2026-12-26",
   "toss": {
@@ -37,6 +37,17 @@
  },
  "balls": [
   {
+   "k": "t-1798277213339",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Chris Jordan, right-arm fast medium, comes into the attack",
+   "bat": "Nathan McSweeney",
+   "bowl": "Chris Jordan",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798277213339
+  },
+  {
    "k": "t-1798276764274",
    "innings": 2,
    "over": 0.0,
@@ -59,6 +70,40 @@
    "ts": 1798276571178
   },
   {
+   "k": "ov-8",
+   "innings": 2,
+   "over": 8.99,
+   "txt": "Over 8 — 0 1 1 1 1 2",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 6,
+   "ts": 1798277174637
+  },
+  {
+   "k": "2-8.2",
+   "innings": 2,
+   "over": 8.2,
+   "txt": "Chris Jordan to Nathan McSweeney, FOUR, to backward square leg",
+   "bat": "Nathan McSweeney",
+   "bowl": "Chris Jordan",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798277278504
+  },
+  {
+   "k": "2-8.1",
+   "innings": 2,
+   "over": 8.1,
+   "txt": "Chris Jordan to Nathan McSweeney, 2 runs, hard length delivery outside off, McSweeney cuts it to the right of third man for another couple",
+   "bat": "Nathan McSweeney",
+   "bowl": "Chris Jordan",
+   "tags": [],
+   "ts": 1798277236694
+  },
+  {
    "k": "ov-7",
    "innings": 2,
    "over": 7.99,
@@ -69,6 +114,36 @@
    "kind": "over",
    "runs": 10,
    "ts": 1798276956813
+  },
+  {
+   "k": "2-7.6",
+   "innings": 2,
+   "over": 7.6,
+   "txt": "Jafer Chohan to Jack Wildermuth, 2 runs, on the shorter side on leg-stump, Wildermuth pulls it to the right of deep backward square leg and comes back for the second run. Fifty partnership",
+   "bat": "Jack Wildermuth",
+   "bowl": "Jafer Chohan",
+   "tags": [],
+   "ts": 1798277174635
+  },
+  {
+   "k": "2-7.5",
+   "innings": 2,
+   "over": 7.5,
+   "txt": "Jafer Chohan to Nathan McSweeney, 1 run, on the shorter side on off, McSweeney rocks back and cuts it past extra cover",
+   "bat": "Nathan McSweeney",
+   "bowl": "Jafer Chohan",
+   "tags": [],
+   "ts": 1798277145554
+  },
+  {
+   "k": "2-7.4",
+   "innings": 2,
+   "over": 7.4,
+   "txt": "Jafer Chohan to Jack Wildermuth, 1 run, tossed up full delivery drifting in on middle and leg, Wildermuth hits it to long-on. 50 up for the Heat",
+   "bat": "Jack Wildermuth",
+   "bowl": "Jafer Chohan",
+   "tags": [],
+   "ts": 1798277113690
   },
   {
    "k": "2-7.3",
@@ -517,10 +592,10 @@
   {
    "team": "Brisbane Heat",
    "short": "BRH",
-   "runs": 52,
+   "runs": 50,
    "wickets": 2,
-   "overs": 8,
-   "rr": 6.5,
+   "overs": 7.5,
+   "rr": 6.38,
    "batting": [
     {
      "name": "Hugh Weibgen",
@@ -534,11 +609,11 @@
     {
      "name": "Jack Wildermuth",
      "out": "batting",
-     "runs": 23,
-     "balls": 21,
+     "runs": 21,
+     "balls": 20,
      "fours": 2,
      "sixes": 0,
-     "sr": 109.52
+     "sr": 105
     },
     {
      "name": "Tim Robinson",
@@ -594,11 +669,11 @@
     },
     {
      "name": "Jafer Chohan",
-     "overs": 2,
+     "overs": 1.5,
      "maidens": 0,
-     "runs": 8,
+     "runs": 6,
      "wickets": 0,
-     "econ": 4
+     "econ": 3.3
     }
    ],
    "fow": [
