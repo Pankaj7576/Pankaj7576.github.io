@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-26T23:09:07+05:30",
- "generated_ist": "26 Dec, 11:09 PM IST",
+ "generated": "2026-12-26T23:12:09+05:30",
+ "generated_ist": "26 Dec, 11:12 PM IST",
  "match": {
   "id": "179373",
   "label": "ANDW vs MSS",
@@ -9,7 +9,7 @@
   "venue": "Acharya Stadium",
   "city": "Bengaluru",
   "state": "In Progress",
-  "status": "Maharashtra Super Strikers need 10 runs in 16 balls",
+  "status": "Maharashtra Super Strikers need 2 runs in 12 balls",
   "start": "9:00 PM",
   "day": "2026-12-26",
   "toss": {
@@ -36,6 +36,28 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798306851182",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Narssing Palampalle, right handed bat, comes to the crease",
+   "bat": "Narssing Palampalle",
+   "bowl": "Budi Nagaraju",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798306851182
+  },
+  {
+   "k": "t-1798306776279",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Budi Nagaraju to Asif Shaikh, THATS OUT!! Caught!!",
+   "bat": "Asif Shaikh",
+   "bowl": "Budi Nagaraju",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798306776279
+  },
   {
    "k": "t-1798306551963",
    "innings": 2,
@@ -103,6 +125,18 @@
    "ts": 1798305618037
   },
   {
+   "k": "ov-7",
+   "innings": 2,
+   "over": 7.99,
+   "txt": "Over 7 — 1 0 4 4 W 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 9,
+   "ts": 1798306853757
+  },
+  {
    "k": "ov-6",
    "innings": 2,
    "over": 6.99,
@@ -113,6 +147,52 @@
    "kind": "over",
    "runs": 11,
    "ts": 1798306555472
+  },
+  {
+   "k": "2-6.6",
+   "innings": 2,
+   "over": 6.6,
+   "txt": "Budi Nagaraju to Narssing Palampalle, no run",
+   "bat": "Narssing Palampalle",
+   "bowl": "Budi Nagaraju",
+   "tags": [],
+   "ts": 1798306853755
+  },
+  {
+   "k": "2-6.5",
+   "innings": 2,
+   "over": 6.5,
+   "txt": "Budi Nagaraju to Asif Shaikh, out Caught by Vanka Sathish!! Asif Shaikh c Vanka Sathish b Budi Nagaraju 12(8) [4s-2]",
+   "bat": "Asif Shaikh",
+   "bowl": "Budi Nagaraju",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798306777730
+  },
+  {
+   "k": "2-6.4",
+   "innings": 2,
+   "over": 6.4,
+   "txt": "Budi Nagaraju to Asif Shaikh, FOUR",
+   "bat": "Asif Shaikh",
+   "bowl": "Budi Nagaraju",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798306740337
+  },
+  {
+   "k": "2-6.3",
+   "innings": 2,
+   "over": 6.3,
+   "txt": "Budi Nagaraju to Asif Shaikh, FOUR",
+   "bat": "Asif Shaikh",
+   "bowl": "Budi Nagaraju",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798306718950
   },
   {
    "k": "2-6.2",
@@ -556,19 +636,19 @@
   {
    "team": "Maharashtra Super Strikers",
    "short": "MSS",
-   "runs": 60,
-   "wickets": 5,
-   "overs": 6,
-   "rr": 10,
+   "runs": 58,
+   "wickets": 4,
+   "overs": 5.3,
+   "rr": 10.55,
    "batting": [
     {
      "name": "Rahul Lohar",
-     "out": "c Shaik Baji b Paluri Veeru",
+     "out": "batting",
      "runs": 31,
-     "balls": 17,
+     "balls": 16,
      "fours": 2,
      "sixes": 2,
-     "sr": 182.35
+     "sr": 193.75
     },
     {
      "name": "Rohit Kharat",
@@ -609,17 +689,8 @@
     {
      "name": "Asif Shaikh",
      "out": "batting",
-     "runs": 4,
-     "balls": 4,
-     "fours": 0,
-     "sixes": 0,
-     "sr": 100
-    },
-    {
-     "name": "Vishal Dharak",
-     "out": "batting",
-     "runs": 1,
-     "balls": 1,
+     "runs": 3,
+     "balls": 3,
      "fours": 0,
      "sixes": 0,
      "sr": 100
@@ -652,11 +723,11 @@
     },
     {
      "name": "Paluri Veeru",
-     "overs": 1,
+     "overs": 0.3,
      "maidens": 0,
-     "runs": 11,
-     "wickets": 1,
-     "econ": 11
+     "runs": 9,
+     "wickets": 0,
+     "econ": 18
     }
    ],
    "fow": [
@@ -683,12 +754,6 @@
      "over": 3.2,
      "runs": 31,
      "n": 4
-    },
-    {
-     "name": "Rahul Lohar",
-     "over": 5.5,
-     "runs": 59,
-     "n": 5
     }
    ],
    "extras": {
