@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-26T20:57:38+05:30",
- "generated_ist": "26 Dec, 08:57 PM IST",
+ "generated": "2026-12-26T20:58:39+05:30",
+ "generated_ist": "26 Dec, 08:58 PM IST",
  "match": {
   "id": "179371",
   "label": "UPK vs RCBNG",
@@ -8,8 +8,8 @@
   "series": "Indian Softball Cricket League 2026",
   "venue": "Acharya Stadium",
   "city": "Bengaluru",
-  "state": "In Progress",
-  "status": "Real Challengers Bengaluru need 18 runs in 1 ball",
+  "state": "Complete",
+  "status": "UP Kings won by 13 runs",
   "start": "7:00 PM",
   "day": "2026-12-26",
   "toss": {
@@ -17,7 +17,7 @@
    "tossWinnerName": "UP Kings",
    "decision": "Batting"
   },
-  "result": "",
+  "result": "UP Kings won by 13 runs",
   "team1": "UP Kings",
   "team2": "Real Challengers Bengaluru",
   "team1s": "UPK",
@@ -36,6 +36,28 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798298860606",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "DISCLAIMER: The Indian Softball Cricket League (ISCL) is organised by the Indian Softball Cricket Foundation (ISCF) independently of the BCCI and state cricket associations. ISCF is responsible for obtaining any required approvals and ensuring the tournament complies with applicable Indian law. Cricbuzz provides scores and updates for information only, and its coverage does not imply endorsement of the tournament.",
+   "bat": "RCBNG",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798298860606
+  },
+  {
+   "k": "t-1798298828814",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "20:57 Local Time, 15:27 GMT, 20:57 IST: Result - UP Kings won by 13 runs",
+   "bat": "RCBNG",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798298828814
+  },
   {
    "k": "t-1798298765808",
    "innings": 2,
@@ -103,59 +125,16 @@
    "ts": 1798298323679
   },
   {
-   "k": "t-1798297951289",
+   "k": "ov-9",
    "innings": 2,
-   "over": 0.0,
-   "txt": "Adil khan to Imad Illu, THATS OUT!! Caught!!",
-   "bat": "Imad Illu",
-   "bowl": "Adil khan",
+   "over": 9.99,
+   "txt": "Over 9 — 4 6 0 W 1 4",
+   "bat": "",
+   "bowl": "",
    "tags": [],
-   "kind": "text",
-   "ts": 1798297951289
-  },
-  {
-   "k": "t-1798297646779",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Adil khan to C Riteesh, THATS OUT!! Caught!!",
-   "bat": "C Riteesh",
-   "bowl": "Adil khan",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798297646779
-  },
-  {
-   "k": "t-1798297573492",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Adil khan, right-arm medium, comes into the attack",
-   "bat": "Harsha",
-   "bowl": "Adil khan",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798297573492
-  },
-  {
-   "k": "t-1798297281809",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Ratnesh Singh, right-arm fast, comes into the attack",
-   "bat": "Harsha",
-   "bowl": "Ratnesh Singh",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798297281809
-  },
-  {
-   "k": "t-1798297143907",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Harsha, right handed bat, comes to the crease",
-   "bat": "Harsha",
-   "bowl": "Aniket Tiwari",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798297143907
+   "kind": "over",
+   "runs": 15,
+   "ts": 1798298824428
   },
   {
    "k": "ov-8",
@@ -168,6 +147,18 @@
    "kind": "over",
    "runs": 7,
    "ts": 1798298512125
+  },
+  {
+   "k": "2-8.6",
+   "innings": 2,
+   "over": 8.6,
+   "txt": "Adil khan to Deepu, FOUR",
+   "bat": "Deepu",
+   "bowl": "Adil khan",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798298824426
   },
   {
    "k": "2-8.5",
@@ -224,18 +215,6 @@
     "4"
    ],
    "ts": 1798298581224
-  },
-  {
-   "k": "ov-7",
-   "innings": 2,
-   "over": 7.99,
-   "txt": "Over 7 — 1 W W 0 1 1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 3,
-   "ts": 1798298066241
   },
   {
    "k": "2-7.6",
@@ -302,567 +281,7 @@
     "4"
    ],
    "ts": 1798298150814
-  },
-  {
-   "k": "ov-6",
-   "innings": 2,
-   "over": 6.99,
-   "txt": "Over 6 — 0 4 0 6 0 1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 11,
-   "ts": 1798297538603
-  },
-  {
-   "k": "2-6.6",
-   "innings": 2,
-   "over": 6.6,
-   "txt": "Adil khan to Harsha, 1 run",
-   "bat": "Harsha",
-   "bowl": "Adil khan",
-   "tags": [],
-   "ts": 1798298066239
-  },
-  {
-   "k": "2-6.5",
-   "innings": 2,
-   "over": 6.5,
-   "txt": "Adil khan to Mahesh Kumar N, 1 run",
-   "bat": "Mahesh Kumar N",
-   "bowl": "Adil khan",
-   "tags": [],
-   "ts": 1798298040978
-  },
-  {
-   "k": "2-6.4",
-   "innings": 2,
-   "over": 6.4,
-   "txt": "Adil khan to Mahesh Kumar N, no run",
-   "bat": "Mahesh Kumar N",
-   "bowl": "Adil khan",
-   "tags": [],
-   "ts": 1798298039245
-  },
-  {
-   "k": "2-6.3",
-   "innings": 2,
-   "over": 6.3,
-   "txt": "Adil khan to Imad Illu, out Caught by Sonu Yadav!! Imad Illu c Sonu Yadav b Adil khan 0(1)",
-   "bat": "Imad Illu",
-   "bowl": "Adil khan",
-   "tags": [
-    "W"
-   ],
-   "ts": 1798297952273
-  },
-  {
-   "k": "2-6.2",
-   "innings": 2,
-   "over": 6.2,
-   "txt": "Adil khan to C Riteesh, out Caught by Akhil Dwivedi!! C Riteesh c Akhil Dwivedi b Adil khan 8(8) [4s-1]",
-   "bat": "C Riteesh",
-   "bowl": "Adil khan",
-   "tags": [
-    "W"
-   ],
-   "ts": 1798297647589
-  },
-  {
-   "k": "2-6.1",
-   "innings": 2,
-   "over": 6.1,
-   "txt": "Adil khan to Harsha, 1 run",
-   "bat": "Harsha",
-   "bowl": "Adil khan",
-   "tags": [],
-   "ts": 1798297576289
-  },
-  {
-   "k": "ov-5",
-   "innings": 2,
-   "over": 5.99,
-   "txt": "Over 5 — 4 0 0 W 1 0",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 5,
-   "ts": 1798297203481
-  },
-  {
-   "k": "2-5.6",
-   "innings": 2,
-   "over": 5.6,
-   "txt": "Ratnesh Singh to Harsha, 1 run",
-   "bat": "Harsha",
-   "bowl": "Ratnesh Singh",
-   "tags": [],
-   "ts": 1798297538601
-  },
-  {
-   "k": "2-5.5",
-   "innings": 2,
-   "over": 5.5,
-   "txt": "Ratnesh Singh to Harsha, no run",
-   "bat": "Harsha",
-   "bowl": "Ratnesh Singh",
-   "tags": [],
-   "ts": 1798297450986
-  },
-  {
-   "k": "2-5.4",
-   "innings": 2,
-   "over": 5.4,
-   "txt": "Ratnesh Singh to Harsha, SIX",
-   "bat": "Harsha",
-   "bowl": "Ratnesh Singh",
-   "tags": [
-    "6"
-   ],
-   "ts": 1798297414552
-  },
-  {
-   "k": "2-5.3",
-   "innings": 2,
-   "over": 5.3,
-   "txt": "Ratnesh Singh to Harsha, no run",
-   "bat": "Harsha",
-   "bowl": "Ratnesh Singh",
-   "tags": [],
-   "ts": 1798297411721
-  },
-  {
-   "k": "2-5.2",
-   "innings": 2,
-   "over": 5.2,
-   "txt": "Ratnesh Singh to Harsha, FOUR",
-   "bat": "Harsha",
-   "bowl": "Ratnesh Singh",
-   "tags": [
-    "4"
-   ],
-   "ts": 1798297334770
-  },
-  {
-   "k": "2-5.1",
-   "innings": 2,
-   "over": 5.1,
-   "txt": "Ratnesh Singh to Harsha, no run",
-   "bat": "Harsha",
-   "bowl": "Ratnesh Singh",
-   "tags": [],
-   "ts": 1798297332754
-  },
-  {
-   "k": "2-4.6",
-   "innings": 2,
-   "over": 4.6,
-   "txt": "Aniket Tiwari to C Riteesh, no run",
-   "bat": "C Riteesh",
-   "bowl": "Aniket Tiwari",
-   "tags": [],
-   "ts": 1798297203479
-  },
-  {
-   "k": "2-4.5",
-   "innings": 2,
-   "over": 4.5,
-   "txt": "Aniket Tiwari to Harsha, 1 run",
-   "bat": "Harsha",
-   "bowl": "Aniket Tiwari",
-   "tags": [],
-   "ts": 1798297175345
-  },
-  {
-   "k": "2-4.4",
-   "innings": 2,
-   "over": 4.4,
-   "txt": "Aniket Tiwari to Shabari, out Caught by Adil khan!! Shabari c Adil khan b Aniket Tiwari 5(5) [4s-1]",
-   "bat": "Shabari",
-   "bowl": "Aniket Tiwari",
-   "tags": [
-    "W"
-   ],
-   "ts": 1798297058784
   }
  ],
- "posts": [],
- "innings": [
-  {
-   "team": "UP Kings",
-   "short": "UPK",
-   "runs": 88,
-   "wickets": 6,
-   "overs": 9,
-   "rr": 9.78,
-   "batting": [
-    {
-     "name": "Sonu Yadav",
-     "out": "b Imad Illu",
-     "runs": 28,
-     "balls": 10,
-     "fours": 2,
-     "sixes": 3,
-     "sr": 280
-    },
-    {
-     "name": "Shreyash Bajpai",
-     "out": "c Shabari b Druva",
-     "runs": 31,
-     "balls": 17,
-     "fours": 2,
-     "sixes": 3,
-     "sr": 182.35
-    },
-    {
-     "name": "Shivam bansal",
-     "out": "c Mahesh Kumar N b Imad Illu",
-     "runs": 2,
-     "balls": 4,
-     "fours": 0,
-     "sixes": 0,
-     "sr": 50
-    },
-    {
-     "name": "Harshit Yadav",
-     "out": "run out (GM Atharva)",
-     "runs": 15,
-     "balls": 14,
-     "fours": 2,
-     "sixes": 0,
-     "sr": 107.14
-    },
-    {
-     "name": "Tushar Verma",
-     "out": "c Pawan Warrior b GM Atharva",
-     "runs": 3,
-     "balls": 4,
-     "fours": 0,
-     "sixes": 0,
-     "sr": 75
-    },
-    {
-     "name": "Shubham Todiwal",
-     "out": "run out (Swasthik/GM Atharva)",
-     "runs": 4,
-     "balls": 5,
-     "fours": 0,
-     "sixes": 0,
-     "sr": 80
-    },
-    {
-     "name": "Akhil Dwivedi",
-     "out": "not out",
-     "runs": 0,
-     "balls": 0,
-     "fours": 0,
-     "sixes": 0,
-     "sr": 0
-    }
-   ],
-   "bowling": [
-    {
-     "name": "Krishna MV",
-     "overs": 1,
-     "maidens": 0,
-     "runs": 12,
-     "wickets": 0,
-     "econ": 12
-    },
-    {
-     "name": "C Riteesh",
-     "overs": 2,
-     "maidens": 0,
-     "runs": 35,
-     "wickets": 0,
-     "econ": 17.5
-    },
-    {
-     "name": "Druva",
-     "overs": 2,
-     "maidens": 0,
-     "runs": 23,
-     "wickets": 1,
-     "econ": 11.5
-    },
-    {
-     "name": "Imad Illu",
-     "overs": 2,
-     "maidens": 0,
-     "runs": 9,
-     "wickets": 2,
-     "econ": 4.5
-    },
-    {
-     "name": "GM Atharva",
-     "overs": 2,
-     "maidens": 0,
-     "runs": 9,
-     "wickets": 1,
-     "econ": 4.5
-    }
-   ],
-   "fow": [
-    {
-     "name": "Sonu Yadav",
-     "over": 3.2,
-     "runs": 55,
-     "n": 1
-    },
-    {
-     "name": "Shreyash Bajpai",
-     "over": 4.5,
-     "runs": 63,
-     "n": 2
-    },
-    {
-     "name": "Shivam bansal",
-     "over": 5.2,
-     "runs": 63,
-     "n": 3
-    },
-    {
-     "name": "Tushar Verma",
-     "over": 6.2,
-     "runs": 69,
-     "n": 4
-    },
-    {
-     "name": "Shubham Todiwal",
-     "over": 8.5,
-     "runs": 88,
-     "n": 5
-    },
-    {
-     "name": "Harshit Yadav",
-     "over": 9,
-     "runs": 88,
-     "n": 6
-    }
-   ],
-   "extras": {
-    "byes": 0,
-    "legByes": 0,
-    "noBalls": 0,
-    "penalty": 0,
-    "total": 5,
-    "wides": 5
-   },
-   "batting_team": false,
-   "id": 3713
-  },
-  {
-   "team": "Real Challengers Bengaluru",
-   "short": "RCBNG",
-   "runs": 71,
-   "wickets": 8,
-   "overs": 8.5,
-   "rr": 8.04,
-   "batting": [
-    {
-     "name": "Swasthik",
-     "out": "c Yash Tiwari b Tushar Verma",
-     "runs": 20,
-     "balls": 13,
-     "fours": 2,
-     "sixes": 1,
-     "sr": 153.85
-    },
-    {
-     "name": "Pawan Warrior",
-     "out": "b Tavish Ahmad",
-     "runs": 3,
-     "balls": 5,
-     "fours": 0,
-     "sixes": 0,
-     "sr": 60
-    },
-    {
-     "name": "C Riteesh",
-     "out": "c Akhil Dwivedi b Adil khan",
-     "runs": 8,
-     "balls": 8,
-     "fours": 1,
-     "sixes": 0,
-     "sr": 100
-    },
-    {
-     "name": "Shabari",
-     "out": "c Adil khan b Aniket Tiwari",
-     "runs": 5,
-     "balls": 5,
-     "fours": 1,
-     "sixes": 0,
-     "sr": 100
-    },
-    {
-     "name": "Harsha",
-     "out": "c Harshit Yadav b Adil khan",
-     "runs": 30,
-     "balls": 16,
-     "fours": 3,
-     "sixes": 2,
-     "sr": 187.5
-    },
-    {
-     "name": "Imad Illu",
-     "out": "c Sonu Yadav b Adil khan",
-     "runs": 0,
-     "balls": 1,
-     "fours": 0,
-     "sixes": 0,
-     "sr": 0
-    },
-    {
-     "name": "Mahesh Kumar N",
-     "out": "c Sonu Yadav b Ratnesh Singh",
-     "runs": 1,
-     "balls": 3,
-     "fours": 0,
-     "sixes": 0,
-     "sr": 33.33
-    },
-    {
-     "name": "GM Atharva",
-     "out": "c Akhil Dwivedi b Ratnesh Singh",
-     "runs": 0,
-     "balls": 1,
-     "fours": 0,
-     "sixes": 0,
-     "sr": 0
-    },
-    {
-     "name": "Deepu",
-     "out": "batting",
-     "runs": 1,
-     "balls": 1,
-     "fours": 0,
-     "sixes": 0,
-     "sr": 100
-    },
-    {
-     "name": "Srinivas Prasad N",
-     "out": "batting",
-     "runs": 1,
-     "balls": 1,
-     "fours": 0,
-     "sixes": 0,
-     "sr": 100
-    }
-   ],
-   "bowling": [
-    {
-     "name": "Tavish Ahmad",
-     "overs": 2,
-     "maidens": 0,
-     "runs": 12,
-     "wickets": 1,
-     "econ": 6
-    },
-    {
-     "name": "Tushar Verma",
-     "overs": 2,
-     "maidens": 0,
-     "runs": 22,
-     "wickets": 1,
-     "econ": 11
-    },
-    {
-     "name": "Aniket Tiwari",
-     "overs": 1,
-     "maidens": 0,
-     "runs": 5,
-     "wickets": 1,
-     "econ": 5
-    },
-    {
-     "name": "Ratnesh Singh",
-     "overs": 2,
-     "maidens": 0,
-     "runs": 18,
-     "wickets": 2,
-     "econ": 9
-    },
-    {
-     "name": "Adil khan",
-     "overs": 1.5,
-     "maidens": 0,
-     "runs": 14,
-     "wickets": 3,
-     "econ": 7.6
-    }
-   ],
-   "fow": [
-    {
-     "name": "Pawan Warrior",
-     "over": 2.1,
-     "runs": 18,
-     "n": 1
-    },
-    {
-     "name": "Swasthik",
-     "over": 3.4,
-     "runs": 33,
-     "n": 2
-    },
-    {
-     "name": "Shabari",
-     "over": 4.4,
-     "runs": 38,
-     "n": 3
-    },
-    {
-     "name": "C Riteesh",
-     "over": 6.2,
-     "runs": 51,
-     "n": 4
-    },
-    {
-     "name": "Imad Illu",
-     "over": 6.3,
-     "runs": 51,
-     "n": 5
-    },
-    {
-     "name": "Mahesh Kumar N",
-     "over": 7.3,
-     "runs": 58,
-     "n": 6
-    },
-    {
-     "name": "GM Atharva",
-     "over": 7.4,
-     "runs": 58,
-     "n": 7
-    },
-    {
-     "name": "Harsha",
-     "over": 8.4,
-     "runs": 70,
-     "n": 8
-    }
-   ],
-   "extras": {
-    "byes": 0,
-    "legByes": 0,
-    "noBalls": 1,
-    "penalty": 0,
-    "total": 2,
-    "wides": 1
-   },
-   "batting_team": true,
-   "id": 3900
-  }
- ],
- "snap": {
-  "striker": null,
-  "nonstriker": null,
-  "bowler": null,
-  "crr": null,
-  "rrr": null,
-  "target": null,
-  "partnership": null
- }
+ "posts": []
 }
