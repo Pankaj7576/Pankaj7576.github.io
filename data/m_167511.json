@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-26T13:54:05+05:30",
- "generated_ist": "26 Dec, 01:54 PM IST",
+ "generated": "2026-12-26T13:57:04+05:30",
+ "generated_ist": "26 Dec, 01:57 PM IST",
  "match": {
   "id": "167511",
   "label": "SYS vs BRH",
@@ -36,6 +36,28 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798273451886",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Time for the Power Surge!",
+   "bat": "SYS",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798273451886
+  },
+  {
+   "k": "t-1798273338456",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Ben Dwarshuis, left handed bat, comes to the crease",
+   "bat": "Ben Dwarshuis",
+   "bowl": "Spencer Johnson",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798273338456
+  },
   {
    "k": "t-1798273302046",
    "innings": 1,
@@ -169,6 +191,38 @@
    "ts": 1798271808782
   },
   {
+   "k": "ov-17",
+   "innings": 1,
+   "over": 17.99,
+   "txt": "Over 17 — 0 0 0 0 W 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 0,
+   "ts": 1798273381128
+  },
+  {
+   "k": "1-17.2",
+   "innings": 1,
+   "over": 17.2,
+   "txt": "Gurinder Sandhu to Jack Edwards, 1 run, to mid-on",
+   "bat": "Jack Edwards",
+   "bowl": "Gurinder Sandhu",
+   "tags": [],
+   "ts": 1798273490985
+  },
+  {
+   "k": "1-17.1",
+   "innings": 1,
+   "over": 17.1,
+   "txt": "Gurinder Sandhu to Jack Edwards, no run, brilliantly bowled! Slower full delivery outside off, Edwards tries to drill it through covers but is through his shot too early and gets beaten",
+   "bat": "Jack Edwards",
+   "bowl": "Gurinder Sandhu",
+   "tags": [],
+   "ts": 1798273461150
+  },
+  {
    "k": "ov-16",
    "innings": 1,
    "over": 16.99,
@@ -179,6 +233,16 @@
    "kind": "over",
    "runs": 7,
    "ts": 1798273035179
+  },
+  {
+   "k": "1-16.6",
+   "innings": 1,
+   "over": 16.6,
+   "txt": "Spencer Johnson to Ben Dwarshuis, no run",
+   "bat": "Ben Dwarshuis",
+   "bowl": "Spencer Johnson",
+   "tags": [],
+   "ts": 1798273381126
   },
   {
    "k": "1-16.5",
@@ -603,9 +667,9 @@
    "team": "Sydney Sixers",
    "short": "SYS",
    "runs": 131,
-   "wickets": 5,
-   "overs": 16.2,
-   "rr": 8.02,
+   "wickets": 6,
+   "overs": 17,
+   "rr": 7.71,
    "batting": [
     {
      "name": "Oliver Davies",
@@ -636,12 +700,12 @@
     },
     {
      "name": "Lachlan Shaw",
-     "out": "batting",
+     "out": "c Jimmy Peirson b Spencer Johnson",
      "runs": 36,
-     "balls": 25,
+     "balls": 28,
      "fours": 3,
      "sixes": 1,
-     "sr": 144
+     "sr": 128.57
     },
     {
      "name": "Joel Davies",
@@ -669,6 +733,15 @@
      "fours": 0,
      "sixes": 0,
      "sr": 100
+    },
+    {
+     "name": "Ben Dwarshuis",
+     "out": "batting",
+     "runs": 0,
+     "balls": 1,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 0
     }
    ],
    "bowling": [
@@ -682,11 +755,11 @@
     },
     {
      "name": "Spencer Johnson",
-     "overs": 2.2,
-     "maidens": 0,
+     "overs": 3,
+     "maidens": 1,
      "runs": 21,
-     "wickets": 0,
-     "econ": 9
+     "wickets": 1,
+     "econ": 7
     },
     {
      "name": "Tom Curran",
@@ -759,6 +832,12 @@
      "over": 15.4,
      "runs": 129,
      "n": 5
+    },
+    {
+     "name": "Lachlan Shaw",
+     "over": 16.5,
+     "runs": 131,
+     "n": 6
     }
    ],
    "extras": {
