@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-26T19:45:09+05:30",
- "generated_ist": "26 Dec, 07:45 PM IST",
+ "generated": "2026-12-26T19:48:12+05:30",
+ "generated_ist": "26 Dec, 07:48 PM IST",
  "match": {
   "id": "179371",
   "label": "UPK vs RCBNG",
@@ -179,6 +179,26 @@
    "kind": "over",
    "runs": 12,
    "ts": 1798294387977
+  },
+  {
+   "k": "1-8.3",
+   "innings": 1,
+   "over": 8.3,
+   "txt": "GM Atharva to Harshit Yadav, wide",
+   "bat": "Harshit Yadav",
+   "bowl": "GM Atharva",
+   "tags": [],
+   "ts": 1798294600654
+  },
+  {
+   "k": "1-8.2",
+   "innings": 1,
+   "over": 8.2,
+   "txt": "GM Atharva to Harshit Yadav, no run",
+   "bat": "Harshit Yadav",
+   "bowl": "GM Atharva",
+   "tags": [],
+   "ts": 1798294554862
   },
   {
    "k": "1-8.1",
@@ -706,10 +726,10 @@
   {
    "team": "UP Kings",
    "short": "UPK",
-   "runs": 83,
+   "runs": 85,
    "wickets": 4,
-   "overs": 7.5,
-   "rr": 10.6,
+   "overs": 8.1,
+   "rr": 10.41,
    "batting": [
     {
      "name": "Sonu Yadav",
@@ -741,11 +761,11 @@
     {
      "name": "Harshit Yadav",
      "out": "batting",
-     "runs": 13,
-     "balls": 8,
+     "runs": 14,
+     "balls": 10,
      "fours": 2,
      "sixes": 0,
-     "sr": 162.5
+     "sr": 140
     },
     {
      "name": "Tushar Verma",
@@ -777,11 +797,11 @@
     },
     {
      "name": "C Riteesh",
-     "overs": 1.5,
+     "overs": 2,
      "maidens": 0,
-     "runs": 34,
+     "runs": 35,
      "wickets": 0,
-     "econ": 18.5
+     "econ": 17.5
     },
     {
      "name": "Druva",
@@ -801,11 +821,11 @@
     },
     {
      "name": "GM Atharva",
-     "overs": 1,
+     "overs": 1.1,
      "maidens": 0,
-     "runs": 5,
+     "runs": 6,
      "wickets": 1,
-     "econ": 5
+     "econ": 5.1
     }
    ],
    "fow": [
@@ -839,8 +859,8 @@
     "legByes": 0,
     "noBalls": 0,
     "penalty": 0,
-    "total": 3,
-    "wides": 3
+    "total": 4,
+    "wides": 4
    },
    "batting_team": true,
    "id": 3713
