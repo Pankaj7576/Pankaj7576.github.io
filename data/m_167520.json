@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-26T18:15:08+05:30",
- "generated_ist": "26 Dec, 06:15 PM IST",
+ "generated": "2026-12-26T18:18:06+05:30",
+ "generated_ist": "26 Dec, 06:18 PM IST",
  "match": {
   "id": "167520",
   "label": "MLS vs PRS",
@@ -9,7 +9,7 @@
   "venue": "Perth Stadium",
   "city": "Perth",
   "state": "In Progress",
-  "status": "Perth Scorchers need 144 runs in 91 balls",
+  "status": "Perth Scorchers need 132 runs in 87 balls",
   "start": "3:45 PM",
   "day": "2026-12-26",
   "toss": {
@@ -36,6 +36,28 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798289118271",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Jamie Overton, right-arm fast, comes into the attack",
+   "bat": "Mitchell Marsh",
+   "bowl": "Jamie Overton",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798289118271
+  },
+  {
+   "k": "t-1798288930077",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Craig Overton [2.0-0-11-0] is back into the attack",
+   "bat": "Cooper Connolly",
+   "bowl": "Craig Overton",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798288930077
+  },
   {
    "k": "t-1798288870922",
    "innings": 2,
@@ -136,6 +158,50 @@
    "ts": 1798286710946
   },
   {
+   "k": "ov-5",
+   "innings": 2,
+   "over": 5.99,
+   "txt": "Over 5 — 1 0 0 4 1 4",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 10,
+   "ts": 1798289072292
+  },
+  {
+   "k": "2-5.3",
+   "innings": 2,
+   "over": 5.3,
+   "txt": "Jamie Overton to Mitchell Marsh, SIX, to backward square leg",
+   "bat": "Mitchell Marsh",
+   "bowl": "Jamie Overton",
+   "tags": [
+    "6"
+   ],
+   "ts": 1798289205850
+  },
+  {
+   "k": "2-5.2",
+   "innings": 2,
+   "over": 5.2,
+   "txt": "Jamie Overton to Cooper Connolly, 1 run, back of a length delivery around off, Connolly punches it to deep cover",
+   "bat": "Cooper Connolly",
+   "bowl": "Jamie Overton",
+   "tags": [],
+   "ts": 1798289170833
+  },
+  {
+   "k": "2-5.1",
+   "innings": 2,
+   "over": 5.1,
+   "txt": "Jamie Overton to Mitchell Marsh, 1 run, to deep mid-wicket",
+   "bat": "Mitchell Marsh",
+   "bowl": "Jamie Overton",
+   "tags": [],
+   "ts": 1798289133403
+  },
+  {
    "k": "ov-4",
    "innings": 2,
    "over": 4.99,
@@ -146,6 +212,18 @@
    "kind": "over",
    "runs": 11,
    "ts": 1798288799531
+  },
+  {
+   "k": "2-4.6",
+   "innings": 2,
+   "over": 4.6,
+   "txt": "Craig Overton to Cooper Connolly, FOUR, a bouncer angling away from Connolly. He goes for the pull but gets a top-edge over the keeper. Third man moves across to his right but has no chance to stop it",
+   "bat": "Cooper Connolly",
+   "bowl": "Craig Overton",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798289072290
   },
   {
    "k": "2-4.5",
@@ -741,19 +819,19 @@
   {
    "team": "Perth Scorchers",
    "short": "PRS",
-   "runs": 30,
+   "runs": 41,
    "wickets": 1,
-   "overs": 4,
-   "rr": 7.5,
+   "overs": 5.1,
+   "rr": 7.94,
    "batting": [
     {
      "name": "Mitchell Marsh",
      "out": "batting",
-     "runs": 14,
-     "balls": 13,
-     "fours": 1,
+     "runs": 20,
+     "balls": 18,
+     "fours": 2,
      "sixes": 1,
-     "sr": 107.69
+     "sr": 111.11
     },
     {
      "name": "Aneurin Donald",
@@ -767,21 +845,21 @@
     {
      "name": "Cooper Connolly",
      "out": "batting",
-     "runs": 13,
-     "balls": 9,
-     "fours": 1,
+     "runs": 18,
+     "balls": 11,
+     "fours": 2,
      "sixes": 0,
-     "sr": 144.44
+     "sr": 163.64
     }
    ],
    "bowling": [
     {
      "name": "Craig Overton",
-     "overs": 2,
+     "overs": 3,
      "maidens": 0,
-     "runs": 11,
+     "runs": 21,
      "wickets": 0,
-     "econ": 5.5
+     "econ": 7
     },
     {
      "name": "Liam Hatcher",
@@ -790,6 +868,14 @@
      "runs": 18,
      "wickets": 1,
      "econ": 9
+    },
+    {
+     "name": "Jamie Overton",
+     "overs": 0.1,
+     "maidens": 0,
+     "runs": 1,
+     "wickets": 0,
+     "econ": 6
     }
    ],
    "fow": [
