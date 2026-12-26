@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-26T14:00:10+05:30",
- "generated_ist": "26 Dec, 02:00 PM IST",
+ "generated": "2026-12-26T14:03:07+05:30",
+ "generated_ist": "26 Dec, 02:03 PM IST",
  "match": {
   "id": "167511",
   "label": "SYS vs BRH",
@@ -36,6 +36,28 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798273945744",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Chris Jordan, right handed bat, comes to the crease",
+   "bat": "Chris Jordan",
+   "bowl": "Spencer Johnson",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798273945744
+  },
+  {
+   "k": "t-1798273905982",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Spencer Johnson to Jack Edwards, THATS OUT!! Caught&Bowled!!",
+   "bat": "Jack Edwards",
+   "bowl": "Spencer Johnson",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798273905982
+  },
   {
    "k": "t-1798273451886",
    "innings": 1,
@@ -201,6 +223,58 @@
    "kind": "over",
    "runs": 13,
    "ts": 1798273703638
+  },
+  {
+   "k": "1-18.5",
+   "innings": 1,
+   "over": 18.5,
+   "txt": "Spencer Johnson to Chris Jordan, wide",
+   "bat": "Chris Jordan",
+   "bowl": "Spencer Johnson",
+   "tags": [],
+   "ts": 1798273977382
+  },
+  {
+   "k": "1-18.4",
+   "innings": 1,
+   "over": 18.4,
+   "txt": "Spencer Johnson to Jack Edwards, out Caught&Bowled!! Jack Edwards c and b Spencer Johnson 4(7)",
+   "bat": "Jack Edwards",
+   "bowl": "Spencer Johnson",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798273907339
+  },
+  {
+   "k": "1-18.3",
+   "innings": 1,
+   "over": 18.3,
+   "txt": "Spencer Johnson to Jack Edwards, no run",
+   "bat": "Jack Edwards",
+   "bowl": "Spencer Johnson",
+   "tags": [],
+   "ts": 1798273883486
+  },
+  {
+   "k": "1-18.2",
+   "innings": 1,
+   "over": 18.2,
+   "txt": "Spencer Johnson to Ben Dwarshuis, leg byes, 1 run, yorker length delivery swinging in on middle, Dwarshuis backs away and tries to open up the off-side but gets it off the toe-end to mid-wicket. Given as a leg bye by the umpire though",
+   "bat": "Ben Dwarshuis",
+   "bowl": "Spencer Johnson",
+   "tags": [],
+   "ts": 1798273876169
+  },
+  {
+   "k": "1-18.1",
+   "innings": 1,
+   "over": 18.1,
+   "txt": "Spencer Johnson to Jack Edwards, 1 run, very full on off, Edwards drills it to the left of mid-off who dives to make a good stop. Just a single",
+   "bat": "Jack Edwards",
+   "bowl": "Spencer Johnson",
+   "tags": [],
+   "ts": 1798273759826
   },
   {
    "k": "ov-17",
@@ -723,10 +797,10 @@
   {
    "team": "Sydney Sixers",
    "short": "SYS",
-   "runs": 132,
-   "wickets": 6,
-   "overs": 17.2,
-   "rr": 7.62,
+   "runs": 148,
+   "wickets": 7,
+   "overs": 18.4,
+   "rr": 7.93,
    "batting": [
     {
      "name": "Oliver Davies",
@@ -784,18 +858,27 @@
     },
     {
      "name": "Jack Edwards",
-     "out": "batting",
-     "runs": 2,
-     "balls": 3,
+     "out": "c and b Spencer Johnson",
+     "runs": 4,
+     "balls": 7,
      "fours": 0,
      "sixes": 0,
-     "sr": 66.67
+     "sr": 57.14
     },
     {
      "name": "Ben Dwarshuis",
      "out": "batting",
+     "runs": 9,
+     "balls": 5,
+     "fours": 2,
+     "sixes": 0,
+     "sr": 180
+    },
+    {
+     "name": "Chris Jordan",
+     "out": "batting",
      "runs": 0,
-     "balls": 1,
+     "balls": 0,
      "fours": 0,
      "sixes": 0,
      "sr": 0
@@ -804,19 +887,19 @@
    "bowling": [
     {
      "name": "Gurinder Sandhu",
-     "overs": 3.2,
+     "overs": 4,
      "maidens": 1,
-     "runs": 20,
+     "runs": 32,
      "wickets": 2,
-     "econ": 6
+     "econ": 8
     },
     {
      "name": "Spencer Johnson",
-     "overs": 3,
+     "overs": 3.4,
      "maidens": 1,
-     "runs": 21,
-     "wickets": 1,
-     "econ": 7
+     "runs": 24,
+     "wickets": 2,
+     "econ": 6.5
     },
     {
      "name": "Tom Curran",
@@ -895,15 +978,21 @@
      "over": 16.5,
      "runs": 131,
      "n": 6
+    },
+    {
+     "name": "Jack Edwards",
+     "over": 18.4,
+     "runs": 147,
+     "n": 7
     }
    ],
    "extras": {
     "byes": 0,
-    "legByes": 0,
+    "legByes": 1,
     "noBalls": 0,
     "penalty": 0,
-    "total": 3,
-    "wides": 3
+    "total": 8,
+    "wides": 7
    },
    "batting_team": true,
    "id": 198

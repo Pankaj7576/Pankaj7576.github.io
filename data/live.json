@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-26T14:00:12+05:30",
- "generated_ist": "26 Dec, 02:00 PM IST",
+ "generated": "2026-12-26T14:03:08+05:30",
+ "generated_ist": "26 Dec, 02:03 PM IST",
  "match": {
   "id": "148041",
   "label": "RSA vs ENG",
@@ -257,6 +257,48 @@
    "ts": 1798268069235
   },
   {
+   "k": "ov-6",
+   "innings": 1,
+   "over": 6.99,
+   "txt": "Over 6 — 0 0 0 0 0 4",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 4,
+   "ts": 1798273781437
+  },
+  {
+   "k": "1-6.3",
+   "innings": 1,
+   "over": 6.3,
+   "txt": "Ollie Robinson to Temba Bavuma, no run",
+   "bat": "Temba Bavuma",
+   "bowl": "Ollie Robinson",
+   "tags": [],
+   "ts": 1798273915082
+  },
+  {
+   "k": "1-6.2",
+   "innings": 1,
+   "over": 6.2,
+   "txt": "Ollie Robinson to Temba Bavuma, no run, shortish in length well outside off. Temba Bavuma has nothing to do with it",
+   "bat": "Temba Bavuma",
+   "bowl": "Ollie Robinson",
+   "tags": [],
+   "ts": 1798273875447
+  },
+  {
+   "k": "1-6.1",
+   "innings": 1,
+   "over": 6.1,
+   "txt": "Ollie Robinson to Temba Bavuma, no run, excellent stuff from Robinson. Hits the good length outside off and gets it to shape away a touch. Temba Bavuma plays inside the line of the ball and gets beaten on the outside edge",
+   "bat": "Temba Bavuma",
+   "bowl": "Ollie Robinson",
+   "tags": [],
+   "ts": 1798273838220
+  },
+  {
    "k": "ov-5",
    "innings": 1,
    "over": 5.99,
@@ -267,6 +309,28 @@
    "kind": "over",
    "runs": 0,
    "ts": 1798273494710
+  },
+  {
+   "k": "1-5.6",
+   "innings": 1,
+   "over": 5.6,
+   "txt": "Gus Atkinson to MJ Ackerman, FOUR, short and wide outside off. Marques Ackerman moves across his stumps and slaps it past diving backward point. Doesn't bother to keep it down and picks up four more",
+   "bat": "Marques Ackerman",
+   "bowl": "Gus Atkinson",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798273781435
+  },
+  {
+   "k": "1-5.5",
+   "innings": 1,
+   "over": 5.5,
+   "txt": "Gus Atkinson to MJ Ackerman, no run, shortish in length outside off. Marques Ackerman dabs it to point",
+   "bat": "Marques Ackerman",
+   "bowl": "Gus Atkinson",
+   "tags": [],
+   "ts": 1798273739886
   },
   {
    "k": "1-5.4",
@@ -674,10 +738,10 @@
   {
    "team": "South Africa",
    "short": "RSA",
-   "runs": 18,
+   "runs": 22,
    "wickets": 2,
-   "overs": 5.1,
-   "rr": 3.48,
+   "overs": 6.3,
+   "rr": 3.38,
    "batting": [
     {
      "name": "Aiden Markram",
@@ -691,11 +755,11 @@
     {
      "name": "Marques Ackerman",
      "out": "batting",
-     "runs": 12,
-     "balls": 13,
-     "fours": 3,
+     "runs": 16,
+     "balls": 18,
+     "fours": 4,
      "sixes": 0,
-     "sr": 92.31
+     "sr": 88.89
     },
     {
      "name": "David Bedingham",
@@ -710,7 +774,7 @@
      "name": "Temba Bavuma",
      "out": "batting",
      "runs": 0,
-     "balls": 3,
+     "balls": 6,
      "fours": 0,
      "sixes": 0,
      "sr": 0
@@ -719,19 +783,19 @@
    "bowling": [
     {
      "name": "Ollie Robinson",
-     "overs": 3,
+     "overs": 3.3,
      "maidens": 1,
      "runs": 6,
      "wickets": 2,
-     "econ": 2
+     "econ": 1.7
     },
     {
      "name": "Gus Atkinson",
-     "overs": 2.1,
+     "overs": 3,
      "maidens": 0,
-     "runs": 12,
+     "runs": 16,
      "wickets": 0,
-     "econ": 5.5
+     "econ": 5.3
     }
    ],
    "fow": [
