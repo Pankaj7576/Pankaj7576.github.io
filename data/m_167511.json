@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-26T13:21:05+05:30",
- "generated_ist": "26 Dec, 01:21 PM IST",
+ "generated": "2026-12-26T13:24:08+05:30",
+ "generated_ist": "26 Dec, 01:24 PM IST",
  "match": {
   "id": "167511",
   "label": "SYS vs BRH",
@@ -36,6 +36,28 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798271611580",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Joel Davies, left handed bat, comes to the crease",
+   "bat": "Joel Davies",
+   "bowl": "Thomas Balkin",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798271611580
+  },
+  {
+   "k": "t-1798271559643",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Thomas Balkin to Tim Seifert, THATS OUT!! Caught!!",
+   "bat": "Tim Seifert",
+   "bowl": "Thomas Balkin",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798271559643
+  },
   {
    "k": "t-1798271386989",
    "innings": 1,
@@ -146,6 +168,38 @@
    "kind": "over",
    "runs": 6,
    "ts": 1798271348355
+  },
+  {
+   "k": "1-10.3",
+   "innings": 1,
+   "over": 10.3,
+   "txt": "Thomas Balkin to Joel Davies, 1 run, to fine leg",
+   "bat": "Joel Davies",
+   "bowl": "Thomas Balkin",
+   "tags": [],
+   "ts": 1798271644584
+  },
+  {
+   "k": "1-10.2",
+   "innings": 1,
+   "over": 10.2,
+   "txt": "Thomas Balkin to Tim Seifert, out Caught by Nathan McSweeney!! The set batter departs! A soft dismissal! Pitched up delivery outside off, sticks a bit on the surface. Seifert tries to hit it over mid-off but only manages Tim Seifert c Nathan McSweeney b Thomas Balkin 38(25) [4s-2 6s-1]",
+   "bat": "Tim Seifert",
+   "bowl": "Thomas Balkin",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798271560435
+  },
+  {
+   "k": "1-10.1",
+   "innings": 1,
+   "over": 10.1,
+   "txt": "Thomas Balkin to Lachlan Shaw, 1 run, length delivery on middle and off, Shaw works it to mid-wicket and calls his partner through. A direct-hit at the bowler's end would have been very tight",
+   "bat": "Lachlan Shaw",
+   "bowl": "Thomas Balkin",
+   "tags": [],
+   "ts": 1798271499549
   },
   {
    "k": "ov-9",
@@ -679,10 +733,10 @@
   {
    "team": "Sydney Sixers",
    "short": "SYS",
-   "runs": 72,
-   "wickets": 2,
-   "overs": 9.5,
-   "rr": 7.32,
+   "runs": 75,
+   "wickets": 3,
+   "overs": 10.3,
+   "rr": 7.14,
    "batting": [
     {
      "name": "Oliver Davies",
@@ -695,12 +749,12 @@
     },
     {
      "name": "Tim Seifert",
-     "out": "batting",
+     "out": "c Nathan McSweeney b Thomas Balkin",
      "runs": 38,
-     "balls": 24,
+     "balls": 25,
      "fours": 2,
      "sixes": 1,
-     "sr": 158.33
+     "sr": 152
     },
     {
      "name": "Josh Philippe",
@@ -714,11 +768,20 @@
     {
      "name": "Lachlan Shaw",
      "out": "batting",
-     "runs": 5,
-     "balls": 7,
+     "runs": 7,
+     "balls": 9,
      "fours": 0,
      "sixes": 0,
-     "sr": 71.43
+     "sr": 77.78
+    },
+    {
+     "name": "Joel Davies",
+     "out": "batting",
+     "runs": 1,
+     "balls": 1,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 100
     }
    ],
    "bowling": [
@@ -756,17 +819,17 @@
     },
     {
      "name": "Thomas Balkin",
-     "overs": 2,
+     "overs": 2.3,
      "maidens": 0,
-     "runs": 16,
-     "wickets": 0,
-     "econ": 8
+     "runs": 18,
+     "wickets": 1,
+     "econ": 7.2
     },
     {
      "name": "Jack Wildermuth",
-     "overs": 0.5,
+     "overs": 1,
      "maidens": 0,
-     "runs": 5,
+     "runs": 6,
      "wickets": 0,
      "econ": 6
     }
@@ -783,6 +846,12 @@
      "over": 7.4,
      "runs": 60,
      "n": 2
+    },
+    {
+     "name": "Tim Seifert",
+     "over": 10.2,
+     "runs": 74,
+     "n": 3
     }
    ],
    "extras": {
