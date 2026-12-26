@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-26T15:09:03+05:30",
- "generated_ist": "26 Dec, 03:09 PM IST",
+ "generated": "2026-12-26T15:12:05+05:30",
+ "generated_ist": "26 Dec, 03:12 PM IST",
  "match": {
   "id": "167511",
   "label": "SYS vs BRH",
@@ -9,7 +9,7 @@
   "venue": "Sydney Cricket Ground",
   "city": "Sydney",
   "state": "In Progress",
-  "status": "Brisbane Heat need 98 runs in 59 balls",
+  "status": "Brisbane Heat need 98 runs in 58 balls",
   "start": "12:35 PM",
   "day": "2026-12-26",
   "toss": {
@@ -36,6 +36,28 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798277965500",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Bevon Jacobs, right handed bat, comes to the crease",
+   "bat": "Bevon Jacobs",
+   "bowl": "Ben Dwarshuis",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798277965500
+  },
+  {
+   "k": "t-1798277902456",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Ben Dwarshuis to Jack Wildermuth, THATS OUT!! Caught!!",
+   "bat": "Jack Wildermuth",
+   "bowl": "Ben Dwarshuis",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798277902456
+  },
   {
    "k": "t-1798277850929",
    "innings": 2,
@@ -113,6 +135,28 @@
    "kind": "over",
    "runs": 7,
    "ts": 1798277676952
+  },
+  {
+   "k": "2-10.3",
+   "innings": 2,
+   "over": 10.3,
+   "txt": "Ben Dwarshuis to Bevon Jacobs, no run",
+   "bat": "Bevon Jacobs",
+   "bowl": "Ben Dwarshuis",
+   "tags": [],
+   "ts": 1798277973121
+  },
+  {
+   "k": "2-10.2",
+   "innings": 2,
+   "over": 10.2,
+   "txt": "Ben Dwarshuis to Jack Wildermuth, out Caught by Joel Davies!! This is a key wicket! A length delivery angling away on off. Wildermuth tries to heave it across but is early into the stroke and gets a leading edge towards mid-on. Davies moves across to his left while Edwards moves acros Jack Wildermuth c Joel Davies b Ben Dwarshuis 31(27) [4s-3]",
+   "bat": "Jack Wildermuth",
+   "bowl": "Ben Dwarshuis",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798277903347
   },
   {
    "k": "2-10.1",
@@ -762,9 +806,9 @@
    "team": "Brisbane Heat",
    "short": "BRH",
    "runs": 72,
-   "wickets": 2,
-   "overs": 10.1,
-   "rr": 7.08,
+   "wickets": 3,
+   "overs": 10.3,
+   "rr": 6.86,
    "batting": [
     {
      "name": "Hugh Weibgen",
@@ -777,12 +821,12 @@
     },
     {
      "name": "Jack Wildermuth",
-     "out": "batting",
+     "out": "c Joel Davies b Ben Dwarshuis",
      "runs": 31,
-     "balls": 26,
+     "balls": 27,
      "fours": 3,
      "sixes": 0,
-     "sr": 119.23
+     "sr": 114.81
     },
     {
      "name": "Tim Robinson",
@@ -801,6 +845,15 @@
      "fours": 4,
      "sixes": 0,
      "sr": 121.88
+    },
+    {
+     "name": "Bevon Jacobs",
+     "out": "batting",
+     "runs": 0,
+     "balls": 1,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 0
     }
    ],
    "bowling": [
@@ -830,11 +883,11 @@
     },
     {
      "name": "Ben Dwarshuis",
-     "overs": 1.1,
+     "overs": 1.3,
      "maidens": 0,
      "runs": 9,
-     "wickets": 0,
-     "econ": 7.7
+     "wickets": 1,
+     "econ": 6
     },
     {
      "name": "Jafer Chohan",
@@ -865,6 +918,12 @@
      "over": 0.4,
      "runs": 2,
      "n": 2
+    },
+    {
+     "name": "Jack Wildermuth",
+     "over": 10.2,
+     "runs": 72,
+     "n": 3
     }
    ],
    "extras": {
