@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-26T23:42:07+05:30",
- "generated_ist": "26 Dec, 11:42 PM IST",
+ "generated": "2026-12-26T23:45:06+05:30",
+ "generated_ist": "26 Dec, 11:45 PM IST",
  "match": {
   "id": "169771",
   "label": "RSAW vs INDW",
@@ -9,7 +9,7 @@
   "venue": "Willowmoore Park",
   "city": "Benoni",
   "state": "In Progress",
-  "status": "India Women need 128 runs in 94 balls",
+  "status": "India Women need 133 runs",
   "start": "9:30 PM",
   "day": "2026-12-26",
   "toss": {
@@ -146,6 +146,30 @@
    "kind": "over",
    "runs": 3,
    "ts": 1798308560057
+  },
+  {
+   "k": "2-4.4",
+   "innings": 2,
+   "over": 4.4,
+   "txt": "Marizanne Kapp to Harmanpreet Kaur, FOUR, to long-on",
+   "bat": "Harmanpreet Kaur",
+   "bowl": "Marizanne Kapp",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798308772856
+  },
+  {
+   "k": "2-4.3",
+   "innings": 2,
+   "over": 4.3,
+   "txt": "Marizanne Kapp to Harmanpreet Kaur, FOUR, now she lofts, sweetly timed! Didn't look to hit it hard at all. to long-on",
+   "bat": "Harmanpreet Kaur",
+   "bowl": "Marizanne Kapp",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798308696920
   },
   {
    "k": "2-4.2",
@@ -689,10 +713,10 @@
   {
    "team": "India Women",
    "short": "INDW",
-   "runs": 25,
+   "runs": 34,
    "wickets": 2,
-   "overs": 4,
-   "rr": 6.25,
+   "overs": 4.3,
+   "rr": 7.56,
    "batting": [
     {
      "name": "Smriti Mandhana",
@@ -706,11 +730,11 @@
     {
      "name": "Shafali Verma",
      "out": "batting",
-     "runs": 9,
-     "balls": 8,
+     "runs": 10,
+     "balls": 9,
      "fours": 1,
      "sixes": 0,
-     "sr": 112.5
+     "sr": 111.11
     },
     {
      "name": "Jemimah Rodrigues",
@@ -724,21 +748,21 @@
     {
      "name": "Harmanpreet Kaur",
      "out": "batting",
-     "runs": 0,
-     "balls": 2,
-     "fours": 0,
+     "runs": 8,
+     "balls": 4,
+     "fours": 2,
      "sixes": 0,
-     "sr": 0
+     "sr": 200
     }
    ],
    "bowling": [
     {
      "name": "Marizanne Kapp",
-     "overs": 2,
+     "overs": 2.3,
      "maidens": 0,
-     "runs": 13,
+     "runs": 22,
      "wickets": 2,
-     "econ": 6.5
+     "econ": 8.8
     },
     {
      "name": "Chloe Tryon",
