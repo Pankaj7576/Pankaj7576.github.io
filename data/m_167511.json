@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-26T13:15:06+05:30",
- "generated_ist": "26 Dec, 01:15 PM IST",
+ "generated": "2026-12-26T13:18:04+05:30",
+ "generated_ist": "26 Dec, 01:18 PM IST",
  "match": {
   "id": "167511",
   "label": "SYS vs BRH",
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798271152800",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Jack Wildermuth, right-arm fast medium, comes into the attack",
+   "bat": "Tim Seifert",
+   "bowl": "Jack Wildermuth",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798271152800
+  },
   {
    "k": "t-1798270745540",
    "innings": 1,
@@ -114,6 +125,38 @@
    "ts": 1798269557268
   },
   {
+   "k": "ov-9",
+   "innings": 1,
+   "over": 9.99,
+   "txt": "Over 9 — 1 1 1 1 2 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 6,
+   "ts": 1798271113124
+  },
+  {
+   "k": "1-9.2",
+   "innings": 1,
+   "over": 9.2,
+   "txt": "Jack Wildermuth to Tim Seifert, 2 runs, to fine leg",
+   "bat": "Tim Seifert",
+   "bowl": "Jack Wildermuth",
+   "tags": [],
+   "ts": 1798271213041
+  },
+  {
+   "k": "1-9.1",
+   "innings": 1,
+   "over": 9.1,
+   "txt": "Jack Wildermuth to Tim Seifert, 2 runs, to backward square leg",
+   "bat": "Tim Seifert",
+   "bowl": "Jack Wildermuth",
+   "tags": [],
+   "ts": 1798271178366
+  },
+  {
    "k": "ov-8",
    "innings": 1,
    "over": 8.99,
@@ -124,6 +167,16 @@
    "kind": "over",
    "runs": 3,
    "ts": 1798270831186
+  },
+  {
+   "k": "1-8.6",
+   "innings": 1,
+   "over": 8.6,
+   "txt": "Thomas Balkin to Lachlan Shaw, no run, shortish and some room on offer, Shaw slashes but misses",
+   "bat": "Lachlan Shaw",
+   "bowl": "Thomas Balkin",
+   "tags": [],
+   "ts": 1798271113122
   },
   {
    "k": "1-8.5",
@@ -563,10 +616,10 @@
   {
    "team": "Sydney Sixers",
    "short": "SYS",
-   "runs": 62,
+   "runs": 71,
    "wickets": 2,
-   "overs": 8.1,
-   "rr": 7.59,
+   "overs": 9.2,
+   "rr": 7.61,
    "batting": [
     {
      "name": "Oliver Davies",
@@ -580,11 +633,11 @@
     {
      "name": "Tim Seifert",
      "out": "batting",
-     "runs": 31,
-     "balls": 18,
+     "runs": 37,
+     "balls": 22,
      "fours": 2,
      "sixes": 1,
-     "sr": 172.22
+     "sr": 168.18
     },
     {
      "name": "Josh Philippe",
@@ -598,11 +651,11 @@
     {
      "name": "Lachlan Shaw",
      "out": "batting",
-     "runs": 2,
-     "balls": 3,
+     "runs": 5,
+     "balls": 6,
      "fours": 0,
      "sixes": 0,
-     "sr": 66.67
+     "sr": 83.33
     }
    ],
    "bowling": [
@@ -640,11 +693,19 @@
     },
     {
      "name": "Thomas Balkin",
-     "overs": 1.1,
+     "overs": 2,
      "maidens": 0,
-     "runs": 11,
+     "runs": 16,
      "wickets": 0,
-     "econ": 9.4
+     "econ": 8
+    },
+    {
+     "name": "Jack Wildermuth",
+     "overs": 0.2,
+     "maidens": 0,
+     "runs": 4,
+     "wickets": 0,
+     "econ": 12
     }
    ],
    "fow": [
