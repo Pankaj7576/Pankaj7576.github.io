@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-26T22:12:11+05:30",
- "generated_ist": "26 Dec, 10:12 PM IST",
+ "generated": "2026-12-26T22:15:11+05:30",
+ "generated_ist": "26 Dec, 10:15 PM IST",
  "match": {
   "id": "179373",
   "label": "ANDW vs MSS",
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798303207214",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Jahid Pathan, right-arm fast, comes into the attack",
+   "bat": "Paneti Mallikarjuna",
+   "bowl": "Jahid Pathan",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798303207214
+  },
   {
    "k": "t-1798303016484",
    "innings": 1,
@@ -146,6 +157,40 @@
    "kind": "over",
    "runs": 7,
    "ts": 1798303121700
+  },
+  {
+   "k": "1-8.3",
+   "innings": 1,
+   "over": 8.3,
+   "txt": "Jahid Pathan to Paneti Mallikarjuna, SIX",
+   "bat": "Paneti Mallikarjuna",
+   "bowl": "Jahid Pathan",
+   "tags": [
+    "6"
+   ],
+   "ts": 1798303313659
+  },
+  {
+   "k": "1-8.2",
+   "innings": 1,
+   "over": 8.2,
+   "txt": "Jahid Pathan to Paneti Mallikarjuna, SIX",
+   "bat": "Paneti Mallikarjuna",
+   "bowl": "Jahid Pathan",
+   "tags": [
+    "6"
+   ],
+   "ts": 1798303229561
+  },
+  {
+   "k": "1-8.1",
+   "innings": 1,
+   "over": 8.1,
+   "txt": "Jahid Pathan to Paneti Mallikarjuna, 2 runs",
+   "bat": "Paneti Mallikarjuna",
+   "bowl": "Jahid Pathan",
+   "tags": [],
+   "ts": 1798303210188
   },
   {
    "k": "ov-7",
@@ -505,10 +550,10 @@
   {
    "team": "Andhra Warriors",
    "short": "ANDW",
-   "runs": 55,
+   "runs": 69,
    "wickets": 6,
-   "overs": 8,
-   "rr": 6.88,
+   "overs": 8.3,
+   "rr": 8.12,
    "batting": [
     {
      "name": "Madhu",
@@ -540,11 +585,11 @@
     {
      "name": "Paneti Mallikarjuna",
      "out": "batting",
-     "runs": 19,
-     "balls": 13,
+     "runs": 33,
+     "balls": 16,
      "fours": 0,
-     "sixes": 2,
-     "sr": 146.15
+     "sixes": 4,
+     "sr": 206.25
     },
     {
      "name": "Annapureddy Kranthi kiran",
@@ -615,6 +660,14 @@
      "runs": 12,
      "wickets": 1,
      "econ": 6
+    },
+    {
+     "name": "Jahid Pathan",
+     "overs": 0.3,
+     "maidens": 0,
+     "runs": 14,
+     "wickets": 0,
+     "econ": 28
     }
    ],
    "fow": [
