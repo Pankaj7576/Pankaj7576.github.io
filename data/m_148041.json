@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-26T18:03:07+05:30",
- "generated_ist": "26 Dec, 06:03 PM IST",
+ "generated": "2026-12-26T18:06:09+05:30",
+ "generated_ist": "26 Dec, 06:06 PM IST",
  "match": {
   "id": "148041",
   "label": "RSA vs ENG",
@@ -37,6 +37,39 @@
  },
  "balls": [
   {
+   "k": "t-1798288440645",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Meanwhile Root off the field.",
+   "bat": "RSA",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798288440645
+  },
+  {
+   "k": "t-1798288439865",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Ollie Robinson [12.0-4-19-2] is back into the attack",
+   "bat": "Temba Bavuma",
+   "bowl": "Ollie Robinson",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798288439865
+  },
+  {
+   "k": "t-1798288403499",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Wiaan Mulder, right handed bat, comes to the crease",
+   "bat": "Temba Bavuma",
+   "bowl": "Dan Lawrence",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798288403499
+  },
+  {
    "k": "t-1798288306009",
    "innings": 1,
    "over": 0.0,
@@ -58,6 +91,26 @@
    "kind": "over",
    "runs": 5,
    "ts": 1798288306758
+  },
+  {
+   "k": "1-49.2",
+   "innings": 1,
+   "over": 49.2,
+   "txt": "Ollie Robinson to Temba Bavuma, no run",
+   "bat": "Temba Bavuma",
+   "bowl": "Ollie Robinson",
+   "tags": [],
+   "ts": 1798288503339
+  },
+  {
+   "k": "1-49.1",
+   "innings": 1,
+   "over": 49.1,
+   "txt": "Ollie Robinson to Temba Bavuma, no run, full and way wide outside off, from round the wicket, left alone",
+   "bat": "Temba Bavuma",
+   "bowl": "Ollie Robinson",
+   "tags": [],
+   "ts": 1798288469597
   },
   {
    "k": "ov-48",
@@ -290,6 +343,46 @@
    "bowl": "Dan Lawrence",
    "tags": [],
    "ts": 1798287364566
+  },
+  {
+   "k": "1-45.5",
+   "innings": 1,
+   "over": 45.5,
+   "txt": "Dan Lawrence to Ryan Rickelton, no run, quicker and pushes Ryan Rickelton on the back foot with a good length delivery on off, defended to cover",
+   "bat": "Ryan Rickelton",
+   "bowl": "Dan Lawrence",
+   "tags": [],
+   "ts": 1798287339887
+  },
+  {
+   "k": "1-45.4",
+   "innings": 1,
+   "over": 45.4,
+   "txt": "Dan Lawrence to Ryan Rickelton, no run, tossed up full on middle, Ryan Rickelton gets forward and shows the full face of the bat to push the drive back",
+   "bat": "Ryan Rickelton",
+   "bowl": "Dan Lawrence",
+   "tags": [],
+   "ts": 1798287321028
+  },
+  {
+   "k": "1-45.3",
+   "innings": 1,
+   "over": 45.3,
+   "txt": "Dan Lawrence to Temba Bavuma, 1 run, good length and around off, Temba Bavuma goes on the back foot and works it to the vacant square leg area",
+   "bat": "Temba Bavuma",
+   "bowl": "Dan Lawrence",
+   "tags": [],
+   "ts": 1798287291409
+  },
+  {
+   "k": "1-45.2",
+   "innings": 1,
+   "over": 45.2,
+   "txt": "Dan Lawrence to Ryan Rickelton, 1 run, flat good length on off, Ryan Rickelton goes on the back foot and punches to long-off",
+   "bat": "Ryan Rickelton",
+   "bowl": "Dan Lawrence",
+   "tags": [],
+   "ts": 1798287265692
   }
  ],
  "posts": [],
@@ -297,10 +390,10 @@
   {
    "team": "South Africa",
    "short": "RSA",
-   "runs": 144,
-   "wickets": 4,
-   "overs": 48,
-   "rr": 3,
+   "runs": 149,
+   "wickets": 5,
+   "overs": 49,
+   "rr": 3.04,
    "batting": [
     {
      "name": "Aiden Markram",
@@ -332,11 +425,11 @@
     {
      "name": "Temba Bavuma",
      "out": "batting",
-     "runs": 56,
-     "balls": 132,
+     "runs": 59,
+     "balls": 135,
      "fours": 8,
      "sixes": 0,
-     "sr": 42.42
+     "sr": 43.7
     },
     {
      "name": "Tony de Zorzi",
@@ -349,12 +442,12 @@
     },
     {
      "name": "Ryan Rickelton",
-     "out": "batting",
-     "runs": 41,
-     "balls": 78,
+     "out": "c Jamie Smith b Sonny Baker",
+     "runs": 43,
+     "balls": 81,
      "fours": 5,
      "sixes": 0,
-     "sr": 52.56
+     "sr": 53.09
     }
    ],
    "bowling": [
@@ -384,11 +477,11 @@
     },
     {
      "name": "Sonny Baker",
-     "overs": 9,
+     "overs": 10,
      "maidens": 2,
-     "runs": 30,
-     "wickets": 0,
-     "econ": 3.3
+     "runs": 35,
+     "wickets": 1,
+     "econ": 3.5
     },
     {
      "name": "Harry Brook",
@@ -431,6 +524,12 @@
      "over": 20.2,
      "runs": 55,
      "n": 4
+    },
+    {
+     "name": "Ryan Rickelton",
+     "over": 48.6,
+     "runs": 149,
+     "n": 5
     }
    ],
    "extras": {

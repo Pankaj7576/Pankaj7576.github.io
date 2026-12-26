@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-26T18:03:06+05:30",
- "generated_ist": "26 Dec, 06:03 PM IST",
+ "generated": "2026-12-26T18:06:08+05:30",
+ "generated_ist": "26 Dec, 06:06 PM IST",
  "match": {
   "id": "167520",
   "label": "MLS vs PRS",
@@ -9,7 +9,7 @@
   "venue": "Perth Stadium",
   "city": "Perth",
   "state": "In Progress",
-  "status": "Perth Scorchers need 173 runs",
+  "status": "Perth Scorchers need 168 runs",
   "start": "3:45 PM",
   "day": "2026-12-26",
   "toss": {
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798288232767",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Cooper Connolly, left handed bat, comes to the crease",
+   "bat": "Cooper Connolly",
+   "bowl": "Liam Hatcher",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798288232767
+  },
   {
    "k": "t-1798288192778",
    "innings": 2,
@@ -114,6 +125,38 @@
    "ts": 1798286710946
   },
   {
+   "k": "ov-2",
+   "innings": 2,
+   "over": 2.99,
+   "txt": "Over 2 — Wd 1 0 1 W 2 3",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 8,
+   "ts": 1798288323489
+  },
+  {
+   "k": "2-2.2",
+   "innings": 2,
+   "over": 2.2,
+   "txt": "Craig Overton to Cooper Connolly, 2 runs, to deep backward point",
+   "bat": "Cooper Connolly",
+   "bowl": "Craig Overton",
+   "tags": [],
+   "ts": 1798288423097
+  },
+  {
+   "k": "2-2.1",
+   "innings": 2,
+   "over": 2.1,
+   "txt": "Craig Overton to Cooper Connolly, no run, fuller length delivery on off",
+   "bat": "Cooper Connolly",
+   "bowl": "Craig Overton",
+   "tags": [],
+   "ts": 1798288389520
+  },
+  {
    "k": "ov-1",
    "innings": 2,
    "over": 1.99,
@@ -124,6 +167,26 @@
    "kind": "over",
    "runs": 4,
    "ts": 1798287983014
+  },
+  {
+   "k": "2-1.6",
+   "innings": 2,
+   "over": 1.6,
+   "txt": "Liam Hatcher to Cooper Connolly, 3 runs, fullish on off, Connolly flicks it off the inner half past the diving fielder at mid-on. He took a bit off pace off it. Three runs result",
+   "bat": "Cooper Connolly",
+   "bowl": "Liam Hatcher",
+   "tags": [],
+   "ts": 1798288323487
+  },
+  {
+   "k": "2-1.5",
+   "innings": 2,
+   "over": 1.5,
+   "txt": "Liam Hatcher to Cooper Connolly, 2 runs, to mid-off",
+   "bat": "Cooper Connolly",
+   "bowl": "Liam Hatcher",
+   "tags": [],
+   "ts": 1798288281580
   },
   {
    "k": "2-1.4",
@@ -487,19 +550,19 @@
   {
    "team": "Perth Scorchers",
    "short": "PRS",
-   "runs": 7,
+   "runs": 16,
    "wickets": 1,
-   "overs": 1.4,
-   "rr": 4.2,
+   "overs": 2.4,
+   "rr": 6,
    "batting": [
     {
      "name": "Mitchell Marsh",
      "out": "batting",
-     "runs": 5,
-     "balls": 8,
+     "runs": 6,
+     "balls": 9,
      "fours": 1,
      "sixes": 0,
-     "sr": 62.5
+     "sr": 66.67
     },
     {
      "name": "Aneurin Donald",
@@ -509,24 +572,33 @@
      "fours": 0,
      "sixes": 0,
      "sr": 50
+    },
+    {
+     "name": "Cooper Connolly",
+     "out": "batting",
+     "runs": 8,
+     "balls": 5,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 160
     }
    ],
    "bowling": [
     {
      "name": "Craig Overton",
-     "overs": 1,
+     "overs": 1.4,
      "maidens": 0,
-     "runs": 4,
+     "runs": 8,
      "wickets": 0,
-     "econ": 4
+     "econ": 4.8
     },
     {
      "name": "Liam Hatcher",
-     "overs": 0.4,
+     "overs": 1,
      "maidens": 0,
-     "runs": 3,
+     "runs": 8,
      "wickets": 1,
-     "econ": 4.5
+     "econ": 8
     }
    ],
    "fow": [
