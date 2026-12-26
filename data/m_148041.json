@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-26T13:30:08+05:30",
- "generated_ist": "26 Dec, 01:30 PM IST",
+ "generated": "2026-12-26T13:33:05+05:30",
+ "generated_ist": "26 Dec, 01:33 PM IST",
  "match": {
   "id": "148041",
   "label": "RSA vs ENG",
@@ -8,8 +8,8 @@
   "series": "England tour of South Africa, 2026-27",
   "venue": "SuperSport Park",
   "city": "Centurion",
-  "state": "Toss",
-  "status": "South Africa opt to bat",
+  "state": "In Progress",
+  "status": "Day 1: 1st Session",
   "start": "1:30 PM",
   "day": "2026-12-26",
   "toss": {
@@ -36,6 +36,28 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798272027922",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Aiden Markram and MJ Ackerman are at the crease. Aiden Markram is on strike. Ollie Robinson will open the attack",
+   "bat": "RSA",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798272027922
+  },
+  {
+   "k": "t-1798271906426",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Straight after the anthems, the players walk in to get things underway. Robinson has the new ball in hand for England with three slips and a gully in place, and out walk the South African openers.",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798271906426
+  },
   {
    "k": "t-1798271745525",
    "innings": 1,
@@ -200,10 +222,80 @@
    "tags": [],
    "kind": "text",
    "ts": 1798186771843
+  },
+  {
+   "k": "1-0.2",
+   "innings": 1,
+   "over": 0.2,
+   "txt": "Ollie Robinson to Aiden Markram, no run",
+   "bat": "Aiden Markram",
+   "bowl": "Ollie Robinson",
+   "tags": [],
+   "ts": 1798272052787
+  },
+  {
+   "k": "1-0.1",
+   "innings": 1,
+   "over": 0.1,
+   "txt": "Ollie Robinson to Aiden Markram, no run, gentle length delivery outside off at 120.1ks. Doesn't swing either. Aiden Markram covers his line and shoulders arms",
+   "bat": "Aiden Markram",
+   "bowl": "Ollie Robinson",
+   "tags": [],
+   "ts": 1798272041519
   }
  ],
  "posts": [],
- "innings": [],
+ "innings": [
+  {
+   "team": "South Africa",
+   "short": "RSA",
+   "runs": 0,
+   "wickets": 0,
+   "overs": 0.2,
+   "rr": 0,
+   "batting": [
+    {
+     "name": "Aiden Markram",
+     "out": "batting",
+     "runs": 0,
+     "balls": 2,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 0
+    },
+    {
+     "name": "Marques Ackerman",
+     "out": "batting",
+     "runs": 0,
+     "balls": 0,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Ollie Robinson",
+     "overs": 0.2,
+     "maidens": 0,
+     "runs": 0,
+     "wickets": 0,
+     "econ": 0
+    }
+   ],
+   "fow": [],
+   "extras": {
+    "byes": 0,
+    "legByes": 0,
+    "noBalls": 0,
+    "penalty": 0,
+    "total": 0,
+    "wides": 0
+   },
+   "batting_team": true,
+   "id": 11
+  }
+ ],
  "snap": {
   "striker": null,
   "nonstriker": null,
