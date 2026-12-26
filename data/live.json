@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-26T14:39:06+05:30",
- "generated_ist": "26 Dec, 02:39 PM IST",
+ "generated": "2026-12-26T14:42:07+05:30",
+ "generated_ist": "26 Dec, 02:42 PM IST",
  "match": {
   "id": "148041",
   "label": "RSA vs ENG",
@@ -322,6 +322,46 @@
    "kind": "over",
    "runs": 4,
    "ts": 1798275740092
+  },
+  {
+   "k": "1-13.5",
+   "innings": 1,
+   "over": 13.5,
+   "txt": "Jofra Archer to Tony de Zorzi, no run, loose from Tony de Zorzi - fuller length delivery and well wide of off, drew the left-hander into a wafty drive and beat him on the outside edge, doesn't carry through to Jordan Cox",
+   "bat": "Tony de Zorzi",
+   "bowl": "Jofra Archer",
+   "tags": [],
+   "ts": 1798276163196
+  },
+  {
+   "k": "1-13.4",
+   "innings": 1,
+   "over": 13.4,
+   "txt": "Jofra Archer to Tony de Zorzi, no run, on a length and angling into the pads, tucked to the left of backward square leg - the fielder moves to his left, slides and cuts off the single",
+   "bat": "Tony de Zorzi",
+   "bowl": "Jofra Archer",
+   "tags": [],
+   "ts": 1798276121396
+  },
+  {
+   "k": "1-13.3",
+   "innings": 1,
+   "over": 13.3,
+   "txt": "Jofra Archer to Tony de Zorzi, no run, banged in short and well wide of off, left alone",
+   "bat": "Tony de Zorzi",
+   "bowl": "Jofra Archer",
+   "tags": [],
+   "ts": 1798276078161
+  },
+  {
+   "k": "1-13.2",
+   "innings": 1,
+   "over": 13.2,
+   "txt": "Jofra Archer to Tony de Zorzi, no run, on a good length and just outside off - Tony de Zorzi gets right behind the line and defends it to the off-side",
+   "bat": "Tony de Zorzi",
+   "bowl": "Jofra Archer",
+   "tags": [],
+   "ts": 1798276039427
   },
   {
    "k": "1-13.1",
@@ -842,50 +882,6 @@
    "bowl": "Ollie Robinson",
    "tags": [],
    "ts": 1798273838220
-  },
-  {
-   "k": "ov-5",
-   "innings": 1,
-   "over": 5.99,
-   "txt": "Over 5 — 0 0 W 0 0 0",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 0,
-   "ts": 1798273494710
-  },
-  {
-   "k": "1-5.6",
-   "innings": 1,
-   "over": 5.6,
-   "txt": "Gus Atkinson to MJ Ackerman, FOUR, short and wide outside off. Marques Ackerman moves across his stumps and slaps it past diving backward point. Doesn't bother to keep it down and picks up four more",
-   "bat": "Marques Ackerman",
-   "bowl": "Gus Atkinson",
-   "tags": [
-    "4"
-   ],
-   "ts": 1798273781435
-  },
-  {
-   "k": "1-5.5",
-   "innings": 1,
-   "over": 5.5,
-   "txt": "Gus Atkinson to MJ Ackerman, no run, shortish in length outside off. Marques Ackerman dabs it to point",
-   "bat": "Marques Ackerman",
-   "bowl": "Gus Atkinson",
-   "tags": [],
-   "ts": 1798273739886
-  },
-  {
-   "k": "1-5.4",
-   "innings": 1,
-   "over": 5.4,
-   "txt": "Gus Atkinson to MJ Ackerman, no run, back of a length delivery outside off again. Marques Ackerman lets it go to the keeper",
-   "bat": "Marques Ackerman",
-   "bowl": "Gus Atkinson",
-   "tags": [],
-   "ts": 1798273655294
   }
  ],
  "posts": [],
@@ -895,8 +891,8 @@
    "short": "RSA",
    "runs": 42,
    "wickets": 3,
-   "overs": 13.1,
-   "rr": 3.19,
+   "overs": 13.4,
+   "rr": 3.07,
    "batting": [
     {
      "name": "Aiden Markram",
@@ -938,10 +934,10 @@
      "name": "Tony de Zorzi",
      "out": "batting",
      "runs": 3,
-     "balls": 12,
+     "balls": 15,
      "fours": 0,
      "sixes": 0,
-     "sr": 25
+     "sr": 20
     }
    ],
    "bowling": [
@@ -963,11 +959,11 @@
     },
     {
      "name": "Jofra Archer",
-     "overs": 3.1,
+     "overs": 3.4,
      "maidens": 1,
      "runs": 13,
      "wickets": 1,
-     "econ": 4.1
+     "econ": 3.5
     }
    ],
    "fow": [
