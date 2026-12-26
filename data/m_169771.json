@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-26T23:06:06+05:30",
- "generated_ist": "26 Dec, 11:06 PM IST",
+ "generated": "2026-12-26T23:09:05+05:30",
+ "generated_ist": "26 Dec, 11:09 PM IST",
  "match": {
   "id": "169771",
   "label": "RSAW vs INDW",
@@ -8,8 +8,8 @@
   "series": "India Women tour of South Africa, 2026",
   "venue": "Willowmoore Park",
   "city": "Benoni",
-  "state": "In Progress",
-  "status": "India Women opt to bowl",
+  "state": "Innings Break",
+  "status": "Innings Break",
   "start": "9:30 PM",
   "day": "2026-12-26",
   "toss": {
@@ -17,7 +17,7 @@
    "tossWinnerName": "India Women",
    "decision": "Bowling"
   },
-  "result": "",
+  "result": "Innings Break",
   "team1": "South Africa Women",
   "team2": "India Women",
   "team1s": "RSAW",
@@ -103,6 +103,18 @@
    "ts": 1798305995390
   },
   {
+   "k": "ov-20",
+   "innings": 1,
+   "over": 20.99,
+   "txt": "Over 20 — 1 0 W Wd 0 0 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 2,
+   "ts": 1798306550875
+  },
+  {
    "k": "ov-19",
    "innings": 1,
    "over": 19.99,
@@ -113,6 +125,26 @@
    "kind": "over",
    "runs": 6,
    "ts": 1798306254655
+  },
+  {
+   "k": "1-19.6",
+   "innings": 1,
+   "over": 19.6,
+   "txt": "Nandani Sharma to Nonkululeko Mlaba, no run",
+   "bat": "Nonkululeko Mlaba",
+   "bowl": "Nandani Sharma",
+   "tags": [],
+   "ts": 1798306550873
+  },
+  {
+   "k": "1-19.5",
+   "innings": 1,
+   "over": 19.5,
+   "txt": "Nandani Sharma to Nonkululeko Mlaba, no run",
+   "bat": "Nonkululeko Mlaba",
+   "bowl": "Nandani Sharma",
+   "tags": [],
+   "ts": 1798306518807
   },
   {
    "k": "1-19.4",
@@ -263,6 +295,38 @@
    "bowl": "Amanjot Kaur",
    "tags": [],
    "ts": 1798305871908
+  },
+  {
+   "k": "1-17.3",
+   "innings": 1,
+   "over": 17.3,
+   "txt": "Amanjot Kaur to Nadine de Klerk, 1 run, slower one, outside off, Nadine de Klerk slashes the ball down into the off-side for a single",
+   "bat": "Nadine de Klerk",
+   "bowl": "Amanjot Kaur",
+   "tags": [],
+   "ts": 1798305842209
+  },
+  {
+   "k": "1-17.2",
+   "innings": 1,
+   "over": 17.2,
+   "txt": "Amanjot Kaur to Nadine de Klerk, no run, banged in short, outside off, Nadine de Klerk looks to cut by backing away and misses",
+   "bat": "Nadine de Klerk",
+   "bowl": "Amanjot Kaur",
+   "tags": [],
+   "ts": 1798305803205
+  },
+  {
+   "k": "1-17.1",
+   "innings": 1,
+   "over": 17.1,
+   "txt": "Amanjot Kaur to Nadine de Klerk, FOUR, fuller length delivery, Nadine de Klerk backs away and lofts it over mid-off. The ball bounces a couple of times before going over. That was hit over the top with aplomb",
+   "bat": "Nadine de Klerk",
+   "bowl": "Amanjot Kaur",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798305768794
   }
  ],
  "posts": [],
@@ -272,8 +336,8 @@
    "short": "RSAW",
    "runs": 157,
    "wickets": 9,
-   "overs": 20,
-   "rr": 7.85,
+   "overs": 19.4,
+   "rr": 7.98,
    "batting": [
     {
      "name": "Laura Wolvaardt",
@@ -369,7 +433,7 @@
      "name": "Nonkululeko Mlaba",
      "out": "batting",
      "runs": 0,
-     "balls": 3,
+     "balls": 1,
      "fours": 0,
      "sixes": 0,
      "sr": 0
@@ -402,11 +466,11 @@
     },
     {
      "name": "Nandani Sharma",
-     "overs": 4,
+     "overs": 3.4,
      "maidens": 0,
      "runs": 21,
      "wickets": 1,
-     "econ": 5.2
+     "econ": 5.7
     },
     {
      "name": "Prema Rawat",
