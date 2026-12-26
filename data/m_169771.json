@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-26T21:33:15+05:30",
- "generated_ist": "26 Dec, 09:33 PM IST",
+ "generated": "2026-12-26T21:36:18+05:30",
+ "generated_ist": "26 Dec, 09:36 PM IST",
  "match": {
   "id": "169771",
   "label": "RSAW vs INDW",
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798300999330",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Faye Tunnicliffe, right handed bat, comes to the crease",
+   "bat": "Tunnicliffe",
+   "bowl": "Renuka Singh",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798300999330
+  },
   {
    "k": "t-1798300924894",
    "innings": 1,
@@ -191,6 +202,36 @@
    "ts": 1798218210529
   },
   {
+   "k": "1-0.5",
+   "innings": 1,
+   "over": 0.5,
+   "txt": "Renuka Singh to Tazmin Brits, no run",
+   "bat": "Tazmin Brits",
+   "bowl": "Renuka Singh Thakur",
+   "tags": [],
+   "ts": 1798301081174
+  },
+  {
+   "k": "1-0.4",
+   "innings": 1,
+   "over": 0.4,
+   "txt": "Renuka Singh to Tazmin Brits, no run",
+   "bat": "Tazmin Brits",
+   "bowl": "Renuka Singh Thakur",
+   "tags": [],
+   "ts": 1798301054501
+  },
+  {
+   "k": "1-0.3",
+   "innings": 1,
+   "over": 0.3,
+   "txt": "Renuka Singh to Tunnicliffe, 1 run, to mid-wicket",
+   "bat": "Faye Tunnicliffe",
+   "bowl": "Renuka Singh Thakur",
+   "tags": [],
+   "ts": 1798301014893
+  },
+  {
    "k": "1-0.2",
    "innings": 1,
    "over": 0.2,
@@ -218,10 +259,10 @@
   {
    "team": "South Africa Women",
    "short": "RSAW",
-   "runs": 0,
+   "runs": 1,
    "wickets": 1,
-   "overs": 0.2,
-   "rr": 0,
+   "overs": 0.3,
+   "rr": 2,
    "batting": [
     {
      "name": "Laura Wolvaardt",
@@ -240,16 +281,25 @@
      "fours": 0,
      "sixes": 0,
      "sr": 0
+    },
+    {
+     "name": "Faye Tunnicliffe",
+     "out": "batting",
+     "runs": 1,
+     "balls": 1,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 100
     }
    ],
    "bowling": [
     {
      "name": "Renuka Singh Thakur",
-     "overs": 0.2,
+     "overs": 0.3,
      "maidens": 0,
-     "runs": 0,
+     "runs": 1,
      "wickets": 1,
-     "econ": 0
+     "econ": 2
     }
    ],
    "fow": [

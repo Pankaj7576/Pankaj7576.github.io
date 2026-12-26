@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-26T21:33:18+05:30",
- "generated_ist": "26 Dec, 09:33 PM IST",
+ "generated": "2026-12-26T21:36:20+05:30",
+ "generated_ist": "26 Dec, 09:36 PM IST",
  "match": {
   "id": "179373",
   "label": "ANDW vs MSS",
@@ -36,6 +36,39 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798301052896",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Paneti Mallikarjuna, right handed bat, comes to the crease",
+   "bat": "Kummara Thippeswami",
+   "bowl": "Mayur Masal",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798301052896
+  },
+  {
+   "k": "t-1798301041225",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Mayur Masal, comes into the attack",
+   "bat": "Kummara Thippeswami",
+   "bowl": "Mayur Masal",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798301041225
+  },
+  {
+   "k": "t-1798300949667",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Najir Shaikh to Mohammed Khaif, THATS OUT!! Caught!!",
+   "bat": "Mohammed Khaif",
+   "bowl": "Najir Shaikh",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798300949667
+  },
   {
    "k": "t-1798300753912",
    "innings": 1,
@@ -147,6 +180,82 @@
    "ts": 1798249054525
   },
   {
+   "k": "ov-1",
+   "innings": 1,
+   "over": 1.99,
+   "txt": "Over 1 — 1 0 1 W 0 W",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 2,
+   "ts": 1798300951157
+  },
+  {
+   "k": "1-1.5",
+   "innings": 1,
+   "over": 1.5,
+   "txt": "Mayur Masal to Kummara Thippeswami, 1 run",
+   "bat": "Kummara Thippeswami",
+   "bowl": "Mayur Masal",
+   "tags": [],
+   "ts": 1798301168725
+  },
+  {
+   "k": "1-1.4",
+   "innings": 1,
+   "over": 1.4,
+   "txt": "Mayur Masal to Kummara Thippeswami, SIX",
+   "bat": "Kummara Thippeswami",
+   "bowl": "Mayur Masal",
+   "tags": [
+    "6"
+   ],
+   "ts": 1798301126983
+  },
+  {
+   "k": "1-1.3",
+   "innings": 1,
+   "over": 1.3,
+   "txt": "Mayur Masal to Kummara Thippeswami, no run",
+   "bat": "Kummara Thippeswami",
+   "bowl": "Mayur Masal",
+   "tags": [],
+   "ts": 1798301122050
+  },
+  {
+   "k": "1-1.2",
+   "innings": 1,
+   "over": 1.2,
+   "txt": "Mayur Masal to Kummara Thippeswami, no run",
+   "bat": "Kummara Thippeswami",
+   "bowl": "Mayur Masal",
+   "tags": [],
+   "ts": 1798301060591
+  },
+  {
+   "k": "1-1.1",
+   "innings": 1,
+   "over": 1.1,
+   "txt": "Mayur Masal to Kummara Thippeswami, no run",
+   "bat": "Kummara Thippeswami",
+   "bowl": "Mayur Masal",
+   "tags": [],
+   "ts": 1798301056582
+  },
+  {
+   "k": "1-0.6",
+   "innings": 1,
+   "over": 0.6,
+   "txt": "Najir Shaikh to Mohammed Khaif, out Caught by Rahul Lohar!! Mohammed Khaif c Rahul Lohar b Najir Shaikh 0(2)",
+   "bat": "Mohammed Khaif",
+   "bowl": "Najir Shaikh",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798300951155
+  },
+  {
    "k": "1-0.5",
    "innings": 1,
    "over": 0.5,
@@ -206,8 +315,8 @@
    "short": "ANDW",
    "runs": 2,
    "wickets": 2,
-   "overs": 1,
-   "rr": 2,
+   "overs": 1.2,
+   "rr": 1.5,
    "batting": [
     {
      "name": "Madhu",
@@ -222,16 +331,25 @@
      "name": "Kummara Thippeswami",
      "out": "batting",
      "runs": 1,
-     "balls": 2,
+     "balls": 4,
      "fours": 0,
      "sixes": 0,
-     "sr": 50
+     "sr": 25
     },
     {
      "name": "Mohammed Khaif",
      "out": "c Rahul Lohar b Najir Shaikh",
      "runs": 0,
      "balls": 2,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 0
+    },
+    {
+     "name": "Paneti Mallikarjuna",
+     "out": "batting",
+     "runs": 0,
+     "balls": 0,
      "fours": 0,
      "sixes": 0,
      "sr": 0
@@ -245,6 +363,14 @@
      "runs": 2,
      "wickets": 2,
      "econ": 2
+    },
+    {
+     "name": "Mayur Masal",
+     "overs": 0.2,
+     "maidens": 0,
+     "runs": 0,
+     "wickets": 0,
+     "econ": 0
     }
    ],
    "fow": [
