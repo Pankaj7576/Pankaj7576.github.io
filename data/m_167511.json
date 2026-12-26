@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-26T13:18:04+05:30",
- "generated_ist": "26 Dec, 01:18 PM IST",
+ "generated": "2026-12-26T13:21:05+05:30",
+ "generated_ist": "26 Dec, 01:21 PM IST",
  "match": {
   "id": "167511",
   "label": "SYS vs BRH",
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798271386989",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Time for Drinks!",
+   "bat": "SYS",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798271386989
+  },
   {
    "k": "t-1798271152800",
    "innings": 1,
@@ -125,6 +136,18 @@
    "ts": 1798269557268
   },
   {
+   "k": "ov-10",
+   "innings": 1,
+   "over": 10.99,
+   "txt": "Over 10 — 2 2 0 1 0 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 6,
+   "ts": 1798271348355
+  },
+  {
    "k": "ov-9",
    "innings": 1,
    "over": 9.99,
@@ -135,6 +158,46 @@
    "kind": "over",
    "runs": 6,
    "ts": 1798271113124
+  },
+  {
+   "k": "1-9.6",
+   "innings": 1,
+   "over": 9.6,
+   "txt": "Jack Wildermuth to Lachlan Shaw, 1 run, short of length delivery outside off, Shaw shuffles across his stumps and punches it towards long-on to retain strike",
+   "bat": "Lachlan Shaw",
+   "bowl": "Jack Wildermuth",
+   "tags": [],
+   "ts": 1798271348353
+  },
+  {
+   "k": "1-9.5",
+   "innings": 1,
+   "over": 9.5,
+   "txt": "Jack Wildermuth to Lachlan Shaw, no run, Shaw uses his feet and moves",
+   "bat": "Lachlan Shaw",
+   "bowl": "Jack Wildermuth",
+   "tags": [],
+   "ts": 1798271310310
+  },
+  {
+   "k": "1-9.4",
+   "innings": 1,
+   "over": 9.4,
+   "txt": "Jack Wildermuth to Tim Seifert, 1 run, to sweeper cover",
+   "bat": "Tim Seifert",
+   "bowl": "Jack Wildermuth",
+   "tags": [],
+   "ts": 1798271280631
+  },
+  {
+   "k": "1-9.3",
+   "innings": 1,
+   "over": 9.3,
+   "txt": "Jack Wildermuth to Tim Seifert, no run",
+   "bat": "Tim Seifert",
+   "bowl": "Jack Wildermuth",
+   "tags": [],
+   "ts": 1798271245524
   },
   {
    "k": "1-9.2",
@@ -616,10 +679,10 @@
   {
    "team": "Sydney Sixers",
    "short": "SYS",
-   "runs": 71,
+   "runs": 72,
    "wickets": 2,
-   "overs": 9.2,
-   "rr": 7.61,
+   "overs": 9.5,
+   "rr": 7.32,
    "batting": [
     {
      "name": "Oliver Davies",
@@ -633,11 +696,11 @@
     {
      "name": "Tim Seifert",
      "out": "batting",
-     "runs": 37,
-     "balls": 22,
+     "runs": 38,
+     "balls": 24,
      "fours": 2,
      "sixes": 1,
-     "sr": 168.18
+     "sr": 158.33
     },
     {
      "name": "Josh Philippe",
@@ -652,10 +715,10 @@
      "name": "Lachlan Shaw",
      "out": "batting",
      "runs": 5,
-     "balls": 6,
+     "balls": 7,
      "fours": 0,
      "sixes": 0,
-     "sr": 83.33
+     "sr": 71.43
     }
    ],
    "bowling": [
@@ -701,11 +764,11 @@
     },
     {
      "name": "Jack Wildermuth",
-     "overs": 0.2,
+     "overs": 0.5,
      "maidens": 0,
-     "runs": 4,
+     "runs": 5,
      "wickets": 0,
-     "econ": 12
+     "econ": 6
     }
    ],
    "fow": [
