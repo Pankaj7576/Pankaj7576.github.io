@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-26T18:27:06+05:30",
- "generated_ist": "26 Dec, 06:27 PM IST",
+ "generated": "2026-12-26T18:30:12+05:30",
+ "generated_ist": "26 Dec, 06:30 PM IST",
  "match": {
   "id": "167520",
   "label": "MLS vs PRS",
@@ -9,7 +9,7 @@
   "venue": "Perth Stadium",
   "city": "Perth",
   "state": "In Progress",
-  "status": "Perth Scorchers need 114 runs in 74 balls",
+  "status": "Perth Scorchers need 106 runs in 70 balls",
   "start": "3:45 PM",
   "day": "2026-12-26",
   "toss": {
@@ -36,6 +36,39 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798289818975",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Liam Hatcher [2.0-0-18-1] is back into the attack",
+   "bat": "Mitchell Marsh",
+   "bowl": "Liam Hatcher",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798289818975
+  },
+  {
+   "k": "t-1798289781143",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Zak Crawley, right handed bat, comes to the crease",
+   "bat": "Mitchell Marsh",
+   "bowl": "Glenn Maxwell",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798289781143
+  },
+  {
+   "k": "t-1798289770271",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Peter Siddle to Cooper Connolly, THATS OUT!! Caught!!",
+   "bat": "Cooper Connolly",
+   "bowl": "Peter Siddle",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798289770271
+  },
   {
    "k": "t-1798289541470",
    "innings": 2,
@@ -180,6 +213,40 @@
    "ts": 1798286710946
   },
   {
+   "k": "ov-8",
+   "innings": 2,
+   "over": 8.99,
+   "txt": "Over 8 — 4 1 0 1 L1 W",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 7,
+   "ts": 1798289771743
+  },
+  {
+   "k": "2-8.2",
+   "innings": 2,
+   "over": 8.2,
+   "txt": "Liam Hatcher to Mitchell Marsh, 1 run, to deep mid-wicket",
+   "bat": "Mitchell Marsh",
+   "bowl": "Liam Hatcher",
+   "tags": [],
+   "ts": 1798289906723
+  },
+  {
+   "k": "2-8.1",
+   "innings": 2,
+   "over": 8.1,
+   "txt": "Liam Hatcher to Mitchell Marsh, SIX, to long-on",
+   "bat": "Mitchell Marsh",
+   "bowl": "Liam Hatcher",
+   "tags": [
+    "6"
+   ],
+   "ts": 1798289882087
+  },
+  {
    "k": "ov-7",
    "innings": 2,
    "over": 7.99,
@@ -190,6 +257,28 @@
    "kind": "over",
    "runs": 8,
    "ts": 1798289472937
+  },
+  {
+   "k": "2-7.6",
+   "innings": 2,
+   "over": 7.6,
+   "txt": "Peter Siddle to Cooper Connolly, out Caught by Hilton Cartwright!! Cooper Connolly c Hilton Cartwright b Peter Siddle 27(20) [4s-2 6s-1]",
+   "bat": "Cooper Connolly",
+   "bowl": "Peter Siddle",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798289771741
+  },
+  {
+   "k": "2-7.5",
+   "innings": 2,
+   "over": 7.5,
+   "txt": "Peter Siddle to Mitchell Marsh, leg byes, 1 run, shortish delivery, angling in, Marsh tries to pull but is struck on the pads",
+   "bat": "Mitchell Marsh",
+   "bowl": "Peter Siddle",
+   "tags": [],
+   "ts": 1798289719496
   },
   {
    "k": "2-7.4",
@@ -1001,19 +1090,19 @@
   {
    "team": "Perth Scorchers",
    "short": "PRS",
-   "runs": 65,
-   "wickets": 1,
-   "overs": 7.3,
-   "rr": 8.67,
+   "runs": 74,
+   "wickets": 2,
+   "overs": 8.2,
+   "rr": 8.88,
    "batting": [
     {
      "name": "Mitchell Marsh",
      "out": "batting",
-     "runs": 36,
-     "balls": 25,
+     "runs": 43,
+     "balls": 28,
      "fours": 4,
-     "sixes": 2,
-     "sr": 144
+     "sixes": 3,
+     "sr": 153.57
     },
     {
      "name": "Aneurin Donald",
@@ -1026,12 +1115,21 @@
     },
     {
      "name": "Cooper Connolly",
-     "out": "batting",
-     "runs": 26,
-     "balls": 18,
+     "out": "c Hilton Cartwright b Peter Siddle",
+     "runs": 27,
+     "balls": 20,
      "fours": 2,
      "sixes": 1,
-     "sr": 144.44
+     "sr": 135
+    },
+    {
+     "name": "Zak Crawley",
+     "out": "batting",
+     "runs": 0,
+     "balls": 0,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 0
     }
    ],
    "bowling": [
@@ -1045,11 +1143,11 @@
     },
     {
      "name": "Liam Hatcher",
-     "overs": 2,
+     "overs": 2.2,
      "maidens": 0,
-     "runs": 18,
+     "runs": 25,
      "wickets": 1,
-     "econ": 9
+     "econ": 10.7
     },
     {
      "name": "Jamie Overton",
@@ -1069,11 +1167,11 @@
     },
     {
      "name": "Peter Siddle",
-     "overs": 0.3,
+     "overs": 1,
      "maidens": 0,
-     "runs": 5,
-     "wickets": 0,
-     "econ": 10
+     "runs": 6,
+     "wickets": 1,
+     "econ": 6
     }
    ],
    "fow": [
@@ -1082,14 +1180,20 @@
      "over": 1.4,
      "runs": 7,
      "n": 1
+    },
+    {
+     "name": "Cooper Connolly",
+     "over": 7.6,
+     "runs": 67,
+     "n": 2
     }
    ],
    "extras": {
     "byes": 0,
-    "legByes": 1,
+    "legByes": 2,
     "noBalls": 0,
     "penalty": 0,
-    "total": 2,
+    "total": 3,
     "wides": 1
    },
    "batting_team": true,
