@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-26T22:54:07+05:30",
- "generated_ist": "26 Dec, 10:54 PM IST",
+ "generated": "2026-12-26T22:57:06+05:30",
+ "generated_ist": "26 Dec, 10:57 PM IST",
  "match": {
   "id": "169771",
   "label": "RSAW vs INDW",
@@ -158,6 +158,18 @@
    "ts": 1798304811417
   },
   {
+   "k": "ov-18",
+   "innings": 1,
+   "over": 18.99,
+   "txt": "Over 18 — 4 0 1 0 0 4",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 9,
+   "ts": 1798305943376
+  },
+  {
    "k": "ov-17",
    "innings": 1,
    "over": 17.99,
@@ -168,6 +180,58 @@
    "kind": "over",
    "runs": 2,
    "ts": 1798305741168
+  },
+  {
+   "k": "1-17.6",
+   "innings": 1,
+   "over": 17.6,
+   "txt": "Amanjot Kaur to Caitlin Wyngaard, FOUR, to deep backward point",
+   "bat": "Caitlin Wyngaard",
+   "bowl": "Amanjot Kaur",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798305943374
+  },
+  {
+   "k": "1-17.5",
+   "innings": 1,
+   "over": 17.5,
+   "txt": "Amanjot Kaur to Caitlin Wyngaard, no run",
+   "bat": "Caitlin Wyngaard",
+   "bowl": "Amanjot Kaur",
+   "tags": [],
+   "ts": 1798305910820
+  },
+  {
+   "k": "1-17.4",
+   "innings": 1,
+   "over": 17.4,
+   "txt": "Amanjot Kaur to Caitlin Wyngaard, no run, angled in, short of length delivery, Caitlin Wyngaard looks to tuck it and misses",
+   "bat": "Caitlin Wyngaard",
+   "bowl": "Amanjot Kaur",
+   "tags": [],
+   "ts": 1798305871908
+  },
+  {
+   "k": "1-17.3",
+   "innings": 1,
+   "over": 17.3,
+   "txt": "Amanjot Kaur to Nadine de Klerk, 1 run, to cover",
+   "bat": "Nadine de Klerk",
+   "bowl": "Amanjot Kaur",
+   "tags": [],
+   "ts": 1798305842209
+  },
+  {
+   "k": "1-17.2",
+   "innings": 1,
+   "over": 17.2,
+   "txt": "Amanjot Kaur to Nadine de Klerk, no run",
+   "bat": "Nadine de Klerk",
+   "bowl": "Amanjot Kaur",
+   "tags": [],
+   "ts": 1798305803205
   },
   {
    "k": "1-17.1",
@@ -403,10 +467,10 @@
   {
    "team": "South Africa Women",
    "short": "RSAW",
-   "runs": 139,
+   "runs": 145,
    "wickets": 7,
-   "overs": 16.3,
-   "rr": 8.42,
+   "overs": 17.4,
+   "rr": 8.21,
    "batting": [
     {
      "name": "Laura Wolvaardt",
@@ -465,11 +529,11 @@
     {
      "name": "Nadine de Klerk",
      "out": "batting",
-     "runs": 8,
-     "balls": 6,
-     "fours": 2,
+     "runs": 14,
+     "balls": 12,
+     "fours": 3,
      "sixes": 0,
-     "sr": 133.33
+     "sr": 116.67
     },
     {
      "name": "Sinalo Jafta",
@@ -479,6 +543,15 @@
      "fours": 0,
      "sixes": 0,
      "sr": 25
+    },
+    {
+     "name": "Caitlin Wyngaard",
+     "out": "batting",
+     "runs": 0,
+     "balls": 1,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 0
     }
    ],
    "bowling": [
@@ -492,11 +565,11 @@
     },
     {
      "name": "Amanjot Kaur",
-     "overs": 2,
+     "overs": 2.4,
      "maidens": 0,
-     "runs": 17,
+     "runs": 22,
      "wickets": 1,
-     "econ": 8.5
+     "econ": 8.2
     },
     {
      "name": "Shree Charani",
@@ -508,11 +581,11 @@
     },
     {
      "name": "Nandani Sharma",
-     "overs": 2.3,
+     "overs": 3,
      "maidens": 0,
-     "runs": 18,
+     "runs": 19,
      "wickets": 0,
-     "econ": 7.2
+     "econ": 6.3
     },
     {
      "name": "Prema Rawat",
