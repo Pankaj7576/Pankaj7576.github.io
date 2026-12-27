@@ -1,106 +1,73 @@
 {
- "generated": "2026-12-27T17:24:07+05:30",
- "generated_ist": "27 Dec, 05:24 PM IST",
+ "generated": "2026-12-27T17:27:08+05:30",
+ "generated_ist": "27 Dec, 05:27 PM IST",
  "match": {
-  "id": "171907",
-  "label": "WPR vs BOL",
-  "desc": "26th Match",
+  "id": "171910",
+  "label": "KNG vs TIT",
+  "desc": "27th Match",
   "series": "CSA Four-Day Series Division One 2026-27",
-  "venue": "Boland Park",
-  "city": "Paarl",
+  "venue": "Mangaung Oval",
+  "city": "Bloemfontein",
   "state": "Toss",
-  "status": "Western Province opt to bat",
+  "status": "Knights opt to bat",
   "start": "1:30 PM",
   "day": "2026-12-27",
   "toss": {
-   "tossWinnerId": 917,
-   "tossWinnerName": "Western Province",
+   "tossWinnerId": 281,
+   "tossWinnerName": "Knights",
    "decision": "Batting"
   },
   "result": "",
-  "team1": "Boland",
-  "team2": "Western Province",
-  "team1s": "BOL",
-  "team2s": "WPR",
+  "team1": "Knights",
+  "team2": "Titans",
+  "team1s": "KNG",
+  "team2s": "TIT",
   "teams": [
    {
-    "id": "1759",
-    "name": "Boland",
-    "short": "BOL"
+    "id": "281",
+    "name": "Knights",
+    "short": "KNG"
    },
    {
-    "id": "917",
-    "name": "Western Province",
-    "short": "WPR"
+    "id": "89",
+    "name": "Titans",
+    "short": "TIT"
    }
   ]
  },
  "balls": [
   {
-   "k": "t-1798371555392",
+   "k": "t-1798372485225",
    "innings": 1,
    "over": 0.0,
-   "txt": "Scorecard updates only",
+   "txt": "Knights have won the toss and have opted to bat",
    "bat": "",
    "bowl": "",
    "tags": [],
    "kind": "text",
-   "ts": 1798371555392
+   "ts": 1798372485225
   },
   {
-   "k": "t-1798371548587",
+   "k": "t-1798287801986",
    "innings": 1,
    "over": 0.0,
-   "txt": "Boland (Playing XI): Ruan Gerhard Terblanche, Neil Brand, Gavin Kaplan(c), Lehan Botha, Jhedli van Briesies(w), Imran Manack, Jevano Baron, Lizaad Williams, Lifa Ntanzi, Siyabonga Mahima, Ethan John Cunningham",
+   "txt": "Titans Squad: Josh Jordaan, Keegan Petersen, Dewald Brevis, Leus du Plooy(c), Rivaldo Moonsamy(w), Eathan Bosch, Lethabo Phahlamohlaka, Schalk Engelbrecht, Aphiwe Mnyanda, Janco Smit, Tshepang Dithole, Simon Harmer, Dayyaan Galiem, Eduan Eksteen, Jarren Bacher, Jorich Van Schalkwyk, Keagan Lion-Cachet, Esosa Aihevba, Sinethemba Qeshile",
    "bat": "",
    "bowl": "",
    "tags": [],
    "kind": "text",
-   "ts": 1798371548587
+   "ts": 1798287801986
   },
   {
-   "k": "t-1798371471708",
+   "k": "t-1798287604063",
    "innings": 1,
    "over": 0.0,
-   "txt": "Western Province (Playing XI): Jiveshan Pillay, Edward Moore, Valentine Kitime, Daniel Smith(c), Bongi Mfunelwa, Kyle Verreynne(w), Kyle Simmonds, Michail Tarentaal, Josh Breed, Waco Bassick, Tshepo Lebohang Moreki",
+   "txt": "Knights Squad: Jonathan Bird, Jacques Snyman, Isaac Dikgale, George Van Heerden, Gihahn Cloete(w), Cole Abrahams, Seth Fledermaus, Malusi Siboto, Dane Piedt(c), Nico van Zyl, Tumelo Tshehlane, Sithembile Langa, Junaid Dawood, Tiaan van Vuuren, Lesego Senokwane, Ruan Haasbroek, Tumelo Simelane, Mbongiseni Mhlanga, Emmanuel Motswiri, Ntando Soni, Ruben Maree, Ross Boast, Wian Ruthven",
    "bat": "",
    "bowl": "",
    "tags": [],
    "kind": "text",
-   "ts": 1798371471708
-  },
-  {
-   "k": "t-1798369946848",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Western Province have won the toss and have opted to bat",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798369946848
-  },
-  {
-   "k": "t-1798287442911",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Western Province Squad: Jiveshan Pillay, Edward Moore, Valentine Kitime, Daniel Smith(c), Bongi Mfunelwa(w), Joshua van Heerden, Kyle Simmonds, Raeeq Daniels, Waco Bassick, Tshepo Lebohang Moreki, Ihsan Khan, Sinalo Gobeni, Asakhe Tsaka, Jody Lawrence, Oliver Whitehead, Josh Breed, Mbulelo Dube, Kashief Joseph, Michael Kruiskamp",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798287442911
-  },
-  {
-   "k": "t-1798287064628",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Boland Squad: Neil Brand, Blayde Capell, Gavin Kaplan(c), Lehan Botha, Kaden Solomons, Jhedli van Briesies(w), Ethan John Cunningham, Nathan Jacobs, Jevano Baron, Siyabonga Mahima, Yves Kamanzi, Imran Manack, Ruan Gerhard Terblanche, Glenton Stuurman, Akhona Mnyaka, Ferisco Adams, Lizaad Williams",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798287064628
+   "ts": 1798287604063
   }
  ],
  "posts": [],
