@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-27T13:36:16+05:30",
- "generated_ist": "27 Dec, 01:36 PM IST",
+ "generated": "2026-12-27T13:39:12+05:30",
+ "generated_ist": "27 Dec, 01:39 PM IST",
  "match": {
   "id": "166223",
   "label": "DEL vs HP",
@@ -685,6 +685,63 @@
    },
    "batting_team": false,
    "id": 81
+  },
+  {
+   "team": "Himachal Pradesh",
+   "short": "HP",
+   "runs": 12,
+   "wickets": 0,
+   "overs": 2,
+   "rr": 6,
+   "batting": [
+    {
+     "name": "Vaibhav Sharma",
+     "out": "batting",
+     "runs": 8,
+     "balls": 7,
+     "fours": 2,
+     "sixes": 0,
+     "sr": 114.29
+    },
+    {
+     "name": "Shubham Arora",
+     "out": "batting",
+     "runs": 2,
+     "balls": 5,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 40
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Divansh Rawat",
+     "overs": 1,
+     "maidens": 0,
+     "runs": 9,
+     "wickets": 0,
+     "econ": 9
+    },
+    {
+     "name": "Ayush Badoni",
+     "overs": 1,
+     "maidens": 0,
+     "runs": 2,
+     "wickets": 0,
+     "econ": 2
+    }
+   ],
+   "fow": [],
+   "extras": {
+    "byes": 0,
+    "legByes": 1,
+    "noBalls": 0,
+    "penalty": 0,
+    "total": 2,
+    "wides": 1
+   },
+   "batting_team": true,
+   "id": 251
   }
  ],
  "snap": {

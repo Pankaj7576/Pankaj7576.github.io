@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-27T13:36:25+05:30",
- "generated_ist": "27 Dec, 01:36 PM IST",
+ "generated": "2026-12-27T13:39:20+05:30",
+ "generated_ist": "27 Dec, 01:39 PM IST",
  "match": {
   "id": "148041",
   "label": "RSA vs ENG",
@@ -91,6 +91,36 @@
    "kind": "over",
    "runs": 3,
    "ts": 1798358652329
+  },
+  {
+   "k": "2-5.5",
+   "innings": 2,
+   "over": 5.5,
+   "txt": "Paterson to Emilio Gay, no run, fullish outside off, left alone",
+   "bat": "Emilio Gay",
+   "bowl": "Dane Paterson",
+   "tags": [],
+   "ts": 1798358866733
+  },
+  {
+   "k": "2-5.4",
+   "innings": 2,
+   "over": 5.4,
+   "txt": "Paterson to Emilio Gay, no run",
+   "bat": "Emilio Gay",
+   "bowl": "Dane Paterson",
+   "tags": [],
+   "ts": 1798358827351
+  },
+  {
+   "k": "2-5.3",
+   "innings": 2,
+   "over": 5.3,
+   "txt": "Paterson to Emilio Gay, no run, full outside off, shapes away, Emilio Gay lets it go",
+   "bat": "Emilio Gay",
+   "bowl": "Dane Paterson",
+   "tags": [],
+   "ts": 1798358784873
   },
   {
    "k": "2-5.2",
@@ -433,17 +463,17 @@
    "short": "ENG",
    "runs": 11,
    "wickets": 0,
-   "overs": 5,
-   "rr": 2.2,
+   "overs": 5.4,
+   "rr": 1.94,
    "batting": [
     {
      "name": "Emilio Gay",
      "out": "batting",
      "runs": 5,
-     "balls": 13,
+     "balls": 17,
      "fours": 0,
      "sixes": 0,
-     "sr": 38.46
+     "sr": 29.41
     },
     {
      "name": "Ben Duckett",
@@ -466,11 +496,11 @@
     },
     {
      "name": "Dane Paterson",
-     "overs": 2,
+     "overs": 2.4,
      "maidens": 0,
      "runs": 2,
      "wickets": 0,
-     "econ": 1
+     "econ": 0.8
     }
    ],
    "fow": [],
