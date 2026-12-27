@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-27T13:51:16+05:30",
- "generated_ist": "27 Dec, 01:51 PM IST",
+ "generated": "2026-12-27T13:54:18+05:30",
+ "generated_ist": "27 Dec, 01:54 PM IST",
  "match": {
   "id": "163303",
   "label": "SKM vs MGLY",
@@ -9,7 +9,7 @@
   "venue": "Holkar Stadium",
   "city": "Indore",
   "state": "In Progress",
-  "status": "Meghalaya need 264 runs",
+  "status": "Meghalaya need 263 runs",
   "start": "9:00 AM",
   "day": "2026-12-27",
   "toss": {
@@ -58,6 +58,16 @@
    "kind": "over",
    "runs": 1,
    "ts": 1798359648236
+  },
+  {
+   "k": "2-6.4",
+   "innings": 2,
+   "over": 6.4,
+   "txt": "Palzor Tamang to Jiwanjot Singh, 1 run",
+   "bat": "Jiwanjot Singh",
+   "bowl": "Palzor Tamang",
+   "tags": [],
+   "ts": 1798359707012
   },
   {
    "k": "2-6.3",
@@ -486,10 +496,10 @@
   {
    "team": "Meghalaya",
    "short": "MGLY",
-   "runs": 25,
+   "runs": 31,
    "wickets": 2,
-   "overs": 5.3,
-   "rr": 4.55,
+   "overs": 6.4,
+   "rr": 4.65,
    "batting": [
     {
      "name": "Raj Biswa",
@@ -512,38 +522,38 @@
     {
      "name": "Jiwanjot Singh",
      "out": "batting",
-     "runs": 3,
-     "balls": 10,
-     "fours": 0,
+     "runs": 8,
+     "balls": 15,
+     "fours": 1,
      "sixes": 0,
-     "sr": 30
+     "sr": 53.33
     },
     {
      "name": "Josiah Momin",
      "out": "batting",
-     "runs": 7,
-     "balls": 6,
+     "runs": 8,
+     "balls": 8,
      "fours": 1,
      "sixes": 0,
-     "sr": 116.67
+     "sr": 100
     }
    ],
    "bowling": [
     {
      "name": "Palzor Tamang",
-     "overs": 3,
+     "overs": 3.4,
      "maidens": 0,
-     "runs": 16,
+     "runs": 22,
      "wickets": 1,
-     "econ": 5.3
+     "econ": 6
     },
     {
      "name": "Abishek Kumar",
-     "overs": 2.3,
-     "maidens": 0,
+     "overs": 3,
+     "maidens": 1,
      "runs": 7,
      "wickets": 1,
-     "econ": 2.8
+     "econ": 2.3
     }
    ],
    "fow": [

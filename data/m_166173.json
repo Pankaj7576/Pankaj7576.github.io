@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-27T13:51:09+05:30",
- "generated_ist": "27 Dec, 01:51 PM IST",
+ "generated": "2026-12-27T13:54:13+05:30",
+ "generated_ist": "27 Dec, 01:54 PM IST",
  "match": {
   "id": "166173",
   "label": "JHKD vs HYD",
@@ -9,7 +9,7 @@
   "venue": "KSCA Cricket Ground",
   "city": "Alur",
   "state": "In Progress",
-  "status": "Hyderabad need 353 runs",
+  "status": "Hyderabad need 344 runs",
   "start": "9:00 AM",
   "day": "2026-12-27",
   "toss": {
@@ -37,125 +37,90 @@
  },
  "balls": [
   {
-   "k": "t-1798359241582",
+   "k": "ov-6",
    "innings": 2,
-   "over": 0.0,
-   "txt": "Shubham Kumar Singh, right-arm fast medium, comes into the attack",
+   "over": 6.99,
+   "txt": "Over 6 — 1 0 1 4 1 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 7,
+   "ts": 1798359645850
+  },
+  {
+   "k": "ov-5",
+   "innings": 2,
+   "over": 5.99,
+   "txt": "Over 5 — 0 0 0 Wd Wd 4 4 2",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 12,
+   "ts": 1798359577221
+  },
+  {
+   "k": "2-5.6",
+   "innings": 2,
+   "over": 5.6,
+   "txt": "Shubham Kumar Singh to Aman Rao, no run",
    "bat": "Aman Rao Perala",
    "bowl": "Shubham Kumar Singh",
    "tags": [],
-   "kind": "text",
-   "ts": 1798359241582
+   "ts": 1798359645848
   },
   {
-   "k": "t-1798359223326",
+   "k": "2-5.5",
    "innings": 2,
-   "over": 0.0,
-   "txt": "Aman Rao and Abhirath Reddy are at the crease. Aman Rao is on strike. Sushant Mishra will open the attack",
-   "bat": "HYD",
-   "bowl": "",
+   "over": 5.5,
+   "txt": "Shubham Kumar Singh to Abhirath Reddy, 1 run",
+   "bat": "Abhirath Reddy",
+   "bowl": "Shubham Kumar Singh",
    "tags": [],
-   "kind": "text",
-   "ts": 1798359223326
+   "ts": 1798359593325
   },
   {
-   "k": "t-1798356022932",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "12:50 Local Time, 07:20 GMT, 12:50 IST: Innings Break - Jharkhand - 388 all out (49.2)",
-   "bat": "JHKD",
-   "bowl": "",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798356022932
+   "k": "2-5.4",
+   "innings": 2,
+   "over": 5.4,
+   "txt": "Shubham Kumar Singh to Abhirath Reddy, FOUR",
+   "bat": "Abhirath Reddy",
+   "bowl": "Shubham Kumar Singh",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798359589896
   },
   {
-   "k": "t-1798356021526",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "T Ravi Teja to Shubham Kumar Singh, THATS OUT!! Bowled!!",
-   "bat": "Shubham Kumar Singh",
-   "bowl": "T Ravi Teja",
+   "k": "2-5.3",
+   "innings": 2,
+   "over": 5.3,
+   "txt": "Shubham Kumar Singh to Aman Rao, 1 run",
+   "bat": "Aman Rao Perala",
+   "bowl": "Shubham Kumar Singh",
    "tags": [],
-   "kind": "text",
-   "ts": 1798356021526
+   "ts": 1798359587378
   },
   {
-   "k": "t-1798356018524",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Shubham Kumar Singh, right handed bat, comes to the crease",
-   "bat": "Shubham Kumar Singh",
-   "bowl": "T Ravi Teja",
+   "k": "2-5.2",
+   "innings": 2,
+   "over": 5.2,
+   "txt": "Shubham Kumar Singh to Aman Rao, no run",
+   "bat": "Aman Rao Perala",
+   "bowl": "Shubham Kumar Singh",
    "tags": [],
-   "kind": "text",
-   "ts": 1798356018524
+   "ts": 1798359585802
   },
   {
-   "k": "t-1798356015956",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "T Ravi Teja to Shubh Sharma, THATS OUT!! Caught!!",
-   "bat": "Shubh Sharma",
-   "bowl": "T Ravi Teja",
+   "k": "2-5.1",
+   "innings": 2,
+   "over": 5.1,
+   "txt": "Shubham Kumar Singh to Abhirath Reddy, 1 run",
+   "bat": "Abhirath Reddy",
+   "bowl": "Shubham Kumar Singh",
    "tags": [],
-   "kind": "text",
-   "ts": 1798356015956
-  },
-  {
-   "k": "t-1798355993494",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Telukupalli Ravi Teja [8.0-0-70-1] is back into the attack",
-   "bat": "Shubh Sharma",
-   "bowl": "T Ravi Teja",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798355993494
-  },
-  {
-   "k": "t-1798355982947",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Harsh Raj Harendrakumar, right handed bat, comes to the crease",
-   "bat": "Shubh Sharma",
-   "bowl": "Chinntla Rakshan Readdi",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798355982947
-  },
-  {
-   "k": "t-1798355974048",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Ajay Dev Goud to Sushant Mishra, THATS OUT!! Caught!!",
-   "bat": "Sushant Mishra",
-   "bowl": "Ajay Dev Goud",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798355974048
-  },
-  {
-   "k": "t-1798355941326",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Sushant Mishra, left handed bat, comes to the crease",
-   "bat": "Sushant Mishra",
-   "bowl": "Ajay Dev Goud",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798355941326
-  },
-  {
-   "k": "t-1798355934570",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Ajay Dev Goud to Md Kounain Quraishi, THATS OUT!! Run Out!!",
-   "bat": "Md Kounain Quraishi",
-   "bowl": "Ajay Dev Goud",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798355934570
+   "ts": 1798359585348
   },
   {
    "k": "ov-4",
@@ -168,6 +133,16 @@
    "kind": "over",
    "runs": 7,
    "ts": 1798359273075
+  },
+  {
+   "k": "2-4.6",
+   "innings": 2,
+   "over": 4.6,
+   "txt": "Sushant Mishra to Aman Rao, 2 runs",
+   "bat": "Aman Rao Perala",
+   "bowl": "Sushant Mishra",
+   "tags": [],
+   "ts": 1798359577219
   },
   {
    "k": "2-4.5",
@@ -222,18 +197,6 @@
    "bowl": "Sushant Mishra",
    "tags": [],
    "ts": 1798359277629
-  },
-  {
-   "k": "ov-3",
-   "innings": 2,
-   "over": 3.99,
-   "txt": "Over 3 — 1 0 4 1 1 1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 8,
-   "ts": 1798359261552
   },
   {
    "k": "2-3.6",
@@ -296,310 +259,6 @@
    "bowl": "Shubham Kumar Singh",
    "tags": [],
    "ts": 1798359267209
-  },
-  {
-   "k": "ov-2",
-   "innings": 2,
-   "over": 2.99,
-   "txt": "Over 2 — 0 1 0 1 0 0",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 2,
-   "ts": 1798359250119
-  },
-  {
-   "k": "2-2.6",
-   "innings": 2,
-   "over": 2.6,
-   "txt": "Sushant Mishra to Aman Rao, 1 run",
-   "bat": "Aman Rao Perala",
-   "bowl": "Sushant Mishra",
-   "tags": [],
-   "ts": 1798359261550
-  },
-  {
-   "k": "2-2.5",
-   "innings": 2,
-   "over": 2.5,
-   "txt": "Sushant Mishra to Abhirath Reddy, 1 run",
-   "bat": "Abhirath Reddy",
-   "bowl": "Sushant Mishra",
-   "tags": [],
-   "ts": 1798359259852
-  },
-  {
-   "k": "2-2.4",
-   "innings": 2,
-   "over": 2.4,
-   "txt": "Sushant Mishra to Aman Rao, 1 run",
-   "bat": "Aman Rao Perala",
-   "bowl": "Sushant Mishra",
-   "tags": [],
-   "ts": 1798359258562
-  },
-  {
-   "k": "2-2.3",
-   "innings": 2,
-   "over": 2.3,
-   "txt": "Sushant Mishra to Aman Rao, FOUR",
-   "bat": "Aman Rao Perala",
-   "bowl": "Sushant Mishra",
-   "tags": [
-    "4"
-   ],
-   "ts": 1798359256893
-  },
-  {
-   "k": "2-2.2",
-   "innings": 2,
-   "over": 2.2,
-   "txt": "Sushant Mishra to Aman Rao, no run",
-   "bat": "Aman Rao Perala",
-   "bowl": "Sushant Mishra",
-   "tags": [],
-   "ts": 1798359255071
-  },
-  {
-   "k": "2-2.1",
-   "innings": 2,
-   "over": 2.1,
-   "txt": "Sushant Mishra to Abhirath Reddy, 1 run",
-   "bat": "Abhirath Reddy",
-   "bowl": "Sushant Mishra",
-   "tags": [],
-   "ts": 1798359254579
-  },
-  {
-   "k": "ov-1",
-   "innings": 2,
-   "over": 1.99,
-   "txt": "Over 1 — 1 4 2 2 0 0",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 9,
-   "ts": 1798359233604
-  },
-  {
-   "k": "2-1.6",
-   "innings": 2,
-   "over": 1.6,
-   "txt": "Shubham Kumar Singh to Aman Rao, no run",
-   "bat": "Aman Rao Perala",
-   "bowl": "Shubham Kumar Singh",
-   "tags": [],
-   "ts": 1798359250117
-  },
-  {
-   "k": "2-1.1",
-   "innings": 2,
-   "over": 1.1,
-   "txt": "Shubham Kumar Singh to Aman Rao, no run",
-   "bat": "Aman Rao Perala",
-   "bowl": "Shubham Kumar Singh",
-   "tags": [],
-   "ts": 1798359242982
-  },
-  {
-   "k": "2-0.6",
-   "innings": 2,
-   "over": 0.6,
-   "txt": "Sushant Mishra to Abhirath Reddy, no run",
-   "bat": "Abhirath Reddy",
-   "bowl": "Sushant Mishra",
-   "tags": [],
-   "ts": 1798359233602
-  },
-  {
-   "k": "2-0.5",
-   "innings": 2,
-   "over": 0.5,
-   "txt": "Sushant Mishra to Abhirath Reddy, no run",
-   "bat": "Abhirath Reddy",
-   "bowl": "Sushant Mishra",
-   "tags": [],
-   "ts": 1798359233019
-  },
-  {
-   "k": "2-0.4",
-   "innings": 2,
-   "over": 0.4,
-   "txt": "Sushant Mishra to Abhirath Reddy, 2 runs",
-   "bat": "Abhirath Reddy",
-   "bowl": "Sushant Mishra",
-   "tags": [],
-   "ts": 1798359230579
-  },
-  {
-   "k": "2-0.3",
-   "innings": 2,
-   "over": 0.3,
-   "txt": "Sushant Mishra to Abhirath Reddy, 2 runs",
-   "bat": "Abhirath Reddy",
-   "bowl": "Sushant Mishra",
-   "tags": [],
-   "ts": 1798359228571
-  },
-  {
-   "k": "2-0.2",
-   "innings": 2,
-   "over": 0.2,
-   "txt": "Sushant Mishra to Abhirath Reddy, FOUR",
-   "bat": "Abhirath Reddy",
-   "bowl": "Sushant Mishra",
-   "tags": [
-    "4"
-   ],
-   "ts": 1798359227053
-  },
-  {
-   "k": "2-0.1",
-   "innings": 2,
-   "over": 0.1,
-   "txt": "Sushant Mishra to Aman Rao, 1 run",
-   "bat": "Aman Rao Perala",
-   "bowl": "Sushant Mishra",
-   "tags": [],
-   "ts": 1798359225380
-  },
-  {
-   "k": "ov-49",
-   "innings": 1,
-   "over": 49.99,
-   "txt": "Over 49 — 4 W1 4 Wd 0 0 W",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 10,
-   "ts": 1798355974854
-  },
-  {
-   "k": "1-49.2",
-   "innings": 1,
-   "over": 49.2,
-   "txt": "T Ravi Teja to Shubham Kumar Singh, out Bowled!! Shubham Kumar Singh b T Ravi Teja 0(1)",
-   "bat": "Shubham Kumar Singh",
-   "bowl": "Telukupalli Ravi Teja",
-   "tags": [
-    "W"
-   ],
-   "ts": 1798356022452
-  },
-  {
-   "k": "1-49.1",
-   "innings": 1,
-   "over": 49.1,
-   "txt": "T Ravi Teja to Shubh Sharma, out Caught by Abhirath Reddy!! Shubh Sharma c Abhirath Reddy b T Ravi Teja 1(2)",
-   "bat": "Shubh Sharma",
-   "bowl": "Telukupalli Ravi Teja",
-   "tags": [
-    "W"
-   ],
-   "ts": 1798356016904
-  },
-  {
-   "k": "ov-48",
-   "innings": 1,
-   "over": 48.99,
-   "txt": "Over 48 — 2 0 6 W 1 1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 10,
-   "ts": 1798355470260
-  },
-  {
-   "k": "1-48.6",
-   "innings": 1,
-   "over": 48.6,
-   "txt": "Ajay Dev Goud to Sushant Mishra, out Caught by Aravelly Avanish!! Sushant Mishra c Aravelly Avanish b Ajay Dev Goud 4(4) [4s-1]",
-   "bat": "Sushant Mishra",
-   "bowl": "Ajay Dev Goud",
-   "tags": [
-    "W"
-   ],
-   "ts": 1798355974852
-  },
-  {
-   "k": "1-48.5",
-   "innings": 1,
-   "over": 48.5,
-   "txt": "Ajay Dev Goud to Sushant Mishra, no run",
-   "bat": "Sushant Mishra",
-   "bowl": "Ajay Dev Goud",
-   "tags": [],
-   "ts": 1798355957979
-  },
-  {
-   "k": "1-48.4",
-   "innings": 1,
-   "over": 48.4,
-   "txt": "Ajay Dev Goud to Sushant Mishra, no run",
-   "bat": "Sushant Mishra",
-   "bowl": "Ajay Dev Goud",
-   "tags": [],
-   "ts": 1798355957454
-  },
-  {
-   "k": "1-48.3",
-   "innings": 1,
-   "over": 48.3,
-   "txt": "Ajay Dev Goud to Sushant Mishra, FOUR",
-   "bat": "Sushant Mishra",
-   "bowl": "Ajay Dev Goud",
-   "tags": [
-    "4"
-   ],
-   "ts": 1798355955047
-  },
-  {
-   "k": "1-48.2",
-   "innings": 1,
-   "over": 48.2,
-   "txt": "Ajay Dev Goud to Md Kounain Quraishi, out Md Kounain Quraishi Run Out!! 1 run completed Md Kounain Quraishi run out (Gadugu Ganesh) 6(3) [4s-1]",
-   "bat": "Md Kounain Quraishi",
-   "bowl": "Ajay Dev Goud",
-   "tags": [
-    "W"
-   ],
-   "ts": 1798355936241
-  },
-  {
-   "k": "1-48.1",
-   "innings": 1,
-   "over": 48.1,
-   "txt": "Ajay Dev Goud to Md Kounain Quraishi, FOUR",
-   "bat": "Md Kounain Quraishi",
-   "bowl": "Ajay Dev Goud",
-   "tags": [
-    "4"
-   ],
-   "ts": 1798355895937
-  },
-  {
-   "k": "1-47.6",
-   "innings": 1,
-   "over": 47.6,
-   "txt": "Rakshan Readdi to Md Kounain Quraishi, 1 run",
-   "bat": "Md Kounain Quraishi",
-   "bowl": "Chinntla Rakshan Readdi",
-   "tags": [],
-   "ts": 1798355470258
-  },
-  {
-   "k": "1-47.5",
-   "innings": 1,
-   "over": 47.5,
-   "txt": "Rakshan Readdi to Shubh Sharma, 1 run",
-   "bat": "Shubh Sharma",
-   "bowl": "Chinntla Rakshan Readdi",
-   "tags": [],
-   "ts": 1798355467683
   }
  ],
  "posts": [],

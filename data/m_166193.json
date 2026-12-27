@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-27T13:51:10+05:30",
- "generated_ist": "27 Dec, 01:51 PM IST",
+ "generated": "2026-12-27T13:54:15+05:30",
+ "generated_ist": "27 Dec, 01:54 PM IST",
  "match": {
   "id": "166193",
   "label": "JK vs SER",
@@ -9,7 +9,7 @@
   "venue": "KSCA Cricket (3) Ground",
   "city": "Alur",
   "state": "In Progress",
-  "status": "Services need 339 runs",
+  "status": "Services need 323 runs",
   "start": "9:00 AM",
   "day": "2026-12-27",
   "toss": {
@@ -37,136 +37,92 @@
  },
  "balls": [
   {
-   "k": "t-1798359320890",
+   "k": "ov-6",
    "innings": 2,
-   "over": 0.0,
-   "txt": "Sunil Kumar, comes into the attack",
+   "over": 6.99,
+   "txt": "Over 6 — 0 0 0 4 4 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 8,
+   "ts": 1798359810396
+  },
+  {
+   "k": "ov-5",
+   "innings": 2,
+   "over": 5.99,
+   "txt": "Over 5 — 1 0 4 1 0 Wd 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 8,
+   "ts": 1798359619712
+  },
+  {
+   "k": "2-5.6",
+   "innings": 2,
+   "over": 5.6,
+   "txt": "Sunil Kumar to Mudda Abhishek Reddy, no run",
    "bat": "Mudda Abhishek Reddy",
    "bowl": "Sunil Kumar",
    "tags": [],
-   "kind": "text",
-   "ts": 1798359320890
+   "ts": 1798359810394
   },
   {
-   "k": "t-1798359307930",
+   "k": "2-5.5",
    "innings": 2,
-   "over": 0.0,
-   "txt": "Mudda Abhishek Reddy and Rohilla are at the crease. Mudda Abhishek Reddy is on strike. Auqib Nabi will open the attack",
-   "bat": "SER",
-   "bowl": "",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798359307930
+   "over": 5.5,
+   "txt": "Sunil Kumar to Mudda Abhishek Reddy, FOUR",
+   "bat": "Mudda Abhishek Reddy",
+   "bowl": "Sunil Kumar",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798359809970
   },
   {
-   "k": "t-1798356426929",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "12:57 Local Time, 07:27 GMT, 12:57 IST: Innings Break - Jammu and Kashmir - 368 all out (50)",
-   "bat": "JK",
-   "bowl": "",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798356426929
+   "k": "2-5.4",
+   "innings": 2,
+   "over": 5.4,
+   "txt": "Sunil Kumar to Mudda Abhishek Reddy, FOUR",
+   "bat": "Mudda Abhishek Reddy",
+   "bowl": "Sunil Kumar",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798359807969
   },
   {
-   "k": "t-1798356422314",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Amarjeet Singh to Vishal Kumar, THATS OUT!! Run Out!!",
-   "bat": "Vishal Kumar",
-   "bowl": "Amarjeet Singh",
+   "k": "2-5.3",
+   "innings": 2,
+   "over": 5.3,
+   "txt": "Sunil Kumar to Mudda Abhishek Reddy, no run",
+   "bat": "Mudda Abhishek Reddy",
+   "bowl": "Sunil Kumar",
    "tags": [],
-   "kind": "text",
-   "ts": 1798356422314
+   "ts": 1798359806601
   },
   {
-   "k": "t-1798356299382",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Vishal Kumar, left handed bat, comes to the crease",
-   "bat": "Vishal Kumar",
-   "bowl": "Amarjeet Singh",
+   "k": "2-5.2",
+   "innings": 2,
+   "over": 5.2,
+   "txt": "Sunil Kumar to Mudda Abhishek Reddy, no run",
+   "bat": "Mudda Abhishek Reddy",
+   "bowl": "Sunil Kumar",
    "tags": [],
-   "kind": "text",
-   "ts": 1798356299382
+   "ts": 1798359806087
   },
   {
-   "k": "t-1798356294417",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Amarjeet Singh to Vanshaj Sharma, THATS OUT!! Caught!!",
-   "bat": "Vanshaj Sharma",
-   "bowl": "Amarjeet Singh",
+   "k": "2-5.1",
+   "innings": 2,
+   "over": 5.1,
+   "txt": "Sunil Kumar to Mudda Abhishek Reddy, no run",
+   "bat": "Mudda Abhishek Reddy",
+   "bowl": "Sunil Kumar",
    "tags": [],
-   "kind": "text",
-   "ts": 1798356294417
-  },
-  {
-   "k": "t-1798356195185",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Sunil Kumar, right handed bat, comes to the crease",
-   "bat": "Sunil Kumar",
-   "bowl": "Amarjeet Singh",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798356195185
-  },
-  {
-   "k": "t-1798356152443",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Amarjeet Singh to Waseem Khanday, THATS OUT!! Caught!!",
-   "bat": "Waseem Khanday",
-   "bowl": "Amarjeet Singh",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798356152443
-  },
-  {
-   "k": "t-1798356109284",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Amarjeet Singh [7.0-1-54-0] is back into the attack",
-   "bat": "Vanshaj Sharma",
-   "bowl": "Amarjeet Singh",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798356109284
-  },
-  {
-   "k": "t-1798356101221",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Waseem Khanday, right handed bat, comes to the crease",
-   "bat": "Waseem Khanday",
-   "bowl": "S Pandey",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798356101221
-  },
-  {
-   "k": "t-1798356083988",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "S Pandey to Kanhaiya Wadhawan, THATS OUT!! Bowled!!",
-   "bat": "Kanhaiya Wadhawan",
-   "bowl": "S Pandey",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798356083988
-  },
-  {
-   "k": "t-1798355861588",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Vanshaj Sharma, right handed bat, comes to the crease",
-   "bat": "Kanhaiya Wadhawan",
-   "bowl": "S Pandey",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798355861588
+   "ts": 1798359805697
   },
   {
    "k": "ov-4",
@@ -179,6 +135,68 @@
    "kind": "over",
    "runs": 11,
    "ts": 1798359349864
+  },
+  {
+   "k": "2-4.6",
+   "innings": 2,
+   "over": 4.6,
+   "txt": "Auqib Nabi to Mudda Abhishek Reddy, 1 run",
+   "bat": "Mudda Abhishek Reddy",
+   "bowl": "Auqib Nabi",
+   "tags": [],
+   "ts": 1798359619710
+  },
+  {
+   "k": "2-4.5",
+   "innings": 2,
+   "over": 4.5,
+   "txt": "Auqib Nabi to Mudda Abhishek Reddy, no run",
+   "bat": "Mudda Abhishek Reddy",
+   "bowl": "Auqib Nabi",
+   "tags": [],
+   "ts": 1798359616107
+  },
+  {
+   "k": "2-4.4",
+   "innings": 2,
+   "over": 4.4,
+   "txt": "Auqib Nabi to Rohilla, 1 run",
+   "bat": "Shubham Rohilla",
+   "bowl": "Auqib Nabi",
+   "tags": [],
+   "ts": 1798359615353
+  },
+  {
+   "k": "2-4.3",
+   "innings": 2,
+   "over": 4.3,
+   "txt": "Auqib Nabi to Rohilla, FOUR",
+   "bat": "Shubham Rohilla",
+   "bowl": "Auqib Nabi",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798359613651
+  },
+  {
+   "k": "2-4.2",
+   "innings": 2,
+   "over": 4.2,
+   "txt": "Auqib Nabi to Rohilla, no run",
+   "bat": "Shubham Rohilla",
+   "bowl": "Auqib Nabi",
+   "tags": [],
+   "ts": 1798359611455
+  },
+  {
+   "k": "2-4.1",
+   "innings": 2,
+   "over": 4.1,
+   "txt": "Auqib Nabi to Mudda Abhishek Reddy, 1 run",
+   "bat": "Mudda Abhishek Reddy",
+   "bowl": "Auqib Nabi",
+   "tags": [],
+   "ts": 1798359610104
   },
   {
    "k": "ov-3",
@@ -333,18 +351,6 @@
    "ts": 1798359332075
   },
   {
-   "k": "ov-1",
-   "innings": 2,
-   "over": 1.99,
-   "txt": "Over 1 — 0 L1 0 0 4 0",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 5,
-   "ts": 1798359313865
-  },
-  {
    "k": "2-1.6",
    "innings": 2,
    "over": 1.6,
@@ -353,202 +359,6 @@
    "bowl": "Sunil Kumar",
    "tags": [],
    "ts": 1798359326508
-  },
-  {
-   "k": "2-1.5",
-   "innings": 2,
-   "over": 1.5,
-   "txt": "Sunil Kumar to Rohilla, no run",
-   "bat": "Shubham Rohilla",
-   "bowl": "Sunil Kumar",
-   "tags": [],
-   "ts": 1798359325977
-  },
-  {
-   "k": "2-1.4",
-   "innings": 2,
-   "over": 1.4,
-   "txt": "Sunil Kumar to Rohilla, 2 runs",
-   "bat": "Shubham Rohilla",
-   "bowl": "Sunil Kumar",
-   "tags": [],
-   "ts": 1798359325475
-  },
-  {
-   "k": "2-1.3",
-   "innings": 2,
-   "over": 1.3,
-   "txt": "Sunil Kumar to Rohilla, no run",
-   "bat": "Shubham Rohilla",
-   "bowl": "Sunil Kumar",
-   "tags": [],
-   "ts": 1798359323741
-  },
-  {
-   "k": "2-1.2",
-   "innings": 2,
-   "over": 1.2,
-   "txt": "Sunil Kumar to Mudda Abhishek Reddy, 1 run",
-   "bat": "Mudda Abhishek Reddy",
-   "bowl": "Sunil Kumar",
-   "tags": [],
-   "ts": 1798359323290
-  },
-  {
-   "k": "2-1.1",
-   "innings": 2,
-   "over": 1.1,
-   "txt": "Sunil Kumar to Mudda Abhishek Reddy, no run",
-   "bat": "Mudda Abhishek Reddy",
-   "bowl": "Sunil Kumar",
-   "tags": [],
-   "ts": 1798359321877
-  },
-  {
-   "k": "2-0.6",
-   "innings": 2,
-   "over": 0.6,
-   "txt": "Auqib Nabi to Rohilla, no run",
-   "bat": "Shubham Rohilla",
-   "bowl": "Auqib Nabi",
-   "tags": [],
-   "ts": 1798359313863
-  },
-  {
-   "k": "ov-50",
-   "innings": 1,
-   "over": 50.99,
-   "txt": "Over 50 — 0 1 W B1 W W1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 3,
-   "ts": 1798356423798
-  },
-  {
-   "k": "ov-49",
-   "innings": 1,
-   "over": 49.99,
-   "txt": "Over 49 — 0 W W 4 W 0",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 4,
-   "ts": 1798356102359
-  },
-  {
-   "k": "1-49.6",
-   "innings": 1,
-   "over": 49.6,
-   "txt": "Amarjeet Singh to Vishal Kumar, out Vishal Kumar Run Out!! 1 run completed Vishal Kumar run out (Rohilla) 1(1)",
-   "bat": "Vishal Kumar",
-   "bowl": "Amarjeet Singh",
-   "tags": [
-    "W"
-   ],
-   "ts": 1798356423796
-  },
-  {
-   "k": "1-49.5",
-   "innings": 1,
-   "over": 49.5,
-   "txt": "Amarjeet Singh to Vanshaj Sharma, out Caught by Mudda Abhishek Reddy!! Vanshaj Sharma c Mudda Abhishek Reddy b Amarjeet Singh 1(3)",
-   "bat": "Vanshaj Sharma",
-   "bowl": "Amarjeet Singh",
-   "tags": [
-    "W"
-   ],
-   "ts": 1798356295492
-  },
-  {
-   "k": "1-49.4",
-   "innings": 1,
-   "over": 49.4,
-   "txt": "Amarjeet Singh to Sunil Kumar, byes, 1 run",
-   "bat": "Sunil Kumar",
-   "bowl": "Amarjeet Singh",
-   "tags": [],
-   "ts": 1798356200159
-  },
-  {
-   "k": "1-49.3",
-   "innings": 1,
-   "over": 49.3,
-   "txt": "Amarjeet Singh to Waseem Khanday, out Caught by Paliwal!! Waseem Khanday c Paliwal b Amarjeet Singh 0(2)",
-   "bat": "Waseem Khanday",
-   "bowl": "Amarjeet Singh",
-   "tags": [
-    "W"
-   ],
-   "ts": 1798356153259
-  },
-  {
-   "k": "1-49.2",
-   "innings": 1,
-   "over": 49.2,
-   "txt": "Amarjeet Singh to Vanshaj Sharma, 1 run",
-   "bat": "Vanshaj Sharma",
-   "bowl": "Amarjeet Singh",
-   "tags": [],
-   "ts": 1798356113230
-  },
-  {
-   "k": "1-49.1",
-   "innings": 1,
-   "over": 49.1,
-   "txt": "Amarjeet Singh to Vanshaj Sharma, no run",
-   "bat": "Vanshaj Sharma",
-   "bowl": "Amarjeet Singh",
-   "tags": [],
-   "ts": 1798356110274
-  },
-  {
-   "k": "1-48.6",
-   "innings": 1,
-   "over": 48.6,
-   "txt": "S Pandey to Waseem Khanday, no run",
-   "bat": "Waseem Khanday",
-   "bowl": "Sachidanand Pandey",
-   "tags": [],
-   "ts": 1798356102357
-  },
-  {
-   "k": "1-48.5",
-   "innings": 1,
-   "over": 48.5,
-   "txt": "S Pandey to Kanhaiya Wadhawan, out Bowled!! Kanhaiya Wadhawan b S Pandey 4(3) [4s-1]",
-   "bat": "Kanhaiya Wadhawan",
-   "bowl": "Sachidanand Pandey",
-   "tags": [
-    "W"
-   ],
-   "ts": 1798356085292
-  },
-  {
-   "k": "1-48.4",
-   "innings": 1,
-   "over": 48.4,
-   "txt": "S Pandey to Kanhaiya Wadhawan, FOUR",
-   "bat": "Kanhaiya Wadhawan",
-   "bowl": "Sachidanand Pandey",
-   "tags": [
-    "4"
-   ],
-   "ts": 1798355883055
-  },
-  {
-   "k": "1-48.3",
-   "innings": 1,
-   "over": 48.3,
-   "txt": "S Pandey to Kanhaiya Wadhawan, out Yawer Hassan Run Out!! Yawer Hassan run out (Mohit Ahlawat) 3(4)",
-   "bat": "Kanhaiya Wadhawan",
-   "bowl": "Sachidanand Pandey",
-   "tags": [
-    "W"
-   ],
-   "ts": 1798355856925
   }
  ],
  "posts": [],
@@ -787,38 +597,38 @@
   {
    "team": "Services",
    "short": "SER",
-   "runs": 30,
+   "runs": 38,
    "wickets": 0,
-   "overs": 4,
-   "rr": 7.5,
+   "overs": 5,
+   "rr": 7.6,
    "batting": [
     {
      "name": "Mudda Abhishek Reddy",
      "out": "batting",
-     "runs": 12,
-     "balls": 9,
+     "runs": 14,
+     "balls": 12,
      "fours": 2,
      "sixes": 0,
-     "sr": 133.33
+     "sr": 116.67
     },
     {
      "name": "Shubham Rohilla",
      "out": "batting",
-     "runs": 16,
-     "balls": 15,
-     "fours": 2,
+     "runs": 21,
+     "balls": 18,
+     "fours": 3,
      "sixes": 1,
-     "sr": 106.67
+     "sr": 116.67
     }
    ],
    "bowling": [
     {
      "name": "Auqib Nabi",
-     "overs": 2,
+     "overs": 3,
      "maidens": 0,
-     "runs": 14,
+     "runs": 22,
      "wickets": 0,
-     "econ": 7
+     "econ": 7.3
     },
     {
      "name": "Sunil Kumar",
@@ -835,8 +645,8 @@
     "legByes": 2,
     "noBalls": 0,
     "penalty": 0,
-    "total": 2,
-    "wides": 0
+    "total": 3,
+    "wides": 1
    },
    "batting_team": true,
    "id": 250
