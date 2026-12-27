@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-27T20:57:08+05:30",
- "generated_ist": "27 Dec, 08:57 PM IST",
+ "generated": "2026-12-27T21:00:09+05:30",
+ "generated_ist": "27 Dec, 09:00 PM IST",
  "match": {
   "id": "179391",
   "label": "GB vs MUMR",
@@ -9,7 +9,7 @@
   "venue": "Acharya Stadium",
   "city": "Bengaluru",
   "state": "In Progress",
-  "status": "Mumbai Royals need 48 runs in 22 balls",
+  "status": "Mumbai Royals need 40 runs in 13 balls",
   "start": "7:00 PM",
   "day": "2026-12-27",
   "toss": {
@@ -36,6 +36,28 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798385355605",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Anwar Ali, right handed bat, comes to the crease",
+   "bat": "Anwar Ali",
+   "bowl": "Sumit Solanki",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798385355605
+  },
+  {
+   "k": "t-1798385334441",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Sumit Solanki to Karan Dhule, THATS OUT!! Run Out!!",
+   "bat": "Karan Dhule",
+   "bowl": "Sumit Solanki",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798385334441
+  },
   {
    "k": "t-1798384733416",
    "innings": 2,
@@ -114,6 +136,18 @@
    "ts": 1798384109342
   },
   {
+   "k": "ov-7",
+   "innings": 2,
+   "over": 7.99,
+   "txt": "Over 7 — Wd 1 0 1 2 W1 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 7,
+   "ts": 1798385385851
+  },
+  {
    "k": "ov-6",
    "innings": 2,
    "over": 6.99,
@@ -124,6 +158,58 @@
    "kind": "over",
    "runs": 3,
    "ts": 1798385012054
+  },
+  {
+   "k": "2-6.6",
+   "innings": 2,
+   "over": 6.6,
+   "txt": "Sumit Solanki to Anwar Ali, 1 run",
+   "bat": "Anwar Ali",
+   "bowl": "Sumit Solanki",
+   "tags": [],
+   "ts": 1798385385849
+  },
+  {
+   "k": "2-6.5",
+   "innings": 2,
+   "over": 6.5,
+   "txt": "Sumit Solanki to Karan Dhule, out Karan Dhule Run Out!! 1 run completed Karan Dhule run out (Nishar Mansuri) 7(6)",
+   "bat": "Karan Dhule",
+   "bowl": "Sumit Solanki",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798385336464
+  },
+  {
+   "k": "2-6.4",
+   "innings": 2,
+   "over": 6.4,
+   "txt": "Sumit Solanki to Karan Dhule, 2 runs",
+   "bat": "Karan Dhule",
+   "bowl": "Sumit Solanki",
+   "tags": [],
+   "ts": 1798385268528
+  },
+  {
+   "k": "2-6.3",
+   "innings": 2,
+   "over": 6.3,
+   "txt": "Sumit Solanki to Pranav Bhoir, 1 run",
+   "bat": "Pranav Bhoir",
+   "bowl": "Sumit Solanki",
+   "tags": [],
+   "ts": 1798385172509
+  },
+  {
+   "k": "2-6.2",
+   "innings": 2,
+   "over": 6.2,
+   "txt": "Sumit Solanki to Pranav Bhoir, no run",
+   "bat": "Pranav Bhoir",
+   "bowl": "Sumit Solanki",
+   "tags": [],
+   "ts": 1798385152320
   },
   {
    "k": "2-6.1",
@@ -498,10 +584,10 @@
   {
    "team": "Mumbai Royals",
    "short": "MUMR",
-   "runs": 35,
+   "runs": 39,
    "wickets": 5,
-   "overs": 6,
-   "rr": 5.83,
+   "overs": 6.4,
+   "rr": 5.85,
    "batting": [
     {
      "name": "Amir Defedar",
@@ -551,20 +637,20 @@
     {
      "name": "Pranav Bhoir",
      "out": "batting",
-     "runs": 2,
-     "balls": 5,
+     "runs": 3,
+     "balls": 7,
      "fours": 0,
      "sixes": 0,
-     "sr": 40
+     "sr": 42.86
     },
     {
      "name": "Karan Dhule",
      "out": "batting",
-     "runs": 3,
-     "balls": 3,
+     "runs": 6,
+     "balls": 5,
      "fours": 0,
      "sixes": 0,
-     "sr": 100
+     "sr": 120
     }
    ],
    "bowling": [
@@ -586,11 +672,11 @@
     },
     {
      "name": "Sumit Solanki",
-     "overs": 1,
+     "overs": 1.4,
      "maidens": 0,
-     "runs": 10,
+     "runs": 14,
      "wickets": 2,
-     "econ": 10
+     "econ": 8.4
     },
     {
      "name": "Sachin Parmar",

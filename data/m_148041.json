@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-27T20:57:16+05:30",
- "generated_ist": "27 Dec, 08:57 PM IST",
+ "generated": "2026-12-27T21:00:13+05:30",
+ "generated_ist": "27 Dec, 09:00 PM IST",
  "match": {
   "id": "148041",
   "label": "RSA vs ENG",
@@ -9,7 +9,7 @@
   "venue": "SuperSport Park",
   "city": "Centurion",
   "state": "In Progress",
-  "status": "Day 2: 3rd Session - South Africa lead by 59 runs",
+  "status": "Day 2: 3rd Session - South Africa lead by 63 runs",
   "start": "1:30 PM",
   "day": "2026-12-26",
   "toss": {
@@ -81,6 +81,48 @@
    "ts": 1798384431590
   },
   {
+   "k": "ov-21",
+   "innings": 3,
+   "over": 21.99,
+   "txt": "Over 21 — 0 4 0 0 1 4",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 9,
+   "ts": 1798385190380
+  },
+  {
+   "k": "3-21.3",
+   "innings": 3,
+   "over": 21.3,
+   "txt": "Gus Atkinson to Temba Bavuma, no run, almost a replica of the previous delivery",
+   "bat": "Temba Bavuma",
+   "bowl": "Gus Atkinson",
+   "tags": [],
+   "ts": 1798385321186
+  },
+  {
+   "k": "3-21.2",
+   "innings": 3,
+   "over": 21.2,
+   "txt": "Gus Atkinson to Temba Bavuma, no run, a bouncer on middle and off, Bavuma sways away from the line to evade it",
+   "bat": "Temba Bavuma",
+   "bowl": "Gus Atkinson",
+   "tags": [],
+   "ts": 1798385287846
+  },
+  {
+   "k": "3-21.1",
+   "innings": 3,
+   "over": 21.1,
+   "txt": "Gus Atkinson to Temba Bavuma, no run",
+   "bat": "Temba Bavuma",
+   "bowl": "Gus Atkinson",
+   "tags": [],
+   "ts": 1798385254641
+  },
+  {
    "k": "ov-20",
    "innings": 3,
    "over": 20.99,
@@ -91,6 +133,18 @@
    "kind": "over",
    "runs": 0,
    "ts": 1798384950335
+  },
+  {
+   "k": "3-20.6",
+   "innings": 3,
+   "over": 20.6,
+   "txt": "Ollie Robinson to David Bedingham, FOUR, shot! Bedingham is playing a gem of a knock. A length delivery angling in on off, Bedingham shows the full face of the bat and drives it beautifully past the right side of the diving fielder at short mid-on. No stopping that one",
+   "bat": "David Bedingham",
+   "bowl": "Ollie Robinson",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798385190378
   },
   {
    "k": "3-20.5",
@@ -862,10 +916,10 @@
   {
    "team": "South Africa",
    "short": "RSA",
-   "runs": 79,
+   "runs": 83,
    "wickets": 2,
-   "overs": 20.5,
-   "rr": 3.79,
+   "overs": 21.5,
+   "rr": 3.8,
    "batting": [
     {
      "name": "Aiden Markram",
@@ -888,38 +942,38 @@
     {
      "name": "David Bedingham",
      "out": "batting",
-     "runs": 37,
-     "balls": 46,
-     "fours": 6,
+     "runs": 41,
+     "balls": 47,
+     "fours": 7,
      "sixes": 0,
-     "sr": 80.43
+     "sr": 87.23
     },
     {
      "name": "Temba Bavuma",
      "out": "batting",
      "runs": 11,
-     "balls": 35,
+     "balls": 40,
      "fours": 2,
      "sixes": 0,
-     "sr": 31.43
+     "sr": 27.5
     }
    ],
    "bowling": [
     {
      "name": "Ollie Robinson",
-     "overs": 6.5,
+     "overs": 7,
      "maidens": 2,
-     "runs": 25,
+     "runs": 29,
      "wickets": 0,
-     "econ": 3.7
+     "econ": 4.1
     },
     {
      "name": "Gus Atkinson",
-     "overs": 5,
+     "overs": 5.5,
      "maidens": 1,
      "runs": 22,
      "wickets": 1,
-     "econ": 4.4
+     "econ": 3.8
     },
     {
      "name": "Jofra Archer",
