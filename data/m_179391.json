@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-27T19:44:05+05:30",
- "generated_ist": "27 Dec, 07:44 PM IST",
+ "generated": "2026-12-27T19:45:06+05:30",
+ "generated_ist": "27 Dec, 07:45 PM IST",
  "match": {
   "id": "179391",
   "label": "GB vs MUMR",
@@ -80,6 +80,16 @@
    "kind": "over",
    "runs": 12,
    "ts": 1798380717074
+  },
+  {
+   "k": "1-7.1",
+   "innings": 1,
+   "over": 7.1,
+   "txt": "Sohail Shaikh to Shailesh Bharwad, 2 runs",
+   "bat": "Shailesh Bharwad",
+   "bowl": "Sohail Shaikh",
+   "tags": [],
+   "ts": 1798380899365
   },
   {
    "k": "ov-6",
@@ -293,10 +303,10 @@
   {
    "team": "Gujarat Badgers",
    "short": "GB",
-   "runs": 59,
+   "runs": 62,
    "wickets": 4,
-   "overs": 7,
-   "rr": 8.43,
+   "overs": 7.1,
+   "rr": 8.65,
    "batting": [
     {
      "name": "Jay Mandaliya",
@@ -346,11 +356,11 @@
     {
      "name": "Shailesh Bharwad",
      "out": "batting",
-     "runs": 15,
-     "balls": 6,
+     "runs": 17,
+     "balls": 7,
      "fours": 2,
      "sixes": 1,
-     "sr": 250
+     "sr": 242.86
     }
    ],
    "bowling": [
@@ -380,11 +390,11 @@
     },
     {
      "name": "Sohail Shaikh",
-     "overs": 1,
+     "overs": 1.1,
      "maidens": 0,
-     "runs": 6,
+     "runs": 9,
      "wickets": 1,
-     "econ": 6
+     "econ": 7.7
     }
    ],
    "fow": [
@@ -418,8 +428,8 @@
     "legByes": 0,
     "noBalls": 1,
     "penalty": 0,
-    "total": 3,
-    "wides": 2
+    "total": 4,
+    "wides": 3
    },
    "batting_team": true,
    "id": 3783
