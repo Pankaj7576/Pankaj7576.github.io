@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-27T19:18:05+05:30",
- "generated_ist": "27 Dec, 07:18 PM IST",
+ "generated": "2026-12-27T19:21:06+05:30",
+ "generated_ist": "27 Dec, 07:21 PM IST",
  "match": {
   "id": "151668",
   "label": "IND vs SL",
@@ -36,6 +36,50 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798379344659",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Eshan Malinga, right-arm fast medium, comes into the attack",
+   "bat": "Ishan Kishan",
+   "bowl": "Eshan Malinga",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798379344659
+  },
+  {
+   "k": "t-1798379313564",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Fastest team 50s in T20Is (FM sides) 2.2 overs IND vs NZ, Wellington, 2026 (Sooryavanshi 13 off 6, Abhishek 34 off 9) 2.3 overs IND vs SL, Rajkot, 2026 (Sooryavanshi 17 off 7, Abhishek 33 off 8) 2.3 overs IND vs SL, Pune, 2026 (Sooryavanshi 42 off 14, Abhishek 6 off 3)2.4 overs NZ vs SCOT, The Oval, 2009 2.4 overs NZ vs ENG, Auckland, 2019 2.4 overs SA vs WI, Centurion, 2023",
+   "bat": "IND",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798379313564
+  },
+  {
+   "k": "t-1798379199174",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Ishan Kishan, left handed bat, comes to the crease",
+   "bat": "Ishan Kishan",
+   "bowl": "Tharindu Ratnayake",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798379199174
+  },
+  {
+   "k": "t-1798379158135",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Tharindu Ratnayake to Abhishek Sharma, THATS OUT!! Caught!!",
+   "bat": "Abhishek Sharma",
+   "bowl": "Tharindu Ratnayake",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798379158135
+  },
   {
    "k": "t-1798379065974",
    "innings": 1,
@@ -279,6 +323,42 @@
    "ts": 1798292530090
   },
   {
+   "k": "ov-3",
+   "innings": 1,
+   "over": 3.99,
+   "txt": "Over 3 — 0 0 6 W 0 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 7,
+   "ts": 1798379282472
+  },
+  {
+   "k": "1-3.2",
+   "innings": 1,
+   "over": 3.2,
+   "txt": "Eshan Malinga to Ishan Kishan, FOUR, to third man",
+   "bat": "Ishan Kishan",
+   "bowl": "Eshan Malinga",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798379388440
+  },
+  {
+   "k": "1-3.1",
+   "innings": 1,
+   "over": 3.1,
+   "txt": "Eshan Malinga to Ishan Kishan, SIX, Ishan Kishan, arguably the best T20I batter of 2026, is eager to end the year on an equally high note. Full and on the pads, and Kishan whips it beautifully over deep square leg for his first six of the night",
+   "bat": "Ishan Kishan",
+   "bowl": "Eshan Malinga",
+   "tags": [
+    "6"
+   ],
+   "ts": 1798379354804
+  },
+  {
    "k": "ov-2",
    "innings": 1,
    "over": 2.99,
@@ -289,6 +369,38 @@
    "kind": "over",
    "runs": 33,
    "ts": 1798378991664
+  },
+  {
+   "k": "1-2.6",
+   "innings": 1,
+   "over": 2.6,
+   "txt": "Tharindu Ratnayake to Ishan Kishan, 1 run, tossed up around off, Ishan Kishan is forward and drives to long-off to get off the mark",
+   "bat": "Ishan Kishan",
+   "bowl": "Tharindu Ratnayake",
+   "tags": [],
+   "ts": 1798379282470
+  },
+  {
+   "k": "1-2.5",
+   "innings": 1,
+   "over": 2.5,
+   "txt": "Tharindu Ratnayake to Ishan Kishan, no run, 93kph on length as Ishan Kishan dabs it to the point region",
+   "bat": "Ishan Kishan",
+   "bowl": "Tharindu Ratnayake",
+   "tags": [],
+   "ts": 1798379261954
+  },
+  {
+   "k": "1-2.4",
+   "innings": 1,
+   "over": 2.4,
+   "txt": "Tharindu Ratnayake to Abhishek Sharma, out Caught by Dasun Shanaka!! Abhishek Sharma c Dasun Shanaka b Tharindu Ratnayake 6(4) [6s-1]",
+   "bat": "Abhishek Sharma",
+   "bowl": "Tharindu Ratnayake",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798379159190
   },
   {
    "k": "1-2.3",
@@ -472,10 +584,10 @@
   {
    "team": "India",
    "short": "IND",
-   "runs": 46,
-   "wickets": 0,
-   "overs": 2.2,
-   "rr": 19.71,
+   "runs": 63,
+   "wickets": 1,
+   "overs": 3.2,
+   "rr": 18.9,
    "batting": [
     {
      "name": "Vaibhav Sooryavanshi",
@@ -488,12 +600,21 @@
     },
     {
      "name": "Abhishek Sharma",
-     "out": "batting",
-     "runs": 0,
-     "balls": 2,
+     "out": "c Dasun Shanaka b Tharindu Ratnayake",
+     "runs": 6,
+     "balls": 4,
      "fours": 0,
-     "sixes": 0,
-     "sr": 0
+     "sixes": 1,
+     "sr": 150
+    },
+    {
+     "name": "Ishan Kishan",
+     "out": "batting",
+     "runs": 11,
+     "balls": 4,
+     "fours": 1,
+     "sixes": 1,
+     "sr": 275
     }
    ],
    "bowling": [
@@ -515,14 +636,29 @@
     },
     {
      "name": "Tharindu Ratnayake",
+     "overs": 1,
+     "maidens": 0,
+     "runs": 7,
+     "wickets": 1,
+     "econ": 7
+    },
+    {
+     "name": "Eshan Malinga",
      "overs": 0.2,
      "maidens": 0,
-     "runs": 0,
+     "runs": 10,
      "wickets": 0,
-     "econ": 0
+     "econ": 30
     }
    ],
-   "fow": [],
+   "fow": [
+    {
+     "name": "Abhishek Sharma",
+     "over": 2.4,
+     "runs": 52,
+     "n": 1
+    }
+   ],
    "extras": {
     "byes": 0,
     "legByes": 1,
