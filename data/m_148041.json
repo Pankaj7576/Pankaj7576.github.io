@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-27T18:30:11+05:30",
- "generated_ist": "27 Dec, 06:30 PM IST",
+ "generated": "2026-12-27T18:33:07+05:30",
+ "generated_ist": "27 Dec, 06:33 PM IST",
  "match": {
   "id": "148041",
   "label": "RSA vs ENG",
@@ -9,7 +9,7 @@
   "venue": "SuperSport Park",
   "city": "Centurion",
   "state": "In Progress",
-  "status": "Day 2: 3rd Session - England trail by 14 runs",
+  "status": "Day 2: 3rd Session - England trail by 8 runs",
   "start": "1:30 PM",
   "day": "2026-12-26",
   "toss": {
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798376471876",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Marco Jansen [10.0-1-34-1] is back into the attack",
+   "bat": "Gus Atkinson",
+   "bowl": "Marco Jansen",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798376471876
+  },
   {
    "k": "t-1798376278297",
    "innings": 2,
@@ -92,6 +103,48 @@
    "ts": 1798374564161
   },
   {
+   "k": "ov-54",
+   "innings": 2,
+   "over": 54.99,
+   "txt": "Over 54 — 0 1 0 W 2 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 3,
+   "ts": 1798376401323
+  },
+  {
+   "k": "2-54.3",
+   "innings": 2,
+   "over": 54.3,
+   "txt": "Marco Jansen to Gus Atkinson, no run",
+   "bat": "Gus Atkinson",
+   "bowl": "Marco Jansen",
+   "tags": [],
+   "ts": 1798376561966
+  },
+  {
+   "k": "2-54.2",
+   "innings": 2,
+   "over": 54.2,
+   "txt": "Marco Jansen to Gus Atkinson, 2 runs, to deep backward point",
+   "bat": "Gus Atkinson",
+   "bowl": "Marco Jansen",
+   "tags": [],
+   "ts": 1798376526465
+  },
+  {
+   "k": "2-54.1",
+   "innings": 2,
+   "over": 54.1,
+   "txt": "Marco Jansen to Gus Atkinson, 2 runs, short of length delivery angling away from Atkinson. He reaches out and punches it to mid-off. Rabada stationed there is lazy",
+   "bat": "Gus Atkinson",
+   "bowl": "Marco Jansen",
+   "tags": [],
+   "ts": 1798376489428
+  },
+  {
    "k": "ov-53",
    "innings": 2,
    "over": 53.99,
@@ -102,6 +155,26 @@
    "kind": "over",
    "runs": 0,
    "ts": 1798374898858
+  },
+  {
+   "k": "2-53.6",
+   "innings": 2,
+   "over": 53.6,
+   "txt": "Anrich Nortje to Jofra Archer, no run",
+   "bat": "Jofra Archer",
+   "bowl": "Anrich Nortje",
+   "tags": [],
+   "ts": 1798376401321
+  },
+  {
+   "k": "2-53.5",
+   "innings": 2,
+   "over": 53.5,
+   "txt": "Anrich Nortje to Jofra Archer, 2 runs, back of a length and",
+   "bat": "Jofra Archer",
+   "bowl": "Anrich Nortje",
+   "tags": [],
+   "ts": 1798376380448
   },
   {
    "k": "2-53.4",
@@ -518,10 +591,10 @@
   {
    "team": "England",
    "short": "ENG",
-   "runs": 233,
+   "runs": 235,
    "wickets": 8,
-   "overs": 53.4,
-   "rr": 4.34,
+   "overs": 54,
+   "rr": 4.35,
    "batting": [
     {
      "name": "Emilio Gay",
@@ -603,6 +676,15 @@
      "fours": 4,
      "sixes": 0,
      "sr": 78.12
+    },
+    {
+     "name": "Jofra Archer",
+     "out": "batting",
+     "runs": 2,
+     "balls": 2,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 100
     }
    ],
    "bowling": [
@@ -640,9 +722,9 @@
     },
     {
      "name": "Anrich Nortje",
-     "overs": 9.4,
+     "overs": 10,
      "maidens": 0,
-     "runs": 61,
+     "runs": 63,
      "wickets": 3,
      "econ": 6.3
     },
