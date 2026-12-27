@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-27T14:03:21+05:30",
- "generated_ist": "27 Dec, 02:03 PM IST",
+ "generated": "2026-12-27T14:06:39+05:30",
+ "generated_ist": "27 Dec, 02:06 PM IST",
  "match": {
   "id": "166257",
   "label": "KER vs ODSA",
@@ -9,7 +9,7 @@
   "venue": "JSCA Oval Ground",
   "city": "Ranchi",
   "state": "In Progress",
-  "status": "Odisha need 104 runs",
+  "status": "Odisha need 98 runs",
   "start": "8:45 AM",
   "day": "2026-12-27",
   "toss": {
@@ -48,6 +48,18 @@
    "ts": 1798360300792
   },
   {
+   "k": "ov-18",
+   "innings": 2,
+   "over": 18.99,
+   "txt": "Over 18 — 1 1 1 1 1 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 6,
+   "ts": 1798360398657
+  },
+  {
    "k": "ov-17",
    "innings": 2,
    "over": 17.99,
@@ -58,6 +70,66 @@
    "kind": "over",
    "runs": 9,
    "ts": 1798360344075
+  },
+  {
+   "k": "2-17.6",
+   "innings": 2,
+   "over": 17.6,
+   "txt": "MU Harikrishnan to Swastik Samal, 1 run",
+   "bat": "Swastik Samal",
+   "bowl": "Mampuzha Harikrishnan",
+   "tags": [],
+   "ts": 1798360398655
+  },
+  {
+   "k": "2-17.5",
+   "innings": 2,
+   "over": 17.5,
+   "txt": "MU Harikrishnan to Gourav Choudhury, 1 run",
+   "bat": "Gourav Choudhury",
+   "bowl": "Mampuzha Harikrishnan",
+   "tags": [],
+   "ts": 1798360395549
+  },
+  {
+   "k": "2-17.4",
+   "innings": 2,
+   "over": 17.4,
+   "txt": "MU Harikrishnan to Swastik Samal, 1 run",
+   "bat": "Swastik Samal",
+   "bowl": "Mampuzha Harikrishnan",
+   "tags": [],
+   "ts": 1798360392991
+  },
+  {
+   "k": "2-17.3",
+   "innings": 2,
+   "over": 17.3,
+   "txt": "MU Harikrishnan to Gourav Choudhury, 1 run",
+   "bat": "Gourav Choudhury",
+   "bowl": "Mampuzha Harikrishnan",
+   "tags": [],
+   "ts": 1798360390671
+  },
+  {
+   "k": "2-17.2",
+   "innings": 2,
+   "over": 17.2,
+   "txt": "MU Harikrishnan to Swastik Samal, 1 run",
+   "bat": "Swastik Samal",
+   "bowl": "Mampuzha Harikrishnan",
+   "tags": [],
+   "ts": 1798360388131
+  },
+  {
+   "k": "2-17.1",
+   "innings": 2,
+   "over": 17.1,
+   "txt": "MU Harikrishnan to Gourav Choudhury, 1 run",
+   "bat": "Gourav Choudhury",
+   "bowl": "Mampuzha Harikrishnan",
+   "tags": [],
+   "ts": 1798360385647
   },
   {
    "k": "ov-16",
@@ -524,10 +596,10 @@
   {
    "team": "Odisha",
    "short": "ODSA",
-   "runs": 89,
+   "runs": 106,
    "wickets": 1,
-   "overs": 14.4,
-   "rr": 6.07,
+   "overs": 18,
+   "rr": 5.89,
    "batting": [
     {
      "name": "Aditya Rout",
@@ -541,20 +613,20 @@
     {
      "name": "Swastik Samal",
      "out": "batting",
-     "runs": 52,
-     "balls": 44,
+     "runs": 56,
+     "balls": 49,
      "fours": 6,
      "sixes": 2,
-     "sr": 118.18
+     "sr": 114.29
     },
     {
      "name": "Gourav Choudhury",
      "out": "batting",
-     "runs": 36,
-     "balls": 42,
+     "runs": 49,
+     "balls": 57,
      "fours": 2,
-     "sixes": 2,
-     "sr": 85.71
+     "sixes": 3,
+     "sr": 85.96
     }
    ],
    "bowling": [
@@ -584,19 +656,19 @@
     },
     {
      "name": "Mampuzha Harikrishnan",
-     "overs": 2,
-     "maidens": 0,
-     "runs": 10,
-     "wickets": 0,
-     "econ": 5
-    },
-    {
-     "name": "Sijomon Joseph",
-     "overs": 2.4,
+     "overs": 4,
      "maidens": 0,
      "runs": 17,
      "wickets": 0,
-     "econ": 6.4
+     "econ": 4.2
+    },
+    {
+     "name": "Sijomon Joseph",
+     "overs": 4,
+     "maidens": 0,
+     "runs": 27,
+     "wickets": 0,
+     "econ": 6.8
     },
     {
      "name": "Abhijith Praveen V",

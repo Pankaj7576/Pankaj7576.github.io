@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-27T14:03:15+05:30",
- "generated_ist": "27 Dec, 02:03 PM IST",
+ "generated": "2026-12-27T14:06:31+05:30",
+ "generated_ist": "27 Dec, 02:06 PM IST",
  "match": {
   "id": "166223",
   "label": "DEL vs HP",
@@ -9,7 +9,7 @@
   "venue": "ADSA Railways Cricket Ground",
   "city": "Ahmedabad",
   "state": "In Progress",
-  "status": "Himachal Pradesh need 328 runs",
+  "status": "Himachal Pradesh need 322 runs",
   "start": "9:00 AM",
   "day": "2026-12-27",
   "toss": {
@@ -47,6 +47,18 @@
    "kind": "over",
    "runs": 12,
    "ts": 1798360298476
+  },
+  {
+   "k": "2-7.1",
+   "innings": 2,
+   "over": 7.1,
+   "txt": "Ayush Badoni to Ekant Sen, SIX",
+   "bat": "Ekant Sen",
+   "bowl": "Ayush Badoni",
+   "tags": [
+    "6"
+   ],
+   "ts": 1798360437675
   },
   {
    "k": "ov-6",
@@ -529,10 +541,10 @@
   {
    "team": "Himachal Pradesh",
    "short": "HP",
-   "runs": 52,
+   "runs": 58,
    "wickets": 2,
-   "overs": 7,
-   "rr": 7.43,
+   "overs": 7.1,
+   "rr": 8.09,
    "batting": [
     {
      "name": "Vaibhav Sharma",
@@ -555,11 +567,11 @@
     {
      "name": "Ekant Sen",
      "out": "batting",
-     "runs": 15,
-     "balls": 16,
+     "runs": 21,
+     "balls": 17,
      "fours": 2,
-     "sixes": 1,
-     "sr": 93.75
+     "sixes": 2,
+     "sr": 123.53
     },
     {
      "name": "Nehal Wadhera",
@@ -582,11 +594,11 @@
     },
     {
      "name": "Ayush Badoni",
-     "overs": 3,
+     "overs": 3.1,
      "maidens": 0,
-     "runs": 13,
+     "runs": 19,
      "wickets": 1,
-     "econ": 4.3
+     "econ": 6
     }
    ],
    "fow": [

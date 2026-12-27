@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-27T14:03:11+05:30",
- "generated_ist": "27 Dec, 02:03 PM IST",
+ "generated": "2026-12-27T14:06:18+05:30",
+ "generated_ist": "27 Dec, 02:06 PM IST",
  "match": {
   "id": "166163",
   "label": "MP vs RLYS",
@@ -9,7 +9,7 @@
   "venue": "Sanosara Cricket Ground B",
   "city": "Rajkot",
   "state": "In Progress",
-  "status": "Railways need 262 runs",
+  "status": "Railways need 257 runs",
   "start": "9:00 AM",
   "day": "2026-12-27",
   "toss": {
@@ -48,6 +48,39 @@
    "ts": 1798360119100
   },
   {
+   "k": "t-1798360066389",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Kumar Kartikeya, comes into the attack",
+   "bat": "Jayant Lakhan",
+   "bowl": "Kumar Kartikeya",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798360066389
+  },
+  {
+   "k": "ov-11",
+   "innings": 2,
+   "over": 11.99,
+   "txt": "Over 11 — 0 1 4 1 0 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 6,
+   "ts": 1798360459092
+  },
+  {
+   "k": "2-11.1",
+   "innings": 2,
+   "over": 11.1,
+   "txt": "Kartikeya to Eshaan Goyal, no run",
+   "bat": "Eshaan Goyal",
+   "bowl": "Kumar Kartikeya",
+   "tags": [],
+   "ts": 1798360460554
+  },
+  {
    "k": "ov-10",
    "innings": 2,
    "over": 10.99,
@@ -58,6 +91,48 @@
    "kind": "over",
    "runs": 6,
    "ts": 1798360279650
+  },
+  {
+   "k": "2-10.6",
+   "innings": 2,
+   "over": 10.6,
+   "txt": "Saransh Jain to Jayant Lakhan, no run",
+   "bat": "Jayant Lakhan",
+   "bowl": "Saransh Jain",
+   "tags": [],
+   "ts": 1798360459090
+  },
+  {
+   "k": "2-10.5",
+   "innings": 2,
+   "over": 10.5,
+   "txt": "Saransh Jain to Jayant Lakhan, no run",
+   "bat": "Jayant Lakhan",
+   "bowl": "Saransh Jain",
+   "tags": [],
+   "ts": 1798360457953
+  },
+  {
+   "k": "2-10.4",
+   "innings": 2,
+   "over": 10.4,
+   "txt": "Saransh Jain to Eshaan Goyal, 1 run",
+   "bat": "Eshaan Goyal",
+   "bowl": "Saransh Jain",
+   "tags": [],
+   "ts": 1798360457502
+  },
+  {
+   "k": "2-10.3",
+   "innings": 2,
+   "over": 10.3,
+   "txt": "Saransh Jain to Eshaan Goyal, FOUR",
+   "bat": "Eshaan Goyal",
+   "bowl": "Saransh Jain",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798360455980
   },
   {
    "k": "2-10.2",
@@ -226,6 +301,18 @@
    "ts": 1798360121341
   },
   {
+   "k": "ov-7",
+   "innings": 2,
+   "over": 7.99,
+   "txt": "Over 7 — 4 1 0 1 1 4",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 11,
+   "ts": 1798359662485
+  },
+  {
    "k": "2-7.6",
    "innings": 2,
    "over": 7.6,
@@ -274,6 +361,48 @@
    "bowl": "Kumar Kartikeya",
    "tags": [],
    "ts": 1798360112273
+  },
+  {
+   "k": "2-7.1",
+   "innings": 2,
+   "over": 7.1,
+   "txt": "Kartikeya to Jayant Lakhan, no run",
+   "bat": "Jayant Lakhan",
+   "bowl": "Kumar Kartikeya",
+   "tags": [],
+   "ts": 1798360111688
+  },
+  {
+   "k": "2-6.6",
+   "innings": 2,
+   "over": 6.6,
+   "txt": "Ravi Kiran to Eshaan Goyal, FOUR",
+   "bat": "Eshaan Goyal",
+   "bowl": "Ravi Kiran",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798359662483
+  },
+  {
+   "k": "2-6.5",
+   "innings": 2,
+   "over": 6.5,
+   "txt": "Ravi Kiran to Jayant Lakhan, 1 run",
+   "bat": "Jayant Lakhan",
+   "bowl": "Ravi Kiran",
+   "tags": [],
+   "ts": 1798359661266
+  },
+  {
+   "k": "2-6.4",
+   "innings": 2,
+   "over": 6.4,
+   "txt": "Ravi Kiran to Eshaan Goyal, 1 run",
+   "bat": "Eshaan Goyal",
+   "bowl": "Ravi Kiran",
+   "tags": [],
+   "ts": 1798359659699
   }
  ],
  "posts": [],
@@ -461,28 +590,28 @@
   {
    "team": "Railways",
    "short": "RLYS",
-   "runs": 56,
+   "runs": 70,
    "wickets": 0,
-   "overs": 9.3,
-   "rr": 5.89,
+   "overs": 11.5,
+   "rr": 5.92,
    "batting": [
     {
      "name": "Eshaan Goyal",
      "out": "batting",
-     "runs": 28,
-     "balls": 29,
-     "fours": 4,
+     "runs": 35,
+     "balls": 34,
+     "fours": 5,
      "sixes": 0,
-     "sr": 96.55
+     "sr": 102.94
     },
     {
      "name": "Jayant Lakhan",
      "out": "batting",
-     "runs": 28,
-     "balls": 28,
-     "fours": 2,
+     "runs": 35,
+     "balls": 37,
+     "fours": 3,
      "sixes": 2,
-     "sr": 100
+     "sr": 94.59
     }
    ],
    "bowling": [
@@ -504,19 +633,19 @@
     },
     {
      "name": "Kumar Kartikeya",
-     "overs": 1.3,
+     "overs": 2.5,
      "maidens": 1,
-     "runs": 1,
+     "runs": 9,
      "wickets": 0,
-     "econ": 0.7
+     "econ": 3.2
     },
     {
      "name": "Saransh Jain",
-     "overs": 1,
+     "overs": 2,
      "maidens": 0,
-     "runs": 5,
+     "runs": 11,
      "wickets": 0,
-     "econ": 5
+     "econ": 5.5
     }
    ],
    "fow": [],
