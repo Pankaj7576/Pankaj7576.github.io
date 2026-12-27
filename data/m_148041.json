@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-27T17:33:07+05:30",
- "generated_ist": "27 Dec, 05:33 PM IST",
+ "generated": "2026-12-27T17:36:09+05:30",
+ "generated_ist": "27 Dec, 05:36 PM IST",
  "match": {
   "id": "148041",
   "label": "RSA vs ENG",
@@ -9,7 +9,7 @@
   "venue": "SuperSport Park",
   "city": "Centurion",
   "state": "In Progress",
-  "status": "Day 2: 2nd Session - England trail by 59 runs",
+  "status": "Day 2: 2nd Session - England trail by 58 runs",
   "start": "1:30 PM",
   "day": "2026-12-26",
   "toss": {
@@ -102,6 +102,46 @@
    "kind": "over",
    "runs": 4,
    "ts": 1798372821977
+  },
+  {
+   "k": "2-45.4",
+   "innings": 2,
+   "over": 45.4,
+   "txt": "Paterson to Gus Atkinson, 1 run",
+   "bat": "Gus Atkinson",
+   "bowl": "Dane Paterson",
+   "tags": [],
+   "ts": 1798373031954
+  },
+  {
+   "k": "2-45.3",
+   "innings": 2,
+   "over": 45.3,
+   "txt": "Paterson to Gus Atkinson, no run, this is plumb. But Bavuma misses out. Doesn't take the review.",
+   "bat": "Gus Atkinson",
+   "bowl": "Dane Paterson",
+   "tags": [],
+   "ts": 1798372986214
+  },
+  {
+   "k": "2-45.2",
+   "innings": 2,
+   "over": 45.2,
+   "txt": "Paterson to Gus Atkinson, no run, stifled appeal for LBW.",
+   "bat": "Gus Atkinson",
+   "bowl": "Dane Paterson",
+   "tags": [],
+   "ts": 1798372910029
+  },
+  {
+   "k": "2-45.1",
+   "innings": 2,
+   "over": 45.1,
+   "txt": "Paterson to Gus Atkinson, no run, short of length and tight on off, Gus Atkinson gets forward to defend to the left of Dane Paterson",
+   "bat": "Gus Atkinson",
+   "bowl": "Dane Paterson",
+   "tags": [],
+   "ts": 1798372872171
   },
   {
    "k": "ov-44",
@@ -974,8 +1014,8 @@
    "short": "ENG",
    "runs": 188,
    "wickets": 7,
-   "overs": 44.3,
-   "rr": 4.22,
+   "overs": 45.2,
+   "rr": 4.15,
    "batting": [
     {
      "name": "Emilio Gay",
@@ -1044,19 +1084,19 @@
      "name": "Gus Atkinson",
      "out": "batting",
      "runs": 30,
-     "balls": 36,
+     "balls": 38,
      "fours": 5,
      "sixes": 0,
-     "sr": 83.33
+     "sr": 78.95
     },
     {
      "name": "Ollie Robinson",
      "out": "batting",
      "runs": 4,
-     "balls": 2,
+     "balls": 5,
      "fours": 1,
      "sixes": 0,
-     "sr": 200
+     "sr": 80
     }
    ],
    "bowling": [
@@ -1070,19 +1110,19 @@
     },
     {
      "name": "Dane Paterson",
-     "overs": 12,
+     "overs": 12.2,
      "maidens": 1,
      "runs": 38,
      "wickets": 1,
-     "econ": 3.2
+     "econ": 3.1
     },
     {
      "name": "Marco Jansen",
-     "overs": 8.3,
+     "overs": 9,
      "maidens": 1,
      "runs": 30,
      "wickets": 1,
-     "econ": 3.5
+     "econ": 3.3
     },
     {
      "name": "Wiaan Mulder",
