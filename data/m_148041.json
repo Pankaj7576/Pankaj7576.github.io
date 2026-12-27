@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-27T18:09:11+05:30",
- "generated_ist": "27 Dec, 06:09 PM IST",
+ "generated": "2026-12-27T18:12:11+05:30",
+ "generated_ist": "27 Dec, 06:12 PM IST",
  "match": {
   "id": "148041",
   "label": "RSA vs ENG",
@@ -8,8 +8,8 @@
   "series": "England tour of South Africa, 2026-27",
   "venue": "SuperSport Park",
   "city": "Centurion",
-  "state": "In Progress",
-  "status": "Day 2: 2nd Session - England trail by 15 runs",
+  "state": "Tea",
+  "status": "Day 2: Tea Break - England trail by 14 runs",
   "start": "1:30 PM",
   "day": "2026-12-26",
   "toss": {
@@ -36,6 +36,28 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798375173384",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "14:39 Local Time, 12:39 GMT, 18:09 IST: 4 in the first session. 4 in the second. South Africa have the wickets but the quick runs from England's lower middle-order has kept this game so even. Rabada got the big wicket of Root right after lunch.",
+   "bat": "ENG",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798375173384
+  },
+  {
+   "k": "t-1798375079521",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Anrich Nortje to Ollie Robinson, THATS OUT!! Caught!!",
+   "bat": "Ollie Robinson",
+   "bowl": "Anrich Nortje",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798375079521
+  },
   {
    "k": "t-1798374807744",
    "innings": 2,
@@ -190,6 +212,28 @@
    "kind": "over",
    "runs": 0,
    "ts": 1798374898858
+  },
+  {
+   "k": "2-53.4",
+   "innings": 2,
+   "over": 53.4,
+   "txt": "Anrich Nortje to Ollie Robinson, out Caught by Ryan Rickelton!! Ollie Robinson c Ryan Rickelton b Anrich Nortje 25(32) [4s-4]",
+   "bat": "Ollie Robinson",
+   "bowl": "Anrich Nortje",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798375080725
+  },
+  {
+   "k": "2-53.3",
+   "innings": 2,
+   "over": 53.3,
+   "txt": "Anrich Nortje to Ollie Robinson, no run, 145.2kph. Short and rising just outside off, Ollie Robinson drops his hands and lets it go. Ryan Rickelton leaps to take. That was well-left by Robinson",
+   "bat": "Ollie Robinson",
+   "bowl": "Anrich Nortje",
+   "tags": [],
+   "ts": 1798375038212
   },
   {
    "k": "2-53.2",
@@ -840,52 +884,6 @@
    "bowl": "Marco Jansen",
    "tags": [],
    "ts": 1798372746681
-  },
-  {
-   "k": "2-44.3",
-   "innings": 2,
-   "over": 44.3,
-   "txt": "Marco Jansen to Ollie Robinson, no run, short outside off, Ollie Robinson drops his hands to leave. Conventional two slips for this delivery",
-   "bat": "Ollie Robinson",
-   "bowl": "Marco Jansen",
-   "tags": [],
-   "ts": 1798372708996
-  },
-  {
-   "k": "2-44.2",
-   "innings": 2,
-   "over": 44.2,
-   "txt": "Marco Jansen to Ollie Robinson, FOUR, had there been a normal slip cordon, Ollie Robinson was in trouble. Instead there's Markram at a wide third slip and two gullies. Flies wide of the acrobatic dive of Markram to his right. It's a length delivery outside off, extra bounce, Robinson was giving catching practice with a dab. Nice height to catch and no third man",
-   "bat": "Ollie Robinson",
-   "bowl": "Marco Jansen",
-   "tags": [
-    "4"
-   ],
-   "ts": 1798372661981
-  },
-  {
-   "k": "2-44.1",
-   "innings": 2,
-   "over": 44.1,
-   "txt": "Marco Jansen to Jordan Cox, out Caught by David Bedingham!! Jordan Cox c David Bedingham b Marco Jansen 26(28) [4s-5]",
-   "bat": "Jordan Cox",
-   "bowl": "Marco Jansen",
-   "tags": [
-    "W"
-   ],
-   "ts": 1798372519898
-  },
-  {
-   "k": "ov-43",
-   "innings": 2,
-   "over": 43.99,
-   "txt": "Over 43 — 0 1 0 0 1 1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 3,
-   "ts": 1798372175139
   }
  ],
  "posts": [],
@@ -1124,10 +1122,10 @@
   {
    "team": "England",
    "short": "ENG",
-   "runs": 232,
-   "wickets": 7,
-   "overs": 53,
-   "rr": 4.38,
+   "runs": 233,
+   "wickets": 8,
+   "overs": 53.4,
+   "rr": 4.34,
    "batting": [
     {
      "name": "Emilio Gay",
@@ -1195,20 +1193,20 @@
     {
      "name": "Gus Atkinson",
      "out": "batting",
-     "runs": 51,
-     "balls": 61,
+     "runs": 52,
+     "balls": 63,
      "fours": 9,
      "sixes": 0,
-     "sr": 83.61
+     "sr": 82.54
     },
     {
      "name": "Ollie Robinson",
-     "out": "batting",
+     "out": "c Ryan Rickelton b Anrich Nortje",
      "runs": 25,
-     "balls": 30,
+     "balls": 32,
      "fours": 4,
      "sixes": 0,
-     "sr": 83.33
+     "sr": 78.12
     }
    ],
    "bowling": [
@@ -1246,11 +1244,11 @@
     },
     {
      "name": "Anrich Nortje",
-     "overs": 9,
+     "overs": 9.4,
      "maidens": 0,
-     "runs": 60,
-     "wickets": 2,
-     "econ": 6.7
+     "runs": 61,
+     "wickets": 3,
+     "econ": 6.3
     },
     {
      "name": "Aiden Markram",
@@ -1303,6 +1301,12 @@
      "over": 44.1,
      "runs": 184,
      "n": 7
+    },
+    {
+     "name": "Ollie Robinson",
+     "over": 53.4,
+     "runs": 233,
+     "n": 8
     }
    ],
    "extras": {
