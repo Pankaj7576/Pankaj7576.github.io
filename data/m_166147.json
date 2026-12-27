@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-27T13:30:09+05:30",
- "generated_ist": "27 Dec, 01:30 PM IST",
+ "generated": "2026-12-27T13:33:08+05:30",
+ "generated_ist": "27 Dec, 01:33 PM IST",
  "match": {
   "id": "166147",
   "label": "VID vs BIH",
@@ -9,7 +9,7 @@
   "venue": "Niranjan Shah Stadium C",
   "city": "Rajkot",
   "state": "In Progress",
-  "status": "Bihar need 359 runs",
+  "status": "Bihar need 358 runs",
   "start": "9:00 AM",
   "day": "2026-12-27",
   "toss": {
@@ -125,6 +125,38 @@
    "ts": 1798354834472
   },
   {
+   "k": "ov-3",
+   "innings": 2,
+   "over": 3.99,
+   "txt": "Over 3 — 0 0 0 0 0 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 1,
+   "ts": 1798358451032
+  },
+  {
+   "k": "2-3.2",
+   "innings": 2,
+   "over": 3.2,
+   "txt": "Saurabh Dubey to Ayush Ranjan, no run",
+   "bat": "Ayush Ranjan",
+   "bowl": "Saurabh Dubey",
+   "tags": [],
+   "ts": 1798358452923
+  },
+  {
+   "k": "2-3.1",
+   "innings": 2,
+   "over": 3.1,
+   "txt": "Saurabh Dubey to Ayush Ranjan, no run",
+   "bat": "Ayush Ranjan",
+   "bowl": "Saurabh Dubey",
+   "tags": [],
+   "ts": 1798358452422
+  },
+  {
    "k": "ov-2",
    "innings": 2,
    "over": 2.99,
@@ -135,6 +167,26 @@
    "kind": "over",
    "runs": 7,
    "ts": 1798358298031
+  },
+  {
+   "k": "2-2.6",
+   "innings": 2,
+   "over": 2.6,
+   "txt": "Nachiket Bhute to Ayush Ranjan, 1 run",
+   "bat": "Ayush Ranjan",
+   "bowl": "Nachiket Bhute",
+   "tags": [],
+   "ts": 1798358451030
+  },
+  {
+   "k": "2-2.5",
+   "innings": 2,
+   "over": 2.5,
+   "txt": "Nachiket Bhute to Ayush Ranjan, no run",
+   "bat": "Ayush Ranjan",
+   "bowl": "Nachiket Bhute",
+   "tags": [],
+   "ts": 1798358449759
   },
   {
    "k": "2-2.4",
@@ -563,7 +615,7 @@
     },
     {
      "name": "Harsh Dubey",
-     "out": "c (sub)Suraj Kashyap b Prashant Singh",
+     "out": "c (sub)Mayank Kumar b Prashant Singh",
      "runs": 9,
      "balls": 4,
      "fours": 2,
@@ -685,6 +737,63 @@
    },
    "batting_team": false,
    "id": 248
+  },
+  {
+   "team": "Bihar",
+   "short": "BIH",
+   "runs": 12,
+   "wickets": 0,
+   "overs": 3.2,
+   "rr": 3.6,
+   "batting": [
+    {
+     "name": "Ayush Ranjan",
+     "out": "batting",
+     "runs": 3,
+     "balls": 12,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 25
+    },
+    {
+     "name": "Ashish Kumar",
+     "out": "batting",
+     "runs": 7,
+     "balls": 8,
+     "fours": 1,
+     "sixes": 0,
+     "sr": 87.5
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Nachiket Bhute",
+     "overs": 2,
+     "maidens": 0,
+     "runs": 4,
+     "wickets": 0,
+     "econ": 2
+    },
+    {
+     "name": "Saurabh Dubey",
+     "overs": 1.2,
+     "maidens": 0,
+     "runs": 7,
+     "wickets": 0,
+     "econ": 5.2
+    }
+   ],
+   "fow": [],
+   "extras": {
+    "byes": 0,
+    "legByes": 1,
+    "noBalls": 0,
+    "penalty": 0,
+    "total": 2,
+    "wides": 1
+   },
+   "batting_team": true,
+   "id": 460
   }
  ],
  "snap": {

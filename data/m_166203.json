@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-27T13:30:17+05:30",
- "generated_ist": "27 Dec, 01:30 PM IST",
+ "generated": "2026-12-27T13:33:14+05:30",
+ "generated_ist": "27 Dec, 01:33 PM IST",
  "match": {
   "id": "166203",
   "label": "CDG vs MAH",
@@ -9,7 +9,7 @@
   "venue": "Narendra Modi Stadium B Ground",
   "city": "Ahmedabad",
   "state": "In Progress",
-  "status": "Maharashtra need 272 runs",
+  "status": "Maharashtra need 271 runs",
   "start": "9:00 AM",
   "day": "2026-12-27",
   "toss": {
@@ -92,6 +92,58 @@
    "ts": 1798355564940
   },
   {
+   "k": "ov-2",
+   "innings": 2,
+   "over": 2.99,
+   "txt": "Over 2 — 0 N1 4 0 1 1 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 9,
+   "ts": 1798358382632
+  },
+  {
+   "k": "2-2.4",
+   "innings": 2,
+   "over": 2.4,
+   "txt": "Jagjit Singh to Prithvi Shaw, no run",
+   "bat": "Prithvi Shaw",
+   "bowl": "Jagjit Singh",
+   "tags": [],
+   "ts": 1798358478395
+  },
+  {
+   "k": "2-2.3",
+   "innings": 2,
+   "over": 2.3,
+   "txt": "Jagjit Singh to Prithvi Shaw, no run",
+   "bat": "Prithvi Shaw",
+   "bowl": "Jagjit Singh",
+   "tags": [],
+   "ts": 1798358478095
+  },
+  {
+   "k": "2-2.2",
+   "innings": 2,
+   "over": 2.2,
+   "txt": "Jagjit Singh to Prithvi Shaw, no run",
+   "bat": "Prithvi Shaw",
+   "bowl": "Jagjit Singh",
+   "tags": [],
+   "ts": 1798358477777
+  },
+  {
+   "k": "2-2.1",
+   "innings": 2,
+   "over": 2.1,
+   "txt": "Jagjit Singh to Prithvi Shaw, no run",
+   "bat": "Prithvi Shaw",
+   "bowl": "Jagjit Singh",
+   "tags": [],
+   "ts": 1798358477394
+  },
+  {
    "k": "ov-1",
    "innings": 2,
    "over": 1.99,
@@ -102,6 +154,16 @@
    "kind": "over",
    "runs": 4,
    "ts": 1798358243484
+  },
+  {
+   "k": "2-1.6",
+   "innings": 2,
+   "over": 1.6,
+   "txt": "Mohit Soni to Prithvi Shaw, 1 run",
+   "bat": "Prithvi Shaw",
+   "bowl": "Mohit Soni",
+   "tags": [],
+   "ts": 1798358382630
   },
   {
    "k": "2-1.5",
@@ -559,19 +621,19 @@
   {
    "team": "Maharashtra",
    "short": "MAH",
-   "runs": 11,
+   "runs": 13,
    "wickets": 0,
-   "overs": 1.5,
-   "rr": 6,
+   "overs": 2.4,
+   "rr": 4.88,
    "batting": [
     {
      "name": "Prithvi Shaw",
      "out": "batting",
-     "runs": 9,
-     "balls": 9,
+     "runs": 10,
+     "balls": 14,
      "fours": 2,
      "sixes": 0,
-     "sr": 100
+     "sr": 71.43
     },
     {
      "name": "Ruturaj Gaikwad",
@@ -586,28 +648,28 @@
    "bowling": [
     {
      "name": "Jagjit Singh",
-     "overs": 1,
+     "overs": 1.4,
      "maidens": 0,
      "runs": 4,
      "wickets": 0,
-     "econ": 4
+     "econ": 2.4
     },
     {
      "name": "Mohit Soni",
-     "overs": 0.5,
+     "overs": 1,
      "maidens": 0,
-     "runs": 8,
+     "runs": 9,
      "wickets": 0,
-     "econ": 9.6
+     "econ": 9
     }
    ],
    "fow": [],
    "extras": {
     "byes": 0,
     "legByes": 0,
-    "noBalls": 0,
+    "noBalls": 1,
     "penalty": 0,
-    "total": 0,
+    "total": 1,
     "wides": 0
    },
    "batting_team": true,
