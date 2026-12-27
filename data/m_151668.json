@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-27T19:00:10+05:30",
- "generated_ist": "27 Dec, 07:00 PM IST",
+ "generated": "2026-12-27T19:03:06+05:30",
+ "generated_ist": "27 Dec, 07:03 PM IST",
  "match": {
   "id": "151668",
   "label": "IND vs SL",
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798378264709",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Vaibhav Sooryavanshi and Abhishek Sharma are at the crease. Vaibhav Sooryavanshi is on strike. Nuwan Thushara will open the attack",
+   "bat": "IND",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798378264709
+  },
   {
    "k": "t-1798378149587",
    "innings": 1,
@@ -222,10 +233,82 @@
    "tags": [],
    "kind": "text",
    "ts": 1798292530090
+  },
+  {
+   "k": "1-0.2",
+   "innings": 1,
+   "over": 0.2,
+   "txt": "Nuwan Thushara to Vaibhav Sooryavanshi, no run",
+   "bat": "Vaibhav Sooryavanshi",
+   "bowl": "Nuwan Thushara",
+   "tags": [],
+   "ts": 1798378324122
+  },
+  {
+   "k": "1-0.1",
+   "innings": 1,
+   "over": 0.1,
+   "txt": "Nuwan Thushara to Vaibhav Sooryavanshi, SIX, first ball, and Vaibhav! Oh my word, this kid is a freak! It has disappeared into the night sky. Just a hint of shape in from short of a length, on the stump line, and the left-hander rocks back and absolutely smokes the pull over deep mid-wicket for a 90-metre six",
+   "bat": "Vaibhav Sooryavanshi",
+   "bowl": "Nuwan Thushara",
+   "tags": [
+    "6"
+   ],
+   "ts": 1798378287875
   }
  ],
  "posts": [],
- "innings": [],
+ "innings": [
+  {
+   "team": "India",
+   "short": "IND",
+   "runs": 6,
+   "wickets": 0,
+   "overs": 0.3,
+   "rr": 12,
+   "batting": [
+    {
+     "name": "Vaibhav Sooryavanshi",
+     "out": "batting",
+     "runs": 6,
+     "balls": 3,
+     "fours": 0,
+     "sixes": 1,
+     "sr": 200
+    },
+    {
+     "name": "Abhishek Sharma",
+     "out": "batting",
+     "runs": 0,
+     "balls": 0,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Nuwan Thushara",
+     "overs": 0.3,
+     "maidens": 0,
+     "runs": 6,
+     "wickets": 0,
+     "econ": 12
+    }
+   ],
+   "fow": [],
+   "extras": {
+    "byes": 0,
+    "legByes": 0,
+    "noBalls": 0,
+    "penalty": 0,
+    "total": 0,
+    "wides": 0
+   },
+   "batting_team": false,
+   "id": 2
+  }
+ ],
  "snap": {
   "striker": null,
   "nonstriker": null,

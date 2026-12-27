@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-27T19:00:17+05:30",
- "generated_ist": "27 Dec, 07:00 PM IST",
+ "generated": "2026-12-27T19:03:11+05:30",
+ "generated_ist": "27 Dec, 07:03 PM IST",
  "match": {
   "id": "148041",
   "label": "RSA vs ENG",
@@ -8,8 +8,8 @@
   "series": "England tour of South Africa, 2026-27",
   "venue": "SuperSport Park",
   "city": "Centurion",
-  "state": "In Progress",
-  "status": "Day 2: 3rd Session - England lead by 20 runs",
+  "state": "Innings Break",
+  "status": "Day 2: Innings Break - England lead by 20 runs",
   "start": "1:30 PM",
   "day": "2026-12-26",
   "toss": {
@@ -17,7 +17,7 @@
    "tossWinnerName": "South Africa",
    "decision": "Batting"
   },
-  "result": "",
+  "result": "Day 2: Innings Break - England lead by 20 runs",
   "team1": "South Africa",
   "team2": "England",
   "team1s": "RSA",
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798378243859",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Aiden Markram to Jofra Archer, THATS OUT!! Caught!!",
+   "bat": "Jofra Archer",
+   "bowl": "Aiden Markram",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798378243859
+  },
   {
    "k": "t-1798377955124",
    "innings": 2,
@@ -135,6 +146,28 @@
    "kind": "over",
    "runs": 6,
    "ts": 1798378149239
+  },
+  {
+   "k": "2-60.2",
+   "innings": 2,
+   "over": 60.2,
+   "txt": "Aiden Markram to Jofra Archer, out Caught by Anrich Nortje!! Markram picks up a wicket to close out the innings! England end with a handy little 20-run lead. On a length on middle and leg, turning down, Archer crouches and goes for the big sweep Jofra Archer c Anrich Nortje b Aiden Markram 6(14)",
+   "bat": "Jofra Archer",
+   "bowl": "Aiden Markram",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798378245337
+  },
+  {
+   "k": "2-60.1",
+   "innings": 2,
+   "over": 60.1,
+   "txt": "Aiden Markram to Jofra Archer, no run, a chirpy appeal for lbw! A length delivery around leg-stump, Archer tries to sweep it across but is struck on the pads. It was spinning down leg",
+   "bat": "Jofra Archer",
+   "bowl": "Aiden Markram",
+   "tags": [],
+   "ts": 1798378221349
   },
   {
    "k": "ov-59",
@@ -846,9 +879,9 @@
    "team": "England",
    "short": "ENG",
    "runs": 267,
-   "wickets": 9,
-   "overs": 60,
-   "rr": 4.45,
+   "wickets": 10,
+   "overs": 60.2,
+   "rr": 4.43,
    "batting": [
     {
      "name": "Emilio Gay",
@@ -933,16 +966,16 @@
     },
     {
      "name": "Jofra Archer",
-     "out": "batting",
+     "out": "c Anrich Nortje b Aiden Markram",
      "runs": 6,
-     "balls": 12,
+     "balls": 14,
      "fours": 0,
      "sixes": 0,
-     "sr": 50
+     "sr": 42.86
     },
     {
      "name": "Sonny Baker",
-     "out": "batting",
+     "out": "not out",
      "runs": 0,
      "balls": 4,
      "fours": 0,
@@ -993,11 +1026,11 @@
     },
     {
      "name": "Aiden Markram",
-     "overs": 2,
+     "overs": 2.2,
      "maidens": 1,
      "runs": 1,
-     "wickets": 0,
-     "econ": 0.5
+     "wickets": 1,
+     "econ": 0.4
     }
    ],
    "fow": [
@@ -1054,6 +1087,12 @@
      "over": 59.2,
      "runs": 267,
      "n": 9
+    },
+    {
+     "name": "Jofra Archer",
+     "over": 60.2,
+     "runs": 267,
+     "n": 10
     }
    ],
    "extras": {
