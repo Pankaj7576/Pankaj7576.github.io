@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-27T17:00:03+05:30",
- "generated_ist": "27 Dec, 05:00 PM IST",
+ "generated": "2026-12-27T17:05:37+05:30",
+ "generated_ist": "27 Dec, 05:05 PM IST",
  "match": {
   "id": "166157",
   "label": "UTK vs AP",
@@ -8,8 +8,8 @@
   "series": "Vijay Hazare Trophy Elite 2026-27",
   "venue": "Sanosara Cricket Ground A",
   "city": "Rajkot",
-  "state": "In Progress",
-  "status": "Andhra need 35 runs in 18 balls",
+  "state": "Complete",
+  "status": "Uttarakhand won by 24 runs",
   "start": "9:00 AM",
   "day": "2026-12-27",
   "toss": {
@@ -17,7 +17,7 @@
    "tossWinnerName": "Uttarakhand",
    "decision": "Batting"
   },
-  "result": "",
+  "result": "Uttarakhand won by 24 runs",
   "team1": "Uttarakhand",
   "team2": "Andhra",
   "team1s": "UTK",
@@ -37,26 +37,102 @@
  },
  "balls": [
   {
-   "k": "t-1798370254003",
+   "k": "t-1798370935713",
    "innings": 2,
    "over": 0.0,
-   "txt": "Abhay Negi [8.0-0-43-2] is back into the attack",
-   "bat": "Singupuram Prasad",
+   "txt": "16:55 Local Time, 11:25 GMT, 16:55 IST: Result: Uttarakhand won by 24 runs",
+   "bat": "AP",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798370935713
+  },
+  {
+   "k": "t-1798370930652",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Abhay Negi to Saurabh Kumar, THATS OUT!! Caught!!",
+   "bat": "Saurabh Kumar",
    "bowl": "Abhay Negi",
    "tags": [],
    "kind": "text",
-   "ts": 1798370254003
+   "ts": 1798370930652
   },
   {
-   "k": "t-1798369926563",
+   "k": "t-1798370912799",
    "innings": 2,
    "over": 0.0,
-   "txt": "Janmejay Joshi [6.0-0-37-0] is back into the attack",
+   "txt": "Cheepurapalli Stephen, left handed bat, comes to the crease",
+   "bat": "Saurabh Kumar",
+   "bowl": "Abhay Negi",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798370912799
+  },
+  {
+   "k": "t-1798370909860",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Janmejay Joshi to SDNV Prasad, THATS OUT!! Bowled!!",
    "bat": "Singupuram Prasad",
    "bowl": "Janmejay Joshi",
    "tags": [],
    "kind": "text",
-   "ts": 1798369926563
+   "ts": 1798370909860
+  },
+  {
+   "k": "ov-48",
+   "innings": 2,
+   "over": 48.99,
+   "txt": "Over 48 — 1 1 1 1 4 W",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 8,
+   "ts": 1798370910722
+  },
+  {
+   "k": "2-48.4",
+   "innings": 2,
+   "over": 48.4,
+   "txt": "Abhay Negi to Saurabh Kumar, out Caught by Lakshya Raichandani!! Saurabh Kumar c Lakshya Raichandani b Abhay Negi 16(17) [4s-2]",
+   "bat": "Saurabh Kumar",
+   "bowl": "Abhay Negi",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798370931260
+  },
+  {
+   "k": "2-48.3",
+   "innings": 2,
+   "over": 48.3,
+   "txt": "Abhay Negi to Saurabh Kumar, 2 runs",
+   "bat": "Saurabh Kumar",
+   "bowl": "Abhay Negi",
+   "tags": [],
+   "ts": 1798370925709
+  },
+  {
+   "k": "2-48.2",
+   "innings": 2,
+   "over": 48.2,
+   "txt": "Abhay Negi to Saurabh Kumar, no run",
+   "bat": "Saurabh Kumar",
+   "bowl": "Abhay Negi",
+   "tags": [],
+   "ts": 1798370924305
+  },
+  {
+   "k": "2-48.1",
+   "innings": 2,
+   "over": 48.1,
+   "txt": "Abhay Negi to Saurabh Kumar, no run",
+   "bat": "Saurabh Kumar",
+   "bowl": "Abhay Negi",
+   "tags": [],
+   "ts": 1798370923852
   },
   {
    "k": "ov-47",
@@ -71,16 +147,68 @@
    "ts": 1798370264145
   },
   {
-   "k": "ov-46",
+   "k": "2-47.6",
    "innings": 2,
-   "over": 46.99,
-   "txt": "Over 46 — 1 4 0 0 1 1",
-   "bat": "",
-   "bowl": "",
+   "over": 47.6,
+   "txt": "Janmejay Joshi to SDNV Prasad, out Bowled!! SDNV Prasad b Janmejay Joshi 98(71) [4s-10 6s-3]",
+   "bat": "SDNV Prasad",
+   "bowl": "Janmejay Joshi",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798370910720
+  },
+  {
+   "k": "2-47.5",
+   "innings": 2,
+   "over": 47.5,
+   "txt": "Janmejay Joshi to SDNV Prasad, FOUR",
+   "bat": "SDNV Prasad",
+   "bowl": "Janmejay Joshi",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798370898834
+  },
+  {
+   "k": "2-47.4",
+   "innings": 2,
+   "over": 47.4,
+   "txt": "Janmejay Joshi to Saurabh Kumar, 1 run",
+   "bat": "Saurabh Kumar",
+   "bowl": "Janmejay Joshi",
    "tags": [],
-   "kind": "over",
-   "runs": 7,
-   "ts": 1798369934877
+   "ts": 1798370897403
+  },
+  {
+   "k": "2-47.3",
+   "innings": 2,
+   "over": 47.3,
+   "txt": "Janmejay Joshi to SDNV Prasad, 1 run",
+   "bat": "SDNV Prasad",
+   "bowl": "Janmejay Joshi",
+   "tags": [],
+   "ts": 1798370896136
+  },
+  {
+   "k": "2-47.2",
+   "innings": 2,
+   "over": 47.2,
+   "txt": "Janmejay Joshi to Saurabh Kumar, 1 run",
+   "bat": "Saurabh Kumar",
+   "bowl": "Janmejay Joshi",
+   "tags": [],
+   "ts": 1798370894910
+  },
+  {
+   "k": "2-47.1",
+   "innings": 2,
+   "over": 47.1,
+   "txt": "Janmejay Joshi to SDNV Prasad, 1 run",
+   "bat": "SDNV Prasad",
+   "bowl": "Janmejay Joshi",
+   "tags": [],
+   "ts": 1798370893311
   },
   {
    "k": "2-46.6",
@@ -143,559 +271,7 @@
    "bowl": "Abhay Negi",
    "tags": [],
    "ts": 1798370257391
-  },
-  {
-   "k": "ov-45",
-   "innings": 2,
-   "over": 45.99,
-   "txt": "Over 45 — Wd 4 1 1 1 1 1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 10,
-   "ts": 1798369918841
-  },
-  {
-   "k": "2-45.6",
-   "innings": 2,
-   "over": 45.6,
-   "txt": "Janmejay Joshi to SDNV Prasad, 1 run",
-   "bat": "SDNV Prasad",
-   "bowl": "Janmejay Joshi",
-   "tags": [],
-   "ts": 1798369934875
-  },
-  {
-   "k": "2-45.5",
-   "innings": 2,
-   "over": 45.5,
-   "txt": "Janmejay Joshi to Saurabh Kumar, 1 run",
-   "bat": "Saurabh Kumar",
-   "bowl": "Janmejay Joshi",
-   "tags": [],
-   "ts": 1798369933732
-  },
-  {
-   "k": "2-45.4",
-   "innings": 2,
-   "over": 45.4,
-   "txt": "Janmejay Joshi to Saurabh Kumar, no run",
-   "bat": "Saurabh Kumar",
-   "bowl": "Janmejay Joshi",
-   "tags": [],
-   "ts": 1798369931475
-  },
-  {
-   "k": "2-45.3",
-   "innings": 2,
-   "over": 45.3,
-   "txt": "Janmejay Joshi to Saurabh Kumar, no run",
-   "bat": "Saurabh Kumar",
-   "bowl": "Janmejay Joshi",
-   "tags": [],
-   "ts": 1798369930919
-  },
-  {
-   "k": "2-45.2",
-   "innings": 2,
-   "over": 45.2,
-   "txt": "Janmejay Joshi to Saurabh Kumar, FOUR",
-   "bat": "Saurabh Kumar",
-   "bowl": "Janmejay Joshi",
-   "tags": [
-    "4"
-   ],
-   "ts": 1798369929958
-  },
-  {
-   "k": "2-45.1",
-   "innings": 2,
-   "over": 45.1,
-   "txt": "Janmejay Joshi to SDNV Prasad, 1 run",
-   "bat": "SDNV Prasad",
-   "bowl": "Janmejay Joshi",
-   "tags": [],
-   "ts": 1798369928467
-  },
-  {
-   "k": "2-44.6",
-   "innings": 2,
-   "over": 44.6,
-   "txt": "Avneesh Sudha to SDNV Prasad, 1 run",
-   "bat": "SDNV Prasad",
-   "bowl": "Avneesh Sudha",
-   "tags": [],
-   "ts": 1798369918839
-  },
-  {
-   "k": "2-44.5",
-   "innings": 2,
-   "over": 44.5,
-   "txt": "Avneesh Sudha to Saurabh Kumar, 1 run",
-   "bat": "Saurabh Kumar",
-   "bowl": "Avneesh Sudha",
-   "tags": [],
-   "ts": 1798369917330
-  },
-  {
-   "k": "2-44.4",
-   "innings": 2,
-   "over": 44.4,
-   "txt": "Avneesh Sudha to SDNV Prasad, 1 run",
-   "bat": "SDNV Prasad",
-   "bowl": "Avneesh Sudha",
-   "tags": [],
-   "ts": 1798369914894
-  },
-  {
-   "k": "2-44.3",
-   "innings": 2,
-   "over": 44.3,
-   "txt": "Avneesh Sudha to Saurabh Kumar, 1 run",
-   "bat": "Saurabh Kumar",
-   "bowl": "Avneesh Sudha",
-   "tags": [],
-   "ts": 1798369912814
-  },
-  {
-   "k": "2-44.2",
-   "innings": 2,
-   "over": 44.2,
-   "txt": "Avneesh Sudha to SDNV Prasad, 1 run",
-   "bat": "SDNV Prasad",
-   "bowl": "Avneesh Sudha",
-   "tags": [],
-   "ts": 1798369911256
-  },
-  {
-   "k": "2-44.1",
-   "innings": 2,
-   "over": 44.1,
-   "txt": "Avneesh Sudha to SDNV Prasad, FOUR",
-   "bat": "SDNV Prasad",
-   "bowl": "Avneesh Sudha",
-   "tags": [
-    "4"
-   ],
-   "ts": 1798369908877
   }
  ],
- "posts": [],
- "innings": [
-  {
-   "team": "Uttarakhand",
-   "short": "UTK",
-   "runs": 356,
-   "wickets": 7,
-   "overs": 50,
-   "rr": 7.12,
-   "batting": [
-    {
-     "name": "Lakshya Rajesh Raichandani",
-     "out": "c Shaik Rasheed b Tripurana Vijay",
-     "runs": 149,
-     "balls": 119,
-     "fours": 16,
-     "sixes": 3,
-     "sr": 125.21
-    },
-    {
-     "name": "Kunal Chandela",
-     "out": "c Ashwin Hebbar b Saurabh Kumar",
-     "runs": 28,
-     "balls": 41,
-     "fours": 3,
-     "sixes": 0,
-     "sr": 68.29
-    },
-    {
-     "name": "Avneesh Sudha",
-     "out": "b Nitish Reddy",
-     "runs": 108,
-     "balls": 97,
-     "fours": 10,
-     "sixes": 1,
-     "sr": 111.34
-    },
-    {
-     "name": "Vaibhav Kandpal",
-     "out": "c KV Sasikanth b Nitish Reddy",
-     "runs": 5,
-     "balls": 8,
-     "fours": 0,
-     "sixes": 0,
-     "sr": 62.5
-    },
-    {
-     "name": "Saurabh Rawat",
-     "out": "b KV Sasikanth",
-     "runs": 16,
-     "balls": 13,
-     "fours": 1,
-     "sixes": 1,
-     "sr": 123.08
-    },
-    {
-     "name": "Jagadeesha Suchith",
-     "out": "c Shaik Rasheed b C Stephen",
-     "runs": 13,
-     "balls": 8,
-     "fours": 1,
-     "sixes": 1,
-     "sr": 162.5
-    },
-    {
-     "name": "Harsh Rana",
-     "out": "c Shaik Rasheed b C Stephen",
-     "runs": 4,
-     "balls": 5,
-     "fours": 0,
-     "sixes": 0,
-     "sr": 80
-    },
-    {
-     "name": "Abhay Negi",
-     "out": "not out",
-     "runs": 13,
-     "balls": 7,
-     "fours": 2,
-     "sixes": 0,
-     "sr": 185.71
-    },
-    {
-     "name": "Aditya Rawat",
-     "out": "not out",
-     "runs": 2,
-     "balls": 2,
-     "fours": 0,
-     "sixes": 0,
-     "sr": 100
-    }
-   ],
-   "bowling": [
-    {
-     "name": "Cheepurapalli Stephen",
-     "overs": 9,
-     "maidens": 0,
-     "runs": 52,
-     "wickets": 2,
-     "econ": 5.8
-    },
-    {
-     "name": "Nitish Kumar Reddy",
-     "overs": 10,
-     "maidens": 0,
-     "runs": 85,
-     "wickets": 2,
-     "econ": 8.5
-    },
-    {
-     "name": "Saurabh Kumar",
-     "overs": 10,
-     "maidens": 0,
-     "runs": 55,
-     "wickets": 1,
-     "econ": 5.5
-    },
-    {
-     "name": "KV Sasikanth",
-     "overs": 10,
-     "maidens": 0,
-     "runs": 75,
-     "wickets": 1,
-     "econ": 7.5
-    },
-    {
-     "name": "Maramreddy Hemanth Reddy",
-     "overs": 6,
-     "maidens": 0,
-     "runs": 36,
-     "wickets": 0,
-     "econ": 6
-    },
-    {
-     "name": "Tripurana Vijay",
-     "overs": 5,
-     "maidens": 0,
-     "runs": 42,
-     "wickets": 1,
-     "econ": 8.4
-    }
-   ],
-   "fow": [
-    {
-     "name": "Kunal Chandela",
-     "over": 12.2,
-     "runs": 80,
-     "n": 1
-    },
-    {
-     "name": "Lakshya Rajesh Raichandani",
-     "over": 39.1,
-     "runs": 270,
-     "n": 2
-    },
-    {
-     "name": "Vaibhav Kandpal",
-     "over": 42.2,
-     "runs": 293,
-     "n": 3
-    },
-    {
-     "name": "Saurabh Rawat",
-     "over": 45.3,
-     "runs": 314,
-     "n": 4
-    },
-    {
-     "name": "Avneesh Sudha",
-     "over": 46.4,
-     "runs": 324,
-     "n": 5
-    },
-    {
-     "name": "Jagadeesha Suchith",
-     "over": 48.2,
-     "runs": 341,
-     "n": 6
-    },
-    {
-     "name": "Harsh Rana",
-     "over": 48.4,
-     "runs": 342,
-     "n": 7
-    }
-   ],
-   "extras": {
-    "byes": 4,
-    "legByes": 7,
-    "noBalls": 0,
-    "penalty": 0,
-    "total": 18,
-    "wides": 7
-   },
-   "batting_team": false,
-   "id": 467
-  },
-  {
-   "team": "Andhra",
-   "short": "AP",
-   "runs": 322,
-   "wickets": 8,
-   "overs": 47,
-   "rr": 6.85,
-   "batting": [
-    {
-     "name": "Maramreddy Hemanth Reddy",
-     "out": "c Saurabh Rawat b Abhay Negi",
-     "runs": 4,
-     "balls": 6,
-     "fours": 1,
-     "sixes": 0,
-     "sr": 66.67
-    },
-    {
-     "name": "CR Gnaneshwar",
-     "out": "c Kunal Chandela b Aditya Rawat",
-     "runs": 96,
-     "balls": 95,
-     "fours": 9,
-     "sixes": 1,
-     "sr": 101.05
-    },
-    {
-     "name": "Shaik Rasheed",
-     "out": "c Avneesh Sudha b Mayank Mishra",
-     "runs": 38,
-     "balls": 33,
-     "fours": 5,
-     "sixes": 0,
-     "sr": 115.15
-    },
-    {
-     "name": "Ricky Bhui",
-     "out": "b Mayank Mishra",
-     "runs": 0,
-     "balls": 1,
-     "fours": 0,
-     "sixes": 0,
-     "sr": 0
-    },
-    {
-     "name": "Nitish Kumar Reddy",
-     "out": "run out (Harsh Rana)",
-     "runs": 36,
-     "balls": 37,
-     "fours": 5,
-     "sixes": 0,
-     "sr": 97.3
-    },
-    {
-     "name": "SDNV Prasad",
-     "out": "batting",
-     "runs": 92,
-     "balls": 67,
-     "fours": 9,
-     "sixes": 3,
-     "sr": 137.31
-    },
-    {
-     "name": "Ashwin Hebbar",
-     "out": "c Vaibhav Kandpal b Aditya Rawat",
-     "runs": 8,
-     "balls": 7,
-     "fours": 0,
-     "sixes": 1,
-     "sr": 114.29
-    },
-    {
-     "name": "Tripurana Vijay",
-     "out": "c J Suchith b Avneesh Sudha",
-     "runs": 23,
-     "balls": 20,
-     "fours": 1,
-     "sixes": 1,
-     "sr": 115
-    },
-    {
-     "name": "KV Sasikanth",
-     "out": "c Lakshya Raichandani b Abhay Negi",
-     "runs": 1,
-     "balls": 5,
-     "fours": 0,
-     "sixes": 0,
-     "sr": 20
-    },
-    {
-     "name": "Saurabh Kumar",
-     "out": "batting",
-     "runs": 12,
-     "balls": 11,
-     "fours": 2,
-     "sixes": 0,
-     "sr": 109.09
-    }
-   ],
-   "bowling": [
-    {
-     "name": "Abhay Negi",
-     "overs": 9,
-     "maidens": 0,
-     "runs": 50,
-     "wickets": 2,
-     "econ": 5.6
-    },
-    {
-     "name": "Janmejay Joshi",
-     "overs": 7,
-     "maidens": 0,
-     "runs": 44,
-     "wickets": 0,
-     "econ": 6.3
-    },
-    {
-     "name": "Aditya Rawat",
-     "overs": 10,
-     "maidens": 0,
-     "runs": 79,
-     "wickets": 2,
-     "econ": 7.9
-    },
-    {
-     "name": "Mayank Mishra",
-     "overs": 5,
-     "maidens": 0,
-     "runs": 24,
-     "wickets": 2,
-     "econ": 4.8
-    },
-    {
-     "name": "Jagadeesha Suchith",
-     "overs": 6,
-     "maidens": 0,
-     "runs": 48,
-     "wickets": 0,
-     "econ": 8
-    },
-    {
-     "name": "Avneesh Sudha",
-     "overs": 10,
-     "maidens": 0,
-     "runs": 71,
-     "wickets": 1,
-     "econ": 7.1
-    }
-   ],
-   "fow": [
-    {
-     "name": "Maramreddy Hemanth Reddy",
-     "over": 0.6,
-     "runs": 7,
-     "n": 1
-    },
-    {
-     "name": "Shaik Rasheed",
-     "over": 14.1,
-     "runs": 87,
-     "n": 2
-    },
-    {
-     "name": "Ricky Bhui",
-     "over": 14.2,
-     "runs": 87,
-     "n": 3
-    },
-    {
-     "name": "Nitish Kumar Reddy",
-     "over": 24.3,
-     "runs": 150,
-     "n": 4
-    },
-    {
-     "name": "CR Gnaneshwar",
-     "over": 33.5,
-     "runs": 225,
-     "n": 5
-    },
-    {
-     "name": "Ashwin Hebbar",
-     "over": 35.6,
-     "runs": 245,
-     "n": 6
-    },
-    {
-     "name": "Tripurana Vijay",
-     "over": 42.2,
-     "runs": 291,
-     "n": 7
-    },
-    {
-     "name": "KV Sasikanth",
-     "over": 43.5,
-     "runs": 298,
-     "n": 8
-    }
-   ],
-   "extras": {
-    "byes": 0,
-    "legByes": 6,
-    "noBalls": 0,
-    "penalty": 0,
-    "total": 12,
-    "wides": 6
-   },
-   "batting_team": true,
-   "id": 241
-  }
- ],
- "snap": {
-  "striker": null,
-  "nonstriker": null,
-  "bowler": null,
-  "crr": null,
-  "rrr": null,
-  "target": null,
-  "partnership": null
- }
+ "posts": []
 }

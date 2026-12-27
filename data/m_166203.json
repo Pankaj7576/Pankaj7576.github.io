@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-27T17:00:06+05:30",
- "generated_ist": "27 Dec, 05:00 PM IST",
+ "generated": "2026-12-27T17:05:28+05:30",
+ "generated_ist": "27 Dec, 05:05 PM IST",
  "match": {
   "id": "166203",
   "label": "CDG vs MAH",
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798370976058",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Tanay Sanghvi, left handed bat, comes to the crease",
+   "bat": "Tanay Sanghvi",
+   "bowl": "Hardik Chowdhry",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798370976058
+  },
   {
    "k": "t-1798370925574",
    "innings": 2,
@@ -698,10 +709,10 @@
   {
    "team": "Maharashtra",
    "short": "MAH",
-   "runs": 268,
+   "runs": 276,
    "wickets": 7,
-   "overs": 47.5,
-   "rr": 5.6,
+   "overs": 48.4,
+   "rr": 5.67,
    "batting": [
     {
      "name": "Prithvi Shaw",
@@ -750,7 +761,7 @@
     },
     {
      "name": "Arshin Kulkarni",
-     "out": "c (sub)Chiragvir Dhindsa b Nishunk Birla",
+     "out": "c (sub)Shivam Bhambri b Nishunk Birla",
      "runs": 38,
      "balls": 46,
      "fours": 2,
@@ -760,11 +771,11 @@
     {
      "name": "Niraj Joshi",
      "out": "batting",
-     "runs": 10,
-     "balls": 8,
+     "runs": 11,
+     "balls": 9,
      "fours": 1,
      "sixes": 0,
-     "sr": 125
+     "sr": 122.22
     },
     {
      "name": "Vicky Ostwal",
@@ -774,6 +785,15 @@
      "fours": 0,
      "sixes": 0,
      "sr": 40
+    },
+    {
+     "name": "Tanay Sanghvi",
+     "out": "batting",
+     "runs": 6,
+     "balls": 4,
+     "fours": 1,
+     "sixes": 0,
+     "sr": 150
     }
    ],
    "bowling": [
@@ -795,11 +815,11 @@
     },
     {
      "name": "Mandeep Singh",
-     "overs": 9,
+     "overs": 9.4,
      "maidens": 0,
-     "runs": 53,
+     "runs": 60,
      "wickets": 3,
-     "econ": 5.9
+     "econ": 6.2
     },
     {
      "name": "Nishunk Birla",
@@ -811,9 +831,9 @@
     },
     {
      "name": "Hardik Chowdhry",
-     "overs": 9.5,
+     "overs": 10,
      "maidens": 0,
-     "runs": 42,
+     "runs": 43,
      "wickets": 1,
      "econ": 4.3
     },
@@ -883,8 +903,8 @@
     "legByes": 0,
     "noBalls": 2,
     "penalty": 0,
-    "total": 7,
-    "wides": 5
+    "total": 8,
+    "wides": 6
    },
    "batting_team": true,
    "id": 254

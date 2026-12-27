@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-27T17:00:11+05:30",
- "generated_ist": "27 Dec, 05:00 PM IST",
+ "generated": "2026-12-27T17:05:36+05:30",
+ "generated_ist": "27 Dec, 05:05 PM IST",
  "match": {
   "id": "148041",
   "label": "RSA vs ENG",
@@ -9,7 +9,7 @@
   "venue": "SuperSport Park",
   "city": "Centurion",
   "state": "In Progress",
-  "status": "Day 2: 2nd Session - England trail by 83 runs",
+  "status": "Day 2: 2nd Session - England trail by 78 runs",
   "start": "1:30 PM",
   "day": "2026-12-26",
   "toss": {
@@ -59,6 +59,112 @@
    "ts": 1798370485644
   },
   {
+   "k": "ov-40",
+   "innings": 2,
+   "over": 40.99,
+   "txt": "Over 40 — 0 0 0 0 1 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 1,
+   "ts": 1798371221754
+  },
+  {
+   "k": "2-40.2",
+   "innings": 2,
+   "over": 40.2,
+   "txt": "Marco Jansen to Gus Atkinson, FOUR, to long-on",
+   "bat": "Gus Atkinson",
+   "bowl": "Marco Jansen",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798371316929
+  },
+  {
+   "k": "2-40.1",
+   "innings": 2,
+   "over": 40.1,
+   "txt": "Marco Jansen to Gus Atkinson, no run, length on middle and leg and angling across. Atkinson gets forward and defends it towards mid-off",
+   "bat": "Gus Atkinson",
+   "bowl": "Marco Jansen",
+   "tags": [],
+   "ts": 1798371278802
+  },
+  {
+   "k": "ov-39",
+   "innings": 2,
+   "over": 39.99,
+   "txt": "Over 39 — 0 0 4 0 0 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 4,
+   "ts": 1798370962431
+  },
+  {
+   "k": "2-39.6",
+   "innings": 2,
+   "over": 39.6,
+   "txt": "Paterson to Jordan Cox, no run, full and tailing into the stumps. Cox gets right behind and defends it",
+   "bat": "Jordan Cox",
+   "bowl": "Dane Paterson",
+   "tags": [],
+   "ts": 1798371221752
+  },
+  {
+   "k": "2-39.5",
+   "innings": 2,
+   "over": 39.5,
+   "txt": "Paterson to Gus Atkinson, 1 run, goes full again. Atkinson drives it to wide mid-off",
+   "bat": "Gus Atkinson",
+   "bowl": "Dane Paterson",
+   "tags": [],
+   "ts": 1798371177201
+  },
+  {
+   "k": "2-39.4",
+   "innings": 2,
+   "over": 39.4,
+   "txt": "Paterson to Gus Atkinson, no run, angling in from back of a length. Atkinson defends it back to the bowler",
+   "bat": "Gus Atkinson",
+   "bowl": "Dane Paterson",
+   "tags": [],
+   "ts": 1798371137282
+  },
+  {
+   "k": "2-39.3",
+   "innings": 2,
+   "over": 39.3,
+   "txt": "Paterson to Gus Atkinson, no run, full and in the slot. Atkinson mistimes a drive to covers",
+   "bat": "Gus Atkinson",
+   "bowl": "Dane Paterson",
+   "tags": [],
+   "ts": 1798371098873
+  },
+  {
+   "k": "2-39.2",
+   "innings": 2,
+   "over": 39.2,
+   "txt": "Paterson to Gus Atkinson, no run, pitched up and in the slot. Atkinson drives it straight to covers",
+   "bat": "Gus Atkinson",
+   "bowl": "Dane Paterson",
+   "tags": [],
+   "ts": 1798371062049
+  },
+  {
+   "k": "2-39.1",
+   "innings": 2,
+   "over": 39.1,
+   "txt": "Paterson to Gus Atkinson, no run, length delivery around the 5th stump line. Atkinson plays away from the body and misses it",
+   "bat": "Gus Atkinson",
+   "bowl": "Dane Paterson",
+   "tags": [],
+   "ts": 1798371026053
+  },
+  {
    "k": "ov-38",
    "innings": 2,
    "over": 38.99,
@@ -69,6 +175,16 @@
    "kind": "over",
    "runs": 4,
    "ts": 1798370700876
+  },
+  {
+   "k": "2-38.6",
+   "innings": 2,
+   "over": 38.6,
+   "txt": "Marco Jansen to Jordan Cox, no run, oh he gets a leading edge, that falls short of gully. Length delivery outside leg stump and slanting across. Cox once again closes the bat-face early as he was looking to play it through mid-wicket",
+   "bat": "Jordan Cox",
+   "bowl": "Marco Jansen",
+   "tags": [],
+   "ts": 1798370962429
   },
   {
    "k": "2-38.5",
@@ -683,8 +799,8 @@
    "short": "ENG",
    "runs": 164,
    "wickets": 6,
-   "overs": 39,
-   "rr": 4.21,
+   "overs": 39.2,
+   "rr": 4.17,
    "batting": [
     {
      "name": "Emilio Gay",
@@ -753,10 +869,10 @@
      "name": "Gus Atkinson",
      "out": "batting",
      "runs": 19,
-     "balls": 17,
+     "balls": 19,
      "fours": 4,
      "sixes": 0,
-     "sr": 111.76
+     "sr": 100
     }
    ],
    "bowling": [
@@ -770,11 +886,11 @@
     },
     {
      "name": "Dane Paterson",
-     "overs": 9,
+     "overs": 9.2,
      "maidens": 1,
      "runs": 25,
      "wickets": 1,
-     "econ": 2.8
+     "econ": 2.7
     },
     {
      "name": "Marco Jansen",
