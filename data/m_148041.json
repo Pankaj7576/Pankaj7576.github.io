@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-27T18:51:13+05:30",
- "generated_ist": "27 Dec, 06:51 PM IST",
+ "generated": "2026-12-27T18:54:17+05:30",
+ "generated_ist": "27 Dec, 06:54 PM IST",
  "match": {
   "id": "148041",
   "label": "RSA vs ENG",
@@ -92,6 +92,18 @@
    "ts": 1798375079521
   },
   {
+   "k": "ov-59",
+   "innings": 2,
+   "over": 59.99,
+   "txt": "Over 59 — 0 0 0 1 0 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 1,
+   "ts": 1798377689951
+  },
+  {
    "k": "ov-58",
    "innings": 2,
    "over": 58.99,
@@ -102,6 +114,26 @@
    "kind": "over",
    "runs": 6,
    "ts": 1798377527041
+  },
+  {
+   "k": "2-58.6",
+   "innings": 2,
+   "over": 58.6,
+   "txt": "Aiden Markram to Jofra Archer, no run, 89.1kph full delivery on middle, Archer leans ahead and blocks it solidly",
+   "bat": "Jofra Archer",
+   "bowl": "Aiden Markram",
+   "tags": [],
+   "ts": 1798377689949
+  },
+  {
+   "k": "2-58.5",
+   "innings": 2,
+   "over": 58.5,
+   "txt": "Aiden Markram to Jofra Archer, no run, quicker and flatter down leg, Archer tries to flick but misses",
+   "bat": "Jofra Archer",
+   "bowl": "Aiden Markram",
+   "tags": [],
+   "ts": 1798377671060
   },
   {
    "k": "2-58.4",
@@ -704,10 +736,10 @@
   {
    "team": "England",
    "short": "ENG",
-   "runs": 257,
+   "runs": 267,
    "wickets": 8,
-   "overs": 57.3,
-   "rr": 4.47,
+   "overs": 59.1,
+   "rr": 4.51,
    "batting": [
     {
      "name": "Emilio Gay",
@@ -775,11 +807,11 @@
     {
      "name": "Gus Atkinson",
      "out": "batting",
-     "runs": 66,
-     "balls": 77,
+     "runs": 75,
+     "balls": 84,
      "fours": 11,
-     "sixes": 0,
-     "sr": 85.71
+     "sixes": 1,
+     "sr": 89.29
     },
     {
      "name": "Ollie Robinson",
@@ -793,11 +825,11 @@
     {
      "name": "Jofra Archer",
      "out": "batting",
-     "runs": 5,
-     "balls": 9,
+     "runs": 6,
+     "balls": 12,
      "fours": 0,
      "sixes": 0,
-     "sr": 55.56
+     "sr": 50
     }
    ],
    "bowling": [
@@ -835,19 +867,19 @@
     },
     {
      "name": "Anrich Nortje",
-     "overs": 11.3,
+     "overs": 12.1,
      "maidens": 0,
-     "runs": 73,
+     "runs": 82,
      "wickets": 3,
-     "econ": 6.3
+     "econ": 6.7
     },
     {
      "name": "Aiden Markram",
-     "overs": 1,
+     "overs": 2,
      "maidens": 1,
-     "runs": 0,
+     "runs": 1,
      "wickets": 0,
-     "econ": 0
+     "econ": 0.5
     }
    ],
    "fow": [
