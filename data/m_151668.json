@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-27T21:28:05+05:30",
- "generated_ist": "27 Dec, 09:28 PM IST",
+ "generated": "2026-12-27T21:30:05+05:30",
+ "generated_ist": "27 Dec, 09:30 PM IST",
  "match": {
   "id": "151668",
   "label": "IND vs SL",
@@ -9,7 +9,7 @@
   "venue": "Maharashtra Cricket Association Stadium",
   "city": "Pune",
   "state": "In Progress",
-  "status": "Sri Lanka need 212 runs in 84 balls",
+  "status": "Sri Lanka need 211 runs in 81 balls",
   "start": "7:00 PM",
   "day": "2026-12-27",
   "toss": {
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798387122616",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Varun Chakaravarthy, right-arm leg break, comes into the attack",
+   "bat": "Dasun Shanaka",
+   "bowl": "Varun Chakaravarthy",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798387122616
+  },
   {
    "k": "t-1798386826203",
    "innings": 2,
@@ -234,6 +245,36 @@
    "kind": "over",
    "runs": 6,
    "ts": 1798386942998
+  },
+  {
+   "k": "2-6.3",
+   "innings": 2,
+   "over": 6.3,
+   "txt": "Varun Chakaravarthy to Sineth Jayawardena, no run",
+   "bat": "Sineth Jayawardena",
+   "bowl": "Varun Chakaravarthy",
+   "tags": [],
+   "ts": 1798387185111
+  },
+  {
+   "k": "2-6.2",
+   "innings": 2,
+   "over": 6.2,
+   "txt": "Varun Chakaravarthy to Sineth Jayawardena, no run, from round the wicket. Cross-seam and extra bounce from a length on middle and off, Sineth Jayawardena backs away to loft and misses",
+   "bat": "Sineth Jayawardena",
+   "bowl": "Varun Chakaravarthy",
+   "tags": [],
+   "ts": 1798387161538
+  },
+  {
+   "k": "2-6.1",
+   "innings": 2,
+   "over": 6.1,
+   "txt": "Varun Chakaravarthy to Dasun Shanaka, 1 run, quicker good length delivery on middle and leg, Dasun Shanaka goes on the back foot and tucks to deep mid-wicket",
+   "bat": "Dasun Shanaka",
+   "bowl": "Varun Chakaravarthy",
+   "tags": [],
+   "ts": 1798387126244
   },
   {
    "k": "ov-5",
@@ -787,10 +828,10 @@
   {
    "team": "Sri Lanka",
    "short": "SL",
-   "runs": 48,
+   "runs": 49,
    "wickets": 3,
-   "overs": 6,
-   "rr": 8,
+   "overs": 6.3,
+   "rr": 7.54,
    "batting": [
     {
      "name": "Pathum Nissanka",
@@ -805,10 +846,10 @@
      "name": "Sineth Jayawardena",
      "out": "batting",
      "runs": 19,
-     "balls": 14,
+     "balls": 16,
      "fours": 2,
      "sixes": 1,
-     "sr": 135.71
+     "sr": 118.75
     },
     {
      "name": "Kusal Mendis",
@@ -831,11 +872,11 @@
     {
      "name": "Dasun Shanaka",
      "out": "batting",
-     "runs": 20,
-     "balls": 6,
+     "runs": 21,
+     "balls": 7,
      "fours": 2,
      "sixes": 2,
-     "sr": 333.33
+     "sr": 300
     }
    ],
    "bowling": [
@@ -862,6 +903,14 @@
      "runs": 17,
      "wickets": 0,
      "econ": 17
+    },
+    {
+     "name": "Varun Chakaravarthy",
+     "overs": 0.3,
+     "maidens": 0,
+     "runs": 1,
+     "wickets": 0,
+     "econ": 2
     }
    ],
    "fow": [
