@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-27T17:48:10+05:30",
- "generated_ist": "27 Dec, 05:48 PM IST",
+ "generated": "2026-12-27T17:51:08+05:30",
+ "generated_ist": "27 Dec, 05:51 PM IST",
  "match": {
   "id": "148041",
   "label": "RSA vs ENG",
@@ -9,7 +9,7 @@
   "venue": "SuperSport Park",
   "city": "Centurion",
   "state": "In Progress",
-  "status": "Day 2: 2nd Session - England trail by 38 runs",
+  "status": "Day 2: 2nd Session - England trail by 33 runs",
   "start": "1:30 PM",
   "day": "2026-12-26",
   "toss": {
@@ -136,6 +136,18 @@
    "ts": 1798370485644
   },
   {
+   "k": "ov-49",
+   "innings": 2,
+   "over": 49.99,
+   "txt": "Over 49 — 1 1 4 1 0 N4 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 12,
+   "ts": 1798373984528
+  },
+  {
    "k": "ov-48",
    "innings": 2,
    "over": 48.99,
@@ -146,6 +158,36 @@
    "kind": "over",
    "runs": 5,
    "ts": 1798373668904
+  },
+  {
+   "k": "2-48.6",
+   "innings": 2,
+   "over": 48.6,
+   "txt": "Kagiso Rabada to Gus Atkinson, no run",
+   "bat": "Gus Atkinson",
+   "bowl": "Kagiso Rabada",
+   "tags": [],
+   "ts": 1798373984526
+  },
+  {
+   "k": "2-48.5",
+   "innings": 2,
+   "over": 48.5,
+   "txt": "Kagiso Rabada to Gus Atkinson, no run, fullish and just outside off, hint of angle back in, Gus Atkinson defends to cover",
+   "bat": "Gus Atkinson",
+   "bowl": "Kagiso Rabada",
+   "tags": [],
+   "ts": 1798373887599
+  },
+  {
+   "k": "2-48.4",
+   "innings": 2,
+   "over": 48.4,
+   "txt": "Kagiso Rabada to Ollie Robinson, 1 run, full outside off, Ollie Robinson stays back, pushes at it, wide of gully and one more",
+   "bat": "Ollie Robinson",
+   "bowl": "Kagiso Rabada",
+   "tags": [],
+   "ts": 1798373858365
   },
   {
    "k": "2-48.3",
@@ -840,48 +882,6 @@
    "bowl": "Dane Paterson",
    "tags": [],
    "ts": 1798371026053
-  },
-  {
-   "k": "ov-38",
-   "innings": 2,
-   "over": 38.99,
-   "txt": "Over 38 — 0 0 4 0 0 0",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 4,
-   "ts": 1798370700876
-  },
-  {
-   "k": "2-38.6",
-   "innings": 2,
-   "over": 38.6,
-   "txt": "Marco Jansen to Jordan Cox, no run, oh he gets a leading edge, that falls short of gully. Length delivery outside leg stump and slanting across. Cox once again closes the bat-face early as he was looking to play it through mid-wicket",
-   "bat": "Jordan Cox",
-   "bowl": "Marco Jansen",
-   "tags": [],
-   "ts": 1798370962429
-  },
-  {
-   "k": "2-38.5",
-   "innings": 2,
-   "over": 38.5,
-   "txt": "Marco Jansen to Jordan Cox, no run, length delivery angling across outside off. Cox watches it go through",
-   "bat": "Jordan Cox",
-   "bowl": "Marco Jansen",
-   "tags": [],
-   "ts": 1798370930375
-  },
-  {
-   "k": "2-38.4",
-   "innings": 2,
-   "over": 38.4,
-   "txt": "Marco Jansen to Jordan Cox, no run, Ripper! Length delivery just outside off and it angles across with an extra bounce. Cox is drawn into the shot and is beaten all ends up",
-   "bat": "Jordan Cox",
-   "bowl": "Marco Jansen",
-   "tags": [],
-   "ts": 1798370895935
   }
  ],
  "posts": [],
@@ -1120,10 +1120,10 @@
   {
    "team": "England",
    "short": "ENG",
-   "runs": 204,
+   "runs": 216,
    "wickets": 7,
-   "overs": 48.1,
-   "rr": 4.24,
+   "overs": 49.1,
+   "rr": 4.39,
    "batting": [
     {
      "name": "Emilio Gay",
@@ -1191,30 +1191,30 @@
     {
      "name": "Gus Atkinson",
      "out": "batting",
-     "runs": 32,
-     "balls": 45,
-     "fours": 5,
+     "runs": 37,
+     "balls": 49,
+     "fours": 6,
      "sixes": 0,
-     "sr": 71.11
+     "sr": 75.51
     },
     {
      "name": "Ollie Robinson",
      "out": "batting",
-     "runs": 17,
-     "balls": 16,
-     "fours": 3,
+     "runs": 23,
+     "balls": 19,
+     "fours": 4,
      "sixes": 0,
-     "sr": 106.25
+     "sr": 121.05
     }
    ],
    "bowling": [
     {
      "name": "Kagiso Rabada",
-     "overs": 14.1,
+     "overs": 15,
      "maidens": 1,
-     "runs": 56,
+     "runs": 67,
      "wickets": 3,
-     "econ": 4
+     "econ": 4.5
     },
     {
      "name": "Dane Paterson",
@@ -1242,9 +1242,9 @@
     },
     {
      "name": "Anrich Nortje",
-     "overs": 7,
+     "overs": 7.1,
      "maidens": 0,
-     "runs": 49,
+     "runs": 50,
      "wickets": 2,
      "econ": 7
     }
@@ -1296,9 +1296,9 @@
    "extras": {
     "byes": 2,
     "legByes": 2,
-    "noBalls": 5,
+    "noBalls": 6,
     "penalty": 0,
-    "total": 14,
+    "total": 15,
     "wides": 5
    },
    "batting_team": true,
