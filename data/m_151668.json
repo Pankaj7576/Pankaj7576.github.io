@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-27T20:24:11+05:30",
- "generated_ist": "27 Dec, 08:24 PM IST",
+ "generated": "2026-12-27T20:27:10+05:30",
+ "generated_ist": "27 Dec, 08:27 PM IST",
  "match": {
   "id": "151668",
   "label": "IND vs SL",
@@ -169,6 +169,52 @@
    "ts": 1798381053585
   },
   {
+   "k": "ov-17",
+   "innings": 1,
+   "over": 17.99,
+   "txt": "Over 17 — 1 0 6 1 1 4",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 13,
+   "ts": 1798383258110
+  },
+  {
+   "k": "1-17.3",
+   "innings": 1,
+   "over": 17.3,
+   "txt": "Eshan Malinga to Naman Dhir, FOUR, to long-on",
+   "bat": "Naman Dhir",
+   "bowl": "Eshan Malinga",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798383401857
+  },
+  {
+   "k": "1-17.2",
+   "innings": 1,
+   "over": 17.2,
+   "txt": "Eshan Malinga to Shivam Dube, 1 run, brings out the slower one, and Dube works it to the leg side for a single, unable to get underneath it",
+   "bat": "Shivam Dube",
+   "bowl": "Eshan Malinga",
+   "tags": [],
+   "ts": 1798383363885
+  },
+  {
+   "k": "1-17.1",
+   "innings": 1,
+   "over": 17.1,
+   "txt": "Eshan Malinga to Shivam Dube, FOUR, punished with superb power! A slower fullish delivery outside off, and Dube thumps it to the right of the diving cover fielder for four runs",
+   "bat": "Shivam Dube",
+   "bowl": "Eshan Malinga",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798383324014
+  },
+  {
    "k": "ov-16",
    "innings": 1,
    "over": 16.99,
@@ -179,6 +225,28 @@
    "kind": "over",
    "runs": 6,
    "ts": 1798382986536
+  },
+  {
+   "k": "1-16.6",
+   "innings": 1,
+   "over": 16.6,
+   "txt": "Nuwan Thushara to Naman Dhir, FOUR, to long-off",
+   "bat": "Naman Dhir",
+   "bowl": "Nuwan Thushara",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798383258108
+  },
+  {
+   "k": "1-16.5",
+   "innings": 1,
+   "over": 16.5,
+   "txt": "Nuwan Thushara to Shivam Dube, 1 run, to long-on",
+   "bat": "Shivam Dube",
+   "bowl": "Nuwan Thushara",
+   "tags": [],
+   "ts": 1798383220204
   },
   {
    "k": "1-16.4",
@@ -744,10 +812,10 @@
   {
    "team": "India",
    "short": "IND",
-   "runs": 206,
+   "runs": 213,
    "wickets": 5,
-   "overs": 16.2,
-   "rr": 12.61,
+   "overs": 16.4,
+   "rr": 12.78,
    "batting": [
     {
      "name": "Vaibhav Sooryavanshi",
@@ -797,11 +865,11 @@
     {
      "name": "Naman Dhir",
      "out": "batting",
-     "runs": 2,
-     "balls": 4,
+     "runs": 9,
+     "balls": 6,
      "fours": 0,
-     "sixes": 0,
-     "sr": 50
+     "sixes": 1,
+     "sr": 150
     },
     {
      "name": "Shivam Dube",
@@ -816,11 +884,11 @@
    "bowling": [
     {
      "name": "Nuwan Thushara",
-     "overs": 2.2,
+     "overs": 2.4,
      "maidens": 0,
-     "runs": 19,
+     "runs": 26,
      "wickets": 0,
-     "econ": 8.1
+     "econ": 9.8
     },
     {
      "name": "Chamindu Wickramasinghe",

@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-27T20:24:20+05:30",
- "generated_ist": "27 Dec, 08:24 PM IST",
+ "generated": "2026-12-27T20:27:19+05:30",
+ "generated_ist": "27 Dec, 08:27 PM IST",
  "match": {
   "id": "148041",
   "label": "RSA vs ENG",
@@ -9,7 +9,7 @@
   "venue": "SuperSport Park",
   "city": "Centurion",
   "state": "In Progress",
-  "status": "Day 2: 3rd Session - South Africa lead by 41 runs",
+  "status": "Day 2: 3rd Session - South Africa lead by 42 runs",
   "start": "1:30 PM",
   "day": "2026-12-26",
   "toss": {
@@ -114,6 +114,18 @@
    "ts": 1798380765274
   },
   {
+   "k": "ov-15",
+   "innings": 3,
+   "over": 15.99,
+   "txt": "Over 15 — 0 0 1 0 0 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 1,
+   "ts": 1798383362538
+  },
+  {
    "k": "ov-14",
    "innings": 3,
    "over": 14.99,
@@ -124,6 +136,46 @@
    "kind": "over",
    "runs": 1,
    "ts": 1798383070506
+  },
+  {
+   "k": "3-14.6",
+   "innings": 3,
+   "over": 14.6,
+   "txt": "Sonny Baker to Temba Bavuma, no run, fuller length delivery on off. Bavuma drives it to covers. He is struggling with his right wrist and is in some pain. The physio has come out to tend to him.",
+   "bat": "Temba Bavuma",
+   "bowl": "Sonny Baker",
+   "tags": [],
+   "ts": 1798383362536
+  },
+  {
+   "k": "3-14.5",
+   "innings": 3,
+   "over": 14.5,
+   "txt": "Sonny Baker to Temba Bavuma, no run",
+   "bat": "Temba Bavuma",
+   "bowl": "Sonny Baker",
+   "tags": [],
+   "ts": 1798383306152
+  },
+  {
+   "k": "3-14.4",
+   "innings": 3,
+   "over": 14.4,
+   "txt": "Sonny Baker to Temba Bavuma, no run, full and tailing in, close to the yorker. Bavuma digs it out back to the bowler",
+   "bat": "Temba Bavuma",
+   "bowl": "Sonny Baker",
+   "tags": [],
+   "ts": 1798383268913
+  },
+  {
+   "k": "3-14.3",
+   "innings": 3,
+   "over": 14.3,
+   "txt": "Sonny Baker to David Bedingham, 1 run, length delivery angling in. Bedingham tucks it to mid-wicket",
+   "bat": "David Bedingham",
+   "bowl": "Sonny Baker",
+   "tags": [],
+   "ts": 1798383218819
   },
   {
    "k": "3-14.2",
@@ -1173,10 +1225,10 @@
   {
    "team": "South Africa",
    "short": "RSA",
-   "runs": 61,
+   "runs": 62,
    "wickets": 2,
-   "overs": 14,
-   "rr": 4.36,
+   "overs": 15,
+   "rr": 4.13,
    "batting": [
     {
      "name": "Aiden Markram",
@@ -1199,20 +1251,20 @@
     {
      "name": "David Bedingham",
      "out": "batting",
-     "runs": 28,
-     "balls": 25,
+     "runs": 29,
+     "balls": 28,
      "fours": 5,
      "sixes": 0,
-     "sr": 112
+     "sr": 103.57
     },
     {
      "name": "Temba Bavuma",
      "out": "batting",
      "runs": 2,
-     "balls": 15,
+     "balls": 18,
      "fours": 0,
      "sixes": 0,
-     "sr": 13.33
+     "sr": 11.11
     }
    ],
    "bowling": [
@@ -1242,11 +1294,11 @@
     },
     {
      "name": "Sonny Baker",
-     "overs": 2,
+     "overs": 3,
      "maidens": 0,
-     "runs": 11,
+     "runs": 12,
      "wickets": 0,
-     "econ": 5.5
+     "econ": 4
     }
    ],
    "fow": [
