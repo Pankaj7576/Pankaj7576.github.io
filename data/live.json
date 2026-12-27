@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-27T13:57:26+05:30",
- "generated_ist": "27 Dec, 01:57 PM IST",
+ "generated": "2026-12-27T14:00:26+05:30",
+ "generated_ist": "27 Dec, 02:00 PM IST",
  "match": {
   "id": "167530",
   "label": "SYT vs MLR",
@@ -113,6 +113,46 @@
    "kind": "over",
    "runs": 12,
    "ts": 1798359837269
+  },
+  {
+   "k": "1-2.6",
+   "innings": 1,
+   "over": 2.6,
+   "txt": "Mustafizur Rahman to David Warner, wide",
+   "bat": "David Warner",
+   "bowl": "Mustafizur Rahman",
+   "tags": [],
+   "ts": 1798360142679
+  },
+  {
+   "k": "1-2.5",
+   "innings": 1,
+   "over": 2.5,
+   "txt": "Mustafizur Rahman to Matthew Gilkes, 1 run, short and wide outside off, Matthew Gilkes cuts it to deep point. Came of the toe end of the bat",
+   "bat": "Matthew Gilkes",
+   "bowl": "Mustafizur Rahman",
+   "tags": [],
+   "ts": 1798360105602
+  },
+  {
+   "k": "1-2.4",
+   "innings": 1,
+   "over": 2.4,
+   "txt": "Mustafizur Rahman to Matthew Gilkes, wide, slower delivery down the leg-side. Keeper does well to move to his right and stop it",
+   "bat": "Matthew Gilkes",
+   "bowl": "Mustafizur Rahman",
+   "tags": [],
+   "ts": 1798360029030
+  },
+  {
+   "k": "1-2.3",
+   "innings": 1,
+   "over": 2.3,
+   "txt": "Mustafizur Rahman to Matthew Gilkes, 2 runs, punched through the covers. Matthew Gilkes picks the back of a length delivery outside off and punches it hard on the ground. The ball hits the turf and bounces over the fielder and cover for a brace",
+   "bat": "Matthew Gilkes",
+   "bowl": "Mustafizur Rahman",
+   "tags": [],
+   "ts": 1798359992591
   },
   {
    "k": "1-2.2",
@@ -278,28 +318,28 @@
   {
    "team": "Sydney Thunder",
    "short": "SYT",
-   "runs": 17,
+   "runs": 23,
    "wickets": 0,
-   "overs": 2.1,
-   "rr": 7.85,
+   "overs": 2.5,
+   "rr": 8.12,
    "batting": [
     {
      "name": "Matthew Gilkes",
      "out": "batting",
-     "runs": 9,
-     "balls": 7,
+     "runs": 12,
+     "balls": 10,
      "fours": 2,
      "sixes": 0,
-     "sr": 128.57
+     "sr": 120
     },
     {
      "name": "David Warner",
      "out": "batting",
-     "runs": 4,
-     "balls": 6,
+     "runs": 5,
+     "balls": 7,
      "fours": 1,
      "sixes": 0,
-     "sr": 66.67
+     "sr": 71.43
     }
    ],
    "bowling": [
@@ -321,11 +361,11 @@
     },
     {
      "name": "Mustafizur Rahman",
-     "overs": 0.1,
+     "overs": 0.5,
      "maidens": 0,
-     "runs": 0,
+     "runs": 6,
      "wickets": 0,
-     "econ": 0
+     "econ": 7.2
     }
    ],
    "fow": [],
@@ -334,8 +374,8 @@
     "legByes": 1,
     "noBalls": 0,
     "penalty": 0,
-    "total": 4,
-    "wides": 2
+    "total": 6,
+    "wides": 4
    },
    "batting_team": true,
    "id": 192

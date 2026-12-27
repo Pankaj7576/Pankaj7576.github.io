@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-27T13:57:27+05:30",
- "generated_ist": "27 Dec, 01:57 PM IST",
+ "generated": "2026-12-27T14:00:29+05:30",
+ "generated_ist": "27 Dec, 02:00 PM IST",
  "match": {
   "id": "148041",
   "label": "RSA vs ENG",
@@ -9,7 +9,7 @@
   "venue": "SuperSport Park",
   "city": "Centurion",
   "state": "In Progress",
-  "status": "Day 2: 1st Session - England trail by 221 runs",
+  "status": "Day 2: 1st Session - England trail by 214 runs",
   "start": "1:30 PM",
   "day": "2026-12-26",
   "toss": {
@@ -70,6 +70,58 @@
    "ts": 1798358995912
   },
   {
+   "k": "ov-10",
+   "innings": 2,
+   "over": 10.99,
+   "txt": "Over 10 — 0 1 0 0 0 4",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 5,
+   "ts": 1798359990874
+  },
+  {
+   "k": "2-10.4",
+   "innings": 2,
+   "over": 10.4,
+   "txt": "Kagiso Rabada to Emilio Gay, 1 run, to point",
+   "bat": "Emilio Gay",
+   "bowl": "Kagiso Rabada",
+   "tags": [],
+   "ts": 1798360155705
+  },
+  {
+   "k": "2-10.3",
+   "innings": 2,
+   "over": 10.3,
+   "txt": "Kagiso Rabada to Emilio Gay, no run, Kagiso Rabada round the wicket. On a short of length and angled in on off, Emilio Gay goes on the back foot to defend to mid-on. Takes the bottom-hand off",
+   "bat": "Emilio Gay",
+   "bowl": "Kagiso Rabada",
+   "tags": [],
+   "ts": 1798360118843
+  },
+  {
+   "k": "2-10.2",
+   "innings": 2,
+   "over": 10.2,
+   "txt": "Kagiso Rabada to Emilio Gay, no run, full on off, a solid forward defence to the short cover region but TdZ moves forward quickly from mid-off to cut it off",
+   "bat": "Emilio Gay",
+   "bowl": "Kagiso Rabada",
+   "tags": [],
+   "ts": 1798360084525
+  },
+  {
+   "k": "2-10.1",
+   "innings": 2,
+   "over": 10.1,
+   "txt": "Kagiso Rabada to Emilio Gay, 2 runs, full on leg-stump, Emilio Gay gets forward to flick between mid-wicket and mid-on. Bavuma chases to keep it to two",
+   "bat": "Emilio Gay",
+   "bowl": "Kagiso Rabada",
+   "tags": [],
+   "ts": 1798360054986
+  },
+  {
    "k": "ov-9",
    "innings": 2,
    "over": 9.99,
@@ -80,6 +132,28 @@
    "kind": "over",
    "runs": 6,
    "ts": 1798359738064
+  },
+  {
+   "k": "2-9.6",
+   "innings": 2,
+   "over": 9.6,
+   "txt": "Paterson to Jamie Smith, FOUR, lovely full-face and mid-on has no chance to his left. Full on off, Jamie Smith gets forward and shows the full face of the bat to drive it so nicely. Played a similar shot in the last over but found the stumps. No such problems this time",
+   "bat": "Jamie Smith",
+   "bowl": "Dane Paterson",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798359990872
+  },
+  {
+   "k": "2-9.5",
+   "innings": 2,
+   "over": 9.5,
+   "txt": "Paterson to Jamie Smith, no run, short of length and the inswinger this time, it's on the thigh pad, Jamie Smith flicks and misses",
+   "bat": "Jamie Smith",
+   "bowl": "Dane Paterson",
+   "tags": [],
+   "ts": 1798359949831
   },
   {
    "k": "2-9.4",
@@ -593,19 +667,19 @@
   {
    "team": "England",
    "short": "ENG",
-   "runs": 26,
+   "runs": 33,
    "wickets": 1,
-   "overs": 9.2,
-   "rr": 2.79,
+   "overs": 10.4,
+   "rr": 3.09,
    "batting": [
     {
      "name": "Emilio Gay",
      "out": "batting",
-     "runs": 11,
-     "balls": 29,
+     "runs": 14,
+     "balls": 33,
      "fours": 1,
      "sixes": 0,
-     "sr": 37.93
+     "sr": 42.42
     },
     {
      "name": "Ben Duckett",
@@ -619,29 +693,29 @@
     {
      "name": "Jamie Smith",
      "out": "batting",
-     "runs": 5,
-     "balls": 8,
-     "fours": 1,
+     "runs": 9,
+     "balls": 12,
+     "fours": 2,
      "sixes": 0,
-     "sr": 62.5
+     "sr": 75
     }
    ],
    "bowling": [
     {
      "name": "Kagiso Rabada",
-     "overs": 5,
+     "overs": 5.4,
      "maidens": 0,
-     "runs": 19,
+     "runs": 22,
      "wickets": 1,
-     "econ": 3.8
+     "econ": 3.9
     },
     {
      "name": "Dane Paterson",
-     "overs": 4.2,
+     "overs": 5,
      "maidens": 1,
-     "runs": 7,
+     "runs": 11,
      "wickets": 0,
-     "econ": 1.6
+     "econ": 2.2
     }
    ],
    "fow": [
