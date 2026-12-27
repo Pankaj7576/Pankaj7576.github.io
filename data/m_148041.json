@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-27T18:54:17+05:30",
- "generated_ist": "27 Dec, 06:54 PM IST",
+ "generated": "2026-12-27T18:57:12+05:30",
+ "generated_ist": "27 Dec, 06:57 PM IST",
  "match": {
   "id": "148041",
   "label": "RSA vs ENG",
@@ -9,7 +9,7 @@
   "venue": "SuperSport Park",
   "city": "Centurion",
   "state": "In Progress",
-  "status": "Day 2: 3rd Session - England lead by 14 runs",
+  "status": "Day 2: 3rd Session - England lead by 20 runs",
   "start": "1:30 PM",
   "day": "2026-12-26",
   "toss": {
@@ -36,6 +36,39 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798377955124",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Sonny Baker, right handed bat, comes to the crease",
+   "bat": "Sonny Baker",
+   "bowl": "Anrich Nortje",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798377955124
+  },
+  {
+   "k": "t-1798377891461",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Anrich Nortje to Gus Atkinson, THATS OUT!! Caught!!",
+   "bat": "Gus Atkinson",
+   "bowl": "Anrich Nortje",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798377891461
+  },
+  {
+   "k": "t-1798377868392",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Atkinson has been caught at long leg. The third umpire checks whether it's a clean catch by de Zorzi. It indeed is. OUT",
+   "bat": "ENG",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798377868392
+  },
   {
    "k": "t-1798377587474",
    "innings": 2,
@@ -102,6 +135,30 @@
    "kind": "over",
    "runs": 1,
    "ts": 1798377689951
+  },
+  {
+   "k": "2-59.2",
+   "innings": 2,
+   "over": 59.2,
+   "txt": "Anrich Nortje to Gus Atkinson, out Caught by Tony de Zorzi!! Gus Atkinson c Tony de Zorzi b Anrich Nortje 75(85) [4s-11 6s-1]",
+   "bat": "Gus Atkinson",
+   "bowl": "Anrich Nortje",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798377892747
+  },
+  {
+   "k": "2-59.1",
+   "innings": 2,
+   "over": 59.1,
+   "txt": "Anrich Nortje to Gus Atkinson, SIX, clobbered! A short delivery around leg-stump at 144.5kph from round the wicket, Atkinson moves inside the line and pulls it with aplomb over long leg for a 76m maximum. That came right off the screws",
+   "bat": "Gus Atkinson",
+   "bowl": "Anrich Nortje",
+   "tags": [
+    "6"
+   ],
+   "ts": 1798377755956
   },
   {
    "k": "ov-58",
@@ -736,10 +793,10 @@
   {
    "team": "England",
    "short": "ENG",
-   "runs": 267,
+   "runs": 260,
    "wickets": 8,
-   "overs": 59.1,
-   "rr": 4.51,
+   "overs": 58,
+   "rr": 4.48,
    "batting": [
     {
      "name": "Emilio Gay",
@@ -807,11 +864,11 @@
     {
      "name": "Gus Atkinson",
      "out": "batting",
-     "runs": 75,
-     "balls": 84,
+     "runs": 68,
+     "balls": 79,
      "fours": 11,
-     "sixes": 1,
-     "sr": 89.29
+     "sixes": 0,
+     "sr": 86.08
     },
     {
      "name": "Ollie Robinson",
@@ -826,10 +883,10 @@
      "name": "Jofra Archer",
      "out": "batting",
      "runs": 6,
-     "balls": 12,
+     "balls": 10,
      "fours": 0,
      "sixes": 0,
-     "sr": 50
+     "sr": 60
     }
    ],
    "bowling": [
@@ -867,19 +924,19 @@
     },
     {
      "name": "Anrich Nortje",
-     "overs": 12.1,
+     "overs": 12,
      "maidens": 0,
-     "runs": 82,
+     "runs": 76,
      "wickets": 3,
-     "econ": 6.7
+     "econ": 6.3
     },
     {
      "name": "Aiden Markram",
-     "overs": 2,
+     "overs": 1,
      "maidens": 1,
-     "runs": 1,
+     "runs": 0,
      "wickets": 0,
-     "econ": 0.5
+     "econ": 0
     }
    ],
    "fow": [
