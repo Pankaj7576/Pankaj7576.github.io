@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-27T20:06:15+05:30",
- "generated_ist": "27 Dec, 08:06 PM IST",
+ "generated": "2026-12-27T20:09:08+05:30",
+ "generated_ist": "27 Dec, 08:09 PM IST",
  "match": {
   "id": "151668",
   "label": "IND vs SL",
@@ -92,6 +92,18 @@
    "ts": 1798381053585
   },
   {
+   "k": "ov-14",
+   "innings": 1,
+   "over": 14.99,
+   "txt": "Over 14 — 1 1 1 1 1 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 6,
+   "ts": 1798382331614
+  },
+  {
    "k": "ov-13",
    "innings": 1,
    "over": 13.99,
@@ -102,6 +114,56 @@
    "kind": "over",
    "runs": 12,
    "ts": 1798382079211
+  },
+  {
+   "k": "1-13.6",
+   "innings": 1,
+   "over": 13.6,
+   "txt": "Nuwan Thushara to Shreyas Iyer, 1 run, to long-off",
+   "bat": "Shreyas Iyer",
+   "bowl": "Nuwan Thushara",
+   "tags": [],
+   "ts": 1798382331612
+  },
+  {
+   "k": "1-13.5",
+   "innings": 1,
+   "over": 13.5,
+   "txt": "Nuwan Thushara to Tilak Varma, 1 run, to deep mid-wicket",
+   "bat": "Tilak Varma",
+   "bowl": "Nuwan Thushara",
+   "tags": [],
+   "ts": 1798382291123
+  },
+  {
+   "k": "1-13.4",
+   "innings": 1,
+   "over": 13.4,
+   "txt": "Nuwan Thushara to Shreyas Iyer, 1 run, almost in the blockhole, and Iyer jams it out to long-on for a single",
+   "bat": "Shreyas Iyer",
+   "bowl": "Nuwan Thushara",
+   "tags": [],
+   "ts": 1798382252852
+  },
+  {
+   "k": "1-13.3",
+   "innings": 1,
+   "over": 13.3,
+   "txt": "Nuwan Thushara to Tilak Varma, 1 run, to deep mid-wicket",
+   "bat": "Tilak Varma",
+   "bowl": "Nuwan Thushara",
+   "tags": [],
+   "ts": 1798382218674
+  },
+  {
+   "k": "1-13.2",
+   "innings": 1,
+   "over": 13.2,
+   "txt": "Nuwan Thushara to Shreyas Iyer, 1 run, to short mid-wicket",
+   "bat": "Shreyas Iyer",
+   "bowl": "Nuwan Thushara",
+   "tags": [],
+   "ts": 1798382177699
   },
   {
    "k": "1-13.1",
@@ -407,10 +469,10 @@
   {
    "team": "India",
    "short": "IND",
-   "runs": 172,
+   "runs": 180,
    "wickets": 3,
-   "overs": 12.4,
-   "rr": 13.58,
+   "overs": 14,
+   "rr": 12.86,
    "batting": [
     {
      "name": "Vaibhav Sooryavanshi",
@@ -442,30 +504,30 @@
     {
      "name": "Shreyas Iyer",
      "out": "batting",
-     "runs": 31,
-     "balls": 18,
+     "runs": 35,
+     "balls": 22,
      "fours": 3,
      "sixes": 1,
-     "sr": 172.22
+     "sr": 159.09
     },
     {
      "name": "Tilak Varma",
      "out": "batting",
-     "runs": 48,
-     "balls": 24,
+     "runs": 52,
+     "balls": 28,
      "fours": 3,
      "sixes": 3,
-     "sr": 200
+     "sr": 185.71
     }
    ],
    "bowling": [
     {
      "name": "Nuwan Thushara",
-     "overs": 1,
+     "overs": 2,
      "maidens": 0,
-     "runs": 12,
+     "runs": 18,
      "wickets": 0,
-     "econ": 12
+     "econ": 9
     },
     {
      "name": "Chamindu Wickramasinghe",
@@ -501,11 +563,11 @@
     },
     {
      "name": "Vijayakanth Viyaskanth",
-     "overs": 3.4,
+     "overs": 4,
      "maidens": 0,
-     "runs": 31,
+     "runs": 33,
      "wickets": 1,
-     "econ": 8.5
+     "econ": 8.2
     },
     {
      "name": "Dasun Shanaka",
