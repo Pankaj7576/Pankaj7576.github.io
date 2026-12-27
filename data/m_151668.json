@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-27T20:18:18+05:30",
- "generated_ist": "27 Dec, 08:18 PM IST",
+ "generated": "2026-12-27T20:21:10+05:30",
+ "generated_ist": "27 Dec, 08:21 PM IST",
  "match": {
   "id": "151668",
   "label": "IND vs SL",
@@ -36,6 +36,28 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798382868783",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Shivam Dube, left handed bat, comes to the crease",
+   "bat": "Shivam Dube",
+   "bowl": "Eshan Malinga",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798382868783
+  },
+  {
+   "k": "t-1798382836703",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Eshan Malinga to Tilak Varma, THATS OUT!! Caught!!",
+   "bat": "Tilak Varma",
+   "bowl": "Eshan Malinga",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798382836703
+  },
   {
    "k": "t-1798382725246",
    "innings": 1,
@@ -136,6 +158,18 @@
    "ts": 1798381053585
   },
   {
+   "k": "ov-16",
+   "innings": 1,
+   "over": 16.99,
+   "txt": "Over 16 — 0 1 0 W 4 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 6,
+   "ts": 1798382986536
+  },
+  {
    "k": "ov-15",
    "innings": 1,
    "over": 15.99,
@@ -146,6 +180,40 @@
    "kind": "over",
    "runs": 19,
    "ts": 1798382655925
+  },
+  {
+   "k": "1-15.6",
+   "innings": 1,
+   "over": 15.6,
+   "txt": "Eshan Malinga to Shivam Dube, 1 run, to backward square leg",
+   "bat": "Shivam Dube",
+   "bowl": "Eshan Malinga",
+   "tags": [],
+   "ts": 1798382986534
+  },
+  {
+   "k": "1-15.5",
+   "innings": 1,
+   "over": 15.5,
+   "txt": "Eshan Malinga to Shivam Dube, FOUR, Shivam Dube announces his arrival with a boundary! Short and wide outside off, Dube stays flat-footed, reaches out and slashes it to the left of deep backward point for four",
+   "bat": "Shivam Dube",
+   "bowl": "Eshan Malinga",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798382952850
+  },
+  {
+   "k": "1-15.4",
+   "innings": 1,
+   "over": 15.4,
+   "txt": "Eshan Malinga to Tilak Varma, out Caught by Janith Liyanage!! Can't get underneath it, and Tilak has been caught at long-on. It's very full on the stumps, and he looks to lift it straight down the ground but is cramped for room. The bat turns on impact, and he picks out the fielder at long-on. A fine knock comes to an end, but India are losing wickets at the death. Tilak Varma c Janith Liyanage b Eshan Malinga 54(31) [4s-3 6s-3]",
+   "bat": "Tilak Varma",
+   "bowl": "Eshan Malinga",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798382837891
   },
   {
    "k": "1-15.3",
@@ -623,10 +691,10 @@
   {
    "team": "India",
    "short": "IND",
-   "runs": 200,
-   "wickets": 4,
-   "overs": 15.2,
-   "rr": 13.04,
+   "runs": 205,
+   "wickets": 5,
+   "overs": 16,
+   "rr": 12.81,
    "batting": [
     {
      "name": "Vaibhav Sooryavanshi",
@@ -666,12 +734,12 @@
     },
     {
      "name": "Tilak Varma",
-     "out": "batting",
+     "out": "c Janith Liyanage b Eshan Malinga",
      "runs": 54,
-     "balls": 29,
+     "balls": 31,
      "fours": 3,
      "sixes": 3,
-     "sr": 186.21
+     "sr": 174.19
     },
     {
      "name": "Naman Dhir",
@@ -681,6 +749,15 @@
      "fours": 0,
      "sixes": 0,
      "sr": 66.67
+    },
+    {
+     "name": "Shivam Dube",
+     "out": "batting",
+     "runs": 5,
+     "balls": 2,
+     "fours": 1,
+     "sixes": 0,
+     "sr": 250
     }
    ],
    "bowling": [
@@ -710,11 +787,11 @@
     },
     {
      "name": "Eshan Malinga",
-     "overs": 2.2,
+     "overs": 3,
      "maidens": 0,
-     "runs": 33,
-     "wickets": 1,
-     "econ": 14.1
+     "runs": 38,
+     "wickets": 2,
+     "econ": 12.7
     },
     {
      "name": "Janith Liyanage",
@@ -765,6 +842,12 @@
      "over": 14.4,
      "runs": 196,
      "n": 4
+    },
+    {
+     "name": "Tilak Varma",
+     "over": 15.4,
+     "runs": 200,
+     "n": 5
     }
    ],
    "extras": {

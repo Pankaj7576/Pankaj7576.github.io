@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-27T20:18:29+05:30",
- "generated_ist": "27 Dec, 08:18 PM IST",
+ "generated": "2026-12-27T20:21:17+05:30",
+ "generated_ist": "27 Dec, 08:21 PM IST",
  "match": {
   "id": "148041",
   "label": "RSA vs ENG",
@@ -9,7 +9,7 @@
   "venue": "SuperSport Park",
   "city": "Centurion",
   "state": "In Progress",
-  "status": "Day 2: 3rd Session - South Africa lead by 38 runs",
+  "status": "Day 2: 3rd Session - South Africa lead by 41 runs",
   "start": "1:30 PM",
   "day": "2026-12-26",
   "toss": {
@@ -113,6 +113,46 @@
    "kind": "over",
    "runs": 2,
    "ts": 1798382769037
+  },
+  {
+   "k": "3-13.4",
+   "innings": 3,
+   "over": 13.4,
+   "txt": "Jofra Archer to Temba Bavuma, no run, tailing back in from a length. Bavuma is hurried into the forward defence",
+   "bat": "Temba Bavuma",
+   "bowl": "Jofra Archer",
+   "tags": [],
+   "ts": 1798382940536
+  },
+  {
+   "k": "3-13.3",
+   "innings": 3,
+   "over": 13.3,
+   "txt": "Jofra Archer to Temba Bavuma, no run, it was the low full-toss. Bavuma goes hard at it and the ball goes off the inner half towards mid-on",
+   "bat": "Temba Bavuma",
+   "bowl": "Jofra Archer",
+   "tags": [],
+   "ts": 1798382906734
+  },
+  {
+   "k": "3-13.2",
+   "innings": 3,
+   "over": 13.2,
+   "txt": "Jofra Archer to Temba Bavuma, no run, Bavuma is going after everything, back of a length and wide outside off. Bavuma could have left it alone, but reaches for it and gets an under edge towards the keeper",
+   "bat": "Temba Bavuma",
+   "bowl": "Jofra Archer",
+   "tags": [],
+   "ts": 1798382864505
+  },
+  {
+   "k": "3-13.1",
+   "innings": 3,
+   "over": 13.1,
+   "txt": "Jofra Archer to David Bedingham, 1 run, shortish delivery closer to the off-stump. Bedingham stands tall and pushes it to covers",
+   "bat": "David Bedingham",
+   "bowl": "Jofra Archer",
+   "tags": [],
+   "ts": 1798382830619
   },
   {
    "k": "ov-12",
@@ -1072,8 +1112,8 @@
    "short": "RSA",
    "runs": 61,
    "wickets": 2,
-   "overs": 13.1,
-   "rr": 4.63,
+   "overs": 13.4,
+   "rr": 4.46,
    "batting": [
     {
      "name": "Aiden Markram",
@@ -1106,10 +1146,10 @@
      "name": "Temba Bavuma",
      "out": "batting",
      "runs": 2,
-     "balls": 10,
+     "balls": 13,
      "fours": 0,
      "sixes": 0,
-     "sr": 20
+     "sr": 15.38
     }
    ],
    "bowling": [
@@ -1131,11 +1171,11 @@
     },
     {
      "name": "Jofra Archer",
-     "overs": 2.1,
+     "overs": 2.4,
      "maidens": 0,
      "runs": 9,
      "wickets": 1,
-     "econ": 4.2
+     "econ": 3.4
     },
     {
      "name": "Sonny Baker",
