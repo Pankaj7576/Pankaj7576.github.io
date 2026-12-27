@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-27T18:01:53+05:30",
- "generated_ist": "27 Dec, 06:01 PM IST",
+ "generated": "2026-12-27T18:03:11+05:30",
+ "generated_ist": "27 Dec, 06:03 PM IST",
  "match": {
   "id": "148041",
   "label": "RSA vs ENG",
@@ -9,7 +9,7 @@
   "venue": "SuperSport Park",
   "city": "Centurion",
   "state": "In Progress",
-  "status": "Day 2: 2nd Session - England trail by 23 runs",
+  "status": "Day 2: 2nd Session - England trail by 15 runs",
   "start": "1:30 PM",
   "day": "2026-12-26",
   "toss": {
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798374564161",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Just a slip and a gully. A deep square leg back.",
+   "bat": "ENG",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798374564161
+  },
   {
    "k": "t-1798374072892",
    "innings": 2,
@@ -158,6 +169,94 @@
    "ts": 1798370485644
   },
   {
+   "k": "ov-52",
+   "innings": 2,
+   "over": 52.99,
+   "txt": "Over 52 — 0 4 4 0 0 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 8,
+   "ts": 1798374741707
+  },
+  {
+   "k": "ov-51",
+   "innings": 2,
+   "over": 51.99,
+   "txt": "Over 51 — 0 1 4 1 0 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 6,
+   "ts": 1798374473996
+  },
+  {
+   "k": "2-51.6",
+   "innings": 2,
+   "over": 51.6,
+   "txt": "Anrich Nortje to Gus Atkinson, no run, short outside off, Gus Atkinson goes on the back foot to pull to mid-on. Wanted to get it wide of mid-wicket but he mistimes that. On the bounce to the fielder",
+   "bat": "Gus Atkinson",
+   "bowl": "Anrich Nortje",
+   "tags": [],
+   "ts": 1798374741705
+  },
+  {
+   "k": "2-51.5",
+   "innings": 2,
+   "over": 51.5,
+   "txt": "Anrich Nortje to Gus Atkinson, no run, short outside off, Gus Atkinson goes on the back foot to pull, gets big on him. Misses",
+   "bat": "Gus Atkinson",
+   "bowl": "Anrich Nortje",
+   "tags": [],
+   "ts": 1798374702554
+  },
+  {
+   "k": "2-51.4",
+   "innings": 2,
+   "over": 51.4,
+   "txt": "Anrich Nortje to Gus Atkinson, no run, 143.8kph. On a short of length and tight on middle, Gus Atkinson goes on the back foot to defend solidly to mid-on",
+   "bat": "Gus Atkinson",
+   "bowl": "Anrich Nortje",
+   "tags": [],
+   "ts": 1798374665895
+  },
+  {
+   "k": "2-51.3",
+   "innings": 2,
+   "over": 51.3,
+   "txt": "Anrich Nortje to Gus Atkinson, FOUR, 144kph. 50 for Gus Atkinson. What a good knock this is. A fullish delivery outside off, Atkinson gets forward and drives on the rise. Through cover and no-one moved. Right off the middle of the bat",
+   "bat": "Gus Atkinson",
+   "bowl": "Anrich Nortje",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798374618684
+  },
+  {
+   "k": "2-51.2",
+   "innings": 2,
+   "over": 51.2,
+   "txt": "Anrich Nortje to Gus Atkinson, FOUR, 144.7kph. Short on off, Gus Atkinson is batting so well, goes on the back foot and smashes the pull well in front of square. TdZ runs and dives to his left from deep square leg but the ball wins. Picked the length so well there",
+   "bat": "Gus Atkinson",
+   "bowl": "Anrich Nortje",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798374574348
+  },
+  {
+   "k": "2-51.1",
+   "innings": 2,
+   "over": 51.1,
+   "txt": "Anrich Nortje to Gus Atkinson, no run, 142.4kph. Full on middle, Gus Atkinson gets forward and shows the full face of the bat to on-drive to mid-on",
+   "bat": "Gus Atkinson",
+   "bowl": "Anrich Nortje",
+   "tags": [],
+   "ts": 1798374537384
+  },
+  {
    "k": "ov-50",
    "innings": 2,
    "over": 50.99,
@@ -168,6 +267,26 @@
    "kind": "over",
    "runs": 3,
    "ts": 1798374241265
+  },
+  {
+   "k": "2-50.6",
+   "innings": 2,
+   "over": 50.6,
+   "txt": "Kagiso Rabada to Ollie Robinson, no run, short on the stumps, over the left shoulder as Ollie Robinson bends a little and lets it go",
+   "bat": "Ollie Robinson",
+   "bowl": "Kagiso Rabada",
+   "tags": [],
+   "ts": 1798374473994
+  },
+  {
+   "k": "2-50.5",
+   "innings": 2,
+   "over": 50.5,
+   "txt": "Kagiso Rabada to Ollie Robinson, no run, poor delivery again. Full down leg, Ollie Robinson flicks and misses",
+   "bat": "Ollie Robinson",
+   "bowl": "Kagiso Rabada",
+   "tags": [],
+   "ts": 1798374442109
   },
   {
    "k": "2-50.4",
@@ -770,120 +889,6 @@
    "bowl": "Marco Jansen",
    "tags": [],
    "ts": 1798372099603
-  },
-  {
-   "k": "2-42.3",
-   "innings": 2,
-   "over": 42.3,
-   "txt": "Marco Jansen to Gus Atkinson, no run, back over the wicket. Short and has Gus Atkinson hopping. Just over the left glove as the right one comes off",
-   "bat": "Gus Atkinson",
-   "bowl": "Marco Jansen",
-   "tags": [],
-   "ts": 1798372066441
-  },
-  {
-   "k": "2-42.2",
-   "innings": 2,
-   "over": 42.2,
-   "txt": "Marco Jansen to Jordan Cox, 1 run, to square leg",
-   "bat": "Jordan Cox",
-   "bowl": "Marco Jansen",
-   "tags": [],
-   "ts": 1798372024016
-  },
-  {
-   "k": "2-42.1",
-   "innings": 2,
-   "over": 42.1,
-   "txt": "Marco Jansen to Jordan Cox, no run, short of length and rising outside off, Jordan Cox goes on the back foot and steers to gully. Took the bottom-hand off and suggested there was extra bounce",
-   "bat": "Jordan Cox",
-   "bowl": "Marco Jansen",
-   "tags": [],
-   "ts": 1798371970766
-  },
-  {
-   "k": "ov-41",
-   "innings": 2,
-   "over": 41.99,
-   "txt": "Over 41 — 0 4 0 0 0 0",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 4,
-   "ts": 1798371479047
-  },
-  {
-   "k": "2-41.6",
-   "innings": 2,
-   "over": 41.6,
-   "txt": "Paterson to Gus Atkinson, no run",
-   "bat": "Gus Atkinson",
-   "bowl": "Dane Paterson",
-   "tags": [],
-   "ts": 1798371726663
-  },
-  {
-   "k": "2-41.5",
-   "innings": 2,
-   "over": 41.5,
-   "txt": "Paterson to Jordan Cox, 1 run, back of a length and outside off, enough width on offer. Cox guides it down to deep backward point",
-   "bat": "Jordan Cox",
-   "bowl": "Dane Paterson",
-   "tags": [],
-   "ts": 1798371688953
-  },
-  {
-   "k": "2-41.4",
-   "innings": 2,
-   "over": 41.4,
-   "txt": "Paterson to Gus Atkinson, 1 run, angling into the pads. Atkinson tucks it away to deep mid-wicket",
-   "bat": "Gus Atkinson",
-   "bowl": "Dane Paterson",
-   "tags": [],
-   "ts": 1798371648992
-  },
-  {
-   "k": "2-41.3",
-   "innings": 2,
-   "over": 41.3,
-   "txt": "Paterson to Gus Atkinson, no run",
-   "bat": "Gus Atkinson",
-   "bowl": "Dane Paterson",
-   "tags": [],
-   "ts": 1798371604793
-  },
-  {
-   "k": "2-41.2",
-   "innings": 2,
-   "over": 41.2,
-   "txt": "Paterson to Jordan Cox, 1 run, fraction shorter outside off. Cox slices it away to sweeper cover",
-   "bat": "Jordan Cox",
-   "bowl": "Dane Paterson",
-   "tags": [],
-   "ts": 1798371568861
-  },
-  {
-   "k": "2-41.1",
-   "innings": 2,
-   "over": 41.1,
-   "txt": "Paterson to Jordan Cox, no run, angling in from a length. Cox gets across and defends it towards short mid-wicket",
-   "bat": "Jordan Cox",
-   "bowl": "Dane Paterson",
-   "tags": [],
-   "ts": 1798371528237
-  },
-  {
-   "k": "ov-40",
-   "innings": 2,
-   "over": 40.99,
-   "txt": "Over 40 — 0 0 0 0 1 0",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 1,
-   "ts": 1798371221754
   }
  ],
  "posts": [],
@@ -1122,10 +1127,10 @@
   {
    "team": "England",
    "short": "ENG",
-   "runs": 223,
+   "runs": 232,
    "wickets": 7,
-   "overs": 50.3,
-   "rr": 4.42,
+   "overs": 51.5,
+   "rr": 4.48,
    "batting": [
     {
      "name": "Emilio Gay",
@@ -1193,28 +1198,28 @@
     {
      "name": "Gus Atkinson",
      "out": "batting",
-     "runs": 42,
-     "balls": 54,
-     "fours": 7,
+     "runs": 51,
+     "balls": 60,
+     "fours": 9,
      "sixes": 0,
-     "sr": 77.78
+     "sr": 85
     },
     {
      "name": "Ollie Robinson",
      "out": "batting",
      "runs": 25,
-     "balls": 22,
+     "balls": 24,
      "fours": 4,
      "sixes": 0,
-     "sr": 113.64
+     "sr": 104.17
     }
    ],
    "bowling": [
     {
      "name": "Kagiso Rabada",
-     "overs": 15.3,
+     "overs": 16,
      "maidens": 1,
-     "runs": 72,
+     "runs": 73,
      "wickets": 3,
      "econ": 4.6
     },
@@ -1244,11 +1249,11 @@
     },
     {
      "name": "Anrich Nortje",
-     "overs": 8,
+     "overs": 8.5,
      "maidens": 0,
-     "runs": 52,
+     "runs": 60,
      "wickets": 2,
-     "econ": 6.5
+     "econ": 6.8
     }
    ],
    "fow": [
