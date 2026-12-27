@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-27T17:09:06+05:30",
- "generated_ist": "27 Dec, 05:09 PM IST",
+ "generated": "2026-12-27T17:12:13+05:30",
+ "generated_ist": "27 Dec, 05:12 PM IST",
  "match": {
   "id": "166223",
   "label": "DEL vs HP",
@@ -9,7 +9,7 @@
   "venue": "ADSA Railways Cricket Ground",
   "city": "Ahmedabad",
   "state": "In Progress",
-  "status": "Himachal Pradesh need 38 runs in 8 balls",
+  "status": "Delhi won by 37 runs",
   "start": "9:00 AM",
   "day": "2026-12-27",
   "toss": {
@@ -36,6 +36,28 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798371632002",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "17:10 Local Time, 11:40 GMT, 17:10 IST: Result- Delhi won by 37 runs",
+   "bat": "HP",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798371632002
+  },
+  {
+   "k": "t-1798371625017",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Aman Chaudhary to Arpit Guleria, THATS OUT!! Caught!!",
+   "bat": "Arpit Guleria",
+   "bowl": "Aman Chaudhary",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798371625017
+  },
   {
    "k": "t-1798371228876",
    "innings": 2,
@@ -80,6 +102,18 @@
    "kind": "over",
    "runs": 17,
    "ts": 1798371249187
+  },
+  {
+   "k": "2-48.5",
+   "innings": 2,
+   "over": 48.5,
+   "txt": "Aman Chaudhary to Arpit Guleria, out Caught by (sub)Money Grewal!! Arpit Guleria c (sub)Money Grewal b Aman Chaudhary 10(9) [4s-1]",
+   "bat": "Arpit Guleria",
+   "bowl": "Aman Chaudhary",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798371626019
   },
   {
    "k": "2-48.4",
@@ -563,9 +597,9 @@
    "team": "Himachal Pradesh",
    "short": "HP",
    "runs": 342,
-   "wickets": 9,
-   "overs": 48.4,
-   "rr": 7.03,
+   "wickets": 10,
+   "overs": 48.5,
+   "rr": 7,
    "batting": [
     {
      "name": "Vaibhav Sharma",
@@ -650,12 +684,12 @@
     },
     {
      "name": "Arpit Guleria",
-     "out": "batting",
+     "out": "c (sub)Money Grewal b Aman Chaudhary",
      "runs": 10,
-     "balls": 8,
+     "balls": 9,
      "fours": 1,
      "sixes": 0,
-     "sr": 125
+     "sr": 111.11
     },
     {
      "name": "Rohit Kumar",
@@ -686,11 +720,11 @@
     },
     {
      "name": "Aman Chaudhary",
-     "overs": 9.4,
+     "overs": 9.5,
      "maidens": 0,
      "runs": 66,
-     "wickets": 3,
-     "econ": 6.8
+     "wickets": 4,
+     "econ": 6.7
     },
     {
      "name": "Digvesh Singh Rathi",
@@ -779,6 +813,12 @@
      "over": 46.5,
      "runs": 321,
      "n": 9
+    },
+    {
+     "name": "Arpit Guleria",
+     "over": 48.5,
+     "runs": 342,
+     "n": 10
     }
    ],
    "extras": {

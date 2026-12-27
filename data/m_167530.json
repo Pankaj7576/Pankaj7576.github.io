@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-27T17:09:07+05:30",
- "generated_ist": "27 Dec, 05:09 PM IST",
+ "generated": "2026-12-27T17:12:15+05:30",
+ "generated_ist": "27 Dec, 05:12 PM IST",
  "match": {
   "id": "167530",
   "label": "SYT vs MLR",
@@ -36,6 +36,28 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798371577394",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Daniel Sams to Callum Stow, THATS OUT!! Bowled!!",
+   "bat": "Callum Stow",
+   "bowl": "Daniel Sams",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798371577394
+  },
+  {
+   "k": "t-1798371466512",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Review. Caught behind query sent upstairs. Sams feels it was off the gloves. The umpire felt it was off the arm. Slower one, dug in, Matt Hennig was too early into the pull. No bat or glove on it!",
+   "bat": "MLR",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798371466512
+  },
   {
    "k": "t-1798371395732",
    "innings": 2,
@@ -124,6 +146,38 @@
    "kind": "over",
    "runs": 8,
    "ts": 1798371302500
+  },
+  {
+   "k": "2-17.4",
+   "innings": 2,
+   "over": 17.4,
+   "txt": "Daniel Sams to Callum Stow, out Bowled!! Callum Stow b Daniel Sams 2(3)",
+   "bat": "Callum Stow",
+   "bowl": "Daniel Sams",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798371578101
+  },
+  {
+   "k": "2-17.3",
+   "innings": 2,
+   "over": 17.3,
+   "txt": "Daniel Sams to Matt Hennig, 1 run, to long-on",
+   "bat": "Matt Hennig",
+   "bowl": "Daniel Sams",
+   "tags": [],
+   "ts": 1798371563498
+  },
+  {
+   "k": "2-17.2",
+   "innings": 2,
+   "over": 17.2,
+   "txt": "Daniel Sams to Matt Hennig, no run",
+   "bat": "Matt Hennig",
+   "bowl": "Daniel Sams",
+   "tags": [],
+   "ts": 1798371550910
   },
   {
    "k": "2-17.1",
@@ -505,10 +559,10 @@
   {
    "team": "Melbourne Renegades",
    "short": "MLR",
-   "runs": 133,
-   "wickets": 8,
-   "overs": 17.1,
-   "rr": 7.75,
+   "runs": 134,
+   "wickets": 9,
+   "overs": 18,
+   "rr": 7.44,
    "batting": [
     {
      "name": "Josh Brown",
@@ -585,6 +639,15 @@
     {
      "name": "Matt Hennig",
      "out": "batting",
+     "runs": 3,
+     "balls": 5,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 60
+    },
+    {
+     "name": "Callum Stow",
+     "out": "b Daniel Sams",
      "runs": 2,
      "balls": 3,
      "fours": 0,
@@ -592,13 +655,13 @@
      "sr": 66.67
     },
     {
-     "name": "Callum Stow",
+     "name": "Mustafizur Rahman",
      "out": "batting",
-     "runs": 2,
+     "runs": 0,
      "balls": 2,
      "fours": 0,
      "sixes": 0,
-     "sr": 100
+     "sr": 0
     }
    ],
    "bowling": [
@@ -620,11 +683,11 @@
     },
     {
      "name": "Daniel Sams",
-     "overs": 3.1,
+     "overs": 4,
      "maidens": 0,
-     "runs": 30,
-     "wickets": 2,
-     "econ": 9.5
+     "runs": 31,
+     "wickets": 3,
+     "econ": 7.8
     },
     {
      "name": "Tom Andrews",
@@ -691,6 +754,12 @@
      "over": 16.5,
      "runs": 131,
      "n": 8
+    },
+    {
+     "name": "Callum Stow",
+     "over": 17.4,
+     "runs": 134,
+     "n": 9
     }
    ],
    "extras": {
