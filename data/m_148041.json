@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-27T17:36:09+05:30",
- "generated_ist": "27 Dec, 05:36 PM IST",
+ "generated": "2026-12-27T17:39:07+05:30",
+ "generated_ist": "27 Dec, 05:39 PM IST",
  "match": {
   "id": "148041",
   "label": "RSA vs ENG",
@@ -9,7 +9,7 @@
   "venue": "SuperSport Park",
   "city": "Centurion",
   "state": "In Progress",
-  "status": "Day 2: 2nd Session - England trail by 58 runs",
+  "status": "Day 2: 2nd Session - England trail by 50 runs",
   "start": "1:30 PM",
   "day": "2026-12-26",
   "toss": {
@@ -92,6 +92,48 @@
    "ts": 1798370485644
   },
   {
+   "k": "ov-46",
+   "innings": 2,
+   "over": 46.99,
+   "txt": "Over 46 — 0 0 0 1 N 0 4",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 6,
+   "ts": 1798373149086
+  },
+  {
+   "k": "2-46.3",
+   "innings": 2,
+   "over": 46.3,
+   "txt": "Marco Jansen to Ollie Robinson, 2 runs, to sweeper cover",
+   "bat": "Ollie Robinson",
+   "bowl": "Marco Jansen",
+   "tags": [],
+   "ts": 1798373285471
+  },
+  {
+   "k": "2-46.2",
+   "innings": 2,
+   "over": 46.2,
+   "txt": "Marco Jansen to Ollie Robinson, no run, good length and tight on off, Ollie Robinson goes on the back foot and gets right behind the line to defend it back",
+   "bat": "Ollie Robinson",
+   "bowl": "Marco Jansen",
+   "tags": [],
+   "ts": 1798373242749
+  },
+  {
+   "k": "2-46.1",
+   "innings": 2,
+   "over": 46.1,
+   "txt": "Marco Jansen to Gus Atkinson, 1 run, short on the stumps, Gus Atkinson goes on the back foot and pulls, that was hit hard and Paterson runs and slides to his left at deep backward square-leg to keep it to one. Fine piece of fielding that",
+   "bat": "Gus Atkinson",
+   "bowl": "Marco Jansen",
+   "tags": [],
+   "ts": 1798373204979
+  },
+  {
    "k": "ov-45",
    "innings": 2,
    "over": 45.99,
@@ -102,6 +144,28 @@
    "kind": "over",
    "runs": 4,
    "ts": 1798372821977
+  },
+  {
+   "k": "2-45.6",
+   "innings": 2,
+   "over": 45.6,
+   "txt": "Paterson to Ollie Robinson, FOUR, to deep mid-wicket",
+   "bat": "Ollie Robinson",
+   "bowl": "Dane Paterson",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798373149084
+  },
+  {
+   "k": "2-45.5",
+   "innings": 2,
+   "over": 45.5,
+   "txt": "Paterson to Ollie Robinson, no run",
+   "bat": "Ollie Robinson",
+   "bowl": "Dane Paterson",
+   "tags": [],
+   "ts": 1798373147148
   },
   {
    "k": "2-45.4",
@@ -1012,10 +1076,10 @@
   {
    "team": "England",
    "short": "ENG",
-   "runs": 188,
+   "runs": 197,
    "wickets": 7,
-   "overs": 45.2,
-   "rr": 4.15,
+   "overs": 46.3,
+   "rr": 4.24,
    "batting": [
     {
      "name": "Emilio Gay",
@@ -1083,20 +1147,20 @@
     {
      "name": "Gus Atkinson",
      "out": "batting",
-     "runs": 30,
-     "balls": 38,
+     "runs": 32,
+     "balls": 41,
      "fours": 5,
      "sixes": 0,
-     "sr": 78.95
+     "sr": 78.05
     },
     {
      "name": "Ollie Robinson",
      "out": "batting",
-     "runs": 4,
-     "balls": 5,
-     "fours": 1,
+     "runs": 10,
+     "balls": 10,
+     "fours": 2,
      "sixes": 0,
-     "sr": 80
+     "sr": 100
     }
    ],
    "bowling": [
@@ -1110,19 +1174,19 @@
     },
     {
      "name": "Dane Paterson",
-     "overs": 12.2,
+     "overs": 13,
      "maidens": 1,
-     "runs": 38,
+     "runs": 44,
      "wickets": 1,
-     "econ": 3.1
+     "econ": 3.4
     },
     {
      "name": "Marco Jansen",
-     "overs": 9,
+     "overs": 9.3,
      "maidens": 1,
-     "runs": 30,
+     "runs": 33,
      "wickets": 1,
-     "econ": 3.3
+     "econ": 3.5
     },
     {
      "name": "Wiaan Mulder",
@@ -1188,9 +1252,9 @@
    "extras": {
     "byes": 2,
     "legByes": 2,
-    "noBalls": 4,
+    "noBalls": 5,
     "penalty": 0,
-    "total": 13,
+    "total": 14,
     "wides": 5
    },
    "batting_team": true,
