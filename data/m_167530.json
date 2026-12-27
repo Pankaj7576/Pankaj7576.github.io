@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-27T16:54:09+05:30",
- "generated_ist": "27 Dec, 04:54 PM IST",
+ "generated": "2026-12-27T16:57:11+05:30",
+ "generated_ist": "27 Dec, 04:57 PM IST",
  "match": {
   "id": "167530",
   "label": "SYT vs MLR",
@@ -9,7 +9,7 @@
   "venue": "Sydney Showground Stadium",
   "city": "Sydney",
   "state": "In Progress",
-  "status": "Melbourne Renegades need 62 runs in 31 balls",
+  "status": "Melbourne Renegades need 62 runs in 30 balls",
   "start": "1:45 PM",
   "day": "2026-12-27",
   "toss": {
@@ -36,6 +36,28 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798370765647",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Lockie Ferguson [2.0-0-26-0] is back into the attack",
+   "bat": "Sutherland",
+   "bowl": "Lockie Ferguson",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798370765647
+  },
+  {
+   "k": "t-1798370674287",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Matt Hennig, right handed bat, comes to the crease",
+   "bat": "Matt Hennig",
+   "bowl": "Daniel Sams",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798370674287
+  },
   {
    "k": "t-1798370620909",
    "innings": 2,
@@ -114,6 +136,18 @@
    "ts": 1798370067318
   },
   {
+   "k": "ov-15",
+   "innings": 2,
+   "over": 15.99,
+   "txt": "Over 15 — 0 0 1 1 W 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 2,
+   "ts": 1798370720010
+  },
+  {
    "k": "ov-14",
    "innings": 2,
    "over": 14.99,
@@ -124,6 +158,16 @@
    "kind": "over",
    "runs": 4,
    "ts": 1798370384528
+  },
+  {
+   "k": "2-14.6",
+   "innings": 2,
+   "over": 14.6,
+   "txt": "Daniel Sams to Matt Hennig, no run",
+   "bat": "Matt Hennig",
+   "bowl": "Daniel Sams",
+   "tags": [],
+   "ts": 1798370720008
   },
   {
    "k": "2-14.5",
@@ -464,9 +508,9 @@
    "team": "Melbourne Renegades",
    "short": "MLR",
    "runs": 115,
-   "wickets": 6,
-   "overs": 14.4,
-   "rr": 7.84,
+   "wickets": 7,
+   "overs": 14.5,
+   "rr": 7.75,
    "batting": [
     {
      "name": "Josh Brown",
@@ -533,12 +577,21 @@
     },
     {
      "name": "Thomas Stewart Rogers",
-     "out": "batting",
+     "out": "c David Warner b Daniel Sams",
      "runs": 2,
-     "balls": 5,
+     "balls": 6,
      "fours": 0,
      "sixes": 0,
-     "sr": 40
+     "sr": 33.33
+    },
+    {
+     "name": "Matt Hennig",
+     "out": "batting",
+     "runs": 0,
+     "balls": 0,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 0
     }
    ],
    "bowling": [
@@ -560,11 +613,11 @@
     },
     {
      "name": "Daniel Sams",
-     "overs": 2.4,
+     "overs": 2.5,
      "maidens": 0,
      "runs": 29,
-     "wickets": 1,
-     "econ": 10.9
+     "wickets": 2,
+     "econ": 10.2
     },
     {
      "name": "Tom Andrews",
@@ -619,6 +672,12 @@
      "over": 13.2,
      "runs": 110,
      "n": 6
+    },
+    {
+     "name": "Thomas Stewart Rogers",
+     "over": 14.5,
+     "runs": 115,
+     "n": 7
     }
    ],
    "extras": {
