@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-27T20:00:16+05:30",
- "generated_ist": "27 Dec, 08:00 PM IST",
+ "generated": "2026-12-27T20:03:12+05:30",
+ "generated_ist": "27 Dec, 08:03 PM IST",
  "match": {
   "id": "148041",
   "label": "RSA vs ENG",
@@ -9,7 +9,7 @@
   "venue": "SuperSport Park",
   "city": "Centurion",
   "state": "In Progress",
-  "status": "Day 2: 3rd Session - South Africa lead by 21 runs",
+  "status": "Day 2: 3rd Session - South Africa lead by 27 runs",
   "start": "1:30 PM",
   "day": "2026-12-26",
   "toss": {
@@ -36,6 +36,28 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798381853985",
+   "innings": 3,
+   "over": 0.0,
+   "txt": "Sonny Baker, right-arm fast medium, comes into the attack",
+   "bat": "David Bedingham",
+   "bowl": "Sonny Baker",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798381853985
+  },
+  {
+   "k": "t-1798381645249",
+   "innings": 3,
+   "over": 0.0,
+   "txt": "Temba Bavuma, right handed bat, comes to the crease",
+   "bat": "Temba Bavuma",
+   "bowl": "Jofra Archer",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798381645249
+  },
   {
    "k": "t-1798381508868",
    "innings": 3,
@@ -70,6 +92,40 @@
    "ts": 1798380765274
   },
   {
+   "k": "ov-10",
+   "innings": 3,
+   "over": 10.99,
+   "txt": "Over 10 — W 0 1 0 1 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 2,
+   "ts": 1798381795680
+  },
+  {
+   "k": "3-10.2",
+   "innings": 3,
+   "over": 10.2,
+   "txt": "Sonny Baker to David Bedingham, no run",
+   "bat": "David Bedingham",
+   "bowl": "Sonny Baker",
+   "tags": [],
+   "ts": 1798381907587
+  },
+  {
+   "k": "3-10.1",
+   "innings": 3,
+   "over": 10.1,
+   "txt": "Sonny Baker to David Bedingham, FOUR, to sweeper cover",
+   "bat": "David Bedingham",
+   "bowl": "Sonny Baker",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798381861366
+  },
+  {
    "k": "ov-9",
    "innings": 3,
    "over": 9.99,
@@ -80,6 +136,56 @@
    "kind": "over",
    "runs": 6,
    "ts": 1798381333529
+  },
+  {
+   "k": "3-9.6",
+   "innings": 3,
+   "over": 9.6,
+   "txt": "Jofra Archer to Temba Bavuma, no run, back of a length delivery shaping in on off, tucked with a closed bat-face in front of square on the leg-side",
+   "bat": "Temba Bavuma",
+   "bowl": "Jofra Archer",
+   "tags": [],
+   "ts": 1798381795678
+  },
+  {
+   "k": "3-9.5",
+   "innings": 3,
+   "over": 9.5,
+   "txt": "Jofra Archer to David Bedingham, 1 run, on a length and angling in on off, Bedingham jabs it to covers for a quick single",
+   "bat": "David Bedingham",
+   "bowl": "Jofra Archer",
+   "tags": [],
+   "ts": 1798381757856
+  },
+  {
+   "k": "3-9.4",
+   "innings": 3,
+   "over": 9.4,
+   "txt": "Jofra Archer to David Bedingham, no run",
+   "bat": "David Bedingham",
+   "bowl": "Jofra Archer",
+   "tags": [],
+   "ts": 1798381724092
+  },
+  {
+   "k": "3-9.3",
+   "innings": 3,
+   "over": 9.3,
+   "txt": "Jofra Archer to Temba Bavuma, 1 run, back of a length delivery nipping in on off",
+   "bat": "Temba Bavuma",
+   "bowl": "Jofra Archer",
+   "tags": [],
+   "ts": 1798381684113
+  },
+  {
+   "k": "3-9.2",
+   "innings": 3,
+   "over": 9.2,
+   "txt": "Jofra Archer to Temba Bavuma, no run, short of length outside off, holding its line, Bavuma leaves it alone",
+   "bat": "Temba Bavuma",
+   "bowl": "Jofra Archer",
+   "tags": [],
+   "ts": 1798381648735
   },
   {
    "k": "3-9.1",
@@ -753,10 +859,10 @@
   {
    "team": "South Africa",
    "short": "RSA",
-   "runs": 42,
+   "runs": 47,
    "wickets": 2,
-   "overs": 9.3,
-   "rr": 4.42,
+   "overs": 10.2,
+   "rr": 4.55,
    "batting": [
     {
      "name": "Aiden Markram",
@@ -779,20 +885,20 @@
     {
      "name": "David Bedingham",
      "out": "batting",
-     "runs": 10,
-     "balls": 11,
-     "fours": 2,
+     "runs": 15,
+     "balls": 15,
+     "fours": 3,
      "sixes": 0,
-     "sr": 90.91
+     "sr": 100
     },
     {
      "name": "Temba Bavuma",
      "out": "batting",
      "runs": 1,
-     "balls": 2,
+     "balls": 3,
      "fours": 0,
      "sixes": 0,
-     "sr": 50
+     "sr": 33.33
     }
    ],
    "bowling": [
@@ -814,11 +920,19 @@
     },
     {
      "name": "Jofra Archer",
-     "overs": 0.3,
+     "overs": 1,
      "maidens": 0,
-     "runs": 1,
+     "runs": 2,
      "wickets": 1,
      "econ": 2
+    },
+    {
+     "name": "Sonny Baker",
+     "overs": 0.2,
+     "maidens": 0,
+     "runs": 4,
+     "wickets": 0,
+     "econ": 12
     }
    ],
    "fow": [
