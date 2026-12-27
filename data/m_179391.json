@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-27T19:21:09+05:30",
- "generated_ist": "27 Dec, 07:21 PM IST",
+ "generated": "2026-12-27T19:24:14+05:30",
+ "generated_ist": "27 Dec, 07:24 PM IST",
  "match": {
   "id": "179391",
   "label": "GB vs MUMR",
@@ -191,6 +191,18 @@
    "ts": 1798307637895
   },
   {
+   "k": "ov-3",
+   "innings": 1,
+   "over": 3.99,
+   "txt": "Over 3 — 0 1 Wd W 1 4 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 7,
+   "ts": 1798379487251
+  },
+  {
    "k": "ov-2",
    "innings": 1,
    "over": 2.99,
@@ -201,6 +213,38 @@
    "kind": "over",
    "runs": 1,
    "ts": 1798379086883
+  },
+  {
+   "k": "1-2.6",
+   "innings": 1,
+   "over": 2.6,
+   "txt": "Maniratnam Surya to Bhavesh Mistry, no run",
+   "bat": "Bhavesh Mistry",
+   "bowl": "Maniratnam Surya",
+   "tags": [],
+   "ts": 1798379487249
+  },
+  {
+   "k": "1-2.5",
+   "innings": 1,
+   "over": 2.5,
+   "txt": "Maniratnam Surya to Bhavesh Mistry, FOUR",
+   "bat": "Bhavesh Mistry",
+   "bowl": "Maniratnam Surya",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798379486560
+  },
+  {
+   "k": "1-2.4",
+   "innings": 1,
+   "over": 2.4,
+   "txt": "Maniratnam Surya to Sumit Solanki, 1 run",
+   "bat": "Sumit Solanki",
+   "bowl": "Maniratnam Surya",
+   "tags": [],
+   "ts": 1798379484577
   },
   {
    "k": "1-2.3",
@@ -376,10 +420,10 @@
   {
    "team": "Gujarat Badgers",
    "short": "GB",
-   "runs": 6,
+   "runs": 11,
    "wickets": 3,
-   "overs": 2.3,
-   "rr": 2.4,
+   "overs": 3,
+   "rr": 3.67,
    "batting": [
     {
      "name": "Jay Mandaliya",
@@ -411,30 +455,30 @@
     {
      "name": "Bhavesh Mistry",
      "out": "batting",
-     "runs": 2,
-     "balls": 4,
-     "fours": 0,
+     "runs": 6,
+     "balls": 6,
+     "fours": 1,
      "sixes": 0,
-     "sr": 50
+     "sr": 100
     },
     {
      "name": "Sumit Solanki",
      "out": "batting",
-     "runs": 0,
-     "balls": 0,
+     "runs": 1,
+     "balls": 1,
      "fours": 0,
      "sixes": 0,
-     "sr": 0
+     "sr": 100
     }
    ],
    "bowling": [
     {
      "name": "Maniratnam Surya",
-     "overs": 1.3,
+     "overs": 2,
      "maidens": 0,
-     "runs": 5,
+     "runs": 10,
      "wickets": 2,
-     "econ": 3.3
+     "econ": 5
     },
     {
      "name": "Dhananjay Naik",
