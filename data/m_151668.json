@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-27T20:27:10+05:30",
- "generated_ist": "27 Dec, 08:27 PM IST",
+ "generated": "2026-12-27T20:30:14+05:30",
+ "generated_ist": "27 Dec, 08:30 PM IST",
  "match": {
   "id": "151668",
   "label": "IND vs SL",
@@ -169,6 +169,18 @@
    "ts": 1798381053585
   },
   {
+   "k": "ov-18",
+   "innings": 1,
+   "over": 18.99,
+   "txt": "Over 18 — 4 1 4 Wd 6 0 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 17,
+   "ts": 1798383566002
+  },
+  {
    "k": "ov-17",
    "innings": 1,
    "over": 17.99,
@@ -179,6 +191,38 @@
    "kind": "over",
    "runs": 13,
    "ts": 1798383258110
+  },
+  {
+   "k": "1-17.6",
+   "innings": 1,
+   "over": 17.6,
+   "txt": "Eshan Malinga to Naman Dhir, 1 run, pace off, going across him outside off. Naman reaches out and flat-bats it towards long-on, with one hand coming off the handle",
+   "bat": "Naman Dhir",
+   "bowl": "Eshan Malinga",
+   "tags": [],
+   "ts": 1798383566000
+  },
+  {
+   "k": "1-17.5",
+   "innings": 1,
+   "over": 17.5,
+   "txt": "Eshan Malinga to Naman Dhir, no run, comes round the wicket and nails the yorker on off and middle, Naman Dhir jams it back to Eshan Malinga",
+   "bat": "Naman Dhir",
+   "bowl": "Eshan Malinga",
+   "tags": [],
+   "ts": 1798383528199
+  },
+  {
+   "k": "1-17.4",
+   "innings": 1,
+   "over": 17.4,
+   "txt": "Eshan Malinga to Naman Dhir, SIX, Naman Dhir is proving so effective at this stage of the innings, nailing the finisher's role! Pace off, but full, and he gets his back leg bent before launching it over wide long-on for a massive six, travelling 87 metres",
+   "bat": "Naman Dhir",
+   "bowl": "Eshan Malinga",
+   "tags": [
+    "6"
+   ],
+   "ts": 1798383476790
   },
   {
    "k": "1-17.3",
@@ -812,10 +856,10 @@
   {
    "team": "India",
    "short": "IND",
-   "runs": 213,
+   "runs": 235,
    "wickets": 5,
-   "overs": 16.4,
-   "rr": 12.78,
+   "overs": 18,
+   "rr": 13.06,
    "batting": [
     {
      "name": "Vaibhav Sooryavanshi",
@@ -865,18 +909,18 @@
     {
      "name": "Naman Dhir",
      "out": "batting",
-     "runs": 9,
-     "balls": 6,
-     "fours": 0,
-     "sixes": 1,
-     "sr": 150
+     "runs": 24,
+     "balls": 11,
+     "fours": 2,
+     "sixes": 2,
+     "sr": 218.18
     },
     {
      "name": "Shivam Dube",
      "out": "batting",
-     "runs": 6,
-     "balls": 3,
-     "fours": 1,
+     "runs": 12,
+     "balls": 6,
+     "fours": 2,
      "sixes": 0,
      "sr": 200
     }
@@ -884,11 +928,11 @@
    "bowling": [
     {
      "name": "Nuwan Thushara",
-     "overs": 2.4,
+     "overs": 3,
      "maidens": 0,
-     "runs": 26,
+     "runs": 31,
      "wickets": 0,
-     "econ": 9.8
+     "econ": 10.3
     },
     {
      "name": "Chamindu Wickramasinghe",
@@ -908,11 +952,11 @@
     },
     {
      "name": "Eshan Malinga",
-     "overs": 3,
+     "overs": 4,
      "maidens": 0,
-     "runs": 38,
+     "runs": 55,
      "wickets": 2,
-     "econ": 12.7
+     "econ": 13.8
     },
     {
      "name": "Janith Liyanage",
@@ -976,8 +1020,8 @@
     "legByes": 1,
     "noBalls": 2,
     "penalty": 0,
-    "total": 6,
-    "wides": 3
+    "total": 7,
+    "wides": 4
    },
    "batting_team": true,
    "id": 2
