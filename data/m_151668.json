@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-27T19:03:06+05:30",
- "generated_ist": "27 Dec, 07:03 PM IST",
+ "generated": "2026-12-27T19:06:08+05:30",
+ "generated_ist": "27 Dec, 07:06 PM IST",
  "match": {
   "id": "151668",
   "label": "IND vs SL",
@@ -8,7 +8,7 @@
   "series": "Sri Lanka tour of India, 2026",
   "venue": "Maharashtra Cricket Association Stadium",
   "city": "Pune",
-  "state": "Toss",
+  "state": "In Progress",
   "status": "India opt to bat",
   "start": "7:00 PM",
   "day": "2026-12-27",
@@ -235,6 +235,38 @@
    "ts": 1798292530090
   },
   {
+   "k": "1-0.5",
+   "innings": 1,
+   "over": 0.5,
+   "txt": "Nuwan Thushara to Vaibhav Sooryavanshi, SIX, misses his length this time, and Vaibhav isn't going to miss out! Pace off at just under 117kph, but it's full enough for Vaibhav to free his arms and launch it over wide long-off for another six",
+   "bat": "Vaibhav Sooryavanshi",
+   "bowl": "Nuwan Thushara",
+   "tags": [
+    "6"
+   ],
+   "ts": 1798378450727
+  },
+  {
+   "k": "1-0.4",
+   "innings": 1,
+   "over": 0.4,
+   "txt": "Nuwan Thushara to Vaibhav Sooryavanshi, no run, this is death bowling in the very first over! A slower yorker around off, and Vaibhav squeezes it out towards cover-point",
+   "bat": "Vaibhav Sooryavanshi",
+   "bowl": "Nuwan Thushara",
+   "tags": [],
+   "ts": 1798378404814
+  },
+  {
+   "k": "1-0.3",
+   "innings": 1,
+   "over": 0.3,
+   "txt": "Nuwan Thushara to Vaibhav Sooryavanshi, no run",
+   "bat": "Vaibhav Sooryavanshi",
+   "bowl": "Nuwan Thushara",
+   "tags": [],
+   "ts": 1798378362789
+  },
+  {
    "k": "1-0.2",
    "innings": 1,
    "over": 0.2,
@@ -262,19 +294,19 @@
   {
    "team": "India",
    "short": "IND",
-   "runs": 6,
+   "runs": 12,
    "wickets": 0,
-   "overs": 0.3,
-   "rr": 12,
+   "overs": 0.5,
+   "rr": 14.4,
    "batting": [
     {
      "name": "Vaibhav Sooryavanshi",
      "out": "batting",
-     "runs": 6,
-     "balls": 3,
+     "runs": 12,
+     "balls": 5,
      "fours": 0,
-     "sixes": 1,
-     "sr": 200
+     "sixes": 2,
+     "sr": 240
     },
     {
      "name": "Abhishek Sharma",
@@ -289,11 +321,11 @@
    "bowling": [
     {
      "name": "Nuwan Thushara",
-     "overs": 0.3,
+     "overs": 0.5,
      "maidens": 0,
-     "runs": 6,
+     "runs": 12,
      "wickets": 0,
-     "econ": 12
+     "econ": 14.4
     }
    ],
    "fow": [],
@@ -305,7 +337,7 @@
     "total": 0,
     "wides": 0
    },
-   "batting_team": false,
+   "batting_team": true,
    "id": 2
   }
  ],
