@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-27T19:09:05+05:30",
- "generated_ist": "27 Dec, 07:09 PM IST",
+ "generated": "2026-12-27T19:12:12+05:30",
+ "generated_ist": "27 Dec, 07:12 PM IST",
  "match": {
   "id": "151668",
   "label": "IND vs SL",
@@ -269,6 +269,18 @@
    "ts": 1798378506763
   },
   {
+   "k": "1-1.3",
+   "innings": 1,
+   "over": 1.3,
+   "txt": "Wickramasinghe to Vaibhav Sooryavanshi, no ball, FOUR, to backward square leg",
+   "bat": "Vaibhav Sooryavanshi",
+   "bowl": "Chamindu Wickramasinghe",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798378763519
+  },
+  {
    "k": "1-1.2",
    "innings": 1,
    "over": 1.2,
@@ -358,19 +370,19 @@
   {
    "team": "India",
    "short": "IND",
-   "runs": 21,
+   "runs": 27,
    "wickets": 0,
-   "overs": 1.1,
-   "rr": 18,
+   "overs": 1.2,
+   "rr": 20.25,
    "batting": [
     {
      "name": "Vaibhav Sooryavanshi",
      "out": "batting",
-     "runs": 18,
-     "balls": 8,
+     "runs": 24,
+     "balls": 9,
      "fours": 0,
-     "sixes": 3,
-     "sr": 225
+     "sixes": 4,
+     "sr": 266.67
     },
     {
      "name": "Abhishek Sharma",
@@ -393,11 +405,11 @@
     },
     {
      "name": "Chamindu Wickramasinghe",
-     "overs": 0.1,
+     "overs": 0.2,
      "maidens": 0,
-     "runs": 8,
+     "runs": 14,
      "wickets": 0,
-     "econ": 48
+     "econ": 42
     }
    ],
    "fow": [],
