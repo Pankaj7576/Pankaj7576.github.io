@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-27T18:57:12+05:30",
- "generated_ist": "27 Dec, 06:57 PM IST",
+ "generated": "2026-12-27T19:00:17+05:30",
+ "generated_ist": "27 Dec, 07:00 PM IST",
  "match": {
   "id": "148041",
   "label": "RSA vs ENG",
@@ -125,6 +125,18 @@
    "ts": 1798375079521
   },
   {
+   "k": "ov-60",
+   "innings": 2,
+   "over": 60.99,
+   "txt": "Over 60 — 6 W 0 0 0 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 6,
+   "ts": 1798378149239
+  },
+  {
    "k": "ov-59",
    "innings": 2,
    "over": 59.99,
@@ -135,6 +147,46 @@
    "kind": "over",
    "runs": 1,
    "ts": 1798377689951
+  },
+  {
+   "k": "2-59.6",
+   "innings": 2,
+   "over": 59.6,
+   "txt": "Anrich Nortje to Sonny Baker, no run",
+   "bat": "Sonny Baker",
+   "bowl": "Anrich Nortje",
+   "tags": [],
+   "ts": 1798378149237
+  },
+  {
+   "k": "2-59.5",
+   "innings": 2,
+   "over": 59.5,
+   "txt": "Anrich Nortje to Sonny Baker, no run",
+   "bat": "Sonny Baker",
+   "bowl": "Anrich Nortje",
+   "tags": [],
+   "ts": 1798378100128
+  },
+  {
+   "k": "2-59.4",
+   "innings": 2,
+   "over": 59.4,
+   "txt": "Anrich Nortje to Sonny Baker, no run",
+   "bat": "Sonny Baker",
+   "bowl": "Anrich Nortje",
+   "tags": [],
+   "ts": 1798378041080
+  },
+  {
+   "k": "2-59.3",
+   "innings": 2,
+   "over": 59.3,
+   "txt": "Anrich Nortje to Sonny Baker, no run",
+   "bat": "Sonny Baker",
+   "bowl": "Anrich Nortje",
+   "tags": [],
+   "ts": 1798378001499
   },
   {
    "k": "2-59.2",
@@ -793,10 +845,10 @@
   {
    "team": "England",
    "short": "ENG",
-   "runs": 260,
-   "wickets": 8,
-   "overs": 58,
-   "rr": 4.48,
+   "runs": 267,
+   "wickets": 9,
+   "overs": 60,
+   "rr": 4.45,
    "batting": [
     {
      "name": "Emilio Gay",
@@ -863,12 +915,12 @@
     },
     {
      "name": "Gus Atkinson",
-     "out": "batting",
-     "runs": 68,
-     "balls": 79,
+     "out": "c Tony de Zorzi b Anrich Nortje",
+     "runs": 75,
+     "balls": 85,
      "fours": 11,
-     "sixes": 0,
-     "sr": 86.08
+     "sixes": 1,
+     "sr": 88.24
     },
     {
      "name": "Ollie Robinson",
@@ -883,10 +935,19 @@
      "name": "Jofra Archer",
      "out": "batting",
      "runs": 6,
-     "balls": 10,
+     "balls": 12,
      "fours": 0,
      "sixes": 0,
-     "sr": 60
+     "sr": 50
+    },
+    {
+     "name": "Sonny Baker",
+     "out": "batting",
+     "runs": 0,
+     "balls": 4,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 0
     }
    ],
    "bowling": [
@@ -924,19 +985,19 @@
     },
     {
      "name": "Anrich Nortje",
-     "overs": 12,
+     "overs": 13,
      "maidens": 0,
-     "runs": 76,
-     "wickets": 3,
+     "runs": 82,
+     "wickets": 4,
      "econ": 6.3
     },
     {
      "name": "Aiden Markram",
-     "overs": 1,
+     "overs": 2,
      "maidens": 1,
-     "runs": 0,
+     "runs": 1,
      "wickets": 0,
-     "econ": 0
+     "econ": 0.5
     }
    ],
    "fow": [
@@ -987,6 +1048,12 @@
      "over": 53.4,
      "runs": 233,
      "n": 8
+    },
+    {
+     "name": "Gus Atkinson",
+     "over": 59.2,
+     "runs": 267,
+     "n": 9
     }
    ],
    "extras": {
