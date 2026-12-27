@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-27T20:42:21+05:30",
- "generated_ist": "27 Dec, 08:42 PM IST",
+ "generated": "2026-12-27T20:45:17+05:30",
+ "generated_ist": "27 Dec, 08:45 PM IST",
  "match": {
   "id": "148041",
   "label": "RSA vs ENG",
@@ -37,15 +37,27 @@
  },
  "balls": [
   {
-   "k": "t-1798383589502",
+   "k": "t-1798384431590",
    "innings": 3,
    "over": 0.0,
-   "txt": "Our correspondent at the ground, Telford Vice mentions - seems a spectator near the top of the walkway leading to the dressing room is unhappy with something Markram said or did as he passed him. Simon Harmer leaned over the barrier to talk with the fan. Then South Africa's team manager, Volvo Masubelele, went into the crowd to talk with the spectator. There were handshakes and thumbs-ups.",
-   "bat": "RSA",
-   "bowl": "",
+   "txt": "Ollie Robinson [5.0-2-19-0] is back into the attack",
+   "bat": "David Bedingham",
+   "bowl": "Ollie Robinson",
    "tags": [],
    "kind": "text",
-   "ts": 1798383589502
+   "ts": 1798384431590
+  },
+  {
+   "k": "ov-18",
+   "innings": 3,
+   "over": 18.99,
+   "txt": "Over 18 — 4 0 0 0 0 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 4,
+   "ts": 1798384358415
   },
   {
    "k": "ov-17",
@@ -60,10 +72,20 @@
    "ts": 1798384079342
   },
   {
+   "k": "3-17.6",
+   "innings": 3,
+   "over": 17.6,
+   "txt": "Jofra Archer to Temba Bavuma, no run, bouncer on the stumps. Bavuma negotiates it well and ducks under it",
+   "bat": "Temba Bavuma",
+   "bowl": "Jofra Archer",
+   "tags": [],
+   "ts": 1798384358413
+  },
+  {
    "k": "3-17.5",
    "innings": 3,
    "over": 17.5,
-   "txt": "Jofra Archer to Temba Bavuma, no run",
+   "txt": "Jofra Archer to Temba Bavuma, no run, this is hostile fast bowling, well directed short delivery on the stumps. Bavuma does well to defend it with soft hands as short leg is in place and it can easily go to him",
    "bat": "Temba Bavuma",
    "bowl": "Jofra Archer",
    "tags": [],
@@ -186,18 +208,6 @@
    "ts": 1798383875125
   },
   {
-   "k": "ov-15",
-   "innings": 3,
-   "over": 15.99,
-   "txt": "Over 15 — 0 0 1 0 0 0",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 1,
-   "ts": 1798383362538
-  },
-  {
    "k": "3-15.6",
    "innings": 3,
    "over": 15.6,
@@ -256,26 +266,6 @@
    "bowl": "Jofra Archer",
    "tags": [],
    "ts": 1798383602049
-  },
-  {
-   "k": "3-14.6",
-   "innings": 3,
-   "over": 14.6,
-   "txt": "Sonny Baker to Temba Bavuma, no run, fuller length delivery on off. Bavuma drives it to covers. He is struggling with his right wrist and is in some pain. The physio has come out to tend to him.",
-   "bat": "Temba Bavuma",
-   "bowl": "Sonny Baker",
-   "tags": [],
-   "ts": 1798383362536
-  },
-  {
-   "k": "3-14.5",
-   "innings": 3,
-   "over": 14.5,
-   "txt": "Sonny Baker to Temba Bavuma, no run, Baker goes full again, right on the money. Bavuma pushes it back to the bowler",
-   "bat": "Temba Bavuma",
-   "bowl": "Sonny Baker",
-   "tags": [],
-   "ts": 1798383306152
   }
  ],
  "posts": [],
@@ -747,8 +737,8 @@
    "short": "RSA",
    "runs": 73,
    "wickets": 2,
-   "overs": 17.3,
-   "rr": 4.17,
+   "overs": 18,
+   "rr": 4.06,
    "batting": [
     {
      "name": "Aiden Markram",
@@ -781,10 +771,10 @@
      "name": "Temba Bavuma",
      "out": "batting",
      "runs": 6,
-     "balls": 23,
+     "balls": 26,
      "fours": 1,
      "sixes": 0,
-     "sr": 26.09
+     "sr": 23.08
     }
    ],
    "bowling": [
@@ -806,11 +796,11 @@
     },
     {
      "name": "Jofra Archer",
-     "overs": 4.3,
+     "overs": 5,
      "maidens": 0,
      "runs": 16,
      "wickets": 1,
-     "econ": 3.6
+     "econ": 3.2
     },
     {
      "name": "Sonny Baker",
