@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-27T20:21:17+05:30",
- "generated_ist": "27 Dec, 08:21 PM IST",
+ "generated": "2026-12-27T20:24:20+05:30",
+ "generated_ist": "27 Dec, 08:24 PM IST",
  "match": {
   "id": "148041",
   "label": "RSA vs ENG",
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798382979157",
+   "innings": 3,
+   "over": 0.0,
+   "txt": "Bavuma's bat has been broken as the ball hit the higher part of the bat. Replacement bat has come.",
+   "bat": "RSA",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798382979157
+  },
   {
    "k": "t-1798382392242",
    "innings": 3,
@@ -103,6 +114,38 @@
    "ts": 1798380765274
   },
   {
+   "k": "ov-14",
+   "innings": 3,
+   "over": 14.99,
+   "txt": "Over 14 — 1 0 0 0 0 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 1,
+   "ts": 1798383070506
+  },
+  {
+   "k": "3-14.2",
+   "innings": 3,
+   "over": 14.2,
+   "txt": "Sonny Baker to David Bedingham, no run, back of a length and angling in. Bedingham stays back and defends it",
+   "bat": "David Bedingham",
+   "bowl": "Sonny Baker",
+   "tags": [],
+   "ts": 1798383174058
+  },
+  {
+   "k": "3-14.1",
+   "innings": 3,
+   "over": 14.1,
+   "txt": "Sonny Baker to David Bedingham, no run, full and tailing into the stumps. Bedingham closes the bat-face early as he looked to play it to the leg side, the ball goes off the outer half to covers",
+   "bat": "David Bedingham",
+   "bowl": "Sonny Baker",
+   "tags": [],
+   "ts": 1798383136797
+  },
+  {
    "k": "ov-13",
    "innings": 3,
    "over": 13.99,
@@ -113,6 +156,26 @@
    "kind": "over",
    "runs": 2,
    "ts": 1798382769037
+  },
+  {
+   "k": "3-13.6",
+   "innings": 3,
+   "over": 13.6,
+   "txt": "Jofra Archer to Temba Bavuma, no run",
+   "bat": "Temba Bavuma",
+   "bowl": "Jofra Archer",
+   "tags": [],
+   "ts": 1798383070504
+  },
+  {
+   "k": "3-13.5",
+   "innings": 3,
+   "over": 13.5,
+   "txt": "Jofra Archer to Temba Bavuma, no run, back of a length and outside off. Bavuma stays back and pushes it to point",
+   "bat": "Temba Bavuma",
+   "bowl": "Jofra Archer",
+   "tags": [],
+   "ts": 1798383028671
   },
   {
    "k": "3-13.4",
@@ -1112,8 +1175,8 @@
    "short": "RSA",
    "runs": 61,
    "wickets": 2,
-   "overs": 13.4,
-   "rr": 4.46,
+   "overs": 14,
+   "rr": 4.36,
    "batting": [
     {
      "name": "Aiden Markram",
@@ -1146,10 +1209,10 @@
      "name": "Temba Bavuma",
      "out": "batting",
      "runs": 2,
-     "balls": 13,
+     "balls": 15,
      "fours": 0,
      "sixes": 0,
-     "sr": 15.38
+     "sr": 13.33
     }
    ],
    "bowling": [
@@ -1171,11 +1234,11 @@
     },
     {
      "name": "Jofra Archer",
-     "overs": 2.4,
+     "overs": 3,
      "maidens": 0,
      "runs": 9,
      "wickets": 1,
-     "econ": 3.4
+     "econ": 3
     },
     {
      "name": "Sonny Baker",
