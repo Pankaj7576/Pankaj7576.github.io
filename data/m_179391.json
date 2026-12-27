@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-27T20:03:08+05:30",
- "generated_ist": "27 Dec, 08:03 PM IST",
+ "generated": "2026-12-27T20:06:17+05:30",
+ "generated_ist": "27 Dec, 08:06 PM IST",
  "match": {
   "id": "179391",
   "label": "GB vs MUMR",
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798381993935",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Pranav Bhoir, right-arm medium, comes into the attack",
+   "bat": "Sumit Solanki",
+   "bowl": "Pranav Bhoir",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798381993935
+  },
   {
    "k": "t-1798381801729",
    "innings": 1,
@@ -81,6 +92,49 @@
    "ts": 1798380333258
   },
   {
+   "k": "t-1798380147855",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Sohail Shaikh, right-arm medium, comes into the attack",
+   "bat": "Bhavesh Mistry",
+   "bowl": "Sohail Shaikh",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798380147855
+  },
+  {
+   "k": "ov-8",
+   "innings": 1,
+   "over": 8.99,
+   "txt": "Over 8 — Wd 2 0 W 1 6 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 11,
+   "ts": 1798381900535
+  },
+  {
+   "k": "1-8.2",
+   "innings": 1,
+   "over": 8.2,
+   "txt": "Pranav Bhoir to Sumit Solanki, no run",
+   "bat": "Sumit Solanki",
+   "bowl": "Pranav Bhoir",
+   "tags": [],
+   "ts": 1798382087675
+  },
+  {
+   "k": "1-8.1",
+   "innings": 1,
+   "over": 8.1,
+   "txt": "Pranav Bhoir to Sumit Solanki, 2 runs",
+   "bat": "Sumit Solanki",
+   "bowl": "Pranav Bhoir",
+   "tags": [],
+   "ts": 1798382086259
+  },
+  {
    "k": "ov-7",
    "innings": 1,
    "over": 7.99,
@@ -91,6 +145,16 @@
    "kind": "over",
    "runs": 12,
    "ts": 1798380717074
+  },
+  {
+   "k": "1-7.6",
+   "innings": 1,
+   "over": 7.6,
+   "txt": "Sohail Shaikh to Sumit Solanki, 1 run",
+   "bat": "Sumit Solanki",
+   "bowl": "Sohail Shaikh",
+   "tags": [],
+   "ts": 1798381900533
   },
   {
    "k": "1-7.5",
@@ -223,6 +287,18 @@
    "ts": 1798380490452
   },
   {
+   "k": "ov-5",
+   "innings": 1,
+   "over": 5.99,
+   "txt": "Over 5 — 4 6 4 1 0 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 15,
+   "ts": 1798380069434
+  },
+  {
    "k": "1-5.6",
    "innings": 1,
    "over": 5.6,
@@ -265,6 +341,56 @@
    "bowl": "Sohail Shaikh",
    "tags": [],
    "ts": 1798380328730
+  },
+  {
+   "k": "1-5.2",
+   "innings": 1,
+   "over": 5.2,
+   "txt": "Sohail Shaikh to Bhavesh Mistry, 1 run",
+   "bat": "Bhavesh Mistry",
+   "bowl": "Sohail Shaikh",
+   "tags": [],
+   "ts": 1798380245639
+  },
+  {
+   "k": "1-5.1",
+   "innings": 1,
+   "over": 5.1,
+   "txt": "Sohail Shaikh to Bhavesh Mistry, no run",
+   "bat": "Bhavesh Mistry",
+   "bowl": "Sohail Shaikh",
+   "tags": [],
+   "ts": 1798380240460
+  },
+  {
+   "k": "1-4.6",
+   "innings": 1,
+   "over": 4.6,
+   "txt": "Amey Agashe to Sumit Solanki, no run",
+   "bat": "Sumit Solanki",
+   "bowl": "Amey Agashe",
+   "tags": [],
+   "ts": 1798380069432
+  },
+  {
+   "k": "1-4.5",
+   "innings": 1,
+   "over": 4.5,
+   "txt": "Amey Agashe to Sumit Solanki, no run",
+   "bat": "Sumit Solanki",
+   "bowl": "Amey Agashe",
+   "tags": [],
+   "ts": 1798380037770
+  },
+  {
+   "k": "1-4.4",
+   "innings": 1,
+   "over": 4.4,
+   "txt": "Amey Agashe to Bhavesh Mistry, 1 run",
+   "bat": "Bhavesh Mistry",
+   "bowl": "Amey Agashe",
+   "tags": [],
+   "ts": 1798380013067
   }
  ],
  "posts": [],
@@ -272,10 +398,10 @@
   {
    "team": "Gujarat Badgers",
    "short": "GB",
-   "runs": 62,
-   "wickets": 4,
-   "overs": 7.1,
-   "rr": 8.65,
+   "runs": 70,
+   "wickets": 5,
+   "overs": 8,
+   "rr": 8.75,
    "batting": [
     {
      "name": "Jay Mandaliya",
@@ -316,20 +442,29 @@
     {
      "name": "Sumit Solanki",
      "out": "batting",
-     "runs": 4,
-     "balls": 7,
+     "runs": 11,
+     "balls": 9,
      "fours": 0,
-     "sixes": 0,
-     "sr": 57.14
+     "sixes": 1,
+     "sr": 122.22
     },
     {
      "name": "Shailesh Bharwad",
-     "out": "batting",
+     "out": "c Dhananjay Naik b Sohail Shaikh",
      "runs": 17,
-     "balls": 7,
+     "balls": 9,
      "fours": 2,
      "sixes": 1,
-     "sr": 242.86
+     "sr": 188.89
+    },
+    {
+     "name": "Nishar Mansuri",
+     "out": "batting",
+     "runs": 1,
+     "balls": 1,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 100
     }
    ],
    "bowling": [
@@ -359,11 +494,11 @@
     },
     {
      "name": "Sohail Shaikh",
-     "overs": 1.1,
+     "overs": 2,
      "maidens": 0,
-     "runs": 9,
-     "wickets": 1,
-     "econ": 7.7
+     "runs": 17,
+     "wickets": 2,
+     "econ": 8.5
     }
    ],
    "fow": [
@@ -390,6 +525,12 @@
      "over": 5.4,
      "runs": 43,
      "n": 4
+    },
+    {
+     "name": "Shailesh Bharwad",
+     "over": 7.3,
+     "runs": 62,
+     "n": 5
     }
    ],
    "extras": {
