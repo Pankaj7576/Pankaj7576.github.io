@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-27T14:09:12+05:30",
- "generated_ist": "27 Dec, 02:09 PM IST",
+ "generated": "2026-12-27T14:12:22+05:30",
+ "generated_ist": "27 Dec, 02:12 PM IST",
  "match": {
   "id": "166203",
   "label": "CDG vs MAH",
@@ -9,7 +9,7 @@
   "venue": "Narendra Modi Stadium B Ground",
   "city": "Ahmedabad",
   "state": "In Progress",
-  "status": "Maharashtra need 226 runs",
+  "status": "Maharashtra need 222 runs",
   "start": "9:00 AM",
   "day": "2026-12-27",
   "toss": {
@@ -37,15 +37,27 @@
  },
  "balls": [
   {
-   "k": "t-1798359084504",
+   "k": "t-1798360836825",
    "innings": 2,
    "over": 0.0,
-   "txt": "Mandeep Singh, right-arm fast medium, comes into the attack",
-   "bat": "Ruturaj Gaikwad",
-   "bowl": "Mandeep Singh",
+   "txt": "Nishunk Birla, Left arm orthodox, comes into the attack",
+   "bat": "Rushikesh Sonawane",
+   "bowl": "Nishunk Birla",
    "tags": [],
    "kind": "text",
-   "ts": 1798359084504
+   "ts": 1798360836825
+  },
+  {
+   "k": "ov-11",
+   "innings": 2,
+   "over": 11.99,
+   "txt": "Over 11 — 0 1 0 0 0 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 2,
+   "ts": 1798360856037
   },
   {
    "k": "ov-10",
@@ -58,6 +70,66 @@
    "kind": "over",
    "runs": 7,
    "ts": 1798360577110
+  },
+  {
+   "k": "2-10.6",
+   "innings": 2,
+   "over": 10.6,
+   "txt": "Nishunk Birla to Ruturaj Gaikwad, 1 run",
+   "bat": "Ruturaj Gaikwad",
+   "bowl": "Nishunk Birla",
+   "tags": [],
+   "ts": 1798360856035
+  },
+  {
+   "k": "2-10.5",
+   "innings": 2,
+   "over": 10.5,
+   "txt": "Nishunk Birla to Ruturaj Gaikwad, no run",
+   "bat": "Ruturaj Gaikwad",
+   "bowl": "Nishunk Birla",
+   "tags": [],
+   "ts": 1798360852280
+  },
+  {
+   "k": "2-10.4",
+   "innings": 2,
+   "over": 10.4,
+   "txt": "Nishunk Birla to Ruturaj Gaikwad, no run",
+   "bat": "Ruturaj Gaikwad",
+   "bowl": "Nishunk Birla",
+   "tags": [],
+   "ts": 1798360851937
+  },
+  {
+   "k": "2-10.3",
+   "innings": 2,
+   "over": 10.3,
+   "txt": "Nishunk Birla to Ruturaj Gaikwad, no run",
+   "bat": "Ruturaj Gaikwad",
+   "bowl": "Nishunk Birla",
+   "tags": [],
+   "ts": 1798360851523
+  },
+  {
+   "k": "2-10.2",
+   "innings": 2,
+   "over": 10.2,
+   "txt": "Nishunk Birla to Rushikesh Sonawane, 1 run",
+   "bat": "Rushikesh Sonawane",
+   "bowl": "Nishunk Birla",
+   "tags": [],
+   "ts": 1798360847504
+  },
+  {
+   "k": "2-10.1",
+   "innings": 2,
+   "over": 10.1,
+   "txt": "Nishunk Birla to Rushikesh Sonawane, no run",
+   "bat": "Rushikesh Sonawane",
+   "bowl": "Nishunk Birla",
+   "tags": [],
+   "ts": 1798360838422
   },
   {
    "k": "ov-9",
@@ -210,18 +282,6 @@
    "ts": 1798360377614
   },
   {
-   "k": "ov-7",
-   "innings": 2,
-   "over": 7.99,
-   "txt": "Over 7 — 1 0 1 1 0 1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 4,
-   "ts": 1798360085497
-  },
-  {
    "k": "2-7.6",
    "innings": 2,
    "over": 7.6,
@@ -230,266 +290,6 @@
    "bowl": "Mohit Soni",
    "tags": [],
    "ts": 1798360100096
-  },
-  {
-   "k": "2-7.5",
-   "innings": 2,
-   "over": 7.5,
-   "txt": "Mohit Soni to Rushikesh Sonawane, FOUR",
-   "bat": "Rushikesh Sonawane",
-   "bowl": "Mohit Soni",
-   "tags": [
-    "4"
-   ],
-   "ts": 1798360099339
-  },
-  {
-   "k": "2-7.4",
-   "innings": 2,
-   "over": 7.4,
-   "txt": "Mohit Soni to Rushikesh Sonawane, no run",
-   "bat": "Rushikesh Sonawane",
-   "bowl": "Mohit Soni",
-   "tags": [],
-   "ts": 1798360097682
-  },
-  {
-   "k": "2-7.3",
-   "innings": 2,
-   "over": 7.3,
-   "txt": "Mohit Soni to Ruturaj Gaikwad, 1 run",
-   "bat": "Ruturaj Gaikwad",
-   "bowl": "Mohit Soni",
-   "tags": [],
-   "ts": 1798360097205
-  },
-  {
-   "k": "2-7.2",
-   "innings": 2,
-   "over": 7.2,
-   "txt": "Mohit Soni to Rushikesh Sonawane, 1 run",
-   "bat": "Rushikesh Sonawane",
-   "bowl": "Mohit Soni",
-   "tags": [],
-   "ts": 1798360095470
-  },
-  {
-   "k": "2-7.1",
-   "innings": 2,
-   "over": 7.1,
-   "txt": "Mohit Soni to Rushikesh Sonawane, no run",
-   "bat": "Rushikesh Sonawane",
-   "bowl": "Mohit Soni",
-   "tags": [],
-   "ts": 1798360093067
-  },
-  {
-   "k": "ov-6",
-   "innings": 2,
-   "over": 6.99,
-   "txt": "Over 6 — 1 0 1 Wd 0 0 4",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 7,
-   "ts": 1798360066768
-  },
-  {
-   "k": "2-6.6",
-   "innings": 2,
-   "over": 6.6,
-   "txt": "Mandeep Singh to Rushikesh Sonawane, 1 run",
-   "bat": "Rushikesh Sonawane",
-   "bowl": "Mandeep Singh",
-   "tags": [],
-   "ts": 1798360085495
-  },
-  {
-   "k": "2-6.5",
-   "innings": 2,
-   "over": 6.5,
-   "txt": "Mandeep Singh to Rushikesh Sonawane, no run",
-   "bat": "Rushikesh Sonawane",
-   "bowl": "Mandeep Singh",
-   "tags": [],
-   "ts": 1798360077133
-  },
-  {
-   "k": "2-6.4",
-   "innings": 2,
-   "over": 6.4,
-   "txt": "Mandeep Singh to Ruturaj Gaikwad, 1 run",
-   "bat": "Ruturaj Gaikwad",
-   "bowl": "Mandeep Singh",
-   "tags": [],
-   "ts": 1798360075870
-  },
-  {
-   "k": "2-6.3",
-   "innings": 2,
-   "over": 6.3,
-   "txt": "Mandeep Singh to Rushikesh Sonawane, 1 run",
-   "bat": "Rushikesh Sonawane",
-   "bowl": "Mandeep Singh",
-   "tags": [],
-   "ts": 1798360073837
-  },
-  {
-   "k": "2-6.2",
-   "innings": 2,
-   "over": 6.2,
-   "txt": "Mandeep Singh to Rushikesh Sonawane, no run",
-   "bat": "Rushikesh Sonawane",
-   "bowl": "Mandeep Singh",
-   "tags": [],
-   "ts": 1798360072081
-  },
-  {
-   "k": "2-6.1",
-   "innings": 2,
-   "over": 6.1,
-   "txt": "Mandeep Singh to Ruturaj Gaikwad, 1 run",
-   "bat": "Ruturaj Gaikwad",
-   "bowl": "Mandeep Singh",
-   "tags": [],
-   "ts": 1798360071658
-  },
-  {
-   "k": "ov-5",
-   "innings": 2,
-   "over": 5.99,
-   "txt": "Over 5 — 1 0 1 0 0 4",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 6,
-   "ts": 1798359462249
-  },
-  {
-   "k": "2-5.6",
-   "innings": 2,
-   "over": 5.6,
-   "txt": "Mohit Soni to Rushikesh Sonawane, FOUR",
-   "bat": "Rushikesh Sonawane",
-   "bowl": "Mohit Soni",
-   "tags": [
-    "4"
-   ],
-   "ts": 1798360066766
-  },
-  {
-   "k": "2-5.5",
-   "innings": 2,
-   "over": 5.5,
-   "txt": "Mohit Soni to Rushikesh Sonawane, no run",
-   "bat": "Rushikesh Sonawane",
-   "bowl": "Mohit Soni",
-   "tags": [],
-   "ts": 1798359473595
-  },
-  {
-   "k": "2-5.4",
-   "innings": 2,
-   "over": 5.4,
-   "txt": "Mohit Soni to Rushikesh Sonawane, no run",
-   "bat": "Rushikesh Sonawane",
-   "bowl": "Mohit Soni",
-   "tags": [],
-   "ts": 1798359473106
-  },
-  {
-   "k": "2-5.3",
-   "innings": 2,
-   "over": 5.3,
-   "txt": "Mohit Soni to Ruturaj Gaikwad, 1 run",
-   "bat": "Ruturaj Gaikwad",
-   "bowl": "Mohit Soni",
-   "tags": [],
-   "ts": 1798359470797
-  },
-  {
-   "k": "2-5.2",
-   "innings": 2,
-   "over": 5.2,
-   "txt": "Mohit Soni to Ruturaj Gaikwad, no run",
-   "bat": "Ruturaj Gaikwad",
-   "bowl": "Mohit Soni",
-   "tags": [],
-   "ts": 1798359468945
-  },
-  {
-   "k": "2-5.1",
-   "innings": 2,
-   "over": 5.1,
-   "txt": "Mohit Soni to Rushikesh Sonawane, 1 run",
-   "bat": "Rushikesh Sonawane",
-   "bowl": "Mohit Soni",
-   "tags": [],
-   "ts": 1798359468425
-  },
-  {
-   "k": "2-4.6",
-   "innings": 2,
-   "over": 4.6,
-   "txt": "Mandeep Singh to Ruturaj Gaikwad, FOUR",
-   "bat": "Ruturaj Gaikwad",
-   "bowl": "Mandeep Singh",
-   "tags": [
-    "4"
-   ],
-   "ts": 1798359462247
-  },
-  {
-   "k": "2-4.5",
-   "innings": 2,
-   "over": 4.5,
-   "txt": "Mandeep Singh to Ruturaj Gaikwad, no run",
-   "bat": "Ruturaj Gaikwad",
-   "bowl": "Mandeep Singh",
-   "tags": [],
-   "ts": 1798359460420
-  },
-  {
-   "k": "2-4.4",
-   "innings": 2,
-   "over": 4.4,
-   "txt": "Mandeep Singh to Ruturaj Gaikwad, no run",
-   "bat": "Ruturaj Gaikwad",
-   "bowl": "Mandeep Singh",
-   "tags": [],
-   "ts": 1798359089170
-  },
-  {
-   "k": "2-4.3",
-   "innings": 2,
-   "over": 4.3,
-   "txt": "Mandeep Singh to Rushikesh Sonawane, 1 run",
-   "bat": "Rushikesh Sonawane",
-   "bowl": "Mandeep Singh",
-   "tags": [],
-   "ts": 1798359088735
-  },
-  {
-   "k": "2-4.2",
-   "innings": 2,
-   "over": 4.2,
-   "txt": "Mandeep Singh to Rushikesh Sonawane, no run",
-   "bat": "Rushikesh Sonawane",
-   "bowl": "Mandeep Singh",
-   "tags": [],
-   "ts": 1798359087221
-  },
-  {
-   "k": "2-4.1",
-   "innings": 2,
-   "over": 4.1,
-   "txt": "Mandeep Singh to Ruturaj Gaikwad, 1 run",
-   "bat": "Ruturaj Gaikwad",
-   "bowl": "Mandeep Singh",
-   "tags": [],
-   "ts": 1798359086852
   }
  ],
  "posts": [],
@@ -683,10 +483,10 @@
   {
    "team": "Maharashtra",
    "short": "MAH",
-   "runs": 60,
+   "runs": 62,
    "wickets": 1,
-   "overs": 10,
-   "rr": 6,
+   "overs": 11,
+   "rr": 5.64,
    "batting": [
     {
      "name": "Prithvi Shaw",
@@ -700,20 +500,20 @@
     {
      "name": "Ruturaj Gaikwad",
      "out": "batting",
-     "runs": 23,
-     "balls": 21,
+     "runs": 24,
+     "balls": 25,
      "fours": 3,
      "sixes": 0,
-     "sr": 109.52
+     "sr": 96
     },
     {
      "name": "Rushikesh Sonawane",
      "out": "batting",
-     "runs": 20,
-     "balls": 22,
+     "runs": 21,
+     "balls": 24,
      "fours": 3,
      "sixes": 0,
-     "sr": 90.91
+     "sr": 87.5
     }
    ],
    "bowling": [
@@ -740,6 +540,14 @@
      "runs": 20,
      "wickets": 0,
      "econ": 6.7
+    },
+    {
+     "name": "Nishunk Birla",
+     "overs": 1,
+     "maidens": 0,
+     "runs": 2,
+     "wickets": 0,
+     "econ": 2
     }
    ],
    "fow": [
