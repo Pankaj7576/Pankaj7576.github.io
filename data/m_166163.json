@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-27T13:48:08+05:30",
- "generated_ist": "27 Dec, 01:48 PM IST",
+ "generated": "2026-12-27T13:51:07+05:30",
+ "generated_ist": "27 Dec, 01:51 PM IST",
  "match": {
   "id": "166163",
   "label": "MP vs RLYS",
@@ -9,7 +9,7 @@
   "venue": "Sanosara Cricket Ground B",
   "city": "Rajkot",
   "state": "In Progress",
-  "status": "Railways need 285 runs",
+  "status": "Railways need 280 runs",
   "start": "9:00 AM",
   "day": "2026-12-27",
   "toss": {
@@ -69,6 +69,28 @@
    "kind": "over",
    "runs": 8,
    "ts": 1798359423891
+  },
+  {
+   "k": "2-6.2",
+   "innings": 2,
+   "over": 6.2,
+   "txt": "Ravi Kiran to Jayant Lakhan, 1 run",
+   "bat": "Jayant Lakhan",
+   "bowl": "Ravi Kiran",
+   "tags": [],
+   "ts": 1798359428374
+  },
+  {
+   "k": "2-6.1",
+   "innings": 2,
+   "over": 6.1,
+   "txt": "Ravi Kiran to Jayant Lakhan, FOUR",
+   "bat": "Jayant Lakhan",
+   "bowl": "Ravi Kiran",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798359427114
   },
   {
    "k": "ov-5",
@@ -688,46 +710,46 @@
   {
    "team": "Railways",
    "short": "RLYS",
-   "runs": 19,
+   "runs": 44,
    "wickets": 0,
-   "overs": 3,
-   "rr": 6.33,
+   "overs": 6.2,
+   "rr": 6.95,
    "batting": [
     {
      "name": "Eshaan Goyal",
      "out": "batting",
-     "runs": 12,
-     "balls": 11,
-     "fours": 2,
+     "runs": 20,
+     "balls": 21,
+     "fours": 3,
      "sixes": 0,
-     "sr": 109.09
+     "sr": 95.24
     },
     {
      "name": "Jayant Lakhan",
      "out": "batting",
-     "runs": 7,
-     "balls": 7,
-     "fours": 0,
-     "sixes": 1,
-     "sr": 100
+     "runs": 24,
+     "balls": 17,
+     "fours": 2,
+     "sixes": 2,
+     "sr": 141.18
     }
    ],
    "bowling": [
     {
      "name": "Ravi Kiran",
-     "overs": 2,
+     "overs": 3.2,
      "maidens": 0,
-     "runs": 17,
+     "runs": 27,
      "wickets": 0,
-     "econ": 8.5
+     "econ": 8.1
     },
     {
      "name": "Rahul Batham",
-     "overs": 1,
+     "overs": 3,
      "maidens": 0,
-     "runs": 2,
+     "runs": 17,
      "wickets": 0,
-     "econ": 2
+     "econ": 5.7
     }
    ],
    "fow": [],

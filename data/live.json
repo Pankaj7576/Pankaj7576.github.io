@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-27T13:48:25+05:30",
- "generated_ist": "27 Dec, 01:48 PM IST",
+ "generated": "2026-12-27T13:51:22+05:30",
+ "generated_ist": "27 Dec, 01:51 PM IST",
  "match": {
   "id": "167530",
   "label": "SYT vs MLR",
@@ -8,7 +8,7 @@
   "series": "Big Bash League 2026-27",
   "venue": "Sydney Showground Stadium",
   "city": "Sydney",
-  "state": "Toss",
+  "state": "In Progress",
   "status": "Melbourne Renegades opt to bowl",
   "start": "1:45 PM",
   "day": "2026-12-27",
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798359481774",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Thomas Stewart Rogers, right-arm fast medium, comes into the attack",
+   "bat": "Matthew Gilkes",
+   "bowl": "Tom Rogers",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798359481774
+  },
   {
    "k": "t-1798359329688",
    "innings": 1,
@@ -114,32 +125,64 @@
    "ts": 1798356379679
   },
   {
-   "k": "t-1798284991074",
+   "k": "ov-1",
    "innings": 1,
-   "over": 0.0,
-   "txt": "Sydney Thunder Squad: Cameron Bancroft, David Warner(c), Matthew Gilkes, Sam Billings(w), Chris Green, Daniel Sams, Aidan O’Connor, Tom Andrews, Lockie Ferguson, Trent Boult, Hugo Burdon, Wes Agar, Tanveer Sangha, Reiley Mark",
+   "over": 1.99,
+   "txt": "Over 1 — 4 0 B1 0 0 0",
    "bat": "",
    "bowl": "",
    "tags": [],
-   "kind": "text",
-   "ts": 1798284991074
+   "kind": "over",
+   "runs": 5,
+   "ts": 1798359450895
   },
   {
-   "k": "t-1798284944358",
+   "k": "1-1.3",
    "innings": 1,
-   "over": 0.0,
-   "txt": "Melbourne Renegades Squad: Josh Brown, Jake Fraser-McGurk, Harry Dixon, Jonny Bairstow(w), Michael Bracewell, Will Sutherland(c), Ben Manenti, Thomas Stewart Rogers, Matt Hennig, Callum Stow, Mustafizur Rahman, Sam Elliott, Chris Lynn, Harry Manenti",
-   "bat": "",
-   "bowl": "",
+   "over": 1.3,
+   "txt": "Tom Rogers to David Warner, leg byes, length delivery down the leg-side. David Warner tries to help it down and misses. Gets hit on the thigh pad and rolls to the on-side for a quick run",
+   "bat": "David Warner",
+   "bowl": "Thomas Stewart Rogers",
    "tags": [],
-   "kind": "text",
-   "ts": 1798284944358
+   "ts": 1798359636908
+  },
+  {
+   "k": "1-1.2",
+   "innings": 1,
+   "over": 1.2,
+   "txt": "Tom Rogers to David Warner, FOUR, short and into the body. David Warner gets inside the line of the ball and pulls it behind square on the on-side. He was surprised with the pace of the ball as it skids on the surface and rushed his shot",
+   "bat": "David Warner",
+   "bowl": "Thomas Stewart Rogers",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798359600383
+  },
+  {
+   "k": "1-1.1",
+   "innings": 1,
+   "over": 1.1,
+   "txt": "Tom Rogers to Matthew Gilkes, 1 run, good length delivery into the left-hander. Pushed in front of mid-on for a quick single",
+   "bat": "Matthew Gilkes",
+   "bowl": "Thomas Stewart Rogers",
+   "tags": [],
+   "ts": 1798359555215
+  },
+  {
+   "k": "1-0.6",
+   "innings": 1,
+   "over": 0.6,
+   "txt": "Ben Manenti to David Warner, no run, fuller outside off, driven along the ground to mid-off",
+   "bat": "David Warner",
+   "bowl": "Ben Manenti",
+   "tags": [],
+   "ts": 1798359450893
   },
   {
    "k": "1-0.5",
    "innings": 1,
    "over": 0.5,
-   "txt": "Ben Manenti to David Warner, no run",
+   "txt": "Ben Manenti to David Warner, no run, and again. Was short and wide outside off. David Warner cuts and misses",
    "bat": "David Warner",
    "bowl": "Ben Manenti",
    "tags": [],
@@ -159,7 +202,7 @@
    "k": "1-0.3",
    "innings": 1,
    "over": 0.3,
-   "txt": "Ben Manenti to Matthew Gilkes, byes, 1 run",
+   "txt": "Ben Manenti to Matthew Gilkes, byes, 1 run, arm-ball that comes into the left-hander. Matthew Gilkes drives with a massive gap between bat and gap for the ball to go through. Goes past the leg-stump and keeper fails to collect it",
    "bat": "Matthew Gilkes",
    "bowl": "Ben Manenti",
    "tags": [],
@@ -169,7 +212,7 @@
    "k": "1-0.2",
    "innings": 1,
    "over": 0.2,
-   "txt": "Ben Manenti to Matthew Gilkes, no run",
+   "txt": "Ben Manenti to Matthew Gilkes, no run, quicker on middle. Matthew Gilkes makes room and cuts it to covers",
    "bat": "Matthew Gilkes",
    "bowl": "Ben Manenti",
    "tags": [],
@@ -189,7 +232,65 @@
   }
  ],
  "posts": [],
- "innings": [],
+ "innings": [
+  {
+   "team": "Sydney Thunder",
+   "short": "SYT",
+   "runs": 12,
+   "wickets": 0,
+   "overs": 1.3,
+   "rr": 8,
+   "batting": [
+    {
+     "name": "Matthew Gilkes",
+     "out": "batting",
+     "runs": 5,
+     "balls": 4,
+     "fours": 1,
+     "sixes": 0,
+     "sr": 125
+    },
+    {
+     "name": "David Warner",
+     "out": "batting",
+     "runs": 4,
+     "balls": 5,
+     "fours": 1,
+     "sixes": 0,
+     "sr": 80
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Ben Manenti",
+     "overs": 1,
+     "maidens": 0,
+     "runs": 4,
+     "wickets": 0,
+     "econ": 4
+    },
+    {
+     "name": "Thomas Stewart Rogers",
+     "overs": 0.3,
+     "maidens": 0,
+     "runs": 6,
+     "wickets": 0,
+     "econ": 12
+    }
+   ],
+   "fow": [],
+   "extras": {
+    "byes": 1,
+    "legByes": 1,
+    "noBalls": 0,
+    "penalty": 0,
+    "total": 3,
+    "wides": 1
+   },
+   "batting_team": true,
+   "id": 192
+  }
+ ],
  "snap": {
   "striker": null,
   "nonstriker": null,

@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-27T13:48:10+05:30",
- "generated_ist": "27 Dec, 01:48 PM IST",
+ "generated": "2026-12-27T13:51:09+05:30",
+ "generated_ist": "27 Dec, 01:51 PM IST",
  "match": {
   "id": "166173",
   "label": "JHKD vs HYD",
@@ -36,6 +36,28 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798359241582",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Shubham Kumar Singh, right-arm fast medium, comes into the attack",
+   "bat": "Aman Rao Perala",
+   "bowl": "Shubham Kumar Singh",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798359241582
+  },
+  {
+   "k": "t-1798359223326",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Aman Rao and Abhirath Reddy are at the crease. Aman Rao is on strike. Sushant Mishra will open the attack",
+   "bat": "HYD",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798359223326
+  },
   {
    "k": "t-1798356022932",
    "innings": 1,
@@ -350,6 +372,18 @@
    "ts": 1798359254579
   },
   {
+   "k": "ov-1",
+   "innings": 2,
+   "over": 1.99,
+   "txt": "Over 1 — 1 4 2 2 0 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 9,
+   "ts": 1798359233604
+  },
+  {
    "k": "2-1.6",
    "innings": 2,
    "over": 1.6,
@@ -358,6 +392,78 @@
    "bowl": "Shubham Kumar Singh",
    "tags": [],
    "ts": 1798359250117
+  },
+  {
+   "k": "2-1.1",
+   "innings": 2,
+   "over": 1.1,
+   "txt": "Shubham Kumar Singh to Aman Rao, no run",
+   "bat": "Aman Rao Perala",
+   "bowl": "Shubham Kumar Singh",
+   "tags": [],
+   "ts": 1798359242982
+  },
+  {
+   "k": "2-0.6",
+   "innings": 2,
+   "over": 0.6,
+   "txt": "Sushant Mishra to Abhirath Reddy, no run",
+   "bat": "Abhirath Reddy",
+   "bowl": "Sushant Mishra",
+   "tags": [],
+   "ts": 1798359233602
+  },
+  {
+   "k": "2-0.5",
+   "innings": 2,
+   "over": 0.5,
+   "txt": "Sushant Mishra to Abhirath Reddy, no run",
+   "bat": "Abhirath Reddy",
+   "bowl": "Sushant Mishra",
+   "tags": [],
+   "ts": 1798359233019
+  },
+  {
+   "k": "2-0.4",
+   "innings": 2,
+   "over": 0.4,
+   "txt": "Sushant Mishra to Abhirath Reddy, 2 runs",
+   "bat": "Abhirath Reddy",
+   "bowl": "Sushant Mishra",
+   "tags": [],
+   "ts": 1798359230579
+  },
+  {
+   "k": "2-0.3",
+   "innings": 2,
+   "over": 0.3,
+   "txt": "Sushant Mishra to Abhirath Reddy, 2 runs",
+   "bat": "Abhirath Reddy",
+   "bowl": "Sushant Mishra",
+   "tags": [],
+   "ts": 1798359228571
+  },
+  {
+   "k": "2-0.2",
+   "innings": 2,
+   "over": 0.2,
+   "txt": "Sushant Mishra to Abhirath Reddy, FOUR",
+   "bat": "Abhirath Reddy",
+   "bowl": "Sushant Mishra",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798359227053
+  },
+  {
+   "k": "2-0.1",
+   "innings": 2,
+   "over": 0.1,
+   "txt": "Sushant Mishra to Aman Rao, 1 run",
+   "bat": "Aman Rao Perala",
+   "bowl": "Sushant Mishra",
+   "tags": [],
+   "ts": 1798359225380
   },
   {
    "k": "ov-49",
@@ -740,38 +846,46 @@
   {
    "team": "Hyderabad",
    "short": "HYD",
-   "runs": 9,
+   "runs": 36,
    "wickets": 0,
-   "overs": 1,
-   "rr": 9,
+   "overs": 4.5,
+   "rr": 7.45,
    "batting": [
     {
      "name": "Aman Rao Perala",
      "out": "batting",
-     "runs": 1,
-     "balls": 1,
-     "fours": 0,
+     "runs": 17,
+     "balls": 18,
+     "fours": 3,
      "sixes": 0,
-     "sr": 100
+     "sr": 94.44
     },
     {
      "name": "Abhirath Reddy",
      "out": "batting",
-     "runs": 8,
-     "balls": 5,
-     "fours": 1,
+     "runs": 17,
+     "balls": 11,
+     "fours": 2,
      "sixes": 0,
-     "sr": 160
+     "sr": 154.55
     }
    ],
    "bowling": [
     {
      "name": "Sushant Mishra",
-     "overs": 1,
+     "overs": 2.5,
+     "maidens": 0,
+     "runs": 27,
+     "wickets": 0,
+     "econ": 9.5
+    },
+    {
+     "name": "Shubham Kumar Singh",
+     "overs": 2,
      "maidens": 0,
      "runs": 9,
      "wickets": 0,
-     "econ": 9
+     "econ": 4.5
     }
    ],
    "fow": [],
@@ -780,8 +894,8 @@
     "legByes": 0,
     "noBalls": 0,
     "penalty": 0,
-    "total": 0,
-    "wides": 0
+    "total": 2,
+    "wides": 2
    },
    "batting_team": true,
    "id": 242

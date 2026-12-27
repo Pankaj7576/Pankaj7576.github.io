@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-27T13:48:21+05:30",
- "generated_ist": "27 Dec, 01:48 PM IST",
+ "generated": "2026-12-27T13:51:18+05:30",
+ "generated_ist": "27 Dec, 01:51 PM IST",
  "match": {
   "id": "166257",
   "label": "KER vs ODSA",
@@ -9,7 +9,7 @@
   "venue": "JSCA Oval Ground",
   "city": "Ranchi",
   "state": "In Progress",
-  "status": "Odisha need 134 runs",
+  "status": "Odisha need 123 runs",
   "start": "8:45 AM",
   "day": "2026-12-27",
   "toss": {
@@ -37,6 +37,17 @@
  },
  "balls": [
   {
+   "k": "t-1798359398282",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Abhijith Praveen V, right-arm medium, comes into the attack",
+   "bat": "Gourav Choudhury",
+   "bowl": "Abhijith Praveen V",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798359398282
+  },
+  {
    "k": "t-1798358460702",
    "innings": 2,
    "over": 0.0,
@@ -46,6 +57,92 @@
    "tags": [],
    "kind": "text",
    "ts": 1798358460702
+  },
+  {
+   "k": "ov-13",
+   "innings": 2,
+   "over": 13.99,
+   "txt": "Over 13 — 6 0 0 0 1 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 8,
+   "ts": 1798359437425
+  },
+  {
+   "k": "ov-12",
+   "innings": 2,
+   "over": 12.99,
+   "txt": "Over 12 — 0 0 1 1 0 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 3,
+   "ts": 1798359415745
+  },
+  {
+   "k": "2-12.6",
+   "innings": 2,
+   "over": 12.6,
+   "txt": "Sijomon Joseph to Swastik Samal, 1 run",
+   "bat": "Swastik Samal",
+   "bowl": "Sijomon Joseph",
+   "tags": [],
+   "ts": 1798359437423
+  },
+  {
+   "k": "2-12.5",
+   "innings": 2,
+   "over": 12.5,
+   "txt": "Sijomon Joseph to Gourav Choudhury, 1 run",
+   "bat": "Gourav Choudhury",
+   "bowl": "Sijomon Joseph",
+   "tags": [],
+   "ts": 1798359433972
+  },
+  {
+   "k": "2-12.4",
+   "innings": 2,
+   "over": 12.4,
+   "txt": "Sijomon Joseph to Gourav Choudhury, no run",
+   "bat": "Gourav Choudhury",
+   "bowl": "Sijomon Joseph",
+   "tags": [],
+   "ts": 1798359429897
+  },
+  {
+   "k": "2-12.3",
+   "innings": 2,
+   "over": 12.3,
+   "txt": "Sijomon Joseph to Gourav Choudhury, no run",
+   "bat": "Gourav Choudhury",
+   "bowl": "Sijomon Joseph",
+   "tags": [],
+   "ts": 1798359427105
+  },
+  {
+   "k": "2-12.2",
+   "innings": 2,
+   "over": 12.2,
+   "txt": "Sijomon Joseph to Gourav Choudhury, no run",
+   "bat": "Gourav Choudhury",
+   "bowl": "Sijomon Joseph",
+   "tags": [],
+   "ts": 1798359424731
+  },
+  {
+   "k": "2-12.1",
+   "innings": 2,
+   "over": 12.1,
+   "txt": "Sijomon Joseph to Gourav Choudhury, SIX",
+   "bat": "Gourav Choudhury",
+   "bowl": "Sijomon Joseph",
+   "tags": [
+    "6"
+   ],
+   "ts": 1798359422488
   },
   {
    "k": "ov-11",
@@ -60,16 +157,64 @@
    "ts": 1798358535318
   },
   {
-   "k": "ov-10",
+   "k": "2-11.6",
    "innings": 2,
-   "over": 10.99,
-   "txt": "Over 10 — 0 1 1 0 6 4",
-   "bat": "",
-   "bowl": "",
+   "over": 11.6,
+   "txt": "Abhijith Praveen V to Gourav Choudhury, 1 run",
+   "bat": "Gourav Choudhury",
+   "bowl": "Abhijith Praveen V",
    "tags": [],
-   "kind": "over",
-   "runs": 12,
-   "ts": 1798358444068
+   "ts": 1798359415743
+  },
+  {
+   "k": "2-11.5",
+   "innings": 2,
+   "over": 11.5,
+   "txt": "Abhijith Praveen V to Gourav Choudhury, no run",
+   "bat": "Gourav Choudhury",
+   "bowl": "Abhijith Praveen V",
+   "tags": [],
+   "ts": 1798359412343
+  },
+  {
+   "k": "2-11.4",
+   "innings": 2,
+   "over": 11.4,
+   "txt": "Abhijith Praveen V to Swastik Samal, 1 run",
+   "bat": "Swastik Samal",
+   "bowl": "Abhijith Praveen V",
+   "tags": [],
+   "ts": 1798359409625
+  },
+  {
+   "k": "2-11.3",
+   "innings": 2,
+   "over": 11.3,
+   "txt": "Abhijith Praveen V to Gourav Choudhury, 1 run",
+   "bat": "Gourav Choudhury",
+   "bowl": "Abhijith Praveen V",
+   "tags": [],
+   "ts": 1798359406366
+  },
+  {
+   "k": "2-11.2",
+   "innings": 2,
+   "over": 11.2,
+   "txt": "Abhijith Praveen V to Gourav Choudhury, no run",
+   "bat": "Gourav Choudhury",
+   "bowl": "Abhijith Praveen V",
+   "tags": [],
+   "ts": 1798359403435
+  },
+  {
+   "k": "2-11.1",
+   "innings": 2,
+   "over": 11.1,
+   "txt": "Abhijith Praveen V to Gourav Choudhury, no run",
+   "bat": "Gourav Choudhury",
+   "bowl": "Abhijith Praveen V",
+   "tags": [],
+   "ts": 1798359400381
   },
   {
    "k": "2-10.6",
@@ -132,168 +277,6 @@
     "6"
    ],
    "ts": 1798358477215
-  },
-  {
-   "k": "ov-9",
-   "innings": 2,
-   "over": 9.99,
-   "txt": "Over 9 — 2 1 4 0 0 1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 8,
-   "ts": 1798358340750
-  },
-  {
-   "k": "2-9.6",
-   "innings": 2,
-   "over": 9.6,
-   "txt": "Akhil Scaria to Swastik Samal, FOUR",
-   "bat": "Swastik Samal",
-   "bowl": "Akhil Scaria",
-   "tags": [
-    "4"
-   ],
-   "ts": 1798358444066
-  },
-  {
-   "k": "2-9.5",
-   "innings": 2,
-   "over": 9.5,
-   "txt": "Akhil Scaria to Swastik Samal, SIX",
-   "bat": "Swastik Samal",
-   "bowl": "Akhil Scaria",
-   "tags": [
-    "6"
-   ],
-   "ts": 1798358440785
-  },
-  {
-   "k": "2-9.4",
-   "innings": 2,
-   "over": 9.4,
-   "txt": "Akhil Scaria to Swastik Samal, no run",
-   "bat": "Swastik Samal",
-   "bowl": "Akhil Scaria",
-   "tags": [],
-   "ts": 1798358433096
-  },
-  {
-   "k": "2-9.3",
-   "innings": 2,
-   "over": 9.3,
-   "txt": "Akhil Scaria to Gourav Choudhury, 1 run",
-   "bat": "Gourav Choudhury",
-   "bowl": "Akhil Scaria",
-   "tags": [],
-   "ts": 1798358430501
-  },
-  {
-   "k": "2-9.2",
-   "innings": 2,
-   "over": 9.2,
-   "txt": "Akhil Scaria to Swastik Samal, 1 run",
-   "bat": "Swastik Samal",
-   "bowl": "Akhil Scaria",
-   "tags": [],
-   "ts": 1798358426310
-  },
-  {
-   "k": "2-9.1",
-   "innings": 2,
-   "over": 9.1,
-   "txt": "Akhil Scaria to Swastik Samal, no run",
-   "bat": "Swastik Samal",
-   "bowl": "Akhil Scaria",
-   "tags": [],
-   "ts": 1798358422220
-  },
-  {
-   "k": "ov-8",
-   "innings": 2,
-   "over": 8.99,
-   "txt": "Over 8 — 0 0 0 0 1 6",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 7,
-   "ts": 1798358312454
-  },
-  {
-   "k": "2-8.6",
-   "innings": 2,
-   "over": 8.6,
-   "txt": "MU Harikrishnan to Swastik Samal, 1 run",
-   "bat": "Swastik Samal",
-   "bowl": "Mampuzha Harikrishnan",
-   "tags": [],
-   "ts": 1798358340748
-  },
-  {
-   "k": "2-8.5",
-   "innings": 2,
-   "over": 8.5,
-   "txt": "MU Harikrishnan to Swastik Samal, no run",
-   "bat": "Swastik Samal",
-   "bowl": "Mampuzha Harikrishnan",
-   "tags": [],
-   "ts": 1798358336627
-  },
-  {
-   "k": "2-8.4",
-   "innings": 2,
-   "over": 8.4,
-   "txt": "MU Harikrishnan to Swastik Samal, no run",
-   "bat": "Swastik Samal",
-   "bowl": "Mampuzha Harikrishnan",
-   "tags": [],
-   "ts": 1798358334030
-  },
-  {
-   "k": "2-8.3",
-   "innings": 2,
-   "over": 8.3,
-   "txt": "MU Harikrishnan to Swastik Samal, FOUR",
-   "bat": "Swastik Samal",
-   "bowl": "Mampuzha Harikrishnan",
-   "tags": [
-    "4"
-   ],
-   "ts": 1798358330874
-  },
-  {
-   "k": "2-8.2",
-   "innings": 2,
-   "over": 8.2,
-   "txt": "MU Harikrishnan to Gourav Choudhury, 1 run",
-   "bat": "Gourav Choudhury",
-   "bowl": "Mampuzha Harikrishnan",
-   "tags": [],
-   "ts": 1798358327049
-  },
-  {
-   "k": "2-8.1",
-   "innings": 2,
-   "over": 8.1,
-   "txt": "MU Harikrishnan to Gourav Choudhury, 2 runs",
-   "bat": "Gourav Choudhury",
-   "bowl": "Mampuzha Harikrishnan",
-   "tags": [],
-   "ts": 1798358322468
-  },
-  {
-   "k": "2-7.6",
-   "innings": 2,
-   "over": 7.6,
-   "txt": "Akhil Scaria to Swastik Samal, SIX",
-   "bat": "Swastik Samal",
-   "bowl": "Akhil Scaria",
-   "tags": [
-    "6"
-   ],
-   "ts": 1798358312452
   }
  ],
  "posts": [],
@@ -532,10 +515,10 @@
   {
    "team": "Odisha",
    "short": "ODSA",
-   "runs": 79,
+   "runs": 89,
    "wickets": 1,
-   "overs": 12.4,
-   "rr": 6.24,
+   "overs": 14.4,
+   "rr": 6.07,
    "batting": [
     {
      "name": "Aditya Rout",
@@ -549,20 +532,20 @@
     {
      "name": "Swastik Samal",
      "out": "batting",
-     "runs": 46,
-     "balls": 39,
+     "runs": 52,
+     "balls": 44,
      "fours": 6,
      "sixes": 2,
-     "sr": 117.95
+     "sr": 118.18
     },
     {
      "name": "Gourav Choudhury",
      "out": "batting",
-     "runs": 32,
-     "balls": 35,
+     "runs": 36,
+     "balls": 42,
      "fours": 2,
      "sixes": 2,
-     "sr": 91.43
+     "sr": 85.71
     }
    ],
    "bowling": [
@@ -600,19 +583,19 @@
     },
     {
      "name": "Sijomon Joseph",
-     "overs": 1.4,
+     "overs": 2.4,
      "maidens": 0,
-     "runs": 13,
+     "runs": 17,
      "wickets": 0,
-     "econ": 7.8
+     "econ": 6.4
     },
     {
      "name": "Abhijith Praveen V",
-     "overs": 1,
+     "overs": 2,
      "maidens": 0,
-     "runs": 3,
+     "runs": 9,
      "wickets": 0,
-     "econ": 3
+     "econ": 4.5
     }
    ],
    "fow": [
