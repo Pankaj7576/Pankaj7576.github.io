@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-27T20:09:09+05:30",
- "generated_ist": "27 Dec, 08:09 PM IST",
+ "generated": "2026-12-27T20:12:07+05:30",
+ "generated_ist": "27 Dec, 08:12 PM IST",
  "match": {
   "id": "179391",
   "label": "GB vs MUMR",
@@ -103,6 +103,18 @@
    "ts": 1798380147855
   },
   {
+   "k": "ov-9",
+   "innings": 1,
+   "over": 9.99,
+   "txt": "Over 9 — 2 0 1 0 4 2",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 9,
+   "ts": 1798382363764
+  },
+  {
    "k": "ov-8",
    "innings": 1,
    "over": 8.99,
@@ -113,6 +125,28 @@
    "kind": "over",
    "runs": 11,
    "ts": 1798381900535
+  },
+  {
+   "k": "1-8.6",
+   "innings": 1,
+   "over": 8.6,
+   "txt": "Pranav Bhoir to Nishar Mansuri, 2 runs",
+   "bat": "Nishar Mansuri",
+   "bowl": "Pranav Bhoir",
+   "tags": [],
+   "ts": 1798382363762
+  },
+  {
+   "k": "1-8.5",
+   "innings": 1,
+   "over": 8.5,
+   "txt": "Pranav Bhoir to Nishar Mansuri, FOUR",
+   "bat": "Nishar Mansuri",
+   "bowl": "Pranav Bhoir",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798382222714
   },
   {
    "k": "1-8.4",
@@ -418,10 +452,10 @@
   {
    "team": "Gujarat Badgers",
    "short": "GB",
-   "runs": 73,
+   "runs": 79,
    "wickets": 5,
-   "overs": 8.4,
-   "rr": 8.42,
+   "overs": 9,
+   "rr": 8.78,
    "batting": [
     {
      "name": "Jay Mandaliya",
@@ -480,11 +514,11 @@
     {
      "name": "Nishar Mansuri",
      "out": "batting",
-     "runs": 1,
-     "balls": 2,
-     "fours": 0,
+     "runs": 7,
+     "balls": 4,
+     "fours": 1,
      "sixes": 0,
-     "sr": 50
+     "sr": 175
     }
    ],
    "bowling": [
@@ -522,11 +556,11 @@
     },
     {
      "name": "Pranav Bhoir",
-     "overs": 0.4,
+     "overs": 1,
      "maidens": 0,
-     "runs": 3,
+     "runs": 9,
      "wickets": 0,
-     "econ": 4.5
+     "econ": 9
     }
    ],
    "fow": [
