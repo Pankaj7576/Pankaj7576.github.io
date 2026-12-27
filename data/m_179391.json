@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-27T19:15:09+05:30",
- "generated_ist": "27 Dec, 07:15 PM IST",
+ "generated": "2026-12-27T19:18:07+05:30",
+ "generated_ist": "27 Dec, 07:18 PM IST",
  "match": {
   "id": "179391",
   "label": "GB vs MUMR",
@@ -181,6 +181,26 @@
    "ts": 1798379086883
   },
   {
+   "k": "1-2.2",
+   "innings": 1,
+   "over": 2.2,
+   "txt": "Maniratnam Surya to Bhavesh Mistry, 1 run",
+   "bat": "Bhavesh Mistry",
+   "bowl": "Maniratnam Surya",
+   "tags": [],
+   "ts": 1798379199178
+  },
+  {
+   "k": "1-2.1",
+   "innings": 1,
+   "over": 2.1,
+   "txt": "Maniratnam Surya to Bhavesh Mistry, no run",
+   "bat": "Bhavesh Mistry",
+   "bowl": "Maniratnam Surya",
+   "tags": [],
+   "ts": 1798379187899
+  },
+  {
    "k": "ov-1",
    "innings": 1,
    "over": 1.99,
@@ -322,10 +342,10 @@
   {
    "team": "Gujarat Badgers",
    "short": "GB",
-   "runs": 3,
+   "runs": 5,
    "wickets": 2,
-   "overs": 1.4,
-   "rr": 1.8,
+   "overs": 2.2,
+   "rr": 2.14,
    "batting": [
     {
      "name": "Jay Mandaliya",
@@ -349,7 +369,7 @@
      "name": "Vijay Detwal",
      "out": "batting",
      "runs": 0,
-     "balls": 1,
+     "balls": 2,
      "fours": 0,
      "sixes": 0,
      "sr": 0
@@ -357,29 +377,29 @@
     {
      "name": "Bhavesh Mistry",
      "out": "batting",
-     "runs": 0,
-     "balls": 1,
+     "runs": 2,
+     "balls": 4,
      "fours": 0,
      "sixes": 0,
-     "sr": 0
+     "sr": 50
     }
    ],
    "bowling": [
     {
      "name": "Maniratnam Surya",
-     "overs": 1,
+     "overs": 1.2,
      "maidens": 0,
-     "runs": 3,
+     "runs": 4,
      "wickets": 1,
      "econ": 3
     },
     {
      "name": "Dhananjay Naik",
-     "overs": 0.4,
+     "overs": 1,
      "maidens": 0,
-     "runs": 0,
+     "runs": 1,
      "wickets": 1,
-     "econ": 0
+     "econ": 1
     }
    ],
    "fow": [
