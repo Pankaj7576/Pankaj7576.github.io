@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-27T13:33:23+05:30",
- "generated_ist": "27 Dec, 01:33 PM IST",
+ "generated": "2026-12-27T13:36:25+05:30",
+ "generated_ist": "27 Dec, 01:36 PM IST",
  "match": {
   "id": "148041",
   "label": "RSA vs ENG",
@@ -37,6 +37,17 @@
  },
  "balls": [
   {
+   "k": "t-1798358747718",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Three slips and a gully for Dane Paterson too.",
+   "bat": "ENG",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798358747718
+  },
+  {
    "k": "t-1798358275306",
    "innings": 2,
    "over": 0.0,
@@ -70,26 +81,36 @@
    "ts": 1798299454108
   },
   {
-   "k": "t-1798299089950",
+   "k": "ov-5",
    "innings": 2,
-   "over": 0.0,
-   "txt": "Dane Paterson round the wicket for the last ball of the day. Two slips and a gully.",
-   "bat": "ENG",
+   "over": 5.99,
+   "txt": "Over 5 — 2 1 0 0 0 0",
+   "bat": "",
    "bowl": "",
    "tags": [],
-   "kind": "text",
-   "ts": 1798299089950
+   "kind": "over",
+   "runs": 3,
+   "ts": 1798358652329
   },
   {
-   "k": "t-1798298980175",
+   "k": "2-5.2",
    "innings": 2,
-   "over": 0.0,
-   "txt": "A helmet brought out for Ryan Rickelton. He might stand up. And he does so.",
-   "bat": "ENG",
-   "bowl": "",
+   "over": 5.2,
+   "txt": "Paterson to Emilio Gay, no run, full on leg-stump, met with a solid forward defence by Emilio Gay, to mid-off",
+   "bat": "Emilio Gay",
+   "bowl": "Dane Paterson",
    "tags": [],
-   "kind": "text",
-   "ts": 1798298980175
+   "ts": 1798358744715
+  },
+  {
+   "k": "2-5.1",
+   "innings": 2,
+   "over": 5.1,
+   "txt": "Paterson to Emilio Gay, no run, short of length outside off, angled away, left alone",
+   "bat": "Emilio Gay",
+   "bowl": "Dane Paterson",
+   "tags": [],
+   "ts": 1798358708144
   },
   {
    "k": "ov-4",
@@ -104,10 +125,40 @@
    "ts": 1798299110864
   },
   {
+   "k": "2-4.6",
+   "innings": 2,
+   "over": 4.6,
+   "txt": "Kagiso Rabada to Ben Duckett, no run, indecision from Ben Duckett. It's a short of length delivery outside off, he is late to widthdraw the bat, it takes the face and rolls to gully",
+   "bat": "Ben Duckett",
+   "bowl": "Kagiso Rabada",
+   "tags": [],
+   "ts": 1798358652327
+  },
+  {
+   "k": "2-4.5",
+   "innings": 2,
+   "over": 4.5,
+   "txt": "Kagiso Rabada to Ben Duckett, no run, big appeal for LBW but that has pitched outside leg. On a length and sharp bounce, rushes Ben Duckett for pace, he flicks and misses",
+   "bat": "Ben Duckett",
+   "bowl": "Kagiso Rabada",
+   "tags": [],
+   "ts": 1798358618716
+  },
+  {
+   "k": "2-4.4",
+   "innings": 2,
+   "over": 4.4,
+   "txt": "Kagiso Rabada to Ben Duckett, no run, fullish outside off, left alone and doesn't carry to Ryan Rickelton",
+   "bat": "Ben Duckett",
+   "bowl": "Kagiso Rabada",
+   "tags": [],
+   "ts": 1798358579929
+  },
+  {
    "k": "2-4.3",
    "innings": 2,
    "over": 4.3,
-   "txt": "Kagiso Rabada to Ben Duckett, no run",
+   "txt": "Kagiso Rabada to Ben Duckett, no run, beaten! Full outside off, angling away from the left-hander, that's the line and length to bowl, Ben Duckett gets forward to drive and the angle away beats the outside edge",
    "bat": "Ben Duckett",
    "bowl": "Kagiso Rabada",
    "tags": [],
@@ -117,7 +168,7 @@
    "k": "2-4.2",
    "innings": 2,
    "over": 4.2,
-   "txt": "Kagiso Rabada to Emilio Gay, 1 run, to cover",
+   "txt": "Kagiso Rabada to Emilio Gay, 1 run, good length on off, Emilio Gay hangs back and defends to the left of backward point for an easy one",
    "bat": "Emilio Gay",
    "bowl": "Kagiso Rabada",
    "tags": [],
@@ -127,7 +178,7 @@
    "k": "2-4.1",
    "innings": 2,
    "over": 4.1,
-   "txt": "Kagiso Rabada to Emilio Gay, 2 runs, to third man",
+   "txt": "Kagiso Rabada to Emilio Gay, 2 runs, on a good length on middle and off, bit of shape away, Emilio Gay looks to defend, the thick outside edge goes down and wide of gully and backward point. They come back for two",
    "bat": "Emilio Gay",
    "bowl": "Kagiso Rabada",
    "tags": [],
@@ -142,46 +193,6 @@
    "bowl": "Dane Paterson",
    "tags": [],
    "ts": 1798299110862
-  },
-  {
-   "k": "2-3.5",
-   "innings": 2,
-   "over": 3.5,
-   "txt": "Paterson to Ben Duckett, no run, short of length and rising on off, Ben Duckett goes on the back foot and defends it back",
-   "bat": "Ben Duckett",
-   "bowl": "Dane Paterson",
-   "tags": [],
-   "ts": 1798299052521
-  },
-  {
-   "k": "2-3.4",
-   "innings": 2,
-   "over": 3.4,
-   "txt": "Paterson to Emilio Gay, 1 run, full on off, Emilio Gay gets forward and drives nicely, off the full-face and TdZ at mid-off dives to his right to keep it to one",
-   "bat": "Emilio Gay",
-   "bowl": "Dane Paterson",
-   "tags": [],
-   "ts": 1798299012297
-  },
-  {
-   "k": "2-3.3",
-   "innings": 2,
-   "over": 3.3,
-   "txt": "Paterson to Emilio Gay, no run, full on leg-stump, Emilio Gay gets forward and shows the full face of the bat to push to mid-on",
-   "bat": "Emilio Gay",
-   "bowl": "Dane Paterson",
-   "tags": [],
-   "ts": 1798298953916
-  },
-  {
-   "k": "2-3.2",
-   "innings": 2,
-   "over": 3.2,
-   "txt": "Paterson to Emilio Gay, no run, short of length on middle, Emilio Gay goes on the back foot and nudges to mid-wicket",
-   "bat": "Emilio Gay",
-   "bowl": "Dane Paterson",
-   "tags": [],
-   "ts": 1798298914231
   }
  ],
  "posts": [],
@@ -422,8 +433,8 @@
    "short": "ENG",
    "runs": 11,
    "wickets": 0,
-   "overs": 4.3,
-   "rr": 2.44,
+   "overs": 5,
+   "rr": 2.2,
    "batting": [
     {
      "name": "Emilio Gay",
@@ -438,20 +449,20 @@
      "name": "Ben Duckett",
      "out": "batting",
      "runs": 6,
-     "balls": 14,
+     "balls": 17,
      "fours": 0,
      "sixes": 0,
-     "sr": 42.86
+     "sr": 35.29
     }
    ],
    "bowling": [
     {
      "name": "Kagiso Rabada",
-     "overs": 2.3,
+     "overs": 3,
      "maidens": 0,
      "runs": 9,
      "wickets": 0,
-     "econ": 3.6
+     "econ": 3
     },
     {
      "name": "Dane Paterson",
