@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-27T14:15:34+05:30",
- "generated_ist": "27 Dec, 02:15 PM IST",
+ "generated": "2026-12-27T14:18:26+05:30",
+ "generated_ist": "27 Dec, 02:18 PM IST",
  "match": {
   "id": "166237",
   "label": "PUN vs GOA",
@@ -9,7 +9,7 @@
   "venue": "Narendra Modi Stadium A Ground",
   "city": "Ahmedabad",
   "state": "In Progress",
-  "status": "Goa need 344 runs",
+  "status": "Goa need 338 runs",
   "start": "9:00 AM",
   "day": "2026-12-27",
   "toss": {
@@ -81,6 +81,28 @@
    "ts": 1798360793765
   },
   {
+   "k": "ov-10",
+   "innings": 2,
+   "over": 10.99,
+   "txt": "Over 10 — W 0 4 0 Wd 0 4",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 9,
+   "ts": 1798361222749
+  },
+  {
+   "k": "2-10.1",
+   "innings": 2,
+   "over": 10.1,
+   "txt": "Sukhdeep Bajwa to Manthan Khutkar, no run",
+   "bat": "Manthan Khutkar",
+   "bowl": "Sukhdeep Bajwa",
+   "tags": [],
+   "ts": 1798361234456
+  },
+  {
    "k": "ov-9",
    "innings": 2,
    "over": 9.99,
@@ -91,6 +113,28 @@
    "kind": "over",
    "runs": 7,
    "ts": 1798360803144
+  },
+  {
+   "k": "2-9.6",
+   "innings": 2,
+   "over": 9.6,
+   "txt": "Gursimran Singh to Darshan Misal, FOUR",
+   "bat": "Darshan Misal",
+   "bowl": "Gursimran Singh",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798361222747
+  },
+  {
+   "k": "2-9.5",
+   "innings": 2,
+   "over": 9.5,
+   "txt": "Gursimran Singh to Darshan Misal, no run",
+   "bat": "Darshan Misal",
+   "bowl": "Gursimran Singh",
+   "tags": [],
+   "ts": 1798361221206
   },
   {
    "k": "2-9.4",
@@ -458,19 +502,19 @@
   {
    "team": "Goa",
    "short": "GOA",
-   "runs": 61,
-   "wickets": 1,
-   "overs": 8.3,
-   "rr": 7.18,
+   "runs": 67,
+   "wickets": 3,
+   "overs": 9.4,
+   "rr": 6.93,
    "batting": [
     {
      "name": "Manthan Khutkar",
      "out": "batting",
      "runs": 19,
-     "balls": 23,
+     "balls": 24,
      "fours": 0,
      "sixes": 1,
-     "sr": 82.61
+     "sr": 79.17
     },
     {
      "name": "Snehal Kauthankar",
@@ -483,30 +527,48 @@
     },
     {
      "name": "Shivendra Bhujbal",
-     "out": "batting",
+     "out": "c Vihaan Malhotra b Sukhdeep Bajwa",
      "runs": 17,
-     "balls": 11,
+     "balls": 12,
      "fours": 2,
      "sixes": 0,
-     "sr": 154.55
+     "sr": 141.67
+    },
+    {
+     "name": "Abhinav Tejrana",
+     "out": "c Anmol Malhotra b Gursimran Singh",
+     "runs": 1,
+     "balls": 2,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 50
+    },
+    {
+     "name": "Darshan Misal",
+     "out": "batting",
+     "runs": 4,
+     "balls": 3,
+     "fours": 1,
+     "sixes": 0,
+     "sr": 133.33
     }
    ],
    "bowling": [
     {
      "name": "Sukhdeep Bajwa",
-     "overs": 4.3,
+     "overs": 5,
      "maidens": 0,
-     "runs": 27,
-     "wickets": 0,
-     "econ": 6
+     "runs": 29,
+     "wickets": 1,
+     "econ": 5.8
     },
     {
      "name": "Gursimran Singh",
-     "overs": 4,
+     "overs": 4.4,
      "maidens": 0,
-     "runs": 30,
-     "wickets": 1,
-     "econ": 7.5
+     "runs": 34,
+     "wickets": 2,
+     "econ": 7.3
     }
    ],
    "fow": [
@@ -515,6 +577,18 @@
      "over": 5.1,
      "runs": 30,
      "n": 1
+    },
+    {
+     "name": "Shivendra Bhujbal",
+     "over": 8.4,
+     "runs": 61,
+     "n": 2
+    },
+    {
+     "name": "Abhinav Tejrana",
+     "over": 9.1,
+     "runs": 63,
+     "n": 3
     }
    ],
    "extras": {
@@ -522,8 +596,8 @@
     "legByes": 4,
     "noBalls": 0,
     "penalty": 0,
-    "total": 6,
-    "wides": 2
+    "total": 7,
+    "wides": 3
    },
    "batting_team": true,
    "id": 253

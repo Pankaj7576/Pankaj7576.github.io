@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-27T14:15:32+05:30",
- "generated_ist": "27 Dec, 02:15 PM IST",
+ "generated": "2026-12-27T14:18:24+05:30",
+ "generated_ist": "27 Dec, 02:18 PM IST",
  "match": {
   "id": "166223",
   "label": "DEL vs HP",
@@ -9,7 +9,7 @@
   "venue": "ADSA Railways Cricket Ground",
   "city": "Ahmedabad",
   "state": "In Progress",
-  "status": "Himachal Pradesh need 311 runs",
+  "status": "Himachal Pradesh need 305 runs",
   "start": "9:00 AM",
   "day": "2026-12-27",
   "toss": {
@@ -36,6 +36,28 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798361057012",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Vaibhav Kalta, right handed bat, comes to the crease",
+   "bat": "Vaibhav Kalta",
+   "bowl": "Digvesh Singh Rathi",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798361057012
+  },
+  {
+   "k": "t-1798361050996",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Digvesh Singh Rathi to Nehal Wadhera, THATS OUT!! Lbw!!",
+   "bat": "Nehal Wadhera",
+   "bowl": "Digvesh Singh Rathi",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798361050996
+  },
   {
    "k": "t-1798360910795",
    "innings": 2,
@@ -69,6 +91,38 @@
    "kind": "over",
    "runs": 8,
    "ts": 1798360899360
+  },
+  {
+   "k": "2-9.4",
+   "innings": 2,
+   "over": 9.4,
+   "txt": "Digvesh Singh Rathi to Vaibhav Kalta, 5 wides",
+   "bat": "Vaibhav Kalta",
+   "bowl": "Digvesh Singh Rathi",
+   "tags": [],
+   "ts": 1798361065290
+  },
+  {
+   "k": "2-9.3",
+   "innings": 2,
+   "over": 9.3,
+   "txt": "Digvesh Singh Rathi to Vaibhav Kalta, no run",
+   "bat": "Vaibhav Kalta",
+   "bowl": "Digvesh Singh Rathi",
+   "tags": [],
+   "ts": 1798361061568
+  },
+  {
+   "k": "2-9.2",
+   "innings": 2,
+   "over": 9.2,
+   "txt": "Digvesh Singh Rathi to Nehal Wadhera, out Lbw!! Nehal Wadhera lbw b Digvesh Singh Rathi 19(15) [4s-2 6s-1]",
+   "bat": "Nehal Wadhera",
+   "bowl": "Digvesh Singh Rathi",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798361051910
   },
   {
    "k": "2-9.1",
@@ -521,10 +575,10 @@
   {
    "team": "Himachal Pradesh",
    "short": "HP",
-   "runs": 69,
+   "runs": 75,
    "wickets": 3,
    "overs": 9.3,
-   "rr": 7.26,
+   "rr": 7.89,
    "batting": [
     {
      "name": "Vaibhav Sharma",
@@ -601,9 +655,9 @@
      "name": "Digvesh Singh Rathi",
      "overs": 0.3,
      "maidens": 0,
-     "runs": 0,
+     "runs": 6,
      "wickets": 1,
-     "econ": 0
+     "econ": 12
     }
    ],
    "fow": [
@@ -631,8 +685,8 @@
     "legByes": 1,
     "noBalls": 0,
     "penalty": 0,
-    "total": 5,
-    "wides": 4
+    "total": 11,
+    "wides": 10
    },
    "batting_team": true,
    "id": 251

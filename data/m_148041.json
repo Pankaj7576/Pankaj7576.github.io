@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-27T14:15:45+05:30",
- "generated_ist": "27 Dec, 02:15 PM IST",
+ "generated": "2026-12-27T14:18:37+05:30",
+ "generated_ist": "27 Dec, 02:18 PM IST",
  "match": {
   "id": "148041",
   "label": "RSA vs ENG",
@@ -9,7 +9,7 @@
   "venue": "SuperSport Park",
   "city": "Centurion",
   "state": "In Progress",
-  "status": "Day 2: 1st Session - England trail by 204 runs",
+  "status": "Day 2: 1st Session - England trail by 202 runs",
   "start": "1:30 PM",
   "day": "2026-12-26",
   "toss": {
@@ -102,6 +102,46 @@
    "kind": "over",
    "runs": 6,
    "ts": 1798361061565
+  },
+  {
+   "k": "2-13.4",
+   "innings": 2,
+   "over": 13.4,
+   "txt": "Paterson to Joe Root, 1 run, to mid-wicket",
+   "bat": "Joe Root",
+   "bowl": "Dane Paterson",
+   "tags": [],
+   "ts": 1798361242934
+  },
+  {
+   "k": "2-13.3",
+   "innings": 2,
+   "over": 13.3,
+   "txt": "Paterson to Joe Root, no run, good length and nips back in to off, Joe Root goes on the back foot to defend to mid-wicket",
+   "bat": "Joe Root",
+   "bowl": "Dane Paterson",
+   "tags": [],
+   "ts": 1798361201769
+  },
+  {
+   "k": "2-13.2",
+   "innings": 2,
+   "over": 13.2,
+   "txt": "Paterson to Harry Brook, 1 run, short of length and nips back in to off, Harry Brook closes the face of the bat and nudges it to fine-leg to get off the mark",
+   "bat": "Harry Brook",
+   "bowl": "Dane Paterson",
+   "tags": [],
+   "ts": 1798361160650
+  },
+  {
+   "k": "2-13.1",
+   "innings": 2,
+   "over": 13.1,
+   "txt": "Paterson to Harry Brook, no run, short of length and down leg, Harry Brook flicks and misses. Off the thigh pad",
+   "bat": "Harry Brook",
+   "bowl": "Dane Paterson",
+   "tags": [],
+   "ts": 1798361129603
   },
   {
    "k": "ov-12",
@@ -284,6 +324,26 @@
    "bowl": "Kagiso Rabada",
    "tags": [],
    "ts": 1798360155705
+  },
+  {
+   "k": "2-10.3",
+   "innings": 2,
+   "over": 10.3,
+   "txt": "Kagiso Rabada to Emilio Gay, no run, Kagiso Rabada round the wicket. On a short of length and angled in on off, Emilio Gay goes on the back foot to defend to mid-on. Takes the bottom-hand off",
+   "bat": "Emilio Gay",
+   "bowl": "Kagiso Rabada",
+   "tags": [],
+   "ts": 1798360118843
+  },
+  {
+   "k": "2-10.2",
+   "innings": 2,
+   "over": 10.2,
+   "txt": "Kagiso Rabada to Emilio Gay, no run, full on off, a solid forward defence to the short cover region but TdZ moves forward quickly from mid-off to cut it off",
+   "bat": "Emilio Gay",
+   "bowl": "Kagiso Rabada",
+   "tags": [],
+   "ts": 1798360084525
   }
  ],
  "posts": [],
@@ -522,10 +582,10 @@
   {
    "team": "England",
    "short": "ENG",
-   "runs": 43,
+   "runs": 45,
    "wickets": 3,
-   "overs": 12.4,
-   "rr": 3.39,
+   "overs": 13.4,
+   "rr": 3.29,
    "batting": [
     {
      "name": "Emilio Gay",
@@ -557,36 +617,36 @@
     {
      "name": "Joe Root",
      "out": "batting",
-     "runs": 6,
-     "balls": 5,
+     "runs": 7,
+     "balls": 9,
      "fours": 1,
      "sixes": 0,
-     "sr": 120
+     "sr": 77.78
     },
     {
      "name": "Harry Brook",
      "out": "batting",
-     "runs": 0,
-     "balls": 1,
+     "runs": 1,
+     "balls": 3,
      "fours": 0,
      "sixes": 0,
-     "sr": 0
+     "sr": 33.33
     }
    ],
    "bowling": [
     {
      "name": "Kagiso Rabada",
-     "overs": 6.4,
+     "overs": 7,
      "maidens": 0,
      "runs": 28,
      "wickets": 2,
-     "econ": 4.2
+     "econ": 4
     },
     {
      "name": "Dane Paterson",
-     "overs": 6,
+     "overs": 6.4,
      "maidens": 1,
-     "runs": 15,
+     "runs": 17,
      "wickets": 1,
      "econ": 2.5
     }
