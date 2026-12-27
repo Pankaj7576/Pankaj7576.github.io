@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-27T17:12:15+05:30",
- "generated_ist": "27 Dec, 05:12 PM IST",
+ "generated": "2026-12-27T17:15:13+05:30",
+ "generated_ist": "27 Dec, 05:15 PM IST",
  "match": {
   "id": "167530",
   "label": "SYT vs MLR",
@@ -9,7 +9,7 @@
   "venue": "Sydney Showground Stadium",
   "city": "Sydney",
   "state": "In Progress",
-  "status": "Melbourne Renegades need 44 runs in 17 balls",
+  "status": "Melbourne Renegades need 43 runs in 10 balls",
   "start": "1:45 PM",
   "day": "2026-12-27",
   "toss": {
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798371625098",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Mustafizur Rahman, left handed bat, comes to the crease",
+   "bat": "Mustafizur Rahman",
+   "bowl": "Daniel Sams",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798371625098
+  },
   {
    "k": "t-1798371577394",
    "innings": 2,
@@ -136,6 +147,38 @@
    "ts": 1798370674287
   },
   {
+   "k": "ov-18",
+   "innings": 2,
+   "over": 18.99,
+   "txt": "Over 18 — 1 0 1 W 0 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 2,
+   "ts": 1798371702230
+  },
+  {
+   "k": "2-18.2",
+   "innings": 2,
+   "over": 18.2,
+   "txt": "Trent Boult to Matt Hennig, no run",
+   "bat": "Matt Hennig",
+   "bowl": "Trent Boult",
+   "tags": [],
+   "ts": 1798371819276
+  },
+  {
+   "k": "2-18.1",
+   "innings": 2,
+   "over": 18.1,
+   "txt": "Trent Boult to Matt Hennig, no run",
+   "bat": "Matt Hennig",
+   "bowl": "Trent Boult",
+   "tags": [],
+   "ts": 1798371769833
+  },
+  {
    "k": "ov-17",
    "innings": 2,
    "over": 17.99,
@@ -146,6 +189,26 @@
    "kind": "over",
    "runs": 8,
    "ts": 1798371302500
+  },
+  {
+   "k": "2-17.6",
+   "innings": 2,
+   "over": 17.6,
+   "txt": "Daniel Sams to Mustafizur Rahman, no run, slower one, angled in, Mustafizur Rahman looks for a big heave and misses. There was an inside edge on to the pads",
+   "bat": "Mustafizur Rahman",
+   "bowl": "Daniel Sams",
+   "tags": [],
+   "ts": 1798371702228
+  },
+  {
+   "k": "2-17.5",
+   "innings": 2,
+   "over": 17.5,
+   "txt": "Daniel Sams to Mustafizur Rahman, no run, fuller length delivery, angled in, hits the pads, was going down",
+   "bat": "Mustafizur Rahman",
+   "bowl": "Daniel Sams",
+   "tags": [],
+   "ts": 1798371668623
   },
   {
    "k": "2-17.4",
