@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-27T21:03:15+05:30",
- "generated_ist": "27 Dec, 09:03 PM IST",
+ "generated": "2026-12-27T21:06:17+05:30",
+ "generated_ist": "27 Dec, 09:06 PM IST",
  "match": {
   "id": "148041",
   "label": "RSA vs ENG",
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798385584103",
+   "innings": 3,
+   "over": 0.0,
+   "txt": "Robinson and Atkinson bowled in good areas with the new ball. Ackerman played a loose shot away from his body and was caught in the slip cordon off Atkinson. Markram was looking in good touch. He was timing the ball well but fell in a soft manner as he was strangled down the leg-side albeit a successful review from Root.",
+   "bat": "RSA",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798385584103
+  },
   {
    "k": "t-1798385510065",
    "innings": 3,
@@ -748,8 +759,8 @@
    "short": "RSA",
    "runs": 83,
    "wickets": 2,
-   "overs": 21.5,
-   "rr": 3.8,
+   "overs": 22,
+   "rr": 3.77,
    "batting": [
     {
      "name": "Aiden Markram",
@@ -782,10 +793,10 @@
      "name": "Temba Bavuma",
      "out": "batting",
      "runs": 11,
-     "balls": 40,
+     "balls": 41,
      "fours": 2,
      "sixes": 0,
-     "sr": 27.5
+     "sr": 26.83
     }
    ],
    "bowling": [
@@ -799,11 +810,11 @@
     },
     {
      "name": "Gus Atkinson",
-     "overs": 5.5,
-     "maidens": 1,
+     "overs": 6,
+     "maidens": 2,
      "runs": 22,
      "wickets": 1,
-     "econ": 3.8
+     "econ": 3.7
     },
     {
      "name": "Jofra Archer",
