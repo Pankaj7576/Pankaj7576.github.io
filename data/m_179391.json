@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-27T20:45:10+05:30",
- "generated_ist": "27 Dec, 08:45 PM IST",
+ "generated": "2026-12-27T20:48:07+05:30",
+ "generated_ist": "27 Dec, 08:48 PM IST",
  "match": {
   "id": "179391",
   "label": "GB vs MUMR",
@@ -9,7 +9,7 @@
   "venue": "Acharya Stadium",
   "city": "Bengaluru",
   "state": "In Progress",
-  "status": "Mumbai Royals need 58 runs in 30 balls",
+  "status": "Mumbai Royals need 50 runs in 25 balls",
   "start": "7:00 PM",
   "day": "2026-12-27",
   "toss": {
@@ -36,6 +36,28 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798384576311",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Sumit Solanki to Mukesh Gaikar, THATS OUT!! Caught!!",
+   "bat": "Mukesh Gaikar",
+   "bowl": "Sumit Solanki",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798384576311
+  },
+  {
+   "k": "t-1798384531368",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Pranav Bhoir, right handed bat, comes to the crease",
+   "bat": "Pranav Bhoir",
+   "bowl": "Sumit Solanki",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798384531368
+  },
   {
    "k": "t-1798384433903",
    "innings": 2,
@@ -92,17 +114,6 @@
    "ts": 1798383629607
   },
   {
-   "k": "t-1798383597668",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Jayvir to Muzammil Khan, THATS OUT!! Caught!!",
-   "bat": "Muzammil Khan",
-   "bowl": "Jayvir",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798383597668
-  },
-  {
    "k": "ov-4",
    "innings": 2,
    "over": 4.99,
@@ -113,6 +124,28 @@
    "kind": "over",
    "runs": 8,
    "ts": 1798384240038
+  },
+  {
+   "k": "2-4.5",
+   "innings": 2,
+   "over": 4.5,
+   "txt": "Sumit Solanki to Mukesh Gaikar, out Caught by Shailesh Bharwad!! Mukesh Gaikar c Shailesh Bharwad b Sumit Solanki 14(13) [4s-2]",
+   "bat": "Mukesh Gaikar",
+   "bowl": "Sumit Solanki",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798384578375
+  },
+  {
+   "k": "2-4.4",
+   "innings": 2,
+   "over": 4.4,
+   "txt": "Sumit Solanki to Pranav Bhoir, 1 run",
+   "bat": "Pranav Bhoir",
+   "bowl": "Sumit Solanki",
+   "tags": [],
+   "ts": 1798384546493
   },
   {
    "k": "2-4.3",
@@ -223,18 +256,6 @@
    "ts": 1798383895527
   },
   {
-   "k": "ov-2",
-   "innings": 2,
-   "over": 2.99,
-   "txt": "Over 2 — 4 1 1 0 1 0",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 7,
-   "ts": 1798383428849
-  },
-  {
    "k": "2-2.6",
    "innings": 2,
    "over": 2.6,
@@ -263,48 +284,6 @@
    "bowl": "Parmar Jayvir Malabhai",
    "tags": [],
    "ts": 1798383688459
-  },
-  {
-   "k": "2-2.3",
-   "innings": 2,
-   "over": 2.3,
-   "txt": "Jayvir to Muzammil Khan, out Caught by Shailesh Bharwad!! Muzammil Khan c Shailesh Bharwad b Jayvir 1(3)",
-   "bat": "Muzammil Khan",
-   "bowl": "Parmar Jayvir Malabhai",
-   "tags": [
-    "W"
-   ],
-   "ts": 1798383598623
-  },
-  {
-   "k": "2-2.2",
-   "innings": 2,
-   "over": 2.2,
-   "txt": "Jayvir to Mukesh Gaikar, 1 run",
-   "bat": "Mukesh Gaikar",
-   "bowl": "Parmar Jayvir Malabhai",
-   "tags": [],
-   "ts": 1798383541093
-  },
-  {
-   "k": "2-2.1",
-   "innings": 2,
-   "over": 2.1,
-   "txt": "Jayvir to Mukesh Gaikar, no run",
-   "bat": "Mukesh Gaikar",
-   "bowl": "Parmar Jayvir Malabhai",
-   "tags": [],
-   "ts": 1798383521496
-  },
-  {
-   "k": "2-1.6",
-   "innings": 2,
-   "over": 1.6,
-   "txt": "Jay Mandaliya to Muzammil Khan, no run",
-   "bat": "Muzammil Khan",
-   "bowl": "Jay Mandaliya",
-   "tags": [],
-   "ts": 1798383428847
   }
  ],
  "posts": [],
@@ -469,10 +448,10 @@
   {
    "team": "Mumbai Royals",
    "short": "MUMR",
-   "runs": 22,
-   "wickets": 3,
-   "overs": 4,
-   "rr": 5.5,
+   "runs": 30,
+   "wickets": 4,
+   "overs": 4.4,
+   "rr": 6.43,
    "batting": [
     {
      "name": "Amir Defedar",
@@ -486,11 +465,11 @@
     {
      "name": "Mukesh Gaikar",
      "out": "batting",
-     "runs": 13,
-     "balls": 11,
+     "runs": 14,
+     "balls": 12,
      "fours": 2,
      "sixes": 0,
-     "sr": 118.18
+     "sr": 116.67
     },
     {
      "name": "Muzammil Khan",
@@ -512,12 +491,21 @@
     },
     {
      "name": "Amey Agashe",
+     "out": "b Sumit Solanki",
+     "runs": 6,
+     "balls": 5,
+     "fours": 1,
+     "sixes": 0,
+     "sr": 120
+    },
+    {
+     "name": "Pranav Bhoir",
      "out": "batting",
      "runs": 1,
-     "balls": 2,
+     "balls": 1,
      "fours": 0,
      "sixes": 0,
-     "sr": 50
+     "sr": 100
     }
    ],
    "bowling": [
@@ -536,6 +524,14 @@
      "runs": 15,
      "wickets": 1,
      "econ": 7.5
+    },
+    {
+     "name": "Sumit Solanki",
+     "overs": 0.4,
+     "maidens": 0,
+     "runs": 8,
+     "wickets": 1,
+     "econ": 12
     }
    ],
    "fow": [
@@ -556,14 +552,20 @@
      "over": 3.3,
      "runs": 21,
      "n": 3
+    },
+    {
+     "name": "Amey Agashe",
+     "over": 4.3,
+     "runs": 29,
+     "n": 4
     }
    ],
    "extras": {
     "byes": 0,
     "legByes": 0,
-    "noBalls": 0,
+    "noBalls": 1,
     "penalty": 0,
-    "total": 2,
+    "total": 3,
     "wides": 2
    },
    "batting_team": true,

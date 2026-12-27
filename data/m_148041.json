@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-27T20:45:17+05:30",
- "generated_ist": "27 Dec, 08:45 PM IST",
+ "generated": "2026-12-27T20:48:12+05:30",
+ "generated_ist": "27 Dec, 08:48 PM IST",
  "match": {
   "id": "148041",
   "label": "RSA vs ENG",
@@ -9,7 +9,7 @@
   "venue": "SuperSport Park",
   "city": "Centurion",
   "state": "In Progress",
-  "status": "Day 2: 3rd Session - South Africa lead by 53 runs",
+  "status": "Day 2: 3rd Session - South Africa lead by 54 runs",
   "start": "1:30 PM",
   "day": "2026-12-26",
   "toss": {
@@ -37,6 +37,17 @@
  },
  "balls": [
   {
+   "k": "t-1798384445355",
+   "innings": 3,
+   "over": 0.0,
+   "txt": "The physio comes out to the middle to attend to Bavuma. He takes a painkiller and re-hydrates himself. He is fine to continue",
+   "bat": "RSA",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798384445355
+  },
+  {
    "k": "t-1798384431590",
    "innings": 3,
    "over": 0.0,
@@ -58,6 +69,36 @@
    "kind": "over",
    "runs": 4,
    "ts": 1798384358415
+  },
+  {
+   "k": "3-18.3",
+   "innings": 3,
+   "over": 18.3,
+   "txt": "Ollie Robinson to Temba Bavuma, no run",
+   "bat": "Temba Bavuma",
+   "bowl": "Ollie Robinson",
+   "tags": [],
+   "ts": 1798384600572
+  },
+  {
+   "k": "3-18.2",
+   "innings": 3,
+   "over": 18.2,
+   "txt": "Ollie Robinson to David Bedingham, 1 run, fullish delivery angling in",
+   "bat": "David Bedingham",
+   "bowl": "Ollie Robinson",
+   "tags": [],
+   "ts": 1798384557326
+  },
+  {
+   "k": "3-18.1",
+   "innings": 3,
+   "over": 18.1,
+   "txt": "Ollie Robinson to David Bedingham, no run, oh, that's sharp work from Jordan Cox! Was a length delivery that angled down leg, David Bedingham tried to work it across but missed. He overbalanced and ventured out of the crease momentarily. Jordan Cox was sharp to collect the ball but by the time he took the bails off, Bedingham placed his back foot inside the crease",
+   "bat": "David Bedingham",
+   "bowl": "Ollie Robinson",
+   "tags": [],
+   "ts": 1798384531245
   },
   {
    "k": "ov-17",
@@ -236,36 +277,6 @@
    "bowl": "Jofra Archer",
    "tags": [],
    "ts": 1798383738645
-  },
-  {
-   "k": "3-15.3",
-   "innings": 3,
-   "over": 15.3,
-   "txt": "Jofra Archer to David Bedingham, 2 runs, short again. Bedingham stands tall and punches it in the gap to long-off for an easy couple",
-   "bat": "David Bedingham",
-   "bowl": "Jofra Archer",
-   "tags": [],
-   "ts": 1798383698847
-  },
-  {
-   "k": "3-15.2",
-   "innings": 3,
-   "over": 15.2,
-   "txt": "Jofra Archer to David Bedingham, no run, banged in short on the stumps. Bedingham ducks under it",
-   "bat": "David Bedingham",
-   "bowl": "Jofra Archer",
-   "tags": [],
-   "ts": 1798383655599
-  },
-  {
-   "k": "3-15.1",
-   "innings": 3,
-   "over": 15.1,
-   "txt": "Jofra Archer to David Bedingham, no run, shortish delivery outside off. Bedingham stands tall and works it towards square-leg",
-   "bat": "David Bedingham",
-   "bowl": "Jofra Archer",
-   "tags": [],
-   "ts": 1798383602049
   }
  ],
  "posts": [],
