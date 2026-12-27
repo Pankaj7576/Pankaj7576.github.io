@@ -1,106 +1,73 @@
 {
- "generated": "2026-12-27T17:54:05+05:30",
- "generated_ist": "27 Dec, 05:54 PM IST",
+ "generated": "2026-12-27T18:02:03+05:30",
+ "generated_ist": "27 Dec, 06:02 PM IST",
  "match": {
-  "id": "171910",
-  "label": "KNG vs TIT",
-  "desc": "27th Match",
+  "id": "171920",
+  "label": "NWEST vs DOL",
+  "desc": "28th Match",
   "series": "CSA Four-Day Series Division One 2026-27",
-  "venue": "Mangaung Oval",
-  "city": "Bloemfontein",
+  "venue": "Senwes Park",
+  "city": "Potchefstroom",
   "state": "Toss",
-  "status": "Knights opt to bat",
+  "status": "Dolphins opt to bowl",
   "start": "1:30 PM",
   "day": "2026-12-27",
   "toss": {
-   "tossWinnerId": 281,
-   "tossWinnerName": "Knights",
-   "decision": "Batting"
+   "tossWinnerId": 90,
+   "tossWinnerName": "Dolphins",
+   "decision": "Bowling"
   },
   "result": "",
-  "team1": "Knights",
-  "team2": "Titans",
-  "team1s": "KNG",
-  "team2s": "TIT",
+  "team1": "North West - Eastvaal Renault Dragons",
+  "team2": "Dolphins",
+  "team1s": "NWEST",
+  "team2s": "DOL",
   "teams": [
    {
-    "id": "281",
-    "name": "Knights",
-    "short": "KNG"
+    "id": "922",
+    "name": "North West - Eastvaal Renault Dragons",
+    "short": "NWEST"
    },
    {
-    "id": "89",
-    "name": "Titans",
-    "short": "TIT"
+    "id": "90",
+    "name": "Dolphins",
+    "short": "DOL"
    }
   ]
  },
  "balls": [
   {
-   "k": "t-1798373827696",
+   "k": "t-1798374657845",
    "innings": 1,
    "over": 0.0,
-   "txt": "Scorecard updates only",
+   "txt": "Dolphins have won the toss and have opted to field",
    "bat": "",
    "bowl": "",
    "tags": [],
    "kind": "text",
-   "ts": 1798373827696
+   "ts": 1798374657845
   },
   {
-   "k": "t-1798373797938",
+   "k": "t-1798288215687",
    "innings": 1,
    "over": 0.0,
-   "txt": "Titans (Playing XI): Tshepang Dithole, Josh Jordaan, Dewald Brevis, Leus du Plooy(c), Rivaldo Moonsamy(w), Sinethemba Qeshile, Eathan Bosch, Beyers Swanepoel, Dayyaan Galiem, Eduan Eksteen, Tsepo Ndwandwa",
+   "txt": "Dolphins Squad: Semal Pillay, Grant Roelofsen, Bryce Parsons, Romashan Pillay, Hanu Viljoen(w), Ntando Zuma, Andile Simelane, Tristan Luus, Keith Dudgeon, Bayanda Majola, Gomolemo Phiri, Bandile Mbatha, Zeden Mahomed, Nqobani Mokoena, Sean Gilson, Jack Lees, Prenelan Subrayen, Okuhle Cele, Khaya Zondo",
    "bat": "",
    "bowl": "",
    "tags": [],
    "kind": "text",
-   "ts": 1798373797938
+   "ts": 1798288215687
   },
   {
-   "k": "t-1798373259552",
+   "k": "t-1798288078676",
    "innings": 1,
    "over": 0.0,
-   "txt": "Knights (Playing XI): Jonathan Bird, Lesego Senokwane, Jacques Snyman, Isaac Dikgale, Ruan Haasbroek(w), Cole Abrahams, Tiaan van Vuuren, Malusi Siboto, Dane Piedt(c), Nico van Zyl, Tumelo Tshehlane",
+   "txt": "North West - Eastvaal Renault Dragons Squad: Lesiba Ngoepe, Waylain Edwin September(w), Diego Rosier, Rubin Hermann, Dian Forrester, Wihan Lubbe(c), Ruan de Swardt, Jade de Klerk, Daryn Dupavillon, Shimane Alfred Mothoa, Mthiwekhaya Nabe, Cameron Shekleton, William September, Lleyton Troskie, Lutendo Tsanwani, Paul James, Carl Fryer, Ludwich Schuld, Juan James, Meeka eel Prince, Caleb Seleka, Nealan van Heerden, Onke Nyaku, Raynard van Tonder, Kagiso Rapulana",
    "bat": "",
    "bowl": "",
    "tags": [],
    "kind": "text",
-   "ts": 1798373259552
-  },
-  {
-   "k": "t-1798372485225",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Knights have won the toss and have opted to bat",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798372485225
-  },
-  {
-   "k": "t-1798287801986",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Titans Squad: Josh Jordaan, Keegan Petersen, Dewald Brevis, Leus du Plooy(c), Rivaldo Moonsamy(w), Eathan Bosch, Lethabo Phahlamohlaka, Schalk Engelbrecht, Aphiwe Mnyanda, Janco Smit, Tshepang Dithole, Simon Harmer, Dayyaan Galiem, Eduan Eksteen, Jarren Bacher, Jorich Van Schalkwyk, Keagan Lion-Cachet, Esosa Aihevba, Sinethemba Qeshile",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798287801986
-  },
-  {
-   "k": "t-1798287604063",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Knights Squad: Jonathan Bird, Jacques Snyman, Isaac Dikgale, George Van Heerden, Gihahn Cloete(w), Cole Abrahams, Seth Fledermaus, Malusi Siboto, Dane Piedt(c), Nico van Zyl, Tumelo Tshehlane, Sithembile Langa, Junaid Dawood, Tiaan van Vuuren, Lesego Senokwane, Ruan Haasbroek, Tumelo Simelane, Mbongiseni Mhlanga, Emmanuel Motswiri, Ntando Soni, Ruben Maree, Ross Boast, Wian Ruthven",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798287604063
+   "ts": 1798288078676
   }
  ],
  "posts": [],
