@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-27T17:15:15+05:30",
- "generated_ist": "27 Dec, 05:15 PM IST",
+ "generated": "2026-12-27T17:18:15+05:30",
+ "generated_ist": "27 Dec, 05:18 PM IST",
  "match": {
   "id": "148041",
   "label": "RSA vs ENG",
@@ -9,7 +9,7 @@
   "venue": "SuperSport Park",
   "city": "Centurion",
   "state": "In Progress",
-  "status": "Day 2: 2nd Session - England trail by 75 runs",
+  "status": "Day 2: 2nd Session - England trail by 74 runs",
   "start": "1:30 PM",
   "day": "2026-12-26",
   "toss": {
@@ -80,6 +80,26 @@
    "kind": "over",
    "runs": 3,
    "ts": 1798371726665
+  },
+  {
+   "k": "2-42.2",
+   "innings": 2,
+   "over": 42.2,
+   "txt": "Marco Jansen to Jordan Cox, 1 run, to square leg",
+   "bat": "Jordan Cox",
+   "bowl": "Marco Jansen",
+   "tags": [],
+   "ts": 1798372024016
+  },
+  {
+   "k": "2-42.1",
+   "innings": 2,
+   "over": 42.1,
+   "txt": "Marco Jansen to Jordan Cox, no run, short of length and rising outside off, Jordan Cox goes on the back foot and steers to gully. Took the bottom-hand off and suggested there was extra bounce",
+   "bat": "Jordan Cox",
+   "bowl": "Marco Jansen",
+   "tags": [],
+   "ts": 1798371970766
   },
   {
    "k": "ov-41",
@@ -726,10 +746,10 @@
   {
    "team": "England",
    "short": "ENG",
-   "runs": 172,
+   "runs": 173,
    "wickets": 6,
-   "overs": 42,
-   "rr": 4.1,
+   "overs": 42.2,
+   "rr": 4.09,
    "batting": [
     {
      "name": "Emilio Gay",
@@ -788,11 +808,11 @@
     {
      "name": "Jordan Cox",
      "out": "batting",
-     "runs": 19,
-     "balls": 20,
+     "runs": 20,
+     "balls": 22,
      "fours": 4,
      "sixes": 0,
-     "sr": 95
+     "sr": 90.91
     },
     {
      "name": "Gus Atkinson",
@@ -823,9 +843,9 @@
     },
     {
      "name": "Marco Jansen",
-     "overs": 7,
+     "overs": 7.2,
      "maidens": 1,
-     "runs": 23,
+     "runs": 24,
      "wickets": 0,
      "econ": 3.3
     },
