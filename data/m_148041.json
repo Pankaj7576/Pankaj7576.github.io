@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-27T19:45:11+05:30",
- "generated_ist": "27 Dec, 07:45 PM IST",
+ "generated": "2026-12-27T19:48:18+05:30",
+ "generated_ist": "27 Dec, 07:48 PM IST",
  "match": {
   "id": "148041",
   "label": "RSA vs ENG",
@@ -9,7 +9,7 @@
   "venue": "SuperSport Park",
   "city": "Centurion",
   "state": "In Progress",
-  "status": "Day 2: 3rd Session - South Africa lead by 9 runs",
+  "status": "Day 2: 3rd Session - South Africa lead by 11 runs",
   "start": "1:30 PM",
   "day": "2026-12-26",
   "toss": {
@@ -80,6 +80,36 @@
    "kind": "over",
    "runs": 8,
    "ts": 1798380800549
+  },
+  {
+   "k": "3-7.3",
+   "innings": 3,
+   "over": 7.3,
+   "txt": "Gus Atkinson to Aiden Markram, no run",
+   "bat": "Aiden Markram",
+   "bowl": "Gus Atkinson",
+   "tags": [],
+   "ts": 1798380953171
+  },
+  {
+   "k": "3-7.2",
+   "innings": 3,
+   "over": 7.2,
+   "txt": "Gus Atkinson to Aiden Markram, no run, fullish delivery on off, Markram gets behind it and eases it towards mid-off",
+   "bat": "Aiden Markram",
+   "bowl": "Gus Atkinson",
+   "tags": [],
+   "ts": 1798380921390
+  },
+  {
+   "k": "3-7.1",
+   "innings": 3,
+   "over": 7.1,
+   "txt": "Gus Atkinson to Aiden Markram, 2 runs, back of a length delivery angling in on middle and leg, Markram tucks it in front of square on the leg-side and comes back for the second run",
+   "bat": "Aiden Markram",
+   "bowl": "Gus Atkinson",
+   "tags": [],
+   "ts": 1798380862687
   },
   {
    "k": "ov-6",
@@ -865,19 +895,19 @@
   {
    "team": "South Africa",
    "short": "RSA",
-   "runs": 29,
+   "runs": 31,
    "wickets": 1,
-   "overs": 7,
-   "rr": 4.14,
+   "overs": 7.5,
+   "rr": 3.96,
    "batting": [
     {
      "name": "Aiden Markram",
      "out": "batting",
-     "runs": 8,
-     "balls": 21,
+     "runs": 10,
+     "balls": 26,
      "fours": 2,
      "sixes": 0,
-     "sr": 38.1
+     "sr": 38.46
     },
     {
      "name": "Marques Ackerman",
@@ -909,11 +939,11 @@
     },
     {
      "name": "Gus Atkinson",
-     "overs": 3,
+     "overs": 3.5,
      "maidens": 0,
-     "runs": 16,
+     "runs": 18,
      "wickets": 1,
-     "econ": 5.3
+     "econ": 4.7
     }
    ],
    "fow": [
