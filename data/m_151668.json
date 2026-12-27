@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-27T20:12:06+05:30",
- "generated_ist": "27 Dec, 08:12 PM IST",
+ "generated": "2026-12-27T20:15:10+05:30",
+ "generated_ist": "27 Dec, 08:15 PM IST",
  "match": {
   "id": "151668",
   "label": "IND vs SL",
@@ -36,6 +36,28 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798382575450",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Naman Dhir, right handed bat, comes to the crease",
+   "bat": "Naman Dhir",
+   "bowl": "Tharindu Ratnayake",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798382575450
+  },
+  {
+   "k": "t-1798382531274",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Tharindu Ratnayake to Shreyas Iyer, THATS OUT!! Caught!!",
+   "bat": "Shreyas Iyer",
+   "bowl": "Tharindu Ratnayake",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798382531274
+  },
   {
    "k": "t-1798382369597",
    "innings": 1,
@@ -113,6 +135,64 @@
    "kind": "over",
    "runs": 6,
    "ts": 1798382331614
+  },
+  {
+   "k": "1-14.5",
+   "innings": 1,
+   "over": 14.5,
+   "txt": "Tharindu Ratnayake to Naman Dhir, 1 run, to long-off",
+   "bat": "Naman Dhir",
+   "bowl": "Tharindu Ratnayake",
+   "tags": [],
+   "ts": 1798382625938
+  },
+  {
+   "k": "1-14.4",
+   "innings": 1,
+   "over": 14.4,
+   "txt": "Tharindu Ratnayake to Shreyas Iyer, out Caught by Pathum Nissanka!! Shreyas Iyer c Pathum Nissanka b Tharindu Ratnayake 51(26) [4s-4 6s-3]",
+   "bat": "Shreyas Iyer",
+   "bowl": "Tharindu Ratnayake",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798382532040
+  },
+  {
+   "k": "1-14.3",
+   "innings": 1,
+   "over": 14.3,
+   "txt": "Tharindu Ratnayake to Shreyas Iyer, FOUR, width on offer, a full toss, and Iyer does well to reach out and drive it with an open bat face over the point region to bring up his fifty off just 25 deliveries. Much needed for Shreyas Iyer",
+   "bat": "Shreyas Iyer",
+   "bowl": "Tharindu Ratnayake",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798382491276
+  },
+  {
+   "k": "1-14.2",
+   "innings": 1,
+   "over": 14.2,
+   "txt": "Tharindu Ratnayake to Shreyas Iyer, SIX, to backward square leg",
+   "bat": "Shreyas Iyer",
+   "bowl": "Tharindu Ratnayake",
+   "tags": [
+    "6"
+   ],
+   "ts": 1798382446400
+  },
+  {
+   "k": "1-14.1",
+   "innings": 1,
+   "over": 14.1,
+   "txt": "Tharindu Ratnayake to Shreyas Iyer, SIX, left-arm spin to Iyer, but that doesn't matter! The right-hander moves towards the leg side, gets underneath the full ball and launches it over deep extra cover for six",
+   "bat": "Shreyas Iyer",
+   "bowl": "Tharindu Ratnayake",
+   "tags": [
+    "6"
+   ],
+   "ts": 1798382413777
   },
   {
    "k": "ov-13",
@@ -480,10 +560,10 @@
   {
    "team": "India",
    "short": "IND",
-   "runs": 180,
-   "wickets": 3,
-   "overs": 14,
-   "rr": 12.86,
+   "runs": 197,
+   "wickets": 4,
+   "overs": 14.5,
+   "rr": 13.28,
    "batting": [
     {
      "name": "Vaibhav Sooryavanshi",
@@ -514,12 +594,12 @@
     },
     {
      "name": "Shreyas Iyer",
-     "out": "batting",
-     "runs": 35,
-     "balls": 22,
-     "fours": 3,
-     "sixes": 1,
-     "sr": 159.09
+     "out": "c Pathum Nissanka b Tharindu Ratnayake",
+     "runs": 51,
+     "balls": 26,
+     "fours": 4,
+     "sixes": 3,
+     "sr": 196.15
     },
     {
      "name": "Tilak Varma",
@@ -529,6 +609,15 @@
      "fours": 3,
      "sixes": 3,
      "sr": 185.71
+    },
+    {
+     "name": "Naman Dhir",
+     "out": "batting",
+     "runs": 1,
+     "balls": 1,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 100
     }
    ],
    "bowling": [
@@ -550,11 +639,11 @@
     },
     {
      "name": "Tharindu Ratnayake",
-     "overs": 3,
+     "overs": 3.5,
      "maidens": 0,
-     "runs": 32,
-     "wickets": 1,
-     "econ": 10.7
+     "runs": 49,
+     "wickets": 2,
+     "econ": 12.8
     },
     {
      "name": "Eshan Malinga",
@@ -607,6 +696,12 @@
      "over": 6.4,
      "runs": 105,
      "n": 3
+    },
+    {
+     "name": "Shreyas Iyer",
+     "over": 14.4,
+     "runs": 196,
+     "n": 4
     }
    ],
    "extras": {
