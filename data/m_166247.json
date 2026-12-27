@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-27T13:21:09+05:30",
- "generated_ist": "27 Dec, 01:21 PM IST",
+ "generated": "2026-12-27T13:24:24+05:30",
+ "generated_ist": "27 Dec, 01:24 PM IST",
  "match": {
   "id": "166247",
   "label": "ASM vs PDC",
@@ -524,6 +524,79 @@
    },
    "batting_team": false,
    "id": 162
+  },
+  {
+   "team": "Puducherry",
+   "short": "PDC",
+   "runs": 17,
+   "wickets": 1,
+   "overs": 3,
+   "rr": 5.67,
+   "batting": [
+    {
+     "name": "Logesh Prabagaran",
+     "out": "lbw b Mrinmoy Dutta",
+     "runs": 0,
+     "balls": 1,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 0
+    },
+    {
+     "name": "Mohit Kale",
+     "out": "batting",
+     "runs": 2,
+     "balls": 6,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 33.33
+    },
+    {
+     "name": "Prasad Pawar",
+     "out": "batting",
+     "runs": 15,
+     "balls": 11,
+     "fours": 2,
+     "sixes": 0,
+     "sr": 136.36
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Mrinmoy Dutta",
+     "overs": 2,
+     "maidens": 0,
+     "runs": 14,
+     "wickets": 1,
+     "econ": 7
+    },
+    {
+     "name": "Ayushman Malakar",
+     "overs": 1,
+     "maidens": 0,
+     "runs": 3,
+     "wickets": 0,
+     "econ": 3
+    }
+   ],
+   "fow": [
+    {
+     "name": "Logesh Prabagaran",
+     "over": 0.1,
+     "runs": 0,
+     "n": 1
+    }
+   ],
+   "extras": {
+    "byes": 0,
+    "legByes": 0,
+    "noBalls": 0,
+    "penalty": 0,
+    "total": 0,
+    "wides": 0
+   },
+   "batting_team": true,
+   "id": 465
   }
  ],
  "snap": {

@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-27T13:21:03+05:30",
- "generated_ist": "27 Dec, 01:21 PM IST",
+ "generated": "2026-12-27T13:24:09+05:30",
+ "generated_ist": "27 Dec, 01:24 PM IST",
  "match": {
   "id": "166143",
   "label": "TN vs BRD",
@@ -8,8 +8,8 @@
   "series": "Vijay Hazare Trophy Elite 2026-27",
   "venue": "Niranjan Shah Stadium, Khandheri",
   "city": "Rajkot",
-  "state": "Innings Break",
-  "status": "Innings Break",
+  "state": "In Progress",
+  "status": "Baroda need 233 runs",
   "start": "9:00 AM",
   "day": "2026-12-27",
   "toss": {
@@ -17,7 +17,7 @@
    "tossWinnerName": "Tamil Nadu",
    "decision": "Batting"
   },
-  "result": "Innings Break",
+  "result": "",
   "team1": "Tamil Nadu",
   "team2": "Baroda",
   "team1s": "TN",
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798357810446",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Shivalik Sharma and Shashwat Rawat are at the crease. Shivalik Sharma is on strike. Gurjapneet Singh will open the attack",
+   "bat": "BRD",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798357810446
+  },
   {
    "k": "t-1798355053793",
    "innings": 1,
@@ -112,6 +123,58 @@
    "tags": [],
    "kind": "text",
    "ts": 1798354945337
+  },
+  {
+   "k": "2-0.5",
+   "innings": 2,
+   "over": 0.5,
+   "txt": "Gurjapneet Singh to Shivalik Sharma, 1 run",
+   "bat": "Shivalik Sharma",
+   "bowl": "Gurjapneet Singh",
+   "tags": [],
+   "ts": 1798357816499
+  },
+  {
+   "k": "2-0.4",
+   "innings": 2,
+   "over": 0.4,
+   "txt": "Gurjapneet Singh to Shivalik Sharma, FOUR",
+   "bat": "Shivalik Sharma",
+   "bowl": "Gurjapneet Singh",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798357814995
+  },
+  {
+   "k": "2-0.3",
+   "innings": 2,
+   "over": 0.3,
+   "txt": "Gurjapneet Singh to Shivalik Sharma, no run",
+   "bat": "Shivalik Sharma",
+   "bowl": "Gurjapneet Singh",
+   "tags": [],
+   "ts": 1798357812624
+  },
+  {
+   "k": "2-0.2",
+   "innings": 2,
+   "over": 0.2,
+   "txt": "Gurjapneet Singh to Shivalik Sharma, no run",
+   "bat": "Shivalik Sharma",
+   "bowl": "Gurjapneet Singh",
+   "tags": [],
+   "ts": 1798357812114
+  },
+  {
+   "k": "2-0.1",
+   "innings": 2,
+   "over": 0.1,
+   "txt": "Gurjapneet Singh to Shivalik Sharma, no run",
+   "bat": "Shivalik Sharma",
+   "bowl": "Gurjapneet Singh",
+   "tags": [],
+   "ts": 1798357811638
   },
   {
    "k": "ov-50",
@@ -499,8 +562,57 @@
     "total": 11,
     "wides": 8
    },
-   "batting_team": true,
+   "batting_team": false,
    "id": 92
+  },
+  {
+   "team": "Baroda",
+   "short": "BRD",
+   "runs": 5,
+   "wickets": 0,
+   "overs": 0.5,
+   "rr": 6,
+   "batting": [
+    {
+     "name": "Shivalik Sharma",
+     "out": "batting",
+     "runs": 5,
+     "balls": 5,
+     "fours": 1,
+     "sixes": 0,
+     "sr": 100
+    },
+    {
+     "name": "Shashwat Rawat",
+     "out": "batting",
+     "runs": 0,
+     "balls": 0,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Gurjapneet Singh",
+     "overs": 0.5,
+     "maidens": 0,
+     "runs": 5,
+     "wickets": 0,
+     "econ": 6
+    }
+   ],
+   "fow": [],
+   "extras": {
+    "byes": 0,
+    "legByes": 0,
+    "noBalls": 0,
+    "penalty": 0,
+    "total": 0,
+    "wides": 0
+   },
+   "batting_team": true,
+   "id": 170
   }
  ],
  "snap": {

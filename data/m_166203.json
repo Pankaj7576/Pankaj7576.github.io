@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-27T13:21:07+05:30",
- "generated_ist": "27 Dec, 01:21 PM IST",
+ "generated": "2026-12-27T13:24:18+05:30",
+ "generated_ist": "27 Dec, 01:24 PM IST",
  "match": {
   "id": "166203",
   "label": "CDG vs MAH",
@@ -8,8 +8,8 @@
   "series": "Vijay Hazare Trophy Elite 2026-27",
   "venue": "Narendra Modi Stadium B Ground",
   "city": "Ahmedabad",
-  "state": "Innings Break",
-  "status": "Innings Break",
+  "state": "In Progress",
+  "status": "Maharashtra need 280 runs",
   "start": "9:00 AM",
   "day": "2026-12-27",
   "toss": {
@@ -17,7 +17,7 @@
    "tossWinnerName": "Maharashtra",
    "decision": "Bowling"
   },
-  "result": "Innings Break",
+  "result": "",
   "team1": "Chandigarh",
   "team2": "Maharashtra",
   "team1s": "CDG",
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798357867459",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Prithvi Shaw and Ruturaj Gaikwad are at the crease. Prithvi Shaw is on strike. Jagjit Singh will open the attack",
+   "bat": "MAH",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798357867459
+  },
   {
    "k": "t-1798355655405",
    "innings": 1,
@@ -68,6 +79,38 @@
    "tags": [],
    "kind": "text",
    "ts": 1798355564940
+  },
+  {
+   "k": "2-0.3",
+   "innings": 2,
+   "over": 0.3,
+   "txt": "Jagjit Singh to Prithvi Shaw, no run",
+   "bat": "Prithvi Shaw",
+   "bowl": "Jagjit Singh",
+   "tags": [],
+   "ts": 1798357871847
+  },
+  {
+   "k": "2-0.2",
+   "innings": 2,
+   "over": 0.2,
+   "txt": "Jagjit Singh to Prithvi Shaw, FOUR",
+   "bat": "Prithvi Shaw",
+   "bowl": "Jagjit Singh",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798357871393
+  },
+  {
+   "k": "2-0.1",
+   "innings": 2,
+   "over": 0.1,
+   "txt": "Jagjit Singh to Prithvi Shaw, no run",
+   "bat": "Prithvi Shaw",
+   "bowl": "Jagjit Singh",
+   "tags": [],
+   "ts": 1798357869948
   },
   {
    "k": "ov-50",
@@ -461,8 +504,57 @@
     "total": 17,
     "wides": 6
    },
-   "batting_team": true,
+   "batting_team": false,
    "id": 595
+  },
+  {
+   "team": "Maharashtra",
+   "short": "MAH",
+   "runs": 4,
+   "wickets": 0,
+   "overs": 0.3,
+   "rr": 8,
+   "batting": [
+    {
+     "name": "Prithvi Shaw",
+     "out": "batting",
+     "runs": 4,
+     "balls": 3,
+     "fours": 1,
+     "sixes": 0,
+     "sr": 133.33
+    },
+    {
+     "name": "Ruturaj Gaikwad",
+     "out": "batting",
+     "runs": 0,
+     "balls": 0,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Jagjit Singh",
+     "overs": 0.3,
+     "maidens": 0,
+     "runs": 4,
+     "wickets": 0,
+     "econ": 8
+    }
+   ],
+   "fow": [],
+   "extras": {
+    "byes": 0,
+    "legByes": 0,
+    "noBalls": 0,
+    "penalty": 0,
+    "total": 0,
+    "wides": 0
+   },
+   "batting_team": true,
+   "id": 254
   }
  ],
  "snap": {
