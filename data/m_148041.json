@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-27T19:30:20+05:30",
- "generated_ist": "27 Dec, 07:30 PM IST",
+ "generated": "2026-12-27T19:34:03+05:30",
+ "generated_ist": "27 Dec, 07:34 PM IST",
  "match": {
   "id": "148041",
   "label": "RSA vs ENG",
@@ -36,6 +36,28 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798380060253",
+   "innings": 3,
+   "over": 0.0,
+   "txt": "David Bedingham, right handed bat, comes to the crease",
+   "bat": "Aiden Markram",
+   "bowl": "Ollie Robinson",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798380060253
+  },
+  {
+   "k": "t-1798379971843",
+   "innings": 3,
+   "over": 0.0,
+   "txt": "Gus Atkinson to MJ Ackerman, THATS OUT!! Caught!!",
+   "bat": "MJ Ackerman",
+   "bowl": "Gus Atkinson",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798379971843
+  },
   {
    "k": "t-1798379230822",
    "innings": 3,
@@ -180,6 +202,38 @@
    "ts": 1798375079521
   },
   {
+   "k": "ov-4",
+   "innings": 3,
+   "over": 4.99,
+   "txt": "Over 4 — 0 0 2 0 0 W",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 2,
+   "ts": 1798379972889
+  },
+  {
+   "k": "3-4.2",
+   "innings": 3,
+   "over": 4.2,
+   "txt": "Ollie Robinson to Aiden Markram, no run, fullish delivery",
+   "bat": "Aiden Markram",
+   "bowl": "Ollie Robinson",
+   "tags": [],
+   "ts": 1798380119032
+  },
+  {
+   "k": "3-4.1",
+   "innings": 3,
+   "over": 4.1,
+   "txt": "Ollie Robinson to Aiden Markram, no run, hard length delivery angling in towards the stumps, kept out watchfully",
+   "bat": "Aiden Markram",
+   "bowl": "Ollie Robinson",
+   "tags": [],
+   "ts": 1798380082435
+  },
+  {
    "k": "ov-3",
    "innings": 3,
    "over": 3.99,
@@ -190,6 +244,18 @@
    "kind": "over",
    "runs": 5,
    "ts": 1798379716905
+  },
+  {
+   "k": "3-3.6",
+   "innings": 3,
+   "over": 3.6,
+   "txt": "Gus Atkinson to MJ Ackerman, out Caught by Dan Lawrence!! MJ Ackerman c Dan Lawrence b Gus Atkinson 12(13) [4s-2]",
+   "bat": "Marques Ackerman",
+   "bowl": "Gus Atkinson",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798379972887
   },
   {
    "k": "3-3.5",
@@ -820,68 +886,6 @@
    "bowl": "Anrich Nortje",
    "tags": [],
    "ts": 1798376898997
-  },
-  {
-   "k": "2-55.3",
-   "innings": 2,
-   "over": 55.3,
-   "txt": "Anrich Nortje to Jofra Archer, no run, a shortish delivery outside off at 140kph, shoots off the deck, Archer is hurried a bit. He hops and manages to block it besides the pitch on the off-side",
-   "bat": "Jofra Archer",
-   "bowl": "Anrich Nortje",
-   "tags": [],
-   "ts": 1798376809652
-  },
-  {
-   "k": "2-55.2",
-   "innings": 2,
-   "over": 55.2,
-   "txt": "Anrich Nortje to Gus Atkinson, 1 run, back of a length and some room on offer, Atkinson reaches out and cuts it to cover-point. Jansen dives and is only able to make a half-stop. A single taken",
-   "bat": "Gus Atkinson",
-   "bowl": "Anrich Nortje",
-   "tags": [],
-   "ts": 1798376777337
-  },
-  {
-   "k": "2-55.1",
-   "innings": 2,
-   "over": 55.1,
-   "txt": "Anrich Nortje to Jofra Archer, 1 run, hard length delivery angling towards leg-stump at 144.9kph, Archer moves inside the line and works it through square leg",
-   "bat": "Jofra Archer",
-   "bowl": "Anrich Nortje",
-   "tags": [],
-   "ts": 1798376731033
-  },
-  {
-   "k": "ov-54",
-   "innings": 2,
-   "over": 54.99,
-   "txt": "Over 54 — 0 1 0 W 2 0",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 3,
-   "ts": 1798376401323
-  },
-  {
-   "k": "2-54.6",
-   "innings": 2,
-   "over": 54.6,
-   "txt": "Marco Jansen to Gus Atkinson, no run, short of length delivery angling away from middle and leg, Atkinson hops and blocks it right in front of him",
-   "bat": "Gus Atkinson",
-   "bowl": "Marco Jansen",
-   "tags": [],
-   "ts": 1798376673578
-  },
-  {
-   "k": "2-54.5",
-   "innings": 2,
-   "over": 54.5,
-   "txt": "Marco Jansen to Gus Atkinson, no run, a bouncer on leg-stump but it's too short, Ryan Rickelton has to leap to stop it",
-   "bat": "Gus Atkinson",
-   "bowl": "Marco Jansen",
-   "tags": [],
-   "ts": 1798376647544
   }
  ],
  "posts": [],
@@ -1352,48 +1356,64 @@
    "team": "South Africa",
    "short": "RSA",
    "runs": 16,
-   "wickets": 0,
-   "overs": 3.5,
-   "rr": 4.17,
+   "wickets": 1,
+   "overs": 4.4,
+   "rr": 3.43,
    "batting": [
     {
      "name": "Aiden Markram",
      "out": "batting",
      "runs": 4,
-     "balls": 11,
+     "balls": 15,
      "fours": 1,
      "sixes": 0,
-     "sr": 36.36
+     "sr": 26.67
     },
     {
      "name": "Marques Ackerman",
-     "out": "batting",
+     "out": "c Dan Lawrence b Gus Atkinson",
      "runs": 12,
-     "balls": 12,
+     "balls": 13,
      "fours": 2,
      "sixes": 0,
-     "sr": 100
+     "sr": 92.31
+    },
+    {
+     "name": "David Bedingham",
+     "out": "batting",
+     "runs": 0,
+     "balls": 0,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 0
     }
    ],
    "bowling": [
     {
      "name": "Ollie Robinson",
-     "overs": 2,
+     "overs": 2.4,
      "maidens": 1,
      "runs": 5,
      "wickets": 0,
-     "econ": 2.5
+     "econ": 1.9
     },
     {
      "name": "Gus Atkinson",
-     "overs": 1.5,
+     "overs": 2,
      "maidens": 0,
      "runs": 11,
-     "wickets": 0,
-     "econ": 6
+     "wickets": 1,
+     "econ": 5.5
     }
    ],
-   "fow": [],
+   "fow": [
+    {
+     "name": "Marques Ackerman",
+     "over": 3.6,
+     "runs": 16,
+     "n": 1
+    }
+   ],
    "extras": {
     "byes": 0,
     "legByes": 0,

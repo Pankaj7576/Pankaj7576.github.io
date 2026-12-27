@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-27T19:30:12+05:30",
- "generated_ist": "27 Dec, 07:30 PM IST",
+ "generated": "2026-12-27T19:33:23+05:30",
+ "generated_ist": "27 Dec, 07:33 PM IST",
  "match": {
   "id": "179391",
   "label": "GB vs MUMR",
@@ -202,6 +202,18 @@
    "ts": 1798307637895
   },
   {
+   "k": "ov-5",
+   "innings": 1,
+   "over": 5.99,
+   "txt": "Over 5 — 4 6 4 1 0 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 15,
+   "ts": 1798380069434
+  },
+  {
    "k": "ov-4",
    "innings": 1,
    "over": 4.99,
@@ -212,6 +224,60 @@
    "kind": "over",
    "runs": 15,
    "ts": 1798379823947
+  },
+  {
+   "k": "1-4.6",
+   "innings": 1,
+   "over": 4.6,
+   "txt": "Amey Agashe to Sumit Solanki, no run",
+   "bat": "Sumit Solanki",
+   "bowl": "Amey Agashe",
+   "tags": [],
+   "ts": 1798380069432
+  },
+  {
+   "k": "1-4.5",
+   "innings": 1,
+   "over": 4.5,
+   "txt": "Amey Agashe to Sumit Solanki, no run",
+   "bat": "Sumit Solanki",
+   "bowl": "Amey Agashe",
+   "tags": [],
+   "ts": 1798380037770
+  },
+  {
+   "k": "1-4.4",
+   "innings": 1,
+   "over": 4.4,
+   "txt": "Amey Agashe to Bhavesh Mistry, 1 run",
+   "bat": "Bhavesh Mistry",
+   "bowl": "Amey Agashe",
+   "tags": [],
+   "ts": 1798380013067
+  },
+  {
+   "k": "1-4.3",
+   "innings": 1,
+   "over": 4.3,
+   "txt": "Amey Agashe to Bhavesh Mistry, FOUR",
+   "bat": "Bhavesh Mistry",
+   "bowl": "Amey Agashe",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798379985655
+  },
+  {
+   "k": "1-4.2",
+   "innings": 1,
+   "over": 4.2,
+   "txt": "Amey Agashe to Bhavesh Mistry, SIX",
+   "bat": "Bhavesh Mistry",
+   "bowl": "Amey Agashe",
+   "tags": [
+    "6"
+   ],
+   "ts": 1798379919393
   },
   {
    "k": "1-4.1",
@@ -519,10 +585,10 @@
   {
    "team": "Gujarat Badgers",
    "short": "GB",
-   "runs": 30,
+   "runs": 41,
    "wickets": 3,
-   "overs": 4.1,
-   "rr": 7.2,
+   "overs": 4.5,
+   "rr": 8.48,
    "batting": [
     {
      "name": "Jay Mandaliya",
@@ -554,20 +620,20 @@
     {
      "name": "Bhavesh Mistry",
      "out": "batting",
-     "runs": 23,
-     "balls": 12,
-     "fours": 2,
-     "sixes": 2,
-     "sr": 191.67
+     "runs": 34,
+     "balls": 15,
+     "fours": 3,
+     "sixes": 3,
+     "sr": 226.67
     },
     {
      "name": "Sumit Solanki",
      "out": "batting",
      "runs": 2,
-     "balls": 2,
+     "balls": 3,
      "fours": 0,
      "sixes": 0,
-     "sr": 100
+     "sr": 66.67
     }
    ],
    "bowling": [
@@ -589,11 +655,11 @@
     },
     {
      "name": "Amey Agashe",
-     "overs": 0.1,
+     "overs": 0.5,
      "maidens": 0,
-     "runs": 4,
+     "runs": 15,
      "wickets": 0,
-     "econ": 24
+     "econ": 18
     }
    ],
    "fow": [
