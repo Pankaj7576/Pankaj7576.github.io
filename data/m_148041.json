@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-27T19:54:18+05:30",
- "generated_ist": "27 Dec, 07:54 PM IST",
+ "generated": "2026-12-27T19:57:11+05:30",
+ "generated_ist": "27 Dec, 07:57 PM IST",
  "match": {
   "id": "148041",
   "label": "RSA vs ENG",
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798381502953",
+   "innings": 3,
+   "over": 0.0,
+   "txt": "Jofra Archer, right-arm fast, comes into the attack",
+   "bat": "RSA",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798381502953
+  },
   {
    "k": "t-1798381399343",
    "innings": 3,
@@ -1037,18 +1048,18 @@
    "team": "South Africa",
    "short": "RSA",
    "runs": 41,
-   "wickets": 1,
-   "overs": 9,
-   "rr": 4.56,
+   "wickets": 2,
+   "overs": 9.1,
+   "rr": 4.47,
    "batting": [
     {
      "name": "Aiden Markram",
-     "out": "batting",
+     "out": "c Jordan Cox b Jofra Archer",
      "runs": 19,
-     "balls": 30,
+     "balls": 31,
      "fours": 4,
      "sixes": 0,
-     "sr": 63.33
+     "sr": 61.29
     },
     {
      "name": "Marques Ackerman",
@@ -1085,6 +1096,14 @@
      "runs": 22,
      "wickets": 1,
      "econ": 5.5
+    },
+    {
+     "name": "Jofra Archer",
+     "overs": 0.1,
+     "maidens": 0,
+     "runs": 0,
+     "wickets": 1,
+     "econ": 0
     }
    ],
    "fow": [
@@ -1093,6 +1112,12 @@
      "over": 3.6,
      "runs": 16,
      "n": 1
+    },
+    {
+     "name": "Aiden Markram",
+     "over": 9.1,
+     "runs": 41,
+     "n": 2
     }
    ],
    "extras": {
