@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-27T16:45:16+05:30",
- "generated_ist": "27 Dec, 04:45 PM IST",
+ "generated": "2026-12-27T16:48:13+05:30",
+ "generated_ist": "27 Dec, 04:48 PM IST",
  "match": {
   "id": "148041",
   "label": "RSA vs ENG",
@@ -9,7 +9,7 @@
   "venue": "SuperSport Park",
   "city": "Centurion",
   "state": "In Progress",
-  "status": "Day 2: 2nd Session - England trail by 113 runs",
+  "status": "Day 2: 2nd Session - England trail by 96 runs",
   "start": "1:30 PM",
   "day": "2026-12-26",
   "toss": {
@@ -125,6 +125,40 @@
    "ts": 1798360564494
   },
   {
+   "k": "ov-36",
+   "innings": 2,
+   "over": 36.99,
+   "txt": "Over 36 — 0 4 0 4 1 4",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 13,
+   "ts": 1798370166139
+  },
+  {
+   "k": "2-36.2",
+   "innings": 2,
+   "over": 36.2,
+   "txt": "Kagiso Rabada to Gus Atkinson, FOUR",
+   "bat": "Gus Atkinson",
+   "bowl": "Kagiso Rabada",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798370273454
+  },
+  {
+   "k": "2-36.1",
+   "innings": 2,
+   "over": 36.1,
+   "txt": "Kagiso Rabada to Gus Atkinson, no run, full and angling into the stumps. Atkinson gets forward and defends it watchfully",
+   "bat": "Gus Atkinson",
+   "bowl": "Kagiso Rabada",
+   "tags": [],
+   "ts": 1798370235454
+  },
+  {
    "k": "ov-35",
    "innings": 2,
    "over": 35.99,
@@ -135,6 +169,62 @@
    "kind": "over",
    "runs": 6,
    "ts": 1798369893778
+  },
+  {
+   "k": "2-35.6",
+   "innings": 2,
+   "over": 35.6,
+   "txt": "Anrich Nortje to Jordan Cox, FOUR, square of the wicket",
+   "bat": "Jordan Cox",
+   "bowl": "Anrich Nortje",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798370166137
+  },
+  {
+   "k": "2-35.5",
+   "innings": 2,
+   "over": 35.5,
+   "txt": "Anrich Nortje to Gus Atkinson, 1 run, full and tailing into the stumps, Atkinson gets across and clips it to mid-wicket",
+   "bat": "Gus Atkinson",
+   "bowl": "Anrich Nortje",
+   "tags": [],
+   "ts": 1798370118009
+  },
+  {
+   "k": "2-35.4",
+   "innings": 2,
+   "over": 35.4,
+   "txt": "Anrich Nortje to Gus Atkinson, FOUR, to third man",
+   "bat": "Gus Atkinson",
+   "bowl": "Anrich Nortje",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798370077182
+  },
+  {
+   "k": "2-35.3",
+   "innings": 2,
+   "over": 35.3,
+   "txt": "Anrich Nortje to Gus Atkinson, no run",
+   "bat": "Gus Atkinson",
+   "bowl": "Anrich Nortje",
+   "tags": [],
+   "ts": 1798370038432
+  },
+  {
+   "k": "2-35.2",
+   "innings": 2,
+   "over": 35.2,
+   "txt": "Anrich Nortje to Gus Atkinson, FOUR, Crunched! Short and bit of width on offer. Atkinson latches onto it in a flash and flays it on the up square of the wicket on the off-side",
+   "bat": "Gus Atkinson",
+   "bowl": "Anrich Nortje",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798369991504
   },
   {
    "k": "2-35.1",
@@ -793,10 +883,10 @@
   {
    "team": "England",
    "short": "ENG",
-   "runs": 142,
+   "runs": 151,
    "wickets": 6,
-   "overs": 35.4,
-   "rr": 3.98,
+   "overs": 36.2,
+   "rr": 4.16,
    "batting": [
     {
      "name": "Emilio Gay",
@@ -855,30 +945,30 @@
     {
      "name": "Jordan Cox",
      "out": "batting",
-     "runs": 5,
-     "balls": 6,
-     "fours": 1,
-     "sixes": 0,
-     "sr": 83.33
-    },
-    {
-     "name": "Gus Atkinson",
-     "out": "batting",
      "runs": 9,
      "balls": 7,
      "fours": 2,
      "sixes": 0,
      "sr": 128.57
+    },
+    {
+     "name": "Gus Atkinson",
+     "out": "batting",
+     "runs": 14,
+     "balls": 10,
+     "fours": 3,
+     "sixes": 0,
+     "sr": 140
     }
    ],
    "bowling": [
     {
      "name": "Kagiso Rabada",
-     "overs": 13,
+     "overs": 13.2,
      "maidens": 1,
-     "runs": 46,
+     "runs": 50,
      "wickets": 3,
-     "econ": 3.5
+     "econ": 3.8
     },
     {
      "name": "Dane Paterson",
@@ -906,11 +996,11 @@
     },
     {
      "name": "Anrich Nortje",
-     "overs": 6.4,
+     "overs": 7,
      "maidens": 0,
-     "runs": 44,
+     "runs": 49,
      "wickets": 2,
-     "econ": 6.6
+     "econ": 7
     }
    ],
    "fow": [

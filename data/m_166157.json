@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-27T16:45:05+05:30",
- "generated_ist": "27 Dec, 04:45 PM IST",
+ "generated": "2026-12-27T16:48:03+05:30",
+ "generated_ist": "27 Dec, 04:48 PM IST",
  "match": {
   "id": "166157",
   "label": "UTK vs AP",
@@ -9,7 +9,7 @@
   "venue": "Sanosara Cricket Ground A",
   "city": "Rajkot",
   "state": "In Progress",
-  "status": "Andhra need 42 runs in 24 balls",
+  "status": "Andhra need 35 runs in 18 balls",
   "start": "9:00 AM",
   "day": "2026-12-27",
   "toss": {
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798370254003",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Abhay Negi [8.0-0-43-2] is back into the attack",
+   "bat": "Singupuram Prasad",
+   "bowl": "Abhay Negi",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798370254003
+  },
   {
    "k": "t-1798369926563",
    "innings": 2,
@@ -70,6 +81,18 @@
    "ts": 1798369887608
   },
   {
+   "k": "ov-47",
+   "innings": 2,
+   "over": 47.99,
+   "txt": "Over 47 — 1 4 1 1 0 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 7,
+   "ts": 1798370264145
+  },
+  {
    "k": "ov-46",
    "innings": 2,
    "over": 46.99,
@@ -80,6 +103,68 @@
    "kind": "over",
    "runs": 7,
    "ts": 1798369934877
+  },
+  {
+   "k": "2-46.6",
+   "innings": 2,
+   "over": 46.6,
+   "txt": "Abhay Negi to Saurabh Kumar, no run",
+   "bat": "Saurabh Kumar",
+   "bowl": "Abhay Negi",
+   "tags": [],
+   "ts": 1798370264143
+  },
+  {
+   "k": "2-46.5",
+   "innings": 2,
+   "over": 46.5,
+   "txt": "Abhay Negi to Saurabh Kumar, no run",
+   "bat": "Saurabh Kumar",
+   "bowl": "Abhay Negi",
+   "tags": [],
+   "ts": 1798370263716
+  },
+  {
+   "k": "2-46.4",
+   "innings": 2,
+   "over": 46.4,
+   "txt": "Abhay Negi to SDNV Prasad, 1 run",
+   "bat": "SDNV Prasad",
+   "bowl": "Abhay Negi",
+   "tags": [],
+   "ts": 1798370263089
+  },
+  {
+   "k": "2-46.3",
+   "innings": 2,
+   "over": 46.3,
+   "txt": "Abhay Negi to Saurabh Kumar, 1 run",
+   "bat": "Saurabh Kumar",
+   "bowl": "Abhay Negi",
+   "tags": [],
+   "ts": 1798370261349
+  },
+  {
+   "k": "2-46.2",
+   "innings": 2,
+   "over": 46.2,
+   "txt": "Abhay Negi to Saurabh Kumar, FOUR",
+   "bat": "Saurabh Kumar",
+   "bowl": "Abhay Negi",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798370259337
+  },
+  {
+   "k": "2-46.1",
+   "innings": 2,
+   "over": 46.1,
+   "txt": "Abhay Negi to SDNV Prasad, 1 run",
+   "bat": "SDNV Prasad",
+   "bowl": "Abhay Negi",
+   "tags": [],
+   "ts": 1798370257391
   },
   {
    "k": "ov-45",
@@ -722,9 +807,9 @@
   {
    "team": "Andhra",
    "short": "AP",
-   "runs": 315,
+   "runs": 322,
    "wickets": 8,
-   "overs": 46,
+   "overs": 47,
    "rr": 6.85,
    "batting": [
     {
@@ -775,11 +860,11 @@
     {
      "name": "SDNV Prasad",
      "out": "batting",
-     "runs": 90,
-     "balls": 65,
+     "runs": 92,
+     "balls": 67,
      "fours": 9,
      "sixes": 3,
-     "sr": 138.46
+     "sr": 137.31
     },
     {
      "name": "Ashwin Hebbar",
@@ -811,21 +896,21 @@
     {
      "name": "Saurabh Kumar",
      "out": "batting",
-     "runs": 7,
-     "balls": 7,
-     "fours": 1,
+     "runs": 12,
+     "balls": 11,
+     "fours": 2,
      "sixes": 0,
-     "sr": 100
+     "sr": 109.09
     }
    ],
    "bowling": [
     {
      "name": "Abhay Negi",
-     "overs": 8,
+     "overs": 9,
      "maidens": 0,
-     "runs": 43,
+     "runs": 50,
      "wickets": 2,
-     "econ": 5.4
+     "econ": 5.6
     },
     {
      "name": "Janmejay Joshi",

@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-27T16:45:13+05:30",
- "generated_ist": "27 Dec, 04:45 PM IST",
+ "generated": "2026-12-27T16:48:10+05:30",
+ "generated_ist": "27 Dec, 04:48 PM IST",
  "match": {
   "id": "167530",
   "label": "SYT vs MLR",
@@ -9,7 +9,7 @@
   "venue": "Sydney Showground Stadium",
   "city": "Sydney",
   "state": "In Progress",
-  "status": "Melbourne Renegades need 68 runs in 42 balls",
+  "status": "Melbourne Renegades need 67 runs in 41 balls",
   "start": "1:45 PM",
   "day": "2026-12-27",
   "toss": {
@@ -36,6 +36,39 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798370117756",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Ben Manenti, right handed bat, comes to the crease",
+   "bat": "Ben Manenti",
+   "bowl": "Chris Green",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798370117756
+  },
+  {
+   "k": "t-1798370104251",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Chris Green to Bairstow, THATS OUT!! Caught!!",
+   "bat": "Bairstow",
+   "bowl": "Chris Green",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798370104251
+  },
+  {
+   "k": "t-1798370067318",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Chris Green [3.0-0-10-1] is back into the attack",
+   "bat": "Bairstow",
+   "bowl": "Chris Green",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798370067318
+  },
   {
    "k": "t-1798369802695",
    "innings": 2,
@@ -135,6 +168,28 @@
    "kind": "over",
    "runs": 8,
    "ts": 1798369984257
+  },
+  {
+   "k": "2-13.2",
+   "innings": 2,
+   "over": 13.2,
+   "txt": "Chris Green to Ben Manenti, wide",
+   "bat": "Ben Manenti",
+   "bowl": "Chris Green",
+   "tags": [],
+   "ts": 1798370164428
+  },
+  {
+   "k": "2-13.1",
+   "innings": 2,
+   "over": 13.1,
+   "txt": "Chris Green to Bairstow, out Caught by Hugo Burdon!! Bairstow c Hugo Burdon b Chris Green 21(21) [6s-1]",
+   "bat": "Jonny Bairstow",
+   "bowl": "Chris Green",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798370105121
   },
   {
    "k": "ov-12",
@@ -766,10 +821,10 @@
   {
    "team": "Melbourne Renegades",
    "short": "MLR",
-   "runs": 109,
-   "wickets": 4,
-   "overs": 12.5,
-   "rr": 8.49,
+   "runs": 110,
+   "wickets": 6,
+   "overs": 13.2,
+   "rr": 8.25,
    "batting": [
     {
      "name": "Josh Brown",
@@ -800,12 +855,12 @@
     },
     {
      "name": "Jonny Bairstow",
-     "out": "batting",
+     "out": "c Hugo Burdon b Chris Green",
      "runs": 21,
-     "balls": 20,
+     "balls": 21,
      "fours": 0,
      "sixes": 1,
-     "sr": 105
+     "sr": 100
     },
     {
      "name": "Michael Bracewell",
@@ -820,10 +875,19 @@
      "name": "Will Sutherland",
      "out": "batting",
      "runs": 5,
-     "balls": 2,
+     "balls": 3,
      "fours": 1,
      "sixes": 0,
-     "sr": 250
+     "sr": 166.67
+    },
+    {
+     "name": "Ben Manenti",
+     "out": "c Daniel Sams b Chris Green",
+     "runs": 0,
+     "balls": 1,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 0
     }
    ],
    "bowling": [
@@ -853,18 +917,18 @@
     },
     {
      "name": "Tom Andrews",
-     "overs": 3.5,
+     "overs": 4,
      "maidens": 0,
      "runs": 26,
      "wickets": 1,
-     "econ": 6.8
+     "econ": 6.5
     },
     {
      "name": "Chris Green",
-     "overs": 3,
+     "overs": 3.2,
      "maidens": 0,
-     "runs": 10,
-     "wickets": 1,
+     "runs": 11,
+     "wickets": 3,
      "econ": 3.3
     }
    ],
@@ -892,6 +956,18 @@
      "over": 12.1,
      "runs": 101,
      "n": 4
+    },
+    {
+     "name": "Jonny Bairstow",
+     "over": 13.1,
+     "runs": 109,
+     "n": 5
+    },
+    {
+     "name": "Ben Manenti",
+     "over": 13.2,
+     "runs": 110,
+     "n": 6
     }
    ],
    "extras": {
@@ -899,8 +975,8 @@
     "legByes": 3,
     "noBalls": 2,
     "penalty": 0,
-    "total": 6,
-    "wides": 1
+    "total": 7,
+    "wides": 2
    },
    "batting_team": true,
    "id": 195

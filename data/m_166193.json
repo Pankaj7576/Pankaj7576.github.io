@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-27T16:45:07+05:30",
- "generated_ist": "27 Dec, 04:45 PM IST",
+ "generated": "2026-12-27T16:47:18+05:30",
+ "generated_ist": "27 Dec, 04:47 PM IST",
  "match": {
   "id": "166193",
   "label": "JK vs SER",
@@ -8,8 +8,8 @@
   "series": "Vijay Hazare Trophy Elite 2026-27",
   "venue": "KSCA Cricket (3) Ground",
   "city": "Alur",
-  "state": "In Progress",
-  "status": "Services need 132 runs in 66 balls",
+  "state": "Complete",
+  "status": "Jammu and Kashmir won by 130 runs",
   "start": "9:00 AM",
   "day": "2026-12-27",
   "toss": {
@@ -17,7 +17,7 @@
    "tossWinnerName": "Jammu and Kashmir",
    "decision": "Batting"
   },
-  "result": "",
+  "result": "Jammu and Kashmir won by 130 runs",
   "team1": "Jammu and Kashmir",
   "team2": "Services",
   "team1s": "JK",
@@ -36,6 +36,28 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798370081211",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Result: Jammu and Kashmir won by 130 runs",
+   "bat": "SER",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798370081211
+  },
+  {
+   "k": "t-1798370074532",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Vishal Kumar to Gaurav Sharma, THATS OUT!! Caught!!",
+   "bat": "Gaurav Sharma",
+   "bowl": "Vishal Kumar",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798370074532
+  },
   {
    "k": "t-1798369384405",
    "innings": 2,
@@ -70,26 +92,28 @@
    "ts": 1798369373252
   },
   {
-   "k": "t-1798369367728",
+   "k": "ov-40",
    "innings": 2,
-   "over": 0.0,
-   "txt": "Vanshaj Sharma to S Pandey, THATS OUT!! Bowled!!",
-   "bat": "S Pandey",
-   "bowl": "Vanshaj Sharma",
+   "over": 40.99,
+   "txt": "Over 40 — 1 0 0 0 0 0",
+   "bat": "",
+   "bowl": "",
    "tags": [],
-   "kind": "text",
-   "ts": 1798369367728
+   "kind": "over",
+   "runs": 1,
+   "ts": 1798370056750
   },
   {
-   "k": "t-1798369343233",
+   "k": "2-40.1",
    "innings": 2,
-   "over": 0.0,
-   "txt": "Vanshaj Sharma [8.0-0-36-2] is back into the attack",
-   "bat": "S Pandey",
-   "bowl": "Vanshaj Sharma",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798369343233
+   "over": 40.1,
+   "txt": "Vishal Kumar to Gaurav Sharma, out Caught by Abdul Samad!! Gaurav Sharma c Abdul Samad b Vishal Kumar 23(18) [4s-1 6s-2]",
+   "bat": "Gaurav Sharma",
+   "bowl": "Vishal Kumar",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798370075361
   },
   {
    "k": "ov-39",
@@ -102,6 +126,66 @@
    "kind": "over",
    "runs": 9,
    "ts": 1798369393845
+  },
+  {
+   "k": "2-39.6",
+   "innings": 2,
+   "over": 39.6,
+   "txt": "Vanshaj Sharma to Vikas Hathwala, no run",
+   "bat": "Vikas Hathwala",
+   "bowl": "Vanshaj Sharma",
+   "tags": [],
+   "ts": 1798370056748
+  },
+  {
+   "k": "2-39.5",
+   "innings": 2,
+   "over": 39.5,
+   "txt": "Vanshaj Sharma to Vikas Hathwala, no run",
+   "bat": "Vikas Hathwala",
+   "bowl": "Vanshaj Sharma",
+   "tags": [],
+   "ts": 1798370056045
+  },
+  {
+   "k": "2-39.4",
+   "innings": 2,
+   "over": 39.4,
+   "txt": "Vanshaj Sharma to Vikas Hathwala, no run",
+   "bat": "Vikas Hathwala",
+   "bowl": "Vanshaj Sharma",
+   "tags": [],
+   "ts": 1798370055427
+  },
+  {
+   "k": "2-39.3",
+   "innings": 2,
+   "over": 39.3,
+   "txt": "Vanshaj Sharma to Vikas Hathwala, no run",
+   "bat": "Vikas Hathwala",
+   "bowl": "Vanshaj Sharma",
+   "tags": [],
+   "ts": 1798370054784
+  },
+  {
+   "k": "2-39.2",
+   "innings": 2,
+   "over": 39.2,
+   "txt": "Vanshaj Sharma to Vikas Hathwala, no run",
+   "bat": "Vikas Hathwala",
+   "bowl": "Vanshaj Sharma",
+   "tags": [],
+   "ts": 1798370054220
+  },
+  {
+   "k": "2-39.1",
+   "innings": 2,
+   "over": 39.1,
+   "txt": "Vanshaj Sharma to Gaurav Sharma, 1 run",
+   "bat": "Gaurav Sharma",
+   "bowl": "Vanshaj Sharma",
+   "tags": [],
+   "ts": 1798370053765
   },
   {
    "k": "ov-38",
@@ -178,18 +262,6 @@
    "ts": 1798369387341
   },
   {
-   "k": "ov-37",
-   "innings": 2,
-   "over": 37.99,
-   "txt": "Over 37 — 0 6 0 4 0 0",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 10,
-   "ts": 1798369322836
-  },
-  {
    "k": "2-37.6",
    "innings": 2,
    "over": 37.6,
@@ -212,786 +284,7 @@
     "W"
    ],
    "ts": 1798369368548
-  },
-  {
-   "k": "2-37.4",
-   "innings": 2,
-   "over": 37.4,
-   "txt": "Vanshaj Sharma to Gaurav Sharma, 1 run",
-   "bat": "Gaurav Sharma",
-   "bowl": "Vanshaj Sharma",
-   "tags": [],
-   "ts": 1798369350056
-  },
-  {
-   "k": "2-37.3",
-   "innings": 2,
-   "over": 37.3,
-   "txt": "Vanshaj Sharma to S Pandey, 1 run",
-   "bat": "Sachidanand Pandey",
-   "bowl": "Vanshaj Sharma",
-   "tags": [],
-   "ts": 1798369348416
-  },
-  {
-   "k": "2-37.2",
-   "innings": 2,
-   "over": 37.2,
-   "txt": "Vanshaj Sharma to S Pandey, no run",
-   "bat": "Sachidanand Pandey",
-   "bowl": "Vanshaj Sharma",
-   "tags": [],
-   "ts": 1798369346775
-  },
-  {
-   "k": "2-37.1",
-   "innings": 2,
-   "over": 37.1,
-   "txt": "Vanshaj Sharma to S Pandey, no run",
-   "bat": "Sachidanand Pandey",
-   "bowl": "Vanshaj Sharma",
-   "tags": [],
-   "ts": 1798369346262
-  },
-  {
-   "k": "2-36.6",
-   "innings": 2,
-   "over": 36.6,
-   "txt": "Vishal Kumar to Gaurav Sharma, no run",
-   "bat": "Gaurav Sharma",
-   "bowl": "Vishal Kumar",
-   "tags": [],
-   "ts": 1798369322834
-  },
-  {
-   "k": "2-36.5",
-   "innings": 2,
-   "over": 36.5,
-   "txt": "Vishal Kumar to Gaurav Sharma, no run",
-   "bat": "Gaurav Sharma",
-   "bowl": "Vishal Kumar",
-   "tags": [],
-   "ts": 1798369322352
-  },
-  {
-   "k": "2-36.4",
-   "innings": 2,
-   "over": 36.4,
-   "txt": "Vishal Kumar to Gaurav Sharma, FOUR",
-   "bat": "Gaurav Sharma",
-   "bowl": "Vishal Kumar",
-   "tags": [
-    "4"
-   ],
-   "ts": 1798369321892
-  },
-  {
-   "k": "ov-6",
-   "innings": 2,
-   "over": 6.99,
-   "txt": "Over 6 — 0 0 0 4 4 0",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 8,
-   "ts": 1798359810396
-  },
-  {
-   "k": "ov-5",
-   "innings": 2,
-   "over": 5.99,
-   "txt": "Over 5 — 1 0 4 1 0 Wd 1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 8,
-   "ts": 1798359619712
-  },
-  {
-   "k": "2-5.6",
-   "innings": 2,
-   "over": 5.6,
-   "txt": "Sunil Kumar to Mudda Abhishek Reddy, no run",
-   "bat": "Mudda Abhishek Reddy",
-   "bowl": "Sunil Kumar",
-   "tags": [],
-   "ts": 1798359810394
-  },
-  {
-   "k": "2-5.5",
-   "innings": 2,
-   "over": 5.5,
-   "txt": "Sunil Kumar to Mudda Abhishek Reddy, FOUR",
-   "bat": "Mudda Abhishek Reddy",
-   "bowl": "Sunil Kumar",
-   "tags": [
-    "4"
-   ],
-   "ts": 1798359809970
-  },
-  {
-   "k": "2-5.4",
-   "innings": 2,
-   "over": 5.4,
-   "txt": "Sunil Kumar to Mudda Abhishek Reddy, FOUR",
-   "bat": "Mudda Abhishek Reddy",
-   "bowl": "Sunil Kumar",
-   "tags": [
-    "4"
-   ],
-   "ts": 1798359807969
-  },
-  {
-   "k": "2-5.3",
-   "innings": 2,
-   "over": 5.3,
-   "txt": "Sunil Kumar to Mudda Abhishek Reddy, no run",
-   "bat": "Mudda Abhishek Reddy",
-   "bowl": "Sunil Kumar",
-   "tags": [],
-   "ts": 1798359806601
-  },
-  {
-   "k": "2-5.2",
-   "innings": 2,
-   "over": 5.2,
-   "txt": "Sunil Kumar to Mudda Abhishek Reddy, no run",
-   "bat": "Mudda Abhishek Reddy",
-   "bowl": "Sunil Kumar",
-   "tags": [],
-   "ts": 1798359806087
-  },
-  {
-   "k": "2-5.1",
-   "innings": 2,
-   "over": 5.1,
-   "txt": "Sunil Kumar to Mudda Abhishek Reddy, no run",
-   "bat": "Mudda Abhishek Reddy",
-   "bowl": "Sunil Kumar",
-   "tags": [],
-   "ts": 1798359805697
-  },
-  {
-   "k": "ov-4",
-   "innings": 2,
-   "over": 4.99,
-   "txt": "Over 4 — 2 4 4 1 0 0",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 11,
-   "ts": 1798359349864
-  },
-  {
-   "k": "2-4.6",
-   "innings": 2,
-   "over": 4.6,
-   "txt": "Auqib Nabi to Mudda Abhishek Reddy, 1 run",
-   "bat": "Mudda Abhishek Reddy",
-   "bowl": "Auqib Nabi",
-   "tags": [],
-   "ts": 1798359619710
-  },
-  {
-   "k": "2-4.5",
-   "innings": 2,
-   "over": 4.5,
-   "txt": "Auqib Nabi to Mudda Abhishek Reddy, no run",
-   "bat": "Mudda Abhishek Reddy",
-   "bowl": "Auqib Nabi",
-   "tags": [],
-   "ts": 1798359616107
-  },
-  {
-   "k": "2-4.4",
-   "innings": 2,
-   "over": 4.4,
-   "txt": "Auqib Nabi to Rohilla, 1 run",
-   "bat": "Shubham Rohilla",
-   "bowl": "Auqib Nabi",
-   "tags": [],
-   "ts": 1798359615353
-  },
-  {
-   "k": "2-4.3",
-   "innings": 2,
-   "over": 4.3,
-   "txt": "Auqib Nabi to Rohilla, FOUR",
-   "bat": "Shubham Rohilla",
-   "bowl": "Auqib Nabi",
-   "tags": [
-    "4"
-   ],
-   "ts": 1798359613651
-  },
-  {
-   "k": "2-4.2",
-   "innings": 2,
-   "over": 4.2,
-   "txt": "Auqib Nabi to Rohilla, no run",
-   "bat": "Shubham Rohilla",
-   "bowl": "Auqib Nabi",
-   "tags": [],
-   "ts": 1798359611455
-  },
-  {
-   "k": "2-4.1",
-   "innings": 2,
-   "over": 4.1,
-   "txt": "Auqib Nabi to Mudda Abhishek Reddy, 1 run",
-   "bat": "Mudda Abhishek Reddy",
-   "bowl": "Auqib Nabi",
-   "tags": [],
-   "ts": 1798359610104
-  },
-  {
-   "k": "ov-3",
-   "innings": 2,
-   "over": 3.99,
-   "txt": "Over 3 — L1 4 6 0 0 0",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 11,
-   "ts": 1798359337616
-  },
-  {
-   "k": "2-3.6",
-   "innings": 2,
-   "over": 3.6,
-   "txt": "Sunil Kumar to Rohilla, no run",
-   "bat": "Shubham Rohilla",
-   "bowl": "Sunil Kumar",
-   "tags": [],
-   "ts": 1798359349862
-  },
-  {
-   "k": "2-3.5",
-   "innings": 2,
-   "over": 3.5,
-   "txt": "Sunil Kumar to Rohilla, no run",
-   "bat": "Shubham Rohilla",
-   "bowl": "Sunil Kumar",
-   "tags": [],
-   "ts": 1798359349218
-  },
-  {
-   "k": "2-3.4",
-   "innings": 2,
-   "over": 3.4,
-   "txt": "Sunil Kumar to Mudda Abhishek Reddy, 1 run",
-   "bat": "Mudda Abhishek Reddy",
-   "bowl": "Sunil Kumar",
-   "tags": [],
-   "ts": 1798359348696
-  },
-  {
-   "k": "2-3.3",
-   "innings": 2,
-   "over": 3.3,
-   "txt": "Sunil Kumar to Mudda Abhishek Reddy, FOUR",
-   "bat": "Mudda Abhishek Reddy",
-   "bowl": "Sunil Kumar",
-   "tags": [
-    "4"
-   ],
-   "ts": 1798359347005
-  },
-  {
-   "k": "2-3.2",
-   "innings": 2,
-   "over": 3.2,
-   "txt": "Sunil Kumar to Mudda Abhishek Reddy, FOUR",
-   "bat": "Mudda Abhishek Reddy",
-   "bowl": "Sunil Kumar",
-   "tags": [
-    "4"
-   ],
-   "ts": 1798359345329
-  },
-  {
-   "k": "2-3.1",
-   "innings": 2,
-   "over": 3.1,
-   "txt": "Sunil Kumar to Mudda Abhishek Reddy, 2 runs",
-   "bat": "Mudda Abhishek Reddy",
-   "bowl": "Sunil Kumar",
-   "tags": [],
-   "ts": 1798359343632
-  },
-  {
-   "k": "2-2.6",
-   "innings": 2,
-   "over": 2.6,
-   "txt": "Auqib Nabi to Rohilla, no run",
-   "bat": "Shubham Rohilla",
-   "bowl": "Auqib Nabi",
-   "tags": [],
-   "ts": 1798359337614
   }
  ],
- "posts": [],
- "innings": [
-  {
-   "team": "Jammu and Kashmir",
-   "short": "JK",
-   "runs": 368,
-   "wickets": 10,
-   "overs": 50,
-   "rr": 7.36,
-   "batting": [
-    {
-     "name": "Qamran Iqbal",
-     "out": "c (sub)Mohit Kumar b Arjun Sharma",
-     "runs": 123,
-     "balls": 117,
-     "fours": 12,
-     "sixes": 2,
-     "sr": 105.13
-    },
-    {
-     "name": "Shubham Khajuria",
-     "out": "c Arjun Sharma b A Shukla",
-     "runs": 186,
-     "balls": 139,
-     "fours": 14,
-     "sixes": 9,
-     "sr": 133.81
-    },
-    {
-     "name": "Abdul Samad",
-     "out": "c A Shukla b S Pandey",
-     "runs": 33,
-     "balls": 17,
-     "fours": 3,
-     "sixes": 2,
-     "sr": 194.12
-    },
-    {
-     "name": "Shubham Pundir",
-     "out": "c Amarjeet Singh b S Pandey",
-     "runs": 6,
-     "balls": 8,
-     "fours": 0,
-     "sixes": 0,
-     "sr": 75
-    },
-    {
-     "name": "Auqib Nabi",
-     "out": "c Rohilla b S Pandey",
-     "runs": 5,
-     "balls": 8,
-     "fours": 0,
-     "sixes": 0,
-     "sr": 62.5
-    },
-    {
-     "name": "Yawer Hassan",
-     "out": "run out (Mohit Ahlawat)",
-     "runs": 3,
-     "balls": 4,
-     "fours": 0,
-     "sixes": 0,
-     "sr": 75
-    },
-    {
-     "name": "Kanhaiya Wadhawan",
-     "out": "b S Pandey",
-     "runs": 4,
-     "balls": 3,
-     "fours": 1,
-     "sixes": 0,
-     "sr": 133.33
-    },
-    {
-     "name": "Vanshaj Sharma",
-     "out": "c Mudda Abhishek Reddy b Amarjeet Singh",
-     "runs": 1,
-     "balls": 3,
-     "fours": 0,
-     "sixes": 0,
-     "sr": 33.33
-    },
-    {
-     "name": "Waseem Khanday",
-     "out": "c R Paliwal b Amarjeet Singh",
-     "runs": 0,
-     "balls": 2,
-     "fours": 0,
-     "sixes": 0,
-     "sr": 0
-    },
-    {
-     "name": "Sunil Kumar",
-     "out": "not out",
-     "runs": 0,
-     "balls": 1,
-     "fours": 0,
-     "sixes": 0,
-     "sr": 0
-    },
-    {
-     "name": "Vishal Kumar",
-     "out": "run out (Rohilla)",
-     "runs": 1,
-     "balls": 1,
-     "fours": 0,
-     "sixes": 0,
-     "sr": 100
-    }
-   ],
-   "bowling": [
-    {
-     "name": "Sachidanand Pandey",
-     "overs": 8,
-     "maidens": 0,
-     "runs": 66,
-     "wickets": 4,
-     "econ": 8.2
-    },
-    {
-     "name": "Amarjeet Singh",
-     "overs": 8,
-     "maidens": 1,
-     "runs": 56,
-     "wickets": 2,
-     "econ": 7
-    },
-    {
-     "name": "Arjun Sharma",
-     "overs": 9,
-     "maidens": 0,
-     "runs": 52,
-     "wickets": 1,
-     "econ": 5.8
-    },
-    {
-     "name": "Gaurav Sharma",
-     "overs": 10,
-     "maidens": 0,
-     "runs": 73,
-     "wickets": 0,
-     "econ": 7.3
-    },
-    {
-     "name": "Amit Shukla",
-     "overs": 10,
-     "maidens": 0,
-     "runs": 79,
-     "wickets": 1,
-     "econ": 7.9
-    },
-    {
-     "name": "Vineet Dhankhar",
-     "overs": 5,
-     "maidens": 0,
-     "runs": 41,
-     "wickets": 0,
-     "econ": 8.2
-    }
-   ],
-   "fow": [
-    {
-     "name": "Shubham Khajuria",
-     "over": 41.1,
-     "runs": 298,
-     "n": 1
-    },
-    {
-     "name": "Qamran Iqbal",
-     "over": 42.2,
-     "runs": 314,
-     "n": 2
-    },
-    {
-     "name": "Shubham Pundir",
-     "over": 44.2,
-     "runs": 325,
-     "n": 3
-    },
-    {
-     "name": "Abdul Samad",
-     "over": 46.5,
-     "runs": 356,
-     "n": 4
-    },
-    {
-     "name": "Auqib Nabi",
-     "over": 48.2,
-     "runs": 361,
-     "n": 5
-    },
-    {
-     "name": "Yawer Hassan",
-     "over": 48.3,
-     "runs": 361,
-     "n": 6
-    },
-    {
-     "name": "Kanhaiya Wadhawan",
-     "over": 48.5,
-     "runs": 365,
-     "n": 7
-    },
-    {
-     "name": "Waseem Khanday",
-     "over": 49.3,
-     "runs": 366,
-     "n": 8
-    },
-    {
-     "name": "Vanshaj Sharma",
-     "over": 49.5,
-     "runs": 367,
-     "n": 9
-    },
-    {
-     "name": "Vishal Kumar",
-     "over": 50,
-     "runs": 368,
-     "n": 10
-    }
-   ],
-   "extras": {
-    "byes": 1,
-    "legByes": 0,
-    "noBalls": 3,
-    "penalty": 0,
-    "total": 6,
-    "wides": 2
-   },
-   "batting_team": false,
-   "id": 252
-  },
-  {
-   "team": "Services",
-   "short": "SER",
-   "runs": 237,
-   "wickets": 9,
-   "overs": 39,
-   "rr": 6.08,
-   "batting": [
-    {
-     "name": "Mudda Abhishek Reddy",
-     "out": "c Waseem Khanday b Vanshaj Sharma",
-     "runs": 48,
-     "balls": 40,
-     "fours": 7,
-     "sixes": 1,
-     "sr": 120
-    },
-    {
-     "name": "Shubham Rohilla",
-     "out": "c Vanshaj Sharma b Sunil Kumar",
-     "runs": 29,
-     "balls": 24,
-     "fours": 4,
-     "sixes": 1,
-     "sr": 120.83
-    },
-    {
-     "name": "Vineet Dhankhar",
-     "out": "b Sunil Kumar",
-     "runs": 7,
-     "balls": 11,
-     "fours": 1,
-     "sixes": 0,
-     "sr": 63.64
-    },
-    {
-     "name": "Rajat Paliwal",
-     "out": "c Shubham Pundir b Waseem Khanday",
-     "runs": 15,
-     "balls": 21,
-     "fours": 0,
-     "sixes": 0,
-     "sr": 71.43
-    },
-    {
-     "name": "Mohit Ahlawat",
-     "out": "c Qamran Iqbal b Waseem Khanday",
-     "runs": 57,
-     "balls": 55,
-     "fours": 2,
-     "sixes": 3,
-     "sr": 103.64
-    },
-    {
-     "name": "Arjun Sharma",
-     "out": "c Qamran Iqbal b Vanshaj Sharma",
-     "runs": 21,
-     "balls": 27,
-     "fours": 1,
-     "sixes": 0,
-     "sr": 77.78
-    },
-    {
-     "name": "Amit Shukla",
-     "out": "c Vanshaj Sharma b Vishal Kumar",
-     "runs": 22,
-     "balls": 25,
-     "fours": 1,
-     "sixes": 2,
-     "sr": 88
-    },
-    {
-     "name": "Gaurav Sharma",
-     "out": "batting",
-     "runs": 22,
-     "balls": 16,
-     "fours": 1,
-     "sixes": 2,
-     "sr": 137.5
-    },
-    {
-     "name": "Sachidanand Pandey",
-     "out": "b Vanshaj Sharma",
-     "runs": 9,
-     "balls": 13,
-     "fours": 1,
-     "sixes": 0,
-     "sr": 69.23
-    },
-    {
-     "name": "Amarjeet Singh",
-     "out": "b Vanshaj Sharma",
-     "runs": 0,
-     "balls": 1,
-     "fours": 0,
-     "sixes": 0,
-     "sr": 0
-    },
-    {
-     "name": "Vikas Hathwala",
-     "out": "batting",
-     "runs": 1,
-     "balls": 2,
-     "fours": 0,
-     "sixes": 0,
-     "sr": 50
-    }
-   ],
-   "bowling": [
-    {
-     "name": "Auqib Nabi",
-     "overs": 7,
-     "maidens": 0,
-     "runs": 54,
-     "wickets": 0,
-     "econ": 7.7
-    },
-    {
-     "name": "Sunil Kumar",
-     "overs": 7,
-     "maidens": 0,
-     "runs": 40,
-     "wickets": 2,
-     "econ": 5.7
-    },
-    {
-     "name": "Vanshaj Sharma",
-     "overs": 9,
-     "maidens": 0,
-     "runs": 38,
-     "wickets": 4,
-     "econ": 4.2
-    },
-    {
-     "name": "Waseem Khanday",
-     "overs": 8,
-     "maidens": 0,
-     "runs": 52,
-     "wickets": 2,
-     "econ": 6.5
-    },
-    {
-     "name": "Vishal Kumar",
-     "overs": 8,
-     "maidens": 0,
-     "runs": 51,
-     "wickets": 1,
-     "econ": 6.4
-    }
-   ],
-   "fow": [
-    {
-     "name": "Shubham Rohilla",
-     "over": 7.1,
-     "runs": 57,
-     "n": 1
-    },
-    {
-     "name": "Vineet Dhankhar",
-     "over": 9.3,
-     "runs": 69,
-     "n": 2
-    },
-    {
-     "name": "Mudda Abhishek Reddy",
-     "over": 14.2,
-     "runs": 99,
-     "n": 3
-    },
-    {
-     "name": "Rajat Paliwal",
-     "over": 17.5,
-     "runs": 115,
-     "n": 4
-    },
-    {
-     "name": "Arjun Sharma",
-     "over": 26.6,
-     "runs": 163,
-     "n": 5
-    },
-    {
-     "name": "Mohit Ahlawat",
-     "over": 33.3,
-     "runs": 205,
-     "n": 6
-    },
-    {
-     "name": "Amit Shukla",
-     "over": 34.2,
-     "runs": 207,
-     "n": 7
-    },
-    {
-     "name": "Sachidanand Pandey",
-     "over": 37.5,
-     "runs": 228,
-     "n": 8
-    },
-    {
-     "name": "Amarjeet Singh",
-     "over": 37.6,
-     "runs": 228,
-     "n": 9
-    }
-   ],
-   "extras": {
-    "byes": 0,
-    "legByes": 2,
-    "noBalls": 1,
-    "penalty": 0,
-    "total": 6,
-    "wides": 3
-   },
-   "batting_team": true,
-   "id": 250
-  }
- ],
- "snap": {
-  "striker": null,
-  "nonstriker": null,
-  "bowler": null,
-  "crr": null,
-  "rrr": null,
-  "target": null,
-  "partnership": null
- }
+ "posts": []
 }

@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-27T16:45:08+05:30",
- "generated_ist": "27 Dec, 04:45 PM IST",
+ "generated": "2026-12-27T16:48:06+05:30",
+ "generated_ist": "27 Dec, 04:48 PM IST",
  "match": {
   "id": "166203",
   "label": "CDG vs MAH",
@@ -9,7 +9,7 @@
   "venue": "Narendra Modi Stadium B Ground",
   "city": "Ahmedabad",
   "state": "In Progress",
-  "status": "Maharashtra need 31 runs in 35 balls",
+  "status": "Maharashtra need 25 runs in 30 balls",
   "start": "9:00 AM",
   "day": "2026-12-27",
   "toss": {
@@ -37,6 +37,28 @@
  },
  "balls": [
   {
+   "k": "t-1798370271369",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Niraj Joshi, right handed bat, comes to the crease",
+   "bat": "Niraj Joshi",
+   "bowl": "Mandeep Singh",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798370271369
+  },
+  {
+   "k": "t-1798370264930",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Mandeep Singh to Siddhesh Veer, THATS OUT!! Caught!!",
+   "bat": "Siddhesh Veer",
+   "bowl": "Mandeep Singh",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798370264930
+  },
+  {
    "k": "t-1798369637736",
    "innings": 2,
    "over": 0.0,
@@ -59,6 +81,18 @@
    "ts": 1798361405749
   },
   {
+   "k": "ov-45",
+   "innings": 2,
+   "over": 45.99,
+   "txt": "Over 45 — Wd 1 1 W 4 1 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 8,
+   "ts": 1798370281684
+  },
+  {
    "k": "ov-44",
    "innings": 2,
    "over": 44.99,
@@ -69,6 +103,60 @@
    "kind": "over",
    "runs": 16,
    "ts": 1798369631062
+  },
+  {
+   "k": "2-44.6",
+   "innings": 2,
+   "over": 44.6,
+   "txt": "Mandeep Singh to Arshin Kulkarni, no run",
+   "bat": "Arshin Kulkarni",
+   "bowl": "Mandeep Singh",
+   "tags": [],
+   "ts": 1798370281682
+  },
+  {
+   "k": "2-44.5",
+   "innings": 2,
+   "over": 44.5,
+   "txt": "Mandeep Singh to Niraj Joshi, 1 run",
+   "bat": "Niraj Joshi",
+   "bowl": "Mandeep Singh",
+   "tags": [],
+   "ts": 1798370281253
+  },
+  {
+   "k": "2-44.4",
+   "innings": 2,
+   "over": 44.4,
+   "txt": "Mandeep Singh to Niraj Joshi, FOUR",
+   "bat": "Niraj Joshi",
+   "bowl": "Mandeep Singh",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798370279640
+  },
+  {
+   "k": "2-44.3",
+   "innings": 2,
+   "over": 44.3,
+   "txt": "Mandeep Singh to Siddhesh Veer, out Caught by Aarush Sudhir Bhandari!! Siddhesh Veer c Aarush Sudhir Bhandari b Mandeep Singh 39(34) [4s-2 6s-1]",
+   "bat": "Siddhesh Veer",
+   "bowl": "Mandeep Singh",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798370265833
+  },
+  {
+   "k": "2-44.2",
+   "innings": 2,
+   "over": 44.2,
+   "txt": "Mandeep Singh to Arshin Kulkarni, 1 run",
+   "bat": "Arshin Kulkarni",
+   "bowl": "Mandeep Singh",
+   "tags": [],
+   "ts": 1798370256226
   },
   {
    "k": "2-44.1",
@@ -678,10 +766,10 @@
   {
    "team": "Maharashtra",
    "short": "MAH",
-   "runs": 253,
-   "wickets": 4,
-   "overs": 44.1,
-   "rr": 5.73,
+   "runs": 259,
+   "wickets": 5,
+   "overs": 45,
+   "rr": 5.76,
    "batting": [
     {
      "name": "Prithvi Shaw",
@@ -721,21 +809,30 @@
     },
     {
      "name": "Siddhesh Veer",
-     "out": "batting",
+     "out": "c Aarush Bhandari b Mandeep Singh",
      "runs": 39,
-     "balls": 33,
+     "balls": 34,
      "fours": 2,
      "sixes": 1,
-     "sr": 118.18
+     "sr": 114.71
     },
     {
      "name": "Arshin Kulkarni",
      "out": "batting",
-     "runs": 37,
-     "balls": 43,
+     "runs": 38,
+     "balls": 45,
      "fours": 2,
      "sixes": 2,
-     "sr": 86.05
+     "sr": 84.44
+    },
+    {
+     "name": "Niraj Joshi",
+     "out": "batting",
+     "runs": 5,
+     "balls": 2,
+     "fours": 1,
+     "sixes": 0,
+     "sr": 250
     }
    ],
    "bowling": [
@@ -757,11 +854,11 @@
     },
     {
      "name": "Mandeep Singh",
-     "overs": 7.1,
+     "overs": 8,
      "maidens": 0,
-     "runs": 45,
-     "wickets": 2,
-     "econ": 6.3
+     "runs": 51,
+     "wickets": 3,
+     "econ": 6.4
     },
     {
      "name": "Nishunk Birla",
@@ -820,6 +917,12 @@
      "over": 32.6,
      "runs": 181,
      "n": 4
+    },
+    {
+     "name": "Siddhesh Veer",
+     "over": 44.3,
+     "runs": 254,
+     "n": 5
     }
    ],
    "extras": {
