@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-27T17:21:09+05:30",
- "generated_ist": "27 Dec, 05:21 PM IST",
+ "generated": "2026-12-27T17:24:10+05:30",
+ "generated_ist": "27 Dec, 05:24 PM IST",
  "match": {
   "id": "148041",
   "label": "RSA vs ENG",
@@ -9,7 +9,7 @@
   "venue": "SuperSport Park",
   "city": "Centurion",
   "state": "In Progress",
-  "status": "Day 2: 2nd Session - England trail by 73 runs",
+  "status": "Day 2: 2nd Session - England trail by 67 runs",
   "start": "1:30 PM",
   "day": "2026-12-26",
   "toss": {
@@ -80,6 +80,48 @@
    "kind": "over",
    "runs": 3,
    "ts": 1798372175139
+  },
+  {
+   "k": "2-43.4",
+   "innings": 2,
+   "over": 43.4,
+   "txt": "Paterson to Jordan Cox, 1 run, Jordan Cox walks across and at the bowler, drives the full delivery to mid-off and takes on Bavuma. In even with a direct-hit",
+   "bat": "Jordan Cox",
+   "bowl": "Dane Paterson",
+   "tags": [],
+   "ts": 1798372342691
+  },
+  {
+   "k": "2-43.3",
+   "innings": 2,
+   "over": 43.3,
+   "txt": "Paterson to Jordan Cox, no run, full and on middle and leg, Jordan Cox gets forward to flick to mid-wicket",
+   "bat": "Jordan Cox",
+   "bowl": "Dane Paterson",
+   "tags": [],
+   "ts": 1798372301410
+  },
+  {
+   "k": "2-43.2",
+   "innings": 2,
+   "over": 43.2,
+   "txt": "Paterson to Jordan Cox, no run",
+   "bat": "Jordan Cox",
+   "bowl": "Dane Paterson",
+   "tags": [],
+   "ts": 1798372265283
+  },
+  {
+   "k": "2-43.1",
+   "innings": 2,
+   "over": 43.1,
+   "txt": "Paterson to Jordan Cox, FOUR, good length and not much bounce outside off, Jordan Cox goes on the back foot and punches it wide of cover. Beats sweeper cover easily to his right",
+   "bat": "Jordan Cox",
+   "bowl": "Dane Paterson",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798372227597
   },
   {
    "k": "ov-42",
@@ -800,10 +842,10 @@
   {
    "team": "England",
    "short": "ENG",
-   "runs": 175,
+   "runs": 180,
    "wickets": 6,
-   "overs": 43,
-   "rr": 4.07,
+   "overs": 43.4,
+   "rr": 4.12,
    "batting": [
     {
      "name": "Emilio Gay",
@@ -862,11 +904,11 @@
     {
      "name": "Jordan Cox",
      "out": "batting",
-     "runs": 21,
-     "balls": 23,
-     "fours": 4,
+     "runs": 26,
+     "balls": 27,
+     "fours": 5,
      "sixes": 0,
-     "sr": 91.3
+     "sr": 96.3
     },
     {
      "name": "Gus Atkinson",
@@ -889,11 +931,11 @@
     },
     {
      "name": "Dane Paterson",
-     "overs": 11,
+     "overs": 11.4,
      "maidens": 1,
-     "runs": 29,
+     "runs": 34,
      "wickets": 1,
-     "econ": 2.6
+     "econ": 2.9
     },
     {
      "name": "Marco Jansen",

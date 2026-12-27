@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-27T17:21:05+05:30",
- "generated_ist": "27 Dec, 05:21 PM IST",
+ "generated": "2026-12-27T17:24:06+05:30",
+ "generated_ist": "27 Dec, 05:24 PM IST",
  "match": {
   "id": "166173",
   "label": "JHKD vs HYD",
@@ -9,7 +9,7 @@
   "venue": "KSCA Cricket Ground",
   "city": "Alur",
   "state": "In Progress",
-  "status": "Hyderabad need 2 runs in 3 balls",
+  "status": "Hyderabad need 2 runs in 1 ball",
   "start": "9:00 AM",
   "day": "2026-12-27",
   "toss": {
@@ -36,6 +36,50 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798372305965",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Chinntla Rakshan Readdi, right handed bat, comes to the crease",
+   "bat": "Chinntla Rakshan Readdi",
+   "bowl": "Harsh Raj",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798372305965
+  },
+  {
+   "k": "t-1798372303904",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Harsh Raj to Shanmukha Ashwin, THATS OUT!! Bowled!!",
+   "bat": "Shanmukha Ashwin",
+   "bowl": "Harsh Raj",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798372303904
+  },
+  {
+   "k": "t-1798372297710",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Shanmukha Ashwin, left handed bat, comes to the crease",
+   "bat": "Shanmukha Ashwin",
+   "bowl": "Harsh Raj",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798372297710
+  },
+  {
+   "k": "t-1798372247187",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Harsh Raj to Anikethreddy, THATS OUT!! Caught!!",
+   "bat": "Anikethreddy",
+   "bowl": "Harsh Raj",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798372247187
+  },
   {
    "k": "t-1798371798256",
    "innings": 2,
@@ -124,6 +168,30 @@
    "kind": "over",
    "runs": 10,
    "ts": 1798372038737
+  },
+  {
+   "k": "2-49.5",
+   "innings": 2,
+   "over": 49.5,
+   "txt": "Harsh Raj to Shanmukha Ashwin, out Bowled!! Shanmukha Ashwin b Harsh Raj 0(1)",
+   "bat": "Shanmukha Ashwin",
+   "bowl": "Harsh Raj Harendrakumar",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798372304713
+  },
+  {
+   "k": "2-49.4",
+   "innings": 2,
+   "over": 49.4,
+   "txt": "Harsh Raj to Anikethreddy, out Caught by Utkarsh Singh!! Anikethreddy c Utkarsh Singh b Harsh Raj 9(12)",
+   "bat": "Anikethreddy",
+   "bowl": "Harsh Raj Harendrakumar",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798372248026
   },
   {
    "k": "2-49.3",
@@ -907,9 +975,9 @@
    "team": "Hyderabad",
    "short": "HYD",
    "runs": 387,
-   "wickets": 7,
-   "overs": 49.3,
-   "rr": 7.82,
+   "wickets": 9,
+   "overs": 49.5,
+   "rr": 7.77,
    "batting": [
     {
      "name": "Aman Rao Perala",
@@ -976,12 +1044,12 @@
     },
     {
      "name": "Anikethreddy",
-     "out": "batting",
+     "out": "c Utkarsh Singh b Harsh Raj",
      "runs": 9,
-     "balls": 11,
+     "balls": 12,
      "fours": 0,
      "sixes": 0,
-     "sr": 81.82
+     "sr": 75
     },
     {
      "name": "Ajay Dev Goud",
@@ -991,6 +1059,24 @@
      "fours": 1,
      "sixes": 0,
      "sr": 111.11
+    },
+    {
+     "name": "Shanmukha Ashwin",
+     "out": "b Harsh Raj",
+     "runs": 0,
+     "balls": 1,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 0
+    },
+    {
+     "name": "Chinntla Rakshan Readdi",
+     "out": "batting",
+     "runs": 0,
+     "balls": 0,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 0
     }
    ],
    "bowling": [
@@ -1012,11 +1098,11 @@
     },
     {
      "name": "Harsh Raj Harendrakumar",
-     "overs": 8.3,
+     "overs": 8.5,
      "maidens": 0,
      "runs": 69,
-     "wickets": 2,
-     "econ": 8.1
+     "wickets": 4,
+     "econ": 7.8
     },
     {
      "name": "Anukul Roy",
@@ -1085,6 +1171,18 @@
      "over": 46.5,
      "runs": 370,
      "n": 7
+    },
+    {
+     "name": "Anikethreddy",
+     "over": 49.4,
+     "runs": 387,
+     "n": 8
+    },
+    {
+     "name": "Shanmukha Ashwin",
+     "over": 49.5,
+     "runs": 387,
+     "n": 9
     }
    ],
    "extras": {
