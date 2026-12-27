@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-27T13:39:20+05:30",
- "generated_ist": "27 Dec, 01:39 PM IST",
+ "generated": "2026-12-27T13:42:25+05:30",
+ "generated_ist": "27 Dec, 01:42 PM IST",
  "match": {
   "id": "148041",
   "label": "RSA vs ENG",
@@ -9,7 +9,7 @@
   "venue": "SuperSport Park",
   "city": "Centurion",
   "state": "In Progress",
-  "status": "Day 2: 1st Session - England trail by 236 runs",
+  "status": "Day 2: 1st Session - England trail by 232 runs",
   "start": "1:30 PM",
   "day": "2026-12-26",
   "toss": {
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798358995912",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Kagiso Rabada to Ben Duckett, THATS OUT!! Caught!!",
+   "bat": "Ben Duckett",
+   "bowl": "Kagiso Rabada",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798358995912
+  },
   {
    "k": "t-1798358747718",
    "innings": 2,
@@ -81,6 +92,42 @@
    "ts": 1798299454108
   },
   {
+   "k": "ov-6",
+   "innings": 2,
+   "over": 6.99,
+   "txt": "Over 6 — 0 0 0 0 0 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 0,
+   "ts": 1798358907412
+  },
+  {
+   "k": "2-6.2",
+   "innings": 2,
+   "over": 6.2,
+   "txt": "Kagiso Rabada to Ben Duckett, out Caught by Ryan Rickelton!! Ben Duckett c Ryan Rickelton b Kagiso Rabada 10(19) [4s-1]",
+   "bat": "Ben Duckett",
+   "bowl": "Kagiso Rabada",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798358996737
+  },
+  {
+   "k": "2-6.1",
+   "innings": 2,
+   "over": 6.1,
+   "txt": "Kagiso Rabada to Ben Duckett, FOUR, full and wide outside off, Ben Duckett reaches for it and opens the face of the bat to drive wide of backward point. Played it down and it races away to the fence",
+   "bat": "Ben Duckett",
+   "bowl": "Kagiso Rabada",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798358958473
+  },
+  {
    "k": "ov-5",
    "innings": 2,
    "over": 5.99,
@@ -91,6 +138,16 @@
    "kind": "over",
    "runs": 3,
    "ts": 1798358652329
+  },
+  {
+   "k": "2-5.6",
+   "innings": 2,
+   "over": 5.6,
+   "txt": "Paterson to Emilio Gay, no run, good length and pitches outside leg, Emilio Gay falls over slightly, flicks and misses. Rapped on the pads",
+   "bat": "Emilio Gay",
+   "bowl": "Dane Paterson",
+   "tags": [],
+   "ts": 1798358907410
   },
   {
    "k": "2-5.5",
@@ -463,44 +520,44 @@
    "short": "ENG",
    "runs": 11,
    "wickets": 0,
-   "overs": 5.4,
-   "rr": 1.94,
+   "overs": 4.3,
+   "rr": 2.44,
    "batting": [
     {
      "name": "Emilio Gay",
      "out": "batting",
      "runs": 5,
-     "balls": 17,
+     "balls": 13,
      "fours": 0,
      "sixes": 0,
-     "sr": 29.41
+     "sr": 38.46
     },
     {
      "name": "Ben Duckett",
      "out": "batting",
      "runs": 6,
-     "balls": 17,
+     "balls": 14,
      "fours": 0,
      "sixes": 0,
-     "sr": 35.29
+     "sr": 42.86
     }
    ],
    "bowling": [
     {
      "name": "Kagiso Rabada",
-     "overs": 3,
+     "overs": 2.3,
      "maidens": 0,
      "runs": 9,
      "wickets": 0,
-     "econ": 3
+     "econ": 3.6
     },
     {
      "name": "Dane Paterson",
-     "overs": 2.4,
+     "overs": 2,
      "maidens": 0,
      "runs": 2,
      "wickets": 0,
-     "econ": 0.8
+     "econ": 1
     }
    ],
    "fow": [],

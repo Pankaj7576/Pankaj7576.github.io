@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-27T13:39:12+05:30",
- "generated_ist": "27 Dec, 01:39 PM IST",
+ "generated": "2026-12-27T13:42:16+05:30",
+ "generated_ist": "27 Dec, 01:42 PM IST",
  "match": {
   "id": "166223",
   "label": "DEL vs HP",
@@ -9,7 +9,7 @@
   "venue": "ADSA Railways Cricket Ground",
   "city": "Ahmedabad",
   "state": "In Progress",
-  "status": "Himachal Pradesh need 368 runs",
+  "status": "Himachal Pradesh need 362 runs",
   "start": "9:00 AM",
   "day": "2026-12-27",
   "toss": {
@@ -36,6 +36,28 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798359051574",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Ekant Sen, right handed bat, comes to the crease",
+   "bat": "Ekant Sen",
+   "bowl": "Divansh Rawat",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798359051574
+  },
+  {
+   "k": "t-1798359007122",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Divansh Rawat to Vaibhav Sharma, THATS OUT!! Caught!!",
+   "bat": "Vaibhav Sharma",
+   "bowl": "Divansh Rawat",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798359007122
+  },
   {
    "k": "t-1798358732877",
    "innings": 2,
@@ -157,6 +179,50 @@
    "kind": "over",
    "runs": 3,
    "ts": 1798358759784
+  },
+  {
+   "k": "2-2.4",
+   "innings": 2,
+   "over": 2.4,
+   "txt": "Divansh Rawat to Ekant Sen, no run",
+   "bat": "Ekant Sen",
+   "bowl": "Divansh Rawat",
+   "tags": [],
+   "ts": 1798359053863
+  },
+  {
+   "k": "2-2.3",
+   "innings": 2,
+   "over": 2.3,
+   "txt": "Divansh Rawat to Ekant Sen, no run",
+   "bat": "Ekant Sen",
+   "bowl": "Divansh Rawat",
+   "tags": [],
+   "ts": 1798359053349
+  },
+  {
+   "k": "2-2.2",
+   "innings": 2,
+   "over": 2.2,
+   "txt": "Divansh Rawat to Vaibhav Sharma, out Caught by Tejasvi Dahiya!! Vaibhav Sharma c Tejasvi Dahiya b Divansh Rawat 12(9) [4s-3]",
+   "bat": "Vaibhav Sharma",
+   "bowl": "Divansh Rawat",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798359008110
+  },
+  {
+   "k": "2-2.1",
+   "innings": 2,
+   "over": 2.1,
+   "txt": "Divansh Rawat to Vaibhav Sharma, FOUR",
+   "bat": "Vaibhav Sharma",
+   "bowl": "Divansh Rawat",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798358998839
   },
   {
    "k": "ov-1",
@@ -689,19 +755,19 @@
   {
    "team": "Himachal Pradesh",
    "short": "HP",
-   "runs": 12,
-   "wickets": 0,
-   "overs": 2,
-   "rr": 6,
+   "runs": 18,
+   "wickets": 1,
+   "overs": 2.4,
+   "rr": 6.75,
    "batting": [
     {
      "name": "Vaibhav Sharma",
-     "out": "batting",
-     "runs": 8,
-     "balls": 7,
-     "fours": 2,
+     "out": "c Tejasvi Dahiya b Divansh Rawat",
+     "runs": 12,
+     "balls": 9,
+     "fours": 3,
      "sixes": 0,
-     "sr": 114.29
+     "sr": 133.33
     },
     {
      "name": "Shubham Arora",
@@ -711,15 +777,24 @@
      "fours": 0,
      "sixes": 0,
      "sr": 40
+    },
+    {
+     "name": "Ekant Sen",
+     "out": "batting",
+     "runs": 0,
+     "balls": 2,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 0
     }
    ],
    "bowling": [
     {
      "name": "Divansh Rawat",
-     "overs": 1,
+     "overs": 1.4,
      "maidens": 0,
-     "runs": 9,
-     "wickets": 0,
+     "runs": 15,
+     "wickets": 1,
      "econ": 9
     },
     {
@@ -731,14 +806,21 @@
      "econ": 2
     }
    ],
-   "fow": [],
+   "fow": [
+    {
+     "name": "Vaibhav Sharma",
+     "over": 2.2,
+     "runs": 18,
+     "n": 1
+    }
+   ],
    "extras": {
     "byes": 0,
     "legByes": 1,
     "noBalls": 0,
     "penalty": 0,
-    "total": 2,
-    "wides": 1
+    "total": 4,
+    "wides": 3
    },
    "batting_team": true,
    "id": 251
