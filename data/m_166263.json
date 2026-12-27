@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-27T13:01:10+05:30",
- "generated_ist": "27 Dec, 01:01 PM IST",
+ "generated": "2026-12-27T13:07:24+05:30",
+ "generated_ist": "27 Dec, 01:07 PM IST",
  "match": {
   "id": "166263",
   "label": "TRI vs BEN",
@@ -8,8 +8,8 @@
   "series": "Vijay Hazare Trophy Elite 2026-27",
   "venue": "Usha Martin Ground",
   "city": "Ranchi",
-  "state": "Innings Break",
-  "status": "Innings Break",
+  "state": "In Progress",
+  "status": "Bengal need 232 runs",
   "start": "8:45 AM",
   "day": "2026-12-27",
   "toss": {
@@ -17,7 +17,7 @@
    "tossWinnerName": "Bengal",
    "decision": "Bowling"
   },
-  "result": "Innings Break",
+  "result": "",
   "team1": "Tripura",
   "team2": "Bengal",
   "team1s": "TRI",
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798356954659",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Abishek Porel and Easwaran are at the crease. Abishek Porel is on strike. Murasingh will open the attack",
+   "bat": "BEN",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798356954659
+  },
   {
    "k": "t-1798354696691",
    "innings": 1,
@@ -101,6 +112,50 @@
    "tags": [],
    "kind": "text",
    "ts": 1798354386759
+  },
+  {
+   "k": "2-0.4",
+   "innings": 2,
+   "over": 0.4,
+   "txt": "Murasingh to Abishek Porel, 1 run",
+   "bat": "Abishek Porel",
+   "bowl": "Manisankar Murasingh",
+   "tags": [],
+   "ts": 1798356967026
+  },
+  {
+   "k": "2-0.3",
+   "innings": 2,
+   "over": 0.3,
+   "txt": "Murasingh to Abishek Porel, FOUR",
+   "bat": "Abishek Porel",
+   "bowl": "Manisankar Murasingh",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798356964305
+  },
+  {
+   "k": "2-0.2",
+   "innings": 2,
+   "over": 0.2,
+   "txt": "Murasingh to Abishek Porel, FOUR",
+   "bat": "Abishek Porel",
+   "bowl": "Manisankar Murasingh",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798356961418
+  },
+  {
+   "k": "2-0.1",
+   "innings": 2,
+   "over": 0.1,
+   "txt": "Murasingh to Abishek Porel, no run",
+   "bat": "Abishek Porel",
+   "bowl": "Manisankar Murasingh",
+   "tags": [],
+   "ts": 1798356958098
   },
   {
    "k": "ov-50",
@@ -503,8 +558,57 @@
     "total": 10,
     "wides": 5
    },
-   "batting_team": true,
+   "batting_team": false,
    "id": 247
+  },
+  {
+   "team": "Bengal",
+   "short": "BEN",
+   "runs": 9,
+   "wickets": 0,
+   "overs": 0.4,
+   "rr": 13.5,
+   "batting": [
+    {
+     "name": "Abishek Porel",
+     "out": "batting",
+     "runs": 9,
+     "balls": 4,
+     "fours": 2,
+     "sixes": 0,
+     "sr": 225
+    },
+    {
+     "name": "Abhimanyu Easwaran",
+     "out": "batting",
+     "runs": 0,
+     "balls": 0,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Manisankar Murasingh",
+     "overs": 0.4,
+     "maidens": 0,
+     "runs": 9,
+     "wickets": 0,
+     "econ": 13.5
+    }
+   ],
+   "fow": [],
+   "extras": {
+    "byes": 0,
+    "legByes": 0,
+    "noBalls": 0,
+    "penalty": 0,
+    "total": 0,
+    "wides": 0
+   },
+   "batting_team": true,
+   "id": 232
   }
  ],
  "snap": {
