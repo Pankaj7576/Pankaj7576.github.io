@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-27T17:18:15+05:30",
- "generated_ist": "27 Dec, 05:18 PM IST",
+ "generated": "2026-12-27T17:21:09+05:30",
+ "generated_ist": "27 Dec, 05:21 PM IST",
  "match": {
   "id": "148041",
   "label": "RSA vs ENG",
@@ -9,7 +9,7 @@
   "venue": "SuperSport Park",
   "city": "Centurion",
   "state": "In Progress",
-  "status": "Day 2: 2nd Session - England trail by 74 runs",
+  "status": "Day 2: 2nd Session - England trail by 73 runs",
   "start": "1:30 PM",
   "day": "2026-12-26",
   "toss": {
@@ -70,6 +70,18 @@
    "ts": 1798370485644
   },
   {
+   "k": "ov-43",
+   "innings": 2,
+   "over": 43.99,
+   "txt": "Over 43 — 0 1 0 0 1 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 3,
+   "ts": 1798372175139
+  },
+  {
    "k": "ov-42",
    "innings": 2,
    "over": 42.99,
@@ -80,6 +92,48 @@
    "kind": "over",
    "runs": 3,
    "ts": 1798371726665
+  },
+  {
+   "k": "2-42.6",
+   "innings": 2,
+   "over": 42.6,
+   "txt": "Marco Jansen to Jordan Cox, 1 run, back round the wicket. Short and wide outside off, Jordan Cox goes on the back foot and cuts to deep backward point. Didn't time it",
+   "bat": "Jordan Cox",
+   "bowl": "Marco Jansen",
+   "tags": [],
+   "ts": 1798372175137
+  },
+  {
+   "k": "2-42.5",
+   "innings": 2,
+   "over": 42.5,
+   "txt": "Marco Jansen to Gus Atkinson, 1 run, superb dive from Rabada at mid-off to his left and he saves three. Full outside off, Gus Atkinson gets forward and laces the drive. Was four if not for Rabada",
+   "bat": "Gus Atkinson",
+   "bowl": "Marco Jansen",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798372144933
+  },
+  {
+   "k": "2-42.4",
+   "innings": 2,
+   "over": 42.4,
+   "txt": "Marco Jansen to Gus Atkinson, no run, good length and tight on off, Gus Atkinson gets forward and punches it to cover",
+   "bat": "Gus Atkinson",
+   "bowl": "Marco Jansen",
+   "tags": [],
+   "ts": 1798372099603
+  },
+  {
+   "k": "2-42.3",
+   "innings": 2,
+   "over": 42.3,
+   "txt": "Marco Jansen to Gus Atkinson, no run, back over the wicket. Short and has Gus Atkinson hopping. Just over the left glove as the right one comes off",
+   "bat": "Gus Atkinson",
+   "bowl": "Marco Jansen",
+   "tags": [],
+   "ts": 1798372066441
   },
   {
    "k": "2-42.2",
@@ -746,10 +800,10 @@
   {
    "team": "England",
    "short": "ENG",
-   "runs": 173,
+   "runs": 175,
    "wickets": 6,
-   "overs": 42.2,
-   "rr": 4.09,
+   "overs": 43,
+   "rr": 4.07,
    "batting": [
     {
      "name": "Emilio Gay",
@@ -808,20 +862,20 @@
     {
      "name": "Jordan Cox",
      "out": "batting",
-     "runs": 20,
-     "balls": 22,
+     "runs": 21,
+     "balls": 23,
      "fours": 4,
      "sixes": 0,
-     "sr": 90.91
+     "sr": 91.3
     },
     {
      "name": "Gus Atkinson",
      "out": "batting",
-     "runs": 25,
-     "balls": 31,
+     "runs": 26,
+     "balls": 34,
      "fours": 5,
      "sixes": 0,
-     "sr": 80.65
+     "sr": 76.47
     }
    ],
    "bowling": [
@@ -843,11 +897,11 @@
     },
     {
      "name": "Marco Jansen",
-     "overs": 7.2,
+     "overs": 8,
      "maidens": 1,
-     "runs": 24,
+     "runs": 26,
      "wickets": 0,
-     "econ": 3.3
+     "econ": 3.2
     },
     {
      "name": "Wiaan Mulder",

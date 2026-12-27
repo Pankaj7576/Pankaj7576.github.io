@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-27T17:18:09+05:30",
- "generated_ist": "27 Dec, 05:18 PM IST",
+ "generated": "2026-12-27T17:21:05+05:30",
+ "generated_ist": "27 Dec, 05:21 PM IST",
  "match": {
   "id": "166173",
   "label": "JHKD vs HYD",
@@ -9,7 +9,7 @@
   "venue": "KSCA Cricket Ground",
   "city": "Alur",
   "state": "In Progress",
-  "status": "Hyderabad need 3 runs in 5 balls",
+  "status": "Hyderabad need 2 runs in 3 balls",
   "start": "9:00 AM",
   "day": "2026-12-27",
   "toss": {
@@ -124,6 +124,26 @@
    "kind": "over",
    "runs": 10,
    "ts": 1798372038737
+  },
+  {
+   "k": "2-49.3",
+   "innings": 2,
+   "over": 49.3,
+   "txt": "Harsh Raj to Ajay Dev Goud, 1 run",
+   "bat": "Ajay Dev Goud",
+   "bowl": "Harsh Raj Harendrakumar",
+   "tags": [],
+   "ts": 1798372124142
+  },
+  {
+   "k": "2-49.2",
+   "innings": 2,
+   "over": 49.2,
+   "txt": "Harsh Raj to Ajay Dev Goud, no run",
+   "bat": "Ajay Dev Goud",
+   "bowl": "Harsh Raj Harendrakumar",
+   "tags": [],
+   "ts": 1798372097309
   },
   {
    "k": "2-49.1",
@@ -886,9 +906,9 @@
   {
    "team": "Hyderabad",
    "short": "HYD",
-   "runs": 378,
+   "runs": 387,
    "wickets": 7,
-   "overs": 48.2,
+   "overs": 49.3,
    "rr": 7.82,
    "batting": [
     {
@@ -957,30 +977,30 @@
     {
      "name": "Anikethreddy",
      "out": "batting",
-     "runs": 6,
-     "balls": 9,
+     "runs": 9,
+     "balls": 11,
      "fours": 0,
      "sixes": 0,
-     "sr": 66.67
+     "sr": 81.82
     },
     {
      "name": "Ajay Dev Goud",
      "out": "batting",
-     "runs": 4,
-     "balls": 4,
-     "fours": 0,
+     "runs": 10,
+     "balls": 9,
+     "fours": 1,
      "sixes": 0,
-     "sr": 100
+     "sr": 111.11
     }
    ],
    "bowling": [
     {
      "name": "Sushant Mishra",
-     "overs": 8.2,
+     "overs": 9,
      "maidens": 0,
-     "runs": 84,
+     "runs": 92,
      "wickets": 1,
-     "econ": 10.1
+     "econ": 10.2
     },
     {
      "name": "Shubham Kumar Singh",
@@ -992,11 +1012,11 @@
     },
     {
      "name": "Harsh Raj Harendrakumar",
-     "overs": 8,
+     "overs": 8.3,
      "maidens": 0,
-     "runs": 68,
+     "runs": 69,
      "wickets": 2,
-     "econ": 8.5
+     "econ": 8.1
     },
     {
      "name": "Anukul Roy",
