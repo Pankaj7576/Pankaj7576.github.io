@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-27T14:18:09+05:30",
- "generated_ist": "27 Dec, 02:18 PM IST",
+ "generated": "2026-12-27T14:21:04+05:30",
+ "generated_ist": "27 Dec, 02:21 PM IST",
  "match": {
   "id": "166143",
   "label": "TN vs BRD",
@@ -9,7 +9,7 @@
   "venue": "Niranjan Shah Stadium, Khandheri",
   "city": "Rajkot",
   "state": "In Progress",
-  "status": "Baroda need 126 runs",
+  "status": "Baroda need 119 runs",
   "start": "9:00 AM",
   "day": "2026-12-27",
   "toss": {
@@ -91,6 +91,28 @@
    "kind": "over",
    "runs": 16,
    "ts": 1798360979923
+  },
+  {
+   "k": "2-12.3",
+   "innings": 2,
+   "over": 12.3,
+   "txt": "Jhathavedh Subramanyan to Jitesh Sharma, no run",
+   "bat": "Jitesh Sharma",
+   "bowl": "Jhathavedh Subramanyan",
+   "tags": [],
+   "ts": 1798361167106
+  },
+  {
+   "k": "2-12.2",
+   "innings": 2,
+   "over": 12.2,
+   "txt": "Jhathavedh Subramanyan to Jitesh Sharma, SIX",
+   "bat": "Jitesh Sharma",
+   "bowl": "Jhathavedh Subramanyan",
+   "tags": [
+    "6"
+   ],
+   "ts": 1798361166396
   },
   {
    "k": "2-12.1",
@@ -528,10 +550,10 @@
   {
    "team": "Baroda",
    "short": "BRD",
-   "runs": 113,
+   "runs": 119,
    "wickets": 1,
-   "overs": 12.1,
-   "rr": 9.29,
+   "overs": 12.3,
+   "rr": 9.52,
    "batting": [
     {
      "name": "Shivalik Sharma",
@@ -554,11 +576,11 @@
     {
      "name": "Jitesh Sharma",
      "out": "batting",
-     "runs": 30,
-     "balls": 11,
+     "runs": 36,
+     "balls": 13,
      "fours": 2,
-     "sixes": 3,
-     "sr": 272.73
+     "sixes": 4,
+     "sr": 276.92
     }
    ],
    "bowling": [
@@ -604,11 +626,11 @@
     },
     {
      "name": "Jhathavedh Subramanyan",
-     "overs": 0.1,
+     "overs": 0.3,
      "maidens": 0,
-     "runs": 1,
+     "runs": 7,
      "wickets": 0,
-     "econ": 6
+     "econ": 14
     }
    ],
    "fow": [

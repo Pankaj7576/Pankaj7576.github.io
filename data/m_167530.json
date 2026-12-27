@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-27T14:18:34+05:30",
- "generated_ist": "27 Dec, 02:18 PM IST",
+ "generated": "2026-12-27T14:21:21+05:30",
+ "generated_ist": "27 Dec, 02:21 PM IST",
  "match": {
   "id": "167530",
   "label": "SYT vs MLR",
@@ -70,37 +70,16 @@
    "ts": 1798360701646
   },
   {
-   "k": "t-1798360633044",
+   "k": "ov-7",
    "innings": 1,
-   "over": 0.0,
-   "txt": "Michael Bracewell to Matthew Gilkes, THATS OUT!! Bowled!!",
-   "bat": "Matthew Gilkes",
-   "bowl": "Michael Bracewell",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798360633044
-  },
-  {
-   "k": "t-1798360590940",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Looks like the ball has lost shape and the umpires have decided to change the ball.",
-   "bat": "SYT",
+   "over": 7.99,
+   "txt": "Over 7 — 0 1 1 1 4 1",
+   "bat": "",
    "bowl": "",
    "tags": [],
-   "kind": "text",
-   "ts": 1798360590940
-  },
-  {
-   "k": "t-1798360544369",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Michael Bracewell, right-arm off break, comes into the attack",
-   "bat": "Matthew Gilkes",
-   "bowl": "Michael Bracewell",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798360544369
+   "kind": "over",
+   "runs": 8,
+   "ts": 1798361321491
   },
   {
    "k": "ov-6",
@@ -115,10 +94,42 @@
    "ts": 1798361082456
   },
   {
+   "k": "1-6.6",
+   "innings": 1,
+   "over": 6.6,
+   "txt": "Callum Stow to David Warner, 1 run, edged and down to third man. Was quicker and outside off. David Warner cuts the ball from off-stump and gets a thick outside edge down to third man region. Fielder gives chase and keeps it down to a single",
+   "bat": "David Warner",
+   "bowl": "Callum Stow",
+   "tags": [],
+   "ts": 1798361321489
+  },
+  {
+   "k": "1-6.5",
+   "innings": 1,
+   "over": 6.5,
+   "txt": "Callum Stow to David Warner, FOUR, good shot. Gets in a good position early and hits the switch-hit over backward point. Few bounces and over the ropes for four",
+   "bat": "David Warner",
+   "bowl": "Callum Stow",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798361280586
+  },
+  {
+   "k": "1-6.4",
+   "innings": 1,
+   "over": 6.4,
+   "txt": "Callum Stow to Bancroft, 1 run, width on offer outside off, pushed wide of point",
+   "bat": "Cameron Bancroft",
+   "bowl": "Callum Stow",
+   "tags": [],
+   "ts": 1798361251909
+  },
+  {
    "k": "1-6.3",
    "innings": 1,
    "over": 6.3,
-   "txt": "Callum Stow to David Warner, 1 run, to short third man",
+   "txt": "Callum Stow to David Warner, 1 run, well bowled again. David Warner is early on the drive. Stow slows it down and gets it to spin away from the left-hander. Warner gets a thick outside edge down to third man, who has a shy at the non-striker's end and hits direct. Warner had made it home safe",
    "bat": "David Warner",
    "bowl": "Callum Stow",
    "tags": [],
@@ -219,18 +230,6 @@
    "ts": 1798360920362
   },
   {
-   "k": "ov-4",
-   "innings": 1,
-   "over": 4.99,
-   "txt": "Over 4 — 4 0 1 4 0 Wd 6",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 16,
-   "ts": 1798360506317
-  },
-  {
    "k": "1-4.6",
    "innings": 1,
    "over": 4.6,
@@ -283,106 +282,6 @@
    "bowl": "Michael Bracewell",
    "tags": [],
    "ts": 1798360750418
-  },
-  {
-   "k": "1-4.1",
-   "innings": 1,
-   "over": 4.1,
-   "txt": "Michael Bracewell to Matthew Gilkes, out Bowled!! What a start by Michael Bracewell. Comes into the attack and smashes into the off-stump. Goes on with the arm and sneaks under the bat as Matthew Gilkes was looking to cut the ball that wasn't short. First wicket in BBL for Michael Bracewell as Thunder lose their first wicket. Matthew Gilkes b Michael Bracewell 17(14) [4s-3]",
-   "bat": "Matthew Gilkes",
-   "bowl": "Michael Bracewell",
-   "tags": [
-    "W"
-   ],
-   "ts": 1798360633938
-  },
-  {
-   "k": "ov-3",
-   "innings": 1,
-   "over": 3.99,
-   "txt": "Over 3 — 0 1 2 Wd 0 1 Wd 0",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 6,
-   "ts": 1798360176264
-  },
-  {
-   "k": "1-3.6",
-   "innings": 1,
-   "over": 3.6,
-   "txt": "Tom Rogers to David Warner, SIX, full and swings into the pads. David Warner gets under the ball and hoicks it over wide long-on. The fielder was interested till the last minute, but the wind takes the ball over the ropes. 16 runs coming off that over",
-   "bat": "David Warner",
-   "bowl": "Thomas Stewart Rogers",
-   "tags": [
-    "6"
-   ],
-   "ts": 1798360506315
-  },
-  {
-   "k": "1-3.5",
-   "innings": 1,
-   "over": 3.5,
-   "txt": "Tom Rogers to David Warner, no run, length delivery swinging into the left-hander. David Warner makes room and swings hard, misses",
-   "bat": "David Warner",
-   "bowl": "Thomas Stewart Rogers",
-   "tags": [],
-   "ts": 1798360425135
-  },
-  {
-   "k": "1-3.4",
-   "innings": 1,
-   "over": 3.4,
-   "txt": "Tom Rogers to David Warner, FOUR, David Warner spots the slower delivery and goes after Thomas Rogers, who bowled it wider of Warner. He reaches out for the ball and flat bats it over mid-on. Nearly went all the way. The ball hits the ground first and then goes over the ropes",
-   "bat": "David Warner",
-   "bowl": "Thomas Stewart Rogers",
-   "tags": [
-    "4"
-   ],
-   "ts": 1798360345668
-  },
-  {
-   "k": "1-3.3",
-   "innings": 1,
-   "over": 3.3,
-   "txt": "Tom Rogers to Matthew Gilkes, 1 run, full and around off-stump at 137.8ks. Matthew Gilkes tries to pump it over mid-off. Doesn't get anywhere near the middle and mishits it to the fielder",
-   "bat": "Matthew Gilkes",
-   "bowl": "Thomas Stewart Rogers",
-   "tags": [],
-   "ts": 1798360304259
-  },
-  {
-   "k": "1-3.2",
-   "innings": 1,
-   "over": 3.2,
-   "txt": "Tom Rogers to Matthew Gilkes, no run, slower short delivery across the left-hander. Matthew Gilkes goes for the pull and misses",
-   "bat": "Matthew Gilkes",
-   "bowl": "Thomas Stewart Rogers",
-   "tags": [],
-   "ts": 1798360263380
-  },
-  {
-   "k": "1-3.1",
-   "innings": 1,
-   "over": 3.1,
-   "txt": "Tom Rogers to Matthew Gilkes, FOUR, hammered down the ground. Was full and in the slot. Matthew Gilkes clears his front leg and smashes it past Thomas Rogers, who had no time to react",
-   "bat": "Matthew Gilkes",
-   "bowl": "Thomas Stewart Rogers",
-   "tags": [
-    "4"
-   ],
-   "ts": 1798360228910
-  },
-  {
-   "k": "1-2.6",
-   "innings": 1,
-   "over": 2.6,
-   "txt": "Mustafizur Rahman to David Warner, no run, big swing and a miss. This one zips through the surface and cuts David Warner in half as he was looking to pull to the on-side. The ball skids and sneaks under the bat. Wasn't far away from the leg-stump",
-   "bat": "David Warner",
-   "bowl": "Mustafizur Rahman",
-   "tags": [],
-   "ts": 1798360176262
   }
  ],
  "posts": [],
@@ -390,10 +289,10 @@
   {
    "team": "Sydney Thunder",
    "short": "SYT",
-   "runs": 59,
+   "runs": 65,
    "wickets": 1,
-   "overs": 6.3,
-   "rr": 9.08,
+   "overs": 7,
+   "rr": 9.29,
    "batting": [
     {
      "name": "Matthew Gilkes",
@@ -407,20 +306,20 @@
     {
      "name": "David Warner",
      "out": "batting",
-     "runs": 24,
-     "balls": 16,
-     "fours": 2,
+     "runs": 29,
+     "balls": 18,
+     "fours": 3,
      "sixes": 2,
-     "sr": 150
+     "sr": 161.11
     },
     {
      "name": "Cameron Bancroft",
      "out": "batting",
-     "runs": 11,
-     "balls": 9,
+     "runs": 12,
+     "balls": 10,
      "fours": 2,
      "sixes": 0,
-     "sr": 122.22
+     "sr": 120
     }
    ],
    "bowling": [
@@ -466,11 +365,11 @@
     },
     {
      "name": "Callum Stow",
-     "overs": 0.3,
+     "overs": 1,
      "maidens": 0,
-     "runs": 2,
+     "runs": 8,
      "wickets": 0,
-     "econ": 4
+     "econ": 8
     }
    ],
    "fow": [

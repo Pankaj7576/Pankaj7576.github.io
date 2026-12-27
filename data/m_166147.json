@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-27T14:18:11+05:30",
- "generated_ist": "27 Dec, 02:18 PM IST",
+ "generated": "2026-12-27T14:21:05+05:30",
+ "generated_ist": "27 Dec, 02:21 PM IST",
  "match": {
   "id": "166147",
   "label": "VID vs BIH",
@@ -9,7 +9,7 @@
   "venue": "Niranjan Shah Stadium C",
   "city": "Rajkot",
   "state": "In Progress",
-  "status": "Bihar need 323 runs",
+  "status": "Bihar need 317 runs",
   "start": "9:00 AM",
   "day": "2026-12-27",
   "toss": {
@@ -48,6 +48,28 @@
    "ts": 1798360470618
   },
   {
+   "k": "ov-14",
+   "innings": 2,
+   "over": 14.99,
+   "txt": "Over 14 — 0 0 1 0 4 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 5,
+   "ts": 1798361205678
+  },
+  {
+   "k": "2-14.1",
+   "innings": 2,
+   "over": 14.1,
+   "txt": "Saurabh Dubey to Mangal Mahrour, 1 run",
+   "bat": "Mangal Mahrour",
+   "bowl": "Saurabh Dubey",
+   "tags": [],
+   "ts": 1798361208772
+  },
+  {
    "k": "ov-13",
    "innings": 2,
    "over": 13.99,
@@ -58,6 +80,68 @@
    "kind": "over",
    "runs": 4,
    "ts": 1798360918865
+  },
+  {
+   "k": "2-13.6",
+   "innings": 2,
+   "over": 13.6,
+   "txt": "Parth Rekhade to Ayush Loharuka, no run",
+   "bat": "Ayush Loharuka",
+   "bowl": "Parth Rekhade",
+   "tags": [],
+   "ts": 1798361205676
+  },
+  {
+   "k": "2-13.5",
+   "innings": 2,
+   "over": 13.5,
+   "txt": "Parth Rekhade to Ayush Loharuka, FOUR",
+   "bat": "Ayush Loharuka",
+   "bowl": "Parth Rekhade",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798361179940
+  },
+  {
+   "k": "2-13.4",
+   "innings": 2,
+   "over": 13.4,
+   "txt": "Parth Rekhade to Ayush Loharuka, no run",
+   "bat": "Ayush Loharuka",
+   "bowl": "Parth Rekhade",
+   "tags": [],
+   "ts": 1798361178513
+  },
+  {
+   "k": "2-13.3",
+   "innings": 2,
+   "over": 13.3,
+   "txt": "Parth Rekhade to Mangal Mahrour, 1 run",
+   "bat": "Mangal Mahrour",
+   "bowl": "Parth Rekhade",
+   "tags": [],
+   "ts": 1798361177873
+  },
+  {
+   "k": "2-13.2",
+   "innings": 2,
+   "over": 13.2,
+   "txt": "Parth Rekhade to Mangal Mahrour, no run",
+   "bat": "Mangal Mahrour",
+   "bowl": "Parth Rekhade",
+   "tags": [],
+   "ts": 1798361176386
+  },
+  {
+   "k": "2-13.1",
+   "innings": 2,
+   "over": 13.1,
+   "txt": "Parth Rekhade to Mangal Mahrour, no run",
+   "bat": "Mangal Mahrour",
+   "bowl": "Parth Rekhade",
+   "tags": [],
+   "ts": 1798361175648
   },
   {
    "k": "ov-12",
@@ -480,10 +564,10 @@
   {
    "team": "Bihar",
    "short": "BIH",
-   "runs": 47,
+   "runs": 53,
    "wickets": 3,
-   "overs": 13,
-   "rr": 3.62,
+   "overs": 14.1,
+   "rr": 3.74,
    "batting": [
     {
      "name": "Ayush Ranjan",
@@ -515,20 +599,20 @@
     {
      "name": "Mangal Mahrour",
      "out": "batting",
-     "runs": 11,
-     "balls": 17,
+     "runs": 13,
+     "balls": 21,
      "fours": 1,
      "sixes": 0,
-     "sr": 64.71
+     "sr": 61.9
     },
     {
      "name": "Ayush Loharuka",
      "out": "batting",
-     "runs": 18,
-     "balls": 18,
-     "fours": 3,
+     "runs": 22,
+     "balls": 21,
+     "fours": 4,
      "sixes": 0,
-     "sr": 100
+     "sr": 104.76
     }
    ],
    "bowling": [
@@ -542,19 +626,19 @@
     },
     {
      "name": "Saurabh Dubey",
-     "overs": 5,
+     "overs": 5.1,
      "maidens": 1,
-     "runs": 22,
+     "runs": 23,
      "wickets": 0,
-     "econ": 4.4
+     "econ": 4.5
     },
     {
      "name": "Parth Rekhade",
-     "overs": 3,
+     "overs": 4,
      "maidens": 0,
-     "runs": 8,
+     "runs": 13,
      "wickets": 1,
-     "econ": 2.7
+     "econ": 3.2
     }
    ],
    "fow": [

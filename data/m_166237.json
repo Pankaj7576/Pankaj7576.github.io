@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-27T14:18:26+05:30",
- "generated_ist": "27 Dec, 02:18 PM IST",
+ "generated": "2026-12-27T14:21:15+05:30",
+ "generated_ist": "27 Dec, 02:21 PM IST",
  "match": {
   "id": "166237",
   "label": "PUN vs GOA",
@@ -9,7 +9,7 @@
   "venue": "Narendra Modi Stadium A Ground",
   "city": "Ahmedabad",
   "state": "In Progress",
-  "status": "Goa need 338 runs",
+  "status": "Goa need 336 runs",
   "start": "9:00 AM",
   "day": "2026-12-27",
   "toss": {
@@ -91,6 +91,36 @@
    "kind": "over",
    "runs": 9,
    "ts": 1798361222749
+  },
+  {
+   "k": "2-10.4",
+   "innings": 2,
+   "over": 10.4,
+   "txt": "Sukhdeep Bajwa to Manthan Khutkar, no run",
+   "bat": "Manthan Khutkar",
+   "bowl": "Sukhdeep Bajwa",
+   "tags": [],
+   "ts": 1798361385498
+  },
+  {
+   "k": "2-10.3",
+   "innings": 2,
+   "over": 10.3,
+   "txt": "Sukhdeep Bajwa to Darshan Misal, 1 run",
+   "bat": "Darshan Misal",
+   "bowl": "Sukhdeep Bajwa",
+   "tags": [],
+   "ts": 1798361385012
+  },
+  {
+   "k": "2-10.2",
+   "innings": 2,
+   "over": 10.2,
+   "txt": "Sukhdeep Bajwa to Manthan Khutkar, 1 run",
+   "bat": "Manthan Khutkar",
+   "bowl": "Sukhdeep Bajwa",
+   "tags": [],
+   "ts": 1798361383006
   },
   {
    "k": "2-10.1",
@@ -181,18 +211,6 @@
    "ts": 1798360985052
   },
   {
-   "k": "ov-8",
-   "innings": 2,
-   "over": 8.99,
-   "txt": "Over 8 — 2 6 2 1 0 0",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 11,
-   "ts": 1798360368177
-  },
-  {
    "k": "2-8.6",
    "innings": 2,
    "over": 8.6,
@@ -223,90 +241,6 @@
     "W"
    ],
    "ts": 1798360794951
-  },
-  {
-   "k": "2-8.3",
-   "innings": 2,
-   "over": 8.3,
-   "txt": "Sukhdeep Bajwa to Shivendra Bhujbal, no run",
-   "bat": "Shivendra Bhujbal",
-   "bowl": "Sukhdeep Bajwa",
-   "tags": [],
-   "ts": 1798360566582
-  },
-  {
-   "k": "2-8.2",
-   "innings": 2,
-   "over": 8.2,
-   "txt": "Sukhdeep Bajwa to Shivendra Bhujbal, FOUR",
-   "bat": "Shivendra Bhujbal",
-   "bowl": "Sukhdeep Bajwa",
-   "tags": [
-    "4"
-   ],
-   "ts": 1798360566059
-  },
-  {
-   "k": "2-8.1",
-   "innings": 2,
-   "over": 8.1,
-   "txt": "Sukhdeep Bajwa to Manthan Khutkar, 1 run",
-   "bat": "Manthan Khutkar",
-   "bowl": "Sukhdeep Bajwa",
-   "tags": [],
-   "ts": 1798360564436
-  },
-  {
-   "k": "2-7.6",
-   "innings": 2,
-   "over": 7.6,
-   "txt": "Gursimran Singh to Shivendra Bhujbal, no run",
-   "bat": "Shivendra Bhujbal",
-   "bowl": "Gursimran Singh",
-   "tags": [],
-   "ts": 1798360368175
-  },
-  {
-   "k": "2-7.5",
-   "innings": 2,
-   "over": 7.5,
-   "txt": "Gursimran Singh to Shivendra Bhujbal, no run",
-   "bat": "Shivendra Bhujbal",
-   "bowl": "Gursimran Singh",
-   "tags": [],
-   "ts": 1798360367783
-  },
-  {
-   "k": "2-7.4",
-   "innings": 2,
-   "over": 7.4,
-   "txt": "Gursimran Singh to Manthan Khutkar, 1 run",
-   "bat": "Manthan Khutkar",
-   "bowl": "Gursimran Singh",
-   "tags": [],
-   "ts": 1798360367335
-  },
-  {
-   "k": "2-7.3",
-   "innings": 2,
-   "over": 7.3,
-   "txt": "Gursimran Singh to Manthan Khutkar, 2 runs",
-   "bat": "Manthan Khutkar",
-   "bowl": "Gursimran Singh",
-   "tags": [],
-   "ts": 1798360365525
-  },
-  {
-   "k": "2-7.2",
-   "innings": 2,
-   "over": 7.2,
-   "txt": "Gursimran Singh to Manthan Khutkar, SIX",
-   "bat": "Manthan Khutkar",
-   "bowl": "Gursimran Singh",
-   "tags": [
-    "6"
-   ],
-   "ts": 1798360363829
   }
  ],
  "posts": [],
@@ -502,19 +436,19 @@
   {
    "team": "Goa",
    "short": "GOA",
-   "runs": 67,
+   "runs": 73,
    "wickets": 3,
-   "overs": 9.4,
-   "rr": 6.93,
+   "overs": 10.1,
+   "rr": 7.18,
    "batting": [
     {
      "name": "Manthan Khutkar",
      "out": "batting",
      "runs": 19,
-     "balls": 24,
+     "balls": 25,
      "fours": 0,
      "sixes": 1,
-     "sr": 79.17
+     "sr": 76
     },
     {
      "name": "Snehal Kauthankar",
@@ -546,29 +480,29 @@
     {
      "name": "Darshan Misal",
      "out": "batting",
-     "runs": 4,
-     "balls": 3,
-     "fours": 1,
+     "runs": 8,
+     "balls": 5,
+     "fours": 2,
      "sixes": 0,
-     "sr": 133.33
+     "sr": 160
     }
    ],
    "bowling": [
     {
      "name": "Sukhdeep Bajwa",
-     "overs": 5,
+     "overs": 5.1,
      "maidens": 0,
-     "runs": 29,
+     "runs": 30,
      "wickets": 1,
      "econ": 5.8
     },
     {
      "name": "Gursimran Singh",
-     "overs": 4.4,
+     "overs": 5,
      "maidens": 0,
-     "runs": 34,
+     "runs": 39,
      "wickets": 2,
-     "econ": 7.3
+     "econ": 7.8
     }
    ],
    "fow": [
@@ -596,8 +530,8 @@
     "legByes": 4,
     "noBalls": 0,
     "penalty": 0,
-    "total": 7,
-    "wides": 3
+    "total": 9,
+    "wides": 5
    },
    "batting_team": true,
    "id": 253
