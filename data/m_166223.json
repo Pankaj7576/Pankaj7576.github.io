@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-27T16:57:09+05:30",
- "generated_ist": "27 Dec, 04:57 PM IST",
+ "generated": "2026-12-27T17:00:07+05:30",
+ "generated_ist": "27 Dec, 05:00 PM IST",
  "match": {
   "id": "166223",
   "label": "DEL vs HP",
@@ -9,7 +9,7 @@
   "venue": "ADSA Railways Cricket Ground",
   "city": "Ahmedabad",
   "state": "In Progress",
-  "status": "Himachal Pradesh need 60 runs in 24 balls",
+  "status": "Himachal Pradesh need 59 runs in 20 balls",
   "start": "9:00 AM",
   "day": "2026-12-27",
   "toss": {
@@ -80,6 +80,46 @@
    "kind": "over",
    "runs": 14,
    "ts": 1798370734504
+  },
+  {
+   "k": "2-46.4",
+   "innings": 2,
+   "over": 46.4,
+   "txt": "Aman Chaudhary to Mridul Surroch, no run",
+   "bat": "Mridul Surroch",
+   "bowl": "Aman Chaudhary",
+   "tags": [],
+   "ts": 1798370854872
+  },
+  {
+   "k": "2-46.3",
+   "innings": 2,
+   "over": 46.3,
+   "txt": "Aman Chaudhary to Mridul Surroch, no run",
+   "bat": "Mridul Surroch",
+   "bowl": "Aman Chaudhary",
+   "tags": [],
+   "ts": 1798370843241
+  },
+  {
+   "k": "2-46.2",
+   "innings": 2,
+   "over": 46.2,
+   "txt": "Aman Chaudhary to Arpit Guleria, 1 run",
+   "bat": "Arpit Guleria",
+   "bowl": "Aman Chaudhary",
+   "tags": [],
+   "ts": 1798370842915
+  },
+  {
+   "k": "2-46.1",
+   "innings": 2,
+   "over": 46.1,
+   "txt": "Aman Chaudhary to Arpit Guleria, no run",
+   "bat": "Arpit Guleria",
+   "bowl": "Aman Chaudhary",
+   "tags": [],
+   "ts": 1798370840840
   },
   {
    "k": "ov-45",
@@ -560,10 +600,10 @@
   {
    "team": "Himachal Pradesh",
    "short": "HP",
-   "runs": 320,
+   "runs": 321,
    "wickets": 8,
-   "overs": 46,
-   "rr": 6.96,
+   "overs": 46.4,
+   "rr": 6.88,
    "batting": [
     {
      "name": "Vaibhav Sharma",
@@ -623,10 +663,10 @@
      "name": "Mridul Surroch",
      "out": "batting",
      "runs": 37,
-     "balls": 34,
+     "balls": 36,
      "fours": 1,
      "sixes": 3,
-     "sr": 108.82
+     "sr": 102.78
     },
     {
      "name": "Mukul Negi",
@@ -649,11 +689,11 @@
     {
      "name": "Arpit Guleria",
      "out": "batting",
-     "runs": 2,
-     "balls": 2,
+     "runs": 3,
+     "balls": 4,
      "fours": 0,
      "sixes": 0,
-     "sr": 100
+     "sr": 75
     }
    ],
    "bowling": [
@@ -675,11 +715,11 @@
     },
     {
      "name": "Aman Chaudhary",
-     "overs": 8,
+     "overs": 8.4,
      "maidens": 0,
-     "runs": 61,
+     "runs": 62,
      "wickets": 2,
-     "econ": 7.6
+     "econ": 7.2
     },
     {
      "name": "Digvesh Singh Rathi",
