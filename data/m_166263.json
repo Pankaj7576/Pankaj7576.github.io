@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-27T14:06:40+05:30",
- "generated_ist": "27 Dec, 02:06 PM IST",
+ "generated": "2026-12-27T14:09:18+05:30",
+ "generated_ist": "27 Dec, 02:09 PM IST",
  "match": {
   "id": "166263",
   "label": "TRI vs BEN",
@@ -9,7 +9,7 @@
   "venue": "Usha Martin Ground",
   "city": "Ranchi",
   "state": "In Progress",
-  "status": "Bengal need 183 runs",
+  "status": "Bengal need 181 runs",
   "start": "8:45 AM",
   "day": "2026-12-27",
   "toss": {
@@ -37,6 +37,59 @@
  },
  "balls": [
   {
+   "k": "t-1798360551076",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Manisankar Murasingh [4.0-0-26-1] is back into the attack",
+   "bat": "Sudip Gharami",
+   "bowl": "M Murasingh",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798360551076
+  },
+  {
+   "k": "ov-13",
+   "innings": 2,
+   "over": 13.99,
+   "txt": "Over 13 — 0 4 1 0 0 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 5,
+   "ts": 1798360533299
+  },
+  {
+   "k": "2-13.3",
+   "innings": 2,
+   "over": 13.3,
+   "txt": "Murasingh to Subham Chatterjee, 1 run",
+   "bat": "Subham Chatterjee",
+   "bowl": "Manisankar Murasingh",
+   "tags": [],
+   "ts": 1798360555716
+  },
+  {
+   "k": "2-13.2",
+   "innings": 2,
+   "over": 13.2,
+   "txt": "Murasingh to Subham Chatterjee, no run",
+   "bat": "Subham Chatterjee",
+   "bowl": "Manisankar Murasingh",
+   "tags": [],
+   "ts": 1798360553888
+  },
+  {
+   "k": "2-13.1",
+   "innings": 2,
+   "over": 13.1,
+   "txt": "Murasingh to Sudip Gharami, 1 run",
+   "bat": "Sudip Kumar Gharami",
+   "bowl": "Manisankar Murasingh",
+   "tags": [],
+   "ts": 1798360553459
+  },
+  {
    "k": "ov-12",
    "innings": 2,
    "over": 12.99,
@@ -47,6 +100,16 @@
    "kind": "over",
    "runs": 3,
    "ts": 1798360332063
+  },
+  {
+   "k": "2-12.6",
+   "innings": 2,
+   "over": 12.6,
+   "txt": "Parvez Sultan to Subham Chatterjee, no run",
+   "bat": "Subham Chatterjee",
+   "bowl": "Parvez Sultan",
+   "tags": [],
+   "ts": 1798360533297
   },
   {
    "k": "2-12.5",
@@ -507,10 +570,10 @@
   {
    "team": "Bengal",
    "short": "BEN",
-   "runs": 58,
+   "runs": 60,
    "wickets": 2,
-   "overs": 12.4,
-   "rr": 4.58,
+   "overs": 13.3,
+   "rr": 4.44,
    "batting": [
     {
      "name": "Abishek Porel",
@@ -533,30 +596,30 @@
     {
      "name": "Sudip Kumar Gharami",
      "out": "batting",
-     "runs": 32,
-     "balls": 45,
+     "runs": 33,
+     "balls": 46,
      "fours": 5,
      "sixes": 0,
-     "sr": 71.11
+     "sr": 71.74
     },
     {
      "name": "Subham Chatterjee",
      "out": "batting",
-     "runs": 8,
-     "balls": 15,
+     "runs": 9,
+     "balls": 19,
      "fours": 0,
      "sixes": 0,
-     "sr": 53.33
+     "sr": 47.37
     }
    ],
    "bowling": [
     {
      "name": "Manisankar Murasingh",
-     "overs": 4,
+     "overs": 4.3,
      "maidens": 0,
-     "runs": 26,
+     "runs": 28,
      "wickets": 1,
-     "econ": 6.5
+     "econ": 6.2
     },
     {
      "name": "Abhijit K Sarkar",
@@ -568,11 +631,11 @@
     },
     {
      "name": "Parvez Sultan",
-     "overs": 2.4,
+     "overs": 3,
      "maidens": 0,
      "runs": 12,
      "wickets": 0,
-     "econ": 4.5
+     "econ": 4
     }
    ],
    "fow": [

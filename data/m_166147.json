@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-27T14:06:14+05:30",
- "generated_ist": "27 Dec, 02:06 PM IST",
+ "generated": "2026-12-27T14:09:04+05:30",
+ "generated_ist": "27 Dec, 02:09 PM IST",
  "match": {
   "id": "166147",
   "label": "VID vs BIH",
@@ -102,6 +102,16 @@
    "kind": "over",
    "runs": 7,
    "ts": 1798360479767
+  },
+  {
+   "k": "2-11.1",
+   "innings": 2,
+   "over": 11.1,
+   "txt": "Parth Rekhade to Mangal Mahrour, no run",
+   "bat": "Mangal Mahrour",
+   "bowl": "Parth Rekhade",
+   "tags": [],
+   "ts": 1798360589282
   },
   {
    "k": "ov-10",
@@ -604,10 +614,10 @@
   {
    "team": "Bihar",
    "short": "BIH",
-   "runs": 34,
+   "runs": 41,
    "wickets": 3,
-   "overs": 10,
-   "rr": 3.4,
+   "overs": 11,
+   "rr": 3.73,
    "batting": [
     {
      "name": "Ayush Ranjan",
@@ -639,20 +649,20 @@
     {
      "name": "Mangal Mahrour",
      "out": "batting",
-     "runs": 6,
-     "balls": 8,
+     "runs": 8,
+     "balls": 10,
      "fours": 1,
      "sixes": 0,
-     "sr": 75
+     "sr": 80
     },
     {
      "name": "Ayush Loharuka",
      "out": "batting",
-     "runs": 10,
-     "balls": 9,
-     "fours": 2,
+     "runs": 15,
+     "balls": 13,
+     "fours": 3,
      "sixes": 0,
-     "sr": 111.11
+     "sr": 115.38
     }
    ],
    "bowling": [
@@ -666,11 +676,11 @@
     },
     {
      "name": "Saurabh Dubey",
-     "overs": 3,
+     "overs": 4,
      "maidens": 1,
-     "runs": 11,
+     "runs": 18,
      "wickets": 0,
-     "econ": 3.7
+     "econ": 4.5
     },
     {
      "name": "Parth Rekhade",

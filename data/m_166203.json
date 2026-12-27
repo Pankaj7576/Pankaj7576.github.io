@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-27T14:06:27+05:30",
- "generated_ist": "27 Dec, 02:06 PM IST",
+ "generated": "2026-12-27T14:09:12+05:30",
+ "generated_ist": "27 Dec, 02:09 PM IST",
  "match": {
   "id": "166203",
   "label": "CDG vs MAH",
@@ -9,7 +9,7 @@
   "venue": "Narendra Modi Stadium B Ground",
   "city": "Ahmedabad",
   "state": "In Progress",
-  "status": "Maharashtra need 241 runs",
+  "status": "Maharashtra need 226 runs",
   "start": "9:00 AM",
   "day": "2026-12-27",
   "toss": {
@@ -48,6 +48,18 @@
    "ts": 1798359084504
   },
   {
+   "k": "ov-10",
+   "innings": 2,
+   "over": 10.99,
+   "txt": "Over 10 — 1 4 0 2 0 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 7,
+   "ts": 1798360577110
+  },
+  {
    "k": "ov-9",
    "innings": 2,
    "over": 9.99,
@@ -58,6 +70,46 @@
    "kind": "over",
    "runs": 10,
    "ts": 1798360383208
+  },
+  {
+   "k": "2-9.6",
+   "innings": 2,
+   "over": 9.6,
+   "txt": "Mohit Soni to Ruturaj Gaikwad, no run",
+   "bat": "Ruturaj Gaikwad",
+   "bowl": "Mohit Soni",
+   "tags": [],
+   "ts": 1798360577108
+  },
+  {
+   "k": "2-9.5",
+   "innings": 2,
+   "over": 9.5,
+   "txt": "Mohit Soni to Ruturaj Gaikwad, no run",
+   "bat": "Ruturaj Gaikwad",
+   "bowl": "Mohit Soni",
+   "tags": [],
+   "ts": 1798360576652
+  },
+  {
+   "k": "2-9.4",
+   "innings": 2,
+   "over": 9.4,
+   "txt": "Mohit Soni to Ruturaj Gaikwad, 2 runs",
+   "bat": "Ruturaj Gaikwad",
+   "bowl": "Mohit Soni",
+   "tags": [],
+   "ts": 1798360576176
+  },
+  {
+   "k": "2-9.3",
+   "innings": 2,
+   "over": 9.3,
+   "txt": "Mohit Soni to Ruturaj Gaikwad, no run",
+   "bat": "Ruturaj Gaikwad",
+   "bowl": "Mohit Soni",
+   "tags": [],
+   "ts": 1798360574348
   },
   {
    "k": "2-9.2",
@@ -631,10 +683,10 @@
   {
    "team": "Maharashtra",
    "short": "MAH",
-   "runs": 58,
+   "runs": 60,
    "wickets": 1,
-   "overs": 9.2,
-   "rr": 6.21,
+   "overs": 10,
+   "rr": 6,
    "batting": [
     {
      "name": "Prithvi Shaw",
@@ -648,11 +700,11 @@
     {
      "name": "Ruturaj Gaikwad",
      "out": "batting",
-     "runs": 21,
-     "balls": 17,
+     "runs": 23,
+     "balls": 21,
      "fours": 3,
      "sixes": 0,
-     "sr": 123.53
+     "sr": 109.52
     },
     {
      "name": "Rushikesh Sonawane",
@@ -675,11 +727,11 @@
     },
     {
      "name": "Mohit Soni",
-     "overs": 4.2,
+     "overs": 5,
      "maidens": 0,
-     "runs": 33,
+     "runs": 35,
      "wickets": 1,
-     "econ": 7.6
+     "econ": 7
     },
     {
      "name": "Mandeep Singh",

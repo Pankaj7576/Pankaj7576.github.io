@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-27T14:06:31+05:30",
- "generated_ist": "27 Dec, 02:06 PM IST",
+ "generated": "2026-12-27T14:09:13+05:30",
+ "generated_ist": "27 Dec, 02:09 PM IST",
  "match": {
   "id": "166223",
   "label": "DEL vs HP",
@@ -9,7 +9,7 @@
   "venue": "ADSA Railways Cricket Ground",
   "city": "Ahmedabad",
   "state": "In Progress",
-  "status": "Himachal Pradesh need 322 runs",
+  "status": "Himachal Pradesh need 319 runs",
   "start": "9:00 AM",
   "day": "2026-12-27",
   "toss": {
@@ -37,6 +37,18 @@
  },
  "balls": [
   {
+   "k": "ov-8",
+   "innings": 2,
+   "over": 8.99,
+   "txt": "Over 8 — 6 1 1 0 1 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 9,
+   "ts": 1798360656522
+  },
+  {
    "k": "ov-7",
    "innings": 2,
    "over": 7.99,
@@ -47,6 +59,56 @@
    "kind": "over",
    "runs": 12,
    "ts": 1798360298476
+  },
+  {
+   "k": "2-7.6",
+   "innings": 2,
+   "over": 7.6,
+   "txt": "Ayush Badoni to Nehal Wadhera, no run",
+   "bat": "Nehal Wadhera",
+   "bowl": "Ayush Badoni",
+   "tags": [],
+   "ts": 1798360656520
+  },
+  {
+   "k": "2-7.5",
+   "innings": 2,
+   "over": 7.5,
+   "txt": "Ayush Badoni to Ekant Sen, 1 run",
+   "bat": "Ekant Sen",
+   "bowl": "Ayush Badoni",
+   "tags": [],
+   "ts": 1798360655932
+  },
+  {
+   "k": "2-7.4",
+   "innings": 2,
+   "over": 7.4,
+   "txt": "Ayush Badoni to Ekant Sen, no run",
+   "bat": "Ekant Sen",
+   "bowl": "Ayush Badoni",
+   "tags": [],
+   "ts": 1798360654395
+  },
+  {
+   "k": "2-7.3",
+   "innings": 2,
+   "over": 7.3,
+   "txt": "Ayush Badoni to Nehal Wadhera, 1 run",
+   "bat": "Nehal Wadhera",
+   "bowl": "Ayush Badoni",
+   "tags": [],
+   "ts": 1798360653988
+  },
+  {
+   "k": "2-7.2",
+   "innings": 2,
+   "over": 7.2,
+   "txt": "Ayush Badoni to Ekant Sen, 1 run",
+   "bat": "Ekant Sen",
+   "bowl": "Ayush Badoni",
+   "tags": [],
+   "ts": 1798360652481
   },
   {
    "k": "2-7.1",
@@ -541,10 +603,10 @@
   {
    "team": "Himachal Pradesh",
    "short": "HP",
-   "runs": 58,
+   "runs": 61,
    "wickets": 2,
-   "overs": 7.1,
-   "rr": 8.09,
+   "overs": 8,
+   "rr": 7.62,
    "batting": [
     {
      "name": "Vaibhav Sharma",
@@ -567,20 +629,20 @@
     {
      "name": "Ekant Sen",
      "out": "batting",
-     "runs": 21,
-     "balls": 17,
+     "runs": 23,
+     "balls": 20,
      "fours": 2,
      "sixes": 2,
-     "sr": 123.53
+     "sr": 115
     },
     {
      "name": "Nehal Wadhera",
      "out": "batting",
-     "runs": 18,
-     "balls": 11,
+     "runs": 19,
+     "balls": 13,
      "fours": 2,
      "sixes": 1,
-     "sr": 163.64
+     "sr": 146.15
     }
    ],
    "bowling": [
@@ -594,11 +656,11 @@
     },
     {
      "name": "Ayush Badoni",
-     "overs": 3.1,
+     "overs": 4,
      "maidens": 0,
-     "runs": 19,
+     "runs": 22,
      "wickets": 1,
-     "econ": 6
+     "econ": 5.5
     }
    ],
    "fow": [

@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-27T14:06:35+05:30",
- "generated_ist": "27 Dec, 02:06 PM IST",
+ "generated": "2026-12-27T14:09:14+05:30",
+ "generated_ist": "27 Dec, 02:09 PM IST",
  "match": {
   "id": "163303",
   "label": "SKM vs MGLY",
@@ -9,7 +9,7 @@
   "venue": "Holkar Stadium",
   "city": "Indore",
   "state": "In Progress",
-  "status": "Meghalaya need 252 runs",
+  "status": "Meghalaya need 250 runs",
   "start": "9:00 AM",
   "day": "2026-12-27",
   "toss": {
@@ -48,6 +48,48 @@
    "ts": 1798360263445
   },
   {
+   "k": "ov-10",
+   "innings": 2,
+   "over": 10.99,
+   "txt": "Over 10 — 0 0 1 0 0 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 2,
+   "ts": 1798360546194
+  },
+  {
+   "k": "2-10.3",
+   "innings": 2,
+   "over": 10.3,
+   "txt": "Satyajeet Bachhav to Jiwanjot Singh, no run",
+   "bat": "Jiwanjot Singh",
+   "bowl": "Satyajeet Bachhav",
+   "tags": [],
+   "ts": 1798360550383
+  },
+  {
+   "k": "2-10.2",
+   "innings": 2,
+   "over": 10.2,
+   "txt": "Satyajeet Bachhav to Josiah Momin, 1 run",
+   "bat": "Josiah Momin",
+   "bowl": "Satyajeet Bachhav",
+   "tags": [],
+   "ts": 1798360549741
+  },
+  {
+   "k": "2-10.1",
+   "innings": 2,
+   "over": 10.1,
+   "txt": "Satyajeet Bachhav to Josiah Momin, no run",
+   "bat": "Josiah Momin",
+   "bowl": "Satyajeet Bachhav",
+   "tags": [],
+   "ts": 1798360548379
+  },
+  {
    "k": "ov-9",
    "innings": 2,
    "over": 9.99,
@@ -58,6 +100,16 @@
    "kind": "over",
    "runs": 5,
    "ts": 1798360269624
+  },
+  {
+   "k": "2-9.6",
+   "innings": 2,
+   "over": 9.6,
+   "txt": "Abishek Kumar to Josiah Momin, 1 run",
+   "bat": "Josiah Momin",
+   "bowl": "Abishek Kumar",
+   "tags": [],
+   "ts": 1798360546192
   },
   {
    "k": "2-9.5",
@@ -630,10 +682,10 @@
   {
    "team": "Meghalaya",
    "short": "MGLY",
-   "runs": 42,
+   "runs": 44,
    "wickets": 2,
-   "overs": 9.5,
-   "rr": 4.27,
+   "overs": 10.3,
+   "rr": 4.19,
    "batting": [
     {
      "name": "Raj Biswa",
@@ -657,16 +709,16 @@
      "name": "Jiwanjot Singh",
      "out": "batting",
      "runs": 17,
-     "balls": 27,
+     "balls": 28,
      "fours": 2,
      "sixes": 0,
-     "sr": 62.96
+     "sr": 60.71
     },
     {
      "name": "Josiah Momin",
      "out": "batting",
-     "runs": 10,
-     "balls": 15,
+     "runs": 12,
+     "balls": 18,
      "fours": 1,
      "sixes": 0,
      "sr": 66.67
@@ -683,19 +735,19 @@
     },
     {
      "name": "Abishek Kumar",
-     "overs": 4.5,
+     "overs": 5,
      "maidens": 1,
-     "runs": 12,
+     "runs": 13,
      "wickets": 1,
-     "econ": 2.5
+     "econ": 2.6
     },
     {
      "name": "Satyajeet Bachhav",
-     "overs": 1,
+     "overs": 1.3,
      "maidens": 0,
-     "runs": 5,
+     "runs": 6,
      "wickets": 0,
-     "econ": 5
+     "econ": 4
     }
    ],
    "fow": [

@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-27T14:06:48+05:30",
- "generated_ist": "27 Dec, 02:06 PM IST",
+ "generated": "2026-12-27T14:09:22+05:30",
+ "generated_ist": "27 Dec, 02:09 PM IST",
  "match": {
   "id": "148041",
   "label": "RSA vs ENG",
@@ -36,6 +36,28 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798360635029",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Harry Brook, right handed bat, comes to the crease",
+   "bat": "Harry Brook",
+   "bowl": "Dane Paterson",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798360635029
+  },
+  {
+   "k": "t-1798360564494",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Paterson to Emilio Gay, THATS OUT!! Caught!!",
+   "bat": "Emilio Gay",
+   "bowl": "Dane Paterson",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798360564494
+  },
   {
    "k": "t-1798360268992",
    "innings": 2,
@@ -80,6 +102,18 @@
    "kind": "over",
    "runs": 3,
    "ts": 1798360332620
+  },
+  {
+   "k": "2-11.5",
+   "innings": 2,
+   "over": 11.5,
+   "txt": "Paterson to Emilio Gay, out Caught by Aiden Markram!! Now Dane Paterson strikes. Emilio Gay c Aiden Markram b Paterson 18(38) [4s-2]",
+   "bat": "Emilio Gay",
+   "bowl": "Dane Paterson",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798360565038
   },
   {
    "k": "2-11.4",
@@ -592,19 +626,19 @@
   {
    "team": "England",
    "short": "ENG",
-   "runs": 33,
-   "wickets": 2,
-   "overs": 10.5,
-   "rr": 3.05,
+   "runs": 37,
+   "wickets": 3,
+   "overs": 11.5,
+   "rr": 3.13,
    "batting": [
     {
      "name": "Emilio Gay",
-     "out": "batting",
-     "runs": 14,
-     "balls": 33,
-     "fours": 1,
+     "out": "c Aiden Markram b Dane Paterson",
+     "runs": 18,
+     "balls": 38,
+     "fours": 2,
      "sixes": 0,
-     "sr": 42.42
+     "sr": 47.37
     },
     {
      "name": "Ben Duckett",
@@ -628,6 +662,15 @@
      "name": "Joe Root",
      "out": "batting",
      "runs": 0,
+     "balls": 1,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 0
+    },
+    {
+     "name": "Harry Brook",
+     "out": "batting",
+     "runs": 0,
      "balls": 0,
      "fours": 0,
      "sixes": 0,
@@ -637,19 +680,19 @@
    "bowling": [
     {
      "name": "Kagiso Rabada",
-     "overs": 5.5,
+     "overs": 6,
      "maidens": 0,
      "runs": 22,
      "wickets": 2,
-     "econ": 3.8
+     "econ": 3.7
     },
     {
      "name": "Dane Paterson",
-     "overs": 5,
+     "overs": 5.5,
      "maidens": 1,
-     "runs": 11,
-     "wickets": 0,
-     "econ": 2.2
+     "runs": 15,
+     "wickets": 1,
+     "econ": 2.6
     }
    ],
    "fow": [
@@ -664,6 +707,12 @@
      "over": 10.5,
      "runs": 33,
      "n": 2
+    },
+    {
+     "name": "Emilio Gay",
+     "over": 11.5,
+     "runs": 37,
+     "n": 3
     }
    ],
    "extras": {

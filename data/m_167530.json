@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-27T14:06:43+05:30",
- "generated_ist": "27 Dec, 02:06 PM IST",
+ "generated": "2026-12-27T14:09:20+05:30",
+ "generated_ist": "27 Dec, 02:09 PM IST",
  "match": {
   "id": "167530",
   "label": "SYT vs MLR",
@@ -37,6 +37,39 @@
  },
  "balls": [
   {
+   "k": "t-1798360633044",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Michael Bracewell to Matthew Gilkes, THATS OUT!! Bowled!!",
+   "bat": "Matthew Gilkes",
+   "bowl": "Michael Bracewell",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798360633044
+  },
+  {
+   "k": "t-1798360590940",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Looks like the ball has lost shape and the umpires have decided to change the ball.",
+   "bat": "SYT",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798360590940
+  },
+  {
+   "k": "t-1798360544369",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Michael Bracewell, right-arm off break, comes into the attack",
+   "bat": "Matthew Gilkes",
+   "bowl": "Michael Bracewell",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798360544369
+  },
+  {
    "k": "t-1798359873024",
    "innings": 1,
    "over": 0.0,
@@ -69,6 +102,18 @@
    "kind": "over",
    "runs": 16,
    "ts": 1798360506317
+  },
+  {
+   "k": "1-4.1",
+   "innings": 1,
+   "over": 4.1,
+   "txt": "Michael Bracewell to Matthew Gilkes, out Bowled!! What a start by Michael Bracewell. Matthew Gilkes b Michael Bracewell 17(14) [4s-3]",
+   "bat": "Matthew Gilkes",
+   "bowl": "Michael Bracewell",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798360633938
   },
   {
    "k": "ov-3",
@@ -289,18 +334,18 @@
    "team": "Sydney Thunder",
    "short": "SYT",
    "runs": 39,
-   "wickets": 0,
-   "overs": 4,
-   "rr": 9.75,
+   "wickets": 1,
+   "overs": 4.1,
+   "rr": 9.36,
    "batting": [
     {
      "name": "Matthew Gilkes",
-     "out": "batting",
+     "out": "b Michael Bracewell",
      "runs": 17,
-     "balls": 13,
+     "balls": 14,
      "fours": 3,
      "sixes": 0,
-     "sr": 130.77
+     "sr": 121.43
     },
     {
      "name": "David Warner",
@@ -336,9 +381,24 @@
      "runs": 6,
      "wickets": 0,
      "econ": 6
+    },
+    {
+     "name": "Michael Bracewell",
+     "overs": 0.1,
+     "maidens": 0,
+     "runs": 0,
+     "wickets": 1,
+     "econ": 0
     }
    ],
-   "fow": [],
+   "fow": [
+    {
+     "name": "Matthew Gilkes",
+     "over": 4.1,
+     "runs": 39,
+     "n": 1
+    }
+   ],
    "extras": {
     "byes": 1,
     "legByes": 1,
