@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-27T17:27:09+05:30",
- "generated_ist": "27 Dec, 05:27 PM IST",
+ "generated": "2026-12-27T17:30:18+05:30",
+ "generated_ist": "27 Dec, 05:30 PM IST",
  "match": {
   "id": "148041",
   "label": "RSA vs ENG",
@@ -9,7 +9,7 @@
   "venue": "SuperSport Park",
   "city": "Centurion",
   "state": "In Progress",
-  "status": "Day 2: 2nd Session - England trail by 63 runs",
+  "status": "Day 2: 2nd Session - England trail by 59 runs",
   "start": "1:30 PM",
   "day": "2026-12-26",
   "toss": {
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798372599233",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Ollie Robinson, right handed bat, comes to the crease",
+   "bat": "Ollie Robinson",
+   "bowl": "Marco Jansen",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798372599233
+  },
   {
    "k": "t-1798372519099",
    "innings": 2,
@@ -91,6 +102,48 @@
    "kind": "over",
    "runs": 9,
    "ts": 1798372441604
+  },
+  {
+   "k": "2-44.5",
+   "innings": 2,
+   "over": 44.5,
+   "txt": "Marco Jansen to Ollie Robinson, no run, short of length and rising outside off, Ollie Robinson is being troubled by this angle in, looks to poke at it and then withdraws at the last moment. Rises over the bat",
+   "bat": "Ollie Robinson",
+   "bowl": "Marco Jansen",
+   "tags": [],
+   "ts": 1798372782771
+  },
+  {
+   "k": "2-44.4",
+   "innings": 2,
+   "over": 44.4,
+   "txt": "Marco Jansen to Ollie Robinson, no run, full outside off, Ollie Robinson gets forward to drive and misses. No feet and it's angled in and then holds its line",
+   "bat": "Ollie Robinson",
+   "bowl": "Marco Jansen",
+   "tags": [],
+   "ts": 1798372746681
+  },
+  {
+   "k": "2-44.3",
+   "innings": 2,
+   "over": 44.3,
+   "txt": "Marco Jansen to Ollie Robinson, no run, short outside off, Ollie Robinson drops his hands to leave. Conventional two slips for this delivery",
+   "bat": "Ollie Robinson",
+   "bowl": "Marco Jansen",
+   "tags": [],
+   "ts": 1798372708996
+  },
+  {
+   "k": "2-44.2",
+   "innings": 2,
+   "over": 44.2,
+   "txt": "Marco Jansen to Ollie Robinson, FOUR, had there been a normal slip cordon, Ollie Robinson was in trouble. Instead there's Markram at a wide third slip and two gullies. Flies wide of the acrobatic dive of Markram to his right. It's a length delivery outside off, extra bounce, Robinson was giving catching practice with a dab. Nice height to catch and no third man",
+   "bat": "Ollie Robinson",
+   "bowl": "Marco Jansen",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798372661981
   },
   {
    "k": "2-44.1",
@@ -897,10 +950,10 @@
   {
    "team": "England",
    "short": "ENG",
-   "runs": 184,
-   "wickets": 6,
-   "overs": 44,
-   "rr": 4.18,
+   "runs": 188,
+   "wickets": 7,
+   "overs": 44.5,
+   "rr": 4.19,
    "batting": [
     {
      "name": "Emilio Gay",
@@ -958,12 +1011,12 @@
     },
     {
      "name": "Jordan Cox",
-     "out": "batting",
+     "out": "c David Bedingham b Marco Jansen",
      "runs": 26,
-     "balls": 27,
+     "balls": 28,
      "fours": 5,
      "sixes": 0,
-     "sr": 96.3
+     "sr": 92.86
     },
     {
      "name": "Gus Atkinson",
@@ -973,6 +1026,15 @@
      "fours": 5,
      "sixes": 0,
      "sr": 83.33
+    },
+    {
+     "name": "Ollie Robinson",
+     "out": "batting",
+     "runs": 4,
+     "balls": 4,
+     "fours": 1,
+     "sixes": 0,
+     "sr": 100
     }
    ],
    "bowling": [
@@ -994,11 +1056,11 @@
     },
     {
      "name": "Marco Jansen",
-     "overs": 8,
+     "overs": 8.5,
      "maidens": 1,
-     "runs": 26,
-     "wickets": 0,
-     "econ": 3.2
+     "runs": 30,
+     "wickets": 1,
+     "econ": 3.4
     },
     {
      "name": "Wiaan Mulder",
@@ -1053,6 +1115,12 @@
      "over": 33.4,
      "runs": 128,
      "n": 6
+    },
+    {
+     "name": "Jordan Cox",
+     "over": 44.1,
+     "runs": 184,
+     "n": 7
     }
    ],
    "extras": {

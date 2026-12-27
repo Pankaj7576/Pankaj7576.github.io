@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-27T17:27:07+05:30",
- "generated_ist": "27 Dec, 05:27 PM IST",
+ "generated": "2026-12-27T17:30:12+05:30",
+ "generated_ist": "27 Dec, 05:30 PM IST",
  "match": {
   "id": "166173",
   "label": "JHKD vs HYD",
@@ -8,8 +8,8 @@
   "series": "Vijay Hazare Trophy Elite 2026-27",
   "venue": "KSCA Cricket Ground",
   "city": "Alur",
-  "state": "In Progress",
-  "status": "Hyderabad need 2 runs in 1 ball",
+  "state": "Complete",
+  "status": "Match tied  -  Super over in progress...",
   "start": "9:00 AM",
   "day": "2026-12-27",
   "toss": {
@@ -17,7 +17,7 @@
    "tossWinnerName": "Hyderabad",
    "decision": "Bowling"
   },
-  "result": "",
+  "result": "Match tied  -  Super over in progress...",
   "team1": "Hyderabad",
   "team2": "Jharkhand",
   "team1s": "HYD",
@@ -36,6 +36,28 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798372670398",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "17:27 Local Time, 11:57 GMT, 17:27 IST: Match tied - Super over in progress...",
+   "bat": "HYD",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798372670398
+  },
+  {
+   "k": "t-1798372645435",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Harsh Raj to Rakshan Readdi, THATS OUT!! Run Out!!",
+   "bat": "Chinntla Rakshan Readdi",
+   "bowl": "Harsh Raj",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798372645435
+  },
   {
    "k": "t-1798372305965",
    "innings": 2,
@@ -158,6 +180,18 @@
    "ts": 1798370672210
   },
   {
+   "k": "ov-50",
+   "innings": 2,
+   "over": 50.99,
+   "txt": "Over 50 — 0 0 1 W W W1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 2,
+   "ts": 1798372647467
+  },
+  {
    "k": "ov-49",
    "innings": 2,
    "over": 49.99,
@@ -168,6 +202,18 @@
    "kind": "over",
    "runs": 10,
    "ts": 1798372038737
+  },
+  {
+   "k": "2-49.6",
+   "innings": 2,
+   "over": 49.6,
+   "txt": "Harsh Raj to Rakshan Readdi, out Rakshan Readdi Run Out!! 1 run completed Rakshan Readdi run out (Amit Kumar) 1(1)",
+   "bat": "Chinntla Rakshan Readdi",
+   "bowl": "Harsh Raj Harendrakumar",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798372647465
   },
   {
    "k": "2-49.5",
@@ -974,10 +1020,10 @@
   {
    "team": "Hyderabad",
    "short": "HYD",
-   "runs": 387,
-   "wickets": 9,
-   "overs": 49.5,
-   "rr": 7.77,
+   "runs": 388,
+   "wickets": 10,
+   "overs": 50,
+   "rr": 7.76,
    "batting": [
     {
      "name": "Aman Rao Perala",
@@ -1053,7 +1099,7 @@
     },
     {
      "name": "Ajay Dev Goud",
-     "out": "batting",
+     "out": "not out",
      "runs": 10,
      "balls": 9,
      "fours": 1,
@@ -1071,12 +1117,12 @@
     },
     {
      "name": "Chinntla Rakshan Readdi",
-     "out": "batting",
-     "runs": 0,
-     "balls": 0,
+     "out": "run out ((sub)Amit Kumar)",
+     "runs": 1,
+     "balls": 1,
      "fours": 0,
      "sixes": 0,
-     "sr": 0
+     "sr": 100
     }
    ],
    "bowling": [
@@ -1098,9 +1144,9 @@
     },
     {
      "name": "Harsh Raj Harendrakumar",
-     "overs": 8.5,
+     "overs": 9,
      "maidens": 0,
-     "runs": 69,
+     "runs": 70,
      "wickets": 4,
      "econ": 7.8
     },
@@ -1183,6 +1229,12 @@
      "over": 49.5,
      "runs": 387,
      "n": 9
+    },
+    {
+     "name": "Chinntla Rakshan Readdi",
+     "over": 50,
+     "runs": 388,
+     "n": 10
     }
    ],
    "extras": {
