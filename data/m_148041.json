@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-27T13:45:23+05:30",
- "generated_ist": "27 Dec, 01:45 PM IST",
+ "generated": "2026-12-27T13:48:28+05:30",
+ "generated_ist": "27 Dec, 01:48 PM IST",
  "match": {
   "id": "148041",
   "label": "RSA vs ENG",
@@ -9,7 +9,7 @@
   "venue": "SuperSport Park",
   "city": "Centurion",
   "state": "In Progress",
-  "status": "Day 2: 1st Session - England trail by 232 runs",
+  "status": "Day 2: 1st Session - England trail by 228 runs",
   "start": "1:30 PM",
   "day": "2026-12-26",
   "toss": {
@@ -103,6 +103,92 @@
    "ts": 1798299454108
   },
   {
+   "k": "ov-8",
+   "innings": 2,
+   "over": 8.99,
+   "txt": "Over 8 — 0 4 0 0 0 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 4,
+   "ts": 1798359499065
+  },
+  {
+   "k": "ov-7",
+   "innings": 2,
+   "over": 7.99,
+   "txt": "Over 7 — 4 W 0 0 0 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 4,
+   "ts": 1798359240905
+  },
+  {
+   "k": "2-7.6",
+   "innings": 2,
+   "over": 7.6,
+   "txt": "Paterson to Emilio Gay, no run",
+   "bat": "Emilio Gay",
+   "bowl": "Dane Paterson",
+   "tags": [],
+   "ts": 1798359499063
+  },
+  {
+   "k": "2-7.5",
+   "innings": 2,
+   "over": 7.5,
+   "txt": "Paterson to Emilio Gay, no run, fullish on off, Emilio Gay gets forward to defend solidly to short cover",
+   "bat": "Emilio Gay",
+   "bowl": "Dane Paterson",
+   "tags": [],
+   "ts": 1798359458663
+  },
+  {
+   "k": "2-7.4",
+   "innings": 2,
+   "over": 7.4,
+   "txt": "Paterson to Emilio Gay, no run, fullish and angled away just outside off, Emilio Gay shoulders arms",
+   "bat": "Emilio Gay",
+   "bowl": "Dane Paterson",
+   "tags": [],
+   "ts": 1798359418311
+  },
+  {
+   "k": "2-7.3",
+   "innings": 2,
+   "over": 7.3,
+   "txt": "Paterson to Emilio Gay, no run",
+   "bat": "Emilio Gay",
+   "bowl": "Dane Paterson",
+   "tags": [],
+   "ts": 1798359380488
+  },
+  {
+   "k": "2-7.2",
+   "innings": 2,
+   "over": 7.2,
+   "txt": "Paterson to Emilio Gay, FOUR, full on off, shapes away, Emilio Gay gets forward to flick, the thick leading-edge rolls away well wide of backward point's left. Went down though",
+   "bat": "Emilio Gay",
+   "bowl": "Dane Paterson",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798359340236
+  },
+  {
+   "k": "2-7.1",
+   "innings": 2,
+   "over": 7.1,
+   "txt": "Paterson to Emilio Gay, no run",
+   "bat": "Emilio Gay",
+   "bowl": "Dane Paterson",
+   "tags": [],
+   "ts": 1798359302577
+  },
+  {
    "k": "ov-6",
    "innings": 2,
    "over": 6.99,
@@ -113,6 +199,26 @@
    "kind": "over",
    "runs": 0,
    "ts": 1798358907412
+  },
+  {
+   "k": "2-6.6",
+   "innings": 2,
+   "over": 6.6,
+   "txt": "Kagiso Rabada to Jamie Smith, no run, full on off, Jamie Smith with a good forward defence to the left of Kagiso Rabada",
+   "bat": "Jamie Smith",
+   "bowl": "Kagiso Rabada",
+   "tags": [],
+   "ts": 1798359240903
+  },
+  {
+   "k": "2-6.5",
+   "innings": 2,
+   "over": 6.5,
+   "txt": "Kagiso Rabada to Jamie Smith, no run, way outside off, easy leave but that nips away with extra bounce to Ryan Rickelton",
+   "bat": "Jamie Smith",
+   "bowl": "Kagiso Rabada",
+   "tags": [],
+   "ts": 1798359206713
   },
   {
    "k": "2-6.4",
@@ -549,19 +655,19 @@
   {
    "team": "England",
    "short": "ENG",
-   "runs": 15,
+   "runs": 19,
    "wickets": 1,
-   "overs": 6.2,
-   "rr": 2.37,
+   "overs": 8,
+   "rr": 2.38,
    "batting": [
     {
      "name": "Emilio Gay",
      "out": "batting",
-     "runs": 5,
-     "balls": 19,
-     "fours": 0,
+     "runs": 9,
+     "balls": 25,
+     "fours": 1,
      "sixes": 0,
-     "sr": 26.32
+     "sr": 36
     },
     {
      "name": "Ben Duckett",
@@ -571,24 +677,33 @@
      "fours": 1,
      "sixes": 0,
      "sr": 52.63
+    },
+    {
+     "name": "Jamie Smith",
+     "out": "batting",
+     "runs": 0,
+     "balls": 4,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 0
     }
    ],
    "bowling": [
     {
      "name": "Kagiso Rabada",
-     "overs": 3.2,
+     "overs": 4,
      "maidens": 0,
      "runs": 13,
      "wickets": 1,
-     "econ": 3.9
+     "econ": 3.2
     },
     {
      "name": "Dane Paterson",
-     "overs": 3,
+     "overs": 4,
      "maidens": 1,
-     "runs": 2,
+     "runs": 6,
      "wickets": 0,
-     "econ": 0.7
+     "econ": 1.5
     }
    ],
    "fow": [

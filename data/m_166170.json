@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-27T13:45:09+05:30",
- "generated_ist": "27 Dec, 01:45 PM IST",
+ "generated": "2026-12-27T13:48:09+05:30",
+ "generated_ist": "27 Dec, 01:48 PM IST",
  "match": {
   "id": "166170",
   "label": "SAUR vs HAR",
@@ -924,6 +924,94 @@
    },
    "batting_team": false,
    "id": 94
+  },
+  {
+   "team": "Haryana",
+   "short": "HAR",
+   "runs": 26,
+   "wickets": 2,
+   "overs": 5,
+   "rr": 5.2,
+   "batting": [
+    {
+     "name": "Lakshya Dalal",
+     "out": "c Harvansh Pangalia b Ankur Panwar",
+     "runs": 9,
+     "balls": 8,
+     "fours": 2,
+     "sixes": 0,
+     "sr": 112.5
+    },
+    {
+     "name": "Himanshu Rana",
+     "out": "c Prerak Mankad b Chetan Sakariya",
+     "runs": 3,
+     "balls": 10,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 30
+    },
+    {
+     "name": "Yashvardhan Dalal",
+     "out": "batting",
+     "runs": 13,
+     "balls": 10,
+     "fours": 3,
+     "sixes": 0,
+     "sr": 130
+    },
+    {
+     "name": "Nishant Sindhu",
+     "out": "batting",
+     "runs": 1,
+     "balls": 2,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 50
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Chetan Sakariya",
+     "overs": 3,
+     "maidens": 0,
+     "runs": 10,
+     "wickets": 1,
+     "econ": 3.3
+    },
+    {
+     "name": "Ankur Panwar",
+     "overs": 2,
+     "maidens": 0,
+     "runs": 16,
+     "wickets": 1,
+     "econ": 8
+    }
+   ],
+   "fow": [
+    {
+     "name": "Lakshya Dalal",
+     "over": 1.6,
+     "runs": 9,
+     "n": 1
+    },
+    {
+     "name": "Himanshu Rana",
+     "over": 4.2,
+     "runs": 21,
+     "n": 2
+    }
+   ],
+   "extras": {
+    "byes": 0,
+    "legByes": 0,
+    "noBalls": 0,
+    "penalty": 0,
+    "total": 0,
+    "wides": 0
+   },
+   "batting_team": true,
+   "id": 200
   }
  ],
  "snap": {

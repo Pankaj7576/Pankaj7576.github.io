@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-27T13:45:19+05:30",
- "generated_ist": "27 Dec, 01:45 PM IST",
+ "generated": "2026-12-27T13:48:23+05:30",
+ "generated_ist": "27 Dec, 01:48 PM IST",
  "match": {
   "id": "166263",
   "label": "TRI vs BEN",
@@ -9,7 +9,7 @@
   "venue": "Usha Martin Ground",
   "city": "Ranchi",
   "state": "In Progress",
-  "status": "Bengal need 200 runs",
+  "status": "Bengal need 197 runs",
   "start": "8:45 AM",
   "day": "2026-12-27",
   "toss": {
@@ -37,6 +37,17 @@
  },
  "balls": [
   {
+   "k": "t-1798359261350",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Parvez Sultan, Left arm orthodox, comes into the attack",
+   "bat": "Sudip Gharami",
+   "bowl": "Parvez Sultan",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798359261350
+  },
+  {
    "k": "t-1798358412489",
    "innings": 2,
    "over": 0.0,
@@ -59,6 +70,48 @@
    "ts": 1798358407833
   },
   {
+   "k": "ov-9",
+   "innings": 2,
+   "over": 9.99,
+   "txt": "Over 9 — 0 0 0 0 1 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 2,
+   "ts": 1798359316224
+  },
+  {
+   "k": "2-9.3",
+   "innings": 2,
+   "over": 9.3,
+   "txt": "Abhijit K Sarkar to Sudip Gharami, no run",
+   "bat": "Sudip Kumar Gharami",
+   "bowl": "Abhijit K Sarkar",
+   "tags": [],
+   "ts": 1798359425162
+  },
+  {
+   "k": "2-9.2",
+   "innings": 2,
+   "over": 9.2,
+   "txt": "Abhijit K Sarkar to Sudip Gharami, no run",
+   "bat": "Sudip Kumar Gharami",
+   "bowl": "Abhijit K Sarkar",
+   "tags": [],
+   "ts": 1798359424143
+  },
+  {
+   "k": "2-9.1",
+   "innings": 2,
+   "over": 9.1,
+   "txt": "Abhijit K Sarkar to Subham Chatterjee, 1 run",
+   "bat": "Subham Chatterjee",
+   "bowl": "Abhijit K Sarkar",
+   "tags": [],
+   "ts": 1798359423286
+  },
+  {
    "k": "ov-8",
    "innings": 2,
    "over": 8.99,
@@ -69,6 +122,66 @@
    "kind": "over",
    "runs": 1,
    "ts": 1798359064890
+  },
+  {
+   "k": "2-8.6",
+   "innings": 2,
+   "over": 8.6,
+   "txt": "Parvez Sultan to Subham Chatterjee, 1 run",
+   "bat": "Subham Chatterjee",
+   "bowl": "Parvez Sultan",
+   "tags": [],
+   "ts": 1798359316222
+  },
+  {
+   "k": "2-8.5",
+   "innings": 2,
+   "over": 8.5,
+   "txt": "Parvez Sultan to Sudip Gharami, 1 run",
+   "bat": "Sudip Kumar Gharami",
+   "bowl": "Parvez Sultan",
+   "tags": [],
+   "ts": 1798359306248
+  },
+  {
+   "k": "2-8.4",
+   "innings": 2,
+   "over": 8.4,
+   "txt": "Parvez Sultan to Sudip Gharami, no run",
+   "bat": "Sudip Kumar Gharami",
+   "bowl": "Parvez Sultan",
+   "tags": [],
+   "ts": 1798359303438
+  },
+  {
+   "k": "2-8.3",
+   "innings": 2,
+   "over": 8.3,
+   "txt": "Parvez Sultan to Sudip Gharami, no run",
+   "bat": "Sudip Kumar Gharami",
+   "bowl": "Parvez Sultan",
+   "tags": [],
+   "ts": 1798359303128
+  },
+  {
+   "k": "2-8.2",
+   "innings": 2,
+   "over": 8.2,
+   "txt": "Parvez Sultan to Sudip Gharami, no run",
+   "bat": "Sudip Kumar Gharami",
+   "bowl": "Parvez Sultan",
+   "tags": [],
+   "ts": 1798359302770
+  },
+  {
+   "k": "2-8.1",
+   "innings": 2,
+   "over": 8.1,
+   "txt": "Parvez Sultan to Sudip Gharami, no run",
+   "bat": "Sudip Kumar Gharami",
+   "bowl": "Parvez Sultan",
+   "tags": [],
+   "ts": 1798359302401
   },
   {
    "k": "ov-7",
@@ -695,10 +808,10 @@
   {
    "team": "Bengal",
    "short": "BEN",
-   "runs": 41,
+   "runs": 44,
    "wickets": 2,
-   "overs": 8,
-   "rr": 5.12,
+   "overs": 9.3,
+   "rr": 4.63,
    "batting": [
     {
      "name": "Abishek Porel",
@@ -721,20 +834,20 @@
     {
      "name": "Sudip Kumar Gharami",
      "out": "batting",
-     "runs": 21,
-     "balls": 26,
+     "runs": 22,
+     "balls": 33,
      "fours": 4,
      "sixes": 0,
-     "sr": 80.77
+     "sr": 66.67
     },
     {
      "name": "Subham Chatterjee",
      "out": "batting",
-     "runs": 2,
-     "balls": 6,
+     "runs": 4,
+     "balls": 8,
      "fours": 0,
      "sixes": 0,
-     "sr": 33.33
+     "sr": 50
     }
    ],
    "bowling": [
@@ -748,11 +861,19 @@
     },
     {
      "name": "Abhijit K Sarkar",
-     "overs": 4,
+     "overs": 4.3,
      "maidens": 0,
-     "runs": 15,
+     "runs": 16,
      "wickets": 1,
-     "econ": 3.8
+     "econ": 3.6
+    },
+    {
+     "name": "Parvez Sultan",
+     "overs": 1,
+     "maidens": 0,
+     "runs": 2,
+     "wickets": 0,
+     "econ": 2
     }
    ],
    "fow": [

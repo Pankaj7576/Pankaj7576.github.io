@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-27T13:45:13+05:30",
- "generated_ist": "27 Dec, 01:45 PM IST",
+ "generated": "2026-12-27T13:48:16+05:30",
+ "generated_ist": "27 Dec, 01:48 PM IST",
  "match": {
   "id": "166213",
   "label": "CG vs RAJ",
@@ -9,7 +9,7 @@
   "venue": "Gujarat College Ground",
   "city": "Ahmedabad",
   "state": "In Progress",
-  "status": "Rajasthan need 213 runs",
+  "status": "Rajasthan need 212 runs",
   "start": "9:00 AM",
   "day": "2026-12-27",
   "toss": {
@@ -58,6 +58,26 @@
    "kind": "over",
    "runs": 8,
    "ts": 1798355788004
+  },
+  {
+   "k": "2-5.2",
+   "innings": 2,
+   "over": 5.2,
+   "txt": "Dharmendrasinh Jadeja to Kartik Sharma, 1 run",
+   "bat": "Kartik Sharma",
+   "bowl": "Dharmendrasinh Jadeja",
+   "tags": [],
+   "ts": 1798359371506
+  },
+  {
+   "k": "2-5.1",
+   "innings": 2,
+   "over": 5.1,
+   "txt": "Dharmendrasinh Jadeja to Kartik Sharma, no run",
+   "bat": "Kartik Sharma",
+   "bowl": "Dharmendrasinh Jadeja",
+   "tags": [],
+   "ts": 1798359370064
   },
   {
    "k": "ov-4",
@@ -506,10 +526,10 @@
   {
    "team": "Rajasthan",
    "short": "RAJ",
-   "runs": 24,
-   "wickets": 2,
-   "overs": 5,
-   "rr": 4.8,
+   "runs": 64,
+   "wickets": 4,
+   "overs": 12,
+   "rr": 5.33,
    "batting": [
     {
      "name": "Sachin Yadav",
@@ -531,21 +551,39 @@
     },
     {
      "name": "Kartik Sharma",
-     "out": "batting",
-     "runs": 6,
-     "balls": 10,
-     "fours": 1,
+     "out": "c Shubham Agarwal b Ajay Mandal",
+     "runs": 16,
+     "balls": 26,
+     "fours": 3,
      "sixes": 0,
-     "sr": 60
+     "sr": 61.54
     },
     {
      "name": "Raj Sharma",
+     "out": "b DA Jadeja",
+     "runs": 32,
+     "balls": 23,
+     "fours": 5,
+     "sixes": 1,
+     "sr": 139.13
+    },
+    {
+     "name": "Karan Lamba",
      "out": "batting",
-     "runs": 10,
+     "runs": 6,
      "balls": 12,
-     "fours": 2,
+     "fours": 0,
      "sixes": 0,
-     "sr": 83.33
+     "sr": 50
+    },
+    {
+     "name": "Mahipal Lomror",
+     "out": "batting",
+     "runs": 1,
+     "balls": 3,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 33.33
     }
    ],
    "bowling": [
@@ -559,11 +597,35 @@
     },
     {
      "name": "Dharmendrasinh Jadeja",
+     "overs": 5,
+     "maidens": 0,
+     "runs": 23,
+     "wickets": 2,
+     "econ": 4.6
+    },
+    {
+     "name": "Vijay Yadav",
      "overs": 2,
      "maidens": 0,
-     "runs": 9,
+     "runs": 21,
+     "wickets": 0,
+     "econ": 10.5
+    },
+    {
+     "name": "Ajay Jadav Mandal",
+     "overs": 1,
+     "maidens": 0,
+     "runs": 3,
      "wickets": 1,
-     "econ": 4.5
+     "econ": 3
+    },
+    {
+     "name": "Vikalp Tiwari",
+     "overs": 1,
+     "maidens": 0,
+     "runs": 2,
+     "wickets": 0,
+     "econ": 2
     }
    ],
    "fow": [
@@ -578,6 +640,18 @@
      "over": 1.6,
      "runs": 8,
      "n": 2
+    },
+    {
+     "name": "Raj Sharma",
+     "over": 7.5,
+     "runs": 52,
+     "n": 3
+    },
+    {
+     "name": "Kartik Sharma",
+     "over": 10.5,
+     "runs": 62,
+     "n": 4
     }
    ],
    "extras": {
@@ -585,8 +659,8 @@
     "legByes": 0,
     "noBalls": 0,
     "penalty": 0,
-    "total": 1,
-    "wides": 1
+    "total": 2,
+    "wides": 2
    },
    "batting_team": true,
    "id": 171
