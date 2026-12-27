@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-27T20:39:13+05:30",
- "generated_ist": "27 Dec, 08:39 PM IST",
+ "generated": "2026-12-27T20:42:15+05:30",
+ "generated_ist": "27 Dec, 08:42 PM IST",
  "match": {
   "id": "179391",
   "label": "GB vs MUMR",
@@ -9,7 +9,7 @@
   "venue": "Acharya Stadium",
   "city": "Bengaluru",
   "state": "In Progress",
-  "status": "Mumbai Royals need 59 runs in 34 balls",
+  "status": "Mumbai Royals need 58 runs in 30 balls",
   "start": "7:00 PM",
   "day": "2026-12-27",
   "toss": {
@@ -37,6 +37,28 @@
  },
  "balls": [
   {
+   "k": "t-1798384149988",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Amey Agashe, right handed bat, comes to the crease",
+   "bat": "Amey Agashe",
+   "bowl": "Jay Mandaliya",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798384149988
+  },
+  {
+   "k": "t-1798384109342",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Jay Mandaliya to Arjun Vasita, THATS OUT!! Lbw!!",
+   "bat": "Arjun Vasita",
+   "bowl": "Jay Mandaliya",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798384109342
+  },
+  {
    "k": "t-1798383660591",
    "innings": 2,
    "over": 0.0,
@@ -46,6 +68,17 @@
    "tags": [],
    "kind": "text",
    "ts": 1798383660591
+  },
+  {
+   "k": "t-1798383629607",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Concussion Replacement for Ajinkya Beloshe is Arjun Vasita",
+   "bat": "MUMR",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798383629607
   },
   {
    "k": "t-1798383597668",
@@ -180,6 +213,18 @@
    "ts": 1798380147855
   },
   {
+   "k": "ov-4",
+   "innings": 2,
+   "over": 4.99,
+   "txt": "Over 4 — 4 Wd 1 Wd W 0 1 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 8,
+   "ts": 1798384240038
+  },
+  {
    "k": "ov-3",
    "innings": 2,
    "over": 3.99,
@@ -190,6 +235,36 @@
    "kind": "over",
    "runs": 1,
    "ts": 1798383815867
+  },
+  {
+   "k": "2-3.6",
+   "innings": 2,
+   "over": 3.6,
+   "txt": "Jay Mandaliya to Mukesh Gaikar, no run",
+   "bat": "Mukesh Gaikar",
+   "bowl": "Jay Mandaliya",
+   "tags": [],
+   "ts": 1798384240036
+  },
+  {
+   "k": "2-3.5",
+   "innings": 2,
+   "over": 3.5,
+   "txt": "Jay Mandaliya to Amey Agashe, 1 run",
+   "bat": "Amey Agashe",
+   "bowl": "Jay Mandaliya",
+   "tags": [],
+   "ts": 1798384208732
+  },
+  {
+   "k": "2-3.4",
+   "innings": 2,
+   "over": 3.4,
+   "txt": "Jay Mandaliya to Amey Agashe, no run",
+   "bat": "Amey Agashe",
+   "bowl": "Jay Mandaliya",
+   "tags": [],
+   "ts": 1798384205414
   },
   {
    "k": "2-3.3",
@@ -942,10 +1017,10 @@
   {
    "team": "Mumbai Royals",
    "short": "MUMR",
-   "runs": 21,
-   "wickets": 2,
-   "overs": 3.2,
-   "rr": 6.3,
+   "runs": 22,
+   "wickets": 3,
+   "overs": 4,
+   "rr": 5.5,
    "batting": [
     {
      "name": "Amir Defedar",
@@ -960,10 +1035,10 @@
      "name": "Mukesh Gaikar",
      "out": "batting",
      "runs": 13,
-     "balls": 10,
+     "balls": 11,
      "fours": 2,
      "sixes": 0,
-     "sr": 130
+     "sr": 118.18
     },
     {
      "name": "Muzammil Khan",
@@ -976,12 +1051,21 @@
     },
     {
      "name": "Arjun Vasita",
-     "out": "batting",
+     "out": "lbw b Jay Mandaliya",
      "runs": 0,
-     "balls": 3,
+     "balls": 4,
      "fours": 0,
      "sixes": 0,
      "sr": 0
+    },
+    {
+     "name": "Amey Agashe",
+     "out": "batting",
+     "runs": 1,
+     "balls": 2,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 50
     }
    ],
    "bowling": [
@@ -995,11 +1079,11 @@
     },
     {
      "name": "Jay Mandaliya",
-     "overs": 1.2,
+     "overs": 2,
      "maidens": 0,
-     "runs": 14,
-     "wickets": 0,
-     "econ": 10.5
+     "runs": 15,
+     "wickets": 1,
+     "econ": 7.5
     }
    ],
    "fow": [
@@ -1014,6 +1098,12 @@
      "over": 2.3,
      "runs": 14,
      "n": 2
+    },
+    {
+     "name": "Arjun Vasita",
+     "over": 3.3,
+     "runs": 21,
+     "n": 3
     }
    ],
    "extras": {
