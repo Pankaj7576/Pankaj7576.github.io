@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-27T17:06:03+05:30",
- "generated_ist": "27 Dec, 05:06 PM IST",
+ "generated": "2026-12-27T17:09:05+05:30",
+ "generated_ist": "27 Dec, 05:09 PM IST",
  "match": {
   "id": "166203",
   "label": "CDG vs MAH",
@@ -9,7 +9,7 @@
   "venue": "Narendra Modi Stadium B Ground",
   "city": "Ahmedabad",
   "state": "In Progress",
-  "status": "Maharashtra need 8 runs in 8 balls",
+  "status": "Maharashtra won by 3 wkts",
   "start": "9:00 AM",
   "day": "2026-12-27",
   "toss": {
@@ -36,6 +36,28 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798371386877",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "17:06 Local Time, 11:36 GMT, 17:06 IST: Result- Maharashtra won by 3 wkts",
+   "bat": "MAH",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798371386877
+  },
+  {
+   "k": "t-1798371370064",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Nipun Sharda [3.0-0-16-0] is back into the attack",
+   "bat": "Tanay Sanghvi",
+   "bowl": "Nipun Sharda",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798371370064
+  },
   {
    "k": "t-1798370976058",
    "innings": 2,
@@ -70,6 +92,28 @@
    "ts": 1798370700348
   },
   {
+   "k": "ov-49",
+   "innings": 2,
+   "over": 49.99,
+   "txt": "Over 49 — 0 Wd 1 1 4 1 6",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 14,
+   "ts": 1798371363822
+  },
+  {
+   "k": "2-49.1",
+   "innings": 2,
+   "over": 49.1,
+   "txt": "Nipun Sharda to Tanay Sanghvi, wide",
+   "bat": "Tanay Sanghvi",
+   "bowl": "Nipun Sharda",
+   "tags": [],
+   "ts": 1798371376942
+  },
+  {
    "k": "ov-48",
    "innings": 2,
    "over": 48.99,
@@ -80,6 +124,28 @@
    "kind": "over",
    "runs": 4,
    "ts": 1798371195279
+  },
+  {
+   "k": "2-48.6",
+   "innings": 2,
+   "over": 48.6,
+   "txt": "Mandeep Singh to Niraj Joshi, SIX",
+   "bat": "Niraj Joshi",
+   "bowl": "Mandeep Singh",
+   "tags": [
+    "6"
+   ],
+   "ts": 1798371363820
+  },
+  {
+   "k": "2-48.5",
+   "innings": 2,
+   "over": 48.5,
+   "txt": "Mandeep Singh to Tanay Sanghvi, 1 run",
+   "bat": "Tanay Sanghvi",
+   "bowl": "Mandeep Singh",
+   "tags": [],
+   "ts": 1798371361462
   },
   {
    "k": "2-48.4",
@@ -449,10 +515,10 @@
   {
    "team": "Maharashtra",
    "short": "MAH",
-   "runs": 276,
+   "runs": 284,
    "wickets": 7,
-   "overs": 48.4,
-   "rr": 5.67,
+   "overs": 49,
+   "rr": 5.8,
    "batting": [
     {
      "name": "Prithvi Shaw",
@@ -511,11 +577,11 @@
     {
      "name": "Niraj Joshi",
      "out": "batting",
-     "runs": 11,
-     "balls": 9,
+     "runs": 17,
+     "balls": 10,
      "fours": 1,
-     "sixes": 0,
-     "sr": 122.22
+     "sixes": 1,
+     "sr": 170
     },
     {
      "name": "Vicky Ostwal",
@@ -529,11 +595,11 @@
     {
      "name": "Tanay Sanghvi",
      "out": "batting",
-     "runs": 6,
-     "balls": 4,
+     "runs": 7,
+     "balls": 5,
      "fours": 1,
      "sixes": 0,
-     "sr": 150
+     "sr": 140
     }
    ],
    "bowling": [
@@ -555,11 +621,11 @@
     },
     {
      "name": "Mandeep Singh",
-     "overs": 9.4,
+     "overs": 10,
      "maidens": 0,
-     "runs": 60,
+     "runs": 67,
      "wickets": 3,
-     "econ": 6.2
+     "econ": 6.7
     },
     {
      "name": "Nishunk Birla",
@@ -589,9 +655,9 @@
      "name": "Nipun Sharda",
      "overs": 3,
      "maidens": 0,
-     "runs": 16,
+     "runs": 17,
      "wickets": 0,
-     "econ": 5.3
+     "econ": 5.7
     }
    ],
    "fow": [
@@ -643,8 +709,8 @@
     "legByes": 0,
     "noBalls": 2,
     "penalty": 0,
-    "total": 8,
-    "wides": 6
+    "total": 9,
+    "wides": 7
    },
    "batting_team": true,
    "id": 254

@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-27T17:06:05+05:30",
- "generated_ist": "27 Dec, 05:06 PM IST",
+ "generated": "2026-12-27T17:09:07+05:30",
+ "generated_ist": "27 Dec, 05:09 PM IST",
  "match": {
   "id": "167530",
   "label": "SYT vs MLR",
@@ -9,7 +9,7 @@
   "venue": "Sydney Showground Stadium",
   "city": "Sydney",
   "state": "In Progress",
-  "status": "Melbourne Renegades need 45 runs in 18 balls",
+  "status": "Melbourne Renegades need 44 runs in 17 balls",
   "start": "1:45 PM",
   "day": "2026-12-27",
   "toss": {
@@ -36,6 +36,28 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798371395732",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "The power surge has been taken finally.",
+   "bat": "MLR",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798371395732
+  },
+  {
+   "k": "t-1798371389876",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Daniel Sams [3.0-0-29-2] is back into the attack",
+   "bat": "Callum Stow",
+   "bowl": "Daniel Sams",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798371389876
+  },
   {
    "k": "t-1798371250116",
    "innings": 2,
@@ -102,6 +124,16 @@
    "kind": "over",
    "runs": 8,
    "ts": 1798371302500
+  },
+  {
+   "k": "2-17.1",
+   "innings": 2,
+   "over": 17.1,
+   "txt": "Daniel Sams to Callum Stow, 1 run, to silly mid-on",
+   "bat": "Callum Stow",
+   "bowl": "Daniel Sams",
+   "tags": [],
+   "ts": 1798371392898
   },
   {
    "k": "ov-16",
@@ -473,10 +505,10 @@
   {
    "team": "Melbourne Renegades",
    "short": "MLR",
-   "runs": 132,
+   "runs": 133,
    "wickets": 8,
-   "overs": 17,
-   "rr": 7.76,
+   "overs": 17.1,
+   "rr": 7.75,
    "batting": [
     {
      "name": "Josh Brown",
@@ -562,8 +594,8 @@
     {
      "name": "Callum Stow",
      "out": "batting",
-     "runs": 1,
-     "balls": 1,
+     "runs": 2,
+     "balls": 2,
      "fours": 0,
      "sixes": 0,
      "sr": 100
@@ -588,11 +620,11 @@
     },
     {
      "name": "Daniel Sams",
-     "overs": 3,
+     "overs": 3.1,
      "maidens": 0,
-     "runs": 29,
+     "runs": 30,
      "wickets": 2,
-     "econ": 9.7
+     "econ": 9.5
     },
     {
      "name": "Tom Andrews",

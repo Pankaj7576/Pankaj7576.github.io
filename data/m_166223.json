@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-27T17:06:04+05:30",
- "generated_ist": "27 Dec, 05:06 PM IST",
+ "generated": "2026-12-27T17:09:06+05:30",
+ "generated_ist": "27 Dec, 05:09 PM IST",
  "match": {
   "id": "166223",
   "label": "DEL vs HP",
@@ -9,7 +9,7 @@
   "venue": "ADSA Railways Cricket Ground",
   "city": "Ahmedabad",
   "state": "In Progress",
-  "status": "Himachal Pradesh need 42 runs in 12 balls",
+  "status": "Himachal Pradesh need 38 runs in 8 balls",
   "start": "9:00 AM",
   "day": "2026-12-27",
   "toss": {
@@ -80,6 +80,46 @@
    "kind": "over",
    "runs": 17,
    "ts": 1798371249187
+  },
+  {
+   "k": "2-48.4",
+   "innings": 2,
+   "over": 48.4,
+   "txt": "Aman Chaudhary to Rohit Kumar, 1 run",
+   "bat": "Rohit Kumar",
+   "bowl": "Aman Chaudhary",
+   "tags": [],
+   "ts": 1798371411384
+  },
+  {
+   "k": "2-48.3",
+   "innings": 2,
+   "over": 48.3,
+   "txt": "Aman Chaudhary to Arpit Guleria, 1 run",
+   "bat": "Arpit Guleria",
+   "bowl": "Aman Chaudhary",
+   "tags": [],
+   "ts": 1798371410023
+  },
+  {
+   "k": "2-48.2",
+   "innings": 2,
+   "over": 48.2,
+   "txt": "Aman Chaudhary to Rohit Kumar, 1 run",
+   "bat": "Rohit Kumar",
+   "bowl": "Aman Chaudhary",
+   "tags": [],
+   "ts": 1798371408103
+  },
+  {
+   "k": "2-48.1",
+   "innings": 2,
+   "over": 48.1,
+   "txt": "Aman Chaudhary to Arpit Guleria, 1 run",
+   "bat": "Arpit Guleria",
+   "bowl": "Aman Chaudhary",
+   "tags": [],
+   "ts": 1798371406800
   },
   {
    "k": "ov-47",
@@ -522,10 +562,10 @@
   {
    "team": "Himachal Pradesh",
    "short": "HP",
-   "runs": 338,
+   "runs": 342,
    "wickets": 9,
-   "overs": 48,
-   "rr": 7.04,
+   "overs": 48.4,
+   "rr": 7.03,
    "batting": [
     {
      "name": "Vaibhav Sharma",
@@ -611,20 +651,20 @@
     {
      "name": "Arpit Guleria",
      "out": "batting",
-     "runs": 8,
-     "balls": 6,
+     "runs": 10,
+     "balls": 8,
      "fours": 1,
      "sixes": 0,
-     "sr": 133.33
+     "sr": 125
     },
     {
      "name": "Rohit Kumar",
      "out": "batting",
-     "runs": 12,
-     "balls": 5,
+     "runs": 14,
+     "balls": 7,
      "fours": 0,
      "sixes": 2,
-     "sr": 240
+     "sr": 200
     }
    ],
    "bowling": [
@@ -646,11 +686,11 @@
     },
     {
      "name": "Aman Chaudhary",
-     "overs": 9,
+     "overs": 9.4,
      "maidens": 0,
-     "runs": 62,
+     "runs": 66,
      "wickets": 3,
-     "econ": 6.9
+     "econ": 6.8
     },
     {
      "name": "Digvesh Singh Rathi",
