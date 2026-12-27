@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-27T20:30:30+05:30",
- "generated_ist": "27 Dec, 08:30 PM IST",
+ "generated": "2026-12-27T20:33:16+05:30",
+ "generated_ist": "27 Dec, 08:33 PM IST",
  "match": {
   "id": "148041",
   "label": "RSA vs ENG",
@@ -9,7 +9,7 @@
   "venue": "SuperSport Park",
   "city": "Centurion",
   "state": "In Progress",
-  "status": "Day 2: 3rd Session - South Africa lead by 42 runs",
+  "status": "Day 2: 3rd Session - South Africa lead by 44 runs",
   "start": "1:30 PM",
   "day": "2026-12-26",
   "toss": {
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798383589502",
+   "innings": 3,
+   "over": 0.0,
+   "txt": "Our correspondent at the ground, Telford Vice mentions - seems a spectator near the top of the walkway leading to the dressingroom is unhappy with something Markram said or did as he passed him. Simon Harmer leaned over the barrier to talk with the fan. Then South Africa's team manager, Volvo Masubelele, went into the crowd to talk with the spectator. There were handshakes and thumbs-ups.",
+   "bat": "RSA",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798383589502
+  },
   {
    "k": "t-1798382979157",
    "innings": 3,
@@ -124,6 +135,36 @@
    "kind": "over",
    "runs": 1,
    "ts": 1798383362538
+  },
+  {
+   "k": "3-15.3",
+   "innings": 3,
+   "over": 15.3,
+   "txt": "Jofra Archer to David Bedingham, 2 runs, short again. Bedingham stands tall and punches it in the gap to long-off for an easy couple",
+   "bat": "David Bedingham",
+   "bowl": "Jofra Archer",
+   "tags": [],
+   "ts": 1798383698847
+  },
+  {
+   "k": "3-15.2",
+   "innings": 3,
+   "over": 15.2,
+   "txt": "Jofra Archer to David Bedingham, no run, banged in short on the stumps. Bedingham ducks under it",
+   "bat": "David Bedingham",
+   "bowl": "Jofra Archer",
+   "tags": [],
+   "ts": 1798383655599
+  },
+  {
+   "k": "3-15.1",
+   "innings": 3,
+   "over": 15.1,
+   "txt": "Jofra Archer to David Bedingham, no run",
+   "bat": "David Bedingham",
+   "bowl": "Jofra Archer",
+   "tags": [],
+   "ts": 1798383602049
   },
   {
    "k": "ov-14",
@@ -1225,9 +1266,9 @@
   {
    "team": "South Africa",
    "short": "RSA",
-   "runs": 62,
+   "runs": 64,
    "wickets": 2,
-   "overs": 15,
+   "overs": 15.3,
    "rr": 4.13,
    "batting": [
     {
@@ -1251,11 +1292,11 @@
     {
      "name": "David Bedingham",
      "out": "batting",
-     "runs": 29,
-     "balls": 28,
+     "runs": 31,
+     "balls": 31,
      "fours": 5,
      "sixes": 0,
-     "sr": 103.57
+     "sr": 100
     },
     {
      "name": "Temba Bavuma",
@@ -1286,11 +1327,11 @@
     },
     {
      "name": "Jofra Archer",
-     "overs": 3,
+     "overs": 3.3,
      "maidens": 0,
-     "runs": 9,
+     "runs": 11,
      "wickets": 1,
-     "econ": 3
+     "econ": 3.1
     },
     {
      "name": "Sonny Baker",

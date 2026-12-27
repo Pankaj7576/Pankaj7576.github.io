@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-27T20:30:14+05:30",
- "generated_ist": "27 Dec, 08:30 PM IST",
+ "generated": "2026-12-27T20:33:09+05:30",
+ "generated_ist": "27 Dec, 08:33 PM IST",
  "match": {
   "id": "151668",
   "label": "IND vs SL",
@@ -179,6 +179,26 @@
    "kind": "over",
    "runs": 17,
    "ts": 1798383566002
+  },
+  {
+   "k": "1-18.2",
+   "innings": 1,
+   "over": 18.2,
+   "txt": "Nuwan Thushara to Shivam Dube, 1 run, to mid-off",
+   "bat": "Shivam Dube",
+   "bowl": "Nuwan Thushara",
+   "tags": [],
+   "ts": 1798383715902
+  },
+  {
+   "k": "1-18.1",
+   "innings": 1,
+   "over": 18.1,
+   "txt": "Nuwan Thushara to Naman Dhir, 1 run, 132.1kph, Nuwan Thushara starts the over with a very full delivery outside off, Naman Dhir slices it to deep backward point from deep inside the crease",
+   "bat": "Naman Dhir",
+   "bowl": "Nuwan Thushara",
+   "tags": [],
+   "ts": 1798383635345
   },
   {
    "k": "ov-17",
@@ -856,10 +876,10 @@
   {
    "team": "India",
    "short": "IND",
-   "runs": 235,
+   "runs": 238,
    "wickets": 5,
-   "overs": 18,
-   "rr": 13.06,
+   "overs": 18.2,
+   "rr": 12.98,
    "batting": [
     {
      "name": "Vaibhav Sooryavanshi",
@@ -909,30 +929,30 @@
     {
      "name": "Naman Dhir",
      "out": "batting",
-     "runs": 24,
-     "balls": 11,
+     "runs": 25,
+     "balls": 12,
      "fours": 2,
      "sixes": 2,
-     "sr": 218.18
+     "sr": 208.33
     },
     {
      "name": "Shivam Dube",
      "out": "batting",
-     "runs": 12,
-     "balls": 6,
+     "runs": 13,
+     "balls": 7,
      "fours": 2,
      "sixes": 0,
-     "sr": 200
+     "sr": 185.71
     }
    ],
    "bowling": [
     {
      "name": "Nuwan Thushara",
-     "overs": 3,
+     "overs": 3.2,
      "maidens": 0,
-     "runs": 31,
+     "runs": 34,
      "wickets": 0,
-     "econ": 10.3
+     "econ": 10.2
     },
     {
      "name": "Chamindu Wickramasinghe",
@@ -1020,8 +1040,8 @@
     "legByes": 1,
     "noBalls": 2,
     "penalty": 0,
-    "total": 7,
-    "wides": 4
+    "total": 8,
+    "wides": 5
    },
    "batting_team": true,
    "id": 2
