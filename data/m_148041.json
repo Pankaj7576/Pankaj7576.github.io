@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-27T19:24:23+05:30",
- "generated_ist": "27 Dec, 07:24 PM IST",
+ "generated": "2026-12-27T19:27:17+05:30",
+ "generated_ist": "27 Dec, 07:27 PM IST",
  "match": {
   "id": "148041",
   "label": "RSA vs ENG",
@@ -180,6 +180,38 @@
    "ts": 1798375079521
   },
   {
+   "k": "ov-3",
+   "innings": 3,
+   "over": 3.99,
+   "txt": "Over 3 — 4 0 0 1 0 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 5,
+   "ts": 1798379716905
+  },
+  {
+   "k": "3-3.2",
+   "innings": 3,
+   "over": 3.2,
+   "txt": "Gus Atkinson to MJ Ackerman, no run",
+   "bat": "Marques Ackerman",
+   "bowl": "Gus Atkinson",
+   "tags": [],
+   "ts": 1798379806698
+  },
+  {
+   "k": "3-3.1",
+   "innings": 3,
+   "over": 3.1,
+   "txt": "Gus Atkinson to MJ Ackerman, no run, fullish delivery on off, shaping away a bit, Ackerman shuffles across his stumps and takes a couple of steps down the track and blocks it in front of him",
+   "bat": "Marques Ackerman",
+   "bowl": "Gus Atkinson",
+   "tags": [],
+   "ts": 1798379771085
+  },
+  {
    "k": "ov-2",
    "innings": 3,
    "over": 2.99,
@@ -190,6 +222,26 @@
    "kind": "over",
    "runs": 9,
    "ts": 1798379455398
+  },
+  {
+   "k": "3-2.6",
+   "innings": 3,
+   "over": 2.6,
+   "txt": "Ollie Robinson to Aiden Markram, no run, a length delivery in the tight off-stump channel, Markram puts in a confident stride forward and blocks it towards mid-on",
+   "bat": "Aiden Markram",
+   "bowl": "Ollie Robinson",
+   "tags": [],
+   "ts": 1798379716903
+  },
+  {
+   "k": "3-2.5",
+   "innings": 3,
+   "over": 2.5,
+   "txt": "Ollie Robinson to Aiden Markram, no run, hard length delivery outside off, holding its line, Markram camps back and pushes it to covers",
+   "bat": "Aiden Markram",
+   "bowl": "Ollie Robinson",
+   "tags": [],
+   "ts": 1798379678053
   },
   {
    "k": "3-2.4",
@@ -832,48 +884,6 @@
    "bowl": "Marco Jansen",
    "tags": [],
    "ts": 1798376526465
-  },
-  {
-   "k": "2-54.1",
-   "innings": 2,
-   "over": 54.1,
-   "txt": "Marco Jansen to Gus Atkinson, 2 runs, short of length delivery angling away from Atkinson. He reaches out and punches it to mid-off. Rabada stationed there is lazy to bend down and allows it through. The fumble costs SA a couple of runs",
-   "bat": "Gus Atkinson",
-   "bowl": "Marco Jansen",
-   "tags": [],
-   "ts": 1798376489428
-  },
-  {
-   "k": "2-53.6",
-   "innings": 2,
-   "over": 53.6,
-   "txt": "Anrich Nortje to Jofra Archer, no run, short of length outside off, holding its line, Archer camps back and pushes it to covers",
-   "bat": "Jofra Archer",
-   "bowl": "Anrich Nortje",
-   "tags": [],
-   "ts": 1798376401321
-  },
-  {
-   "k": "2-53.5",
-   "innings": 2,
-   "over": 53.5,
-   "txt": "Anrich Nortje to Jofra Archer, 2 runs, back of a length and some room on offer, Archer gets on top of the bounce and cuts it nicely to the right of sweeper cover. A couple results",
-   "bat": "Jofra Archer",
-   "bowl": "Anrich Nortje",
-   "tags": [],
-   "ts": 1798376380448
-  },
-  {
-   "k": "2-53.4",
-   "innings": 2,
-   "over": 53.4,
-   "txt": "Anrich Nortje to Ollie Robinson, out Caught by Ryan Rickelton!! 145.8kph. Anrich Nortje comes back and breaks this irritating stand from a South African perspective. Rising short delivery just outside off, angled in and then seams away. Again a wobble-seam delivery like the one that got Brook out. The leg-cutter at such pace, Ollie Robinson gives Ryan Rickelton catching practice as he goes on the back foot and feathers. Bit of a loose shot but you can't be expecting your number 9 batter to handle those against extreme pace. That will be tea as well. Ollie Robinson c Ryan Rickelton b Anrich Nortje 25(32) [4s-4]",
-   "bat": "Ollie Robinson",
-   "bowl": "Anrich Nortje",
-   "tags": [
-    "W"
-   ],
-   "ts": 1798375080725
   }
  ],
  "posts": [],
@@ -1343,46 +1353,46 @@
   {
    "team": "South Africa",
    "short": "RSA",
-   "runs": 13,
+   "runs": 14,
    "wickets": 0,
-   "overs": 2.1,
-   "rr": 6,
+   "overs": 3.2,
+   "rr": 4.2,
    "batting": [
     {
      "name": "Aiden Markram",
      "out": "batting",
      "runs": 4,
-     "balls": 9,
+     "balls": 11,
      "fours": 1,
      "sixes": 0,
-     "sr": 44.44
+     "sr": 36.36
     },
     {
      "name": "Marques Ackerman",
      "out": "batting",
-     "runs": 9,
-     "balls": 4,
+     "runs": 10,
+     "balls": 9,
      "fours": 2,
      "sixes": 0,
-     "sr": 225
+     "sr": 111.11
     }
    ],
    "bowling": [
     {
      "name": "Ollie Robinson",
-     "overs": 1.1,
+     "overs": 2,
      "maidens": 1,
-     "runs": 4,
+     "runs": 5,
      "wickets": 0,
-     "econ": 3.4
+     "econ": 2.5
     },
     {
      "name": "Gus Atkinson",
-     "overs": 1,
+     "overs": 1.2,
      "maidens": 0,
      "runs": 9,
      "wickets": 0,
-     "econ": 9
+     "econ": 6.8
     }
    ],
    "fow": [],
