@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-27T13:42:17+05:30",
- "generated_ist": "27 Dec, 01:42 PM IST",
+ "generated": "2026-12-27T13:45:15+05:30",
+ "generated_ist": "27 Dec, 01:45 PM IST",
  "match": {
   "id": "166237",
   "label": "PUN vs GOA",
@@ -9,7 +9,7 @@
   "venue": "Narendra Modi Stadium A Ground",
   "city": "Ahmedabad",
   "state": "In Progress",
-  "status": "Goa need 392 runs",
+  "status": "Goa need 388 runs",
   "start": "9:00 AM",
   "day": "2026-12-27",
   "toss": {
@@ -80,6 +80,28 @@
    "kind": "over",
    "runs": 1,
    "ts": 1798358900090
+  },
+  {
+   "k": "2-3.5",
+   "innings": 2,
+   "over": 3.5,
+   "txt": "Gursimran Singh to Snehal Kauthankar, FOUR",
+   "bat": "Snehal Kauthankar",
+   "bowl": "Gursimran Singh",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798359072829
+  },
+  {
+   "k": "2-3.4",
+   "innings": 2,
+   "over": 3.4,
+   "txt": "Gursimran Singh to Snehal Kauthankar, no run",
+   "bat": "Snehal Kauthankar",
+   "bowl": "Gursimran Singh",
+   "tags": [],
+   "ts": 1798359071345
   },
   {
    "k": "2-3.3",
@@ -559,10 +581,10 @@
   {
    "team": "Goa",
    "short": "GOA",
-   "runs": 19,
+   "runs": 23,
    "wickets": 0,
-   "overs": 3.3,
-   "rr": 5.43,
+   "overs": 3.5,
+   "rr": 6,
    "batting": [
     {
      "name": "Manthan Khutkar",
@@ -576,11 +598,11 @@
     {
      "name": "Snehal Kauthankar",
      "out": "batting",
-     "runs": 10,
-     "balls": 12,
-     "fours": 2,
+     "runs": 14,
+     "balls": 14,
+     "fours": 3,
      "sixes": 0,
-     "sr": 83.33
+     "sr": 100
     }
    ],
    "bowling": [
@@ -594,11 +616,11 @@
     },
     {
      "name": "Gursimran Singh",
-     "overs": 1.3,
+     "overs": 1.5,
      "maidens": 0,
-     "runs": 5,
+     "runs": 9,
      "wickets": 0,
-     "econ": 3.3
+     "econ": 4.9
     }
    ],
    "fow": [],

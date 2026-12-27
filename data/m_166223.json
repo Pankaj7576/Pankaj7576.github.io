@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-27T13:42:16+05:30",
- "generated_ist": "27 Dec, 01:42 PM IST",
+ "generated": "2026-12-27T13:45:14+05:30",
+ "generated_ist": "27 Dec, 01:45 PM IST",
  "match": {
   "id": "166223",
   "label": "DEL vs HP",
@@ -9,7 +9,7 @@
   "venue": "ADSA Railways Cricket Ground",
   "city": "Ahmedabad",
   "state": "In Progress",
-  "status": "Himachal Pradesh need 362 runs",
+  "status": "Himachal Pradesh need 355 runs",
   "start": "9:00 AM",
   "day": "2026-12-27",
   "toss": {
@@ -169,6 +169,18 @@
    "ts": 1798356010057
   },
   {
+   "k": "ov-3",
+   "innings": 2,
+   "over": 3.99,
+   "txt": "Over 3 — Wd2 4 W 0 0 Wd 0 6",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 13,
+   "ts": 1798359224593
+  },
+  {
    "k": "ov-2",
    "innings": 2,
    "over": 2.99,
@@ -179,6 +191,28 @@
    "kind": "over",
    "runs": 3,
    "ts": 1798358759784
+  },
+  {
+   "k": "2-2.6",
+   "innings": 2,
+   "over": 2.6,
+   "txt": "Divansh Rawat to Ekant Sen, SIX",
+   "bat": "Ekant Sen",
+   "bowl": "Divansh Rawat",
+   "tags": [
+    "6"
+   ],
+   "ts": 1798359224591
+  },
+  {
+   "k": "2-2.5",
+   "innings": 2,
+   "over": 2.5,
+   "txt": "Divansh Rawat to Ekant Sen, no run",
+   "bat": "Ekant Sen",
+   "bowl": "Divansh Rawat",
+   "tags": [],
+   "ts": 1798359175417
   },
   {
    "k": "2-2.4",
@@ -755,10 +789,10 @@
   {
    "team": "Himachal Pradesh",
    "short": "HP",
-   "runs": 18,
+   "runs": 25,
    "wickets": 1,
-   "overs": 2.4,
-   "rr": 6.75,
+   "overs": 3,
+   "rr": 8.33,
    "batting": [
     {
      "name": "Vaibhav Sharma",
@@ -781,21 +815,21 @@
     {
      "name": "Ekant Sen",
      "out": "batting",
-     "runs": 0,
-     "balls": 2,
+     "runs": 6,
+     "balls": 4,
      "fours": 0,
-     "sixes": 0,
-     "sr": 0
+     "sixes": 1,
+     "sr": 150
     }
    ],
    "bowling": [
     {
      "name": "Divansh Rawat",
-     "overs": 1.4,
+     "overs": 2,
      "maidens": 0,
-     "runs": 15,
+     "runs": 22,
      "wickets": 1,
-     "econ": 9
+     "econ": 11
     },
     {
      "name": "Ayush Badoni",
@@ -819,8 +853,8 @@
     "legByes": 1,
     "noBalls": 0,
     "penalty": 0,
-    "total": 4,
-    "wides": 3
+    "total": 5,
+    "wides": 4
    },
    "batting_team": true,
    "id": 251
