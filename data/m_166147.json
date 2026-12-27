@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-27T13:27:04+05:30",
- "generated_ist": "27 Dec, 01:27 PM IST",
+ "generated": "2026-12-27T13:30:09+05:30",
+ "generated_ist": "27 Dec, 01:30 PM IST",
  "match": {
   "id": "166147",
   "label": "VID vs BIH",
@@ -8,8 +8,8 @@
   "series": "Vijay Hazare Trophy Elite 2026-27",
   "venue": "Niranjan Shah Stadium C",
   "city": "Rajkot",
-  "state": "Innings Break",
-  "status": "Innings Break",
+  "state": "In Progress",
+  "status": "Bihar need 359 runs",
   "start": "9:00 AM",
   "day": "2026-12-27",
   "toss": {
@@ -17,7 +17,7 @@
    "tossWinnerName": "Bihar",
    "decision": "Bowling"
   },
-  "result": "Innings Break",
+  "result": "",
   "team1": "Vidarbha",
   "team2": "Bihar",
   "team1s": "VID",
@@ -36,6 +36,28 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798358289133",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Saurabh Dubey, left-arm fast medium, comes into the attack",
+   "bat": "Ashish Kumar",
+   "bowl": "Saurabh Dubey",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798358289133
+  },
+  {
+   "k": "t-1798358276895",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Ayush Ranjan and Ashish Kumar are at the crease. Ayush Ranjan is on strike. Nachiket Bhute will open the attack",
+   "bat": "BIH",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798358276895
+  },
   {
    "k": "t-1798355160235",
    "innings": 1,
@@ -101,6 +123,192 @@
    "tags": [],
    "kind": "text",
    "ts": 1798354834472
+  },
+  {
+   "k": "ov-2",
+   "innings": 2,
+   "over": 2.99,
+   "txt": "Over 2 — 0 Wd 0 2 0 0 4",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 7,
+   "ts": 1798358298031
+  },
+  {
+   "k": "2-2.4",
+   "innings": 2,
+   "over": 2.4,
+   "txt": "Nachiket Bhute to Ayush Ranjan, no run",
+   "bat": "Ayush Ranjan",
+   "bowl": "Nachiket Bhute",
+   "tags": [],
+   "ts": 1798358301890
+  },
+  {
+   "k": "2-2.3",
+   "innings": 2,
+   "over": 2.3,
+   "txt": "Nachiket Bhute to Ayush Ranjan, no run",
+   "bat": "Ayush Ranjan",
+   "bowl": "Nachiket Bhute",
+   "tags": [],
+   "ts": 1798358301459
+  },
+  {
+   "k": "2-2.2",
+   "innings": 2,
+   "over": 2.2,
+   "txt": "Nachiket Bhute to Ayush Ranjan, no run",
+   "bat": "Ayush Ranjan",
+   "bowl": "Nachiket Bhute",
+   "tags": [],
+   "ts": 1798358301053
+  },
+  {
+   "k": "2-2.1",
+   "innings": 2,
+   "over": 2.1,
+   "txt": "Nachiket Bhute to Ayush Ranjan, no run",
+   "bat": "Ayush Ranjan",
+   "bowl": "Nachiket Bhute",
+   "tags": [],
+   "ts": 1798358300627
+  },
+  {
+   "k": "ov-1",
+   "innings": 2,
+   "over": 1.99,
+   "txt": "Over 1 — 0 1 L1 0 1 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 4,
+   "ts": 1798358284948
+  },
+  {
+   "k": "2-1.6",
+   "innings": 2,
+   "over": 1.6,
+   "txt": "Saurabh Dubey to Ashish Kumar, FOUR",
+   "bat": "Ashish Kumar",
+   "bowl": "Saurabh Dubey",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798358298029
+  },
+  {
+   "k": "2-1.5",
+   "innings": 2,
+   "over": 1.5,
+   "txt": "Saurabh Dubey to Ashish Kumar, no run",
+   "bat": "Ashish Kumar",
+   "bowl": "Saurabh Dubey",
+   "tags": [],
+   "ts": 1798358296082
+  },
+  {
+   "k": "2-1.4",
+   "innings": 2,
+   "over": 1.4,
+   "txt": "Saurabh Dubey to Ashish Kumar, no run",
+   "bat": "Ashish Kumar",
+   "bowl": "Saurabh Dubey",
+   "tags": [],
+   "ts": 1798358295664
+  },
+  {
+   "k": "2-1.3",
+   "innings": 2,
+   "over": 1.3,
+   "txt": "Saurabh Dubey to Ashish Kumar, 2 runs",
+   "bat": "Ashish Kumar",
+   "bowl": "Saurabh Dubey",
+   "tags": [],
+   "ts": 1798358294401
+  },
+  {
+   "k": "2-1.2",
+   "innings": 2,
+   "over": 1.2,
+   "txt": "Saurabh Dubey to Ashish Kumar, no run",
+   "bat": "Ashish Kumar",
+   "bowl": "Saurabh Dubey",
+   "tags": [],
+   "ts": 1798358292140
+  },
+  {
+   "k": "2-1.1",
+   "innings": 2,
+   "over": 1.1,
+   "txt": "Saurabh Dubey to Ashish Kumar, no run",
+   "bat": "Ashish Kumar",
+   "bowl": "Saurabh Dubey",
+   "tags": [],
+   "ts": 1798358290041
+  },
+  {
+   "k": "2-0.6",
+   "innings": 2,
+   "over": 0.6,
+   "txt": "Nachiket Bhute to Ashish Kumar, 1 run",
+   "bat": "Ashish Kumar",
+   "bowl": "Nachiket Bhute",
+   "tags": [],
+   "ts": 1798358284946
+  },
+  {
+   "k": "2-0.5",
+   "innings": 2,
+   "over": 0.5,
+   "txt": "Nachiket Bhute to Ayush Ranjan, 1 run",
+   "bat": "Ayush Ranjan",
+   "bowl": "Nachiket Bhute",
+   "tags": [],
+   "ts": 1798358283660
+  },
+  {
+   "k": "2-0.4",
+   "innings": 2,
+   "over": 0.4,
+   "txt": "Nachiket Bhute to Ayush Ranjan, no run",
+   "bat": "Ayush Ranjan",
+   "bowl": "Nachiket Bhute",
+   "tags": [],
+   "ts": 1798358281991
+  },
+  {
+   "k": "2-0.3",
+   "innings": 2,
+   "over": 0.3,
+   "txt": "Nachiket Bhute to Ashish Kumar, leg byes, 1 run",
+   "bat": "Ashish Kumar",
+   "bowl": "Nachiket Bhute",
+   "tags": [],
+   "ts": 1798358281345
+  },
+  {
+   "k": "2-0.2",
+   "innings": 2,
+   "over": 0.2,
+   "txt": "Nachiket Bhute to Ayush Ranjan, 1 run",
+   "bat": "Ayush Ranjan",
+   "bowl": "Nachiket Bhute",
+   "tags": [],
+   "ts": 1798358279592
+  },
+  {
+   "k": "2-0.1",
+   "innings": 2,
+   "over": 0.1,
+   "txt": "Nachiket Bhute to Ayush Ranjan, no run",
+   "bat": "Ayush Ranjan",
+   "bowl": "Nachiket Bhute",
+   "tags": [],
+   "ts": 1798358277834
   },
   {
    "k": "ov-50",
@@ -475,7 +683,7 @@
     "total": 9,
     "wides": 5
    },
-   "batting_team": true,
+   "batting_team": false,
    "id": 248
   }
  ],
