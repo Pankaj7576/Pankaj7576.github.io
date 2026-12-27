@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-27T17:42:07+05:30",
- "generated_ist": "27 Dec, 05:42 PM IST",
+ "generated": "2026-12-27T17:46:02+05:30",
+ "generated_ist": "27 Dec, 05:46 PM IST",
  "match": {
   "id": "148041",
   "label": "RSA vs ENG",
@@ -9,7 +9,7 @@
   "venue": "SuperSport Park",
   "city": "Centurion",
   "state": "In Progress",
-  "status": "Day 2: 2nd Session - England trail by 49 runs",
+  "status": "Day 2: 2nd Session - England trail by 45 runs",
   "start": "1:30 PM",
   "day": "2026-12-26",
   "toss": {
@@ -36,6 +36,28 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798373546823",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Chris Morris on air feels South Africa have missed a trick by not going for Nortje at Ollie Robinson. We saw Robinson uncomfortable against Jansen with the short ball being used.",
+   "bat": "ENG",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798373546823
+  },
+  {
+   "k": "t-1798373419903",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "TdZ is Tony de Zorzi by the way. Saving my fingers for the long haul.",
+   "bat": "ENG",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798373419903
+  },
   {
    "k": "t-1798373268397",
    "innings": 2,
@@ -113,6 +135,38 @@
    "kind": "over",
    "runs": 4,
    "ts": 1798373397706
+  },
+  {
+   "k": "2-47.3",
+   "innings": 2,
+   "over": 47.3,
+   "txt": "Paterson to Ollie Robinson, no run",
+   "bat": "Ollie Robinson",
+   "bowl": "Dane Paterson",
+   "tags": [],
+   "ts": 1798373551872
+  },
+  {
+   "k": "2-47.2",
+   "innings": 2,
+   "over": 47.2,
+   "txt": "Paterson to Ollie Robinson, FOUR, Ryan Rickelton up. Full outside off, Ollie Robinson gets forward and lofts over mid-on. Right off the middle of the bat. He is ready to play his shots",
+   "bat": "Ollie Robinson",
+   "bowl": "Dane Paterson",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798373514366
+  },
+  {
+   "k": "2-47.1",
+   "innings": 2,
+   "over": 47.1,
+   "txt": "Paterson to Ollie Robinson, no run, short of length outside off, Ollie Robinsonis behind the line as he defends in front of mid-off",
+   "bat": "Ollie Robinson",
+   "bowl": "Dane Paterson",
+   "tags": [],
+   "ts": 1798373463333
   },
   {
    "k": "ov-46",
@@ -829,58 +883,6 @@
     "4"
    ],
    "ts": 1798370568993
-  },
-  {
-   "k": "2-37.2",
-   "innings": 2,
-   "over": 37.2,
-   "txt": "Paterson to Gus Atkinson, no run, full and angling into the stumps. Atkinson defends it back to the bowler",
-   "bat": "Gus Atkinson",
-   "bowl": "Dane Paterson",
-   "tags": [],
-   "ts": 1798370532924
-  },
-  {
-   "k": "2-37.1",
-   "innings": 2,
-   "over": 37.1,
-   "txt": "Paterson to Gus Atkinson, no run, that is a loose shot from Atkinson, length delivery outside off and shaping away. Atkinson flashes hard at it and misses",
-   "bat": "Gus Atkinson",
-   "bowl": "Dane Paterson",
-   "tags": [],
-   "ts": 1798370494929
-  },
-  {
-   "k": "2-36.6",
-   "innings": 2,
-   "over": 36.6,
-   "txt": "Kagiso Rabada to Jordan Cox, no run, length delivery outside off stump. Cox leaves it alone",
-   "bat": "Jordan Cox",
-   "bowl": "Kagiso Rabada",
-   "tags": [],
-   "ts": 1798370434890
-  },
-  {
-   "k": "2-36.5",
-   "innings": 2,
-   "over": 36.5,
-   "txt": "Kagiso Rabada to Jordan Cox, FOUR, runs coming thick and fast for England, back of a length and moving away. Cox plays it late and steers it down to third man. He used the pace of the bowler and it squirts away to the ropes",
-   "bat": "Jordan Cox",
-   "bowl": "Kagiso Rabada",
-   "tags": [
-    "4"
-   ],
-   "ts": 1798370391161
-  },
-  {
-   "k": "2-36.4",
-   "innings": 2,
-   "over": 36.4,
-   "txt": "Kagiso Rabada to Jordan Cox, no run, oh this one zips past the outside edge, length delivery nipping back in sharply at a good pace. Cox plays inside the line and is beaten all ends!",
-   "bat": "Jordan Cox",
-   "bowl": "Kagiso Rabada",
-   "tags": [],
-   "ts": 1798370349906
   }
  ],
  "posts": [],
@@ -1119,10 +1121,10 @@
   {
    "team": "England",
    "short": "ENG",
-   "runs": 198,
+   "runs": 203,
    "wickets": 7,
-   "overs": 47,
-   "rr": 4.21,
+   "overs": 47.5,
+   "rr": 4.24,
    "batting": [
     {
      "name": "Emilio Gay",
@@ -1191,19 +1193,19 @@
      "name": "Gus Atkinson",
      "out": "batting",
      "runs": 32,
-     "balls": 43,
+     "balls": 44,
      "fours": 5,
      "sixes": 0,
-     "sr": 74.42
+     "sr": 72.73
     },
     {
      "name": "Ollie Robinson",
      "out": "batting",
-     "runs": 11,
-     "balls": 11,
-     "fours": 2,
+     "runs": 16,
+     "balls": 15,
+     "fours": 3,
      "sixes": 0,
-     "sr": 100
+     "sr": 106.67
     }
    ],
    "bowling": [
@@ -1217,11 +1219,11 @@
     },
     {
      "name": "Dane Paterson",
-     "overs": 13,
+     "overs": 13.5,
      "maidens": 1,
-     "runs": 44,
+     "runs": 49,
      "wickets": 1,
-     "econ": 3.4
+     "econ": 3.5
     },
     {
      "name": "Marco Jansen",
