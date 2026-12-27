@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-27T17:46:02+05:30",
- "generated_ist": "27 Dec, 05:46 PM IST",
+ "generated": "2026-12-27T17:48:10+05:30",
+ "generated_ist": "27 Dec, 05:48 PM IST",
  "match": {
   "id": "148041",
   "label": "RSA vs ENG",
@@ -9,7 +9,7 @@
   "venue": "SuperSport Park",
   "city": "Centurion",
   "state": "In Progress",
-  "status": "Day 2: 2nd Session - England trail by 45 runs",
+  "status": "Day 2: 2nd Session - England trail by 38 runs",
   "start": "1:30 PM",
   "day": "2026-12-26",
   "toss": {
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798373709485",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Kagiso Rabada [14.0-1-55-3] is back into the attack",
+   "bat": "Ollie Robinson",
+   "bowl": "Kagiso Rabada",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798373709485
+  },
   {
    "k": "t-1798373546823",
    "innings": 2,
@@ -125,6 +136,50 @@
    "ts": 1798370485644
   },
   {
+   "k": "ov-48",
+   "innings": 2,
+   "over": 48.99,
+   "txt": "Over 48 — 0 4 0 1 0 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 5,
+   "ts": 1798373668904
+  },
+  {
+   "k": "2-48.3",
+   "innings": 2,
+   "over": 48.3,
+   "txt": "Kagiso Rabada to Ollie Robinson, FOUR, to third man",
+   "bat": "Ollie Robinson",
+   "bowl": "Kagiso Rabada",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798373811789
+  },
+  {
+   "k": "2-48.2",
+   "innings": 2,
+   "over": 48.2,
+   "txt": "Kagiso Rabada to Gus Atkinson, 1 run, good length outside off, Gus Atkinson goes on the back foot and pokes at it, but plays it down, wide of gully",
+   "bat": "Gus Atkinson",
+   "bowl": "Kagiso Rabada",
+   "tags": [],
+   "ts": 1798373776318
+  },
+  {
+   "k": "2-48.1",
+   "innings": 2,
+   "over": 48.1,
+   "txt": "Kagiso Rabada to Ollie Robinson, 1 run, short of length on middle, Ollie Robinson goes on the back foot and nudges it wide of deep square leg. Wants two but Gus Atkinson is happy with one",
+   "bat": "Ollie Robinson",
+   "bowl": "Kagiso Rabada",
+   "tags": [],
+   "ts": 1798373743653
+  },
+  {
    "k": "ov-47",
    "innings": 2,
    "over": 47.99,
@@ -135,6 +190,36 @@
    "kind": "over",
    "runs": 4,
    "ts": 1798373397706
+  },
+  {
+   "k": "2-47.6",
+   "innings": 2,
+   "over": 47.6,
+   "txt": "Paterson to Gus Atkinson, no run, full outside off, Gus Atkinson gets forward to push, it holds its line to take the thick outer half of the bat, finds cover. Went down though",
+   "bat": "Gus Atkinson",
+   "bowl": "Dane Paterson",
+   "tags": [],
+   "ts": 1798373668902
+  },
+  {
+   "k": "2-47.5",
+   "innings": 2,
+   "over": 47.5,
+   "txt": "Paterson to Gus Atkinson, no run, good length and down leg",
+   "bat": "Gus Atkinson",
+   "bowl": "Dane Paterson",
+   "tags": [],
+   "ts": 1798373630241
+  },
+  {
+   "k": "2-47.4",
+   "innings": 2,
+   "over": 47.4,
+   "txt": "Paterson to Ollie Robinson, 1 run, fullish outside off, Ollie Robinson opens the face of the bat and angles it wide of gully",
+   "bat": "Ollie Robinson",
+   "bowl": "Dane Paterson",
+   "tags": [],
+   "ts": 1798373595845
   },
   {
    "k": "2-47.3",
@@ -797,92 +882,6 @@
    "bowl": "Marco Jansen",
    "tags": [],
    "ts": 1798370895935
-  },
-  {
-   "k": "2-38.3",
-   "innings": 2,
-   "over": 38.3,
-   "txt": "Marco Jansen to Jordan Cox, FOUR, that region has been very busy of late, back of a length and he gets a bit of extra bounce. Cox closes the bat-face early as he was looking to play it through the leg-side, but the ball goes off the outside edge to third man",
-   "bat": "Jordan Cox",
-   "bowl": "Marco Jansen",
-   "tags": [
-    "4"
-   ],
-   "ts": 1798370839946
-  },
-  {
-   "k": "2-38.2",
-   "innings": 2,
-   "over": 38.2,
-   "txt": "Marco Jansen to Jordan Cox, no run, length delivery outside off and angling across. Cox leaves it alone",
-   "bat": "Jordan Cox",
-   "bowl": "Marco Jansen",
-   "tags": [],
-   "ts": 1798370803774
-  },
-  {
-   "k": "2-38.1",
-   "innings": 2,
-   "over": 38.1,
-   "txt": "Marco Jansen to Jordan Cox, no run, back of a length on middle and angling across. Cox gets right behind and defends it",
-   "bat": "Jordan Cox",
-   "bowl": "Marco Jansen",
-   "tags": [],
-   "ts": 1798370773799
-  },
-  {
-   "k": "ov-37",
-   "innings": 2,
-   "over": 37.99,
-   "txt": "Over 37 — 0 4 1 0 4 0",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 9,
-   "ts": 1798370434892
-  },
-  {
-   "k": "2-37.6",
-   "innings": 2,
-   "over": 37.6,
-   "txt": "Paterson to Gus Atkinson, no run, full and angling in. Atkinson defends it towards covers",
-   "bat": "Gus Atkinson",
-   "bowl": "Dane Paterson",
-   "tags": [],
-   "ts": 1798370700874
-  },
-  {
-   "k": "2-37.5",
-   "innings": 2,
-   "over": 37.5,
-   "txt": "Paterson to Gus Atkinson, no run, length delivery around the off-stump. Atkinson stays back and defends it",
-   "bat": "Gus Atkinson",
-   "bowl": "Dane Paterson",
-   "tags": [],
-   "ts": 1798370658561
-  },
-  {
-   "k": "2-37.4",
-   "innings": 2,
-   "over": 37.4,
-   "txt": "Paterson to Gus Atkinson, no run, back of a length delivery closer to the off-stump. Atkinson leaves it alone",
-   "bat": "Gus Atkinson",
-   "bowl": "Dane Paterson",
-   "tags": [],
-   "ts": 1798370621877
-  },
-  {
-   "k": "2-37.3",
-   "innings": 2,
-   "over": 37.3,
-   "txt": "Paterson to Gus Atkinson, FOUR, Atkinson is playing some gorgeous shots, full and on the pads. Easy pickings for Atkinson as he clips it effortlessly to deep mid-wicket",
-   "bat": "Gus Atkinson",
-   "bowl": "Dane Paterson",
-   "tags": [
-    "4"
-   ],
-   "ts": 1798370568993
   }
  ],
  "posts": [],
@@ -1121,9 +1120,9 @@
   {
    "team": "England",
    "short": "ENG",
-   "runs": 203,
+   "runs": 204,
    "wickets": 7,
-   "overs": 47.5,
+   "overs": 48.1,
    "rr": 4.24,
    "batting": [
     {
@@ -1193,33 +1192,33 @@
      "name": "Gus Atkinson",
      "out": "batting",
      "runs": 32,
-     "balls": 44,
+     "balls": 45,
      "fours": 5,
      "sixes": 0,
-     "sr": 72.73
+     "sr": 71.11
     },
     {
      "name": "Ollie Robinson",
      "out": "batting",
-     "runs": 16,
-     "balls": 15,
+     "runs": 17,
+     "balls": 16,
      "fours": 3,
      "sixes": 0,
-     "sr": 106.67
+     "sr": 106.25
     }
    ],
    "bowling": [
     {
      "name": "Kagiso Rabada",
-     "overs": 14,
+     "overs": 14.1,
      "maidens": 1,
-     "runs": 55,
+     "runs": 56,
      "wickets": 3,
-     "econ": 3.9
+     "econ": 4
     },
     {
      "name": "Dane Paterson",
-     "overs": 13.5,
+     "overs": 14,
      "maidens": 1,
      "runs": 49,
      "wickets": 1,
