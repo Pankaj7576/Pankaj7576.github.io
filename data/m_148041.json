@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-27T18:45:13+05:30",
- "generated_ist": "27 Dec, 06:45 PM IST",
+ "generated": "2026-12-27T18:48:14+05:30",
+ "generated_ist": "27 Dec, 06:48 PM IST",
  "match": {
   "id": "148041",
   "label": "RSA vs ENG",
@@ -9,7 +9,7 @@
   "venue": "SuperSport Park",
   "city": "Centurion",
   "state": "In Progress",
-  "status": "Day 2: 3rd Session - England lead by 8 runs",
+  "status": "Day 2: 3rd Session - England lead by 10 runs",
   "start": "1:30 PM",
   "day": "2026-12-26",
   "toss": {
@@ -91,6 +91,26 @@
    "kind": "over",
    "runs": 4,
    "ts": 1798377231011
+  },
+  {
+   "k": "2-57.3",
+   "innings": 2,
+   "over": 57.3,
+   "txt": "Anrich Nortje to Jofra Archer, 1 run, to mid-wicket",
+   "bat": "Jofra Archer",
+   "bowl": "Anrich Nortje",
+   "tags": [],
+   "ts": 1798377395505
+  },
+  {
+   "k": "2-57.2",
+   "innings": 2,
+   "over": 57.2,
+   "txt": "Anrich Nortje to Gus Atkinson, 1 run, to deep backward point",
+   "bat": "Gus Atkinson",
+   "bowl": "Anrich Nortje",
+   "tags": [],
+   "ts": 1798377352405
   },
   {
    "k": "2-57.1",
@@ -591,10 +611,10 @@
   {
    "team": "England",
    "short": "ENG",
-   "runs": 254,
+   "runs": 257,
    "wickets": 8,
-   "overs": 57,
-   "rr": 4.46,
+   "overs": 57.3,
+   "rr": 4.47,
    "batting": [
     {
      "name": "Emilio Gay",
@@ -662,11 +682,11 @@
     {
      "name": "Gus Atkinson",
      "out": "batting",
-     "runs": 65,
-     "balls": 76,
+     "runs": 66,
+     "balls": 77,
      "fours": 11,
      "sixes": 0,
-     "sr": 85.53
+     "sr": 85.71
     },
     {
      "name": "Ollie Robinson",
@@ -680,11 +700,11 @@
     {
      "name": "Jofra Archer",
      "out": "batting",
-     "runs": 3,
-     "balls": 7,
+     "runs": 5,
+     "balls": 9,
      "fours": 0,
      "sixes": 0,
-     "sr": 42.86
+     "sr": 55.56
     }
    ],
    "bowling": [
@@ -722,11 +742,11 @@
     },
     {
      "name": "Anrich Nortje",
-     "overs": 11,
+     "overs": 11.3,
      "maidens": 0,
-     "runs": 70,
+     "runs": 73,
      "wickets": 3,
-     "econ": 6.4
+     "econ": 6.3
     },
     {
      "name": "Aiden Markram",
