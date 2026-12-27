@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-27T16:48:10+05:30",
- "generated_ist": "27 Dec, 04:48 PM IST",
+ "generated": "2026-12-27T16:51:11+05:30",
+ "generated_ist": "27 Dec, 04:51 PM IST",
  "match": {
   "id": "167530",
   "label": "SYT vs MLR",
@@ -9,7 +9,7 @@
   "venue": "Sydney Showground Stadium",
   "city": "Sydney",
   "state": "In Progress",
-  "status": "Melbourne Renegades need 67 runs in 41 balls",
+  "status": "Melbourne Renegades need 64 runs in 36 balls",
   "start": "1:45 PM",
   "day": "2026-12-27",
   "toss": {
@@ -36,6 +36,28 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798370230543",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Thomas Stewart Rogers, left handed bat, comes to the crease",
+   "bat": "Tom Rogers",
+   "bowl": "Chris Green",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798370230543
+  },
+  {
+   "k": "t-1798370185350",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Chris Green to Ben Manenti, THATS OUT!! Caught!!",
+   "bat": "Ben Manenti",
+   "bowl": "Chris Green",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798370185350
+  },
   {
    "k": "t-1798370117756",
    "innings": 2,
@@ -158,6 +180,18 @@
    "ts": 1798360701646
   },
   {
+   "k": "ov-14",
+   "innings": 2,
+   "over": 14.99,
+   "txt": "Over 14 — W Wd W 0 1 2 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 4,
+   "ts": 1798370384528
+  },
+  {
    "k": "ov-13",
    "innings": 2,
    "over": 13.99,
@@ -168,6 +202,46 @@
    "kind": "over",
    "runs": 8,
    "ts": 1798369984257
+  },
+  {
+   "k": "2-13.6",
+   "innings": 2,
+   "over": 13.6,
+   "txt": "Chris Green to Sutherland, no run",
+   "bat": "Will Sutherland",
+   "bowl": "Chris Green",
+   "tags": [],
+   "ts": 1798370384526
+  },
+  {
+   "k": "2-13.5",
+   "innings": 2,
+   "over": 13.5,
+   "txt": "Chris Green to Sutherland, 2 runs",
+   "bat": "Will Sutherland",
+   "bowl": "Chris Green",
+   "tags": [],
+   "ts": 1798370365504
+  },
+  {
+   "k": "2-13.4",
+   "innings": 2,
+   "over": 13.4,
+   "txt": "Chris Green to Tom Rogers, 1 run, to cover",
+   "bat": "Thomas Stewart Rogers",
+   "bowl": "Chris Green",
+   "tags": [],
+   "ts": 1798370325408
+  },
+  {
+   "k": "2-13.3",
+   "innings": 2,
+   "over": 13.3,
+   "txt": "Chris Green to Tom Rogers, no run, on the sticks, Thomas Stewart Rogers defends it back to the bowler",
+   "bat": "Thomas Stewart Rogers",
+   "bowl": "Chris Green",
+   "tags": [],
+   "ts": 1798370303438
   },
   {
    "k": "2-13.2",
@@ -821,10 +895,10 @@
   {
    "team": "Melbourne Renegades",
    "short": "MLR",
-   "runs": 110,
+   "runs": 113,
    "wickets": 6,
-   "overs": 13.2,
-   "rr": 8.25,
+   "overs": 14,
+   "rr": 8.07,
    "batting": [
     {
      "name": "Josh Brown",
@@ -874,11 +948,11 @@
     {
      "name": "Will Sutherland",
      "out": "batting",
-     "runs": 5,
-     "balls": 3,
+     "runs": 7,
+     "balls": 5,
      "fours": 1,
      "sixes": 0,
-     "sr": 166.67
+     "sr": 140
     },
     {
      "name": "Ben Manenti",
@@ -888,6 +962,15 @@
      "fours": 0,
      "sixes": 0,
      "sr": 0
+    },
+    {
+     "name": "Thomas Stewart Rogers",
+     "out": "batting",
+     "runs": 1,
+     "balls": 2,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 50
     }
    ],
    "bowling": [
@@ -925,11 +1008,11 @@
     },
     {
      "name": "Chris Green",
-     "overs": 3.2,
+     "overs": 4,
      "maidens": 0,
-     "runs": 11,
+     "runs": 14,
      "wickets": 3,
-     "econ": 3.3
+     "econ": 3.5
     }
    ],
    "fow": [

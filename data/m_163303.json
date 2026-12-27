@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-27T16:48:09+05:30",
- "generated_ist": "27 Dec, 04:48 PM IST",
+ "generated": "2026-12-27T16:51:10+05:30",
+ "generated_ist": "27 Dec, 04:51 PM IST",
  "match": {
   "id": "163303",
   "label": "SKM vs MGLY",
@@ -1087,10 +1087,10 @@
   {
    "team": "Meghalaya",
    "short": "MGLY",
-   "runs": 248,
-   "wickets": 8,
-   "overs": 47.5,
-   "rr": 5.18,
+   "runs": 250,
+   "wickets": 9,
+   "overs": 48.5,
+   "rr": 5.12,
    "batting": [
     {
      "name": "Raj Biswa",
@@ -1166,31 +1166,40 @@
     },
     {
      "name": "Manish Sharma",
-     "out": "batting",
+     "out": "c Kranthi Kumar b Satyajeet Bachhav",
      "runs": 28,
-     "balls": 27,
+     "balls": 28,
      "fours": 1,
      "sixes": 0,
-     "sr": 103.7
+     "sr": 100
     },
     {
      "name": "Agreas Cham Cham Sangma",
      "out": "batting",
-     "runs": 1,
+     "runs": 2,
+     "balls": 5,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 40
+    },
+    {
+     "name": "Chengkam Sangma",
+     "out": "batting",
+     "runs": 0,
      "balls": 1,
      "fours": 0,
      "sixes": 0,
-     "sr": 100
+     "sr": 0
     }
    ],
    "bowling": [
     {
      "name": "Palzor Tamang",
-     "overs": 6.5,
+     "overs": 7,
      "maidens": 0,
      "runs": 42,
      "wickets": 2,
-     "econ": 6.1
+     "econ": 6
     },
     {
      "name": "Abishek Kumar",
@@ -1202,11 +1211,11 @@
     },
     {
      "name": "Satyajeet Bachhav",
-     "overs": 7,
+     "overs": 7.5,
      "maidens": 0,
-     "runs": 35,
-     "wickets": 0,
-     "econ": 5
+     "runs": 36,
+     "wickets": 1,
+     "econ": 4.6
     },
     {
      "name": "Kranthi Kumar",
@@ -1289,14 +1298,20 @@
      "over": 47.3,
      "runs": 246,
      "n": 8
+    },
+    {
+     "name": "Manish Sharma",
+     "over": 48.4,
+     "runs": 250,
+     "n": 9
     }
    ],
    "extras": {
     "byes": 0,
-    "legByes": 3,
+    "legByes": 4,
     "noBalls": 0,
     "penalty": 0,
-    "total": 9,
+    "total": 10,
     "wides": 6
    },
    "batting_team": true,

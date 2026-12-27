@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-27T16:48:13+05:30",
- "generated_ist": "27 Dec, 04:48 PM IST",
+ "generated": "2026-12-27T16:51:16+05:30",
+ "generated_ist": "27 Dec, 04:51 PM IST",
  "match": {
   "id": "148041",
   "label": "RSA vs ENG",
@@ -9,7 +9,7 @@
   "venue": "SuperSport Park",
   "city": "Centurion",
   "state": "In Progress",
-  "status": "Day 2: 2nd Session - England trail by 96 runs",
+  "status": "Day 2: 2nd Session - England trail by 91 runs",
   "start": "1:30 PM",
   "day": "2026-12-26",
   "toss": {
@@ -135,6 +135,38 @@
    "kind": "over",
    "runs": 13,
    "ts": 1798370166139
+  },
+  {
+   "k": "2-36.5",
+   "innings": 2,
+   "over": 36.5,
+   "txt": "Kagiso Rabada to Jordan Cox, FOUR, to third man",
+   "bat": "Jordan Cox",
+   "bowl": "Kagiso Rabada",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798370391161
+  },
+  {
+   "k": "2-36.4",
+   "innings": 2,
+   "over": 36.4,
+   "txt": "Kagiso Rabada to Jordan Cox, no run, oh this one zips past the outside edge, length delivery nipping back in sharply at a good pace. Cox plays inside the line and is beaten all ends!",
+   "bat": "Jordan Cox",
+   "bowl": "Kagiso Rabada",
+   "tags": [],
+   "ts": 1798370349906
+  },
+  {
+   "k": "2-36.3",
+   "innings": 2,
+   "over": 36.3,
+   "txt": "Kagiso Rabada to Gus Atkinson, 1 run, to square leg",
+   "bat": "Gus Atkinson",
+   "bowl": "Kagiso Rabada",
+   "tags": [],
+   "ts": 1798370312942
   },
   {
    "k": "2-36.2",
@@ -883,10 +915,10 @@
   {
    "team": "England",
    "short": "ENG",
-   "runs": 151,
+   "runs": 147,
    "wickets": 6,
-   "overs": 36.2,
-   "rr": 4.16,
+   "overs": 36.1,
+   "rr": 4.06,
    "batting": [
     {
      "name": "Emilio Gay",
@@ -954,21 +986,21 @@
     {
      "name": "Gus Atkinson",
      "out": "batting",
-     "runs": 14,
-     "balls": 10,
-     "fours": 3,
+     "runs": 10,
+     "balls": 9,
+     "fours": 2,
      "sixes": 0,
-     "sr": 140
+     "sr": 111.11
     }
    ],
    "bowling": [
     {
      "name": "Kagiso Rabada",
-     "overs": 13.2,
+     "overs": 13.1,
      "maidens": 1,
-     "runs": 50,
+     "runs": 46,
      "wickets": 3,
-     "econ": 3.8
+     "econ": 3.5
     },
     {
      "name": "Dane Paterson",
