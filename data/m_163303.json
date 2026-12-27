@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-27T13:24:22+05:30",
- "generated_ist": "27 Dec, 01:24 PM IST",
+ "generated": "2026-12-27T13:27:11+05:30",
+ "generated_ist": "27 Dec, 01:27 PM IST",
  "match": {
   "id": "163303",
   "label": "SKM vs MGLY",
@@ -8,8 +8,8 @@
   "series": "Vijay Hazare Trophy Plate 2026",
   "venue": "Holkar Stadium",
   "city": "Indore",
-  "state": "Innings Break",
-  "status": "Innings Break",
+  "state": "In Progress",
+  "status": "Meghalaya need 289 runs",
   "start": "9:00 AM",
   "day": "2026-12-27",
   "toss": {
@@ -17,7 +17,7 @@
    "tossWinnerName": "Meghalaya",
    "decision": "Bowling"
   },
-  "result": "Innings Break",
+  "result": "",
   "team1": "Sikkim",
   "team2": "Meghalaya",
   "team1s": "SKM",
@@ -36,6 +36,28 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798358040252",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Abishek Kumar, right-arm medium, comes into the attack",
+   "bat": "Raj Biswa",
+   "bowl": "Abishek Kumar",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798358040252
+  },
+  {
+   "k": "t-1798358017031",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Raj Biswa and Swarajeet Das are at the crease. Raj Biswa is on strike. Palzor Tamang will open the attack",
+   "bat": "MGLY",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798358017031
+  },
   {
    "k": "t-1798355707605",
    "innings": 1,
@@ -79,6 +101,88 @@
    "tags": [],
    "kind": "text",
    "ts": 1798355359503
+  },
+  {
+   "k": "ov-1",
+   "innings": 2,
+   "over": 1.99,
+   "txt": "Over 1 — 0 1 0 2 L1 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 5,
+   "ts": 1798358035546
+  },
+  {
+   "k": "2-1.1",
+   "innings": 2,
+   "over": 1.1,
+   "txt": "Abishek Kumar to Raj Biswa, no run",
+   "bat": "Raj Biswa",
+   "bowl": "Abishek Kumar",
+   "tags": [],
+   "ts": 1798358041094
+  },
+  {
+   "k": "2-0.6",
+   "innings": 2,
+   "over": 0.6,
+   "txt": "Palzor Tamang to Raj Biswa, 1 run",
+   "bat": "Raj Biswa",
+   "bowl": "Palzor Tamang",
+   "tags": [],
+   "ts": 1798358035544
+  },
+  {
+   "k": "2-0.5",
+   "innings": 2,
+   "over": 0.5,
+   "txt": "Palzor Tamang to Swarajeet Das, leg byes, 1 run",
+   "bat": "Swarajeet Das",
+   "bowl": "Palzor Tamang",
+   "tags": [],
+   "ts": 1798358033143
+  },
+  {
+   "k": "2-0.4",
+   "innings": 2,
+   "over": 0.4,
+   "txt": "Palzor Tamang to Swarajeet Das, 2 runs",
+   "bat": "Swarajeet Das",
+   "bowl": "Palzor Tamang",
+   "tags": [],
+   "ts": 1798358030861
+  },
+  {
+   "k": "2-0.3",
+   "innings": 2,
+   "over": 0.3,
+   "txt": "Palzor Tamang to Swarajeet Das, no run",
+   "bat": "Swarajeet Das",
+   "bowl": "Palzor Tamang",
+   "tags": [],
+   "ts": 1798358027987
+  },
+  {
+   "k": "2-0.2",
+   "innings": 2,
+   "over": 0.2,
+   "txt": "Palzor Tamang to Raj Biswa, 1 run",
+   "bat": "Raj Biswa",
+   "bowl": "Palzor Tamang",
+   "tags": [],
+   "ts": 1798358027344
+  },
+  {
+   "k": "2-0.1",
+   "innings": 2,
+   "over": 0.1,
+   "txt": "Palzor Tamang to Raj Biswa, no run",
+   "bat": "Raj Biswa",
+   "bowl": "Palzor Tamang",
+   "tags": [],
+   "ts": 1798358025624
   },
   {
    "k": "ov-50",
@@ -467,8 +571,65 @@
     "total": 12,
     "wides": 11
    },
-   "batting_team": true,
+   "batting_team": false,
    "id": 466
+  },
+  {
+   "team": "Meghalaya",
+   "short": "MGLY",
+   "runs": 5,
+   "wickets": 0,
+   "overs": 1.1,
+   "rr": 4.29,
+   "batting": [
+    {
+     "name": "Raj Biswa",
+     "out": "batting",
+     "runs": 2,
+     "balls": 4,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 50
+    },
+    {
+     "name": "Swarajeet Das",
+     "out": "batting",
+     "runs": 2,
+     "balls": 3,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 66.67
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Palzor Tamang",
+     "overs": 1,
+     "maidens": 0,
+     "runs": 4,
+     "wickets": 0,
+     "econ": 4
+    },
+    {
+     "name": "Abishek Kumar",
+     "overs": 0.1,
+     "maidens": 0,
+     "runs": 0,
+     "wickets": 0,
+     "econ": 0
+    }
+   ],
+   "fow": [],
+   "extras": {
+    "byes": 0,
+    "legByes": 1,
+    "noBalls": 0,
+    "penalty": 0,
+    "total": 1,
+    "wides": 0
+   },
+   "batting_team": true,
+   "id": 462
   }
  ],
  "snap": {

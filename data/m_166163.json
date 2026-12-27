@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-27T13:24:13+05:30",
- "generated_ist": "27 Dec, 01:24 PM IST",
+ "generated": "2026-12-27T13:27:05+05:30",
+ "generated_ist": "27 Dec, 01:27 PM IST",
  "match": {
   "id": "166163",
   "label": "MP vs RLYS",
@@ -8,8 +8,8 @@
   "series": "Vijay Hazare Trophy Elite 2026-27",
   "venue": "Sanosara Cricket Ground B",
   "city": "Rajkot",
-  "state": "Innings Break",
-  "status": "Innings Break",
+  "state": "In Progress",
+  "status": "Railways need 320 runs",
   "start": "9:00 AM",
   "day": "2026-12-27",
   "toss": {
@@ -17,7 +17,7 @@
    "tossWinnerName": "Railways",
    "decision": "Bowling"
   },
-  "result": "Innings Break",
+  "result": "",
   "team1": "Railways",
   "team2": "Madhya Pradesh",
   "team1s": "RLYS",
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798358156661",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Eshaan Goyal and Jayant Lakhan are at the crease. Eshaan Goyal is on strike. Ravi Kiran will open the attack",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798358156661
+  },
   {
    "k": "t-1798355459538",
    "innings": 1,
@@ -68,6 +79,18 @@
    "tags": [],
    "kind": "text",
    "ts": 1798354764294
+  },
+  {
+   "k": "2-0.1",
+   "innings": 2,
+   "over": 0.1,
+   "txt": "Ravi Kiran to Eshaan Goyal, FOUR",
+   "bat": "Eshaan Goyal",
+   "bowl": "Ravi Kiran",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798358166393
   },
   {
    "k": "ov-50",
@@ -465,7 +488,7 @@
     "total": 8,
     "wides": 7
    },
-   "batting_team": true,
+   "batting_team": false,
    "id": 167
   }
  ],

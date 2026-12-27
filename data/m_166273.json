@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-27T13:24:27+05:30",
- "generated_ist": "27 Dec, 01:24 PM IST",
+ "generated": "2026-12-27T13:27:15+05:30",
+ "generated_ist": "27 Dec, 01:27 PM IST",
  "match": {
   "id": "166273",
   "label": "UP vs KAR",
@@ -9,7 +9,7 @@
   "venue": "Taurian World School Ground",
   "city": "Ranchi",
   "state": "In Progress",
-  "status": "Karnataka need 232 runs",
+  "status": "Karnataka need 231 runs",
   "start": "8:45 AM",
   "day": "2026-12-27",
   "toss": {
@@ -59,6 +59,18 @@
    "ts": 1798357108783
   },
   {
+   "k": "ov-7",
+   "innings": 2,
+   "over": 7.99,
+   "txt": "Over 7 — 0 1 1 1 0 L1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 4,
+   "ts": 1798358036384
+  },
+  {
    "k": "ov-6",
    "innings": 2,
    "over": 6.99,
@@ -69,6 +81,16 @@
    "kind": "over",
    "runs": 4,
    "ts": 1798357890838
+  },
+  {
+   "k": "2-6.6",
+   "innings": 2,
+   "over": 6.6,
+   "txt": "Karan Choudhary to Nikin Jose, leg byes, 1 run",
+   "bat": "Nikin Jose",
+   "bowl": "Karan Choudhary",
+   "tags": [],
+   "ts": 1798358036382
   },
   {
    "k": "2-6.5",
@@ -587,19 +609,19 @@
   {
    "team": "Karnataka",
    "short": "KAR",
-   "runs": 32,
+   "runs": 33,
    "wickets": 1,
-   "overs": 6.5,
-   "rr": 4.68,
+   "overs": 7,
+   "rr": 4.71,
    "batting": [
     {
      "name": "Nikin Jose",
      "out": "batting",
      "runs": 19,
-     "balls": 23,
+     "balls": 24,
      "fours": 3,
      "sixes": 0,
-     "sr": 82.61
+     "sr": 79.17
     },
     {
      "name": "Devdutt Padikkal",
@@ -623,11 +645,11 @@
    "bowling": [
     {
      "name": "Karan Choudhary",
-     "overs": 3.5,
+     "overs": 4,
      "maidens": 0,
      "runs": 21,
      "wickets": 0,
-     "econ": 5.5
+     "econ": 5.2
     },
     {
      "name": "Prashant Veer",
@@ -648,10 +670,10 @@
    ],
    "extras": {
     "byes": 0,
-    "legByes": 0,
+    "legByes": 1,
     "noBalls": 0,
     "penalty": 0,
-    "total": 0,
+    "total": 1,
     "wides": 0
    },
    "batting_team": true,
