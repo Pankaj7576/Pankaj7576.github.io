@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-27T14:12:14+05:30",
- "generated_ist": "27 Dec, 02:12 PM IST",
+ "generated": "2026-12-27T14:15:14+05:30",
+ "generated_ist": "27 Dec, 02:15 PM IST",
  "match": {
   "id": "166157",
   "label": "UTK vs AP",
@@ -9,7 +9,7 @@
   "venue": "Sanosara Cricket Ground A",
   "city": "Rajkot",
   "state": "In Progress",
-  "status": "Andhra need 290 runs",
+  "status": "Andhra need 284 runs",
   "start": "9:00 AM",
   "day": "2026-12-27",
   "toss": {
@@ -59,6 +59,58 @@
    "ts": 1798360248323
   },
   {
+   "k": "ov-11",
+   "innings": 2,
+   "over": 11.99,
+   "txt": "Over 11 — 0 0 0 1 1 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 3,
+   "ts": 1798360941359
+  },
+  {
+   "k": "2-11.4",
+   "innings": 2,
+   "over": 11.4,
+   "txt": "Aditya Rawat to Shaik Rasheed, 1 run",
+   "bat": "Shaik Rasheed",
+   "bowl": "Aditya Rawat",
+   "tags": [],
+   "ts": 1798360949192
+  },
+  {
+   "k": "2-11.3",
+   "innings": 2,
+   "over": 11.3,
+   "txt": "Aditya Rawat to Shaik Rasheed, 2 runs",
+   "bat": "Shaik Rasheed",
+   "bowl": "Aditya Rawat",
+   "tags": [],
+   "ts": 1798360946615
+  },
+  {
+   "k": "2-11.2",
+   "innings": 2,
+   "over": 11.2,
+   "txt": "Aditya Rawat to Shaik Rasheed, no run",
+   "bat": "Shaik Rasheed",
+   "bowl": "Aditya Rawat",
+   "tags": [],
+   "ts": 1798360944849
+  },
+  {
+   "k": "2-11.1",
+   "innings": 2,
+   "over": 11.1,
+   "txt": "Aditya Rawat to CR Gnaneshwar, 1 run",
+   "bat": "CR Gnaneshwar",
+   "bowl": "Aditya Rawat",
+   "tags": [],
+   "ts": 1798360944281
+  },
+  {
    "k": "ov-10",
    "innings": 2,
    "over": 10.99,
@@ -69,6 +121,26 @@
    "kind": "over",
    "runs": 8,
    "ts": 1798360601697
+  },
+  {
+   "k": "2-10.6",
+   "innings": 2,
+   "over": 10.6,
+   "txt": "Mayank Mishra to CR Gnaneshwar, 1 run",
+   "bat": "CR Gnaneshwar",
+   "bowl": "Mayank Mishra",
+   "tags": [],
+   "ts": 1798360941357
+  },
+  {
+   "k": "2-10.5",
+   "innings": 2,
+   "over": 10.5,
+   "txt": "Mayank Mishra to Shaik Rasheed, 1 run",
+   "bat": "Shaik Rasheed",
+   "bowl": "Mayank Mishra",
+   "tags": [],
+   "ts": 1798360939842
   },
   {
    "k": "2-10.4",
@@ -483,10 +555,10 @@
   {
    "team": "Andhra",
    "short": "AP",
-   "runs": 67,
+   "runs": 75,
    "wickets": 1,
-   "overs": 10.4,
-   "rr": 6.28,
+   "overs": 12,
+   "rr": 6.25,
    "batting": [
     {
      "name": "Maramreddy Hemanth Reddy",
@@ -500,20 +572,20 @@
     {
      "name": "CR Gnaneshwar",
      "out": "batting",
-     "runs": 33,
-     "balls": 38,
+     "runs": 36,
+     "balls": 41,
      "fours": 5,
      "sixes": 0,
-     "sr": 86.84
+     "sr": 87.8
     },
     {
      "name": "Shaik Rasheed",
      "out": "batting",
-     "runs": 25,
-     "balls": 20,
+     "runs": 30,
+     "balls": 25,
      "fours": 4,
      "sixes": 0,
-     "sr": 125
+     "sr": 120
     }
    ],
    "bowling": [
@@ -535,19 +607,19 @@
     },
     {
      "name": "Aditya Rawat",
-     "overs": 2,
+     "overs": 3,
      "maidens": 0,
-     "runs": 13,
+     "runs": 19,
      "wickets": 0,
-     "econ": 6.5
+     "econ": 6.3
     },
     {
      "name": "Mayank Mishra",
-     "overs": 1.4,
+     "overs": 2,
      "maidens": 0,
-     "runs": 9,
+     "runs": 11,
      "wickets": 0,
-     "econ": 5.4
+     "econ": 5.5
     }
    ],
    "fow": [

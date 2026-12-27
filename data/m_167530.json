@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-27T14:12:34+05:30",
- "generated_ist": "27 Dec, 02:12 PM IST",
+ "generated": "2026-12-27T14:15:43+05:30",
+ "generated_ist": "27 Dec, 02:15 PM IST",
  "match": {
   "id": "167530",
   "label": "SYT vs MLR",
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798360913585",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Will Sutherland, right-arm fast medium, comes into the attack",
+   "bat": "David Warner",
+   "bowl": "Sutherland",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798360913585
+  },
   {
    "k": "t-1798360701646",
    "innings": 1,
@@ -81,6 +92,28 @@
    "ts": 1798360544369
   },
   {
+   "k": "ov-5",
+   "innings": 1,
+   "over": 5.99,
+   "txt": "Over 5 — W 0 0 4 0 4",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 8,
+   "ts": 1798360843492
+  },
+  {
+   "k": "1-5.1",
+   "innings": 1,
+   "over": 5.1,
+   "txt": "Sutherland to David Warner, no run, Will Sutherland goes across the left-hander and gets it to swing in a touch. David Warner looks to dab it to the off-side and gets a thick inside edge back to Will Sutherland",
+   "bat": "David Warner",
+   "bowl": "Will Sutherland",
+   "tags": [],
+   "ts": 1798360920362
+  },
+  {
    "k": "ov-4",
    "innings": 1,
    "over": 4.99,
@@ -93,10 +126,22 @@
    "ts": 1798360506317
   },
   {
+   "k": "1-4.6",
+   "innings": 1,
+   "over": 4.6,
+   "txt": "Michael Bracewell to Bancroft, FOUR, another reverse sweep and another boundary for Michael Bracewell. Was slower and wider of off. Cameron Bancroft sinks low and hits it past backward point. No chance of stopping that once it beats the in-field",
+   "bat": "Cameron Bancroft",
+   "bowl": "Michael Bracewell",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798360843490
+  },
+  {
    "k": "1-4.5",
    "innings": 1,
    "over": 4.5,
-   "txt": "Michael Bracewell to Bancroft, no run",
+   "txt": "Michael Bracewell to Bancroft, no run, flatter on middle. Driven back to Michael Bracewell",
    "bat": "Cameron Bancroft",
    "bowl": "Michael Bracewell",
    "tags": [],
@@ -106,7 +151,7 @@
    "k": "1-4.4",
    "innings": 1,
    "over": 4.4,
-   "txt": "Michael Bracewell to Bancroft, FOUR, to deep backward point",
+   "txt": "Michael Bracewell to Bancroft, FOUR, another attempt on the reverse sweep. This time he connects well and hits it hard and past backward point. Raced away for four",
    "bat": "Cameron Bancroft",
    "bowl": "Michael Bracewell",
    "tags": [
@@ -233,26 +278,6 @@
    "bowl": "Mustafizur Rahman",
    "tags": [],
    "ts": 1798360176262
-  },
-  {
-   "k": "1-2.5",
-   "innings": 1,
-   "over": 2.5,
-   "txt": "Mustafizur Rahman to Matthew Gilkes, 1 run, short and wide outside off, Matthew Gilkes cuts it to deep point. Came of the toe end of the bat",
-   "bat": "Matthew Gilkes",
-   "bowl": "Mustafizur Rahman",
-   "tags": [],
-   "ts": 1798360105602
-  },
-  {
-   "k": "1-2.4",
-   "innings": 1,
-   "over": 2.4,
-   "txt": "Mustafizur Rahman to Matthew Gilkes, no run, full and angled into the pads. Matthew Gilkes misses the flick. Tries to hit it hard and gets pinged on the front pad",
-   "bat": "Matthew Gilkes",
-   "bowl": "Mustafizur Rahman",
-   "tags": [],
-   "ts": 1798360060837
   }
  ],
  "posts": [],
@@ -260,10 +285,10 @@
   {
    "team": "Sydney Thunder",
    "short": "SYT",
-   "runs": 43,
+   "runs": 56,
    "wickets": 1,
-   "overs": 4.4,
-   "rr": 9.21,
+   "overs": 5.5,
+   "rr": 9.6,
    "batting": [
     {
      "name": "Matthew Gilkes",
@@ -277,20 +302,20 @@
     {
      "name": "David Warner",
      "out": "batting",
-     "runs": 15,
-     "balls": 11,
+     "runs": 23,
+     "balls": 15,
      "fours": 2,
-     "sixes": 1,
-     "sr": 136.36
+     "sixes": 2,
+     "sr": 153.33
     },
     {
      "name": "Cameron Bancroft",
      "out": "batting",
-     "runs": 4,
-     "balls": 3,
-     "fours": 1,
+     "runs": 9,
+     "balls": 6,
+     "fours": 2,
      "sixes": 0,
-     "sr": 133.33
+     "sr": 150
     }
    ],
    "bowling": [
@@ -320,11 +345,19 @@
     },
     {
      "name": "Michael Bracewell",
-     "overs": 0.4,
+     "overs": 1,
      "maidens": 0,
-     "runs": 4,
+     "runs": 8,
      "wickets": 1,
-     "econ": 6
+     "econ": 8
+    },
+    {
+     "name": "Will Sutherland",
+     "overs": 0.5,
+     "maidens": 0,
+     "runs": 9,
+     "wickets": 0,
+     "econ": 10.8
     }
    ],
    "fow": [

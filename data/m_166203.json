@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-27T14:12:22+05:30",
- "generated_ist": "27 Dec, 02:12 PM IST",
+ "generated": "2026-12-27T14:15:29+05:30",
+ "generated_ist": "27 Dec, 02:15 PM IST",
  "match": {
   "id": "166203",
   "label": "CDG vs MAH",
@@ -9,7 +9,7 @@
   "venue": "Narendra Modi Stadium B Ground",
   "city": "Ahmedabad",
   "state": "In Progress",
-  "status": "Maharashtra need 222 runs",
+  "status": "Maharashtra need 218 runs",
   "start": "9:00 AM",
   "day": "2026-12-27",
   "toss": {
@@ -58,6 +58,46 @@
    "kind": "over",
    "runs": 2,
    "ts": 1798360856037
+  },
+  {
+   "k": "2-11.4",
+   "innings": 2,
+   "over": 11.4,
+   "txt": "Mohit Soni to Rushikesh Sonawane, no run",
+   "bat": "Rushikesh Sonawane",
+   "bowl": "Mohit Soni",
+   "tags": [],
+   "ts": 1798361007645
+  },
+  {
+   "k": "2-11.3",
+   "innings": 2,
+   "over": 11.3,
+   "txt": "Mohit Soni to Ruturaj Gaikwad, 1 run",
+   "bat": "Ruturaj Gaikwad",
+   "bowl": "Mohit Soni",
+   "tags": [],
+   "ts": 1798361005929
+  },
+  {
+   "k": "2-11.2",
+   "innings": 2,
+   "over": 11.2,
+   "txt": "Mohit Soni to Rushikesh Sonawane, 1 run",
+   "bat": "Rushikesh Sonawane",
+   "bowl": "Mohit Soni",
+   "tags": [],
+   "ts": 1798361004268
+  },
+  {
+   "k": "2-11.1",
+   "innings": 2,
+   "over": 11.1,
+   "txt": "Mohit Soni to Ruturaj Gaikwad, 1 run",
+   "bat": "Ruturaj Gaikwad",
+   "bowl": "Mohit Soni",
+   "tags": [],
+   "ts": 1798361002592
   },
   {
    "k": "ov-10",
@@ -206,18 +246,6 @@
    "ts": 1798360393193
   },
   {
-   "k": "ov-8",
-   "innings": 2,
-   "over": 8.99,
-   "txt": "Over 8 — 0 1 1 0 4 0",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 6,
-   "ts": 1798360100098
-  },
-  {
    "k": "2-8.6",
    "innings": 2,
    "over": 8.6,
@@ -238,58 +266,6 @@
    "bowl": "Mandeep Singh",
    "tags": [],
    "ts": 1798360381562
-  },
-  {
-   "k": "2-8.4",
-   "innings": 2,
-   "over": 8.4,
-   "txt": "Mandeep Singh to Rushikesh Sonawane, FOUR",
-   "bat": "Rushikesh Sonawane",
-   "bowl": "Mandeep Singh",
-   "tags": [
-    "4"
-   ],
-   "ts": 1798360380079
-  },
-  {
-   "k": "2-8.3",
-   "innings": 2,
-   "over": 8.3,
-   "txt": "Mandeep Singh to Rushikesh Sonawane, no run",
-   "bat": "Rushikesh Sonawane",
-   "bowl": "Mandeep Singh",
-   "tags": [],
-   "ts": 1798360378342
-  },
-  {
-   "k": "2-8.2",
-   "innings": 2,
-   "over": 8.2,
-   "txt": "Mandeep Singh to Rushikesh Sonawane, no run",
-   "bat": "Rushikesh Sonawane",
-   "bowl": "Mandeep Singh",
-   "tags": [],
-   "ts": 1798360377938
-  },
-  {
-   "k": "2-8.1",
-   "innings": 2,
-   "over": 8.1,
-   "txt": "Mandeep Singh to Ruturaj Gaikwad, 1 run",
-   "bat": "Ruturaj Gaikwad",
-   "bowl": "Mandeep Singh",
-   "tags": [],
-   "ts": 1798360377614
-  },
-  {
-   "k": "2-7.6",
-   "innings": 2,
-   "over": 7.6,
-   "txt": "Mohit Soni to Rushikesh Sonawane, no run",
-   "bat": "Rushikesh Sonawane",
-   "bowl": "Mohit Soni",
-   "tags": [],
-   "ts": 1798360100096
   }
  ],
  "posts": [],
@@ -483,10 +459,10 @@
   {
    "team": "Maharashtra",
    "short": "MAH",
-   "runs": 62,
+   "runs": 60,
    "wickets": 1,
-   "overs": 11,
-   "rr": 5.64,
+   "overs": 10,
+   "rr": 6,
    "batting": [
     {
      "name": "Prithvi Shaw",
@@ -500,20 +476,20 @@
     {
      "name": "Ruturaj Gaikwad",
      "out": "batting",
-     "runs": 24,
-     "balls": 25,
+     "runs": 23,
+     "balls": 21,
      "fours": 3,
      "sixes": 0,
-     "sr": 96
+     "sr": 109.52
     },
     {
      "name": "Rushikesh Sonawane",
      "out": "batting",
-     "runs": 21,
-     "balls": 24,
+     "runs": 20,
+     "balls": 22,
      "fours": 3,
      "sixes": 0,
-     "sr": 87.5
+     "sr": 90.91
     }
    ],
    "bowling": [
@@ -540,14 +516,6 @@
      "runs": 20,
      "wickets": 0,
      "econ": 6.7
-    },
-    {
-     "name": "Nishunk Birla",
-     "overs": 1,
-     "maidens": 0,
-     "runs": 2,
-     "wickets": 0,
-     "econ": 2
     }
    ],
    "fow": [
