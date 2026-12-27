@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-27T20:15:10+05:30",
- "generated_ist": "27 Dec, 08:15 PM IST",
+ "generated": "2026-12-27T20:18:18+05:30",
+ "generated_ist": "27 Dec, 08:18 PM IST",
  "match": {
   "id": "151668",
   "label": "IND vs SL",
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798382725246",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Eshan Malinga [2.0-0-32-1] is back into the attack",
+   "bat": "Naman Dhir",
+   "bowl": "Eshan Malinga",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798382725246
+  },
   {
    "k": "t-1798382575450",
    "innings": 1,
@@ -125,6 +136,48 @@
    "ts": 1798381053585
   },
   {
+   "k": "ov-15",
+   "innings": 1,
+   "over": 15.99,
+   "txt": "Over 15 — 6 6 4 W 1 2",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 19,
+   "ts": 1798382655925
+  },
+  {
+   "k": "1-15.3",
+   "innings": 1,
+   "over": 15.3,
+   "txt": "Eshan Malinga to Tilak Varma, no run, short and wide outside off, angling away, Tilak Varma reaches out and ends up toe ending it to the man at cover and can't find a single",
+   "bat": "Tilak Varma",
+   "bowl": "Eshan Malinga",
+   "tags": [],
+   "ts": 1798382798774
+  },
+  {
+   "k": "1-15.2",
+   "innings": 1,
+   "over": 15.2,
+   "txt": "Eshan Malinga to Naman Dhir, 1 run, to long-on",
+   "bat": "Naman Dhir",
+   "bowl": "Eshan Malinga",
+   "tags": [],
+   "ts": 1798382756823
+  },
+  {
+   "k": "1-15.1",
+   "innings": 1,
+   "over": 15.1,
+   "txt": "Eshan Malinga to Naman Dhir, no run, yorker length and Naman Dhir jams it back to Eshan Malinga",
+   "bat": "Naman Dhir",
+   "bowl": "Eshan Malinga",
+   "tags": [],
+   "ts": 1798382729537
+  },
+  {
    "k": "ov-14",
    "innings": 1,
    "over": 14.99,
@@ -135,6 +188,16 @@
    "kind": "over",
    "runs": 6,
    "ts": 1798382331614
+  },
+  {
+   "k": "1-14.6",
+   "innings": 1,
+   "over": 14.6,
+   "txt": "Tharindu Ratnayake to Tilak Varma, 2 runs, to backward square leg",
+   "bat": "Tilak Varma",
+   "bowl": "Tharindu Ratnayake",
+   "tags": [],
+   "ts": 1798382655923
   },
   {
    "k": "1-14.5",
@@ -560,10 +623,10 @@
   {
    "team": "India",
    "short": "IND",
-   "runs": 197,
+   "runs": 200,
    "wickets": 4,
-   "overs": 14.5,
-   "rr": 13.28,
+   "overs": 15.2,
+   "rr": 13.04,
    "batting": [
     {
      "name": "Vaibhav Sooryavanshi",
@@ -604,20 +667,20 @@
     {
      "name": "Tilak Varma",
      "out": "batting",
-     "runs": 52,
-     "balls": 28,
+     "runs": 54,
+     "balls": 29,
      "fours": 3,
      "sixes": 3,
-     "sr": 185.71
+     "sr": 186.21
     },
     {
      "name": "Naman Dhir",
      "out": "batting",
-     "runs": 1,
-     "balls": 1,
+     "runs": 2,
+     "balls": 3,
      "fours": 0,
      "sixes": 0,
-     "sr": 100
+     "sr": 66.67
     }
    ],
    "bowling": [
@@ -639,19 +702,19 @@
     },
     {
      "name": "Tharindu Ratnayake",
-     "overs": 3.5,
+     "overs": 4,
      "maidens": 0,
-     "runs": 49,
+     "runs": 51,
      "wickets": 2,
      "econ": 12.8
     },
     {
      "name": "Eshan Malinga",
-     "overs": 2,
+     "overs": 2.2,
      "maidens": 0,
-     "runs": 32,
+     "runs": 33,
      "wickets": 1,
-     "econ": 16
+     "econ": 14.1
     },
     {
      "name": "Janith Liyanage",
