@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-27T19:27:17+05:30",
- "generated_ist": "27 Dec, 07:27 PM IST",
+ "generated": "2026-12-27T19:30:20+05:30",
+ "generated_ist": "27 Dec, 07:30 PM IST",
  "match": {
   "id": "148041",
   "label": "RSA vs ENG",
@@ -9,7 +9,7 @@
   "venue": "SuperSport Park",
   "city": "Centurion",
   "state": "In Progress",
-  "status": "Day 2: 3rd Session - South Africa trail by 6 runs",
+  "status": "Day 2: 3rd Session - South Africa trail by 4 runs",
   "start": "1:30 PM",
   "day": "2026-12-26",
   "toss": {
@@ -190,6 +190,36 @@
    "kind": "over",
    "runs": 5,
    "ts": 1798379716905
+  },
+  {
+   "k": "3-3.5",
+   "innings": 3,
+   "over": 3.5,
+   "txt": "Gus Atkinson to MJ Ackerman, no run",
+   "bat": "Marques Ackerman",
+   "bowl": "Gus Atkinson",
+   "tags": [],
+   "ts": 1798379924294
+  },
+  {
+   "k": "3-3.4",
+   "innings": 3,
+   "over": 3.4,
+   "txt": "Gus Atkinson to MJ Ackerman, no run, back of a length on off, seaming away, Ackerman opens his bat-face and glides it behind. Duckett at gully dives to his left to stop it",
+   "bat": "Marques Ackerman",
+   "bowl": "Gus Atkinson",
+   "tags": [],
+   "ts": 1798379893756
+  },
+  {
+   "k": "3-3.3",
+   "innings": 3,
+   "over": 3.3,
+   "txt": "Gus Atkinson to MJ Ackerman, 2 runs, short of length on off, Ackerman picks up the length quickly. He swipes it to the right of long leg and rushes back for the second run",
+   "bat": "Marques Ackerman",
+   "bowl": "Gus Atkinson",
+   "tags": [],
+   "ts": 1798379857656
   },
   {
    "k": "3-3.2",
@@ -852,38 +882,6 @@
    "bowl": "Marco Jansen",
    "tags": [],
    "ts": 1798376647544
-  },
-  {
-   "k": "2-54.4",
-   "innings": 2,
-   "over": 54.4,
-   "txt": "Marco Jansen to Gus Atkinson, FOUR, thunderous stroke! A shortish delivery around middle and leg, angling away, sits up nicely for Atkinson. He stands tall and nails the pull over mid-wicket to find the fence. He played that with a lot of authority",
-   "bat": "Gus Atkinson",
-   "bowl": "Marco Jansen",
-   "tags": [
-    "4"
-   ],
-   "ts": 1798376605980
-  },
-  {
-   "k": "2-54.3",
-   "innings": 2,
-   "over": 54.3,
-   "txt": "Marco Jansen to Gus Atkinson, no run, back of a length delivery in the tight off-stump channel, Atkinson covers the line and stonewalls it",
-   "bat": "Gus Atkinson",
-   "bowl": "Marco Jansen",
-   "tags": [],
-   "ts": 1798376561966
-  },
-  {
-   "k": "2-54.2",
-   "innings": 2,
-   "over": 54.2,
-   "txt": "Marco Jansen to Gus Atkinson, 2 runs, Atkinson hangs back to the length delivery around off and opens his bat-face to glide it nicely to third man. de Zorzi is square so he has good ground to cover and slides to stop it. A couple taken",
-   "bat": "Gus Atkinson",
-   "bowl": "Marco Jansen",
-   "tags": [],
-   "ts": 1798376526465
   }
  ],
  "posts": [],
@@ -1353,10 +1351,10 @@
   {
    "team": "South Africa",
    "short": "RSA",
-   "runs": 14,
+   "runs": 16,
    "wickets": 0,
-   "overs": 3.2,
-   "rr": 4.2,
+   "overs": 3.5,
+   "rr": 4.17,
    "batting": [
     {
      "name": "Aiden Markram",
@@ -1370,11 +1368,11 @@
     {
      "name": "Marques Ackerman",
      "out": "batting",
-     "runs": 10,
-     "balls": 9,
+     "runs": 12,
+     "balls": 12,
      "fours": 2,
      "sixes": 0,
-     "sr": 111.11
+     "sr": 100
     }
    ],
    "bowling": [
@@ -1388,11 +1386,11 @@
     },
     {
      "name": "Gus Atkinson",
-     "overs": 1.2,
+     "overs": 1.5,
      "maidens": 0,
-     "runs": 9,
+     "runs": 11,
      "wickets": 0,
-     "econ": 6.8
+     "econ": 6
     }
    ],
    "fow": [],
