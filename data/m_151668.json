@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-27T19:06:08+05:30",
- "generated_ist": "27 Dec, 07:06 PM IST",
+ "generated": "2026-12-27T19:09:05+05:30",
+ "generated_ist": "27 Dec, 07:09 PM IST",
  "match": {
   "id": "151668",
   "label": "IND vs SL",
@@ -36,6 +36,28 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798378550640",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Chamindu Wickramasinghe, right-arm medium, comes into the attack",
+   "bat": "Vaibhav Sooryavanshi",
+   "bowl": "Chamindu Wickramasinghe",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798378550640
+  },
+  {
+   "k": "t-1798378305998",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "That was the 100th six for Vaibhav Sooryavanshi in all T20s in 2026.There have been 22 instances of a batter hitting 100 sixes in a calendar year in Men’s T20 cricket.Of those, Sooryavanshi in 2026 has the best balls/six ratio (5.2)He is the only player to hit 100 sixes in a year before turning 22. The next best for anyone in that age group is 87 by Lhuan-dre Pretorius, also in 2026.",
+   "bat": "IND",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798378305998
+  },
   {
    "k": "t-1798378264709",
    "innings": 1,
@@ -235,6 +257,48 @@
    "ts": 1798292530090
   },
   {
+   "k": "ov-1",
+   "innings": 1,
+   "over": 1.99,
+   "txt": "Over 1 — 6 0 0 0 6 L1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 13,
+   "ts": 1798378506763
+  },
+  {
+   "k": "1-1.2",
+   "innings": 1,
+   "over": 1.2,
+   "txt": "Wickramasinghe to Vaibhav Sooryavanshi, wide",
+   "bat": "Vaibhav Sooryavanshi",
+   "bowl": "Chamindu Wickramasinghe",
+   "tags": [],
+   "ts": 1798378614876
+  },
+  {
+   "k": "1-1.1",
+   "innings": 1,
+   "over": 1.1,
+   "txt": "Wickramasinghe to Vaibhav Sooryavanshi, no run",
+   "bat": "Vaibhav Sooryavanshi",
+   "bowl": "Chamindu Wickramasinghe",
+   "tags": [],
+   "ts": 1798378574396
+  },
+  {
+   "k": "1-0.6",
+   "innings": 1,
+   "over": 0.6,
+   "txt": "Nuwan Thushara to Vaibhav Sooryavanshi, leg byes, 1 run, fullish and shaping into the pads, and the line is just outside leg. Vaibhav looks to whip it towards the leg side but makes no contact. They sneak in a leg-bye as the ball rolls towards the cover region",
+   "bat": "Vaibhav Sooryavanshi",
+   "bowl": "Nuwan Thushara",
+   "tags": [],
+   "ts": 1798378506761
+  },
+  {
    "k": "1-0.5",
    "innings": 1,
    "over": 0.5,
@@ -294,19 +358,19 @@
   {
    "team": "India",
    "short": "IND",
-   "runs": 12,
+   "runs": 21,
    "wickets": 0,
-   "overs": 0.5,
-   "rr": 14.4,
+   "overs": 1.1,
+   "rr": 18,
    "batting": [
     {
      "name": "Vaibhav Sooryavanshi",
      "out": "batting",
-     "runs": 12,
-     "balls": 5,
+     "runs": 18,
+     "balls": 8,
      "fours": 0,
-     "sixes": 2,
-     "sr": 240
+     "sixes": 3,
+     "sr": 225
     },
     {
      "name": "Abhishek Sharma",
@@ -321,21 +385,29 @@
    "bowling": [
     {
      "name": "Nuwan Thushara",
-     "overs": 0.5,
+     "overs": 1,
      "maidens": 0,
      "runs": 12,
      "wickets": 0,
-     "econ": 14.4
+     "econ": 12
+    },
+    {
+     "name": "Chamindu Wickramasinghe",
+     "overs": 0.1,
+     "maidens": 0,
+     "runs": 8,
+     "wickets": 0,
+     "econ": 48
     }
    ],
    "fow": [],
    "extras": {
     "byes": 0,
-    "legByes": 0,
-    "noBalls": 0,
+    "legByes": 1,
+    "noBalls": 1,
     "penalty": 0,
-    "total": 0,
-    "wides": 0
+    "total": 3,
+    "wides": 1
    },
    "batting_team": true,
    "id": 2
