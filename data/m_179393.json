@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-28T19:12:07+05:30",
- "generated_ist": "28 Dec, 07:12 PM IST",
+ "generated": "2026-12-28T19:15:04+05:30",
+ "generated_ist": "28 Dec, 07:15 PM IST",
  "match": {
   "id": "179393",
   "label": "UPK vs RAJY",
@@ -147,6 +147,30 @@
    "ts": 1798413929638
   },
   {
+   "k": "ov-2",
+   "innings": 1,
+   "over": 2.99,
+   "txt": "Over 2 — W 0 0 0 4 6",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 10,
+   "ts": 1798465328490
+  },
+  {
+   "k": "1-2.1",
+   "innings": 1,
+   "over": 2.1,
+   "txt": "Manthan Ram to Shreyash Bajpai, SIX",
+   "bat": "Shreyash Bajpai",
+   "bowl": "Manthan Ram",
+   "tags": [
+    "6"
+   ],
+   "ts": 1798465418420
+  },
+  {
    "k": "ov-1",
    "innings": 1,
    "over": 1.99,
@@ -157,6 +181,18 @@
    "kind": "over",
    "runs": 3,
    "ts": 1798464989352
+  },
+  {
+   "k": "1-1.6",
+   "innings": 1,
+   "over": 1.6,
+   "txt": "Vishal Godara to Tushar Verma, SIX",
+   "bat": "Tushar Verma",
+   "bowl": "Vishal Godara",
+   "tags": [
+    "6"
+   ],
+   "ts": 1798465328488
   },
   {
    "k": "1-1.5",
@@ -278,10 +314,10 @@
   {
    "team": "UP Kings",
    "short": "UPK",
-   "runs": 3,
+   "runs": 19,
    "wickets": 1,
-   "overs": 1.1,
-   "rr": 2.57,
+   "overs": 2.1,
+   "rr": 8.77,
    "batting": [
     {
      "name": "Sonu Yadav",
@@ -295,29 +331,38 @@
     {
      "name": "Shreyash Bajpai",
      "out": "batting",
-     "runs": 1,
-     "balls": 4,
+     "runs": 7,
+     "balls": 5,
      "fours": 0,
-     "sixes": 0,
-     "sr": 25
+     "sixes": 1,
+     "sr": 140
+    },
+    {
+     "name": "Tushar Verma",
+     "out": "batting",
+     "runs": 10,
+     "balls": 5,
+     "fours": 1,
+     "sixes": 1,
+     "sr": 200
     }
    ],
    "bowling": [
     {
      "name": "Manthan Ram",
-     "overs": 1,
+     "overs": 1.1,
      "maidens": 0,
-     "runs": 3,
+     "runs": 9,
      "wickets": 0,
-     "econ": 3
+     "econ": 7.7
     },
     {
      "name": "Vishal Godara",
-     "overs": 0.1,
+     "overs": 1,
      "maidens": 0,
-     "runs": 0,
+     "runs": 10,
      "wickets": 1,
-     "econ": 0
+     "econ": 10
     }
    ],
    "fow": [
