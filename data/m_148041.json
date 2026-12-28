@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-28T14:37:07+05:30",
- "generated_ist": "28 Dec, 02:37 PM IST",
+ "generated": "2026-12-28T14:42:13+05:30",
+ "generated_ist": "28 Dec, 02:42 PM IST",
  "match": {
   "id": "148041",
   "label": "RSA vs ENG",
@@ -8,8 +8,8 @@
   "series": "England tour of South Africa, 2026-27",
   "venue": "SuperSport Park",
   "city": "Centurion",
-  "state": "Drink",
-  "status": "Day 3: Drinks  - South Africa lead by 136 runs",
+  "state": "In Progress",
+  "status": "Day 3: 1st Session - South Africa lead by 140 runs",
   "start": "1:30 PM",
   "day": "2026-12-26",
   "toss": {
@@ -59,6 +59,28 @@
    "ts": 1798448493891
   },
   {
+   "k": "ov-37",
+   "innings": 3,
+   "over": 37.99,
+   "txt": "Over 37 — 1 0 0 0 0 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 1,
+   "ts": 1798449045585
+  },
+  {
+   "k": "3-37.1",
+   "innings": 3,
+   "over": 37.1,
+   "txt": "Dan Lawrence to Temba Bavuma, 3 runs, 88 km/h, floated up full outside off, Bavuma presses forward to drive firmly through extra cover.",
+   "bat": "Temba Bavuma",
+   "bowl": "Dan Lawrence",
+   "tags": [],
+   "ts": 1798449113153
+  },
+  {
    "k": "ov-36",
    "innings": 3,
    "over": 36.99,
@@ -69,6 +91,66 @@
    "kind": "over",
    "runs": 1,
    "ts": 1798448620567
+  },
+  {
+   "k": "3-36.6",
+   "innings": 3,
+   "over": 36.6,
+   "txt": "Gus Atkinson to David Bedingham, no run, 136.6 km/h, pitched up, driven back at the bowler",
+   "bat": "David Bedingham",
+   "bowl": "Gus Atkinson",
+   "tags": [],
+   "ts": 1798449045583
+  },
+  {
+   "k": "3-36.5",
+   "innings": 3,
+   "over": 36.5,
+   "txt": "Gus Atkinson to David Bedingham, no run, 136.1 km/h, on a length and wide of off, left alone",
+   "bat": "David Bedingham",
+   "bowl": "Gus Atkinson",
+   "tags": [],
+   "ts": 1798449009066
+  },
+  {
+   "k": "3-36.4",
+   "innings": 3,
+   "over": 36.4,
+   "txt": "Gus Atkinson to David Bedingham, no run, 136.2 km/h, Bedingham push-drives this length ball to mid-on",
+   "bat": "David Bedingham",
+   "bowl": "Gus Atkinson",
+   "tags": [],
+   "ts": 1798448970961
+  },
+  {
+   "k": "3-36.3",
+   "innings": 3,
+   "over": 36.3,
+   "txt": "Gus Atkinson to David Bedingham, no run, 136.7 km/h, turns this short of length delivery to midwicket",
+   "bat": "David Bedingham",
+   "bowl": "Gus Atkinson",
+   "tags": [],
+   "ts": 1798448934412
+  },
+  {
+   "k": "3-36.2",
+   "innings": 3,
+   "over": 36.2,
+   "txt": "Gus Atkinson to David Bedingham, no run, 140.3 km/h, back of a length, Bedingham covers the line to defend",
+   "bat": "David Bedingham",
+   "bowl": "Gus Atkinson",
+   "tags": [],
+   "ts": 1798448898928
+  },
+  {
+   "k": "3-36.1",
+   "innings": 3,
+   "over": 36.1,
+   "txt": "Gus Atkinson to Temba Bavuma, 1 run, pitched up outside off, driven firmly and away from his body. A single to deep point",
+   "bat": "Temba Bavuma",
+   "bowl": "Gus Atkinson",
+   "tags": [],
+   "ts": 1798448865562
   },
   {
    "k": "ov-35",
@@ -143,18 +225,6 @@
    "ts": 1798448498560
   },
   {
-   "k": "ov-34",
-   "innings": 3,
-   "over": 34.99,
-   "txt": "Over 34 — 4 1 0 0 1 4",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 10,
-   "ts": 1798448109994
-  },
-  {
    "k": "3-34.6",
    "innings": 3,
    "over": 34.6,
@@ -203,69 +273,592 @@
    "bowl": "Gus Atkinson",
    "tags": [],
    "ts": 1798448417532
-  },
-  {
-   "k": "3-34.1",
-   "innings": 3,
-   "over": 34.1,
-   "txt": "Gus Atkinson to Temba Bavuma, no run, 136.9 km/h, fences this length ball to gully",
-   "bat": "Temba Bavuma",
-   "bowl": "Gus Atkinson",
-   "tags": [],
-   "ts": 1798448415788
-  },
-  {
-   "k": "3-33.6",
-   "innings": 3,
-   "over": 33.6,
-   "txt": "Jofra Archer to David Bedingham, FOUR, Bedingham is timing the ball beautifully. 136.9 km/h, short of length on leg, Bedingham stands tall and closes the bat-face to clip it in front of square on the leg-side. 10 runs off the over",
-   "bat": "David Bedingham",
-   "bowl": "Jofra Archer",
-   "tags": [
-    "4"
-   ],
-   "ts": 1798448109992
-  },
-  {
-   "k": "3-33.5",
-   "innings": 3,
-   "over": 33.5,
-   "txt": "Jofra Archer to Temba Bavuma, 1 run, 135.3 km/h, nip-backer. Bavuma adjusts well despite getting cramped for room to turn it to midwicket",
-   "bat": "Temba Bavuma",
-   "bowl": "Jofra Archer",
-   "tags": [],
-   "ts": 1798448063576
-  },
-  {
-   "k": "3-33.4",
-   "innings": 3,
-   "over": 33.4,
-   "txt": "Jofra Archer to Temba Bavuma, no run, 136.6 km/h, short of length delivery, blocked off the back foot",
-   "bat": "Temba Bavuma",
-   "bowl": "Jofra Archer",
-   "tags": [],
-   "ts": 1798448018081
-  },
-  {
-   "k": "3-33.3",
-   "innings": 3,
-   "over": 33.3,
-   "txt": "Jofra Archer to Temba Bavuma, no run, 136.4 km/h, good bounce from a length outside off, Bavuma pokes and belatedly draws his bat in. Beaten on the outside edge",
-   "bat": "Temba Bavuma",
-   "bowl": "Jofra Archer",
-   "tags": [],
-   "ts": 1798447978051
-  },
-  {
-   "k": "3-33.2",
-   "innings": 3,
-   "over": 33.2,
-   "txt": "Jofra Archer to David Bedingham, 1 run, 138.4 km/h, short of length, punched to the left of cover-point",
-   "bat": "David Bedingham",
-   "bowl": "Jofra Archer",
-   "tags": [],
-   "ts": 1798447930781
   }
  ],
- "posts": []
+ "posts": [],
+ "innings": [
+  {
+   "team": "South Africa",
+   "short": "RSA",
+   "runs": 247,
+   "wickets": 10,
+   "overs": 75.4,
+   "rr": 3.26,
+   "batting": [
+    {
+     "name": "Aiden Markram",
+     "out": "b Ollie Robinson",
+     "runs": 0,
+     "balls": 4,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 0
+    },
+    {
+     "name": "Marques Ackerman",
+     "out": "c Emilio Gay b Jofra Archer",
+     "runs": 25,
+     "balls": 28,
+     "fours": 4,
+     "sixes": 1,
+     "sr": 89.29
+    },
+    {
+     "name": "David Bedingham",
+     "out": "c Jordan Cox b Ollie Robinson",
+     "runs": 6,
+     "balls": 11,
+     "fours": 1,
+     "sixes": 0,
+     "sr": 54.55
+    },
+    {
+     "name": "Temba Bavuma",
+     "out": "c Ben Duckett b Gus Atkinson",
+     "runs": 84,
+     "balls": 193,
+     "fours": 10,
+     "sixes": 0,
+     "sr": 43.52
+    },
+    {
+     "name": "Tony de Zorzi",
+     "out": "c Harry Brook b Gus Atkinson",
+     "runs": 14,
+     "balls": 35,
+     "fours": 2,
+     "sixes": 0,
+     "sr": 40
+    },
+    {
+     "name": "Ryan Rickelton",
+     "out": "c Jamie Smith b Sonny Baker",
+     "runs": 43,
+     "balls": 81,
+     "fours": 5,
+     "sixes": 0,
+     "sr": 53.09
+    },
+    {
+     "name": "Wiaan Mulder",
+     "out": "c Jordan Cox b Dan Lawrence",
+     "runs": 16,
+     "balls": 26,
+     "fours": 2,
+     "sixes": 0,
+     "sr": 61.54
+    },
+    {
+     "name": "Marco Jansen",
+     "out": "c Ben Duckett b Dan Lawrence",
+     "runs": 36,
+     "balls": 53,
+     "fours": 7,
+     "sixes": 0,
+     "sr": 67.92
+    },
+    {
+     "name": "Kagiso Rabada",
+     "out": "c and b Jofra Archer",
+     "runs": 7,
+     "balls": 12,
+     "fours": 1,
+     "sixes": 0,
+     "sr": 58.33
+    },
+    {
+     "name": "Anrich Nortje",
+     "out": "not out",
+     "runs": 8,
+     "balls": 9,
+     "fours": 2,
+     "sixes": 0,
+     "sr": 88.89
+    },
+    {
+     "name": "Dane Paterson",
+     "out": "b Dan Lawrence",
+     "runs": 0,
+     "balls": 3,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Ollie Robinson",
+     "overs": 18,
+     "maidens": 6,
+     "runs": 32,
+     "wickets": 2,
+     "econ": 1.8
+    },
+    {
+     "name": "Gus Atkinson",
+     "overs": 15,
+     "maidens": 4,
+     "runs": 54,
+     "wickets": 2,
+     "econ": 3.6
+    },
+    {
+     "name": "Jofra Archer",
+     "overs": 17,
+     "maidens": 3,
+     "runs": 74,
+     "wickets": 2,
+     "econ": 4.4
+    },
+    {
+     "name": "Sonny Baker",
+     "overs": 15,
+     "maidens": 2,
+     "runs": 48,
+     "wickets": 1,
+     "econ": 3.2
+    },
+    {
+     "name": "Harry Brook",
+     "overs": 1,
+     "maidens": 0,
+     "runs": 8,
+     "wickets": 0,
+     "econ": 8
+    },
+    {
+     "name": "Dan Lawrence",
+     "overs": 9.4,
+     "maidens": 1,
+     "runs": 24,
+     "wickets": 3,
+     "econ": 2.5
+    }
+   ],
+   "fow": [
+    {
+     "name": "Aiden Markram",
+     "over": 0.4,
+     "runs": 0,
+     "n": 1
+    },
+    {
+     "name": "David Bedingham",
+     "over": 4.3,
+     "runs": 18,
+     "n": 2
+    },
+    {
+     "name": "Marques Ackerman",
+     "over": 9.3,
+     "runs": 32,
+     "n": 3
+    },
+    {
+     "name": "Tony de Zorzi",
+     "over": 20.2,
+     "runs": 55,
+     "n": 4
+    },
+    {
+     "name": "Ryan Rickelton",
+     "over": 48.6,
+     "runs": 149,
+     "n": 5
+    },
+    {
+     "name": "Wiaan Mulder",
+     "over": 59.1,
+     "runs": 180,
+     "n": 6
+    },
+    {
+     "name": "Temba Bavuma",
+     "over": 67.4,
+     "runs": 213,
+     "n": 7
+    },
+    {
+     "name": "Kagiso Rabada",
+     "over": 72.3,
+     "runs": 232,
+     "n": 8
+    },
+    {
+     "name": "Marco Jansen",
+     "over": 75.1,
+     "runs": 247,
+     "n": 9
+    },
+    {
+     "name": "Dane Paterson",
+     "over": 75.4,
+     "runs": 247,
+     "n": 10
+    }
+   ],
+   "extras": {
+    "byes": 0,
+    "legByes": 7,
+    "noBalls": 1,
+    "penalty": 0,
+    "total": 8,
+    "wides": 0
+   },
+   "batting_team": true,
+   "id": 11
+  },
+  {
+   "team": "England",
+   "short": "ENG",
+   "runs": 267,
+   "wickets": 10,
+   "overs": 60.2,
+   "rr": 4.43,
+   "batting": [
+    {
+     "name": "Emilio Gay",
+     "out": "c Aiden Markram b Dane Paterson",
+     "runs": 18,
+     "balls": 38,
+     "fours": 2,
+     "sixes": 0,
+     "sr": 47.37
+    },
+    {
+     "name": "Ben Duckett",
+     "out": "c Ryan Rickelton b Kagiso Rabada",
+     "runs": 10,
+     "balls": 19,
+     "fours": 1,
+     "sixes": 0,
+     "sr": 52.63
+    },
+    {
+     "name": "Jamie Smith",
+     "out": "c Aiden Markram b Kagiso Rabada",
+     "runs": 9,
+     "balls": 13,
+     "fours": 2,
+     "sixes": 0,
+     "sr": 69.23
+    },
+    {
+     "name": "Joe Root",
+     "out": "c Ryan Rickelton b Kagiso Rabada",
+     "runs": 46,
+     "balls": 75,
+     "fours": 8,
+     "sixes": 0,
+     "sr": 61.33
+    },
+    {
+     "name": "Harry Brook",
+     "out": "c Ryan Rickelton b Anrich Nortje",
+     "runs": 18,
+     "balls": 38,
+     "fours": 3,
+     "sixes": 0,
+     "sr": 47.37
+    },
+    {
+     "name": "Dan Lawrence",
+     "out": "c Ryan Rickelton b Anrich Nortje",
+     "runs": 14,
+     "balls": 22,
+     "fours": 3,
+     "sixes": 0,
+     "sr": 63.64
+    },
+    {
+     "name": "Jordan Cox",
+     "out": "c David Bedingham b Marco Jansen",
+     "runs": 26,
+     "balls": 28,
+     "fours": 5,
+     "sixes": 0,
+     "sr": 92.86
+    },
+    {
+     "name": "Gus Atkinson",
+     "out": "c Tony de Zorzi b Anrich Nortje",
+     "runs": 75,
+     "balls": 85,
+     "fours": 11,
+     "sixes": 1,
+     "sr": 88.24
+    },
+    {
+     "name": "Ollie Robinson",
+     "out": "c Ryan Rickelton b Anrich Nortje",
+     "runs": 25,
+     "balls": 32,
+     "fours": 4,
+     "sixes": 0,
+     "sr": 78.12
+    },
+    {
+     "name": "Jofra Archer",
+     "out": "c Anrich Nortje b Aiden Markram",
+     "runs": 6,
+     "balls": 14,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 42.86
+    },
+    {
+     "name": "Sonny Baker",
+     "out": "not out",
+     "runs": 0,
+     "balls": 4,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Kagiso Rabada",
+     "overs": 16,
+     "maidens": 1,
+     "runs": 73,
+     "wickets": 3,
+     "econ": 4.6
+    },
+    {
+     "name": "Dane Paterson",
+     "overs": 14,
+     "maidens": 1,
+     "runs": 49,
+     "wickets": 1,
+     "econ": 3.5
+    },
+    {
+     "name": "Marco Jansen",
+     "overs": 12,
+     "maidens": 1,
+     "runs": 46,
+     "wickets": 1,
+     "econ": 3.8
+    },
+    {
+     "name": "Wiaan Mulder",
+     "overs": 3,
+     "maidens": 1,
+     "runs": 12,
+     "wickets": 0,
+     "econ": 4
+    },
+    {
+     "name": "Anrich Nortje",
+     "overs": 13,
+     "maidens": 0,
+     "runs": 82,
+     "wickets": 4,
+     "econ": 6.3
+    },
+    {
+     "name": "Aiden Markram",
+     "overs": 2.2,
+     "maidens": 1,
+     "runs": 1,
+     "wickets": 1,
+     "econ": 0.4
+    }
+   ],
+   "fow": [
+    {
+     "name": "Ben Duckett",
+     "over": 6.2,
+     "runs": 15,
+     "n": 1
+    },
+    {
+     "name": "Jamie Smith",
+     "over": 10.5,
+     "runs": 33,
+     "n": 2
+    },
+    {
+     "name": "Emilio Gay",
+     "over": 11.5,
+     "runs": 37,
+     "n": 3
+    },
+    {
+     "name": "Harry Brook",
+     "over": 27.2,
+     "runs": 99,
+     "n": 4
+    },
+    {
+     "name": "Joe Root",
+     "over": 32.5,
+     "runs": 120,
+     "n": 5
+    },
+    {
+     "name": "Dan Lawrence",
+     "over": 33.4,
+     "runs": 128,
+     "n": 6
+    },
+    {
+     "name": "Jordan Cox",
+     "over": 44.1,
+     "runs": 184,
+     "n": 7
+    },
+    {
+     "name": "Ollie Robinson",
+     "over": 53.4,
+     "runs": 233,
+     "n": 8
+    },
+    {
+     "name": "Gus Atkinson",
+     "over": 59.2,
+     "runs": 267,
+     "n": 9
+    },
+    {
+     "name": "Jofra Archer",
+     "over": 60.2,
+     "runs": 267,
+     "n": 10
+    }
+   ],
+   "extras": {
+    "byes": 2,
+    "legByes": 2,
+    "noBalls": 6,
+    "penalty": 0,
+    "total": 20,
+    "wides": 10
+   },
+   "batting_team": false,
+   "id": 9
+  },
+  {
+   "team": "South Africa",
+   "short": "RSA",
+   "runs": 160,
+   "wickets": 2,
+   "overs": 37.1,
+   "rr": 4.3,
+   "batting": [
+    {
+     "name": "Aiden Markram",
+     "out": "c Jordan Cox b Jofra Archer",
+     "runs": 19,
+     "balls": 31,
+     "fours": 4,
+     "sixes": 0,
+     "sr": 61.29
+    },
+    {
+     "name": "Marques Ackerman",
+     "out": "c Dan Lawrence b Gus Atkinson",
+     "runs": 12,
+     "balls": 13,
+     "fours": 2,
+     "sixes": 0,
+     "sr": 92.31
+    },
+    {
+     "name": "David Bedingham",
+     "out": "batting",
+     "runs": 84,
+     "balls": 86,
+     "fours": 15,
+     "sixes": 0,
+     "sr": 97.67
+    },
+    {
+     "name": "Temba Bavuma",
+     "out": "batting",
+     "runs": 42,
+     "balls": 95,
+     "fours": 5,
+     "sixes": 1,
+     "sr": 44.21
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Ollie Robinson",
+     "overs": 12,
+     "maidens": 3,
+     "runs": 55,
+     "wickets": 0,
+     "econ": 4.6
+    },
+    {
+     "name": "Gus Atkinson",
+     "overs": 11,
+     "maidens": 3,
+     "runs": 34,
+     "wickets": 1,
+     "econ": 3.1
+    },
+    {
+     "name": "Jofra Archer",
+     "overs": 9,
+     "maidens": 0,
+     "runs": 50,
+     "wickets": 1,
+     "econ": 5.6
+    },
+    {
+     "name": "Sonny Baker",
+     "overs": 4,
+     "maidens": 0,
+     "runs": 16,
+     "wickets": 0,
+     "econ": 4
+    },
+    {
+     "name": "Dan Lawrence",
+     "overs": 1.1,
+     "maidens": 0,
+     "runs": 4,
+     "wickets": 0,
+     "econ": 3.4
+    }
+   ],
+   "fow": [
+    {
+     "name": "Marques Ackerman",
+     "over": 3.6,
+     "runs": 16,
+     "n": 1
+    },
+    {
+     "name": "Aiden Markram",
+     "over": 9.1,
+     "runs": 41,
+     "n": 2
+    }
+   ],
+   "extras": {
+    "byes": 0,
+    "legByes": 1,
+    "noBalls": 2,
+    "penalty": 0,
+    "total": 3,
+    "wides": 0
+   },
+   "batting_team": true,
+   "id": 11
+  }
+ ],
+ "snap": {
+  "striker": null,
+  "nonstriker": null,
+  "bowler": null,
+  "crr": null,
+  "rrr": null,
+  "target": null,
+  "partnership": null
+ }
 }
