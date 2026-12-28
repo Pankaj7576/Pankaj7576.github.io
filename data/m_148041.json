@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-28T14:03:07+05:30",
- "generated_ist": "28 Dec, 02:03 PM IST",
+ "generated": "2026-12-28T14:06:14+05:30",
+ "generated_ist": "28 Dec, 02:06 PM IST",
  "match": {
   "id": "148041",
   "label": "RSA vs ENG",
@@ -9,7 +9,7 @@
   "venue": "SuperSport Park",
   "city": "Centurion",
   "state": "In Progress",
-  "status": "Day 3: 1st Session - South Africa lead by 91 runs",
+  "status": "Day 3: 1st Session - South Africa lead by 96 runs",
   "start": "1:30 PM",
   "day": "2026-12-26",
   "toss": {
@@ -234,6 +234,38 @@
    "kind": "over",
    "runs": 0,
    "ts": 1798446735015
+  },
+  {
+   "k": "3-29.3",
+   "innings": 3,
+   "over": 29.3,
+   "txt": "Jofra Archer to David Bedingham, 1 run, short of a good length and just outside off - Bedingham makes room and steers it to the left of cover-point for a single",
+   "bat": "David Bedingham",
+   "bowl": "Jofra Archer",
+   "tags": [],
+   "ts": 1798446873594
+  },
+  {
+   "k": "3-29.2",
+   "innings": 3,
+   "over": 29.2,
+   "txt": "Jofra Archer to David Bedingham, no run, another bouncer from Archer and this was an effort ball - Bedingham watches it all along, backs away and then is down on his back as he swayed out of the way",
+   "bat": "David Bedingham",
+   "bowl": "Jofra Archer",
+   "tags": [],
+   "ts": 1798446833831
+  },
+  {
+   "k": "3-29.1",
+   "innings": 3,
+   "over": 29.1,
+   "txt": "Jofra Archer to David Bedingham, FOUR, lovely, banged in short and at the right-hander - Bedingham backs away, plays with an angled bat and runs it down towards third man, used Archer's pace to his advantage",
+   "bat": "David Bedingham",
+   "bowl": "Jofra Archer",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798446795923
   },
   {
    "k": "ov-28",
@@ -852,38 +884,6 @@
    "bowl": "Ollie Robinson",
    "tags": [],
    "ts": 1798385149272
-  },
-  {
-   "k": "3-20.4",
-   "innings": 3,
-   "over": 20.4,
-   "txt": "Ollie Robinson to Temba Bavuma, no run, fullish and swinging in on middle and off, blocked off the front foot",
-   "bat": "Temba Bavuma",
-   "bowl": "Ollie Robinson",
-   "tags": [],
-   "ts": 1798385118661
-  },
-  {
-   "k": "3-20.3",
-   "innings": 3,
-   "over": 20.3,
-   "txt": "Ollie Robinson to Temba Bavuma, no run, lovely bowling! This one jags back sharply off a length from outside off, Bavuma tries to block tentatively and gets an inside edge that rolls towards short fine",
-   "bat": "Temba Bavuma",
-   "bowl": "Ollie Robinson",
-   "tags": [],
-   "ts": 1798385079519
-  },
-  {
-   "k": "3-20.2",
-   "innings": 3,
-   "over": 20.2,
-   "txt": "Ollie Robinson to Temba Bavuma, FOUR, streaky but counts! Fullish delivery swinging in from outside off, Bavuma reaches out with minimal foot movement and drives with hard hands. Gets a thick outside edge and through to the third man fence",
-   "bat": "Temba Bavuma",
-   "bowl": "Ollie Robinson",
-   "tags": [
-    "4"
-   ],
-   "ts": 1798385042522
   }
  ],
  "posts": [],
@@ -1353,10 +1353,10 @@
   {
    "team": "South Africa",
    "short": "RSA",
-   "runs": 111,
+   "runs": 116,
    "wickets": 2,
-   "overs": 28.2,
-   "rr": 3.92,
+   "overs": 29.3,
+   "rr": 3.93,
    "batting": [
     {
      "name": "Aiden Markram",
@@ -1379,30 +1379,30 @@
     {
      "name": "David Bedingham",
      "out": "batting",
-     "runs": 53,
-     "balls": 58,
-     "fours": 9,
+     "runs": 58,
+     "balls": 61,
+     "fours": 10,
      "sixes": 0,
-     "sr": 91.38
+     "sr": 95.08
     },
     {
      "name": "Temba Bavuma",
      "out": "batting",
      "runs": 25,
-     "balls": 69,
+     "balls": 73,
      "fours": 4,
      "sixes": 0,
-     "sr": 36.23
+     "sr": 34.25
     }
    ],
    "bowling": [
     {
      "name": "Ollie Robinson",
-     "overs": 10.2,
-     "maidens": 2,
+     "overs": 11,
+     "maidens": 3,
      "runs": 46,
      "wickets": 0,
-     "econ": 4.5
+     "econ": 4.2
     },
     {
      "name": "Gus Atkinson",
@@ -1414,11 +1414,11 @@
     },
     {
      "name": "Jofra Archer",
-     "overs": 6,
+     "overs": 6.3,
      "maidens": 0,
-     "runs": 22,
+     "runs": 27,
      "wickets": 1,
-     "econ": 3.7
+     "econ": 4.2
     },
     {
      "name": "Sonny Baker",
