@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-28T19:33:06+05:30",
- "generated_ist": "28 Dec, 07:33 PM IST",
+ "generated": "2026-12-28T19:36:12+05:30",
+ "generated_ist": "28 Dec, 07:36 PM IST",
  "match": {
   "id": "148041",
   "label": "RSA vs ENG",
@@ -9,7 +9,7 @@
   "venue": "SuperSport Park",
   "city": "Centurion",
   "state": "In Progress",
-  "status": "Day 3: 3rd Session - South Africa lead by 318 runs",
+  "status": "Day 3: 3rd Session - South Africa lead by 323 runs",
   "start": "1:30 PM",
   "day": "2026-12-26",
   "toss": {
@@ -103,6 +103,38 @@
    "ts": 1798465012180
   },
   {
+   "k": "ov-87",
+   "innings": 3,
+   "over": 87.99,
+   "txt": "Over 87 — 4 0 0 0 0 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 4,
+   "ts": 1798466588508
+  },
+  {
+   "k": "3-87.2",
+   "innings": 3,
+   "over": 87.2,
+   "txt": "Gus Atkinson to Kagiso Rabada, no run, 135.3kph, keeps going away from Kagiso Rabada who shoulders arms",
+   "bat": "Kagiso Rabada",
+   "bowl": "Gus Atkinson",
+   "tags": [],
+   "ts": 1798466683402
+  },
+  {
+   "k": "3-87.1",
+   "innings": 3,
+   "over": 87.1,
+   "txt": "Gus Atkinson to Marco Jansen, 1 run, bit of extra bounce from the back of a length, but the line is straight as Jansen works it to the right of mid-wicket",
+   "bat": "Marco Jansen",
+   "bowl": "Gus Atkinson",
+   "tags": [],
+   "ts": 1798466651046
+  },
+  {
    "k": "ov-86",
    "innings": 3,
    "over": 86.99,
@@ -113,6 +145,46 @@
    "kind": "over",
    "runs": 5,
    "ts": 1798466310947
+  },
+  {
+   "k": "3-86.6",
+   "innings": 3,
+   "over": 86.6,
+   "txt": "Jofra Archer to Kagiso Rabada, no run, on a length and outside off, Rabada shoulders arms",
+   "bat": "Kagiso Rabada",
+   "bowl": "Jofra Archer",
+   "tags": [],
+   "ts": 1798466588506
+  },
+  {
+   "k": "3-86.5",
+   "innings": 3,
+   "over": 86.5,
+   "txt": "Jofra Archer to Kagiso Rabada, no run, 131.1ks full pitcher outside off, Rabada is drawn into the drive and beaten on the outside edge. Every time the ball beats the bat Archer's frustration grows",
+   "bat": "Kagiso Rabada",
+   "bowl": "Jofra Archer",
+   "tags": [],
+   "ts": 1798466548477
+  },
+  {
+   "k": "3-86.4",
+   "innings": 3,
+   "over": 86.4,
+   "txt": "Jofra Archer to Kagiso Rabada, no run, 130.7ks back of a length outside off, Rabada lifts his bat and lets it go",
+   "bat": "Kagiso Rabada",
+   "bowl": "Jofra Archer",
+   "tags": [],
+   "ts": 1798466510394
+  },
+  {
+   "k": "3-86.3",
+   "innings": 3,
+   "over": 86.3,
+   "txt": "Jofra Archer to Kagiso Rabada, no run, slants away from the left-hander, Rabada lets it pass. A friendly stare between the two fast bowlers",
+   "bat": "Kagiso Rabada",
+   "bowl": "Jofra Archer",
+   "tags": [],
+   "ts": 1798466470727
   },
   {
    "k": "3-86.2",
@@ -1002,9 +1074,9 @@
   {
    "team": "South Africa",
    "short": "RSA",
-   "runs": 338,
+   "runs": 343,
    "wickets": 7,
-   "overs": 86,
+   "overs": 87.2,
    "rr": 3.93,
    "batting": [
     {
@@ -1073,20 +1145,20 @@
     {
      "name": "Marco Jansen",
      "out": "batting",
-     "runs": 17,
-     "balls": 29,
+     "runs": 18,
+     "balls": 30,
      "fours": 3,
      "sixes": 0,
-     "sr": 58.62
+     "sr": 60
     },
     {
      "name": "Kagiso Rabada",
      "out": "batting",
-     "runs": 1,
-     "balls": 4,
-     "fours": 0,
+     "runs": 5,
+     "balls": 11,
+     "fours": 1,
      "sixes": 0,
-     "sr": 25
+     "sr": 45.45
     }
    ],
    "bowling": [
@@ -1100,17 +1172,17 @@
     },
     {
      "name": "Gus Atkinson",
-     "overs": 18,
+     "overs": 18.2,
      "maidens": 3,
-     "runs": 73,
+     "runs": 74,
      "wickets": 2,
-     "econ": 4.1
+     "econ": 4
     },
     {
      "name": "Jofra Archer",
-     "overs": 14,
+     "overs": 15,
      "maidens": 0,
-     "runs": 69,
+     "runs": 73,
      "wickets": 2,
      "econ": 4.9
     },

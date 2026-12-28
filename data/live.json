@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-28T19:33:03+05:30",
- "generated_ist": "28 Dec, 07:33 PM IST",
+ "generated": "2026-12-28T19:36:06+05:30",
+ "generated_ist": "28 Dec, 07:36 PM IST",
  "match": {
   "id": "179393",
   "label": "UPK vs RAJY",
@@ -36,6 +36,39 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798466589969",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Yash Tiwari, right handed bat, comes to the crease",
+   "bat": "Yash Tiwari",
+   "bowl": "Vishal Godara",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798466589969
+  },
+  {
+   "k": "t-1798466549656",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Vishal Godara to Shubham Todiwal, THATS OUT!! Caught!!",
+   "bat": "Shubham Todiwal",
+   "bowl": "Vishal Godara",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798466549656
+  },
+  {
+   "k": "t-1798466470291",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Vishal Godara [1.0-0-10-1] is back into the attack",
+   "bat": "Shubham Todiwal",
+   "bowl": "Vishal Godara",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798466470291
+  },
   {
    "k": "t-1798466272082",
    "innings": 1,
@@ -168,6 +201,38 @@
    "kind": "over",
    "runs": 8,
    "ts": 1798466396999
+  },
+  {
+   "k": "1-5.3",
+   "innings": 1,
+   "over": 5.3,
+   "txt": "Vishal Godara to Tushar Verma, no run",
+   "bat": "Tushar Verma",
+   "bowl": "Vishal Godara",
+   "tags": [],
+   "ts": 1798466675521
+  },
+  {
+   "k": "1-5.2",
+   "innings": 1,
+   "over": 5.2,
+   "txt": "Vishal Godara to Yash Tiwari, 1 run",
+   "bat": "Yash Tiwari",
+   "bowl": "Vishal Godara",
+   "tags": [],
+   "ts": 1798466605439
+  },
+  {
+   "k": "1-5.1",
+   "innings": 1,
+   "over": 5.1,
+   "txt": "Vishal Godara to Shubham Todiwal, out Caught by Pawan Gurjar!! Shubham Todiwal c Pawan Gurjar b Vishal Godara 3(5)",
+   "bat": "Shubham Todiwal",
+   "bowl": "Vishal Godara",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798466550913
   },
   {
    "k": "ov-4",
@@ -519,10 +584,10 @@
   {
    "team": "UP Kings",
    "short": "UPK",
-   "runs": 35,
-   "wickets": 4,
-   "overs": 5,
-   "rr": 7,
+   "runs": 39,
+   "wickets": 5,
+   "overs": 5.4,
+   "rr": 6.88,
    "batting": [
     {
      "name": "Sonu Yadav",
@@ -545,11 +610,11 @@
     {
      "name": "Tushar Verma",
      "out": "batting",
-     "runs": 18,
-     "balls": 10,
+     "runs": 19,
+     "balls": 13,
      "fours": 2,
      "sixes": 1,
-     "sr": 180
+     "sr": 146.15
     },
     {
      "name": "Shivam bansal",
@@ -571,12 +636,21 @@
     },
     {
      "name": "Shubham Todiwal",
-     "out": "batting",
+     "out": "c Pawan Gurjar b Vishal Godara",
      "runs": 3,
-     "balls": 4,
+     "balls": 5,
      "fours": 0,
      "sixes": 0,
-     "sr": 75
+     "sr": 60
+    },
+    {
+     "name": "Yash Tiwari",
+     "out": "batting",
+     "runs": 1,
+     "balls": 1,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 100
     }
    ],
    "bowling": [
@@ -590,11 +664,11 @@
     },
     {
      "name": "Vishal Godara",
-     "overs": 1,
+     "overs": 1.4,
      "maidens": 0,
-     "runs": 10,
-     "wickets": 1,
-     "econ": 10
+     "runs": 14,
+     "wickets": 2,
+     "econ": 8.4
     },
     {
      "name": "Pintu Meena",
@@ -637,15 +711,21 @@
      "over": 3.4,
      "runs": 25,
      "n": 4
+    },
+    {
+     "name": "Shubham Todiwal",
+     "over": 5.1,
+     "runs": 35,
+     "n": 5
     }
    ],
    "extras": {
     "byes": 0,
     "legByes": 0,
-    "noBalls": 0,
+    "noBalls": 1,
     "penalty": 0,
-    "total": 1,
-    "wides": 1
+    "total": 3,
+    "wides": 2
    },
    "batting_team": true,
    "id": 3713
