@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-28T18:51:08+05:30",
- "generated_ist": "28 Dec, 06:51 PM IST",
+ "generated": "2026-12-28T18:54:13+05:30",
+ "generated_ist": "28 Dec, 06:54 PM IST",
  "match": {
   "id": "148041",
   "label": "RSA vs ENG",
@@ -9,7 +9,7 @@
   "venue": "SuperSport Park",
   "city": "Centurion",
   "state": "In Progress",
-  "status": "Day 3: 3rd Session - South Africa lead by 289 runs",
+  "status": "Day 3: 3rd Session - South Africa lead by 292 runs",
   "start": "1:30 PM",
   "day": "2026-12-26",
   "toss": {
@@ -36,6 +36,28 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798464014496",
+   "innings": 3,
+   "over": 0.0,
+   "txt": "Dan Lawrence [9.0-1-25-0] is back into the attack",
+   "bat": "Wiaan Mulder",
+   "bowl": "Dan Lawrence",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798464014496
+  },
+  {
+   "k": "t-1798463994732",
+   "innings": 3,
+   "over": 0.0,
+   "txt": "Marco Jansen, right handed bat, comes to the crease",
+   "bat": "Wiaan Mulder",
+   "bowl": "Joe Root",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798463994732
+  },
   {
    "k": "t-1798463920731",
    "innings": 3,
@@ -147,6 +169,18 @@
    "ts": 1798451855761
   },
   {
+   "k": "ov-78",
+   "innings": 3,
+   "over": 78.99,
+   "txt": "Over 78 — 0 0 2 1 0 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 3,
+   "ts": 1798464161064
+  },
+  {
    "k": "ov-77",
    "innings": 3,
    "over": 77.99,
@@ -157,6 +191,66 @@
    "kind": "over",
    "runs": 4,
    "ts": 1798463923096
+  },
+  {
+   "k": "3-77.6",
+   "innings": 3,
+   "over": 77.6,
+   "txt": "Dan Lawrence to Marco Jansen, no run",
+   "bat": "Marco Jansen",
+   "bowl": "Dan Lawrence",
+   "tags": [],
+   "ts": 1798464161062
+  },
+  {
+   "k": "3-77.5",
+   "innings": 3,
+   "over": 77.5,
+   "txt": "Dan Lawrence to Marco Jansen, no run",
+   "bat": "Marco Jansen",
+   "bowl": "Dan Lawrence",
+   "tags": [],
+   "ts": 1798464141193
+  },
+  {
+   "k": "3-77.4",
+   "innings": 3,
+   "over": 77.4,
+   "txt": "Dan Lawrence to Wiaan Mulder, 1 run, shortens the length, Mulder sits back and punches to long-on",
+   "bat": "Wiaan Mulder",
+   "bowl": "Dan Lawrence",
+   "tags": [],
+   "ts": 1798464097416
+  },
+  {
+   "k": "3-77.3",
+   "innings": 3,
+   "over": 77.3,
+   "txt": "Dan Lawrence to Wiaan Mulder, 2 runs, 85.4ks tossed up close to off, Mulder prods forward and defends off the outer half past Brook, easy couple",
+   "bat": "Wiaan Mulder",
+   "bowl": "Dan Lawrence",
+   "tags": [],
+   "ts": 1798464067847
+  },
+  {
+   "k": "3-77.2",
+   "innings": 3,
+   "over": 77.2,
+   "txt": "Dan Lawrence to Wiaan Mulder, no run",
+   "bat": "Wiaan Mulder",
+   "bowl": "Dan Lawrence",
+   "tags": [],
+   "ts": 1798464032549
+  },
+  {
+   "k": "3-77.1",
+   "innings": 3,
+   "over": 77.1,
+   "txt": "Dan Lawrence to Wiaan Mulder, no run, spinning down leg, Mulder misses the glance and it is a good take by Cox",
+   "bat": "Wiaan Mulder",
+   "bowl": "Dan Lawrence",
+   "tags": [],
+   "ts": 1798464016193
   },
   {
    "k": "ov-76",
@@ -1202,9 +1296,9 @@
   {
    "team": "South Africa",
    "short": "RSA",
-   "runs": 305,
-   "wickets": 5,
-   "overs": 76.2,
+   "runs": 312,
+   "wickets": 6,
+   "overs": 78,
    "rr": 4,
    "batting": [
     {
@@ -1227,12 +1321,12 @@
     },
     {
      "name": "David Bedingham",
-     "out": "batting",
-     "runs": 178,
-     "balls": 214,
-     "fours": 29,
+     "out": "c Jordan Cox b Sonny Baker",
+     "runs": 182,
+     "balls": 218,
+     "fours": 30,
      "sixes": 0,
-     "sr": 83.18
+     "sr": 83.49
     },
     {
      "name": "Temba Bavuma",
@@ -1264,11 +1358,20 @@
     {
      "name": "Wiaan Mulder",
      "out": "batting",
-     "runs": 28,
-     "balls": 37,
+     "runs": 31,
+     "balls": 41,
      "fours": 4,
      "sixes": 1,
-     "sr": 75.68
+     "sr": 75.61
+    },
+    {
+     "name": "Marco Jansen",
+     "out": "batting",
+     "runs": 0,
+     "balls": 2,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 0
     }
    ],
    "bowling": [
@@ -1298,17 +1401,17 @@
     },
     {
      "name": "Sonny Baker",
-     "overs": 15.2,
+     "overs": 16,
      "maidens": 1,
-     "runs": 56,
-     "wickets": 1,
-     "econ": 3.7
+     "runs": 60,
+     "wickets": 2,
+     "econ": 3.8
     },
     {
      "name": "Dan Lawrence",
-     "overs": 9,
+     "overs": 10,
      "maidens": 1,
-     "runs": 25,
+     "runs": 28,
      "wickets": 0,
      "econ": 2.8
     },
@@ -1351,6 +1454,12 @@
      "over": 60.6,
      "runs": 240,
      "n": 5
+    },
+    {
+     "name": "David Bedingham",
+     "over": 76.6,
+     "runs": 309,
+     "n": 6
     }
    ],
    "extras": {
