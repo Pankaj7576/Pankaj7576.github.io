@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-28T15:09:08+05:30",
- "generated_ist": "28 Dec, 03:09 PM IST",
+ "generated": "2026-12-28T15:12:14+05:30",
+ "generated_ist": "28 Dec, 03:12 PM IST",
  "match": {
   "id": "148041",
   "label": "RSA vs ENG",
@@ -9,7 +9,7 @@
   "venue": "SuperSport Park",
   "city": "Centurion",
   "state": "In Progress",
-  "status": "Day 3: 1st Session - South Africa lead by 165 runs",
+  "status": "Day 3: 1st Session - South Africa lead by 166 runs",
   "start": "1:30 PM",
   "day": "2026-12-26",
   "toss": {
@@ -92,6 +92,38 @@
    "ts": 1798448493891
   },
   {
+   "k": "ov-44",
+   "innings": 3,
+   "over": 44.99,
+   "txt": "Over 44 — 0 1 0 1 0 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 2,
+   "ts": 1798450775881
+  },
+  {
+   "k": "3-44.2",
+   "innings": 3,
+   "over": 44.2,
+   "txt": "Sonny Baker to Temba Bavuma, no run",
+   "bat": "Temba Bavuma",
+   "bowl": "Sonny Baker",
+   "tags": [],
+   "ts": 1798450880454
+  },
+  {
+   "k": "3-44.1",
+   "innings": 3,
+   "over": 44.1,
+   "txt": "Sonny Baker to Temba Bavuma, no run, 137.8kph on full length outside off, Temba Bavuma leans forward and half-drives it to mid-off",
+   "bat": "Temba Bavuma",
+   "bowl": "Sonny Baker",
+   "tags": [],
+   "ts": 1798450839882
+  },
+  {
    "k": "ov-43",
    "innings": 3,
    "over": 43.99,
@@ -102,6 +134,46 @@
    "kind": "over",
    "runs": 4,
    "ts": 1798450563254
+  },
+  {
+   "k": "3-43.6",
+   "innings": 3,
+   "over": 43.6,
+   "txt": "Dan Lawrence to David Bedingham, no run, 88.5 km/h, shuffles across to punch this length ball. Lawrence makes a diving stop to his right on his followthrough",
+   "bat": "David Bedingham",
+   "bowl": "Dan Lawrence",
+   "tags": [],
+   "ts": 1798450775879
+  },
+  {
+   "k": "3-43.5",
+   "innings": 3,
+   "over": 43.5,
+   "txt": "Dan Lawrence to David Bedingham, no run, 87.5 km/h, turns this full delivery defensively to midwicket",
+   "bat": "David Bedingham",
+   "bowl": "Dan Lawrence",
+   "tags": [],
+   "ts": 1798450751899
+  },
+  {
+   "k": "3-43.4",
+   "innings": 3,
+   "over": 43.4,
+   "txt": "Dan Lawrence to Temba Bavuma, 1 run, full on the stumps, clipped away to deep midwicket",
+   "bat": "Temba Bavuma",
+   "bowl": "Dan Lawrence",
+   "tags": [],
+   "ts": 1798450723437
+  },
+  {
+   "k": "3-43.3",
+   "innings": 3,
+   "over": 43.3,
+   "txt": "Dan Lawrence to Temba Bavuma, no run, 86.5 km/h, length ball, turned to backward square leg off the back foot",
+   "bat": "Temba Bavuma",
+   "bowl": "Dan Lawrence",
+   "tags": [],
+   "ts": 1798450697395
   },
   {
    "k": "3-43.2",
@@ -1223,10 +1295,10 @@
   {
    "team": "South Africa",
    "short": "RSA",
-   "runs": 184,
+   "runs": 186,
    "wickets": 2,
-   "overs": 43,
-   "rr": 4.28,
+   "overs": 44,
+   "rr": 4.23,
    "batting": [
     {
      "name": "Aiden Markram",
@@ -1249,20 +1321,20 @@
     {
      "name": "David Bedingham",
      "out": "batting",
-     "runs": 102,
-     "balls": 108,
+     "runs": 103,
+     "balls": 112,
      "fours": 18,
      "sixes": 0,
-     "sr": 94.44
+     "sr": 91.96
     },
     {
      "name": "Temba Bavuma",
      "out": "batting",
-     "runs": 48,
-     "balls": 108,
+     "runs": 49,
+     "balls": 110,
      "fours": 5,
      "sixes": 1,
-     "sr": 44.44
+     "sr": 44.55
     }
    ],
    "bowling": [
@@ -1300,11 +1372,11 @@
     },
     {
      "name": "Dan Lawrence",
-     "overs": 4,
+     "overs": 5,
      "maidens": 1,
-     "runs": 11,
+     "runs": 13,
      "wickets": 0,
-     "econ": 2.8
+     "econ": 2.6
     }
    ],
    "fow": [
