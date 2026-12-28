@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-28T20:21:11+05:30",
- "generated_ist": "28 Dec, 08:21 PM IST",
+ "generated": "2026-12-28T20:27:14+05:30",
+ "generated_ist": "28 Dec, 08:27 PM IST",
  "match": {
   "id": "148041",
   "label": "RSA vs ENG",
@@ -36,6 +36,39 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798469683223",
+   "innings": 3,
+   "over": 0.0,
+   "txt": "Dane Paterson, right handed bat, comes to the crease",
+   "bat": "Marco Jansen",
+   "bowl": "Sonny Baker",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798469683223
+  },
+  {
+   "k": "t-1798469630692",
+   "innings": 3,
+   "over": 0.0,
+   "txt": "Ollie Robinson to Anrich Nortje, THATS OUT!! Caught!!",
+   "bat": "Anrich Nortje",
+   "bowl": "Ollie Robinson",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798469630692
+  },
+  {
+   "k": "t-1798469437967",
+   "innings": 3,
+   "over": 0.0,
+   "txt": "Ollie Robinson [24.0-6-83-1] is back into the attack",
+   "bat": "Anrich Nortje",
+   "bowl": "Ollie Robinson",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798469437967
+  },
   {
    "k": "t-1798469253383",
    "innings": 3,
@@ -103,6 +136,18 @@
    "ts": 1798467558256
   },
   {
+   "k": "ov-97",
+   "innings": 3,
+   "over": 97.99,
+   "txt": "Over 97 — 0 0 0 0 0 W",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 0,
+   "ts": 1798469631824
+  },
+  {
    "k": "ov-96",
    "innings": 3,
    "over": 96.99,
@@ -113,6 +158,68 @@
    "kind": "over",
    "runs": 7,
    "ts": 1798469368629
+  },
+  {
+   "k": "3-96.6",
+   "innings": 3,
+   "over": 96.6,
+   "txt": "Ollie Robinson to Anrich Nortje, out Caught by Sonny Baker!! Soft dismissal! The ball landed short of mid-on a couple of balls ago but this time it carries. Simple catch for Baker. It was a nothing shot from Nortje. Seemed like he wanted to play the big shot but didn't go through with it, the ball hits the higher part of the bat and lobs to mid-on. Anrich Nortje c Sonny Baker b Ollie Robinson 6(30) [4s-1]",
+   "bat": "Anrich Nortje",
+   "bowl": "Ollie Robinson",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798469631822
+  },
+  {
+   "k": "3-96.5",
+   "innings": 3,
+   "over": 96.5,
+   "txt": "Ollie Robinson to Anrich Nortje, no run, fuller than good length, Nortje prods forward and defends to the off-side",
+   "bat": "Anrich Nortje",
+   "bowl": "Ollie Robinson",
+   "tags": [],
+   "ts": 1798469587180
+  },
+  {
+   "k": "3-96.4",
+   "innings": 3,
+   "over": 96.4,
+   "txt": "Ollie Robinson to Anrich Nortje, no run",
+   "bat": "Anrich Nortje",
+   "bowl": "Ollie Robinson",
+   "tags": [],
+   "ts": 1798469554551
+  },
+  {
+   "k": "3-96.3",
+   "innings": 3,
+   "over": 96.3,
+   "txt": "Ollie Robinson to Anrich Nortje, no run",
+   "bat": "Anrich Nortje",
+   "bowl": "Ollie Robinson",
+   "tags": [],
+   "ts": 1798469525873
+  },
+  {
+   "k": "3-96.2",
+   "innings": 3,
+   "over": 96.2,
+   "txt": "Ollie Robinson to Anrich Nortje, no run, there's an appeal for caught behind. Robinson gestures was it glove.",
+   "bat": "Anrich Nortje",
+   "bowl": "Ollie Robinson",
+   "tags": [],
+   "ts": 1798469491797
+  },
+  {
+   "k": "3-96.1",
+   "innings": 3,
+   "over": 96.1,
+   "txt": "Ollie Robinson to Anrich Nortje, no run, even Robinson goes for the bouncer, Nortje sees it coming and bends his back to evade it",
+   "bat": "Anrich Nortje",
+   "bowl": "Ollie Robinson",
+   "tags": [],
+   "ts": 1798469442586
   },
   {
    "k": "ov-95",
@@ -1031,9 +1138,9 @@
    "team": "South Africa",
    "short": "RSA",
    "runs": 360,
-   "wickets": 8,
-   "overs": 96,
-   "rr": 3.75,
+   "wickets": 9,
+   "overs": 97,
+   "rr": 3.71,
    "batting": [
     {
      "name": "Aiden Markram",
@@ -1118,22 +1225,31 @@
     },
     {
      "name": "Anrich Nortje",
-     "out": "batting",
+     "out": "c Sonny Baker b Ollie Robinson",
      "runs": 6,
-     "balls": 24,
+     "balls": 30,
      "fours": 1,
      "sixes": 0,
-     "sr": 25
+     "sr": 20
+    },
+    {
+     "name": "Dane Paterson",
+     "out": "batting",
+     "runs": 0,
+     "balls": 0,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 0
     }
    ],
    "bowling": [
     {
      "name": "Ollie Robinson",
-     "overs": 24,
-     "maidens": 6,
+     "overs": 25,
+     "maidens": 7,
      "runs": 83,
-     "wickets": 1,
-     "econ": 3.5
+     "wickets": 2,
+     "econ": 3.3
     },
     {
      "name": "Gus Atkinson",
@@ -1224,6 +1340,12 @@
      "over": 87.3,
      "runs": 343,
      "n": 8
+    },
+    {
+     "name": "Anrich Nortje",
+     "over": 96.6,
+     "runs": 360,
+     "n": 9
     }
    ],
    "extras": {
