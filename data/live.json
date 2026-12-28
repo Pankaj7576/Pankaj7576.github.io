@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-28T16:09:04+05:30",
- "generated_ist": "28 Dec, 04:09 PM IST",
+ "generated": "2026-12-28T16:12:06+05:30",
+ "generated_ist": "28 Dec, 04:12 PM IST",
  "match": {
   "id": "167537",
   "label": "BRH vs ADS",
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798454367477",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Spencer Johnson to Stokes, THATS OUT!! Caught!!",
+   "bat": "Stokes",
+   "bowl": "Spencer Johnson",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798454367477
+  },
   {
    "k": "t-1798454325401",
    "innings": 2,
@@ -234,6 +245,18 @@
    "kind": "over",
    "runs": 7,
    "ts": 1798454266922
+  },
+  {
+   "k": "2-6.2",
+   "innings": 2,
+   "over": 6.2,
+   "txt": "Spencer Johnson to Stokes, out Caught by Callum Vidler!! Finally they have taken a catch and it's VidlerStokes c Callum Vidler b Spencer Johnson 25(20) [4s-1 6s-1]",
+   "bat": "Ben Stokes",
+   "bowl": "Spencer Johnson",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798454368277
   },
   {
    "k": "2-6.1",
@@ -1106,9 +1129,9 @@
    "team": "Adelaide Strikers",
    "short": "ADS",
    "runs": 67,
-   "wickets": 1,
-   "overs": 6.1,
-   "rr": 10.86,
+   "wickets": 2,
+   "overs": 6.2,
+   "rr": 10.58,
    "batting": [
     {
      "name": "Matthew Short",
@@ -1121,12 +1144,12 @@
     },
     {
      "name": "Ben Stokes",
-     "out": "batting",
+     "out": "c Callum Vidler b Spencer Johnson",
      "runs": 25,
-     "balls": 19,
+     "balls": 20,
      "fours": 1,
      "sixes": 1,
-     "sr": 131.58
+     "sr": 125
     },
     {
      "name": "Mackenzie Harvey",
@@ -1149,11 +1172,11 @@
     },
     {
      "name": "Spencer Johnson",
-     "overs": 1.1,
+     "overs": 1.2,
      "maidens": 0,
      "runs": 12,
-     "wickets": 0,
-     "econ": 10.3
+     "wickets": 1,
+     "econ": 9
     },
     {
      "name": "Callum Vidler",
@@ -1186,6 +1209,12 @@
      "over": 0.2,
      "runs": 7,
      "n": 1
+    },
+    {
+     "name": "Ben Stokes",
+     "over": 6.2,
+     "runs": 67,
+     "n": 2
     }
    ],
    "extras": {
