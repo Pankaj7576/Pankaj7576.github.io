@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-28T20:45:20+05:30",
- "generated_ist": "28 Dec, 08:45 PM IST",
+ "generated": "2026-12-28T20:48:16+05:30",
+ "generated_ist": "28 Dec, 08:48 PM IST",
  "match": {
   "id": "148041",
   "label": "RSA vs ENG",
@@ -9,7 +9,7 @@
   "venue": "SuperSport Park",
   "city": "Centurion",
   "state": "In Progress",
-  "status": "Day 3: 3rd Session - South Africa lead by 358 runs",
+  "status": "Day 3: 3rd Session - South Africa lead by 366 runs",
   "start": "1:30 PM",
   "day": "2026-12-26",
   "toss": {
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798471001263",
+   "innings": 3,
+   "over": 0.0,
+   "txt": "Gus Atkinson [21.0-4-78-3] is back into the attack",
+   "bat": "Dane Paterson",
+   "bowl": "Gus Atkinson",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798471001263
+  },
   {
    "k": "t-1798470697045",
    "innings": 3,
@@ -191,6 +202,30 @@
    "ts": 1798467558256
   },
   {
+   "k": "ov-100",
+   "innings": 3,
+   "over": 100.99,
+   "txt": "Over 100 — 0 0 0 0 0 4",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 4,
+   "ts": 1798470929265
+  },
+  {
+   "k": "3-100.1",
+   "innings": 3,
+   "over": 100.1,
+   "txt": "Gus Atkinson to Paterson, FOUR, these are more than handy runs. Second boundary for Paterson.",
+   "bat": "Dane Paterson",
+   "bowl": "Gus Atkinson",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798471003709
+  },
+  {
    "k": "ov-99",
    "innings": 3,
    "over": 99.99,
@@ -201,6 +236,18 @@
    "kind": "over",
    "runs": 4,
    "ts": 1798470336946
+  },
+  {
+   "k": "3-99.6",
+   "innings": 3,
+   "over": 99.6,
+   "txt": "Sonny Baker to Marco Jansen, FOUR, easy peasy! Short of length and slanting down leg, Jansen rides the bounce and helps the pull along to fine leg. Robinson was in no hurry to stop the boundary. Paterson will be on strike..",
+   "bat": "Marco Jansen",
+   "bowl": "Sonny Baker",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798470929263
   },
   {
    "k": "3-99.5",
@@ -843,48 +890,6 @@
    "bowl": "Gus Atkinson",
    "tags": [],
    "ts": 1798468000797
-  },
-  {
-   "k": "ov-90",
-   "innings": 3,
-   "over": 90.99,
-   "txt": "Over 90 — 0 0 0 0 0 0",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 0,
-   "ts": 1798467525607
-  },
-  {
-   "k": "3-90.6",
-   "innings": 3,
-   "over": 90.6,
-   "txt": "Jofra Archer to Marco Jansen, no run, leading edge as Jansen tries to work this fullish delivery into the leg side, but it rolls towards cover",
-   "bat": "Marco Jansen",
-   "bowl": "Jofra Archer",
-   "tags": [],
-   "ts": 1798467946723
-  },
-  {
-   "k": "3-90.5",
-   "innings": 3,
-   "over": 90.5,
-   "txt": "Jofra Archer to Marco Jansen, no run, 138.6kph, back of a length on off as Marco Jansen deflects it to mid-wicket",
-   "bat": "Marco Jansen",
-   "bowl": "Jofra Archer",
-   "tags": [],
-   "ts": 1798467904447
-  },
-  {
-   "k": "3-90.4",
-   "innings": 3,
-   "over": 90.4,
-   "txt": "Jofra Archer to Marco Jansen, no run, 135kph, full and Marco Jansen prods forward to block",
-   "bat": "Marco Jansen",
-   "bowl": "Jofra Archer",
-   "tags": [],
-   "ts": 1798467866824
   }
  ],
  "posts": [],

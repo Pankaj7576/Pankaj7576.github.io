@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-28T20:45:12+05:30",
- "generated_ist": "28 Dec, 08:45 PM IST",
+ "generated": "2026-12-28T20:48:08+05:30",
+ "generated_ist": "28 Dec, 08:48 PM IST",
  "match": {
   "id": "179393",
   "label": "UPK vs RAJY",
@@ -9,7 +9,7 @@
   "venue": "Acharya Stadium",
   "city": "Bengaluru",
   "state": "In Progress",
-  "status": "Rajasthani Yodhas need 12 runs in 17 balls",
+  "status": "Rajasthani Yodhas need 8 runs in 15 balls",
   "start": "7:00 PM",
   "day": "2026-12-28",
   "toss": {
@@ -223,6 +223,28 @@
    "kind": "over",
    "runs": 14,
    "ts": 1798470742283
+  },
+  {
+   "k": "2-6.3",
+   "innings": 2,
+   "over": 6.3,
+   "txt": "Adil khan to Aamir Soyal, no run",
+   "bat": "Aamir Soyal",
+   "bowl": "Adil khan",
+   "tags": [],
+   "ts": 1798470920340
+  },
+  {
+   "k": "2-6.2",
+   "innings": 2,
+   "over": 6.2,
+   "txt": "Adil khan to Aamir Soyal, FOUR",
+   "bat": "Aamir Soyal",
+   "bowl": "Adil khan",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798470875098
   },
   {
    "k": "2-6.1",
@@ -1065,8 +1087,8 @@
    "short": "RAJY",
    "runs": 45,
    "wickets": 4,
-   "overs": 6,
-   "rr": 7.5,
+   "overs": 5.5,
+   "rr": 7.71,
    "batting": [
     {
      "name": "Prashant Kumar",
@@ -1117,10 +1139,10 @@
      "name": "Aamir Soyal",
      "out": "batting",
      "runs": 6,
-     "balls": 2,
+     "balls": 1,
      "fours": 0,
      "sixes": 1,
-     "sr": 300
+     "sr": 600
     }
    ],
    "bowling": [
@@ -1158,11 +1180,11 @@
     },
     {
      "name": "Ratnesh Singh",
-     "overs": 1,
+     "overs": 0.5,
      "maidens": 0,
      "runs": 14,
      "wickets": 1,
-     "econ": 14
+     "econ": 16.8
     }
    ],
    "fow": [
