@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-28T20:06:07+05:30",
- "generated_ist": "28 Dec, 08:06 PM IST",
+ "generated": "2026-12-28T20:09:05+05:30",
+ "generated_ist": "28 Dec, 08:09 PM IST",
  "match": {
   "id": "179393",
   "label": "UPK vs RAJY",
@@ -8,8 +8,8 @@
   "series": "Indian Softball Cricket League 2026",
   "venue": "Acharya Stadium",
   "city": "Bengaluru",
-  "state": "Innings Break",
-  "status": "Innings Break",
+  "state": "In Progress",
+  "status": "Rajasthani Yodhas need 57 runs in 52 balls",
   "start": "7:00 PM",
   "day": "2026-12-28",
   "toss": {
@@ -17,7 +17,7 @@
    "tossWinnerName": "UP Kings",
    "decision": "Batting"
   },
-  "result": "Innings Break",
+  "result": "",
   "team1": "UP Kings",
   "team2": "Rajasthani Yodhas",
   "team1s": "UPK",
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798468601650",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Prashant Kumar and Anant Kumar Jahid are at the crease. Prashant Kumar is on strike. Tavish Ahmad will open the attack",
+   "bat": "RAJY",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798468601650
+  },
   {
    "k": "t-1798467673565",
    "innings": 1,
@@ -68,6 +79,26 @@
    "tags": [],
    "kind": "text",
    "ts": 1798467232893
+  },
+  {
+   "k": "2-0.2",
+   "innings": 2,
+   "over": 0.2,
+   "txt": "Tavish Ahmad to Prashant Kumar, 1 run",
+   "bat": "Prashant Kumar",
+   "bowl": "Tavish Ahmad",
+   "tags": [],
+   "ts": 1798468624274
+  },
+  {
+   "k": "2-0.1",
+   "innings": 2,
+   "over": 0.1,
+   "txt": "Tavish Ahmad to Prashant Kumar, no run",
+   "bat": "Prashant Kumar",
+   "bowl": "Tavish Ahmad",
+   "tags": [],
+   "ts": 1798468612248
   },
   {
    "k": "ov-9",
@@ -236,36 +267,6 @@
    "bowl": "Deepak Kumar Sherawat",
    "tags": [],
    "ts": 1798467171449
-  },
-  {
-   "k": "1-6.5",
-   "innings": 1,
-   "over": 6.5,
-   "txt": "Deepak Sherawat to Akhil Dwivedi, leg byes, 1 run",
-   "bat": "Akhil Dwivedi",
-   "bowl": "Deepak Kumar Sherawat",
-   "tags": [],
-   "ts": 1798467133418
-  },
-  {
-   "k": "1-6.4",
-   "innings": 1,
-   "over": 6.4,
-   "txt": "Deepak Sherawat to Tushar Verma, 1 run",
-   "bat": "Tushar Verma",
-   "bowl": "Deepak Sherawat",
-   "tags": [],
-   "ts": 1798467060759
-  },
-  {
-   "k": "1-6.3",
-   "innings": 1,
-   "over": 6.3,
-   "txt": "Deepak Sherawat to Akhil Dwivedi, 1 run",
-   "bat": "Akhil Dwivedi",
-   "bowl": "Deepak Kumar Sherawat",
-   "tags": [],
-   "ts": 1798467009006
   }
  ],
  "posts": [],
@@ -454,7 +455,7 @@
     "total": 5,
     "wides": 2
    },
-   "batting_team": true,
+   "batting_team": false,
    "id": 3713
   }
  ],
