@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-28T19:30:11+05:30",
- "generated_ist": "28 Dec, 07:30 PM IST",
+ "generated": "2026-12-28T19:33:06+05:30",
+ "generated_ist": "28 Dec, 07:33 PM IST",
  "match": {
   "id": "148041",
   "label": "RSA vs ENG",
@@ -36,6 +36,28 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798466460894",
+   "innings": 3,
+   "over": 0.0,
+   "txt": "Two slips and a gully for Archer",
+   "bat": "RSA",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798466460894
+  },
+  {
+   "k": "t-1798466370857",
+   "innings": 3,
+   "over": 0.0,
+   "txt": "Jofra Archer [14.0-0-69-2] is back into the attack",
+   "bat": "Kagiso Rabada",
+   "bowl": "Jofra Archer",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798466370857
+  },
   {
    "k": "t-1798465742228",
    "innings": 3,
@@ -91,6 +113,28 @@
    "kind": "over",
    "runs": 5,
    "ts": 1798466310947
+  },
+  {
+   "k": "3-86.2",
+   "innings": 3,
+   "over": 86.2,
+   "txt": "Jofra Archer to Kagiso Rabada, no run, 132.1ks fuller and angled across, Rabada drives sans moving his feet and is beaten on the outside edge",
+   "bat": "Kagiso Rabada",
+   "bowl": "Jofra Archer",
+   "tags": [],
+   "ts": 1798466434560
+  },
+  {
+   "k": "3-86.1",
+   "innings": 3,
+   "over": 86.1,
+   "txt": "Jofra Archer to Kagiso Rabada, FOUR, streaky! Archer has a wry smile on his face. He has been frustrated right through the series.",
+   "bat": "Kagiso Rabada",
+   "bowl": "Jofra Archer",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798466381050
   },
   {
    "k": "ov-85",
@@ -960,8 +1004,8 @@
    "short": "RSA",
    "runs": 338,
    "wickets": 7,
-   "overs": 85.5,
-   "rr": 3.94,
+   "overs": 86,
+   "rr": 3.93,
    "batting": [
     {
      "name": "Aiden Markram",
@@ -1030,10 +1074,10 @@
      "name": "Marco Jansen",
      "out": "batting",
      "runs": 17,
-     "balls": 28,
+     "balls": 29,
      "fours": 3,
      "sixes": 0,
-     "sr": 60.71
+     "sr": 58.62
     },
     {
      "name": "Kagiso Rabada",
@@ -1056,7 +1100,7 @@
     },
     {
      "name": "Gus Atkinson",
-     "overs": 17.5,
+     "overs": 18,
      "maidens": 3,
      "runs": 73,
      "wickets": 2,
