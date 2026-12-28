@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-28T13:48:05+05:30",
- "generated_ist": "28 Dec, 01:48 PM IST",
+ "generated": "2026-12-28T13:51:05+05:30",
+ "generated_ist": "28 Dec, 01:51 PM IST",
  "match": {
   "id": "167537",
   "label": "BRH vs ADS",
@@ -8,7 +8,7 @@
   "series": "Big Bash League 2026-27",
   "venue": "The Gabba",
   "city": "Brisbane",
-  "state": "Toss",
+  "state": "In Progress",
   "status": "Adelaide Strikers opt to bowl",
   "start": "1:45 PM",
   "day": "2026-12-28",
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798445907237",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Nathan McAndrew, right-arm fast medium, comes into the attack",
+   "bat": "Tim Robinson",
+   "bowl": "McAndrew",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798445907237
+  },
   {
    "k": "t-1798445743775",
    "innings": 1,
@@ -125,6 +136,78 @@
    "ts": 1798361854439
   },
   {
+   "k": "ov-1",
+   "innings": 1,
+   "over": 1.99,
+   "txt": "Over 1 — 2 0 1 0 2 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 5,
+   "ts": 1798445864620
+  },
+  {
+   "k": "1-1.1",
+   "innings": 1,
+   "over": 1.1,
+   "txt": "McAndrew to Tim Robinson, no run, back of a length wide outside off. Robinson flashes hard at it and gets an under edge to the keeper",
+   "bat": "Tim Robinson",
+   "bowl": "Nathan McAndrew",
+   "tags": [],
+   "ts": 1798445970028
+  },
+  {
+   "k": "1-0.6",
+   "innings": 1,
+   "over": 0.6,
+   "txt": "Jerrssis Wadia to Hugh Weibgen, no run",
+   "bat": "Hugh Weibgen",
+   "bowl": "Jerrssis Wadia",
+   "tags": [],
+   "ts": 1798445864618
+  },
+  {
+   "k": "1-0.5",
+   "innings": 1,
+   "over": 0.5,
+   "txt": "Jerrssis Wadia to Hugh Weibgen, 2 runs, full and on the pads. Weibgen clips it past the fielder to fine leg for another couple",
+   "bat": "Hugh Weibgen",
+   "bowl": "Jerrssis Wadia",
+   "tags": [],
+   "ts": 1798445841624
+  },
+  {
+   "k": "1-0.4",
+   "innings": 1,
+   "over": 0.4,
+   "txt": "Jerrssis Wadia to Hugh Weibgen, no run",
+   "bat": "Hugh Weibgen",
+   "bowl": "Jerrssis Wadia",
+   "tags": [],
+   "ts": 1798445814328
+  },
+  {
+   "k": "1-0.3",
+   "innings": 1,
+   "over": 0.3,
+   "txt": "Jerrssis Wadia to Tim Robinson, 1 run, shorter outside off and turning away. Robinson mistimes the cut to short cover",
+   "bat": "Tim Robinson",
+   "bowl": "Jerrssis Wadia",
+   "tags": [],
+   "ts": 1798445781259
+  },
+  {
+   "k": "1-0.2",
+   "innings": 1,
+   "over": 0.2,
+   "txt": "Jerrssis Wadia to Tim Robinson, no run, tossed up on off. Robinson defends it to the off side",
+   "bat": "Tim Robinson",
+   "bowl": "Jerrssis Wadia",
+   "tags": [],
+   "ts": 1798445763774
+  },
+  {
    "k": "1-0.1",
    "innings": 1,
    "over": 0.1,
@@ -140,38 +223,38 @@
   {
    "team": "Brisbane Heat",
    "short": "BRH",
-   "runs": 2,
+   "runs": 10,
    "wickets": 0,
-   "overs": 0.1,
-   "rr": 12,
+   "overs": 1,
+   "rr": 10,
    "batting": [
     {
      "name": "Tim Robinson",
      "out": "batting",
-     "runs": 2,
-     "balls": 1,
+     "runs": 3,
+     "balls": 3,
      "fours": 0,
      "sixes": 0,
-     "sr": 200
+     "sr": 100
     },
     {
      "name": "Hugh Weibgen",
      "out": "batting",
-     "runs": 0,
-     "balls": 0,
+     "runs": 2,
+     "balls": 3,
      "fours": 0,
      "sixes": 0,
-     "sr": 0
+     "sr": 66.67
     }
    ],
    "bowling": [
     {
      "name": "Jerrssis Wadia",
-     "overs": 0.1,
+     "overs": 1,
      "maidens": 0,
-     "runs": 2,
+     "runs": 5,
      "wickets": 0,
-     "econ": 12
+     "econ": 5
     }
    ],
    "fow": [],
@@ -180,10 +263,10 @@
     "legByes": 0,
     "noBalls": 0,
     "penalty": 0,
-    "total": 0,
-    "wides": 0
+    "total": 5,
+    "wides": 5
    },
-   "batting_team": false,
+   "batting_team": true,
    "id": 193
   }
  ],
