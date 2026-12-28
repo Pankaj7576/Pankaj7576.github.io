@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-28T19:54:05+05:30",
- "generated_ist": "28 Dec, 07:54 PM IST",
+ "generated": "2026-12-28T19:57:07+05:30",
+ "generated_ist": "28 Dec, 07:57 PM IST",
  "match": {
   "id": "179393",
   "label": "UPK vs RAJY",
@@ -8,8 +8,8 @@
   "series": "Indian Softball Cricket League 2026",
   "venue": "Acharya Stadium",
   "city": "Bengaluru",
-  "state": "In Progress",
-  "status": "UP Kings opt to bat",
+  "state": "Innings Break",
+  "status": "Innings Break",
   "start": "7:00 PM",
   "day": "2026-12-28",
   "toss": {
@@ -17,7 +17,7 @@
    "tossWinnerName": "UP Kings",
    "decision": "Batting"
   },
-  "result": "",
+  "result": "Innings Break",
   "team1": "UP Kings",
   "team2": "Rajasthani Yodhas",
   "team1s": "UPK",
@@ -70,37 +70,16 @@
    "ts": 1798467232893
   },
   {
-   "k": "t-1798466946410",
+   "k": "ov-9",
    "innings": 1,
-   "over": 0.0,
-   "txt": "Deepak Kumar Sherawat, right-arm fast, comes into the attack",
-   "bat": "Tushar Verma",
-   "bowl": "Deepak Sherawat",
+   "over": 9.99,
+   "txt": "Over 9 — 0 2 W L1 0 2",
+   "bat": "",
+   "bowl": "",
    "tags": [],
-   "kind": "text",
-   "ts": 1798466946410
-  },
-  {
-   "k": "t-1798466926447",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Akhil Dwivedi, right handed bat, comes to the crease",
-   "bat": "Tushar Verma",
-   "bowl": "Vijendra Verma",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798466926447
-  },
-  {
-   "k": "t-1798466856565",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Vishal Godara to Yash Tiwari, THATS OUT!! Caught!!",
-   "bat": "Yash Tiwari",
-   "bowl": "Vishal Godara",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798466856565
+   "kind": "over",
+   "runs": 5,
+   "ts": 1798467847271
   },
   {
    "k": "ov-8",
@@ -113,6 +92,26 @@
    "kind": "over",
    "runs": 4,
    "ts": 1798467383767
+  },
+  {
+   "k": "1-8.6",
+   "innings": 1,
+   "over": 8.6,
+   "txt": "Deepak Sherawat to Tushar Verma, 2 runs",
+   "bat": "Tushar Verma",
+   "bowl": "Deepak Kumar Sherawat",
+   "tags": [],
+   "ts": 1798467847269
+  },
+  {
+   "k": "1-8.5",
+   "innings": 1,
+   "over": 8.5,
+   "txt": "Deepak Sherawat to Tushar Verma, no run",
+   "bat": "Tushar Verma",
+   "bowl": "Deepak Kumar Sherawat",
+   "tags": [],
+   "ts": 1798467795486
   },
   {
    "k": "1-8.4",
@@ -229,18 +228,6 @@
    "ts": 1798467236932
   },
   {
-   "k": "ov-6",
-   "innings": 1,
-   "over": 6.99,
-   "txt": "Over 6 — W 1 N 0 Wd 1 4 W",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 8,
-   "ts": 1798466857868
-  },
-  {
    "k": "1-6.6",
    "innings": 1,
    "over": 6.6,
@@ -279,80 +266,6 @@
    "bowl": "Deepak Kumar Sherawat",
    "tags": [],
    "ts": 1798467009006
-  },
-  {
-   "k": "1-6.2",
-   "innings": 1,
-   "over": 6.2,
-   "txt": "Deepak Sherawat to Tushar Verma, 1 run",
-   "bat": "Tushar Verma",
-   "bowl": "Deepak Kumar Sherawat",
-   "tags": [],
-   "ts": 1798466971988
-  },
-  {
-   "k": "1-6.1",
-   "innings": 1,
-   "over": 6.1,
-   "txt": "Deepak Sherawat to Tushar Verma, no run",
-   "bat": "Tushar Verma",
-   "bowl": "Deepak Kumar Sherawat",
-   "tags": [],
-   "ts": 1798466951939
-  },
-  {
-   "k": "1-5.6",
-   "innings": 1,
-   "over": 5.6,
-   "txt": "Vishal Godara to Yash Tiwari, out Caught by Vikas Meena!! Yash Tiwari c Vikas Meena b Vishal Godara 5(3) [4s-1]",
-   "bat": "Yash Tiwari",
-   "bowl": "Vishal Godara",
-   "tags": [
-    "W"
-   ],
-   "ts": 1798466857866
-  },
-  {
-   "k": "1-5.5",
-   "innings": 1,
-   "over": 5.5,
-   "txt": "Vishal Godara to Yash Tiwari, FOUR",
-   "bat": "Yash Tiwari",
-   "bowl": "Vishal Godara",
-   "tags": [
-    "4"
-   ],
-   "ts": 1798466765173
-  },
-  {
-   "k": "1-5.4",
-   "innings": 1,
-   "over": 5.4,
-   "txt": "Vishal Godara to Tushar Verma, 1 run",
-   "bat": "Tushar Verma",
-   "bowl": "Vishal Godara",
-   "tags": [],
-   "ts": 1798466744627
-  },
-  {
-   "k": "1-5.3",
-   "innings": 1,
-   "over": 5.3,
-   "txt": "Vishal Godara to Tushar Verma, no run",
-   "bat": "Tushar Verma",
-   "bowl": "Vishal Godara",
-   "tags": [],
-   "ts": 1798466675521
-  },
-  {
-   "k": "1-5.2",
-   "innings": 1,
-   "over": 5.2,
-   "txt": "Vishal Godara to Yash Tiwari, 1 run",
-   "bat": "Yash Tiwari",
-   "bowl": "Vishal Godara",
-   "tags": [],
-   "ts": 1798466605439
   }
  ],
  "posts": [],
@@ -360,10 +273,10 @@
   {
    "team": "UP Kings",
    "short": "UPK",
-   "runs": 55,
+   "runs": 57,
    "wickets": 7,
-   "overs": 8.5,
-   "rr": 6.23,
+   "overs": 9,
+   "rr": 6.33,
    "batting": [
     {
      "name": "Sonu Yadav",
@@ -385,12 +298,12 @@
     },
     {
      "name": "Tushar Verma",
-     "out": "batting",
-     "runs": 24,
-     "balls": 22,
+     "out": "not out",
+     "runs": 26,
+     "balls": 23,
      "fours": 2,
      "sixes": 1,
-     "sr": 109.09
+     "sr": 113.04
     },
     {
      "name": "Shivam bansal",
@@ -439,7 +352,7 @@
     },
     {
      "name": "Ratnesh Singh",
-     "out": "batting",
+     "out": "not out",
      "runs": 0,
      "balls": 1,
      "fours": 0,
@@ -482,11 +395,11 @@
     },
     {
      "name": "Deepak Kumar Sherawat",
-     "overs": 1.5,
+     "overs": 2,
      "maidens": 0,
-     "runs": 6,
+     "runs": 8,
      "wickets": 1,
-     "econ": 3.3
+     "econ": 4
     }
    ],
    "fow": [
