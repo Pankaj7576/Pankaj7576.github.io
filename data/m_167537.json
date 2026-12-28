@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-28T14:54:04+05:30",
- "generated_ist": "28 Dec, 02:54 PM IST",
+ "generated": "2026-12-28T14:57:04+05:30",
+ "generated_ist": "28 Dec, 02:57 PM IST",
  "match": {
   "id": "167537",
   "label": "BRH vs ADS",
@@ -36,6 +36,39 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798449889325",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Max Bryant, right handed bat, comes to the crease",
+   "bat": "Max Bryant",
+   "bowl": "Haris Rauf",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798449889325
+  },
+  {
+   "k": "t-1798449800990",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Haris Rauf to Marnus Labuschagne, THATS OUT!! Caught!!",
+   "bat": "Marnus Labuschagne",
+   "bowl": "Haris Rauf",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798449800990
+  },
+  {
+   "k": "t-1798449756397",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Haris Rauf [2.0-0-20-0] is back into the attack",
+   "bat": "Marnus Labuschagne",
+   "bowl": "Haris Rauf",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798449756397
+  },
   {
    "k": "t-1798449284940",
    "innings": 1,
@@ -91,6 +124,38 @@
    "kind": "over",
    "runs": 31,
    "ts": 1798449664025
+  },
+  {
+   "k": "1-14.3",
+   "innings": 1,
+   "over": 14.3,
+   "txt": "Haris Rauf to Max Bryant, no run",
+   "bat": "Max Bryant",
+   "bowl": "Haris Rauf",
+   "tags": [],
+   "ts": 1798449893090
+  },
+  {
+   "k": "1-14.2",
+   "innings": 1,
+   "over": 14.2,
+   "txt": "Haris Rauf to Marnus Labuschagne, out Caught by McAndrew!! Haris Rauf strikes. The experience comes in handy. The bowler follows the batter. That was a short of length delivery, angled in, off-cutter, Marnus Labuschagne was trying to give room and was cramped for room. Then tried to nudge that with a horizontal bat but failed to beat the man at short fine. Huge wicket as this pair was taking it away. Haris Rauf has his first and Marnus Labuschagne c McAndrew b Haris Rauf 25(20) [6s-2]",
+   "bat": "Marnus Labuschagne",
+   "bowl": "Haris Rauf",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798449801915
+  },
+  {
+   "k": "1-14.1",
+   "innings": 1,
+   "over": 14.1,
+   "txt": "Haris Rauf to Marnus Labuschagne, no run",
+   "bat": "Marnus Labuschagne",
+   "bowl": "Haris Rauf",
+   "tags": [],
+   "ts": 1798449757181
   },
   {
    "k": "ov-13",
@@ -453,9 +518,9 @@
    "team": "Brisbane Heat",
    "short": "BRH",
    "runs": 138,
-   "wickets": 3,
-   "overs": 14.1,
-   "rr": 9.74,
+   "wickets": 4,
+   "overs": 14.2,
+   "rr": 9.63,
    "batting": [
     {
      "name": "Tim Robinson",
@@ -486,12 +551,12 @@
     },
     {
      "name": "Marnus Labuschagne",
-     "out": "batting",
+     "out": "c McAndrew b Haris Rauf",
      "runs": 25,
-     "balls": 19,
+     "balls": 20,
      "fours": 0,
      "sixes": 2,
-     "sr": 131.58
+     "sr": 125
     },
     {
      "name": "Bevon Jacobs",
@@ -554,11 +619,11 @@
     },
     {
      "name": "Haris Rauf",
-     "overs": 2.1,
+     "overs": 2.2,
      "maidens": 0,
      "runs": 20,
-     "wickets": 0,
-     "econ": 9.2
+     "wickets": 1,
+     "econ": 8.6
     }
    ],
    "fow": [
@@ -579,6 +644,12 @@
      "over": 8.4,
      "runs": 69,
      "n": 3
+    },
+    {
+     "name": "Marnus Labuschagne",
+     "over": 14.2,
+     "runs": 138,
+     "n": 4
     }
    ],
    "extras": {
