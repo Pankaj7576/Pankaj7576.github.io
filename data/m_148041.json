@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-28T21:06:15+05:30",
- "generated_ist": "28 Dec, 09:06 PM IST",
+ "generated": "2026-12-28T21:09:21+05:30",
+ "generated_ist": "28 Dec, 09:09 PM IST",
  "match": {
   "id": "148041",
   "label": "RSA vs ENG",
@@ -8,8 +8,8 @@
   "series": "England tour of South Africa, 2026-27",
   "venue": "SuperSport Park",
   "city": "Centurion",
-  "state": "In Progress",
-  "status": "Day 3: 3rd Session - South Africa lead by 385 runs",
+  "state": "Stumps",
+  "status": "Day 3: Stumps - South Africa lead by 385 runs",
   "start": "1:30 PM",
   "day": "2026-12-26",
   "toss": {
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798472003791",
+   "innings": 3,
+   "over": 0.0,
+   "txt": "17:33 Local Time, 15:33 GMT, 21:03 IST:",
+   "bat": "RSA",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798472003791
+  },
   {
    "k": "t-1798471749195",
    "innings": 3,
@@ -884,16 +895,6 @@
    "bowl": "Jofra Archer",
    "tags": [],
    "ts": 1798468936965
-  },
-  {
-   "k": "3-94.2",
-   "innings": 3,
-   "over": 94.2,
-   "txt": "Jofra Archer to Marco Jansen, no run, nipping in, Jansen closes the bat face and tucks it off the inner half to mid-wicket. No single taken",
-   "bat": "Marco Jansen",
-   "bowl": "Jofra Archer",
-   "tags": [],
-   "ts": 1798468891223
   }
  ],
  "posts": [],
@@ -1363,9 +1364,9 @@
   {
    "team": "South Africa",
    "short": "RSA",
-   "runs": 403,
+   "runs": 405,
    "wickets": 9,
-   "overs": 102.3,
+   "overs": 103,
    "rr": 3.93,
    "batting": [
     {
@@ -1461,11 +1462,11 @@
     {
      "name": "Dane Paterson",
      "out": "batting",
-     "runs": 21,
-     "balls": 14,
+     "runs": 23,
+     "balls": 17,
      "fours": 5,
      "sixes": 0,
-     "sr": 150
+     "sr": 135.29
     }
    ],
    "bowling": [
@@ -1503,11 +1504,11 @@
     },
     {
      "name": "Dan Lawrence",
-     "overs": 11.3,
+     "overs": 12,
      "maidens": 1,
-     "runs": 30,
+     "runs": 32,
      "wickets": 0,
-     "econ": 2.6
+     "econ": 2.7
     },
     {
      "name": "Joe Root",
