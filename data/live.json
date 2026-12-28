@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-28T15:12:07+05:30",
- "generated_ist": "28 Dec, 03:12 PM IST",
+ "generated": "2026-12-28T15:15:05+05:30",
+ "generated_ist": "28 Dec, 03:15 PM IST",
  "match": {
   "id": "167537",
   "label": "BRH vs ADS",
@@ -36,6 +36,50 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798451033936",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Lachlan Bangs to Xavier Bartlett, THATS OUT!! Caught!!",
+   "bat": "Xavier Bartlett",
+   "bowl": "Lachlan Bangs",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798451033936
+  },
+  {
+   "k": "t-1798450892278",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Xavier Bartlett, right handed bat, comes to the crease",
+   "bat": "Xavier Bartlett",
+   "bowl": "Lachlan Bangs",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798450892278
+  },
+  {
+   "k": "t-1798450811788",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Lachlan Bangs to Tom Curran, THATS OUT!! Caught!!",
+   "bat": "Tom Curran",
+   "bowl": "Lachlan Bangs",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798450811788
+  },
+  {
+   "k": "t-1798450808130",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Lachlan Bangs [3.0-0-46-1] is back into the attack",
+   "bat": "Tom Curran",
+   "bowl": "Lachlan Bangs",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798450808130
+  },
   {
    "k": "t-1798450701740",
    "innings": 1,
@@ -180,6 +224,18 @@
    "ts": 1798448398044
   },
   {
+   "k": "ov-18",
+   "innings": 1,
+   "over": 18.99,
+   "txt": "Over 18 — W 1 1 0 4 W",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 6,
+   "ts": 1798451035530
+  },
+  {
    "k": "ov-17",
    "innings": 1,
    "over": 17.99,
@@ -190,6 +246,72 @@
    "kind": "over",
    "runs": 3,
    "ts": 1798450748120
+  },
+  {
+   "k": "1-17.6",
+   "innings": 1,
+   "over": 17.6,
+   "txt": "Lachlan Bangs to Xavier Bartlett, out Caught by Lloyd Pope!! Xavier Bartlett c Lloyd Pope b Lachlan Bangs 5(4) [4s-1]",
+   "bat": "Xavier Bartlett",
+   "bowl": "Lachlan Bangs",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798451035528
+  },
+  {
+   "k": "1-17.5",
+   "innings": 1,
+   "over": 17.5,
+   "txt": "Lachlan Bangs to Xavier Bartlett, FOUR, and biffed down the ground for a four. The batter backed away",
+   "bat": "Xavier Bartlett",
+   "bowl": "Lachlan Bangs",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798451001358
+  },
+  {
+   "k": "1-17.4",
+   "innings": 1,
+   "over": 17.4,
+   "txt": "Lachlan Bangs to Xavier Bartlett, no run, dot ball. Precious. Angled away, Xavier Bartlett looks to swing it across and misses",
+   "bat": "Xavier Bartlett",
+   "bowl": "Lachlan Bangs",
+   "tags": [],
+   "ts": 1798450971889
+  },
+  {
+   "k": "1-17.3",
+   "innings": 1,
+   "over": 17.3,
+   "txt": "Lachlan Bangs to Max Bryant, 1 run, dabs the ball down into the off-side for a single",
+   "bat": "Max Bryant",
+   "bowl": "Lachlan Bangs",
+   "tags": [],
+   "ts": 1798450952600
+  },
+  {
+   "k": "1-17.2",
+   "innings": 1,
+   "over": 17.2,
+   "txt": "Lachlan Bangs to Xavier Bartlett, 1 run, to cover",
+   "bat": "Xavier Bartlett",
+   "bowl": "Lachlan Bangs",
+   "tags": [],
+   "ts": 1798450898761
+  },
+  {
+   "k": "1-17.1",
+   "innings": 1,
+   "over": 17.1,
+   "txt": "Lachlan Bangs to Tom Curran, out Caught by Lloyd Pope!! They are going down pretty fast now. Off the outer-edge and taken at short third. That was a length delivery, angled in, Tom Curran looked to close the face of the bat and got it off the outer-edge. The ball skied up and was easily taken by the man at short third just outside the circle. Lachlan Bangs has had a tough day but will take this. His second wicet of the evening. Tom Curran c Lloyd Pope b Lachlan Bangs 1(2)",
+   "bat": "Tom Curran",
+   "bowl": "Lachlan Bangs",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798450812578
   },
   {
    "k": "ov-16",
@@ -781,10 +903,10 @@
   {
    "team": "Brisbane Heat",
    "short": "BRH",
-   "runs": 163,
-   "wickets": 6,
-   "overs": 16.5,
-   "rr": 9.68,
+   "runs": 166,
+   "wickets": 7,
+   "overs": 17.4,
+   "rr": 9.4,
    "batting": [
     {
      "name": "Tim Robinson",
@@ -834,11 +956,11 @@
     {
      "name": "Max Bryant",
      "out": "batting",
-     "runs": 6,
-     "balls": 4,
+     "runs": 7,
+     "balls": 5,
      "fours": 1,
      "sixes": 0,
-     "sr": 150
+     "sr": 140
     },
     {
      "name": "Jack Wildermuth",
@@ -851,12 +973,21 @@
     },
     {
      "name": "Tom Curran",
-     "out": "batting",
-     "runs": 0,
-     "balls": 0,
+     "out": "c Lloyd Pope b Lachlan Bangs",
+     "runs": 1,
+     "balls": 2,
      "fours": 0,
      "sixes": 0,
-     "sr": 0
+     "sr": 50
+    },
+    {
+     "name": "Xavier Bartlett",
+     "out": "batting",
+     "runs": 1,
+     "balls": 2,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 50
     }
    ],
    "bowling": [
@@ -886,17 +1017,17 @@
     },
     {
      "name": "Lachlan Bangs",
-     "overs": 3,
+     "overs": 3.4,
      "maidens": 0,
-     "runs": 46,
-     "wickets": 1,
-     "econ": 15.3
+     "runs": 48,
+     "wickets": 2,
+     "econ": 13.1
     },
     {
      "name": "Lloyd Pope",
-     "overs": 3.5,
+     "overs": 4,
      "maidens": 0,
-     "runs": 25,
+     "runs": 26,
      "wickets": 2,
      "econ": 6.5
     },
@@ -953,6 +1084,12 @@
      "over": 16.5,
      "runs": 163,
      "n": 6
+    },
+    {
+     "name": "Tom Curran",
+     "over": 17.1,
+     "runs": 164,
+     "n": 7
     }
    ],
    "extras": {
