@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-28T20:54:08+05:30",
- "generated_ist": "28 Dec, 08:54 PM IST",
+ "generated": "2026-12-28T20:57:14+05:30",
+ "generated_ist": "28 Dec, 08:57 PM IST",
  "match": {
   "id": "148041",
   "label": "RSA vs ENG",
@@ -9,7 +9,7 @@
   "venue": "SuperSport Park",
   "city": "Centurion",
   "state": "In Progress",
-  "status": "Day 3: 3rd Session - South Africa lead by 377 runs",
+  "status": "Day 3: 3rd Session - South Africa lead by 378 runs",
   "start": "1:30 PM",
   "day": "2026-12-26",
   "toss": {
@@ -212,6 +212,26 @@
    "kind": "over",
    "runs": 14,
    "ts": 1798471258856
+  },
+  {
+   "k": "3-101.4",
+   "innings": 3,
+   "over": 101.4,
+   "txt": "Sonny Baker to Paterson, no run, loud cheer from the crowd as Paterson gets back on his feet.",
+   "bat": "Dane Paterson",
+   "bowl": "Sonny Baker",
+   "tags": [],
+   "ts": 1798471544225
+  },
+  {
+   "k": "3-101.3",
+   "innings": 3,
+   "over": 101.3,
+   "txt": "Sonny Baker to Marco Jansen, 1 run, 142.7ks full pitcher at the stumps, Jansen chips the drive towards long-on and has to settle with a single",
+   "bat": "Marco Jansen",
+   "bowl": "Sonny Baker",
+   "tags": [],
+   "ts": 1798471464265
   },
   {
    "k": "3-101.2",
@@ -872,26 +892,6 @@
    "bowl": "Jofra Archer",
    "tags": [],
    "ts": 1798468391254
-  },
-  {
-   "k": "3-92.3",
-   "innings": 3,
-   "over": 92.3,
-   "txt": "Jofra Archer to Marco Jansen, no run, bangs it in the middle of the surface but the line is just outside leg, Marco Jansen bends his back and lets it go",
-   "bat": "Marco Jansen",
-   "bowl": "Jofra Archer",
-   "tags": [],
-   "ts": 1798468344509
-  },
-  {
-   "k": "3-92.2",
-   "innings": 3,
-   "over": 92.2,
-   "txt": "Jofra Archer to Marco Jansen, no run, 135.4kph, Marco Jansen is happy to stay rooted in the crease and block it down the surface",
-   "bat": "Marco Jansen",
-   "bowl": "Jofra Archer",
-   "tags": [],
-   "ts": 1798468309127
   }
  ],
  "posts": [],
@@ -1361,10 +1361,10 @@
   {
    "team": "South Africa",
    "short": "RSA",
-   "runs": 397,
+   "runs": 398,
    "wickets": 9,
-   "overs": 101.2,
-   "rr": 3.92,
+   "overs": 101.4,
+   "rr": 3.91,
    "batting": [
     {
      "name": "Aiden Markram",
@@ -1432,11 +1432,11 @@
     {
      "name": "Marco Jansen",
      "out": "batting",
-     "runs": 48,
-     "balls": 72,
+     "runs": 49,
+     "balls": 73,
      "fours": 8,
      "sixes": 1,
-     "sr": 66.67
+     "sr": 67.12
     },
     {
      "name": "Kagiso Rabada",
@@ -1460,10 +1460,10 @@
      "name": "Dane Paterson",
      "out": "batting",
      "runs": 17,
-     "balls": 11,
+     "balls": 12,
      "fours": 4,
      "sixes": 0,
-     "sr": 154.55
+     "sr": 141.67
     }
    ],
    "bowling": [
@@ -1493,11 +1493,11 @@
     },
     {
      "name": "Sonny Baker",
-     "overs": 21.2,
+     "overs": 21.4,
      "maidens": 2,
-     "runs": 93,
+     "runs": 94,
      "wickets": 2,
-     "econ": 4.4
+     "econ": 4.3
     },
     {
      "name": "Dan Lawrence",
