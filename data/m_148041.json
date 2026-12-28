@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-28T13:39:12+05:30",
- "generated_ist": "28 Dec, 01:39 PM IST",
+ "generated": "2026-12-28T13:42:12+05:30",
+ "generated_ist": "28 Dec, 01:42 PM IST",
  "match": {
   "id": "148041",
   "label": "RSA vs ENG",
@@ -9,7 +9,7 @@
   "venue": "SuperSport Park",
   "city": "Centurion",
   "state": "In Progress",
-  "status": "Day 3: 1st Session - South Africa lead by 67 runs",
+  "status": "Day 3: 1st Session - South Africa lead by 72 runs",
   "start": "1:30 PM",
   "day": "2026-12-26",
   "toss": {
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798445333599",
+   "innings": 3,
+   "over": 0.0,
+   "txt": "A slip and a gully in place for Atkinson",
+   "bat": "RSA",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798445333599
+  },
   {
    "k": "t-1798444930406",
    "innings": 3,
@@ -180,6 +191,60 @@
    "ts": 1798385010709
   },
   {
+   "k": "ov-24",
+   "innings": 3,
+   "over": 24.99,
+   "txt": "Over 24 — 0 0 0 0 0 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 0,
+   "ts": 1798445357512
+  },
+  {
+   "k": "3-24.4",
+   "innings": 3,
+   "over": 24.4,
+   "txt": "Ollie Robinson to Temba Bavuma, no run",
+   "bat": "Temba Bavuma",
+   "bowl": "Ollie Robinson",
+   "tags": [],
+   "ts": 1798445522877
+  },
+  {
+   "k": "3-24.3",
+   "innings": 3,
+   "over": 24.3,
+   "txt": "Ollie Robinson to David Bedingham, 1 run, Robinson shortens the length and drifts one onto Bedingham's pads, an inside edge onto the pad and the ball rolls behind square on the on-side",
+   "bat": "David Bedingham",
+   "bowl": "Ollie Robinson",
+   "tags": [],
+   "ts": 1798445489864
+  },
+  {
+   "k": "3-24.2",
+   "innings": 3,
+   "over": 24.2,
+   "txt": "Ollie Robinson to David Bedingham, FOUR, cracking shot, tad too full and just outside off - Bedingham leans forward, lets the ball come and then drives it into the gap wide of cover-point, brings up the 50-run stand",
+   "bat": "David Bedingham",
+   "bowl": "Ollie Robinson",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798445450991
+  },
+  {
+   "k": "3-24.1",
+   "innings": 3,
+   "over": 24.1,
+   "txt": "Ollie Robinson to David Bedingham, no run, fuller length delivery on off, Bedingham presents the full face of the bat and finds short mid-on with the on-drive",
+   "bat": "David Bedingham",
+   "bowl": "Ollie Robinson",
+   "tags": [],
+   "ts": 1798445413670
+  },
+  {
    "k": "ov-23",
    "innings": 3,
    "over": 23.99,
@@ -190,6 +255,26 @@
    "kind": "over",
    "runs": 4,
    "ts": 1798445102066
+  },
+  {
+   "k": "3-23.6",
+   "innings": 3,
+   "over": 23.6,
+   "txt": "Gus Atkinson to Temba Bavuma, no run, on a good length and in that channel just outside off - Bavuma covers the off-stump and shoulders arms",
+   "bat": "Temba Bavuma",
+   "bowl": "Gus Atkinson",
+   "tags": [],
+   "ts": 1798445357510
+  },
+  {
+   "k": "3-23.5",
+   "innings": 3,
+   "over": 23.5,
+   "txt": "Gus Atkinson to Temba Bavuma, no run, fuller length delivery on off, driven back at the bowler",
+   "bat": "Temba Bavuma",
+   "bowl": "Gus Atkinson",
+   "tags": [],
+   "ts": 1798445317558
   },
   {
    "k": "3-23.4",
@@ -931,8 +1016,8 @@
    "short": "RSA",
    "runs": 87,
    "wickets": 2,
-   "overs": 23,
-   "rr": 3.78,
+   "overs": 23.5,
+   "rr": 3.65,
    "batting": [
     {
      "name": "Aiden Markram",
@@ -965,10 +1050,10 @@
      "name": "Temba Bavuma",
      "out": "batting",
      "runs": 14,
-     "balls": 45,
+     "balls": 50,
      "fours": 2,
      "sixes": 0,
-     "sr": 31.11
+     "sr": 28
     }
    ],
    "bowling": [
@@ -982,11 +1067,11 @@
     },
     {
      "name": "Gus Atkinson",
-     "overs": 6,
+     "overs": 6.5,
      "maidens": 2,
      "runs": 22,
      "wickets": 1,
-     "econ": 3.7
+     "econ": 3.2
     },
     {
      "name": "Jofra Archer",
