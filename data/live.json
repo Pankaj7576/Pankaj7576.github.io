@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-28T14:06:06+05:30",
- "generated_ist": "28 Dec, 02:06 PM IST",
+ "generated": "2026-12-28T14:09:04+05:30",
+ "generated_ist": "28 Dec, 02:09 PM IST",
  "match": {
   "id": "167537",
   "label": "BRH vs ADS",
@@ -36,6 +36,28 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798447079034",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Lachlan Bangs to Tim Robinson, THATS OUT!! Caught!!",
+   "bat": "Tim Robinson",
+   "bowl": "Lachlan Bangs",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798447079034
+  },
+  {
+   "k": "t-1798447003386",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Lachlan Bangs, comes into the attack",
+   "bat": "Tim Robinson",
+   "bowl": "Lachlan Bangs",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798447003386
+  },
   {
    "k": "t-1798446845812",
    "innings": 1,
@@ -190,6 +212,38 @@
    "kind": "over",
    "runs": 3,
    "ts": 1798446946780
+  },
+  {
+   "k": "1-5.3",
+   "innings": 1,
+   "over": 5.3,
+   "txt": "Lachlan Bangs to Tim Robinson, out Caught by Matthew Short!! Tim Robinson c Matthew Short b Lachlan Bangs 17(17) [4s-2]",
+   "bat": "Tim Robinson",
+   "bowl": "Lachlan Bangs",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798447080462
+  },
+  {
+   "k": "1-5.2",
+   "innings": 1,
+   "over": 5.2,
+   "txt": "Lachlan Bangs to Nathan McSweeney, 1 run, slower short delivery. McSweeney plays it late and cuts it to deep point",
+   "bat": "Nathan McSweeney",
+   "bowl": "Lachlan Bangs",
+   "tags": [],
+   "ts": 1798447050536
+  },
+  {
+   "k": "1-5.1",
+   "innings": 1,
+   "over": 5.1,
+   "txt": "Lachlan Bangs to Tim Robinson, 1 run, to cover",
+   "bat": "Tim Robinson",
+   "bowl": "Lachlan Bangs",
+   "tags": [],
+   "ts": 1798447013716
   },
   {
    "k": "ov-4",
@@ -553,19 +607,19 @@
   {
    "team": "Brisbane Heat",
    "short": "BRH",
-   "runs": 35,
+   "runs": 40,
    "wickets": 1,
-   "overs": 4,
-   "rr": 8.75,
+   "overs": 5.2,
+   "rr": 7.5,
    "batting": [
     {
      "name": "Tim Robinson",
      "out": "batting",
-     "runs": 14,
-     "balls": 12,
+     "runs": 17,
+     "balls": 16,
      "fours": 2,
      "sixes": 0,
-     "sr": 116.67
+     "sr": 106.25
     },
     {
      "name": "Hugh Weibgen",
@@ -579,21 +633,21 @@
     {
      "name": "Nathan McSweeney",
      "out": "batting",
-     "runs": 1,
-     "balls": 1,
+     "runs": 3,
+     "balls": 5,
      "fours": 0,
      "sixes": 0,
-     "sr": 100
+     "sr": 60
     }
    ],
    "bowling": [
     {
      "name": "Jerrssis Wadia",
-     "overs": 1,
+     "overs": 2,
      "maidens": 0,
-     "runs": 5,
+     "runs": 8,
      "wickets": 0,
-     "econ": 5
+     "econ": 4
     },
     {
      "name": "Nathan McAndrew",
@@ -610,6 +664,14 @@
      "runs": 11,
      "wickets": 0,
      "econ": 11
+    },
+    {
+     "name": "Lachlan Bangs",
+     "overs": 0.2,
+     "maidens": 0,
+     "runs": 2,
+     "wickets": 0,
+     "econ": 6
     }
    ],
    "fow": [
