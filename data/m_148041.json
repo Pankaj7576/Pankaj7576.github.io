@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-28T20:39:23+05:30",
- "generated_ist": "28 Dec, 08:39 PM IST",
+ "generated": "2026-12-28T20:42:15+05:30",
+ "generated_ist": "28 Dec, 08:42 PM IST",
  "match": {
   "id": "148041",
   "label": "RSA vs ENG",
@@ -190,6 +190,36 @@
    "kind": "over",
    "runs": 4,
    "ts": 1798470336946
+  },
+  {
+   "k": "3-99.5",
+   "innings": 3,
+   "over": 99.5,
+   "txt": "Sonny Baker to Marco Jansen, no run",
+   "bat": "Marco Jansen",
+   "bowl": "Sonny Baker",
+   "tags": [],
+   "ts": 1798470599105
+  },
+  {
+   "k": "3-99.4",
+   "innings": 3,
+   "over": 99.4,
+   "txt": "Sonny Baker to Marco Jansen, no run, 135.1ks short ball down leg, Jansen ducks inside the line and lets it pass",
+   "bat": "Marco Jansen",
+   "bowl": "Sonny Baker",
+   "tags": [],
+   "ts": 1798470539366
+  },
+  {
+   "k": "3-99.3",
+   "innings": 3,
+   "over": 99.3,
+   "txt": "Sonny Baker to Marco Jansen, no run, 114.9ks slower ball that grips and breaks in, Jansen swings across the line and beaten. The ball beats the inside edge and lobs over the stumps",
+   "bat": "Marco Jansen",
+   "bowl": "Sonny Baker",
+   "tags": [],
+   "ts": 1798470497046
   },
   {
    "k": "3-99.2",
@@ -854,36 +884,6 @@
    "bowl": "Jofra Archer",
    "tags": [],
    "ts": 1798467828716
-  },
-  {
-   "k": "3-90.2",
-   "innings": 3,
-   "over": 90.2,
-   "txt": "Jofra Archer to Marco Jansen, no run, oh, just misses stumps by a whisker! On length, this one nips away a touch and stays a little low as Jansen is beaten all ends up. He's fortunate it doesn't hit the stumps. The ball bounces twice before reaching the keeper",
-   "bat": "Marco Jansen",
-   "bowl": "Jofra Archer",
-   "tags": [],
-   "ts": 1798467789547
-  },
-  {
-   "k": "3-90.1",
-   "innings": 3,
-   "over": 90.1,
-   "txt": "Jofra Archer to Marco Jansen, no run, fullish outside off, and Jansen has a hard-handed stab at it but is beaten on the outside edge",
-   "bat": "Marco Jansen",
-   "bowl": "Jofra Archer",
-   "tags": [],
-   "ts": 1798467750182
-  },
-  {
-   "k": "3-89.6",
-   "innings": 3,
-   "over": 89.6,
-   "txt": "Gus Atkinson to Anrich Nortje, no run, slanting into the pads as Nortje misses the glance, and the ball runs down to fine leg off his thigh pad but they don't take the single",
-   "bat": "Anrich Nortje",
-   "bowl": "Gus Atkinson",
-   "tags": [],
-   "ts": 1798467525605
   }
  ],
  "posts": [],
@@ -1355,8 +1355,8 @@
    "short": "RSA",
    "runs": 378,
    "wickets": 9,
-   "overs": 99,
-   "rr": 3.82,
+   "overs": 99.5,
+   "rr": 3.79,
    "batting": [
     {
      "name": "Aiden Markram",
@@ -1425,10 +1425,10 @@
      "name": "Marco Jansen",
      "out": "batting",
      "runs": 43,
-     "balls": 63,
+     "balls": 68,
      "fours": 7,
      "sixes": 1,
-     "sr": 68.25
+     "sr": 63.24
     },
     {
      "name": "Kagiso Rabada",
@@ -1485,11 +1485,11 @@
     },
     {
      "name": "Sonny Baker",
-     "overs": 20,
+     "overs": 20.5,
      "maidens": 2,
      "runs": 88,
      "wickets": 2,
-     "econ": 4.4
+     "econ": 4.2
     },
     {
      "name": "Dan Lawrence",
