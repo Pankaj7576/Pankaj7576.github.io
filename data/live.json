@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-28T14:00:07+05:30",
- "generated_ist": "28 Dec, 02:00 PM IST",
+ "generated": "2026-12-28T14:03:03+05:30",
+ "generated_ist": "28 Dec, 02:03 PM IST",
  "match": {
   "id": "167537",
   "label": "BRH vs ADS",
@@ -36,6 +36,28 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798446573961",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Nathan McSweeney, right handed bat, comes to the crease",
+   "bat": "Nathan McSweeney",
+   "bowl": "McAndrew",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798446573961
+  },
+  {
+   "k": "t-1798446528594",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "McAndrew to Hugh Weibgen, THATS OUT!! Caught!!",
+   "bat": "Hugh Weibgen",
+   "bowl": "McAndrew",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798446528594
+  },
   {
    "k": "t-1798446201524",
    "innings": 1,
@@ -157,6 +179,40 @@
    "kind": "over",
    "runs": 11,
    "ts": 1798446471559
+  },
+  {
+   "k": "1-3.3",
+   "innings": 1,
+   "over": 3.3,
+   "txt": "McAndrew to Tim Robinson, FOUR, that was hit very high. Full and angling into the pads, right in his arc. Robinson whips it miles up in the air towards deep mid-wicket, it just landed inside the ropes and trickles over",
+   "bat": "Tim Robinson",
+   "bowl": "Nathan McAndrew",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798446667004
+  },
+  {
+   "k": "1-3.2",
+   "innings": 1,
+   "over": 3.2,
+   "txt": "McAndrew to Nathan McSweeney, 1 run, length delivery angling into the pads. McSweeney gets off the mark with a clip to backward square-leg",
+   "bat": "Nathan McSweeney",
+   "bowl": "Nathan McAndrew",
+   "tags": [],
+   "ts": 1798446630242
+  },
+  {
+   "k": "1-3.1",
+   "innings": 1,
+   "over": 3.1,
+   "txt": "McAndrew to Hugh Weibgen, out Caught by Mark Chapman!! Hugh Weibgen c Mark Chapman b McAndrew 13(11) [4s-1]",
+   "bat": "Hugh Weibgen",
+   "bowl": "Nathan McAndrew",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798446529546
   },
   {
    "k": "ov-2",
@@ -370,25 +426,34 @@
   {
    "team": "Brisbane Heat",
    "short": "BRH",
-   "runs": 16,
-   "wickets": 0,
-   "overs": 2.1,
-   "rr": 7.38,
+   "runs": 30,
+   "wickets": 1,
+   "overs": 3.3,
+   "rr": 8.57,
    "batting": [
     {
      "name": "Tim Robinson",
      "out": "batting",
-     "runs": 4,
-     "balls": 6,
-     "fours": 0,
+     "runs": 9,
+     "balls": 9,
+     "fours": 1,
      "sixes": 0,
-     "sr": 66.67
+     "sr": 100
     },
     {
      "name": "Hugh Weibgen",
+     "out": "c Mark Chapman b McAndrew",
+     "runs": 13,
+     "balls": 11,
+     "fours": 1,
+     "sixes": 0,
+     "sr": 118.18
+    },
+    {
+     "name": "Nathan McSweeney",
      "out": "batting",
-     "runs": 7,
-     "balls": 7,
+     "runs": 1,
+     "balls": 1,
      "fours": 0,
      "sixes": 0,
      "sr": 100
@@ -405,29 +470,36 @@
     },
     {
      "name": "Nathan McAndrew",
-     "overs": 1,
+     "overs": 1.3,
      "maidens": 0,
-     "runs": 9,
-     "wickets": 0,
-     "econ": 9
+     "runs": 14,
+     "wickets": 1,
+     "econ": 9.3
     },
     {
      "name": "Ben Stokes",
-     "overs": 0.1,
+     "overs": 1,
      "maidens": 0,
-     "runs": 2,
+     "runs": 11,
      "wickets": 0,
-     "econ": 12
+     "econ": 11
     }
    ],
-   "fow": [],
+   "fow": [
+    {
+     "name": "Hugh Weibgen",
+     "over": 3.1,
+     "runs": 25,
+     "n": 1
+    }
+   ],
    "extras": {
     "byes": 0,
     "legByes": 0,
     "noBalls": 0,
     "penalty": 0,
-    "total": 5,
-    "wides": 5
+    "total": 7,
+    "wides": 7
    },
    "batting_team": true,
    "id": 193
