@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-28T16:00:06+05:30",
- "generated_ist": "28 Dec, 04:00 PM IST",
+ "generated": "2026-12-28T16:03:04+05:30",
+ "generated_ist": "28 Dec, 04:03 PM IST",
  "match": {
   "id": "167537",
   "label": "BRH vs ADS",
@@ -9,7 +9,7 @@
   "venue": "The Gabba",
   "city": "Brisbane",
   "state": "In Progress",
-  "status": "Adelaide Strikers need 159 runs",
+  "status": "Adelaide Strikers need 146 runs in 95 balls",
   "start": "1:45 PM",
   "day": "2026-12-28",
   "toss": {
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798453863849",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Xavier Bartlett [1.0-0-8-1] is back into the attack",
+   "bat": "Stokes",
+   "bowl": "Xavier Bartlett",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798453863849
+  },
   {
    "k": "t-1798453601100",
    "innings": 2,
@@ -191,6 +202,28 @@
    "ts": 1798451033936
   },
   {
+   "k": "ov-4",
+   "innings": 2,
+   "over": 4.99,
+   "txt": "Over 4 — 0 0 1 2 4 6",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 13,
+   "ts": 1798453800912
+  },
+  {
+   "k": "2-4.1",
+   "innings": 2,
+   "over": 4.1,
+   "txt": "Xavier Bartlett to Stokes, no run",
+   "bat": "Ben Stokes",
+   "bowl": "Xavier Bartlett",
+   "tags": [],
+   "ts": 1798453902967
+  },
+  {
    "k": "ov-3",
    "innings": 2,
    "over": 3.99,
@@ -201,6 +234,40 @@
    "kind": "over",
    "runs": 20,
    "ts": 1798453532413
+  },
+  {
+   "k": "2-3.6",
+   "innings": 2,
+   "over": 3.6,
+   "txt": "Tom Curran to Mackenzie Harvey, SIX, and he ends the over with half a dozen. length delivery on middle. Harvey swings hard and hits it behind square to backward square leg",
+   "bat": "Mackenzie Harvey",
+   "bowl": "Tom Curran",
+   "tags": [
+    "6"
+   ],
+   "ts": 1798453800910
+  },
+  {
+   "k": "2-3.5",
+   "innings": 2,
+   "over": 3.5,
+   "txt": "Tom Curran to Mackenzie Harvey, FOUR, to fine leg",
+   "bat": "Mackenzie Harvey",
+   "bowl": "Tom Curran",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798453758454
+  },
+  {
+   "k": "2-3.4",
+   "innings": 2,
+   "over": 3.4,
+   "txt": "Tom Curran to Mackenzie Harvey, 2 runs, to mid-wicket",
+   "bat": "Mackenzie Harvey",
+   "bowl": "Tom Curran",
+   "tags": [],
+   "ts": 1798453730878
   },
   {
    "k": "2-3.3",
@@ -872,10 +939,10 @@
   {
    "team": "Adelaide Strikers",
    "short": "ADS",
-   "runs": 40,
+   "runs": 53,
    "wickets": 1,
-   "overs": 3.3,
-   "rr": 11.43,
+   "overs": 4.1,
+   "rr": 12.72,
    "batting": [
     {
      "name": "Matthew Short",
@@ -890,29 +957,29 @@
      "name": "Ben Stokes",
      "out": "batting",
      "runs": 15,
-     "balls": 10,
+     "balls": 11,
      "fours": 1,
      "sixes": 1,
-     "sr": 150
+     "sr": 136.36
     },
     {
      "name": "Mackenzie Harvey",
      "out": "batting",
-     "runs": 15,
-     "balls": 9,
-     "fours": 2,
-     "sixes": 0,
-     "sr": 166.67
+     "runs": 27,
+     "balls": 12,
+     "fours": 3,
+     "sixes": 1,
+     "sr": 225
     }
    ],
    "bowling": [
     {
      "name": "Xavier Bartlett",
-     "overs": 1,
+     "overs": 1.1,
      "maidens": 0,
-     "runs": 8,
+     "runs": 9,
      "wickets": 1,
-     "econ": 8
+     "econ": 7.7
     },
     {
      "name": "Spencer Johnson",
@@ -932,11 +999,11 @@
     },
     {
      "name": "Tom Curran",
-     "overs": 0.3,
+     "overs": 1,
      "maidens": 0,
-     "runs": 1,
+     "runs": 13,
      "wickets": 0,
-     "econ": 2
+     "econ": 13
     }
    ],
    "fow": [
@@ -952,8 +1019,8 @@
     "legByes": 1,
     "noBalls": 0,
     "penalty": 0,
-    "total": 4,
-    "wides": 3
+    "total": 5,
+    "wides": 4
    },
    "batting_team": true,
    "id": 199
