@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-28T14:45:07+05:30",
- "generated_ist": "28 Dec, 02:45 PM IST",
+ "generated": "2026-12-28T14:48:12+05:30",
+ "generated_ist": "28 Dec, 02:48 PM IST",
  "match": {
   "id": "148041",
   "label": "RSA vs ENG",
@@ -9,7 +9,7 @@
   "venue": "SuperSport Park",
   "city": "Centurion",
   "state": "In Progress",
-  "status": "Day 3: 1st Session - South Africa lead by 142 runs",
+  "status": "Day 3: 1st Session - South Africa lead by 147 runs",
   "start": "1:30 PM",
   "day": "2026-12-26",
   "toss": {
@@ -70,6 +70,40 @@
    "ts": 1798448493891
   },
   {
+   "k": "ov-38",
+   "innings": 3,
+   "over": 38.99,
+   "txt": "Over 38 — 3 0 1 1 0 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 6,
+   "ts": 1798449252726
+  },
+  {
+   "k": "3-38.2",
+   "innings": 3,
+   "over": 38.2,
+   "txt": "Gus Atkinson to David Bedingham, no run, 139.8 km/h",
+   "bat": "David Bedingham",
+   "bowl": "Gus Atkinson",
+   "tags": [],
+   "ts": 1798449344628
+  },
+  {
+   "k": "3-38.1",
+   "innings": 3,
+   "over": 38.1,
+   "txt": "Gus Atkinson to David Bedingham, FOUR, edge, safe and four! Atkinson has his hands on head. 138.3 km/h, short of length, Bedingham slashes for a cut and gets a thick outside edge that runs away into the gap between the lone slip fielder and gully. Into the 90s with that streaky boundary",
+   "bat": "David Bedingham",
+   "bowl": "Gus Atkinson",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798449303609
+  },
+  {
    "k": "ov-37",
    "innings": 3,
    "over": 37.99,
@@ -80,6 +114,16 @@
    "kind": "over",
    "runs": 1,
    "ts": 1798449045585
+  },
+  {
+   "k": "3-37.6",
+   "innings": 3,
+   "over": 37.6,
+   "txt": "Dan Lawrence to David Bedingham, 1 run, 87.4 km/h, flighted delivery, full in length, driven down to long-on",
+   "bat": "David Bedingham",
+   "bowl": "Dan Lawrence",
+   "tags": [],
+   "ts": 1798449252724
   },
   {
    "k": "3-37.5",
@@ -793,10 +837,10 @@
   {
    "team": "South Africa",
    "short": "RSA",
-   "runs": 160,
+   "runs": 167,
    "wickets": 2,
-   "overs": 37.1,
-   "rr": 4.3,
+   "overs": 38.3,
+   "rr": 4.34,
    "batting": [
     {
      "name": "Aiden Markram",
@@ -819,20 +863,20 @@
     {
      "name": "David Bedingham",
      "out": "batting",
-     "runs": 84,
-     "balls": 86,
-     "fours": 15,
+     "runs": 90,
+     "balls": 93,
+     "fours": 16,
      "sixes": 0,
-     "sr": 97.67
+     "sr": 96.77
     },
     {
      "name": "Temba Bavuma",
      "out": "batting",
-     "runs": 42,
-     "balls": 95,
+     "runs": 43,
+     "balls": 96,
      "fours": 5,
      "sixes": 1,
-     "sr": 44.21
+     "sr": 44.79
     }
    ],
    "bowling": [
@@ -846,11 +890,11 @@
     },
     {
      "name": "Gus Atkinson",
-     "overs": 11,
+     "overs": 11.3,
      "maidens": 3,
-     "runs": 34,
+     "runs": 38,
      "wickets": 1,
-     "econ": 3.1
+     "econ": 3.3
     },
     {
      "name": "Jofra Archer",
@@ -870,11 +914,11 @@
     },
     {
      "name": "Dan Lawrence",
-     "overs": 1.1,
+     "overs": 2,
      "maidens": 0,
-     "runs": 4,
+     "runs": 7,
      "wickets": 0,
-     "econ": 3.4
+     "econ": 3.5
     }
    ],
    "fow": [
