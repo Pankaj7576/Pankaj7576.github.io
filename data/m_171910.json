@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-28T21:30:16+05:30",
- "generated_ist": "28 Dec, 09:30 PM IST",
+ "generated": "2026-12-28T21:33:12+05:30",
+ "generated_ist": "28 Dec, 09:33 PM IST",
  "match": {
   "id": "171910",
   "label": "KNG vs TIT",
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798473549277",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Day 2: Innings Break - Knights 349 all out (98.1)",
+   "bat": "KNG",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798473549277
+  },
   {
    "k": "t-1798409789476",
    "innings": 1,
@@ -119,10 +130,10 @@
   {
    "team": "Knights",
    "short": "KNG",
-   "runs": 319,
-   "wickets": 8,
-   "overs": 88,
-   "rr": 3.62,
+   "runs": 349,
+   "wickets": 10,
+   "overs": 98.1,
+   "rr": 3.56,
    "batting": [
     {
      "name": "Jonathan Bird",
@@ -189,12 +200,12 @@
     },
     {
      "name": "Malusi Siboto",
-     "out": "batting",
-     "runs": 2,
-     "balls": 8,
-     "fours": 0,
+     "out": "not out",
+     "runs": 17,
+     "balls": 33,
+     "fours": 1,
      "sixes": 0,
-     "sr": 25
+     "sr": 51.52
     },
     {
      "name": "Dane Piedt",
@@ -207,22 +218,40 @@
     },
     {
      "name": "Nico van Zyl",
-     "out": "batting",
-     "runs": 1,
-     "balls": 1,
+     "out": "lbw b Beyers Swanepoel",
+     "runs": 3,
+     "balls": 16,
      "fours": 0,
      "sixes": 0,
-     "sr": 100
+     "sr": 18.75
+    },
+    {
+     "name": "Tumelo Tshehlane",
+     "out": "run out (Dithole)",
+     "runs": 13,
+     "balls": 21,
+     "fours": 2,
+     "sixes": 0,
+     "sr": 61.9
+    },
+    {
+     "name": "Wian Ruthven",
+     "out": "not out",
+     "runs": 0,
+     "balls": 0,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 0
     }
    ],
    "bowling": [
     {
      "name": "Beyers Swanepoel",
-     "overs": 18,
-     "maidens": 3,
-     "runs": 43,
-     "wickets": 1,
-     "econ": 2.4
+     "overs": 23,
+     "maidens": 4,
+     "runs": 58,
+     "wickets": 2,
+     "econ": 2.5
     },
     {
      "name": "Eduan Eksteen",
@@ -234,25 +263,25 @@
     },
     {
      "name": "Dayyaan Galiem",
-     "overs": 11,
+     "overs": 14,
      "maidens": 1,
-     "runs": 59,
+     "runs": 68,
      "wickets": 2,
-     "econ": 5.4
+     "econ": 4.9
     },
     {
      "name": "Eathan Bosch",
-     "overs": 13,
+     "overs": 13.1,
      "maidens": 1,
-     "runs": 43,
+     "runs": 44,
      "wickets": 1,
      "econ": 3.3
     },
     {
      "name": "Tsepo Ndwandwa",
-     "overs": 22,
-     "maidens": 2,
-     "runs": 69,
+     "overs": 24,
+     "maidens": 3,
+     "runs": 74,
      "wickets": 2,
      "econ": 3.1
     },
@@ -313,6 +342,18 @@
      "over": 87.3,
      "runs": 318,
      "n": 8
+    },
+    {
+     "name": "Nico van Zyl",
+     "over": 92.1,
+     "runs": 327,
+     "n": 9
+    },
+    {
+     "name": "Tumelo Tshehlane",
+     "over": 98.1,
+     "runs": 349,
+     "n": 10
     }
    ],
    "extras": {
