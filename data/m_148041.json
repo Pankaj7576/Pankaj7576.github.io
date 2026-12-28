@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-28T14:42:13+05:30",
- "generated_ist": "28 Dec, 02:42 PM IST",
+ "generated": "2026-12-28T14:45:07+05:30",
+ "generated_ist": "28 Dec, 02:45 PM IST",
  "match": {
   "id": "148041",
   "label": "RSA vs ENG",
@@ -9,7 +9,7 @@
   "venue": "SuperSport Park",
   "city": "Centurion",
   "state": "In Progress",
-  "status": "Day 3: 1st Session - South Africa lead by 140 runs",
+  "status": "Day 3: 1st Session - South Africa lead by 142 runs",
   "start": "1:30 PM",
   "day": "2026-12-26",
   "toss": {
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798449151799",
+   "innings": 3,
+   "over": 0.0,
+   "txt": "A slip in place",
+   "bat": "RSA",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798449151799
+  },
   {
    "k": "t-1798448681560",
    "innings": 3,
@@ -69,6 +80,46 @@
    "kind": "over",
    "runs": 1,
    "ts": 1798449045585
+  },
+  {
+   "k": "3-37.5",
+   "innings": 3,
+   "over": 37.5,
+   "txt": "Dan Lawrence to David Bedingham, no run, fraction short, Bedingham turns it to midwicket off the back foot",
+   "bat": "David Bedingham",
+   "bowl": "Dan Lawrence",
+   "tags": [],
+   "ts": 1798449227623
+  },
+  {
+   "k": "3-37.4",
+   "innings": 3,
+   "over": 37.4,
+   "txt": "Dan Lawrence to Temba Bavuma, 1 run, 85.5 km/h, Bavuma works this offbreak towards midwicket and calls for a quick single",
+   "bat": "Temba Bavuma",
+   "bowl": "Dan Lawrence",
+   "tags": [],
+   "ts": 1798449204569
+  },
+  {
+   "k": "3-37.3",
+   "innings": 3,
+   "over": 37.3,
+   "txt": "Dan Lawrence to David Bedingham, 1 run, 86.5 km/h, comes on the front foot and drives along the ground to long-on",
+   "bat": "David Bedingham",
+   "bowl": "Dan Lawrence",
+   "tags": [],
+   "ts": 1798449180611
+  },
+  {
+   "k": "3-37.2",
+   "innings": 3,
+   "over": 37.2,
+   "txt": "Dan Lawrence to David Bedingham, no run, 87.7 km/h, fullish ball around off, Bedingham knocks it back to the bowler",
+   "bat": "David Bedingham",
+   "bowl": "Dan Lawrence",
+   "tags": [],
+   "ts": 1798449156255
   },
   {
    "k": "3-37.1",
