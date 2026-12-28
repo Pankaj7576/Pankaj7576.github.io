@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-28T20:27:14+05:30",
- "generated_ist": "28 Dec, 08:27 PM IST",
+ "generated": "2026-12-28T20:30:12+05:30",
+ "generated_ist": "28 Dec, 08:30 PM IST",
  "match": {
   "id": "148041",
   "label": "RSA vs ENG",
@@ -9,7 +9,7 @@
   "venue": "SuperSport Park",
   "city": "Centurion",
   "state": "In Progress",
-  "status": "Day 3: 3rd Session - South Africa lead by 340 runs",
+  "status": "Day 3: 3rd Session - South Africa lead by 348 runs",
   "start": "1:30 PM",
   "day": "2026-12-26",
   "toss": {
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798469786786",
+   "innings": 3,
+   "over": 0.0,
+   "txt": "The field is spread out for Jansen. They are happy to give the single. But still two slips and a gully remain..",
+   "bat": "RSA",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798469786786
+  },
   {
    "k": "t-1798469683223",
    "innings": 3,
@@ -146,6 +157,40 @@
    "kind": "over",
    "runs": 0,
    "ts": 1798469631824
+  },
+  {
+   "k": "3-97.3",
+   "innings": 3,
+   "over": 97.3,
+   "txt": "Sonny Baker to Marco Jansen, FOUR, to long-off",
+   "bat": "Marco Jansen",
+   "bowl": "Sonny Baker",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798469875998
+  },
+  {
+   "k": "3-97.2",
+   "innings": 3,
+   "over": 97.2,
+   "txt": "Sonny Baker to Marco Jansen, FOUR, to mid-wicket",
+   "bat": "Marco Jansen",
+   "bowl": "Sonny Baker",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798469815094
+  },
+  {
+   "k": "3-97.1",
+   "innings": 3,
+   "over": 97.1,
+   "txt": "Sonny Baker to Marco Jansen, no run, 131.3ks back of a length outside off, Jansen jabs it to deepish mid-off",
+   "bat": "Marco Jansen",
+   "bowl": "Sonny Baker",
+   "tags": [],
+   "ts": 1798469767574
   },
   {
    "k": "ov-96",
@@ -1137,10 +1182,10 @@
   {
    "team": "South Africa",
    "short": "RSA",
-   "runs": 360,
+   "runs": 374,
    "wickets": 9,
-   "overs": 97,
-   "rr": 3.71,
+   "overs": 97.4,
+   "rr": 3.83,
    "batting": [
     {
      "name": "Aiden Markram",
@@ -1208,11 +1253,11 @@
     {
      "name": "Marco Jansen",
      "out": "batting",
-     "runs": 29,
-     "balls": 57,
-     "fours": 5,
-     "sixes": 0,
-     "sr": 50.88
+     "runs": 43,
+     "balls": 61,
+     "fours": 7,
+     "sixes": 1,
+     "sr": 70.49
     },
     {
      "name": "Kagiso Rabada",
@@ -1269,11 +1314,11 @@
     },
     {
      "name": "Sonny Baker",
-     "overs": 19,
+     "overs": 19.4,
      "maidens": 2,
-     "runs": 74,
+     "runs": 88,
      "wickets": 2,
-     "econ": 3.9
+     "econ": 4.5
     },
     {
      "name": "Dan Lawrence",

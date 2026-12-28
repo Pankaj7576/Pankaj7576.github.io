@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-28T20:27:06+05:30",
- "generated_ist": "28 Dec, 08:27 PM IST",
+ "generated": "2026-12-28T20:30:07+05:30",
+ "generated_ist": "28 Dec, 08:30 PM IST",
  "match": {
   "id": "179393",
   "label": "UPK vs RAJY",
@@ -9,7 +9,7 @@
   "venue": "Acharya Stadium",
   "city": "Bengaluru",
   "state": "In Progress",
-  "status": "Rajasthani Yodhas need 33 runs in 34 balls",
+  "status": "Rajasthani Yodhas need 32 runs in 32 balls",
   "start": "7:00 PM",
   "day": "2026-12-28",
   "toss": {
@@ -36,6 +36,28 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798469873835",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Vijendra Verma, right handed bat, comes to the crease",
+   "bat": "Vijendra Verma",
+   "bowl": "Aniket Tiwari",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798469873835
+  },
+  {
+   "k": "t-1798469814959",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Aniket Tiwari to Pintu Meena, THATS OUT!! Caught!!",
+   "bat": "Pintu Meena",
+   "bowl": "Aniket Tiwari",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798469814959
+  },
   {
    "k": "t-1798469660257",
    "innings": 2,
@@ -135,6 +157,28 @@
    "kind": "over",
    "runs": 6,
    "ts": 1798469548963
+  },
+  {
+   "k": "2-3.4",
+   "innings": 2,
+   "over": 3.4,
+   "txt": "Aniket Tiwari to Vijendra Verma, 1 run",
+   "bat": "Vijendra Verma",
+   "bowl": "Aniket Tiwari",
+   "tags": [],
+   "ts": 1798469879735
+  },
+  {
+   "k": "2-3.3",
+   "innings": 2,
+   "over": 3.3,
+   "txt": "Aniket Tiwari to Pintu Meena, out Caught by Yash Tiwari!! Pintu Meena c Yash Tiwari b Aniket Tiwari 4(6) [4s-1]",
+   "bat": "Pintu Meena",
+   "bowl": "Aniket Tiwari",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798469816087
   },
   {
    "k": "2-3.2",
@@ -759,19 +803,19 @@
   {
    "team": "Rajasthani Yodhas",
    "short": "RAJY",
-   "runs": 22,
-   "wickets": 1,
-   "overs": 3,
-   "rr": 7.33,
+   "runs": 25,
+   "wickets": 2,
+   "overs": 3.3,
+   "rr": 7.14,
    "batting": [
     {
      "name": "Prashant Kumar",
      "out": "batting",
-     "runs": 3,
-     "balls": 5,
+     "runs": 6,
+     "balls": 7,
      "fours": 0,
      "sixes": 0,
-     "sr": 60
+     "sr": 85.71
     },
     {
      "name": "Anant Kumar Jahid",
@@ -784,12 +828,12 @@
     },
     {
      "name": "Pintu Meena",
-     "out": "batting",
+     "out": "c Yash Tiwari b Aniket Tiwari",
      "runs": 4,
-     "balls": 5,
+     "balls": 6,
      "fours": 1,
      "sixes": 0,
-     "sr": 80
+     "sr": 66.67
     }
    ],
    "bowling": [
@@ -808,6 +852,14 @@
      "runs": 7,
      "wickets": 1,
      "econ": 7
+    },
+    {
+     "name": "Aniket Tiwari",
+     "overs": 0.3,
+     "maidens": 0,
+     "runs": 3,
+     "wickets": 1,
+     "econ": 6
     }
    ],
    "fow": [
@@ -816,6 +868,12 @@
      "over": 1.6,
      "runs": 16,
      "n": 1
+    },
+    {
+     "name": "Pintu Meena",
+     "over": 3.3,
+     "runs": 25,
+     "n": 2
     }
    ],
    "extras": {
