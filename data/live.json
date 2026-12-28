@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-28T20:18:14+05:30",
- "generated_ist": "28 Dec, 08:18 PM IST",
+ "generated": "2026-12-28T20:21:06+05:30",
+ "generated_ist": "28 Dec, 08:21 PM IST",
  "match": {
   "id": "179393",
   "label": "UPK vs RAJY",
@@ -9,7 +9,7 @@
   "venue": "Acharya Stadium",
   "city": "Bengaluru",
   "state": "In Progress",
-  "status": "Rajasthani Yodhas need 42 runs in 45 balls",
+  "status": "Rajasthani Yodhas need 41 runs in 40 balls",
   "start": "7:00 PM",
   "day": "2026-12-28",
   "toss": {
@@ -36,6 +36,28 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798469219021",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Pintu Meena, right handed bat, comes to the crease",
+   "bat": "Prashant Kumar",
+   "bowl": "Tavish Ahmad",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798469219021
+  },
+  {
+   "k": "t-1798469197843",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Tushar Verma to Anant Kumar Jahid, THATS OUT!! Caught!!",
+   "bat": "Anant Kumar Jahid",
+   "bowl": "Tushar Verma",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798469197843
+  },
   {
    "k": "t-1798468959869",
    "innings": 2,
@@ -92,6 +114,38 @@
    "ts": 1798467232893
   },
   {
+   "k": "ov-2",
+   "innings": 2,
+   "over": 2.99,
+   "txt": "Over 2 — 0 1 6 0 0 W",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 7,
+   "ts": 1798469199014
+  },
+  {
+   "k": "2-2.2",
+   "innings": 2,
+   "over": 2.2,
+   "txt": "Tavish Ahmad to Pintu Meena, no run",
+   "bat": "Pintu Meena",
+   "bowl": "Tavish Ahmad",
+   "tags": [],
+   "ts": 1798469401934
+  },
+  {
+   "k": "2-2.1",
+   "innings": 2,
+   "over": 2.1,
+   "txt": "Tavish Ahmad to Prashant Kumar, 1 run",
+   "bat": "Prashant Kumar",
+   "bowl": "Tavish Ahmad",
+   "tags": [],
+   "ts": 1798469332269
+  },
+  {
    "k": "ov-1",
    "innings": 2,
    "over": 1.99,
@@ -102,6 +156,18 @@
    "kind": "over",
    "runs": 9,
    "ts": 1798468891005
+  },
+  {
+   "k": "2-1.6",
+   "innings": 2,
+   "over": 1.6,
+   "txt": "Tushar Verma to Anant Kumar Jahid, out Caught by Adil khan!! Anant Kumar Jahid c Adil khan b Tushar Verma 14(8) [6s-2]",
+   "bat": "Anant Kumar Jahid",
+   "bowl": "Tushar Verma",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798469199012
   },
   {
    "k": "2-1.5",
@@ -608,49 +674,65 @@
   {
    "team": "Rajasthani Yodhas",
    "short": "RAJY",
-   "runs": 16,
-   "wickets": 0,
-   "overs": 1.5,
-   "rr": 8.73,
+   "runs": 17,
+   "wickets": 1,
+   "overs": 2.1,
+   "rr": 7.85,
    "batting": [
     {
      "name": "Prashant Kumar",
      "out": "batting",
-     "runs": 2,
-     "balls": 4,
+     "runs": 3,
+     "balls": 5,
      "fours": 0,
      "sixes": 0,
-     "sr": 50
+     "sr": 60
     },
     {
      "name": "Anant Kumar Jahid",
-     "out": "batting",
+     "out": "c Adil khan b Tushar Verma",
      "runs": 14,
-     "balls": 7,
+     "balls": 8,
      "fours": 0,
      "sixes": 2,
-     "sr": 200
+     "sr": 175
+    },
+    {
+     "name": "Pintu Meena",
+     "out": "batting",
+     "runs": 0,
+     "balls": 0,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 0
     }
    ],
    "bowling": [
     {
      "name": "Tavish Ahmad",
-     "overs": 1,
+     "overs": 1.1,
      "maidens": 0,
-     "runs": 9,
+     "runs": 10,
      "wickets": 0,
-     "econ": 9
+     "econ": 8.6
     },
     {
      "name": "Tushar Verma",
-     "overs": 0.5,
+     "overs": 1,
      "maidens": 0,
      "runs": 7,
-     "wickets": 0,
-     "econ": 8.4
+     "wickets": 1,
+     "econ": 7
     }
    ],
-   "fow": [],
+   "fow": [
+    {
+     "name": "Anant Kumar Jahid",
+     "over": 1.6,
+     "runs": 16,
+     "n": 1
+    }
+   ],
    "extras": {
     "byes": 0,
     "legByes": 0,

@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-28T20:18:27+05:30",
- "generated_ist": "28 Dec, 08:18 PM IST",
+ "generated": "2026-12-28T20:21:11+05:30",
+ "generated_ist": "28 Dec, 08:21 PM IST",
  "match": {
   "id": "148041",
   "label": "RSA vs ENG",
@@ -9,7 +9,7 @@
   "venue": "SuperSport Park",
   "city": "Centurion",
   "state": "In Progress",
-  "status": "Day 3: 3rd Session - South Africa lead by 335 runs",
+  "status": "Day 3: 3rd Session - South Africa lead by 340 runs",
   "start": "1:30 PM",
   "day": "2026-12-26",
   "toss": {
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798469253383",
+   "innings": 3,
+   "over": 0.0,
+   "txt": "Smith is at short leg",
+   "bat": "RSA",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798469253383
+  },
   {
    "k": "t-1798469179664",
    "innings": 3,
@@ -92,6 +103,18 @@
    "ts": 1798467558256
   },
   {
+   "k": "ov-96",
+   "innings": 3,
+   "over": 96.99,
+   "txt": "Over 96 — 1 1 0 1 4 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 7,
+   "ts": 1798469368629
+  },
+  {
    "k": "ov-95",
    "innings": 3,
    "over": 95.99,
@@ -102,6 +125,38 @@
    "kind": "over",
    "runs": 0,
    "ts": 1798469067387
+  },
+  {
+   "k": "3-95.6",
+   "innings": 3,
+   "over": 95.6,
+   "txt": "Sonny Baker to Marco Jansen, no run, wasted short ball down leg, Jansen ducks inside the line and lets it pass",
+   "bat": "Marco Jansen",
+   "bowl": "Sonny Baker",
+   "tags": [],
+   "ts": 1798469368627
+  },
+  {
+   "k": "3-95.5",
+   "innings": 3,
+   "over": 95.5,
+   "txt": "Sonny Baker to Marco Jansen, FOUR, crunched! Full and outside off, Jansen saw the width and just went through with the drive, played it through the line and beat a diving mid-off",
+   "bat": "Marco Jansen",
+   "bowl": "Sonny Baker",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798469324220
+  },
+  {
+   "k": "3-95.4",
+   "innings": 3,
+   "over": 95.4,
+   "txt": "Sonny Baker to Anrich Nortje, 1 run, in the air and safe. 133.7ks well-directed short ball, Nortje gets into an awkward position",
+   "bat": "Anrich Nortje",
+   "bowl": "Sonny Baker",
+   "tags": [],
+   "ts": 1798469269454
   },
   {
    "k": "3-95.3",
@@ -975,10 +1030,10 @@
   {
    "team": "South Africa",
    "short": "RSA",
-   "runs": 353,
+   "runs": 360,
    "wickets": 8,
-   "overs": 94.5,
-   "rr": 3.72,
+   "overs": 96,
+   "rr": 3.75,
    "batting": [
     {
      "name": "Aiden Markram",
@@ -1046,11 +1101,11 @@
     {
      "name": "Marco Jansen",
      "out": "batting",
-     "runs": 24,
-     "balls": 53,
-     "fours": 4,
+     "runs": 29,
+     "balls": 57,
+     "fours": 5,
      "sixes": 0,
-     "sr": 45.28
+     "sr": 50.88
     },
     {
      "name": "Kagiso Rabada",
@@ -1064,11 +1119,11 @@
     {
      "name": "Anrich Nortje",
      "out": "batting",
-     "runs": 4,
-     "balls": 21,
+     "runs": 6,
+     "balls": 24,
      "fours": 1,
      "sixes": 0,
-     "sr": 19.05
+     "sr": 25
     }
    ],
    "bowling": [
@@ -1090,19 +1145,19 @@
     },
     {
      "name": "Jofra Archer",
-     "overs": 18.5,
-     "maidens": 1,
+     "overs": 19,
+     "maidens": 2,
      "runs": 79,
      "wickets": 2,
      "econ": 4.2
     },
     {
      "name": "Sonny Baker",
-     "overs": 18,
+     "overs": 19,
      "maidens": 2,
-     "runs": 67,
+     "runs": 74,
      "wickets": 2,
-     "econ": 3.7
+     "econ": 3.9
     },
     {
      "name": "Dan Lawrence",
