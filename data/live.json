@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-28T20:51:18+05:30",
- "generated_ist": "28 Dec, 08:51 PM IST",
+ "generated": "2026-12-28T20:53:05+05:30",
+ "generated_ist": "28 Dec, 08:53 PM IST",
  "match": {
   "id": "179393",
   "label": "UPK vs RAJY",
@@ -9,7 +9,7 @@
   "venue": "Acharya Stadium",
   "city": "Bengaluru",
   "state": "In Progress",
-  "status": "Rajasthani Yodhas need 1 run in 10 balls",
+  "status": "Rajasthani Yodhas won by 6 wkts",
   "start": "7:00 PM",
   "day": "2026-12-28",
   "toss": {
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798471208800",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Result - Rajasthani Yodhas won by 6 wkts",
+   "bat": "RAJY",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798471208800
+  },
   {
    "k": "t-1798470679009",
    "innings": 2,
@@ -211,6 +222,28 @@
    "tags": [],
    "kind": "text",
    "ts": 1798467232893
+  },
+  {
+   "k": "2-7.4",
+   "innings": 2,
+   "over": 7.4,
+   "txt": "Ratnesh Singh to Aamir Soyal, leg byes, FOUR",
+   "bat": "Aamir Soyal",
+   "bowl": "Ratnesh Singh",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798471189289
+  },
+  {
+   "k": "2-7.3",
+   "innings": 2,
+   "over": 7.3,
+   "txt": "Ratnesh Singh to Aamir Soyal, no run",
+   "bat": "Aamir Soyal",
+   "bowl": "Ratnesh Singh",
+   "tags": [],
+   "ts": 1798471160499
   },
   {
    "k": "2-7.2",
@@ -863,36 +896,6 @@
    "bowl": "Pintu Meena",
    "tags": [],
    "ts": 1798467354727
-  },
-  {
-   "k": "1-7.4",
-   "innings": 1,
-   "over": 7.4,
-   "txt": "Pintu Meena to Tushar Verma, no run",
-   "bat": "Tushar Verma",
-   "bowl": "Pintu Meena",
-   "tags": [],
-   "ts": 1798467318779
-  },
-  {
-   "k": "1-7.3",
-   "innings": 1,
-   "over": 7.3,
-   "txt": "Pintu Meena to Akhil Dwivedi, 1 run",
-   "bat": "Akhil Dwivedi",
-   "bowl": "Pintu Meena",
-   "tags": [],
-   "ts": 1798467296030
-  },
-  {
-   "k": "1-7.2",
-   "innings": 1,
-   "over": 7.2,
-   "txt": "Pintu Meena to Tushar Verma, 1 run",
-   "bat": "Tushar Verma",
-   "bowl": "Pintu Meena",
-   "tags": [],
-   "ts": 1798467273574
   }
  ],
  "posts": [],
@@ -1087,10 +1090,10 @@
   {
    "team": "Rajasthani Yodhas",
    "short": "RAJY",
-   "runs": 57,
+   "runs": 61,
    "wickets": 4,
-   "overs": 7.2,
-   "rr": 7.77,
+   "overs": 7.4,
+   "rr": 7.96,
    "batting": [
     {
      "name": "Prashant Kumar",
@@ -1130,7 +1133,7 @@
     },
     {
      "name": "Anil Meena",
-     "out": "batting",
+     "out": "not out",
      "runs": 3,
      "balls": 6,
      "fours": 0,
@@ -1139,12 +1142,12 @@
     },
     {
      "name": "Aamir Soyal",
-     "out": "batting",
+     "out": "not out",
      "runs": 17,
-     "balls": 8,
+     "balls": 10,
      "fours": 2,
      "sixes": 1,
-     "sr": 212.5
+     "sr": 170
     }
    ],
    "bowling": [
@@ -1182,11 +1185,11 @@
     },
     {
      "name": "Ratnesh Singh",
-     "overs": 1.2,
+     "overs": 1.4,
      "maidens": 0,
      "runs": 16,
      "wickets": 1,
-     "econ": 12
+     "econ": 9.6
     }
    ],
    "fow": [
@@ -1217,10 +1220,10 @@
    ],
    "extras": {
     "byes": 0,
-    "legByes": 0,
+    "legByes": 4,
     "noBalls": 0,
     "penalty": 0,
-    "total": 1,
+    "total": 5,
     "wides": 1
    },
    "batting_team": true,
