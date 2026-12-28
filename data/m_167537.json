@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-28T13:54:05+05:30",
- "generated_ist": "28 Dec, 01:54 PM IST",
+ "generated": "2026-12-28T13:57:04+05:30",
+ "generated_ist": "28 Dec, 01:57 PM IST",
  "match": {
   "id": "167537",
   "label": "BRH vs ADS",
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798446201524",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Ben Stokes, right-arm fast medium, comes into the attack",
+   "bat": "Hugh Weibgen",
+   "bowl": "Stokes",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798446201524
+  },
   {
    "k": "t-1798445907237",
    "innings": 1,
@@ -146,6 +157,28 @@
    "kind": "over",
    "runs": 9,
    "ts": 1798446156821
+  },
+  {
+   "k": "1-2.2",
+   "innings": 1,
+   "over": 2.2,
+   "txt": "Stokes to Hugh Weibgen, FOUR, to deep extra cover",
+   "bat": "Hugh Weibgen",
+   "bowl": "Ben Stokes",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798446290538
+  },
+  {
+   "k": "1-2.1",
+   "innings": 1,
+   "over": 2.1,
+   "txt": "Stokes to Hugh Weibgen, 2 runs, to mid-wicket",
+   "bat": "Hugh Weibgen",
+   "bowl": "Ben Stokes",
+   "tags": [],
+   "ts": 1798446225068
   },
   {
    "k": "ov-1",
@@ -285,10 +318,10 @@
   {
    "team": "Brisbane Heat",
    "short": "BRH",
-   "runs": 14,
+   "runs": 21,
    "wickets": 0,
-   "overs": 2,
-   "rr": 7,
+   "overs": 2.2,
+   "rr": 9,
    "batting": [
     {
      "name": "Tim Robinson",
@@ -302,11 +335,11 @@
     {
      "name": "Hugh Weibgen",
      "out": "batting",
-     "runs": 5,
-     "balls": 6,
-     "fours": 0,
+     "runs": 11,
+     "balls": 8,
+     "fours": 1,
      "sixes": 0,
-     "sr": 83.33
+     "sr": 137.5
     }
    ],
    "bowling": [
@@ -325,6 +358,14 @@
      "runs": 9,
      "wickets": 0,
      "econ": 9
+    },
+    {
+     "name": "Ben Stokes",
+     "overs": 0.2,
+     "maidens": 0,
+     "runs": 7,
+     "wickets": 0,
+     "econ": 21
     }
    ],
    "fow": [],
@@ -333,8 +374,8 @@
     "legByes": 0,
     "noBalls": 0,
     "penalty": 0,
-    "total": 5,
-    "wides": 5
+    "total": 6,
+    "wides": 6
    },
    "batting_team": true,
    "id": 193

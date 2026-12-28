@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-28T13:54:11+05:30",
- "generated_ist": "28 Dec, 01:54 PM IST",
+ "generated": "2026-12-28T13:57:08+05:30",
+ "generated_ist": "28 Dec, 01:57 PM IST",
  "match": {
   "id": "148041",
   "label": "RSA vs ENG",
@@ -9,7 +9,7 @@
   "venue": "SuperSport Park",
   "city": "Centurion",
   "state": "In Progress",
-  "status": "Day 3: 1st Session - South Africa lead by 83 runs",
+  "status": "Day 3: 1st Session - South Africa lead by 89 runs",
   "start": "1:30 PM",
   "day": "2026-12-26",
   "toss": {
@@ -36,6 +36,28 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798446221254",
+   "innings": 3,
+   "over": 0.0,
+   "txt": "First change and it's Jofra Archer - a FSL in place, a square gully as well",
+   "bat": "RSA",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798446221254
+  },
+  {
+   "k": "t-1798446203427",
+   "innings": 3,
+   "over": 0.0,
+   "txt": "Jofra Archer [5.0-0-16-1] is back into the attack",
+   "bat": "Temba Bavuma",
+   "bowl": "Jofra Archer",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798446203427
+  },
   {
    "k": "t-1798445954356",
    "innings": 3,
@@ -202,6 +224,40 @@
    "ts": 1798385010709
   },
   {
+   "k": "ov-27",
+   "innings": 3,
+   "over": 27.99,
+   "txt": "Over 27 — 0 4 0 1 0 2",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 7,
+   "ts": 1798446138726
+  },
+  {
+   "k": "3-27.2",
+   "innings": 3,
+   "over": 27.2,
+   "txt": "Jofra Archer to Temba Bavuma, FOUR, to sweeper cover",
+   "bat": "Temba Bavuma",
+   "bowl": "Jofra Archer",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798446275912
+  },
+  {
+   "k": "3-27.1",
+   "innings": 3,
+   "over": 27.1,
+   "txt": "Jofra Archer to Temba Bavuma, no run",
+   "bat": "Temba Bavuma",
+   "bowl": "Jofra Archer",
+   "tags": [],
+   "ts": 1798446234690
+  },
+  {
    "k": "ov-26",
    "innings": 3,
    "over": 26.99,
@@ -212,6 +268,16 @@
    "kind": "over",
    "runs": 5,
    "ts": 1798445864674
+  },
+  {
+   "k": "3-26.6",
+   "innings": 3,
+   "over": 26.6,
+   "txt": "Ollie Robinson to David Bedingham, 2 runs, nicely played, fraction fuller and just outside off - Bedingham leans into the drive and hits it back at the bowler. Robinson bends down low and gets a hand onto it, taking pace off and preventing the boundary",
+   "bat": "David Bedingham",
+   "bowl": "Ollie Robinson",
+   "tags": [],
+   "ts": 1798446138724
   },
   {
    "k": "3-26.5",
@@ -1185,8 +1251,8 @@
    "short": "RSA",
    "runs": 105,
    "wickets": 2,
-   "overs": 27,
-   "rr": 3.89,
+   "overs": 27.1,
+   "rr": 3.87,
    "batting": [
     {
      "name": "Aiden Markram",
@@ -1219,10 +1285,10 @@
      "name": "Temba Bavuma",
      "out": "batting",
      "runs": 20,
-     "balls": 63,
+     "balls": 64,
      "fours": 3,
      "sixes": 0,
-     "sr": 31.75
+     "sr": 31.25
     }
    ],
    "bowling": [
@@ -1244,11 +1310,11 @@
     },
     {
      "name": "Jofra Archer",
-     "overs": 5,
+     "overs": 5.1,
      "maidens": 0,
      "runs": 16,
      "wickets": 1,
-     "econ": 3.2
+     "econ": 3.1
     },
     {
      "name": "Sonny Baker",
