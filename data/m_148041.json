@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-28T21:00:08+05:30",
- "generated_ist": "28 Dec, 09:00 PM IST",
+ "generated": "2026-12-28T21:03:11+05:30",
+ "generated_ist": "28 Dec, 09:03 PM IST",
  "match": {
   "id": "148041",
   "label": "RSA vs ENG",
@@ -9,7 +9,7 @@
   "venue": "SuperSport Park",
   "city": "Centurion",
   "state": "In Progress",
-  "status": "Day 3: 3rd Session - South Africa lead by 378 runs",
+  "status": "Day 3: 3rd Session - South Africa lead by 383 runs",
   "start": "1:30 PM",
   "day": "2026-12-26",
   "toss": {
@@ -36,6 +36,28 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798471749195",
+   "innings": 3,
+   "over": 0.0,
+   "txt": "Last over of the day coming up..",
+   "bat": "RSA",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798471749195
+  },
+  {
+   "k": "t-1798471727520",
+   "innings": 3,
+   "over": 0.0,
+   "txt": "Dan Lawrence [11.0-1-29-0] is back into the attack",
+   "bat": "Marco Jansen",
+   "bowl": "Dan Lawrence",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798471727520
+  },
   {
    "k": "t-1798471001263",
    "innings": 3,
@@ -212,6 +234,46 @@
    "kind": "over",
    "runs": 6,
    "ts": 1798471671923
+  },
+  {
+   "k": "3-102.4",
+   "innings": 3,
+   "over": 102.4,
+   "txt": "Dan Lawrence to Paterson, no run, 81.1ks tossed up and turning in, Paterson knocks it in front of mid-wicket",
+   "bat": "Dane Paterson",
+   "bowl": "Dan Lawrence",
+   "tags": [],
+   "ts": 1798471891900
+  },
+  {
+   "k": "3-102.3",
+   "innings": 3,
+   "over": 102.3,
+   "txt": "Dan Lawrence to Marco Jansen, 1 run, fifty for Jansen. Big cheer goes around the ground and he acknowledges it with a bat raise. Paterson walks up and congratulates him as well. He started off scratchily but has grown into the innings. Flighted outside off, Jansen presses across and works it with the spin to long-on",
+   "bat": "Marco Jansen",
+   "bowl": "Dan Lawrence",
+   "tags": [],
+   "ts": 1798471827269
+  },
+  {
+   "k": "3-102.2",
+   "innings": 3,
+   "over": 102.2,
+   "txt": "Dan Lawrence to Marco Jansen, no run",
+   "bat": "Marco Jansen",
+   "bowl": "Dan Lawrence",
+   "tags": [],
+   "ts": 1798471791601
+  },
+  {
+   "k": "3-102.1",
+   "innings": 3,
+   "over": 102.1,
+   "txt": "Dan Lawrence to Marco Jansen, no run, short of length and turning in, Jansen defends with soft hands to the off-side",
+   "bat": "Marco Jansen",
+   "bowl": "Dan Lawrence",
+   "tags": [],
+   "ts": 1798471756916
   },
   {
    "k": "ov-101",
@@ -832,68 +894,6 @@
    "bowl": "Sonny Baker",
    "tags": [],
    "ts": 1798468802572
-  },
-  {
-   "k": "3-93.5",
-   "innings": 3,
-   "over": 93.5,
-   "txt": "Sonny Baker to Anrich Nortje, no run, angles it in down leg as Anrich Nortje doesn't get any bat to it",
-   "bat": "Anrich Nortje",
-   "bowl": "Sonny Baker",
-   "tags": [],
-   "ts": 1798468762015
-  },
-  {
-   "k": "3-93.4",
-   "innings": 3,
-   "over": 93.4,
-   "txt": "Sonny Baker to Anrich Nortje, no run",
-   "bat": "Anrich Nortje",
-   "bowl": "Sonny Baker",
-   "tags": [],
-   "ts": 1798468689467
-  },
-  {
-   "k": "3-93.3",
-   "innings": 3,
-   "over": 93.3,
-   "txt": "Sonny Baker to Anrich Nortje, no run, 133.9kph, on a length and holding its line as Nortje looks to block without pushing at it, and is beaten",
-   "bat": "Anrich Nortje",
-   "bowl": "Sonny Baker",
-   "tags": [],
-   "ts": 1798468642700
-  },
-  {
-   "k": "3-93.2",
-   "innings": 3,
-   "over": 93.2,
-   "txt": "Sonny Baker to Anrich Nortje, no run, too much away movement off a fullish length outside off, and Anrich Nortje is beaten by some distance",
-   "bat": "Anrich Nortje",
-   "bowl": "Sonny Baker",
-   "tags": [],
-   "ts": 1798468595354
-  },
-  {
-   "k": "3-93.1",
-   "innings": 3,
-   "over": 93.1,
-   "txt": "Sonny Baker to Anrich Nortje, no run, starts with a length delivery on off, Anrich Nortje dabs it to point",
-   "bat": "Anrich Nortje",
-   "bowl": "Sonny Baker",
-   "tags": [],
-   "ts": 1798468550514
-  },
-  {
-   "k": "ov-92",
-   "innings": 3,
-   "over": 92.99,
-   "txt": "Over 92 — 0 0 4 0 0 0",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 4,
-   "ts": 1798468206707
   }
  ],
  "posts": [],
@@ -1363,10 +1363,10 @@
   {
    "team": "South Africa",
    "short": "RSA",
-   "runs": 402,
+   "runs": 403,
    "wickets": 9,
-   "overs": 102,
-   "rr": 3.94,
+   "overs": 102.4,
+   "rr": 3.93,
    "batting": [
     {
      "name": "Aiden Markram",
@@ -1434,11 +1434,11 @@
     {
      "name": "Marco Jansen",
      "out": "batting",
-     "runs": 49,
-     "balls": 73,
+     "runs": 50,
+     "balls": 76,
      "fours": 8,
      "sixes": 1,
-     "sr": 67.12
+     "sr": 65.79
     },
     {
      "name": "Kagiso Rabada",
@@ -1462,10 +1462,10 @@
      "name": "Dane Paterson",
      "out": "batting",
      "runs": 21,
-     "balls": 14,
+     "balls": 15,
      "fours": 5,
      "sixes": 0,
-     "sr": 150
+     "sr": 140
     }
    ],
    "bowling": [
@@ -1503,9 +1503,9 @@
     },
     {
      "name": "Dan Lawrence",
-     "overs": 11,
+     "overs": 11.4,
      "maidens": 1,
-     "runs": 29,
+     "runs": 30,
      "wickets": 0,
      "econ": 2.6
     },
