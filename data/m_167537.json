@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-28T14:36:05+05:30",
- "generated_ist": "28 Dec, 02:36 PM IST",
+ "generated": "2026-12-28T14:39:04+05:30",
+ "generated_ist": "28 Dec, 02:39 PM IST",
  "match": {
   "id": "167537",
   "label": "BRH vs ADS",
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798448690454",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Haris Rauf [1.0-0-5-0] is back into the attack",
+   "bat": "Marnus Labuschagne",
+   "bowl": "Haris Rauf",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798448690454
+  },
   {
    "k": "t-1798448487232",
    "innings": 1,
@@ -124,6 +135,38 @@
    "kind": "over",
    "runs": 4,
    "ts": 1798448631702
+  },
+  {
+   "k": "1-11.3",
+   "innings": 1,
+   "over": 11.3,
+   "txt": "Haris Rauf to Bevon Jacobs, SIX, short ball",
+   "bat": "Bevon Jacobs",
+   "bowl": "Haris Rauf",
+   "tags": [
+    "6"
+   ],
+   "ts": 1798448799717
+  },
+  {
+   "k": "1-11.2",
+   "innings": 1,
+   "over": 11.2,
+   "txt": "Haris Rauf to Bevon Jacobs, no run",
+   "bat": "Bevon Jacobs",
+   "bowl": "Haris Rauf",
+   "tags": [],
+   "ts": 1798448741677
+  },
+  {
+   "k": "1-11.1",
+   "innings": 1,
+   "over": 11.1,
+   "txt": "Haris Rauf to Marnus Labuschagne, 1 run, angled in, on the pads, tucked down to deep mid for a single",
+   "bat": "Marnus Labuschagne",
+   "bowl": "Haris Rauf",
+   "tags": [],
+   "ts": 1798448698045
   },
   {
    "k": "ov-10",
@@ -393,10 +436,10 @@
   {
    "team": "Brisbane Heat",
    "short": "BRH",
-   "runs": 85,
+   "runs": 93,
    "wickets": 3,
-   "overs": 11,
-   "rr": 7.73,
+   "overs": 11.4,
+   "rr": 7.97,
    "batting": [
     {
      "name": "Tim Robinson",
@@ -428,20 +471,20 @@
     {
      "name": "Marnus Labuschagne",
      "out": "batting",
-     "runs": 15,
-     "balls": 12,
+     "runs": 16,
+     "balls": 13,
      "fours": 0,
      "sixes": 1,
-     "sr": 125
+     "sr": 123.08
     },
     {
      "name": "Bevon Jacobs",
      "out": "batting",
-     "runs": 5,
-     "balls": 6,
+     "runs": 12,
+     "balls": 9,
      "fours": 0,
-     "sixes": 0,
-     "sr": 83.33
+     "sixes": 1,
+     "sr": 133.33
     }
    ],
    "bowling": [
@@ -495,11 +538,11 @@
     },
     {
      "name": "Haris Rauf",
-     "overs": 1,
+     "overs": 1.4,
      "maidens": 0,
-     "runs": 5,
+     "runs": 13,
      "wickets": 0,
-     "econ": 5
+     "econ": 7.8
     }
    ],
    "fow": [
