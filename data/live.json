@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-28T19:09:05+05:30",
- "generated_ist": "28 Dec, 07:09 PM IST",
+ "generated": "2026-12-28T19:12:07+05:30",
+ "generated_ist": "28 Dec, 07:12 PM IST",
  "match": {
   "id": "179393",
   "label": "UPK vs RAJY",
@@ -36,6 +36,39 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798465176675",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Tushar Verma, left handed bat, comes to the crease",
+   "bat": "Tushar Verma",
+   "bowl": "Vishal Godara",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798465176675
+  },
+  {
+   "k": "t-1798465115885",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Vishal Godara to Sonu Yadav, THATS OUT!! Caught!!",
+   "bat": "Sonu Yadav",
+   "bowl": "Vishal Godara",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798465115885
+  },
+  {
+   "k": "t-1798465050256",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Vishal Godara, right-arm medium, comes into the attack",
+   "bat": "Sonu Yadav",
+   "bowl": "Vishal Godara",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798465050256
+  },
   {
    "k": "t-1798464848942",
    "innings": 1,
@@ -126,6 +159,60 @@
    "ts": 1798464989352
   },
   {
+   "k": "1-1.5",
+   "innings": 1,
+   "over": 1.5,
+   "txt": "Vishal Godara to Tushar Verma, FOUR",
+   "bat": "Tushar Verma",
+   "bowl": "Vishal Godara",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798465285305
+  },
+  {
+   "k": "1-1.4",
+   "innings": 1,
+   "over": 1.4,
+   "txt": "Vishal Godara to Tushar Verma, no run",
+   "bat": "Tushar Verma",
+   "bowl": "Vishal Godara",
+   "tags": [],
+   "ts": 1798465257042
+  },
+  {
+   "k": "1-1.3",
+   "innings": 1,
+   "over": 1.3,
+   "txt": "Vishal Godara to Tushar Verma, no run",
+   "bat": "Tushar Verma",
+   "bowl": "Vishal Godara",
+   "tags": [],
+   "ts": 1798465227074
+  },
+  {
+   "k": "1-1.2",
+   "innings": 1,
+   "over": 1.2,
+   "txt": "Vishal Godara to Tushar Verma, no run",
+   "bat": "Tushar Verma",
+   "bowl": "Vishal Godara",
+   "tags": [],
+   "ts": 1798465223299
+  },
+  {
+   "k": "1-1.1",
+   "innings": 1,
+   "over": 1.1,
+   "txt": "Vishal Godara to Sonu Yadav, out Caught by Aamir Soyal!! Sonu Yadav c Aamir Soyal b Vishal Godara 2(3)",
+   "bat": "Sonu Yadav",
+   "bowl": "Vishal Godara",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798465117280
+  },
+  {
    "k": "1-0.6",
    "innings": 1,
    "over": 0.6,
@@ -191,41 +278,56 @@
   {
    "team": "UP Kings",
    "short": "UPK",
-   "runs": 1,
-   "wickets": 0,
-   "overs": 0.2,
-   "rr": 3,
+   "runs": 3,
+   "wickets": 1,
+   "overs": 1.1,
+   "rr": 2.57,
    "batting": [
     {
      "name": "Sonu Yadav",
-     "out": "batting",
-     "runs": 1,
-     "balls": 1,
+     "out": "c Aamir Soyal b Vishal Godara",
+     "runs": 2,
+     "balls": 3,
      "fours": 0,
      "sixes": 0,
-     "sr": 100
+     "sr": 66.67
     },
     {
      "name": "Shreyash Bajpai",
      "out": "batting",
-     "runs": 0,
-     "balls": 1,
+     "runs": 1,
+     "balls": 4,
      "fours": 0,
      "sixes": 0,
-     "sr": 0
+     "sr": 25
     }
    ],
    "bowling": [
     {
      "name": "Manthan Ram",
-     "overs": 0.2,
+     "overs": 1,
      "maidens": 0,
-     "runs": 1,
+     "runs": 3,
      "wickets": 0,
      "econ": 3
+    },
+    {
+     "name": "Vishal Godara",
+     "overs": 0.1,
+     "maidens": 0,
+     "runs": 0,
+     "wickets": 1,
+     "econ": 0
     }
    ],
-   "fow": [],
+   "fow": [
+    {
+     "name": "Sonu Yadav",
+     "over": 1.1,
+     "runs": 3,
+     "n": 1
+    }
+   ],
    "extras": {
     "byes": 0,
     "legByes": 0,
