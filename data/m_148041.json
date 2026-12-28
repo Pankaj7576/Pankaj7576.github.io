@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-28T19:03:08+05:30",
- "generated_ist": "28 Dec, 07:03 PM IST",
+ "generated": "2026-12-28T19:06:10+05:30",
+ "generated_ist": "28 Dec, 07:06 PM IST",
  "match": {
   "id": "148041",
   "label": "RSA vs ENG",
@@ -9,7 +9,7 @@
   "venue": "SuperSport Park",
   "city": "Centurion",
   "state": "In Progress",
-  "status": "Day 3: 3rd Session - South Africa lead by 300 runs",
+  "status": "Day 3: 3rd Session - South Africa lead by 301 runs",
   "start": "1:30 PM",
   "day": "2026-12-26",
   "toss": {
@@ -37,6 +37,39 @@
  },
  "balls": [
   {
+   "k": "t-1798464814697",
+   "innings": 3,
+   "over": 0.0,
+   "txt": "Cox goes back to his normal position for Jansen",
+   "bat": "RSA",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798464814697
+  },
+  {
+   "k": "t-1798464691418",
+   "innings": 3,
+   "over": 0.0,
+   "txt": "Ollie Robinson [21.0-5-77-1] is back into the attack",
+   "bat": "Wiaan Mulder",
+   "bowl": "Ollie Robinson",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798464691418
+  },
+  {
+   "k": "t-1798464656675",
+   "innings": 3,
+   "over": 0.0,
+   "txt": "The second new ball is available and England have taken it. The lead is exactly 300. South Africa still have four wickets in hand. This can go two ways - either England wrap up the innings quickly or South Africa race away with the Test. Robinson back to have first crack with it. Cox is up to the stumps. Two slips and a gully in place..",
+   "bat": "RSA",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798464656675
+  },
+  {
    "k": "t-1798464014496",
    "innings": 3,
    "over": 0.0,
@@ -59,6 +92,68 @@
    "ts": 1798463994732
   },
   {
+   "k": "ov-80",
+   "innings": 3,
+   "over": 80.99,
+   "txt": "Over 80 — 1 0 0 0 0 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 1,
+   "ts": 1798464639053
+  },
+  {
+   "k": "3-80.5",
+   "innings": 3,
+   "over": 80.5,
+   "txt": "Ollie Robinson to Marco Jansen, no run",
+   "bat": "Marco Jansen",
+   "bowl": "Ollie Robinson",
+   "tags": [],
+   "ts": 1798464901321
+  },
+  {
+   "k": "3-80.4",
+   "innings": 3,
+   "over": 80.4,
+   "txt": "Ollie Robinson to Marco Jansen, no run, hint of away swing, Jansen plays it late and with soft hands to cover-point",
+   "bat": "Marco Jansen",
+   "bowl": "Ollie Robinson",
+   "tags": [],
+   "ts": 1798464865356
+  },
+  {
+   "k": "3-80.3",
+   "innings": 3,
+   "over": 80.3,
+   "txt": "Ollie Robinson to Marco Jansen, no run, 123.4ks full and outside off, Jansen prods forward and defends to cover",
+   "bat": "Marco Jansen",
+   "bowl": "Ollie Robinson",
+   "tags": [],
+   "ts": 1798464830534
+  },
+  {
+   "k": "3-80.2",
+   "innings": 3,
+   "over": 80.2,
+   "txt": "Ollie Robinson to Wiaan Mulder, 1 run, 123.6ks on a length and outside off, Mulder angles it to backward point and Jansen quickly crosses over",
+   "bat": "Wiaan Mulder",
+   "bowl": "Ollie Robinson",
+   "tags": [],
+   "ts": 1798464785990
+  },
+  {
+   "k": "3-80.1",
+   "innings": 3,
+   "over": 80.1,
+   "txt": "Ollie Robinson to Wiaan Mulder, no run, 128ks fuller and around off, Mulder eases it with a straight bat to mid-off",
+   "bat": "Wiaan Mulder",
+   "bowl": "Ollie Robinson",
+   "tags": [],
+   "ts": 1798464715714
+  },
+  {
    "k": "ov-79",
    "innings": 3,
    "over": 79.99,
@@ -69,6 +164,16 @@
    "kind": "over",
    "runs": 7,
    "ts": 1798464454709
+  },
+  {
+   "k": "3-79.6",
+   "innings": 3,
+   "over": 79.6,
+   "txt": "Dan Lawrence to Marco Jansen, no run, 81.7ks slows it up even further, Jansen defends off the front foot",
+   "bat": "Marco Jansen",
+   "bowl": "Dan Lawrence",
+   "tags": [],
+   "ts": 1798464639051
   },
   {
    "k": "3-79.5",
@@ -748,8 +853,8 @@
    "short": "RSA",
    "runs": 320,
    "wickets": 6,
-   "overs": 80.1,
-   "rr": 3.99,
+   "overs": 79.5,
+   "rr": 4.01,
    "batting": [
     {
      "name": "Aiden Markram",
@@ -809,29 +914,29 @@
      "name": "Wiaan Mulder",
      "out": "batting",
      "runs": 33,
-     "balls": 45,
+     "balls": 44,
      "fours": 4,
      "sixes": 1,
-     "sr": 73.33
+     "sr": 75
     },
     {
      "name": "Marco Jansen",
      "out": "batting",
      "runs": 6,
-     "balls": 11,
+     "balls": 10,
      "fours": 1,
      "sixes": 0,
-     "sr": 54.55
+     "sr": 60
     }
    ],
    "bowling": [
     {
      "name": "Ollie Robinson",
-     "overs": 21.1,
+     "overs": 21,
      "maidens": 5,
      "runs": 77,
      "wickets": 1,
-     "econ": 3.6
+     "econ": 3.7
     },
     {
      "name": "Gus Atkinson",
@@ -859,11 +964,11 @@
     },
     {
      "name": "Dan Lawrence",
-     "overs": 11,
+     "overs": 10.5,
      "maidens": 1,
      "runs": 29,
      "wickets": 0,
-     "econ": 2.6
+     "econ": 2.7
     },
     {
      "name": "Joe Root",

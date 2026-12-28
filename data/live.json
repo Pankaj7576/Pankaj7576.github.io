@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-28T19:03:04+05:30",
- "generated_ist": "28 Dec, 07:03 PM IST",
+ "generated": "2026-12-28T19:06:04+05:30",
+ "generated_ist": "28 Dec, 07:06 PM IST",
  "match": {
   "id": "179393",
   "label": "UPK vs RAJY",
@@ -8,7 +8,7 @@
   "series": "Indian Softball Cricket League 2026",
   "venue": "Acharya Stadium",
   "city": "Bengaluru",
-  "state": "Toss",
+  "state": "In Progress",
   "status": "UP Kings opt to bat",
   "start": "7:00 PM",
   "day": "2026-12-28",
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798464848942",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Sonu Yadav and Shreyash Bajpai are at the crease. Sonu Yadav is on strike. Manthan Ram will open the attack",
+   "bat": "UPK",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798464848942
+  },
   {
    "k": "t-1798464478024",
    "innings": 1,
@@ -101,10 +112,80 @@
    "tags": [],
    "kind": "text",
    "ts": 1798413929638
+  },
+  {
+   "k": "1-0.2",
+   "innings": 1,
+   "over": 0.2,
+   "txt": "Manthan Ram to Shreyash Bajpai, no run",
+   "bat": "Shreyash Bajpai",
+   "bowl": "Manthan Ram",
+   "tags": [],
+   "ts": 1798464873204
+  },
+  {
+   "k": "1-0.1",
+   "innings": 1,
+   "over": 0.1,
+   "txt": "Manthan Ram to Sonu Yadav, 1 run",
+   "bat": "Sonu Yadav",
+   "bowl": "Manthan Ram",
+   "tags": [],
+   "ts": 1798464854784
   }
  ],
  "posts": [],
- "innings": [],
+ "innings": [
+  {
+   "team": "UP Kings",
+   "short": "UPK",
+   "runs": 1,
+   "wickets": 0,
+   "overs": 0.2,
+   "rr": 3,
+   "batting": [
+    {
+     "name": "Sonu Yadav",
+     "out": "batting",
+     "runs": 1,
+     "balls": 1,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 100
+    },
+    {
+     "name": "Shreyash Bajpai",
+     "out": "batting",
+     "runs": 0,
+     "balls": 1,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Manthan Ram",
+     "overs": 0.2,
+     "maidens": 0,
+     "runs": 1,
+     "wickets": 0,
+     "econ": 3
+    }
+   ],
+   "fow": [],
+   "extras": {
+    "byes": 0,
+    "legByes": 0,
+    "noBalls": 0,
+    "penalty": 0,
+    "total": 0,
+    "wides": 0
+   },
+   "batting_team": true,
+   "id": 3713
+  }
+ ],
  "snap": {
   "striker": null,
   "nonstriker": null,
