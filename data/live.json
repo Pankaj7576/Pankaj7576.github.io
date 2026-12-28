@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-28T20:09:05+05:30",
- "generated_ist": "28 Dec, 08:09 PM IST",
+ "generated": "2026-12-28T20:12:11+05:30",
+ "generated_ist": "28 Dec, 08:12 PM IST",
  "match": {
   "id": "179393",
   "label": "UPK vs RAJY",
@@ -9,7 +9,7 @@
   "venue": "Acharya Stadium",
   "city": "Bengaluru",
   "state": "In Progress",
-  "status": "Rajasthani Yodhas need 57 runs in 52 balls",
+  "status": "Rajasthani Yodhas need 55 runs in 51 balls",
   "start": "7:00 PM",
   "day": "2026-12-28",
   "toss": {
@@ -79,6 +79,16 @@
    "tags": [],
    "kind": "text",
    "ts": 1798467232893
+  },
+  {
+   "k": "2-0.3",
+   "innings": 2,
+   "over": 0.3,
+   "txt": "Tavish Ahmad to Anant Kumar Jahid, 2 runs",
+   "bat": "Anant Kumar Jahid",
+   "bowl": "Tavish Ahmad",
+   "tags": [],
+   "ts": 1798468687363
   },
   {
    "k": "2-0.2",
@@ -267,6 +277,36 @@
    "bowl": "Deepak Kumar Sherawat",
    "tags": [],
    "ts": 1798467171449
+  },
+  {
+   "k": "1-6.5",
+   "innings": 1,
+   "over": 6.5,
+   "txt": "Deepak Sherawat to Akhil Dwivedi, leg byes, 1 run",
+   "bat": "Akhil Dwivedi",
+   "bowl": "Deepak Kumar Sherawat",
+   "tags": [],
+   "ts": 1798467133418
+  },
+  {
+   "k": "1-6.4",
+   "innings": 1,
+   "over": 6.4,
+   "txt": "Deepak Sherawat to Tushar Verma, 1 run",
+   "bat": "Tushar Verma",
+   "bowl": "Deepak Sherawat",
+   "tags": [],
+   "ts": 1798467060759
+  },
+  {
+   "k": "1-6.3",
+   "innings": 1,
+   "over": 6.3,
+   "txt": "Deepak Sherawat to Akhil Dwivedi, 1 run",
+   "bat": "Akhil Dwivedi",
+   "bowl": "Deepak Kumar Sherawat",
+   "tags": [],
+   "ts": 1798467009006
   }
  ],
  "posts": [],
@@ -457,6 +497,55 @@
    },
    "batting_team": false,
    "id": 3713
+  },
+  {
+   "team": "Rajasthani Yodhas",
+   "short": "RAJY",
+   "runs": 3,
+   "wickets": 0,
+   "overs": 0.3,
+   "rr": 6,
+   "batting": [
+    {
+     "name": "Prashant Kumar",
+     "out": "batting",
+     "runs": 1,
+     "balls": 2,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 50
+    },
+    {
+     "name": "Anant Kumar Jahid",
+     "out": "batting",
+     "runs": 2,
+     "balls": 1,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 200
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Tavish Ahmad",
+     "overs": 0.3,
+     "maidens": 0,
+     "runs": 3,
+     "wickets": 0,
+     "econ": 6
+    }
+   ],
+   "fow": [],
+   "extras": {
+    "byes": 0,
+    "legByes": 0,
+    "noBalls": 0,
+    "penalty": 0,
+    "total": 0,
+    "wides": 0
+   },
+   "batting_team": true,
+   "id": 3877
   }
  ],
  "snap": {
