@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-28T20:42:09+05:30",
- "generated_ist": "28 Dec, 08:42 PM IST",
+ "generated": "2026-12-28T20:45:12+05:30",
+ "generated_ist": "28 Dec, 08:45 PM IST",
  "match": {
   "id": "179393",
   "label": "UPK vs RAJY",
@@ -9,7 +9,7 @@
   "venue": "Acharya Stadium",
   "city": "Bengaluru",
   "state": "In Progress",
-  "status": "Rajasthani Yodhas need 25 runs in 22 balls",
+  "status": "Rajasthani Yodhas need 12 runs in 17 balls",
   "start": "7:00 PM",
   "day": "2026-12-28",
   "toss": {
@@ -36,6 +36,28 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798470679009",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Aamir Soyal, right handed bat, comes to the crease",
+   "bat": "Aamir Soyal",
+   "bowl": "Ratnesh Singh",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798470679009
+  },
+  {
+   "k": "t-1798470641965",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Ratnesh Singh to Vijendra Verma, THATS OUT!! Caught!!",
+   "bat": "Vijendra Verma",
+   "bowl": "Ratnesh Singh",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798470641965
+  },
   {
    "k": "t-1798470444267",
    "innings": 2,
@@ -191,6 +213,28 @@
    "ts": 1798467232893
   },
   {
+   "k": "ov-6",
+   "innings": 2,
+   "over": 6.99,
+   "txt": "Over 6 — 2 0 6 W 6 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 14,
+   "ts": 1798470742283
+  },
+  {
+   "k": "2-6.1",
+   "innings": 2,
+   "over": 6.1,
+   "txt": "Adil khan to Anil Meena, 1 run",
+   "bat": "Anil Meena",
+   "bowl": "Adil khan",
+   "tags": [],
+   "ts": 1798470823466
+  },
+  {
    "k": "ov-5",
    "innings": 2,
    "over": 5.99,
@@ -201,6 +245,40 @@
    "kind": "over",
    "runs": 5,
    "ts": 1798470343337
+  },
+  {
+   "k": "2-5.6",
+   "innings": 2,
+   "over": 5.6,
+   "txt": "Ratnesh Singh to Aamir Soyal, no run",
+   "bat": "Aamir Soyal",
+   "bowl": "Ratnesh Singh",
+   "tags": [],
+   "ts": 1798470742281
+  },
+  {
+   "k": "2-5.5",
+   "innings": 2,
+   "over": 5.5,
+   "txt": "Ratnesh Singh to Aamir Soyal, SIX",
+   "bat": "Aamir Soyal",
+   "bowl": "Ratnesh Singh",
+   "tags": [
+    "6"
+   ],
+   "ts": 1798470698797
+  },
+  {
+   "k": "2-5.4",
+   "innings": 2,
+   "over": 5.4,
+   "txt": "Ratnesh Singh to Vijendra Verma, out Caught by Harshit Yadav!! Vijendra Verma c Harshit Yadav b Ratnesh Singh 12(8) [6s-1]",
+   "bat": "Vijendra Verma",
+   "bowl": "Ratnesh Singh",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798470643135
   },
   {
    "k": "2-5.3",
@@ -985,10 +1063,10 @@
   {
    "team": "Rajasthani Yodhas",
    "short": "RAJY",
-   "runs": 31,
-   "wickets": 3,
-   "overs": 5,
-   "rr": 6.2,
+   "runs": 45,
+   "wickets": 4,
+   "overs": 6,
+   "rr": 7.5,
    "batting": [
     {
      "name": "Prashant Kumar",
@@ -1019,12 +1097,12 @@
     },
     {
      "name": "Vijendra Verma",
-     "out": "batting",
-     "runs": 4,
-     "balls": 4,
+     "out": "c Harshit Yadav b Ratnesh Singh",
+     "runs": 12,
+     "balls": 8,
      "fours": 0,
-     "sixes": 0,
-     "sr": 100
+     "sixes": 1,
+     "sr": 150
     },
     {
      "name": "Anil Meena",
@@ -1034,6 +1112,15 @@
      "fours": 0,
      "sixes": 0,
      "sr": 50
+    },
+    {
+     "name": "Aamir Soyal",
+     "out": "batting",
+     "runs": 6,
+     "balls": 2,
+     "fours": 0,
+     "sixes": 1,
+     "sr": 300
     }
    ],
    "bowling": [
@@ -1068,6 +1155,14 @@
      "runs": 5,
      "wickets": 0,
      "econ": 5
+    },
+    {
+     "name": "Ratnesh Singh",
+     "overs": 1,
+     "maidens": 0,
+     "runs": 14,
+     "wickets": 1,
+     "econ": 14
     }
    ],
    "fow": [
@@ -1088,6 +1183,12 @@
      "over": 3.5,
      "runs": 26,
      "n": 3
+    },
+    {
+     "name": "Vijendra Verma",
+     "over": 5.4,
+     "runs": 39,
+     "n": 4
     }
    ],
    "extras": {
