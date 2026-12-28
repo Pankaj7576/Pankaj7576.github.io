@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-28T21:33:12+05:30",
- "generated_ist": "28 Dec, 09:33 PM IST",
+ "generated": "2026-12-28T23:32:29+05:30",
+ "generated_ist": "28 Dec, 11:32 PM IST",
  "match": {
   "id": "171910",
   "label": "KNG vs TIT",
@@ -8,8 +8,8 @@
   "series": "CSA Four-Day Series Division One 2026-27",
   "venue": "Mangaung Oval",
   "city": "Bloemfontein",
-  "state": "Innings Break",
-  "status": "Day 2: Innings Break",
+  "state": "Stumps",
+  "status": "Day 2: Stumps - Titans trail by 116 runs",
   "start": "1:30 PM",
   "day": "2026-12-27",
   "toss": {
@@ -17,7 +17,7 @@
    "tossWinnerName": "Knights",
    "decision": "Batting"
   },
-  "result": "Day 2: Innings Break",
+  "result": "",
   "team1": "Knights",
   "team2": "Titans",
   "team1s": "KNG",
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798474357024",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Day 2: Stumps - Titans 233 (57), trail by 116 runs",
+   "bat": "TIT",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798474357024
+  },
   {
    "k": "t-1798473549277",
    "innings": 1,
@@ -364,8 +375,180 @@
     "total": 8,
     "wides": 1
    },
-   "batting_team": true,
+   "batting_team": false,
    "id": 281
+  },
+  {
+   "team": "Titans",
+   "short": "TIT",
+   "runs": 233,
+   "wickets": 6,
+   "overs": 57,
+   "rr": 4.09,
+   "batting": [
+    {
+     "name": "Tshepang Dithole",
+     "out": "lbw b Tumelo Tshehlane",
+     "runs": 16,
+     "balls": 39,
+     "fours": 3,
+     "sixes": 0,
+     "sr": 41.03
+    },
+    {
+     "name": "Josh Jordaan",
+     "out": "c Snyman b Nico van Zyl",
+     "runs": 4,
+     "balls": 12,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 33.33
+    },
+    {
+     "name": "Dewald Brevis",
+     "out": "c Isaac Dikgale b Dane Piedt",
+     "runs": 79,
+     "balls": 78,
+     "fours": 13,
+     "sixes": 0,
+     "sr": 101.28
+    },
+    {
+     "name": "Leus du Plooy",
+     "out": "batting",
+     "runs": 82,
+     "balls": 134,
+     "fours": 7,
+     "sixes": 0,
+     "sr": 61.19
+    },
+    {
+     "name": "Sinethemba Qeshile",
+     "out": "lbw b Dane Piedt",
+     "runs": 0,
+     "balls": 3,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 0
+    },
+    {
+     "name": "Rivaldo Moonsamy",
+     "out": "c Haasbroek b Tiaan van Vuuren",
+     "runs": 6,
+     "balls": 21,
+     "fours": 1,
+     "sixes": 0,
+     "sr": 28.57
+    },
+    {
+     "name": "Dayyaan Galiem",
+     "out": "c Cole Abrahams b Nico van Zyl",
+     "runs": 14,
+     "balls": 24,
+     "fours": 1,
+     "sixes": 0,
+     "sr": 58.33
+    },
+    {
+     "name": "Eathan Bosch",
+     "out": "batting",
+     "runs": 19,
+     "balls": 39,
+     "fours": 2,
+     "sixes": 0,
+     "sr": 48.72
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Tiaan van Vuuren",
+     "overs": 11,
+     "maidens": 2,
+     "runs": 45,
+     "wickets": 1,
+     "econ": 4.1
+    },
+    {
+     "name": "Nico van Zyl",
+     "overs": 13,
+     "maidens": 2,
+     "runs": 50,
+     "wickets": 2,
+     "econ": 3.8
+    },
+    {
+     "name": "Malusi Siboto",
+     "overs": 12,
+     "maidens": 0,
+     "runs": 48,
+     "wickets": 0,
+     "econ": 4
+    },
+    {
+     "name": "Tumelo Tshehlane",
+     "overs": 6,
+     "maidens": 1,
+     "runs": 30,
+     "wickets": 1,
+     "econ": 5
+    },
+    {
+     "name": "Dane Piedt",
+     "overs": 15,
+     "maidens": 0,
+     "runs": 55,
+     "wickets": 2,
+     "econ": 3.7
+    }
+   ],
+   "fow": [
+    {
+     "name": "Josh Jordaan",
+     "over": 5.1,
+     "runs": 12,
+     "n": 1
+    },
+    {
+     "name": "Tshepang Dithole",
+     "over": 12,
+     "runs": 51,
+     "n": 2
+    },
+    {
+     "name": "Dewald Brevis",
+     "over": 29.5,
+     "runs": 152,
+     "n": 3
+    },
+    {
+     "name": "Sinethemba Qeshile",
+     "over": 31.4,
+     "runs": 154,
+     "n": 4
+    },
+    {
+     "name": "Rivaldo Moonsamy",
+     "over": 36.4,
+     "runs": 168,
+     "n": 5
+    },
+    {
+     "name": "Dayyaan Galiem",
+     "over": 44.3,
+     "runs": 187,
+     "n": 6
+    }
+   ],
+   "extras": {
+    "byes": 4,
+    "legByes": 1,
+    "noBalls": 8,
+    "penalty": 0,
+    "total": 13,
+    "wides": 0
+   },
+   "batting_team": true,
+   "id": 89
   }
  ],
  "snap": {

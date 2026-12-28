@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-28T21:33:10+05:30",
- "generated_ist": "28 Dec, 09:33 PM IST",
+ "generated": "2026-12-28T23:32:27+05:30",
+ "generated_ist": "28 Dec, 11:32 PM IST",
  "match": {
   "id": "171907",
   "label": "WPR vs BOL",
@@ -9,7 +9,7 @@
   "venue": "Boland Park",
   "city": "Paarl",
   "state": "Stumps",
-  "status": "Day 1: Stumps",
+  "status": "Day 2: Stumps - Boland trail by 253 runs",
   "start": "1:30 PM",
   "day": "2026-12-27",
   "toss": {
@@ -36,6 +36,28 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798476739663",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Day 2: Stumps - Boland 173/8 (57), trail by 253 runs",
+   "bat": "BOL",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798476739663
+  },
+  {
+   "k": "t-1798476063823",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Day 2: Innings Break - Western Province 426 all out (131.2)",
+   "bat": "WPR",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798476063823
+  },
   {
    "k": "t-1798414422283",
    "innings": 1,
@@ -119,10 +141,10 @@
   {
    "team": "Western Province",
    "short": "WPR",
-   "runs": 327,
-   "wickets": 6,
-   "overs": 93,
-   "rr": 3.52,
+   "runs": 426,
+   "wickets": 10,
+   "overs": 131.2,
+   "rr": 3.24,
    "batting": [
     {
      "name": "Jiveshan Pillay",
@@ -153,12 +175,12 @@
     },
     {
      "name": "Daniel Smith",
-     "out": "batting",
-     "runs": 105,
-     "balls": 176,
-     "fours": 12,
+     "out": "c and b Neil Brand",
+     "runs": 123,
+     "balls": 225,
+     "fours": 14,
      "sixes": 1,
-     "sr": 59.66
+     "sr": 54.67
     },
     {
      "name": "Kyle Verreynne",
@@ -189,46 +211,73 @@
     },
     {
      "name": "Josh Breed",
-     "out": "batting",
-     "runs": 35,
-     "balls": 69,
-     "fours": 4,
+     "out": "b Cunningham",
+     "runs": 43,
+     "balls": 95,
+     "fours": 7,
      "sixes": 0,
-     "sr": 50.72
+     "sr": 45.26
+    },
+    {
+     "name": "Waco Bassick",
+     "out": "not out",
+     "runs": 53,
+     "balls": 93,
+     "fours": 7,
+     "sixes": 0,
+     "sr": 56.99
+    },
+    {
+     "name": "Michail Tarentaal",
+     "out": "c Kaplan b Mahima",
+     "runs": 4,
+     "balls": 27,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 14.81
+    },
+    {
+     "name": "Tshepo Lebohang Moreki",
+     "out": "c and b Mahima",
+     "runs": 13,
+     "balls": 36,
+     "fours": 1,
+     "sixes": 0,
+     "sr": 36.11
     }
    ],
    "bowling": [
     {
      "name": "Lizaad Williams",
-     "overs": 15,
+     "overs": 21,
      "maidens": 4,
-     "runs": 48,
+     "runs": 66,
      "wickets": 2,
-     "econ": 3.2
+     "econ": 3.1
     },
     {
      "name": "Ethan John Cunningham",
-     "overs": 13,
-     "maidens": 2,
-     "runs": 41,
-     "wickets": 0,
-     "econ": 3.2
+     "overs": 20,
+     "maidens": 7,
+     "runs": 49,
+     "wickets": 1,
+     "econ": 2.5
     },
     {
      "name": "Lifa Ntanzi",
-     "overs": 7,
-     "maidens": 0,
-     "runs": 50,
+     "overs": 10,
+     "maidens": 1,
+     "runs": 60,
      "wickets": 1,
-     "econ": 7.1
+     "econ": 6
     },
     {
      "name": "Jevano Baron",
-     "overs": 9,
-     "maidens": 2,
-     "runs": 29,
+     "overs": 12,
+     "maidens": 3,
+     "runs": 45,
      "wickets": 1,
-     "econ": 3.2
+     "econ": 3.8
     },
     {
      "name": "Lehan Botha",
@@ -248,19 +297,19 @@
     },
     {
      "name": "Siyabonga Mahima",
-     "overs": 20,
-     "maidens": 2,
-     "runs": 46,
-     "wickets": 1,
-     "econ": 2.3
+     "overs": 28.2,
+     "maidens": 5,
+     "runs": 67,
+     "wickets": 3,
+     "econ": 2.4
     },
     {
      "name": "Neil Brand",
-     "overs": 9,
-     "maidens": 3,
-     "runs": 27,
-     "wickets": 0,
-     "econ": 3
+     "overs": 20,
+     "maidens": 5,
+     "runs": 51,
+     "wickets": 1,
+     "econ": 2.5
     }
    ],
    "fow": [
@@ -299,18 +348,244 @@
      "over": 74.1,
      "runs": 245,
      "n": 6
+    },
+    {
+     "name": "Josh Breed",
+     "over": 100.2,
+     "runs": 341,
+     "n": 7
+    },
+    {
+     "name": "Daniel Smith",
+     "over": 112.1,
+     "runs": 381,
+     "n": 8
+    },
+    {
+     "name": "Michail Tarentaal",
+     "over": 119.4,
+     "runs": 394,
+     "n": 9
+    },
+    {
+     "name": "Tshepo Lebohang Moreki",
+     "over": 131.2,
+     "runs": 426,
+     "n": 10
     }
    ],
    "extras": {
     "byes": 1,
-    "legByes": 2,
-    "noBalls": 8,
+    "legByes": 4,
+    "noBalls": 9,
     "penalty": 0,
-    "total": 26,
+    "total": 29,
     "wides": 15
    },
-   "batting_team": true,
+   "batting_team": false,
    "id": 917
+  },
+  {
+   "team": "Boland",
+   "short": "BOL",
+   "runs": 173,
+   "wickets": 8,
+   "overs": 57,
+   "rr": 3.04,
+   "batting": [
+    {
+     "name": "Ruan Gerhard Terblanche",
+     "out": "lbw b Kyle Simmonds",
+     "runs": 0,
+     "balls": 2,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 0
+    },
+    {
+     "name": "Neil Brand",
+     "out": "batting",
+     "runs": 73,
+     "balls": 149,
+     "fours": 6,
+     "sixes": 0,
+     "sr": 48.99
+    },
+    {
+     "name": "Gavin Kaplan",
+     "out": "b Kyle Simmonds",
+     "runs": 0,
+     "balls": 4,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 0
+    },
+    {
+     "name": "Lehan Botha",
+     "out": "c and b Kyle Simmonds",
+     "runs": 24,
+     "balls": 25,
+     "fours": 3,
+     "sixes": 1,
+     "sr": 96
+    },
+    {
+     "name": "Ethan John Cunningham",
+     "out": "c Bongi Mfunelwa b Waco Bassick",
+     "runs": 12,
+     "balls": 18,
+     "fours": 2,
+     "sixes": 0,
+     "sr": 66.67
+    },
+    {
+     "name": "Jhedli van Briesies",
+     "out": "b Waco Bassick",
+     "runs": 29,
+     "balls": 89,
+     "fours": 2,
+     "sixes": 0,
+     "sr": 32.58
+    },
+    {
+     "name": "Jevano Baron",
+     "out": "c and b Kyle Simmonds",
+     "runs": 1,
+     "balls": 6,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 16.67
+    },
+    {
+     "name": "Imran Manack",
+     "out": "b Waco Bassick",
+     "runs": 0,
+     "balls": 3,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 0
+    },
+    {
+     "name": "Siyabonga Mahima",
+     "out": "c Daniel Smith b Josh Breed",
+     "runs": 26,
+     "balls": 52,
+     "fours": 5,
+     "sixes": 0,
+     "sr": 50
+    },
+    {
+     "name": "Lizaad Williams",
+     "out": "batting",
+     "runs": 0,
+     "balls": 1,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Kyle Simmonds",
+     "overs": 24,
+     "maidens": 6,
+     "runs": 49,
+     "wickets": 4,
+     "econ": 2
+    },
+    {
+     "name": "Tshepo Lebohang Moreki",
+     "overs": 10,
+     "maidens": 1,
+     "runs": 27,
+     "wickets": 0,
+     "econ": 2.7
+    },
+    {
+     "name": "Waco Bassick",
+     "overs": 7,
+     "maidens": 0,
+     "runs": 36,
+     "wickets": 3,
+     "econ": 5.1
+    },
+    {
+     "name": "Michail Tarentaal",
+     "overs": 6,
+     "maidens": 0,
+     "runs": 29,
+     "wickets": 0,
+     "econ": 4.8
+    },
+    {
+     "name": "Josh Breed",
+     "overs": 10,
+     "maidens": 2,
+     "runs": 31,
+     "wickets": 1,
+     "econ": 3.1
+    }
+   ],
+   "fow": [
+    {
+     "name": "Ruan Gerhard Terblanche",
+     "over": 0.2,
+     "runs": 1,
+     "n": 1
+    },
+    {
+     "name": "Gavin Kaplan",
+     "over": 1,
+     "runs": 0,
+     "n": 2
+    },
+    {
+     "name": "Lehan Botha",
+     "over": 8.4,
+     "runs": 29,
+     "n": 3
+    },
+    {
+     "name": "Ethan John Cunningham",
+     "over": 14,
+     "runs": 45,
+     "n": 4
+    },
+    {
+     "name": "Jhedli van Briesies",
+     "over": 41.5,
+     "runs": 122,
+     "n": 5
+    },
+    {
+     "name": "Jevano Baron",
+     "over": 42.5,
+     "runs": 123,
+     "n": 6
+    },
+    {
+     "name": "Imran Manack",
+     "over": 43.3,
+     "runs": 124,
+     "n": 7
+    },
+    {
+     "name": "Siyabonga Mahima",
+     "over": 56.5,
+     "runs": 173,
+     "n": 8
+    }
+   ],
+   "extras": {
+    "byes": 0,
+    "legByes": 1,
+    "noBalls": 7,
+    "penalty": 0,
+    "total": 8,
+    "wides": 0
+   },
+   "batting_team": true,
+   "id": 1759
   }
  ],
  "snap": {
