@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-28T14:18:05+05:30",
- "generated_ist": "28 Dec, 02:18 PM IST",
+ "generated": "2026-12-28T14:21:05+05:30",
+ "generated_ist": "28 Dec, 02:21 PM IST",
  "match": {
   "id": "167537",
   "label": "BRH vs ADS",
@@ -235,6 +235,18 @@
    "ts": 1798361854439
   },
   {
+   "k": "ov-8",
+   "innings": 1,
+   "over": 8.99,
+   "txt": "Over 8 — 0 0 4 0 Wd 1 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 7,
+   "ts": 1798447730401
+  },
+  {
    "k": "ov-7",
    "innings": 1,
    "over": 7.99,
@@ -245,6 +257,36 @@
    "kind": "over",
    "runs": 12,
    "ts": 1798447459065
+  },
+  {
+   "k": "1-7.6",
+   "innings": 1,
+   "over": 7.6,
+   "txt": "Liam Scott to Marnus Labuschagne, 1 run, to mid-wicket",
+   "bat": "Marnus Labuschagne",
+   "bowl": "Liam Scott",
+   "tags": [],
+   "ts": 1798447730399
+  },
+  {
+   "k": "1-7.5",
+   "innings": 1,
+   "over": 7.5,
+   "txt": "Liam Scott to Nathan McSweeney, wide",
+   "bat": "Nathan McSweeney",
+   "bowl": "Liam Scott",
+   "tags": [],
+   "ts": 1798447655758
+  },
+  {
+   "k": "1-7.4",
+   "innings": 1,
+   "over": 7.4,
+   "txt": "Liam Scott to Nathan McSweeney, no run, back of a length and angling in, cramping him for room. McSweeney goes for the cut and under edges it towards the keeper",
+   "bat": "Nathan McSweeney",
+   "bowl": "Liam Scott",
+   "tags": [],
+   "ts": 1798447622232
   },
   {
    "k": "1-7.3",
@@ -788,10 +830,10 @@
   {
    "team": "Brisbane Heat",
    "short": "BRH",
-   "runs": 63,
+   "runs": 66,
    "wickets": 2,
-   "overs": 7.4,
-   "rr": 8.22,
+   "overs": 8.2,
+   "rr": 7.92,
    "batting": [
     {
      "name": "Tim Robinson",
@@ -814,17 +856,17 @@
     {
      "name": "Nathan McSweeney",
      "out": "batting",
-     "runs": 22,
-     "balls": 16,
+     "runs": 23,
+     "balls": 18,
      "fours": 3,
      "sixes": 0,
-     "sr": 137.5
+     "sr": 127.78
     },
     {
      "name": "Marnus Labuschagne",
      "out": "batting",
-     "runs": 2,
-     "balls": 2,
+     "runs": 4,
+     "balls": 4,
      "fours": 0,
      "sixes": 0,
      "sr": 100
@@ -873,11 +915,19 @@
     },
     {
      "name": "Liam Scott",
-     "overs": 0.4,
+     "overs": 1,
      "maidens": 0,
-     "runs": 5,
+     "runs": 7,
      "wickets": 0,
-     "econ": 7.5
+     "econ": 7
+    },
+    {
+     "name": "Haris Rauf",
+     "overs": 0.2,
+     "maidens": 0,
+     "runs": 1,
+     "wickets": 0,
+     "econ": 3
     }
    ],
    "fow": [
