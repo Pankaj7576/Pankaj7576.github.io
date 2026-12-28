@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-28T20:30:12+05:30",
- "generated_ist": "28 Dec, 08:30 PM IST",
+ "generated": "2026-12-28T20:33:19+05:30",
+ "generated_ist": "28 Dec, 08:33 PM IST",
  "match": {
   "id": "148041",
   "label": "RSA vs ENG",
@@ -9,7 +9,7 @@
   "venue": "SuperSport Park",
   "city": "Centurion",
   "state": "In Progress",
-  "status": "Day 3: 3rd Session - South Africa lead by 348 runs",
+  "status": "Day 3: 3rd Session - South Africa lead by 354 runs",
   "start": "1:30 PM",
   "day": "2026-12-26",
   "toss": {
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798470032031",
+   "innings": 3,
+   "over": 0.0,
+   "txt": "The field is up now apart from deep point, long leg and deep mid-wicket",
+   "bat": "RSA",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798470032031
+  },
   {
    "k": "t-1798469786786",
    "innings": 3,
@@ -157,6 +168,28 @@
    "kind": "over",
    "runs": 0,
    "ts": 1798469631824
+  },
+  {
+   "k": "3-97.5",
+   "innings": 3,
+   "over": 97.5,
+   "txt": "Sonny Baker to Marco Jansen, no run",
+   "bat": "Marco Jansen",
+   "bowl": "Sonny Baker",
+   "tags": [],
+   "ts": 1798470000866
+  },
+  {
+   "k": "3-97.4",
+   "innings": 3,
+   "over": 97.4,
+   "txt": "Sonny Baker to Marco Jansen, SIX, this is the best of the lot. Jansen has this ability and he's showing what he can do. He's switched to T20 mode. Picks the bones out of the short of length delivery and hammers it onto the grass banks at deep mid-wicket. 90 meter six. Pressure on Baker. What will he responded with?",
+   "bat": "Marco Jansen",
+   "bowl": "Sonny Baker",
+   "tags": [
+    "6"
+   ],
+   "ts": 1798469923051
   },
   {
    "k": "3-97.3",
@@ -1182,10 +1215,10 @@
   {
    "team": "South Africa",
    "short": "RSA",
-   "runs": 374,
+   "runs": 364,
    "wickets": 9,
-   "overs": 97.4,
-   "rr": 3.83,
+   "overs": 97.2,
+   "rr": 3.74,
    "batting": [
     {
      "name": "Aiden Markram",
@@ -1253,11 +1286,11 @@
     {
      "name": "Marco Jansen",
      "out": "batting",
-     "runs": 43,
-     "balls": 61,
-     "fours": 7,
-     "sixes": 1,
-     "sr": 70.49
+     "runs": 33,
+     "balls": 59,
+     "fours": 6,
+     "sixes": 0,
+     "sr": 55.93
     },
     {
      "name": "Kagiso Rabada",
@@ -1314,11 +1347,11 @@
     },
     {
      "name": "Sonny Baker",
-     "overs": 19.4,
+     "overs": 19.2,
      "maidens": 2,
-     "runs": 88,
+     "runs": 78,
      "wickets": 2,
-     "econ": 4.5
+     "econ": 4
     },
     {
      "name": "Dan Lawrence",
