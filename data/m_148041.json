@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-28T19:36:12+05:30",
- "generated_ist": "28 Dec, 07:36 PM IST",
+ "generated": "2026-12-28T19:39:07+05:30",
+ "generated_ist": "28 Dec, 07:39 PM IST",
  "match": {
   "id": "148041",
   "label": "RSA vs ENG",
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798466721865",
+   "innings": 3,
+   "over": 0.0,
+   "txt": "Gus Atkinson to Kagiso Rabada, THATS OUT!! Bowled!!",
+   "bat": "Kagiso Rabada",
+   "bowl": "Gus Atkinson",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798466721865
+  },
   {
    "k": "t-1798466460894",
    "innings": 3,
@@ -113,6 +124,18 @@
    "kind": "over",
    "runs": 4,
    "ts": 1798466588508
+  },
+  {
+   "k": "3-87.3",
+   "innings": 3,
+   "over": 87.3,
+   "txt": "Gus Atkinson to Kagiso Rabada, out Bowled!! Gus Atkinson nails the yorker, and Rabada is knocked over! Superb from Atkinson, who is having a terrific Test. Seam up, and it shapes back in to finish on the off-stump line. Rabada is completely undone as he drives with his bottom hand coming off the handle. The ball sneaks under the bat and sends the off stump flying. Kagiso Rabada b Gus Atkinson 5(12) [4s-1]",
+   "bat": "Kagiso Rabada",
+   "bowl": "Gus Atkinson",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798466723198
   },
   {
    "k": "3-87.2",
@@ -1075,9 +1098,9 @@
    "team": "South Africa",
    "short": "RSA",
    "runs": 343,
-   "wickets": 7,
-   "overs": 87.2,
-   "rr": 3.93,
+   "wickets": 8,
+   "overs": 87.3,
+   "rr": 3.92,
    "batting": [
     {
      "name": "Aiden Markram",
@@ -1153,12 +1176,12 @@
     },
     {
      "name": "Kagiso Rabada",
-     "out": "batting",
+     "out": "b Gus Atkinson",
      "runs": 5,
-     "balls": 11,
+     "balls": 12,
      "fours": 1,
      "sixes": 0,
-     "sr": 45.45
+     "sr": 41.67
     }
    ],
    "bowling": [
@@ -1172,10 +1195,10 @@
     },
     {
      "name": "Gus Atkinson",
-     "overs": 18.2,
+     "overs": 18.3,
      "maidens": 3,
      "runs": 74,
-     "wickets": 2,
+     "wickets": 3,
      "econ": 4
     },
     {
@@ -1253,6 +1276,12 @@
      "over": 83.5,
      "runs": 329,
      "n": 7
+    },
+    {
+     "name": "Kagiso Rabada",
+     "over": 87.3,
+     "runs": 343,
+     "n": 8
     }
    ],
    "extras": {
