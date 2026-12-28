@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-28T13:42:12+05:30",
- "generated_ist": "28 Dec, 01:42 PM IST",
+ "generated": "2026-12-28T13:45:07+05:30",
+ "generated_ist": "28 Dec, 01:45 PM IST",
  "match": {
   "id": "148041",
   "label": "RSA vs ENG",
@@ -201,6 +201,16 @@
    "kind": "over",
    "runs": 0,
    "ts": 1798445357512
+  },
+  {
+   "k": "3-24.5",
+   "innings": 3,
+   "over": 24.5,
+   "txt": "Ollie Robinson to Temba Bavuma, no run",
+   "bat": "Temba Bavuma",
+   "bowl": "Ollie Robinson",
+   "tags": [],
+   "ts": 1798445559908
   },
   {
    "k": "3-24.4",
@@ -1014,10 +1024,10 @@
   {
    "team": "South Africa",
    "short": "RSA",
-   "runs": 87,
+   "runs": 93,
    "wickets": 2,
-   "overs": 23.5,
-   "rr": 3.65,
+   "overs": 25,
+   "rr": 3.72,
    "batting": [
     {
      "name": "Aiden Markram",
@@ -1040,38 +1050,38 @@
     {
      "name": "David Bedingham",
      "out": "batting",
-     "runs": 42,
-     "balls": 49,
-     "fours": 7,
+     "runs": 47,
+     "balls": 52,
+     "fours": 8,
      "sixes": 0,
-     "sr": 85.71
+     "sr": 90.38
     },
     {
      "name": "Temba Bavuma",
      "out": "batting",
-     "runs": 14,
-     "balls": 50,
+     "runs": 15,
+     "balls": 54,
      "fours": 2,
      "sixes": 0,
-     "sr": 28
+     "sr": 27.78
     }
    ],
    "bowling": [
     {
      "name": "Ollie Robinson",
-     "overs": 8,
+     "overs": 9,
      "maidens": 2,
-     "runs": 33,
+     "runs": 39,
      "wickets": 0,
-     "econ": 4.1
+     "econ": 4.3
     },
     {
      "name": "Gus Atkinson",
-     "overs": 6.5,
-     "maidens": 2,
+     "overs": 7,
+     "maidens": 3,
      "runs": 22,
      "wickets": 1,
-     "econ": 3.2
+     "econ": 3.1
     },
     {
      "name": "Jofra Archer",
