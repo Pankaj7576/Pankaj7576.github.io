@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-28T21:03:11+05:30",
- "generated_ist": "28 Dec, 09:03 PM IST",
+ "generated": "2026-12-28T21:06:15+05:30",
+ "generated_ist": "28 Dec, 09:06 PM IST",
  "match": {
   "id": "148041",
   "label": "RSA vs ENG",
@@ -9,7 +9,7 @@
   "venue": "SuperSport Park",
   "city": "Centurion",
   "state": "In Progress",
-  "status": "Day 3: 3rd Session - South Africa lead by 383 runs",
+  "status": "Day 3: 3rd Session - South Africa lead by 385 runs",
   "start": "1:30 PM",
   "day": "2026-12-26",
   "toss": {
@@ -224,6 +224,18 @@
    "ts": 1798467558256
   },
   {
+   "k": "ov-103",
+   "innings": 3,
+   "over": 103.99,
+   "txt": "Over 103 — 0 0 1 0 2 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 3,
+   "ts": 1798471971700
+  },
+  {
    "k": "ov-102",
    "innings": 3,
    "over": 102.99,
@@ -234,6 +246,26 @@
    "kind": "over",
    "runs": 6,
    "ts": 1798471671923
+  },
+  {
+   "k": "3-102.6",
+   "innings": 3,
+   "over": 102.6,
+   "txt": "Dan Lawrence to Paterson, no run, floated up on leg, Paterson prods forward and defends it back to Lawrence. That will be stumps on day 3",
+   "bat": "Dane Paterson",
+   "bowl": "Dan Lawrence",
+   "tags": [],
+   "ts": 1798471971698
+  },
+  {
+   "k": "3-102.5",
+   "innings": 3,
+   "over": 102.5,
+   "txt": "Dan Lawrence to Paterson, 2 runs, 84.1ks throws it up outside off, Paterson eases the drive in front of square and picks up couple more",
+   "bat": "Dane Paterson",
+   "bowl": "Dan Lawrence",
+   "tags": [],
+   "ts": 1798471926646
   },
   {
    "k": "3-102.4",
@@ -862,38 +894,6 @@
    "bowl": "Jofra Archer",
    "tags": [],
    "ts": 1798468891223
-  },
-  {
-   "k": "3-94.1",
-   "innings": 3,
-   "over": 94.1,
-   "txt": "Jofra Archer to Marco Jansen, no run",
-   "bat": "Marco Jansen",
-   "bowl": "Jofra Archer",
-   "tags": [],
-   "ts": 1798468854829
-  },
-  {
-   "k": "ov-93",
-   "innings": 3,
-   "over": 93.99,
-   "txt": "Over 93 — 0 0 0 0 4 0",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 4,
-   "ts": 1798468477400
-  },
-  {
-   "k": "3-93.6",
-   "innings": 3,
-   "over": 93.6,
-   "txt": "Sonny Baker to Anrich Nortje, no run, keeps it on middle at 135.9kph, Anrich Nortje defends to cover",
-   "bat": "Anrich Nortje",
-   "bowl": "Sonny Baker",
-   "tags": [],
-   "ts": 1798468802572
   }
  ],
  "posts": [],
@@ -1365,7 +1365,7 @@
    "short": "RSA",
    "runs": 403,
    "wickets": 9,
-   "overs": 102.4,
+   "overs": 102.3,
    "rr": 3.93,
    "batting": [
     {
@@ -1462,10 +1462,10 @@
      "name": "Dane Paterson",
      "out": "batting",
      "runs": 21,
-     "balls": 15,
+     "balls": 14,
      "fours": 5,
      "sixes": 0,
-     "sr": 140
+     "sr": 150
     }
    ],
    "bowling": [
@@ -1503,7 +1503,7 @@
     },
     {
      "name": "Dan Lawrence",
-     "overs": 11.4,
+     "overs": 11.3,
      "maidens": 1,
      "runs": 30,
      "wickets": 0,
