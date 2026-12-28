@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-28T14:12:05+05:30",
- "generated_ist": "28 Dec, 02:12 PM IST",
+ "generated": "2026-12-28T14:15:04+05:30",
+ "generated_ist": "28 Dec, 02:15 PM IST",
  "match": {
   "id": "167537",
   "label": "BRH vs ADS",
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798447307367",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Lloyd Pope, right-arm leg break, comes into the attack",
+   "bat": "Nathan McSweeney",
+   "bowl": "Lloyd Pope",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798447307367
+  },
   {
    "k": "t-1798447146582",
    "innings": 1,
@@ -223,6 +234,58 @@
    "kind": "over",
    "runs": 8,
    "ts": 1798447255304
+  },
+  {
+   "k": "1-6.5",
+   "innings": 1,
+   "over": 6.5,
+   "txt": "Lloyd Pope to Nathan McSweeney, FOUR, to deep extra cover",
+   "bat": "Nathan McSweeney",
+   "bowl": "Lloyd Pope",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798447429937
+  },
+  {
+   "k": "1-6.4",
+   "innings": 1,
+   "over": 6.4,
+   "txt": "Lloyd Pope to Nathan McSweeney, no run, thats the quicker one, which drifts back in. McSweeney goes back to cut and plays it towards point",
+   "bat": "Nathan McSweeney",
+   "bowl": "Lloyd Pope",
+   "tags": [],
+   "ts": 1798447408575
+  },
+  {
+   "k": "1-6.3",
+   "innings": 1,
+   "over": 6.3,
+   "txt": "Lloyd Pope to Marnus Labuschagne, 1 run, well tossed up again outside off. Labuschagne slices it in the air square of the wicket on the off-side",
+   "bat": "Marnus Labuschagne",
+   "bowl": "Lloyd Pope",
+   "tags": [],
+   "ts": 1798447392020
+  },
+  {
+   "k": "1-6.2",
+   "innings": 1,
+   "over": 6.2,
+   "txt": "Lloyd Pope to Nathan McSweeney, 1 run, flatter and quicker on middle. McSweeney tucks it to mid-wicket",
+   "bat": "Nathan McSweeney",
+   "bowl": "Lloyd Pope",
+   "tags": [],
+   "ts": 1798447366195
+  },
+  {
+   "k": "1-6.1",
+   "innings": 1,
+   "over": 6.1,
+   "txt": "Lloyd Pope to Nathan McSweeney, wide",
+   "bat": "Nathan McSweeney",
+   "bowl": "Lloyd Pope",
+   "tags": [],
+   "ts": 1798447321792
   },
   {
    "k": "ov-5",
@@ -660,10 +723,10 @@
   {
    "team": "Brisbane Heat",
    "short": "BRH",
-   "runs": 46,
+   "runs": 40,
    "wickets": 2,
-   "overs": 6,
-   "rr": 7.67,
+   "overs": 5.3,
+   "rr": 7.27,
    "batting": [
     {
      "name": "Tim Robinson",
@@ -686,20 +749,11 @@
     {
      "name": "Nathan McSweeney",
      "out": "batting",
-     "runs": 8,
-     "balls": 7,
+     "runs": 3,
+     "balls": 5,
      "fours": 0,
      "sixes": 0,
-     "sr": 114.29
-    },
-    {
-     "name": "Marnus Labuschagne",
-     "out": "batting",
-     "runs": 1,
-     "balls": 1,
-     "fours": 0,
-     "sixes": 0,
-     "sr": 100
+     "sr": 60
     }
    ],
    "bowling": [
@@ -729,11 +783,11 @@
     },
     {
      "name": "Lachlan Bangs",
-     "overs": 1,
+     "overs": 0.3,
      "maidens": 0,
-     "runs": 8,
+     "runs": 2,
      "wickets": 1,
-     "econ": 8
+     "econ": 4
     }
    ],
    "fow": [
