@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-28T19:42:05+05:30",
- "generated_ist": "28 Dec, 07:42 PM IST",
+ "generated": "2026-12-28T19:45:04+05:30",
+ "generated_ist": "28 Dec, 07:45 PM IST",
  "match": {
   "id": "179393",
   "label": "UPK vs RAJY",
@@ -224,6 +224,18 @@
    "ts": 1798465050256
   },
   {
+   "k": "ov-7",
+   "innings": 1,
+   "over": 7.99,
+   "txt": "Over 7 — 0 1 1 1 L1 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 5,
+   "ts": 1798467171451
+  },
+  {
    "k": "ov-6",
    "innings": 1,
    "over": 6.99,
@@ -234,6 +246,36 @@
    "kind": "over",
    "runs": 8,
    "ts": 1798466857868
+  },
+  {
+   "k": "1-6.6",
+   "innings": 1,
+   "over": 6.6,
+   "txt": "Deepak Sherawat to Tushar Verma, 1 run",
+   "bat": "Tushar Verma",
+   "bowl": "Deepak Kumar Sherawat",
+   "tags": [],
+   "ts": 1798467171449
+  },
+  {
+   "k": "1-6.5",
+   "innings": 1,
+   "over": 6.5,
+   "txt": "Deepak Sherawat to Akhil Dwivedi, 1 run",
+   "bat": "Akhil Dwivedi",
+   "bowl": "Deepak Kumar Sherawat",
+   "tags": [],
+   "ts": 1798467120090
+  },
+  {
+   "k": "1-6.4",
+   "innings": 1,
+   "over": 6.4,
+   "txt": "Deepak Sherawat to Tushar Verma, 1 run",
+   "bat": "Tushar Verma",
+   "bowl": "Deepak Sherawat",
+   "tags": [],
+   "ts": 1798467060759
   },
   {
    "k": "1-6.3",
@@ -693,10 +735,10 @@
   {
    "team": "UP Kings",
    "short": "UPK",
-   "runs": 36,
-   "wickets": 5,
-   "overs": 5.2,
-   "rr": 6.75,
+   "runs": 48,
+   "wickets": 6,
+   "overs": 7.1,
+   "rr": 6.7,
    "batting": [
     {
      "name": "Sonu Yadav",
@@ -719,11 +761,11 @@
     {
      "name": "Tushar Verma",
      "out": "batting",
-     "runs": 18,
-     "balls": 10,
+     "runs": 22,
+     "balls": 18,
      "fours": 2,
      "sixes": 1,
-     "sr": 180
+     "sr": 122.22
     },
     {
      "name": "Shivam bansal",
@@ -754,12 +796,21 @@
     },
     {
      "name": "Yash Tiwari",
+     "out": "c Vikas Meena b Vishal Godara",
+     "runs": 5,
+     "balls": 3,
+     "fours": 1,
+     "sixes": 0,
+     "sr": 166.67
+    },
+    {
+     "name": "Akhil Dwivedi",
      "out": "batting",
      "runs": 1,
-     "balls": 1,
+     "balls": 2,
      "fours": 0,
      "sixes": 0,
-     "sr": 100
+     "sr": 50
     }
    ],
    "bowling": [
@@ -773,19 +824,19 @@
     },
     {
      "name": "Vishal Godara",
-     "overs": 1.2,
+     "overs": 2,
      "maidens": 0,
-     "runs": 11,
-     "wickets": 2,
-     "econ": 8.2
+     "runs": 18,
+     "wickets": 3,
+     "econ": 9
     },
     {
      "name": "Pintu Meena",
-     "overs": 1,
+     "overs": 1.1,
      "maidens": 0,
      "runs": 3,
      "wickets": 2,
-     "econ": 3
+     "econ": 2.6
     },
     {
      "name": "Vijendra Verma",
@@ -794,6 +845,14 @@
      "runs": 8,
      "wickets": 0,
      "econ": 8
+    },
+    {
+     "name": "Deepak Kumar Sherawat",
+     "overs": 1,
+     "maidens": 0,
+     "runs": 4,
+     "wickets": 0,
+     "econ": 4
     }
    ],
    "fow": [
@@ -826,15 +885,21 @@
      "over": 5.1,
      "runs": 35,
      "n": 5
+    },
+    {
+     "name": "Yash Tiwari",
+     "over": 5.6,
+     "runs": 43,
+     "n": 6
     }
    ],
    "extras": {
     "byes": 0,
-    "legByes": 0,
-    "noBalls": 0,
+    "legByes": 1,
+    "noBalls": 1,
     "penalty": 0,
-    "total": 1,
-    "wides": 1
+    "total": 4,
+    "wides": 2
    },
    "batting_team": true,
    "id": 3713
