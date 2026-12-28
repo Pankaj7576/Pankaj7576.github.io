@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-28T00:35:37+05:30",
- "generated_ist": "28 Dec, 12:35 AM IST",
+ "generated": "2026-12-28T13:00:09+05:30",
+ "generated_ist": "28 Dec, 01:00 PM IST",
  "match": {
   "id": "171920",
   "label": "NWEST vs DOL",
@@ -8,8 +8,8 @@
   "series": "CSA Four-Day Series Division One 2026-27",
   "venue": "Senwes Park",
   "city": "Potchefstroom",
-  "state": "Toss",
-  "status": "Dolphins opt to bowl",
+  "state": "Stumps",
+  "status": "Day 1: Stumps",
   "start": "1:30 PM",
   "day": "2026-12-27",
   "toss": {
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798413162981",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Day 1: Stumps : North West - Eastvaal Renault Dragons - 356/6(90)",
+   "bat": "NWEST",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798413162981
+  },
   {
    "k": "t-1798374844892",
    "innings": 1,
@@ -104,7 +115,196 @@
   }
  ],
  "posts": [],
- "innings": [],
+ "innings": [
+  {
+   "team": "North West - Eastvaal Renault Dragons",
+   "short": "NWEST",
+   "runs": 356,
+   "wickets": 6,
+   "overs": 90,
+   "rr": 3.96,
+   "batting": [
+    {
+     "name": "Lesiba Ngoepe",
+     "out": "c Hanu Viljoen b Tristan Luus",
+     "runs": 34,
+     "balls": 56,
+     "fours": 7,
+     "sixes": 0,
+     "sr": 60.71
+    },
+    {
+     "name": "Waylain Edwin September",
+     "out": "c Hanu Viljoen b Simelane",
+     "runs": 34,
+     "balls": 40,
+     "fours": 7,
+     "sixes": 0,
+     "sr": 85
+    },
+    {
+     "name": "Diego Rosier",
+     "out": "c Tristan Luus b Simelane",
+     "runs": 10,
+     "balls": 15,
+     "fours": 2,
+     "sixes": 0,
+     "sr": 66.67
+    },
+    {
+     "name": "Rubin Hermann",
+     "out": "run out (Semal Pillay/Sean Gilson)",
+     "runs": 65,
+     "balls": 83,
+     "fours": 13,
+     "sixes": 0,
+     "sr": 78.31
+    },
+    {
+     "name": "Dian Forrester",
+     "out": "c Hanu Viljoen b Bryce Parsons",
+     "runs": 79,
+     "balls": 147,
+     "fours": 9,
+     "sixes": 0,
+     "sr": 53.74
+    },
+    {
+     "name": "Wihan Lubbe",
+     "out": "batting",
+     "runs": 100,
+     "balls": 155,
+     "fours": 16,
+     "sixes": 0,
+     "sr": 64.52
+    },
+    {
+     "name": "Ruan de Swardt",
+     "out": "b Bayanda Majola",
+     "runs": 12,
+     "balls": 32,
+     "fours": 2,
+     "sixes": 0,
+     "sr": 37.5
+    },
+    {
+     "name": "Jade de Klerk",
+     "out": "batting",
+     "runs": 2,
+     "balls": 16,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 12.5
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Nqobani Mokoena",
+     "overs": 14,
+     "maidens": 1,
+     "runs": 66,
+     "wickets": 0,
+     "econ": 4.7
+    },
+    {
+     "name": "Bayanda Majola",
+     "overs": 16,
+     "maidens": 3,
+     "runs": 87,
+     "wickets": 1,
+     "econ": 5.4
+    },
+    {
+     "name": "Andile Simelane",
+     "overs": 10,
+     "maidens": 2,
+     "runs": 34,
+     "wickets": 2,
+     "econ": 3.4
+    },
+    {
+     "name": "Tristan Luus",
+     "overs": 17,
+     "maidens": 6,
+     "runs": 41,
+     "wickets": 1,
+     "econ": 2.4
+    },
+    {
+     "name": "Sean Gilson",
+     "overs": 13,
+     "maidens": 1,
+     "runs": 56,
+     "wickets": 0,
+     "econ": 4.3
+    },
+    {
+     "name": "Romashan Pillay",
+     "overs": 7,
+     "maidens": 1,
+     "runs": 29,
+     "wickets": 0,
+     "econ": 4.1
+    },
+    {
+     "name": "Bryce Parsons",
+     "overs": 13,
+     "maidens": 2,
+     "runs": 30,
+     "wickets": 1,
+     "econ": 2.3
+    }
+   ],
+   "fow": [
+    {
+     "name": "Waylain Edwin September",
+     "over": 11.5,
+     "runs": 59,
+     "n": 1
+    },
+    {
+     "name": "Diego Rosier",
+     "over": 16,
+     "runs": 74,
+     "n": 2
+    },
+    {
+     "name": "Lesiba Ngoepe",
+     "over": 20.2,
+     "runs": 85,
+     "n": 3
+    },
+    {
+     "name": "Rubin Hermann",
+     "over": 39.3,
+     "runs": 168,
+     "n": 4
+    },
+    {
+     "name": "Dian Forrester",
+     "over": 77.1,
+     "runs": 305,
+     "n": 5
+    },
+    {
+     "name": "Ruan de Swardt",
+     "over": 85.4,
+     "runs": 343,
+     "n": 6
+    }
+   ],
+   "extras": {
+    "byes": 11,
+    "legByes": 2,
+    "noBalls": 4,
+    "penalty": 0,
+    "total": 20,
+    "wides": 3
+   },
+   "batting_team": true,
+   "id": 922
+  }
+ ],
  "snap": {
   "striker": null,
   "nonstriker": null,

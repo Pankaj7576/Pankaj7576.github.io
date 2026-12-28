@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-28T00:35:38+05:30",
- "generated_ist": "28 Dec, 12:35 AM IST",
+ "generated": "2026-12-28T13:00:06+05:30",
+ "generated_ist": "28 Dec, 01:00 PM IST",
  "match": {
   "id": "171907",
   "label": "WPR vs BOL",
@@ -8,8 +8,8 @@
   "series": "CSA Four-Day Series Division One 2026-27",
   "venue": "Boland Park",
   "city": "Paarl",
-  "state": "Toss",
-  "status": "Western Province opt to bat",
+  "state": "Stumps",
+  "status": "Day 1: Stumps",
   "start": "1:30 PM",
   "day": "2026-12-27",
   "toss": {
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798414422283",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Day 1: Stumps : Western Province - 327/6(93)",
+   "bat": "WPR",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798414422283
+  },
   {
    "k": "t-1798371555392",
    "innings": 1,
@@ -104,7 +115,204 @@
   }
  ],
  "posts": [],
- "innings": [],
+ "innings": [
+  {
+   "team": "Western Province",
+   "short": "WPR",
+   "runs": 327,
+   "wickets": 6,
+   "overs": 93,
+   "rr": 3.52,
+   "batting": [
+    {
+     "name": "Jiveshan Pillay",
+     "out": "c Cunningham b Imran Manack",
+     "runs": 40,
+     "balls": 87,
+     "fours": 6,
+     "sixes": 0,
+     "sr": 45.98
+    },
+    {
+     "name": "Edward Moore",
+     "out": "b Lizaad Williams",
+     "runs": 52,
+     "balls": 84,
+     "fours": 10,
+     "sixes": 0,
+     "sr": 61.9
+    },
+    {
+     "name": "Valentine Kitime",
+     "out": "c Imran Manack b Mahima",
+     "runs": 16,
+     "balls": 49,
+     "fours": 2,
+     "sixes": 0,
+     "sr": 32.65
+    },
+    {
+     "name": "Daniel Smith",
+     "out": "batting",
+     "runs": 105,
+     "balls": 176,
+     "fours": 12,
+     "sixes": 1,
+     "sr": 59.66
+    },
+    {
+     "name": "Kyle Verreynne",
+     "out": "c Briesies b Jevano Baron",
+     "runs": 13,
+     "balls": 28,
+     "fours": 2,
+     "sixes": 0,
+     "sr": 46.43
+    },
+    {
+     "name": "Bongi Mfunelwa",
+     "out": "b Lizaad Williams",
+     "runs": 7,
+     "balls": 26,
+     "fours": 1,
+     "sixes": 0,
+     "sr": 26.92
+    },
+    {
+     "name": "Kyle Simmonds",
+     "out": "c Ruan Terblanche b Lifa Ntanzi",
+     "runs": 33,
+     "balls": 47,
+     "fours": 5,
+     "sixes": 0,
+     "sr": 70.21
+    },
+    {
+     "name": "Josh Breed",
+     "out": "batting",
+     "runs": 35,
+     "balls": 69,
+     "fours": 4,
+     "sixes": 0,
+     "sr": 50.72
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Lizaad Williams",
+     "overs": 15,
+     "maidens": 4,
+     "runs": 48,
+     "wickets": 2,
+     "econ": 3.2
+    },
+    {
+     "name": "Ethan John Cunningham",
+     "overs": 13,
+     "maidens": 2,
+     "runs": 41,
+     "wickets": 0,
+     "econ": 3.2
+    },
+    {
+     "name": "Lifa Ntanzi",
+     "overs": 7,
+     "maidens": 0,
+     "runs": 50,
+     "wickets": 1,
+     "econ": 7.1
+    },
+    {
+     "name": "Jevano Baron",
+     "overs": 9,
+     "maidens": 2,
+     "runs": 29,
+     "wickets": 1,
+     "econ": 3.2
+    },
+    {
+     "name": "Lehan Botha",
+     "overs": 15,
+     "maidens": 3,
+     "runs": 50,
+     "wickets": 0,
+     "econ": 3.3
+    },
+    {
+     "name": "Imran Manack",
+     "overs": 5,
+     "maidens": 0,
+     "runs": 33,
+     "wickets": 1,
+     "econ": 6.6
+    },
+    {
+     "name": "Siyabonga Mahima",
+     "overs": 20,
+     "maidens": 2,
+     "runs": 46,
+     "wickets": 1,
+     "econ": 2.3
+    },
+    {
+     "name": "Neil Brand",
+     "overs": 9,
+     "maidens": 3,
+     "runs": 27,
+     "wickets": 0,
+     "econ": 3
+    }
+   ],
+   "fow": [
+    {
+     "name": "Jiveshan Pillay",
+     "over": 23.2,
+     "runs": 88,
+     "n": 1
+    },
+    {
+     "name": "Edward Moore",
+     "over": 34.2,
+     "runs": 126,
+     "n": 2
+    },
+    {
+     "name": "Valentine Kitime",
+     "over": 37.1,
+     "runs": 130,
+     "n": 3
+    },
+    {
+     "name": "Kyle Verreynne",
+     "over": 50.3,
+     "runs": 170,
+     "n": 4
+    },
+    {
+     "name": "Bongi Mfunelwa",
+     "over": 58.4,
+     "runs": 184,
+     "n": 5
+    },
+    {
+     "name": "Kyle Simmonds",
+     "over": 74.1,
+     "runs": 245,
+     "n": 6
+    }
+   ],
+   "extras": {
+    "byes": 1,
+    "legByes": 2,
+    "noBalls": 8,
+    "penalty": 0,
+    "total": 26,
+    "wides": 15
+   },
+   "batting_team": true,
+   "id": 917
+  }
+ ],
  "snap": {
   "striker": null,
   "nonstriker": null,
