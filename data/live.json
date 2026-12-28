@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-28T20:12:11+05:30",
- "generated_ist": "28 Dec, 08:12 PM IST",
+ "generated": "2026-12-28T20:15:06+05:30",
+ "generated_ist": "28 Dec, 08:15 PM IST",
  "match": {
   "id": "179393",
   "label": "UPK vs RAJY",
@@ -9,7 +9,7 @@
   "venue": "Acharya Stadium",
   "city": "Bengaluru",
   "state": "In Progress",
-  "status": "Rajasthani Yodhas need 55 runs in 51 balls",
+  "status": "Rajasthani Yodhas need 48 runs in 47 balls",
   "start": "7:00 PM",
   "day": "2026-12-28",
   "toss": {
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798468959869",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Tushar Verma, right-arm medium, comes into the attack",
+   "bat": "Prashant Kumar",
+   "bowl": "Tushar Verma",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798468959869
+  },
   {
    "k": "t-1798468601650",
    "innings": 2,
@@ -79,6 +90,60 @@
    "tags": [],
    "kind": "text",
    "ts": 1798467232893
+  },
+  {
+   "k": "ov-1",
+   "innings": 2,
+   "over": 1.99,
+   "txt": "Over 1 — 0 1 2 0 6 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 9,
+   "ts": 1798468891005
+  },
+  {
+   "k": "2-1.1",
+   "innings": 2,
+   "over": 1.1,
+   "txt": "Tushar Verma to Prashant Kumar, 1 run",
+   "bat": "Prashant Kumar",
+   "bowl": "Tushar Verma",
+   "tags": [],
+   "ts": 1798469001769
+  },
+  {
+   "k": "2-0.6",
+   "innings": 2,
+   "over": 0.6,
+   "txt": "Tavish Ahmad to Anant Kumar Jahid, no run",
+   "bat": "Anant Kumar Jahid",
+   "bowl": "Tavish Ahmad",
+   "tags": [],
+   "ts": 1798468891003
+  },
+  {
+   "k": "2-0.5",
+   "innings": 2,
+   "over": 0.5,
+   "txt": "Tavish Ahmad to Anant Kumar Jahid, SIX",
+   "bat": "Anant Kumar Jahid",
+   "bowl": "Tavish Ahmad",
+   "tags": [
+    "6"
+   ],
+   "ts": 1798468846143
+  },
+  {
+   "k": "2-0.4",
+   "innings": 2,
+   "over": 0.4,
+   "txt": "Tavish Ahmad to Anant Kumar Jahid, no run",
+   "bat": "Anant Kumar Jahid",
+   "bowl": "Tavish Ahmad",
+   "tags": [],
+   "ts": 1798468832948
   },
   {
    "k": "2-0.3",
@@ -501,36 +566,44 @@
   {
    "team": "Rajasthani Yodhas",
    "short": "RAJY",
-   "runs": 3,
+   "runs": 10,
    "wickets": 0,
-   "overs": 0.3,
-   "rr": 6,
+   "overs": 1.1,
+   "rr": 8.57,
    "batting": [
     {
      "name": "Prashant Kumar",
      "out": "batting",
-     "runs": 1,
-     "balls": 2,
+     "runs": 2,
+     "balls": 3,
      "fours": 0,
      "sixes": 0,
-     "sr": 50
+     "sr": 66.67
     },
     {
      "name": "Anant Kumar Jahid",
      "out": "batting",
-     "runs": 2,
-     "balls": 1,
+     "runs": 8,
+     "balls": 4,
      "fours": 0,
-     "sixes": 0,
+     "sixes": 1,
      "sr": 200
     }
    ],
    "bowling": [
     {
      "name": "Tavish Ahmad",
-     "overs": 0.3,
+     "overs": 1,
      "maidens": 0,
-     "runs": 3,
+     "runs": 9,
+     "wickets": 0,
+     "econ": 9
+    },
+    {
+     "name": "Tushar Verma",
+     "overs": 0.1,
+     "maidens": 0,
+     "runs": 1,
      "wickets": 0,
      "econ": 6
     }

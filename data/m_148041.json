@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-28T20:12:23+05:30",
- "generated_ist": "28 Dec, 08:12 PM IST",
+ "generated": "2026-12-28T20:15:11+05:30",
+ "generated_ist": "28 Dec, 08:15 PM IST",
  "match": {
   "id": "148041",
   "label": "RSA vs ENG",
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798469003462",
+   "innings": 3,
+   "over": 0.0,
+   "txt": "It has gone dark in the last few minutes. The floodlights have been turned on. There's also a chance of some rain. Hope it stays away.",
+   "bat": "RSA",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798469003462
+  },
   {
    "k": "t-1798468750138",
    "innings": 3,
@@ -80,6 +91,46 @@
    "kind": "over",
    "runs": 0,
    "ts": 1798468802574
+  },
+  {
+   "k": "3-94.5",
+   "innings": 3,
+   "over": 94.5,
+   "txt": "Jofra Archer to Marco Jansen, no run, shuffles across and tucks the back of a length delivery mid-wicket.",
+   "bat": "Marco Jansen",
+   "bowl": "Jofra Archer",
+   "tags": [],
+   "ts": 1798469023083
+  },
+  {
+   "k": "3-94.4",
+   "innings": 3,
+   "over": 94.4,
+   "txt": "Jofra Archer to Marco Jansen, no run, short ball down leg, Jansen ducks and allows it to sail over",
+   "bat": "Marco Jansen",
+   "bowl": "Jofra Archer",
+   "tags": [],
+   "ts": 1798468975232
+  },
+  {
+   "k": "3-94.3",
+   "innings": 3,
+   "over": 94.3,
+   "txt": "Jofra Archer to Marco Jansen, no run, bouncer but too short and too high, Jansen evades it easily and Nitin Menon signals one for the over",
+   "bat": "Marco Jansen",
+   "bowl": "Jofra Archer",
+   "tags": [],
+   "ts": 1798468936965
+  },
+  {
+   "k": "3-94.2",
+   "innings": 3,
+   "over": 94.2,
+   "txt": "Jofra Archer to Marco Jansen, no run, nipping in, Jansen closes the bat face and tucks it off the inner half to mid-wicket. No single taken",
+   "bat": "Marco Jansen",
+   "bowl": "Jofra Archer",
+   "tags": [],
+   "ts": 1798468891223
   },
   {
    "k": "3-94.1",
@@ -863,8 +914,8 @@
    "short": "RSA",
    "runs": 353,
    "wickets": 8,
-   "overs": 94,
-   "rr": 3.76,
+   "overs": 94.4,
+   "rr": 3.73,
    "batting": [
     {
      "name": "Aiden Markram",
@@ -933,10 +984,10 @@
      "name": "Marco Jansen",
      "out": "batting",
      "runs": 24,
-     "balls": 48,
+     "balls": 52,
      "fours": 4,
      "sixes": 0,
-     "sr": 50
+     "sr": 46.15
     },
     {
      "name": "Kagiso Rabada",
@@ -976,11 +1027,11 @@
     },
     {
      "name": "Jofra Archer",
-     "overs": 18,
+     "overs": 18.4,
      "maidens": 1,
      "runs": 79,
      "wickets": 2,
-     "econ": 4.4
+     "econ": 4.2
     },
     {
      "name": "Sonny Baker",
