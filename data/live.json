@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-28T20:48:08+05:30",
- "generated_ist": "28 Dec, 08:48 PM IST",
+ "generated": "2026-12-28T20:51:18+05:30",
+ "generated_ist": "28 Dec, 08:51 PM IST",
  "match": {
   "id": "179393",
   "label": "UPK vs RAJY",
@@ -9,7 +9,7 @@
   "venue": "Acharya Stadium",
   "city": "Bengaluru",
   "state": "In Progress",
-  "status": "Rajasthani Yodhas need 8 runs in 15 balls",
+  "status": "Rajasthani Yodhas need 1 run in 10 balls",
   "start": "7:00 PM",
   "day": "2026-12-28",
   "toss": {
@@ -213,6 +213,26 @@
    "ts": 1798467232893
   },
   {
+   "k": "2-7.2",
+   "innings": 2,
+   "over": 7.2,
+   "txt": "Ratnesh Singh to Aamir Soyal, 2 runs",
+   "bat": "Aamir Soyal",
+   "bowl": "Ratnesh Singh",
+   "tags": [],
+   "ts": 1798471132957
+  },
+  {
+   "k": "2-7.1",
+   "innings": 2,
+   "over": 7.1,
+   "txt": "Ratnesh Singh to Aamir Soyal, no run",
+   "bat": "Aamir Soyal",
+   "bowl": "Ratnesh Singh",
+   "tags": [],
+   "ts": 1798471102091
+  },
+  {
    "k": "ov-6",
    "innings": 2,
    "over": 6.99,
@@ -223,6 +243,38 @@
    "kind": "over",
    "runs": 14,
    "ts": 1798470742283
+  },
+  {
+   "k": "2-6.6",
+   "innings": 2,
+   "over": 6.6,
+   "txt": "Adil khan to Anil Meena, no run",
+   "bat": "Anil Meena",
+   "bowl": "Adil khan",
+   "tags": [],
+   "ts": 1798471040843
+  },
+  {
+   "k": "2-6.5",
+   "innings": 2,
+   "over": 6.5,
+   "txt": "Adil khan to Aamir Soyal, 1 run",
+   "bat": "Aamir Soyal",
+   "bowl": "Adil khan",
+   "tags": [],
+   "ts": 1798471008963
+  },
+  {
+   "k": "2-6.4",
+   "innings": 2,
+   "over": 6.4,
+   "txt": "Adil khan to Aamir Soyal, FOUR",
+   "bat": "Aamir Soyal",
+   "bowl": "Adil khan",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798470962944
   },
   {
    "k": "2-6.3",
@@ -841,56 +893,6 @@
    "bowl": "Pintu Meena",
    "tags": [],
    "ts": 1798467273574
-  },
-  {
-   "k": "1-7.1",
-   "innings": 1,
-   "over": 7.1,
-   "txt": "Pintu Meena to Tushar Verma, no run",
-   "bat": "Tushar Verma",
-   "bowl": "Pintu Meena",
-   "tags": [],
-   "ts": 1798467236932
-  },
-  {
-   "k": "1-6.6",
-   "innings": 1,
-   "over": 6.6,
-   "txt": "Deepak Sherawat to Tushar Verma, 1 run",
-   "bat": "Tushar Verma",
-   "bowl": "Deepak Kumar Sherawat",
-   "tags": [],
-   "ts": 1798467171449
-  },
-  {
-   "k": "1-6.5",
-   "innings": 1,
-   "over": 6.5,
-   "txt": "Deepak Sherawat to Akhil Dwivedi, leg byes, 1 run",
-   "bat": "Akhil Dwivedi",
-   "bowl": "Deepak Kumar Sherawat",
-   "tags": [],
-   "ts": 1798467133418
-  },
-  {
-   "k": "1-6.4",
-   "innings": 1,
-   "over": 6.4,
-   "txt": "Deepak Sherawat to Tushar Verma, 1 run",
-   "bat": "Tushar Verma",
-   "bowl": "Deepak Sherawat",
-   "tags": [],
-   "ts": 1798467060759
-  },
-  {
-   "k": "1-6.3",
-   "innings": 1,
-   "over": 6.3,
-   "txt": "Deepak Sherawat to Akhil Dwivedi, 1 run",
-   "bat": "Akhil Dwivedi",
-   "bowl": "Deepak Kumar Sherawat",
-   "tags": [],
-   "ts": 1798467009006
   }
  ],
  "posts": [],
@@ -1085,10 +1087,10 @@
   {
    "team": "Rajasthani Yodhas",
    "short": "RAJY",
-   "runs": 45,
+   "runs": 57,
    "wickets": 4,
-   "overs": 5.5,
-   "rr": 7.71,
+   "overs": 7.2,
+   "rr": 7.77,
    "batting": [
     {
      "name": "Prashant Kumar",
@@ -1129,8 +1131,8 @@
     {
      "name": "Anil Meena",
      "out": "batting",
-     "runs": 2,
-     "balls": 4,
+     "runs": 3,
+     "balls": 6,
      "fours": 0,
      "sixes": 0,
      "sr": 50
@@ -1138,11 +1140,11 @@
     {
      "name": "Aamir Soyal",
      "out": "batting",
-     "runs": 6,
-     "balls": 1,
-     "fours": 0,
+     "runs": 17,
+     "balls": 8,
+     "fours": 2,
      "sixes": 1,
-     "sr": 600
+     "sr": 212.5
     }
    ],
    "bowling": [
@@ -1172,19 +1174,19 @@
     },
     {
      "name": "Adil khan",
-     "overs": 1,
+     "overs": 2,
      "maidens": 0,
-     "runs": 5,
+     "runs": 15,
      "wickets": 0,
-     "econ": 5
+     "econ": 7.5
     },
     {
      "name": "Ratnesh Singh",
-     "overs": 0.5,
+     "overs": 1.2,
      "maidens": 0,
-     "runs": 14,
+     "runs": 16,
      "wickets": 1,
-     "econ": 16.8
+     "econ": 12
     }
    ],
    "fow": [

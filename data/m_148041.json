@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-28T20:48:16+05:30",
- "generated_ist": "28 Dec, 08:48 PM IST",
+ "generated": "2026-12-28T20:51:28+05:30",
+ "generated_ist": "28 Dec, 08:51 PM IST",
  "match": {
   "id": "148041",
   "label": "RSA vs ENG",
@@ -9,7 +9,7 @@
   "venue": "SuperSport Park",
   "city": "Centurion",
   "state": "In Progress",
-  "status": "Day 3: 3rd Session - South Africa lead by 366 runs",
+  "status": "Day 3: 3rd Session - South Africa lead by 370 runs",
   "start": "1:30 PM",
   "day": "2026-12-26",
   "toss": {
@@ -212,6 +212,28 @@
    "kind": "over",
    "runs": 4,
    "ts": 1798470929265
+  },
+  {
+   "k": "3-100.3",
+   "innings": 3,
+   "over": 100.3,
+   "txt": "Gus Atkinson to Paterson, no run, slower leg-cutter, the line is outside off and Paterson is early into the cut, misses and the ball bounces on the way to Cox",
+   "bat": "Dane Paterson",
+   "bowl": "Gus Atkinson",
+   "tags": [],
+   "ts": 1798471111913
+  },
+  {
+   "k": "3-100.2",
+   "innings": 3,
+   "over": 100.2,
+   "txt": "Gus Atkinson to Paterson, FOUR, back to back fours! This is even better. Atkinson persisting with a fullish length and Paterson loves that",
+   "bat": "Dane Paterson",
+   "bowl": "Gus Atkinson",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798471048141
   },
   {
    "k": "3-100.1",
@@ -870,26 +892,6 @@
     "4"
    ],
    "ts": 1798468079805
-  },
-  {
-   "k": "3-91.2",
-   "innings": 3,
-   "over": 91.2,
-   "txt": "Gus Atkinson to Anrich Nortje, no run, keeps it on the stumps this time around, Anrich Nortje opens the bat face and defends to point",
-   "bat": "Anrich Nortje",
-   "bowl": "Gus Atkinson",
-   "tags": [],
-   "ts": 1798468040826
-  },
-  {
-   "k": "3-91.1",
-   "innings": 3,
-   "over": 91.1,
-   "txt": "Gus Atkinson to Anrich Nortje, no run, another beauty from Atkinson! This one shapes away off the pitch with extra bounce, beating Nortje on the outside edge and sailing over off stump",
-   "bat": "Anrich Nortje",
-   "bowl": "Gus Atkinson",
-   "tags": [],
-   "ts": 1798468000797
   }
  ],
  "posts": [],
@@ -1359,10 +1361,10 @@
   {
    "team": "South Africa",
    "short": "RSA",
-   "runs": 378,
+   "runs": 390,
    "wickets": 9,
-   "overs": 99.5,
-   "rr": 3.79,
+   "overs": 100.3,
+   "rr": 3.88,
    "batting": [
     {
      "name": "Aiden Markram",
@@ -1430,11 +1432,11 @@
     {
      "name": "Marco Jansen",
      "out": "batting",
-     "runs": 43,
-     "balls": 68,
-     "fours": 7,
+     "runs": 47,
+     "balls": 69,
+     "fours": 8,
      "sixes": 1,
-     "sr": 63.24
+     "sr": 68.12
     },
     {
      "name": "Kagiso Rabada",
@@ -1457,11 +1459,11 @@
     {
      "name": "Dane Paterson",
      "out": "batting",
-     "runs": 4,
-     "balls": 6,
-     "fours": 1,
+     "runs": 12,
+     "balls": 9,
+     "fours": 3,
      "sixes": 0,
-     "sr": 66.67
+     "sr": 133.33
     }
    ],
    "bowling": [
@@ -1475,11 +1477,11 @@
     },
     {
      "name": "Gus Atkinson",
-     "overs": 21,
+     "overs": 21.3,
      "maidens": 4,
-     "runs": 78,
+     "runs": 86,
      "wickets": 3,
-     "econ": 3.7
+     "econ": 4
     },
     {
      "name": "Jofra Archer",
@@ -1491,11 +1493,11 @@
     },
     {
      "name": "Sonny Baker",
-     "overs": 20.5,
+     "overs": 21,
      "maidens": 2,
-     "runs": 88,
+     "runs": 92,
      "wickets": 2,
-     "econ": 4.2
+     "econ": 4.4
     },
     {
      "name": "Dan Lawrence",
