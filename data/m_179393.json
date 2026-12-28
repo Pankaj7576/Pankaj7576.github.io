@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-28T19:24:05+05:30",
- "generated_ist": "28 Dec, 07:24 PM IST",
+ "generated": "2026-12-28T19:27:05+05:30",
+ "generated_ist": "28 Dec, 07:27 PM IST",
  "match": {
   "id": "179393",
   "label": "UPK vs RAJY",
@@ -36,6 +36,28 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798466085693",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Shubham Todiwal, left handed bat, comes to the crease",
+   "bat": "Shubham Todiwal",
+   "bowl": "Pintu Meena",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798466085693
+  },
+  {
+   "k": "t-1798466065082",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Pintu Meena to Harshit Yadav, THATS OUT!! Caught!!",
+   "bat": "Harshit Yadav",
+   "bowl": "Pintu Meena",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798466065082
+  },
   {
    "k": "t-1798465871342",
    "innings": 1,
@@ -135,6 +157,38 @@
    "kind": "over",
    "runs": 11,
    "ts": 1798465700468
+  },
+  {
+   "k": "1-3.5",
+   "innings": 1,
+   "over": 3.5,
+   "txt": "Pintu Meena to Shubham Todiwal, 1 run",
+   "bat": "Shubham Todiwal",
+   "bowl": "Pintu Meena",
+   "tags": [],
+   "ts": 1798466132746
+  },
+  {
+   "k": "1-3.4",
+   "innings": 1,
+   "over": 3.4,
+   "txt": "Pintu Meena to Harshit Yadav, out Caught by Aamir Soyal!! Harshit Yadav c Aamir Soyal b Pintu Meena 0(3)",
+   "bat": "Harshit Yadav",
+   "bowl": "Pintu Meena",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798466066787
+  },
+  {
+   "k": "1-3.3",
+   "innings": 1,
+   "over": 3.3,
+   "txt": "Pintu Meena to Harshit Yadav, no run",
+   "bat": "Harshit Yadav",
+   "bowl": "Pintu Meena",
+   "tags": [],
+   "ts": 1798466006981
   },
   {
    "k": "1-3.2",
@@ -360,8 +414,8 @@
    "short": "UPK",
    "runs": 25,
    "wickets": 3,
-   "overs": 3.2,
-   "rr": 7.5,
+   "overs": 3.3,
+   "rr": 7.14,
    "batting": [
     {
      "name": "Sonu Yadav",
@@ -403,7 +457,7 @@
      "name": "Harshit Yadav",
      "out": "batting",
      "runs": 0,
-     "balls": 1,
+     "balls": 2,
      "fours": 0,
      "sixes": 0,
      "sr": 0
@@ -428,11 +482,11 @@
     },
     {
      "name": "Pintu Meena",
-     "overs": 0.2,
+     "overs": 0.3,
      "maidens": 0,
      "runs": 1,
      "wickets": 1,
-     "econ": 3
+     "econ": 2
     }
    ],
    "fow": [
