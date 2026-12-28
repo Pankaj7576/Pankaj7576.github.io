@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-28T20:15:11+05:30",
- "generated_ist": "28 Dec, 08:15 PM IST",
+ "generated": "2026-12-28T20:18:27+05:30",
+ "generated_ist": "28 Dec, 08:18 PM IST",
  "match": {
   "id": "148041",
   "label": "RSA vs ENG",
@@ -9,7 +9,7 @@
   "venue": "SuperSport Park",
   "city": "Centurion",
   "state": "In Progress",
-  "status": "Day 3: 3rd Session - South Africa lead by 333 runs",
+  "status": "Day 3: 3rd Session - South Africa lead by 335 runs",
   "start": "1:30 PM",
   "day": "2026-12-26",
   "toss": {
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798469179664",
+   "innings": 3,
+   "over": 0.0,
+   "txt": "Krish: Battle of the moustaches between Nortje and Atkinson --- There's no contest here - Nortje is the clear winner in the moustache department!",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798469179664
+  },
   {
    "k": "t-1798469003462",
    "innings": 3,
@@ -81,6 +92,48 @@
    "ts": 1798467558256
   },
   {
+   "k": "ov-95",
+   "innings": 3,
+   "over": 95.99,
+   "txt": "Over 95 — 0 0 0 0 0 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 0,
+   "ts": 1798469067387
+  },
+  {
+   "k": "3-95.3",
+   "innings": 3,
+   "over": 95.3,
+   "txt": "Sonny Baker to Anrich Nortje, no run",
+   "bat": "Anrich Nortje",
+   "bowl": "Sonny Baker",
+   "tags": [],
+   "ts": 1798469220157
+  },
+  {
+   "k": "3-95.2",
+   "innings": 3,
+   "over": 95.2,
+   "txt": "Sonny Baker to Marco Jansen, 1 run, 131.2ks on a length and around off, Jansen pats it into the off-side and takes the single",
+   "bat": "Marco Jansen",
+   "bowl": "Sonny Baker",
+   "tags": [],
+   "ts": 1798469179614
+  },
+  {
+   "k": "3-95.1",
+   "innings": 3,
+   "over": 95.1,
+   "txt": "Sonny Baker to Anrich Nortje, 1 run, 134.1ks full pitcher close to off, Nortje slices it off the outer half past point and Jansen is happy with a single",
+   "bat": "Anrich Nortje",
+   "bowl": "Sonny Baker",
+   "tags": [],
+   "ts": 1798469129873
+  },
+  {
    "k": "ov-94",
    "innings": 3,
    "over": 94.99,
@@ -91,6 +144,16 @@
    "kind": "over",
    "runs": 0,
    "ts": 1798468802574
+  },
+  {
+   "k": "3-94.6",
+   "innings": 3,
+   "over": 94.6,
+   "txt": "Jofra Archer to Marco Jansen, no run, 132.8ks short of length delivery, Jansen stands tall and punches to cover",
+   "bat": "Marco Jansen",
+   "bowl": "Jofra Archer",
+   "tags": [],
+   "ts": 1798469067385
   },
   {
    "k": "3-94.5",
@@ -914,8 +977,8 @@
    "short": "RSA",
    "runs": 353,
    "wickets": 8,
-   "overs": 94.4,
-   "rr": 3.73,
+   "overs": 94.5,
+   "rr": 3.72,
    "batting": [
     {
      "name": "Aiden Markram",
@@ -984,10 +1047,10 @@
      "name": "Marco Jansen",
      "out": "batting",
      "runs": 24,
-     "balls": 52,
+     "balls": 53,
      "fours": 4,
      "sixes": 0,
-     "sr": 46.15
+     "sr": 45.28
     },
     {
      "name": "Kagiso Rabada",
@@ -1027,7 +1090,7 @@
     },
     {
      "name": "Jofra Archer",
-     "overs": 18.4,
+     "overs": 18.5,
      "maidens": 1,
      "runs": 79,
      "wickets": 2,
