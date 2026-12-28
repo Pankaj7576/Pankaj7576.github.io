@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-28T14:48:12+05:30",
- "generated_ist": "28 Dec, 02:48 PM IST",
+ "generated": "2026-12-28T14:51:08+05:30",
+ "generated_ist": "28 Dec, 02:51 PM IST",
  "match": {
   "id": "148041",
   "label": "RSA vs ENG",
@@ -9,7 +9,7 @@
   "venue": "SuperSport Park",
   "city": "Centurion",
   "state": "In Progress",
-  "status": "Day 3: 1st Session - South Africa lead by 147 runs",
+  "status": "Day 3: 1st Session - South Africa lead by 151 runs",
   "start": "1:30 PM",
   "day": "2026-12-26",
   "toss": {
@@ -70,6 +70,18 @@
    "ts": 1798448493891
   },
   {
+   "k": "ov-39",
+   "innings": 3,
+   "over": 39.99,
+   "txt": "Over 39 — 4 0 0 4 0 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 8,
+   "ts": 1798449517405
+  },
+  {
    "k": "ov-38",
    "innings": 3,
    "over": 38.99,
@@ -80,6 +92,48 @@
    "kind": "over",
    "runs": 6,
    "ts": 1798449252726
+  },
+  {
+   "k": "3-38.6",
+   "innings": 3,
+   "over": 38.6,
+   "txt": "Gus Atkinson to David Bedingham, no run, 138.7 km/h",
+   "bat": "David Bedingham",
+   "bowl": "Gus Atkinson",
+   "tags": [],
+   "ts": 1798449517403
+  },
+  {
+   "k": "3-38.5",
+   "innings": 3,
+   "over": 38.5,
+   "txt": "Gus Atkinson to David Bedingham, no run, 140.7 km/h, in-seaming short of length delivery, Bedingham punches off the back foot and inside-edges onto his back thigh",
+   "bat": "David Bedingham",
+   "bowl": "Gus Atkinson",
+   "tags": [],
+   "ts": 1798449478211
+  },
+  {
+   "k": "3-38.4",
+   "innings": 3,
+   "over": 38.4,
+   "txt": "Gus Atkinson to David Bedingham, FOUR, to backward square leg",
+   "bat": "David Bedingham",
+   "bowl": "Gus Atkinson",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798449424328
+  },
+  {
+   "k": "3-38.3",
+   "innings": 3,
+   "over": 38.3,
+   "txt": "Gus Atkinson to David Bedingham, no run, pitched up, driven back at the bowler",
+   "bat": "David Bedingham",
+   "bowl": "Gus Atkinson",
+   "tags": [],
+   "ts": 1798449383577
   },
   {
    "k": "3-38.2",
@@ -837,10 +891,10 @@
   {
    "team": "South Africa",
    "short": "RSA",
-   "runs": 167,
+   "runs": 171,
    "wickets": 2,
-   "overs": 38.3,
-   "rr": 4.34,
+   "overs": 39,
+   "rr": 4.38,
    "batting": [
     {
      "name": "Aiden Markram",
@@ -863,11 +917,11 @@
     {
      "name": "David Bedingham",
      "out": "batting",
-     "runs": 90,
-     "balls": 93,
-     "fours": 16,
+     "runs": 94,
+     "balls": 96,
+     "fours": 17,
      "sixes": 0,
-     "sr": 96.77
+     "sr": 97.92
     },
     {
      "name": "Temba Bavuma",
@@ -890,11 +944,11 @@
     },
     {
      "name": "Gus Atkinson",
-     "overs": 11.3,
+     "overs": 12,
      "maidens": 3,
-     "runs": 38,
+     "runs": 42,
      "wickets": 1,
-     "econ": 3.3
+     "econ": 3.5
     },
     {
      "name": "Jofra Archer",

@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-28T14:48:06+05:30",
- "generated_ist": "28 Dec, 02:48 PM IST",
+ "generated": "2026-12-28T14:51:04+05:30",
+ "generated_ist": "28 Dec, 02:51 PM IST",
  "match": {
   "id": "167537",
   "label": "BRH vs ADS",
@@ -91,6 +91,18 @@
    "kind": "over",
    "runs": 7,
    "ts": 1798449229252
+  },
+  {
+   "k": "1-13.3",
+   "innings": 1,
+   "over": 13.3,
+   "txt": "Lachlan Bangs to Bevon Jacobs, no ball, byes, FOUR, the partnership between Bevon Jacobs and Marnus Labuschagne is now",
+   "bat": "Bevon Jacobs",
+   "bowl": "Lachlan Bangs",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798449461128
   },
   {
    "k": "1-13.2",
@@ -394,10 +406,10 @@
   {
    "team": "Brisbane Heat",
    "short": "BRH",
-   "runs": 107,
+   "runs": 126,
    "wickets": 3,
-   "overs": 13,
-   "rr": 8.23,
+   "overs": 13.4,
+   "rr": 9.22,
    "batting": [
     {
      "name": "Tim Robinson",
@@ -429,20 +441,20 @@
     {
      "name": "Marnus Labuschagne",
      "out": "batting",
-     "runs": 24,
-     "balls": 17,
+     "runs": 25,
+     "balls": 18,
      "fours": 0,
      "sixes": 2,
-     "sr": 141.18
+     "sr": 138.89
     },
     {
      "name": "Bevon Jacobs",
      "out": "batting",
-     "runs": 18,
-     "balls": 13,
+     "runs": 30,
+     "balls": 17,
      "fours": 1,
-     "sixes": 1,
-     "sr": 138.46
+     "sixes": 3,
+     "sr": 176.47
     }
    ],
    "bowling": [
@@ -472,11 +484,11 @@
     },
     {
      "name": "Lachlan Bangs",
-     "overs": 2,
+     "overs": 2.4,
      "maidens": 0,
-     "runs": 19,
+     "runs": 34,
      "wickets": 1,
-     "econ": 9.5
+     "econ": 12.8
     },
     {
      "name": "Lloyd Pope",
@@ -524,12 +536,12 @@
     }
    ],
    "extras": {
-    "byes": 0,
+    "byes": 4,
     "legByes": 0,
-    "noBalls": 0,
+    "noBalls": 1,
     "penalty": 0,
-    "total": 9,
-    "wides": 9
+    "total": 15,
+    "wides": 10
    },
    "batting_team": true,
    "id": 193
