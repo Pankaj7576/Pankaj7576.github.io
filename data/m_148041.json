@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-28T19:48:12+05:30",
- "generated_ist": "28 Dec, 07:48 PM IST",
+ "generated": "2026-12-28T19:51:09+05:30",
+ "generated_ist": "28 Dec, 07:51 PM IST",
  "match": {
   "id": "148041",
   "label": "RSA vs ENG",
@@ -70,6 +70,18 @@
    "ts": 1798466460894
   },
   {
+   "k": "ov-90",
+   "innings": 3,
+   "over": 90.99,
+   "txt": "Over 90 — 0 0 0 0 0 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 0,
+   "ts": 1798467525607
+  },
+  {
    "k": "ov-89",
    "innings": 3,
    "over": 89.99,
@@ -80,6 +92,56 @@
    "kind": "over",
    "runs": 2,
    "ts": 1798467211932
+  },
+  {
+   "k": "3-89.6",
+   "innings": 3,
+   "over": 89.6,
+   "txt": "Gus Atkinson to Anrich Nortje, no run",
+   "bat": "Anrich Nortje",
+   "bowl": "Gus Atkinson",
+   "tags": [],
+   "ts": 1798467525605
+  },
+  {
+   "k": "3-89.5",
+   "innings": 3,
+   "over": 89.5,
+   "txt": "Gus Atkinson to Anrich Nortje, no run, harmless length delivery outside off at 137.3kph, Anrich Nortje lets it go",
+   "bat": "Anrich Nortje",
+   "bowl": "Gus Atkinson",
+   "tags": [],
+   "ts": 1798467460221
+  },
+  {
+   "k": "3-89.4",
+   "innings": 3,
+   "over": 89.4,
+   "txt": "Gus Atkinson to Anrich Nortje, no run",
+   "bat": "Anrich Nortje",
+   "bowl": "Gus Atkinson",
+   "tags": [],
+   "ts": 1798467420609
+  },
+  {
+   "k": "3-89.3",
+   "innings": 3,
+   "over": 89.3,
+   "txt": "Gus Atkinson to Anrich Nortje, no run, beaten! Too good for a No. 10 batter. Angles in before shaping away, beating Nortje on the outside edge as he tries to block",
+   "bat": "Anrich Nortje",
+   "bowl": "Gus Atkinson",
+   "tags": [],
+   "ts": 1798467379814
+  },
+  {
+   "k": "3-89.2",
+   "innings": 3,
+   "over": 89.2,
+   "txt": "Gus Atkinson to Anrich Nortje, no run, stays a touch low off the hard length, Anrich Nortje defends into the surface",
+   "bat": "Anrich Nortje",
+   "bowl": "Gus Atkinson",
+   "tags": [],
+   "ts": 1798467342087
   },
   {
    "k": "3-89.1",
@@ -747,8 +809,8 @@
    "short": "RSA",
    "runs": 345,
    "wickets": 8,
-   "overs": 89.3,
-   "rr": 3.85,
+   "overs": 89.5,
+   "rr": 3.84,
    "batting": [
     {
      "name": "Aiden Markram",
@@ -835,7 +897,7 @@
      "name": "Anrich Nortje",
      "out": "batting",
      "runs": 0,
-     "balls": 6,
+     "balls": 8,
      "fours": 0,
      "sixes": 0,
      "sr": 0
@@ -852,11 +914,11 @@
     },
     {
      "name": "Gus Atkinson",
-     "overs": 19.3,
+     "overs": 19.5,
      "maidens": 3,
      "runs": 74,
      "wickets": 3,
-     "econ": 3.8
+     "econ": 3.7
     },
     {
      "name": "Jofra Archer",
