@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-28T14:09:07+05:30",
- "generated_ist": "28 Dec, 02:09 PM IST",
+ "generated": "2026-12-28T14:12:10+05:30",
+ "generated_ist": "28 Dec, 02:12 PM IST",
  "match": {
   "id": "148041",
   "label": "RSA vs ENG",
@@ -9,7 +9,7 @@
   "venue": "SuperSport Park",
   "city": "Centurion",
   "state": "In Progress",
-  "status": "Day 3: 1st Session - South Africa lead by 102 runs",
+  "status": "Day 3: 1st Session - South Africa lead by 110 runs",
   "start": "1:30 PM",
   "day": "2026-12-26",
   "toss": {
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798447027218",
+   "innings": 3,
+   "over": 0.0,
+   "txt": "A slip and a gully in now, so could see Archer going fuller with his lengths",
+   "bat": "RSA",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798447027218
+  },
   {
    "k": "t-1798446221254",
    "innings": 3,
@@ -224,6 +235,52 @@
    "ts": 1798385010709
   },
   {
+   "k": "ov-30",
+   "innings": 3,
+   "over": 30.99,
+   "txt": "Over 30 — 4 0 1 6 0 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 11,
+   "ts": 1798447027309
+  },
+  {
+   "k": "3-30.3",
+   "innings": 3,
+   "over": 30.3,
+   "txt": "Ollie Robinson to David Bedingham, FOUR, to deep backward point",
+   "bat": "David Bedingham",
+   "bowl": "Ollie Robinson",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798447177789
+  },
+  {
+   "k": "3-30.2",
+   "innings": 3,
+   "over": 30.2,
+   "txt": "Ollie Robinson to David Bedingham, FOUR, to deep extra cover",
+   "bat": "David Bedingham",
+   "bowl": "Ollie Robinson",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798447135170
+  },
+  {
+   "k": "3-30.1",
+   "innings": 3,
+   "over": 30.1,
+   "txt": "Ollie Robinson to David Bedingham, no run, on a good length and just outside off - Bedingham gets a good stride forward as he defended",
+   "bat": "David Bedingham",
+   "bowl": "Ollie Robinson",
+   "tags": [],
+   "ts": 1798447098607
+  },
+  {
    "k": "ov-29",
    "innings": 3,
    "over": 29.99,
@@ -234,6 +291,16 @@
    "kind": "over",
    "runs": 0,
    "ts": 1798446735015
+  },
+  {
+   "k": "3-29.6",
+   "innings": 3,
+   "over": 29.6,
+   "txt": "Jofra Archer to Temba Bavuma, no run, fuller length delivery and shaping away from off, Bavuma watches it closely, lifts his bat and lets it go",
+   "bat": "Temba Bavuma",
+   "bowl": "Jofra Archer",
+   "tags": [],
+   "ts": 1798447027307
   },
   {
    "k": "3-29.5",
@@ -822,68 +889,6 @@
    "bowl": "Gus Atkinson",
    "tags": [],
    "ts": 1798385419977
-  },
-  {
-   "k": "3-21.5",
-   "innings": 3,
-   "over": 21.5,
-   "txt": "Gus Atkinson to Temba Bavuma, no run, fullish delivery on off, Bavuma was expecting the short delivery so he was waiting deep inside his crease. Pushes it tentatively towards mid-off",
-   "bat": "Temba Bavuma",
-   "bowl": "Gus Atkinson",
-   "tags": [],
-   "ts": 1798385396783
-  },
-  {
-   "k": "3-21.4",
-   "innings": 3,
-   "over": 21.4,
-   "txt": "Gus Atkinson to Temba Bavuma, no run, hard length delivery, angling into Bavuma. He hops and fends it to the leg-side",
-   "bat": "Temba Bavuma",
-   "bowl": "Gus Atkinson",
-   "tags": [],
-   "ts": 1798385355427
-  },
-  {
-   "k": "3-21.3",
-   "innings": 3,
-   "over": 21.3,
-   "txt": "Gus Atkinson to Temba Bavuma, no run, almost a replica of the previous delivery, Bavuma was expecting it. He drops his wrists and sways away from the line once again",
-   "bat": "Temba Bavuma",
-   "bowl": "Gus Atkinson",
-   "tags": [],
-   "ts": 1798385321186
-  },
-  {
-   "k": "3-21.2",
-   "innings": 3,
-   "over": 21.2,
-   "txt": "Gus Atkinson to Temba Bavuma, no run, a bouncer on middle and off, Bavuma sways away from the line to evade it",
-   "bat": "Temba Bavuma",
-   "bowl": "Gus Atkinson",
-   "tags": [],
-   "ts": 1798385287846
-  },
-  {
-   "k": "3-21.1",
-   "innings": 3,
-   "over": 21.1,
-   "txt": "Gus Atkinson to Temba Bavuma, no run, a bouncer on middle and off, Bavuma drops his wrists and sways away from the line",
-   "bat": "Temba Bavuma",
-   "bowl": "Gus Atkinson",
-   "tags": [],
-   "ts": 1798385254641
-  },
-  {
-   "k": "ov-20",
-   "innings": 3,
-   "over": 20.99,
-   "txt": "Over 20 — 0 0 0 0 0 0",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 0,
-   "ts": 1798384950335
   }
  ],
  "posts": [],
@@ -1353,10 +1358,10 @@
   {
    "team": "South Africa",
    "short": "RSA",
-   "runs": 122,
+   "runs": 131,
    "wickets": 2,
-   "overs": 30,
-   "rr": 4.07,
+   "overs": 30.5,
+   "rr": 4.25,
    "batting": [
     {
      "name": "Aiden Markram",
@@ -1379,11 +1384,11 @@
     {
      "name": "David Bedingham",
      "out": "batting",
-     "runs": 58,
-     "balls": 61,
-     "fours": 10,
+     "runs": 67,
+     "balls": 66,
+     "fours": 12,
      "sixes": 0,
-     "sr": 95.08
+     "sr": 101.52
     },
     {
      "name": "Temba Bavuma",
@@ -1398,11 +1403,11 @@
    "bowling": [
     {
      "name": "Ollie Robinson",
-     "overs": 11,
+     "overs": 11.5,
      "maidens": 3,
-     "runs": 46,
+     "runs": 55,
      "wickets": 0,
-     "econ": 4.2
+     "econ": 4.6
     },
     {
      "name": "Gus Atkinson",
