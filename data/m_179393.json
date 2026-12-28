@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-28T19:21:04+05:30",
- "generated_ist": "28 Dec, 07:21 PM IST",
+ "generated": "2026-12-28T19:24:05+05:30",
+ "generated_ist": "28 Dec, 07:24 PM IST",
  "match": {
   "id": "179393",
   "label": "UPK vs RAJY",
@@ -36,6 +36,28 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798465871342",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Harshit Yadav, left handed bat, comes to the crease",
+   "bat": "Harshit Yadav",
+   "bowl": "Pintu Meena",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798465871342
+  },
+  {
+   "k": "t-1798465821521",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Pintu Meena to Shivam bansal, THATS OUT!! Caught!!",
+   "bat": "Shivam bansal",
+   "bowl": "Pintu Meena",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798465821521
+  },
   {
    "k": "t-1798465774556",
    "innings": 1,
@@ -113,6 +135,28 @@
    "kind": "over",
    "runs": 11,
    "ts": 1798465700468
+  },
+  {
+   "k": "1-3.2",
+   "innings": 1,
+   "over": 3.2,
+   "txt": "Pintu Meena to Harshit Yadav, no run",
+   "bat": "Harshit Yadav",
+   "bowl": "Pintu Meena",
+   "tags": [],
+   "ts": 1798465907979
+  },
+  {
+   "k": "1-3.1",
+   "innings": 1,
+   "over": 3.1,
+   "txt": "Pintu Meena to Shivam bansal, out Caught by (sub)Anant Kumar Jahid!! Shivam bansal c (sub)Anant Kumar Jahid b Pintu Meena 4(4)",
+   "bat": "Shivam bansal",
+   "bowl": "Pintu Meena",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798465824978
   },
   {
    "k": "ov-2",
@@ -314,10 +358,10 @@
   {
    "team": "UP Kings",
    "short": "UPK",
-   "runs": 19,
-   "wickets": 2,
-   "overs": 2.2,
-   "rr": 8.14,
+   "runs": 25,
+   "wickets": 3,
+   "overs": 3.2,
+   "rr": 7.5,
    "batting": [
     {
      "name": "Sonu Yadav",
@@ -340,21 +384,39 @@
     {
      "name": "Tushar Verma",
      "out": "batting",
-     "runs": 10,
-     "balls": 5,
+     "runs": 11,
+     "balls": 6,
      "fours": 1,
      "sixes": 1,
-     "sr": 200
+     "sr": 183.33
+    },
+    {
+     "name": "Shivam bansal",
+     "out": "c (sub)Anant Kumar Jahid b Pintu Meena",
+     "runs": 4,
+     "balls": 4,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 100
+    },
+    {
+     "name": "Harshit Yadav",
+     "out": "batting",
+     "runs": 0,
+     "balls": 1,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 0
     }
    ],
    "bowling": [
     {
      "name": "Manthan Ram",
-     "overs": 1.2,
+     "overs": 2,
      "maidens": 0,
-     "runs": 9,
+     "runs": 14,
      "wickets": 1,
-     "econ": 6.8
+     "econ": 7
     },
     {
      "name": "Vishal Godara",
@@ -363,6 +425,14 @@
      "runs": 10,
      "wickets": 1,
      "econ": 10
+    },
+    {
+     "name": "Pintu Meena",
+     "overs": 0.2,
+     "maidens": 0,
+     "runs": 1,
+     "wickets": 1,
+     "econ": 3
     }
    ],
    "fow": [
@@ -377,6 +447,12 @@
      "over": 2.2,
      "runs": 19,
      "n": 2
+    },
+    {
+     "name": "Shivam bansal",
+     "over": 3.1,
+     "runs": 24,
+     "n": 3
     }
    ],
    "extras": {
@@ -384,8 +460,8 @@
     "legByes": 0,
     "noBalls": 0,
     "penalty": 0,
-    "total": 0,
-    "wides": 0
+    "total": 1,
+    "wides": 1
    },
    "batting_team": true,
    "id": 3713
