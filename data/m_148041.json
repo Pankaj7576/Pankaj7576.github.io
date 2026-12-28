@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-28T19:57:13+05:30",
- "generated_ist": "28 Dec, 07:57 PM IST",
+ "generated": "2026-12-28T20:00:21+05:30",
+ "generated_ist": "28 Dec, 08:00 PM IST",
  "match": {
   "id": "148041",
   "label": "RSA vs ENG",
@@ -9,7 +9,7 @@
   "venue": "SuperSport Park",
   "city": "Centurion",
   "state": "In Progress",
-  "status": "Day 3: 3rd Session - South Africa lead by 325 runs",
+  "status": "Day 3: 3rd Session - South Africa lead by 329 runs",
   "start": "1:30 PM",
   "day": "2026-12-26",
   "toss": {
@@ -58,6 +58,38 @@
    "kind": "over",
    "runs": 0,
    "ts": 1798467946725
+  },
+  {
+   "k": "3-91.3",
+   "innings": 3,
+   "over": 91.3,
+   "txt": "Gus Atkinson to Anrich Nortje, FOUR, to third man",
+   "bat": "Anrich Nortje",
+   "bowl": "Gus Atkinson",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798468079805
+  },
+  {
+   "k": "3-91.2",
+   "innings": 3,
+   "over": 91.2,
+   "txt": "Gus Atkinson to Anrich Nortje, no run, keeps it on the stumps this time around, Anrich Nortje opens the bat face and defends to point",
+   "bat": "Anrich Nortje",
+   "bowl": "Gus Atkinson",
+   "tags": [],
+   "ts": 1798468040826
+  },
+  {
+   "k": "3-91.1",
+   "innings": 3,
+   "over": 91.1,
+   "txt": "Gus Atkinson to Anrich Nortje, no run, another beauty from Atkinson! This one shapes away off the pitch with extra bounce, beating Nortje on the outside edge and sailing over off stump",
+   "bat": "Anrich Nortje",
+   "bowl": "Gus Atkinson",
+   "tags": [],
+   "ts": 1798468000797
   },
   {
    "k": "ov-90",
@@ -204,18 +236,6 @@
    "ts": 1798467267253
   },
   {
-   "k": "ov-88",
-   "innings": 3,
-   "over": 88.99,
-   "txt": "Over 88 — 1 0 W 0 0 0",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 1,
-   "ts": 1798466950063
-  },
-  {
    "k": "3-88.6",
    "innings": 3,
    "over": 88.6,
@@ -254,36 +274,6 @@
    "bowl": "Jofra Archer",
    "tags": [],
    "ts": 1798467090042
-  },
-  {
-   "k": "3-88.2",
-   "innings": 3,
-   "over": 88.2,
-   "txt": "Jofra Archer to Marco Jansen, no run, half volley at around 135kph and Marco Jansen drives it neatly but straight to the man at mid-off",
-   "bat": "Marco Jansen",
-   "bowl": "Jofra Archer",
-   "tags": [],
-   "ts": 1798467059153
-  },
-  {
-   "k": "3-88.1",
-   "innings": 3,
-   "over": 88.1,
-   "txt": "Jofra Archer to Marco Jansen, 2 runs, too straight from Archer, and Jansen easily tucks it to the left of deep square leg and comes back for two",
-   "bat": "Marco Jansen",
-   "bowl": "Jofra Archer",
-   "tags": [],
-   "ts": 1798467024572
-  },
-  {
-   "k": "3-87.6",
-   "innings": 3,
-   "over": 87.6,
-   "txt": "Gus Atkinson to Anrich Nortje, no run, that's a sharp short of a length delivery at more than 135kph and with some inward movement, and it hits Nortje hard on the bat as he defends it awkwardly to his right",
-   "bat": "Anrich Nortje",
-   "bowl": "Gus Atkinson",
-   "tags": [],
-   "ts": 1798466950061
   }
  ],
  "posts": [],
@@ -753,10 +743,10 @@
   {
    "team": "South Africa",
    "short": "RSA",
-   "runs": 345,
+   "runs": 349,
    "wickets": 8,
-   "overs": 91,
-   "rr": 3.79,
+   "overs": 91.3,
+   "rr": 3.81,
    "batting": [
     {
      "name": "Aiden Markram",
@@ -842,11 +832,11 @@
     {
      "name": "Anrich Nortje",
      "out": "batting",
-     "runs": 0,
-     "balls": 9,
-     "fours": 0,
+     "runs": 4,
+     "balls": 12,
+     "fours": 1,
      "sixes": 0,
-     "sr": 0
+     "sr": 33.33
     }
    ],
    "bowling": [
@@ -860,11 +850,11 @@
     },
     {
      "name": "Gus Atkinson",
-     "overs": 20,
+     "overs": 20.3,
      "maidens": 4,
-     "runs": 74,
+     "runs": 78,
      "wickets": 3,
-     "econ": 3.7
+     "econ": 3.8
     },
     {
      "name": "Jofra Archer",
