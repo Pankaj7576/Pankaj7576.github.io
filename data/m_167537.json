@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-28T14:15:04+05:30",
- "generated_ist": "28 Dec, 02:15 PM IST",
+ "generated": "2026-12-28T14:18:05+05:30",
+ "generated_ist": "28 Dec, 02:18 PM IST",
  "match": {
   "id": "167537",
   "label": "BRH vs ADS",
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798447519893",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Liam Scott, right-arm fast medium, comes into the attack",
+   "bat": "Nathan McSweeney",
+   "bowl": "Liam Scott",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798447519893
+  },
   {
    "k": "t-1798447307367",
    "innings": 1,
@@ -224,6 +235,50 @@
    "ts": 1798361854439
   },
   {
+   "k": "ov-7",
+   "innings": 1,
+   "over": 7.99,
+   "txt": "Over 7 — Wd 4 1 1 0 4 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 12,
+   "ts": 1798447459065
+  },
+  {
+   "k": "1-7.3",
+   "innings": 1,
+   "over": 7.3,
+   "txt": "Liam Scott to Nathan McSweeney, FOUR, to deep mid-wicket",
+   "bat": "Nathan McSweeney",
+   "bowl": "Liam Scott",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798447592345
+  },
+  {
+   "k": "1-7.2",
+   "innings": 1,
+   "over": 7.2,
+   "txt": "Liam Scott to Nathan McSweeney, no run, oh well bowled, short and rising outside off. McSweeney goes for the cut and misses it. The extra bounce did him in",
+   "bat": "Nathan McSweeney",
+   "bowl": "Liam Scott",
+   "tags": [],
+   "ts": 1798447556834
+  },
+  {
+   "k": "1-7.1",
+   "innings": 1,
+   "over": 7.1,
+   "txt": "Liam Scott to Nathan McSweeney, no run, back of a length closer to the off-stump. McSweeney stands tall and defends it towards point",
+   "bat": "Nathan McSweeney",
+   "bowl": "Liam Scott",
+   "tags": [],
+   "ts": 1798447521967
+  },
+  {
    "k": "ov-6",
    "innings": 1,
    "over": 6.99,
@@ -234,6 +289,16 @@
    "kind": "over",
    "runs": 8,
    "ts": 1798447255304
+  },
+  {
+   "k": "1-6.6",
+   "innings": 1,
+   "over": 6.6,
+   "txt": "Lloyd Pope to Nathan McSweeney, 1 run, drags it short. McSweeney goes back and mistimes the pull in the air to mid-wicket",
+   "bat": "Nathan McSweeney",
+   "bowl": "Lloyd Pope",
+   "tags": [],
+   "ts": 1798447459063
   },
   {
    "k": "1-6.5",
@@ -723,10 +788,10 @@
   {
    "team": "Brisbane Heat",
    "short": "BRH",
-   "runs": 40,
+   "runs": 63,
    "wickets": 2,
-   "overs": 5.3,
-   "rr": 7.27,
+   "overs": 7.4,
+   "rr": 8.22,
    "batting": [
     {
      "name": "Tim Robinson",
@@ -749,11 +814,20 @@
     {
      "name": "Nathan McSweeney",
      "out": "batting",
-     "runs": 3,
-     "balls": 5,
+     "runs": 22,
+     "balls": 16,
+     "fours": 3,
+     "sixes": 0,
+     "sr": 137.5
+    },
+    {
+     "name": "Marnus Labuschagne",
+     "out": "batting",
+     "runs": 2,
+     "balls": 2,
      "fours": 0,
      "sixes": 0,
-     "sr": 60
+     "sr": 100
     }
    ],
    "bowling": [
@@ -783,11 +857,27 @@
     },
     {
      "name": "Lachlan Bangs",
-     "overs": 0.3,
+     "overs": 1,
      "maidens": 0,
-     "runs": 2,
+     "runs": 8,
      "wickets": 1,
-     "econ": 4
+     "econ": 8
+    },
+    {
+     "name": "Lloyd Pope",
+     "overs": 1,
+     "maidens": 0,
+     "runs": 12,
+     "wickets": 0,
+     "econ": 12
+    },
+    {
+     "name": "Liam Scott",
+     "overs": 0.4,
+     "maidens": 0,
+     "runs": 5,
+     "wickets": 0,
+     "econ": 7.5
     }
    ],
    "fow": [
@@ -809,8 +899,8 @@
     "legByes": 0,
     "noBalls": 0,
     "penalty": 0,
-    "total": 7,
-    "wides": 7
+    "total": 9,
+    "wides": 9
    },
    "batting_team": true,
    "id": 193
