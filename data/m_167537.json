@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-28T14:30:04+05:30",
- "generated_ist": "28 Dec, 02:30 PM IST",
+ "generated": "2026-12-28T14:33:04+05:30",
+ "generated_ist": "28 Dec, 02:33 PM IST",
  "match": {
   "id": "167537",
   "label": "BRH vs ADS",
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798448398044",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Drinks on the field, with the Strikers in full charge of the game. They could have been 4 down, but Bangs dropped an easy catch.",
+   "bat": "BRH",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798448398044
+  },
   {
    "k": "t-1798448159565",
    "innings": 1,
@@ -92,6 +103,18 @@
    "ts": 1798447797010
   },
   {
+   "k": "ov-10",
+   "innings": 1,
+   "over": 10.99,
+   "txt": "Over 10 — 1 1 1 0 6 2",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 11,
+   "ts": 1798448348673
+  },
+  {
    "k": "ov-9",
    "innings": 1,
    "over": 9.99,
@@ -102,6 +125,28 @@
    "kind": "over",
    "runs": 5,
    "ts": 1798448099930
+  },
+  {
+   "k": "1-9.6",
+   "innings": 1,
+   "over": 9.6,
+   "txt": "Lachlan Bangs to Marnus Labuschagne, 2 runs, slower short delivery. Labuschagne gets on top of the bounce and cuts it to third man for a couple.",
+   "bat": "Marnus Labuschagne",
+   "bowl": "Lachlan Bangs",
+   "tags": [],
+   "ts": 1798448348671
+  },
+  {
+   "k": "1-9.5",
+   "innings": 1,
+   "over": 9.5,
+   "txt": "Lachlan Bangs to Marnus Labuschagne, SIX, to deep mid-wicket",
+   "bat": "Marnus Labuschagne",
+   "bowl": "Lachlan Bangs",
+   "tags": [
+    "6"
+   ],
+   "ts": 1798448309899
   },
   {
    "k": "1-9.4",
@@ -265,10 +310,10 @@
   {
    "team": "Brisbane Heat",
    "short": "BRH",
-   "runs": 73,
+   "runs": 81,
    "wickets": 3,
-   "overs": 9.4,
-   "rr": 7.55,
+   "overs": 10,
+   "rr": 8.1,
    "batting": [
     {
      "name": "Tim Robinson",
@@ -300,11 +345,11 @@
     {
      "name": "Marnus Labuschagne",
      "out": "batting",
-     "runs": 5,
-     "balls": 6,
+     "runs": 13,
+     "balls": 8,
      "fours": 0,
-     "sixes": 0,
-     "sr": 83.33
+     "sixes": 1,
+     "sr": 162.5
     },
     {
      "name": "Bevon Jacobs",
@@ -343,11 +388,11 @@
     },
     {
      "name": "Lachlan Bangs",
-     "overs": 1.4,
+     "overs": 2,
      "maidens": 0,
-     "runs": 11,
+     "runs": 19,
      "wickets": 1,
-     "econ": 6.6
+     "econ": 9.5
     },
     {
      "name": "Lloyd Pope",
