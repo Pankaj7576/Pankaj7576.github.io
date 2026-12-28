@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-28T15:48:06+05:30",
- "generated_ist": "28 Dec, 03:48 PM IST",
+ "generated": "2026-12-28T15:51:08+05:30",
+ "generated_ist": "28 Dec, 03:51 PM IST",
  "match": {
   "id": "167537",
   "label": "BRH vs ADS",
@@ -9,7 +9,7 @@
   "venue": "The Gabba",
   "city": "Brisbane",
   "state": "In Progress",
-  "status": "Adelaide Strikers need 189 runs",
+  "status": "Adelaide Strikers need 180 runs",
   "start": "1:45 PM",
   "day": "2026-12-28",
   "toss": {
@@ -169,6 +169,18 @@
    "ts": 1798451033936
   },
   {
+   "k": "ov-2",
+   "innings": 2,
+   "over": 2.99,
+   "txt": "Over 2 — Wd 1 2 4 0 2 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 10,
+   "ts": 1798453226001
+  },
+  {
    "k": "ov-1",
    "innings": 2,
    "over": 1.99,
@@ -179,6 +191,58 @@
    "kind": "over",
    "runs": 9,
    "ts": 1798452910461
+  },
+  {
+   "k": "2-1.6",
+   "innings": 2,
+   "over": 1.6,
+   "txt": "Spencer Johnson to Mackenzie Harvey, no run",
+   "bat": "Mackenzie Harvey",
+   "bowl": "Spencer Johnson",
+   "tags": [],
+   "ts": 1798453225999
+  },
+  {
+   "k": "2-1.5",
+   "innings": 2,
+   "over": 1.5,
+   "txt": "Spencer Johnson to Mackenzie Harvey, 2 runs, well stopped in the deep by Vidler, good length outside off and shaping away. Harvey plays away from the body and gets a thick outside edge to third man. Vidler covers good ground and pulls it back in",
+   "bat": "Mackenzie Harvey",
+   "bowl": "Spencer Johnson",
+   "tags": [],
+   "ts": 1798453186792
+  },
+  {
+   "k": "2-1.4",
+   "innings": 2,
+   "over": 1.4,
+   "txt": "Spencer Johnson to Mackenzie Harvey, no run, much better from Johnson, on a length closer to the off-stump and straightening. Harvey flashes hard and misses it",
+   "bat": "Mackenzie Harvey",
+   "bowl": "Spencer Johnson",
+   "tags": [],
+   "ts": 1798453142293
+  },
+  {
+   "k": "2-1.3",
+   "innings": 2,
+   "over": 1.3,
+   "txt": "Spencer Johnson to Mackenzie Harvey, FOUR, poor ball from Johnson, too short and wide outside off. Harvey reaches out and this time cuts it in the gap square of the wicket on the off-side",
+   "bat": "Mackenzie Harvey",
+   "bowl": "Spencer Johnson",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798453104577
+  },
+  {
+   "k": "2-1.2",
+   "innings": 2,
+   "over": 1.2,
+   "txt": "Spencer Johnson to Mackenzie Harvey, 2 runs, to third man",
+   "bat": "Mackenzie Harvey",
+   "bowl": "Spencer Johnson",
+   "tags": [],
+   "ts": 1798453069250
   },
   {
    "k": "2-1.1",
@@ -678,10 +742,10 @@
   {
    "team": "Adelaide Strikers",
    "short": "ADS",
-   "runs": 10,
+   "runs": 19,
    "wickets": 1,
-   "overs": 1,
-   "rr": 10,
+   "overs": 2,
+   "rr": 9.5,
    "batting": [
     {
      "name": "Matthew Short",
@@ -695,20 +759,20 @@
     {
      "name": "Ben Stokes",
      "out": "batting",
-     "runs": 0,
-     "balls": 2,
+     "runs": 1,
+     "balls": 3,
      "fours": 0,
      "sixes": 0,
-     "sr": 0
+     "sr": 33.33
     },
     {
      "name": "Mackenzie Harvey",
      "out": "batting",
-     "runs": 1,
-     "balls": 2,
-     "fours": 0,
+     "runs": 9,
+     "balls": 7,
+     "fours": 1,
      "sixes": 0,
-     "sr": 50
+     "sr": 128.57
     }
    ],
    "bowling": [
@@ -719,6 +783,14 @@
      "runs": 8,
      "wickets": 1,
      "econ": 8
+    },
+    {
+     "name": "Spencer Johnson",
+     "overs": 1,
+     "maidens": 0,
+     "runs": 10,
+     "wickets": 0,
+     "econ": 10
     }
    ],
    "fow": [
