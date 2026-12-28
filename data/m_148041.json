@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-28T15:21:09+05:30",
- "generated_ist": "28 Dec, 03:21 PM IST",
+ "generated": "2026-12-28T15:24:13+05:30",
+ "generated_ist": "28 Dec, 03:24 PM IST",
  "match": {
   "id": "148041",
   "label": "RSA vs ENG",
@@ -9,7 +9,7 @@
   "venue": "SuperSport Park",
   "city": "Centurion",
   "state": "In Progress",
-  "status": "Day 3: 1st Session - South Africa lead by 170 runs",
+  "status": "Day 3: 1st Session - South Africa lead by 169 runs",
   "start": "1:30 PM",
   "day": "2026-12-26",
   "toss": {
@@ -47,26 +47,6 @@
    "kind": "over",
    "runs": 2,
    "ts": 1798451281329
-  },
-  {
-   "k": "3-46.2",
-   "innings": 3,
-   "over": 46.2,
-   "txt": "Sonny Baker to Temba Bavuma, no run, 144.6kph",
-   "bat": "Temba Bavuma",
-   "bowl": "Sonny Baker",
-   "tags": [],
-   "ts": 1798451389254
-  },
-  {
-   "k": "3-46.1",
-   "innings": 3,
-   "over": 46.1,
-   "txt": "Sonny Baker to David Bedingham, 1 run, stays a touch low off the shortish length around off, David Bedingham adjusts and dabs it to deep point",
-   "bat": "David Bedingham",
-   "bowl": "Sonny Baker",
-   "tags": [],
-   "ts": 1798451348513
   },
   {
    "k": "ov-45",
@@ -213,6 +193,18 @@
    "ts": 1798450839882
   },
   {
+   "k": "ov-43",
+   "innings": 3,
+   "over": 43.99,
+   "txt": "Over 43 — 1 1 1 1 0 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 4,
+   "ts": 1798450563254
+  },
+  {
    "k": "3-43.6",
    "innings": 3,
    "over": 43.6,
@@ -271,6 +263,26 @@
    "bowl": "Dan Lawrence",
    "tags": [],
    "ts": 1798450649312
+  },
+  {
+   "k": "3-42.6",
+   "innings": 3,
+   "over": 42.6,
+   "txt": "Sonny Baker to Temba Bavuma, no run, 140.4 km/h, beaten! Full delivery outside off, scrambled seam and it moves away. Bavuma is drawn forward to drive through the covers and the ball eludes the outside edge",
+   "bat": "Temba Bavuma",
+   "bowl": "Sonny Baker",
+   "tags": [],
+   "ts": 1798450563252
+  },
+  {
+   "k": "3-42.5",
+   "innings": 3,
+   "over": 42.5,
+   "txt": "Sonny Baker to Temba Bavuma, no run, 140 km/h, Bavuma brings his bottom hand into play to bunt this full delivery to mid-on",
+   "bat": "Temba Bavuma",
+   "bowl": "Sonny Baker",
+   "tags": [],
+   "ts": 1798450518891
   }
  ],
  "posts": [],
@@ -740,10 +752,10 @@
   {
    "team": "South Africa",
    "short": "RSA",
-   "runs": 189,
+   "runs": 194,
    "wickets": 2,
-   "overs": 46,
-   "rr": 4.11,
+   "overs": 46.4,
+   "rr": 4.16,
    "batting": [
     {
      "name": "Aiden Markram",
@@ -766,20 +778,20 @@
     {
      "name": "David Bedingham",
      "out": "batting",
-     "runs": 104,
-     "balls": 116,
+     "runs": 105,
+     "balls": 117,
      "fours": 18,
      "sixes": 0,
-     "sr": 89.66
+     "sr": 89.74
     },
     {
      "name": "Temba Bavuma",
      "out": "batting",
-     "runs": 51,
-     "balls": 118,
-     "fours": 5,
+     "runs": 55,
+     "balls": 121,
+     "fours": 6,
      "sixes": 1,
-     "sr": 43.22
+     "sr": 45.45
     }
    ],
    "bowling": [
@@ -809,11 +821,11 @@
     },
     {
      "name": "Sonny Baker",
-     "overs": 7,
+     "overs": 7.4,
      "maidens": 0,
-     "runs": 26,
+     "runs": 31,
      "wickets": 0,
-     "econ": 3.7
+     "econ": 4
     },
     {
      "name": "Dan Lawrence",
