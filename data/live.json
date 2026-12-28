@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-28T13:45:04+05:30",
- "generated_ist": "28 Dec, 01:45 PM IST",
+ "generated": "2026-12-28T13:48:05+05:30",
+ "generated_ist": "28 Dec, 01:48 PM IST",
  "match": {
   "id": "167537",
   "label": "BRH vs ADS",
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798445743775",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Tim Robinson and Hugh Weibgen are at the crease. Tim Robinson is on strike. Jerrssis Wadia will open the attack",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798445743775
+  },
   {
    "k": "t-1798444964623",
    "innings": 1,
@@ -112,10 +123,70 @@
    "tags": [],
    "kind": "text",
    "ts": 1798361854439
+  },
+  {
+   "k": "1-0.1",
+   "innings": 1,
+   "over": 0.1,
+   "txt": "Jerrssis Wadia to Tim Robinson, 2 runs, to mid-wicket",
+   "bat": "Tim Robinson",
+   "bowl": "Jerrssis Wadia",
+   "tags": [],
+   "ts": 1798445754076
   }
  ],
  "posts": [],
- "innings": [],
+ "innings": [
+  {
+   "team": "Brisbane Heat",
+   "short": "BRH",
+   "runs": 2,
+   "wickets": 0,
+   "overs": 0.1,
+   "rr": 12,
+   "batting": [
+    {
+     "name": "Tim Robinson",
+     "out": "batting",
+     "runs": 2,
+     "balls": 1,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 200
+    },
+    {
+     "name": "Hugh Weibgen",
+     "out": "batting",
+     "runs": 0,
+     "balls": 0,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Jerrssis Wadia",
+     "overs": 0.1,
+     "maidens": 0,
+     "runs": 2,
+     "wickets": 0,
+     "econ": 12
+    }
+   ],
+   "fow": [],
+   "extras": {
+    "byes": 0,
+    "legByes": 0,
+    "noBalls": 0,
+    "penalty": 0,
+    "total": 0,
+    "wides": 0
+   },
+   "batting_team": false,
+   "id": 193
+  }
+ ],
  "snap": {
   "striker": null,
   "nonstriker": null,
