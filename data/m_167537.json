@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-28T14:24:06+05:30",
- "generated_ist": "28 Dec, 02:24 PM IST",
+ "generated": "2026-12-28T14:27:30+05:30",
+ "generated_ist": "28 Dec, 02:27 PM IST",
  "match": {
   "id": "167537",
   "label": "BRH vs ADS",
@@ -36,6 +36,28 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798448159565",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Lachlan Bangs [1.0-0-8-1] is back into the attack",
+   "bat": "Bevon Jacobs",
+   "bowl": "Lachlan Bangs",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798448159565
+  },
+  {
+   "k": "t-1798448028779",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Bevon Jacobs, right handed bat, comes to the crease",
+   "bat": "Bevon Jacobs",
+   "bowl": "Haris Rauf",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798448028779
+  },
   {
    "k": "t-1798447976161",
    "innings": 1,
@@ -268,6 +290,28 @@
    "ts": 1798361854439
   },
   {
+   "k": "ov-9",
+   "innings": 1,
+   "over": 9.99,
+   "txt": "Over 9 — 1 0 2 W1 0 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 5,
+   "ts": 1798448099930
+  },
+  {
+   "k": "1-9.1",
+   "innings": 1,
+   "over": 9.1,
+   "txt": "Lachlan Bangs to Bevon Jacobs, 1 run, to sweeper cover",
+   "bat": "Bevon Jacobs",
+   "bowl": "Lachlan Bangs",
+   "tags": [],
+   "ts": 1798448172252
+  },
+  {
    "k": "ov-8",
    "innings": 1,
    "over": 8.99,
@@ -278,6 +322,26 @@
    "kind": "over",
    "runs": 7,
    "ts": 1798447730401
+  },
+  {
+   "k": "1-8.6",
+   "innings": 1,
+   "over": 8.6,
+   "txt": "Haris Rauf to Bevon Jacobs, 1 run, Bangs has dropped an easy catch at deep square leg, banged in short on the stumps. Jacobs goes for the pull and top-edges it high in the air, Bangs judged it well initially, but as he fell down, the ball popped out",
+   "bat": "Bevon Jacobs",
+   "bowl": "Haris Rauf",
+   "tags": [],
+   "ts": 1798448099928
+  },
+  {
+   "k": "1-8.5",
+   "innings": 1,
+   "over": 8.5,
+   "txt": "Haris Rauf to Bevon Jacobs, no run",
+   "bat": "Bevon Jacobs",
+   "bowl": "Haris Rauf",
+   "tags": [],
+   "ts": 1798448051720
   },
   {
    "k": "1-8.4",
@@ -828,66 +892,6 @@
    "bowl": "Nathan McAndrew",
    "tags": [],
    "ts": 1798446007135
-  },
-  {
-   "k": "1-1.1",
-   "innings": 1,
-   "over": 1.1,
-   "txt": "McAndrew to Tim Robinson, no run, back of a length wide outside off. Robinson flashes hard at it and gets an under edge to the keeper",
-   "bat": "Tim Robinson",
-   "bowl": "Nathan McAndrew",
-   "tags": [],
-   "ts": 1798445970028
-  },
-  {
-   "k": "1-0.6",
-   "innings": 1,
-   "over": 0.6,
-   "txt": "Jerrssis Wadia to Hugh Weibgen, no run",
-   "bat": "Hugh Weibgen",
-   "bowl": "Jerrssis Wadia",
-   "tags": [],
-   "ts": 1798445864618
-  },
-  {
-   "k": "1-0.5",
-   "innings": 1,
-   "over": 0.5,
-   "txt": "Jerrssis Wadia to Hugh Weibgen, 2 runs, full and on the pads. Weibgen clips it past the fielder to fine leg for another couple",
-   "bat": "Hugh Weibgen",
-   "bowl": "Jerrssis Wadia",
-   "tags": [],
-   "ts": 1798445841624
-  },
-  {
-   "k": "1-0.4",
-   "innings": 1,
-   "over": 0.4,
-   "txt": "Jerrssis Wadia to Hugh Weibgen, no run",
-   "bat": "Hugh Weibgen",
-   "bowl": "Jerrssis Wadia",
-   "tags": [],
-   "ts": 1798445814328
-  },
-  {
-   "k": "1-0.3",
-   "innings": 1,
-   "over": 0.3,
-   "txt": "Jerrssis Wadia to Tim Robinson, 1 run, shorter outside off and turning away. Robinson mistimes the cut to short cover",
-   "bat": "Tim Robinson",
-   "bowl": "Jerrssis Wadia",
-   "tags": [],
-   "ts": 1798445781259
-  },
-  {
-   "k": "1-0.2",
-   "innings": 1,
-   "over": 0.2,
-   "txt": "Jerrssis Wadia to Tim Robinson, no run, tossed up on off. Robinson defends it to the off side",
-   "bat": "Tim Robinson",
-   "bowl": "Jerrssis Wadia",
-   "tags": [],
-   "ts": 1798445763774
   }
  ],
  "posts": [],
@@ -895,10 +899,10 @@
   {
    "team": "Brisbane Heat",
    "short": "BRH",
-   "runs": 66,
-   "wickets": 2,
-   "overs": 8.2,
-   "rr": 7.92,
+   "runs": 69,
+   "wickets": 3,
+   "overs": 8.5,
+   "rr": 7.81,
    "batting": [
     {
      "name": "Tim Robinson",
@@ -920,12 +924,12 @@
     },
     {
      "name": "Nathan McSweeney",
-     "out": "batting",
-     "runs": 23,
-     "balls": 18,
+     "out": "run out (Mackenzie Harvey/Harry Nielsen)",
+     "runs": 26,
+     "balls": 20,
      "fours": 3,
      "sixes": 0,
-     "sr": 127.78
+     "sr": 130
     },
     {
      "name": "Marnus Labuschagne",
@@ -935,6 +939,15 @@
      "fours": 0,
      "sixes": 0,
      "sr": 100
+    },
+    {
+     "name": "Bevon Jacobs",
+     "out": "batting",
+     "runs": 0,
+     "balls": 1,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 0
     }
    ],
    "bowling": [
@@ -988,11 +1001,11 @@
     },
     {
      "name": "Haris Rauf",
-     "overs": 0.2,
+     "overs": 0.5,
      "maidens": 0,
-     "runs": 1,
+     "runs": 4,
      "wickets": 0,
-     "econ": 3
+     "econ": 4.8
     }
    ],
    "fow": [
@@ -1007,6 +1020,12 @@
      "over": 5.3,
      "runs": 40,
      "n": 2
+    },
+    {
+     "name": "Nathan McSweeney",
+     "over": 8.4,
+     "runs": 69,
+     "n": 3
     }
    ],
    "extras": {

@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-28T14:24:12+05:30",
- "generated_ist": "28 Dec, 02:24 PM IST",
+ "generated": "2026-12-28T14:27:35+05:30",
+ "generated_ist": "28 Dec, 02:27 PM IST",
  "match": {
   "id": "148041",
   "label": "RSA vs ENG",
@@ -9,7 +9,7 @@
   "venue": "SuperSport Park",
   "city": "Centurion",
   "state": "In Progress",
-  "status": "Day 3: 1st Session - South Africa lead by 127 runs",
+  "status": "Day 3: 1st Session - South Africa lead by 133 runs",
   "start": "1:30 PM",
   "day": "2026-12-26",
   "toss": {
@@ -246,6 +246,18 @@
    "ts": 1798385010709
   },
   {
+   "k": "ov-34",
+   "innings": 3,
+   "over": 34.99,
+   "txt": "Over 34 — 4 1 0 0 1 4",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 10,
+   "ts": 1798448109994
+  },
+  {
    "k": "ov-33",
    "innings": 3,
    "over": 33.99,
@@ -256,6 +268,38 @@
    "kind": "over",
    "runs": 5,
    "ts": 1798447819353
+  },
+  {
+   "k": "3-33.6",
+   "innings": 3,
+   "over": 33.6,
+   "txt": "Jofra Archer to David Bedingham, FOUR, Bedingham is timing the ball beautifully.",
+   "bat": "David Bedingham",
+   "bowl": "Jofra Archer",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798448109992
+  },
+  {
+   "k": "3-33.5",
+   "innings": 3,
+   "over": 33.5,
+   "txt": "Jofra Archer to Temba Bavuma, 1 run, 135.3 km/h, nip-backer. Bavuma adjusts well despite getting cramped for room to turn it to midwicket",
+   "bat": "Temba Bavuma",
+   "bowl": "Jofra Archer",
+   "tags": [],
+   "ts": 1798448063576
+  },
+  {
+   "k": "3-33.4",
+   "innings": 3,
+   "over": 33.4,
+   "txt": "Jofra Archer to Temba Bavuma, no run, 136.6 km/h, short of length delivery, blocked off the back foot",
+   "bat": "Temba Bavuma",
+   "bowl": "Jofra Archer",
+   "tags": [],
+   "ts": 1798448018081
   },
   {
    "k": "3-33.3",
@@ -852,48 +896,6 @@
    "bowl": "Gus Atkinson",
    "tags": [],
    "ts": 1798445779846
-  },
-  {
-   "k": "3-25.3",
-   "innings": 3,
-   "over": 25.3,
-   "txt": "Gus Atkinson to Temba Bavuma, no run, on a good length and angling into the right-hander, Bavuma prods across and clips it to mid-on",
-   "bat": "Temba Bavuma",
-   "bowl": "Gus Atkinson",
-   "tags": [],
-   "ts": 1798445741460
-  },
-  {
-   "k": "3-25.2",
-   "innings": 3,
-   "over": 25.2,
-   "txt": "Gus Atkinson to Temba Bavuma, no run, Atkinson loses his line and slips one down leg, past Bavuma's flick on its way to the keeper",
-   "bat": "Temba Bavuma",
-   "bowl": "Gus Atkinson",
-   "tags": [],
-   "ts": 1798445687413
-  },
-  {
-   "k": "3-25.1",
-   "innings": 3,
-   "over": 25.1,
-   "txt": "Gus Atkinson to Temba Bavuma, no run, tad fuller and just outside off - Bavuma presses well forward and defends it back at the bowler",
-   "bat": "Temba Bavuma",
-   "bowl": "Gus Atkinson",
-   "tags": [],
-   "ts": 1798445651586
-  },
-  {
-   "k": "ov-24",
-   "innings": 3,
-   "over": 24.99,
-   "txt": "Over 24 — 0 0 0 0 0 0",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 0,
-   "ts": 1798445357512
   }
  ],
  "posts": [],
@@ -1363,10 +1365,10 @@
   {
    "team": "South Africa",
    "short": "RSA",
-   "runs": 148,
+   "runs": 153,
    "wickets": 2,
-   "overs": 33.4,
-   "rr": 4.4,
+   "overs": 34.1,
+   "rr": 4.48,
    "batting": [
     {
      "name": "Aiden Markram",
@@ -1389,20 +1391,20 @@
     {
      "name": "David Bedingham",
      "out": "batting",
-     "runs": 80,
-     "balls": 75,
-     "fours": 14,
+     "runs": 84,
+     "balls": 76,
+     "fours": 15,
      "sixes": 0,
-     "sr": 106.67
+     "sr": 110.53
     },
     {
      "name": "Temba Bavuma",
      "out": "batting",
-     "runs": 35,
-     "balls": 84,
+     "runs": 36,
+     "balls": 86,
      "fours": 5,
      "sixes": 1,
-     "sr": 41.67
+     "sr": 41.86
     }
    ],
    "bowling": [
@@ -1416,7 +1418,7 @@
     },
     {
      "name": "Gus Atkinson",
-     "overs": 9,
+     "overs": 9.1,
      "maidens": 3,
      "runs": 31,
      "wickets": 1,
@@ -1424,11 +1426,11 @@
     },
     {
      "name": "Jofra Archer",
-     "overs": 8.4,
+     "overs": 9,
      "maidens": 0,
-     "runs": 45,
+     "runs": 50,
      "wickets": 1,
-     "econ": 5.2
+     "econ": 5.6
     },
     {
      "name": "Sonny Baker",
