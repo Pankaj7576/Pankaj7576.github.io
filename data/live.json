@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-28T15:54:06+05:30",
- "generated_ist": "28 Dec, 03:54 PM IST",
+ "generated": "2026-12-28T15:57:04+05:30",
+ "generated_ist": "28 Dec, 03:57 PM IST",
  "match": {
   "id": "167537",
   "label": "BRH vs ADS",
@@ -9,7 +9,7 @@
   "venue": "The Gabba",
   "city": "Brisbane",
   "state": "In Progress",
-  "status": "Adelaide Strikers need 169 runs",
+  "status": "Adelaide Strikers need 160 runs",
   "start": "1:45 PM",
   "day": "2026-12-28",
   "toss": {
@@ -180,6 +180,18 @@
    "ts": 1798451033936
   },
   {
+   "k": "ov-3",
+   "innings": 2,
+   "over": 3.99,
+   "txt": "Over 3 — Wd 4 6 2 1 4 2",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 20,
+   "ts": 1798453532413
+  },
+  {
    "k": "ov-2",
    "innings": 2,
    "over": 2.99,
@@ -190,6 +202,48 @@
    "kind": "over",
    "runs": 10,
    "ts": 1798453226001
+  },
+  {
+   "k": "2-2.6",
+   "innings": 2,
+   "over": 2.6,
+   "txt": "Callum Vidler to Mackenzie Harvey, 2 runs, to backward square leg",
+   "bat": "Mackenzie Harvey",
+   "bowl": "Callum Vidler",
+   "tags": [],
+   "ts": 1798453532411
+  },
+  {
+   "k": "2-2.5",
+   "innings": 2,
+   "over": 2.5,
+   "txt": "Callum Vidler to Mackenzie Harvey, FOUR, to long-off",
+   "bat": "Mackenzie Harvey",
+   "bowl": "Callum Vidler",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798453492435
+  },
+  {
+   "k": "2-2.4",
+   "innings": 2,
+   "over": 2.4,
+   "txt": "Callum Vidler to Stokes, 1 run, angling into the pads. Stokes clips it to backward square leg",
+   "bat": "Ben Stokes",
+   "bowl": "Callum Vidler",
+   "tags": [],
+   "ts": 1798453452589
+  },
+  {
+   "k": "2-2.3",
+   "innings": 2,
+   "over": 2.3,
+   "txt": "Callum Vidler to Stokes, 2 runs, fullish ball from Vidler. Stokes mistimes the loft to long-on, luckily it landed safely and they come back for the second",
+   "bat": "Ben Stokes",
+   "bowl": "Callum Vidler",
+   "tags": [],
+   "ts": 1798453417482
   },
   {
    "k": "2-2.2",
@@ -777,10 +831,10 @@
   {
    "team": "Adelaide Strikers",
    "short": "ADS",
-   "runs": 32,
+   "runs": 39,
    "wickets": 1,
-   "overs": 2.3,
-   "rr": 12.8,
+   "overs": 3,
+   "rr": 13,
    "batting": [
     {
      "name": "Matthew Short",
@@ -794,20 +848,20 @@
     {
      "name": "Ben Stokes",
      "out": "batting",
-     "runs": 13,
-     "balls": 6,
+     "runs": 14,
+     "balls": 7,
      "fours": 1,
      "sixes": 1,
-     "sr": 216.67
+     "sr": 200
     },
     {
      "name": "Mackenzie Harvey",
      "out": "batting",
-     "runs": 9,
-     "balls": 7,
-     "fours": 1,
+     "runs": 15,
+     "balls": 9,
+     "fours": 2,
      "sixes": 0,
-     "sr": 128.57
+     "sr": 166.67
     }
    ],
    "bowling": [
@@ -829,11 +883,11 @@
     },
     {
      "name": "Callum Vidler",
-     "overs": 0.3,
+     "overs": 1,
      "maidens": 0,
-     "runs": 13,
+     "runs": 20,
      "wickets": 0,
-     "econ": 26
+     "econ": 20
     }
    ],
    "fow": [
