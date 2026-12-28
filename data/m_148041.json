@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-28T20:57:14+05:30",
- "generated_ist": "28 Dec, 08:57 PM IST",
+ "generated": "2026-12-28T21:00:08+05:30",
+ "generated_ist": "28 Dec, 09:00 PM IST",
  "match": {
   "id": "148041",
   "label": "RSA vs ENG",
@@ -202,6 +202,18 @@
    "ts": 1798467558256
   },
   {
+   "k": "ov-102",
+   "innings": 3,
+   "over": 102.99,
+   "txt": "Over 102 — 0 Wd 0 1 0 0 4",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 6,
+   "ts": 1798471671923
+  },
+  {
    "k": "ov-101",
    "innings": 3,
    "over": 101.99,
@@ -212,6 +224,28 @@
    "kind": "over",
    "runs": 14,
    "ts": 1798471258856
+  },
+  {
+   "k": "3-101.6",
+   "innings": 3,
+   "over": 101.6,
+   "txt": "Sonny Baker to Paterson, FOUR, to sweeper cover",
+   "bat": "Dane Paterson",
+   "bowl": "Sonny Baker",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798471671921
+  },
+  {
+   "k": "3-101.5",
+   "innings": 3,
+   "over": 101.5,
+   "txt": "Sonny Baker to Paterson, no run, another short ball, angling down leg and Paterson moves away but manages to duck under and evade it",
+   "bat": "Dane Paterson",
+   "bowl": "Sonny Baker",
+   "tags": [],
+   "ts": 1798471604973
   },
   {
    "k": "3-101.4",
@@ -860,38 +894,6 @@
    "kind": "over",
    "runs": 4,
    "ts": 1798468206707
-  },
-  {
-   "k": "3-92.6",
-   "innings": 3,
-   "over": 92.6,
-   "txt": "Jofra Archer to Marco Jansen, no run, jags back in from a shortish length, but there's not much bounce. Jansen misses the swipe and is struck on the right thigh",
-   "bat": "Marco Jansen",
-   "bowl": "Jofra Archer",
-   "tags": [],
-   "ts": 1798468477398
-  },
-  {
-   "k": "3-92.5",
-   "innings": 3,
-   "over": 92.5,
-   "txt": "Jofra Archer to Marco Jansen, FOUR, stand and deliver! Jansen gets under the full delivery and lifts it over mid-off. He doesn't quite get hold of it, catching the toe end of the bat, but there's enough on it to trickle away to the boundary",
-   "bat": "Marco Jansen",
-   "bowl": "Jofra Archer",
-   "tags": [
-    "4"
-   ],
-   "ts": 1798468438466
-  },
-  {
-   "k": "3-92.4",
-   "innings": 3,
-   "over": 92.4,
-   "txt": "Jofra Archer to Marco Jansen, no run, short of a length once again slanting down leg, Marco Jansen fails to connect the glance",
-   "bat": "Marco Jansen",
-   "bowl": "Jofra Archer",
-   "tags": [],
-   "ts": 1798468391254
   }
  ],
  "posts": [],
@@ -1361,10 +1363,10 @@
   {
    "team": "South Africa",
    "short": "RSA",
-   "runs": 398,
+   "runs": 402,
    "wickets": 9,
-   "overs": 101.4,
-   "rr": 3.91,
+   "overs": 102,
+   "rr": 3.94,
    "batting": [
     {
      "name": "Aiden Markram",
@@ -1459,11 +1461,11 @@
     {
      "name": "Dane Paterson",
      "out": "batting",
-     "runs": 17,
-     "balls": 12,
-     "fours": 4,
+     "runs": 21,
+     "balls": 14,
+     "fours": 5,
      "sixes": 0,
-     "sr": 141.67
+     "sr": 150
     }
    ],
    "bowling": [
@@ -1493,11 +1495,11 @@
     },
     {
      "name": "Sonny Baker",
-     "overs": 21.4,
+     "overs": 22,
      "maidens": 2,
-     "runs": 94,
+     "runs": 98,
      "wickets": 2,
-     "econ": 4.3
+     "econ": 4.5
     },
     {
      "name": "Dan Lawrence",
