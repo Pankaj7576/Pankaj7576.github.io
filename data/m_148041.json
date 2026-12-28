@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-28T15:24:13+05:30",
- "generated_ist": "28 Dec, 03:24 PM IST",
+ "generated": "2026-12-28T15:27:09+05:30",
+ "generated_ist": "28 Dec, 03:27 PM IST",
  "match": {
   "id": "148041",
   "label": "RSA vs ENG",
@@ -9,7 +9,7 @@
   "venue": "SuperSport Park",
   "city": "Centurion",
   "state": "In Progress",
-  "status": "Day 3: 1st Session - South Africa lead by 169 runs",
+  "status": "Day 3: 1st Session - South Africa lead by 176 runs",
   "start": "1:30 PM",
   "day": "2026-12-26",
   "toss": {
@@ -37,6 +37,48 @@
  },
  "balls": [
   {
+   "k": "ov-47",
+   "innings": 3,
+   "over": 47.99,
+   "txt": "Over 47 — 1 0 0 4 0 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 5,
+   "ts": 1798451578318
+  },
+  {
+   "k": "3-47.3",
+   "innings": 3,
+   "over": 47.3,
+   "txt": "Dan Lawrence to Temba Bavuma, 1 run, to deep mid-wicket",
+   "bat": "Temba Bavuma",
+   "bowl": "Dan Lawrence",
+   "tags": [],
+   "ts": 1798451697006
+  },
+  {
+   "k": "3-47.2",
+   "innings": 3,
+   "over": 47.2,
+   "txt": "Dan Lawrence to David Bedingham, 1 run, bit flatter on this occasion as David Bedingham rocks back and punches it through cover",
+   "bat": "David Bedingham",
+   "bowl": "Dan Lawrence",
+   "tags": [],
+   "ts": 1798451669883
+  },
+  {
+   "k": "3-47.1",
+   "innings": 3,
+   "over": 47.1,
+   "txt": "Dan Lawrence to David Bedingham, no run",
+   "bat": "David Bedingham",
+   "bowl": "Dan Lawrence",
+   "tags": [],
+   "ts": 1798451640555
+  },
+  {
    "k": "ov-46",
    "innings": 3,
    "over": 46.99,
@@ -47,6 +89,68 @@
    "kind": "over",
    "runs": 2,
    "ts": 1798451281329
+  },
+  {
+   "k": "3-46.6",
+   "innings": 3,
+   "over": 46.6,
+   "txt": "Sonny Baker to Temba Bavuma, no run, back of a length outside off as Temba Bavuma taps it to his right. Sonny Baker once again loses his footing and falls in his follow-through",
+   "bat": "Temba Bavuma",
+   "bowl": "Sonny Baker",
+   "tags": [],
+   "ts": 1798451578316
+  },
+  {
+   "k": "3-46.5",
+   "innings": 3,
+   "over": 46.5,
+   "txt": "Sonny Baker to Temba Bavuma, no run, this time, it's a well-directed short ball at good pace, generating plenty of bounce, but Bavuma watches it closely and sways away from the line",
+   "bat": "Temba Bavuma",
+   "bowl": "Sonny Baker",
+   "tags": [],
+   "ts": 1798451528099
+  },
+  {
+   "k": "3-46.4",
+   "innings": 3,
+   "over": 46.4,
+   "txt": "Sonny Baker to Temba Bavuma, FOUR, really well played by Bavuma! This short delivery doesn't bounce as much as he expects, but it's directed at the body, and he swivels to help the pull down to deep backward square leg for a boundary. Also brings up the 150-run stand",
+   "bat": "Temba Bavuma",
+   "bowl": "Sonny Baker",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798451476888
+  },
+  {
+   "k": "3-46.3",
+   "innings": 3,
+   "over": 46.3,
+   "txt": "Sonny Baker to Temba Bavuma, no run, angles in off the fullish length around off at 142.9kph, Temba Bavuma knows where his off stump is and lets it go",
+   "bat": "Temba Bavuma",
+   "bowl": "Sonny Baker",
+   "tags": [],
+   "ts": 1798451430210
+  },
+  {
+   "k": "3-46.2",
+   "innings": 3,
+   "over": 46.2,
+   "txt": "Sonny Baker to Temba Bavuma, no run, 144.6kph, this one kicks off from the back of a length around off, Temba Bavuma fends it away to cover off the splice of the bat. Does well to play it with soft hands",
+   "bat": "Temba Bavuma",
+   "bowl": "Sonny Baker",
+   "tags": [],
+   "ts": 1798451389254
+  },
+  {
+   "k": "3-46.1",
+   "innings": 3,
+   "over": 46.1,
+   "txt": "Sonny Baker to David Bedingham, 1 run, stays a touch low off the shortish length around off, David Bedingham adjusts and dabs it to deep point",
+   "bat": "David Bedingham",
+   "bowl": "Sonny Baker",
+   "tags": [],
+   "ts": 1798451348513
   },
   {
    "k": "ov-45",
@@ -752,10 +856,10 @@
   {
    "team": "South Africa",
    "short": "RSA",
-   "runs": 194,
+   "runs": 200,
    "wickets": 2,
-   "overs": 46.4,
-   "rr": 4.16,
+   "overs": 47.5,
+   "rr": 4.18,
    "batting": [
     {
      "name": "Aiden Markram",
@@ -778,20 +882,20 @@
     {
      "name": "David Bedingham",
      "out": "batting",
-     "runs": 105,
-     "balls": 117,
-     "fours": 18,
+     "runs": 110,
+     "balls": 121,
+     "fours": 19,
      "sixes": 0,
-     "sr": 89.74
+     "sr": 90.91
     },
     {
      "name": "Temba Bavuma",
      "out": "batting",
-     "runs": 55,
-     "balls": 121,
+     "runs": 56,
+     "balls": 124,
      "fours": 6,
      "sixes": 1,
-     "sr": 45.45
+     "sr": 45.16
     }
    ],
    "bowling": [
@@ -821,19 +925,19 @@
     },
     {
      "name": "Sonny Baker",
-     "overs": 7.4,
+     "overs": 8,
      "maidens": 0,
      "runs": 31,
      "wickets": 0,
-     "econ": 4
+     "econ": 3.9
     },
     {
      "name": "Dan Lawrence",
-     "overs": 6,
+     "overs": 6.5,
      "maidens": 1,
-     "runs": 15,
+     "runs": 21,
      "wickets": 0,
-     "econ": 2.5
+     "econ": 3.1
     }
    ],
    "fow": [
