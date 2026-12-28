@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-28T15:27:09+05:30",
- "generated_ist": "28 Dec, 03:27 PM IST",
+ "generated": "2026-12-28T15:30:15+05:30",
+ "generated_ist": "28 Dec, 03:30 PM IST",
  "match": {
   "id": "148041",
   "label": "RSA vs ENG",
@@ -9,7 +9,7 @@
   "venue": "SuperSport Park",
   "city": "Centurion",
   "state": "In Progress",
-  "status": "Day 3: 1st Session - South Africa lead by 176 runs",
+  "status": "Day 3: 1st Session - South Africa lead by 180 runs",
   "start": "1:30 PM",
   "day": "2026-12-26",
   "toss": {
@@ -37,6 +37,39 @@
  },
  "balls": [
   {
+   "k": "t-1798451855761",
+   "innings": 3,
+   "over": 0.0,
+   "txt": "Maybe last over before lunch",
+   "bat": "RSA",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798451855761
+  },
+  {
+   "k": "ov-48",
+   "innings": 3,
+   "over": 48.99,
+   "txt": "Over 48 — 0 1 1 0 4 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 6,
+   "ts": 1798451804060
+  },
+  {
+   "k": "3-48.1",
+   "innings": 3,
+   "over": 48.1,
+   "txt": "Sonny Baker to Temba Bavuma, no run",
+   "bat": "Temba Bavuma",
+   "bowl": "Sonny Baker",
+   "tags": [],
+   "ts": 1798451863128
+  },
+  {
    "k": "ov-47",
    "innings": 3,
    "over": 47.99,
@@ -47,6 +80,38 @@
    "kind": "over",
    "runs": 5,
    "ts": 1798451578318
+  },
+  {
+   "k": "3-47.6",
+   "innings": 3,
+   "over": 47.6,
+   "txt": "Dan Lawrence to David Bedingham, no run",
+   "bat": "David Bedingham",
+   "bowl": "Dan Lawrence",
+   "tags": [],
+   "ts": 1798451804058
+  },
+  {
+   "k": "3-47.5",
+   "innings": 3,
+   "over": 47.5,
+   "txt": "Dan Lawrence to David Bedingham, FOUR, all class from David Bedingham! A tossed-up delivery under his eyes, and he moves across, strides forward and lifts it elegantly over mid-off. It bounces once before racing away to the boundary",
+   "bat": "David Bedingham",
+   "bowl": "Dan Lawrence",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798451760485
+  },
+  {
+   "k": "3-47.4",
+   "innings": 3,
+   "over": 47.4,
+   "txt": "Dan Lawrence to David Bedingham, no run, comes over the wicket now and there is a short mid-wicket in place. David Bedingham defends this tossed up delivery to cover after taking a big stride",
+   "bat": "David Bedingham",
+   "bowl": "Dan Lawrence",
+   "tags": [],
+   "ts": 1798451730091
   },
   {
    "k": "3-47.3",
@@ -858,8 +923,8 @@
    "short": "RSA",
    "runs": 200,
    "wickets": 2,
-   "overs": 47.5,
-   "rr": 4.18,
+   "overs": 48.2,
+   "rr": 4.14,
    "batting": [
     {
      "name": "Aiden Markram",
@@ -883,19 +948,19 @@
      "name": "David Bedingham",
      "out": "batting",
      "runs": 110,
-     "balls": 121,
+     "balls": 122,
      "fours": 19,
      "sixes": 0,
-     "sr": 90.91
+     "sr": 90.16
     },
     {
      "name": "Temba Bavuma",
      "out": "batting",
      "runs": 56,
-     "balls": 124,
+     "balls": 126,
      "fours": 6,
      "sixes": 1,
-     "sr": 45.16
+     "sr": 44.44
     }
    ],
    "bowling": [
@@ -925,19 +990,19 @@
     },
     {
      "name": "Sonny Baker",
-     "overs": 8,
+     "overs": 8.2,
      "maidens": 0,
      "runs": 31,
      "wickets": 0,
-     "econ": 3.9
+     "econ": 3.7
     },
     {
      "name": "Dan Lawrence",
-     "overs": 6.5,
+     "overs": 7,
      "maidens": 1,
      "runs": 21,
      "wickets": 0,
-     "econ": 3.1
+     "econ": 3
     }
    ],
    "fow": [
