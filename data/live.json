@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-28T19:15:04+05:30",
- "generated_ist": "28 Dec, 07:15 PM IST",
+ "generated": "2026-12-28T19:18:07+05:30",
+ "generated_ist": "28 Dec, 07:18 PM IST",
  "match": {
   "id": "179393",
   "label": "UPK vs RAJY",
@@ -36,6 +36,28 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798465560301",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Shivam bansal, left handed bat, comes to the crease",
+   "bat": "Shivam bansal",
+   "bowl": "Manthan Ram",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798465560301
+  },
+  {
+   "k": "t-1798465508603",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Manthan Ram to Shreyash Bajpai, THATS OUT!! Caught!!",
+   "bat": "Shreyash Bajpai",
+   "bowl": "Manthan Ram",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798465508603
+  },
   {
    "k": "t-1798465176675",
    "innings": 1,
@@ -157,6 +179,38 @@
    "kind": "over",
    "runs": 10,
    "ts": 1798465328490
+  },
+  {
+   "k": "1-2.4",
+   "innings": 1,
+   "over": 2.4,
+   "txt": "Manthan Ram to Shivam bansal, 1 run",
+   "bat": "Shivam bansal",
+   "bowl": "Manthan Ram",
+   "tags": [],
+   "ts": 1798465616118
+  },
+  {
+   "k": "1-2.3",
+   "innings": 1,
+   "over": 2.3,
+   "txt": "Manthan Ram to Shivam bansal, 2 runs",
+   "bat": "Shivam bansal",
+   "bowl": "Manthan Ram",
+   "tags": [],
+   "ts": 1798465608798
+  },
+  {
+   "k": "1-2.2",
+   "innings": 1,
+   "over": 2.2,
+   "txt": "Manthan Ram to Shreyash Bajpai, out Caught by Vijendra Verma!! Shreyash Bajpai c Vijendra Verma b Manthan Ram 7(6) [6s-1]",
+   "bat": "Shreyash Bajpai",
+   "bowl": "Manthan Ram",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798465509979
   },
   {
    "k": "1-2.1",
@@ -314,10 +368,10 @@
   {
    "team": "UP Kings",
    "short": "UPK",
-   "runs": 19,
-   "wickets": 1,
-   "overs": 2.1,
-   "rr": 8.77,
+   "runs": 23,
+   "wickets": 2,
+   "overs": 2.5,
+   "rr": 8.12,
    "batting": [
     {
      "name": "Sonu Yadav",
@@ -330,31 +384,40 @@
     },
     {
      "name": "Shreyash Bajpai",
-     "out": "batting",
+     "out": "c Vijendra Verma b Manthan Ram",
      "runs": 7,
-     "balls": 5,
+     "balls": 6,
      "fours": 0,
      "sixes": 1,
-     "sr": 140
+     "sr": 116.67
     },
     {
      "name": "Tushar Verma",
      "out": "batting",
-     "runs": 10,
-     "balls": 5,
+     "runs": 11,
+     "balls": 6,
      "fours": 1,
      "sixes": 1,
-     "sr": 200
+     "sr": 183.33
+    },
+    {
+     "name": "Shivam bansal",
+     "out": "batting",
+     "runs": 3,
+     "balls": 2,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 150
     }
    ],
    "bowling": [
     {
      "name": "Manthan Ram",
-     "overs": 1.1,
+     "overs": 1.5,
      "maidens": 0,
-     "runs": 9,
-     "wickets": 0,
-     "econ": 7.7
+     "runs": 13,
+     "wickets": 1,
+     "econ": 7.1
     },
     {
      "name": "Vishal Godara",
@@ -371,6 +434,12 @@
      "over": 1.1,
      "runs": 3,
      "n": 1
+    },
+    {
+     "name": "Shreyash Bajpai",
+     "over": 2.2,
+     "runs": 19,
+     "n": 2
     }
    ],
    "extras": {
