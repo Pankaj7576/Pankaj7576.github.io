@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-28T18:42:12+05:30",
- "generated_ist": "28 Dec, 06:42 PM IST",
+ "generated": "2026-12-28T18:45:07+05:30",
+ "generated_ist": "28 Dec, 06:45 PM IST",
  "match": {
   "id": "148041",
   "label": "RSA vs ENG",
@@ -9,7 +9,7 @@
   "venue": "SuperSport Park",
   "city": "Centurion",
   "state": "In Progress",
-  "status": "Day 3: 3rd Session - South Africa lead by 275 runs",
+  "status": "Day 3: 3rd Session - South Africa lead by 285 runs",
   "start": "1:30 PM",
   "day": "2026-12-26",
   "toss": {
@@ -125,6 +125,48 @@
    "ts": 1798451855761
   },
   {
+   "k": "ov-76",
+   "innings": 3,
+   "over": 76.99,
+   "txt": "Over 76 — 0 1 0 6 4 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 11,
+   "ts": 1798463536368
+  },
+  {
+   "k": "3-76.3",
+   "innings": 3,
+   "over": 76.3,
+   "txt": "Sonny Baker to David Bedingham, no run, 136.1ks goes wide of the crease and angles it in, Bedingham blocks with a straight bat",
+   "bat": "David Bedingham",
+   "bowl": "Sonny Baker",
+   "tags": [],
+   "ts": 1798463664299
+  },
+  {
+   "k": "3-76.2",
+   "innings": 3,
+   "over": 76.2,
+   "txt": "Sonny Baker to David Bedingham, no run, 133.7ks on a length and around off, Bedingham angles it to backward point",
+   "bat": "David Bedingham",
+   "bowl": "Sonny Baker",
+   "tags": [],
+   "ts": 1798463622196
+  },
+  {
+   "k": "3-76.1",
+   "innings": 3,
+   "over": 76.1,
+   "txt": "Sonny Baker to David Bedingham, no run, 135.1ks fuller and outside off, Bedingham defends to mid-off",
+   "bat": "David Bedingham",
+   "bowl": "Sonny Baker",
+   "tags": [],
+   "ts": 1798463582070
+  },
+  {
    "k": "ov-75",
    "innings": 3,
    "over": 75.99,
@@ -135,6 +177,40 @@
    "kind": "over",
    "runs": 3,
    "ts": 1798463366805
+  },
+  {
+   "k": "3-75.6",
+   "innings": 3,
+   "over": 75.6,
+   "txt": "Joe Root to Wiaan Mulder, no run, 88ks attacks the stumps, Mulder goes back and turns it to mid-wicket",
+   "bat": "Wiaan Mulder",
+   "bowl": "Joe Root",
+   "tags": [],
+   "ts": 1798463536366
+  },
+  {
+   "k": "3-75.5",
+   "innings": 3,
+   "over": 75.5,
+   "txt": "Joe Root to Wiaan Mulder, FOUR, Mulder taking on Root.",
+   "bat": "Wiaan Mulder",
+   "bowl": "Joe Root",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798463510584
+  },
+  {
+   "k": "3-75.4",
+   "innings": 3,
+   "over": 75.4,
+   "txt": "Joe Root to Wiaan Mulder, SIX, Mulder brings up South Africa's 300 with a biggie. This is good from the all-rounder. You can't Root get away with a few cheap overs, so he shimmies down the wicket and lofts the flighted delivery straight down the ground. 81 meter six..",
+   "bat": "Wiaan Mulder",
+   "bowl": "Joe Root",
+   "tags": [
+    "6"
+   ],
+   "ts": 1798463468370
   },
   {
    "k": "3-75.3",
@@ -1058,10 +1134,10 @@
   {
    "team": "South Africa",
    "short": "RSA",
-   "runs": 293,
+   "runs": 305,
    "wickets": 5,
-   "overs": 74.5,
-   "rr": 3.92,
+   "overs": 76.3,
+   "rr": 3.99,
    "batting": [
     {
      "name": "Aiden Markram",
@@ -1084,11 +1160,11 @@
     {
      "name": "David Bedingham",
      "out": "batting",
-     "runs": 176,
-     "balls": 209,
+     "runs": 178,
+     "balls": 215,
      "fours": 29,
      "sixes": 0,
-     "sr": 84.21
+     "sr": 82.79
     },
     {
      "name": "Temba Bavuma",
@@ -1120,11 +1196,11 @@
     {
      "name": "Wiaan Mulder",
      "out": "batting",
-     "runs": 18,
-     "balls": 33,
-     "fours": 3,
-     "sixes": 0,
-     "sr": 54.55
+     "runs": 28,
+     "balls": 37,
+     "fours": 4,
+     "sixes": 1,
+     "sr": 75.68
     }
    ],
    "bowling": [
@@ -1154,11 +1230,11 @@
     },
     {
      "name": "Sonny Baker",
-     "overs": 14.5,
+     "overs": 15.3,
      "maidens": 1,
-     "runs": 55,
+     "runs": 56,
      "wickets": 1,
-     "econ": 3.7
+     "econ": 3.6
     },
     {
      "name": "Dan Lawrence",
@@ -1170,11 +1246,11 @@
     },
     {
      "name": "Joe Root",
-     "overs": 1,
+     "overs": 2,
      "maidens": 0,
-     "runs": 4,
+     "runs": 15,
      "wickets": 0,
-     "econ": 4
+     "econ": 7.5
     }
    ],
    "fow": [
