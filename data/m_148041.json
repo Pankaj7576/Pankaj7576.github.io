@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-28T13:36:12+05:30",
- "generated_ist": "28 Dec, 01:36 PM IST",
+ "generated": "2026-12-28T13:39:12+05:30",
+ "generated_ist": "28 Dec, 01:39 PM IST",
  "match": {
   "id": "148041",
   "label": "RSA vs ENG",
@@ -9,7 +9,7 @@
   "venue": "SuperSport Park",
   "city": "Centurion",
   "state": "In Progress",
-  "status": "Day 3: 1st Session - South Africa lead by 66 runs",
+  "status": "Day 3: 1st Session - South Africa lead by 67 runs",
   "start": "1:30 PM",
   "day": "2026-12-26",
   "toss": {
@@ -180,6 +180,58 @@
    "ts": 1798385010709
   },
   {
+   "k": "ov-23",
+   "innings": 3,
+   "over": 23.99,
+   "txt": "Over 23 — 0 1 2 0 0 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 4,
+   "ts": 1798445102066
+  },
+  {
+   "k": "3-23.4",
+   "innings": 3,
+   "over": 23.4,
+   "txt": "Gus Atkinson to Temba Bavuma, no run",
+   "bat": "Temba Bavuma",
+   "bowl": "Gus Atkinson",
+   "tags": [],
+   "ts": 1798445282999
+  },
+  {
+   "k": "3-23.3",
+   "innings": 3,
+   "over": 23.3,
+   "txt": "Gus Atkinson to Temba Bavuma, no run, tad fuller and a hint of shape back into the right-hander - Bavuma watches it closely, drops the bottom-hand and defends it to the off-side",
+   "bat": "Temba Bavuma",
+   "bowl": "Gus Atkinson",
+   "tags": [],
+   "ts": 1798445245335
+  },
+  {
+   "k": "3-23.2",
+   "innings": 3,
+   "over": 23.2,
+   "txt": "Gus Atkinson to Temba Bavuma, no run, on a good length and just outside off - Bavuma presses forward and defends it back at the bowler",
+   "bat": "Temba Bavuma",
+   "bowl": "Gus Atkinson",
+   "tags": [],
+   "ts": 1798445209428
+  },
+  {
+   "k": "3-23.1",
+   "innings": 3,
+   "over": 23.1,
+   "txt": "Gus Atkinson to Temba Bavuma, no run, tad fuller and just outside off - Bavuma gets behind the line and defends it to the off-side",
+   "bat": "Temba Bavuma",
+   "bowl": "Gus Atkinson",
+   "tags": [],
+   "ts": 1798445173375
+  },
+  {
    "k": "ov-22",
    "innings": 3,
    "over": 22.99,
@@ -190,6 +242,16 @@
    "kind": "over",
    "runs": 0,
    "ts": 1798385419979
+  },
+  {
+   "k": "3-22.6",
+   "innings": 3,
+   "over": 22.6,
+   "txt": "Ollie Robinson to Temba Bavuma, 1 run, to mid-wicket",
+   "bat": "Temba Bavuma",
+   "bowl": "Ollie Robinson",
+   "tags": [],
+   "ts": 1798445102064
   },
   {
    "k": "3-22.5",
@@ -867,10 +929,10 @@
   {
    "team": "South Africa",
    "short": "RSA",
-   "runs": 86,
+   "runs": 87,
    "wickets": 2,
-   "overs": 22.5,
-   "rr": 3.77,
+   "overs": 23,
+   "rr": 3.78,
    "batting": [
     {
      "name": "Aiden Markram",
@@ -902,19 +964,19 @@
     {
      "name": "Temba Bavuma",
      "out": "batting",
-     "runs": 13,
-     "balls": 44,
+     "runs": 14,
+     "balls": 45,
      "fours": 2,
      "sixes": 0,
-     "sr": 29.55
+     "sr": 31.11
     }
    ],
    "bowling": [
     {
      "name": "Ollie Robinson",
-     "overs": 7.5,
+     "overs": 8,
      "maidens": 2,
-     "runs": 32,
+     "runs": 33,
      "wickets": 0,
      "econ": 4.1
     },
