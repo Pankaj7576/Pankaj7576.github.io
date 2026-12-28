@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-28T13:57:08+05:30",
- "generated_ist": "28 Dec, 01:57 PM IST",
+ "generated": "2026-12-28T14:00:14+05:30",
+ "generated_ist": "28 Dec, 02:00 PM IST",
  "match": {
   "id": "148041",
   "label": "RSA vs ENG",
@@ -9,7 +9,7 @@
   "venue": "SuperSport Park",
   "city": "Centurion",
   "state": "In Progress",
-  "status": "Day 3: 1st Session - South Africa lead by 89 runs",
+  "status": "Day 3: 1st Session - South Africa lead by 91 runs",
   "start": "1:30 PM",
   "day": "2026-12-26",
   "toss": {
@@ -224,6 +224,18 @@
    "ts": 1798385010709
   },
   {
+   "k": "ov-28",
+   "innings": 3,
+   "over": 28.99,
+   "txt": "Over 28 — 0 4 0 1 0 N 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 6,
+   "ts": 1798446489259
+  },
+  {
    "k": "ov-27",
    "innings": 3,
    "over": 27.99,
@@ -234,6 +246,46 @@
    "kind": "over",
    "runs": 7,
    "ts": 1798446138726
+  },
+  {
+   "k": "3-27.6",
+   "innings": 3,
+   "over": 27.6,
+   "txt": "Jofra Archer to David Bedingham, no run",
+   "bat": "David Bedingham",
+   "bowl": "Jofra Archer",
+   "tags": [],
+   "ts": 1798446489257
+  },
+  {
+   "k": "3-27.5",
+   "innings": 3,
+   "over": 27.5,
+   "txt": "Jofra Archer to David Bedingham, no run, another bouncer from Archer - Bedingham drops his wrists and watches it go through to the keeper",
+   "bat": "David Bedingham",
+   "bowl": "Jofra Archer",
+   "tags": [],
+   "ts": 1798446393628
+  },
+  {
+   "k": "3-27.4",
+   "innings": 3,
+   "over": 27.4,
+   "txt": "Jofra Archer to Temba Bavuma, 1 run, banged in short and at the body, Bavuma gets inside the line and pulls it down to long leg for a single",
+   "bat": "Temba Bavuma",
+   "bowl": "Jofra Archer",
+   "tags": [],
+   "ts": 1798446356538
+  },
+  {
+   "k": "3-27.3",
+   "innings": 3,
+   "over": 27.3,
+   "txt": "Jofra Archer to Temba Bavuma, no run, a harmless short ball outside off, not a lot of bounce and it's left alone",
+   "bat": "Temba Bavuma",
+   "bowl": "Jofra Archer",
+   "tags": [],
+   "ts": 1798446316944
   },
   {
    "k": "3-27.2",
@@ -1249,10 +1301,10 @@
   {
    "team": "South Africa",
    "short": "RSA",
-   "runs": 105,
+   "runs": 111,
    "wickets": 2,
-   "overs": 27.1,
-   "rr": 3.87,
+   "overs": 28,
+   "rr": 3.96,
    "batting": [
     {
      "name": "Aiden Markram",
@@ -1276,19 +1328,19 @@
      "name": "David Bedingham",
      "out": "batting",
      "runs": 53,
-     "balls": 55,
+     "balls": 58,
      "fours": 9,
      "sixes": 0,
-     "sr": 96.36
+     "sr": 91.38
     },
     {
      "name": "Temba Bavuma",
      "out": "batting",
-     "runs": 20,
-     "balls": 64,
-     "fours": 3,
+     "runs": 25,
+     "balls": 67,
+     "fours": 4,
      "sixes": 0,
-     "sr": 31.25
+     "sr": 37.31
     }
    ],
    "bowling": [
@@ -1310,11 +1362,11 @@
     },
     {
      "name": "Jofra Archer",
-     "overs": 5.1,
+     "overs": 6,
      "maidens": 0,
-     "runs": 16,
+     "runs": 22,
      "wickets": 1,
-     "econ": 3.1
+     "econ": 3.7
     },
     {
      "name": "Sonny Baker",
@@ -1342,9 +1394,9 @@
    "extras": {
     "byes": 0,
     "legByes": 1,
-    "noBalls": 0,
+    "noBalls": 1,
     "penalty": 0,
-    "total": 1,
+    "total": 2,
     "wides": 0
    },
    "batting_team": true,
