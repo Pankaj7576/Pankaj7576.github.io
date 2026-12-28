@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-28T15:39:04+05:30",
- "generated_ist": "28 Dec, 03:39 PM IST",
+ "generated": "2026-12-28T15:42:06+05:30",
+ "generated_ist": "28 Dec, 03:42 PM IST",
  "match": {
   "id": "167537",
   "label": "BRH vs ADS",
@@ -8,8 +8,8 @@
   "series": "Big Bash League 2026-27",
   "venue": "The Gabba",
   "city": "Brisbane",
-  "state": "Innings Break",
-  "status": "Innings Break",
+  "state": "In Progress",
+  "status": "Adelaide Strikers need 193 runs",
   "start": "1:45 PM",
   "day": "2026-12-28",
   "toss": {
@@ -17,7 +17,7 @@
    "tossWinnerName": "Adelaide Strikers",
    "decision": "Bowling"
   },
-  "result": "Innings Break",
+  "result": "",
   "team1": "Brisbane Heat",
   "team2": "Adelaide Strikers",
   "team1s": "BRH",
@@ -36,6 +36,28 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798452626942",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Matthew Short and Stokes are at the crease. Matthew Short is on strike. Xavier Bartlett will open the attack",
+   "bat": "ADS",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798452626942
+  },
+  {
+   "k": "t-1798452529084",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "We are all set for the start, with the openers striding out to the middle. Tough chase is on the cards...",
+   "bat": "BRH",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798452529084
+  },
   {
    "k": "t-1798451817983",
    "innings": 1,
@@ -112,6 +134,18 @@
    "tags": [],
    "kind": "text",
    "ts": 1798451033936
+  },
+  {
+   "k": "2-0.1",
+   "innings": 2,
+   "over": 0.1,
+   "txt": "Xavier Bartlett to Matthew Short, SIX, to deep square leg",
+   "bat": "Matthew Short",
+   "bowl": "Xavier Bartlett",
+   "tags": [
+    "6"
+   ],
+   "ts": 1798452644876
   },
   {
    "k": "ov-20",
@@ -531,7 +565,7 @@
     "total": 18,
     "wides": 13
    },
-   "batting_team": true,
+   "batting_team": false,
    "id": 193
   }
  ],
