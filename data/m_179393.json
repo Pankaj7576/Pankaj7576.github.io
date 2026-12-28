@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-28T20:33:08+05:30",
- "generated_ist": "28 Dec, 08:33 PM IST",
+ "generated": "2026-12-28T20:36:06+05:30",
+ "generated_ist": "28 Dec, 08:36 PM IST",
  "match": {
   "id": "179393",
   "label": "UPK vs RAJY",
@@ -9,7 +9,7 @@
   "venue": "Acharya Stadium",
   "city": "Bengaluru",
   "state": "In Progress",
-  "status": "Rajasthani Yodhas need 32 runs in 31 balls",
+  "status": "Rajasthani Yodhas need 28 runs in 26 balls",
   "start": "7:00 PM",
   "day": "2026-12-28",
   "toss": {
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798470135315",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Adil khan, right-arm medium, comes into the attack",
+   "bat": "Vijendra Verma",
+   "bowl": "Adil khan",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798470135315
+  },
   {
    "k": "t-1798470012010",
    "innings": 2,
@@ -179,6 +190,46 @@
    "kind": "over",
    "runs": 4,
    "ts": 1798470016035
+  },
+  {
+   "k": "2-4.4",
+   "innings": 2,
+   "over": 4.4,
+   "txt": "Adil khan to Anil Meena, 1 run",
+   "bat": "Anil Meena",
+   "bowl": "Adil khan",
+   "tags": [],
+   "ts": 1798470242713
+  },
+  {
+   "k": "2-4.3",
+   "innings": 2,
+   "over": 4.3,
+   "txt": "Adil khan to Vijendra Verma, 1 run",
+   "bat": "Vijendra Verma",
+   "bowl": "Adil khan",
+   "tags": [],
+   "ts": 1798470211140
+  },
+  {
+   "k": "2-4.2",
+   "innings": 2,
+   "over": 4.2,
+   "txt": "Adil khan to Anil Meena, 1 run",
+   "bat": "Anil Meena",
+   "bowl": "Adil khan",
+   "tags": [],
+   "ts": 1798470175508
+  },
+  {
+   "k": "2-4.1",
+   "innings": 2,
+   "over": 4.1,
+   "txt": "Adil khan to Vijendra Verma, 1 run",
+   "bat": "Vijendra Verma",
+   "bowl": "Adil khan",
+   "tags": [],
+   "ts": 1798470141658
   },
   {
    "k": "ov-3",
@@ -859,10 +910,10 @@
   {
    "team": "Rajasthani Yodhas",
    "short": "RAJY",
-   "runs": 26,
+   "runs": 31,
    "wickets": 3,
-   "overs": 4,
-   "rr": 6.5,
+   "overs": 5,
+   "rr": 6.2,
    "batting": [
     {
      "name": "Prashant Kumar",
@@ -894,8 +945,8 @@
     {
      "name": "Vijendra Verma",
      "out": "batting",
-     "runs": 1,
-     "balls": 1,
+     "runs": 4,
+     "balls": 4,
      "fours": 0,
      "sixes": 0,
      "sr": 100
@@ -903,11 +954,11 @@
     {
      "name": "Anil Meena",
      "out": "batting",
-     "runs": 0,
-     "balls": 1,
+     "runs": 2,
+     "balls": 4,
      "fours": 0,
      "sixes": 0,
-     "sr": 0
+     "sr": 50
     }
    ],
    "bowling": [
@@ -934,6 +985,14 @@
      "runs": 4,
      "wickets": 2,
      "econ": 4
+    },
+    {
+     "name": "Adil khan",
+     "overs": 1,
+     "maidens": 0,
+     "runs": 5,
+     "wickets": 0,
+     "econ": 5
     }
    ],
    "fow": [

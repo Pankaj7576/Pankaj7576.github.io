@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-28T20:33:19+05:30",
- "generated_ist": "28 Dec, 08:33 PM IST",
+ "generated": "2026-12-28T20:36:12+05:30",
+ "generated_ist": "28 Dec, 08:36 PM IST",
  "match": {
   "id": "148041",
   "label": "RSA vs ENG",
@@ -9,7 +9,7 @@
   "venue": "SuperSport Park",
   "city": "Centurion",
   "state": "In Progress",
-  "status": "Day 3: 3rd Session - South Africa lead by 354 runs",
+  "status": "Day 3: 3rd Session - South Africa lead by 358 runs",
   "start": "1:30 PM",
   "day": "2026-12-26",
   "toss": {
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798470281136",
+   "innings": 3,
+   "over": 0.0,
+   "txt": "A quick chat between Paterson and Jansen. Will he see out the last two balls?",
+   "bat": "RSA",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798470281136
+  },
   {
    "k": "t-1798470032031",
    "innings": 3,
@@ -158,6 +169,70 @@
    "ts": 1798467558256
   },
   {
+   "k": "ov-98",
+   "innings": 3,
+   "over": 98.99,
+   "txt": "Over 98 — 0 4 4 6 0 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 14,
+   "ts": 1798470078326
+  },
+  {
+   "k": "3-98.5",
+   "innings": 3,
+   "over": 98.5,
+   "txt": "Ollie Robinson to Paterson, no run",
+   "bat": "Dane Paterson",
+   "bowl": "Ollie Robinson",
+   "tags": [],
+   "ts": 1798470299118
+  },
+  {
+   "k": "3-98.4",
+   "innings": 3,
+   "over": 98.4,
+   "txt": "Ollie Robinson to Paterson, no run, fullish delivery on off, Paterson brings his bat down and defends to mid-on",
+   "bat": "Dane Paterson",
+   "bowl": "Ollie Robinson",
+   "tags": [],
+   "ts": 1798470264136
+  },
+  {
+   "k": "3-98.3",
+   "innings": 3,
+   "over": 98.3,
+   "txt": "Ollie Robinson to Paterson, no run, 124.6ks on a length and outside off, Paterson swings for the stands and is beaten on the outside edge",
+   "bat": "Dane Paterson",
+   "bowl": "Ollie Robinson",
+   "tags": [],
+   "ts": 1798470225053
+  },
+  {
+   "k": "3-98.2",
+   "innings": 3,
+   "over": 98.2,
+   "txt": "Ollie Robinson to Paterson, no run, short ball angling down leg, Paterson ducks inside the line and lets it pass",
+   "bat": "Dane Paterson",
+   "bowl": "Ollie Robinson",
+   "tags": [],
+   "ts": 1798470187710
+  },
+  {
+   "k": "3-98.1",
+   "innings": 3,
+   "over": 98.1,
+   "txt": "Ollie Robinson to Paterson, FOUR, streaky! But South Africa won't be complaining. The crowd in fact are cheering loudly. Paterson walks down, meets it on the full and squeezes an inside edge past leg-stump. Cox dives but he has no chance of stopping that",
+   "bat": "Dane Paterson",
+   "bowl": "Ollie Robinson",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798470146161
+  },
+  {
    "k": "ov-97",
    "innings": 3,
    "over": 97.99,
@@ -168,6 +243,16 @@
    "kind": "over",
    "runs": 0,
    "ts": 1798469631824
+  },
+  {
+   "k": "3-97.6",
+   "innings": 3,
+   "over": 97.6,
+   "txt": "Sonny Baker to Marco Jansen, no run, well-directed short ball, right at the batter and Jansen attempted the ramp, but the bounce on the surface takes it over his bat. Nicely done by Baker, he manages to keep Jansen off strike for the next over",
+   "bat": "Marco Jansen",
+   "bowl": "Sonny Baker",
+   "tags": [],
+   "ts": 1798470078324
   },
   {
    "k": "3-97.5",
@@ -1215,10 +1300,10 @@
   {
    "team": "South Africa",
    "short": "RSA",
-   "runs": 364,
+   "runs": 378,
    "wickets": 9,
-   "overs": 97.2,
-   "rr": 3.74,
+   "overs": 98.5,
+   "rr": 3.82,
    "batting": [
     {
      "name": "Aiden Markram",
@@ -1286,11 +1371,11 @@
     {
      "name": "Marco Jansen",
      "out": "batting",
-     "runs": 33,
-     "balls": 59,
-     "fours": 6,
-     "sixes": 0,
-     "sr": 55.93
+     "runs": 43,
+     "balls": 63,
+     "fours": 7,
+     "sixes": 1,
+     "sr": 68.25
     },
     {
      "name": "Kagiso Rabada",
@@ -1313,21 +1398,21 @@
     {
      "name": "Dane Paterson",
      "out": "batting",
-     "runs": 0,
-     "balls": 0,
-     "fours": 0,
+     "runs": 4,
+     "balls": 5,
+     "fours": 1,
      "sixes": 0,
-     "sr": 0
+     "sr": 80
     }
    ],
    "bowling": [
     {
      "name": "Ollie Robinson",
-     "overs": 25,
+     "overs": 25.5,
      "maidens": 7,
-     "runs": 83,
+     "runs": 87,
      "wickets": 2,
-     "econ": 3.3
+     "econ": 3.4
     },
     {
      "name": "Gus Atkinson",
@@ -1347,11 +1432,11 @@
     },
     {
      "name": "Sonny Baker",
-     "overs": 19.2,
+     "overs": 20,
      "maidens": 2,
-     "runs": 78,
+     "runs": 88,
      "wickets": 2,
-     "econ": 4
+     "econ": 4.4
     },
     {
      "name": "Dan Lawrence",
