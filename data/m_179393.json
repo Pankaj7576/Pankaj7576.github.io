@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-28T19:51:05+05:30",
- "generated_ist": "28 Dec, 07:51 PM IST",
+ "generated": "2026-12-28T19:54:05+05:30",
+ "generated_ist": "28 Dec, 07:54 PM IST",
  "match": {
   "id": "179393",
   "label": "UPK vs RAJY",
@@ -36,6 +36,28 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798467673565",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Ratnesh Singh, left handed bat, comes to the crease",
+   "bat": "Ratnesh Singh",
+   "bowl": "Deepak Sherawat",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798467673565
+  },
+  {
+   "k": "t-1798467606082",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Deepak Sherawat to Akhil Dwivedi, THATS OUT!! Caught!!",
+   "bat": "Akhil Dwivedi",
+   "bowl": "Deepak Sherawat",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798467606082
+  },
   {
    "k": "t-1798467232893",
    "innings": 1,
@@ -91,6 +113,28 @@
    "kind": "over",
    "runs": 4,
    "ts": 1798467383767
+  },
+  {
+   "k": "1-8.4",
+   "innings": 1,
+   "over": 8.4,
+   "txt": "Deepak Sherawat to Ratnesh Singh, leg byes, 1 run",
+   "bat": "Ratnesh Singh",
+   "bowl": "Deepak Kumar Sherawat",
+   "tags": [],
+   "ts": 1798467765156
+  },
+  {
+   "k": "1-8.3",
+   "innings": 1,
+   "over": 8.3,
+   "txt": "Deepak Sherawat to Akhil Dwivedi, out Caught by Aamir Soyal!! Akhil Dwivedi c Aamir Soyal b Deepak Sherawat 5(7)",
+   "bat": "Akhil Dwivedi",
+   "bowl": "Deepak Kumar Sherawat",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798467607512
   },
   {
    "k": "1-8.2",
@@ -316,10 +360,10 @@
   {
    "team": "UP Kings",
    "short": "UPK",
-   "runs": 52,
-   "wickets": 6,
-   "overs": 8,
-   "rr": 6.5,
+   "runs": 55,
+   "wickets": 7,
+   "overs": 8.5,
+   "rr": 6.23,
    "batting": [
     {
      "name": "Sonu Yadav",
@@ -343,10 +387,10 @@
      "name": "Tushar Verma",
      "out": "batting",
      "runs": 24,
-     "balls": 21,
+     "balls": 22,
      "fours": 2,
      "sixes": 1,
-     "sr": 114.29
+     "sr": 109.09
     },
     {
      "name": "Shivam bansal",
@@ -386,12 +430,21 @@
     },
     {
      "name": "Akhil Dwivedi",
-     "out": "batting",
-     "runs": 3,
-     "balls": 4,
+     "out": "c Aamir Soyal b Deepak Sherawat",
+     "runs": 5,
+     "balls": 7,
      "fours": 0,
      "sixes": 0,
-     "sr": 75
+     "sr": 71.43
+    },
+    {
+     "name": "Ratnesh Singh",
+     "out": "batting",
+     "runs": 0,
+     "balls": 1,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 0
     }
    ],
    "bowling": [
@@ -429,11 +482,11 @@
     },
     {
      "name": "Deepak Kumar Sherawat",
-     "overs": 1,
+     "overs": 1.5,
      "maidens": 0,
-     "runs": 4,
-     "wickets": 0,
-     "econ": 4
+     "runs": 6,
+     "wickets": 1,
+     "econ": 3.3
     }
    ],
    "fow": [
@@ -472,14 +525,20 @@
      "over": 5.6,
      "runs": 43,
      "n": 6
+    },
+    {
+     "name": "Akhil Dwivedi",
+     "over": 8.3,
+     "runs": 54,
+     "n": 7
     }
    ],
    "extras": {
     "byes": 0,
-    "legByes": 1,
+    "legByes": 2,
     "noBalls": 1,
     "penalty": 0,
-    "total": 4,
+    "total": 5,
     "wides": 2
    },
    "batting_team": true,
