@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-29T19:24:03+05:30",
- "generated_ist": "29 Dec, 07:24 PM IST",
+ "generated": "2026-12-29T19:27:05+05:30",
+ "generated_ist": "29 Dec, 07:27 PM IST",
  "match": {
   "id": "179403",
   "label": "MSS vs GB",
@@ -191,6 +191,48 @@
    "ts": 1798471490351
   },
   {
+   "k": "ov-3",
+   "innings": 1,
+   "over": 3.99,
+   "txt": "Over 3 — 1 0 1 1 6 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 9,
+   "ts": 1798552355141
+  },
+  {
+   "k": "1-3.3",
+   "innings": 1,
+   "over": 3.3,
+   "txt": "Jay Mandaliya to Ajit Bagadi, 1 run",
+   "bat": "Ajit Bagadi",
+   "bowl": "Jay Mandaliya",
+   "tags": [],
+   "ts": 1798552515744
+  },
+  {
+   "k": "1-3.2",
+   "innings": 1,
+   "over": 3.2,
+   "txt": "Jay Mandaliya to Ajit Bagadi, no run",
+   "bat": "Ajit Bagadi",
+   "bowl": "Jay Mandaliya",
+   "tags": [],
+   "ts": 1798552511983
+  },
+  {
+   "k": "1-3.1",
+   "innings": 1,
+   "over": 3.1,
+   "txt": "Jay Mandaliya to Ajit Bagadi, no run",
+   "bat": "Ajit Bagadi",
+   "bowl": "Jay Mandaliya",
+   "tags": [],
+   "ts": 1798552511154
+  },
+  {
    "k": "ov-2",
    "innings": 1,
    "over": 2.99,
@@ -201,6 +243,16 @@
    "kind": "over",
    "runs": 6,
    "ts": 1798552057312
+  },
+  {
+   "k": "1-2.6",
+   "innings": 1,
+   "over": 2.6,
+   "txt": "Jayvir to Kunal Khond, no run",
+   "bat": "Kunal Khond",
+   "bowl": "Parmar Jayvir Malabhai",
+   "tags": [],
+   "ts": 1798552355139
   },
   {
    "k": "1-2.5",
@@ -404,10 +456,10 @@
   {
    "team": "Maharashtra Super Strikers",
    "short": "MSS",
-   "runs": 21,
+   "runs": 28,
    "wickets": 3,
-   "overs": 2.3,
-   "rr": 8.4,
+   "overs": 3,
+   "rr": 9.33,
    "batting": [
     {
      "name": "Rahul Lohar",
@@ -439,30 +491,30 @@
     {
      "name": "Ajit Bagadi",
      "out": "batting",
-     "runs": 6,
-     "balls": 3,
+     "runs": 7,
+     "balls": 4,
      "fours": 1,
      "sixes": 0,
-     "sr": 200
+     "sr": 175
     },
     {
      "name": "Kunal Khond",
      "out": "batting",
-     "runs": 1,
-     "balls": 2,
+     "runs": 7,
+     "balls": 4,
      "fours": 0,
-     "sixes": 0,
-     "sr": 50
+     "sixes": 1,
+     "sr": 175
     }
    ],
    "bowling": [
     {
      "name": "Parmar Jayvir Malabhai",
-     "overs": 1.3,
+     "overs": 2,
      "maidens": 0,
-     "runs": 15,
+     "runs": 22,
      "wickets": 1,
-     "econ": 10
+     "econ": 11
     },
     {
      "name": "Jay Mandaliya",
