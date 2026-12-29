@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-29T17:21:09+05:30",
- "generated_ist": "29 Dec, 05:21 PM IST",
+ "generated": "2026-12-29T17:24:06+05:30",
+ "generated_ist": "29 Dec, 05:24 PM IST",
  "match": {
   "id": "148041",
   "label": "RSA vs ENG",
@@ -9,7 +9,7 @@
   "venue": "SuperSport Park",
   "city": "Centurion",
   "state": "In Progress",
-  "status": "Day 4: 2nd Session - England need 291 runs",
+  "status": "Day 4: 2nd Session - England need 289 runs",
   "start": "1:30 PM",
   "day": "2026-12-26",
   "toss": {
@@ -37,15 +37,15 @@
  },
  "balls": [
   {
-   "k": "t-1798544995474",
+   "k": "t-1798545102205",
    "innings": 4,
    "over": 0.0,
    "txt": "Gus Atkinson, right handed bat, comes to the crease",
-   "bat": "Jordan Cox",
-   "bowl": "Marco Jansen",
+   "bat": "ENG",
+   "bowl": "",
    "tags": [],
    "kind": "text",
-   "ts": 1798544995474
+   "ts": 1798545102205
   },
   {
    "k": "t-1798544896230",
@@ -71,6 +71,26 @@
    "ts": 1798544897099
   },
   {
+   "k": "4-24.2",
+   "innings": 4,
+   "over": 24.2,
+   "txt": "Marco Jansen to Gus Atkinson, 1 run",
+   "bat": "Gus Atkinson",
+   "bowl": "Marco Jansen",
+   "tags": [],
+   "ts": 1798545118800
+  },
+  {
+   "k": "4-24.1",
+   "innings": 4,
+   "over": 24.1,
+   "txt": "Marco Jansen to Jordan Cox, 1 run",
+   "bat": "Jordan Cox",
+   "bowl": "Marco Jansen",
+   "tags": [],
+   "ts": 1798545111165
+  },
+  {
    "k": "ov-23",
    "innings": 4,
    "over": 23.99,
@@ -86,7 +106,7 @@
    "k": "4-23.6",
    "innings": 4,
    "over": 23.6,
-   "txt": "Anrich Nortje to Joe Root, out Caught by MJ Ackerman!! That's a soft dismissal, and can you believe it? South Africa have got the main man! Root sort of loses his balance, looks utterly disappointed, mutters a few words to himself and trudges back. Joe Root c MJ Ackerman b Anrich Nortje 24(56) [4s-3]",
+   "txt": "Anrich Nortje to Joe Root, out Caught by MJ Ackerman!! That's a soft dismissal, and can you believe it? South Africa have got the main man! Root sort of loses his balance, looks utterly disappointed, mutters a few words to himself and trudges back. This is a harmless short delivery outside off, and Root isn't quite sure whether he wants to keep it down or play it over the inner circle. He ends up carving it towards backward point, who moves to his right, takes it reverse-cup and breaks into celebration. Joe Root c MJ Ackerman b Anrich Nortje 24(56) [4s-3]",
    "bat": "Joe Root",
    "bowl": "Anrich Nortje",
    "tags": [
@@ -140,10 +160,12 @@
    "k": "4-23.1",
    "innings": 4,
    "over": 23.1,
-   "txt": "Anrich Nortje to Joe Root, no run",
+   "txt": "Anrich Nortje to Joe Root, no run, outside edge, but it doesn't carry to first slip. Fourth-stump line with a hint of curve away, and Root blocks with soft hands. The outside edge drops well short of the slip fielder",
    "bat": "Joe Root",
    "bowl": "Anrich Nortje",
-   "tags": [],
+   "tags": [
+    "4"
+   ],
    "ts": 1798544670405
   },
   {
@@ -221,18 +243,6 @@
    "ts": 1798544417567
   },
   {
-   "k": "ov-21",
-   "innings": 4,
-   "over": 21.99,
-   "txt": "Over 21 — 0 0 0 0 0 4",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 4,
-   "ts": 1798544087736
-  },
-  {
    "k": "4-21.6",
    "innings": 4,
    "over": 21.6,
@@ -261,98 +271,6 @@
    "bowl": "Anrich Nortje",
    "tags": [],
    "ts": 1798544289604
-  },
-  {
-   "k": "4-21.3",
-   "innings": 4,
-   "over": 21.3,
-   "txt": "Anrich Nortje to Joe Root, no run, fifth-stump line and on length, Joe Root dabs it to gully with soft hands",
-   "bat": "Joe Root",
-   "bowl": "Anrich Nortje",
-   "tags": [],
-   "ts": 1798544208902
-  },
-  {
-   "k": "4-21.2",
-   "innings": 4,
-   "over": 21.2,
-   "txt": "Anrich Nortje to Joe Root, no run, this one jags back in off the shortish length, Joe Root is shaping for a block and it hits him on the splice of the bat. Joe Root is caught by surprise and has a look at his bat",
-   "bat": "Joe Root",
-   "bowl": "Anrich Nortje",
-   "tags": [],
-   "ts": 1798544168721
-  },
-  {
-   "k": "4-21.1",
-   "innings": 4,
-   "over": 21.1,
-   "txt": "Anrich Nortje to Joe Root, no run, touch too full, Joe Root stays inside the crease as he offers a solid block",
-   "bat": "Joe Root",
-   "bowl": "Anrich Nortje",
-   "tags": [],
-   "ts": 1798544135378
-  },
-  {
-   "k": "4-20.6",
-   "innings": 4,
-   "over": 20.6,
-   "txt": "Marco Jansen to Jordan Cox, FOUR, predictable from Jansen, and Cox is ready for it this time around. He slashes this short delivery up and over backward point and gets four runs",
-   "bat": "Jordan Cox",
-   "bowl": "Marco Jansen",
-   "tags": [
-    "4"
-   ],
-   "ts": 1798544087734
-  },
-  {
-   "k": "4-20.5",
-   "innings": 4,
-   "over": 20.5,
-   "txt": "Marco Jansen to Jordan Cox, no run, Cox goes deep in the crease as Jansen bangs it in short. This time, he flashes at it but meets thin air",
-   "bat": "Jordan Cox",
-   "bowl": "Marco Jansen",
-   "tags": [],
-   "ts": 1798544043397
-  },
-  {
-   "k": "4-20.4",
-   "innings": 4,
-   "over": 20.4,
-   "txt": "Marco Jansen to Jordan Cox, no run, 137.9, Marco Jansen brings out the bumper as Jordan Cox sways away from it without any fuss",
-   "bat": "Jordan Cox",
-   "bowl": "Marco Jansen",
-   "tags": [],
-   "ts": 1798544004623
-  },
-  {
-   "k": "4-20.3",
-   "innings": 4,
-   "over": 20.3,
-   "txt": "Marco Jansen to Jordan Cox, no run, 138.3kph, a drivable length around off, but Cox shoulders arms once again",
-   "bat": "Jordan Cox",
-   "bowl": "Marco Jansen",
-   "tags": [],
-   "ts": 1798543968811
-  },
-  {
-   "k": "4-20.2",
-   "innings": 4,
-   "over": 20.2,
-   "txt": "Marco Jansen to Jordan Cox, no run, in that channel around off, this time Jordan Cox lets it go",
-   "bat": "Jordan Cox",
-   "bowl": "Marco Jansen",
-   "tags": [],
-   "ts": 1798543931725
-  },
-  {
-   "k": "4-20.1",
-   "innings": 4,
-   "over": 20.1,
-   "txt": "Marco Jansen to Jordan Cox, no run, the left-armer stays over the wicket, angling it across from a length. Cox stands tall and has a cut at it but misses",
-   "bat": "Jordan Cox",
-   "bowl": "Marco Jansen",
-   "tags": [],
-   "ts": 1798543896636
   }
  ],
  "posts": [],
@@ -1120,15 +1038,6 @@
      "fours": 6,
      "sixes": 1,
      "sr": 94.59
-    },
-    {
-     "name": "Gus Atkinson",
-     "out": "batting",
-     "runs": 0,
-     "balls": 0,
-     "fours": 0,
-     "sixes": 0,
-     "sr": 0
     }
    ],
    "bowling": [
