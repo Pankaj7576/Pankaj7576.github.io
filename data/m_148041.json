@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-29T17:12:10+05:30",
- "generated_ist": "29 Dec, 05:12 PM IST",
+ "generated": "2026-12-29T17:15:13+05:30",
+ "generated_ist": "29 Dec, 05:15 PM IST",
  "match": {
   "id": "148041",
   "label": "RSA vs ENG",
@@ -9,7 +9,7 @@
   "venue": "SuperSport Park",
   "city": "Centurion",
   "state": "In Progress",
-  "status": "Day 4: 2nd Session - England need 299 runs",
+  "status": "Day 4: 2nd Session - England need 303 runs",
   "start": "1:30 PM",
   "day": "2026-12-26",
   "toss": {
@@ -102,6 +102,36 @@
    "kind": "over",
    "runs": 1,
    "ts": 1798544362975
+  },
+  {
+   "k": "4-22.5",
+   "innings": 4,
+   "over": 22.5,
+   "txt": "Marco Jansen to Jordan Cox, no run",
+   "bat": "Jordan Cox",
+   "bowl": "Marco Jansen",
+   "tags": [],
+   "ts": 1798544578017
+  },
+  {
+   "k": "4-22.4",
+   "innings": 4,
+   "over": 22.4,
+   "txt": "Marco Jansen to Jordan Cox, no run, leg-lined bumper, Jordan Cox ducks under it",
+   "bat": "Jordan Cox",
+   "bowl": "Marco Jansen",
+   "tags": [],
+   "ts": 1798544547856
+  },
+  {
+   "k": "4-22.3",
+   "innings": 4,
+   "over": 22.3,
+   "txt": "Marco Jansen to Jordan Cox, no run",
+   "bat": "Jordan Cox",
+   "bowl": "Marco Jansen",
+   "tags": [],
+   "ts": 1798544513937
   },
   {
    "k": "4-22.2",
@@ -1350,10 +1380,10 @@
   {
    "team": "England",
    "short": "ENG",
-   "runs": 110,
+   "runs": 106,
    "wickets": 5,
-   "overs": 22.2,
-   "rr": 4.93,
+   "overs": 21.5,
+   "rr": 4.85,
    "batting": [
     {
      "name": "Emilio Gay",
@@ -1386,10 +1416,10 @@
      "name": "Joe Root",
      "out": "batting",
      "runs": 23,
-     "balls": 52,
+     "balls": 51,
      "fours": 3,
      "sixes": 0,
-     "sr": 44.23
+     "sr": 45.1
     },
     {
      "name": "Harry Brook",
@@ -1412,11 +1442,11 @@
     {
      "name": "Jordan Cox",
      "out": "batting",
-     "runs": 28,
-     "balls": 31,
-     "fours": 6,
+     "runs": 24,
+     "balls": 29,
+     "fours": 5,
      "sixes": 0,
-     "sr": 90.32
+     "sr": 82.76
     }
    ],
    "bowling": [
@@ -1438,19 +1468,19 @@
     },
     {
      "name": "Marco Jansen",
-     "overs": 5.2,
+     "overs": 5,
      "maidens": 1,
-     "runs": 18,
+     "runs": 14,
      "wickets": 0,
-     "econ": 3.4
+     "econ": 2.8
     },
     {
      "name": "Anrich Nortje",
-     "overs": 5,
+     "overs": 4.5,
      "maidens": 0,
      "runs": 27,
      "wickets": 1,
-     "econ": 5.4
+     "econ": 5.6
     }
    ],
    "fow": [
