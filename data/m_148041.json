@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-29T14:18:26+05:30",
- "generated_ist": "29 Dec, 02:18 PM IST",
+ "generated": "2026-12-29T14:21:24+05:30",
+ "generated_ist": "29 Dec, 02:21 PM IST",
  "match": {
   "id": "148041",
   "label": "RSA vs ENG",
@@ -9,7 +9,7 @@
   "venue": "SuperSport Park",
   "city": "Centurion",
   "state": "In Progress",
-  "status": "Day 4: 1st Session - South Africa lead by 399 runs",
+  "status": "Day 4: 1st Session - South Africa lead by 400 runs",
   "start": "1:30 PM",
   "day": "2026-12-26",
   "toss": {
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798534056379",
+   "innings": 3,
+   "over": 0.0,
+   "txt": "The floodlights have been switched on and it's taken full effect, looks dark with some ominous clouds around",
+   "bat": "RSA",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798534056379
+  },
   {
    "k": "t-1798533297322",
    "innings": 3,
@@ -69,6 +80,26 @@
    "kind": "over",
    "runs": 7,
    "ts": 1798534033454
+  },
+  {
+   "k": "3-107.2",
+   "innings": 3,
+   "over": 107.2,
+   "txt": "Gus Atkinson to Paterson, no run",
+   "bat": "Dane Paterson",
+   "bowl": "Gus Atkinson",
+   "tags": [],
+   "ts": 1798534218134
+  },
+  {
+   "k": "3-107.1",
+   "innings": 3,
+   "over": 107.1,
+   "txt": "Gus Atkinson to Marco Jansen, 1 run, to mid-on",
+   "bat": "Marco Jansen",
+   "bowl": "Gus Atkinson",
+   "tags": [],
+   "ts": 1798534097660
   },
   {
    "k": "ov-106",
@@ -818,9 +849,9 @@
   {
    "team": "South Africa",
    "short": "RSA",
-   "runs": 418,
+   "runs": 420,
    "wickets": 9,
-   "overs": 106.4,
+   "overs": 107.1,
    "rr": 3.92,
    "batting": [
     {
@@ -889,11 +920,11 @@
     {
      "name": "Marco Jansen",
      "out": "batting",
-     "runs": 62,
-     "balls": 97,
+     "runs": 64,
+     "balls": 100,
      "fours": 9,
      "sixes": 2,
-     "sr": 63.92
+     "sr": 64
     },
     {
      "name": "Kagiso Rabada",
@@ -934,17 +965,17 @@
     },
     {
      "name": "Gus Atkinson",
-     "overs": 24,
+     "overs": 24.1,
      "maidens": 4,
-     "runs": 95,
+     "runs": 96,
      "wickets": 3,
      "econ": 4
     },
     {
      "name": "Jofra Archer",
-     "overs": 20.4,
+     "overs": 21,
      "maidens": 2,
-     "runs": 89,
+     "runs": 90,
      "wickets": 2,
      "econ": 4.3
     },

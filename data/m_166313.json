@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-29T14:18:09+05:30",
- "generated_ist": "29 Dec, 02:18 PM IST",
+ "generated": "2026-12-29T14:21:08+05:30",
+ "generated_ist": "29 Dec, 02:21 PM IST",
  "match": {
   "id": "166313",
   "label": "TN vs VID",
@@ -9,7 +9,7 @@
   "venue": "Sanosara Cricket Ground B",
   "city": "Rajkot",
   "state": "In Progress",
-  "status": "Vidarbha need 241 runs",
+  "status": "Vidarbha need 235 runs",
   "start": "9:00 AM",
   "day": "2026-12-29",
   "toss": {
@@ -69,6 +69,48 @@
    "kind": "over",
    "runs": 3,
    "ts": 1798533980044
+  },
+  {
+   "k": "2-12.4",
+   "innings": 2,
+   "over": 12.4,
+   "txt": "Ambrish to Yash Rathod, FOUR",
+   "bat": "Yash Rathod",
+   "bowl": "RS Ambrish",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798534125337
+  },
+  {
+   "k": "2-12.3",
+   "innings": 2,
+   "over": 12.3,
+   "txt": "Ambrish to Danish Malewar, 1 run",
+   "bat": "Danish Malewar",
+   "bowl": "RS Ambrish",
+   "tags": [],
+   "ts": 1798534123692
+  },
+  {
+   "k": "2-12.2",
+   "innings": 2,
+   "over": 12.2,
+   "txt": "Ambrish to Yash Rathod, 1 run",
+   "bat": "Yash Rathod",
+   "bowl": "RS Ambrish",
+   "tags": [],
+   "ts": 1798534122229
+  },
+  {
+   "k": "2-12.1",
+   "innings": 2,
+   "over": 12.1,
+   "txt": "Ambrish to Yash Rathod, no run",
+   "bat": "Yash Rathod",
+   "bowl": "RS Ambrish",
+   "tags": [],
+   "ts": 1798534120329
   },
   {
    "k": "ov-11",
@@ -526,19 +568,19 @@
   {
    "team": "Vidarbha",
    "short": "VID",
-   "runs": 67,
+   "runs": 75,
    "wickets": 2,
-   "overs": 11.3,
-   "rr": 5.83,
+   "overs": 12.4,
+   "rr": 5.92,
    "batting": [
     {
      "name": "Danish Malewar",
      "out": "batting",
-     "runs": 33,
-     "balls": 32,
+     "runs": 35,
+     "balls": 35,
      "fours": 5,
      "sixes": 0,
-     "sr": 103.12
+     "sr": 100
     },
     {
      "name": "Vaibhav Chouksey",
@@ -561,11 +603,11 @@
     {
      "name": "Yash Rathod",
      "out": "batting",
-     "runs": 14,
-     "balls": 18,
-     "fours": 2,
+     "runs": 20,
+     "balls": 22,
+     "fours": 3,
      "sixes": 0,
-     "sr": 77.78
+     "sr": 90.91
     }
    ],
    "bowling": [
@@ -587,19 +629,19 @@
     },
     {
      "name": "Ravisrinivasan Sai Kishore",
-     "overs": 1.3,
+     "overs": 2,
      "maidens": 0,
-     "runs": 3,
+     "runs": 5,
      "wickets": 0,
-     "econ": 2
+     "econ": 2.5
     },
     {
      "name": "RS Ambrish",
-     "overs": 1,
+     "overs": 1.4,
      "maidens": 0,
-     "runs": 4,
+     "runs": 10,
      "wickets": 0,
-     "econ": 4
+     "econ": 6
     }
    ],
    "fow": [
