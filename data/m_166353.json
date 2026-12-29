@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-29T13:27:06+05:30",
- "generated_ist": "29 Dec, 01:27 PM IST",
+ "generated": "2026-12-29T13:30:13+05:30",
+ "generated_ist": "29 Dec, 01:30 PM IST",
  "match": {
   "id": "166353",
   "label": "HYD vs SAUR",
@@ -679,6 +679,63 @@
    },
    "batting_team": false,
    "id": 242
+  },
+  {
+   "team": "Saurashtra",
+   "short": "SAUR",
+   "runs": 11,
+   "wickets": 0,
+   "overs": 2,
+   "rr": 5.5,
+   "batting": [
+    {
+     "name": "Vishvaraj Jadeja",
+     "out": "batting",
+     "runs": 6,
+     "balls": 8,
+     "fours": 1,
+     "sixes": 0,
+     "sr": 75
+    },
+    {
+     "name": "Harvik Desai",
+     "out": "batting",
+     "runs": 5,
+     "balls": 4,
+     "fours": 1,
+     "sixes": 0,
+     "sr": 125
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Chinntla Rakshan Readdi",
+     "overs": 1,
+     "maidens": 0,
+     "runs": 5,
+     "wickets": 0,
+     "econ": 5
+    },
+    {
+     "name": "Telukupalli Ravi Teja",
+     "overs": 1,
+     "maidens": 0,
+     "runs": 6,
+     "wickets": 0,
+     "econ": 6
+    }
+   ],
+   "fow": [],
+   "extras": {
+    "byes": 0,
+    "legByes": 0,
+    "noBalls": 0,
+    "penalty": 0,
+    "total": 0,
+    "wides": 0
+   },
+   "batting_team": true,
+   "id": 94
   }
  ],
  "snap": {
