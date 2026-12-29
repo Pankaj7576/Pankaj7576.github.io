@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-29T17:24:06+05:30",
- "generated_ist": "29 Dec, 05:24 PM IST",
+ "generated": "2026-12-29T17:27:09+05:30",
+ "generated_ist": "29 Dec, 05:27 PM IST",
  "match": {
   "id": "148041",
   "label": "RSA vs ENG",
@@ -9,7 +9,7 @@
   "venue": "SuperSport Park",
   "city": "Centurion",
   "state": "In Progress",
-  "status": "Day 4: 2nd Session - England need 289 runs",
+  "status": "Day 4: 2nd Session - England need 284 runs",
   "start": "1:30 PM",
   "day": "2026-12-26",
   "toss": {
@@ -59,6 +59,38 @@
    "ts": 1798544896230
   },
   {
+   "k": "ov-25",
+   "innings": 4,
+   "over": 25.99,
+   "txt": "Over 25 — 1 1 2 1 0 L2",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 7,
+   "ts": 1798545303719
+  },
+  {
+   "k": "4-25.2",
+   "innings": 4,
+   "over": 25.2,
+   "txt": "Anrich Nortje to Jordan Cox, no run",
+   "bat": "Jordan Cox",
+   "bowl": "Anrich Nortje",
+   "tags": [],
+   "ts": 1798545358158
+  },
+  {
+   "k": "4-25.1",
+   "innings": 4,
+   "over": 25.1,
+   "txt": "Anrich Nortje to Jordan Cox, no run, swing and a miss! This is fullish, shaping away outside off. Cox throws his bat at it but is nowhere near making contact",
+   "bat": "Jordan Cox",
+   "bowl": "Anrich Nortje",
+   "tags": [],
+   "ts": 1798545321720
+  },
+  {
    "k": "ov-24",
    "innings": 4,
    "over": 24.99,
@@ -69,6 +101,46 @@
    "kind": "over",
    "runs": 8,
    "ts": 1798544897099
+  },
+  {
+   "k": "4-24.6",
+   "innings": 4,
+   "over": 24.6,
+   "txt": "Marco Jansen to Gus Atkinson, leg byes, 2 runs, full into the pads at 138.5kph, and Atkinson misses the clip but gets it off his pad to square leg and takes two",
+   "bat": "Gus Atkinson",
+   "bowl": "Marco Jansen",
+   "tags": [],
+   "ts": 1798545303717
+  },
+  {
+   "k": "4-24.5",
+   "innings": 4,
+   "over": 24.5,
+   "txt": "Marco Jansen to Gus Atkinson, no run, leg-lined and shortish length, Gus Atkinson bunts it down",
+   "bat": "Gus Atkinson",
+   "bowl": "Marco Jansen",
+   "tags": [],
+   "ts": 1798545225021
+  },
+  {
+   "k": "4-24.4",
+   "innings": 4,
+   "over": 24.4,
+   "txt": "Marco Jansen to Jordan Cox, 1 run, angling away as Jordan Cox punches it to the left of extra cover for a single",
+   "bat": "Jordan Cox",
+   "bowl": "Marco Jansen",
+   "tags": [],
+   "ts": 1798545194459
+  },
+  {
+   "k": "4-24.3",
+   "innings": 4,
+   "over": 24.3,
+   "txt": "Marco Jansen to Jordan Cox, 2 runs",
+   "bat": "Jordan Cox",
+   "bowl": "Marco Jansen",
+   "tags": [],
+   "ts": 1798545157247
   },
   {
    "k": "4-24.2",
@@ -971,10 +1043,10 @@
   {
    "team": "England",
    "short": "ENG",
-   "runs": 118,
+   "runs": 125,
    "wickets": 6,
-   "overs": 24,
-   "rr": 4.92,
+   "overs": 25.1,
+   "rr": 4.97,
    "batting": [
     {
      "name": "Emilio Gay",
@@ -1033,11 +1105,20 @@
     {
      "name": "Jordan Cox",
      "out": "batting",
-     "runs": 35,
-     "balls": 37,
+     "runs": 39,
+     "balls": 41,
      "fours": 6,
      "sixes": 1,
-     "sr": 94.59
+     "sr": 95.12
+    },
+    {
+     "name": "Gus Atkinson",
+     "out": "batting",
+     "runs": 1,
+     "balls": 3,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 33.33
     }
    ],
    "bowling": [
@@ -1059,19 +1140,19 @@
     },
     {
      "name": "Marco Jansen",
-     "overs": 6,
+     "overs": 7,
      "maidens": 1,
-     "runs": 18,
+     "runs": 23,
      "wickets": 0,
-     "econ": 3
+     "econ": 3.3
     },
     {
      "name": "Anrich Nortje",
-     "overs": 6,
+     "overs": 6.1,
      "maidens": 0,
      "runs": 35,
      "wickets": 2,
-     "econ": 5.8
+     "econ": 5.7
     }
    ],
    "fow": [
@@ -1114,10 +1195,10 @@
    ],
    "extras": {
     "byes": 6,
-    "legByes": 6,
+    "legByes": 8,
     "noBalls": 7,
     "penalty": 0,
-    "total": 19,
+    "total": 21,
     "wides": 0
    },
    "batting_team": true,
