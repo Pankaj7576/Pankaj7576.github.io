@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-29T16:51:15+05:30",
- "generated_ist": "29 Dec, 04:51 PM IST",
+ "generated": "2026-12-29T16:54:09+05:30",
+ "generated_ist": "29 Dec, 04:54 PM IST",
  "match": {
   "id": "167541",
   "label": "MLS vs HBH",
@@ -9,7 +9,7 @@
   "venue": "Bellerive Oval",
   "city": "Hobart",
   "state": "In Progress",
-  "status": "Hobart Hurricanes need 80 runs in 27 balls",
+  "status": "Hobart Hurricanes need 72 runs in 22 balls",
   "start": "1:45 PM",
   "day": "2026-12-29",
   "toss": {
@@ -36,6 +36,39 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798543376790",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Adam Zampa, right handed bat, comes to the crease",
+   "bat": "Adam Zampa",
+   "bowl": "Liam Hatcher",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798543376790
+  },
+  {
+   "k": "t-1798543335418",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Liam Hatcher to Rishad Hossain, THATS OUT!! Caught!!",
+   "bat": "Rishad Hossain",
+   "bowl": "Liam Hatcher",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798543335418
+  },
+  {
+   "k": "t-1798543247263",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Liam Hatcher [3.0-0-27-1] is back into the attack",
+   "bat": "Rishad Hossain",
+   "bowl": "Liam Hatcher",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798543247263
+  },
   {
    "k": "t-1798543062168",
    "innings": 2,
@@ -114,6 +147,40 @@
    "ts": 1798542614922
   },
   {
+   "k": "ov-16",
+   "innings": 2,
+   "over": 16.99,
+   "txt": "Over 16 — W 1 0 0 4 4",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 9,
+   "ts": 1798543215906
+  },
+  {
+   "k": "2-16.2",
+   "innings": 2,
+   "over": 16.2,
+   "txt": "Liam Hatcher to Rishad Hossain, out Caught by Matthew Spoors!! Hatcher too quick for Hossain! 146kph, rushes him from back of a length, Hossain looks to pull and slices it off the outside half to backward point. Rishad Hossain c Matthew Spoors b Liam Hatcher 1(3)",
+   "bat": "Rishad Hossain",
+   "bowl": "Liam Hatcher",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798543336603
+  },
+  {
+   "k": "2-16.1",
+   "innings": 2,
+   "over": 16.1,
+   "txt": "Liam Hatcher to Rishad Hossain, no run, back of a length on middle",
+   "bat": "Rishad Hossain",
+   "bowl": "Liam Hatcher",
+   "tags": [],
+   "ts": 1798543290549
+  },
+  {
    "k": "ov-15",
    "innings": 2,
    "over": 15.99,
@@ -124,6 +191,18 @@
    "kind": "over",
    "runs": 8,
    "ts": 1798542897142
+  },
+  {
+   "k": "2-15.6",
+   "innings": 2,
+   "over": 15.6,
+   "txt": "Jamie Overton to Nathan Ellis, FOUR, short ball",
+   "bat": "Nathan Ellis",
+   "bowl": "Jamie Overton",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798543215904
   },
   {
    "k": "2-15.5",
@@ -451,10 +530,10 @@
   {
    "team": "Hobart Hurricanes",
    "short": "HBH",
-   "runs": 125,
-   "wickets": 7,
-   "overs": 15.3,
-   "rr": 8.06,
+   "runs": 133,
+   "wickets": 8,
+   "overs": 16.2,
+   "rr": 8.14,
    "batting": [
     {
      "name": "Shai Hope",
@@ -522,6 +601,15 @@
     {
      "name": "Nathan Ellis",
      "out": "batting",
+     "runs": 9,
+     "balls": 6,
+     "fours": 2,
+     "sixes": 0,
+     "sr": 150
+    },
+    {
+     "name": "Rishad Hossain",
+     "out": "c Matthew Spoors b Liam Hatcher",
      "runs": 1,
      "balls": 3,
      "fours": 0,
@@ -529,13 +617,13 @@
      "sr": 33.33
     },
     {
-     "name": "Rishad Hossain",
+     "name": "Adam Zampa",
      "out": "batting",
-     "runs": 1,
-     "balls": 1,
+     "runs": 0,
+     "balls": 0,
      "fours": 0,
      "sixes": 0,
-     "sr": 100
+     "sr": 0
     }
    ],
    "bowling": [
@@ -549,11 +637,11 @@
     },
     {
      "name": "Liam Hatcher",
-     "overs": 3,
+     "overs": 3.2,
      "maidens": 0,
      "runs": 27,
-     "wickets": 1,
-     "econ": 9
+     "wickets": 2,
+     "econ": 8.1
     },
     {
      "name": "Glenn Maxwell",
@@ -565,11 +653,11 @@
     },
     {
      "name": "Jamie Overton",
-     "overs": 1.3,
+     "overs": 2,
      "maidens": 0,
-     "runs": 6,
+     "runs": 14,
      "wickets": 1,
-     "econ": 4
+     "econ": 7
     },
     {
      "name": "Peter Siddle",
@@ -630,6 +718,12 @@
      "over": 15.1,
      "runs": 124,
      "n": 7
+    },
+    {
+     "name": "Rishad Hossain",
+     "over": 16.2,
+     "runs": 133,
+     "n": 8
     }
    ],
    "extras": {
