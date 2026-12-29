@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-29T17:39:09+05:30",
- "generated_ist": "29 Dec, 05:39 PM IST",
+ "generated": "2026-12-29T17:42:07+05:30",
+ "generated_ist": "29 Dec, 05:42 PM IST",
  "match": {
   "id": "148041",
   "label": "RSA vs ENG",
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798546143722",
+   "innings": 4,
+   "over": 0.0,
+   "txt": "Jofra Archer, right handed bat, comes to the crease",
+   "bat": "Jofra Archer",
+   "bowl": "Anrich Nortje",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798546143722
+  },
   {
    "k": "t-1798546076117",
    "innings": 4,
@@ -124,6 +135,16 @@
    "kind": "over",
    "runs": 8,
    "ts": 1798545897682
+  },
+  {
+   "k": "4-27.3",
+   "innings": 4,
+   "over": 27.3,
+   "txt": "Anrich Nortje to Jofra Archer, no run",
+   "bat": "Jofra Archer",
+   "bowl": "Anrich Nortje",
+   "tags": [],
+   "ts": 1798546195525
   },
   {
    "k": "4-27.2",
@@ -1229,10 +1250,10 @@
   {
    "team": "England",
    "short": "ENG",
-   "runs": 133,
-   "wickets": 7,
-   "overs": 27,
-   "rr": 4.93,
+   "runs": 137,
+   "wickets": 8,
+   "overs": 27.4,
+   "rr": 4.95,
    "batting": [
     {
      "name": "Emilio Gay",
@@ -1308,12 +1329,21 @@
     },
     {
      "name": "Ollie Robinson",
-     "out": "batting",
+     "out": "c Aiden Markram b Anrich Nortje",
      "runs": 2,
-     "balls": 6,
+     "balls": 8,
      "fours": 0,
      "sixes": 0,
-     "sr": 33.33
+     "sr": 25
+    },
+    {
+     "name": "Jofra Archer",
+     "out": "batting",
+     "runs": 4,
+     "balls": 2,
+     "fours": 1,
+     "sixes": 0,
+     "sr": 200
     }
    ],
    "bowling": [
@@ -1343,11 +1373,11 @@
     },
     {
      "name": "Anrich Nortje",
-     "overs": 7,
+     "overs": 7.4,
      "maidens": 1,
-     "runs": 35,
-     "wickets": 3,
-     "econ": 5
+     "runs": 39,
+     "wickets": 4,
+     "econ": 5.1
     }
    ],
    "fow": [
@@ -1392,6 +1422,12 @@
      "over": 25.3,
      "runs": 125,
      "n": 7
+    },
+    {
+     "name": "Ollie Robinson",
+     "over": 27.2,
+     "runs": 133,
+     "n": 8
     }
    ],
    "extras": {
