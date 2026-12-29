@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-29T17:36:06+05:30",
- "generated_ist": "29 Dec, 05:36 PM IST",
+ "generated": "2026-12-29T17:39:09+05:30",
+ "generated_ist": "29 Dec, 05:39 PM IST",
  "match": {
   "id": "148041",
   "label": "RSA vs ENG",
@@ -9,7 +9,7 @@
   "venue": "SuperSport Park",
   "city": "Centurion",
   "state": "In Progress",
-  "status": "Day 4: 2nd Session - England need 281 runs",
+  "status": "Day 4: 2nd Session - England need 276 runs",
   "start": "1:30 PM",
   "day": "2026-12-26",
   "toss": {
@@ -36,6 +36,39 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798546076117",
+   "innings": 4,
+   "over": 0.0,
+   "txt": "Drinks are on the field. Nortje has picked up three wickets to fall in this session, there was a brief partnership between Root and Cox",
+   "bat": "ENG",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798546076117
+  },
+  {
+   "k": "t-1798546005944",
+   "innings": 4,
+   "over": 0.0,
+   "txt": "Anrich Nortje to Ollie Robinson, THATS OUT!! Caught!!",
+   "bat": "Ollie Robinson",
+   "bowl": "Anrich Nortje",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798546005944
+  },
+  {
+   "k": "t-1798545886432",
+   "innings": 4,
+   "over": 0.0,
+   "txt": "Goes round the wicket",
+   "bat": "ENG",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798545886432
+  },
   {
    "k": "t-1798545465897",
    "innings": 4,
@@ -81,6 +114,41 @@
    "ts": 1798544896230
   },
   {
+   "k": "ov-27",
+   "innings": 4,
+   "over": 27.99,
+   "txt": "Over 27 — 1 0 1 1 1 4",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 8,
+   "ts": 1798545897682
+  },
+  {
+   "k": "4-27.2",
+   "innings": 4,
+   "over": 27.2,
+   "txt": "Anrich Nortje to Ollie Robinson, out Caught by Aiden Markram!! Nortje is running through this England lower order. He has a fourth wicket and South Africa are two away from leveling the series. Short of length delivery, rising outside off and Robinson could have let that pass, instead he gives catching practice to Markram at second slip. A nothing shot and that has been the case with most England batters in this innings. Ollie Robinson c Aiden Markram b Anrich Nortje 2(8)",
+   "bat": "Ollie Robinson",
+   "bowl": "Anrich Nortje",
+   "tags": [
+    "W",
+    "4"
+   ],
+   "ts": 1798546008844
+  },
+  {
+   "k": "4-27.1",
+   "innings": 4,
+   "over": 27.1,
+   "txt": "Anrich Nortje to Ollie Robinson, no run",
+   "bat": "Ollie Robinson",
+   "bowl": "Anrich Nortje",
+   "tags": [],
+   "ts": 1798545956961
+  },
+  {
    "k": "ov-26",
    "innings": 4,
    "over": 26.99,
@@ -91,6 +159,28 @@
    "kind": "over",
    "runs": 0,
    "ts": 1798545646799
+  },
+  {
+   "k": "4-26.6",
+   "innings": 4,
+   "over": 26.6,
+   "txt": "Marco Jansen to Gus Atkinson, FOUR, shot! Atkinson was the standout batter in the first innings, and he's showing he is no mug with the bat. This is full and outside off, Atkinson extends his arms and creams the drive through extra cover. No need to run for that..",
+   "bat": "Gus Atkinson",
+   "bowl": "Marco Jansen",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798545897680
+  },
+  {
+   "k": "4-26.5",
+   "innings": 4,
+   "over": 26.5,
+   "txt": "Marco Jansen to Ollie Robinson, 1 run, 138ks full and outside off, Robinson reaches and slices it on the bounce to deep backward point",
+   "bat": "Ollie Robinson",
+   "bowl": "Marco Jansen",
+   "tags": [],
+   "ts": 1798545860644
   },
   {
    "k": "4-26.4",
@@ -1139,10 +1229,10 @@
   {
    "team": "England",
    "short": "ENG",
-   "runs": 128,
+   "runs": 133,
    "wickets": 7,
-   "overs": 26.4,
-   "rr": 4.8,
+   "overs": 27,
+   "rr": 4.93,
    "batting": [
     {
      "name": "Emilio Gay",
@@ -1210,20 +1300,20 @@
     {
      "name": "Gus Atkinson",
      "out": "batting",
-     "runs": 3,
-     "balls": 5,
-     "fours": 0,
+     "runs": 7,
+     "balls": 6,
+     "fours": 1,
      "sixes": 0,
-     "sr": 60
+     "sr": 116.67
     },
     {
      "name": "Ollie Robinson",
      "out": "batting",
-     "runs": 1,
-     "balls": 5,
+     "runs": 2,
+     "balls": 6,
      "fours": 0,
      "sixes": 0,
-     "sr": 20
+     "sr": 33.33
     }
    ],
    "bowling": [
@@ -1245,11 +1335,11 @@
     },
     {
      "name": "Marco Jansen",
-     "overs": 7.4,
+     "overs": 8,
      "maidens": 1,
-     "runs": 26,
+     "runs": 31,
      "wickets": 0,
-     "econ": 3.4
+     "econ": 3.9
     },
     {
      "name": "Anrich Nortje",
