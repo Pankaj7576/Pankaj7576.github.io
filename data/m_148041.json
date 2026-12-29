@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-29T17:33:09+05:30",
- "generated_ist": "29 Dec, 05:33 PM IST",
+ "generated": "2026-12-29T17:36:06+05:30",
+ "generated_ist": "29 Dec, 05:36 PM IST",
  "match": {
   "id": "148041",
   "label": "RSA vs ENG",
@@ -9,7 +9,7 @@
   "venue": "SuperSport Park",
   "city": "Centurion",
   "state": "In Progress",
-  "status": "Day 4: 2nd Session - England need 283 runs",
+  "status": "Day 4: 2nd Session - England need 281 runs",
   "start": "1:30 PM",
   "day": "2026-12-26",
   "toss": {
@@ -91,6 +91,36 @@
    "kind": "over",
    "runs": 0,
    "ts": 1798545646799
+  },
+  {
+   "k": "4-26.4",
+   "innings": 4,
+   "over": 26.4,
+   "txt": "Marco Jansen to Gus Atkinson, 1 run, 137ks good length ball on off, Atkinson knocks it down the pitch and crosses over",
+   "bat": "Gus Atkinson",
+   "bowl": "Marco Jansen",
+   "tags": [],
+   "ts": 1798545821781
+  },
+  {
+   "k": "4-26.3",
+   "innings": 4,
+   "over": 26.3,
+   "txt": "Marco Jansen to Ollie Robinson, 1 run, to third man",
+   "bat": "Ollie Robinson",
+   "bowl": "Marco Jansen",
+   "tags": [],
+   "ts": 1798545781764
+  },
+  {
+   "k": "4-26.2",
+   "innings": 4,
+   "over": 26.2,
+   "txt": "Marco Jansen to Ollie Robinson, no run, 135.2ks dug in but the ball doesn't bounce much, Robinson comfortably defends to cover-point",
+   "bat": "Ollie Robinson",
+   "bowl": "Marco Jansen",
+   "tags": [],
+   "ts": 1798545742092
   },
   {
    "k": "4-26.1",
@@ -1109,10 +1139,10 @@
   {
    "team": "England",
    "short": "ENG",
-   "runs": 125,
+   "runs": 128,
    "wickets": 7,
-   "overs": 25.3,
-   "rr": 4.9,
+   "overs": 26.4,
+   "rr": 4.8,
    "batting": [
     {
      "name": "Emilio Gay",
@@ -1180,11 +1210,20 @@
     {
      "name": "Gus Atkinson",
      "out": "batting",
-     "runs": 1,
-     "balls": 3,
+     "runs": 3,
+     "balls": 5,
      "fours": 0,
      "sixes": 0,
-     "sr": 33.33
+     "sr": 60
+    },
+    {
+     "name": "Ollie Robinson",
+     "out": "batting",
+     "runs": 1,
+     "balls": 5,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 20
     }
    ],
    "bowling": [
@@ -1206,19 +1245,19 @@
     },
     {
      "name": "Marco Jansen",
-     "overs": 7,
+     "overs": 7.4,
      "maidens": 1,
-     "runs": 23,
+     "runs": 26,
      "wickets": 0,
-     "econ": 3.3
+     "econ": 3.4
     },
     {
      "name": "Anrich Nortje",
-     "overs": 6.3,
-     "maidens": 0,
+     "overs": 7,
+     "maidens": 1,
      "runs": 35,
      "wickets": 3,
-     "econ": 5.4
+     "econ": 5
     }
    ],
    "fow": [
