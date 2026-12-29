@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-29T14:15:21+05:30",
- "generated_ist": "29 Dec, 02:15 PM IST",
+ "generated": "2026-12-29T14:18:21+05:30",
+ "generated_ist": "29 Dec, 02:18 PM IST",
  "match": {
   "id": "167541",
   "label": "MLS vs HBH",
@@ -69,6 +69,26 @@
    "kind": "over",
    "runs": 11,
    "ts": 1798533796855
+  },
+  {
+   "k": "1-6.4",
+   "innings": 1,
+   "over": 6.4,
+   "txt": "Adam Zampa to Macalister Wright, 1 run, to long-off",
+   "bat": "Macalister Wright",
+   "bowl": "Adam Zampa",
+   "tags": [],
+   "ts": 1798533961404
+  },
+  {
+   "k": "1-6.3",
+   "innings": 1,
+   "over": 6.3,
+   "txt": "Adam Zampa to Thomas Rogers, 1 run, turning into the pads. Rogers tucks it away to deep mid-wicket",
+   "bat": "Thomas Fraser Rogers",
+   "bowl": "Adam Zampa",
+   "tags": [],
+   "ts": 1798533936957
   },
   {
    "k": "1-6.2",
@@ -286,19 +306,19 @@
   {
    "team": "Melbourne Stars",
    "short": "MLS",
-   "runs": 50,
+   "runs": 55,
    "wickets": 1,
-   "overs": 6,
-   "rr": 8.33,
+   "overs": 6.2,
+   "rr": 8.68,
    "batting": [
     {
      "name": "Thomas Fraser Rogers",
      "out": "batting",
-     "runs": 28,
-     "balls": 21,
-     "fours": 3,
+     "runs": 32,
+     "balls": 22,
+     "fours": 4,
      "sixes": 1,
-     "sr": 133.33
+     "sr": 145.45
     },
     {
      "name": "Finn Allen",
@@ -312,11 +332,11 @@
     {
      "name": "Macalister Wright",
      "out": "batting",
-     "runs": 10,
-     "balls": 9,
+     "runs": 11,
+     "balls": 10,
      "fours": 1,
      "sixes": 0,
-     "sr": 111.11
+     "sr": 110
     }
    ],
    "bowling": [
@@ -354,11 +374,11 @@
     },
     {
      "name": "Adam Zampa",
-     "overs": 1,
+     "overs": 1.2,
      "maidens": 0,
-     "runs": 9,
+     "runs": 14,
      "wickets": 0,
-     "econ": 9
+     "econ": 10.5
     },
     {
      "name": "Rishad Hossain",

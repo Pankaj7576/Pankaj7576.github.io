@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-29T14:15:19+05:30",
- "generated_ist": "29 Dec, 02:15 PM IST",
+ "generated": "2026-12-29T14:18:20+05:30",
+ "generated_ist": "29 Dec, 02:18 PM IST",
  "match": {
   "id": "166427",
   "label": "KER vs PDC",
@@ -9,7 +9,7 @@
   "venue": "Taurian World School Ground",
   "city": "Ranchi",
   "state": "In Progress",
-  "status": "Puducherry need 208 runs",
+  "status": "Puducherry need 201 runs",
   "start": "8:45 AM",
   "day": "2026-12-29",
   "toss": {
@@ -81,6 +81,48 @@
    "ts": 1798533129972
   },
   {
+   "k": "ov-19",
+   "innings": 2,
+   "over": 19.99,
+   "txt": "Over 19 — 1 0 1 0 4 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 7,
+   "ts": 1798533885064
+  },
+  {
+   "k": "2-19.3",
+   "innings": 2,
+   "over": 19.3,
+   "txt": "Karthik B Nair to Parameeswaran Sivaraman, 1 run",
+   "bat": "Parameeswaran Sivaraman",
+   "bowl": "Karthik B Nair",
+   "tags": [],
+   "ts": 1798533923640
+  },
+  {
+   "k": "2-19.2",
+   "innings": 2,
+   "over": 19.2,
+   "txt": "Karthik B Nair to Shashank Singh, 1 run",
+   "bat": "Shashank Singh",
+   "bowl": "Karthik B Nair",
+   "tags": [],
+   "ts": 1798533922030
+  },
+  {
+   "k": "2-19.1",
+   "innings": 2,
+   "over": 19.1,
+   "txt": "Karthik B Nair to Shashank Singh, no run",
+   "bat": "Shashank Singh",
+   "bowl": "Karthik B Nair",
+   "tags": [],
+   "ts": 1798533893922
+  },
+  {
    "k": "ov-18",
    "innings": 2,
    "over": 18.99,
@@ -91,6 +133,38 @@
    "kind": "over",
    "runs": 6,
    "ts": 1798533611226
+  },
+  {
+   "k": "2-18.6",
+   "innings": 2,
+   "over": 18.6,
+   "txt": "Vaisakh Chandran to Shashank Singh, 1 run",
+   "bat": "Shashank Singh",
+   "bowl": "Vaisakh Chandran",
+   "tags": [],
+   "ts": 1798533885062
+  },
+  {
+   "k": "2-18.5",
+   "innings": 2,
+   "over": 18.5,
+   "txt": "Vaisakh Chandran to Shashank Singh, FOUR",
+   "bat": "Shashank Singh",
+   "bowl": "Vaisakh Chandran",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798533883480
+  },
+  {
+   "k": "2-18.4",
+   "innings": 2,
+   "over": 18.4,
+   "txt": "Vaisakh Chandran to Shashank Singh, no run",
+   "bat": "Shashank Singh",
+   "bowl": "Vaisakh Chandran",
+   "tags": [],
+   "ts": 1798533880771
   },
   {
    "k": "2-18.3",
@@ -481,10 +555,10 @@
   {
    "team": "Puducherry",
    "short": "PDC",
-   "runs": 90,
+   "runs": 105,
    "wickets": 3,
-   "overs": 16.5,
-   "rr": 5.35,
+   "overs": 19.3,
+   "rr": 5.38,
    "batting": [
     {
      "name": "Logesh Prabagaran",
@@ -516,30 +590,30 @@
     {
      "name": "Parameeswaran Sivaraman",
      "out": "batting",
-     "runs": 30,
-     "balls": 28,
-     "fours": 1,
+     "runs": 37,
+     "balls": 36,
+     "fours": 2,
      "sixes": 2,
-     "sr": 107.14
+     "sr": 102.78
     },
     {
      "name": "Shashank Singh",
      "out": "batting",
-     "runs": 18,
-     "balls": 26,
-     "fours": 1,
+     "runs": 26,
+     "balls": 34,
+     "fours": 2,
      "sixes": 1,
-     "sr": 69.23
+     "sr": 76.47
     }
    ],
    "bowling": [
     {
      "name": "Eden Apple Tom",
-     "overs": 4.5,
+     "overs": 5,
      "maidens": 1,
      "runs": 21,
      "wickets": 2,
-     "econ": 4.3
+     "econ": 4.2
     },
     {
      "name": "Abhijith Praveen V",
@@ -564,6 +638,22 @@
      "runs": 24,
      "wickets": 0,
      "econ": 6
+    },
+    {
+     "name": "Karthik B Nair",
+     "overs": 1.3,
+     "maidens": 0,
+     "runs": 8,
+     "wickets": 0,
+     "econ": 5.3
+    },
+    {
+     "name": "Vaisakh Chandran",
+     "overs": 1,
+     "maidens": 0,
+     "runs": 7,
+     "wickets": 0,
+     "econ": 7
     }
    ],
    "fow": [

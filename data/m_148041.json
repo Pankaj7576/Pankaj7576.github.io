@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-29T14:15:26+05:30",
- "generated_ist": "29 Dec, 02:15 PM IST",
+ "generated": "2026-12-29T14:18:26+05:30",
+ "generated_ist": "29 Dec, 02:18 PM IST",
  "match": {
   "id": "148041",
   "label": "RSA vs ENG",
@@ -9,7 +9,7 @@
   "venue": "SuperSport Park",
   "city": "Centurion",
   "state": "In Progress",
-  "status": "Day 4: 1st Session - South Africa lead by 392 runs",
+  "status": "Day 4: 1st Session - South Africa lead by 399 runs",
   "start": "1:30 PM",
   "day": "2026-12-26",
   "toss": {
@@ -59,6 +59,18 @@
    "ts": 1798532760785
   },
   {
+   "k": "ov-107",
+   "innings": 3,
+   "over": 107.99,
+   "txt": "Over 107 — 0 0 0 6 0 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 7,
+   "ts": 1798534033454
+  },
+  {
    "k": "ov-106",
    "innings": 3,
    "over": 106.99,
@@ -69,6 +81,68 @@
    "kind": "over",
    "runs": 2,
    "ts": 1798533769673
+  },
+  {
+   "k": "3-106.6",
+   "innings": 3,
+   "over": 106.6,
+   "txt": "Jofra Archer to Marco Jansen, 1 run, to third man",
+   "bat": "Marco Jansen",
+   "bowl": "Jofra Archer",
+   "tags": [],
+   "ts": 1798534033452
+  },
+  {
+   "k": "3-106.5",
+   "innings": 3,
+   "over": 106.5,
+   "txt": "Jofra Archer to Marco Jansen, no run, banged in short and well outside off - Jansen tries to reach out on the steer and misses - not called as a wide and Jansen has a wry smile on his face",
+   "bat": "Marco Jansen",
+   "bowl": "Jofra Archer",
+   "tags": [],
+   "ts": 1798534011047
+  },
+  {
+   "k": "3-106.4",
+   "innings": 3,
+   "over": 106.4,
+   "txt": "Jofra Archer to Marco Jansen, SIX, clubbed, pitched up by Archer and it's right in the slot - a free swing of the bat after he got close to the ball, sends it high and over wide long-on for a maximum",
+   "bat": "Marco Jansen",
+   "bowl": "Jofra Archer",
+   "tags": [
+    "6"
+   ],
+   "ts": 1798533942710
+  },
+  {
+   "k": "3-106.3",
+   "innings": 3,
+   "over": 106.3,
+   "txt": "Jofra Archer to Marco Jansen, no run, tad fuller and just outside off -Jansen chips it in the air and it bounces well in front of long-off, no run taken",
+   "bat": "Marco Jansen",
+   "bowl": "Jofra Archer",
+   "tags": [],
+   "ts": 1798533899918
+  },
+  {
+   "k": "3-106.2",
+   "innings": 3,
+   "over": 106.2,
+   "txt": "Jofra Archer to Marco Jansen, no run, nicely bowled, short of a good length and shaping away from middle, Jansen stays leg-sided on the defensive push and is undone by the movement",
+   "bat": "Marco Jansen",
+   "bowl": "Jofra Archer",
+   "tags": [],
+   "ts": 1798533859226
+  },
+  {
+   "k": "3-106.1",
+   "innings": 3,
+   "over": 106.1,
+   "txt": "Jofra Archer to Marco Jansen, no run, Archer shortens the length and gets some extra bounce from the pitch, Jansen was looking to force it away off the back-foot and missed",
+   "bat": "Marco Jansen",
+   "bowl": "Jofra Archer",
+   "tags": [],
+   "ts": 1798533819936
   },
   {
    "k": "ov-105",
@@ -744,10 +818,10 @@
   {
    "team": "South Africa",
    "short": "RSA",
-   "runs": 412,
+   "runs": 418,
    "wickets": 9,
-   "overs": 106.2,
-   "rr": 3.87,
+   "overs": 106.4,
+   "rr": 3.92,
    "batting": [
     {
      "name": "Aiden Markram",
@@ -815,11 +889,11 @@
     {
      "name": "Marco Jansen",
      "out": "batting",
-     "runs": 56,
-     "balls": 95,
+     "runs": 62,
+     "balls": 97,
      "fours": 9,
-     "sixes": 1,
-     "sr": 58.95
+     "sixes": 2,
+     "sr": 63.92
     },
     {
      "name": "Kagiso Rabada",
@@ -868,11 +942,11 @@
     },
     {
      "name": "Jofra Archer",
-     "overs": 20.2,
+     "overs": 20.4,
      "maidens": 2,
-     "runs": 83,
+     "runs": 89,
      "wickets": 2,
-     "econ": 4.1
+     "econ": 4.3
     },
     {
      "name": "Sonny Baker",

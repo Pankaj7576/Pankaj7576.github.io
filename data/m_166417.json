@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-29T14:15:18+05:30",
- "generated_ist": "29 Dec, 02:15 PM IST",
+ "generated": "2026-12-29T14:18:19+05:30",
+ "generated_ist": "29 Dec, 02:18 PM IST",
  "match": {
   "id": "166417",
   "label": "KAR vs ODSA",
@@ -9,7 +9,7 @@
   "venue": "Usha Martin Ground",
   "city": "Ranchi",
   "state": "In Progress",
-  "status": "Odisha need 191 runs",
+  "status": "Odisha need 190 runs",
   "start": "8:45 AM",
   "day": "2026-12-29",
   "toss": {
@@ -37,6 +37,29 @@
  },
  "balls": [
   {
+   "k": "t-1798533931209",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Drinks are on the field now",
+   "bat": "ODSA",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798533931209
+  },
+  {
+   "k": "ov-18",
+   "innings": 2,
+   "over": 18.99,
+   "txt": "Over 18 — 0 0 0 0 1 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 1,
+   "ts": 1798533874505
+  },
+  {
    "k": "ov-17",
    "innings": 2,
    "over": 17.99,
@@ -47,6 +70,36 @@
    "kind": "over",
    "runs": 3,
    "ts": 1798533734633
+  },
+  {
+   "k": "2-17.6",
+   "innings": 2,
+   "over": 17.6,
+   "txt": "Shreyas Gopal to Swastik Samal, no run",
+   "bat": "Swastik Samal",
+   "bowl": "Shreyas Gopal",
+   "tags": [],
+   "ts": 1798533874503
+  },
+  {
+   "k": "2-17.5",
+   "innings": 2,
+   "over": 17.5,
+   "txt": "Shreyas Gopal to Subhranshu Senapati, 1 run",
+   "bat": "Subhranshu Senapati",
+   "bowl": "Shreyas Gopal",
+   "tags": [],
+   "ts": 1798533867913
+  },
+  {
+   "k": "2-17.4",
+   "innings": 2,
+   "over": 17.4,
+   "txt": "Shreyas Gopal to Subhranshu Senapati, no run",
+   "bat": "Subhranshu Senapati",
+   "bowl": "Shreyas Gopal",
+   "tags": [],
+   "ts": 1798533866162
   },
   {
    "k": "2-17.3",
@@ -511,10 +564,10 @@
   {
    "team": "Odisha",
    "short": "ODSA",
-   "runs": 95,
+   "runs": 96,
    "wickets": 2,
-   "overs": 17.3,
-   "rr": 5.43,
+   "overs": 18,
+   "rr": 5.33,
    "batting": [
     {
      "name": "Gourav Choudhury",
@@ -529,10 +582,10 @@
      "name": "Swastik Samal",
      "out": "batting",
      "runs": 65,
-     "balls": 49,
+     "balls": 50,
      "fours": 10,
      "sixes": 1,
-     "sr": 132.65
+     "sr": 130
     },
     {
      "name": "Bikram Samal",
@@ -546,11 +599,11 @@
     {
      "name": "Subhranshu Senapati",
      "out": "batting",
-     "runs": 28,
-     "balls": 45,
+     "runs": 29,
+     "balls": 47,
      "fours": 2,
      "sixes": 0,
-     "sr": 62.22
+     "sr": 61.7
     }
    ],
    "bowling": [
@@ -588,11 +641,11 @@
     },
     {
      "name": "Shreyas Gopal",
-     "overs": 3.3,
+     "overs": 4,
      "maidens": 0,
-     "runs": 12,
+     "runs": 13,
      "wickets": 0,
-     "econ": 3.4
+     "econ": 3.2
     }
    ],
    "fow": [

@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-29T14:15:18+05:30",
- "generated_ist": "29 Dec, 02:15 PM IST",
+ "generated": "2026-12-29T14:18:18+05:30",
+ "generated_ist": "29 Dec, 02:18 PM IST",
  "match": {
   "id": "166407",
   "label": "BEN vs ASM",
@@ -9,7 +9,7 @@
   "venue": "JSCA Oval Ground",
   "city": "Ranchi",
   "state": "In Progress",
-  "status": "Assam need 362 runs",
+  "status": "Assam need 361 runs",
   "start": "8:45 AM",
   "day": "2026-12-29",
   "toss": {
@@ -81,6 +81,38 @@
    "ts": 1798533555713
   },
   {
+   "k": "ov-11",
+   "innings": 2,
+   "over": 11.99,
+   "txt": "Over 11 — 1 0 0 W 1 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 3,
+   "ts": 1798533859630
+  },
+  {
+   "k": "2-11.2",
+   "innings": 2,
+   "over": 11.2,
+   "txt": "Shahbaz Ahmed to Sumit Ghadigaonkar, no run",
+   "bat": "Sumit Ghadigaonkar",
+   "bowl": "Shahbaz Ahmed",
+   "tags": [],
+   "ts": 1798533943230
+  },
+  {
+   "k": "2-11.1",
+   "innings": 2,
+   "over": 11.1,
+   "txt": "Shahbaz Ahmed to Denish Das, 1 run",
+   "bat": "Denish Das",
+   "bowl": "Shahbaz Ahmed",
+   "tags": [],
+   "ts": 1798533942792
+  },
+  {
    "k": "ov-10",
    "innings": 2,
    "over": 10.99,
@@ -91,6 +123,16 @@
    "kind": "over",
    "runs": 6,
    "ts": 1798533575074
+  },
+  {
+   "k": "2-10.6",
+   "innings": 2,
+   "over": 10.6,
+   "txt": "Sayed Irfan Aftab to Denish Das, 1 run",
+   "bat": "Denish Das",
+   "bowl": "Sayed Irfan Aftab",
+   "tags": [],
+   "ts": 1798533859628
   },
   {
    "k": "2-10.5",
@@ -539,10 +581,10 @@
   {
    "team": "Assam",
    "short": "ASM",
-   "runs": 90,
-   "wickets": 1,
-   "overs": 10.2,
-   "rr": 8.71,
+   "runs": 93,
+   "wickets": 2,
+   "overs": 11.2,
+   "rr": 8.21,
    "batting": [
     {
      "name": "Nibir Deka",
@@ -555,21 +597,30 @@
     },
     {
      "name": "Saurav Dihingia",
-     "out": "batting",
+     "out": "c Abhimanyu Easwaran b Sayed Irfan Aftab",
      "runs": 53,
-     "balls": 32,
+     "balls": 34,
      "fours": 9,
      "sixes": 1,
-     "sr": 165.62
+     "sr": 155.88
     },
     {
      "name": "Denish Das",
      "out": "batting",
-     "runs": 1,
-     "balls": 1,
+     "runs": 3,
+     "balls": 3,
      "fours": 0,
      "sixes": 0,
      "sr": 100
+    },
+    {
+     "name": "Sumit Ghadigaonkar",
+     "out": "batting",
+     "runs": 1,
+     "balls": 2,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 50
     }
    ],
    "bowling": [
@@ -591,19 +642,19 @@
     },
     {
      "name": "Sayed Irfan Aftab",
-     "overs": 3.2,
+     "overs": 4,
      "maidens": 0,
-     "runs": 35,
-     "wickets": 0,
-     "econ": 10.5
+     "runs": 37,
+     "wickets": 1,
+     "econ": 9.2
     },
     {
      "name": "Shahbaz Ahmed",
-     "overs": 2,
+     "overs": 2.2,
      "maidens": 0,
-     "runs": 15,
+     "runs": 16,
      "wickets": 0,
-     "econ": 7.5
+     "econ": 6.9
     }
    ],
    "fow": [
@@ -612,6 +663,12 @@
      "over": 9.2,
      "runs": 83,
      "n": 1
+    },
+    {
+     "name": "Saurav Dihingia",
+     "over": 10.4,
+     "runs": 90,
+     "n": 2
     }
    ],
    "extras": {

@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-29T14:15:13+05:30",
- "generated_ist": "29 Dec, 02:15 PM IST",
+ "generated": "2026-12-29T14:18:13+05:30",
+ "generated_ist": "29 Dec, 02:18 PM IST",
  "match": {
   "id": "166343",
   "label": "JK vs JHKD",
@@ -9,7 +9,7 @@
   "venue": "KSCA Cricket (2) Ground",
   "city": "Alur",
   "state": "In Progress",
-  "status": "Jharkhand need 193 runs",
+  "status": "Jharkhand need 191 runs",
   "start": "9:00 AM",
   "day": "2026-12-29",
   "toss": {
@@ -37,6 +37,28 @@
  },
  "balls": [
   {
+   "k": "t-1798533898045",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Kumar Kushagra, right handed bat, comes to the crease",
+   "bat": "Kumar Kushagra",
+   "bowl": "Brijesh Sharma",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798533898045
+  },
+  {
+   "k": "t-1798533895047",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Brijesh Sharma to Shikhar Mohan, THATS OUT!! Caught!!",
+   "bat": "Shikhar Mohan",
+   "bowl": "Brijesh Sharma",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798533895047
+  },
+  {
    "k": "t-1798533659662",
    "innings": 2,
    "over": 0.0,
@@ -59,6 +81,18 @@
    "ts": 1798533639036
   },
   {
+   "k": "ov-13",
+   "innings": 2,
+   "over": 13.99,
+   "txt": "Over 13 — 1 0 W 0 1 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 2,
+   "ts": 1798533914928
+  },
+  {
    "k": "ov-12",
    "innings": 2,
    "over": 12.99,
@@ -69,6 +103,68 @@
    "kind": "over",
    "runs": 2,
    "ts": 1798533668483
+  },
+  {
+   "k": "2-12.6",
+   "innings": 2,
+   "over": 12.6,
+   "txt": "Brijesh Sharma to Utkarsh Singh, no run",
+   "bat": "Utkarsh Singh",
+   "bowl": "Brijesh Sharma",
+   "tags": [],
+   "ts": 1798533914926
+  },
+  {
+   "k": "2-12.5",
+   "innings": 2,
+   "over": 12.5,
+   "txt": "Brijesh Sharma to Kumar Kushagra, 1 run",
+   "bat": "Kumar Kushagra",
+   "bowl": "Brijesh Sharma",
+   "tags": [],
+   "ts": 1798533913156
+  },
+  {
+   "k": "2-12.4",
+   "innings": 2,
+   "over": 12.4,
+   "txt": "Brijesh Sharma to Kumar Kushagra, no run",
+   "bat": "Kumar Kushagra",
+   "bowl": "Brijesh Sharma",
+   "tags": [],
+   "ts": 1798533908700
+  },
+  {
+   "k": "2-12.3",
+   "innings": 2,
+   "over": 12.3,
+   "txt": "Brijesh Sharma to Shikhar Mohan, out Caught by Qamran Iqbal!! Shikhar Mohan c Qamran Iqbal b Brijesh Sharma 11(22) [4s-2]",
+   "bat": "Shikhar Mohan",
+   "bowl": "Brijesh Sharma",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798533896283
+  },
+  {
+   "k": "2-12.2",
+   "innings": 2,
+   "over": 12.2,
+   "txt": "Brijesh Sharma to Shikhar Mohan, no run",
+   "bat": "Shikhar Mohan",
+   "bowl": "Brijesh Sharma",
+   "tags": [],
+   "ts": 1798533882576
+  },
+  {
+   "k": "2-12.1",
+   "innings": 2,
+   "over": 12.1,
+   "txt": "Brijesh Sharma to Utkarsh Singh, 1 run",
+   "bat": "Utkarsh Singh",
+   "bowl": "Brijesh Sharma",
+   "tags": [],
+   "ts": 1798533881942
   },
   {
    "k": "ov-11",
@@ -215,18 +311,6 @@
    "ts": 1798533641538
   },
   {
-   "k": "ov-9",
-   "innings": 2,
-   "over": 9.99,
-   "txt": "Over 9 — 0 0 0 1 0 0",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 1,
-   "ts": 1798533617591
-  },
-  {
    "k": "2-9.6",
    "innings": 2,
    "over": 9.6,
@@ -237,88 +321,6 @@
     "4"
    ],
    "ts": 1798533630300
-  },
-  {
-   "k": "2-9.5",
-   "innings": 2,
-   "over": 9.5,
-   "txt": "Waseem Khanday to Shikhar Mohan, no run",
-   "bat": "Shikhar Mohan",
-   "bowl": "Waseem Khanday",
-   "tags": [],
-   "ts": 1798533628378
-  },
-  {
-   "k": "2-9.4",
-   "innings": 2,
-   "over": 9.4,
-   "txt": "Waseem Khanday to Utkarsh Singh, 1 run",
-   "bat": "Utkarsh Singh",
-   "bowl": "Waseem Khanday",
-   "tags": [],
-   "ts": 1798533628020
-  },
-  {
-   "k": "2-9.3",
-   "innings": 2,
-   "over": 9.3,
-   "txt": "Waseem Khanday to Utkarsh Singh, FOUR",
-   "bat": "Utkarsh Singh",
-   "bowl": "Waseem Khanday",
-   "tags": [
-    "4"
-   ],
-   "ts": 1798533625034
-  },
-  {
-   "k": "2-9.2",
-   "innings": 2,
-   "over": 9.2,
-   "txt": "Waseem Khanday to Utkarsh Singh, no run",
-   "bat": "Utkarsh Singh",
-   "bowl": "Waseem Khanday",
-   "tags": [],
-   "ts": 1798533622646
-  },
-  {
-   "k": "2-9.1",
-   "innings": 2,
-   "over": 9.1,
-   "txt": "Waseem Khanday to Utkarsh Singh, no run",
-   "bat": "Utkarsh Singh",
-   "bowl": "Waseem Khanday",
-   "tags": [],
-   "ts": 1798533622279
-  },
-  {
-   "k": "2-8.6",
-   "innings": 2,
-   "over": 8.6,
-   "txt": "Sunil Kumar to Shikhar Mohan, no run",
-   "bat": "Shikhar Mohan",
-   "bowl": "Sunil Kumar",
-   "tags": [],
-   "ts": 1798533617589
-  },
-  {
-   "k": "2-8.5",
-   "innings": 2,
-   "over": 8.5,
-   "txt": "Sunil Kumar to Shikhar Mohan, no run",
-   "bat": "Shikhar Mohan",
-   "bowl": "Sunil Kumar",
-   "tags": [],
-   "ts": 1798533617258
-  },
-  {
-   "k": "2-8.4",
-   "innings": 2,
-   "over": 8.4,
-   "txt": "Sunil Kumar to Utkarsh Singh, 1 run",
-   "bat": "Utkarsh Singh",
-   "bowl": "Sunil Kumar",
-   "tags": [],
-   "ts": 1798533616846
   }
  ],
  "posts": [],
@@ -565,10 +567,10 @@
   {
    "team": "Jharkhand",
    "short": "JHKD",
-   "runs": 57,
-   "wickets": 1,
-   "overs": 12,
-   "rr": 4.75,
+   "runs": 59,
+   "wickets": 2,
+   "overs": 13,
+   "rr": 4.54,
    "batting": [
     {
      "name": "Nazim Siddiquie",
@@ -582,20 +584,29 @@
     {
      "name": "Utkarsh Singh",
      "out": "batting",
-     "runs": 16,
-     "balls": 29,
+     "runs": 17,
+     "balls": 31,
      "fours": 2,
      "sixes": 0,
-     "sr": 55.17
+     "sr": 54.84
     },
     {
      "name": "Shikhar Mohan",
-     "out": "batting",
+     "out": "c Qamran Iqbal b Brijesh Sharma",
      "runs": 11,
-     "balls": 20,
+     "balls": 22,
      "fours": 2,
      "sixes": 0,
-     "sr": 55
+     "sr": 50
+    },
+    {
+     "name": "Kumar Kushagra",
+     "out": "batting",
+     "runs": 1,
+     "balls": 2,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 50
     }
    ],
    "bowling": [
@@ -617,11 +628,11 @@
     },
     {
      "name": "Brijesh Sharma",
-     "overs": 1,
+     "overs": 2,
      "maidens": 0,
-     "runs": 4,
-     "wickets": 0,
-     "econ": 4
+     "runs": 6,
+     "wickets": 1,
+     "econ": 3
     },
     {
      "name": "Vanshaj Sharma",
@@ -638,6 +649,12 @@
      "over": 6.2,
      "runs": 36,
      "n": 1
+    },
+    {
+     "name": "Shikhar Mohan",
+     "over": 12.3,
+     "runs": 58,
+     "n": 2
     }
    ],
    "extras": {
