@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-29T17:27:09+05:30",
- "generated_ist": "29 Dec, 05:27 PM IST",
+ "generated": "2026-12-29T17:30:07+05:30",
+ "generated_ist": "29 Dec, 05:30 PM IST",
  "match": {
   "id": "148041",
   "label": "RSA vs ENG",
@@ -37,6 +37,28 @@
  },
  "balls": [
   {
+   "k": "t-1798545465897",
+   "innings": 4,
+   "over": 0.0,
+   "txt": "Ollie Robinson, right handed bat, comes to the crease",
+   "bat": "Ollie Robinson",
+   "bowl": "Anrich Nortje",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798545465897
+  },
+  {
+   "k": "t-1798545410580",
+   "innings": 4,
+   "over": 0.0,
+   "txt": "Anrich Nortje to Jordan Cox, THATS OUT!! Caught!!",
+   "bat": "Jordan Cox",
+   "bowl": "Anrich Nortje",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798545410580
+  },
+  {
    "k": "t-1798545102205",
    "innings": 4,
    "over": 0.0,
@@ -69,6 +91,18 @@
    "kind": "over",
    "runs": 7,
    "ts": 1798545303719
+  },
+  {
+   "k": "4-25.3",
+   "innings": 4,
+   "over": 25.3,
+   "txt": "Anrich Nortje to Jordan Cox, out Caught by David Bedingham!! Jordan Cox c David Bedingham b Anrich Nortje 39(43) [4s-6 6s-1]",
+   "bat": "Jordan Cox",
+   "bowl": "Anrich Nortje",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798545413325
   },
   {
    "k": "4-25.2",
@@ -136,7 +170,7 @@
    "k": "4-24.3",
    "innings": 4,
    "over": 24.3,
-   "txt": "Marco Jansen to Jordan Cox, 2 runs",
+   "txt": "Marco Jansen to Jordan Cox, 2 runs, Jordan Cox punches this neatly, and the cover fielder gets a hand to it but can't prevent the two",
    "bat": "Jordan Cox",
    "bowl": "Marco Jansen",
    "tags": [],
@@ -146,7 +180,7 @@
    "k": "4-24.2",
    "innings": 4,
    "over": 24.2,
-   "txt": "Marco Jansen to Gus Atkinson, 1 run",
+   "txt": "Marco Jansen to Gus Atkinson, 1 run, full and straight from Marco Jansen as Gus Atkinson works it to mid-wicket to get off the mark",
    "bat": "Gus Atkinson",
    "bowl": "Marco Jansen",
    "tags": [],
@@ -156,7 +190,7 @@
    "k": "4-24.1",
    "innings": 4,
    "over": 24.1,
-   "txt": "Marco Jansen to Jordan Cox, 1 run",
+   "txt": "Marco Jansen to Jordan Cox, 1 run, turns this shortish delivery to the on side and gets a single",
    "bat": "Jordan Cox",
    "bowl": "Marco Jansen",
    "tags": [],
@@ -178,7 +212,7 @@
    "k": "4-23.6",
    "innings": 4,
    "over": 23.6,
-   "txt": "Anrich Nortje to Joe Root, out Caught by MJ Ackerman!! That's a soft dismissal, and can you believe it? South Africa have got the main man! Root sort of loses his balance, looks utterly disappointed, mutters a few words to himself and trudges back. This is a harmless short delivery outside off, and Root isn't quite sure whether he wants to keep it down or play it over the inner circle. He ends up carving it towards backward point, who moves to his right, takes it reverse-cup and breaks into celebration. Joe Root c MJ Ackerman b Anrich Nortje 24(56) [4s-3]",
+   "txt": "Anrich Nortje to Joe Root, out Caught by MJ Ackerman!! That's a soft dismissal, and can you believe it? South Africa have got the main man! Root sort of loses his balance, looks utterly disappointed, mutters a few words to himself and trudges back. It is a harmless short delivery outside off, and Root isn't quite sure whether to keep it down or play it over the inner circle. He ends up carving it towards backward point, who moves to his right, takes it reverse-cup and breaks into celebration. Joe Root c MJ Ackerman b Anrich Nortje 24(56) [4s-3]",
    "bat": "Joe Root",
    "bowl": "Anrich Nortje",
    "tags": [
@@ -323,26 +357,6 @@
    "bowl": "Anrich Nortje",
    "tags": [],
    "ts": 1798544362973
-  },
-  {
-   "k": "4-21.5",
-   "innings": 4,
-   "over": 21.5,
-   "txt": "Anrich Nortje to Joe Root, no run, oh, this one stays low and Root is undone as the ball sneaks past the lower half of his bat. The line is outside off, so no trouble, but it was clocked at over 145kph",
-   "bat": "Joe Root",
-   "bowl": "Anrich Nortje",
-   "tags": [],
-   "ts": 1798544323563
-  },
-  {
-   "k": "4-21.4",
-   "innings": 4,
-   "over": 21.4,
-   "txt": "Anrich Nortje to Joe Root, no run, goes short but gets the line wrong as it goes down the leg, and Joe Root leaves it alone after shaping for a pull",
-   "bat": "Joe Root",
-   "bowl": "Anrich Nortje",
-   "tags": [],
-   "ts": 1798544289604
   }
  ],
  "posts": [],
@@ -1044,9 +1058,9 @@
    "team": "England",
    "short": "ENG",
    "runs": 125,
-   "wickets": 6,
-   "overs": 25.1,
-   "rr": 4.97,
+   "wickets": 7,
+   "overs": 25.4,
+   "rr": 4.87,
    "batting": [
     {
      "name": "Emilio Gay",
@@ -1104,12 +1118,12 @@
     },
     {
      "name": "Jordan Cox",
-     "out": "batting",
+     "out": "c David Bedingham b Anrich Nortje",
      "runs": 39,
-     "balls": 41,
+     "balls": 43,
      "fours": 6,
      "sixes": 1,
-     "sr": 95.12
+     "sr": 90.7
     },
     {
      "name": "Gus Atkinson",
@@ -1119,6 +1133,15 @@
      "fours": 0,
      "sixes": 0,
      "sr": 33.33
+    },
+    {
+     "name": "Ollie Robinson",
+     "out": "batting",
+     "runs": 0,
+     "balls": 1,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 0
     }
    ],
    "bowling": [
@@ -1148,11 +1171,11 @@
     },
     {
      "name": "Anrich Nortje",
-     "overs": 6.1,
+     "overs": 6.4,
      "maidens": 0,
      "runs": 35,
-     "wickets": 2,
-     "econ": 5.7
+     "wickets": 3,
+     "econ": 5.2
     }
    ],
    "fow": [
@@ -1191,6 +1214,12 @@
      "over": 23.6,
      "runs": 118,
      "n": 6
+    },
+    {
+     "name": "Jordan Cox",
+     "over": 25.3,
+     "runs": 125,
+     "n": 7
     }
    ],
    "extras": {
