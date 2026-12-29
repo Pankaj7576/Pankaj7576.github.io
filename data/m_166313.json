@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-29T13:33:05+05:30",
- "generated_ist": "29 Dec, 01:33 PM IST",
+ "generated": "2026-12-29T13:36:11+05:30",
+ "generated_ist": "29 Dec, 01:36 PM IST",
  "match": {
   "id": "166313",
   "label": "TN vs VID",
@@ -8,8 +8,8 @@
   "series": "Vijay Hazare Trophy Elite 2026-27",
   "venue": "Sanosara Cricket Ground B",
   "city": "Rajkot",
-  "state": "Innings Break",
-  "status": "Innings Break",
+  "state": "In Progress",
+  "status": "Vidarbha need 288 runs",
   "start": "9:00 AM",
   "day": "2026-12-29",
   "toss": {
@@ -17,7 +17,7 @@
    "tossWinnerName": "Vidarbha",
    "decision": "Bowling"
   },
-  "result": "Innings Break",
+  "result": "",
   "team1": "Tamil Nadu",
   "team2": "Vidarbha",
   "team1s": "TN",
@@ -36,6 +36,50 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798531404033",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Dhruv Shorey, right handed bat, comes to the crease",
+   "bat": "Dhruv Shorey",
+   "bowl": "Gurjapneet Singh",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798531404033
+  },
+  {
+   "k": "t-1798531392225",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Gurjapneet Singh to Vaibhav Chouksey, THATS OUT!! Bowled!!",
+   "bat": "Vaibhav Chouksey",
+   "bowl": "Gurjapneet Singh",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798531392225
+  },
+  {
+   "k": "t-1798531363620",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Sonu Yadav, right-arm fast medium, comes into the attack",
+   "bat": "Vaibhav Chouksey",
+   "bowl": "Sonu Yadav",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798531363620
+  },
+  {
+   "k": "t-1798531344682",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Danish Malewar and Vaibhav Chouksey are at the crease. Danish Malewar is on strike. Gurjapneet Singh will open the attack",
+   "bat": "VID",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798531344682
+  },
   {
    "k": "t-1798528902325",
    "innings": 1,
@@ -68,6 +112,232 @@
    "tags": [],
    "kind": "text",
    "ts": 1798528882999
+  },
+  {
+   "k": "ov-3",
+   "innings": 2,
+   "over": 3.99,
+   "txt": "Over 3 — 1 0 W 0 4 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 6,
+   "ts": 1798531408933
+  },
+  {
+   "k": "ov-2",
+   "innings": 2,
+   "over": 2.99,
+   "txt": "Over 2 — 0 0 0 0 0 2",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 2,
+   "ts": 1798531374148
+  },
+  {
+   "k": "2-2.6",
+   "innings": 2,
+   "over": 2.6,
+   "txt": "Gurjapneet Singh to Dhruv Shorey, 1 run",
+   "bat": "Dhruv Shorey",
+   "bowl": "Gurjapneet Singh",
+   "tags": [],
+   "ts": 1798531408931
+  },
+  {
+   "k": "2-2.5",
+   "innings": 2,
+   "over": 2.5,
+   "txt": "Gurjapneet Singh to Dhruv Shorey, FOUR",
+   "bat": "Dhruv Shorey",
+   "bowl": "Gurjapneet Singh",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798531407404
+  },
+  {
+   "k": "2-2.4",
+   "innings": 2,
+   "over": 2.4,
+   "txt": "Gurjapneet Singh to Dhruv Shorey, no run",
+   "bat": "Dhruv Shorey",
+   "bowl": "Gurjapneet Singh",
+   "tags": [],
+   "ts": 1798531405912
+  },
+  {
+   "k": "2-2.3",
+   "innings": 2,
+   "over": 2.3,
+   "txt": "Gurjapneet Singh to Vaibhav Chouksey, out Bowled!! Vaibhav Chouksey b Gurjapneet Singh 2(8)",
+   "bat": "Vaibhav Chouksey",
+   "bowl": "Gurjapneet Singh",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798531393061
+  },
+  {
+   "k": "2-2.2",
+   "innings": 2,
+   "over": 2.2,
+   "txt": "Gurjapneet Singh to Vaibhav Chouksey, no run",
+   "bat": "Vaibhav Chouksey",
+   "bowl": "Gurjapneet Singh",
+   "tags": [],
+   "ts": 1798531388826
+  },
+  {
+   "k": "2-2.1",
+   "innings": 2,
+   "over": 2.1,
+   "txt": "Gurjapneet Singh to Danish Malewar, 1 run",
+   "bat": "Danish Malewar",
+   "bowl": "Gurjapneet Singh",
+   "tags": [],
+   "ts": 1798531388414
+  },
+  {
+   "k": "ov-1",
+   "innings": 2,
+   "over": 1.99,
+   "txt": "Over 1 — 0 4 0 2 4 4",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 14,
+   "ts": 1798531356230
+  },
+  {
+   "k": "2-1.6",
+   "innings": 2,
+   "over": 1.6,
+   "txt": "Sonu Yadav to Vaibhav Chouksey, 2 runs",
+   "bat": "Vaibhav Chouksey",
+   "bowl": "Sonu Yadav",
+   "tags": [],
+   "ts": 1798531374146
+  },
+  {
+   "k": "2-1.5",
+   "innings": 2,
+   "over": 1.5,
+   "txt": "Sonu Yadav to Vaibhav Chouksey, no run",
+   "bat": "Vaibhav Chouksey",
+   "bowl": "Sonu Yadav",
+   "tags": [],
+   "ts": 1798531371475
+  },
+  {
+   "k": "2-1.4",
+   "innings": 2,
+   "over": 1.4,
+   "txt": "Sonu Yadav to Vaibhav Chouksey, no run",
+   "bat": "Vaibhav Chouksey",
+   "bowl": "Sonu Yadav",
+   "tags": [],
+   "ts": 1798531370017
+  },
+  {
+   "k": "2-1.3",
+   "innings": 2,
+   "over": 1.3,
+   "txt": "Sonu Yadav to Vaibhav Chouksey, no run",
+   "bat": "Vaibhav Chouksey",
+   "bowl": "Sonu Yadav",
+   "tags": [],
+   "ts": 1798531369707
+  },
+  {
+   "k": "2-1.2",
+   "innings": 2,
+   "over": 1.2,
+   "txt": "Sonu Yadav to Vaibhav Chouksey, no run",
+   "bat": "Vaibhav Chouksey",
+   "bowl": "Sonu Yadav",
+   "tags": [],
+   "ts": 1798531369385
+  },
+  {
+   "k": "2-1.1",
+   "innings": 2,
+   "over": 1.1,
+   "txt": "Sonu Yadav to Vaibhav Chouksey, no run",
+   "bat": "Vaibhav Chouksey",
+   "bowl": "Sonu Yadav",
+   "tags": [],
+   "ts": 1798531369011
+  },
+  {
+   "k": "2-0.6",
+   "innings": 2,
+   "over": 0.6,
+   "txt": "Gurjapneet Singh to Danish Malewar, FOUR",
+   "bat": "Danish Malewar",
+   "bowl": "Gurjapneet Singh",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798531356228
+  },
+  {
+   "k": "2-0.5",
+   "innings": 2,
+   "over": 0.5,
+   "txt": "Gurjapneet Singh to Danish Malewar, FOUR",
+   "bat": "Danish Malewar",
+   "bowl": "Gurjapneet Singh",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798531354804
+  },
+  {
+   "k": "2-0.4",
+   "innings": 2,
+   "over": 0.4,
+   "txt": "Gurjapneet Singh to Danish Malewar, 2 runs",
+   "bat": "Danish Malewar",
+   "bowl": "Gurjapneet Singh",
+   "tags": [],
+   "ts": 1798531353087
+  },
+  {
+   "k": "2-0.3",
+   "innings": 2,
+   "over": 0.3,
+   "txt": "Gurjapneet Singh to Danish Malewar, no run",
+   "bat": "Danish Malewar",
+   "bowl": "Gurjapneet Singh",
+   "tags": [],
+   "ts": 1798531350947
+  },
+  {
+   "k": "2-0.2",
+   "innings": 2,
+   "over": 0.2,
+   "txt": "Gurjapneet Singh to Danish Malewar, FOUR",
+   "bat": "Danish Malewar",
+   "bowl": "Gurjapneet Singh",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798531350522
+  },
+  {
+   "k": "2-0.1",
+   "innings": 2,
+   "over": 0.1,
+   "txt": "Gurjapneet Singh to Danish Malewar, no run",
+   "bat": "Danish Malewar",
+   "bowl": "Gurjapneet Singh",
+   "tags": [],
+   "ts": 1798531348833
   },
   {
    "k": "ov-50",
@@ -475,7 +745,7 @@
     "total": 8,
     "wides": 7
    },
-   "batting_team": true,
+   "batting_team": false,
    "id": 92
   }
  ],

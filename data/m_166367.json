@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-29T13:33:08+05:30",
- "generated_ist": "29 Dec, 01:33 PM IST",
+ "generated": "2026-12-29T13:36:15+05:30",
+ "generated_ist": "29 Dec, 01:36 PM IST",
  "match": {
   "id": "166367",
   "label": "GOA vs HP",
@@ -425,6 +425,55 @@
    },
    "batting_team": true,
    "id": 253
+  },
+  {
+   "team": "Himachal Pradesh",
+   "short": "HP",
+   "runs": 6,
+   "wickets": 0,
+   "overs": 0.5,
+   "rr": 7.2,
+   "batting": [
+    {
+     "name": "Vaibhav Sharma",
+     "out": "batting",
+     "runs": 6,
+     "balls": 5,
+     "fours": 0,
+     "sixes": 1,
+     "sr": 120
+    },
+    {
+     "name": "Shubham Arora",
+     "out": "batting",
+     "runs": 0,
+     "balls": 0,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Vasuki Koushik",
+     "overs": 0.5,
+     "maidens": 0,
+     "runs": 6,
+     "wickets": 0,
+     "econ": 7.2
+    }
+   ],
+   "fow": [],
+   "extras": {
+    "byes": 0,
+    "legByes": 0,
+    "noBalls": 0,
+    "penalty": 0,
+    "total": 0,
+    "wides": 0
+   },
+   "batting_team": false,
+   "id": 251
   }
  ],
  "snap": {
