@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-29T19:33:07+05:30",
- "generated_ist": "29 Dec, 07:33 PM IST",
+ "generated": "2026-12-29T19:36:05+05:30",
+ "generated_ist": "29 Dec, 07:36 PM IST",
  "match": {
   "id": "179403",
   "label": "MSS vs GB",
@@ -212,6 +212,18 @@
    "kind": "over",
    "runs": 14,
    "ts": 1798552648711
+  },
+  {
+   "k": "1-4.4",
+   "innings": 1,
+   "over": 4.4,
+   "txt": "Sumit Solanki to Kunal Khond, SIX",
+   "bat": "Kunal Khond",
+   "bowl": "Sumit Solanki",
+   "tags": [
+    "6"
+   ],
+   "ts": 1798552952733
   },
   {
    "k": "1-4.3",
@@ -547,10 +559,10 @@
   {
    "team": "Maharashtra Super Strikers",
    "short": "MSS",
-   "runs": 55,
+   "runs": 61,
    "wickets": 3,
-   "overs": 4.3,
-   "rr": 12.22,
+   "overs": 4.4,
+   "rr": 13.07,
    "batting": [
     {
      "name": "Rahul Lohar",
@@ -591,11 +603,11 @@
     {
      "name": "Kunal Khond",
      "out": "batting",
-     "runs": 26,
-     "balls": 9,
+     "runs": 32,
+     "balls": 10,
      "fours": 0,
-     "sixes": 4,
-     "sr": 288.89
+     "sixes": 5,
+     "sr": 320
     }
    ],
    "bowling": [
@@ -617,11 +629,11 @@
     },
     {
      "name": "Sumit Solanki",
-     "overs": 0.3,
+     "overs": 0.4,
      "maidens": 0,
-     "runs": 13,
+     "runs": 19,
      "wickets": 0,
-     "econ": 26
+     "econ": 28.5
     }
    ],
    "fow": [
