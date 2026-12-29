@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-29T14:01:16+05:30",
- "generated_ist": "29 Dec, 02:01 PM IST",
+ "generated": "2026-12-29T14:03:34+05:30",
+ "generated_ist": "29 Dec, 02:03 PM IST",
  "match": {
   "id": "148041",
   "label": "RSA vs ENG",
@@ -8,8 +8,8 @@
   "series": "England tour of South Africa, 2026-27",
   "venue": "SuperSport Park",
   "city": "Centurion",
-  "state": "Rain",
-  "status": "Day 4: Start delayed due to wet outfield - South Africa lead by 385 runs",
+  "state": "In Progress",
+  "status": "Day 4: 1st Session - South Africa lead by 385 runs",
   "start": "1:30 PM",
   "day": "2026-12-26",
   "toss": {
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798532760785",
+   "innings": 3,
+   "over": 0.0,
+   "txt": "It's cloudy and overcast, perfect bowling conditions? South Africa will not complain with a lead of 385 and a wicket in hand. No overnight declaration as England get into a huddle. The two overnight batters join them and will look to get this lead past 400 - Atkinson to start for the visitors with men at the boundary, just one slip",
+   "bat": "RSA",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798532760785
+  },
   {
    "k": "t-1798531643244",
    "innings": 3,
@@ -179,6 +190,46 @@
    "kind": "over",
    "runs": 3,
    "ts": 1798471971700
+  },
+  {
+   "k": "3-103.4",
+   "innings": 3,
+   "over": 103.4,
+   "txt": "Gus Atkinson to Marco Jansen, no run",
+   "bat": "Marco Jansen",
+   "bowl": "Gus Atkinson",
+   "tags": [],
+   "ts": 1798533141607
+  },
+  {
+   "k": "3-103.3",
+   "innings": 3,
+   "over": 103.3,
+   "txt": "Gus Atkinson to Marco Jansen, no run, on a good length and shaping back into the right-hander, Jansen closes the face of the bat and turns it to the on-side",
+   "bat": "Marco Jansen",
+   "bowl": "Gus Atkinson",
+   "tags": [],
+   "ts": 1798533102617
+  },
+  {
+   "k": "3-103.2",
+   "innings": 3,
+   "over": 103.2,
+   "txt": "Gus Atkinson to Marco Jansen, no run",
+   "bat": "Marco Jansen",
+   "bowl": "Gus Atkinson",
+   "tags": [],
+   "ts": 1798533068687
+  },
+  {
+   "k": "3-103.1",
+   "innings": 3,
+   "over": 103.1,
+   "txt": "Gus Atkinson to Marco Jansen, no run, short of a good length and just outside off - Jansen presses half-forward and defends it to the off-side",
+   "bat": "Marco Jansen",
+   "bowl": "Gus Atkinson",
+   "tags": [],
+   "ts": 1798533036622
   },
   {
    "k": "3-102.6",
