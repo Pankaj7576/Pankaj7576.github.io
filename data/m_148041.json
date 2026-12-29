@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-29T17:45:11+05:30",
- "generated_ist": "29 Dec, 05:45 PM IST",
+ "generated": "2026-12-29T17:48:07+05:30",
+ "generated_ist": "29 Dec, 05:48 PM IST",
  "match": {
   "id": "148041",
   "label": "RSA vs ENG",
@@ -136,6 +136,28 @@
    "ts": 1798544896230
   },
   {
+   "k": "ov-29",
+   "innings": 4,
+   "over": 29.99,
+   "txt": "Over 29 — 0 0 0 0 0 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 0,
+   "ts": 1798546566271
+  },
+  {
+   "k": "4-29.1",
+   "innings": 4,
+   "over": 29.1,
+   "txt": "Anrich Nortje to Jofra Archer, 1 run, to mid-wicket",
+   "bat": "Jofra Archer",
+   "bowl": "Anrich Nortje",
+   "tags": [],
+   "ts": 1798546626951
+  },
+  {
    "k": "ov-28",
    "innings": 4,
    "over": 28.99,
@@ -146,6 +168,46 @@
    "kind": "over",
    "runs": 4,
    "ts": 1798546325675
+  },
+  {
+   "k": "4-28.6",
+   "innings": 4,
+   "over": 28.6,
+   "txt": "Kagiso Rabada to Gus Atkinson, no run, 141ks well outside off, Atkinson raises his arms and lets it go",
+   "bat": "Gus Atkinson",
+   "bowl": "Kagiso Rabada",
+   "tags": [],
+   "ts": 1798546566269
+  },
+  {
+   "k": "4-28.5",
+   "innings": 4,
+   "over": 28.5,
+   "txt": "Kagiso Rabada to Gus Atkinson, no run, 144.4ks swinging away outside off, Atkinson leaves",
+   "bat": "Gus Atkinson",
+   "bowl": "Kagiso Rabada",
+   "tags": [],
+   "ts": 1798546531506
+  },
+  {
+   "k": "4-28.4",
+   "innings": 4,
+   "over": 28.4,
+   "txt": "Kagiso Rabada to Gus Atkinson, no run",
+   "bat": "Gus Atkinson",
+   "bowl": "Kagiso Rabada",
+   "tags": [],
+   "ts": 1798546500835
+  },
+  {
+   "k": "4-28.3",
+   "innings": 4,
+   "over": 28.3,
+   "txt": "Kagiso Rabada to Gus Atkinson, no run, three leaves in a row. The line remains outside off and Atkinson is happy to let it pass",
+   "bat": "Gus Atkinson",
+   "bowl": "Kagiso Rabada",
+   "tags": [],
+   "ts": 1798546466834
   },
   {
    "k": "4-28.2",
@@ -1325,10 +1387,10 @@
   {
    "team": "England",
    "short": "ENG",
-   "runs": 133,
+   "runs": 138,
    "wickets": 8,
-   "overs": 27.3,
-   "rr": 4.84,
+   "overs": 29.1,
+   "rr": 4.73,
    "batting": [
     {
      "name": "Emilio Gay",
@@ -1397,10 +1459,10 @@
      "name": "Gus Atkinson",
      "out": "batting",
      "runs": 7,
-     "balls": 6,
+     "balls": 12,
      "fours": 1,
      "sixes": 0,
-     "sr": 116.67
+     "sr": 58.33
     },
     {
      "name": "Ollie Robinson",
@@ -1414,21 +1476,21 @@
     {
      "name": "Jofra Archer",
      "out": "batting",
-     "runs": 0,
-     "balls": 1,
-     "fours": 0,
+     "runs": 5,
+     "balls": 5,
+     "fours": 1,
      "sixes": 0,
-     "sr": 0
+     "sr": 100
     }
    ],
    "bowling": [
     {
      "name": "Kagiso Rabada",
-     "overs": 6,
-     "maidens": 1,
+     "overs": 7,
+     "maidens": 2,
      "runs": 36,
      "wickets": 3,
-     "econ": 6
+     "econ": 5.1
     },
     {
      "name": "Dane Paterson",
@@ -1448,11 +1510,11 @@
     },
     {
      "name": "Anrich Nortje",
-     "overs": 7.3,
+     "overs": 8.1,
      "maidens": 1,
-     "runs": 35,
+     "runs": 40,
      "wickets": 4,
-     "econ": 4.7
+     "econ": 4.9
     }
    ],
    "fow": [
