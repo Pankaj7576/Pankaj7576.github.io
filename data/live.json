@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-29T20:03:05+05:30",
- "generated_ist": "29 Dec, 08:03 PM IST",
+ "generated": "2026-12-29T20:06:03+05:30",
+ "generated_ist": "29 Dec, 08:06 PM IST",
  "match": {
   "id": "179403",
   "label": "MSS vs GB",
@@ -322,6 +322,26 @@
    "kind": "over",
    "runs": 7,
    "ts": 1798554701848
+  },
+  {
+   "k": "1-8.2",
+   "innings": 1,
+   "over": 8.2,
+   "txt": "Karmdip Dodiya to Ajit Bagadi, 2 runs",
+   "bat": "Ajit Bagadi",
+   "bowl": "Karmdip Dodiya",
+   "tags": [],
+   "ts": 1798554825051
+  },
+  {
+   "k": "1-8.1",
+   "innings": 1,
+   "over": 8.1,
+   "txt": "Karmdip Dodiya to Mayur Masal, 1 run",
+   "bat": "Mayur Masal",
+   "bowl": "Karmdip Dodiya",
+   "tags": [],
+   "ts": 1798554780738
   },
   {
    "k": "ov-7",
@@ -894,28 +914,6 @@
     "6"
    ],
    "ts": 1798551481291
-  },
-  {
-   "k": "1-0.3",
-   "innings": 1,
-   "over": 0.3,
-   "txt": "Jayvir to Rohit Kharat, FOUR",
-   "bat": "Rohit Kharat",
-   "bowl": "Parmar Jayvir Malabhai",
-   "tags": [
-    "4"
-   ],
-   "ts": 1798551410433
-  },
-  {
-   "k": "1-0.2",
-   "innings": 1,
-   "over": 0.2,
-   "txt": "Jayvir to Rohit Kharat, no run",
-   "bat": "Rohit Kharat",
-   "bowl": "Parmar Jayvir Malabhai",
-   "tags": [],
-   "ts": 1798551397431
   }
  ],
  "posts": [],
@@ -923,10 +921,10 @@
   {
    "team": "Maharashtra Super Strikers",
    "short": "MSS",
-   "runs": 92,
+   "runs": 95,
    "wickets": 7,
-   "overs": 8,
-   "rr": 11.5,
+   "overs": 8.2,
+   "rr": 11.4,
    "batting": [
     {
      "name": "Rahul Lohar",
@@ -958,11 +956,11 @@
     {
      "name": "Ajit Bagadi",
      "out": "batting",
-     "runs": 28,
-     "balls": 16,
+     "runs": 30,
+     "balls": 17,
      "fours": 4,
      "sixes": 1,
-     "sr": 175
+     "sr": 176.47
     },
     {
      "name": "Kunal Khond",
@@ -1003,11 +1001,11 @@
     {
      "name": "Mayur Masal",
      "out": "batting",
-     "runs": 3,
-     "balls": 2,
+     "runs": 4,
+     "balls": 3,
      "fours": 0,
      "sixes": 0,
-     "sr": 150
+     "sr": 133.33
     }
    ],
    "bowling": [
@@ -1045,11 +1043,11 @@
     },
     {
      "name": "Karmdip Dodiya",
-     "overs": 1,
+     "overs": 1.2,
      "maidens": 0,
-     "runs": 5,
+     "runs": 8,
      "wickets": 2,
-     "econ": 5
+     "econ": 6
     }
    ],
    "fow": [
