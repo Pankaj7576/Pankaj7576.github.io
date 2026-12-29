@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-29T16:54:14+05:30",
- "generated_ist": "29 Dec, 04:54 PM IST",
+ "generated": "2026-12-29T16:57:21+05:30",
+ "generated_ist": "29 Dec, 04:57 PM IST",
  "match": {
   "id": "148041",
   "label": "RSA vs ENG",
@@ -9,7 +9,7 @@
   "venue": "SuperSport Park",
   "city": "Centurion",
   "state": "In Progress",
-  "status": "Day 4: 2nd Session - England need 317 runs",
+  "status": "Day 4: 2nd Session - England need 312 runs",
   "start": "1:30 PM",
   "day": "2026-12-26",
   "toss": {
@@ -102,6 +102,48 @@
    "kind": "over",
    "runs": 7,
    "ts": 1798543326936
+  },
+  {
+   "k": "4-18.5",
+   "innings": 4,
+   "over": 18.5,
+   "txt": "Marco Jansen to Jordan Cox, FOUR, square of the wicket",
+   "bat": "Jordan Cox",
+   "bowl": "Marco Jansen",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798543535810
+  },
+  {
+   "k": "4-18.4",
+   "innings": 4,
+   "over": 18.4,
+   "txt": "Marco Jansen to Jordan Cox, no run, sprays this one down the leg as Jordan Cox fails to get any bat to it. The keeper dives to his left to make the stop",
+   "bat": "Jordan Cox",
+   "bowl": "Marco Jansen",
+   "tags": [],
+   "ts": 1798543500808
+  },
+  {
+   "k": "4-18.3",
+   "innings": 4,
+   "over": 18.3,
+   "txt": "Marco Jansen to Joe Root, leg byes, 1 run, drifting into the pads as Root misses the tuck, and the ball deflects off his pad towards square leg",
+   "bat": "Joe Root",
+   "bowl": "Marco Jansen",
+   "tags": [],
+   "ts": 1798543478212
+  },
+  {
+   "k": "4-18.2",
+   "innings": 4,
+   "over": 18.2,
+   "txt": "Marco Jansen to Joe Root, no run",
+   "bat": "Joe Root",
+   "bowl": "Marco Jansen",
+   "tags": [],
+   "ts": 1798543420792
   },
   {
    "k": "4-18.1",
@@ -1046,10 +1088,10 @@
   {
    "team": "England",
    "short": "ENG",
-   "runs": 92,
+   "runs": 93,
    "wickets": 5,
-   "overs": 18.1,
-   "rr": 5.06,
+   "overs": 18.4,
+   "rr": 4.98,
    "batting": [
     {
      "name": "Emilio Gay",
@@ -1082,10 +1124,10 @@
      "name": "Joe Root",
      "out": "batting",
      "runs": 20,
-     "balls": 38,
+     "balls": 40,
      "fours": 3,
      "sixes": 0,
-     "sr": 52.63
+     "sr": 50
     },
     {
      "name": "Harry Brook",
@@ -1109,10 +1151,10 @@
      "name": "Jordan Cox",
      "out": "batting",
      "runs": 15,
-     "balls": 19,
+     "balls": 20,
      "fours": 3,
      "sixes": 0,
-     "sr": 78.95
+     "sr": 75
     }
    ],
    "bowling": [
@@ -1134,11 +1176,11 @@
     },
     {
      "name": "Marco Jansen",
-     "overs": 3.1,
+     "overs": 3.4,
      "maidens": 1,
      "runs": 6,
      "wickets": 0,
-     "econ": 1.9
+     "econ": 1.6
     },
     {
      "name": "Anrich Nortje",
@@ -1183,10 +1225,10 @@
    ],
    "extras": {
     "byes": 6,
-    "legByes": 5,
+    "legByes": 6,
     "noBalls": 6,
     "penalty": 0,
-    "total": 17,
+    "total": 18,
     "wides": 0
    },
    "batting_team": true,

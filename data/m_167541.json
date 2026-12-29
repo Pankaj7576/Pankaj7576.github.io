@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-29T16:54:09+05:30",
- "generated_ist": "29 Dec, 04:54 PM IST",
+ "generated": "2026-12-29T16:57:14+05:30",
+ "generated_ist": "29 Dec, 04:57 PM IST",
  "match": {
   "id": "167541",
   "label": "MLS vs HBH",
@@ -9,7 +9,7 @@
   "venue": "Bellerive Oval",
   "city": "Hobart",
   "state": "In Progress",
-  "status": "Hobart Hurricanes need 72 runs in 22 balls",
+  "status": "Hobart Hurricanes need 69 runs in 20 balls",
   "start": "1:45 PM",
   "day": "2026-12-29",
   "toss": {
@@ -157,6 +157,26 @@
    "kind": "over",
    "runs": 9,
    "ts": 1798543215906
+  },
+  {
+   "k": "2-16.4",
+   "innings": 2,
+   "over": 16.4,
+   "txt": "Liam Hatcher to Adam Zampa, 1 run, 142.8kph, follows him down leg with this length ball, and Zampa scoops it in the air through square leg",
+   "bat": "Adam Zampa",
+   "bowl": "Liam Hatcher",
+   "tags": [],
+   "ts": 1798543466636
+  },
+  {
+   "k": "2-16.3",
+   "innings": 2,
+   "over": 16.3,
+   "txt": "Liam Hatcher to Adam Zampa, 2 runs, full around middle",
+   "bat": "Adam Zampa",
+   "bowl": "Liam Hatcher",
+   "tags": [],
+   "ts": 1798543427514
   },
   {
    "k": "2-16.2",
@@ -530,10 +550,10 @@
   {
    "team": "Hobart Hurricanes",
    "short": "HBH",
-   "runs": 133,
+   "runs": 137,
    "wickets": 8,
-   "overs": 16.2,
-   "rr": 8.14,
+   "overs": 17,
+   "rr": 8.06,
    "batting": [
     {
      "name": "Shai Hope",
@@ -602,10 +622,10 @@
      "name": "Nathan Ellis",
      "out": "batting",
      "runs": 9,
-     "balls": 6,
+     "balls": 8,
      "fours": 2,
      "sixes": 0,
-     "sr": 150
+     "sr": 112.5
     },
     {
      "name": "Rishad Hossain",
@@ -619,11 +639,11 @@
     {
      "name": "Adam Zampa",
      "out": "batting",
-     "runs": 0,
-     "balls": 0,
+     "runs": 3,
+     "balls": 2,
      "fours": 0,
      "sixes": 0,
-     "sr": 0
+     "sr": 150
     }
    ],
    "bowling": [
@@ -637,11 +657,11 @@
     },
     {
      "name": "Liam Hatcher",
-     "overs": 3.2,
+     "overs": 4,
      "maidens": 0,
-     "runs": 27,
+     "runs": 31,
      "wickets": 2,
-     "econ": 8.1
+     "econ": 7.8
     },
     {
      "name": "Glenn Maxwell",
@@ -731,8 +751,8 @@
     "legByes": 0,
     "noBalls": 0,
     "penalty": 0,
-    "total": 1,
-    "wides": 1
+    "total": 2,
+    "wides": 2
    },
    "batting_team": true,
    "id": 194
