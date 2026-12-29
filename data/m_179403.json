@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-29T20:19:54+05:30",
- "generated_ist": "29 Dec, 08:19 PM IST",
+ "generated": "2026-12-29T20:25:04+05:30",
+ "generated_ist": "29 Dec, 08:25 PM IST",
  "match": {
   "id": "179403",
   "label": "MSS vs GB",
@@ -8,8 +8,8 @@
   "series": "Indian Softball Cricket League 2026",
   "venue": "Acharya Stadium",
   "city": "Bengaluru",
-  "state": "Innings Break",
-  "status": "Innings Break",
+  "state": "In Progress",
+  "status": "Gujarat Badgers need 95 runs in 51 balls",
   "start": "7:00 PM",
   "day": "2026-12-29",
   "toss": {
@@ -17,7 +17,7 @@
    "tossWinnerName": "Gujarat Badgers",
    "decision": "Bowling"
   },
-  "result": "Innings Break",
+  "result": "",
   "team1": "Maharashtra Super Strikers",
   "team2": "Gujarat Badgers",
   "team1s": "MSS",
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798555905956",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Jay Mandaliya and Heval Patel are at the crease. Jay Mandaliya is on strike. Najir Shaikh will open the attack",
+   "bat": "GB",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798555905956
+  },
   {
    "k": "t-1798555161483",
    "innings": 1,
@@ -134,6 +145,38 @@
    "tags": [],
    "kind": "text",
    "ts": 1798554411612
+  },
+  {
+   "k": "2-0.3",
+   "innings": 2,
+   "over": 0.3,
+   "txt": "Najir Shaikh to Jay Mandaliya, no run",
+   "bat": "Jay Mandaliya",
+   "bowl": "Najir Shaikh",
+   "tags": [],
+   "ts": 1798555909032
+  },
+  {
+   "k": "2-0.2",
+   "innings": 2,
+   "over": 0.2,
+   "txt": "Najir Shaikh to Jay Mandaliya, no run",
+   "bat": "Jay Mandaliya",
+   "bowl": "Najir Shaikh",
+   "tags": [],
+   "ts": 1798555908604
+  },
+  {
+   "k": "2-0.1",
+   "innings": 2,
+   "over": 0.1,
+   "txt": "Najir Shaikh to Jay Mandaliya, FOUR",
+   "bat": "Jay Mandaliya",
+   "bowl": "Najir Shaikh",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798555908195
   },
   {
    "k": "ov-9",
@@ -492,8 +535,57 @@
     "total": 4,
     "wides": 2
    },
-   "batting_team": true,
+   "batting_team": false,
    "id": 3943
+  },
+  {
+   "team": "Gujarat Badgers",
+   "short": "GB",
+   "runs": 4,
+   "wickets": 0,
+   "overs": 0.4,
+   "rr": 6,
+   "batting": [
+    {
+     "name": "Jay Mandaliya",
+     "out": "batting",
+     "runs": 4,
+     "balls": 4,
+     "fours": 1,
+     "sixes": 0,
+     "sr": 100
+    },
+    {
+     "name": "Heval Patel",
+     "out": "batting",
+     "runs": 0,
+     "balls": 0,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Najir Shaikh",
+     "overs": 0.4,
+     "maidens": 0,
+     "runs": 4,
+     "wickets": 0,
+     "econ": 6
+    }
+   ],
+   "fow": [],
+   "extras": {
+    "byes": 0,
+    "legByes": 0,
+    "noBalls": 0,
+    "penalty": 0,
+    "total": 0,
+    "wides": 0
+   },
+   "batting_team": true,
+   "id": 3783
   }
  ],
  "snap": {
