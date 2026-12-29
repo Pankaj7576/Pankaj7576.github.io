@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-29T14:09:18+05:30",
- "generated_ist": "29 Dec, 02:09 PM IST",
+ "generated": "2026-12-29T14:12:18+05:30",
+ "generated_ist": "29 Dec, 02:12 PM IST",
  "match": {
   "id": "166407",
   "label": "BEN vs ASM",
@@ -9,7 +9,7 @@
   "venue": "JSCA Oval Ground",
   "city": "Ranchi",
   "state": "In Progress",
-  "status": "Assam need 370 runs",
+  "status": "Assam need 363 runs",
   "start": "8:45 AM",
   "day": "2026-12-29",
   "toss": {
@@ -37,15 +37,58 @@
  },
  "balls": [
   {
-   "k": "t-1798533066779",
+   "k": "t-1798533560405",
    "innings": 2,
    "over": 0.0,
-   "txt": "Shahbaz Ahmed, Left arm orthodox, comes into the attack",
+   "txt": "Denish Das, right handed bat, comes to the crease",
+   "bat": "Denish Das",
+   "bowl": "Shahbaz Ahmed",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798533560405
+  },
+  {
+   "k": "t-1798533555713",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Shahbaz Ahmed to Nibir Deka, THATS OUT!! Run Out!!",
    "bat": "Nibir Deka",
    "bowl": "Shahbaz Ahmed",
    "tags": [],
    "kind": "text",
-   "ts": 1798533066779
+   "ts": 1798533555713
+  },
+  {
+   "k": "ov-10",
+   "innings": 2,
+   "over": 10.99,
+   "txt": "Over 10 — 0 W 2 0 0 4",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 6,
+   "ts": 1798533575074
+  },
+  {
+   "k": "2-10.2",
+   "innings": 2,
+   "over": 10.2,
+   "txt": "Sayed Irfan Aftab to Saurav Dihingia, no run",
+   "bat": "Saurav Dihingia",
+   "bowl": "Sayed Irfan Aftab",
+   "tags": [],
+   "ts": 1798533584957
+  },
+  {
+   "k": "2-10.1",
+   "innings": 2,
+   "over": 10.1,
+   "txt": "Sayed Irfan Aftab to Denish Das, 1 run",
+   "bat": "Denish Das",
+   "bowl": "Sayed Irfan Aftab",
+   "tags": [],
+   "ts": 1798533584487
   },
   {
    "k": "ov-9",
@@ -58,6 +101,60 @@
    "kind": "over",
    "runs": 13,
    "ts": 1798533188528
+  },
+  {
+   "k": "2-9.6",
+   "innings": 2,
+   "over": 9.6,
+   "txt": "Shahbaz Ahmed to Saurav Dihingia, FOUR",
+   "bat": "Saurav Dihingia",
+   "bowl": "Shahbaz Ahmed",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798533575072
+  },
+  {
+   "k": "2-9.5",
+   "innings": 2,
+   "over": 9.5,
+   "txt": "Shahbaz Ahmed to Saurav Dihingia, no run",
+   "bat": "Saurav Dihingia",
+   "bowl": "Shahbaz Ahmed",
+   "tags": [],
+   "ts": 1798533573481
+  },
+  {
+   "k": "2-9.4",
+   "innings": 2,
+   "over": 9.4,
+   "txt": "Shahbaz Ahmed to Saurav Dihingia, no run",
+   "bat": "Saurav Dihingia",
+   "bowl": "Shahbaz Ahmed",
+   "tags": [],
+   "ts": 1798533573015
+  },
+  {
+   "k": "2-9.3",
+   "innings": 2,
+   "over": 9.3,
+   "txt": "Shahbaz Ahmed to Saurav Dihingia, 2 runs",
+   "bat": "Saurav Dihingia",
+   "bowl": "Shahbaz Ahmed",
+   "tags": [],
+   "ts": 1798533572487
+  },
+  {
+   "k": "2-9.2",
+   "innings": 2,
+   "over": 9.2,
+   "txt": "Shahbaz Ahmed to Nibir Deka, out Nibir Deka Run Out!! Nibir Deka run out (Pramanik) 36(29) [4s-5 6s-1]",
+   "bat": "Nibir Deka",
+   "bowl": "Shahbaz Ahmed",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798533556529
   },
   {
    "k": "2-9.1",
@@ -148,18 +245,6 @@
    "ts": 1798533181525
   },
   {
-   "k": "ov-7",
-   "innings": 2,
-   "over": 7.99,
-   "txt": "Over 7 — 0 1 0 0 2 6",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 9,
-   "ts": 1798533059777
-  },
-  {
    "k": "2-7.6",
    "innings": 2,
    "over": 7.6,
@@ -198,90 +283,6 @@
    "bowl": "Shahbaz Ahmed",
    "tags": [],
    "ts": 1798533077018
-  },
-  {
-   "k": "2-7.2",
-   "innings": 2,
-   "over": 7.2,
-   "txt": "Shahbaz Ahmed to Nibir Deka, SIX",
-   "bat": "Nibir Deka",
-   "bowl": "Shahbaz Ahmed",
-   "tags": [
-    "6"
-   ],
-   "ts": 1798533074415
-  },
-  {
-   "k": "2-7.1",
-   "innings": 2,
-   "over": 7.1,
-   "txt": "Shahbaz Ahmed to Nibir Deka, no run",
-   "bat": "Nibir Deka",
-   "bowl": "Shahbaz Ahmed",
-   "tags": [],
-   "ts": 1798533072744
-  },
-  {
-   "k": "2-6.6",
-   "innings": 2,
-   "over": 6.6,
-   "txt": "Sayed Irfan Aftab to Saurav Dihingia, SIX",
-   "bat": "Saurav Dihingia",
-   "bowl": "Sayed Irfan Aftab",
-   "tags": [
-    "6"
-   ],
-   "ts": 1798533059775
-  },
-  {
-   "k": "2-6.5",
-   "innings": 2,
-   "over": 6.5,
-   "txt": "Sayed Irfan Aftab to Saurav Dihingia, 2 runs",
-   "bat": "Saurav Dihingia",
-   "bowl": "Sayed Irfan Aftab",
-   "tags": [],
-   "ts": 1798533058279
-  },
-  {
-   "k": "2-6.4",
-   "innings": 2,
-   "over": 6.4,
-   "txt": "Sayed Irfan Aftab to Saurav Dihingia, no run",
-   "bat": "Saurav Dihingia",
-   "bowl": "Sayed Irfan Aftab",
-   "tags": [],
-   "ts": 1798533056047
-  },
-  {
-   "k": "2-6.3",
-   "innings": 2,
-   "over": 6.3,
-   "txt": "Sayed Irfan Aftab to Saurav Dihingia, no run",
-   "bat": "Saurav Dihingia",
-   "bowl": "Sayed Irfan Aftab",
-   "tags": [],
-   "ts": 1798532457448
-  },
-  {
-   "k": "2-6.2",
-   "innings": 2,
-   "over": 6.2,
-   "txt": "Sayed Irfan Aftab to Nibir Deka, 1 run",
-   "bat": "Nibir Deka",
-   "bowl": "Sayed Irfan Aftab",
-   "tags": [],
-   "ts": 1798532457113
-  },
-  {
-   "k": "2-6.1",
-   "innings": 2,
-   "over": 6.1,
-   "txt": "Sayed Irfan Aftab to Nibir Deka, no run",
-   "bat": "Nibir Deka",
-   "bowl": "Sayed Irfan Aftab",
-   "tags": [],
-   "ts": 1798532413839
   }
  ],
  "posts": [],
@@ -484,28 +485,37 @@
   {
    "team": "Assam",
    "short": "ASM",
-   "runs": 83,
-   "wickets": 0,
-   "overs": 9.1,
-   "rr": 9.05,
+   "runs": 90,
+   "wickets": 1,
+   "overs": 10.2,
+   "rr": 8.71,
    "batting": [
     {
      "name": "Nibir Deka",
-     "out": "batting",
+     "out": "run out (Pradipta Pramanik)",
      "runs": 36,
-     "balls": 28,
+     "balls": 29,
      "fours": 5,
      "sixes": 1,
-     "sr": 128.57
+     "sr": 124.14
     },
     {
      "name": "Saurav Dihingia",
      "out": "batting",
-     "runs": 47,
-     "balls": 27,
-     "fours": 8,
+     "runs": 53,
+     "balls": 32,
+     "fours": 9,
      "sixes": 1,
-     "sr": 174.07
+     "sr": 165.62
+    },
+    {
+     "name": "Denish Das",
+     "out": "batting",
+     "runs": 1,
+     "balls": 1,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 100
     }
    ],
    "bowling": [
@@ -527,22 +537,29 @@
     },
     {
      "name": "Sayed Irfan Aftab",
-     "overs": 3,
+     "overs": 3.2,
      "maidens": 0,
-     "runs": 34,
+     "runs": 35,
      "wickets": 0,
-     "econ": 11.3
+     "econ": 10.5
     },
     {
      "name": "Shahbaz Ahmed",
-     "overs": 1.1,
+     "overs": 2,
      "maidens": 0,
-     "runs": 9,
+     "runs": 15,
      "wickets": 0,
-     "econ": 7.7
+     "econ": 7.5
     }
    ],
-   "fow": [],
+   "fow": [
+    {
+     "name": "Nibir Deka",
+     "over": 9.2,
+     "runs": 83,
+     "n": 1
+    }
+   ],
    "extras": {
     "byes": 0,
     "legByes": 0,

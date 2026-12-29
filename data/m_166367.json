@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-29T14:09:14+05:30",
- "generated_ist": "29 Dec, 02:09 PM IST",
+ "generated": "2026-12-29T14:12:12+05:30",
+ "generated_ist": "29 Dec, 02:12 PM IST",
  "match": {
   "id": "166367",
   "label": "GOA vs HP",
@@ -9,7 +9,7 @@
   "venue": "Narendra Modi Stadium B Ground",
   "city": "Ahmedabad",
   "state": "In Progress",
-  "status": "Himachal Pradesh need 278 runs",
+  "status": "Himachal Pradesh need 272 runs",
   "start": "9:00 AM",
   "day": "2026-12-29",
   "toss": {
@@ -37,26 +37,36 @@
  },
  "balls": [
   {
-   "k": "t-1798533397772",
+   "k": "ov-7",
    "innings": 2,
-   "over": 0.0,
-   "txt": "Ekant Sen, right handed bat, comes to the crease",
-   "bat": "Ekant Sen",
-   "bowl": "V Koushik",
+   "over": 7.99,
+   "txt": "Over 7 — 0 0 0 1 6 0",
+   "bat": "",
+   "bowl": "",
    "tags": [],
-   "kind": "text",
-   "ts": 1798533397772
+   "kind": "over",
+   "runs": 7,
+   "ts": 1798533438036
   },
   {
-   "k": "t-1798533391895",
+   "k": "2-7.2",
    "innings": 2,
-   "over": 0.0,
-   "txt": "V Koushik to Shubham Arora, THATS OUT!! Bowled!!",
-   "bat": "Shubham Arora",
-   "bowl": "V Koushik",
+   "over": 7.2,
+   "txt": "Ruthvik Naik to Ekant Sen, no run",
+   "bat": "Ekant Sen",
+   "bowl": "Ruthvik Naik",
    "tags": [],
-   "kind": "text",
-   "ts": 1798533391895
+   "ts": 1798533442919
+  },
+  {
+   "k": "2-7.1",
+   "innings": 2,
+   "over": 7.1,
+   "txt": "Ruthvik Naik to Ekant Sen, no run",
+   "bat": "Ekant Sen",
+   "bowl": "Ruthvik Naik",
+   "tags": [],
+   "ts": 1798533440619
   },
   {
    "k": "ov-6",
@@ -69,6 +79,28 @@
    "kind": "over",
    "runs": 6,
    "ts": 1798533425348
+  },
+  {
+   "k": "2-6.6",
+   "innings": 2,
+   "over": 6.6,
+   "txt": "V Koushik to Vaibhav Sharma, no run",
+   "bat": "Vaibhav Sharma",
+   "bowl": "Vasuki Koushik",
+   "tags": [],
+   "ts": 1798533438034
+  },
+  {
+   "k": "2-6.5",
+   "innings": 2,
+   "over": 6.5,
+   "txt": "V Koushik to Vaibhav Sharma, SIX",
+   "bat": "Vaibhav Sharma",
+   "bowl": "Vasuki Koushik",
+   "tags": [
+    "6"
+   ],
+   "ts": 1798533435610
   },
   {
    "k": "2-6.4",
@@ -185,18 +217,6 @@
    "ts": 1798533411631
   },
   {
-   "k": "ov-4",
-   "innings": 2,
-   "over": 4.99,
-   "txt": "Over 4 — 0 0 0 0 1 0",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 1,
-   "ts": 1798533243961
-  },
-  {
    "k": "2-4.6",
    "innings": 2,
    "over": 4.6,
@@ -245,28 +265,6 @@
    "bowl": "Vasuki Koushik",
    "tags": [],
    "ts": 1798533399180
-  },
-  {
-   "k": "2-4.1",
-   "innings": 2,
-   "over": 4.1,
-   "txt": "V Koushik to Shubham Arora, out Bowled!! Shubham Arora b V Koushik 19(15) [4s-4]",
-   "bat": "Shubham Arora",
-   "bowl": "Vasuki Koushik",
-   "tags": [
-    "W"
-   ],
-   "ts": 1798533392723
-  },
-  {
-   "k": "2-3.6",
-   "innings": 2,
-   "over": 3.6,
-   "txt": "Ruthvik Naik to Vaibhav Sharma, no run",
-   "bat": "Vaibhav Sharma",
-   "bowl": "Ruthvik Naik",
-   "tags": [],
-   "ts": 1798533243959
   }
  ],
  "posts": [],

@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-29T14:09:19+05:30",
- "generated_ist": "29 Dec, 02:09 PM IST",
+ "generated": "2026-12-29T14:12:21+05:30",
+ "generated_ist": "29 Dec, 02:12 PM IST",
  "match": {
   "id": "166427",
   "label": "KER vs PDC",
@@ -37,6 +37,28 @@
  },
  "balls": [
   {
+   "k": "t-1798533617669",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Drinks are on the field now",
+   "bat": "PDC",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798533617669
+  },
+  {
+   "k": "t-1798533489076",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Karthik B Nair, right-arm leg break, comes into the attack",
+   "bat": "Parameeswaran Sivaraman",
+   "bowl": "Karthik B Nair",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798533489076
+  },
+  {
    "k": "t-1798533129972",
    "innings": 2,
    "over": 0.0,
@@ -46,6 +68,18 @@
    "tags": [],
    "kind": "text",
    "ts": 1798533129972
+  },
+  {
+   "k": "ov-18",
+   "innings": 2,
+   "over": 18.99,
+   "txt": "Over 18 — 4 1 1 0 0 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 6,
+   "ts": 1798533611226
   },
   {
    "k": "ov-17",
@@ -58,6 +92,68 @@
    "kind": "over",
    "runs": 6,
    "ts": 1798533482491
+  },
+  {
+   "k": "2-17.6",
+   "innings": 2,
+   "over": 17.6,
+   "txt": "Karthik B Nair to Parameeswaran Sivaraman, no run",
+   "bat": "Parameeswaran Sivaraman",
+   "bowl": "Karthik B Nair",
+   "tags": [],
+   "ts": 1798533611224
+  },
+  {
+   "k": "2-17.5",
+   "innings": 2,
+   "over": 17.5,
+   "txt": "Karthik B Nair to Parameeswaran Sivaraman, no run",
+   "bat": "Parameeswaran Sivaraman",
+   "bowl": "Karthik B Nair",
+   "tags": [],
+   "ts": 1798533610719
+  },
+  {
+   "k": "2-17.4",
+   "innings": 2,
+   "over": 17.4,
+   "txt": "Karthik B Nair to Parameeswaran Sivaraman, no run",
+   "bat": "Parameeswaran Sivaraman",
+   "bowl": "Karthik B Nair",
+   "tags": [],
+   "ts": 1798533610182
+  },
+  {
+   "k": "2-17.3",
+   "innings": 2,
+   "over": 17.3,
+   "txt": "Karthik B Nair to Shashank Singh, 1 run",
+   "bat": "Shashank Singh",
+   "bowl": "Karthik B Nair",
+   "tags": [],
+   "ts": 1798533608807
+  },
+  {
+   "k": "2-17.2",
+   "innings": 2,
+   "over": 17.2,
+   "txt": "Karthik B Nair to Parameeswaran Sivaraman, 1 run",
+   "bat": "Parameeswaran Sivaraman",
+   "bowl": "Karthik B Nair",
+   "tags": [],
+   "ts": 1798533498198
+  },
+  {
+   "k": "2-17.1",
+   "innings": 2,
+   "over": 17.1,
+   "txt": "Karthik B Nair to Parameeswaran Sivaraman, FOUR",
+   "bat": "Parameeswaran Sivaraman",
+   "bowl": "Karthik B Nair",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798533496759
   },
   {
    "k": "ov-16",
@@ -288,6 +384,16 @@
    "bowl": "Mampuzha Harikrishnan",
    "tags": [],
    "ts": 1798532966546
+  },
+  {
+   "k": "2-13.5",
+   "innings": 2,
+   "over": 13.5,
+   "txt": "MU Harikrishnan to Shashank Singh, no run",
+   "bat": "Shashank Singh",
+   "bowl": "Mampuzha Harikrishnan",
+   "tags": [],
+   "ts": 1798532966030
   }
  ],
  "posts": [],
@@ -490,10 +596,10 @@
   {
    "team": "Puducherry",
    "short": "PDC",
-   "runs": 90,
+   "runs": 96,
    "wickets": 3,
-   "overs": 16.5,
-   "rr": 5.35,
+   "overs": 18,
+   "rr": 5.33,
    "batting": [
     {
      "name": "Logesh Prabagaran",
@@ -525,30 +631,30 @@
     {
      "name": "Parameeswaran Sivaraman",
      "out": "batting",
-     "runs": 30,
-     "balls": 28,
-     "fours": 1,
+     "runs": 35,
+     "balls": 33,
+     "fours": 2,
      "sixes": 2,
-     "sr": 107.14
+     "sr": 106.06
     },
     {
      "name": "Shashank Singh",
      "out": "batting",
-     "runs": 18,
-     "balls": 26,
+     "runs": 19,
+     "balls": 28,
      "fours": 1,
      "sixes": 1,
-     "sr": 69.23
+     "sr": 67.86
     }
    ],
    "bowling": [
     {
      "name": "Eden Apple Tom",
-     "overs": 4.5,
+     "overs": 5,
      "maidens": 1,
      "runs": 21,
      "wickets": 2,
-     "econ": 4.3
+     "econ": 4.2
     },
     {
      "name": "Abhijith Praveen V",
@@ -571,6 +677,14 @@
      "overs": 4,
      "maidens": 0,
      "runs": 24,
+     "wickets": 0,
+     "econ": 6
+    },
+    {
+     "name": "Karthik B Nair",
+     "overs": 1,
+     "maidens": 0,
+     "runs": 6,
      "wickets": 0,
      "econ": 6
     }
