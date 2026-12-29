@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-29T17:03:07+05:30",
- "generated_ist": "29 Dec, 05:03 PM IST",
+ "generated": "2026-12-29T17:06:03+05:30",
+ "generated_ist": "29 Dec, 05:06 PM IST",
  "match": {
   "id": "166313",
   "label": "TN vs VID",
@@ -9,7 +9,7 @@
   "venue": "Sanosara Cricket Ground B",
   "city": "Rajkot",
   "state": "In Progress",
-  "status": "Vidarbha need 20 runs in 17 balls",
+  "status": "Vidarbha need 2 runs in 10 balls",
   "start": "9:00 AM",
   "day": "2026-12-29",
   "toss": {
@@ -114,6 +114,40 @@
    "ts": 1798542904891
   },
   {
+   "k": "ov-48",
+   "innings": 2,
+   "over": 48.99,
+   "txt": "Over 48 — 4 6 2 1 4 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 18,
+   "ts": 1798544026326
+  },
+  {
+   "k": "2-48.2",
+   "innings": 2,
+   "over": 48.2,
+   "txt": "Gurjapneet Singh to Nachiket Bhute, FOUR",
+   "bat": "Nachiket Bhute",
+   "bowl": "Gurjapneet Singh",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798544077081
+  },
+  {
+   "k": "2-48.1",
+   "innings": 2,
+   "over": 48.1,
+   "txt": "Gurjapneet Singh to Nachiket Bhute, no run",
+   "bat": "Nachiket Bhute",
+   "bowl": "Gurjapneet Singh",
+   "tags": [],
+   "ts": 1798544039334
+  },
+  {
    "k": "ov-47",
    "innings": 2,
    "over": 47.99,
@@ -124,6 +158,60 @@
    "kind": "over",
    "runs": 12,
    "ts": 1798543749123
+  },
+  {
+   "k": "2-47.6",
+   "innings": 2,
+   "over": 47.6,
+   "txt": "Sonu Yadav to Nachiket Bhute, 1 run",
+   "bat": "Nachiket Bhute",
+   "bowl": "Sonu Yadav",
+   "tags": [],
+   "ts": 1798544026324
+  },
+  {
+   "k": "2-47.5",
+   "innings": 2,
+   "over": 47.5,
+   "txt": "Sonu Yadav to Nachiket Bhute, FOUR",
+   "bat": "Nachiket Bhute",
+   "bowl": "Sonu Yadav",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798544024626
+  },
+  {
+   "k": "2-47.4",
+   "innings": 2,
+   "over": 47.4,
+   "txt": "Sonu Yadav to Yash Kadam, 1 run",
+   "bat": "Yash Kadam",
+   "bowl": "Sonu Yadav",
+   "tags": [],
+   "ts": 1798544023165
+  },
+  {
+   "k": "2-47.3",
+   "innings": 2,
+   "over": 47.3,
+   "txt": "Sonu Yadav to Yash Kadam, 2 runs",
+   "bat": "Yash Kadam",
+   "bowl": "Sonu Yadav",
+   "tags": [],
+   "ts": 1798544021527
+  },
+  {
+   "k": "2-47.2",
+   "innings": 2,
+   "over": 47.2,
+   "txt": "Sonu Yadav to Yash Kadam, SIX",
+   "bat": "Yash Kadam",
+   "bowl": "Sonu Yadav",
+   "tags": [
+    "6"
+   ],
+   "ts": 1798544020141
   },
   {
    "k": "2-47.1",
@@ -755,10 +843,10 @@
   {
    "team": "Vidarbha",
    "short": "VID",
-   "runs": 290,
+   "runs": 308,
    "wickets": 5,
-   "overs": 47.1,
-   "rr": 6.15,
+   "overs": 48.2,
+   "rr": 6.37,
    "batting": [
     {
      "name": "Danish Malewar",
@@ -808,38 +896,38 @@
     {
      "name": "Nachiket Bhute",
      "out": "batting",
-     "runs": 9,
-     "balls": 5,
-     "fours": 0,
+     "runs": 18,
+     "balls": 9,
+     "fours": 2,
      "sixes": 1,
-     "sr": 180
+     "sr": 200
     },
     {
      "name": "Yash Kadam",
      "out": "batting",
-     "runs": 8,
-     "balls": 5,
+     "runs": 17,
+     "balls": 8,
      "fours": 1,
-     "sixes": 0,
-     "sr": 160
+     "sixes": 1,
+     "sr": 212.5
     }
    ],
    "bowling": [
     {
      "name": "Gurjapneet Singh",
-     "overs": 9,
+     "overs": 9.2,
      "maidens": 0,
-     "runs": 70,
+     "runs": 74,
      "wickets": 3,
-     "econ": 7.8
+     "econ": 7.9
     },
     {
      "name": "Sonu Yadav",
-     "overs": 7.1,
+     "overs": 8,
      "maidens": 0,
-     "runs": 42,
+     "runs": 56,
      "wickets": 1,
-     "econ": 5.9
+     "econ": 7
     },
     {
      "name": "Ravisrinivasan Sai Kishore",

@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-29T17:03:15+05:30",
- "generated_ist": "29 Dec, 05:03 PM IST",
+ "generated": "2026-12-29T17:06:07+05:30",
+ "generated_ist": "29 Dec, 05:06 PM IST",
  "match": {
   "id": "167541",
   "label": "MLS vs HBH",
@@ -8,8 +8,8 @@
   "series": "Big Bash League 2026-27",
   "venue": "Bellerive Oval",
   "city": "Hobart",
-  "state": "In Progress",
-  "status": "Hobart Hurricanes need 65 runs in 12 balls",
+  "state": "Complete",
+  "status": "Melbourne Stars won by 62 runs",
   "start": "1:45 PM",
   "day": "2026-12-29",
   "toss": {
@@ -17,7 +17,7 @@
    "tossWinnerName": "Hobart Hurricanes",
    "decision": "Bowling"
   },
-  "result": "",
+  "result": "Melbourne Stars won by 62 runs",
   "team1": "Hobart Hurricanes",
   "team2": "Melbourne Stars",
   "team1s": "HBH",
@@ -36,6 +36,28 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798544140730",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "22:35 Local Time, 11:35 GMT, 17:05 IST:",
+   "bat": "HBH",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798544140730
+  },
+  {
+   "k": "t-1798544005186",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Craig Overton to Nathan Ellis, THATS OUT!! Caught!!",
+   "bat": "Nathan Ellis",
+   "bowl": "Craig Overton",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798544005186
+  },
   {
    "k": "t-1798543903427",
    "innings": 2,
@@ -81,105 +103,6 @@
    "ts": 1798543376790
   },
   {
-   "k": "t-1798543335418",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Liam Hatcher to Rishad Hossain, THATS OUT!! Caught!!",
-   "bat": "Rishad Hossain",
-   "bowl": "Liam Hatcher",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798543335418
-  },
-  {
-   "k": "t-1798543247263",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Liam Hatcher [3.0-0-27-1] is back into the attack",
-   "bat": "Rishad Hossain",
-   "bowl": "Liam Hatcher",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798543247263
-  },
-  {
-   "k": "t-1798543062168",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Rishad Hossain, right handed bat, comes to the crease",
-   "bat": "Rishad Hossain",
-   "bowl": "Jamie Overton",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798543062168
-  },
-  {
-   "k": "t-1798543002215",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Jamie Overton to Nick Hobson, THATS OUT!! Caught!!",
-   "bat": "Nick Hobson",
-   "bowl": "Jamie Overton",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798543002215
-  },
-  {
-   "k": "t-1798542977809",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Jamie Overton [1.0-0-5-0] is back into the attack",
-   "bat": "Nick Hobson",
-   "bowl": "Jamie Overton",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798542977809
-  },
-  {
-   "k": "t-1798542961990",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Power Surge taken!",
-   "bat": "HBH",
-   "bowl": "",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798542961990
-  },
-  {
-   "k": "t-1798542784183",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Nathan Ellis, right handed bat, comes to the crease",
-   "bat": "Nathan Ellis",
-   "bowl": "Matthew Spoors",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798542784183
-  },
-  {
-   "k": "t-1798542737656",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Matthew Spoors to Will Prestwidge, THATS OUT!! Caught!!",
-   "bat": "Will Prestwidge",
-   "bowl": "Matthew Spoors",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798542737656
-  },
-  {
-   "k": "t-1798542614922",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Siddle having a chat with Cartwright",
-   "bat": "HBH",
-   "bowl": "",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798542614922
-  },
-  {
    "k": "ov-18",
    "innings": 2,
    "over": 18.99,
@@ -190,6 +113,29 @@
    "kind": "over",
    "runs": 3,
    "ts": 1798543869813
+  },
+  {
+   "k": "2-18.2",
+   "innings": 2,
+   "over": 18.2,
+   "txt": "Craig Overton to Nathan Ellis, out Caught by Jamie Overton!! Short outside off, Ellis goes for the pull and miscues it in the air to long-on. Fourth straight loss for Hobart Hurricanes who haven't been good enough so far in this tournament. Simple catch for Jamie Overton who makes no mistake and wraps up a comprehensive performance from the Stars. Nathan Ellis c Jamie Overton b Craig Overton 9(9) [4s-2]",
+   "bat": "Nathan Ellis",
+   "bowl": "Craig Overton",
+   "tags": [
+    "W",
+    "4"
+   ],
+   "ts": 1798544006284
+  },
+  {
+   "k": "2-18.1",
+   "innings": 2,
+   "over": 18.1,
+   "txt": "Craig Overton to Billy Stanlake, 1 run, short of length across off, steered wide of backward point and it's a quick single",
+   "bat": "Billy Stanlake",
+   "bowl": "Craig Overton",
+   "tags": [],
+   "ts": 1798543938189
   },
   {
    "k": "ov-17",
@@ -207,7 +153,7 @@
    "k": "2-17.6",
    "innings": 2,
    "over": 17.6,
-   "txt": "Jamie Overton to Billy Stanlake, 1 run, direct hit would've had him! Full and wide",
+   "txt": "Jamie Overton to Billy Stanlake, 1 run, direct hit would've had him! Full and wide, driven to mid-off and he takes off for the run. Would've been well short",
    "bat": "Billy Stanlake",
    "bowl": "Jamie Overton",
    "tags": [],
@@ -217,7 +163,7 @@
    "k": "2-17.5",
    "innings": 2,
    "over": 17.5,
-   "txt": "Jamie Overton to Billy Stanlake, no run, slower one angled away,\\",
+   "txt": "Jamie Overton to Billy Stanlake, no run, slower one angled away, Stanlake is through the shot early and is beaten on the edge",
    "bat": "Billy Stanlake",
    "bowl": "Jamie Overton",
    "tags": [],
@@ -227,7 +173,7 @@
    "k": "2-17.4",
    "innings": 2,
    "over": 17.4,
-   "txt": "Jamie Overton to Billy Stanlake, no run",
+   "txt": "Jamie Overton to Billy Stanlake, no run, back of a length across off, Stanlake swings and misses",
    "bat": "Billy Stanlake",
    "bowl": "Jamie Overton",
    "tags": [],
@@ -247,7 +193,7 @@
    "k": "2-17.2",
    "innings": 2,
    "over": 17.2,
-   "txt": "Jamie Overton to Adam Zampa, out Caught by Glenn Maxwell!! Adam Zampa c Glenn Maxwell b Jamie Overton 3(4)",
+   "txt": "Jamie Overton to Adam Zampa, out Caught by Glenn Maxwell!! Zampa gets into a tangle as Overton follows him down leg. Back of a length at the body, he plays a nothing shot and slices it off the outside half in front of backward point. Nicely taken by Maxwell running in. Adam Zampa c Glenn Maxwell b Jamie Overton 3(4)",
    "bat": "Adam Zampa",
    "bowl": "Jamie Overton",
    "tags": [
@@ -259,23 +205,11 @@
    "k": "2-17.1",
    "innings": 2,
    "over": 17.1,
-   "txt": "Jamie Overton to Adam Zampa, no run, slower one angled in",
+   "txt": "Jamie Overton to Adam Zampa, no run, slower one angled in, Zampa backs away, looks to nudge it for a single but it goes between bat and pad before bouncing through to the keeper",
    "bat": "Adam Zampa",
    "bowl": "Jamie Overton",
    "tags": [],
    "ts": 1798543644863
-  },
-  {
-   "k": "ov-16",
-   "innings": 2,
-   "over": 16.99,
-   "txt": "Over 16 — W 1 0 0 4 4",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 9,
-   "ts": 1798543215906
   },
   {
    "k": "2-16.6",
@@ -291,7 +225,7 @@
    "k": "2-16.5",
    "innings": 2,
    "over": 16.5,
-   "txt": "Liam Hatcher to Nathan Ellis, no run",
+   "txt": "Liam Hatcher to Nathan Ellis, no run, 146kph, flies through to the keeper from back of a length as Ellis swings and misses",
    "bat": "Nathan Ellis",
    "bowl": "Liam Hatcher",
    "tags": [],
@@ -311,227 +245,11 @@
    "k": "2-16.3",
    "innings": 2,
    "over": 16.3,
-   "txt": "Liam Hatcher to Adam Zampa, 2 runs, full around middle",
+   "txt": "Liam Hatcher to Adam Zampa, 2 runs, full around middle, Zampa makes room and drives nicely through extra cover. He's back for two as the fielders give chase",
    "bat": "Adam Zampa",
    "bowl": "Liam Hatcher",
    "tags": [],
    "ts": 1798543427514
-  },
-  {
-   "k": "2-16.2",
-   "innings": 2,
-   "over": 16.2,
-   "txt": "Liam Hatcher to Rishad Hossain, out Caught by Matthew Spoors!! Hatcher too quick for Hossain! 146kph, rushes him from back of a length, Hossain looks to pull and slices it off the outside half to backward point. Rishad Hossain c Matthew Spoors b Liam Hatcher 1(3)",
-   "bat": "Rishad Hossain",
-   "bowl": "Liam Hatcher",
-   "tags": [
-    "W"
-   ],
-   "ts": 1798543336603
-  },
-  {
-   "k": "2-16.1",
-   "innings": 2,
-   "over": 16.1,
-   "txt": "Liam Hatcher to Rishad Hossain, no run, back of a length on middle",
-   "bat": "Rishad Hossain",
-   "bowl": "Liam Hatcher",
-   "tags": [],
-   "ts": 1798543290549
-  },
-  {
-   "k": "ov-15",
-   "innings": 2,
-   "over": 15.99,
-   "txt": "Over 15 — 0 6 W 1 1 0",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 8,
-   "ts": 1798542897142
-  },
-  {
-   "k": "2-15.6",
-   "innings": 2,
-   "over": 15.6,
-   "txt": "Jamie Overton to Nathan Ellis, FOUR, short ball",
-   "bat": "Nathan Ellis",
-   "bowl": "Jamie Overton",
-   "tags": [
-    "4"
-   ],
-   "ts": 1798543215904
-  },
-  {
-   "k": "2-15.5",
-   "innings": 2,
-   "over": 15.5,
-   "txt": "Jamie Overton to Nathan Ellis, FOUR, to third man",
-   "bat": "Nathan Ellis",
-   "bowl": "Jamie Overton",
-   "tags": [
-    "4"
-   ],
-   "ts": 1798543175217
-  },
-  {
-   "k": "2-15.4",
-   "innings": 2,
-   "over": 15.4,
-   "txt": "Jamie Overton to Nathan Ellis, no run, Ellis had given up and would've been gone with a direct hit! Slower one wide of off, he mistimes the drive to extra cover and comes down for a single.",
-   "bat": "Nathan Ellis",
-   "bowl": "Jamie Overton",
-   "tags": [],
-   "ts": 1798543157407
-  },
-  {
-   "k": "2-15.3",
-   "innings": 2,
-   "over": 15.3,
-   "txt": "Jamie Overton to Nathan Ellis, no run, short and wide, Ellis opens the front hip too much, then looks to cut and is beaten",
-   "bat": "Nathan Ellis",
-   "bowl": "Jamie Overton",
-   "tags": [],
-   "ts": 1798543107013
-  },
-  {
-   "k": "2-15.2",
-   "innings": 2,
-   "over": 15.2,
-   "txt": "Jamie Overton to Rishad Hossain, 1 run, angled in on leg, hard length, Hossain hangs back and tucks it fine",
-   "bat": "Rishad Hossain",
-   "bowl": "Jamie Overton",
-   "tags": [],
-   "ts": 1798543081685
-  },
-  {
-   "k": "2-15.1",
-   "innings": 2,
-   "over": 15.1,
-   "txt": "Jamie Overton to Nick Hobson, out Caught by Macalister Wright!! Rushes him with the short ball! It's dug into the pitch, Hobson is beaten for pace as he looks to pull and he slices it off the outside half. Taken nicely by Wright running across from short third and Hurricanes lose their seventh. He was in no position to play that shot, didn't seem to be expecting it. Nick Hobson c Macalister Wright b Jamie Overton 7(7) [4s-1]",
-   "bat": "Nick Hobson",
-   "bowl": "Jamie Overton",
-   "tags": [
-    "W"
-   ],
-   "ts": 1798543002851
-  },
-  {
-   "k": "ov-14",
-   "innings": 2,
-   "over": 14.99,
-   "txt": "Over 14 — 4 6 0 1 1 1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 13,
-   "ts": 1798542617926
-  },
-  {
-   "k": "2-14.6",
-   "innings": 2,
-   "over": 14.6,
-   "txt": "Matthew Spoors to Nathan Ellis, no run, down the leg-side, Ellis is struck on the pad but it's easily missing leg",
-   "bat": "Nathan Ellis",
-   "bowl": "Matthew Spoors",
-   "tags": [],
-   "ts": 1798542897140
-  },
-  {
-   "k": "2-14.5",
-   "innings": 2,
-   "over": 14.5,
-   "txt": "Matthew Spoors to Nick Hobson, 1 run, flat on middle and leg, turns in slightly, Hobson hangs back and bunts to long-off",
-   "bat": "Nick Hobson",
-   "bowl": "Matthew Spoors",
-   "tags": [],
-   "ts": 1798542872534
-  },
-  {
-   "k": "2-14.4",
-   "innings": 2,
-   "over": 14.4,
-   "txt": "Matthew Spoors to Nathan Ellis, 1 run, googly at the stumps, Ellis goes back and punches to long-off",
-   "bat": "Nathan Ellis",
-   "bowl": "Matthew Spoors",
-   "tags": [],
-   "ts": 1798542850969
-  },
-  {
-   "k": "2-14.3",
-   "innings": 2,
-   "over": 14.3,
-   "txt": "Matthew Spoors to Will Prestwidge, out Caught by Jamie Overton!! Again he looks to clear the longest boundary but this time he doesn't get enough. Googly across off, Prestwidge gets low for the slog-sweep and the wind is against him as well. Simple catch for Overton at wide long-on. Will Prestwidge c Jamie Overton b Matthew Spoors 68(46) [4s-5 6s-3]",
-   "bat": "Will Prestwidge",
-   "bowl": "Matthew Spoors",
-   "tags": [
-    "W"
-   ],
-   "ts": 1798542738884
-  },
-  {
-   "k": "2-14.2",
-   "innings": 2,
-   "over": 14.2,
-   "txt": "Matthew Spoors to Will Prestwidge, SIX, such a clean hit! It has cleared the longest part of the ground. Flat across off, not all that short byt Prestwidge nails the pull shot",
-   "bat": "Will Prestwidge",
-   "bowl": "Matthew Spoors",
-   "tags": [
-    "6"
-   ],
-   "ts": 1798542702843
-  },
-  {
-   "k": "2-14.1",
-   "innings": 2,
-   "over": 14.1,
-   "txt": "Matthew Spoors to Will Prestwidge, no run, googly wide of off, turns away off a length and Prestwidge is beaten as he looks to hit over cover",
-   "bat": "Will Prestwidge",
-   "bowl": "Matthew Spoors",
-   "tags": [],
-   "ts": 1798542679364
-  },
-  {
-   "k": "2-13.6",
-   "innings": 2,
-   "over": 13.6,
-   "txt": "Peter Siddle to Will Prestwidge, 1 run, slower ball across off, back of a length, Prestwidge goes for the pull and mistimes it to deep midwicket",
-   "bat": "Will Prestwidge",
-   "bowl": "Peter Siddle",
-   "tags": [],
-   "ts": 1798542617924
-  },
-  {
-   "k": "2-13.5",
-   "innings": 2,
-   "over": 13.5,
-   "txt": "Peter Siddle to Nick Hobson, 1 run, back of a length on middle, zips through and Hobson mistimes the pull to the left of Siddle",
-   "bat": "Nick Hobson",
-   "bowl": "Peter Siddle",
-   "tags": [],
-   "ts": 1798542576943
-  },
-  {
-   "k": "2-13.4",
-   "innings": 2,
-   "over": 13.4,
-   "txt": "Peter Siddle to Will Prestwidge, 1 run, 123kph short ball outside off, climbs on Prestwidge as he looks to pull and he isn't in control. Miscues it in the air in front of deep midwicket",
-   "bat": "Will Prestwidge",
-   "bowl": "Peter Siddle",
-   "tags": [],
-   "ts": 1798542538003
-  },
-  {
-   "k": "2-13.3",
-   "innings": 2,
-   "over": 13.3,
-   "txt": "Peter Siddle to Will Prestwidge, no run, hard length across off, Prestwidge looks to pull and drags it off the under-edge onto the back knee. No padding there and Prestwidge is in pain",
-   "bat": "Will Prestwidge",
-   "bowl": "Peter Siddle",
-   "tags": [],
-   "ts": 1798542498418
   }
  ],
  "posts": [],
@@ -689,10 +407,10 @@
   {
    "team": "Hobart Hurricanes",
    "short": "HBH",
-   "runs": 139,
-   "wickets": 9,
-   "overs": 17.4,
-   "rr": 7.87,
+   "runs": 142,
+   "wickets": 10,
+   "overs": 18.2,
+   "rr": 7.75,
    "batting": [
     {
      "name": "Shai Hope",
@@ -759,12 +477,12 @@
     },
     {
      "name": "Nathan Ellis",
-     "out": "batting",
+     "out": "c Jamie Overton b Craig Overton",
      "runs": 9,
-     "balls": 8,
+     "balls": 9,
      "fours": 2,
      "sixes": 0,
-     "sr": 112.5
+     "sr": 100
     },
     {
      "name": "Rishad Hossain",
@@ -787,21 +505,21 @@
     {
      "name": "Billy Stanlake",
      "out": "batting",
-     "runs": 2,
-     "balls": 2,
+     "runs": 4,
+     "balls": 5,
      "fours": 0,
      "sixes": 0,
-     "sr": 100
+     "sr": 80
     }
    ],
    "bowling": [
     {
      "name": "Craig Overton",
-     "overs": 3,
+     "overs": 3.2,
      "maidens": 0,
-     "runs": 30,
-     "wickets": 1,
-     "econ": 10
+     "runs": 32,
+     "wickets": 2,
+     "econ": 9.6
     },
     {
      "name": "Liam Hatcher",
@@ -821,11 +539,11 @@
     },
     {
      "name": "Jamie Overton",
-     "overs": 2.4,
+     "overs": 3,
      "maidens": 0,
-     "runs": 16,
+     "runs": 17,
      "wickets": 2,
-     "econ": 6
+     "econ": 5.7
     },
     {
      "name": "Peter Siddle",
@@ -898,6 +616,12 @@
      "over": 17.2,
      "runs": 137,
      "n": 9
+    },
+    {
+     "name": "Nathan Ellis",
+     "over": 18.2,
+     "runs": 142,
+     "n": 10
     }
    ],
    "extras": {
@@ -905,8 +629,8 @@
     "legByes": 0,
     "noBalls": 0,
     "penalty": 0,
-    "total": 2,
-    "wides": 2
+    "total": 3,
+    "wides": 3
    },
    "batting_team": true,
    "id": 194
