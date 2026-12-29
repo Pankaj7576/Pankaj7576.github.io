@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-29T21:00:11+05:30",
- "generated_ist": "29 Dec, 09:00 PM IST",
+ "generated": "2026-12-29T23:56:15+05:30",
+ "generated_ist": "29 Dec, 11:56 PM IST",
  "match": {
   "id": "171910",
   "label": "KNG vs TIT",
@@ -9,7 +9,7 @@
   "venue": "Mangaung Oval",
   "city": "Bloemfontein",
   "state": "Stumps",
-  "status": "Day 2: Stumps - Titans trail by 116 runs",
+  "status": "Day 3: Stumps - Knights lead by 220 runs",
   "start": "1:30 PM",
   "day": "2026-12-27",
   "toss": {
@@ -36,6 +36,28 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798561897485",
+   "innings": 3,
+   "over": 0.0,
+   "txt": "Day 3: Stumps - Knights 214/7 (60 overs), lead by 220 runs",
+   "bat": "KNG",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798561897485
+  },
+  {
+   "k": "t-1798561233271",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Day 3: Innings Break - Titans 343 (85.5 ALL OUT), trail by 6 runs",
+   "bat": "TIT",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798561233271
+  },
   {
    "k": "t-1798474357024",
    "innings": 2,
@@ -244,15 +266,6 @@
      "fours": 2,
      "sixes": 0,
      "sr": 61.9
-    },
-    {
-     "name": "Wian Ruthven",
-     "out": "not out",
-     "runs": 0,
-     "balls": 0,
-     "fours": 0,
-     "sixes": 0,
-     "sr": 0
     }
    ],
    "bowling": [
@@ -344,7 +357,7 @@
     },
     {
      "name": "Cole Abrahams",
-     "over": 1.1,
+     "over": 86,
      "runs": 316,
      "n": 7
     },
@@ -375,16 +388,16 @@
     "total": 8,
     "wides": 1
    },
-   "batting_team": false,
+   "batting_team": true,
    "id": 281
   },
   {
    "team": "Titans",
    "short": "TIT",
-   "runs": 233,
-   "wickets": 6,
-   "overs": 57,
-   "rr": 4.09,
+   "runs": 343,
+   "wickets": 10,
+   "overs": 85.5,
+   "rr": 4,
    "batting": [
     {
      "name": "Tshepang Dithole",
@@ -415,12 +428,12 @@
     },
     {
      "name": "Leus du Plooy",
-     "out": "batting",
-     "runs": 82,
-     "balls": 134,
+     "out": "c Haasbroek b Nico van Zyl",
+     "runs": 95,
+     "balls": 165,
      "fours": 7,
      "sixes": 0,
-     "sr": 61.19
+     "sr": 57.58
     },
     {
      "name": "Sinethemba Qeshile",
@@ -451,54 +464,89 @@
     },
     {
      "name": "Eathan Bosch",
-     "out": "batting",
-     "runs": 19,
-     "balls": 39,
-     "fours": 2,
+     "out": "not out",
+     "runs": 73,
+     "balls": 129,
+     "fours": 4,
+     "sixes": 1,
+     "sr": 56.59
+    },
+    {
+     "name": "Beyers Swanepoel",
+     "out": "b Snyman",
+     "runs": 34,
+     "balls": 30,
+     "fours": 6,
      "sixes": 0,
-     "sr": 48.72
+     "sr": 113.33
+    },
+    {
+     "name": "Eduan Eksteen",
+     "out": "c Haasbroek b Tiaan van Vuuren",
+     "runs": 5,
+     "balls": 12,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 41.67
+    },
+    {
+     "name": "Tsepo Ndwandwa",
+     "out": "b Nico van Zyl",
+     "runs": 0,
+     "balls": 14,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 0
     }
    ],
    "bowling": [
     {
      "name": "Tiaan van Vuuren",
-     "overs": 11,
-     "maidens": 2,
-     "runs": 45,
-     "wickets": 1,
-     "econ": 4.1
+     "overs": 17,
+     "maidens": 3,
+     "runs": 62,
+     "wickets": 2,
+     "econ": 3.6
     },
     {
      "name": "Nico van Zyl",
-     "overs": 13,
-     "maidens": 2,
-     "runs": 50,
-     "wickets": 2,
-     "econ": 3.8
+     "overs": 19.5,
+     "maidens": 4,
+     "runs": 65,
+     "wickets": 4,
+     "econ": 3.3
     },
     {
      "name": "Malusi Siboto",
-     "overs": 12,
-     "maidens": 0,
-     "runs": 48,
+     "overs": 17,
+     "maidens": 1,
+     "runs": 67,
      "wickets": 0,
-     "econ": 4
+     "econ": 3.9
     },
     {
      "name": "Tumelo Tshehlane",
-     "overs": 6,
+     "overs": 10,
      "maidens": 1,
-     "runs": 30,
+     "runs": 57,
      "wickets": 1,
-     "econ": 5
+     "econ": 5.7
     },
     {
      "name": "Dane Piedt",
-     "overs": 15,
+     "overs": 20,
      "maidens": 0,
-     "runs": 55,
+     "runs": 70,
      "wickets": 2,
-     "econ": 3.7
+     "econ": 3.5
+    },
+    {
+     "name": "Jacques Snyman",
+     "overs": 2,
+     "maidens": 0,
+     "runs": 17,
+     "wickets": 1,
+     "econ": 8.5
     }
    ],
    "fow": [
@@ -537,18 +585,237 @@
      "over": 44.3,
      "runs": 187,
      "n": 6
+    },
+    {
+     "name": "Leus du Plooy",
+     "over": 65.4,
+     "runs": 259,
+     "n": 7
+    },
+    {
+     "name": "Beyers Swanepoel",
+     "over": 76.3,
+     "runs": 318,
+     "n": 8
+    },
+    {
+     "name": "Eduan Eksteen",
+     "over": 81,
+     "runs": 340,
+     "n": 9
+    },
+    {
+     "name": "Tsepo Ndwandwa",
+     "over": 85.5,
+     "runs": 343,
+     "n": 10
     }
    ],
    "extras": {
     "byes": 4,
     "legByes": 1,
-    "noBalls": 8,
+    "noBalls": 12,
     "penalty": 0,
-    "total": 13,
+    "total": 17,
+    "wides": 0
+   },
+   "batting_team": false,
+   "id": 89
+  },
+  {
+   "team": "Knights",
+   "short": "KNG",
+   "runs": 214,
+   "wickets": 7,
+   "overs": 60,
+   "rr": 3.57,
+   "batting": [
+    {
+     "name": "Jonathan Bird",
+     "out": "c Sinethemba Qeshile b Dayyaan Galiem",
+     "runs": 16,
+     "balls": 41,
+     "fours": 2,
+     "sixes": 0,
+     "sr": 39.02
+    },
+    {
+     "name": "Lesego Senokwane",
+     "out": "lbw b Dayyaan Galiem",
+     "runs": 11,
+     "balls": 25,
+     "fours": 2,
+     "sixes": 0,
+     "sr": 44
+    },
+    {
+     "name": "Jacques Snyman",
+     "out": "lbw b Eduan Eksteen",
+     "runs": 4,
+     "balls": 3,
+     "fours": 1,
+     "sixes": 0,
+     "sr": 133.33
+    },
+    {
+     "name": "Isaac Dikgale",
+     "out": "b Eduan Eksteen",
+     "runs": 36,
+     "balls": 43,
+     "fours": 6,
+     "sixes": 0,
+     "sr": 83.72
+    },
+    {
+     "name": "Ruan Haasbroek",
+     "out": "run out (Beyers Swanepoel)",
+     "runs": 14,
+     "balls": 20,
+     "fours": 2,
+     "sixes": 0,
+     "sr": 70
+    },
+    {
+     "name": "Cole Abrahams",
+     "out": "batting",
+     "runs": 66,
+     "balls": 106,
+     "fours": 8,
+     "sixes": 0,
+     "sr": 62.26
+    },
+    {
+     "name": "Tiaan van Vuuren",
+     "out": "c Sinethemba Qeshile b Beyers Swanepoel",
+     "runs": 0,
+     "balls": 3,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 0
+    },
+    {
+     "name": "Malusi Siboto",
+     "out": "c Rivaldo Moonsamy b Tsepo Ndwandwa",
+     "runs": 18,
+     "balls": 33,
+     "fours": 2,
+     "sixes": 0,
+     "sr": 54.55
+    },
+    {
+     "name": "Dane Piedt",
+     "out": "batting",
+     "runs": 44,
+     "balls": 89,
+     "fours": 5,
+     "sixes": 0,
+     "sr": 49.44
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Beyers Swanepoel",
+     "overs": 11,
+     "maidens": 3,
+     "runs": 30,
+     "wickets": 1,
+     "econ": 2.7
+    },
+    {
+     "name": "Eduan Eksteen",
+     "overs": 17,
+     "maidens": 2,
+     "runs": 65,
+     "wickets": 2,
+     "econ": 3.8
+    },
+    {
+     "name": "Dayyaan Galiem",
+     "overs": 15,
+     "maidens": 2,
+     "runs": 59,
+     "wickets": 2,
+     "econ": 3.9
+    },
+    {
+     "name": "Eathan Bosch",
+     "overs": 8,
+     "maidens": 0,
+     "runs": 31,
+     "wickets": 0,
+     "econ": 3.9
+    },
+    {
+     "name": "Tsepo Ndwandwa",
+     "overs": 7,
+     "maidens": 2,
+     "runs": 18,
+     "wickets": 1,
+     "econ": 2.6
+    },
+    {
+     "name": "Dewald Brevis",
+     "overs": 2,
+     "maidens": 0,
+     "runs": 9,
+     "wickets": 0,
+     "econ": 4.5
+    }
+   ],
+   "fow": [
+    {
+     "name": "Lesego Senokwane",
+     "over": 7.4,
+     "runs": 14,
+     "n": 1
+    },
+    {
+     "name": "Jacques Snyman",
+     "over": 8.5,
+     "runs": 19,
+     "n": 2
+    },
+    {
+     "name": "Jonathan Bird",
+     "over": 13.3,
+     "runs": 48,
+     "n": 3
+    },
+    {
+     "name": "Ruan Haasbroek",
+     "over": 20.5,
+     "runs": 79,
+     "n": 4
+    },
+    {
+     "name": "Isaac Dikgale",
+     "over": 22.5,
+     "runs": 88,
+     "n": 5
+    },
+    {
+     "name": "Tiaan van Vuuren",
+     "over": 23.4,
+     "runs": 89,
+     "n": 6
+    },
+    {
+     "name": "Malusi Siboto",
+     "over": 33.4,
+     "runs": 123,
+     "n": 7
+    }
+   ],
+   "extras": {
+    "byes": 0,
+    "legByes": 2,
+    "noBalls": 3,
+    "penalty": 0,
+    "total": 5,
     "wides": 0
    },
    "batting_team": true,
-   "id": 89
+   "id": 281
   }
  ],
  "snap": {
