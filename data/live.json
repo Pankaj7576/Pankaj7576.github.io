@@ -1,990 +1,383 @@
 {
- "generated": "2026-12-28T20:53:05+05:30",
- "generated_ist": "28 Dec, 08:53 PM IST",
+ "generated": "2026-12-29T13:00:23+05:30",
+ "generated_ist": "29 Dec, 01:00 PM IST",
  "match": {
-  "id": "179393",
-  "label": "UPK vs RAJY",
-  "desc": "Semi Final 1 (Q1 v Q4)",
-  "series": "Indian Softball Cricket League 2026",
-  "venue": "Acharya Stadium",
-  "city": "Bengaluru",
-  "state": "In Progress",
-  "status": "Rajasthani Yodhas won by 6 wkts",
-  "start": "7:00 PM",
-  "day": "2026-12-28",
+  "id": "166427",
+  "label": "KER vs PDC",
+  "desc": "Group D",
+  "series": "Vijay Hazare Trophy Elite 2026-27",
+  "venue": "Taurian World School Ground",
+  "city": "Ranchi",
+  "state": "Innings Break",
+  "status": "Innings Break",
+  "start": "8:45 AM",
+  "day": "2026-12-29",
   "toss": {
-   "tossWinnerId": 3713,
-   "tossWinnerName": "UP Kings",
-   "decision": "Batting"
+   "tossWinnerId": 465,
+   "tossWinnerName": "Puducherry",
+   "decision": "Bowling"
   },
-  "result": "",
-  "team1": "UP Kings",
-  "team2": "Rajasthani Yodhas",
-  "team1s": "UPK",
-  "team2s": "RAJY",
+  "result": "Innings Break",
+  "team1": "Puducherry",
+  "team2": "Kerala",
+  "team1s": "PDC",
+  "team2s": "KER",
   "teams": [
    {
-    "id": "3713",
-    "name": "UP Kings",
-    "short": "UPK"
+    "id": "465",
+    "name": "Puducherry",
+    "short": "PDC"
    },
    {
-    "id": "3877",
-    "name": "Rajasthani Yodhas",
-    "short": "RAJY"
+    "id": "244",
+    "name": "Kerala",
+    "short": "KER"
    }
   ]
  },
  "balls": [
   {
-   "k": "t-1798471208800",
-   "innings": 2,
+   "k": "t-1798526491425",
+   "innings": 1,
    "over": 0.0,
-   "txt": "Result - Rajasthani Yodhas won by 6 wkts",
-   "bat": "RAJY",
+   "txt": "12:11 Local Time, 06:41 GMT: Innings Break",
+   "bat": "KER",
    "bowl": "",
    "tags": [],
    "kind": "text",
-   "ts": 1798471208800
+   "ts": 1798526491425
   },
   {
-   "k": "t-1798470679009",
-   "innings": 2,
+   "k": "t-1798526481404",
+   "innings": 1,
    "over": 0.0,
-   "txt": "Aamir Soyal, right handed bat, comes to the crease",
-   "bat": "Aamir Soyal",
-   "bowl": "Ratnesh Singh",
+   "txt": "Karthik B Nair, right handed bat, comes to the crease",
+   "bat": "Karthik B Nair",
+   "bowl": "Sagar Trivedi",
    "tags": [],
    "kind": "text",
-   "ts": 1798470679009
+   "ts": 1798526481404
   },
   {
-   "k": "t-1798470641965",
-   "innings": 2,
+   "k": "t-1798526477059",
+   "innings": 1,
    "over": 0.0,
-   "txt": "Ratnesh Singh to Vijendra Verma, THATS OUT!! Caught!!",
-   "bat": "Vijendra Verma",
-   "bowl": "Ratnesh Singh",
+   "txt": "Sagar Trivedi to Eden Apple, THATS OUT!! Run Out!!",
+   "bat": "Eden Apple",
+   "bowl": "Sagar Trivedi",
    "tags": [],
    "kind": "text",
-   "ts": 1798470641965
+   "ts": 1798526477059
   },
   {
-   "k": "t-1798470444267",
-   "innings": 2,
+   "k": "t-1798526413919",
+   "innings": 1,
    "over": 0.0,
-   "txt": "Ratnesh Singh, right-arm fast, comes into the attack",
-   "bat": "Vijendra Verma",
-   "bowl": "Ratnesh Singh",
+   "txt": "Sagar Trivedi [7.0-0-50-0] is back into the attack",
+   "bat": "Eden Apple",
+   "bowl": "Sagar Trivedi",
    "tags": [],
    "kind": "text",
-   "ts": 1798470444267
+   "ts": 1798526413919
   },
   {
-   "k": "t-1798470135315",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Adil khan, right-arm medium, comes into the attack",
-   "bat": "Vijendra Verma",
-   "bowl": "Adil khan",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798470135315
-  },
-  {
-   "k": "t-1798470012010",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Anil Meena, right handed bat, comes to the crease",
-   "bat": "Anil Meena",
-   "bowl": "Aniket Tiwari",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798470012010
-  },
-  {
-   "k": "t-1798469951906",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Aniket Tiwari to Prashant Kumar, THATS OUT!! Caught!!",
-   "bat": "Prashant Kumar",
-   "bowl": "Aniket Tiwari",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798469951906
-  },
-  {
-   "k": "t-1798469873835",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Vijendra Verma, right handed bat, comes to the crease",
-   "bat": "Vijendra Verma",
-   "bowl": "Aniket Tiwari",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798469873835
-  },
-  {
-   "k": "t-1798469814959",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Aniket Tiwari to Pintu Meena, THATS OUT!! Caught!!",
-   "bat": "Pintu Meena",
-   "bowl": "Aniket Tiwari",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798469814959
-  },
-  {
-   "k": "t-1798469660257",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Aniket Tiwari, right-arm off break, comes into the attack",
-   "bat": "Prashant Kumar",
-   "bowl": "Aniket Tiwari",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798469660257
-  },
-  {
-   "k": "t-1798469219021",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Pintu Meena, right handed bat, comes to the crease",
-   "bat": "Prashant Kumar",
-   "bowl": "Tavish Ahmad",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798469219021
-  },
-  {
-   "k": "t-1798469197843",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Tushar Verma to Anant Kumar Jahid, THATS OUT!! Caught!!",
-   "bat": "Anant Kumar Jahid",
-   "bowl": "Tushar Verma",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798469197843
-  },
-  {
-   "k": "t-1798468959869",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Tushar Verma, right-arm medium, comes into the attack",
-   "bat": "Prashant Kumar",
-   "bowl": "Tushar Verma",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798468959869
-  },
-  {
-   "k": "t-1798468601650",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Prashant Kumar and Anant Kumar Jahid are at the crease. Prashant Kumar is on strike. Tavish Ahmad will open the attack",
-   "bat": "RAJY",
+   "k": "ov-50",
+   "innings": 1,
+   "over": 50.99,
+   "txt": "Over 50 — 6 1 6 1 W 1",
+   "bat": "",
    "bowl": "",
    "tags": [],
-   "kind": "text",
-   "ts": 1798468601650
+   "kind": "over",
+   "runs": 15,
+   "ts": 1798526489311
   },
   {
-   "k": "t-1798467673565",
+   "k": "ov-49",
    "innings": 1,
-   "over": 0.0,
-   "txt": "Ratnesh Singh, left handed bat, comes to the crease",
-   "bat": "Ratnesh Singh",
-   "bowl": "Deepak Sherawat",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798467673565
-  },
-  {
-   "k": "t-1798467606082",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Deepak Sherawat to Akhil Dwivedi, THATS OUT!! Caught!!",
-   "bat": "Akhil Dwivedi",
-   "bowl": "Deepak Sherawat",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798467606082
-  },
-  {
-   "k": "t-1798467232893",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Pintu Meena [1.0-0-3-2] is back into the attack",
-   "bat": "Tushar Verma",
-   "bowl": "Pintu Meena",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798467232893
-  },
-  {
-   "k": "2-7.4",
-   "innings": 2,
-   "over": 7.4,
-   "txt": "Ratnesh Singh to Aamir Soyal, leg byes, FOUR",
-   "bat": "Aamir Soyal",
-   "bowl": "Ratnesh Singh",
-   "tags": [
-    "4"
-   ],
-   "ts": 1798471189289
-  },
-  {
-   "k": "2-7.3",
-   "innings": 2,
-   "over": 7.3,
-   "txt": "Ratnesh Singh to Aamir Soyal, no run",
-   "bat": "Aamir Soyal",
-   "bowl": "Ratnesh Singh",
-   "tags": [],
-   "ts": 1798471160499
-  },
-  {
-   "k": "2-7.2",
-   "innings": 2,
-   "over": 7.2,
-   "txt": "Ratnesh Singh to Aamir Soyal, 2 runs",
-   "bat": "Aamir Soyal",
-   "bowl": "Ratnesh Singh",
-   "tags": [],
-   "ts": 1798471132957
-  },
-  {
-   "k": "2-7.1",
-   "innings": 2,
-   "over": 7.1,
-   "txt": "Ratnesh Singh to Aamir Soyal, no run",
-   "bat": "Aamir Soyal",
-   "bowl": "Ratnesh Singh",
-   "tags": [],
-   "ts": 1798471102091
-  },
-  {
-   "k": "ov-6",
-   "innings": 2,
-   "over": 6.99,
-   "txt": "Over 6 — 2 0 6 W 6 0",
+   "over": 49.99,
+   "txt": "Over 49 — 1 0 1 0 6 6",
    "bat": "",
    "bowl": "",
    "tags": [],
    "kind": "over",
    "runs": 14,
-   "ts": 1798470742283
+   "ts": 1798526408416
   },
   {
-   "k": "2-6.6",
-   "innings": 2,
-   "over": 6.6,
-   "txt": "Adil khan to Anil Meena, no run",
-   "bat": "Anil Meena",
-   "bowl": "Adil khan",
+   "k": "1-49.6",
+   "innings": 1,
+   "over": 49.6,
+   "txt": "Sagar Trivedi to Krishna Devan, 1 run",
+   "bat": "Krishna Devan",
+   "bowl": "Sagar Trivedi",
    "tags": [],
-   "ts": 1798471040843
+   "ts": 1798526489309
   },
   {
-   "k": "2-6.5",
-   "innings": 2,
-   "over": 6.5,
-   "txt": "Adil khan to Aamir Soyal, 1 run",
-   "bat": "Aamir Soyal",
-   "bowl": "Adil khan",
+   "k": "1-49.5",
+   "innings": 1,
+   "over": 49.5,
+   "txt": "Sagar Trivedi to Eden Apple, out Eden Apple Run Out!! Eden Apple run out (Sagar Trivedi) 25(12) [4s-4 6s-1]",
+   "bat": "Eden Apple Tom",
+   "bowl": "Sagar Trivedi",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798526477791
+  },
+  {
+   "k": "1-49.4",
+   "innings": 1,
+   "over": 49.4,
+   "txt": "Sagar Trivedi to Krishna Devan, 1 run",
+   "bat": "Krishna Devan",
+   "bowl": "Sagar Trivedi",
    "tags": [],
-   "ts": 1798471008963
+   "ts": 1798526460685
   },
   {
-   "k": "2-6.4",
-   "innings": 2,
-   "over": 6.4,
-   "txt": "Adil khan to Aamir Soyal, FOUR",
-   "bat": "Aamir Soyal",
-   "bowl": "Adil khan",
+   "k": "1-49.3",
+   "innings": 1,
+   "over": 49.3,
+   "txt": "Sagar Trivedi to Krishna Devan, SIX",
+   "bat": "Krishna Devan",
+   "bowl": "Sagar Trivedi",
+   "tags": [
+    "6"
+   ],
+   "ts": 1798526458093
+  },
+  {
+   "k": "1-49.2",
+   "innings": 1,
+   "over": 49.2,
+   "txt": "Sagar Trivedi to Eden Apple, 1 run",
+   "bat": "Eden Apple Tom",
+   "bowl": "Sagar Trivedi",
+   "tags": [],
+   "ts": 1798526456446
+  },
+  {
+   "k": "1-49.1",
+   "innings": 1,
+   "over": 49.1,
+   "txt": "Sagar Trivedi to Eden Apple, SIX",
+   "bat": "Eden Apple Tom",
+   "bowl": "Sagar Trivedi",
+   "tags": [
+    "6"
+   ],
+   "ts": 1798526455041
+  },
+  {
+   "k": "ov-48",
+   "innings": 1,
+   "over": 48.99,
+   "txt": "Over 48 — 1 4 0 4 0 4",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 13,
+   "ts": 1798526072407
+  },
+  {
+   "k": "1-48.6",
+   "innings": 1,
+   "over": 48.6,
+   "txt": "Aman Khan to Krishna Devan, SIX",
+   "bat": "Krishna Devan",
+   "bowl": "Aman Khan",
+   "tags": [
+    "6"
+   ],
+   "ts": 1798526408414
+  },
+  {
+   "k": "1-48.5",
+   "innings": 1,
+   "over": 48.5,
+   "txt": "Aman Khan to Krishna Devan, SIX",
+   "bat": "Krishna Devan",
+   "bowl": "Aman Khan",
+   "tags": [
+    "6"
+   ],
+   "ts": 1798526406814
+  },
+  {
+   "k": "1-48.4",
+   "innings": 1,
+   "over": 48.4,
+   "txt": "Aman Khan to Krishna Devan, no run",
+   "bat": "Krishna Devan",
+   "bowl": "Aman Khan",
+   "tags": [],
+   "ts": 1798526083522
+  },
+  {
+   "k": "1-48.3",
+   "innings": 1,
+   "over": 48.3,
+   "txt": "Aman Khan to Eden Apple, 1 run",
+   "bat": "Eden Apple Tom",
+   "bowl": "Aman Khan",
+   "tags": [],
+   "ts": 1798526083134
+  },
+  {
+   "k": "1-48.2",
+   "innings": 1,
+   "over": 48.2,
+   "txt": "Aman Khan to Eden Apple, no run",
+   "bat": "Eden Apple Tom",
+   "bowl": "Aman Khan",
+   "tags": [],
+   "ts": 1798526080640
+  },
+  {
+   "k": "1-48.1",
+   "innings": 1,
+   "over": 48.1,
+   "txt": "Aman Khan to Krishna Devan, 1 run",
+   "bat": "Krishna Devan",
+   "bowl": "Aman Khan",
+   "tags": [],
+   "ts": 1798526080233
+  },
+  {
+   "k": "1-47.6",
+   "innings": 1,
+   "over": 47.6,
+   "txt": "Adil Ayub Tunda to Eden Apple, FOUR",
+   "bat": "Eden Apple Tom",
+   "bowl": "Adil Ayub Tunda",
    "tags": [
     "4"
    ],
-   "ts": 1798470962944
+   "ts": 1798526072405
   },
   {
-   "k": "2-6.3",
-   "innings": 2,
-   "over": 6.3,
-   "txt": "Adil khan to Aamir Soyal, no run",
-   "bat": "Aamir Soyal",
-   "bowl": "Adil khan",
+   "k": "1-47.5",
+   "innings": 1,
+   "over": 47.5,
+   "txt": "Adil Ayub Tunda to Eden Apple, no run",
+   "bat": "Eden Apple Tom",
+   "bowl": "Adil Ayub Tunda",
    "tags": [],
-   "ts": 1798470920340
+   "ts": 1798525881021
   },
   {
-   "k": "2-6.2",
-   "innings": 2,
-   "over": 6.2,
-   "txt": "Adil khan to Aamir Soyal, FOUR",
-   "bat": "Aamir Soyal",
-   "bowl": "Adil khan",
+   "k": "1-47.4",
+   "innings": 1,
+   "over": 47.4,
+   "txt": "Adil Ayub Tunda to Eden Apple, FOUR",
+   "bat": "Eden Apple Tom",
+   "bowl": "Adil Ayub Tunda",
    "tags": [
     "4"
    ],
-   "ts": 1798470875098
+   "ts": 1798525879446
   },
   {
-   "k": "2-6.1",
-   "innings": 2,
-   "over": 6.1,
-   "txt": "Adil khan to Anil Meena, 1 run",
-   "bat": "Anil Meena",
-   "bowl": "Adil khan",
-   "tags": [],
-   "ts": 1798470823466
-  },
-  {
-   "k": "ov-5",
-   "innings": 2,
-   "over": 5.99,
-   "txt": "Over 5 — 1 1 1 1 1 0",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 5,
-   "ts": 1798470343337
-  },
-  {
-   "k": "2-5.6",
-   "innings": 2,
-   "over": 5.6,
-   "txt": "Ratnesh Singh to Aamir Soyal, no run",
-   "bat": "Aamir Soyal",
-   "bowl": "Ratnesh Singh",
-   "tags": [],
-   "ts": 1798470742281
-  },
-  {
-   "k": "2-5.5",
-   "innings": 2,
-   "over": 5.5,
-   "txt": "Ratnesh Singh to Aamir Soyal, SIX",
-   "bat": "Aamir Soyal",
-   "bowl": "Ratnesh Singh",
-   "tags": [
-    "6"
-   ],
-   "ts": 1798470698797
-  },
-  {
-   "k": "2-5.4",
-   "innings": 2,
-   "over": 5.4,
-   "txt": "Ratnesh Singh to Vijendra Verma, out Caught by Harshit Yadav!! Vijendra Verma c Harshit Yadav b Ratnesh Singh 12(8) [6s-1]",
-   "bat": "Vijendra Verma",
-   "bowl": "Ratnesh Singh",
-   "tags": [
-    "W"
-   ],
-   "ts": 1798470643135
-  },
-  {
-   "k": "2-5.3",
-   "innings": 2,
-   "over": 5.3,
-   "txt": "Ratnesh Singh to Vijendra Verma, SIX",
-   "bat": "Vijendra Verma",
-   "bowl": "Ratnesh Singh",
-   "tags": [
-    "6"
-   ],
-   "ts": 1798470563053
-  },
-  {
-   "k": "2-5.2",
-   "innings": 2,
-   "over": 5.2,
-   "txt": "Ratnesh Singh to Vijendra Verma, no run",
-   "bat": "Vijendra Verma",
-   "bowl": "Ratnesh Singh",
-   "tags": [],
-   "ts": 1798470530250
-  },
-  {
-   "k": "2-5.1",
-   "innings": 2,
-   "over": 5.1,
-   "txt": "Ratnesh Singh to Vijendra Verma, 2 runs",
-   "bat": "Vijendra Verma",
-   "bowl": "Ratnesh Singh",
-   "tags": [],
-   "ts": 1798470500580
-  },
-  {
-   "k": "ov-4",
-   "innings": 2,
-   "over": 4.99,
-   "txt": "Over 4 — 2 1 W 1 W 0",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 4,
-   "ts": 1798470016035
-  },
-  {
-   "k": "2-4.6",
-   "innings": 2,
-   "over": 4.6,
-   "txt": "Adil khan to Anil Meena, no run",
-   "bat": "Anil Meena",
-   "bowl": "Adil khan",
-   "tags": [],
-   "ts": 1798470343335
-  },
-  {
-   "k": "2-4.5",
-   "innings": 2,
-   "over": 4.5,
-   "txt": "Adil khan to Vijendra Verma, 1 run",
-   "bat": "Vijendra Verma",
-   "bowl": "Adil khan",
-   "tags": [],
-   "ts": 1798470319959
-  },
-  {
-   "k": "2-4.4",
-   "innings": 2,
-   "over": 4.4,
-   "txt": "Adil khan to Anil Meena, 1 run",
-   "bat": "Anil Meena",
-   "bowl": "Adil khan",
-   "tags": [],
-   "ts": 1798470242713
-  },
-  {
-   "k": "2-4.3",
-   "innings": 2,
-   "over": 4.3,
-   "txt": "Adil khan to Vijendra Verma, 1 run",
-   "bat": "Vijendra Verma",
-   "bowl": "Adil khan",
-   "tags": [],
-   "ts": 1798470211140
-  },
-  {
-   "k": "2-4.2",
-   "innings": 2,
-   "over": 4.2,
-   "txt": "Adil khan to Anil Meena, 1 run",
-   "bat": "Anil Meena",
-   "bowl": "Adil khan",
-   "tags": [],
-   "ts": 1798470175508
-  },
-  {
-   "k": "2-4.1",
-   "innings": 2,
-   "over": 4.1,
-   "txt": "Adil khan to Vijendra Verma, 1 run",
-   "bat": "Vijendra Verma",
-   "bowl": "Adil khan",
-   "tags": [],
-   "ts": 1798470141658
-  },
-  {
-   "k": "ov-3",
-   "innings": 2,
-   "over": 3.99,
-   "txt": "Over 3 — 1 0 Wd 4 0 0 0",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 6,
-   "ts": 1798469548963
-  },
-  {
-   "k": "2-3.6",
-   "innings": 2,
-   "over": 3.6,
-   "txt": "Aniket Tiwari to Anil Meena, no run",
-   "bat": "Anil Meena",
-   "bowl": "Aniket Tiwari",
-   "tags": [],
-   "ts": 1798470016033
-  },
-  {
-   "k": "2-3.5",
-   "innings": 2,
-   "over": 3.5,
-   "txt": "Aniket Tiwari to Prashant Kumar, out Caught by Shreyash Bajpai!! Prashant Kumar c Shreyash Bajpai b Aniket Tiwari 6(8)",
-   "bat": "Prashant Kumar",
-   "bowl": "Aniket Tiwari",
-   "tags": [
-    "W"
-   ],
-   "ts": 1798469953419
-  },
-  {
-   "k": "2-3.4",
-   "innings": 2,
-   "over": 3.4,
-   "txt": "Aniket Tiwari to Vijendra Verma, 1 run",
-   "bat": "Vijendra Verma",
-   "bowl": "Aniket Tiwari",
-   "tags": [],
-   "ts": 1798469879735
-  },
-  {
-   "k": "2-3.3",
-   "innings": 2,
-   "over": 3.3,
-   "txt": "Aniket Tiwari to Pintu Meena, out Caught by Yash Tiwari!! Pintu Meena c Yash Tiwari b Aniket Tiwari 4(6) [4s-1]",
-   "bat": "Pintu Meena",
-   "bowl": "Aniket Tiwari",
-   "tags": [
-    "W"
-   ],
-   "ts": 1798469816087
-  },
-  {
-   "k": "2-3.2",
-   "innings": 2,
-   "over": 3.2,
-   "txt": "Aniket Tiwari to Prashant Kumar, 1 run",
-   "bat": "Prashant Kumar",
-   "bowl": "Aniket Tiwari",
-   "tags": [],
-   "ts": 1798469736287
-  },
-  {
-   "k": "2-3.1",
-   "innings": 2,
-   "over": 3.1,
-   "txt": "Aniket Tiwari to Prashant Kumar, 2 runs",
-   "bat": "Prashant Kumar",
-   "bowl": "Aniket Tiwari",
-   "tags": [],
-   "ts": 1798469693016
-  },
-  {
-   "k": "ov-2",
-   "innings": 2,
-   "over": 2.99,
-   "txt": "Over 2 — 0 1 6 0 0 W",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 7,
-   "ts": 1798469199014
-  },
-  {
-   "k": "2-2.6",
-   "innings": 2,
-   "over": 2.6,
-   "txt": "Tavish Ahmad to Pintu Meena, no run",
-   "bat": "Pintu Meena",
-   "bowl": "Tavish Ahmad",
-   "tags": [],
-   "ts": 1798469548961
-  },
-  {
-   "k": "2-2.5",
-   "innings": 2,
-   "over": 2.5,
-   "txt": "Tavish Ahmad to Pintu Meena, no run",
-   "bat": "Pintu Meena",
-   "bowl": "Tavish Ahmad",
-   "tags": [],
-   "ts": 1798469521284
-  },
-  {
-   "k": "2-2.4",
-   "innings": 2,
-   "over": 2.4,
-   "txt": "Tavish Ahmad to Pintu Meena, no run",
-   "bat": "Pintu Meena",
-   "bowl": "Tavish Ahmad",
-   "tags": [],
-   "ts": 1798469494044
-  },
-  {
-   "k": "2-2.3",
-   "innings": 2,
-   "over": 2.3,
-   "txt": "Tavish Ahmad to Pintu Meena, FOUR",
-   "bat": "Pintu Meena",
-   "bowl": "Tavish Ahmad",
-   "tags": [
-    "4"
-   ],
-   "ts": 1798469449698
-  },
-  {
-   "k": "2-2.2",
-   "innings": 2,
-   "over": 2.2,
-   "txt": "Tavish Ahmad to Pintu Meena, no run",
-   "bat": "Pintu Meena",
-   "bowl": "Tavish Ahmad",
-   "tags": [],
-   "ts": 1798469401934
-  },
-  {
-   "k": "2-2.1",
-   "innings": 2,
-   "over": 2.1,
-   "txt": "Tavish Ahmad to Prashant Kumar, 1 run",
-   "bat": "Prashant Kumar",
-   "bowl": "Tavish Ahmad",
-   "tags": [],
-   "ts": 1798469332269
-  },
-  {
-   "k": "ov-1",
-   "innings": 2,
-   "over": 1.99,
-   "txt": "Over 1 — 0 1 2 0 6 0",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 9,
-   "ts": 1798468891005
-  },
-  {
-   "k": "2-1.6",
-   "innings": 2,
-   "over": 1.6,
-   "txt": "Tushar Verma to Anant Kumar Jahid, out Caught by Adil khan!! Anant Kumar Jahid c Adil khan b Tushar Verma 14(8) [6s-2]",
-   "bat": "Anant Kumar Jahid",
-   "bowl": "Tushar Verma",
-   "tags": [
-    "W"
-   ],
-   "ts": 1798469199012
-  },
-  {
-   "k": "2-1.5",
-   "innings": 2,
-   "over": 1.5,
-   "txt": "Tushar Verma to Anant Kumar Jahid, no run",
-   "bat": "Anant Kumar Jahid",
-   "bowl": "Tushar Verma",
-   "tags": [],
-   "ts": 1798469135867
-  },
-  {
-   "k": "2-1.4",
-   "innings": 2,
-   "over": 1.4,
-   "txt": "Tushar Verma to Anant Kumar Jahid, no run",
-   "bat": "Anant Kumar Jahid",
-   "bowl": "Tushar Verma",
-   "tags": [],
-   "ts": 1798469115200
-  },
-  {
-   "k": "2-1.3",
-   "innings": 2,
-   "over": 1.3,
-   "txt": "Tushar Verma to Anant Kumar Jahid, SIX",
-   "bat": "Anant Kumar Jahid",
-   "bowl": "Tushar Verma",
-   "tags": [
-    "6"
-   ],
-   "ts": 1798469071980
-  },
-  {
-   "k": "2-1.2",
-   "innings": 2,
-   "over": 1.2,
-   "txt": "Tushar Verma to Prashant Kumar, 1 run",
-   "bat": "Prashant Kumar",
-   "bowl": "Tushar Verma",
-   "tags": [],
-   "ts": 1798469066354
-  },
-  {
-   "k": "2-1.1",
-   "innings": 2,
-   "over": 1.1,
-   "txt": "Tushar Verma to Prashant Kumar, 1 run",
-   "bat": "Prashant Kumar",
-   "bowl": "Tushar Verma",
-   "tags": [],
-   "ts": 1798469001769
-  },
-  {
-   "k": "2-0.6",
-   "innings": 2,
-   "over": 0.6,
-   "txt": "Tavish Ahmad to Anant Kumar Jahid, no run",
-   "bat": "Anant Kumar Jahid",
-   "bowl": "Tavish Ahmad",
-   "tags": [],
-   "ts": 1798468891003
-  },
-  {
-   "k": "2-0.5",
-   "innings": 2,
-   "over": 0.5,
-   "txt": "Tavish Ahmad to Anant Kumar Jahid, SIX",
-   "bat": "Anant Kumar Jahid",
-   "bowl": "Tavish Ahmad",
-   "tags": [
-    "6"
-   ],
-   "ts": 1798468846143
-  },
-  {
-   "k": "2-0.4",
-   "innings": 2,
-   "over": 0.4,
-   "txt": "Tavish Ahmad to Anant Kumar Jahid, no run",
-   "bat": "Anant Kumar Jahid",
-   "bowl": "Tavish Ahmad",
-   "tags": [],
-   "ts": 1798468832948
-  },
-  {
-   "k": "2-0.3",
-   "innings": 2,
-   "over": 0.3,
-   "txt": "Tavish Ahmad to Anant Kumar Jahid, 2 runs",
-   "bat": "Anant Kumar Jahid",
-   "bowl": "Tavish Ahmad",
-   "tags": [],
-   "ts": 1798468687363
-  },
-  {
-   "k": "2-0.2",
-   "innings": 2,
-   "over": 0.2,
-   "txt": "Tavish Ahmad to Prashant Kumar, 1 run",
-   "bat": "Prashant Kumar",
-   "bowl": "Tavish Ahmad",
-   "tags": [],
-   "ts": 1798468624274
-  },
-  {
-   "k": "2-0.1",
-   "innings": 2,
-   "over": 0.1,
-   "txt": "Tavish Ahmad to Prashant Kumar, no run",
-   "bat": "Prashant Kumar",
-   "bowl": "Tavish Ahmad",
-   "tags": [],
-   "ts": 1798468612248
-  },
-  {
-   "k": "ov-9",
+   "k": "1-47.3",
    "innings": 1,
-   "over": 9.99,
-   "txt": "Over 9 — 0 2 W L1 0 2",
-   "bat": "",
-   "bowl": "",
+   "over": 47.3,
+   "txt": "Adil Ayub Tunda to Eden Apple, no run",
+   "bat": "Eden Apple Tom",
+   "bowl": "Adil Ayub Tunda",
    "tags": [],
-   "kind": "over",
-   "runs": 5,
-   "ts": 1798467847271
-  },
-  {
-   "k": "ov-8",
-   "innings": 1,
-   "over": 8.99,
-   "txt": "Over 8 — 0 1 1 0 1 1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 4,
-   "ts": 1798467383767
-  },
-  {
-   "k": "1-8.6",
-   "innings": 1,
-   "over": 8.6,
-   "txt": "Deepak Sherawat to Tushar Verma, 2 runs",
-   "bat": "Tushar Verma",
-   "bowl": "Deepak Kumar Sherawat",
-   "tags": [],
-   "ts": 1798467847269
-  },
-  {
-   "k": "1-8.5",
-   "innings": 1,
-   "over": 8.5,
-   "txt": "Deepak Sherawat to Tushar Verma, no run",
-   "bat": "Tushar Verma",
-   "bowl": "Deepak Kumar Sherawat",
-   "tags": [],
-   "ts": 1798467795486
-  },
-  {
-   "k": "1-8.4",
-   "innings": 1,
-   "over": 8.4,
-   "txt": "Deepak Sherawat to Ratnesh Singh, leg byes, 1 run",
-   "bat": "Ratnesh Singh",
-   "bowl": "Deepak Kumar Sherawat",
-   "tags": [],
-   "ts": 1798467765156
-  },
-  {
-   "k": "1-8.3",
-   "innings": 1,
-   "over": 8.3,
-   "txt": "Deepak Sherawat to Akhil Dwivedi, out Caught by Aamir Soyal!! Akhil Dwivedi c Aamir Soyal b Deepak Sherawat 5(7)",
-   "bat": "Akhil Dwivedi",
-   "bowl": "Deepak Kumar Sherawat",
-   "tags": [
-    "W"
-   ],
-   "ts": 1798467607512
-  },
-  {
-   "k": "1-8.2",
-   "innings": 1,
-   "over": 8.2,
-   "txt": "Deepak Sherawat to Akhil Dwivedi, 2 runs",
-   "bat": "Akhil Dwivedi",
-   "bowl": "Deepak Kumar Sherawat",
-   "tags": [],
-   "ts": 1798467588842
-  },
-  {
-   "k": "1-8.1",
-   "innings": 1,
-   "over": 8.1,
-   "txt": "Deepak Sherawat to Akhil Dwivedi, no run",
-   "bat": "Akhil Dwivedi",
-   "bowl": "Deepak Kumar Sherawat",
-   "tags": [],
-   "ts": 1798467511747
-  },
-  {
-   "k": "ov-7",
-   "innings": 1,
-   "over": 7.99,
-   "txt": "Over 7 — 0 1 1 1 L1 1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 5,
-   "ts": 1798467171451
-  },
-  {
-   "k": "1-7.6",
-   "innings": 1,
-   "over": 7.6,
-   "txt": "Pintu Meena to Akhil Dwivedi, 1 run",
-   "bat": "Akhil Dwivedi",
-   "bowl": "Pintu Meena",
-   "tags": [],
-   "ts": 1798467383765
-  },
-  {
-   "k": "1-7.5",
-   "innings": 1,
-   "over": 7.5,
-   "txt": "Pintu Meena to Tushar Verma, 1 run",
-   "bat": "Tushar Verma",
-   "bowl": "Pintu Meena",
-   "tags": [],
-   "ts": 1798467354727
+   "ts": 1798525784665
   }
  ],
  "posts": [],
  "innings": [
   {
-   "team": "UP Kings",
-   "short": "UPK",
-   "runs": 57,
+   "team": "Kerala",
+   "short": "KER",
+   "runs": 305,
    "wickets": 7,
-   "overs": 9,
-   "rr": 6.33,
+   "overs": 50,
+   "rr": 6.1,
    "batting": [
     {
-     "name": "Sonu Yadav",
-     "out": "c Aamir Soyal b Vishal Godara",
-     "runs": 2,
-     "balls": 3,
-     "fours": 0,
-     "sixes": 0,
-     "sr": 66.67
-    },
-    {
-     "name": "Shreyash Bajpai",
-     "out": "c Vijendra Verma b Manthan Ram",
-     "runs": 7,
-     "balls": 6,
-     "fours": 0,
+     "name": "Abhishek Pratap Nair",
+     "out": "c Adil Ayub Tunda b R Nithiyananda",
+     "runs": 37,
+     "balls": 39,
+     "fours": 7,
      "sixes": 1,
-     "sr": 116.67
+     "sr": 94.87
     },
     {
-     "name": "Tushar Verma",
-     "out": "not out",
-     "runs": 26,
-     "balls": 23,
-     "fours": 2,
-     "sixes": 1,
-     "sr": 113.04
+     "name": "Krishna Prasad",
+     "out": "b Aman Khan",
+     "runs": 107,
+     "balls": 135,
+     "fours": 7,
+     "sixes": 5,
+     "sr": 79.26
     },
     {
-     "name": "Shivam bansal",
-     "out": "c (sub)Anant Kumar Jahid b Pintu Meena",
-     "runs": 4,
-     "balls": 4,
-     "fours": 0,
-     "sixes": 0,
-     "sr": 100
-    },
-    {
-     "name": "Harshit Yadav",
-     "out": "c Aamir Soyal b Pintu Meena",
-     "runs": 0,
-     "balls": 3,
-     "fours": 0,
-     "sixes": 0,
-     "sr": 0
-    },
-    {
-     "name": "Shubham Todiwal",
-     "out": "c Pawan Gurjar b Vishal Godara",
-     "runs": 3,
-     "balls": 5,
-     "fours": 0,
-     "sixes": 0,
-     "sr": 60
-    },
-    {
-     "name": "Yash Tiwari",
-     "out": "c Vikas Meena b Vishal Godara",
-     "runs": 5,
-     "balls": 3,
+     "name": "Rohan Nair",
+     "out": "c Prasad Pawar b R Nithiyananda",
+     "runs": 9,
+     "balls": 16,
      "fours": 1,
      "sixes": 0,
-     "sr": 166.67
+     "sr": 56.25
     },
     {
-     "name": "Akhil Dwivedi",
-     "out": "c Aamir Soyal b Deepak Sherawat",
-     "runs": 5,
-     "balls": 7,
-     "fours": 0,
+     "name": "Akhil Scaria",
+     "out": "b Satish Jangir",
+     "runs": 8,
+     "balls": 18,
+     "fours": 1,
      "sixes": 0,
-     "sr": 71.43
+     "sr": 44.44
     },
     {
-     "name": "Ratnesh Singh",
+     "name": "Varun Nayanar",
+     "out": "run out (Parameeswaran Sivaraman)",
+     "runs": 45,
+     "balls": 49,
+     "fours": 2,
+     "sixes": 1,
+     "sr": 91.84
+    },
+    {
+     "name": "Abhijith Praveen V",
+     "out": "run out (Ankit Sharma)",
+     "runs": 8,
+     "balls": 6,
+     "fours": 1,
+     "sixes": 0,
+     "sr": 133.33
+    },
+    {
+     "name": "Krishna Devan",
+     "out": "not out",
+     "runs": 56,
+     "balls": 26,
+     "fours": 5,
+     "sixes": 4,
+     "sr": 215.38
+    },
+    {
+     "name": "Eden Apple Tom",
+     "out": "run out (Sagar Trivedi)",
+     "runs": 25,
+     "balls": 12,
+     "fours": 4,
+     "sixes": 1,
+     "sr": 208.33
+    },
+    {
+     "name": "Karthik B Nair",
      "out": "not out",
      "runs": 0,
-     "balls": 1,
+     "balls": 0,
      "fours": 0,
      "sixes": 0,
      "sr": 0
@@ -992,242 +385,108 @@
    ],
    "bowling": [
     {
-     "name": "Manthan Ram",
-     "overs": 2,
-     "maidens": 0,
-     "runs": 14,
-     "wickets": 1,
-     "econ": 7
-    },
-    {
-     "name": "Vishal Godara",
-     "overs": 2,
-     "maidens": 0,
-     "runs": 18,
-     "wickets": 3,
-     "econ": 9
-    },
-    {
-     "name": "Pintu Meena",
-     "overs": 2,
-     "maidens": 0,
-     "runs": 7,
-     "wickets": 2,
-     "econ": 3.5
-    },
-    {
-     "name": "Vijendra Verma",
-     "overs": 1,
-     "maidens": 0,
-     "runs": 8,
+     "name": "Adil Ayub Tunda",
+     "overs": 9,
+     "maidens": 1,
+     "runs": 60,
      "wickets": 0,
-     "econ": 8
+     "econ": 6.7
     },
     {
-     "name": "Deepak Kumar Sherawat",
-     "overs": 2,
+     "name": "Sagar Trivedi",
+     "overs": 8,
      "maidens": 0,
-     "runs": 8,
+     "runs": 65,
+     "wickets": 0,
+     "econ": 8.1
+    },
+    {
+     "name": "R Nithiyananda",
+     "overs": 10,
+     "maidens": 0,
+     "runs": 46,
+     "wickets": 2,
+     "econ": 4.6
+    },
+    {
+     "name": "Satish Jangir",
+     "overs": 7,
+     "maidens": 0,
+     "runs": 34,
      "wickets": 1,
-     "econ": 4
+     "econ": 4.9
+    },
+    {
+     "name": "Ankit Sharma",
+     "overs": 10,
+     "maidens": 1,
+     "runs": 43,
+     "wickets": 0,
+     "econ": 4.3
+    },
+    {
+     "name": "Aman Khan",
+     "overs": 6,
+     "maidens": 0,
+     "runs": 52,
+     "wickets": 1,
+     "econ": 8.7
     }
    ],
    "fow": [
     {
-     "name": "Sonu Yadav",
-     "over": 1.1,
-     "runs": 3,
+     "name": "Abhishek Pratap Nair",
+     "over": 11.5,
+     "runs": 62,
      "n": 1
     },
     {
-     "name": "Shreyash Bajpai",
-     "over": 2.2,
-     "runs": 19,
+     "name": "Rohan Nair",
+     "over": 15.6,
+     "runs": 74,
      "n": 2
     },
     {
-     "name": "Shivam bansal",
-     "over": 3.1,
-     "runs": 24,
+     "name": "Akhil Scaria",
+     "over": 20.3,
+     "runs": 88,
      "n": 3
     },
     {
-     "name": "Harshit Yadav",
-     "over": 3.4,
-     "runs": 25,
+     "name": "Varun Nayanar",
+     "over": 40.1,
+     "runs": 201,
      "n": 4
     },
     {
-     "name": "Shubham Todiwal",
-     "over": 5.1,
-     "runs": 35,
+     "name": "Abhijith Praveen V",
+     "over": 42.1,
+     "runs": 215,
      "n": 5
     },
     {
-     "name": "Yash Tiwari",
-     "over": 5.6,
-     "runs": 43,
+     "name": "Krishna Prasad",
+     "over": 46.2,
+     "runs": 252,
      "n": 6
     },
     {
-     "name": "Akhil Dwivedi",
-     "over": 8.3,
-     "runs": 54,
+     "name": "Eden Apple Tom",
+     "over": 49.5,
+     "runs": 304,
      "n": 7
     }
    ],
    "extras": {
     "byes": 0,
-    "legByes": 2,
+    "legByes": 5,
     "noBalls": 1,
     "penalty": 0,
-    "total": 5,
-    "wides": 2
-   },
-   "batting_team": false,
-   "id": 3713
-  },
-  {
-   "team": "Rajasthani Yodhas",
-   "short": "RAJY",
-   "runs": 61,
-   "wickets": 4,
-   "overs": 7.4,
-   "rr": 7.96,
-   "batting": [
-    {
-     "name": "Prashant Kumar",
-     "out": "c Shreyash Bajpai b Aniket Tiwari",
-     "runs": 6,
-     "balls": 8,
-     "fours": 0,
-     "sixes": 0,
-     "sr": 75
-    },
-    {
-     "name": "Anant Kumar Jahid",
-     "out": "c Adil khan b Tushar Verma",
-     "runs": 14,
-     "balls": 8,
-     "fours": 0,
-     "sixes": 2,
-     "sr": 175
-    },
-    {
-     "name": "Pintu Meena",
-     "out": "c Yash Tiwari b Aniket Tiwari",
-     "runs": 4,
-     "balls": 6,
-     "fours": 1,
-     "sixes": 0,
-     "sr": 66.67
-    },
-    {
-     "name": "Vijendra Verma",
-     "out": "c Harshit Yadav b Ratnesh Singh",
-     "runs": 12,
-     "balls": 8,
-     "fours": 0,
-     "sixes": 1,
-     "sr": 150
-    },
-    {
-     "name": "Anil Meena",
-     "out": "not out",
-     "runs": 3,
-     "balls": 6,
-     "fours": 0,
-     "sixes": 0,
-     "sr": 50
-    },
-    {
-     "name": "Aamir Soyal",
-     "out": "not out",
-     "runs": 17,
-     "balls": 10,
-     "fours": 2,
-     "sixes": 1,
-     "sr": 170
-    }
-   ],
-   "bowling": [
-    {
-     "name": "Tavish Ahmad",
-     "overs": 2,
-     "maidens": 0,
-     "runs": 15,
-     "wickets": 0,
-     "econ": 7.5
-    },
-    {
-     "name": "Tushar Verma",
-     "overs": 1,
-     "maidens": 0,
-     "runs": 7,
-     "wickets": 1,
-     "econ": 7
-    },
-    {
-     "name": "Aniket Tiwari",
-     "overs": 1,
-     "maidens": 0,
-     "runs": 4,
-     "wickets": 2,
-     "econ": 4
-    },
-    {
-     "name": "Adil khan",
-     "overs": 2,
-     "maidens": 0,
-     "runs": 15,
-     "wickets": 0,
-     "econ": 7.5
-    },
-    {
-     "name": "Ratnesh Singh",
-     "overs": 1.4,
-     "maidens": 0,
-     "runs": 16,
-     "wickets": 1,
-     "econ": 9.6
-    }
-   ],
-   "fow": [
-    {
-     "name": "Anant Kumar Jahid",
-     "over": 1.6,
-     "runs": 16,
-     "n": 1
-    },
-    {
-     "name": "Pintu Meena",
-     "over": 3.3,
-     "runs": 25,
-     "n": 2
-    },
-    {
-     "name": "Prashant Kumar",
-     "over": 3.5,
-     "runs": 26,
-     "n": 3
-    },
-    {
-     "name": "Vijendra Verma",
-     "over": 5.4,
-     "runs": 39,
-     "n": 4
-    }
-   ],
-   "extras": {
-    "byes": 0,
-    "legByes": 4,
-    "noBalls": 0,
-    "penalty": 0,
-    "total": 5,
-    "wides": 1
+    "total": 10,
+    "wides": 4
    },
    "batting_team": true,
-   "id": 3877
+   "id": 244
   }
  ],
  "snap": {
