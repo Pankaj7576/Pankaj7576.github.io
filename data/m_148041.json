@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-29T17:09:16+05:30",
- "generated_ist": "29 Dec, 05:09 PM IST",
+ "generated": "2026-12-29T17:12:10+05:30",
+ "generated_ist": "29 Dec, 05:12 PM IST",
  "match": {
   "id": "148041",
   "label": "RSA vs ENG",
@@ -9,7 +9,7 @@
   "venue": "SuperSport Park",
   "city": "Centurion",
   "state": "In Progress",
-  "status": "Day 4: 2nd Session - England need 303 runs",
+  "status": "Day 4: 2nd Session - England need 299 runs",
   "start": "1:30 PM",
   "day": "2026-12-26",
   "toss": {
@@ -92,6 +92,40 @@
    "ts": 1798540311358
   },
   {
+   "k": "ov-22",
+   "innings": 4,
+   "over": 22.99,
+   "txt": "Over 22 — 0 0 0 N 0 0 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 1,
+   "ts": 1798544362975
+  },
+  {
+   "k": "4-22.2",
+   "innings": 4,
+   "over": 22.2,
+   "txt": "Marco Jansen to Jordan Cox, FOUR, to third man",
+   "bat": "Jordan Cox",
+   "bowl": "Marco Jansen",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798544451054
+  },
+  {
+   "k": "4-22.1",
+   "innings": 4,
+   "over": 22.1,
+   "txt": "Marco Jansen to Jordan Cox, no run, 136.7kph, angling across Jordan Cox who opts to offer no shot",
+   "bat": "Jordan Cox",
+   "bowl": "Marco Jansen",
+   "tags": [],
+   "ts": 1798544417567
+  },
+  {
    "k": "ov-21",
    "innings": 4,
    "over": 21.99,
@@ -102,6 +136,26 @@
    "kind": "over",
    "runs": 4,
    "ts": 1798544087736
+  },
+  {
+   "k": "4-21.6",
+   "innings": 4,
+   "over": 21.6,
+   "txt": "Anrich Nortje to Joe Root, no run, back of a length and holding its line around off at 146.4kph, Joe Root hops and steers it to the slip cordon",
+   "bat": "Joe Root",
+   "bowl": "Anrich Nortje",
+   "tags": [],
+   "ts": 1798544362973
+  },
+  {
+   "k": "4-21.5",
+   "innings": 4,
+   "over": 21.5,
+   "txt": "Anrich Nortje to Joe Root, no run, oh, this one stays low and Root is undone as the ball sneaks past the lower half of his bat. The line is outside off, so no trouble, but it was clocked at over 145kph",
+   "bat": "Joe Root",
+   "bowl": "Anrich Nortje",
+   "tags": [],
+   "ts": 1798544323563
   },
   {
    "k": "4-21.4",
@@ -1296,10 +1350,10 @@
   {
    "team": "England",
    "short": "ENG",
-   "runs": 106,
+   "runs": 110,
    "wickets": 5,
-   "overs": 21.4,
-   "rr": 4.89,
+   "overs": 22.2,
+   "rr": 4.93,
    "batting": [
     {
      "name": "Emilio Gay",
@@ -1332,10 +1386,10 @@
      "name": "Joe Root",
      "out": "batting",
      "runs": 23,
-     "balls": 50,
+     "balls": 52,
      "fours": 3,
      "sixes": 0,
-     "sr": 46
+     "sr": 44.23
     },
     {
      "name": "Harry Brook",
@@ -1358,11 +1412,11 @@
     {
      "name": "Jordan Cox",
      "out": "batting",
-     "runs": 24,
-     "balls": 29,
-     "fours": 5,
+     "runs": 28,
+     "balls": 31,
+     "fours": 6,
      "sixes": 0,
-     "sr": 82.76
+     "sr": 90.32
     }
    ],
    "bowling": [
@@ -1384,19 +1438,19 @@
     },
     {
      "name": "Marco Jansen",
-     "overs": 5,
+     "overs": 5.2,
      "maidens": 1,
-     "runs": 14,
+     "runs": 18,
      "wickets": 0,
-     "econ": 2.8
+     "econ": 3.4
     },
     {
      "name": "Anrich Nortje",
-     "overs": 4.4,
+     "overs": 5,
      "maidens": 0,
      "runs": 27,
      "wickets": 1,
-     "econ": 5.8
+     "econ": 5.4
     }
    ],
    "fow": [
