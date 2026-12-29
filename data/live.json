@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-29T19:12:04+05:30",
- "generated_ist": "29 Dec, 07:12 PM IST",
+ "generated": "2026-12-29T19:15:07+05:30",
+ "generated_ist": "29 Dec, 07:15 PM IST",
  "match": {
   "id": "179403",
   "label": "MSS vs GB",
@@ -36,6 +36,50 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798551872943",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Jay Mandaliya to Rutik Gajar, THATS OUT!! Caught!!",
+   "bat": "Rutik Gajar",
+   "bowl": "Jay Mandaliya",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798551872943
+  },
+  {
+   "k": "t-1798551768473",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Jay Mandaliya, right-arm fast, comes into the attack",
+   "bat": "Rahul Lohar",
+   "bowl": "Jay Mandaliya",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798551768473
+  },
+  {
+   "k": "t-1798551758688",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Rutik Gajar, left handed bat, comes to the crease",
+   "bat": "Rahul Lohar",
+   "bowl": "Jayvir",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798551758688
+  },
+  {
+   "k": "t-1798551657637",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Jayvir to Rohit Kharat, THATS OUT!! Caught!!",
+   "bat": "Rohit Kharat",
+   "bowl": "Jayvir",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798551657637
+  },
   {
    "k": "t-1798551369322",
    "innings": 1,
@@ -114,6 +158,72 @@
    "ts": 1798471490351
   },
   {
+   "k": "ov-1",
+   "innings": 1,
+   "over": 1.99,
+   "txt": "Over 1 — 1 0 4 6 2 W",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 13,
+   "ts": 1798551658585
+  },
+  {
+   "k": "1-1.3",
+   "innings": 1,
+   "over": 1.3,
+   "txt": "Jay Mandaliya to Rutik Gajar, out Caught by Shailesh Bharwad!! Rutik Gajar c Shailesh Bharwad b Jay Mandaliya 0(1)",
+   "bat": "Rutik Gajar",
+   "bowl": "Jay Mandaliya",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798551873825
+  },
+  {
+   "k": "1-1.2",
+   "innings": 1,
+   "over": 1.2,
+   "txt": "Jay Mandaliya to Rahul Lohar, 1 run",
+   "bat": "Rahul Lohar",
+   "bowl": "Jay Mandaliya",
+   "tags": [],
+   "ts": 1798551803152
+  },
+  {
+   "k": "1-1.1",
+   "innings": 1,
+   "over": 1.1,
+   "txt": "Jay Mandaliya to Rahul Lohar, no run",
+   "bat": "Rahul Lohar",
+   "bowl": "Jay Mandaliya",
+   "tags": [],
+   "ts": 1798551782007
+  },
+  {
+   "k": "1-0.6",
+   "innings": 1,
+   "over": 0.6,
+   "txt": "Jayvir to Rohit Kharat, out Caught by Aniket Rathod!! Rohit Kharat c Aniket Rathod b Jayvir 12(5) [4s-1 6s-1]",
+   "bat": "Rohit Kharat",
+   "bowl": "Parmar Jayvir Malabhai",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798551658583
+  },
+  {
+   "k": "1-0.5",
+   "innings": 1,
+   "over": 0.5,
+   "txt": "Jayvir to Rohit Kharat, 2 runs",
+   "bat": "Rohit Kharat",
+   "bowl": "Parmar Jayvir Malabhai",
+   "tags": [],
+   "ts": 1798551612535
+  },
+  {
    "k": "1-0.4",
    "innings": 1,
    "over": 0.4,
@@ -163,10 +273,10 @@
   {
    "team": "Maharashtra Super Strikers",
    "short": "MSS",
-   "runs": 11,
-   "wickets": 0,
-   "overs": 0.4,
-   "rr": 16.5,
+   "runs": 13,
+   "wickets": 1,
+   "overs": 1,
+   "rr": 13,
    "batting": [
     {
      "name": "Rahul Lohar",
@@ -179,25 +289,41 @@
     },
     {
      "name": "Rohit Kharat",
-     "out": "batting",
-     "runs": 10,
-     "balls": 3,
+     "out": "c Aniket Rathod b Jayvir",
+     "runs": 12,
+     "balls": 5,
      "fours": 1,
      "sixes": 1,
-     "sr": 333.33
+     "sr": 240
+    },
+    {
+     "name": "Rutik Gajar",
+     "out": "batting",
+     "runs": 0,
+     "balls": 0,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 0
     }
    ],
    "bowling": [
     {
      "name": "Parmar Jayvir Malabhai",
-     "overs": 0.4,
+     "overs": 1,
      "maidens": 0,
-     "runs": 11,
-     "wickets": 0,
-     "econ": 16.5
+     "runs": 13,
+     "wickets": 1,
+     "econ": 13
     }
    ],
-   "fow": [],
+   "fow": [
+    {
+     "name": "Rohit Kharat",
+     "over": 0.6,
+     "runs": 13,
+     "n": 1
+    }
+   ],
    "extras": {
     "byes": 0,
     "legByes": 0,
