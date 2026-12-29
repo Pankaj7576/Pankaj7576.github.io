@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-29T20:25:04+05:30",
- "generated_ist": "29 Dec, 08:25 PM IST",
+ "generated": "2026-12-29T20:27:04+05:30",
+ "generated_ist": "29 Dec, 08:27 PM IST",
  "match": {
   "id": "179403",
   "label": "MSS vs GB",
@@ -9,7 +9,7 @@
   "venue": "Acharya Stadium",
   "city": "Bengaluru",
   "state": "In Progress",
-  "status": "Gujarat Badgers need 95 runs in 51 balls",
+  "status": "Gujarat Badgers need 94 runs in 48 balls",
   "start": "7:00 PM",
   "day": "2026-12-29",
   "toss": {
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798556097902",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Mayur Masal, comes into the attack",
+   "bat": "Jay Mandaliya",
+   "bowl": "Mayur Masal",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798556097902
+  },
   {
    "k": "t-1798555905956",
    "innings": 2,
@@ -103,48 +114,46 @@
    "ts": 1798554951150
   },
   {
-   "k": "t-1798554696499",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Mayur Masal, left handed bat, comes to the crease",
-   "bat": "Mayur Masal",
-   "bowl": "Sachin Parmar",
+   "k": "ov-1",
+   "innings": 2,
+   "over": 1.99,
+   "txt": "Over 1 — 4 0 0 0 0 1",
+   "bat": "",
+   "bowl": "",
    "tags": [],
-   "kind": "text",
-   "ts": 1798554696499
+   "kind": "over",
+   "runs": 5,
+   "ts": 1798556048688
   },
   {
-   "k": "t-1798554572190",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Sachin Parmar to Vishal Dharak, THATS OUT!! Lbw!!",
-   "bat": "Vishal Dharak",
-   "bowl": "Sachin Parmar",
+   "k": "2-0.6",
+   "innings": 2,
+   "over": 0.6,
+   "txt": "Najir Shaikh to Jay Mandaliya, 1 run",
+   "bat": "Jay Mandaliya",
+   "bowl": "Najir Shaikh",
    "tags": [],
-   "kind": "text",
-   "ts": 1798554572190
+   "ts": 1798556048686
   },
   {
-   "k": "t-1798554500109",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Vishal Dharak, right handed bat, comes to the crease",
-   "bat": "Vishal Dharak",
-   "bowl": "Sachin Parmar",
+   "k": "2-0.5",
+   "innings": 2,
+   "over": 0.5,
+   "txt": "Najir Shaikh to Jay Mandaliya, no run",
+   "bat": "Jay Mandaliya",
+   "bowl": "Najir Shaikh",
    "tags": [],
-   "kind": "text",
-   "ts": 1798554500109
+   "ts": 1798556003856
   },
   {
-   "k": "t-1798554411612",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Sachin Parmar to Asif Shaikh, THATS OUT!! Caught!!",
-   "bat": "Asif Shaikh",
-   "bowl": "Sachin Parmar",
+   "k": "2-0.4",
+   "innings": 2,
+   "over": 0.4,
+   "txt": "Najir Shaikh to Jay Mandaliya, no run",
+   "bat": "Jay Mandaliya",
+   "bowl": "Najir Shaikh",
    "tags": [],
-   "kind": "text",
-   "ts": 1798554411612
+   "ts": 1798555942477
   },
   {
    "k": "2-0.3",
@@ -189,18 +198,6 @@
    "kind": "over",
    "runs": 6,
    "ts": 1798555162349
-  },
-  {
-   "k": "ov-8",
-   "innings": 1,
-   "over": 8.99,
-   "txt": "Over 8 — 0 4 W W 2 1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 7,
-   "ts": 1798554701848
   },
   {
    "k": "1-8.6",
@@ -267,50 +264,6 @@
    "bowl": "Karmdip Dodiya",
    "tags": [],
    "ts": 1798554780738
-  },
-  {
-   "k": "1-7.6",
-   "innings": 1,
-   "over": 7.6,
-   "txt": "Sachin Parmar to Mayur Masal, 1 run",
-   "bat": "Mayur Masal",
-   "bowl": "Sachin Parmar",
-   "tags": [],
-   "ts": 1798554701846
-  },
-  {
-   "k": "1-7.5",
-   "innings": 1,
-   "over": 7.5,
-   "txt": "Sachin Parmar to Mayur Masal, 2 runs",
-   "bat": "Mayur Masal",
-   "bowl": "Sachin Parmar",
-   "tags": [],
-   "ts": 1798554700126
-  },
-  {
-   "k": "1-7.4",
-   "innings": 1,
-   "over": 7.4,
-   "txt": "Sachin Parmar to Vishal Dharak, out Lbw!! Vishal Dharak lbw b Sachin Parmar 0(1)",
-   "bat": "Vishal Dharak",
-   "bowl": "Sachin Parmar",
-   "tags": [
-    "W"
-   ],
-   "ts": 1798554572969
-  },
-  {
-   "k": "1-7.3",
-   "innings": 1,
-   "over": 7.3,
-   "txt": "Sachin Parmar to Asif Shaikh, out Caught by Bilal Malek!! Asif Shaikh c Bilal Malek b Sachin Parmar 5(4) [4s-1]",
-   "bat": "Asif Shaikh",
-   "bowl": "Sachin Parmar",
-   "tags": [
-    "W"
-   ],
-   "ts": 1798554413438
   }
  ],
  "posts": [],
@@ -541,19 +494,19 @@
   {
    "team": "Gujarat Badgers",
    "short": "GB",
-   "runs": 4,
+   "runs": 5,
    "wickets": 0,
-   "overs": 0.4,
-   "rr": 6,
+   "overs": 1,
+   "rr": 5,
    "batting": [
     {
      "name": "Jay Mandaliya",
      "out": "batting",
-     "runs": 4,
-     "balls": 4,
+     "runs": 5,
+     "balls": 6,
      "fours": 1,
      "sixes": 0,
-     "sr": 100
+     "sr": 83.33
     },
     {
      "name": "Heval Patel",
@@ -568,11 +521,11 @@
    "bowling": [
     {
      "name": "Najir Shaikh",
-     "overs": 0.4,
+     "overs": 1,
      "maidens": 0,
-     "runs": 4,
+     "runs": 5,
      "wickets": 0,
-     "econ": 6
+     "econ": 5
     }
    ],
    "fow": [],
