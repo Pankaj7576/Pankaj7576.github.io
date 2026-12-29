@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-29T18:27:11+05:30",
- "generated_ist": "29 Dec, 06:27 PM IST",
+ "generated": "2026-12-29T18:30:08+05:30",
+ "generated_ist": "29 Dec, 06:30 PM IST",
  "match": {
   "id": "148041",
   "label": "RSA vs ENG",
@@ -9,7 +9,7 @@
   "venue": "SuperSport Park",
   "city": "Centurion",
   "state": "In Progress",
-  "status": "Day 4: 2nd Session - England need 203 runs",
+  "status": "Day 4: 2nd Session - England need 197 runs",
   "start": "1:30 PM",
   "day": "2026-12-26",
   "toss": {
@@ -36,6 +36,28 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798549048605",
+   "innings": 4,
+   "over": 0.0,
+   "txt": "Sonny Baker, right handed bat, comes to the crease",
+   "bat": "Sonny Baker",
+   "bowl": "Wiaan Mulder",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798549048605
+  },
+  {
+   "k": "t-1798548988111",
+   "innings": 4,
+   "over": 0.0,
+   "txt": "Wiaan Mulder to Gus Atkinson, THATS OUT!! Caught!!",
+   "bat": "Gus Atkinson",
+   "bowl": "Wiaan Mulder",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798548988111
+  },
   {
    "k": "t-1798548920697",
    "innings": 4,
@@ -179,6 +201,18 @@
    "kind": "over",
    "runs": 8,
    "ts": 1798548835674
+  },
+  {
+   "k": "4-37.3",
+   "innings": 4,
+   "over": 37.3,
+   "txt": "Wiaan Mulder to Gus Atkinson, out Caught by Aiden Markram!! Finally South Africa have broken this partnership. It was not threatening, but the way they scored their runs was definitely frustrating the home side. The plan to bring Rickelton up has worked as Mulder gets his line and length right. Fuller and in the channel, Atkinson has to play and he prods forward to defend, Gus Atkinson c Aiden Markram b Wiaan Mulder 48(45) [4s-6 6s-1]",
+   "bat": "Gus Atkinson",
+   "bowl": "Wiaan Mulder",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798548989357
   },
   {
    "k": "4-37.2",
@@ -857,38 +891,6 @@
    "bowl": "Kagiso Rabada",
    "tags": [],
    "ts": 1798546432231
-  },
-  {
-   "k": "4-28.1",
-   "innings": 4,
-   "over": 28.1,
-   "txt": "Kagiso Rabada to Gus Atkinson, no run, 142.4ks back of a length outside off, Atkinson lifts his bat and lets it go",
-   "bat": "Gus Atkinson",
-   "bowl": "Kagiso Rabada",
-   "tags": [],
-   "ts": 1798546396245
-  },
-  {
-   "k": "ov-27",
-   "innings": 4,
-   "over": 27.99,
-   "txt": "Over 27 — 1 0 1 1 1 4",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 8,
-   "ts": 1798545897682
-  },
-  {
-   "k": "4-27.6",
-   "innings": 4,
-   "over": 27.6,
-   "txt": "Anrich Nortje to Jofra Archer, no run, 146.1ks short and well-directed, Archer takes it on and swivels to play the shot, the ball hits his right shoulder and lobs over the slip cordon. There's a fly slip in place and he prevents the single",
-   "bat": "Jofra Archer",
-   "bowl": "Anrich Nortje",
-   "tags": [],
-   "ts": 1798546325673
   }
  ],
  "posts": [],
@@ -1590,9 +1592,9 @@
    "team": "England",
    "short": "ENG",
    "runs": 212,
-   "wickets": 8,
-   "overs": 37.2,
-   "rr": 5.68,
+   "wickets": 9,
+   "overs": 37.3,
+   "rr": 5.65,
    "batting": [
     {
      "name": "Emilio Gay",
@@ -1659,12 +1661,12 @@
     },
     {
      "name": "Gus Atkinson",
-     "out": "batting",
+     "out": "c Aiden Markram b Wiaan Mulder",
      "runs": 48,
-     "balls": 44,
+     "balls": 45,
      "fours": 6,
      "sixes": 1,
-     "sr": 109.09
+     "sr": 106.67
     },
     {
      "name": "Ollie Robinson",
@@ -1720,11 +1722,11 @@
     },
     {
      "name": "Wiaan Mulder",
-     "overs": 2.2,
+     "overs": 2.3,
      "maidens": 0,
      "runs": 26,
-     "wickets": 0,
-     "econ": 11.1
+     "wickets": 1,
+     "econ": 10.4
     }
    ],
    "fow": [
@@ -1775,6 +1777,12 @@
      "over": 27.2,
      "runs": 133,
      "n": 8
+    },
+    {
+     "name": "Gus Atkinson",
+     "over": 37.3,
+     "runs": 212,
+     "n": 9
     }
    ],
    "extras": {
