@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-29T13:30:11+05:30",
- "generated_ist": "29 Dec, 01:30 PM IST",
+ "generated": "2026-12-29T13:33:06+05:30",
+ "generated_ist": "29 Dec, 01:33 PM IST",
  "match": {
   "id": "166333",
   "label": "MUM vs HAR",
@@ -8,8 +8,8 @@
   "series": "Vijay Hazare Trophy Elite 2026-27",
   "venue": "KSCA Cricket Ground",
   "city": "Alur",
-  "state": "Innings Break",
-  "status": "Innings Break",
+  "state": "In Progress",
+  "status": "Haryana need 302 runs",
   "start": "9:00 AM",
   "day": "2026-12-29",
   "toss": {
@@ -17,7 +17,7 @@
    "tossWinnerName": "Mumbai",
    "decision": "Batting"
   },
-  "result": "Innings Break",
+  "result": "",
   "team1": "Haryana",
   "team2": "Mumbai",
   "team1s": "HAR",
@@ -36,6 +36,39 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798531207541",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Yashvardhan Dalal, right handed bat, comes to the crease",
+   "bat": "Yashvardhan Dalal",
+   "bowl": "Tushar Deshpande",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798531207541
+  },
+  {
+   "k": "t-1798531202764",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Tushar Deshpande to Lakshya Dalal, THATS OUT!! Caught!!",
+   "bat": "Lakshya Dalal",
+   "bowl": "Tushar Deshpande",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798531202764
+  },
+  {
+   "k": "t-1798531189044",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Lakshya Dalal and Himanshu Rana are at the crease. Lakshya Dalal is on strike. Tushar Deshpande will open the attack",
+   "bat": "HAR",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798531189044
+  },
   {
    "k": "t-1798529664959",
    "innings": 1,
@@ -59,37 +92,80 @@
    "ts": 1798529627400
   },
   {
-   "k": "t-1798529569359",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Yashasvi Jaiswal, left handed bat, comes to the crease",
-   "bat": "Suryansh Shedge",
-   "bowl": "Anuj Thakral",
+   "k": "ov-1",
+   "innings": 2,
+   "over": 1.99,
+   "txt": "Over 1 — 0 0 0 W 4 2",
+   "bat": "",
+   "bowl": "",
    "tags": [],
-   "kind": "text",
-   "ts": 1798529569359
+   "kind": "over",
+   "runs": 6,
+   "ts": 1798531220481
   },
   {
-   "k": "t-1798529564622",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Anuj Thakral to Suryansh Shedge, THATS OUT!! Run Out!!",
-   "bat": "Suryansh Shedge",
-   "bowl": "Anuj Thakral",
+   "k": "2-0.6",
+   "innings": 2,
+   "over": 0.6,
+   "txt": "Tushar Deshpande to Yashvardhan Dalal, 2 runs",
+   "bat": "Yashvardhan Dalal",
+   "bowl": "Tushar Deshpande",
    "tags": [],
-   "kind": "text",
-   "ts": 1798529564622
+   "ts": 1798531220479
   },
   {
-   "k": "t-1798529524792",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Anuj Thakral [9.0-0-52-2] is back into the attack",
-   "bat": "Suryansh Shedge",
-   "bowl": "Anuj Thakral",
+   "k": "2-0.5",
+   "innings": 2,
+   "over": 0.5,
+   "txt": "Tushar Deshpande to Yashvardhan Dalal, FOUR",
+   "bat": "Yashvardhan Dalal",
+   "bowl": "Tushar Deshpande",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798531215270
+  },
+  {
+   "k": "2-0.4",
+   "innings": 2,
+   "over": 0.4,
+   "txt": "Tushar Deshpande to Lakshya Dalal, out Caught by (sub)Suved Parkar!! Lakshya Dalal c (sub)Suved Parkar b Tushar Deshpande 0(4)",
+   "bat": "Lakshya Dalal",
+   "bowl": "Tushar Deshpande",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798531203773
+  },
+  {
+   "k": "2-0.3",
+   "innings": 2,
+   "over": 0.3,
+   "txt": "Tushar Deshpande to Lakshya Dalal, no run",
+   "bat": "Lakshya Dalal",
+   "bowl": "Tushar Deshpande",
    "tags": [],
-   "kind": "text",
-   "ts": 1798529524792
+   "ts": 1798531191194
+  },
+  {
+   "k": "2-0.2",
+   "innings": 2,
+   "over": 0.2,
+   "txt": "Tushar Deshpande to Lakshya Dalal, no run",
+   "bat": "Lakshya Dalal",
+   "bowl": "Tushar Deshpande",
+   "tags": [],
+   "ts": 1798531190799
+  },
+  {
+   "k": "2-0.1",
+   "innings": 2,
+   "over": 0.1,
+   "txt": "Tushar Deshpande to Lakshya Dalal, no run",
+   "bat": "Lakshya Dalal",
+   "bowl": "Tushar Deshpande",
+   "tags": [],
+   "ts": 1798531190501
   },
   {
    "k": "ov-49",
@@ -158,18 +234,6 @@
    "ts": 1798529604837
   },
   {
-   "k": "ov-48",
-   "innings": 1,
-   "over": 48.99,
-   "txt": "Over 48 — 2 0 0 0 1 0",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 3,
-   "ts": 1798529512335
-  },
-  {
    "k": "1-48.6",
    "innings": 1,
    "over": 48.6,
@@ -210,68 +274,6 @@
     "6"
    ],
    "ts": 1798529588072
-  },
-  {
-   "k": "1-48.2",
-   "innings": 1,
-   "over": 48.2,
-   "txt": "Anuj Thakral to Suryansh Shedge, out Irfan Umair Run Out!! 1 run completed Irfan Umair run out (Yuzvendra Chahal) 0(2)",
-   "bat": "Suryansh Shedge",
-   "bowl": "Anuj Thakral",
-   "tags": [
-    "W"
-   ],
-   "ts": 1798529565399
-  },
-  {
-   "k": "1-48.1",
-   "innings": 1,
-   "over": 48.1,
-   "txt": "Anuj Thakral to Suryansh Shedge, no run",
-   "bat": "Suryansh Shedge",
-   "bowl": "Anuj Thakral",
-   "tags": [],
-   "ts": 1798529526580
-  },
-  {
-   "k": "1-47.6",
-   "innings": 1,
-   "over": 47.6,
-   "txt": "Sumit Kumar to Irfan Umair, no run",
-   "bat": "Irfan Umair",
-   "bowl": "Anuj Thakral",
-   "tags": [],
-   "ts": 1798529512333
-  },
-  {
-   "k": "1-47.5",
-   "innings": 1,
-   "over": 47.5,
-   "txt": "Sumit Kumar to Suryansh Shedge, 1 run",
-   "bat": "Suryansh Shedge",
-   "bowl": "Anuj Thakral",
-   "tags": [],
-   "ts": 1798529511948
-  },
-  {
-   "k": "1-47.4",
-   "innings": 1,
-   "over": 47.4,
-   "txt": "Sumit Kumar to Suryansh Shedge, no run",
-   "bat": "Suryansh Shedge",
-   "bowl": "Anuj Thakral",
-   "tags": [],
-   "ts": 1798529508640
-  },
-  {
-   "k": "1-47.3",
-   "innings": 1,
-   "over": 47.3,
-   "txt": "Sumit Kumar to Suryansh Shedge, no run",
-   "bat": "Suryansh Shedge",
-   "bowl": "Anuj Thakral",
-   "tags": [],
-   "ts": 1798529507633
   }
  ],
  "posts": [],
@@ -504,8 +506,73 @@
     "total": 11,
     "wides": 5
    },
-   "batting_team": true,
+   "batting_team": false,
    "id": 95
+  },
+  {
+   "team": "Haryana",
+   "short": "HAR",
+   "runs": 6,
+   "wickets": 1,
+   "overs": 1,
+   "rr": 6,
+   "batting": [
+    {
+     "name": "Lakshya Dalal",
+     "out": "c (sub)Suved Parkar b Tushar Deshpande",
+     "runs": 0,
+     "balls": 4,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 0
+    },
+    {
+     "name": "Himanshu Rana",
+     "out": "batting",
+     "runs": 0,
+     "balls": 0,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 0
+    },
+    {
+     "name": "Yashvardhan Dalal",
+     "out": "batting",
+     "runs": 6,
+     "balls": 2,
+     "fours": 1,
+     "sixes": 0,
+     "sr": 300
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Tushar Deshpande",
+     "overs": 1,
+     "maidens": 0,
+     "runs": 6,
+     "wickets": 1,
+     "econ": 6
+    }
+   ],
+   "fow": [
+    {
+     "name": "Lakshya Dalal",
+     "over": 0.4,
+     "runs": 0,
+     "n": 1
+    }
+   ],
+   "extras": {
+    "byes": 0,
+    "legByes": 0,
+    "noBalls": 0,
+    "penalty": 0,
+    "total": 0,
+    "wides": 0
+   },
+   "batting_team": true,
+   "id": 200
   }
  ],
  "snap": {

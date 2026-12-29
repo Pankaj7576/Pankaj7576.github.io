@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-29T13:30:10+05:30",
- "generated_ist": "29 Dec, 01:30 PM IST",
+ "generated": "2026-12-29T13:33:06+05:30",
+ "generated_ist": "29 Dec, 01:33 PM IST",
  "match": {
   "id": "166323",
   "label": "GUJ vs SER",
@@ -8,8 +8,8 @@
   "series": "Vijay Hazare Trophy Elite 2026-27",
   "venue": "M. Chinnaswamy Stadium",
   "city": "Bengaluru",
-  "state": "Innings Break",
-  "status": "Innings Break",
+  "state": "In Progress",
+  "status": "Services need 346 runs",
   "start": "9:00 AM",
   "day": "2026-12-29",
   "toss": {
@@ -17,7 +17,7 @@
    "tossWinnerName": "Gujarat",
    "decision": "Batting"
   },
-  "result": "Innings Break",
+  "result": "",
   "team1": "Gujarat",
   "team2": "Services",
   "team1s": "GUJ",
@@ -37,6 +37,39 @@
  },
  "balls": [
   {
+   "k": "t-1798531124844",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Gaurav Kochar, right handed bat, comes to the crease",
+   "bat": "Gaurav Kochar",
+   "bowl": "Nagwaswalla",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798531124844
+  },
+  {
+   "k": "t-1798531110938",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Nagwaswalla to Mudda Abhishek Reddy, THATS OUT!! Bowled!!",
+   "bat": "Mudda Abhishek Reddy",
+   "bowl": "Nagwaswalla",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798531110938
+  },
+  {
+   "k": "t-1798531100515",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Mudda Abhishek Reddy and Rohilla are at the crease. Mudda Abhishek Reddy is on strike. Nagwaswalla will open the attack",
+   "bat": "SER",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798531100515
+  },
+  {
    "k": "t-1798529385799",
    "innings": 1,
    "over": 0.0,
@@ -46,6 +79,38 @@
    "tags": [],
    "kind": "text",
    "ts": 1798529385799
+  },
+  {
+   "k": "2-0.3",
+   "innings": 2,
+   "over": 0.3,
+   "txt": "Nagwaswalla to Gaurav Kochar, no run",
+   "bat": "Gaurav Kochar",
+   "bowl": "Arzan Nagwaswalla",
+   "tags": [],
+   "ts": 1798531150480
+  },
+  {
+   "k": "2-0.2",
+   "innings": 2,
+   "over": 0.2,
+   "txt": "Nagwaswalla to Gaurav Kochar, no run",
+   "bat": "Gaurav Kochar",
+   "bowl": "Arzan Nagwaswalla",
+   "tags": [],
+   "ts": 1798531146972
+  },
+  {
+   "k": "2-0.1",
+   "innings": 2,
+   "over": 0.1,
+   "txt": "Nagwaswalla to Mudda Abhishek Reddy, out Bowled!! Mudda Abhishek Reddy b Nagwaswalla 0(1)",
+   "bat": "Mudda Abhishek Reddy",
+   "bowl": "Arzan Nagwaswalla",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798531112061
   },
   {
    "k": "ov-50",
@@ -138,18 +203,6 @@
    "ts": 1798529331301
   },
   {
-   "k": "ov-48",
-   "innings": 1,
-   "over": 48.99,
-   "txt": "Over 48 — 1 4 6 1 N 1 1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 15,
-   "ts": 1798529213479
-  },
-  {
    "k": "1-48.6",
    "innings": 1,
    "over": 48.6,
@@ -210,70 +263,6 @@
    "bowl": "Sachidanand Pandey",
    "tags": [],
    "ts": 1798529219497
-  },
-  {
-   "k": "1-47.6",
-   "innings": 1,
-   "over": 47.6,
-   "txt": "Gaurav Sharma to Priyesh Patel, 1 run",
-   "bat": "Priyesh Patel",
-   "bowl": "Gaurav Sharma",
-   "tags": [],
-   "ts": 1798529213477
-  },
-  {
-   "k": "1-47.5",
-   "innings": 1,
-   "over": 47.5,
-   "txt": "Gaurav Sharma to Chintan Gaja, 1 run",
-   "bat": "Chintan Gaja",
-   "bowl": "Gaurav Sharma",
-   "tags": [],
-   "ts": 1798529209617
-  },
-  {
-   "k": "1-47.4",
-   "innings": 1,
-   "over": 47.4,
-   "txt": "Gaurav Sharma to Priyesh Patel, 1 run",
-   "bat": "Priyesh Patel",
-   "bowl": "Gaurav Sharma",
-   "tags": [],
-   "ts": 1798529203566
-  },
-  {
-   "k": "1-47.3",
-   "innings": 1,
-   "over": 47.3,
-   "txt": "Gaurav Sharma to Priyesh Patel, SIX",
-   "bat": "Priyesh Patel",
-   "bowl": "Gaurav Sharma",
-   "tags": [
-    "6"
-   ],
-   "ts": 1798529199705
-  },
-  {
-   "k": "1-47.2",
-   "innings": 1,
-   "over": 47.2,
-   "txt": "Gaurav Sharma to Priyesh Patel, FOUR",
-   "bat": "Priyesh Patel",
-   "bowl": "Gaurav Sharma",
-   "tags": [
-    "4"
-   ],
-   "ts": 1798529196649
-  },
-  {
-   "k": "1-47.1",
-   "innings": 1,
-   "over": 47.1,
-   "txt": "Gaurav Sharma to Chintan Gaja, 1 run",
-   "bat": "Chintan Gaja",
-   "bowl": "Gaurav Sharma",
-   "tags": [],
-   "ts": 1798529194448
   }
  ],
  "posts": [],
@@ -470,7 +459,7 @@
     "total": 13,
     "wides": 10
    },
-   "batting_team": true,
+   "batting_team": false,
    "id": 163
   },
   {
@@ -535,7 +524,7 @@
     "total": 1,
     "wides": 1
    },
-   "batting_team": false,
+   "batting_team": true,
    "id": 250
   }
  ],
