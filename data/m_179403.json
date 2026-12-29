@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-29T19:39:08+05:30",
- "generated_ist": "29 Dec, 07:39 PM IST",
+ "generated": "2026-12-29T19:42:04+05:30",
+ "generated_ist": "29 Dec, 07:42 PM IST",
  "match": {
   "id": "179403",
   "label": "MSS vs GB",
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798553306111",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Sachin Parmar, comes into the attack",
+   "bat": "Ajit Bagadi",
+   "bowl": "Sachin Parmar",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798553306111
+  },
   {
    "k": "t-1798552755253",
    "innings": 1,
@@ -212,6 +223,26 @@
    "kind": "over",
    "runs": 26,
    "ts": 1798553187415
+  },
+  {
+   "k": "1-5.2",
+   "innings": 1,
+   "over": 5.2,
+   "txt": "Sachin Parmar to Ajit Bagadi, 1 run",
+   "bat": "Ajit Bagadi",
+   "bowl": "Sachin Parmar",
+   "tags": [],
+   "ts": 1798553423419
+  },
+  {
+   "k": "1-5.1",
+   "innings": 1,
+   "over": 5.1,
+   "txt": "Sachin Parmar to Ajit Bagadi, no run",
+   "bat": "Ajit Bagadi",
+   "bowl": "Sachin Parmar",
+   "tags": [],
+   "ts": 1798553354043
   },
   {
    "k": "ov-4",
@@ -591,10 +622,10 @@
   {
    "team": "Maharashtra Super Strikers",
    "short": "MSS",
-   "runs": 68,
+   "runs": 74,
    "wickets": 3,
-   "overs": 5,
-   "rr": 13.6,
+   "overs": 5.4,
+   "rr": 13.06,
    "batting": [
     {
      "name": "Rahul Lohar",
@@ -626,11 +657,11 @@
     {
      "name": "Ajit Bagadi",
      "out": "batting",
-     "runs": 14,
-     "balls": 8,
-     "fours": 1,
+     "runs": 20,
+     "balls": 12,
+     "fours": 2,
      "sixes": 1,
-     "sr": 175
+     "sr": 166.67
     },
     {
      "name": "Kunal Khond",
@@ -666,6 +697,14 @@
      "runs": 26,
      "wickets": 0,
      "econ": 26
+    },
+    {
+     "name": "Sachin Parmar",
+     "overs": 0.4,
+     "maidens": 0,
+     "runs": 6,
+     "wickets": 0,
+     "econ": 9
     }
    ],
    "fow": [
