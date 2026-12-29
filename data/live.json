@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-29T20:06:03+05:30",
- "generated_ist": "29 Dec, 08:06 PM IST",
+ "generated": "2026-12-29T20:09:05+05:30",
+ "generated_ist": "29 Dec, 08:09 PM IST",
  "match": {
   "id": "179403",
   "label": "MSS vs GB",
@@ -36,6 +36,39 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798555043174",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Karmdip Dodiya to Jahid Pathan, THATS OUT!! Caught!!",
+   "bat": "Jahid Pathan",
+   "bowl": "Karmdip Dodiya",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798555043174
+  },
+  {
+   "k": "t-1798554963743",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Jahid Pathan, right handed bat, comes to the crease",
+   "bat": "Ajit Bagadi",
+   "bowl": "Karmdip Dodiya",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798554963743
+  },
+  {
+   "k": "t-1798554951150",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Karmdip Dodiya to Ajit Bagadi, THATS OUT!! Run Out!!",
+   "bat": "Ajit Bagadi",
+   "bowl": "Karmdip Dodiya",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798554951150
+  },
   {
    "k": "t-1798554696499",
    "innings": 1,
@@ -322,6 +355,40 @@
    "kind": "over",
    "runs": 7,
    "ts": 1798554701848
+  },
+  {
+   "k": "1-8.5",
+   "innings": 1,
+   "over": 8.5,
+   "txt": "Karmdip Dodiya to Jahid Pathan, out Caught by Sumit Solanki!! Jahid Pathan c Sumit Solanki b Karmdip Dodiya 0(1)",
+   "bat": "Jahid Pathan",
+   "bowl": "Karmdip Dodiya",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798555044423
+  },
+  {
+   "k": "1-8.4",
+   "innings": 1,
+   "over": 8.4,
+   "txt": "Karmdip Dodiya to Ajit Bagadi, 1 run",
+   "bat": "Ajit Bagadi",
+   "bowl": "Karmdip Dodiya",
+   "tags": [],
+   "ts": 1798554989722
+  },
+  {
+   "k": "1-8.3",
+   "innings": 1,
+   "over": 8.3,
+   "txt": "Karmdip Dodiya to Ajit Bagadi, out Mayur Masal Run Out!! 1 run completed Mayur Masal run out (Sachin Parmar/Karmdip Dodiya) 4(3)",
+   "bat": "Ajit Bagadi",
+   "bowl": "Karmdip Dodiya",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798554952078
   },
   {
    "k": "1-8.2",
@@ -848,72 +915,6 @@
     "4"
    ],
    "ts": 1798551949045
-  },
-  {
-   "k": "1-1.3",
-   "innings": 1,
-   "over": 1.3,
-   "txt": "Jay Mandaliya to Rutik Gajar, out Caught by Shailesh Bharwad!! Rutik Gajar c Shailesh Bharwad b Jay Mandaliya 0(1)",
-   "bat": "Rutik Gajar",
-   "bowl": "Jay Mandaliya",
-   "tags": [
-    "W"
-   ],
-   "ts": 1798551873825
-  },
-  {
-   "k": "1-1.2",
-   "innings": 1,
-   "over": 1.2,
-   "txt": "Jay Mandaliya to Rahul Lohar, 1 run",
-   "bat": "Rahul Lohar",
-   "bowl": "Jay Mandaliya",
-   "tags": [],
-   "ts": 1798551803152
-  },
-  {
-   "k": "1-1.1",
-   "innings": 1,
-   "over": 1.1,
-   "txt": "Jay Mandaliya to Rahul Lohar, no run",
-   "bat": "Rahul Lohar",
-   "bowl": "Jay Mandaliya",
-   "tags": [],
-   "ts": 1798551782007
-  },
-  {
-   "k": "1-0.6",
-   "innings": 1,
-   "over": 0.6,
-   "txt": "Jayvir to Rohit Kharat, out Caught by Aniket Rathod!! Rohit Kharat c Aniket Rathod b Jayvir 12(5) [4s-1 6s-1]",
-   "bat": "Rohit Kharat",
-   "bowl": "Parmar Jayvir Malabhai",
-   "tags": [
-    "W"
-   ],
-   "ts": 1798551658583
-  },
-  {
-   "k": "1-0.5",
-   "innings": 1,
-   "over": 0.5,
-   "txt": "Jayvir to Rohit Kharat, 2 runs",
-   "bat": "Rohit Kharat",
-   "bowl": "Parmar Jayvir Malabhai",
-   "tags": [],
-   "ts": 1798551612535
-  },
-  {
-   "k": "1-0.4",
-   "innings": 1,
-   "over": 0.4,
-   "txt": "Jayvir to Rohit Kharat, SIX",
-   "bat": "Rohit Kharat",
-   "bowl": "Parmar Jayvir Malabhai",
-   "tags": [
-    "6"
-   ],
-   "ts": 1798551481291
   }
  ],
  "posts": [],
@@ -921,10 +922,10 @@
   {
    "team": "Maharashtra Super Strikers",
    "short": "MSS",
-   "runs": 95,
-   "wickets": 7,
-   "overs": 8.2,
-   "rr": 11.4,
+   "runs": 96,
+   "wickets": 8,
+   "overs": 8.3,
+   "rr": 11.29,
    "batting": [
     {
      "name": "Rahul Lohar",
@@ -956,11 +957,11 @@
     {
      "name": "Ajit Bagadi",
      "out": "batting",
-     "runs": 30,
-     "balls": 17,
+     "runs": 31,
+     "balls": 18,
      "fours": 4,
      "sixes": 1,
-     "sr": 176.47
+     "sr": 172.22
     },
     {
      "name": "Kunal Khond",
@@ -1000,7 +1001,7 @@
     },
     {
      "name": "Mayur Masal",
-     "out": "batting",
+     "out": "run out (Sachin Parmar/Karmdip Dodiya)",
      "runs": 4,
      "balls": 3,
      "fours": 0,
@@ -1043,9 +1044,9 @@
     },
     {
      "name": "Karmdip Dodiya",
-     "overs": 1.2,
+     "overs": 1.3,
      "maidens": 0,
-     "runs": 8,
+     "runs": 9,
      "wickets": 2,
      "econ": 6
     }
@@ -1092,6 +1093,12 @@
      "over": 7.4,
      "runs": 89,
      "n": 7
+    },
+    {
+     "name": "Mayur Masal",
+     "over": 8.3,
+     "runs": 96,
+     "n": 8
     }
    ],
    "extras": {
