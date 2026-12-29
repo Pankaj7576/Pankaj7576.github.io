@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-29T20:33:07+05:30",
- "generated_ist": "29 Dec, 08:33 PM IST",
+ "generated": "2026-12-29T20:36:12+05:30",
+ "generated_ist": "29 Dec, 08:36 PM IST",
  "match": {
   "id": "179403",
   "label": "MSS vs GB",
@@ -9,7 +9,7 @@
   "venue": "Acharya Stadium",
   "city": "Bengaluru",
   "state": "In Progress",
-  "status": "Gujarat Badgers need 89 runs in 46 balls",
+  "status": "Gujarat Badgers need 74 runs in 39 balls",
   "start": "7:00 PM",
   "day": "2026-12-29",
   "toss": {
@@ -157,6 +157,38 @@
    "kind": "over",
    "runs": 12,
    "ts": 1798556384936
+  },
+  {
+   "k": "2-2.3",
+   "innings": 2,
+   "over": 2.3,
+   "txt": "Najir Shaikh to Shailesh Bharwad, leg byes, 1 run",
+   "bat": "Shailesh Bharwad",
+   "bowl": "Najir Shaikh",
+   "tags": [],
+   "ts": 1798556610765
+  },
+  {
+   "k": "2-2.2",
+   "innings": 2,
+   "over": 2.2,
+   "txt": "Najir Shaikh to Heval Patel, 1 run",
+   "bat": "Heval Patel",
+   "bowl": "Najir Shaikh",
+   "tags": [],
+   "ts": 1798556527347
+  },
+  {
+   "k": "2-2.1",
+   "innings": 2,
+   "over": 2.1,
+   "txt": "Najir Shaikh to Heval Patel, SIX",
+   "bat": "Heval Patel",
+   "bowl": "Najir Shaikh",
+   "tags": [
+    "6"
+   ],
+   "ts": 1798556525518
   },
   {
    "k": "ov-1",
@@ -637,55 +669,71 @@
   {
    "team": "Gujarat Badgers",
    "short": "GB",
-   "runs": 10,
-   "wickets": 0,
-   "overs": 1.2,
-   "rr": 7.5,
+   "runs": 25,
+   "wickets": 1,
+   "overs": 2.3,
+   "rr": 10,
    "batting": [
     {
      "name": "Jay Mandaliya",
-     "out": "batting",
-     "runs": 6,
-     "balls": 7,
+     "out": "c Rahul Lohar b Mayur Masal",
+     "runs": 12,
+     "balls": 9,
      "fours": 1,
-     "sixes": 0,
-     "sr": 85.71
+     "sixes": 1,
+     "sr": 133.33
     },
     {
      "name": "Heval Patel",
      "out": "batting",
-     "runs": 4,
-     "balls": 1,
+     "runs": 12,
+     "balls": 4,
      "fours": 1,
+     "sixes": 1,
+     "sr": 300
+    },
+    {
+     "name": "Shailesh Bharwad",
+     "out": "batting",
+     "runs": 0,
+     "balls": 2,
+     "fours": 0,
      "sixes": 0,
-     "sr": 400
+     "sr": 0
     }
    ],
    "bowling": [
     {
      "name": "Najir Shaikh",
-     "overs": 1,
+     "overs": 1.3,
      "maidens": 0,
-     "runs": 5,
+     "runs": 12,
      "wickets": 0,
-     "econ": 5
+     "econ": 8
     },
     {
      "name": "Mayur Masal",
-     "overs": 0.2,
+     "overs": 1,
      "maidens": 0,
-     "runs": 5,
-     "wickets": 0,
-     "econ": 15
+     "runs": 12,
+     "wickets": 1,
+     "econ": 12
     }
    ],
-   "fow": [],
+   "fow": [
+    {
+     "name": "Jay Mandaliya",
+     "over": 1.5,
+     "runs": 17,
+     "n": 1
+    }
+   ],
    "extras": {
     "byes": 0,
-    "legByes": 0,
+    "legByes": 1,
     "noBalls": 0,
     "penalty": 0,
-    "total": 0,
+    "total": 1,
     "wides": 0
    },
    "batting_team": true,
