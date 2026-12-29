@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-29T19:36:05+05:30",
- "generated_ist": "29 Dec, 07:36 PM IST",
+ "generated": "2026-12-29T19:39:08+05:30",
+ "generated_ist": "29 Dec, 07:39 PM IST",
  "match": {
   "id": "179403",
   "label": "MSS vs GB",
@@ -202,6 +202,18 @@
    "ts": 1798471490351
   },
   {
+   "k": "ov-5",
+   "innings": 1,
+   "over": 5.99,
+   "txt": "Over 5 — 0 Wd 6 6 6 Wd 4 2",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 26,
+   "ts": 1798553187415
+  },
+  {
    "k": "ov-4",
    "innings": 1,
    "over": 4.99,
@@ -212,6 +224,26 @@
    "kind": "over",
    "runs": 14,
    "ts": 1798552648711
+  },
+  {
+   "k": "1-4.6",
+   "innings": 1,
+   "over": 4.6,
+   "txt": "Sumit Solanki to Kunal Khond, 2 runs",
+   "bat": "Kunal Khond",
+   "bowl": "Sumit Solanki",
+   "tags": [],
+   "ts": 1798553187413
+  },
+  {
+   "k": "1-4.5",
+   "innings": 1,
+   "over": 4.5,
+   "txt": "Sumit Solanki to Kunal Khond, wide",
+   "bat": "Kunal Khond",
+   "bowl": "Sumit Solanki",
+   "tags": [],
+   "ts": 1798553100893
   },
   {
    "k": "1-4.4",
@@ -559,10 +591,10 @@
   {
    "team": "Maharashtra Super Strikers",
    "short": "MSS",
-   "runs": 61,
+   "runs": 68,
    "wickets": 3,
-   "overs": 4.4,
-   "rr": 13.07,
+   "overs": 5,
+   "rr": 13.6,
    "batting": [
     {
      "name": "Rahul Lohar",
@@ -603,11 +635,11 @@
     {
      "name": "Kunal Khond",
      "out": "batting",
-     "runs": 32,
-     "balls": 10,
-     "fours": 0,
+     "runs": 38,
+     "balls": 12,
+     "fours": 1,
      "sixes": 5,
-     "sr": 320
+     "sr": 316.67
     }
    ],
    "bowling": [
@@ -629,11 +661,11 @@
     },
     {
      "name": "Sumit Solanki",
-     "overs": 0.4,
+     "overs": 1,
      "maidens": 0,
-     "runs": 19,
+     "runs": 26,
      "wickets": 0,
-     "econ": 28.5
+     "econ": 26
     }
    ],
    "fow": [
@@ -661,8 +693,8 @@
     "legByes": 0,
     "noBalls": 0,
     "penalty": 0,
-    "total": 1,
-    "wides": 1
+    "total": 2,
+    "wides": 2
    },
    "batting_team": true,
    "id": 3943
