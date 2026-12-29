@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-29T16:57:21+05:30",
- "generated_ist": "29 Dec, 04:57 PM IST",
+ "generated": "2026-12-29T17:00:18+05:30",
+ "generated_ist": "29 Dec, 05:00 PM IST",
  "match": {
   "id": "148041",
   "label": "RSA vs ENG",
@@ -92,6 +92,38 @@
    "ts": 1798540311358
   },
   {
+   "k": "ov-19",
+   "innings": 4,
+   "over": 19.99,
+   "txt": "Over 19 — 0 0 L1 0 4 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 5,
+   "ts": 1798543572153
+  },
+  {
+   "k": "4-19.2",
+   "innings": 4,
+   "over": 19.2,
+   "txt": "Anrich Nortje to Joe Root, no run, shortish and width on offer, and Root has a lazy waft at it and is beaten on the edge",
+   "bat": "Joe Root",
+   "bowl": "Anrich Nortje",
+   "tags": [],
+   "ts": 1798543662548
+  },
+  {
+   "k": "4-19.1",
+   "innings": 4,
+   "over": 19.1,
+   "txt": "Anrich Nortje to Joe Root, no run, tempts him with a fullish delivery outside off, but Joe Root leaves it alone",
+   "bat": "Joe Root",
+   "bowl": "Anrich Nortje",
+   "tags": [],
+   "ts": 1798543623443
+  },
+  {
    "k": "ov-18",
    "innings": 4,
    "over": 18.99,
@@ -102,6 +134,16 @@
    "kind": "over",
    "runs": 7,
    "ts": 1798543326936
+  },
+  {
+   "k": "4-18.6",
+   "innings": 4,
+   "over": 18.6,
+   "txt": "Marco Jansen to Jordan Cox, no run, comes over the wicket and keeps it on middle and off, Jordan Cox blocks it back to Marco Jansen",
+   "bat": "Jordan Cox",
+   "bowl": "Marco Jansen",
+   "tags": [],
+   "ts": 1798543572151
   },
   {
    "k": "4-18.5",
@@ -1088,10 +1130,10 @@
   {
    "team": "England",
    "short": "ENG",
-   "runs": 93,
+   "runs": 97,
    "wickets": 5,
-   "overs": 18.4,
-   "rr": 4.98,
+   "overs": 19.1,
+   "rr": 5.06,
    "batting": [
     {
      "name": "Emilio Gay",
@@ -1124,10 +1166,10 @@
      "name": "Joe Root",
      "out": "batting",
      "runs": 20,
-     "balls": 40,
+     "balls": 41,
      "fours": 3,
      "sixes": 0,
-     "sr": 50
+     "sr": 48.78
     },
     {
      "name": "Harry Brook",
@@ -1150,11 +1192,11 @@
     {
      "name": "Jordan Cox",
      "out": "batting",
-     "runs": 15,
-     "balls": 20,
-     "fours": 3,
+     "runs": 19,
+     "balls": 22,
+     "fours": 4,
      "sixes": 0,
-     "sr": 75
+     "sr": 86.36
     }
    ],
    "bowling": [
@@ -1176,19 +1218,19 @@
     },
     {
      "name": "Marco Jansen",
-     "overs": 3.4,
+     "overs": 4,
      "maidens": 1,
-     "runs": 6,
+     "runs": 10,
      "wickets": 0,
-     "econ": 1.6
+     "econ": 2.5
     },
     {
      "name": "Anrich Nortje",
-     "overs": 3,
+     "overs": 3.1,
      "maidens": 0,
      "runs": 22,
      "wickets": 1,
-     "econ": 7.3
+     "econ": 6.9
     }
    ],
    "fow": [

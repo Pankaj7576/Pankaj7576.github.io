@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-29T16:57:11+05:30",
- "generated_ist": "29 Dec, 04:57 PM IST",
+ "generated": "2026-12-29T17:00:10+05:30",
+ "generated_ist": "29 Dec, 05:00 PM IST",
  "match": {
   "id": "166367",
   "label": "GOA vs HP",
@@ -9,7 +9,7 @@
   "venue": "Narendra Modi Stadium B Ground",
   "city": "Ahmedabad",
   "state": "In Progress",
-  "status": "Himachal Pradesh need 35 runs in 25 balls",
+  "status": "Himachal Pradesh need 34 runs in 23 balls",
   "start": "9:00 AM",
   "day": "2026-12-29",
   "toss": {
@@ -36,6 +36,28 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798543733773",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Aryaman Singh Dhaliwal, right handed bat, comes to the crease",
+   "bat": "Aryaman Singh Dhaliwal",
+   "bowl": "Ruthvik Naik",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798543733773
+  },
+  {
+   "k": "t-1798543726946",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Ruthvik Naik to Mridul Surroch, THATS OUT!! Caught!!",
+   "bat": "Mridul Surroch",
+   "bowl": "Ruthvik Naik",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798543726946
+  },
   {
    "k": "t-1798543325236",
    "innings": 2,
@@ -92,6 +114,30 @@
    "ts": 1798542287865
   },
   {
+   "k": "ov-46",
+   "innings": 2,
+   "over": 46.99,
+   "txt": "Over 46 — 0 1 1 1 1 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 5,
+   "ts": 1798543568221
+  },
+  {
+   "k": "2-46.1",
+   "innings": 2,
+   "over": 46.1,
+   "txt": "Ruthvik Naik to Mridul Surroch, out Caught by Shivendra Bhujbal!! Mridul Surroch c Shivendra Bhujbal b Ruthvik Naik 16(22) [4s-1]",
+   "bat": "Mridul Surroch",
+   "bowl": "Ruthvik Naik",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798543729468
+  },
+  {
    "k": "ov-45",
    "innings": 2,
    "over": 45.99,
@@ -102,6 +148,16 @@
    "kind": "over",
    "runs": 5,
    "ts": 1798543351381
+  },
+  {
+   "k": "2-45.6",
+   "innings": 2,
+   "over": 45.6,
+   "txt": "V Koushik to Mridul Surroch, 1 run",
+   "bat": "Mridul Surroch",
+   "bowl": "Vasuki Koushik",
+   "tags": [],
+   "ts": 1798543568219
   },
   {
    "k": "2-45.5",
@@ -654,10 +710,10 @@
   {
    "team": "Himachal Pradesh",
    "short": "HP",
-   "runs": 260,
+   "runs": 278,
    "wickets": 5,
-   "overs": 43,
-   "rr": 6.05,
+   "overs": 46,
+   "rr": 6.04,
    "batting": [
     {
      "name": "Vaibhav Sharma",
@@ -707,38 +763,38 @@
     {
      "name": "Mridul Surroch",
      "out": "batting",
-     "runs": 3,
-     "balls": 8,
-     "fours": 0,
+     "runs": 16,
+     "balls": 21,
+     "fours": 1,
      "sixes": 0,
-     "sr": 37.5
+     "sr": 76.19
     },
     {
      "name": "Akash Vasisht",
      "out": "batting",
-     "runs": 12,
-     "balls": 10,
+     "runs": 17,
+     "balls": 15,
      "fours": 2,
      "sixes": 0,
-     "sr": 120
+     "sr": 113.33
     }
    ],
    "bowling": [
     {
      "name": "Vasuki Koushik",
-     "overs": 8,
+     "overs": 10,
      "maidens": 0,
-     "runs": 30,
+     "runs": 43,
      "wickets": 3,
-     "econ": 3.8
+     "econ": 4.3
     },
     {
      "name": "Ruthvik Naik",
-     "overs": 6,
+     "overs": 7,
      "maidens": 0,
-     "runs": 40,
+     "runs": 45,
      "wickets": 0,
-     "econ": 6.7
+     "econ": 6.4
     },
     {
      "name": "Amulya Pandrekar",

@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-29T16:57:12+05:30",
- "generated_ist": "29 Dec, 04:57 PM IST",
+ "generated": "2026-12-29T17:00:12+05:30",
+ "generated_ist": "29 Dec, 05:00 PM IST",
  "match": {
   "id": "166377",
   "label": "MAH vs DEL",
@@ -8,8 +8,8 @@
   "series": "Vijay Hazare Trophy Elite 2026-27",
   "venue": "Gujarat College Ground",
   "city": "Ahmedabad",
-  "state": "In Progress",
-  "status": "Delhi need 36 runs in 30 balls",
+  "state": "Complete",
+  "status": "Maharashtra won by 27 runs",
   "start": "9:00 AM",
   "day": "2026-12-29",
   "toss": {
@@ -17,7 +17,7 @@
    "tossWinnerName": "Delhi",
    "decision": "Bowling"
   },
-  "result": "",
+  "result": "Maharashtra won by 27 runs",
   "team1": "Maharashtra",
   "team2": "Delhi",
   "team1s": "MAH",
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798543780854",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Niraj Joshi to Dev Lakra, THATS OUT!! Caught!!",
+   "bat": "Dev Lakra",
+   "bowl": "Niraj Joshi",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798543780854
+  },
   {
    "k": "t-1798543440737",
    "innings": 2,
@@ -124,6 +135,60 @@
    "kind": "over",
    "runs": 1,
    "ts": 1798543459535
+  },
+  {
+   "k": "2-47.5",
+   "innings": 2,
+   "over": 47.5,
+   "txt": "Niraj Joshi to Dev Lakra, out Caught by Vaibhav Darkunde!! Dev Lakra c Vaibhav Darkunde b Niraj Joshi 33(36) [4s-2 6s-2]",
+   "bat": "Dev Lakra",
+   "bowl": "Niraj Joshi",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798543782245
+  },
+  {
+   "k": "2-47.4",
+   "innings": 2,
+   "over": 47.4,
+   "txt": "Niraj Joshi to Dev Lakra, no run",
+   "bat": "Dev Lakra",
+   "bowl": "Niraj Joshi",
+   "tags": [],
+   "ts": 1798543699219
+  },
+  {
+   "k": "2-47.3",
+   "innings": 2,
+   "over": 47.3,
+   "txt": "Niraj Joshi to Dev Lakra, no run",
+   "bat": "Dev Lakra",
+   "bowl": "Niraj Joshi",
+   "tags": [],
+   "ts": 1798543697060
+  },
+  {
+   "k": "2-47.2",
+   "innings": 2,
+   "over": 47.2,
+   "txt": "Niraj Joshi to Dev Lakra, SIX",
+   "bat": "Dev Lakra",
+   "bowl": "Niraj Joshi",
+   "tags": [
+    "6"
+   ],
+   "ts": 1798543544759
+  },
+  {
+   "k": "2-47.1",
+   "innings": 2,
+   "over": 47.1,
+   "txt": "Niraj Joshi to Dev Lakra, no run",
+   "bat": "Dev Lakra",
+   "bowl": "Niraj Joshi",
+   "tags": [],
+   "ts": 1798543542726
   },
   {
    "k": "ov-46",
