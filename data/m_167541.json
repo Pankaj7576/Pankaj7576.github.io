@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-29T13:55:51+05:30",
- "generated_ist": "29 Dec, 01:55 PM IST",
+ "generated": "2026-12-29T14:01:06+05:30",
+ "generated_ist": "29 Dec, 02:01 PM IST",
  "match": {
   "id": "167541",
   "label": "MLS vs HBH",
@@ -136,28 +136,6 @@
    "ts": 1798528725071
   },
   {
-   "k": "t-1798449916833",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Melbourne Stars Squad: Finn Allen, Thomas Fraser Rogers, Hilton Cartwright, Glenn Maxwell, Liam Blackford(w), Jamie Overton, Blake Macdonald, Matthew Spoors, Craig Overton, Liam Hatcher, Peter Siddle(c), Macalister Wright, Austin Anlezark, Hamish McKenzie",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798449916833
-  },
-  {
-   "k": "t-1798449043622",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Hobart Hurricanes Squad: Shai Hope(w), Will Prestwidge, Beau Webster, Ben McDermott(c), Tim David, Nikhil Chaudhary, Nick Hobson, Rishad Hossain, Adam Zampa, Billy Stanlake, Marcus Bean, Nathan Ellis, Tim Ward, Cameron Gannon",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798449043622
-  },
-  {
    "k": "ov-1",
    "innings": 1,
    "over": 1.99,
@@ -170,32 +148,10 @@
    "ts": 1798532306642
   },
   {
-   "k": "1-1.5",
-   "innings": 1,
-   "over": 1.5,
-   "txt": "Beau Webster to Thomas Rogers, wide, back of a length delivery wide outside off. Rogers flashes hard and misses it",
-   "bat": "Thomas Fraser Rogers",
-   "bowl": "Beau Webster",
-   "tags": [],
-   "ts": 1798532529358
-  },
-  {
-   "k": "1-1.4",
-   "innings": 1,
-   "over": 1.4,
-   "txt": "Beau Webster to Thomas Rogers, FOUR, outside edge, but it has gone past the leaping Shai Hope. Full and wide outside off. Rogersgoes for a loose drive away from the body and gets a thick outside edge, which flies past the keeper and raced away to the fence",
-   "bat": "Thomas Fraser Rogers",
-   "bowl": "Beau Webster",
-   "tags": [
-    "4"
-   ],
-   "ts": 1798532484734
-  },
-  {
    "k": "1-1.3",
    "innings": 1,
    "over": 1.3,
-   "txt": "Beau Webster to Thomas Rogers, no run, full and pushed across him. Rogers drives it to covers, can't find the gap",
+   "txt": "Beau Webster to Thomas Rogers, no run",
    "bat": "Thomas Fraser Rogers",
    "bowl": "Beau Webster",
    "tags": [],
@@ -239,7 +195,7 @@
    "k": "1-0.5",
    "innings": 1,
    "over": 0.5,
-   "txt": "Nikhil Chaudhary to Finn Allen, FOUR, to deep backward point",
+   "txt": "Nikhil Chaudhary to Finn Allen, FOUR, width again and he has latched onto it in a flash. Short and wide outside off. Allen was hanging back and cuts it fiercely to deep backward point",
    "bat": "Finn Allen",
    "bowl": "Nikhil Chaudhary",
    "tags": [
@@ -295,28 +251,28 @@
   {
    "team": "Melbourne Stars",
    "short": "MLS",
-   "runs": 26,
+   "runs": 27,
    "wickets": 0,
-   "overs": 1.4,
-   "rr": 15.6,
+   "overs": 2.2,
+   "rr": 11.57,
    "batting": [
     {
      "name": "Thomas Fraser Rogers",
      "out": "batting",
-     "runs": 16,
-     "balls": 6,
+     "runs": 17,
+     "balls": 9,
      "fours": 2,
      "sixes": 1,
-     "sr": 266.67
+     "sr": 188.89
     },
     {
      "name": "Finn Allen",
      "out": "batting",
      "runs": 9,
-     "balls": 4,
+     "balls": 5,
      "fours": 2,
      "sixes": 0,
-     "sr": 225
+     "sr": 180
     }
    ],
    "bowling": [
@@ -330,11 +286,19 @@
     },
     {
      "name": "Beau Webster",
-     "overs": 0.4,
+     "overs": 1,
      "maidens": 0,
-     "runs": 15,
+     "runs": 16,
      "wickets": 0,
-     "econ": 22.5
+     "econ": 16
+    },
+    {
+     "name": "Billy Stanlake",
+     "overs": 0.2,
+     "maidens": 0,
+     "runs": 0,
+     "wickets": 0,
+     "econ": 0
     }
    ],
    "fow": [],

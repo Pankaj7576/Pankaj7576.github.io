@@ -1,632 +1,539 @@
 {
- "generated": "2026-12-29T13:56:12+05:30",
- "generated_ist": "29 Dec, 01:56 PM IST",
+ "generated": "2026-12-29T14:01:17+05:30",
+ "generated_ist": "29 Dec, 02:01 PM IST",
  "match": {
-  "id": "166343",
-  "label": "JK vs JHKD",
-  "desc": "Group B",
+  "id": "166407",
+  "label": "BEN vs ASM",
+  "desc": "Group D",
   "series": "Vijay Hazare Trophy Elite 2026-27",
-  "venue": "KSCA Cricket (2) Ground",
-  "city": "Alur",
+  "venue": "JSCA Oval Ground",
+  "city": "Ranchi",
   "state": "In Progress",
-  "status": "Jharkhand need 237 runs",
-  "start": "9:00 AM",
+  "status": "Assam need 400 runs",
+  "start": "8:45 AM",
   "day": "2026-12-29",
   "toss": {
-   "tossWinnerId": 252,
-   "tossWinnerName": "Jammu and Kashmir",
-   "decision": "Batting"
+   "tossWinnerId": 162,
+   "tossWinnerName": "Assam",
+   "decision": "Bowling"
   },
   "result": "",
-  "team1": "Jammu and Kashmir",
-  "team2": "Jharkhand",
-  "team1s": "JK",
-  "team2s": "JHKD",
+  "team1": "Assam",
+  "team2": "Bengal",
+  "team1s": "ASM",
+  "team2s": "BEN",
   "teams": [
    {
-    "id": "252",
-    "name": "Jammu and Kashmir",
-    "short": "JK"
+    "id": "162",
+    "name": "Assam",
+    "short": "ASM"
    },
    {
-    "id": "243",
-    "name": "Jharkhand",
-    "short": "JHKD"
+    "id": "232",
+    "name": "Bengal",
+    "short": "BEN"
    }
   ]
  },
  "balls": [
   {
-   "k": "t-1798531044188",
+   "k": "t-1798532242634",
    "innings": 2,
    "over": 0.0,
-   "txt": "Waseem Khanday, right-arm fast medium, comes into the attack",
-   "bat": "Nazim Siddiquie",
-   "bowl": "Waseem Khanday",
+   "txt": "Sayed Irfan Aftab, right-arm fast, comes into the attack",
+   "bat": "Nibir Deka",
+   "bowl": "Sayed Irfan Aftab",
    "tags": [],
    "kind": "text",
-   "ts": 1798531044188
+   "ts": 1798532242634
   },
   {
-   "k": "t-1798530970524",
+   "k": "ov-6",
    "innings": 2,
-   "over": 0.0,
-   "txt": "Nazim Siddiquie and Utkarsh Singh are at the crease. Nazim Siddiquie is on strike. Sunil Kumar will open the attack",
-   "bat": "JHKD",
-   "bowl": "",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798530970524
-  },
-  {
-   "k": "t-1798528871372",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "12:51 Local Time, 07:21 GMT, 12:51 IST: Innings Break : Jammu and Kashmir - 249/10(48.5)",
-   "bat": "JK",
-   "bowl": "",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798528871372
-  },
-  {
-   "k": "t-1798528485567",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Pratyush Kumar to Waseem Khanday, THATS OUT!! Caught!!",
-   "bat": "Waseem Khanday",
-   "bowl": "Pratyush Kumar",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798528485567
-  },
-  {
-   "k": "ov-3",
-   "innings": 2,
-   "over": 3.99,
-   "txt": "Over 3 — 0 1 1 0 2 0",
+   "over": 6.99,
+   "txt": "Over 6 — 4 4 1 0 4 1",
    "bat": "",
    "bowl": "",
    "tags": [],
    "kind": "over",
-   "runs": 4,
-   "ts": 1798532521696
+   "runs": 14,
+   "ts": 1798532408157
   },
   {
-   "k": "ov-2",
+   "k": "2-6.4",
    "innings": 2,
-   "over": 2.99,
-   "txt": "Over 2 — 0 4 0 0 2 0",
+   "over": 6.4,
+   "txt": "Sayed Irfan Aftab to Saurav Dihingia, no run",
+   "bat": "Saurav Dihingia",
+   "bowl": "Sayed Irfan Aftab",
+   "tags": [],
+   "ts": 1798533056047
+  },
+  {
+   "k": "2-6.3",
+   "innings": 2,
+   "over": 6.3,
+   "txt": "Sayed Irfan Aftab to Saurav Dihingia, no run",
+   "bat": "Saurav Dihingia",
+   "bowl": "Sayed Irfan Aftab",
+   "tags": [],
+   "ts": 1798532457448
+  },
+  {
+   "k": "2-6.2",
+   "innings": 2,
+   "over": 6.2,
+   "txt": "Sayed Irfan Aftab to Nibir Deka, 1 run",
+   "bat": "Nibir Deka",
+   "bowl": "Sayed Irfan Aftab",
+   "tags": [],
+   "ts": 1798532457113
+  },
+  {
+   "k": "2-6.1",
+   "innings": 2,
+   "over": 6.1,
+   "txt": "Sayed Irfan Aftab to Nibir Deka, no run",
+   "bat": "Nibir Deka",
+   "bowl": "Sayed Irfan Aftab",
+   "tags": [],
+   "ts": 1798532413839
+  },
+  {
+   "k": "ov-5",
+   "innings": 2,
+   "over": 5.99,
+   "txt": "Over 5 — 2 4 1 4 0 1",
    "bat": "",
    "bowl": "",
    "tags": [],
    "kind": "over",
-   "runs": 6,
-   "ts": 1798531052174
+   "runs": 12,
+   "ts": 1798532255255
   },
   {
-   "k": "2-2.6",
+   "k": "2-5.6",
    "innings": 2,
-   "over": 2.6,
-   "txt": "Sunil Kumar to Utkarsh Singh, no run",
-   "bat": "Utkarsh Singh",
-   "bowl": "Sunil Kumar",
+   "over": 5.6,
+   "txt": "Sayan Ghosh to Nibir Deka, 1 run",
+   "bat": "Nibir Deka",
+   "bowl": "Sayan Ghosh",
    "tags": [],
-   "ts": 1798532521694
+   "ts": 1798532408155
   },
   {
-   "k": "2-2.5",
+   "k": "2-5.5",
    "innings": 2,
-   "over": 2.5,
-   "txt": "Sunil Kumar to Utkarsh Singh, 2 runs",
-   "bat": "Utkarsh Singh",
-   "bowl": "Sunil Kumar",
-   "tags": [],
-   "ts": 1798532520820
-  },
-  {
-   "k": "2-2.4",
-   "innings": 2,
-   "over": 2.4,
-   "txt": "Sunil Kumar to Utkarsh Singh, no run",
-   "bat": "Utkarsh Singh",
-   "bowl": "Sunil Kumar",
-   "tags": [],
-   "ts": 1798532518313
-  },
-  {
-   "k": "2-2.3",
-   "innings": 2,
-   "over": 2.3,
-   "txt": "Sunil Kumar to Nazim Siddiquie, 1 run",
-   "bat": "Nazim Siddiquie",
-   "bowl": "Sunil Kumar",
-   "tags": [],
-   "ts": 1798532517986
-  },
-  {
-   "k": "2-2.2",
-   "innings": 2,
-   "over": 2.2,
-   "txt": "Sunil Kumar to Utkarsh Singh, 1 run",
-   "bat": "Utkarsh Singh",
-   "bowl": "Sunil Kumar",
-   "tags": [],
-   "ts": 1798532515856
-  },
-  {
-   "k": "2-2.1",
-   "innings": 2,
-   "over": 2.1,
-   "txt": "Sunil Kumar to Utkarsh Singh, no run",
-   "bat": "Utkarsh Singh",
-   "bowl": "Sunil Kumar",
-   "tags": [],
-   "ts": 1798532513824
-  },
-  {
-   "k": "ov-1",
-   "innings": 2,
-   "over": 1.99,
-   "txt": "Over 1 — 0 2 0 4 1 0",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 7,
-   "ts": 1798531036261
-  },
-  {
-   "k": "2-1.6",
-   "innings": 2,
-   "over": 1.6,
-   "txt": "Waseem Khanday to Nazim Siddiquie, no run",
-   "bat": "Nazim Siddiquie",
-   "bowl": "Waseem Khanday",
-   "tags": [],
-   "ts": 1798531052172
-  },
-  {
-   "k": "2-1.5",
-   "innings": 2,
-   "over": 1.5,
-   "txt": "Waseem Khanday to Nazim Siddiquie, 2 runs",
-   "bat": "Nazim Siddiquie",
-   "bowl": "Waseem Khanday",
-   "tags": [],
-   "ts": 1798531050523
-  },
-  {
-   "k": "2-1.4",
-   "innings": 2,
-   "over": 1.4,
-   "txt": "Waseem Khanday to Nazim Siddiquie, no run",
-   "bat": "Nazim Siddiquie",
-   "bowl": "Waseem Khanday",
-   "tags": [],
-   "ts": 1798531047978
-  },
-  {
-   "k": "2-1.3",
-   "innings": 2,
-   "over": 1.3,
-   "txt": "Waseem Khanday to Nazim Siddiquie, no run",
-   "bat": "Nazim Siddiquie",
-   "bowl": "Waseem Khanday",
-   "tags": [],
-   "ts": 1798531047694
-  },
-  {
-   "k": "2-1.2",
-   "innings": 2,
-   "over": 1.2,
-   "txt": "Waseem Khanday to Nazim Siddiquie, FOUR",
-   "bat": "Nazim Siddiquie",
-   "bowl": "Waseem Khanday",
+   "over": 5.5,
+   "txt": "Sayan Ghosh to Nibir Deka, FOUR",
+   "bat": "Nibir Deka",
+   "bowl": "Sayan Ghosh",
    "tags": [
     "4"
    ],
-   "ts": 1798531047251
+   "ts": 1798532357834
   },
   {
-   "k": "2-1.1",
+   "k": "2-5.4",
    "innings": 2,
-   "over": 1.1,
-   "txt": "Waseem Khanday to Nazim Siddiquie, no run",
-   "bat": "Nazim Siddiquie",
-   "bowl": "Waseem Khanday",
+   "over": 5.4,
+   "txt": "Sayan Ghosh to Nibir Deka, no run",
+   "bat": "Nibir Deka",
+   "bowl": "Sayan Ghosh",
    "tags": [],
-   "ts": 1798531045456
+   "ts": 1798532270101
   },
   {
-   "k": "2-0.6",
+   "k": "2-5.3",
    "innings": 2,
-   "over": 0.6,
-   "txt": "Sunil Kumar to Utkarsh Singh, no run",
-   "bat": "Utkarsh Singh",
-   "bowl": "Sunil Kumar",
+   "over": 5.3,
+   "txt": "Sayan Ghosh to Saurav Dihingia, 1 run",
+   "bat": "Saurav Dihingia",
+   "bowl": "Sayan Ghosh",
    "tags": [],
-   "ts": 1798531036259
+   "ts": 1798532269758
   },
   {
-   "k": "2-0.5",
+   "k": "2-5.2",
    "innings": 2,
-   "over": 0.5,
-   "txt": "Sunil Kumar to Nazim Siddiquie, 1 run",
-   "bat": "Nazim Siddiquie",
-   "bowl": "Sunil Kumar",
-   "tags": [],
-   "ts": 1798531032247
-  },
-  {
-   "k": "2-0.4",
-   "innings": 2,
-   "over": 0.4,
-   "txt": "Sunil Kumar to Nazim Siddiquie, FOUR",
-   "bat": "Nazim Siddiquie",
-   "bowl": "Sunil Kumar",
+   "over": 5.2,
+   "txt": "Sayan Ghosh to Saurav Dihingia, FOUR",
+   "bat": "Saurav Dihingia",
+   "bowl": "Sayan Ghosh",
    "tags": [
     "4"
    ],
-   "ts": 1798531029963
+   "ts": 1798532267390
   },
   {
-   "k": "2-0.3",
+   "k": "2-5.1",
    "innings": 2,
-   "over": 0.3,
-   "txt": "Sunil Kumar to Nazim Siddiquie, no run",
-   "bat": "Nazim Siddiquie",
-   "bowl": "Sunil Kumar",
-   "tags": [],
-   "ts": 1798531027410
-  },
-  {
-   "k": "2-0.2",
-   "innings": 2,
-   "over": 0.2,
-   "txt": "Sunil Kumar to Nazim Siddiquie, 2 runs",
-   "bat": "Nazim Siddiquie",
-   "bowl": "Sunil Kumar",
-   "tags": [],
-   "ts": 1798531025246
-  },
-  {
-   "k": "2-0.1",
-   "innings": 2,
-   "over": 0.1,
-   "txt": "Sunil Kumar to Nazim Siddiquie, no run",
-   "bat": "Nazim Siddiquie",
-   "bowl": "Sunil Kumar",
-   "tags": [],
-   "ts": 1798531022322
-  },
-  {
-   "k": "1-48.5",
-   "innings": 1,
-   "over": 48.5,
-   "txt": "Pratyush Kumar to Waseem Khanday, out Caught by Anukul Roy!! Waseem Khanday c Anukul Roy b Pratyush Kumar 4(12)",
-   "bat": "Waseem Khanday",
-   "bowl": "Pratyush Kumar",
+   "over": 5.1,
+   "txt": "Sayan Ghosh to Saurav Dihingia, FOUR",
+   "bat": "Saurav Dihingia",
+   "bowl": "Sayan Ghosh",
    "tags": [
-    "W"
+    "4"
    ],
-   "ts": 1798528486657
+   "ts": 1798532265702
   },
   {
-   "k": "1-48.4",
-   "innings": 1,
-   "over": 48.4,
-   "txt": "Pratyush Kumar to Waseem Khanday, no run",
-   "bat": "Waseem Khanday",
-   "bowl": "Pratyush Kumar",
+   "k": "ov-4",
+   "innings": 2,
+   "over": 4.99,
+   "txt": "Over 4 — 4 0 4 4 0 0",
+   "bat": "",
+   "bowl": "",
    "tags": [],
-   "ts": 1798528455289
+   "kind": "over",
+   "runs": 12,
+   "ts": 1798531805532
   },
   {
-   "k": "1-48.3",
-   "innings": 1,
-   "over": 48.3,
-   "txt": "Pratyush Kumar to Waseem Khanday, no run",
-   "bat": "Waseem Khanday",
-   "bowl": "Pratyush Kumar",
+   "k": "2-4.6",
+   "innings": 2,
+   "over": 4.6,
+   "txt": "Sayed Irfan Aftab to Saurav Dihingia, 1 run",
+   "bat": "Saurav Dihingia",
+   "bowl": "Sayed Irfan Aftab",
    "tags": [],
-   "ts": 1798528454965
+   "ts": 1798532255253
   },
   {
-   "k": "1-48.2",
-   "innings": 1,
-   "over": 48.2,
-   "txt": "Pratyush Kumar to Waseem Khanday, no run",
-   "bat": "Waseem Khanday",
-   "bowl": "Pratyush Kumar",
+   "k": "2-4.5",
+   "innings": 2,
+   "over": 4.5,
+   "txt": "Sayed Irfan Aftab to Saurav Dihingia, no run",
+   "bat": "Saurav Dihingia",
+   "bowl": "Sayed Irfan Aftab",
    "tags": [],
-   "ts": 1798528454642
+   "ts": 1798532253680
+  },
+  {
+   "k": "2-4.4",
+   "innings": 2,
+   "over": 4.4,
+   "txt": "Sayed Irfan Aftab to Saurav Dihingia, FOUR",
+   "bat": "Saurav Dihingia",
+   "bowl": "Sayed Irfan Aftab",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798532252233
+  },
+  {
+   "k": "2-4.3",
+   "innings": 2,
+   "over": 4.3,
+   "txt": "Sayed Irfan Aftab to Nibir Deka, 1 run",
+   "bat": "Nibir Deka",
+   "bowl": "Sayed Irfan Aftab",
+   "tags": [],
+   "ts": 1798532250706
+  },
+  {
+   "k": "2-4.2",
+   "innings": 2,
+   "over": 4.2,
+   "txt": "Sayed Irfan Aftab to Nibir Deka, FOUR",
+   "bat": "Nibir Deka",
+   "bowl": "Sayed Irfan Aftab",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798532249313
+  },
+  {
+   "k": "2-4.1",
+   "innings": 2,
+   "over": 4.1,
+   "txt": "Sayed Irfan Aftab to Nibir Deka, 2 runs",
+   "bat": "Nibir Deka",
+   "bowl": "Sayed Irfan Aftab",
+   "tags": [],
+   "ts": 1798532246011
+  },
+  {
+   "k": "2-3.6",
+   "innings": 2,
+   "over": 3.6,
+   "txt": "Sayan Ghosh to Saurav Dihingia, no run",
+   "bat": "Saurav Dihingia",
+   "bowl": "Sayan Ghosh",
+   "tags": [],
+   "ts": 1798531805530
+  },
+  {
+   "k": "2-3.5",
+   "innings": 2,
+   "over": 3.5,
+   "txt": "Sayan Ghosh to Saurav Dihingia, no run",
+   "bat": "Saurav Dihingia",
+   "bowl": "Sayan Ghosh",
+   "tags": [],
+   "ts": 1798531752345
+  },
+  {
+   "k": "2-3.4",
+   "innings": 2,
+   "over": 3.4,
+   "txt": "Sayan Ghosh to Saurav Dihingia, FOUR",
+   "bat": "Saurav Dihingia",
+   "bowl": "Sayan Ghosh",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798531684475
   }
  ],
  "posts": [],
  "innings": [
   {
-   "team": "Jammu and Kashmir",
-   "short": "JK",
-   "runs": 249,
-   "wickets": 10,
-   "overs": 48.5,
-   "rr": 5.1,
+   "team": "Bengal",
+   "short": "BEN",
+   "runs": 452,
+   "wickets": 7,
+   "overs": 50,
+   "rr": 9.04,
    "batting": [
     {
-     "name": "Qamran Iqbal",
-     "out": "run out (Anukul Roy)",
-     "runs": 13,
-     "balls": 28,
-     "fours": 2,
-     "sixes": 0,
-     "sr": 46.43
+     "name": "Abishek Porel",
+     "out": "c Sumit Ghadigaonkar b Akash Sengupta",
+     "runs": 110,
+     "balls": 92,
+     "fours": 14,
+     "sixes": 2,
+     "sr": 119.57
     },
     {
-     "name": "Shubham Khajuria",
-     "out": "c Shikhar Mohan b Amit Kumar",
-     "runs": 59,
-     "balls": 50,
+     "name": "Abhimanyu Easwaran",
+     "out": "c Sumit Ghadigaonkar b Akash Sengupta",
+     "runs": 49,
+     "balls": 36,
+     "fours": 9,
+     "sixes": 0,
+     "sr": 136.11
+    },
+    {
+     "name": "Sudip Kumar Gharami",
+     "out": "b Ayushman Malakar",
+     "runs": 81,
+     "balls": 70,
+     "fours": 7,
+     "sixes": 2,
+     "sr": 115.71
+    },
+    {
+     "name": "Shahbaz Ahmed",
+     "out": "c Denish Das b Akash Sengupta",
+     "runs": 102,
+     "balls": 51,
      "fours": 5,
-     "sixes": 2,
-     "sr": 118
+     "sixes": 9,
+     "sr": 200
     },
     {
-     "name": "Musaif Ajaz",
-     "out": "c Sahil Raj b Pratyush Kumar",
-     "runs": 42,
-     "balls": 28,
-     "fours": 4,
-     "sixes": 2,
-     "sr": 150
+     "name": "Karan Lal",
+     "out": "c Avinov Choudhury b Mrinmoy Dutta",
+     "runs": 54,
+     "balls": 34,
+     "fours": 3,
+     "sixes": 3,
+     "sr": 158.82
     },
     {
-     "name": "Shubham Pundir",
-     "out": "c Kumar Kushagra b Amit Kumar",
-     "runs": 12,
-     "balls": 23,
-     "fours": 1,
-     "sixes": 0,
-     "sr": 52.17
-    },
-    {
-     "name": "Kanhaiya Wadhawan",
-     "out": "c Pratyush Kumar b Sushant Mishra",
-     "runs": 28,
-     "balls": 45,
-     "fours": 1,
-     "sixes": 0,
-     "sr": 62.22
-    },
-    {
-     "name": "Abdul Samad",
-     "out": "c Sahil Raj b Sushant Mishra",
-     "runs": 56,
-     "balls": 54,
-     "fours": 5,
-     "sixes": 2,
-     "sr": 103.7
-    },
-    {
-     "name": "Vanshaj Sharma",
-     "out": "b Sushant Mishra",
-     "runs": 18,
-     "balls": 37,
+     "name": "Pradipta Pramanik",
+     "out": "c and b Mrinmoy Dutta",
+     "runs": 15,
+     "balls": 8,
      "fours": 1,
      "sixes": 1,
-     "sr": 48.65
+     "sr": 187.5
     },
     {
-     "name": "Brijesh Sharma",
-     "out": "b Pratyush Kumar",
-     "runs": 4,
-     "balls": 5,
-     "fours": 1,
-     "sixes": 0,
-     "sr": 80
-    },
-    {
-     "name": "Waseem Khanday",
-     "out": "c Anukul Roy b Pratyush Kumar",
-     "runs": 4,
-     "balls": 12,
-     "fours": 0,
-     "sixes": 0,
-     "sr": 33.33
-    },
-    {
-     "name": "Sunil Kumar",
-     "out": "c Nazim Siddiquie b Pratyush Kumar",
-     "runs": 3,
+     "name": "Shakir Habib Gandhi",
+     "out": "c and b Akash Sengupta",
+     "runs": 8,
      "balls": 5,
      "fours": 0,
-     "sixes": 0,
-     "sr": 60
+     "sixes": 1,
+     "sr": 160
     },
     {
-     "name": "Vishal Kumar",
+     "name": "Subham Sarkar",
      "out": "not out",
-     "runs": 1,
-     "balls": 6,
+     "runs": 2,
+     "balls": 3,
      "fours": 0,
      "sixes": 0,
-     "sr": 16.67
+     "sr": 66.67
+    },
+    {
+     "name": "Subham Chatterjee",
+     "out": "not out",
+     "runs": 9,
+     "balls": 6,
+     "fours": 2,
+     "sixes": 0,
+     "sr": 150
     }
    ],
    "bowling": [
     {
-     "name": "Sushant Mishra",
+     "name": "Mrinmoy Dutta",
+     "overs": 10,
+     "maidens": 0,
+     "runs": 92,
+     "wickets": 2,
+     "econ": 9.2
+    },
+    {
+     "name": "Ayushman Malakar",
+     "overs": 10,
+     "maidens": 0,
+     "runs": 105,
+     "wickets": 1,
+     "econ": 10.5
+    },
+    {
+     "name": "Hridip Deka",
+     "overs": 4,
+     "maidens": 0,
+     "runs": 48,
+     "wickets": 0,
+     "econ": 12
+    },
+    {
+     "name": "Avinov Choudhury",
      "overs": 9,
      "maidens": 0,
-     "runs": 64,
-     "wickets": 3,
-     "econ": 7.1
-    },
-    {
-     "name": "Sahil Raj",
-     "overs": 6,
-     "maidens": 0,
-     "runs": 23,
+     "runs": 84,
      "wickets": 0,
-     "econ": 3.8
+     "econ": 9.3
     },
     {
-     "name": "Harsh Raj Harendrakumar",
-     "overs": 6,
+     "name": "Akash Sengupta",
+     "overs": 10,
      "maidens": 0,
-     "runs": 34,
-     "wickets": 0,
-     "econ": 5.7
-    },
-    {
-     "name": "Pratyush Kumar",
-     "overs": 8.5,
-     "maidens": 1,
-     "runs": 46,
+     "runs": 78,
      "wickets": 4,
-     "econ": 5.2
+     "econ": 7.8
     },
     {
-     "name": "Amit Kumar",
-     "overs": 8,
+     "name": "Denish Das",
+     "overs": 7,
      "maidens": 0,
-     "runs": 42,
-     "wickets": 2,
-     "econ": 5.2
-    },
-    {
-     "name": "Anukul Roy",
-     "overs": 6,
-     "maidens": 0,
-     "runs": 24,
+     "runs": 37,
      "wickets": 0,
-     "econ": 4
-    },
-    {
-     "name": "Utkarsh Singh",
-     "overs": 5,
-     "maidens": 0,
-     "runs": 15,
-     "wickets": 0,
-     "econ": 3
+     "econ": 5.3
     }
    ],
    "fow": [
     {
-     "name": "Qamran Iqbal",
-     "over": 7.1,
-     "runs": 40,
+     "name": "Abhimanyu Easwaran",
+     "over": 11.4,
+     "runs": 109,
      "n": 1
     },
     {
-     "name": "Musaif Ajaz",
-     "over": 15.3,
-     "runs": 95,
+     "name": "Abishek Porel",
+     "over": 29.6,
+     "runs": 228,
      "n": 2
     },
     {
-     "name": "Shubham Pundir",
-     "over": 16.4,
-     "runs": 97,
+     "name": "Sudip Kumar Gharami",
+     "over": 35.3,
+     "runs": 275,
      "n": 3
     },
     {
-     "name": "Shubham Khajuria",
-     "over": 26.6,
-     "runs": 152,
+     "name": "Karan Lal",
+     "over": 44.2,
+     "runs": 363,
      "n": 4
     },
     {
-     "name": "Kanhaiya Wadhawan",
-     "over": 32.2,
-     "runs": 179,
+     "name": "Pradipta Pramanik",
+     "over": 47.4,
+     "runs": 424,
      "n": 5
     },
     {
-     "name": "Abdul Samad",
-     "over": 43.2,
-     "runs": 231,
+     "name": "Shahbaz Ahmed",
+     "over": 48.3,
+     "runs": 432,
      "n": 6
     },
     {
-     "name": "Brijesh Sharma",
-     "over": 44.3,
-     "runs": 236,
+     "name": "Shakir Habib Gandhi",
+     "over": 48.6,
+     "runs": 439,
      "n": 7
-    },
-    {
-     "name": "Vanshaj Sharma",
-     "over": 45.3,
-     "runs": 242,
-     "n": 8
-    },
-    {
-     "name": "Sunil Kumar",
-     "over": 46.2,
-     "runs": 245,
-     "n": 9
-    },
-    {
-     "name": "Waseem Khanday",
-     "over": 48.5,
-     "runs": 249,
-     "n": 10
     }
    ],
    "extras": {
-    "byes": 0,
-    "legByes": 1,
-    "noBalls": 0,
+    "byes": 4,
+    "legByes": 4,
+    "noBalls": 5,
     "penalty": 0,
-    "total": 9,
-    "wides": 8
+    "total": 22,
+    "wides": 9
    },
    "batting_team": false,
-   "id": 252
+   "id": 232
   },
   {
-   "team": "Jharkhand",
-   "short": "JHKD",
-   "runs": 13,
+   "team": "Assam",
+   "short": "ASM",
+   "runs": 53,
    "wickets": 0,
-   "overs": 2,
-   "rr": 6.5,
+   "overs": 6.3,
+   "rr": 8.15,
    "batting": [
     {
-     "name": "Nazim Siddiquie",
+     "name": "Nibir Deka",
      "out": "batting",
-     "runs": 13,
-     "balls": 11,
-     "fours": 2,
+     "runs": 23,
+     "balls": 20,
+     "fours": 4,
      "sixes": 0,
-     "sr": 118.18
+     "sr": 115
     },
     {
-     "name": "Utkarsh Singh",
+     "name": "Saurav Dihingia",
      "out": "batting",
-     "runs": 0,
-     "balls": 1,
-     "fours": 0,
+     "runs": 30,
+     "balls": 19,
+     "fours": 6,
      "sixes": 0,
-     "sr": 0
+     "sr": 157.89
     }
    ],
    "bowling": [
     {
-     "name": "Sunil Kumar",
-     "overs": 1,
+     "name": "Subham Sarkar",
+     "overs": 2,
      "maidens": 0,
-     "runs": 7,
+     "runs": 11,
      "wickets": 0,
-     "econ": 7
+     "econ": 5.5
     },
     {
-     "name": "Waseem Khanday",
-     "overs": 1,
+     "name": "Sayan Ghosh",
+     "overs": 3,
      "maidens": 0,
-     "runs": 6,
+     "runs": 29,
      "wickets": 0,
-     "econ": 6
+     "econ": 9.7
+    },
+    {
+     "name": "Sayed Irfan Aftab",
+     "overs": 1.3,
+     "maidens": 0,
+     "runs": 13,
+     "wickets": 0,
+     "econ": 8.7
     }
    ],
    "fow": [],
@@ -639,7 +546,7 @@
     "wides": 0
    },
    "batting_team": true,
-   "id": 243
+   "id": 162
   }
  ],
  "snap": {
