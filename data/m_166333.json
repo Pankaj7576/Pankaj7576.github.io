@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-29T13:03:07+05:30",
- "generated_ist": "29 Dec, 01:03 PM IST",
+ "generated": "2026-12-29T13:06:11+05:30",
+ "generated_ist": "29 Dec, 01:06 PM IST",
  "match": {
   "id": "166333",
   "label": "MUM vs HAR",
@@ -8,8 +8,8 @@
   "series": "Vijay Hazare Trophy Elite 2026-27",
   "venue": "KSCA Cricket Ground",
   "city": "Alur",
-  "state": "In Progress",
-  "status": "Mumbai opt to bat",
+  "state": "Innings Break",
+  "status": "Innings Break",
   "start": "9:00 AM",
   "day": "2026-12-29",
   "toss": {
@@ -17,7 +17,7 @@
    "tossWinnerName": "Mumbai",
    "decision": "Batting"
   },
-  "result": "",
+  "result": "Innings Break",
   "team1": "Haryana",
   "team2": "Mumbai",
   "team1s": "HAR",
@@ -36,6 +36,39 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798529627400",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Sumit Kumar to Suryansh Shedge, THATS OUT!! Caught!!",
+   "bat": "Suryansh Shedge",
+   "bowl": "Sumit Kumar",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798529627400
+  },
+  {
+   "k": "t-1798529569359",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Yashasvi Jaiswal, left handed bat, comes to the crease",
+   "bat": "Suryansh Shedge",
+   "bowl": "Anuj Thakral",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798529569359
+  },
+  {
+   "k": "t-1798529564622",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Anuj Thakral to Suryansh Shedge, THATS OUT!! Run Out!!",
+   "bat": "Suryansh Shedge",
+   "bowl": "Anuj Thakral",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798529564622
+  },
   {
    "k": "t-1798529524792",
    "innings": 1,
@@ -136,6 +169,72 @@
    "ts": 1798527405717
   },
   {
+   "k": "ov-49",
+   "innings": 1,
+   "over": 49.99,
+   "txt": "Over 49 — 0 W1 6 1 1 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 9,
+   "ts": 1798529596000
+  },
+  {
+   "k": "1-49.5",
+   "innings": 1,
+   "over": 49.5,
+   "txt": "Sumit Kumar to Suryansh Shedge, out Caught by Kanishk Chouhan!! Suryansh Shedge c Kanishk Chouhan b Sumit Kumar 31(24) [4s-3 6s-1]",
+   "bat": "Suryansh Shedge",
+   "bowl": "Anuj Thakral",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798529628532
+  },
+  {
+   "k": "1-49.4",
+   "innings": 1,
+   "over": 49.4,
+   "txt": "Sumit Kumar to Suryansh Shedge, FOUR",
+   "bat": "Suryansh Shedge",
+   "bowl": "Anuj Thakral",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798529613440
+  },
+  {
+   "k": "1-49.3",
+   "innings": 1,
+   "over": 49.3,
+   "txt": "Sumit Kumar to Yashasvi Jaiswal, 1 run",
+   "bat": "Yashasvi Jaiswal",
+   "bowl": "Anuj Thakral",
+   "tags": [],
+   "ts": 1798529610926
+  },
+  {
+   "k": "1-49.2",
+   "innings": 1,
+   "over": 49.2,
+   "txt": "Sumit Kumar to Suryansh Shedge, 1 run",
+   "bat": "Suryansh Shedge",
+   "bowl": "Anuj Thakral",
+   "tags": [],
+   "ts": 1798529607905
+  },
+  {
+   "k": "1-49.1",
+   "innings": 1,
+   "over": 49.1,
+   "txt": "Sumit Kumar to Yashasvi Jaiswal, 1 run",
+   "bat": "Yashasvi Jaiswal",
+   "bowl": "Anuj Thakral",
+   "tags": [],
+   "ts": 1798529604837
+  },
+  {
    "k": "ov-48",
    "innings": 1,
    "over": 48.99,
@@ -146,6 +245,60 @@
    "kind": "over",
    "runs": 3,
    "ts": 1798529512335
+  },
+  {
+   "k": "1-48.6",
+   "innings": 1,
+   "over": 48.6,
+   "txt": "Anuj Thakral to Suryansh Shedge, no run",
+   "bat": "Suryansh Shedge",
+   "bowl": "Anuj Thakral",
+   "tags": [],
+   "ts": 1798529595998
+  },
+  {
+   "k": "1-48.5",
+   "innings": 1,
+   "over": 48.5,
+   "txt": "Anuj Thakral to Yashasvi Jaiswal, 1 run",
+   "bat": "Yashasvi Jaiswal",
+   "bowl": "Anuj Thakral",
+   "tags": [],
+   "ts": 1798529594026
+  },
+  {
+   "k": "1-48.4",
+   "innings": 1,
+   "over": 48.4,
+   "txt": "Anuj Thakral to Suryansh Shedge, 1 run",
+   "bat": "Suryansh Shedge",
+   "bowl": "Anuj Thakral",
+   "tags": [],
+   "ts": 1798529591059
+  },
+  {
+   "k": "1-48.3",
+   "innings": 1,
+   "over": 48.3,
+   "txt": "Anuj Thakral to Suryansh Shedge, SIX",
+   "bat": "Suryansh Shedge",
+   "bowl": "Anuj Thakral",
+   "tags": [
+    "6"
+   ],
+   "ts": 1798529588072
+  },
+  {
+   "k": "1-48.2",
+   "innings": 1,
+   "over": 48.2,
+   "txt": "Anuj Thakral to Suryansh Shedge, out Irfan Umair Run Out!! 1 run completed Irfan Umair run out (Yuzvendra Chahal) 0(2)",
+   "bat": "Suryansh Shedge",
+   "bowl": "Anuj Thakral",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798529565399
   },
   {
    "k": "1-48.1",
@@ -497,19 +650,19 @@
   {
    "team": "Mumbai",
    "short": "MUM",
-   "runs": 283,
-   "wickets": 6,
-   "overs": 46,
-   "rr": 6.15,
+   "runs": 307,
+   "wickets": 10,
+   "overs": 49.5,
+   "rr": 6.16,
    "batting": [
     {
      "name": "Yashasvi Jaiswal",
-     "out": "retd hurt",
-     "runs": 134,
-     "balls": 133,
+     "out": "not out",
+     "runs": 137,
+     "balls": 136,
      "fours": 15,
      "sixes": 1,
-     "sr": 100.75
+     "sr": 100.74
     },
     {
      "name": "Angkrish Raghuvanshi",
@@ -549,12 +702,12 @@
     },
     {
      "name": "Suryansh Shedge",
-     "out": "batting",
-     "runs": 10,
-     "balls": 9,
-     "fours": 1,
-     "sixes": 0,
-     "sr": 111.11
+     "out": "c Kanishk Chouhan b Sumit Kumar",
+     "runs": 31,
+     "balls": 24,
+     "fours": 3,
+     "sixes": 1,
+     "sr": 129.17
     },
     {
      "name": "Sarfaraz Khan",
@@ -576,38 +729,56 @@
     },
     {
      "name": "Shams Mulani",
-     "out": "batting",
+     "out": "c Kanishk Chouhan b Anshul Kamboj",
      "runs": 2,
+     "balls": 4,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 50
+    },
+    {
+     "name": "Tanush Kotian",
+     "out": "c Kanishk Chouhan b Anshul Kamboj",
+     "runs": 0,
+     "balls": 1,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 0
+    },
+    {
+     "name": "Irfan Umair",
+     "out": "run out (Yuzvendra Chahal)",
+     "runs": 0,
      "balls": 2,
      "fours": 0,
      "sixes": 0,
-     "sr": 100
+     "sr": 0
     }
    ],
    "bowling": [
     {
      "name": "Anshul Kamboj",
-     "overs": 9,
+     "overs": 10,
      "maidens": 0,
-     "runs": 46,
-     "wickets": 2,
+     "runs": 51,
+     "wickets": 4,
      "econ": 5.1
     },
     {
      "name": "Sumit Kumar",
-     "overs": 7,
+     "overs": 8.5,
      "maidens": 0,
-     "runs": 47,
-     "wickets": 1,
-     "econ": 6.7
+     "runs": 57,
+     "wickets": 2,
+     "econ": 6.5
     },
     {
      "name": "Anuj Thakral",
-     "overs": 9,
+     "overs": 10,
      "maidens": 0,
-     "runs": 52,
+     "runs": 61,
      "wickets": 2,
-     "econ": 5.8
+     "econ": 6.1
     },
     {
      "name": "Kanishk Chouhan",
@@ -670,6 +841,30 @@
      "over": 45.2,
      "runs": 279,
      "n": 6
+    },
+    {
+     "name": "Shams Mulani",
+     "over": 46.4,
+     "runs": 288,
+     "n": 7
+    },
+    {
+     "name": "Tanush Kotian",
+     "over": 46.5,
+     "runs": 288,
+     "n": 8
+    },
+    {
+     "name": "Irfan Umair",
+     "over": 48.2,
+     "runs": 292,
+     "n": 9
+    },
+    {
+     "name": "Suryansh Shedge",
+     "over": 49.5,
+     "runs": 307,
+     "n": 10
     }
    ],
    "extras": {
