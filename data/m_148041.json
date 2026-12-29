@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-29T17:54:06+05:30",
- "generated_ist": "29 Dec, 05:54 PM IST",
+ "generated": "2026-12-29T17:57:09+05:30",
+ "generated_ist": "29 Dec, 05:57 PM IST",
  "match": {
   "id": "148041",
   "label": "RSA vs ENG",
@@ -9,7 +9,7 @@
   "venue": "SuperSport Park",
   "city": "Centurion",
   "state": "In Progress",
-  "status": "Day 4: 2nd Session - England need 259 runs",
+  "status": "Day 4: 2nd Session - England need 252 runs",
   "start": "1:30 PM",
   "day": "2026-12-26",
   "toss": {
@@ -136,6 +136,18 @@
    "ts": 1798544896230
   },
   {
+   "k": "ov-31",
+   "innings": 4,
+   "over": 31.99,
+   "txt": "Over 31 — 0 1 0 4 1 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 7,
+   "ts": 1798547125614
+  },
+  {
    "k": "ov-30",
    "innings": 4,
    "over": 30.99,
@@ -146,6 +158,68 @@
    "kind": "over",
    "runs": 13,
    "ts": 1798546863862
+  },
+  {
+   "k": "4-30.6",
+   "innings": 4,
+   "over": 30.6,
+   "txt": "Kagiso Rabada to Jofra Archer, 1 run, 142.4ks fuller and around off, Archer is drawn into the forward push and the outside edge goes towards third slip, lands in front of a diving Mulder and he deflects it towards deep backward point",
+   "bat": "Jofra Archer",
+   "bowl": "Kagiso Rabada",
+   "tags": [],
+   "ts": 1798547125612
+  },
+  {
+   "k": "4-30.5",
+   "innings": 4,
+   "over": 30.5,
+   "txt": "Kagiso Rabada to Gus Atkinson, 1 run, 144ks targeting the stumps, Atkinson is squared up and squirts it off the outer half to sweeper cover",
+   "bat": "Gus Atkinson",
+   "bowl": "Kagiso Rabada",
+   "tags": [],
+   "ts": 1798547081062
+  },
+  {
+   "k": "4-30.4",
+   "innings": 4,
+   "over": 30.4,
+   "txt": "Kagiso Rabada to Gus Atkinson, FOUR, to third man",
+   "bat": "Gus Atkinson",
+   "bowl": "Kagiso Rabada",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798547040411
+  },
+  {
+   "k": "4-30.3",
+   "innings": 4,
+   "over": 30.3,
+   "txt": "Kagiso Rabada to Gus Atkinson, no run, 145.4ks fuller than good length, Atkinson defends with soft hands to the off-side",
+   "bat": "Gus Atkinson",
+   "bowl": "Kagiso Rabada",
+   "tags": [],
+   "ts": 1798547005632
+  },
+  {
+   "k": "4-30.2",
+   "innings": 4,
+   "over": 30.2,
+   "txt": "Kagiso Rabada to Jofra Archer, 1 run, 146.9ks full and attacking the stumps, Archer shuffles and flicks to long leg",
+   "bat": "Jofra Archer",
+   "bowl": "Kagiso Rabada",
+   "tags": [],
+   "ts": 1798546973363
+  },
+  {
+   "k": "4-30.1",
+   "innings": 4,
+   "over": 30.1,
+   "txt": "Kagiso Rabada to Jofra Archer, no run, on a length and shaping away, Archer has a loose waft away from the body and is beaten on the outside edge",
+   "bat": "Jofra Archer",
+   "bowl": "Kagiso Rabada",
+   "tags": [],
+   "ts": 1798546926203
   },
   {
    "k": "ov-29",
@@ -1453,10 +1527,10 @@
   {
    "team": "England",
    "short": "ENG",
-   "runs": 151,
+   "runs": 156,
    "wickets": 8,
-   "overs": 30.2,
-   "rr": 4.98,
+   "overs": 30.5,
+   "rr": 5.06,
    "batting": [
     {
      "name": "Emilio Gay",
@@ -1524,11 +1598,11 @@
     {
      "name": "Gus Atkinson",
      "out": "batting",
-     "runs": 14,
-     "balls": 15,
-     "fours": 2,
+     "runs": 19,
+     "balls": 18,
+     "fours": 3,
      "sixes": 0,
-     "sr": 93.33
+     "sr": 105.56
     },
     {
      "name": "Ollie Robinson",
@@ -1552,11 +1626,11 @@
    "bowling": [
     {
      "name": "Kagiso Rabada",
-     "overs": 7.2,
+     "overs": 7.5,
      "maidens": 2,
-     "runs": 37,
+     "runs": 42,
      "wickets": 3,
-     "econ": 5
+     "econ": 5.4
     },
     {
      "name": "Dane Paterson",
