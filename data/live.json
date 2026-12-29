@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-29T20:27:04+05:30",
- "generated_ist": "29 Dec, 08:27 PM IST",
+ "generated": "2026-12-29T20:30:03+05:30",
+ "generated_ist": "29 Dec, 08:30 PM IST",
  "match": {
   "id": "179403",
   "label": "MSS vs GB",
@@ -9,7 +9,7 @@
   "venue": "Acharya Stadium",
   "city": "Bengaluru",
   "state": "In Progress",
-  "status": "Gujarat Badgers need 94 runs in 48 balls",
+  "status": "Gujarat Badgers need 95 runs in 50 balls",
   "start": "7:00 PM",
   "day": "2026-12-29",
   "toss": {
@@ -114,6 +114,17 @@
    "ts": 1798554951150
   },
   {
+   "k": "t-1798554696499",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Mayur Masal, left handed bat, comes to the crease",
+   "bat": "Mayur Masal",
+   "bowl": "Sachin Parmar",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798554696499
+  },
+  {
    "k": "ov-1",
    "innings": 2,
    "over": 1.99,
@@ -124,6 +135,28 @@
    "kind": "over",
    "runs": 5,
    "ts": 1798556048688
+  },
+  {
+   "k": "2-1.2",
+   "innings": 2,
+   "over": 1.2,
+   "txt": "Mayur Masal to Heval Patel, FOUR",
+   "bat": "Heval Patel",
+   "bowl": "Mayur Masal",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798556153353
+  },
+  {
+   "k": "2-1.1",
+   "innings": 2,
+   "over": 1.1,
+   "txt": "Mayur Masal to Jay Mandaliya, 1 run",
+   "bat": "Jay Mandaliya",
+   "bowl": "Mayur Masal",
+   "tags": [],
+   "ts": 1798556120557
   },
   {
    "k": "2-0.6",
@@ -200,6 +233,18 @@
    "ts": 1798555162349
   },
   {
+   "k": "ov-8",
+   "innings": 1,
+   "over": 8.99,
+   "txt": "Over 8 — 0 4 W W 2 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 7,
+   "ts": 1798554701848
+  },
+  {
    "k": "1-8.6",
    "innings": 1,
    "over": 8.6,
@@ -264,6 +309,26 @@
    "bowl": "Karmdip Dodiya",
    "tags": [],
    "ts": 1798554780738
+  },
+  {
+   "k": "1-7.6",
+   "innings": 1,
+   "over": 7.6,
+   "txt": "Sachin Parmar to Mayur Masal, 1 run",
+   "bat": "Mayur Masal",
+   "bowl": "Sachin Parmar",
+   "tags": [],
+   "ts": 1798554701846
+  },
+  {
+   "k": "1-7.5",
+   "innings": 1,
+   "over": 7.5,
+   "txt": "Sachin Parmar to Mayur Masal, 2 runs",
+   "bat": "Mayur Masal",
+   "bowl": "Sachin Parmar",
+   "tags": [],
+   "ts": 1798554700126
   }
  ],
  "posts": [],
@@ -494,19 +559,19 @@
   {
    "team": "Gujarat Badgers",
    "short": "GB",
-   "runs": 5,
+   "runs": 4,
    "wickets": 0,
-   "overs": 1,
-   "rr": 5,
+   "overs": 0.3,
+   "rr": 8,
    "batting": [
     {
      "name": "Jay Mandaliya",
      "out": "batting",
-     "runs": 5,
-     "balls": 6,
+     "runs": 4,
+     "balls": 3,
      "fours": 1,
      "sixes": 0,
-     "sr": 83.33
+     "sr": 133.33
     },
     {
      "name": "Heval Patel",
@@ -521,11 +586,11 @@
    "bowling": [
     {
      "name": "Najir Shaikh",
-     "overs": 1,
+     "overs": 0.3,
      "maidens": 0,
-     "runs": 5,
+     "runs": 4,
      "wickets": 0,
-     "econ": 5
+     "econ": 8
     }
    ],
    "fow": [],
