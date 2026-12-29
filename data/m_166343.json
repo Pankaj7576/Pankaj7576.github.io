@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-29T17:00:07+05:30",
- "generated_ist": "29 Dec, 05:00 PM IST",
+ "generated": "2026-12-29T17:03:10+05:30",
+ "generated_ist": "29 Dec, 05:03 PM IST",
  "match": {
   "id": "166343",
   "label": "JK vs JHKD",
@@ -9,7 +9,7 @@
   "venue": "KSCA Cricket (2) Ground",
   "city": "Alur",
   "state": "In Progress",
-  "status": "Jharkhand need 7 runs in 16 balls",
+  "status": "Jharkhand won by 2 wkts",
   "start": "9:00 AM",
   "day": "2026-12-29",
   "toss": {
@@ -36,6 +36,39 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798543725734",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Harsh Raj Harendrakumar, right handed bat, comes to the crease",
+   "bat": "Harsh Raj",
+   "bowl": "Vanshaj Sharma",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798543725734
+  },
+  {
+   "k": "t-1798543721226",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Vanshaj Sharma to Sahil Raj, THATS OUT!! Caught&Bowled!!",
+   "bat": "Sahil Raj",
+   "bowl": "Vanshaj Sharma",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798543721226
+  },
+  {
+   "k": "t-1798543713254",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Vanshaj Sharma [8.0-0-39-1] is back into the attack",
+   "bat": "Sahil Raj",
+   "bowl": "Vanshaj Sharma",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798543713254
+  },
   {
    "k": "t-1798543672249",
    "innings": 2,
@@ -136,6 +169,72 @@
    "ts": 1798541787104
   },
   {
+   "k": "ov-48",
+   "innings": 2,
+   "over": 48.99,
+   "txt": "Over 48 — 1 W1 0 1 0 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 4,
+   "ts": 1798543691751
+  },
+  {
+   "k": "2-48.5",
+   "innings": 2,
+   "over": 48.5,
+   "txt": "Vanshaj Sharma to Amit Kumar, FOUR",
+   "bat": "Amit Kumar",
+   "bowl": "Vanshaj Sharma",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798543741030
+  },
+  {
+   "k": "2-48.4",
+   "innings": 2,
+   "over": 48.4,
+   "txt": "Vanshaj Sharma to Harsh Raj, 1 run",
+   "bat": "Harsh Raj Harendrakumar",
+   "bowl": "Vanshaj Sharma",
+   "tags": [],
+   "ts": 1798543737459
+  },
+  {
+   "k": "2-48.3",
+   "innings": 2,
+   "over": 48.3,
+   "txt": "Vanshaj Sharma to Amit Kumar, 1 run",
+   "bat": "Amit Kumar",
+   "bowl": "Vanshaj Sharma",
+   "tags": [],
+   "ts": 1798543735845
+  },
+  {
+   "k": "2-48.2",
+   "innings": 2,
+   "over": 48.2,
+   "txt": "Vanshaj Sharma to Harsh Raj, 1 run",
+   "bat": "Harsh Raj Harendrakumar",
+   "bowl": "Vanshaj Sharma",
+   "tags": [],
+   "ts": 1798543734230
+  },
+  {
+   "k": "2-48.1",
+   "innings": 2,
+   "over": 48.1,
+   "txt": "Vanshaj Sharma to Sahil Raj, out Caught&Bowled!! Sahil Raj c and b Vanshaj Sharma 36(37) [4s-2 6s-2]",
+   "bat": "Sahil Raj",
+   "bowl": "Vanshaj Sharma",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798543723015
+  },
+  {
    "k": "ov-47",
    "innings": 2,
    "over": 47.99,
@@ -146,6 +245,46 @@
    "kind": "over",
    "runs": 14,
    "ts": 1798543637661
+  },
+  {
+   "k": "2-47.6",
+   "innings": 2,
+   "over": 47.6,
+   "txt": "Brijesh Sharma to Sahil Raj, 1 run",
+   "bat": "Sahil Raj",
+   "bowl": "Brijesh Sharma",
+   "tags": [],
+   "ts": 1798543691749
+  },
+  {
+   "k": "2-47.5",
+   "innings": 2,
+   "over": 47.5,
+   "txt": "Brijesh Sharma to Sahil Raj, no run",
+   "bat": "Sahil Raj",
+   "bowl": "Brijesh Sharma",
+   "tags": [],
+   "ts": 1798543688618
+  },
+  {
+   "k": "2-47.4",
+   "innings": 2,
+   "over": 47.4,
+   "txt": "Brijesh Sharma to Amit Kumar, 1 run",
+   "bat": "Amit Kumar",
+   "bowl": "Brijesh Sharma",
+   "tags": [],
+   "ts": 1798543687723
+  },
+  {
+   "k": "2-47.3",
+   "innings": 2,
+   "over": 47.3,
+   "txt": "Brijesh Sharma to Amit Kumar, no run",
+   "bat": "Amit Kumar",
+   "bowl": "Brijesh Sharma",
+   "tags": [],
+   "ts": 1798543685778
   },
   {
    "k": "2-47.2",
@@ -994,10 +1133,10 @@
   {
    "team": "Jharkhand",
    "short": "JHKD",
-   "runs": 243,
-   "wickets": 7,
-   "overs": 47.2,
-   "rr": 5.13,
+   "runs": 252,
+   "wickets": 8,
+   "overs": 48.5,
+   "rr": 5.16,
    "batting": [
     {
      "name": "Nazim Siddiquie",
@@ -1055,12 +1194,12 @@
     },
     {
      "name": "Sahil Raj",
-     "out": "batting",
-     "runs": 35,
-     "balls": 34,
+     "out": "c and b Vanshaj Sharma",
+     "runs": 36,
+     "balls": 37,
      "fours": 2,
      "sixes": 2,
-     "sr": 102.94
+     "sr": 97.3
     },
     {
      "name": "Sushant Mishra",
@@ -1074,11 +1213,20 @@
     {
      "name": "Amit Kumar",
      "out": "batting",
-     "runs": 0,
-     "balls": 0,
+     "runs": 6,
+     "balls": 4,
+     "fours": 1,
+     "sixes": 0,
+     "sr": 150
+    },
+    {
+     "name": "Harsh Raj Harendrakumar",
+     "out": "batting",
+     "runs": 2,
+     "balls": 2,
      "fours": 0,
      "sixes": 0,
-     "sr": 0
+     "sr": 100
     }
    ],
    "bowling": [
@@ -1100,19 +1248,19 @@
     },
     {
      "name": "Brijesh Sharma",
-     "overs": 9.2,
+     "overs": 10,
      "maidens": 0,
-     "runs": 40,
+     "runs": 42,
      "wickets": 3,
-     "econ": 4.3
+     "econ": 4.2
     },
     {
      "name": "Vanshaj Sharma",
-     "overs": 8,
+     "overs": 8.5,
      "maidens": 0,
-     "runs": 39,
-     "wickets": 1,
-     "econ": 4.9
+     "runs": 46,
+     "wickets": 2,
+     "econ": 5.2
     },
     {
      "name": "Vishal Kumar",
@@ -1173,6 +1321,12 @@
      "over": 47.2,
      "runs": 243,
      "n": 7
+    },
+    {
+     "name": "Sahil Raj",
+     "over": 48.1,
+     "runs": 245,
+     "n": 8
     }
    ],
    "extras": {

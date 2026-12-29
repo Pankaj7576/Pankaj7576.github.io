@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-29T17:00:18+05:30",
- "generated_ist": "29 Dec, 05:00 PM IST",
+ "generated": "2026-12-29T17:03:20+05:30",
+ "generated_ist": "29 Dec, 05:03 PM IST",
  "match": {
   "id": "148041",
   "label": "RSA vs ENG",
@@ -9,7 +9,7 @@
   "venue": "SuperSport Park",
   "city": "Centurion",
   "state": "In Progress",
-  "status": "Day 4: 2nd Session - England need 312 runs",
+  "status": "Day 4: 2nd Session - England need 308 runs",
   "start": "1:30 PM",
   "day": "2026-12-26",
   "toss": {
@@ -92,6 +92,28 @@
    "ts": 1798540311358
   },
   {
+   "k": "ov-20",
+   "innings": 4,
+   "over": 20.99,
+   "txt": "Over 20 — 0 0 0 1 1 2",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 4,
+   "ts": 1798543835151
+  },
+  {
+   "k": "4-20.1",
+   "innings": 4,
+   "over": 20.1,
+   "txt": "Marco Jansen to Jordan Cox, no run, the left-armer stays over the wicket, angling it across from a length. Cox stands tall and has a cut at it but misses",
+   "bat": "Jordan Cox",
+   "bowl": "Marco Jansen",
+   "tags": [],
+   "ts": 1798543896636
+  },
+  {
    "k": "ov-19",
    "innings": 4,
    "over": 19.99,
@@ -102,6 +124,46 @@
    "kind": "over",
    "runs": 5,
    "ts": 1798543572153
+  },
+  {
+   "k": "4-19.6",
+   "innings": 4,
+   "over": 19.6,
+   "txt": "Anrich Nortje to Joe Root, 2 runs, full and straight, right on middle, and Root eases into a clip towards deep mid-wicket. They come back for two, bringing up 100 for England",
+   "bat": "Joe Root",
+   "bowl": "Anrich Nortje",
+   "tags": [],
+   "ts": 1798543835149
+  },
+  {
+   "k": "4-19.5",
+   "innings": 4,
+   "over": 19.5,
+   "txt": "Anrich Nortje to Jordan Cox, 1 run, to point",
+   "bat": "Jordan Cox",
+   "bowl": "Anrich Nortje",
+   "tags": [],
+   "ts": 1798543793178
+  },
+  {
+   "k": "4-19.4",
+   "innings": 4,
+   "over": 19.4,
+   "txt": "Anrich Nortje to Joe Root, 1 run, 145.4kph, Joe Root moves across a bit and works this full-length delivery to deep square leg for a single. Thinks about coming back for two but decides against it",
+   "bat": "Joe Root",
+   "bowl": "Anrich Nortje",
+   "tags": [],
+   "ts": 1798543752535
+  },
+  {
+   "k": "4-19.3",
+   "innings": 4,
+   "over": 19.3,
+   "txt": "Anrich Nortje to Joe Root, no run, on the fuller side at 148.1kph, Joe Root shows full face of the bat on the drive and hits it back to Anrich Nortje on the bounce",
+   "bat": "Joe Root",
+   "bowl": "Anrich Nortje",
+   "tags": [],
+   "ts": 1798543706696
   },
   {
    "k": "4-19.2",
@@ -1130,10 +1192,10 @@
   {
    "team": "England",
    "short": "ENG",
-   "runs": 97,
+   "runs": 101,
    "wickets": 5,
-   "overs": 19.1,
-   "rr": 5.06,
+   "overs": 20,
+   "rr": 5.05,
    "batting": [
     {
      "name": "Emilio Gay",
@@ -1165,11 +1227,11 @@
     {
      "name": "Joe Root",
      "out": "batting",
-     "runs": 20,
-     "balls": 41,
+     "runs": 23,
+     "balls": 45,
      "fours": 3,
      "sixes": 0,
-     "sr": 48.78
+     "sr": 51.11
     },
     {
      "name": "Harry Brook",
@@ -1192,11 +1254,11 @@
     {
      "name": "Jordan Cox",
      "out": "batting",
-     "runs": 19,
-     "balls": 22,
+     "runs": 20,
+     "balls": 23,
      "fours": 4,
      "sixes": 0,
-     "sr": 86.36
+     "sr": 86.96
     }
    ],
    "bowling": [
@@ -1226,11 +1288,11 @@
     },
     {
      "name": "Anrich Nortje",
-     "overs": 3.1,
+     "overs": 4,
      "maidens": 0,
-     "runs": 22,
+     "runs": 26,
      "wickets": 1,
-     "econ": 6.9
+     "econ": 6.5
     }
    ],
    "fow": [

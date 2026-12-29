@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-29T17:00:10+05:30",
- "generated_ist": "29 Dec, 05:00 PM IST",
+ "generated": "2026-12-29T17:03:13+05:30",
+ "generated_ist": "29 Dec, 05:03 PM IST",
  "match": {
   "id": "166367",
   "label": "GOA vs HP",
@@ -9,7 +9,7 @@
   "venue": "Narendra Modi Stadium B Ground",
   "city": "Ahmedabad",
   "state": "In Progress",
-  "status": "Himachal Pradesh need 34 runs in 23 balls",
+  "status": "Himachal Pradesh need 30 runs in 18 balls",
   "start": "9:00 AM",
   "day": "2026-12-29",
   "toss": {
@@ -114,6 +114,18 @@
    "ts": 1798542287865
   },
   {
+   "k": "ov-47",
+   "innings": 2,
+   "over": 47.99,
+   "txt": "Over 47 — W 0 1 1 1 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 4,
+   "ts": 1798543900990
+  },
+  {
    "k": "ov-46",
    "innings": 2,
    "over": 46.99,
@@ -124,6 +136,56 @@
    "kind": "over",
    "runs": 5,
    "ts": 1798543568221
+  },
+  {
+   "k": "2-46.6",
+   "innings": 2,
+   "over": 46.6,
+   "txt": "Ruthvik Naik to Akash Vasisht, 1 run",
+   "bat": "Akash Vasisht",
+   "bowl": "Ruthvik Naik",
+   "tags": [],
+   "ts": 1798543900988
+  },
+  {
+   "k": "2-46.5",
+   "innings": 2,
+   "over": 46.5,
+   "txt": "Ruthvik Naik to Aryaman Singh Dhaliwal, 1 run",
+   "bat": "Aryaman Singh Dhaliwal",
+   "bowl": "Ruthvik Naik",
+   "tags": [],
+   "ts": 1798543895855
+  },
+  {
+   "k": "2-46.4",
+   "innings": 2,
+   "over": 46.4,
+   "txt": "Ruthvik Naik to Akash Vasisht, 1 run",
+   "bat": "Akash Vasisht",
+   "bowl": "Ruthvik Naik",
+   "tags": [],
+   "ts": 1798543890768
+  },
+  {
+   "k": "2-46.3",
+   "innings": 2,
+   "over": 46.3,
+   "txt": "Ruthvik Naik to Aryaman Singh Dhaliwal, 1 run",
+   "bat": "Aryaman Singh Dhaliwal",
+   "bowl": "Ruthvik Naik",
+   "tags": [],
+   "ts": 1798543756204
+  },
+  {
+   "k": "2-46.2",
+   "innings": 2,
+   "over": 46.2,
+   "txt": "Ruthvik Naik to Aryaman Singh Dhaliwal, no run",
+   "bat": "Aryaman Singh Dhaliwal",
+   "bowl": "Ruthvik Naik",
+   "tags": [],
+   "ts": 1798543751583
   },
   {
    "k": "2-46.1",
@@ -710,10 +772,10 @@
   {
    "team": "Himachal Pradesh",
    "short": "HP",
-   "runs": 278,
-   "wickets": 5,
-   "overs": 46,
-   "rr": 6.04,
+   "runs": 279,
+   "wickets": 6,
+   "overs": 46.3,
+   "rr": 6,
    "batting": [
     {
      "name": "Vaibhav Sharma",
@@ -762,12 +824,12 @@
     },
     {
      "name": "Mridul Surroch",
-     "out": "batting",
+     "out": "c Shivendra Bhujbal b Ruthvik Naik",
      "runs": 16,
-     "balls": 21,
+     "balls": 22,
      "fours": 1,
      "sixes": 0,
-     "sr": 76.19
+     "sr": 72.73
     },
     {
      "name": "Akash Vasisht",
@@ -777,6 +839,15 @@
      "fours": 2,
      "sixes": 0,
      "sr": 113.33
+    },
+    {
+     "name": "Aryaman Singh Dhaliwal",
+     "out": "batting",
+     "runs": 1,
+     "balls": 2,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 50
     }
    ],
    "bowling": [
@@ -790,11 +861,11 @@
     },
     {
      "name": "Ruthvik Naik",
-     "overs": 7,
+     "overs": 7.3,
      "maidens": 0,
-     "runs": 45,
-     "wickets": 0,
-     "econ": 6.4
+     "runs": 46,
+     "wickets": 1,
+     "econ": 6.1
     },
     {
      "name": "Amulya Pandrekar",
@@ -875,6 +946,12 @@
      "over": 40.5,
      "runs": 247,
      "n": 5
+    },
+    {
+     "name": "Mridul Surroch",
+     "over": 46.1,
+     "runs": 278,
+     "n": 6
     }
    ],
    "extras": {

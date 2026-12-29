@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-29T17:00:05+05:30",
- "generated_ist": "29 Dec, 05:00 PM IST",
+ "generated": "2026-12-29T17:03:07+05:30",
+ "generated_ist": "29 Dec, 05:03 PM IST",
  "match": {
   "id": "166313",
   "label": "TN vs VID",
@@ -9,7 +9,7 @@
   "venue": "Sanosara Cricket Ground B",
   "city": "Rajkot",
   "state": "In Progress",
-  "status": "Vidarbha need 25 runs in 19 balls",
+  "status": "Vidarbha need 20 runs in 17 balls",
   "start": "9:00 AM",
   "day": "2026-12-29",
   "toss": {
@@ -114,6 +114,30 @@
    "ts": 1798542904891
   },
   {
+   "k": "ov-47",
+   "innings": 2,
+   "over": 47.99,
+   "txt": "Over 47 — Wd 1 6 1 1 1 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 12,
+   "ts": 1798543749123
+  },
+  {
+   "k": "2-47.1",
+   "innings": 2,
+   "over": 47.1,
+   "txt": "Sonu Yadav to Yash Kadam, FOUR",
+   "bat": "Yash Kadam",
+   "bowl": "Sonu Yadav",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798543797244
+  },
+  {
    "k": "ov-46",
    "innings": 2,
    "over": 46.99,
@@ -124,6 +148,16 @@
    "kind": "over",
    "runs": 5,
    "ts": 1798543425413
+  },
+  {
+   "k": "2-46.6",
+   "innings": 2,
+   "over": 46.6,
+   "txt": "Gurjapneet Singh to Yash Kadam, 1 run",
+   "bat": "Yash Kadam",
+   "bowl": "Gurjapneet Singh",
+   "tags": [],
+   "ts": 1798543749121
   },
   {
    "k": "2-46.5",
@@ -721,10 +755,10 @@
   {
    "team": "Vidarbha",
    "short": "VID",
-   "runs": 282,
+   "runs": 290,
    "wickets": 5,
-   "overs": 46.2,
-   "rr": 6.09,
+   "overs": 47.1,
+   "rr": 6.15,
    "batting": [
     {
      "name": "Danish Malewar",
@@ -774,38 +808,38 @@
     {
      "name": "Nachiket Bhute",
      "out": "batting",
-     "runs": 7,
-     "balls": 3,
+     "runs": 9,
+     "balls": 5,
      "fours": 0,
      "sixes": 1,
-     "sr": 233.33
+     "sr": 180
     },
     {
      "name": "Yash Kadam",
      "out": "batting",
-     "runs": 2,
-     "balls": 2,
-     "fours": 0,
+     "runs": 8,
+     "balls": 5,
+     "fours": 1,
      "sixes": 0,
-     "sr": 100
+     "sr": 160
     }
    ],
    "bowling": [
     {
      "name": "Gurjapneet Singh",
-     "overs": 8.2,
+     "overs": 9,
      "maidens": 0,
-     "runs": 66,
+     "runs": 70,
      "wickets": 3,
-     "econ": 7.9
+     "econ": 7.8
     },
     {
      "name": "Sonu Yadav",
-     "overs": 7,
+     "overs": 7.1,
      "maidens": 0,
-     "runs": 38,
+     "runs": 42,
      "wickets": 1,
-     "econ": 5.4
+     "econ": 5.9
     },
     {
      "name": "Ravisrinivasan Sai Kishore",
