@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-29T14:06:15+05:30",
- "generated_ist": "29 Dec, 02:06 PM IST",
+ "generated": "2026-12-29T14:09:20+05:30",
+ "generated_ist": "29 Dec, 02:09 PM IST",
  "match": {
   "id": "167541",
   "label": "MLS vs HBH",
@@ -81,17 +81,6 @@
    "ts": 1798532890182
   },
   {
-   "k": "t-1798532726094",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Billy Stanlake, right-arm fast, comes into the attack",
-   "bat": "Thomas Rogers",
-   "bowl": "Billy Stanlake",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798532726094
-  },
-  {
    "k": "ov-4",
    "innings": 1,
    "over": 4.99,
@@ -102,6 +91,46 @@
    "kind": "over",
    "runs": 2,
    "ts": 1798533298950
+  },
+  {
+   "k": "1-4.4",
+   "innings": 1,
+   "over": 4.4,
+   "txt": "Adam Zampa to Macalister Wright, 1 run, to deep square leg",
+   "bat": "Macalister Wright",
+   "bowl": "Adam Zampa",
+   "tags": [],
+   "ts": 1798533479447
+  },
+  {
+   "k": "1-4.3",
+   "innings": 1,
+   "over": 4.3,
+   "txt": "Adam Zampa to Thomas Rogers, 1 run, fired in full on middle. Rogers clips it to long-on",
+   "bat": "Thomas Fraser Rogers",
+   "bowl": "Adam Zampa",
+   "tags": [],
+   "ts": 1798533448207
+  },
+  {
+   "k": "1-4.2",
+   "innings": 1,
+   "over": 4.2,
+   "txt": "Adam Zampa to Macalister Wright, 1 run, tossed up on off. Wright drives it down to long-on",
+   "bat": "Macalister Wright",
+   "bowl": "Adam Zampa",
+   "tags": [],
+   "ts": 1798533418266
+  },
+  {
+   "k": "1-4.1",
+   "innings": 1,
+   "over": 4.1,
+   "txt": "Adam Zampa to Thomas Rogers, 1 run, pitched on middle and turning in. Rogers works it down to long-on",
+   "bat": "Thomas Fraser Rogers",
+   "bowl": "Adam Zampa",
+   "tags": [],
+   "ts": 1798533379256
   },
   {
    "k": "ov-3",
@@ -176,18 +205,6 @@
    "ts": 1798533036907
   },
   {
-   "k": "ov-2",
-   "innings": 1,
-   "over": 2.99,
-   "txt": "Over 2 — 4 6 0 4 Wd 1 0",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 16,
-   "ts": 1798532661288
-  },
-  {
    "k": "1-2.6",
    "innings": 1,
    "over": 2.6,
@@ -238,36 +255,6 @@
    "bowl": "Billy Stanlake",
    "tags": [],
    "ts": 1798532760894
-  },
-  {
-   "k": "1-2.1",
-   "innings": 1,
-   "over": 2.1,
-   "txt": "Billy Stanlake to Thomas Rogers, no run, shortish delivery on middle and angling across. Rogers stands tall and defends it back to the bowler",
-   "bat": "Thomas Fraser Rogers",
-   "bowl": "Billy Stanlake",
-   "tags": [],
-   "ts": 1798532729600
-  },
-  {
-   "k": "1-1.6",
-   "innings": 1,
-   "over": 1.6,
-   "txt": "Beau Webster to Finn Allen, no run, well bowled, the leg-cutter outside off. Allen picked it early and dabs it towards short third",
-   "bat": "Finn Allen",
-   "bowl": "Beau Webster",
-   "tags": [],
-   "ts": 1798532661286
-  },
-  {
-   "k": "1-1.5",
-   "innings": 1,
-   "over": 1.5,
-   "txt": "Beau Webster to Thomas Rogers, 1 run, length delivery angling across. Rogers goes hard at it and the ball goes off the inner half of the bat to mid-wicket",
-   "bat": "Thomas Fraser Rogers",
-   "bowl": "Beau Webster",
-   "tags": [],
-   "ts": 1798532608321
   }
  ],
  "posts": [],
@@ -275,19 +262,19 @@
   {
    "team": "Melbourne Stars",
    "short": "MLS",
-   "runs": 30,
+   "runs": 34,
    "wickets": 1,
-   "overs": 4,
-   "rr": 7.5,
+   "overs": 4.4,
+   "rr": 7.29,
    "batting": [
     {
      "name": "Thomas Fraser Rogers",
      "out": "batting",
-     "runs": 19,
-     "balls": 15,
+     "runs": 21,
+     "balls": 17,
      "fours": 2,
      "sixes": 1,
-     "sr": 126.67
+     "sr": 123.53
     },
     {
      "name": "Finn Allen",
@@ -301,11 +288,11 @@
     {
      "name": "Macalister Wright",
      "out": "batting",
-     "runs": 0,
-     "balls": 3,
+     "runs": 2,
+     "balls": 5,
      "fours": 0,
      "sixes": 0,
-     "sr": 0
+     "sr": 40
     }
    ],
    "bowling": [
@@ -340,6 +327,14 @@
      "runs": 2,
      "wickets": 0,
      "econ": 2
+    },
+    {
+     "name": "Adam Zampa",
+     "overs": 0.4,
+     "maidens": 0,
+     "runs": 4,
+     "wickets": 0,
+     "econ": 6
     }
    ],
    "fow": [
