@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-29T19:30:05+05:30",
- "generated_ist": "29 Dec, 07:30 PM IST",
+ "generated": "2026-12-29T19:33:07+05:30",
+ "generated_ist": "29 Dec, 07:33 PM IST",
  "match": {
   "id": "179403",
   "label": "MSS vs GB",
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798552755253",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Sumit Solanki, right-arm fast medium, comes into the attack",
+   "bat": "Kunal Khond",
+   "bowl": "Sumit Solanki",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798552755253
+  },
   {
    "k": "t-1798552161602",
    "innings": 1,
@@ -201,6 +212,40 @@
    "kind": "over",
    "runs": 14,
    "ts": 1798552648711
+  },
+  {
+   "k": "1-4.3",
+   "innings": 1,
+   "over": 4.3,
+   "txt": "Sumit Solanki to Kunal Khond, SIX",
+   "bat": "Kunal Khond",
+   "bowl": "Sumit Solanki",
+   "tags": [
+    "6"
+   ],
+   "ts": 1798552891959
+  },
+  {
+   "k": "1-4.2",
+   "innings": 1,
+   "over": 4.2,
+   "txt": "Sumit Solanki to Kunal Khond, SIX",
+   "bat": "Kunal Khond",
+   "bowl": "Sumit Solanki",
+   "tags": [
+    "6"
+   ],
+   "ts": 1798552815730
+  },
+  {
+   "k": "1-4.1",
+   "innings": 1,
+   "over": 4.1,
+   "txt": "Sumit Solanki to Kunal Khond, no run",
+   "bat": "Kunal Khond",
+   "bowl": "Sumit Solanki",
+   "tags": [],
+   "ts": 1798552779874
   },
   {
    "k": "ov-3",
@@ -502,10 +547,10 @@
   {
    "team": "Maharashtra Super Strikers",
    "short": "MSS",
-   "runs": 42,
+   "runs": 55,
    "wickets": 3,
-   "overs": 4,
-   "rr": 10.5,
+   "overs": 4.3,
+   "rr": 12.22,
    "batting": [
     {
      "name": "Rahul Lohar",
@@ -546,11 +591,11 @@
     {
      "name": "Kunal Khond",
      "out": "batting",
-     "runs": 14,
-     "balls": 6,
+     "runs": 26,
+     "balls": 9,
      "fours": 0,
-     "sixes": 2,
-     "sr": 233.33
+     "sixes": 4,
+     "sr": 288.89
     }
    ],
    "bowling": [
@@ -569,6 +614,14 @@
      "runs": 20,
      "wickets": 2,
      "econ": 10
+    },
+    {
+     "name": "Sumit Solanki",
+     "overs": 0.3,
+     "maidens": 0,
+     "runs": 13,
+     "wickets": 0,
+     "econ": 26
     }
    ],
    "fow": [
@@ -596,8 +649,8 @@
     "legByes": 0,
     "noBalls": 0,
     "penalty": 0,
-    "total": 0,
-    "wides": 0
+    "total": 1,
+    "wides": 1
    },
    "batting_team": true,
    "id": 3943
