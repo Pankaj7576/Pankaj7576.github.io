@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-29T13:51:15+05:30",
- "generated_ist": "29 Dec, 01:51 PM IST",
+ "generated": "2026-12-29T13:55:45+05:30",
+ "generated_ist": "29 Dec, 01:55 PM IST",
  "match": {
   "id": "166397",
   "label": "TRI vs UP",
@@ -9,7 +9,7 @@
   "venue": "JSCA International Stadium Complex",
   "city": "Ranchi",
   "state": "In Progress",
-  "status": "Uttar Pradesh need 234 runs",
+  "status": "Uttar Pradesh need 233 runs",
   "start": "8:45 AM",
   "day": "2026-12-29",
   "toss": {
@@ -37,6 +37,18 @@
  },
  "balls": [
   {
+   "k": "ov-11",
+   "innings": 2,
+   "over": 11.99,
+   "txt": "Over 11 — 0 0 1 0 0 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 2,
+   "ts": 1798532450340
+  },
+  {
    "k": "ov-10",
    "innings": 2,
    "over": 10.99,
@@ -47,6 +59,26 @@
    "kind": "over",
    "runs": 2,
    "ts": 1798532318218
+  },
+  {
+   "k": "2-10.6",
+   "innings": 2,
+   "over": 10.6,
+   "txt": "Murasingh to Prince Yadav, 1 run",
+   "bat": "Prince Yadav",
+   "bowl": "Manisankar Murasingh",
+   "tags": [],
+   "ts": 1798532450338
+  },
+  {
+   "k": "2-10.5",
+   "innings": 2,
+   "over": 10.5,
+   "txt": "Murasingh to Prince Yadav, no run",
+   "bat": "Prince Yadav",
+   "bowl": "Manisankar Murasingh",
+   "tags": [],
+   "ts": 1798532447250
   },
   {
    "k": "2-10.4",
@@ -233,6 +265,18 @@
    "ts": 1798531767618
   },
   {
+   "k": "ov-7",
+   "innings": 2,
+   "over": 7.99,
+   "txt": "Over 7 — 0 1 0 L1 4 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 6,
+   "ts": 1798531380697
+  },
+  {
    "k": "2-7.6",
    "innings": 2,
    "over": 7.6,
@@ -271,6 +315,58 @@
    "bowl": "Abhijit K Sarkar",
    "tags": [],
    "ts": 1798531547386
+  },
+  {
+   "k": "2-7.2",
+   "innings": 2,
+   "over": 7.2,
+   "txt": "Abhijit K Sarkar to Prince Yadav, no run",
+   "bat": "Prince Yadav",
+   "bowl": "Abhijit K Sarkar",
+   "tags": [],
+   "ts": 1798531525685
+  },
+  {
+   "k": "2-7.1",
+   "innings": 2,
+   "over": 7.1,
+   "txt": "Abhijit K Sarkar to Aaditya Sharma, 1 run",
+   "bat": "Aaditya Sharma",
+   "bowl": "Abhijit K Sarkar",
+   "tags": [],
+   "ts": 1798531525304
+  },
+  {
+   "k": "2-6.6",
+   "innings": 2,
+   "over": 6.6,
+   "txt": "Murasingh to Prince Yadav, no run",
+   "bat": "Prince Yadav",
+   "bowl": "Manisankar Murasingh",
+   "tags": [],
+   "ts": 1798531380695
+  },
+  {
+   "k": "2-6.5",
+   "innings": 2,
+   "over": 6.5,
+   "txt": "Murasingh to Prince Yadav, FOUR",
+   "bat": "Prince Yadav",
+   "bowl": "Manisankar Murasingh",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798531345298
+  },
+  {
+   "k": "2-6.4",
+   "innings": 2,
+   "over": 6.4,
+   "txt": "Murasingh to Aaditya Sharma, leg byes, 1 run",
+   "bat": "Aaditya Sharma",
+   "bowl": "Manisankar Murasingh",
+   "tags": [],
+   "ts": 1798531343089
   }
  ],
  "posts": [],
@@ -496,10 +592,10 @@
   {
    "team": "Uttar Pradesh",
    "short": "UP",
-   "runs": 43,
+   "runs": 44,
    "wickets": 1,
-   "overs": 10.4,
-   "rr": 4.03,
+   "overs": 11,
+   "rr": 4,
    "batting": [
     {
      "name": "Abhishek Goswami",
@@ -513,11 +609,11 @@
     {
      "name": "Prince Yadav",
      "out": "batting",
-     "runs": 13,
-     "balls": 27,
+     "runs": 14,
+     "balls": 29,
      "fours": 1,
      "sixes": 0,
-     "sr": 48.15
+     "sr": 48.28
     },
     {
      "name": "Aaditya Sharma",
@@ -532,9 +628,9 @@
    "bowling": [
     {
      "name": "Manisankar Murasingh",
-     "overs": 5.4,
+     "overs": 6,
      "maidens": 0,
-     "runs": 18,
+     "runs": 19,
      "wickets": 0,
      "econ": 3.2
     },

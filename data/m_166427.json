@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-29T13:51:17+05:30",
- "generated_ist": "29 Dec, 01:51 PM IST",
+ "generated": "2026-12-29T13:55:50+05:30",
+ "generated_ist": "29 Dec, 01:55 PM IST",
  "match": {
   "id": "166427",
   "label": "KER vs PDC",
@@ -9,7 +9,7 @@
   "venue": "Taurian World School Ground",
   "city": "Ranchi",
   "state": "In Progress",
-  "status": "Puducherry need 242 runs",
+  "status": "Puducherry need 241 runs",
   "start": "8:45 AM",
   "day": "2026-12-29",
   "toss": {
@@ -37,26 +37,16 @@
  },
  "balls": [
   {
-   "k": "t-1798532141294",
+   "k": "ov-13",
    "innings": 2,
-   "over": 0.0,
-   "txt": "Shashank Singh, right handed bat, comes to the crease",
-   "bat": "Shashank Singh",
-   "bowl": "Mampuzha Harikrishnan",
+   "over": 13.99,
+   "txt": "Over 13 — 0 1 2 0 0 1",
+   "bat": "",
+   "bowl": "",
    "tags": [],
-   "kind": "text",
-   "ts": 1798532141294
-  },
-  {
-   "k": "t-1798531782417",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "MU Harikrishnan to Mohit Kale, THATS OUT!! Caught&Bowled!!",
-   "bat": "Mohit Kale",
-   "bowl": "Mampuzha Harikrishnan",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798531782417
+   "kind": "over",
+   "runs": 4,
+   "ts": 1798532440731
   },
   {
    "k": "ov-12",
@@ -69,6 +59,36 @@
    "kind": "over",
    "runs": 1,
    "ts": 1798532308956
+  },
+  {
+   "k": "2-12.6",
+   "innings": 2,
+   "over": 12.6,
+   "txt": "Akhil Scaria to Parameeswaran Sivaraman, 1 run",
+   "bat": "Parameeswaran Sivaraman",
+   "bowl": "Akhil Scaria",
+   "tags": [],
+   "ts": 1798532440729
+  },
+  {
+   "k": "2-12.5",
+   "innings": 2,
+   "over": 12.5,
+   "txt": "Akhil Scaria to Parameeswaran Sivaraman, no run",
+   "bat": "Parameeswaran Sivaraman",
+   "bowl": "Akhil Scaria",
+   "tags": [],
+   "ts": 1798532438945
+  },
+  {
+   "k": "2-12.4",
+   "innings": 2,
+   "over": 12.4,
+   "txt": "Akhil Scaria to Parameeswaran Sivaraman, no run",
+   "bat": "Parameeswaran Sivaraman",
+   "bowl": "Akhil Scaria",
+   "tags": [],
+   "ts": 1798532438504
   },
   {
    "k": "2-12.3",
@@ -265,18 +285,6 @@
    "bowl": "Mampuzha Harikrishnan",
    "tags": [],
    "ts": 1798532144101
-  },
-  {
-   "k": "2-9.4",
-   "innings": 2,
-   "over": 9.4,
-   "txt": "MU Harikrishnan to Mohit Kale, out Caught&Bowled!! Mohit Kale c and b MU Harikrishnan 31(30) [4s-6]",
-   "bat": "Mohit Kale",
-   "bowl": "Mampuzha Harikrishnan",
-   "tags": [
-    "W"
-   ],
-   "ts": 1798531783224
   }
  ],
  "posts": [],
@@ -479,10 +487,10 @@
   {
    "team": "Puducherry",
    "short": "PDC",
-   "runs": 64,
+   "runs": 65,
    "wickets": 3,
-   "overs": 12.3,
-   "rr": 5.12,
+   "overs": 13,
+   "rr": 5,
    "batting": [
     {
      "name": "Logesh Prabagaran",
@@ -514,11 +522,11 @@
     {
      "name": "Parameeswaran Sivaraman",
      "out": "batting",
-     "runs": 17,
-     "balls": 16,
+     "runs": 18,
+     "balls": 19,
      "fours": 1,
      "sixes": 1,
-     "sr": 106.25
+     "sr": 94.74
     },
     {
      "name": "Shashank Singh",
@@ -557,11 +565,11 @@
     },
     {
      "name": "Akhil Scaria",
-     "overs": 2.3,
+     "overs": 3,
      "maidens": 0,
-     "runs": 13,
+     "runs": 14,
      "wickets": 0,
-     "econ": 5.2
+     "econ": 4.7
     }
    ],
    "fow": [
