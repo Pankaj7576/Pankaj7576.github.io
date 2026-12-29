@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-29T20:36:12+05:30",
- "generated_ist": "29 Dec, 08:36 PM IST",
+ "generated": "2026-12-29T20:39:04+05:30",
+ "generated_ist": "29 Dec, 08:39 PM IST",
  "match": {
   "id": "179403",
   "label": "MSS vs GB",
@@ -9,7 +9,7 @@
   "venue": "Acharya Stadium",
   "city": "Bengaluru",
   "state": "In Progress",
-  "status": "Gujarat Badgers need 74 runs in 39 balls",
+  "status": "Gujarat Badgers need 73 runs in 39 balls",
   "start": "7:00 PM",
   "day": "2026-12-29",
   "toss": {
@@ -157,6 +157,16 @@
    "kind": "over",
    "runs": 12,
    "ts": 1798556384936
+  },
+  {
+   "k": "2-2.4",
+   "innings": 2,
+   "over": 2.4,
+   "txt": "Najir Shaikh to Heval Patel, wide",
+   "bat": "Heval Patel",
+   "bowl": "Najir Shaikh",
+   "tags": [],
+   "ts": 1798556627611
   },
   {
    "k": "2-2.3",
@@ -669,10 +679,10 @@
   {
    "team": "Gujarat Badgers",
    "short": "GB",
-   "runs": 25,
+   "runs": 26,
    "wickets": 1,
    "overs": 2.3,
-   "rr": 10,
+   "rr": 10.4,
    "batting": [
     {
      "name": "Jay Mandaliya",
@@ -707,9 +717,9 @@
      "name": "Najir Shaikh",
      "overs": 1.3,
      "maidens": 0,
-     "runs": 12,
+     "runs": 13,
      "wickets": 0,
-     "econ": 8
+     "econ": 8.7
     },
     {
      "name": "Mayur Masal",
@@ -733,8 +743,8 @@
     "legByes": 1,
     "noBalls": 0,
     "penalty": 0,
-    "total": 1,
-    "wides": 0
+    "total": 2,
+    "wides": 1
    },
    "batting_team": true,
    "id": 3783
