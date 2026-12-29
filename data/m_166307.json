@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-29T14:03:15+05:30",
- "generated_ist": "29 Dec, 02:03 PM IST",
+ "generated": "2026-12-29T14:06:07+05:30",
+ "generated_ist": "29 Dec, 02:06 PM IST",
  "match": {
   "id": "166307",
   "label": "BIH vs RLYS",
@@ -9,7 +9,7 @@
   "venue": "Sanosara Cricket Ground A",
   "city": "Rajkot",
   "state": "In Progress",
-  "status": "Railways need 210 runs",
+  "status": "Railways need 199 runs",
   "start": "9:00 AM",
   "day": "2026-12-29",
   "toss": {
@@ -48,6 +48,52 @@
    "ts": 1798532683057
   },
   {
+   "k": "ov-10",
+   "innings": 2,
+   "over": 10.99,
+   "txt": "Over 10 — 0 1 0 0 0 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 2,
+   "ts": 1798533089253
+  },
+  {
+   "k": "2-10.3",
+   "innings": 2,
+   "over": 10.3,
+   "txt": "Mayank Kumar to Eshaan Goyal, FOUR",
+   "bat": "Eshaan Goyal",
+   "bowl": "Mayank Kumar",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798533360949
+  },
+  {
+   "k": "2-10.2",
+   "innings": 2,
+   "over": 10.2,
+   "txt": "Mayank Kumar to Eshaan Goyal, 2 runs",
+   "bat": "Eshaan Goyal",
+   "bowl": "Mayank Kumar",
+   "tags": [],
+   "ts": 1798533359331
+  },
+  {
+   "k": "2-10.1",
+   "innings": 2,
+   "over": 10.1,
+   "txt": "Mayank Kumar to Eshaan Goyal, FOUR",
+   "bat": "Eshaan Goyal",
+   "bowl": "Mayank Kumar",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798533357539
+  },
+  {
    "k": "ov-9",
    "innings": 2,
    "over": 9.99,
@@ -58,6 +104,36 @@
    "kind": "over",
    "runs": 8,
    "ts": 1798532898219
+  },
+  {
+   "k": "2-9.6",
+   "innings": 2,
+   "over": 9.6,
+   "txt": "Prashant Singh to Eshaan Goyal, 1 run",
+   "bat": "Eshaan Goyal",
+   "bowl": "Prashant Singh",
+   "tags": [],
+   "ts": 1798533089251
+  },
+  {
+   "k": "2-9.5",
+   "innings": 2,
+   "over": 9.5,
+   "txt": "Prashant Singh to Eshaan Goyal, no run",
+   "bat": "Eshaan Goyal",
+   "bowl": "Prashant Singh",
+   "tags": [],
+   "ts": 1798533086827
+  },
+  {
+   "k": "2-9.4",
+   "innings": 2,
+   "over": 9.4,
+   "txt": "Prashant Singh to Eshaan Goyal, no run",
+   "bat": "Eshaan Goyal",
+   "bowl": "Prashant Singh",
+   "tags": [],
+   "ts": 1798533086448
   },
   {
    "k": "2-9.3",
@@ -574,19 +650,19 @@
   {
    "team": "Railways",
    "short": "RLYS",
-   "runs": 41,
+   "runs": 46,
    "wickets": 0,
-   "overs": 9.3,
-   "rr": 4.32,
+   "overs": 10.1,
+   "rr": 4.52,
    "batting": [
     {
      "name": "Eshaan Goyal",
      "out": "batting",
-     "runs": 16,
-     "balls": 31,
-     "fours": 1,
+     "runs": 21,
+     "balls": 35,
+     "fours": 2,
      "sixes": 1,
-     "sr": 51.61
+     "sr": 60
     },
     {
      "name": "Jayant Lakhan",
@@ -609,19 +685,19 @@
     },
     {
      "name": "Prashant Singh",
-     "overs": 4.3,
+     "overs": 5,
      "maidens": 1,
-     "runs": 17,
+     "runs": 18,
      "wickets": 0,
-     "econ": 3.8
+     "econ": 3.6
     },
     {
      "name": "Mayank Kumar",
-     "overs": 1,
+     "overs": 1.1,
      "maidens": 0,
-     "runs": 8,
+     "runs": 12,
      "wickets": 0,
-     "econ": 8
+     "econ": 10.3
     }
    ],
    "fow": [],

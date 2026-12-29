@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-29T14:03:16+05:30",
- "generated_ist": "29 Dec, 02:03 PM IST",
+ "generated": "2026-12-29T14:06:09+05:30",
+ "generated_ist": "29 Dec, 02:06 PM IST",
  "match": {
   "id": "166313",
   "label": "TN vs VID",
@@ -9,7 +9,7 @@
   "venue": "Sanosara Cricket Ground B",
   "city": "Rajkot",
   "state": "In Progress",
-  "status": "Vidarbha need 260 runs",
+  "status": "Vidarbha need 250 runs",
   "start": "9:00 AM",
   "day": "2026-12-29",
   "toss": {
@@ -37,6 +37,17 @@
  },
  "balls": [
   {
+   "k": "t-1798533299411",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Ravisrinivasan Sai Kishore, Left arm orthodox, comes into the attack",
+   "bat": "Yash Rathod",
+   "bowl": "Sai Kishore",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798533299411
+  },
+  {
    "k": "t-1798532552964",
    "innings": 2,
    "over": 0.0,
@@ -59,6 +70,28 @@
    "ts": 1798532547226
   },
   {
+   "k": "ov-9",
+   "innings": 2,
+   "over": 9.99,
+   "txt": "Over 9 — 0 4 1 0 4 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 10,
+   "ts": 1798533079301
+  },
+  {
+   "k": "2-9.1",
+   "innings": 2,
+   "over": 9.1,
+   "txt": "Sai Kishore to Yash Rathod, no run",
+   "bat": "Yash Rathod",
+   "bowl": "Ravisrinivasan Sai Kishore",
+   "tags": [],
+   "ts": 1798533300849
+  },
+  {
    "k": "ov-8",
    "innings": 2,
    "over": 8.99,
@@ -69,6 +102,70 @@
    "kind": "over",
    "runs": 5,
    "ts": 1798532886186
+  },
+  {
+   "k": "2-8.6",
+   "innings": 2,
+   "over": 8.6,
+   "txt": "Gurjapneet Singh to Yash Rathod, 1 run",
+   "bat": "Yash Rathod",
+   "bowl": "Gurjapneet Singh",
+   "tags": [],
+   "ts": 1798533079299
+  },
+  {
+   "k": "2-8.5",
+   "innings": 2,
+   "over": 8.5,
+   "txt": "Gurjapneet Singh to Yash Rathod, FOUR",
+   "bat": "Yash Rathod",
+   "bowl": "Gurjapneet Singh",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798533077666
+  },
+  {
+   "k": "2-8.4",
+   "innings": 2,
+   "over": 8.4,
+   "txt": "Gurjapneet Singh to Yash Rathod, no run",
+   "bat": "Yash Rathod",
+   "bowl": "Gurjapneet Singh",
+   "tags": [],
+   "ts": 1798533075791
+  },
+  {
+   "k": "2-8.3",
+   "innings": 2,
+   "over": 8.3,
+   "txt": "Gurjapneet Singh to Danish Malewar, 1 run",
+   "bat": "Danish Malewar",
+   "bowl": "Gurjapneet Singh",
+   "tags": [],
+   "ts": 1798533075360
+  },
+  {
+   "k": "2-8.2",
+   "innings": 2,
+   "over": 8.2,
+   "txt": "Gurjapneet Singh to Danish Malewar, FOUR",
+   "bat": "Danish Malewar",
+   "bowl": "Gurjapneet Singh",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798533073430
+  },
+  {
+   "k": "2-8.1",
+   "innings": 2,
+   "over": 8.1,
+   "txt": "Gurjapneet Singh to Danish Malewar, no run",
+   "bat": "Danish Malewar",
+   "bowl": "Gurjapneet Singh",
+   "tags": [],
+   "ts": 1798533071625
   },
   {
    "k": "ov-7",
@@ -672,19 +769,19 @@
   {
    "team": "Vidarbha",
    "short": "VID",
-   "runs": 50,
+   "runs": 60,
    "wickets": 2,
-   "overs": 8,
-   "rr": 6.25,
+   "overs": 9,
+   "rr": 6.67,
    "batting": [
     {
      "name": "Danish Malewar",
      "out": "batting",
-     "runs": 26,
-     "balls": 22,
-     "fours": 4,
+     "runs": 31,
+     "balls": 25,
+     "fours": 5,
      "sixes": 0,
-     "sr": 118.18
+     "sr": 124
     },
     {
      "name": "Vaibhav Chouksey",
@@ -707,21 +804,21 @@
     {
      "name": "Yash Rathod",
      "out": "batting",
-     "runs": 4,
-     "balls": 7,
-     "fours": 1,
+     "runs": 9,
+     "balls": 10,
+     "fours": 2,
      "sixes": 0,
-     "sr": 57.14
+     "sr": 90
     }
    ],
    "bowling": [
     {
      "name": "Gurjapneet Singh",
-     "overs": 4,
+     "overs": 5,
      "maidens": 0,
-     "runs": 33,
+     "runs": 43,
      "wickets": 2,
-     "econ": 8.2
+     "econ": 8.6
     },
     {
      "name": "Sonu Yadav",
