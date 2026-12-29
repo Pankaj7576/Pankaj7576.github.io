@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-29T19:09:06+05:30",
- "generated_ist": "29 Dec, 07:09 PM IST",
+ "generated": "2026-12-29T19:12:04+05:30",
+ "generated_ist": "29 Dec, 07:12 PM IST",
  "match": {
   "id": "179403",
   "label": "MSS vs GB",
@@ -114,6 +114,18 @@
    "ts": 1798471490351
   },
   {
+   "k": "1-0.4",
+   "innings": 1,
+   "over": 0.4,
+   "txt": "Jayvir to Rohit Kharat, SIX",
+   "bat": "Rohit Kharat",
+   "bowl": "Parmar Jayvir Malabhai",
+   "tags": [
+    "6"
+   ],
+   "ts": 1798551481291
+  },
+  {
    "k": "1-0.3",
    "innings": 1,
    "over": 0.3,
@@ -147,7 +159,57 @@
   }
  ],
  "posts": [],
- "innings": [],
+ "innings": [
+  {
+   "team": "Maharashtra Super Strikers",
+   "short": "MSS",
+   "runs": 11,
+   "wickets": 0,
+   "overs": 0.4,
+   "rr": 16.5,
+   "batting": [
+    {
+     "name": "Rahul Lohar",
+     "out": "batting",
+     "runs": 1,
+     "balls": 1,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 100
+    },
+    {
+     "name": "Rohit Kharat",
+     "out": "batting",
+     "runs": 10,
+     "balls": 3,
+     "fours": 1,
+     "sixes": 1,
+     "sr": 333.33
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Parmar Jayvir Malabhai",
+     "overs": 0.4,
+     "maidens": 0,
+     "runs": 11,
+     "wickets": 0,
+     "econ": 16.5
+    }
+   ],
+   "fow": [],
+   "extras": {
+    "byes": 0,
+    "legByes": 0,
+    "noBalls": 0,
+    "penalty": 0,
+    "total": 0,
+    "wides": 0
+   },
+   "batting_team": true,
+   "id": 3943
+  }
+ ],
  "snap": {
   "striker": null,
   "nonstriker": null,
