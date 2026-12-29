@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-29T13:39:04+05:30",
- "generated_ist": "29 Dec, 01:39 PM IST",
+ "generated": "2026-12-29T13:42:05+05:30",
+ "generated_ist": "29 Dec, 01:42 PM IST",
  "match": {
   "id": "166297",
   "label": "UTK vs MP",
@@ -9,7 +9,7 @@
   "venue": "Niranjan Shah Stadium, Khandheri",
   "city": "Rajkot",
   "state": "In Progress",
-  "status": "Madhya Pradesh need 255 runs",
+  "status": "Madhya Pradesh need 252 runs",
   "start": "9:00 AM",
   "day": "2026-12-29",
   "toss": {
@@ -37,6 +37,17 @@
  },
  "balls": [
   {
+   "k": "t-1798531707944",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Abhay Negi to Mantri, THATS OUT!! Caught!!",
+   "bat": "Himanshu Mantri",
+   "bowl": "Abhay Negi",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798531707944
+  },
+  {
    "k": "t-1798531561198",
    "innings": 2,
    "over": 0.0,
@@ -48,48 +59,48 @@
    "ts": 1798531561198
   },
   {
-   "k": "t-1798531544953",
+   "k": "ov-4",
    "innings": 2,
-   "over": 0.0,
-   "txt": "Saksham Purohit and Mantri are at the crease. Saksham Purohit is on strike. Abhay Negi will open the attack",
-   "bat": "MP",
+   "over": 4.99,
+   "txt": "Over 4 — 0 2 0 0 0 1",
+   "bat": "",
    "bowl": "",
    "tags": [],
-   "kind": "text",
-   "ts": 1798531544953
+   "kind": "over",
+   "runs": 3,
+   "ts": 1798531693133
   },
   {
-   "k": "t-1798528414367",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "12:43 Local Time, 07:13 GMT, 12:43 IST: Innings Break- Uttarakhand 272-9(50)",
-   "bat": "UTK",
-   "bowl": "",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798528414367
+   "k": "2-4.3",
+   "innings": 2,
+   "over": 4.3,
+   "txt": "Abhay Negi to Mantri, out Caught by Vaibhav Kandpal!! Mantri c Vaibhav Kandpal b Abhay Negi 4(17)",
+   "bat": "Himanshu Mantri",
+   "bowl": "Abhay Negi",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798531709475
   },
   {
-   "k": "t-1798528400395",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Janmejay Joshi, left handed bat, comes to the crease",
-   "bat": "Aditya Rawat",
-   "bowl": "Avesh Khan",
+   "k": "2-4.2",
+   "innings": 2,
+   "over": 4.2,
+   "txt": "Abhay Negi to Mantri, no run",
+   "bat": "Himanshu Mantri",
+   "bowl": "Abhay Negi",
    "tags": [],
-   "kind": "text",
-   "ts": 1798528400395
+   "ts": 1798531699941
   },
   {
-   "k": "t-1798528395333",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Avesh Khan to Aditya Rawat, THATS OUT!! Run Out!!",
-   "bat": "Aditya Rawat",
-   "bowl": "Avesh Khan",
+   "k": "2-4.1",
+   "innings": 2,
+   "over": 4.1,
+   "txt": "Abhay Negi to Mantri, no run",
+   "bat": "Himanshu Mantri",
+   "bowl": "Abhay Negi",
    "tags": [],
-   "kind": "text",
-   "ts": 1798528395333
+   "ts": 1798531699309
   },
   {
    "k": "ov-3",
@@ -102,6 +113,66 @@
    "kind": "over",
    "runs": 6,
    "ts": 1798531578267
+  },
+  {
+   "k": "2-3.6",
+   "innings": 2,
+   "over": 3.6,
+   "txt": "Janmejay Joshi to Mantri, 1 run",
+   "bat": "Himanshu Mantri",
+   "bowl": "Janmejay Joshi",
+   "tags": [],
+   "ts": 1798531693131
+  },
+  {
+   "k": "2-3.5",
+   "innings": 2,
+   "over": 3.5,
+   "txt": "Janmejay Joshi to Mantri, no run",
+   "bat": "Himanshu Mantri",
+   "bowl": "Janmejay Joshi",
+   "tags": [],
+   "ts": 1798531691067
+  },
+  {
+   "k": "2-3.4",
+   "innings": 2,
+   "over": 3.4,
+   "txt": "Janmejay Joshi to Mantri, no run",
+   "bat": "Himanshu Mantri",
+   "bowl": "Janmejay Joshi",
+   "tags": [],
+   "ts": 1798531690809
+  },
+  {
+   "k": "2-3.3",
+   "innings": 2,
+   "over": 3.3,
+   "txt": "Janmejay Joshi to Mantri, no run",
+   "bat": "Himanshu Mantri",
+   "bowl": "Janmejay Joshi",
+   "tags": [],
+   "ts": 1798531690537
+  },
+  {
+   "k": "2-3.2",
+   "innings": 2,
+   "over": 3.2,
+   "txt": "Janmejay Joshi to Mantri, 2 runs",
+   "bat": "Himanshu Mantri",
+   "bowl": "Janmejay Joshi",
+   "tags": [],
+   "ts": 1798531690158
+  },
+  {
+   "k": "2-3.1",
+   "innings": 2,
+   "over": 3.1,
+   "txt": "Janmejay Joshi to Mantri, no run",
+   "bat": "Himanshu Mantri",
+   "bowl": "Janmejay Joshi",
+   "tags": [],
+   "ts": 1798531688810
   },
   {
    "k": "ov-2",
@@ -300,218 +371,6 @@
    "bowl": "Abhay Negi",
    "tags": [],
    "ts": 1798531549903
-  },
-  {
-   "k": "2-0.1",
-   "innings": 2,
-   "over": 0.1,
-   "txt": "Abhay Negi to Saksham Purohit, FOUR",
-   "bat": "Saksham Purohit",
-   "bowl": "Abhay Negi",
-   "tags": [
-    "4"
-   ],
-   "ts": 1798531548412
-  },
-  {
-   "k": "ov-50",
-   "innings": 1,
-   "over": 50.99,
-   "txt": "Over 50 — Wd 0 W L1 2 1 1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 6,
-   "ts": 1798528411501
-  },
-  {
-   "k": "ov-49",
-   "innings": 1,
-   "over": 49.99,
-   "txt": "Over 49 — 4 0 1 1 1 1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 8,
-   "ts": 1798528359554
-  },
-  {
-   "k": "1-49.6",
-   "innings": 1,
-   "over": 49.6,
-   "txt": "Avesh Khan to Aditya Rawat, 1 run",
-   "bat": "Aditya Rawat",
-   "bowl": "Avesh Khan",
-   "tags": [],
-   "ts": 1798528411499
-  },
-  {
-   "k": "1-49.5",
-   "innings": 1,
-   "over": 49.5,
-   "txt": "Avesh Khan to Janmejay Joshi, 1 run",
-   "bat": "Janmejay Joshi",
-   "bowl": "Avesh Khan",
-   "tags": [],
-   "ts": 1798528410439
-  },
-  {
-   "k": "1-49.4",
-   "innings": 1,
-   "over": 49.4,
-   "txt": "Avesh Khan to Janmejay Joshi, 2 runs",
-   "bat": "Janmejay Joshi",
-   "bowl": "Avesh Khan",
-   "tags": [],
-   "ts": 1798528409059
-  },
-  {
-   "k": "1-49.3",
-   "innings": 1,
-   "over": 49.3,
-   "txt": "Avesh Khan to Aditya Rawat, leg byes, 1 run",
-   "bat": "Aditya Rawat",
-   "bowl": "Avesh Khan",
-   "tags": [],
-   "ts": 1798528407735
-  },
-  {
-   "k": "1-49.2",
-   "innings": 1,
-   "over": 49.2,
-   "txt": "Avesh Khan to Aditya Rawat, out Abhay Negi Run Out!! Abhay Negi run out (Avesh Khan) 15(13) [4s-2]",
-   "bat": "Aditya Rawat",
-   "bowl": "Avesh Khan",
-   "tags": [
-    "W"
-   ],
-   "ts": 1798528396139
-  },
-  {
-   "k": "1-49.1",
-   "innings": 1,
-   "over": 49.1,
-   "txt": "Avesh Khan to Aditya Rawat, no run",
-   "bat": "Aditya Rawat",
-   "bowl": "Avesh Khan",
-   "tags": [],
-   "ts": 1798528370408
-  },
-  {
-   "k": "ov-48",
-   "innings": 1,
-   "over": 48.99,
-   "txt": "Over 48 — 1 1 1 0 1 1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 5,
-   "ts": 1798527871067
-  },
-  {
-   "k": "1-48.6",
-   "innings": 1,
-   "over": 48.6,
-   "txt": "Arshad Khan to Aditya Rawat, 1 run",
-   "bat": "Aditya Rawat",
-   "bowl": "Arshad Khan",
-   "tags": [],
-   "ts": 1798528359552
-  },
-  {
-   "k": "1-48.5",
-   "innings": 1,
-   "over": 48.5,
-   "txt": "Arshad Khan to Abhay Negi, 1 run",
-   "bat": "Abhay Negi",
-   "bowl": "Arshad Khan",
-   "tags": [],
-   "ts": 1798527880372
-  },
-  {
-   "k": "1-48.4",
-   "innings": 1,
-   "over": 48.4,
-   "txt": "Arshad Khan to Aditya Rawat, 1 run",
-   "bat": "Aditya Rawat",
-   "bowl": "Arshad Khan",
-   "tags": [],
-   "ts": 1798527879155
-  },
-  {
-   "k": "1-48.3",
-   "innings": 1,
-   "over": 48.3,
-   "txt": "Arshad Khan to Abhay Negi, 1 run",
-   "bat": "Abhay Negi",
-   "bowl": "Arshad Khan",
-   "tags": [],
-   "ts": 1798527877823
-  },
-  {
-   "k": "1-48.2",
-   "innings": 1,
-   "over": 48.2,
-   "txt": "Arshad Khan to Abhay Negi, no run",
-   "bat": "Abhay Negi",
-   "bowl": "Arshad Khan",
-   "tags": [],
-   "ts": 1798527876419
-  },
-  {
-   "k": "1-48.1",
-   "innings": 1,
-   "over": 48.1,
-   "txt": "Arshad Khan to Abhay Negi, FOUR",
-   "bat": "Abhay Negi",
-   "bowl": "Arshad Khan",
-   "tags": [
-    "4"
-   ],
-   "ts": 1798527875970
-  },
-  {
-   "k": "1-47.6",
-   "innings": 1,
-   "over": 47.6,
-   "txt": "Avesh Khan to Abhay Negi, 1 run",
-   "bat": "Abhay Negi",
-   "bowl": "Avesh Khan",
-   "tags": [],
-   "ts": 1798527871065
-  },
-  {
-   "k": "1-47.5",
-   "innings": 1,
-   "over": 47.5,
-   "txt": "Avesh Khan to Aditya Rawat, 1 run",
-   "bat": "Aditya Rawat",
-   "bowl": "Avesh Khan",
-   "tags": [],
-   "ts": 1798527869721
-  },
-  {
-   "k": "1-47.4",
-   "innings": 1,
-   "over": 47.4,
-   "txt": "Avesh Khan to Aditya Rawat, no run",
-   "bat": "Aditya Rawat",
-   "bowl": "Avesh Khan",
-   "tags": [],
-   "ts": 1798527867066
-  },
-  {
-   "k": "1-47.3",
-   "innings": 1,
-   "over": 47.3,
-   "txt": "Avesh Khan to Abhay Negi, 1 run",
-   "bat": "Abhay Negi",
-   "bowl": "Avesh Khan",
-   "tags": [],
-   "ts": 1798527866019
   }
  ],
  "posts": [],
@@ -740,6 +599,70 @@
    },
    "batting_team": false,
    "id": 467
+  },
+  {
+   "team": "Madhya Pradesh",
+   "short": "MP",
+   "runs": 21,
+   "wickets": 1,
+   "overs": 4.3,
+   "rr": 4.67,
+   "batting": [
+    {
+     "name": "Saksham Purohit",
+     "out": "batting",
+     "runs": 13,
+     "balls": 10,
+     "fours": 3,
+     "sixes": 0,
+     "sr": 130
+    },
+    {
+     "name": "Himanshu Mantri",
+     "out": "c Vaibhav Kandpal b Abhay Negi",
+     "runs": 4,
+     "balls": 17,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 23.53
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Abhay Negi",
+     "overs": 2.3,
+     "maidens": 0,
+     "runs": 11,
+     "wickets": 1,
+     "econ": 4.4
+    },
+    {
+     "name": "Janmejay Joshi",
+     "overs": 2,
+     "maidens": 0,
+     "runs": 9,
+     "wickets": 0,
+     "econ": 4.5
+    }
+   ],
+   "fow": [
+    {
+     "name": "Himanshu Mantri",
+     "over": 4.3,
+     "runs": 21,
+     "n": 1
+    }
+   ],
+   "extras": {
+    "byes": 0,
+    "legByes": 1,
+    "noBalls": 0,
+    "penalty": 0,
+    "total": 4,
+    "wides": 3
+   },
+   "batting_team": true,
+   "id": 167
   }
  ],
  "snap": {
