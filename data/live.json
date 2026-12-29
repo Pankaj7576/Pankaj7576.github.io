@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-29T19:45:06+05:30",
- "generated_ist": "29 Dec, 07:45 PM IST",
+ "generated": "2026-12-29T19:48:04+05:30",
+ "generated_ist": "29 Dec, 07:48 PM IST",
  "match": {
   "id": "179403",
   "label": "MSS vs GB",
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798553749449",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Karmdip Dodiya, right-arm fast, comes into the attack",
+   "bat": "Ajit Bagadi",
+   "bowl": "Karmdip Dodiya",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798553749449
+  },
   {
    "k": "t-1798553306111",
    "innings": 1,
@@ -213,6 +224,18 @@
    "ts": 1798471490351
   },
   {
+   "k": "ov-6",
+   "innings": 1,
+   "over": 6.99,
+   "txt": "Over 6 — 0 2 0 4 4 L1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 11,
+   "ts": 1798553698049
+  },
+  {
    "k": "ov-5",
    "innings": 1,
    "over": 5.99,
@@ -223,6 +246,16 @@
    "kind": "over",
    "runs": 26,
    "ts": 1798553187415
+  },
+  {
+   "k": "1-5.6",
+   "innings": 1,
+   "over": 5.6,
+   "txt": "Sachin Parmar to Ajit Bagadi, leg byes, 1 run",
+   "bat": "Ajit Bagadi",
+   "bowl": "Sachin Parmar",
+   "tags": [],
+   "ts": 1798553698047
   },
   {
    "k": "1-5.5",
@@ -656,10 +689,10 @@
   {
    "team": "Maharashtra Super Strikers",
    "short": "MSS",
-   "runs": 78,
+   "runs": 79,
    "wickets": 3,
-   "overs": 5.5,
-   "rr": 13.37,
+   "overs": 6,
+   "rr": 13.17,
    "batting": [
     {
      "name": "Rahul Lohar",
@@ -692,10 +725,10 @@
      "name": "Ajit Bagadi",
      "out": "batting",
      "runs": 24,
-     "balls": 13,
+     "balls": 14,
      "fours": 3,
      "sixes": 1,
-     "sr": 184.62
+     "sr": 171.43
     },
     {
      "name": "Kunal Khond",
@@ -734,11 +767,11 @@
     },
     {
      "name": "Sachin Parmar",
-     "overs": 0.5,
+     "overs": 1,
      "maidens": 0,
      "runs": 10,
      "wickets": 0,
-     "econ": 12
+     "econ": 10
     }
    ],
    "fow": [
@@ -763,10 +796,10 @@
    ],
    "extras": {
     "byes": 0,
-    "legByes": 0,
+    "legByes": 1,
     "noBalls": 0,
     "penalty": 0,
-    "total": 2,
+    "total": 3,
     "wides": 2
    },
    "batting_team": true,
