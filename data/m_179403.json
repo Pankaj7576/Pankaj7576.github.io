@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-29T20:54:04+05:30",
- "generated_ist": "29 Dec, 08:54 PM IST",
+ "generated": "2026-12-29T20:57:06+05:30",
+ "generated_ist": "29 Dec, 08:57 PM IST",
  "match": {
   "id": "179403",
   "label": "MSS vs GB",
@@ -9,7 +9,7 @@
   "venue": "Acharya Stadium",
   "city": "Bengaluru",
   "state": "In Progress",
-  "status": "Gujarat Badgers need 43 runs in 24 balls",
+  "status": "Gujarat Badgers need 36 runs in 22 balls",
   "start": "7:00 PM",
   "day": "2026-12-29",
   "toss": {
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798557774261",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Anurag Mishra, comes into the attack",
+   "bat": "Heval Patel",
+   "bowl": "Anurag Mishra",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798557774261
+  },
   {
    "k": "t-1798557630818",
    "innings": 2,
@@ -190,6 +201,28 @@
    "kind": "over",
    "runs": 9,
    "ts": 1798557681503
+  },
+  {
+   "k": "2-5.2",
+   "innings": 2,
+   "over": 5.2,
+   "txt": "Anurag Mishra to Heval Patel, 1 run",
+   "bat": "Heval Patel",
+   "bowl": "Anurag Mishra",
+   "tags": [],
+   "ts": 1798557931077
+  },
+  {
+   "k": "2-5.1",
+   "innings": 2,
+   "over": 5.1,
+   "txt": "Anurag Mishra to Heval Patel, SIX",
+   "bat": "Heval Patel",
+   "bowl": "Anurag Mishra",
+   "tags": [
+    "6"
+   ],
+   "ts": 1798557796531
   },
   {
    "k": "ov-4",
@@ -902,10 +935,10 @@
   {
    "team": "Gujarat Badgers",
    "short": "GB",
-   "runs": 56,
+   "runs": 63,
    "wickets": 2,
-   "overs": 4.5,
-   "rr": 11.59,
+   "overs": 5.2,
+   "rr": 11.81,
    "batting": [
     {
      "name": "Jay Mandaliya",
@@ -919,11 +952,11 @@
     {
      "name": "Heval Patel",
      "out": "batting",
-     "runs": 27,
-     "balls": 11,
+     "runs": 34,
+     "balls": 13,
      "fours": 3,
-     "sixes": 2,
-     "sr": 245.45
+     "sixes": 3,
+     "sr": 261.54
     },
     {
      "name": "Shailesh Bharwad",
@@ -938,7 +971,7 @@
      "name": "Nishar Mansuri",
      "out": "batting",
      "runs": 0,
-     "balls": 0,
+     "balls": 1,
      "fours": 0,
      "sixes": 0,
      "sr": 0
@@ -963,11 +996,19 @@
     },
     {
      "name": "Jahid Pathan",
-     "overs": 0.5,
+     "overs": 1,
      "maidens": 0,
      "runs": 9,
      "wickets": 1,
-     "econ": 10.8
+     "econ": 9
+    },
+    {
+     "name": "Anurag Mishra",
+     "overs": 0.2,
+     "maidens": 0,
+     "runs": 7,
+     "wickets": 0,
+     "econ": 21
     }
    ],
    "fow": [
