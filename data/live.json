@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-29T20:39:04+05:30",
- "generated_ist": "29 Dec, 08:39 PM IST",
+ "generated": "2026-12-29T20:42:06+05:30",
+ "generated_ist": "29 Dec, 08:42 PM IST",
  "match": {
   "id": "179403",
   "label": "MSS vs GB",
@@ -679,10 +679,10 @@
   {
    "team": "Gujarat Badgers",
    "short": "GB",
-   "runs": 26,
+   "runs": 31,
    "wickets": 1,
-   "overs": 2.3,
-   "rr": 10.4,
+   "overs": 3.1,
+   "rr": 9.79,
    "batting": [
     {
      "name": "Jay Mandaliya",
@@ -696,17 +696,17 @@
     {
      "name": "Heval Patel",
      "out": "batting",
-     "runs": 12,
-     "balls": 4,
+     "runs": 18,
+     "balls": 7,
      "fours": 1,
-     "sixes": 1,
-     "sr": 300
+     "sixes": 2,
+     "sr": 257.14
     },
     {
      "name": "Shailesh Bharwad",
      "out": "batting",
      "runs": 0,
-     "balls": 2,
+     "balls": 3,
      "fours": 0,
      "sixes": 0,
      "sr": 0
@@ -715,36 +715,29 @@
    "bowling": [
     {
      "name": "Najir Shaikh",
-     "overs": 1.3,
+     "overs": 2,
      "maidens": 0,
-     "runs": 13,
+     "runs": 18,
      "wickets": 0,
-     "econ": 8.7
+     "econ": 9
     },
     {
      "name": "Mayur Masal",
-     "overs": 1,
+     "overs": 1.1,
      "maidens": 0,
      "runs": 12,
      "wickets": 1,
-     "econ": 12
+     "econ": 10.3
     }
    ],
-   "fow": [
-    {
-     "name": "Jay Mandaliya",
-     "over": 1.5,
-     "runs": 17,
-     "n": 1
-    }
-   ],
+   "fow": [],
    "extras": {
     "byes": 0,
     "legByes": 1,
     "noBalls": 0,
     "penalty": 0,
-    "total": 2,
-    "wides": 1
+    "total": 1,
+    "wides": 0
    },
    "batting_team": true,
    "id": 3783
