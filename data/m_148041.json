@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-29T18:12:10+05:30",
- "generated_ist": "29 Dec, 06:12 PM IST",
+ "generated": "2026-12-29T18:15:12+05:30",
+ "generated_ist": "29 Dec, 06:15 PM IST",
  "match": {
   "id": "148041",
   "label": "RSA vs ENG",
@@ -9,7 +9,7 @@
   "venue": "SuperSport Park",
   "city": "Centurion",
   "state": "In Progress",
-  "status": "Day 4: 2nd Session - England need 228 runs",
+  "status": "Day 4: 2nd Session - England need 221 runs",
   "start": "1:30 PM",
   "day": "2026-12-26",
   "toss": {
@@ -158,6 +158,18 @@
    "ts": 1798544896230
   },
   {
+   "k": "ov-35",
+   "innings": 4,
+   "over": 35.99,
+   "txt": "Over 35 — 0 2 4 0 0 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 7,
+   "ts": 1798548233298
+  },
+  {
    "k": "ov-34",
    "innings": 4,
    "over": 34.99,
@@ -168,6 +180,58 @@
    "kind": "over",
    "runs": 10,
    "ts": 1798547989989
+  },
+  {
+   "k": "4-34.6",
+   "innings": 4,
+   "over": 34.6,
+   "txt": "Kagiso Rabada to Gus Atkinson, 1 run, to deep square leg",
+   "bat": "Gus Atkinson",
+   "bowl": "Kagiso Rabada",
+   "tags": [],
+   "ts": 1798548233296
+  },
+  {
+   "k": "4-34.5",
+   "innings": 4,
+   "over": 34.5,
+   "txt": "Kagiso Rabada to Gus Atkinson, no run, 144.3ks fuller and around off, Atkinson defends with a straight bat",
+   "bat": "Gus Atkinson",
+   "bowl": "Kagiso Rabada",
+   "tags": [],
+   "ts": 1798548197805
+  },
+  {
+   "k": "4-34.4",
+   "innings": 4,
+   "over": 34.4,
+   "txt": "Kagiso Rabada to Gus Atkinson, no run, 144.8ks on a length and outside off",
+   "bat": "Gus Atkinson",
+   "bowl": "Kagiso Rabada",
+   "tags": [],
+   "ts": 1798548162503
+  },
+  {
+   "k": "4-34.3",
+   "innings": 4,
+   "over": 34.3,
+   "txt": "Kagiso Rabada to Gus Atkinson, FOUR, edged and over the slip cordon. Fuller than good length, swinging away and Atkinson throws his hands on the drive, gets a thick outside edge and the ball flies over Markram at second slip",
+   "bat": "Gus Atkinson",
+   "bowl": "Kagiso Rabada",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798548119361
+  },
+  {
+   "k": "4-34.2",
+   "innings": 4,
+   "over": 34.2,
+   "txt": "Kagiso Rabada to Gus Atkinson, 2 runs, 143.4ks full and angling into the pads, Atkinson flicks backward of square and Paterson does well to stop the boundary - moves to his left and tumbles over to save a couple",
+   "bat": "Gus Atkinson",
+   "bowl": "Kagiso Rabada",
+   "tags": [],
+   "ts": 1798548084811
   },
   {
    "k": "4-34.1",
@@ -827,68 +891,6 @@
     "W"
    ],
    "ts": 1798545413325
-  },
-  {
-   "k": "4-25.2",
-   "innings": 4,
-   "over": 25.2,
-   "txt": "Anrich Nortje to Jordan Cox, no run",
-   "bat": "Jordan Cox",
-   "bowl": "Anrich Nortje",
-   "tags": [],
-   "ts": 1798545358158
-  },
-  {
-   "k": "4-25.1",
-   "innings": 4,
-   "over": 25.1,
-   "txt": "Anrich Nortje to Jordan Cox, no run, swing and a miss! This is fullish, shaping away outside off. Cox throws his bat at it but is nowhere near making contact",
-   "bat": "Jordan Cox",
-   "bowl": "Anrich Nortje",
-   "tags": [],
-   "ts": 1798545321720
-  },
-  {
-   "k": "ov-24",
-   "innings": 4,
-   "over": 24.99,
-   "txt": "Over 24 — 0 1 6 1 0 W",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 8,
-   "ts": 1798544897099
-  },
-  {
-   "k": "4-24.6",
-   "innings": 4,
-   "over": 24.6,
-   "txt": "Marco Jansen to Gus Atkinson, leg byes, 2 runs, full into the pads at 138.5kph, and Atkinson misses the clip but gets it off his pad to square leg and takes two",
-   "bat": "Gus Atkinson",
-   "bowl": "Marco Jansen",
-   "tags": [],
-   "ts": 1798545303717
-  },
-  {
-   "k": "4-24.5",
-   "innings": 4,
-   "over": 24.5,
-   "txt": "Marco Jansen to Gus Atkinson, no run, leg-lined and shortish length, Gus Atkinson bunts it down",
-   "bat": "Gus Atkinson",
-   "bowl": "Marco Jansen",
-   "tags": [],
-   "ts": 1798545225021
-  },
-  {
-   "k": "4-24.4",
-   "innings": 4,
-   "over": 24.4,
-   "txt": "Marco Jansen to Jordan Cox, 1 run, angling away as Jordan Cox punches it to the left of extra cover for a single",
-   "bat": "Jordan Cox",
-   "bowl": "Marco Jansen",
-   "tags": [],
-   "ts": 1798545194459
   }
  ],
  "posts": [],
@@ -1589,10 +1591,10 @@
   {
    "team": "England",
    "short": "ENG",
-   "runs": 181,
+   "runs": 187,
    "wickets": 8,
-   "overs": 34.1,
-   "rr": 5.3,
+   "overs": 34.4,
+   "rr": 5.39,
    "batting": [
     {
      "name": "Emilio Gay",
@@ -1660,11 +1662,11 @@
     {
      "name": "Gus Atkinson",
      "out": "batting",
-     "runs": 25,
-     "balls": 27,
-     "fours": 3,
+     "runs": 31,
+     "balls": 30,
+     "fours": 4,
      "sixes": 0,
-     "sr": 92.59
+     "sr": 103.33
     },
     {
      "name": "Ollie Robinson",
@@ -1688,11 +1690,11 @@
    "bowling": [
     {
      "name": "Kagiso Rabada",
-     "overs": 9.1,
+     "overs": 9.4,
      "maidens": 2,
-     "runs": 45,
+     "runs": 51,
      "wickets": 3,
-     "econ": 4.9
+     "econ": 5.3
     },
     {
      "name": "Dane Paterson",
