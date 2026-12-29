@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-29T18:30:08+05:30",
- "generated_ist": "29 Dec, 06:30 PM IST",
+ "generated": "2026-12-29T18:33:11+05:30",
+ "generated_ist": "29 Dec, 06:33 PM IST",
  "match": {
   "id": "148041",
   "label": "RSA vs ENG",
@@ -9,7 +9,7 @@
   "venue": "SuperSport Park",
   "city": "Centurion",
   "state": "In Progress",
-  "status": "Day 4: 2nd Session - England need 197 runs",
+  "status": "Day 4: 2nd Session - England need 192 runs",
   "start": "1:30 PM",
   "day": "2026-12-26",
   "toss": {
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798549062375",
+   "innings": 4,
+   "over": 0.0,
+   "txt": "Two slips and a gully for the last man, Sonny Baker",
+   "bat": "ENG",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798549062375
+  },
   {
    "k": "t-1798549048605",
    "innings": 4,
@@ -191,6 +202,28 @@
    "ts": 1798544896230
   },
   {
+   "k": "ov-38",
+   "innings": 4,
+   "over": 38.99,
+   "txt": "Over 38 — 0 6 W 0 1 4",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 11,
+   "ts": 1798549188575
+  },
+  {
+   "k": "4-38.1",
+   "innings": 4,
+   "over": 38.1,
+   "txt": "Kagiso Rabada to Sonny Baker, no run, drops it short at 144.9kph but it's angling down leg and Sonny Baker ducks under it",
+   "bat": "Sonny Baker",
+   "bowl": "Kagiso Rabada",
+   "tags": [],
+   "ts": 1798549246328
+  },
+  {
    "k": "ov-37",
    "innings": 4,
    "over": 37.99,
@@ -201,6 +234,38 @@
    "kind": "over",
    "runs": 8,
    "ts": 1798548835674
+  },
+  {
+   "k": "4-37.6",
+   "innings": 4,
+   "over": 37.6,
+   "txt": "Wiaan Mulder to Jofra Archer, FOUR, to deep backward point",
+   "bat": "Jofra Archer",
+   "bowl": "Wiaan Mulder",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798549188573
+  },
+  {
+   "k": "4-37.5",
+   "innings": 4,
+   "over": 37.5,
+   "txt": "Wiaan Mulder to Sonny Baker, 1 run, 131kph, fullish around off, Sonny Baker blocks it off the outside half as the ball rolls to the right of point and they take a single",
+   "bat": "Sonny Baker",
+   "bowl": "Wiaan Mulder",
+   "tags": [],
+   "ts": 1798549148409
+  },
+  {
+   "k": "4-37.4",
+   "innings": 4,
+   "over": 37.4,
+   "txt": "Wiaan Mulder to Sonny Baker, no run, sort of nips back in and ends up on the off stump, Sonny Baker blocks it into the on side",
+   "bat": "Sonny Baker",
+   "bowl": "Wiaan Mulder",
+   "tags": [],
+   "ts": 1798549110040
   },
   {
    "k": "4-37.3",
@@ -829,68 +894,6 @@
    "bowl": "Anrich Nortje",
    "tags": [],
    "ts": 1798546626951
-  },
-  {
-   "k": "ov-28",
-   "innings": 4,
-   "over": 28.99,
-   "txt": "Over 28 — 0 W 0 4 0 0",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 4,
-   "ts": 1798546325675
-  },
-  {
-   "k": "4-28.6",
-   "innings": 4,
-   "over": 28.6,
-   "txt": "Kagiso Rabada to Gus Atkinson, no run, 141ks well outside off, Atkinson raises his arms and lets it go",
-   "bat": "Gus Atkinson",
-   "bowl": "Kagiso Rabada",
-   "tags": [],
-   "ts": 1798546566269
-  },
-  {
-   "k": "4-28.5",
-   "innings": 4,
-   "over": 28.5,
-   "txt": "Kagiso Rabada to Gus Atkinson, no run, 144.4ks swinging away outside off, Atkinson leaves",
-   "bat": "Gus Atkinson",
-   "bowl": "Kagiso Rabada",
-   "tags": [],
-   "ts": 1798546531506
-  },
-  {
-   "k": "4-28.4",
-   "innings": 4,
-   "over": 28.4,
-   "txt": "Kagiso Rabada to Gus Atkinson, no run",
-   "bat": "Gus Atkinson",
-   "bowl": "Kagiso Rabada",
-   "tags": [],
-   "ts": 1798546500835
-  },
-  {
-   "k": "4-28.3",
-   "innings": 4,
-   "over": 28.3,
-   "txt": "Kagiso Rabada to Gus Atkinson, no run, three leaves in a row. The line remains outside off and Atkinson is happy to let it pass",
-   "bat": "Gus Atkinson",
-   "bowl": "Kagiso Rabada",
-   "tags": [],
-   "ts": 1798546466834
-  },
-  {
-   "k": "4-28.2",
-   "innings": 4,
-   "over": 28.2,
-   "txt": "Kagiso Rabada to Gus Atkinson, no run",
-   "bat": "Gus Atkinson",
-   "bowl": "Kagiso Rabada",
-   "tags": [],
-   "ts": 1798546432231
   }
  ],
  "posts": [],
@@ -1591,10 +1594,10 @@
   {
    "team": "England",
    "short": "ENG",
-   "runs": 212,
+   "runs": 217,
    "wickets": 9,
-   "overs": 37.3,
-   "rr": 5.65,
+   "overs": 38.1,
+   "rr": 5.69,
    "batting": [
     {
      "name": "Emilio Gay",
@@ -1680,21 +1683,30 @@
     {
      "name": "Jofra Archer",
      "out": "batting",
-     "runs": 30,
-     "balls": 24,
-     "fours": 3,
+     "runs": 34,
+     "balls": 25,
+     "fours": 4,
      "sixes": 1,
-     "sr": 125
+     "sr": 136
+    },
+    {
+     "name": "Sonny Baker",
+     "out": "batting",
+     "runs": 1,
+     "balls": 3,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 33.33
     }
    ],
    "bowling": [
     {
      "name": "Kagiso Rabada",
-     "overs": 11,
+     "overs": 11.1,
      "maidens": 2,
      "runs": 59,
      "wickets": 3,
-     "econ": 5.4
+     "econ": 5.3
     },
     {
      "name": "Dane Paterson",
@@ -1722,11 +1734,11 @@
     },
     {
      "name": "Wiaan Mulder",
-     "overs": 2.3,
+     "overs": 3,
      "maidens": 0,
-     "runs": 26,
+     "runs": 31,
      "wickets": 1,
-     "econ": 10.4
+     "econ": 10.3
     }
    ],
    "fow": [
