@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-29T13:36:11+05:30",
- "generated_ist": "29 Dec, 01:36 PM IST",
+ "generated": "2026-12-29T13:39:06+05:30",
+ "generated_ist": "29 Dec, 01:39 PM IST",
  "match": {
   "id": "166313",
   "label": "TN vs VID",
@@ -9,7 +9,7 @@
   "venue": "Sanosara Cricket Ground B",
   "city": "Rajkot",
   "state": "In Progress",
-  "status": "Vidarbha need 288 runs",
+  "status": "Vidarbha need 282 runs",
   "start": "9:00 AM",
   "day": "2026-12-29",
   "toss": {
@@ -114,6 +114,18 @@
    "ts": 1798528882999
   },
   {
+   "k": "ov-4",
+   "innings": 2,
+   "over": 4.99,
+   "txt": "Over 4 — L1 4 0 0 0 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 6,
+   "ts": 1798531652490
+  },
+  {
    "k": "ov-3",
    "innings": 2,
    "over": 3.99,
@@ -124,6 +136,68 @@
    "kind": "over",
    "runs": 6,
    "ts": 1798531408933
+  },
+  {
+   "k": "2-3.6",
+   "innings": 2,
+   "over": 3.6,
+   "txt": "Sonu Yadav to Danish Malewar, 1 run",
+   "bat": "Danish Malewar",
+   "bowl": "Sonu Yadav",
+   "tags": [],
+   "ts": 1798531652488
+  },
+  {
+   "k": "2-3.5",
+   "innings": 2,
+   "over": 3.5,
+   "txt": "Sonu Yadav to Danish Malewar, no run",
+   "bat": "Danish Malewar",
+   "bowl": "Sonu Yadav",
+   "tags": [],
+   "ts": 1798531595986
+  },
+  {
+   "k": "2-3.4",
+   "innings": 2,
+   "over": 3.4,
+   "txt": "Sonu Yadav to Danish Malewar, no run",
+   "bat": "Danish Malewar",
+   "bowl": "Sonu Yadav",
+   "tags": [],
+   "ts": 1798531595682
+  },
+  {
+   "k": "2-3.3",
+   "innings": 2,
+   "over": 3.3,
+   "txt": "Sonu Yadav to Danish Malewar, no run",
+   "bat": "Danish Malewar",
+   "bowl": "Sonu Yadav",
+   "tags": [],
+   "ts": 1798531595317
+  },
+  {
+   "k": "2-3.2",
+   "innings": 2,
+   "over": 3.2,
+   "txt": "Sonu Yadav to Danish Malewar, FOUR",
+   "bat": "Danish Malewar",
+   "bowl": "Sonu Yadav",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798531594941
+  },
+  {
+   "k": "2-3.1",
+   "innings": 2,
+   "over": 3.1,
+   "txt": "Sonu Yadav to Dhruv Shorey, leg byes, 1 run",
+   "bat": "Dhruv Shorey",
+   "bowl": "Sonu Yadav",
+   "tags": [],
+   "ts": 1798531593606
   },
   {
    "k": "ov-2",
@@ -747,6 +821,79 @@
    },
    "batting_team": false,
    "id": 92
+  },
+  {
+   "team": "Vidarbha",
+   "short": "VID",
+   "runs": 22,
+   "wickets": 1,
+   "overs": 3,
+   "rr": 7.33,
+   "batting": [
+    {
+     "name": "Danish Malewar",
+     "out": "batting",
+     "runs": 15,
+     "balls": 7,
+     "fours": 3,
+     "sixes": 0,
+     "sr": 214.29
+    },
+    {
+     "name": "Vaibhav Chouksey",
+     "out": "b Gurjapneet Singh",
+     "runs": 2,
+     "balls": 8,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 25
+    },
+    {
+     "name": "Dhruv Shorey",
+     "out": "batting",
+     "runs": 5,
+     "balls": 3,
+     "fours": 1,
+     "sixes": 0,
+     "sr": 166.67
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Gurjapneet Singh",
+     "overs": 2,
+     "maidens": 0,
+     "runs": 20,
+     "wickets": 1,
+     "econ": 10
+    },
+    {
+     "name": "Sonu Yadav",
+     "overs": 1,
+     "maidens": 0,
+     "runs": 2,
+     "wickets": 0,
+     "econ": 2
+    }
+   ],
+   "fow": [
+    {
+     "name": "Vaibhav Chouksey",
+     "over": 2.3,
+     "runs": 17,
+     "n": 1
+    }
+   ],
+   "extras": {
+    "byes": 0,
+    "legByes": 0,
+    "noBalls": 0,
+    "penalty": 0,
+    "total": 0,
+    "wides": 0
+   },
+   "batting_team": true,
+   "id": 248
   }
  ],
  "snap": {

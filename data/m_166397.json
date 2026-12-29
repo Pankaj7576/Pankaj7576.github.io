@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-29T13:36:18+05:30",
- "generated_ist": "29 Dec, 01:36 PM IST",
+ "generated": "2026-12-29T13:39:12+05:30",
+ "generated_ist": "29 Dec, 01:39 PM IST",
  "match": {
   "id": "166397",
   "label": "TRI vs UP",
@@ -9,7 +9,7 @@
   "venue": "JSCA International Stadium Complex",
   "city": "Ranchi",
   "state": "In Progress",
-  "status": "Uttar Pradesh need 240 runs",
+  "status": "Uttar Pradesh need 239 runs",
   "start": "8:45 AM",
   "day": "2026-12-29",
   "toss": {
@@ -59,6 +59,18 @@
    "ts": 1798531207048
   },
   {
+   "k": "ov-8",
+   "innings": 2,
+   "over": 8.99,
+   "txt": "Over 8 — 1 0 0 0 0 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 1,
+   "ts": 1798531655627
+  },
+  {
    "k": "ov-7",
    "innings": 2,
    "over": 7.99,
@@ -69,6 +81,66 @@
    "kind": "over",
    "runs": 6,
    "ts": 1798531380697
+  },
+  {
+   "k": "2-7.6",
+   "innings": 2,
+   "over": 7.6,
+   "txt": "Abhijit K Sarkar to Prince Yadav, no run",
+   "bat": "Prince Yadav",
+   "bowl": "Abhijit K Sarkar",
+   "tags": [],
+   "ts": 1798531655625
+  },
+  {
+   "k": "2-7.5",
+   "innings": 2,
+   "over": 7.5,
+   "txt": "Abhijit K Sarkar to Prince Yadav, no run",
+   "bat": "Prince Yadav",
+   "bowl": "Abhijit K Sarkar",
+   "tags": [],
+   "ts": 1798531597131
+  },
+  {
+   "k": "2-7.4",
+   "innings": 2,
+   "over": 7.4,
+   "txt": "Abhijit K Sarkar to Prince Yadav, no run",
+   "bat": "Prince Yadav",
+   "bowl": "Abhijit K Sarkar",
+   "tags": [],
+   "ts": 1798531547854
+  },
+  {
+   "k": "2-7.3",
+   "innings": 2,
+   "over": 7.3,
+   "txt": "Abhijit K Sarkar to Prince Yadav, no run",
+   "bat": "Prince Yadav",
+   "bowl": "Abhijit K Sarkar",
+   "tags": [],
+   "ts": 1798531547386
+  },
+  {
+   "k": "2-7.2",
+   "innings": 2,
+   "over": 7.2,
+   "txt": "Abhijit K Sarkar to Prince Yadav, no run",
+   "bat": "Prince Yadav",
+   "bowl": "Abhijit K Sarkar",
+   "tags": [],
+   "ts": 1798531525685
+  },
+  {
+   "k": "2-7.1",
+   "innings": 2,
+   "over": 7.1,
+   "txt": "Abhijit K Sarkar to Aaditya Sharma, 1 run",
+   "bat": "Aaditya Sharma",
+   "bowl": "Abhijit K Sarkar",
+   "tags": [],
+   "ts": 1798531525304
   },
   {
    "k": "ov-6",
@@ -570,8 +642,8 @@
    "short": "UP",
    "runs": 38,
    "wickets": 1,
-   "overs": 7.4,
-   "rr": 4.96,
+   "overs": 8,
+   "rr": 4.75,
    "batting": [
     {
      "name": "Abhishek Goswami",
@@ -586,10 +658,10 @@
      "name": "Prince Yadav",
      "out": "batting",
      "runs": 10,
-     "balls": 16,
+     "balls": 18,
      "fours": 1,
      "sixes": 0,
-     "sr": 62.5
+     "sr": 55.56
     },
     {
      "name": "Aaditya Sharma",
@@ -612,11 +684,11 @@
     },
     {
      "name": "Abhijit K Sarkar",
-     "overs": 3.4,
+     "overs": 4,
      "maidens": 0,
      "runs": 21,
      "wickets": 1,
-     "econ": 5.7
+     "econ": 5.2
     }
    ],
    "fow": [
