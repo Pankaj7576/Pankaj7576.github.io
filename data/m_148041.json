@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-29T18:18:06+05:30",
- "generated_ist": "29 Dec, 06:18 PM IST",
+ "generated": "2026-12-29T18:21:10+05:30",
+ "generated_ist": "29 Dec, 06:21 PM IST",
  "match": {
   "id": "148041",
   "label": "RSA vs ENG",
@@ -9,7 +9,7 @@
   "venue": "SuperSport Park",
   "city": "Centurion",
   "state": "In Progress",
-  "status": "Day 4: 2nd Session - England need 215 runs",
+  "status": "Day 4: 2nd Session - England need 209 runs",
   "start": "1:30 PM",
   "day": "2026-12-26",
   "toss": {
@@ -158,6 +158,48 @@
    "ts": 1798544896230
   },
   {
+   "k": "ov-36",
+   "innings": 4,
+   "over": 36.99,
+   "txt": "Over 36 — 0 1 1 4 0 4",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 10,
+   "ts": 1798548507742
+  },
+  {
+   "k": "4-36.3",
+   "innings": 4,
+   "over": 36.3,
+   "txt": "Kagiso Rabada to Gus Atkinson, leg byes, 1 run, to cover",
+   "bat": "Gus Atkinson",
+   "bowl": "Kagiso Rabada",
+   "tags": [],
+   "ts": 1798548654684
+  },
+  {
+   "k": "4-36.2",
+   "innings": 4,
+   "over": 36.2,
+   "txt": "Kagiso Rabada to Gus Atkinson, no run, short and angling down, Atkinson goes after the pull but the ball bounces over his glove",
+   "bat": "Gus Atkinson",
+   "bowl": "Kagiso Rabada",
+   "tags": [],
+   "ts": 1798548606906
+  },
+  {
+   "k": "4-36.1",
+   "innings": 4,
+   "over": 36.1,
+   "txt": "Kagiso Rabada to Jofra Archer, 1 run, fuller and around off, Archer pushes it off the inner half to mid-wicket",
+   "bat": "Jofra Archer",
+   "bowl": "Kagiso Rabada",
+   "tags": [],
+   "ts": 1798548575222
+  },
+  {
    "k": "ov-35",
    "innings": 4,
    "over": 35.99,
@@ -168,6 +210,28 @@
    "kind": "over",
    "runs": 7,
    "ts": 1798548233298
+  },
+  {
+   "k": "4-35.6",
+   "innings": 4,
+   "over": 35.6,
+   "txt": "Wiaan Mulder to Gus Atkinson, FOUR, another boundary to end the over. This time Atkinson charges down, gets a length delivery right in his arc and heaves it across the line over mid-wicket, one bounce and over the ropes",
+   "bat": "Gus Atkinson",
+   "bowl": "Wiaan Mulder",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798548507740
+  },
+  {
+   "k": "4-35.5",
+   "innings": 4,
+   "over": 35.5,
+   "txt": "Wiaan Mulder to Gus Atkinson, no run, 128.8ks extra bounce from good length",
+   "bat": "Gus Atkinson",
+   "bowl": "Wiaan Mulder",
+   "tags": [],
+   "ts": 1798548465194
   },
   {
    "k": "4-35.4",
@@ -829,68 +893,6 @@
     "4"
    ],
    "ts": 1798545897680
-  },
-  {
-   "k": "4-26.5",
-   "innings": 4,
-   "over": 26.5,
-   "txt": "Marco Jansen to Ollie Robinson, 1 run, 138ks full and outside off, Robinson reaches and slices it on the bounce to deep backward point",
-   "bat": "Ollie Robinson",
-   "bowl": "Marco Jansen",
-   "tags": [],
-   "ts": 1798545860644
-  },
-  {
-   "k": "4-26.4",
-   "innings": 4,
-   "over": 26.4,
-   "txt": "Marco Jansen to Gus Atkinson, 1 run, 137ks good length ball on off, Atkinson knocks it down the pitch and crosses over",
-   "bat": "Gus Atkinson",
-   "bowl": "Marco Jansen",
-   "tags": [],
-   "ts": 1798545821781
-  },
-  {
-   "k": "4-26.3",
-   "innings": 4,
-   "over": 26.3,
-   "txt": "Marco Jansen to Ollie Robinson, 1 run, to third man",
-   "bat": "Ollie Robinson",
-   "bowl": "Marco Jansen",
-   "tags": [],
-   "ts": 1798545781764
-  },
-  {
-   "k": "4-26.2",
-   "innings": 4,
-   "over": 26.2,
-   "txt": "Marco Jansen to Ollie Robinson, no run, 135.2ks dug in but the ball doesn't bounce much, Robinson comfortably defends to cover-point",
-   "bat": "Ollie Robinson",
-   "bowl": "Marco Jansen",
-   "tags": [],
-   "ts": 1798545742092
-  },
-  {
-   "k": "4-26.1",
-   "innings": 4,
-   "over": 26.1,
-   "txt": "Marco Jansen to Gus Atkinson, 1 run, to fine leg",
-   "bat": "Gus Atkinson",
-   "bowl": "Marco Jansen",
-   "tags": [],
-   "ts": 1798545703168
-  },
-  {
-   "k": "ov-25",
-   "innings": 4,
-   "over": 25.99,
-   "txt": "Over 25 — 1 1 2 1 0 L2",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 7,
-   "ts": 1798545303719
   }
  ],
  "posts": [],
@@ -1591,10 +1593,10 @@
   {
    "team": "England",
    "short": "ENG",
-   "runs": 188,
+   "runs": 194,
    "wickets": 8,
-   "overs": 35.1,
-   "rr": 5.35,
+   "overs": 35.5,
+   "rr": 5.41,
    "batting": [
     {
      "name": "Emilio Gay",
@@ -1662,11 +1664,11 @@
     {
      "name": "Gus Atkinson",
      "out": "batting",
-     "runs": 32,
-     "balls": 33,
-     "fours": 4,
+     "runs": 37,
+     "balls": 36,
+     "fours": 5,
      "sixes": 0,
-     "sr": 96.97
+     "sr": 102.78
     },
     {
      "name": "Ollie Robinson",
@@ -1680,11 +1682,11 @@
     {
      "name": "Jofra Archer",
      "out": "batting",
-     "runs": 25,
-     "balls": 20,
+     "runs": 26,
+     "balls": 21,
      "fours": 3,
      "sixes": 1,
-     "sr": 125
+     "sr": 123.81
     }
    ],
    "bowling": [
@@ -1722,11 +1724,11 @@
     },
     {
      "name": "Wiaan Mulder",
-     "overs": 1.1,
+     "overs": 1.5,
      "maidens": 0,
-     "runs": 10,
+     "runs": 16,
      "wickets": 0,
-     "econ": 8.6
+     "econ": 8.7
     }
    ],
    "fow": [
