@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-29T20:57:06+05:30",
- "generated_ist": "29 Dec, 08:57 PM IST",
+ "generated": "2026-12-29T21:00:07+05:30",
+ "generated_ist": "29 Dec, 09:00 PM IST",
  "match": {
   "id": "179403",
   "label": "MSS vs GB",
@@ -9,7 +9,7 @@
   "venue": "Acharya Stadium",
   "city": "Bengaluru",
   "state": "In Progress",
-  "status": "Gujarat Badgers need 36 runs in 22 balls",
+  "status": "Gujarat Badgers need 29 runs in 19 balls",
   "start": "7:00 PM",
   "day": "2026-12-29",
   "toss": {
@@ -201,6 +201,38 @@
    "kind": "over",
    "runs": 9,
    "ts": 1798557681503
+  },
+  {
+   "k": "2-5.5",
+   "innings": 2,
+   "over": 5.5,
+   "txt": "Anurag Mishra to Heval Patel, SIX",
+   "bat": "Heval Patel",
+   "bowl": "Anurag Mishra",
+   "tags": [
+    "6"
+   ],
+   "ts": 1798558077315
+  },
+  {
+   "k": "2-5.4",
+   "innings": 2,
+   "over": 5.4,
+   "txt": "Anurag Mishra to Nishar Mansuri, 1 run",
+   "bat": "Nishar Mansuri",
+   "bowl": "Anurag Mishra",
+   "tags": [],
+   "ts": 1798558040142
+  },
+  {
+   "k": "2-5.3",
+   "innings": 2,
+   "over": 5.3,
+   "txt": "Anurag Mishra to Nishar Mansuri, no run",
+   "bat": "Nishar Mansuri",
+   "bowl": "Anurag Mishra",
+   "tags": [],
+   "ts": 1798558022371
   },
   {
    "k": "2-5.2",
@@ -935,10 +967,10 @@
   {
    "team": "Gujarat Badgers",
    "short": "GB",
-   "runs": 63,
+   "runs": 70,
    "wickets": 2,
-   "overs": 5.2,
-   "rr": 11.81,
+   "overs": 5.5,
+   "rr": 12,
    "batting": [
     {
      "name": "Jay Mandaliya",
@@ -952,11 +984,11 @@
     {
      "name": "Heval Patel",
      "out": "batting",
-     "runs": 34,
-     "balls": 13,
+     "runs": 40,
+     "balls": 14,
      "fours": 3,
-     "sixes": 3,
-     "sr": 261.54
+     "sixes": 4,
+     "sr": 285.71
     },
     {
      "name": "Shailesh Bharwad",
@@ -970,11 +1002,11 @@
     {
      "name": "Nishar Mansuri",
      "out": "batting",
-     "runs": 0,
-     "balls": 1,
+     "runs": 1,
+     "balls": 3,
      "fours": 0,
      "sixes": 0,
-     "sr": 0
+     "sr": 33.33
     }
    ],
    "bowling": [
@@ -1004,11 +1036,11 @@
     },
     {
      "name": "Anurag Mishra",
-     "overs": 0.2,
+     "overs": 0.5,
      "maidens": 0,
-     "runs": 7,
+     "runs": 14,
      "wickets": 0,
-     "econ": 21
+     "econ": 16.8
     }
    ],
    "fow": [
