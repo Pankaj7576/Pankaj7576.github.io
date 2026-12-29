@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-29T19:54:04+05:30",
- "generated_ist": "29 Dec, 07:54 PM IST",
+ "generated": "2026-12-29T19:57:05+05:30",
+ "generated_ist": "29 Dec, 07:57 PM IST",
  "match": {
   "id": "179403",
   "label": "MSS vs GB",
@@ -268,6 +268,40 @@
    "ts": 1798471490351
   },
   {
+   "k": "ov-7",
+   "innings": 1,
+   "over": 7.99,
+   "txt": "Over 7 — L1 W 0 W 1 4",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 6,
+   "ts": 1798554272654
+  },
+  {
+   "k": "1-7.2",
+   "innings": 1,
+   "over": 7.2,
+   "txt": "Sachin Parmar to Asif Shaikh, FOUR",
+   "bat": "Asif Shaikh",
+   "bowl": "Sachin Parmar",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798554356425
+  },
+  {
+   "k": "1-7.1",
+   "innings": 1,
+   "over": 7.1,
+   "txt": "Sachin Parmar to Asif Shaikh, no run",
+   "bat": "Asif Shaikh",
+   "bowl": "Sachin Parmar",
+   "tags": [],
+   "ts": 1798554308429
+  },
+  {
    "k": "ov-6",
    "innings": 1,
    "over": 6.99,
@@ -278,6 +312,18 @@
    "kind": "over",
    "runs": 11,
    "ts": 1798553698049
+  },
+  {
+   "k": "1-6.6",
+   "innings": 1,
+   "over": 6.6,
+   "txt": "Karmdip Dodiya to Ajit Bagadi, FOUR",
+   "bat": "Ajit Bagadi",
+   "bowl": "Karmdip Dodiya",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798554272652
   },
   {
    "k": "1-6.5",
@@ -787,10 +833,10 @@
   {
    "team": "Maharashtra Super Strikers",
    "short": "MSS",
-   "runs": 80,
-   "wickets": 4,
-   "overs": 6.3,
-   "rr": 12.31,
+   "runs": 85,
+   "wickets": 5,
+   "overs": 7,
+   "rr": 12.14,
    "batting": [
     {
      "name": "Rahul Lohar",
@@ -822,11 +868,11 @@
     {
      "name": "Ajit Bagadi",
      "out": "batting",
-     "runs": 24,
-     "balls": 15,
-     "fours": 3,
+     "runs": 28,
+     "balls": 16,
+     "fours": 4,
      "sixes": 1,
-     "sr": 160
+     "sr": 175
     },
     {
      "name": "Kunal Khond",
@@ -839,12 +885,21 @@
     },
     {
      "name": "Narssing Palampalle",
-     "out": "batting",
+     "out": "c Sachin Parmar b Karmdip Dodiya",
      "runs": 0,
-     "balls": 1,
+     "balls": 2,
      "fours": 0,
      "sixes": 0,
      "sr": 0
+    },
+    {
+     "name": "Asif Shaikh",
+     "out": "batting",
+     "runs": 1,
+     "balls": 1,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 100
     }
    ],
    "bowling": [
@@ -882,11 +937,11 @@
     },
     {
      "name": "Karmdip Dodiya",
-     "overs": 0.3,
+     "overs": 1,
      "maidens": 0,
-     "runs": 0,
-     "wickets": 1,
-     "econ": 0
+     "runs": 5,
+     "wickets": 2,
+     "econ": 5
     }
    ],
    "fow": [
@@ -913,6 +968,12 @@
      "over": 6.2,
      "runs": 80,
      "n": 4
+    },
+    {
+     "name": "Narssing Palampalle",
+     "over": 6.4,
+     "runs": 80,
+     "n": 5
     }
    ],
    "extras": {
