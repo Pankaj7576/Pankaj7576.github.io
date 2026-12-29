@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-29T13:21:09+05:30",
- "generated_ist": "29 Dec, 01:21 PM IST",
+ "generated": "2026-12-29T13:24:15+05:30",
+ "generated_ist": "29 Dec, 01:24 PM IST",
  "match": {
   "id": "166387",
   "label": "PUN vs RAJ",
@@ -9,7 +9,7 @@
   "venue": "ADSA Railways Cricket Ground",
   "city": "Ahmedabad",
   "state": "In Progress",
-  "status": "Rajasthan need 250 runs",
+  "status": "Rajasthan need 232 runs",
   "start": "9:00 AM",
   "day": "2026-12-29",
   "toss": {
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798530637871",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Gursimran Singh, comes into the attack",
+   "bat": "Mahipal Lomror",
+   "bowl": "Gursimran Singh",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798530637871
+  },
   {
    "k": "t-1798530575025",
    "innings": 2,
@@ -70,6 +81,40 @@
    "ts": 1798526712339
   },
   {
+   "k": "ov-4",
+   "innings": 2,
+   "over": 4.99,
+   "txt": "Over 4 — 4 0 1 4 4 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 14,
+   "ts": 1798530629839
+  },
+  {
+   "k": "2-4.2",
+   "innings": 2,
+   "over": 4.2,
+   "txt": "Gursimran Singh to Mahipal Lomror, no run",
+   "bat": "Mahipal Lomror",
+   "bowl": "Gursimran Singh",
+   "tags": [],
+   "ts": 1798530642572
+  },
+  {
+   "k": "2-4.1",
+   "innings": 2,
+   "over": 4.1,
+   "txt": "Gursimran Singh to Mahipal Lomror, FOUR",
+   "bat": "Mahipal Lomror",
+   "bowl": "Gursimran Singh",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798530639854
+  },
+  {
    "k": "ov-3",
    "innings": 2,
    "over": 3.99,
@@ -80,6 +125,72 @@
    "kind": "over",
    "runs": 6,
    "ts": 1798530609998
+  },
+  {
+   "k": "2-3.6",
+   "innings": 2,
+   "over": 3.6,
+   "txt": "Sukhdeep Bajwa to Mahipal Lomror, 1 run",
+   "bat": "Mahipal Lomror",
+   "bowl": "Sukhdeep Bajwa",
+   "tags": [],
+   "ts": 1798530629837
+  },
+  {
+   "k": "2-3.5",
+   "innings": 2,
+   "over": 3.5,
+   "txt": "Sukhdeep Bajwa to Mahipal Lomror, FOUR",
+   "bat": "Mahipal Lomror",
+   "bowl": "Sukhdeep Bajwa",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798530626970
+  },
+  {
+   "k": "2-3.4",
+   "innings": 2,
+   "over": 3.4,
+   "txt": "Sukhdeep Bajwa to Mahipal Lomror, FOUR",
+   "bat": "Mahipal Lomror",
+   "bowl": "Sukhdeep Bajwa",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798530624490
+  },
+  {
+   "k": "2-3.3",
+   "innings": 2,
+   "over": 3.3,
+   "txt": "Sukhdeep Bajwa to Sachin Yadav, 1 run",
+   "bat": "Sachin Yadav",
+   "bowl": "Sukhdeep Bajwa",
+   "tags": [],
+   "ts": 1798530621881
+  },
+  {
+   "k": "2-3.2",
+   "innings": 2,
+   "over": 3.2,
+   "txt": "Sukhdeep Bajwa to Sachin Yadav, no run",
+   "bat": "Sachin Yadav",
+   "bowl": "Sukhdeep Bajwa",
+   "tags": [],
+   "ts": 1798530619302
+  },
+  {
+   "k": "2-3.1",
+   "innings": 2,
+   "over": 3.1,
+   "txt": "Sukhdeep Bajwa to Sachin Yadav, FOUR",
+   "bat": "Sachin Yadav",
+   "bowl": "Sukhdeep Bajwa",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798530616074
   },
   {
    "k": "ov-2",
@@ -721,6 +832,71 @@
    },
    "batting_team": false,
    "id": 245
+  },
+  {
+   "team": "Rajasthan",
+   "short": "RAJ",
+   "runs": 33,
+   "wickets": 0,
+   "overs": 4.2,
+   "rr": 7.62,
+   "batting": [
+    {
+     "name": "Sachin Yadav",
+     "out": "batting",
+     "runs": 14,
+     "balls": 17,
+     "fours": 3,
+     "sixes": 0,
+     "sr": 82.35
+    },
+    {
+     "name": "Mahipal Lomror",
+     "out": "batting",
+     "runs": 18,
+     "balls": 9,
+     "fours": 4,
+     "sixes": 0,
+     "sr": 200
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Arjun Rajput",
+     "overs": 2,
+     "maidens": 0,
+     "runs": 9,
+     "wickets": 0,
+     "econ": 4.5
+    },
+    {
+     "name": "Sukhdeep Bajwa",
+     "overs": 2,
+     "maidens": 0,
+     "runs": 19,
+     "wickets": 0,
+     "econ": 9.5
+    },
+    {
+     "name": "Gursimran Singh",
+     "overs": 0.2,
+     "maidens": 0,
+     "runs": 4,
+     "wickets": 0,
+     "econ": 12
+    }
+   ],
+   "fow": [],
+   "extras": {
+    "byes": 0,
+    "legByes": 1,
+    "noBalls": 0,
+    "penalty": 0,
+    "total": 1,
+    "wides": 0
+   },
+   "batting_team": true,
+   "id": 171
   }
  ],
  "snap": {

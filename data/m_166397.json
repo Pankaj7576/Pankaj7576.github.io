@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-29T13:21:09+05:30",
- "generated_ist": "29 Dec, 01:21 PM IST",
+ "generated": "2026-12-29T13:24:16+05:30",
+ "generated_ist": "29 Dec, 01:24 PM IST",
  "match": {
   "id": "166397",
   "label": "TRI vs UP",
@@ -8,8 +8,8 @@
   "series": "Vijay Hazare Trophy Elite 2026-27",
   "venue": "JSCA International Stadium Complex",
   "city": "Ranchi",
-  "state": "Innings Break",
-  "status": "Innings Break",
+  "state": "In Progress",
+  "status": "Uttar Pradesh need 270 runs",
   "start": "8:45 AM",
   "day": "2026-12-29",
   "toss": {
@@ -17,7 +17,7 @@
    "tossWinnerName": "Uttar Pradesh",
    "decision": "Bowling"
   },
-  "result": "Innings Break",
+  "result": "",
   "team1": "Tripura",
   "team2": "Uttar Pradesh",
   "team1s": "TRI",
@@ -36,6 +36,28 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798530784224",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Abhijit K Sarkar, right-arm medium, comes into the attack",
+   "bat": "Prince Yadav",
+   "bowl": "Abhijit K Sarkar",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798530784224
+  },
+  {
+   "k": "t-1798530760239",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Goswami and Prince Yadav are at the crease. Goswami is on strike. Murasingh will open the attack",
+   "bat": "UP",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798530760239
+  },
   {
    "k": "t-1798527443681",
    "innings": 1,
@@ -79,6 +101,78 @@
    "tags": [],
    "kind": "text",
    "ts": 1798527312218
+  },
+  {
+   "k": "ov-1",
+   "innings": 2,
+   "over": 1.99,
+   "txt": "Over 1 — 0 0 1 1 Wd5 0 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 7,
+   "ts": 1798530779314
+  },
+  {
+   "k": "2-0.6",
+   "innings": 2,
+   "over": 0.6,
+   "txt": "Murasingh to Goswami, no run",
+   "bat": "Abhishek Goswami",
+   "bowl": "Manisankar Murasingh",
+   "tags": [],
+   "ts": 1798530779312
+  },
+  {
+   "k": "2-0.5",
+   "innings": 2,
+   "over": 0.5,
+   "txt": "Murasingh to Goswami, no run",
+   "bat": "Abhishek Goswami",
+   "bowl": "Manisankar Murasingh",
+   "tags": [],
+   "ts": 1798530778945
+  },
+  {
+   "k": "2-0.4",
+   "innings": 2,
+   "over": 0.4,
+   "txt": "Murasingh to Prince Yadav, 1 run",
+   "bat": "Prince Yadav",
+   "bowl": "Manisankar Murasingh",
+   "tags": [],
+   "ts": 1798530775642
+  },
+  {
+   "k": "2-0.3",
+   "innings": 2,
+   "over": 0.3,
+   "txt": "Murasingh to Goswami, 1 run",
+   "bat": "Abhishek Goswami",
+   "bowl": "Manisankar Murasingh",
+   "tags": [],
+   "ts": 1798530774162
+  },
+  {
+   "k": "2-0.2",
+   "innings": 2,
+   "over": 0.2,
+   "txt": "Murasingh to Goswami, no run",
+   "bat": "Abhishek Goswami",
+   "bowl": "Manisankar Murasingh",
+   "tags": [],
+   "ts": 1798530771561
+  },
+  {
+   "k": "2-0.1",
+   "innings": 2,
+   "over": 0.1,
+   "txt": "Murasingh to Goswami, no run",
+   "bat": "Abhishek Goswami",
+   "bowl": "Manisankar Murasingh",
+   "tags": [],
+   "ts": 1798530771223
   },
   {
    "k": "ov-50",
@@ -502,7 +596,7 @@
     "total": 4,
     "wides": 4
    },
-   "batting_team": true,
+   "batting_team": false,
    "id": 247
   }
  ],
