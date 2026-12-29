@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-29T17:51:10+05:30",
- "generated_ist": "29 Dec, 05:51 PM IST",
+ "generated": "2026-12-29T17:54:06+05:30",
+ "generated_ist": "29 Dec, 05:54 PM IST",
  "match": {
   "id": "148041",
   "label": "RSA vs ENG",
@@ -9,7 +9,7 @@
   "venue": "SuperSport Park",
   "city": "Centurion",
   "state": "In Progress",
-  "status": "Day 4: 2nd Session - England need 264 runs",
+  "status": "Day 4: 2nd Session - England need 259 runs",
   "start": "1:30 PM",
   "day": "2026-12-26",
   "toss": {
@@ -136,6 +136,18 @@
    "ts": 1798544896230
   },
   {
+   "k": "ov-30",
+   "innings": 4,
+   "over": 30.99,
+   "txt": "Over 30 — 1 2 1 4 1 4",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 13,
+   "ts": 1798546863862
+  },
+  {
    "k": "ov-29",
    "innings": 4,
    "over": 29.99,
@@ -146,6 +158,28 @@
    "kind": "over",
    "runs": 0,
    "ts": 1798546566271
+  },
+  {
+   "k": "4-29.6",
+   "innings": 4,
+   "over": 29.6,
+   "txt": "Anrich Nortje to Gus Atkinson, FOUR, to deep extra cover",
+   "bat": "Gus Atkinson",
+   "bowl": "Anrich Nortje",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798546863860
+  },
+  {
+   "k": "4-29.5",
+   "innings": 4,
+   "over": 29.5,
+   "txt": "Anrich Nortje to Jofra Archer, 1 run, full pitcher around off, Archer clears his front leg and drills it on the bounce to mid-off. Bavuma does well to make the stop and keep it down to a single",
+   "bat": "Jofra Archer",
+   "bowl": "Anrich Nortje",
+   "tags": [],
+   "ts": 1798546824523
   },
   {
    "k": "4-29.4",
@@ -1419,10 +1453,10 @@
   {
    "team": "England",
    "short": "ENG",
-   "runs": 145,
+   "runs": 151,
    "wickets": 8,
-   "overs": 29.4,
-   "rr": 4.89,
+   "overs": 30.2,
+   "rr": 4.98,
    "batting": [
     {
      "name": "Emilio Gay",
@@ -1490,11 +1524,11 @@
     {
      "name": "Gus Atkinson",
      "out": "batting",
-     "runs": 10,
-     "balls": 14,
-     "fours": 1,
+     "runs": 14,
+     "balls": 15,
+     "fours": 2,
      "sixes": 0,
-     "sr": 71.43
+     "sr": 93.33
     },
     {
      "name": "Ollie Robinson",
@@ -1508,21 +1542,21 @@
     {
      "name": "Jofra Archer",
      "out": "batting",
-     "runs": 9,
-     "balls": 6,
+     "runs": 11,
+     "balls": 9,
      "fours": 2,
      "sixes": 0,
-     "sr": 150
+     "sr": 122.22
     }
    ],
    "bowling": [
     {
      "name": "Kagiso Rabada",
-     "overs": 7,
+     "overs": 7.2,
      "maidens": 2,
-     "runs": 36,
+     "runs": 37,
      "wickets": 3,
-     "econ": 5.1
+     "econ": 5
     },
     {
      "name": "Dane Paterson",
@@ -1542,11 +1576,11 @@
     },
     {
      "name": "Anrich Nortje",
-     "overs": 8.4,
+     "overs": 9,
      "maidens": 1,
-     "runs": 47,
+     "runs": 52,
      "wickets": 4,
-     "econ": 5.4
+     "econ": 5.8
     }
    ],
    "fow": [
