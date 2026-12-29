@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-29T18:15:12+05:30",
- "generated_ist": "29 Dec, 06:15 PM IST",
+ "generated": "2026-12-29T18:18:06+05:30",
+ "generated_ist": "29 Dec, 06:18 PM IST",
  "match": {
   "id": "148041",
   "label": "RSA vs ENG",
@@ -9,7 +9,7 @@
   "venue": "SuperSport Park",
   "city": "Centurion",
   "state": "In Progress",
-  "status": "Day 4: 2nd Session - England need 221 runs",
+  "status": "Day 4: 2nd Session - England need 215 runs",
   "start": "1:30 PM",
   "day": "2026-12-26",
   "toss": {
@@ -168,6 +168,48 @@
    "kind": "over",
    "runs": 7,
    "ts": 1798548233298
+  },
+  {
+   "k": "4-35.4",
+   "innings": 4,
+   "over": 35.4,
+   "txt": "Wiaan Mulder to Gus Atkinson, FOUR, to long-off",
+   "bat": "Gus Atkinson",
+   "bowl": "Wiaan Mulder",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798548413624
+  },
+  {
+   "k": "4-35.3",
+   "innings": 4,
+   "over": 35.3,
+   "txt": "Wiaan Mulder to Jofra Archer, 1 run, 125.4ks full pitcher outside off, Archer drives square and the sweeper tidies up",
+   "bat": "Jofra Archer",
+   "bowl": "Wiaan Mulder",
+   "tags": [],
+   "ts": 1798548370680
+  },
+  {
+   "k": "4-35.2",
+   "innings": 4,
+   "over": 35.2,
+   "txt": "Wiaan Mulder to Gus Atkinson, 1 run, 129.9ks shortens the length, Atkinson drags the pull from outside off to the right of mid-on",
+   "bat": "Gus Atkinson",
+   "bowl": "Wiaan Mulder",
+   "tags": [],
+   "ts": 1798548330786
+  },
+  {
+   "k": "4-35.1",
+   "innings": 4,
+   "over": 35.1,
+   "txt": "Wiaan Mulder to Gus Atkinson, no run, 131.3ks full and close to off, Atkinson pushes it to mid-on",
+   "bat": "Gus Atkinson",
+   "bowl": "Wiaan Mulder",
+   "tags": [],
+   "ts": 1798548293931
   },
   {
    "k": "ov-34",
@@ -849,48 +891,6 @@
    "kind": "over",
    "runs": 7,
    "ts": 1798545303719
-  },
-  {
-   "k": "4-25.6",
-   "innings": 4,
-   "over": 25.6,
-   "txt": "Anrich Nortje to Ollie Robinson, no run",
-   "bat": "Ollie Robinson",
-   "bowl": "Anrich Nortje",
-   "tags": [],
-   "ts": 1798545646797
-  },
-  {
-   "k": "4-25.5",
-   "innings": 4,
-   "over": 25.5,
-   "txt": "Anrich Nortje to Ollie Robinson, no run",
-   "bat": "Ollie Robinson",
-   "bowl": "Anrich Nortje",
-   "tags": [],
-   "ts": 1798545604319
-  },
-  {
-   "k": "4-25.4",
-   "innings": 4,
-   "over": 25.4,
-   "txt": "Anrich Nortje to Ollie Robinson, no run, that's a ripper, and what a welcome Robinson receives from Nortje! This is a short bumper that jags back in. Robinson can't get out of the way but does well to get his gloves in front, and it drops just in front of backward point",
-   "bat": "Ollie Robinson",
-   "bowl": "Anrich Nortje",
-   "tags": [],
-   "ts": 1798545535812
-  },
-  {
-   "k": "4-25.3",
-   "innings": 4,
-   "over": 25.3,
-   "txt": "Anrich Nortje to Jordan Cox, out Caught by David Bedingham!! Jordan Cox c David Bedingham b Anrich Nortje 39(43) [4s-6 6s-1]",
-   "bat": "Jordan Cox",
-   "bowl": "Anrich Nortje",
-   "tags": [
-    "W"
-   ],
-   "ts": 1798545413325
   }
  ],
  "posts": [],
@@ -1591,10 +1591,10 @@
   {
    "team": "England",
    "short": "ENG",
-   "runs": 187,
+   "runs": 188,
    "wickets": 8,
-   "overs": 34.4,
-   "rr": 5.39,
+   "overs": 35.1,
+   "rr": 5.35,
    "batting": [
     {
      "name": "Emilio Gay",
@@ -1662,11 +1662,11 @@
     {
      "name": "Gus Atkinson",
      "out": "batting",
-     "runs": 31,
-     "balls": 30,
+     "runs": 32,
+     "balls": 33,
      "fours": 4,
      "sixes": 0,
-     "sr": 103.33
+     "sr": 96.97
     },
     {
      "name": "Ollie Robinson",
@@ -1690,11 +1690,11 @@
    "bowling": [
     {
      "name": "Kagiso Rabada",
-     "overs": 9.4,
+     "overs": 10,
      "maidens": 2,
-     "runs": 51,
+     "runs": 52,
      "wickets": 3,
-     "econ": 5.3
+     "econ": 5.2
     },
     {
      "name": "Dane Paterson",
@@ -1722,11 +1722,11 @@
     },
     {
      "name": "Wiaan Mulder",
-     "overs": 1,
+     "overs": 1.1,
      "maidens": 0,
      "runs": 10,
      "wickets": 0,
-     "econ": 10
+     "econ": 8.6
     }
    ],
    "fow": [
