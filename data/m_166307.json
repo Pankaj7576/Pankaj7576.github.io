@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-29T13:48:06+05:30",
- "generated_ist": "29 Dec, 01:48 PM IST",
+ "generated": "2026-12-29T13:51:07+05:30",
+ "generated_ist": "29 Dec, 01:51 PM IST",
  "match": {
   "id": "166307",
   "label": "BIH vs RLYS",
@@ -9,7 +9,7 @@
   "venue": "Sanosara Cricket Ground A",
   "city": "Rajkot",
   "state": "In Progress",
-  "status": "Railways need 234 runs",
+  "status": "Railways need 225 runs",
   "start": "9:00 AM",
   "day": "2026-12-29",
   "toss": {
@@ -37,6 +37,94 @@
  },
  "balls": [
   {
+   "k": "ov-7",
+   "innings": 2,
+   "over": 7.99,
+   "txt": "Over 7 — 4 0 0 0 0 4",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 8,
+   "ts": 1798532264747
+  },
+  {
+   "k": "ov-6",
+   "innings": 2,
+   "over": 6.99,
+   "txt": "Over 6 — 0 0 0 1 2 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 4,
+   "ts": 1798532255904
+  },
+  {
+   "k": "2-6.6",
+   "innings": 2,
+   "over": 6.6,
+   "txt": "Sakib Hussain to Jayant Lakhan, FOUR",
+   "bat": "Jayant Lakhan",
+   "bowl": "Sakib Hussain",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798532264745
+  },
+  {
+   "k": "2-6.5",
+   "innings": 2,
+   "over": 6.5,
+   "txt": "Sakib Hussain to Jayant Lakhan, no run",
+   "bat": "Jayant Lakhan",
+   "bowl": "Sakib Hussain",
+   "tags": [],
+   "ts": 1798532262442
+  },
+  {
+   "k": "2-6.4",
+   "innings": 2,
+   "over": 6.4,
+   "txt": "Sakib Hussain to Jayant Lakhan, no run",
+   "bat": "Jayant Lakhan",
+   "bowl": "Sakib Hussain",
+   "tags": [],
+   "ts": 1798532262120
+  },
+  {
+   "k": "2-6.3",
+   "innings": 2,
+   "over": 6.3,
+   "txt": "Sakib Hussain to Jayant Lakhan, no run",
+   "bat": "Jayant Lakhan",
+   "bowl": "Sakib Hussain",
+   "tags": [],
+   "ts": 1798532261841
+  },
+  {
+   "k": "2-6.2",
+   "innings": 2,
+   "over": 6.2,
+   "txt": "Sakib Hussain to Jayant Lakhan, no run",
+   "bat": "Jayant Lakhan",
+   "bowl": "Sakib Hussain",
+   "tags": [],
+   "ts": 1798532261540
+  },
+  {
+   "k": "2-6.1",
+   "innings": 2,
+   "over": 6.1,
+   "txt": "Sakib Hussain to Jayant Lakhan, FOUR",
+   "bat": "Jayant Lakhan",
+   "bowl": "Sakib Hussain",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798532261160
+  },
+  {
    "k": "ov-5",
    "innings": 2,
    "over": 5.99,
@@ -47,6 +135,16 @@
    "kind": "over",
    "runs": 2,
    "ts": 1798531845430
+  },
+  {
+   "k": "2-5.6",
+   "innings": 2,
+   "over": 5.6,
+   "txt": "Prashant Singh to Jayant Lakhan, 1 run",
+   "bat": "Jayant Lakhan",
+   "bowl": "Prashant Singh",
+   "tags": [],
+   "ts": 1798532255902
   },
   {
    "k": "2-5.5",
@@ -503,10 +601,10 @@
   {
    "team": "Railways",
    "short": "RLYS",
-   "runs": 17,
+   "runs": 26,
    "wickets": 0,
-   "overs": 5.5,
-   "rr": 2.91,
+   "overs": 7,
+   "rr": 3.71,
    "batting": [
     {
      "name": "Eshaan Goyal",
@@ -520,29 +618,29 @@
     {
      "name": "Jayant Lakhan",
      "out": "batting",
-     "runs": 12,
-     "balls": 16,
-     "fours": 1,
+     "runs": 21,
+     "balls": 23,
+     "fours": 3,
      "sixes": 0,
-     "sr": 75
+     "sr": 91.3
     }
    ],
    "bowling": [
     {
      "name": "Sakib Hussain",
-     "overs": 3,
+     "overs": 4,
      "maidens": 0,
-     "runs": 8,
+     "runs": 16,
      "wickets": 0,
-     "econ": 2.7
+     "econ": 4
     },
     {
      "name": "Prashant Singh",
-     "overs": 2.5,
+     "overs": 3,
      "maidens": 1,
-     "runs": 9,
+     "runs": 10,
      "wickets": 0,
-     "econ": 3.2
+     "econ": 3.3
     }
    ],
    "fow": [],

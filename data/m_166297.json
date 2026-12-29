@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-29T13:48:06+05:30",
- "generated_ist": "29 Dec, 01:48 PM IST",
+ "generated": "2026-12-29T13:51:06+05:30",
+ "generated_ist": "29 Dec, 01:51 PM IST",
  "match": {
   "id": "166297",
   "label": "UTK vs MP",
@@ -9,7 +9,7 @@
   "venue": "Niranjan Shah Stadium, Khandheri",
   "city": "Rajkot",
   "state": "In Progress",
-  "status": "Madhya Pradesh need 251 runs",
+  "status": "Madhya Pradesh need 248 runs",
   "start": "9:00 AM",
   "day": "2026-12-29",
   "toss": {
@@ -59,6 +59,58 @@
    "ts": 1798531707944
   },
   {
+   "k": "ov-6",
+   "innings": 2,
+   "over": 6.99,
+   "txt": "Over 6 — 0 0 0 0 0 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 0,
+   "ts": 1798532296813
+  },
+  {
+   "k": "2-6.4",
+   "innings": 2,
+   "over": 6.4,
+   "txt": "Abhay Negi to Saksham Purohit, 1 run",
+   "bat": "Saksham Purohit",
+   "bowl": "Abhay Negi",
+   "tags": [],
+   "ts": 1798532313805
+  },
+  {
+   "k": "2-6.3",
+   "innings": 2,
+   "over": 6.3,
+   "txt": "Abhay Negi to Chanchal Rathore, 1 run",
+   "bat": "Chanchal Rathore",
+   "bowl": "Abhay Negi",
+   "tags": [],
+   "ts": 1798532312039
+  },
+  {
+   "k": "2-6.2",
+   "innings": 2,
+   "over": 6.2,
+   "txt": "Abhay Negi to Saksham Purohit, 1 run",
+   "bat": "Saksham Purohit",
+   "bowl": "Abhay Negi",
+   "tags": [],
+   "ts": 1798532308127
+  },
+  {
+   "k": "2-6.1",
+   "innings": 2,
+   "over": 6.1,
+   "txt": "Abhay Negi to Saksham Purohit, no run",
+   "bat": "Saksham Purohit",
+   "bowl": "Abhay Negi",
+   "tags": [],
+   "ts": 1798532306500
+  },
+  {
    "k": "ov-5",
    "innings": 2,
    "over": 5.99,
@@ -69,6 +121,46 @@
    "kind": "over",
    "runs": 1,
    "ts": 1798531865167
+  },
+  {
+   "k": "2-5.6",
+   "innings": 2,
+   "over": 5.6,
+   "txt": "Janmejay Joshi to Chanchal Rathore, no run",
+   "bat": "Chanchal Rathore",
+   "bowl": "Janmejay Joshi",
+   "tags": [],
+   "ts": 1798532296811
+  },
+  {
+   "k": "2-5.5",
+   "innings": 2,
+   "over": 5.5,
+   "txt": "Janmejay Joshi to Chanchal Rathore, no run",
+   "bat": "Chanchal Rathore",
+   "bowl": "Janmejay Joshi",
+   "tags": [],
+   "ts": 1798532288881
+  },
+  {
+   "k": "2-5.4",
+   "innings": 2,
+   "over": 5.4,
+   "txt": "Janmejay Joshi to Chanchal Rathore, no run",
+   "bat": "Chanchal Rathore",
+   "bowl": "Janmejay Joshi",
+   "tags": [],
+   "ts": 1798532288508
+  },
+  {
+   "k": "2-5.3",
+   "innings": 2,
+   "over": 5.3,
+   "txt": "Janmejay Joshi to Chanchal Rathore, no run",
+   "bat": "Chanchal Rathore",
+   "bowl": "Janmejay Joshi",
+   "tags": [],
+   "ts": 1798532288106
   },
   {
    "k": "2-5.2",
@@ -507,19 +599,19 @@
   {
    "team": "Madhya Pradesh",
    "short": "MP",
-   "runs": 22,
+   "runs": 25,
    "wickets": 1,
-   "overs": 5.2,
-   "rr": 4.12,
+   "overs": 6.4,
+   "rr": 3.75,
    "batting": [
     {
      "name": "Saksham Purohit",
      "out": "batting",
-     "runs": 13,
-     "balls": 12,
+     "runs": 15,
+     "balls": 15,
      "fours": 3,
      "sixes": 0,
-     "sr": 108.33
+     "sr": 100
     },
     {
      "name": "Himanshu Mantri",
@@ -533,29 +625,29 @@
     {
      "name": "Chanchal Rathore",
      "out": "batting",
-     "runs": 1,
-     "balls": 3,
+     "runs": 2,
+     "balls": 8,
      "fours": 0,
      "sixes": 0,
-     "sr": 33.33
+     "sr": 25
     }
    ],
    "bowling": [
     {
      "name": "Abhay Negi",
-     "overs": 3,
+     "overs": 3.4,
      "maidens": 0,
-     "runs": 12,
+     "runs": 15,
      "wickets": 1,
-     "econ": 4
+     "econ": 4.1
     },
     {
      "name": "Janmejay Joshi",
-     "overs": 2.2,
-     "maidens": 0,
+     "overs": 3,
+     "maidens": 1,
      "runs": 9,
      "wickets": 0,
-     "econ": 3.9
+     "econ": 3
     }
    ],
    "fow": [

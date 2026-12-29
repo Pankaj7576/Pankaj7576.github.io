@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-29T13:48:17+05:30",
- "generated_ist": "29 Dec, 01:48 PM IST",
+ "generated": "2026-12-29T13:51:19+05:30",
+ "generated_ist": "29 Dec, 01:51 PM IST",
  "match": {
   "id": "167541",
   "label": "MLS vs HBH",
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798532337940",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Beau Webster, right-arm medium, comes into the attack",
+   "bat": "Thomas Rogers",
+   "bowl": "Beau Webster",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798532337940
+  },
   {
    "k": "t-1798532137750",
    "innings": 1,
@@ -147,10 +158,56 @@
    "ts": 1798449043622
   },
   {
+   "k": "ov-1",
+   "innings": 1,
+   "over": 1.99,
+   "txt": "Over 1 — 1 1 1 4 4 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 11,
+   "ts": 1798532306642
+  },
+  {
+   "k": "1-1.1",
+   "innings": 1,
+   "over": 1.1,
+   "txt": "Beau Webster to Thomas Rogers, FOUR, that is a wayward delivery, back of a length and swinging down the leg side. Rogers just helps it round the corner to fine leg",
+   "bat": "Thomas Fraser Rogers",
+   "bowl": "Beau Webster",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798532385155
+  },
+  {
+   "k": "1-0.6",
+   "innings": 1,
+   "over": 0.6,
+   "txt": "Nikhil Chaudhary to Finn Allen, no run, oh Rishad has dropped a sitter at point, will this prove costly? Short and wide again. Allen cuts it straight to Rishad at point, who fluffs a simple chance. In and out of his hand",
+   "bat": "Finn Allen",
+   "bowl": "Nikhil Chaudhary",
+   "tags": [],
+   "ts": 1798532306640
+  },
+  {
+   "k": "1-0.5",
+   "innings": 1,
+   "over": 0.5,
+   "txt": "Nikhil Chaudhary to Finn Allen, FOUR, width again and he has latched onto it in a flash. Short and wide outside off. Allen was hanging back and cuts it fiercely to deep backward point",
+   "bat": "Finn Allen",
+   "bowl": "Nikhil Chaudhary",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798532267760
+  },
+  {
    "k": "1-0.4",
    "innings": 1,
    "over": 0.4,
-   "txt": "Nikhil Chaudhary to Finn Allen, FOUR, to sweeper cover",
+   "txt": "Nikhil Chaudhary to Finn Allen, FOUR, that has been hammered! Full and wide outside off. Allen gets to the pitch of the ball and smashes it n the air over the leaping fielder to sweeper cover",
    "bat": "Finn Allen",
    "bowl": "Nikhil Chaudhary",
    "tags": [
@@ -162,7 +219,7 @@
    "k": "1-0.3",
    "innings": 1,
    "over": 0.3,
-   "txt": "Nikhil Chaudhary to Thomas Rogers, 1 run, to deep mid-wicket",
+   "txt": "Nikhil Chaudhary to Thomas Rogers, 1 run, full and on the pads. Rogers works it to deep mid-wicket",
    "bat": "Thomas Fraser Rogers",
    "bowl": "Nikhil Chaudhary",
    "tags": [],

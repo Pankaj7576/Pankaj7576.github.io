@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-29T13:48:10+05:30",
- "generated_ist": "29 Dec, 01:48 PM IST",
+ "generated": "2026-12-29T13:51:11+05:30",
+ "generated_ist": "29 Dec, 01:51 PM IST",
  "match": {
   "id": "166353",
   "label": "HYD vs SAUR",
@@ -9,7 +9,7 @@
   "venue": "KSCA Cricket (3) Ground",
   "city": "Alur",
   "state": "In Progress",
-  "status": "Saurashtra need 325 runs",
+  "status": "Saurashtra need 324 runs",
   "start": "9:00 AM",
   "day": "2026-12-29",
   "toss": {
@@ -80,6 +80,16 @@
    "kind": "over",
    "runs": 6,
    "ts": 1798530919944
+  },
+  {
+   "k": "2-2.1",
+   "innings": 2,
+   "over": 2.1,
+   "txt": "Rakshan Readdi to Harvik Desai, no run",
+   "bat": "Harvik Desai",
+   "bowl": "Chinntla Rakshan Readdi",
+   "tags": [],
+   "ts": 1798532408762
   },
   {
    "k": "ov-1",
@@ -524,56 +534,72 @@
   {
    "team": "Saurashtra",
    "short": "SAUR",
-   "runs": 11,
-   "wickets": 0,
-   "overs": 2,
-   "rr": 5.5,
+   "runs": 31,
+   "wickets": 1,
+   "overs": 4,
+   "rr": 7.75,
    "batting": [
     {
      "name": "Vishvaraj Jadeja",
-     "out": "batting",
+     "out": "c Aelgani Varun Goud b Chinntla Rakshan Readdi",
      "runs": 6,
-     "balls": 8,
+     "balls": 10,
      "fours": 1,
      "sixes": 0,
-     "sr": 75
+     "sr": 60
     },
     {
      "name": "Harvik Desai",
      "out": "batting",
-     "runs": 5,
-     "balls": 4,
-     "fours": 1,
+     "runs": 22,
+     "balls": 12,
+     "fours": 3,
+     "sixes": 1,
+     "sr": 183.33
+    },
+    {
+     "name": "Prerak Mankad",
+     "out": "batting",
+     "runs": 1,
+     "balls": 2,
+     "fours": 0,
      "sixes": 0,
-     "sr": 125
+     "sr": 50
     }
    ],
    "bowling": [
     {
      "name": "Chinntla Rakshan Readdi",
-     "overs": 1,
+     "overs": 2,
      "maidens": 0,
-     "runs": 5,
-     "wickets": 0,
-     "econ": 5
+     "runs": 13,
+     "wickets": 1,
+     "econ": 6.5
     },
     {
      "name": "Telukupalli Ravi Teja",
-     "overs": 1,
+     "overs": 2,
      "maidens": 0,
-     "runs": 6,
+     "runs": 18,
      "wickets": 0,
-     "econ": 6
+     "econ": 9
     }
    ],
-   "fow": [],
+   "fow": [
+    {
+     "name": "Vishvaraj Jadeja",
+     "over": 2.5,
+     "runs": 19,
+     "n": 1
+    }
+   ],
    "extras": {
     "byes": 0,
     "legByes": 0,
     "noBalls": 0,
     "penalty": 0,
-    "total": 0,
-    "wides": 0
+    "total": 2,
+    "wides": 2
    },
    "batting_team": true,
    "id": 94
