@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-29T17:42:07+05:30",
- "generated_ist": "29 Dec, 05:42 PM IST",
+ "generated": "2026-12-29T17:45:11+05:30",
+ "generated_ist": "29 Dec, 05:45 PM IST",
  "match": {
   "id": "148041",
   "label": "RSA vs ENG",
@@ -9,7 +9,7 @@
   "venue": "SuperSport Park",
   "city": "Centurion",
   "state": "In Progress",
-  "status": "Day 4: 2nd Session - England need 276 runs",
+  "status": "Day 4: 2nd Session - England need 272 runs",
   "start": "1:30 PM",
   "day": "2026-12-26",
   "toss": {
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798546390068",
+   "innings": 4,
+   "over": 0.0,
+   "txt": "Kagiso Rabada [6.0-1-36-3] is back into the attack",
+   "bat": "Gus Atkinson",
+   "bowl": "Kagiso Rabada",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798546390068
+  },
   {
    "k": "t-1798546143722",
    "innings": 4,
@@ -125,6 +136,38 @@
    "ts": 1798544896230
   },
   {
+   "k": "ov-28",
+   "innings": 4,
+   "over": 28.99,
+   "txt": "Over 28 — 0 W 0 4 0 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 4,
+   "ts": 1798546325675
+  },
+  {
+   "k": "4-28.2",
+   "innings": 4,
+   "over": 28.2,
+   "txt": "Kagiso Rabada to Gus Atkinson, no run",
+   "bat": "Gus Atkinson",
+   "bowl": "Kagiso Rabada",
+   "tags": [],
+   "ts": 1798546432231
+  },
+  {
+   "k": "4-28.1",
+   "innings": 4,
+   "over": 28.1,
+   "txt": "Kagiso Rabada to Gus Atkinson, no run, 142.4ks back of a length outside off, Atkinson lifts his bat and lets it go",
+   "bat": "Gus Atkinson",
+   "bowl": "Kagiso Rabada",
+   "tags": [],
+   "ts": 1798546396245
+  },
+  {
    "k": "ov-27",
    "innings": 4,
    "over": 27.99,
@@ -135,6 +178,38 @@
    "kind": "over",
    "runs": 8,
    "ts": 1798545897682
+  },
+  {
+   "k": "4-27.6",
+   "innings": 4,
+   "over": 27.6,
+   "txt": "Anrich Nortje to Jofra Archer, no run, 146.1ks short and well-directed, Archer takes it on and swivels to play the shot, the ball hits his right shoulder and lobs over the slip cordon. There's a fly slip in place and he prevents the single",
+   "bat": "Jofra Archer",
+   "bowl": "Anrich Nortje",
+   "tags": [],
+   "ts": 1798546325673
+  },
+  {
+   "k": "4-27.5",
+   "innings": 4,
+   "over": 27.5,
+   "txt": "Anrich Nortje to Jofra Archer, no run, 144.8ks short and angling into the body, Archer fends it down by removing his bottom hand off the bat handle",
+   "bat": "Jofra Archer",
+   "bowl": "Anrich Nortje",
+   "tags": [],
+   "ts": 1798546281780
+  },
+  {
+   "k": "4-27.4",
+   "innings": 4,
+   "over": 27.4,
+   "txt": "Anrich Nortje to Jofra Archer, FOUR, just over a flying Mulder. Another short of length delivery, Archer tries to force it through the off-side, but the ball gets big on him and flies off the outside edge. Mulder leaps at third slip but the ball evades his reach",
+   "bat": "Jofra Archer",
+   "bowl": "Anrich Nortje",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798546242408
   },
   {
    "k": "4-27.3",
@@ -1250,10 +1325,10 @@
   {
    "team": "England",
    "short": "ENG",
-   "runs": 137,
+   "runs": 133,
    "wickets": 8,
-   "overs": 27.4,
-   "rr": 4.95,
+   "overs": 27.3,
+   "rr": 4.84,
    "batting": [
     {
      "name": "Emilio Gay",
@@ -1339,11 +1414,11 @@
     {
      "name": "Jofra Archer",
      "out": "batting",
-     "runs": 4,
-     "balls": 2,
-     "fours": 1,
+     "runs": 0,
+     "balls": 1,
+     "fours": 0,
      "sixes": 0,
-     "sr": 200
+     "sr": 0
     }
    ],
    "bowling": [
@@ -1373,11 +1448,11 @@
     },
     {
      "name": "Anrich Nortje",
-     "overs": 7.4,
+     "overs": 7.3,
      "maidens": 1,
-     "runs": 39,
+     "runs": 35,
      "wickets": 4,
-     "econ": 5.1
+     "econ": 4.7
     }
    ],
    "fow": [
