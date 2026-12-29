@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-29T16:49:17+05:30",
- "generated_ist": "29 Dec, 04:49 PM IST",
+ "generated": "2026-12-29T16:51:23+05:30",
+ "generated_ist": "29 Dec, 04:51 PM IST",
  "match": {
   "id": "148041",
   "label": "RSA vs ENG",
@@ -9,7 +9,7 @@
   "venue": "SuperSport Park",
   "city": "Centurion",
   "state": "In Progress",
-  "status": "Day 4: 2nd Session - England need 324 runs",
+  "status": "Day 4: 2nd Session - England need 320 runs",
   "start": "1:30 PM",
   "day": "2026-12-26",
   "toss": {
@@ -91,6 +91,28 @@
    "kind": "over",
    "runs": 4,
    "ts": 1798543049547
+  },
+  {
+   "k": "4-17.4",
+   "innings": 4,
+   "over": 17.4,
+   "txt": "Anrich Nortje to Joe Root, FOUR, this one slants in at 143.3kph, and Root fails to get a glance on it. The ball brushes his pad and rolls towards deep fine leg, where Rabada dives too early and can't reach it.",
+   "bat": "Joe Root",
+   "bowl": "Anrich Nortje",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798543241127
+  },
+  {
+   "k": "4-17.3",
+   "innings": 4,
+   "over": 17.3,
+   "txt": "Anrich Nortje to Joe Root, no run, Root goes chasing this time, as it's fullish and wide, shaping away. He bends his knee and goes for the drive but misses",
+   "bat": "Joe Root",
+   "bowl": "Anrich Nortje",
+   "tags": [],
+   "ts": 1798543181913
   },
   {
    "k": "4-17.2",
@@ -973,8 +995,8 @@
    "short": "ENG",
    "runs": 85,
    "wickets": 5,
-   "overs": 17.2,
-   "rr": 4.9,
+   "overs": 17.3,
+   "rr": 4.86,
    "batting": [
     {
      "name": "Emilio Gay",
@@ -1007,10 +1029,10 @@
      "name": "Joe Root",
      "out": "batting",
      "runs": 13,
-     "balls": 33,
+     "balls": 34,
      "fours": 2,
      "sixes": 0,
-     "sr": 39.39
+     "sr": 38.24
     },
     {
      "name": "Harry Brook",
@@ -1067,11 +1089,11 @@
     },
     {
      "name": "Anrich Nortje",
-     "overs": 2.2,
+     "overs": 2.3,
      "maidens": 0,
      "runs": 15,
      "wickets": 1,
-     "econ": 6.4
+     "econ": 6
     }
    ],
    "fow": [
