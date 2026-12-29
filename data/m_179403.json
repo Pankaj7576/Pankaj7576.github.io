@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-29T19:06:04+05:30",
- "generated_ist": "29 Dec, 07:06 PM IST",
+ "generated": "2026-12-29T19:09:06+05:30",
+ "generated_ist": "29 Dec, 07:09 PM IST",
  "match": {
   "id": "179403",
   "label": "MSS vs GB",
@@ -8,7 +8,7 @@
   "series": "Indian Softball Cricket League 2026",
   "venue": "Acharya Stadium",
   "city": "Bengaluru",
-  "state": "Toss",
+  "state": "In Progress",
   "status": "Gujarat Badgers opt to bowl",
   "start": "7:00 PM",
   "day": "2026-12-29",
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798551369322",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Rahul Lohar and Rohit Kharat are at the crease. Rahul Lohar is on strike. Jayvir will open the attack",
+   "bat": "MSS",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798551369322
+  },
   {
    "k": "t-1798550890024",
    "innings": 1,
@@ -101,6 +112,38 @@
    "tags": [],
    "kind": "text",
    "ts": 1798471490351
+  },
+  {
+   "k": "1-0.3",
+   "innings": 1,
+   "over": 0.3,
+   "txt": "Jayvir to Rohit Kharat, FOUR",
+   "bat": "Rohit Kharat",
+   "bowl": "Parmar Jayvir Malabhai",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798551410433
+  },
+  {
+   "k": "1-0.2",
+   "innings": 1,
+   "over": 0.2,
+   "txt": "Jayvir to Rohit Kharat, no run",
+   "bat": "Rohit Kharat",
+   "bowl": "Parmar Jayvir Malabhai",
+   "tags": [],
+   "ts": 1798551397431
+  },
+  {
+   "k": "1-0.1",
+   "innings": 1,
+   "over": 0.1,
+   "txt": "Jayvir to Rahul Lohar, 1 run",
+   "bat": "Rahul Lohar",
+   "bowl": "Parmar Jayvir Malabhai",
+   "tags": [],
+   "ts": 1798551372045
   }
  ],
  "posts": [],
