@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-29T14:21:19+05:30",
- "generated_ist": "29 Dec, 02:21 PM IST",
+ "generated": "2026-12-29T16:49:09+05:30",
+ "generated_ist": "29 Dec, 04:49 PM IST",
  "match": {
   "id": "167541",
   "label": "MLS vs HBH",
@@ -9,7 +9,7 @@
   "venue": "Bellerive Oval",
   "city": "Hobart",
   "state": "In Progress",
-  "status": "Hobart Hurricanes opt to bowl",
+  "status": "Hobart Hurricanes need 80 runs in 27 balls",
   "start": "1:45 PM",
   "day": "2026-12-29",
   "toss": {
@@ -37,344 +37,241 @@
  },
  "balls": [
   {
-   "k": "t-1798533565918",
-   "innings": 1,
+   "k": "t-1798543062168",
+   "innings": 2,
    "over": 0.0,
-   "txt": "Rishad Hossain, right-arm leg break, comes into the attack",
-   "bat": "Thomas Rogers",
-   "bowl": "Rishad Hossain",
+   "txt": "Rishad Hossain, right handed bat, comes to the crease",
+   "bat": "Rishad Hossain",
+   "bowl": "Jamie Overton",
    "tags": [],
    "kind": "text",
-   "ts": 1798533565918
+   "ts": 1798543062168
   },
   {
-   "k": "t-1798533355546",
-   "innings": 1,
+   "k": "t-1798543002215",
+   "innings": 2,
    "over": 0.0,
-   "txt": "Adam Zampa, right-arm leg break, comes into the attack",
-   "bat": "Thomas Rogers",
-   "bowl": "Adam Zampa",
+   "txt": "Jamie Overton to Nick Hobson, THATS OUT!! Caught!!",
+   "bat": "Nick Hobson",
+   "bowl": "Jamie Overton",
    "tags": [],
    "kind": "text",
-   "ts": 1798533355546
+   "ts": 1798543002215
   },
   {
-   "k": "ov-7",
-   "innings": 1,
-   "over": 7.99,
-   "txt": "Over 7 — 1 4 1 1 0 1",
+   "k": "t-1798542977809",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Jamie Overton [1.0-0-5-0] is back into the attack",
+   "bat": "Nick Hobson",
+   "bowl": "Jamie Overton",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798542977809
+  },
+  {
+   "k": "t-1798542961990",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Power Surge taken!",
+   "bat": "HBH",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798542961990
+  },
+  {
+   "k": "t-1798542784183",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Nathan Ellis, right handed bat, comes to the crease",
+   "bat": "Nathan Ellis",
+   "bowl": "Matthew Spoors",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798542784183
+  },
+  {
+   "k": "t-1798542737656",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Matthew Spoors to Will Prestwidge, THATS OUT!! Caught!!",
+   "bat": "Will Prestwidge",
+   "bowl": "Matthew Spoors",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798542737656
+  },
+  {
+   "k": "t-1798542614922",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Siddle having a chat with Cartwright",
+   "bat": "HBH",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798542614922
+  },
+  {
+   "k": "ov-15",
+   "innings": 2,
+   "over": 15.99,
+   "txt": "Over 15 — 0 6 W 1 1 0",
    "bat": "",
    "bowl": "",
    "tags": [],
    "kind": "over",
    "runs": 8,
-   "ts": 1798534018988
+   "ts": 1798542897142
   },
   {
-   "k": "1-7.4",
-   "innings": 1,
-   "over": 7.4,
-   "txt": "Rishad Hossain to Thomas Rogers, SIX, too full and in the slot. Rogers gets down and slog sweeps it across the line over deep mid-wicket. Right into the stands!",
-   "bat": "Thomas Fraser Rogers",
-   "bowl": "Rishad Hossain",
+   "k": "2-15.3",
+   "innings": 2,
+   "over": 15.3,
+   "txt": "Jamie Overton to Nathan Ellis, no run, short and wide, Ellis opens the front hip too much, then looks to cut and is beaten",
+   "bat": "Nathan Ellis",
+   "bowl": "Jamie Overton",
+   "tags": [],
+   "ts": 1798543107013
+  },
+  {
+   "k": "2-15.2",
+   "innings": 2,
+   "over": 15.2,
+   "txt": "Jamie Overton to Rishad Hossain, 1 run, angled in on leg, hard length, Hossain hangs back and tucks it fine",
+   "bat": "Rishad Hossain",
+   "bowl": "Jamie Overton",
+   "tags": [],
+   "ts": 1798543081685
+  },
+  {
+   "k": "2-15.1",
+   "innings": 2,
+   "over": 15.1,
+   "txt": "Jamie Overton to Nick Hobson, out Caught by Macalister Wright!! Rushes him with the short ball! It's dug into the pitch, Hobson is beaten for pace as he looks to pull and he slices it off the outside half. Taken nicely by Wright running across from short third and Hurricanes lose their seventh. He was in no position to play that shot, didn't seem to be expecting it. Nick Hobson c Macalister Wright b Jamie Overton 7(7) [4s-1]",
+   "bat": "Nick Hobson",
+   "bowl": "Jamie Overton",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798543002851
+  },
+  {
+   "k": "ov-14",
+   "innings": 2,
+   "over": 14.99,
+   "txt": "Over 14 — 4 6 0 1 1 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 13,
+   "ts": 1798542617926
+  },
+  {
+   "k": "2-14.6",
+   "innings": 2,
+   "over": 14.6,
+   "txt": "Matthew Spoors to Nathan Ellis, no run, down the leg-side, Ellis is struck on the pad but it's easily missing leg",
+   "bat": "Nathan Ellis",
+   "bowl": "Matthew Spoors",
+   "tags": [],
+   "ts": 1798542897140
+  },
+  {
+   "k": "2-14.5",
+   "innings": 2,
+   "over": 14.5,
+   "txt": "Matthew Spoors to Nick Hobson, 1 run, flat on middle and leg, turns in slightly, Hobson hangs back and bunts to long-off",
+   "bat": "Nick Hobson",
+   "bowl": "Matthew Spoors",
+   "tags": [],
+   "ts": 1798542872534
+  },
+  {
+   "k": "2-14.4",
+   "innings": 2,
+   "over": 14.4,
+   "txt": "Matthew Spoors to Nathan Ellis, 1 run, googly at the stumps, Ellis goes back and punches to long-off",
+   "bat": "Nathan Ellis",
+   "bowl": "Matthew Spoors",
+   "tags": [],
+   "ts": 1798542850969
+  },
+  {
+   "k": "2-14.3",
+   "innings": 2,
+   "over": 14.3,
+   "txt": "Matthew Spoors to Will Prestwidge, out Caught by Jamie Overton!! Again he looks to clear the longest boundary but this time he doesn't get enough. Googly across off, Prestwidge gets low for the slog-sweep and the wind is against him as well. Simple catch for Overton at wide long-on. Will Prestwidge c Jamie Overton b Matthew Spoors 68(46) [4s-5 6s-3]",
+   "bat": "Will Prestwidge",
+   "bowl": "Matthew Spoors",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798542738884
+  },
+  {
+   "k": "2-14.2",
+   "innings": 2,
+   "over": 14.2,
+   "txt": "Matthew Spoors to Will Prestwidge, SIX, such a clean hit! It has cleared the longest part of the ground. Flat across off, not all that short byt Prestwidge nails the pull shot",
+   "bat": "Will Prestwidge",
+   "bowl": "Matthew Spoors",
    "tags": [
     "6"
    ],
-   "ts": 1798534180937
+   "ts": 1798542702843
   },
   {
-   "k": "1-7.3",
-   "innings": 1,
-   "over": 7.3,
-   "txt": "Rishad Hossain to Macalister Wright, 1 run, straight down the ground",
-   "bat": "Macalister Wright",
-   "bowl": "Rishad Hossain",
+   "k": "2-14.1",
+   "innings": 2,
+   "over": 14.1,
+   "txt": "Matthew Spoors to Will Prestwidge, no run, googly wide of off, turns away off a length and Prestwidge is beaten as he looks to hit over cover",
+   "bat": "Will Prestwidge",
+   "bowl": "Matthew Spoors",
    "tags": [],
-   "ts": 1798534158181
+   "ts": 1798542679364
   },
   {
-   "k": "1-7.2",
-   "innings": 1,
-   "over": 7.2,
-   "txt": "Rishad Hossain to Macalister Wright, FOUR, that has been drilled down the ground. Floated up on middle. Wright picks it and swings it right over the bowler's head",
-   "bat": "Macalister Wright",
-   "bowl": "Rishad Hossain",
-   "tags": [
-    "4"
-   ],
-   "ts": 1798534117228
-  },
-  {
-   "k": "1-7.1",
-   "innings": 1,
-   "over": 7.1,
-   "txt": "Rishad Hossain to Thomas Rogers, 1 run, trifle short and turning into the pads. Rogers gets down and plays it to backward square leg",
-   "bat": "Thomas Fraser Rogers",
-   "bowl": "Rishad Hossain",
+   "k": "2-13.6",
+   "innings": 2,
+   "over": 13.6,
+   "txt": "Peter Siddle to Will Prestwidge, 1 run, slower ball across off, back of a length, Prestwidge goes for the pull and mistimes it to deep midwicket",
+   "bat": "Will Prestwidge",
+   "bowl": "Peter Siddle",
    "tags": [],
-   "ts": 1798534083659
+   "ts": 1798542617924
   },
   {
-   "k": "ov-6",
-   "innings": 1,
-   "over": 6.99,
-   "txt": "Over 6 — Wd 1 4 1 1 2 1",
-   "bat": "",
-   "bowl": "",
+   "k": "2-13.5",
+   "innings": 2,
+   "over": 13.5,
+   "txt": "Peter Siddle to Nick Hobson, 1 run, back of a length on middle, zips through and Hobson mistimes the pull to the left of Siddle",
+   "bat": "Nick Hobson",
+   "bowl": "Peter Siddle",
    "tags": [],
-   "kind": "over",
-   "runs": 11,
-   "ts": 1798533796855
+   "ts": 1798542576943
   },
   {
-   "k": "1-6.6",
-   "innings": 1,
-   "over": 6.6,
-   "txt": "Adam Zampa to Thomas Rogers, 1 run, tossed up and outside off. Rogers reaches out and drives it to deep extra cover",
-   "bat": "Thomas Fraser Rogers",
-   "bowl": "Adam Zampa",
+   "k": "2-13.4",
+   "innings": 2,
+   "over": 13.4,
+   "txt": "Peter Siddle to Will Prestwidge, 1 run, 123kph short ball outside off, climbs on Prestwidge as he looks to pull and he isn't in control. Miscues it in the air in front of deep midwicket",
+   "bat": "Will Prestwidge",
+   "bowl": "Peter Siddle",
    "tags": [],
-   "ts": 1798534018986
+   "ts": 1798542538003
   },
   {
-   "k": "1-6.5",
-   "innings": 1,
-   "over": 6.5,
-   "txt": "Adam Zampa to Thomas Rogers, no run, the googly on middle and turning away. Rogers was looking to dab it down, gets an inside edge, which almost rolls back onto the stumps",
-   "bat": "Thomas Fraser Rogers",
-   "bowl": "Adam Zampa",
+   "k": "2-13.3",
+   "innings": 2,
+   "over": 13.3,
+   "txt": "Peter Siddle to Will Prestwidge, no run, hard length across off, Prestwidge looks to pull and drags it off the under-edge onto the back knee. No padding there and Prestwidge is in pain",
+   "bat": "Will Prestwidge",
+   "bowl": "Peter Siddle",
    "tags": [],
-   "ts": 1798533984779
-  },
-  {
-   "k": "1-6.4",
-   "innings": 1,
-   "over": 6.4,
-   "txt": "Adam Zampa to Macalister Wright, 1 run, to long-off",
-   "bat": "Macalister Wright",
-   "bowl": "Adam Zampa",
-   "tags": [],
-   "ts": 1798533961404
-  },
-  {
-   "k": "1-6.3",
-   "innings": 1,
-   "over": 6.3,
-   "txt": "Adam Zampa to Thomas Rogers, 1 run, turning into the pads. Rogers tucks it away to deep mid-wicket",
-   "bat": "Thomas Fraser Rogers",
-   "bowl": "Adam Zampa",
-   "tags": [],
-   "ts": 1798533936957
-  },
-  {
-   "k": "1-6.2",
-   "innings": 1,
-   "over": 6.2,
-   "txt": "Adam Zampa to Thomas Rogers, FOUR, to deep backward point",
-   "bat": "Thomas Fraser Rogers",
-   "bowl": "Adam Zampa",
-   "tags": [
-    "4"
-   ],
-   "ts": 1798533900955
-  },
-  {
-   "k": "1-6.1",
-   "innings": 1,
-   "over": 6.1,
-   "txt": "Adam Zampa to Macalister Wright, 1 run, low full-toss. Wright knocks it down to long-on",
-   "bat": "Macalister Wright",
-   "bowl": "Adam Zampa",
-   "tags": [],
-   "ts": 1798533864891
-  },
-  {
-   "k": "ov-5",
-   "innings": 1,
-   "over": 5.99,
-   "txt": "Over 5 — 1 1 1 1 4 1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 9,
-   "ts": 1798533542226
-  },
-  {
-   "k": "1-5.6",
-   "innings": 1,
-   "over": 5.6,
-   "txt": "Rishad Hossain to Macalister Wright, 1 run, floated up on off. Wright reaches out and drives it to cover",
-   "bat": "Macalister Wright",
-   "bowl": "Rishad Hossain",
-   "tags": [],
-   "ts": 1798533796853
-  },
-  {
-   "k": "1-5.5",
-   "innings": 1,
-   "over": 5.5,
-   "txt": "Rishad Hossain to Macalister Wright, 2 runs, much slower and turning away. Wright works it in the gap at mid-wicket, they run well for the second",
-   "bat": "Macalister Wright",
-   "bowl": "Rishad Hossain",
-   "tags": [],
-   "ts": 1798533771694
-  },
-  {
-   "k": "1-5.4",
-   "innings": 1,
-   "over": 5.4,
-   "txt": "Rishad Hossain to Thomas Rogers, 1 run, turning into the pads. Rogers works it away to deep mid-wicket",
-   "bat": "Thomas Fraser Rogers",
-   "bowl": "Rishad Hossain",
-   "tags": [],
-   "ts": 1798533736599
-  },
-  {
-   "k": "1-5.3",
-   "innings": 1,
-   "over": 5.3,
-   "txt": "Rishad Hossain to Macalister Wright, 1 run, too full on off. Wright drives it to long-off",
-   "bat": "Macalister Wright",
-   "bowl": "Rishad Hossain",
-   "tags": [],
-   "ts": 1798533703966
-  },
-  {
-   "k": "1-5.2",
-   "innings": 1,
-   "over": 5.2,
-   "txt": "Rishad Hossain to Macalister Wright, FOUR, that is a good shot, well tossed up outside off. Wright picks it and lofts it inside out to deep extra cover",
-   "bat": "Macalister Wright",
-   "bowl": "Rishad Hossain",
-   "tags": [
-    "4"
-   ],
-   "ts": 1798533674366
-  },
-  {
-   "k": "1-5.1",
-   "innings": 1,
-   "over": 5.1,
-   "txt": "Rishad Hossain to Thomas Rogers, 1 run, tossed up on off. Rogers drives it down to long-off",
-   "bat": "Thomas Fraser Rogers",
-   "bowl": "Rishad Hossain",
-   "tags": [],
-   "ts": 1798533636589
-  },
-  {
-   "k": "ov-4",
-   "innings": 1,
-   "over": 4.99,
-   "txt": "Over 4 — 0 0 0 Wd 1 0 0",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 2,
-   "ts": 1798533298950
-  },
-  {
-   "k": "1-4.6",
-   "innings": 1,
-   "over": 4.6,
-   "txt": "Adam Zampa to Thomas Rogers, 1 run, well tossed up on off. Rogers drives it down to long-off",
-   "bat": "Thomas Fraser Rogers",
-   "bowl": "Adam Zampa",
-   "tags": [],
-   "ts": 1798533542224
-  },
-  {
-   "k": "1-4.5",
-   "innings": 1,
-   "over": 4.5,
-   "txt": "Adam Zampa to Thomas Rogers, FOUR, that will run away to the fence, quicker delivery on the leg stump. Rogers gets down and paddles it round the corner to fine leg. He did well to place it wide of the fielder",
-   "bat": "Thomas Fraser Rogers",
-   "bowl": "Adam Zampa",
-   "tags": [
-    "4"
-   ],
-   "ts": 1798533506881
-  },
-  {
-   "k": "1-4.4",
-   "innings": 1,
-   "over": 4.4,
-   "txt": "Adam Zampa to Macalister Wright, 1 run, speared in full on middle and leg. Wright works it to deep square leg",
-   "bat": "Macalister Wright",
-   "bowl": "Adam Zampa",
-   "tags": [],
-   "ts": 1798533479447
-  },
-  {
-   "k": "1-4.3",
-   "innings": 1,
-   "over": 4.3,
-   "txt": "Adam Zampa to Thomas Rogers, 1 run, fired in full on middle. Rogers clips it to long-on",
-   "bat": "Thomas Fraser Rogers",
-   "bowl": "Adam Zampa",
-   "tags": [],
-   "ts": 1798533448207
-  },
-  {
-   "k": "1-4.2",
-   "innings": 1,
-   "over": 4.2,
-   "txt": "Adam Zampa to Macalister Wright, 1 run, tossed up on off. Wright drives it down to long-on",
-   "bat": "Macalister Wright",
-   "bowl": "Adam Zampa",
-   "tags": [],
-   "ts": 1798533418266
-  },
-  {
-   "k": "1-4.1",
-   "innings": 1,
-   "over": 4.1,
-   "txt": "Adam Zampa to Thomas Rogers, 1 run, pitched on middle and turning in. Rogers works it down to long-on",
-   "bat": "Thomas Fraser Rogers",
-   "bowl": "Adam Zampa",
-   "tags": [],
-   "ts": 1798533379256
-  },
-  {
-   "k": "1-3.6",
-   "innings": 1,
-   "over": 3.6,
-   "txt": "Nathan Ellis to Macalister Wright, no run, fuller length delivery outside off and shaping away. Wright gives him the charge by stepping down the track. Went for a loose drive and misses it. Excellent over from the skipper, just 2 off the over",
-   "bat": "Macalister Wright",
-   "bowl": "Nathan Ellis",
-   "tags": [],
-   "ts": 1798533298948
-  },
-  {
-   "k": "1-3.5",
-   "innings": 1,
-   "over": 3.5,
-   "txt": "Nathan Ellis to Macalister Wright, no run, in the airr. but it doesn't carry, another back of the hand slower delivery. Wright was looking to play it through the leg-side, but closed the bat-face early and the leading edge popped up, but fell short of Ellis",
-   "bat": "Macalister Wright",
-   "bowl": "Nathan Ellis",
-   "tags": [],
-   "ts": 1798533253313
-  },
-  {
-   "k": "1-3.4",
-   "innings": 1,
-   "over": 3.4,
-   "txt": "Nathan Ellis to Thomas Rogers, 1 run, slower short delivery on the stumps. Rogers mistimes the pull to mid-wicket",
-   "bat": "Thomas Fraser Rogers",
-   "bowl": "Nathan Ellis",
-   "tags": [],
-   "ts": 1798533211014
-  },
-  {
-   "k": "1-3.3",
-   "innings": 1,
-   "over": 3.3,
-   "txt": "Nathan Ellis to Thomas Rogers, no run, well disguised off-cutter outside off. Rogers doesn't pick it and is beaten all ends up. Shai Hope takes it on the bounce",
-   "bat": "Thomas Fraser Rogers",
-   "bowl": "Nathan Ellis",
-   "tags": [],
-   "ts": 1798533121576
+   "ts": 1798542498418
   }
  ],
  "posts": [],
@@ -382,19 +279,19 @@
   {
    "team": "Melbourne Stars",
    "short": "MLS",
-   "runs": 58,
-   "wickets": 1,
-   "overs": 7,
-   "rr": 8.29,
+   "runs": 204,
+   "wickets": 4,
+   "overs": 20,
+   "rr": 10.2,
    "batting": [
     {
      "name": "Thomas Fraser Rogers",
-     "out": "batting",
-     "runs": 34,
-     "balls": 25,
-     "fours": 4,
-     "sixes": 1,
-     "sr": 136
+     "out": "not out",
+     "runs": 64,
+     "balls": 48,
+     "fours": 6,
+     "sixes": 2,
+     "sr": 133.33
     },
     {
      "name": "Finn Allen",
@@ -407,12 +304,39 @@
     },
     {
      "name": "Macalister Wright",
-     "out": "batting",
-     "runs": 12,
-     "balls": 11,
-     "fours": 1,
+     "out": "c Ben McDermott b Nathan Ellis",
+     "runs": 63,
+     "balls": 38,
+     "fours": 7,
+     "sixes": 2,
+     "sr": 165.79
+    },
+    {
+     "name": "Hilton Cartwright",
+     "out": "c Will Prestwidge b Beau Webster",
+     "runs": 13,
+     "balls": 5,
+     "fours": 3,
      "sixes": 0,
-     "sr": 109.09
+     "sr": 260
+    },
+    {
+     "name": "Glenn Maxwell",
+     "out": "c Nick Hobson b Adam Zampa",
+     "runs": 9,
+     "balls": 6,
+     "fours": 0,
+     "sixes": 1,
+     "sr": 150
+    },
+    {
+     "name": "Matthew Spoors",
+     "out": "not out",
+     "runs": 38,
+     "balls": 17,
+     "fours": 2,
+     "sixes": 3,
+     "sr": 223.53
     }
    ],
    "bowling": [
@@ -426,43 +350,43 @@
     },
     {
      "name": "Beau Webster",
-     "overs": 1,
+     "overs": 3,
      "maidens": 0,
-     "runs": 16,
-     "wickets": 0,
-     "econ": 16
+     "runs": 40,
+     "wickets": 1,
+     "econ": 13.3
     },
     {
      "name": "Billy Stanlake",
-     "overs": 1,
+     "overs": 4,
      "maidens": 0,
-     "runs": 1,
+     "runs": 21,
      "wickets": 1,
-     "econ": 1
+     "econ": 5.2
     },
     {
      "name": "Nathan Ellis",
-     "overs": 1,
+     "overs": 4,
      "maidens": 0,
-     "runs": 2,
-     "wickets": 0,
-     "econ": 2
+     "runs": 47,
+     "wickets": 1,
+     "econ": 11.8
     },
     {
      "name": "Adam Zampa",
-     "overs": 2,
+     "overs": 4,
      "maidens": 0,
-     "runs": 17,
-     "wickets": 0,
-     "econ": 8.5
+     "runs": 47,
+     "wickets": 1,
+     "econ": 11.8
     },
     {
      "name": "Rishad Hossain",
-     "overs": 1,
+     "overs": 4,
      "maidens": 0,
-     "runs": 11,
+     "runs": 38,
      "wickets": 0,
-     "econ": 11
+     "econ": 9.5
     }
    ],
    "fow": [
@@ -471,6 +395,24 @@
      "over": 2.5,
      "runs": 28,
      "n": 1
+    },
+    {
+     "name": "Macalister Wright",
+     "over": 13.5,
+     "runs": 131,
+     "n": 2
+    },
+    {
+     "name": "Hilton Cartwright",
+     "over": 14.4,
+     "runs": 144,
+     "n": 3
+    },
+    {
+     "name": "Glenn Maxwell",
+     "over": 15.4,
+     "runs": 153,
+     "n": 4
     }
    ],
    "extras": {
@@ -478,11 +420,206 @@
     "legByes": 0,
     "noBalls": 0,
     "penalty": 0,
-    "total": 3,
-    "wides": 3
+    "total": 8,
+    "wides": 8
+   },
+   "batting_team": false,
+   "id": 196
+  },
+  {
+   "team": "Hobart Hurricanes",
+   "short": "HBH",
+   "runs": 125,
+   "wickets": 7,
+   "overs": 15.3,
+   "rr": 8.06,
+   "batting": [
+    {
+     "name": "Shai Hope",
+     "out": "c Glenn Maxwell b Craig Overton",
+     "runs": 10,
+     "balls": 7,
+     "fours": 2,
+     "sixes": 0,
+     "sr": 142.86
+    },
+    {
+     "name": "Will Prestwidge",
+     "out": "c Jamie Overton b Matthew Spoors",
+     "runs": 68,
+     "balls": 46,
+     "fours": 5,
+     "sixes": 3,
+     "sr": 147.83
+    },
+    {
+     "name": "Beau Webster",
+     "out": "lbw b Matthew Spoors",
+     "runs": 31,
+     "balls": 21,
+     "fours": 3,
+     "sixes": 1,
+     "sr": 147.62
+    },
+    {
+     "name": "Ben McDermott",
+     "out": "c and b Glenn Maxwell",
+     "runs": 1,
+     "balls": 3,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 33.33
+    },
+    {
+     "name": "Nikhil Chaudhary",
+     "out": "c Macalister Wright b Matthew Spoors",
+     "runs": 0,
+     "balls": 1,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 0
+    },
+    {
+     "name": "Tim David",
+     "out": "b Liam Hatcher",
+     "runs": 5,
+     "balls": 4,
+     "fours": 1,
+     "sixes": 0,
+     "sr": 125
+    },
+    {
+     "name": "Nick Hobson",
+     "out": "c Macalister Wright b Jamie Overton",
+     "runs": 7,
+     "balls": 7,
+     "fours": 1,
+     "sixes": 0,
+     "sr": 100
+    },
+    {
+     "name": "Nathan Ellis",
+     "out": "batting",
+     "runs": 1,
+     "balls": 3,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 33.33
+    },
+    {
+     "name": "Rishad Hossain",
+     "out": "batting",
+     "runs": 1,
+     "balls": 1,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 100
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Craig Overton",
+     "overs": 3,
+     "maidens": 0,
+     "runs": 30,
+     "wickets": 1,
+     "econ": 10
+    },
+    {
+     "name": "Liam Hatcher",
+     "overs": 3,
+     "maidens": 0,
+     "runs": 27,
+     "wickets": 1,
+     "econ": 9
+    },
+    {
+     "name": "Glenn Maxwell",
+     "overs": 2,
+     "maidens": 0,
+     "runs": 19,
+     "wickets": 1,
+     "econ": 9.5
+    },
+    {
+     "name": "Jamie Overton",
+     "overs": 1.3,
+     "maidens": 0,
+     "runs": 6,
+     "wickets": 1,
+     "econ": 4
+    },
+    {
+     "name": "Peter Siddle",
+     "overs": 2,
+     "maidens": 0,
+     "runs": 24,
+     "wickets": 0,
+     "econ": 12
+    },
+    {
+     "name": "Matthew Spoors",
+     "overs": 4,
+     "maidens": 0,
+     "runs": 19,
+     "wickets": 3,
+     "econ": 4.8
+    }
+   ],
+   "fow": [
+    {
+     "name": "Shai Hope",
+     "over": 2.3,
+     "runs": 23,
+     "n": 1
+    },
+    {
+     "name": "Beau Webster",
+     "over": 8.2,
+     "runs": 73,
+     "n": 2
+    },
+    {
+     "name": "Ben McDermott",
+     "over": 9.6,
+     "runs": 86,
+     "n": 3
+    },
+    {
+     "name": "Nikhil Chaudhary",
+     "over": 10.3,
+     "runs": 87,
+     "n": 4
+    },
+    {
+     "name": "Tim David",
+     "over": 11.4,
+     "runs": 94,
+     "n": 5
+    },
+    {
+     "name": "Will Prestwidge",
+     "over": 14.3,
+     "runs": 122,
+     "n": 6
+    },
+    {
+     "name": "Nick Hobson",
+     "over": 15.1,
+     "runs": 124,
+     "n": 7
+    }
+   ],
+   "extras": {
+    "byes": 0,
+    "legByes": 0,
+    "noBalls": 0,
+    "penalty": 0,
+    "total": 1,
+    "wides": 1
    },
    "batting_team": true,
-   "id": 196
+   "id": 194
   }
  ],
  "snap": {

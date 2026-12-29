@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-29T14:21:04+05:30",
- "generated_ist": "29 Dec, 02:21 PM IST",
+ "generated": "2026-12-29T16:49:18+05:30",
+ "generated_ist": "29 Dec, 04:49 PM IST",
  "match": {
   "id": "185757",
   "label": "IDNW vs PHIW",
@@ -8,8 +8,8 @@
   "series": "Philippines Women tour of Indonesia, 2026",
   "venue": "Udayana Cricket Ground",
   "city": "Bali",
-  "state": "Innings Break",
-  "status": "Innings Break",
+  "state": "Complete",
+  "status": "Indonesia Women won by 90 runs",
   "start": "11:30 AM",
   "day": "2026-12-29",
   "toss": {
@@ -17,7 +17,7 @@
    "tossWinnerName": "Philippines Women",
    "decision": "Bowling"
   },
-  "result": "Innings Break",
+  "result": "Indonesia Women won by 90 runs",
   "team1": "Indonesia Women",
   "team2": "Philippines Women",
   "team1s": "IDNW",
@@ -37,474 +37,219 @@
  },
  "balls": [
   {
-   "k": "t-1798533187167",
-   "innings": 1,
+   "k": "t-1798535924520",
+   "innings": 2,
    "over": 0.0,
-   "txt": "Amelia Valdez, right-arm medium, comes into the attack",
-   "bat": "Ni Kadek Ariani",
-   "bowl": "Amelia Valdez",
+   "txt": "Result: Indonesia Women won by 90 runs",
+   "bat": "PHIW",
+   "bowl": "",
    "tags": [],
    "kind": "text",
-   "ts": 1798533187167
+   "ts": 1798535924520
   },
   {
-   "k": "t-1798533179830",
-   "innings": 1,
+   "k": "t-1798535893706",
+   "innings": 2,
    "over": 0.0,
-   "txt": "Dara A Laksmi Paramitha, right handed bat, comes to the crease",
-   "bat": "Ni Kadek Ariani",
-   "bowl": "Kyte Gullem Keen",
+   "txt": "Ni Kadek Ariani to Jessica Medianesta, THATS OUT!! Bowled!!",
+   "bat": "Jessica Medianesta",
+   "bowl": "Ni Kadek Ariani",
    "tags": [],
    "kind": "text",
-   "ts": 1798533179830
+   "ts": 1798535893706
   },
   {
-   "k": "t-1798533173403",
-   "innings": 1,
+   "k": "t-1798535889790",
+   "innings": 2,
    "over": 0.0,
-   "txt": "Katie Donovan to Kisi Kasse, THATS OUT!! Caught!!",
-   "bat": "Kisi Kasse",
-   "bowl": "Katie Donovan",
+   "txt": "Ni Kadek Ariani [1.0-0-4-0] is back into the attack",
+   "bat": "Jessica Medianesta",
+   "bowl": "Ni Kadek Ariani",
    "tags": [],
    "kind": "text",
-   "ts": 1798533173403
+   "ts": 1798535889790
   },
   {
-   "k": "t-1798533163891",
-   "innings": 1,
+   "k": "t-1798535859532",
+   "innings": 2,
    "over": 0.0,
-   "txt": "Ni Kadek Ariani, right handed bat, comes to the crease",
-   "bat": "Ni Kadek Ariani",
-   "bowl": "Katie Donovan",
+   "txt": "Maria Corazon, comes into the attack",
+   "bat": "Jessica Medianesta",
+   "bowl": "Maria Corazon",
    "tags": [],
    "kind": "text",
-   "ts": 1798533163891
+   "ts": 1798535859532
   },
   {
-   "k": "t-1798533160857",
-   "innings": 1,
+   "k": "t-1798535837097",
+   "innings": 2,
    "over": 0.0,
-   "txt": "Katie Donovan to Lie Qiao, THATS OUT!! Bowled!!",
-   "bat": "Lie Qiao",
-   "bowl": "Katie Donovan",
+   "txt": "Jessica Medianesta, right handed bat, comes to the crease",
+   "bat": "Jessica Medianesta",
+   "bowl": "Lie Qiao",
    "tags": [],
    "kind": "text",
-   "ts": 1798533160857
+   "ts": 1798535837097
   },
   {
-   "k": "ov-20",
-   "innings": 1,
-   "over": 20.99,
-   "txt": "Over 20 — 1 0 0 1 0 2",
+   "k": "t-1798535832248",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Lie Qiao to Jomae Masaya, THATS OUT!! Caught!!",
+   "bat": "Jomae Masaya",
+   "bowl": "Lie Qiao",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798535832248
+  },
+  {
+   "k": "ov-15",
+   "innings": 2,
+   "over": 15.99,
+   "txt": "Over 15 — 0 1 Wd 1 0 0 1",
    "bat": "",
    "bowl": "",
    "tags": [],
    "kind": "over",
    "runs": 4,
-   "ts": 1798533205793
+   "ts": 1798535881101
   },
   {
-   "k": "ov-19",
-   "innings": 1,
-   "over": 19.99,
-   "txt": "Over 19 — 3 0 0 W 1 Wd W",
+   "k": "2-15.1",
+   "innings": 2,
+   "over": 15.1,
+   "txt": "Ni Kadek Ariani to Jessica Medianesta, out Bowled!! Jessica Medianesta b Ni Kadek Ariani 3(9)",
+   "bat": "Jessica Medianesta",
+   "bowl": "Ni Kadek Ariani",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798535894405
+  },
+  {
+   "k": "ov-14",
+   "innings": 2,
+   "over": 14.99,
+   "txt": "Over 14 — W Wd 2 W 0 0 1",
    "bat": "",
    "bowl": "",
    "tags": [],
    "kind": "over",
-   "runs": 5,
-   "ts": 1798533174107
+   "runs": 4,
+   "ts": 1798535847319
   },
   {
-   "k": "1-19.6",
-   "innings": 1,
-   "over": 19.6,
-   "txt": "Amelia Valdez to Ni Kadek Ariani, 2 runs",
-   "bat": "Ni Kadek Ariani",
-   "bowl": "Amelia Valdez",
+   "k": "2-14.6",
+   "innings": 2,
+   "over": 14.6,
+   "txt": "Maria Corazon to Jessica Medianesta, 1 run",
+   "bat": "Jessica Medianesta",
+   "bowl": "Maria Corazon",
    "tags": [],
-   "ts": 1798533205791
+   "ts": 1798535881099
   },
   {
-   "k": "1-19.5",
-   "innings": 1,
-   "over": 19.5,
-   "txt": "Amelia Valdez to Ni Kadek Ariani, no run",
-   "bat": "Ni Kadek Ariani",
-   "bowl": "Amelia Valdez",
+   "k": "2-14.5",
+   "innings": 2,
+   "over": 14.5,
+   "txt": "Maria Corazon to Jessica Medianesta, no run",
+   "bat": "Jessica Medianesta",
+   "bowl": "Maria Corazon",
    "tags": [],
-   "ts": 1798533203865
+   "ts": 1798535875883
   },
   {
-   "k": "1-19.4",
-   "innings": 1,
-   "over": 19.4,
-   "txt": "Amelia Valdez to Dara Laksmi Paramitha, 1 run",
-   "bat": "Dara A Laksmi Paramitha",
-   "bowl": "Amelia Valdez",
+   "k": "2-14.4",
+   "innings": 2,
+   "over": 14.4,
+   "txt": "Maria Corazon to Jessica Medianesta, no run",
+   "bat": "Jessica Medianesta",
+   "bowl": "Maria Corazon",
    "tags": [],
-   "ts": 1798533203086
+   "ts": 1798535870091
   },
   {
-   "k": "1-19.3",
-   "innings": 1,
-   "over": 19.3,
-   "txt": "Amelia Valdez to Dara Laksmi Paramitha, no run",
-   "bat": "Dara A Laksmi Paramitha",
-   "bowl": "Amelia Valdez",
+   "k": "2-14.3",
+   "innings": 2,
+   "over": 14.3,
+   "txt": "Maria Corazon to Kyte Gullem Keen, 1 run",
+   "bat": "Kyte Gullem Keen",
+   "bowl": "Maria Corazon",
    "tags": [],
-   "ts": 1798533200060
+   "ts": 1798535868096
   },
   {
-   "k": "1-19.2",
-   "innings": 1,
-   "over": 19.2,
-   "txt": "Amelia Valdez to Dara Laksmi Paramitha, no run",
-   "bat": "Dara A Laksmi Paramitha",
-   "bowl": "Amelia Valdez",
+   "k": "2-14.2",
+   "innings": 2,
+   "over": 14.2,
+   "txt": "Maria Corazon to Jessica Medianesta, 1 run",
+   "bat": "Jessica Medianesta",
+   "bowl": "Maria Corazon",
    "tags": [],
-   "ts": 1798533199391
+   "ts": 1798535864013
   },
   {
-   "k": "1-19.1",
-   "innings": 1,
-   "over": 19.1,
-   "txt": "Amelia Valdez to Ni Kadek Ariani, 1 run",
-   "bat": "Ni Kadek Ariani",
-   "bowl": "Amelia Valdez",
+   "k": "2-14.1",
+   "innings": 2,
+   "over": 14.1,
+   "txt": "Maria Corazon to Jessica Medianesta, no run",
+   "bat": "Jessica Medianesta",
+   "bowl": "Maria Corazon",
    "tags": [],
-   "ts": 1798533197613
+   "ts": 1798535862239
   },
   {
-   "k": "ov-18",
-   "innings": 1,
-   "over": 18.99,
-   "txt": "Over 18 — 1 Wd 0 W 0 Wd 0 2",
-   "bat": "",
-   "bowl": "",
+   "k": "2-13.6",
+   "innings": 2,
+   "over": 13.6,
+   "txt": "Lie Qiao to Jessica Medianesta, 1 run",
+   "bat": "Jessica Medianesta",
+   "bowl": "Lie Qiao",
    "tags": [],
-   "kind": "over",
-   "runs": 5,
-   "ts": 1798533151426
+   "ts": 1798535847317
   },
   {
-   "k": "1-18.6",
-   "innings": 1,
-   "over": 18.6,
-   "txt": "Katie Donovan to Kisi Kasse, out Caught by Zoe Wong!! Kisi Kasse c Zoe Wong b Katie Donovan 35(28) [4s-3]",
-   "bat": "Kisi Kasse",
-   "bowl": "Katie Donovan",
+   "k": "2-13.5",
+   "innings": 2,
+   "over": 13.5,
+   "txt": "Lie Qiao to Jessica Medianesta, no run",
+   "bat": "Jessica Medianesta",
+   "bowl": "Lie Qiao",
+   "tags": [],
+   "ts": 1798535844191
+  },
+  {
+   "k": "2-13.4",
+   "innings": 2,
+   "over": 13.4,
+   "txt": "Lie Qiao to Jessica Medianesta, no run",
+   "bat": "Jessica Medianesta",
+   "bowl": "Lie Qiao",
+   "tags": [],
+   "ts": 1798535843540
+  },
+  {
+   "k": "2-13.3",
+   "innings": 2,
+   "over": 13.3,
+   "txt": "Lie Qiao to Jomae Masaya, out Caught by Ni Kadek Ariani!! Jomae Masaya c Ni Kadek Ariani b Lie Qiao 4(17)",
+   "bat": "Jomae Masaya",
+   "bowl": "Lie Qiao",
    "tags": [
     "W"
    ],
-   "ts": 1798533174105
+   "ts": 1798535834585
   },
   {
-   "k": "1-18.5",
-   "innings": 1,
-   "over": 18.5,
-   "txt": "Katie Donovan to Ni Kadek Ariani, 1 run",
-   "bat": "Ni Kadek Ariani",
-   "bowl": "Katie Donovan",
+   "k": "2-13.2",
+   "innings": 2,
+   "over": 13.2,
+   "txt": "Lie Qiao to Jomae Masaya, 2 runs",
+   "bat": "Jomae Masaya",
+   "bowl": "Lie Qiao",
    "tags": [],
-   "ts": 1798533166898
-  },
-  {
-   "k": "1-18.4",
-   "innings": 1,
-   "over": 18.4,
-   "txt": "Katie Donovan to Lie Qiao, out Bowled!! Lie Qiao b Katie Donovan 2(6)",
-   "bat": "Lie Qiao",
-   "bowl": "Katie Donovan",
-   "tags": [
-    "W"
-   ],
-   "ts": 1798533161615
-  },
-  {
-   "k": "1-18.3",
-   "innings": 1,
-   "over": 18.3,
-   "txt": "Katie Donovan to Lie Qiao, no run",
-   "bat": "Lie Qiao",
-   "bowl": "Katie Donovan",
-   "tags": [],
-   "ts": 1798533160096
-  },
-  {
-   "k": "1-18.2",
-   "innings": 1,
-   "over": 18.2,
-   "txt": "Katie Donovan to Lie Qiao, no run",
-   "bat": "Lie Qiao",
-   "bowl": "Katie Donovan",
-   "tags": [],
-   "ts": 1798533159440
-  },
-  {
-   "k": "1-18.1",
-   "innings": 1,
-   "over": 18.1,
-   "txt": "Katie Donovan to Kisi Kasse, 3 runs",
-   "bat": "Kisi Kasse",
-   "bowl": "Katie Donovan",
-   "tags": [],
-   "ts": 1798533158788
-  },
-  {
-   "k": "1-17.6",
-   "innings": 1,
-   "over": 17.6,
-   "txt": "Kyte Gullem Keen to Lie Qiao, 2 runs",
-   "bat": "Lie Qiao",
-   "bowl": "Kyte Gullem Keen",
-   "tags": [],
-   "ts": 1798533151424
+   "ts": 1798535827779
   }
  ],
- "posts": [],
- "innings": [
-  {
-   "team": "Indonesia Women",
-   "short": "IDNW",
-   "runs": 139,
-   "wickets": 9,
-   "overs": 20,
-   "rr": 6.95,
-   "batting": [
-    {
-     "name": "Maria Corazon",
-     "out": "b Jhon Andreano",
-     "runs": 4,
-     "balls": 5,
-     "fours": 0,
-     "sixes": 0,
-     "sr": 80
-    },
-    {
-     "name": "Rahmawati Pangestuti",
-     "out": "c and b Karri Gullem Keen",
-     "runs": 8,
-     "balls": 5,
-     "fours": 1,
-     "sixes": 0,
-     "sr": 160
-    },
-    {
-     "name": "Ni Luh Dewi",
-     "out": "c Kristine Wong b Jhon Andreano",
-     "runs": 1,
-     "balls": 6,
-     "fours": 0,
-     "sixes": 0,
-     "sr": 16.67
-    },
-    {
-     "name": "Ni Putu Ayu Nanda Sakarini",
-     "out": "c Zoe Wong b Jhon Andreano",
-     "runs": 0,
-     "balls": 6,
-     "fours": 0,
-     "sixes": 0,
-     "sr": 0
-    },
-    {
-     "name": "Ni Kadek Fitria Rada Rani",
-     "out": "c Zoe Wong b Elyza Wall",
-     "runs": 37,
-     "balls": 23,
-     "fours": 6,
-     "sixes": 0,
-     "sr": 160.87
-    },
-    {
-     "name": "Desi Wulandari",
-     "out": "c Katie Donovan b Kyte Gullem Keen",
-     "runs": 7,
-     "balls": 9,
-     "fours": 0,
-     "sixes": 0,
-     "sr": 77.78
-    },
-    {
-     "name": "Kisi Kasse",
-     "out": "c Zoe Wong b Katie Donovan",
-     "runs": 35,
-     "balls": 28,
-     "fours": 3,
-     "sixes": 0,
-     "sr": 125
-    },
-    {
-     "name": "Anace Yaung",
-     "out": "c Marianne Edwards b Kyte Gullem Keen",
-     "runs": 19,
-     "balls": 26,
-     "fours": 1,
-     "sixes": 0,
-     "sr": 73.08
-    },
-    {
-     "name": "Lie Qiao",
-     "out": "b Katie Donovan",
-     "runs": 2,
-     "balls": 6,
-     "fours": 0,
-     "sixes": 0,
-     "sr": 33.33
-    },
-    {
-     "name": "Ni Kadek Ariani",
-     "out": "not out",
-     "runs": 4,
-     "balls": 4,
-     "fours": 0,
-     "sixes": 0,
-     "sr": 100
-    },
-    {
-     "name": "Dara A Laksmi Paramitha",
-     "out": "not out",
-     "runs": 1,
-     "balls": 3,
-     "fours": 0,
-     "sixes": 0,
-     "sr": 33.33
-    }
-   ],
-   "bowling": [
-    {
-     "name": "Karri Gullem Keen",
-     "overs": 4,
-     "maidens": 1,
-     "runs": 29,
-     "wickets": 1,
-     "econ": 7.2
-    },
-    {
-     "name": "Jhon Andreano",
-     "overs": 4,
-     "maidens": 0,
-     "runs": 22,
-     "wickets": 3,
-     "econ": 5.5
-    },
-    {
-     "name": "Kyte Gullem Keen",
-     "overs": 4,
-     "maidens": 0,
-     "runs": 24,
-     "wickets": 2,
-     "econ": 6
-    },
-    {
-     "name": "Elyza Wall",
-     "overs": 3,
-     "maidens": 0,
-     "runs": 32,
-     "wickets": 1,
-     "econ": 10.7
-    },
-    {
-     "name": "Kristine Wong",
-     "overs": 1,
-     "maidens": 0,
-     "runs": 5,
-     "wickets": 0,
-     "econ": 5
-    },
-    {
-     "name": "Katie Donovan",
-     "overs": 3,
-     "maidens": 0,
-     "runs": 21,
-     "wickets": 2,
-     "econ": 7
-    },
-    {
-     "name": "Amelia Valdez",
-     "overs": 1,
-     "maidens": 0,
-     "runs": 4,
-     "wickets": 0,
-     "econ": 4
-    }
-   ],
-   "fow": [
-    {
-     "name": "Maria Corazon",
-     "over": 1.2,
-     "runs": 11,
-     "n": 1
-    },
-    {
-     "name": "Rahmawati Pangestuti",
-     "over": 2.1,
-     "runs": 13,
-     "n": 2
-    },
-    {
-     "name": "Ni Luh Dewi",
-     "over": 3.3,
-     "runs": 13,
-     "n": 3
-    },
-    {
-     "name": "Ni Putu Ayu Nanda Sakarini",
-     "over": 3.5,
-     "runs": 14,
-     "n": 4
-    },
-    {
-     "name": "Desi Wulandari",
-     "over": 8.1,
-     "runs": 52,
-     "n": 5
-    },
-    {
-     "name": "Ni Kadek Fitria Rada Rani",
-     "over": 9.2,
-     "runs": 62,
-     "n": 6
-    },
-    {
-     "name": "Anace Yaung",
-     "over": 17.3,
-     "runs": 127,
-     "n": 7
-    },
-    {
-     "name": "Lie Qiao",
-     "over": 18.4,
-     "runs": 133,
-     "n": 8
-    },
-    {
-     "name": "Kisi Kasse",
-     "over": 18.6,
-     "runs": 135,
-     "n": 9
-    }
-   ],
-   "extras": {
-    "byes": 1,
-    "legByes": 1,
-    "noBalls": 1,
-    "penalty": 0,
-    "total": 21,
-    "wides": 18
-   },
-   "batting_team": true,
-   "id": 484
-  }
- ],
- "snap": {
-  "striker": null,
-  "nonstriker": null,
-  "bowler": null,
-  "crr": null,
-  "rrr": null,
-  "target": null,
-  "partnership": null
- }
+ "posts": []
 }

@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-29T14:21:17+05:30",
- "generated_ist": "29 Dec, 02:21 PM IST",
+ "generated": "2026-12-29T16:49:27+05:30",
+ "generated_ist": "29 Dec, 04:49 PM IST",
  "match": {
   "id": "166417",
   "label": "KAR vs ODSA",
@@ -8,8 +8,8 @@
   "series": "Vijay Hazare Trophy Elite 2026-27",
   "venue": "Usha Martin Ground",
   "city": "Ranchi",
-  "state": "In Progress",
-  "status": "Odisha need 190 runs",
+  "state": "Complete",
+  "status": "Karnataka won by 6 runs",
   "start": "8:45 AM",
   "day": "2026-12-29",
   "toss": {
@@ -17,7 +17,7 @@
    "tossWinnerName": "Odisha",
    "decision": "Bowling"
   },
-  "result": "",
+  "result": "Karnataka won by 6 runs",
   "team1": "Karnataka",
   "team2": "Odisha",
   "team1s": "KAR",
@@ -37,650 +37,231 @@
  },
  "balls": [
   {
-   "k": "t-1798533931209",
+   "k": "t-1798542647111",
    "innings": 2,
    "over": 0.0,
-   "txt": "Drinks are on the field now",
+   "txt": "16:38 Local Time, 11:08 GMT, Result: Karnataka won by 6 runs",
    "bat": "ODSA",
    "bowl": "",
    "tags": [],
    "kind": "text",
-   "ts": 1798533931209
+   "ts": 1798542647111
   },
   {
-   "k": "ov-18",
+   "k": "t-1798542645337",
    "innings": 2,
-   "over": 18.99,
-   "txt": "Over 18 — 0 0 0 0 1 0",
+   "over": 0.0,
+   "txt": "Manvanth Kumar L to Kartik Biswal, THATS OUT!! Caught!!",
+   "bat": "Kartik Biswal",
+   "bowl": "Manvanth Kumar L",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798542645337
+  },
+  {
+   "k": "t-1798542110749",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Badal Biswal, right handed bat, comes to the crease",
+   "bat": "Badal Biswal",
+   "bowl": "Manvanth Kumar L",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798542110749
+  },
+  {
+   "k": "t-1798542108117",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Manvanth Kumar L to Ashutosh Chhuria, THATS OUT!! Lbw!!",
+   "bat": "Ashutosh Chhuria",
+   "bowl": "Manvanth Kumar L",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798542108117
+  },
+  {
+   "k": "ov-49",
+   "innings": 2,
+   "over": 49.99,
+   "txt": "Over 49 — 1 L1 0 1 1 1",
    "bat": "",
    "bowl": "",
    "tags": [],
    "kind": "over",
-   "runs": 1,
-   "ts": 1798533874505
+   "runs": 5,
+   "ts": 1798542374693
   },
   {
-   "k": "ov-17",
+   "k": "2-49.3",
    "innings": 2,
-   "over": 17.99,
-   "txt": "Over 17 — 1 1 0 0 1 0",
+   "over": 49.3,
+   "txt": "Manvanth Kumar L to Kartik Biswal, out Caught by Smaran Ravichandran!! Kartik Biswal c Smaran Ravichandran b Manvanth Kumar L 96(91) [4s-10]",
+   "bat": "Kartik Biswal",
+   "bowl": "Manvanth Kumar L",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798542646016
+  },
+  {
+   "k": "2-49.2",
+   "innings": 2,
+   "over": 49.2,
+   "txt": "Manvanth Kumar L to Kartik Biswal, no run",
+   "bat": "Kartik Biswal",
+   "bowl": "Manvanth Kumar L",
+   "tags": [],
+   "ts": 1798542454985
+  },
+  {
+   "k": "2-49.1",
+   "innings": 2,
+   "over": 49.1,
+   "txt": "Manvanth Kumar L to Kartik Biswal, FOUR",
+   "bat": "Kartik Biswal",
+   "bowl": "Manvanth Kumar L",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798542454525
+  },
+  {
+   "k": "ov-48",
+   "innings": 2,
+   "over": 48.99,
+   "txt": "Over 48 — 2 4 1 Wd W 0 0",
    "bat": "",
    "bowl": "",
    "tags": [],
    "kind": "over",
-   "runs": 3,
-   "ts": 1798533734633
+   "runs": 8,
+   "ts": 1798542113808
   },
   {
-   "k": "2-17.6",
+   "k": "2-48.6",
    "innings": 2,
-   "over": 17.6,
-   "txt": "Shreyas Gopal to Swastik Samal, no run",
-   "bat": "Swastik Samal",
-   "bowl": "Shreyas Gopal",
+   "over": 48.6,
+   "txt": "Vidwath Kaverappa to Kartik Biswal, 1 run",
+   "bat": "Kartik Biswal",
+   "bowl": "Vidwath Kaverappa",
    "tags": [],
-   "ts": 1798533874503
+   "ts": 1798542374691
   },
   {
-   "k": "2-17.5",
+   "k": "2-48.5",
    "innings": 2,
-   "over": 17.5,
-   "txt": "Shreyas Gopal to Subhranshu Senapati, 1 run",
-   "bat": "Subhranshu Senapati",
-   "bowl": "Shreyas Gopal",
+   "over": 48.5,
+   "txt": "Vidwath Kaverappa to Badal Biswal, 1 run",
+   "bat": "Badal Biswal",
+   "bowl": "Vidwath Kaverappa",
    "tags": [],
-   "ts": 1798533867913
+   "ts": 1798542373049
   },
   {
-   "k": "2-17.4",
+   "k": "2-48.4",
    "innings": 2,
-   "over": 17.4,
-   "txt": "Shreyas Gopal to Subhranshu Senapati, no run",
-   "bat": "Subhranshu Senapati",
-   "bowl": "Shreyas Gopal",
+   "over": 48.4,
+   "txt": "Vidwath Kaverappa to Kartik Biswal, 1 run",
+   "bat": "Kartik Biswal",
+   "bowl": "Vidwath Kaverappa",
    "tags": [],
-   "ts": 1798533866162
+   "ts": 1798542321373
   },
   {
-   "k": "2-17.3",
+   "k": "2-48.3",
    "innings": 2,
-   "over": 17.3,
-   "txt": "Shreyas Gopal to Subhranshu Senapati, no run",
-   "bat": "Subhranshu Senapati",
-   "bowl": "Shreyas Gopal",
+   "over": 48.3,
+   "txt": "Vidwath Kaverappa to Kartik Biswal, no run",
+   "bat": "Kartik Biswal",
+   "bowl": "Vidwath Kaverappa",
    "tags": [],
-   "ts": 1798533762563
+   "ts": 1798542256516
   },
   {
-   "k": "2-17.2",
+   "k": "2-48.2",
    "innings": 2,
-   "over": 17.2,
-   "txt": "Shreyas Gopal to Subhranshu Senapati, no run",
-   "bat": "Subhranshu Senapati",
-   "bowl": "Shreyas Gopal",
+   "over": 48.2,
+   "txt": "Vidwath Kaverappa to Badal Biswal, leg byes, 1 run",
+   "bat": "Badal Biswal",
+   "bowl": "Vidwath Kaverappa",
    "tags": [],
-   "ts": 1798533762073
+   "ts": 1798542255241
   },
   {
-   "k": "2-17.1",
+   "k": "2-48.1",
    "innings": 2,
-   "over": 17.1,
-   "txt": "Shreyas Gopal to Subhranshu Senapati, no run",
-   "bat": "Subhranshu Senapati",
-   "bowl": "Shreyas Gopal",
+   "over": 48.1,
+   "txt": "Vidwath Kaverappa to Kartik Biswal, 1 run",
+   "bat": "Kartik Biswal",
+   "bowl": "Vidwath Kaverappa",
    "tags": [],
-   "ts": 1798533761521
+   "ts": 1798542201712
   },
   {
-   "k": "ov-16",
+   "k": "2-47.6",
    "innings": 2,
-   "over": 16.99,
-   "txt": "Over 16 — 1 1 1 1 1 1",
-   "bat": "",
-   "bowl": "",
+   "over": 47.6,
+   "txt": "Manvanth Kumar L to Badal Biswal, no run",
+   "bat": "Badal Biswal",
+   "bowl": "Manvanth Kumar L",
    "tags": [],
-   "kind": "over",
-   "runs": 6,
-   "ts": 1798533526632
+   "ts": 1798542113806
   },
   {
-   "k": "2-16.6",
+   "k": "2-47.5",
    "innings": 2,
-   "over": 16.6,
-   "txt": "Shreesha Achar to Swastik Samal, no run",
-   "bat": "Swastik Samal",
-   "bowl": "Shreesha Achar",
+   "over": 47.5,
+   "txt": "Manvanth Kumar L to Badal Biswal, no run",
+   "bat": "Badal Biswal",
+   "bowl": "Manvanth Kumar L",
    "tags": [],
-   "ts": 1798533734631
+   "ts": 1798542113408
   },
   {
-   "k": "2-16.5",
+   "k": "2-47.4",
    "innings": 2,
-   "over": 16.5,
-   "txt": "Shreesha Achar to Subhranshu Senapati, 1 run",
-   "bat": "Subhranshu Senapati",
-   "bowl": "Shreesha Achar",
-   "tags": [],
-   "ts": 1798533633405
+   "over": 47.4,
+   "txt": "Manvanth Kumar L to Ashutosh Chhuria, out Lbw!! Ashutosh Chhuria lbw b Manvanth Kumar L 0(2)",
+   "bat": "Ashutosh Chhuria",
+   "bowl": "Manvanth Kumar L",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798542109086
   },
   {
-   "k": "2-16.4",
+   "k": "2-47.3",
    "innings": 2,
-   "over": 16.4,
-   "txt": "Shreesha Achar to Subhranshu Senapati, no run",
-   "bat": "Subhranshu Senapati",
-   "bowl": "Shreesha Achar",
+   "over": 47.3,
+   "txt": "Manvanth Kumar L to Kartik Biswal, 1 run",
+   "bat": "Kartik Biswal",
+   "bowl": "Manvanth Kumar L",
    "tags": [],
-   "ts": 1798533630641
+   "ts": 1798541944431
   },
   {
-   "k": "2-16.3",
+   "k": "2-47.2",
    "innings": 2,
-   "over": 16.3,
-   "txt": "Shreesha Achar to Subhranshu Senapati, no run",
-   "bat": "Subhranshu Senapati",
-   "bowl": "Shreesha Achar",
-   "tags": [],
-   "ts": 1798533630287
+   "over": 47.2,
+   "txt": "Manvanth Kumar L to Kartik Biswal, FOUR",
+   "bat": "Kartik Biswal",
+   "bowl": "Manvanth Kumar L",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798541874789
   },
   {
-   "k": "2-16.2",
+   "k": "2-47.1",
    "innings": 2,
-   "over": 16.2,
-   "txt": "Shreesha Achar to Swastik Samal, 1 run",
-   "bat": "Swastik Samal",
-   "bowl": "Shreesha Achar",
+   "over": 47.1,
+   "txt": "Manvanth Kumar L to Kartik Biswal, 2 runs",
+   "bat": "Kartik Biswal",
+   "bowl": "Manvanth Kumar L",
    "tags": [],
-   "ts": 1798533629924
-  },
-  {
-   "k": "2-16.1",
-   "innings": 2,
-   "over": 16.1,
-   "txt": "Shreesha Achar to Subhranshu Senapati, 1 run",
-   "bat": "Subhranshu Senapati",
-   "bowl": "Shreesha Achar",
-   "tags": [],
-   "ts": 1798533535784
-  },
-  {
-   "k": "ov-15",
-   "innings": 2,
-   "over": 15.99,
-   "txt": "Over 15 — 0 1 0 1 1 1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 4,
-   "ts": 1798533506034
-  },
-  {
-   "k": "2-15.6",
-   "innings": 2,
-   "over": 15.6,
-   "txt": "Shreyas Gopal to Subhranshu Senapati, 1 run",
-   "bat": "Subhranshu Senapati",
-   "bowl": "Shreyas Gopal",
-   "tags": [],
-   "ts": 1798533526630
-  },
-  {
-   "k": "2-15.5",
-   "innings": 2,
-   "over": 15.5,
-   "txt": "Shreyas Gopal to Swastik Samal, 1 run",
-   "bat": "Swastik Samal",
-   "bowl": "Shreyas Gopal",
-   "tags": [],
-   "ts": 1798533525225
-  },
-  {
-   "k": "2-15.4",
-   "innings": 2,
-   "over": 15.4,
-   "txt": "Shreyas Gopal to Subhranshu Senapati, 1 run",
-   "bat": "Subhranshu Senapati",
-   "bowl": "Shreyas Gopal",
-   "tags": [],
-   "ts": 1798533523446
-  },
-  {
-   "k": "2-15.3",
-   "innings": 2,
-   "over": 15.3,
-   "txt": "Shreyas Gopal to Swastik Samal, 1 run",
-   "bat": "Swastik Samal",
-   "bowl": "Shreyas Gopal",
-   "tags": [],
-   "ts": 1798533521881
-  },
-  {
-   "k": "2-15.2",
-   "innings": 2,
-   "over": 15.2,
-   "txt": "Shreyas Gopal to Subhranshu Senapati, 1 run",
-   "bat": "Subhranshu Senapati",
-   "bowl": "Shreyas Gopal",
-   "tags": [],
-   "ts": 1798533518965
-  },
-  {
-   "k": "2-15.1",
-   "innings": 2,
-   "over": 15.1,
-   "txt": "Shreyas Gopal to Swastik Samal, 1 run",
-   "bat": "Swastik Samal",
-   "bowl": "Shreyas Gopal",
-   "tags": [],
-   "ts": 1798533517504
-  },
-  {
-   "k": "2-14.6",
-   "innings": 2,
-   "over": 14.6,
-   "txt": "Shreesha Achar to Swastik Samal, 1 run",
-   "bat": "Swastik Samal",
-   "bowl": "Shreesha Achar",
-   "tags": [],
-   "ts": 1798533506032
-  },
-  {
-   "k": "2-14.5",
-   "innings": 2,
-   "over": 14.5,
-   "txt": "Shreesha Achar to Subhranshu Senapati, 1 run",
-   "bat": "Subhranshu Senapati",
-   "bowl": "Shreesha Achar",
-   "tags": [],
-   "ts": 1798533245820
-  },
-  {
-   "k": "2-14.4",
-   "innings": 2,
-   "over": 14.4,
-   "txt": "Shreesha Achar to Swastik Samal, 1 run",
-   "bat": "Swastik Samal",
-   "bowl": "Shreesha Achar",
-   "tags": [],
-   "ts": 1798533242767
-  },
-  {
-   "k": "2-14.3",
-   "innings": 2,
-   "over": 14.3,
-   "txt": "Shreesha Achar to Swastik Samal, no run",
-   "bat": "Swastik Samal",
-   "bowl": "Shreesha Achar",
-   "tags": [],
-   "ts": 1798533241129
-  },
-  {
-   "k": "2-14.2",
-   "innings": 2,
-   "over": 14.2,
-   "txt": "Shreesha Achar to Subhranshu Senapati, 1 run",
-   "bat": "Subhranshu Senapati",
-   "bowl": "Shreesha Achar",
-   "tags": [],
-   "ts": 1798533240692
+   "ts": 1798541796974
   }
  ],
- "posts": [],
- "innings": [
-  {
-   "team": "Karnataka",
-   "short": "KAR",
-   "runs": 285,
-   "wickets": 9,
-   "overs": 50,
-   "rr": 5.7,
-   "batting": [
-    {
-     "name": "Nikin Jose",
-     "out": "c and b Lalit M Yadav",
-     "runs": 0,
-     "balls": 1,
-     "fours": 0,
-     "sixes": 0,
-     "sr": 0
-    },
-    {
-     "name": "Mayank Agarwal",
-     "out": "b Sambit S Baral",
-     "runs": 28,
-     "balls": 36,
-     "fours": 1,
-     "sixes": 3,
-     "sr": 77.78
-    },
-    {
-     "name": "Karun Nair",
-     "out": "c Badal Biswal b Lalit M Yadav",
-     "runs": 140,
-     "balls": 136,
-     "fours": 15,
-     "sixes": 2,
-     "sr": 102.94
-    },
-    {
-     "name": "KV Aneesh",
-     "out": "c Bikram Samal b Sambit S Baral",
-     "runs": 4,
-     "balls": 12,
-     "fours": 0,
-     "sixes": 0,
-     "sr": 33.33
-    },
-    {
-     "name": "Smaran Ravichandran",
-     "out": "c Swastik Samal b Sambit S Baral",
-     "runs": 49,
-     "balls": 57,
-     "fours": 3,
-     "sixes": 2,
-     "sr": 85.96
-    },
-    {
-     "name": "Anvay Dravid",
-     "out": "c Bikram Samal b Saswat Mohanty",
-     "runs": 1,
-     "balls": 5,
-     "fours": 0,
-     "sixes": 0,
-     "sr": 20
-    },
-    {
-     "name": "Manvanth Kumar L",
-     "out": "c Bikram Samal b Lalit M Yadav",
-     "runs": 6,
-     "balls": 12,
-     "fours": 0,
-     "sixes": 0,
-     "sr": 50
-    },
-    {
-     "name": "Shreyas Gopal",
-     "out": "c Ashutosh Chhuria b Lalit M Yadav",
-     "runs": 27,
-     "balls": 33,
-     "fours": 2,
-     "sixes": 0,
-     "sr": 81.82
-    },
-    {
-     "name": "Abhilash Shetty",
-     "out": "c Anil Parida b Ashutosh Chhuria",
-     "runs": 2,
-     "balls": 3,
-     "fours": 0,
-     "sixes": 0,
-     "sr": 66.67
-    },
-    {
-     "name": "Vidwath Kaverappa",
-     "out": "not out",
-     "runs": 1,
-     "balls": 1,
-     "fours": 0,
-     "sixes": 0,
-     "sr": 100
-    },
-    {
-     "name": "Shreesha Achar",
-     "out": "not out",
-     "runs": 7,
-     "balls": 4,
-     "fours": 1,
-     "sixes": 0,
-     "sr": 175
-    }
-   ],
-   "bowling": [
-    {
-     "name": "Lalit M Yadav",
-     "overs": 9,
-     "maidens": 0,
-     "runs": 52,
-     "wickets": 4,
-     "econ": 5.8
-    },
-    {
-     "name": "Ashutosh Chhuria",
-     "overs": 9,
-     "maidens": 0,
-     "runs": 47,
-     "wickets": 1,
-     "econ": 5.2
-    },
-    {
-     "name": "Sambit S Baral",
-     "overs": 10,
-     "maidens": 1,
-     "runs": 53,
-     "wickets": 3,
-     "econ": 5.3
-    },
-    {
-     "name": "Badal Biswal",
-     "overs": 10,
-     "maidens": 0,
-     "runs": 45,
-     "wickets": 0,
-     "econ": 4.5
-    },
-    {
-     "name": "Swastik Samal",
-     "overs": 2,
-     "maidens": 0,
-     "runs": 14,
-     "wickets": 0,
-     "econ": 7
-    },
-    {
-     "name": "Kartik Biswal",
-     "overs": 3,
-     "maidens": 0,
-     "runs": 24,
-     "wickets": 0,
-     "econ": 8
-    },
-    {
-     "name": "Saswat Mohanty",
-     "overs": 7,
-     "maidens": 0,
-     "runs": 48,
-     "wickets": 1,
-     "econ": 6.9
-    }
-   ],
-   "fow": [
-    {
-     "name": "Nikin Jose ",
-     "over": 0.1,
-     "runs": 0,
-     "n": 1
-    },
-    {
-     "name": "Mayank Agarwal",
-     "over": 9.5,
-     "runs": 50,
-     "n": 2
-    },
-    {
-     "name": "KV Aneesh",
-     "over": 13.3,
-     "runs": 58,
-     "n": 3
-    },
-    {
-     "name": "Smaran Ravichandran",
-     "over": 31.3,
-     "runs": 164,
-     "n": 4
-    },
-    {
-     "name": "Anvay Dravid",
-     "over": 32.6,
-     "runs": 167,
-     "n": 5
-    },
-    {
-     "name": "Manvanth Kumar L",
-     "over": 35.5,
-     "runs": 180,
-     "n": 6
-    },
-    {
-     "name": "Shreyas Gopal",
-     "over": 47.6,
-     "runs": 272,
-     "n": 7
-    },
-    {
-     "name": "Abhilash Shetty",
-     "over": 48.6,
-     "runs": 277,
-     "n": 8
-    },
-    {
-     "name": "Karun Nair",
-     "over": 49.1,
-     "runs": 277,
-     "n": 9
-    }
-   ],
-   "extras": {
-    "byes": 1,
-    "legByes": 1,
-    "noBalls": 0,
-    "penalty": 0,
-    "total": 20,
-    "wides": 18
-   },
-   "batting_team": false,
-   "id": 128
-  },
-  {
-   "team": "Odisha",
-   "short": "ODSA",
-   "runs": 96,
-   "wickets": 2,
-   "overs": 18,
-   "rr": 5.33,
-   "batting": [
-    {
-     "name": "Gourav Choudhury",
-     "out": "c Anvay Dravid b Abhilash Shetty",
-     "runs": 0,
-     "balls": 7,
-     "fours": 0,
-     "sixes": 0,
-     "sr": 0
-    },
-    {
-     "name": "Swastik Samal",
-     "out": "batting",
-     "runs": 65,
-     "balls": 50,
-     "fours": 10,
-     "sixes": 1,
-     "sr": 130
-    },
-    {
-     "name": "Bikram Samal",
-     "out": "c Manvanth Kumar L b Vidwath Kaverappa",
-     "runs": 1,
-     "balls": 4,
-     "fours": 0,
-     "sixes": 0,
-     "sr": 25
-    },
-    {
-     "name": "Subhranshu Senapati",
-     "out": "batting",
-     "runs": 29,
-     "balls": 47,
-     "fours": 2,
-     "sixes": 0,
-     "sr": 61.7
-    }
-   ],
-   "bowling": [
-    {
-     "name": "Vidwath Kaverappa",
-     "overs": 5,
-     "maidens": 1,
-     "runs": 25,
-     "wickets": 1,
-     "econ": 5
-    },
-    {
-     "name": "Abhilash Shetty",
-     "overs": 4,
-     "maidens": 1,
-     "runs": 29,
-     "wickets": 1,
-     "econ": 7.2
-    },
-    {
-     "name": "Manvanth Kumar L",
-     "overs": 1,
-     "maidens": 0,
-     "runs": 11,
-     "wickets": 0,
-     "econ": 11
-    },
-    {
-     "name": "Shreesha Achar",
-     "overs": 4,
-     "maidens": 0,
-     "runs": 17,
-     "wickets": 0,
-     "econ": 4.2
-    },
-    {
-     "name": "Shreyas Gopal",
-     "overs": 4,
-     "maidens": 0,
-     "runs": 13,
-     "wickets": 0,
-     "econ": 3.2
-    }
-   ],
-   "fow": [
-    {
-     "name": "Gourav Choudhury",
-     "over": 1.5,
-     "runs": 5,
-     "n": 1
-    },
-    {
-     "name": "Bikram Samal",
-     "over": 2.5,
-     "runs": 8,
-     "n": 2
-    }
-   ],
-   "extras": {
-    "byes": 0,
-    "legByes": 1,
-    "noBalls": 0,
-    "penalty": 0,
-    "total": 1,
-    "wides": 0
-   },
-   "batting_team": true,
-   "id": 249
-  }
- ],
- "snap": {
-  "striker": null,
-  "nonstriker": null,
-  "bowler": null,
-  "crr": null,
-  "rrr": null,
-  "target": null,
-  "partnership": null
- }
+ "posts": []
 }

@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-29T14:21:14+05:30",
- "generated_ist": "29 Dec, 02:21 PM IST",
+ "generated": "2026-12-29T16:49:24+05:30",
+ "generated_ist": "29 Dec, 04:49 PM IST",
  "match": {
   "id": "166387",
   "label": "PUN vs RAJ",
@@ -8,8 +8,8 @@
   "series": "Vijay Hazare Trophy Elite 2026-27",
   "venue": "ADSA Railways Cricket Ground",
   "city": "Ahmedabad",
-  "state": "In Progress",
-  "status": "Rajasthan need 127 runs",
+  "state": "Complete",
+  "status": "Rajasthan won by 7 wkts",
   "start": "9:00 AM",
   "day": "2026-12-29",
   "toss": {
@@ -17,7 +17,7 @@
    "tossWinnerName": "Punjab",
    "decision": "Batting"
   },
-  "result": "",
+  "result": "Rajasthan won by 7 wkts",
   "team1": "Punjab",
   "team2": "Rajasthan",
   "team1s": "PUN",
@@ -37,559 +37,244 @@
  },
  "balls": [
   {
-   "k": "ov-18",
+   "k": "t-1798540242888",
    "innings": 2,
-   "over": 18.99,
-   "txt": "Over 18 — 1 1 1 6 1 1",
+   "over": 0.0,
+   "txt": "Result - Rajasthan won by 7 wkts",
+   "bat": "RAJ",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798540242888
+  },
+  {
+   "k": "ov-42",
+   "innings": 2,
+   "over": 42.99,
+   "txt": "Over 42 — 0 1 1 4 2 1",
    "bat": "",
    "bowl": "",
    "tags": [],
    "kind": "over",
-   "runs": 11,
-   "ts": 1798533771317
+   "runs": 9,
+   "ts": 1798540042687
   },
   {
-   "k": "ov-17",
+   "k": "2-42.1",
    "innings": 2,
-   "over": 17.99,
-   "txt": "Over 17 — 0 1 0 0 0 0",
+   "over": 42.1,
+   "txt": "Harpreet Brar to Karan Lamba, 1 run",
+   "bat": "Karan Lamba",
+   "bowl": "Harpreet Brar",
+   "tags": [],
+   "ts": 1798540047129
+  },
+  {
+   "k": "ov-41",
+   "innings": 2,
+   "over": 41.99,
+   "txt": "Over 41 — 0 1 1 0 0 0",
    "bat": "",
    "bowl": "",
    "tags": [],
    "kind": "over",
-   "runs": 1,
-   "ts": 1798533755897
+   "runs": 2,
+   "ts": 1798539849867
   },
   {
-   "k": "2-17.6",
+   "k": "2-41.6",
    "innings": 2,
-   "over": 17.6,
-   "txt": "Harpreet Brar to Mahipal Lomror, 1 run",
-   "bat": "Mahipal Lomror",
-   "bowl": "Harpreet Brar",
+   "over": 41.6,
+   "txt": "Havneet Singh to Karan Lamba, 1 run",
+   "bat": "Karan Lamba",
+   "bowl": "Havneet Singh",
    "tags": [],
-   "ts": 1798533771315
+   "ts": 1798540042685
   },
   {
-   "k": "2-17.5",
+   "k": "2-41.5",
    "innings": 2,
-   "over": 17.5,
-   "txt": "Harpreet Brar to Sachin Yadav, 1 run",
-   "bat": "Sachin Yadav",
-   "bowl": "Harpreet Brar",
+   "over": 41.5,
+   "txt": "Havneet Singh to Karan Lamba, 2 runs",
+   "bat": "Karan Lamba",
+   "bowl": "Havneet Singh",
    "tags": [],
-   "ts": 1798533768519
+   "ts": 1798539877136
   },
   {
-   "k": "2-17.4",
+   "k": "2-41.4",
    "innings": 2,
-   "over": 17.4,
-   "txt": "Harpreet Brar to Sachin Yadav, SIX",
-   "bat": "Sachin Yadav",
-   "bowl": "Harpreet Brar",
-   "tags": [
-    "6"
-   ],
-   "ts": 1798533766572
-  },
-  {
-   "k": "2-17.3",
-   "innings": 2,
-   "over": 17.3,
-   "txt": "Harpreet Brar to Mahipal Lomror, 1 run",
-   "bat": "Mahipal Lomror",
-   "bowl": "Harpreet Brar",
-   "tags": [],
-   "ts": 1798533764468
-  },
-  {
-   "k": "2-17.2",
-   "innings": 2,
-   "over": 17.2,
-   "txt": "Harpreet Brar to Sachin Yadav, 1 run",
-   "bat": "Sachin Yadav",
-   "bowl": "Harpreet Brar",
-   "tags": [],
-   "ts": 1798533762154
-  },
-  {
-   "k": "2-17.1",
-   "innings": 2,
-   "over": 17.1,
-   "txt": "Harpreet Brar to Mahipal Lomror, 1 run",
-   "bat": "Mahipal Lomror",
-   "bowl": "Harpreet Brar",
-   "tags": [],
-   "ts": 1798533759840
-  },
-  {
-   "k": "ov-16",
-   "innings": 2,
-   "over": 16.99,
-   "txt": "Over 16 — 1 1 1 0 4 0",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 7,
-   "ts": 1798533741502
-  },
-  {
-   "k": "2-16.6",
-   "innings": 2,
-   "over": 16.6,
-   "txt": "Arjun Rajput to Sachin Yadav, no run",
-   "bat": "Sachin Yadav",
-   "bowl": "Arjun Rajput",
-   "tags": [],
-   "ts": 1798533755895
-  },
-  {
-   "k": "2-16.5",
-   "innings": 2,
-   "over": 16.5,
-   "txt": "Arjun Rajput to Sachin Yadav, no run",
-   "bat": "Sachin Yadav",
-   "bowl": "Arjun Rajput",
-   "tags": [],
-   "ts": 1798533752795
-  },
-  {
-   "k": "2-16.4",
-   "innings": 2,
-   "over": 16.4,
-   "txt": "Arjun Rajput to Sachin Yadav, no run",
-   "bat": "Sachin Yadav",
-   "bowl": "Arjun Rajput",
-   "tags": [],
-   "ts": 1798533750129
-  },
-  {
-   "k": "2-16.3",
-   "innings": 2,
-   "over": 16.3,
-   "txt": "Arjun Rajput to Sachin Yadav, no run",
-   "bat": "Sachin Yadav",
-   "bowl": "Arjun Rajput",
-   "tags": [],
-   "ts": 1798533748132
-  },
-  {
-   "k": "2-16.2",
-   "innings": 2,
-   "over": 16.2,
-   "txt": "Arjun Rajput to Mahipal Lomror, 1 run",
-   "bat": "Mahipal Lomror",
-   "bowl": "Arjun Rajput",
-   "tags": [],
-   "ts": 1798533746047
-  },
-  {
-   "k": "2-16.1",
-   "innings": 2,
-   "over": 16.1,
-   "txt": "Arjun Rajput to Mahipal Lomror, no run",
-   "bat": "Mahipal Lomror",
-   "bowl": "Arjun Rajput",
-   "tags": [],
-   "ts": 1798533744364
-  },
-  {
-   "k": "ov-15",
-   "innings": 2,
-   "over": 15.99,
-   "txt": "Over 15 — 6 1 1 1 1 1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 11,
-   "ts": 1798533724738
-  },
-  {
-   "k": "2-15.6",
-   "innings": 2,
-   "over": 15.6,
-   "txt": "Harpreet Brar to Sachin Yadav, no run",
-   "bat": "Sachin Yadav",
-   "bowl": "Harpreet Brar",
-   "tags": [],
-   "ts": 1798533741500
-  },
-  {
-   "k": "2-15.5",
-   "innings": 2,
-   "over": 15.5,
-   "txt": "Harpreet Brar to Sachin Yadav, FOUR",
-   "bat": "Sachin Yadav",
-   "bowl": "Harpreet Brar",
+   "over": 41.4,
+   "txt": "Havneet Singh to Karan Lamba, FOUR",
+   "bat": "Karan Lamba",
+   "bowl": "Havneet Singh",
    "tags": [
     "4"
    ],
-   "ts": 1798533738786
+   "ts": 1798539859658
   },
   {
-   "k": "2-15.4",
+   "k": "2-41.3",
    "innings": 2,
-   "over": 15.4,
-   "txt": "Harpreet Brar to Sachin Yadav, no run",
-   "bat": "Sachin Yadav",
+   "over": 41.3,
+   "txt": "Havneet Singh to Raj Sharma, 1 run",
+   "bat": "Raj Sharma",
+   "bowl": "Havneet Singh",
+   "tags": [],
+   "ts": 1798539857433
+  },
+  {
+   "k": "2-41.2",
+   "innings": 2,
+   "over": 41.2,
+   "txt": "Havneet Singh to Karan Lamba, 1 run",
+   "bat": "Karan Lamba",
+   "bowl": "Havneet Singh",
+   "tags": [],
+   "ts": 1798539855157
+  },
+  {
+   "k": "2-41.1",
+   "innings": 2,
+   "over": 41.1,
+   "txt": "Havneet Singh to Karan Lamba, no run",
+   "bat": "Karan Lamba",
+   "bowl": "Havneet Singh",
+   "tags": [],
+   "ts": 1798539852862
+  },
+  {
+   "k": "ov-40",
+   "innings": 2,
+   "over": 40.99,
+   "txt": "Over 40 — 1 0 0 1 1 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 4,
+   "ts": 1798539828108
+  },
+  {
+   "k": "2-40.6",
+   "innings": 2,
+   "over": 40.6,
+   "txt": "Harpreet Brar to Raj Sharma, no run",
+   "bat": "Raj Sharma",
    "bowl": "Harpreet Brar",
    "tags": [],
-   "ts": 1798533736447
+   "ts": 1798539849865
   },
   {
-   "k": "2-15.3",
+   "k": "2-40.5",
    "innings": 2,
-   "over": 15.3,
-   "txt": "Harpreet Brar to Mahipal Lomror, 1 run",
-   "bat": "Mahipal Lomror",
+   "over": 40.5,
+   "txt": "Harpreet Brar to Raj Sharma, no run",
+   "bat": "Raj Sharma",
    "bowl": "Harpreet Brar",
    "tags": [],
-   "ts": 1798533734420
+   "ts": 1798539846146
   },
   {
-   "k": "2-15.2",
+   "k": "2-40.4",
    "innings": 2,
-   "over": 15.2,
-   "txt": "Harpreet Brar to Sachin Yadav, 1 run",
-   "bat": "Sachin Yadav",
+   "over": 40.4,
+   "txt": "Harpreet Brar to Raj Sharma, no run",
+   "bat": "Raj Sharma",
    "bowl": "Harpreet Brar",
    "tags": [],
-   "ts": 1798533732081
+   "ts": 1798539838280
   },
   {
-   "k": "2-15.1",
+   "k": "2-40.3",
    "innings": 2,
-   "over": 15.1,
-   "txt": "Harpreet Brar to Mahipal Lomror, 1 run",
-   "bat": "Mahipal Lomror",
+   "over": 40.3,
+   "txt": "Harpreet Brar to Karan Lamba, 1 run",
+   "bat": "Karan Lamba",
    "bowl": "Harpreet Brar",
    "tags": [],
-   "ts": 1798533729525
+   "ts": 1798539835959
   },
   {
-   "k": "2-14.6",
+   "k": "2-40.2",
    "innings": 2,
-   "over": 14.6,
-   "txt": "Arjun Rajput to Mahipal Lomror, 1 run",
-   "bat": "Mahipal Lomror",
-   "bowl": "Arjun Rajput",
+   "over": 40.2,
+   "txt": "Harpreet Brar to Raj Sharma, 1 run",
+   "bat": "Raj Sharma",
+   "bowl": "Harpreet Brar",
    "tags": [],
-   "ts": 1798533724736
+   "ts": 1798539833512
   },
   {
-   "k": "2-14.5",
+   "k": "2-40.1",
    "innings": 2,
-   "over": 14.5,
-   "txt": "Arjun Rajput to Sachin Yadav, 1 run",
-   "bat": "Sachin Yadav",
-   "bowl": "Arjun Rajput",
+   "over": 40.1,
+   "txt": "Harpreet Brar to Raj Sharma, no run",
+   "bat": "Raj Sharma",
+   "bowl": "Harpreet Brar",
    "tags": [],
-   "ts": 1798533721126
+   "ts": 1798539831193
+  },
+  {
+   "k": "2-39.6",
+   "innings": 2,
+   "over": 39.6,
+   "txt": "Havneet Singh to Raj Sharma, 1 run",
+   "bat": "Raj Sharma",
+   "bowl": "Havneet Singh",
+   "tags": [],
+   "ts": 1798539828106
+  },
+  {
+   "k": "2-39.5",
+   "innings": 2,
+   "over": 39.5,
+   "txt": "Havneet Singh to Karan Lamba, 1 run",
+   "bat": "Karan Lamba",
+   "bowl": "Havneet Singh",
+   "tags": [],
+   "ts": 1798539825705
+  },
+  {
+   "k": "2-39.4",
+   "innings": 2,
+   "over": 39.4,
+   "txt": "Havneet Singh to Raj Sharma, 1 run",
+   "bat": "Raj Sharma",
+   "bowl": "Havneet Singh",
+   "tags": [],
+   "ts": 1798539549817
+  },
+  {
+   "k": "2-39.3",
+   "innings": 2,
+   "over": 39.3,
+   "txt": "Havneet Singh to Raj Sharma, no run",
+   "bat": "Raj Sharma",
+   "bowl": "Havneet Singh",
+   "tags": [],
+   "ts": 1798539546001
+  },
+  {
+   "k": "2-39.2",
+   "innings": 2,
+   "over": 39.2,
+   "txt": "Havneet Singh to Raj Sharma, no run",
+   "bat": "Raj Sharma",
+   "bowl": "Havneet Singh",
+   "tags": [],
+   "ts": 1798539543722
+  },
+  {
+   "k": "2-39.1",
+   "innings": 2,
+   "over": 39.1,
+   "txt": "Havneet Singh to Karan Lamba, 1 run",
+   "bat": "Karan Lamba",
+   "bowl": "Havneet Singh",
+   "tags": [],
+   "ts": 1798539541421
   }
  ],
- "posts": [],
- "innings": [
-  {
-   "team": "Punjab",
-   "short": "PUN",
-   "runs": 264,
-   "wickets": 8,
-   "overs": 50,
-   "rr": 5.28,
-   "batting": [
-    {
-     "name": "Sahaj Dhawan",
-     "out": "lbw b Manav Suthar",
-     "runs": 22,
-     "balls": 40,
-     "fours": 2,
-     "sixes": 0,
-     "sr": 55
-    },
-    {
-     "name": "Prabhsimran Singh",
-     "out": "b Sharwan Godara",
-     "runs": 22,
-     "balls": 31,
-     "fours": 5,
-     "sixes": 0,
-     "sr": 70.97
-    },
-    {
-     "name": "Anmolpreet Singh",
-     "out": "c and b Mahipal Lomror",
-     "runs": 13,
-     "balls": 13,
-     "fours": 1,
-     "sixes": 0,
-     "sr": 100
-    },
-    {
-     "name": "Uday Saharan",
-     "out": "b Manav Suthar",
-     "runs": 16,
-     "balls": 12,
-     "fours": 1,
-     "sixes": 1,
-     "sr": 133.33
-    },
-    {
-     "name": "Arjun Rajput",
-     "out": "run out (Sharwan Godara)",
-     "runs": 44,
-     "balls": 35,
-     "fours": 5,
-     "sixes": 1,
-     "sr": 125.71
-    },
-    {
-     "name": "Ramandeep Singh",
-     "out": "lbw b Mahipal Lomror",
-     "runs": 36,
-     "balls": 41,
-     "fours": 1,
-     "sixes": 1,
-     "sr": 87.8
-    },
-    {
-     "name": "Sanvir Singh",
-     "out": "st Rajkumar Saini b Mahipal Lomror",
-     "runs": 3,
-     "balls": 13,
-     "fours": 0,
-     "sixes": 0,
-     "sr": 23.08
-    },
-    {
-     "name": "Harpreet Brar",
-     "out": "not out",
-     "runs": 89,
-     "balls": 83,
-     "fours": 13,
-     "sixes": 2,
-     "sr": 107.23
-    },
-    {
-     "name": "Sukhdeep Bajwa",
-     "out": "b Sharwan Godara",
-     "runs": 11,
-     "balls": 13,
-     "fours": 0,
-     "sixes": 1,
-     "sr": 84.62
-    },
-    {
-     "name": "Havneet Singh",
-     "out": "not out",
-     "runs": 0,
-     "balls": 19,
-     "fours": 0,
-     "sixes": 0,
-     "sr": 0
-    }
-   ],
-   "bowling": [
-    {
-     "name": "Manav Suthar",
-     "overs": 10,
-     "maidens": 2,
-     "runs": 36,
-     "wickets": 2,
-     "econ": 3.6
-    },
-    {
-     "name": "Sharwan Godara",
-     "overs": 10,
-     "maidens": 0,
-     "runs": 60,
-     "wickets": 2,
-     "econ": 6
-    },
-    {
-     "name": "Mohit Changra",
-     "overs": 6,
-     "maidens": 1,
-     "runs": 25,
-     "wickets": 0,
-     "econ": 4.2
-    },
-    {
-     "name": "Mahipal Lomror",
-     "overs": 10,
-     "maidens": 0,
-     "runs": 55,
-     "wickets": 3,
-     "econ": 5.5
-    },
-    {
-     "name": "Ansh Chaturvedi",
-     "overs": 10,
-     "maidens": 1,
-     "runs": 56,
-     "wickets": 0,
-     "econ": 5.6
-    },
-    {
-     "name": "Sachin Yadav",
-     "overs": 4,
-     "maidens": 0,
-     "runs": 28,
-     "wickets": 0,
-     "econ": 7
-    }
-   ],
-   "fow": [
-    {
-     "name": "Prabhsimran Singh",
-     "over": 9.4,
-     "runs": 33,
-     "n": 1
-    },
-    {
-     "name": "Anmolpreet Singh",
-     "over": 13.2,
-     "runs": 57,
-     "n": 2
-    },
-    {
-     "name": "Sahaj Dhawan",
-     "over": 14.5,
-     "runs": 65,
-     "n": 3
-    },
-    {
-     "name": "Uday Saharan",
-     "over": 16.3,
-     "runs": 78,
-     "n": 4
-    },
-    {
-     "name": "Arjun Rajput",
-     "over": 26.1,
-     "runs": 145,
-     "n": 5
-    },
-    {
-     "name": "Sanvir Singh",
-     "over": 29.3,
-     "runs": 154,
-     "n": 6
-    },
-    {
-     "name": "Ramandeep Singh",
-     "over": 33.4,
-     "runs": 167,
-     "n": 7
-    },
-    {
-     "name": "Sukhdeep Bajwa",
-     "over": 38.6,
-     "runs": 196,
-     "n": 8
-    }
-   ],
-   "extras": {
-    "byes": 2,
-    "legByes": 2,
-    "noBalls": 0,
-    "penalty": 0,
-    "total": 8,
-    "wides": 4
-   },
-   "batting_team": false,
-   "id": 245
-  },
-  {
-   "team": "Rajasthan",
-   "short": "RAJ",
-   "runs": 138,
-   "wickets": 0,
-   "overs": 18,
-   "rr": 7.67,
-   "batting": [
-    {
-     "name": "Sachin Yadav",
-     "out": "batting",
-     "runs": 61,
-     "balls": 53,
-     "fours": 7,
-     "sixes": 2,
-     "sr": 115.09
-    },
-    {
-     "name": "Mahipal Lomror",
-     "out": "batting",
-     "runs": 69,
-     "balls": 56,
-     "fours": 8,
-     "sixes": 2,
-     "sr": 123.21
-    }
-   ],
-   "bowling": [
-    {
-     "name": "Arjun Rajput",
-     "overs": 7,
-     "maidens": 0,
-     "runs": 37,
-     "wickets": 0,
-     "econ": 5.3
-    },
-    {
-     "name": "Sukhdeep Bajwa",
-     "overs": 3,
-     "maidens": 0,
-     "runs": 26,
-     "wickets": 0,
-     "econ": 8.7
-    },
-    {
-     "name": "Gursimran Singh",
-     "overs": 2,
-     "maidens": 0,
-     "runs": 25,
-     "wickets": 0,
-     "econ": 12.5
-    },
-    {
-     "name": "Uday Saharan",
-     "overs": 3,
-     "maidens": 0,
-     "runs": 19,
-     "wickets": 0,
-     "econ": 6.3
-    },
-    {
-     "name": "Harpreet Brar",
-     "overs": 3,
-     "maidens": 0,
-     "runs": 26,
-     "wickets": 0,
-     "econ": 8.7
-    }
-   ],
-   "fow": [],
-   "extras": {
-    "byes": 4,
-    "legByes": 1,
-    "noBalls": 1,
-    "penalty": 0,
-    "total": 8,
-    "wides": 2
-   },
-   "batting_team": true,
-   "id": 171
-  }
- ],
- "snap": {
-  "striker": null,
-  "nonstriker": null,
-  "bowler": null,
-  "crr": null,
-  "rrr": null,
-  "target": null,
-  "partnership": null
- }
+ "posts": []
 }

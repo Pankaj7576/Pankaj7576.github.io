@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-29T14:21:16+05:30",
- "generated_ist": "29 Dec, 02:21 PM IST",
+ "generated": "2026-12-29T16:49:26+05:30",
+ "generated_ist": "29 Dec, 04:49 PM IST",
  "match": {
   "id": "166407",
   "label": "BEN vs ASM",
@@ -8,8 +8,8 @@
   "series": "Vijay Hazare Trophy Elite 2026-27",
   "venue": "JSCA Oval Ground",
   "city": "Ranchi",
-  "state": "In Progress",
-  "status": "Assam need 357 runs",
+  "state": "Complete",
+  "status": "Bengal won by 106 runs",
   "start": "8:45 AM",
   "day": "2026-12-29",
   "toss": {
@@ -17,7 +17,7 @@
    "tossWinnerName": "Assam",
    "decision": "Bowling"
   },
-  "result": "",
+  "result": "Bengal won by 106 runs",
   "team1": "Assam",
   "team2": "Bengal",
   "team1s": "ASM",
@@ -37,711 +37,241 @@
  },
  "balls": [
   {
-   "k": "t-1798533789078",
+   "k": "t-1798542506858",
    "innings": 2,
    "over": 0.0,
-   "txt": "Sumit Ghadigaonkar, right handed bat, comes to the crease",
-   "bat": "Sumit Ghadigaonkar",
-   "bowl": "Sayed Irfan Aftab",
+   "txt": "16:38 Local Time, 11:08 GMT, Result: Bengal won by 106 runs",
+   "bat": "ASM",
+   "bowl": "",
    "tags": [],
    "kind": "text",
-   "ts": 1798533789078
+   "ts": 1798542506858
   },
   {
-   "k": "t-1798533782642",
+   "k": "t-1798542505155",
    "innings": 2,
    "over": 0.0,
-   "txt": "Sayed Irfan Aftab to Saurav Dihingia, THATS OUT!! Caught!!",
-   "bat": "Saurav Dihingia",
-   "bowl": "Sayed Irfan Aftab",
+   "txt": "Subham Sarkar to Ayushman Malakar, THATS OUT!! Caught!!",
+   "bat": "Ayushman Malakar",
+   "bowl": "Subham Sarkar",
    "tags": [],
    "kind": "text",
-   "ts": 1798533782642
+   "ts": 1798542505155
   },
   {
-   "k": "t-1798533560405",
+   "k": "t-1798542388377",
    "innings": 2,
    "over": 0.0,
-   "txt": "Denish Das, right handed bat, comes to the crease",
-   "bat": "Denish Das",
-   "bowl": "Shahbaz Ahmed",
+   "txt": "Subham Sarkar [5.0-0-43-0] is back into the attack",
+   "bat": "Ayushman Malakar",
+   "bowl": "Subham Sarkar",
    "tags": [],
    "kind": "text",
-   "ts": 1798533560405
+   "ts": 1798542388377
   },
   {
-   "k": "t-1798533555713",
+   "k": "t-1798542022073",
    "innings": 2,
    "over": 0.0,
-   "txt": "Shahbaz Ahmed to Nibir Deka, THATS OUT!! Run Out!!",
-   "bat": "Nibir Deka",
-   "bowl": "Shahbaz Ahmed",
+   "txt": "Hridip Deka, right handed bat, comes to the crease",
+   "bat": "Ayushman Malakar",
+   "bowl": "Pradipta Pramanik",
    "tags": [],
    "kind": "text",
-   "ts": 1798533555713
+   "ts": 1798542022073
   },
   {
-   "k": "ov-12",
+   "k": "ov-44",
    "innings": 2,
-   "over": 12.99,
-   "txt": "Over 12 — 1 0 1 0 1 1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 4,
-   "ts": 1798534048951
-  },
-  {
-   "k": "ov-11",
-   "innings": 2,
-   "over": 11.99,
-   "txt": "Over 11 — 1 0 0 W 1 1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 3,
-   "ts": 1798533859630
-  },
-  {
-   "k": "2-11.6",
-   "innings": 2,
-   "over": 11.6,
-   "txt": "Shahbaz Ahmed to Sumit Ghadigaonkar, 1 run",
-   "bat": "Sumit Ghadigaonkar",
-   "bowl": "Shahbaz Ahmed",
-   "tags": [],
-   "ts": 1798534048949
-  },
-  {
-   "k": "2-11.5",
-   "innings": 2,
-   "over": 11.5,
-   "txt": "Shahbaz Ahmed to Denish Das, 1 run",
-   "bat": "Denish Das",
-   "bowl": "Shahbaz Ahmed",
-   "tags": [],
-   "ts": 1798534047230
-  },
-  {
-   "k": "2-11.4",
-   "innings": 2,
-   "over": 11.4,
-   "txt": "Shahbaz Ahmed to Denish Das, no run",
-   "bat": "Denish Das",
-   "bowl": "Shahbaz Ahmed",
-   "tags": [],
-   "ts": 1798534045653
-  },
-  {
-   "k": "2-11.3",
-   "innings": 2,
-   "over": 11.3,
-   "txt": "Shahbaz Ahmed to Sumit Ghadigaonkar, 1 run",
-   "bat": "Sumit Ghadigaonkar",
-   "bowl": "Shahbaz Ahmed",
-   "tags": [],
-   "ts": 1798534045184
-  },
-  {
-   "k": "2-11.2",
-   "innings": 2,
-   "over": 11.2,
-   "txt": "Shahbaz Ahmed to Sumit Ghadigaonkar, no run",
-   "bat": "Sumit Ghadigaonkar",
-   "bowl": "Shahbaz Ahmed",
-   "tags": [],
-   "ts": 1798533943230
-  },
-  {
-   "k": "2-11.1",
-   "innings": 2,
-   "over": 11.1,
-   "txt": "Shahbaz Ahmed to Denish Das, 1 run",
-   "bat": "Denish Das",
-   "bowl": "Shahbaz Ahmed",
-   "tags": [],
-   "ts": 1798533942792
-  },
-  {
-   "k": "ov-10",
-   "innings": 2,
-   "over": 10.99,
-   "txt": "Over 10 — 0 W 2 0 0 4",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 6,
-   "ts": 1798533575074
-  },
-  {
-   "k": "2-10.6",
-   "innings": 2,
-   "over": 10.6,
-   "txt": "Sayed Irfan Aftab to Denish Das, 1 run",
-   "bat": "Denish Das",
-   "bowl": "Sayed Irfan Aftab",
-   "tags": [],
-   "ts": 1798533859628
-  },
-  {
-   "k": "2-10.5",
-   "innings": 2,
-   "over": 10.5,
-   "txt": "Sayed Irfan Aftab to Sumit Ghadigaonkar, 1 run",
-   "bat": "Sumit Ghadigaonkar",
-   "bowl": "Sayed Irfan Aftab",
-   "tags": [],
-   "ts": 1798533796152
-  },
-  {
-   "k": "2-10.4",
-   "innings": 2,
-   "over": 10.4,
-   "txt": "Sayed Irfan Aftab to Saurav Dihingia, out Caught by Easwaran!! Saurav Dihingia c Easwaran b Sayed Irfan Aftab 53(34) [4s-9 6s-1]",
-   "bat": "Saurav Dihingia",
-   "bowl": "Sayed Irfan Aftab",
-   "tags": [
-    "W"
-   ],
-   "ts": 1798533783477
-  },
-  {
-   "k": "2-10.3",
-   "innings": 2,
-   "over": 10.3,
-   "txt": "Sayed Irfan Aftab to Saurav Dihingia, no run",
-   "bat": "Saurav Dihingia",
-   "bowl": "Sayed Irfan Aftab",
-   "tags": [],
-   "ts": 1798533771191
-  },
-  {
-   "k": "2-10.2",
-   "innings": 2,
-   "over": 10.2,
-   "txt": "Sayed Irfan Aftab to Saurav Dihingia, no run",
-   "bat": "Saurav Dihingia",
-   "bowl": "Sayed Irfan Aftab",
-   "tags": [],
-   "ts": 1798533584957
-  },
-  {
-   "k": "2-10.1",
-   "innings": 2,
-   "over": 10.1,
-   "txt": "Sayed Irfan Aftab to Denish Das, 1 run",
-   "bat": "Denish Das",
-   "bowl": "Sayed Irfan Aftab",
-   "tags": [],
-   "ts": 1798533584487
-  },
-  {
-   "k": "ov-9",
-   "innings": 2,
-   "over": 9.99,
-   "txt": "Over 9 — 4 1 0 0 4 4",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 13,
-   "ts": 1798533188528
-  },
-  {
-   "k": "2-9.6",
-   "innings": 2,
-   "over": 9.6,
-   "txt": "Shahbaz Ahmed to Saurav Dihingia, FOUR",
-   "bat": "Saurav Dihingia",
-   "bowl": "Shahbaz Ahmed",
-   "tags": [
-    "4"
-   ],
-   "ts": 1798533575072
-  },
-  {
-   "k": "2-9.5",
-   "innings": 2,
-   "over": 9.5,
-   "txt": "Shahbaz Ahmed to Saurav Dihingia, no run",
-   "bat": "Saurav Dihingia",
-   "bowl": "Shahbaz Ahmed",
-   "tags": [],
-   "ts": 1798533573481
-  },
-  {
-   "k": "2-9.4",
-   "innings": 2,
-   "over": 9.4,
-   "txt": "Shahbaz Ahmed to Saurav Dihingia, no run",
-   "bat": "Saurav Dihingia",
-   "bowl": "Shahbaz Ahmed",
-   "tags": [],
-   "ts": 1798533573015
-  },
-  {
-   "k": "2-9.3",
-   "innings": 2,
-   "over": 9.3,
-   "txt": "Shahbaz Ahmed to Saurav Dihingia, 2 runs",
-   "bat": "Saurav Dihingia",
-   "bowl": "Shahbaz Ahmed",
-   "tags": [],
-   "ts": 1798533572487
-  },
-  {
-   "k": "2-9.2",
-   "innings": 2,
-   "over": 9.2,
-   "txt": "Shahbaz Ahmed to Nibir Deka, out Nibir Deka Run Out!! Nibir Deka run out (Pramanik) 36(29) [4s-5 6s-1]",
-   "bat": "Nibir Deka",
-   "bowl": "Shahbaz Ahmed",
-   "tags": [
-    "W"
-   ],
-   "ts": 1798533556529
-  },
-  {
-   "k": "2-9.1",
-   "innings": 2,
-   "over": 9.1,
-   "txt": "Shahbaz Ahmed to Nibir Deka, no run",
-   "bat": "Nibir Deka",
-   "bowl": "Shahbaz Ahmed",
-   "tags": [],
-   "ts": 1798533254652
-  },
-  {
-   "k": "ov-8",
-   "innings": 2,
-   "over": 8.99,
-   "txt": "Over 8 — 0 6 1 1 0 1",
+   "over": 44.99,
+   "txt": "Over 44 — 0 2 6 0 0 1",
    "bat": "",
    "bowl": "",
    "tags": [],
    "kind": "over",
    "runs": 9,
-   "ts": 1798533081025
+   "ts": 1798542312396
   },
   {
-   "k": "2-8.6",
+   "k": "2-44.4",
    "innings": 2,
-   "over": 8.6,
-   "txt": "Sayed Irfan Aftab to Saurav Dihingia, FOUR",
-   "bat": "Saurav Dihingia",
-   "bowl": "Sayed Irfan Aftab",
+   "over": 44.4,
+   "txt": "Subham Sarkar to Ayushman Malakar, out Caught by Pramanik!! Ayushman Malakar c Pramanik b Subham Sarkar 53(34) [4s-3 6s-4]",
+   "bat": "Ayushman Malakar",
+   "bowl": "Subham Sarkar",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798542505832
+  },
+  {
+   "k": "2-44.3",
+   "innings": 2,
+   "over": 44.3,
+   "txt": "Subham Sarkar to Ayushman Malakar, no run",
+   "bat": "Ayushman Malakar",
+   "bowl": "Subham Sarkar",
+   "tags": [],
+   "ts": 1798542461950
+  },
+  {
+   "k": "2-44.2",
+   "innings": 2,
+   "over": 44.2,
+   "txt": "Subham Sarkar to Ayushman Malakar, no run",
+   "bat": "Ayushman Malakar",
+   "bowl": "Subham Sarkar",
+   "tags": [],
+   "ts": 1798542412400
+  },
+  {
+   "k": "2-44.1",
+   "innings": 2,
+   "over": 44.1,
+   "txt": "Subham Sarkar to Ayushman Malakar, no run",
+   "bat": "Ayushman Malakar",
+   "bowl": "Subham Sarkar",
+   "tags": [],
+   "ts": 1798542391306
+  },
+  {
+   "k": "ov-43",
+   "innings": 2,
+   "over": 43.99,
+   "txt": "Over 43 — 4 0 6 1 0 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 11,
+   "ts": 1798542157079
+  },
+  {
+   "k": "2-43.6",
+   "innings": 2,
+   "over": 43.6,
+   "txt": "Shahbaz Ahmed to Ayushman Malakar, 1 run",
+   "bat": "Ayushman Malakar",
+   "bowl": "Shahbaz Ahmed",
+   "tags": [],
+   "ts": 1798542312394
+  },
+  {
+   "k": "2-43.5",
+   "innings": 2,
+   "over": 43.5,
+   "txt": "Shahbaz Ahmed to Ayushman Malakar, no run",
+   "bat": "Ayushman Malakar",
+   "bowl": "Shahbaz Ahmed",
+   "tags": [],
+   "ts": 1798542309993
+  },
+  {
+   "k": "2-43.4",
+   "innings": 2,
+   "over": 43.4,
+   "txt": "Shahbaz Ahmed to Ayushman Malakar, no run",
+   "bat": "Ayushman Malakar",
+   "bowl": "Shahbaz Ahmed",
+   "tags": [],
+   "ts": 1798542309595
+  },
+  {
+   "k": "2-43.3",
+   "innings": 2,
+   "over": 43.3,
+   "txt": "Shahbaz Ahmed to Ayushman Malakar, SIX",
+   "bat": "Ayushman Malakar",
+   "bowl": "Shahbaz Ahmed",
+   "tags": [
+    "6"
+   ],
+   "ts": 1798542248856
+  },
+  {
+   "k": "2-43.2",
+   "innings": 2,
+   "over": 43.2,
+   "txt": "Shahbaz Ahmed to Ayushman Malakar, 2 runs",
+   "bat": "Ayushman Malakar",
+   "bowl": "Shahbaz Ahmed",
+   "tags": [],
+   "ts": 1798542216900
+  },
+  {
+   "k": "2-43.1",
+   "innings": 2,
+   "over": 43.1,
+   "txt": "Shahbaz Ahmed to Ayushman Malakar, no run",
+   "bat": "Ayushman Malakar",
+   "bowl": "Shahbaz Ahmed",
+   "tags": [],
+   "ts": 1798542207204
+  },
+  {
+   "k": "2-42.6",
+   "innings": 2,
+   "over": 42.6,
+   "txt": "Pramanik to Hridip Deka, no run",
+   "bat": "Hridip Deka",
+   "bowl": "Pradipta Pramanik",
+   "tags": [],
+   "ts": 1798542157077
+  },
+  {
+   "k": "2-42.5",
+   "innings": 2,
+   "over": 42.5,
+   "txt": "Pramanik to Hridip Deka, no run",
+   "bat": "Hridip Deka",
+   "bowl": "Pradipta Pramanik",
+   "tags": [],
+   "ts": 1798542156548
+  },
+  {
+   "k": "2-42.4",
+   "innings": 2,
+   "over": 42.4,
+   "txt": "Pramanik to Ayushman Malakar, 1 run",
+   "bat": "Ayushman Malakar",
+   "bowl": "Pradipta Pramanik",
+   "tags": [],
+   "ts": 1798542093497
+  },
+  {
+   "k": "2-42.3",
+   "innings": 2,
+   "over": 42.3,
+   "txt": "Pramanik to Ayushman Malakar, SIX",
+   "bat": "Ayushman Malakar",
+   "bowl": "Pradipta Pramanik",
+   "tags": [
+    "6"
+   ],
+   "ts": 1798542090881
+  },
+  {
+   "k": "2-42.2",
+   "innings": 2,
+   "over": 42.2,
+   "txt": "Pramanik to Ayushman Malakar, no run",
+   "bat": "Ayushman Malakar",
+   "bowl": "Pradipta Pramanik",
+   "tags": [],
+   "ts": 1798542089270
+  },
+  {
+   "k": "2-42.1",
+   "innings": 2,
+   "over": 42.1,
+   "txt": "Pramanik to Ayushman Malakar, FOUR",
+   "bat": "Ayushman Malakar",
+   "bowl": "Pradipta Pramanik",
    "tags": [
     "4"
    ],
-   "ts": 1798533188526
-  },
-  {
-   "k": "2-8.5",
-   "innings": 2,
-   "over": 8.5,
-   "txt": "Sayed Irfan Aftab to Saurav Dihingia, FOUR",
-   "bat": "Saurav Dihingia",
-   "bowl": "Sayed Irfan Aftab",
-   "tags": [
-    "4"
-   ],
-   "ts": 1798533187141
-  },
-  {
-   "k": "2-8.4",
-   "innings": 2,
-   "over": 8.4,
-   "txt": "Sayed Irfan Aftab to Saurav Dihingia, no run",
-   "bat": "Saurav Dihingia",
-   "bowl": "Sayed Irfan Aftab",
-   "tags": [],
-   "ts": 1798533184726
-  },
-  {
-   "k": "2-8.3",
-   "innings": 2,
-   "over": 8.3,
-   "txt": "Sayed Irfan Aftab to Saurav Dihingia, no run",
-   "bat": "Saurav Dihingia",
-   "bowl": "Sayed Irfan Aftab",
-   "tags": [],
-   "ts": 1798533184367
-  },
-  {
-   "k": "2-8.2",
-   "innings": 2,
-   "over": 8.2,
-   "txt": "Sayed Irfan Aftab to Nibir Deka, 1 run",
-   "bat": "Nibir Deka",
-   "bowl": "Sayed Irfan Aftab",
-   "tags": [],
-   "ts": 1798533183146
-  },
-  {
-   "k": "2-8.1",
-   "innings": 2,
-   "over": 8.1,
-   "txt": "Sayed Irfan Aftab to Nibir Deka, FOUR",
-   "bat": "Nibir Deka",
-   "bowl": "Sayed Irfan Aftab",
-   "tags": [
-    "4"
-   ],
-   "ts": 1798533181525
-  },
-  {
-   "k": "2-7.6",
-   "innings": 2,
-   "over": 7.6,
-   "txt": "Shahbaz Ahmed to Nibir Deka, 1 run",
-   "bat": "Nibir Deka",
-   "bowl": "Shahbaz Ahmed",
-   "tags": [],
-   "ts": 1798533081023
-  },
-  {
-   "k": "2-7.5",
-   "innings": 2,
-   "over": 7.5,
-   "txt": "Shahbaz Ahmed to Nibir Deka, no run",
-   "bat": "Nibir Deka",
-   "bowl": "Shahbaz Ahmed",
-   "tags": [],
-   "ts": 1798533078693
-  },
-  {
-   "k": "2-7.4",
-   "innings": 2,
-   "over": 7.4,
-   "txt": "Shahbaz Ahmed to Saurav Dihingia, 1 run",
-   "bat": "Saurav Dihingia",
-   "bowl": "Shahbaz Ahmed",
-   "tags": [],
-   "ts": 1798533078324
-  },
-  {
-   "k": "2-7.3",
-   "innings": 2,
-   "over": 7.3,
-   "txt": "Shahbaz Ahmed to Nibir Deka, 1 run",
-   "bat": "Nibir Deka",
-   "bowl": "Shahbaz Ahmed",
-   "tags": [],
-   "ts": 1798533077018
+   "ts": 1798542088831
   }
  ],
- "posts": [],
- "innings": [
-  {
-   "team": "Bengal",
-   "short": "BEN",
-   "runs": 452,
-   "wickets": 7,
-   "overs": 50,
-   "rr": 9.04,
-   "batting": [
-    {
-     "name": "Abishek Porel",
-     "out": "c Sumit Ghadigaonkar b Akash Sengupta",
-     "runs": 110,
-     "balls": 92,
-     "fours": 14,
-     "sixes": 2,
-     "sr": 119.57
-    },
-    {
-     "name": "Abhimanyu Easwaran",
-     "out": "c Sumit Ghadigaonkar b Akash Sengupta",
-     "runs": 49,
-     "balls": 36,
-     "fours": 9,
-     "sixes": 0,
-     "sr": 136.11
-    },
-    {
-     "name": "Sudip Kumar Gharami",
-     "out": "b Ayushman Malakar",
-     "runs": 81,
-     "balls": 70,
-     "fours": 7,
-     "sixes": 2,
-     "sr": 115.71
-    },
-    {
-     "name": "Shahbaz Ahmed",
-     "out": "c Denish Das b Akash Sengupta",
-     "runs": 102,
-     "balls": 51,
-     "fours": 5,
-     "sixes": 9,
-     "sr": 200
-    },
-    {
-     "name": "Karan Lal",
-     "out": "c Avinov Choudhury b Mrinmoy Dutta",
-     "runs": 54,
-     "balls": 34,
-     "fours": 3,
-     "sixes": 3,
-     "sr": 158.82
-    },
-    {
-     "name": "Pradipta Pramanik",
-     "out": "c and b Mrinmoy Dutta",
-     "runs": 15,
-     "balls": 8,
-     "fours": 1,
-     "sixes": 1,
-     "sr": 187.5
-    },
-    {
-     "name": "Shakir Habib Gandhi",
-     "out": "c and b Akash Sengupta",
-     "runs": 8,
-     "balls": 5,
-     "fours": 0,
-     "sixes": 1,
-     "sr": 160
-    },
-    {
-     "name": "Subham Sarkar",
-     "out": "not out",
-     "runs": 2,
-     "balls": 3,
-     "fours": 0,
-     "sixes": 0,
-     "sr": 66.67
-    },
-    {
-     "name": "Subham Chatterjee",
-     "out": "not out",
-     "runs": 9,
-     "balls": 6,
-     "fours": 2,
-     "sixes": 0,
-     "sr": 150
-    }
-   ],
-   "bowling": [
-    {
-     "name": "Mrinmoy Dutta",
-     "overs": 10,
-     "maidens": 0,
-     "runs": 92,
-     "wickets": 2,
-     "econ": 9.2
-    },
-    {
-     "name": "Ayushman Malakar",
-     "overs": 10,
-     "maidens": 0,
-     "runs": 105,
-     "wickets": 1,
-     "econ": 10.5
-    },
-    {
-     "name": "Hridip Deka",
-     "overs": 4,
-     "maidens": 0,
-     "runs": 48,
-     "wickets": 0,
-     "econ": 12
-    },
-    {
-     "name": "Avinov Choudhury",
-     "overs": 9,
-     "maidens": 0,
-     "runs": 84,
-     "wickets": 0,
-     "econ": 9.3
-    },
-    {
-     "name": "Akash Sengupta",
-     "overs": 10,
-     "maidens": 0,
-     "runs": 78,
-     "wickets": 4,
-     "econ": 7.8
-    },
-    {
-     "name": "Denish Das",
-     "overs": 7,
-     "maidens": 0,
-     "runs": 37,
-     "wickets": 0,
-     "econ": 5.3
-    }
-   ],
-   "fow": [
-    {
-     "name": "Abhimanyu Easwaran",
-     "over": 11.4,
-     "runs": 109,
-     "n": 1
-    },
-    {
-     "name": "Abishek Porel",
-     "over": 29.6,
-     "runs": 228,
-     "n": 2
-    },
-    {
-     "name": "Sudip Kumar Gharami",
-     "over": 35.3,
-     "runs": 275,
-     "n": 3
-    },
-    {
-     "name": "Karan Lal",
-     "over": 44.2,
-     "runs": 363,
-     "n": 4
-    },
-    {
-     "name": "Pradipta Pramanik",
-     "over": 47.4,
-     "runs": 424,
-     "n": 5
-    },
-    {
-     "name": "Shahbaz Ahmed",
-     "over": 48.3,
-     "runs": 432,
-     "n": 6
-    },
-    {
-     "name": "Shakir Habib Gandhi",
-     "over": 48.6,
-     "runs": 439,
-     "n": 7
-    }
-   ],
-   "extras": {
-    "byes": 4,
-    "legByes": 4,
-    "noBalls": 5,
-    "penalty": 0,
-    "total": 22,
-    "wides": 9
-   },
-   "batting_team": false,
-   "id": 232
-  },
-  {
-   "team": "Assam",
-   "short": "ASM",
-   "runs": 91,
-   "wickets": 2,
-   "overs": 10.5,
-   "rr": 8.4,
-   "batting": [
-    {
-     "name": "Nibir Deka",
-     "out": "run out (Pradipta Pramanik)",
-     "runs": 36,
-     "balls": 29,
-     "fours": 5,
-     "sixes": 1,
-     "sr": 124.14
-    },
-    {
-     "name": "Saurav Dihingia",
-     "out": "c Abhimanyu Easwaran b Sayed Irfan Aftab",
-     "runs": 53,
-     "balls": 34,
-     "fours": 9,
-     "sixes": 1,
-     "sr": 155.88
-    },
-    {
-     "name": "Denish Das",
-     "out": "batting",
-     "runs": 1,
-     "balls": 1,
-     "fours": 0,
-     "sixes": 0,
-     "sr": 100
-    },
-    {
-     "name": "Sumit Ghadigaonkar",
-     "out": "batting",
-     "runs": 1,
-     "balls": 1,
-     "fours": 0,
-     "sixes": 0,
-     "sr": 100
-    }
-   ],
-   "bowling": [
-    {
-     "name": "Subham Sarkar",
-     "overs": 2,
-     "maidens": 0,
-     "runs": 11,
-     "wickets": 0,
-     "econ": 5.5
-    },
-    {
-     "name": "Sayan Ghosh",
-     "overs": 3,
-     "maidens": 0,
-     "runs": 29,
-     "wickets": 0,
-     "econ": 9.7
-    },
-    {
-     "name": "Sayed Irfan Aftab",
-     "overs": 3.5,
-     "maidens": 0,
-     "runs": 36,
-     "wickets": 1,
-     "econ": 9.4
-    },
-    {
-     "name": "Shahbaz Ahmed",
-     "overs": 2,
-     "maidens": 0,
-     "runs": 15,
-     "wickets": 0,
-     "econ": 7.5
-    }
-   ],
-   "fow": [
-    {
-     "name": "Nibir Deka",
-     "over": 9.2,
-     "runs": 83,
-     "n": 1
-    },
-    {
-     "name": "Saurav Dihingia",
-     "over": 10.4,
-     "runs": 90,
-     "n": 2
-    }
-   ],
-   "extras": {
-    "byes": 0,
-    "legByes": 0,
-    "noBalls": 0,
-    "penalty": 0,
-    "total": 0,
-    "wides": 0
-   },
-   "batting_team": true,
-   "id": 162
-  }
- ],
- "snap": {
-  "striker": null,
-  "nonstriker": null,
-  "bowler": null,
-  "crr": null,
-  "rrr": null,
-  "target": null,
-  "partnership": null
- }
+ "posts": []
 }
