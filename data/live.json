@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-30T14:21:04+05:30",
- "generated_ist": "30 Dec, 02:21 PM IST",
+ "generated": "2026-12-30T14:24:06+05:30",
+ "generated_ist": "30 Dec, 02:24 PM IST",
  "match": {
   "id": "167550",
   "label": "SYT vs PRS",
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798620825746",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Will Malajczuk to Bancroft, THATS OUT!! Caught!!",
+   "bat": "Bancroft",
+   "bowl": "Will Malajczuk",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798620825746
+  },
   {
    "k": "t-1798620526295",
    "innings": 1,
@@ -257,6 +268,50 @@
    "ts": 1798532686411
   },
   {
+   "k": "ov-8",
+   "innings": 1,
+   "over": 8.99,
+   "txt": "Over 8 — 1 4 1 0 1 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 8,
+   "ts": 1798620703714
+  },
+  {
+   "k": "1-8.3",
+   "innings": 1,
+   "over": 8.3,
+   "txt": "Will Malajczuk to Bancroft, out Caught by Ashton Agar!! Bancroft c Ashton Agar b Will Malajczuk 3(6)",
+   "bat": "Cameron Bancroft",
+   "bowl": "Will Malajczuk",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798620826538
+  },
+  {
+   "k": "1-8.2",
+   "innings": 1,
+   "over": 8.2,
+   "txt": "Will Malajczuk to Matthew Gilkes, 1 run, full and down the leg side. Gilkes gets down to sweep and gets some bat on it",
+   "bat": "Matthew Gilkes",
+   "bowl": "Will Malajczuk",
+   "tags": [],
+   "ts": 1798620809082
+  },
+  {
+   "k": "1-8.1",
+   "innings": 1,
+   "over": 8.1,
+   "txt": "Will Malajczuk to Matthew Gilkes, no run, tossed up on the stumps. Gilkes comes down the track and misses out on the clip shot",
+   "bat": "Matthew Gilkes",
+   "bowl": "Will Malajczuk",
+   "tags": [],
+   "ts": 1798620769361
+  },
+  {
    "k": "ov-7",
    "innings": 1,
    "over": 7.99,
@@ -267,6 +322,68 @@
    "kind": "over",
    "runs": 5,
    "ts": 1798620499699
+  },
+  {
+   "k": "1-7.6",
+   "innings": 1,
+   "over": 7.6,
+   "txt": "Cooper Connolly to Matthew Gilkes, 1 run, slower through the air. Gilkes steps down and knocks it to long-on",
+   "bat": "Matthew Gilkes",
+   "bowl": "Cooper Connolly",
+   "tags": [],
+   "ts": 1798620703712
+  },
+  {
+   "k": "1-7.5",
+   "innings": 1,
+   "over": 7.5,
+   "txt": "Cooper Connolly to Bancroft, 1 run, fired in full on off. Bancroft gets forward and drives it to deep extra cover",
+   "bat": "Cameron Bancroft",
+   "bowl": "Cooper Connolly",
+   "tags": [],
+   "ts": 1798620677443
+  },
+  {
+   "k": "1-7.4",
+   "innings": 1,
+   "over": 7.4,
+   "txt": "Cooper Connolly to Bancroft, no run, tossed up and much slower through the air. Bancroft pushes it to covers",
+   "bat": "Cameron Bancroft",
+   "bowl": "Cooper Connolly",
+   "tags": [],
+   "ts": 1798620660908
+  },
+  {
+   "k": "1-7.3",
+   "innings": 1,
+   "over": 7.3,
+   "txt": "Cooper Connolly to Matthew Gilkes, 1 run, quicker and fuller outside off. Gilkes goes back and slices it to deep backward point",
+   "bat": "Matthew Gilkes",
+   "bowl": "Cooper Connolly",
+   "tags": [],
+   "ts": 1798620628470
+  },
+  {
+   "k": "1-7.2",
+   "innings": 1,
+   "over": 7.2,
+   "txt": "Cooper Connolly to Matthew Gilkes, FOUR, he gets to his fifty in some style, well tossed up wide outside off. Gilkes gets to the pitch of the ball and threads it all along the ground to sweeper cover",
+   "bat": "Matthew Gilkes",
+   "bowl": "Cooper Connolly",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798620589293
+  },
+  {
+   "k": "1-7.1",
+   "innings": 1,
+   "over": 7.1,
+   "txt": "Cooper Connolly to Bancroft, 1 run, pitched outside off and turning away. Bancroft goes back and cuts it away to sweeper cover",
+   "bat": "Cameron Bancroft",
+   "bowl": "Cooper Connolly",
+   "tags": [],
+   "ts": 1798620561201
   },
   {
    "k": "ov-6",
@@ -784,19 +901,19 @@
   {
    "team": "Sydney Thunder",
    "short": "SYT",
-   "runs": 76,
+   "runs": 82,
    "wickets": 1,
-   "overs": 6.5,
-   "rr": 11.12,
+   "overs": 7.2,
+   "rr": 11.18,
    "batting": [
     {
      "name": "Matthew Gilkes",
      "out": "batting",
-     "runs": 48,
-     "balls": 27,
-     "fours": 5,
+     "runs": 52,
+     "balls": 28,
+     "fours": 6,
      "sixes": 2,
-     "sr": 177.78
+     "sr": 185.71
     },
     {
      "name": "David Warner",
@@ -810,11 +927,11 @@
     {
      "name": "Cameron Bancroft",
      "out": "batting",
-     "runs": 0,
-     "balls": 1,
+     "runs": 2,
+     "balls": 3,
      "fours": 0,
      "sixes": 0,
-     "sr": 0
+     "sr": 66.67
     }
    ],
    "bowling": [
@@ -860,11 +977,19 @@
     },
     {
      "name": "Will Malajczuk",
-     "overs": 0.5,
+     "overs": 1,
      "maidens": 0,
-     "runs": 4,
+     "runs": 5,
      "wickets": 1,
-     "econ": 4.8
+     "econ": 5
+    },
+    {
+     "name": "Cooper Connolly",
+     "overs": 0.2,
+     "maidens": 0,
+     "runs": 5,
+     "wickets": 0,
+     "econ": 15
     }
    ],
    "fow": [
