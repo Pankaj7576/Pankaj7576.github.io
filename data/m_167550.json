@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-30T16:03:06+05:30",
- "generated_ist": "30 Dec, 04:03 PM IST",
+ "generated": "2026-12-30T16:06:03+05:30",
+ "generated_ist": "30 Dec, 04:06 PM IST",
  "match": {
   "id": "167550",
   "label": "SYT vs PRS",
@@ -9,7 +9,7 @@
   "venue": "Perth Stadium",
   "city": "Perth",
   "state": "In Progress",
-  "status": "Perth Scorchers need 175 runs in 95 balls",
+  "status": "Perth Scorchers need 162 runs in 84 balls",
   "start": "1:45 PM",
   "day": "2026-12-30",
   "toss": {
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798626745216",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Tanveer Sangha, right-arm leg break, comes into the attack",
+   "bat": "Mitchell Marsh",
+   "bowl": "Tanveer Sangha",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798626745216
+  },
   {
    "k": "t-1798626499708",
    "innings": 2,
@@ -103,6 +114,92 @@
    "ts": 1798625487222
   },
   {
+   "k": "ov-6",
+   "innings": 2,
+   "over": 6.99,
+   "txt": "Over 6 — 6 1 0 0 1 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 9,
+   "ts": 1798626887527
+  },
+  {
+   "k": "ov-5",
+   "innings": 2,
+   "over": 5.99,
+   "txt": "Over 5 — 0 1 1 0 1 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 4,
+   "ts": 1798626704341
+  },
+  {
+   "k": "2-5.6",
+   "innings": 2,
+   "over": 5.6,
+   "txt": "Tanveer Sangha to Mitchell Marsh, 1 run, to deep extra cover",
+   "bat": "Mitchell Marsh",
+   "bowl": "Tanveer Sangha",
+   "tags": [],
+   "ts": 1798626887525
+  },
+  {
+   "k": "2-5.5",
+   "innings": 2,
+   "over": 5.5,
+   "txt": "Tanveer Sangha to Crawley, 1 run, to deep extra cover",
+   "bat": "Zak Crawley",
+   "bowl": "Tanveer Sangha",
+   "tags": [],
+   "ts": 1798626866634
+  },
+  {
+   "k": "2-5.4",
+   "innings": 2,
+   "over": 5.4,
+   "txt": "Tanveer Sangha to Crawley, no run",
+   "bat": "Zak Crawley",
+   "bowl": "Tanveer Sangha",
+   "tags": [],
+   "ts": 1798626844987
+  },
+  {
+   "k": "2-5.3",
+   "innings": 2,
+   "over": 5.3,
+   "txt": "Tanveer Sangha to Crawley, no run, flatter delivery outside off. Crawley pushes hard to covers",
+   "bat": "Zak Crawley",
+   "bowl": "Tanveer Sangha",
+   "tags": [],
+   "ts": 1798626825410
+  },
+  {
+   "k": "2-5.2",
+   "innings": 2,
+   "over": 5.2,
+   "txt": "Tanveer Sangha to Mitchell Marsh, 1 run, tossed up on middle. Marsh drives it to mid-on",
+   "bat": "Mitchell Marsh",
+   "bowl": "Tanveer Sangha",
+   "tags": [],
+   "ts": 1798626802235
+  },
+  {
+   "k": "2-5.1",
+   "innings": 2,
+   "over": 5.1,
+   "txt": "Tanveer Sangha to Mitchell Marsh, SIX, to long-off",
+   "bat": "Mitchell Marsh",
+   "bowl": "Tanveer Sangha",
+   "tags": [
+    "6"
+   ],
+   "ts": 1798626776522
+  },
+  {
    "k": "ov-4",
    "innings": 2,
    "over": 4.99,
@@ -113,6 +210,26 @@
    "kind": "over",
    "runs": 4,
    "ts": 1798626432318
+  },
+  {
+   "k": "2-4.6",
+   "innings": 2,
+   "over": 4.6,
+   "txt": "Daniel Sams to Mitchell Marsh, 1 run, to sweeper cover",
+   "bat": "Mitchell Marsh",
+   "bowl": "Daniel Sams",
+   "tags": [],
+   "ts": 1798626704339
+  },
+  {
+   "k": "2-4.5",
+   "innings": 2,
+   "over": 4.5,
+   "txt": "Daniel Sams to Crawley, 1 run, fraction short and on middle. Crawley thumps it down the ground and the fielder cuts it off. Poor running from these two. Just a single!",
+   "bat": "Zak Crawley",
+   "bowl": "Daniel Sams",
+   "tags": [],
+   "ts": 1798626661880
   },
   {
    "k": "2-4.4",
@@ -573,19 +690,19 @@
   {
    "team": "Perth Scorchers",
    "short": "PRS",
-   "runs": 23,
+   "runs": 34,
    "wickets": 2,
-   "overs": 4.3,
-   "rr": 5.11,
+   "overs": 6,
+   "rr": 5.67,
    "batting": [
     {
      "name": "Mitchell Marsh",
      "out": "batting",
-     "runs": 11,
-     "balls": 14,
+     "runs": 20,
+     "balls": 18,
      "fours": 1,
-     "sixes": 0,
-     "sr": 78.57
+     "sixes": 1,
+     "sr": 111.11
     },
     {
      "name": "Aneurin Donald",
@@ -608,11 +725,11 @@
     {
      "name": "Zak Crawley",
      "out": "batting",
-     "runs": 2,
-     "balls": 3,
+     "runs": 4,
+     "balls": 8,
      "fours": 0,
      "sixes": 0,
-     "sr": 66.67
+     "sr": 50
     }
    ],
    "bowling": [
@@ -634,11 +751,19 @@
     },
     {
      "name": "Daniel Sams",
-     "overs": 0.3,
+     "overs": 1,
      "maidens": 0,
-     "runs": 2,
+     "runs": 4,
      "wickets": 0,
      "econ": 4
+    },
+    {
+     "name": "Tanveer Sangha",
+     "overs": 1,
+     "maidens": 0,
+     "runs": 9,
+     "wickets": 0,
+     "econ": 9
     }
    ],
    "fow": [
