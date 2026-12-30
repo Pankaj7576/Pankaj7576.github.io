@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-30T16:51:05+05:30",
- "generated_ist": "30 Dec, 04:51 PM IST",
+ "generated": "2026-12-30T16:54:03+05:30",
+ "generated_ist": "30 Dec, 04:54 PM IST",
  "match": {
   "id": "167550",
   "label": "SYT vs PRS",
@@ -9,7 +9,7 @@
   "venue": "Perth Stadium",
   "city": "Perth",
   "state": "In Progress",
-  "status": "Perth Scorchers need 90 runs in 27 balls",
+  "status": "Perth Scorchers need 85 runs in 23 balls",
   "start": "1:45 PM",
   "day": "2026-12-30",
   "toss": {
@@ -36,6 +36,28 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798629758451",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Official turnout today - 39,998",
+   "bat": "PRS",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798629758451
+  },
+  {
+   "k": "t-1798629728159",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Trent Boult [2.0-0-10-0] is back into the attack",
+   "bat": "Mahli Beardman",
+   "bowl": "Trent Boult",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798629728159
+  },
   {
    "k": "t-1798629551708",
    "innings": 2,
@@ -378,6 +400,28 @@
    "ts": 1798625487222
   },
   {
+   "k": "ov-16",
+   "innings": 2,
+   "over": 16.99,
+   "txt": "Over 16 — 1 W 0 1 0 4",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 6,
+   "ts": 1798629696526
+  },
+  {
+   "k": "2-16.1",
+   "innings": 2,
+   "over": 16.1,
+   "txt": "Trent Boult to Mahli Beardman, no run",
+   "bat": "Mahli Beardman",
+   "bowl": "Trent Boult",
+   "tags": [],
+   "ts": 1798629771848
+  },
+  {
    "k": "ov-15",
    "innings": 2,
    "over": 15.99,
@@ -388,6 +432,38 @@
    "kind": "over",
    "runs": 9,
    "ts": 1798629338359
+  },
+  {
+   "k": "2-15.6",
+   "innings": 2,
+   "over": 15.6,
+   "txt": "Lockie Ferguson to Jhye Richardson, FOUR, dug in short, Richardson goes for the pull, makes decent contact and it's enough to beat mid-on",
+   "bat": "Jhye Richardson",
+   "bowl": "Lockie Ferguson",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798629696524
+  },
+  {
+   "k": "2-15.5",
+   "innings": 2,
+   "over": 15.5,
+   "txt": "Lockie Ferguson to Jhye Richardson, no run, slower short ball from round the wicket, Richardson is early through the pull and misses",
+   "bat": "Jhye Richardson",
+   "bowl": "Lockie Ferguson",
+   "tags": [],
+   "ts": 1798629662137
+  },
+  {
+   "k": "2-15.4",
+   "innings": 2,
+   "over": 15.4,
+   "txt": "Lockie Ferguson to Mahli Beardman, 1 run, back of a length on leg",
+   "bat": "Mahli Beardman",
+   "bowl": "Lockie Ferguson",
+   "tags": [],
+   "ts": 1798629627616
   },
   {
    "k": "2-15.3",
@@ -830,80 +906,6 @@
    "bowl": "Tanveer Sangha",
    "tags": [],
    "ts": 1798627764912
-  },
-  {
-   "k": "2-9.4",
-   "innings": 2,
-   "over": 9.4,
-   "txt": "Tanveer Sangha to Ashton Turner, 1 run, drags it short. Turner swats it down the ground to long-off",
-   "bat": "Ashton Turner",
-   "bowl": "Tanveer Sangha",
-   "tags": [],
-   "ts": 1798627743660
-  },
-  {
-   "k": "2-9.3",
-   "innings": 2,
-   "over": 9.3,
-   "txt": "Tanveer Sangha to Ashton Turner, 2 runs, full on the pads. Turner clips it round the corner to fine leg with soft hands and come back for the second",
-   "bat": "Ashton Turner",
-   "bowl": "Tanveer Sangha",
-   "tags": [],
-   "ts": 1798627715349
-  },
-  {
-   "k": "2-9.2",
-   "innings": 2,
-   "over": 9.2,
-   "txt": "Tanveer Sangha to Ashton Turner, no run",
-   "bat": "Ashton Turner",
-   "bowl": "Tanveer Sangha",
-   "tags": [],
-   "ts": 1798627679684
-  },
-  {
-   "k": "2-9.1",
-   "innings": 2,
-   "over": 9.1,
-   "txt": "Tanveer Sangha to Aaron Hardie, 1 run, the quicker delivery on middle. Hardie goes back and punches it to long-on",
-   "bat": "Aaron Hardie",
-   "bowl": "Tanveer Sangha",
-   "tags": [],
-   "ts": 1798627650171
-  },
-  {
-   "k": "ov-8",
-   "innings": 2,
-   "over": 8.99,
-   "txt": "Over 8 — 1 0 2 1 1 1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 6,
-   "ts": 1798627398820
-  },
-  {
-   "k": "2-8.6",
-   "innings": 2,
-   "over": 8.6,
-   "txt": "Tom Andrews to Aaron Hardie, 1 run, speared in full on middle and leg. Hardie makes room and drives it down to long-off",
-   "bat": "Aaron Hardie",
-   "bowl": "Tom Andrews",
-   "tags": [],
-   "ts": 1798627596478
-  },
-  {
-   "k": "2-8.5",
-   "innings": 2,
-   "over": 8.5,
-   "txt": "Tom Andrews to Aaron Hardie, FOUR, to third man",
-   "bat": "Aaron Hardie",
-   "bowl": "Tom Andrews",
-   "tags": [
-    "4"
-   ],
-   "ts": 1798627558323
   }
  ],
  "posts": [],
@@ -1114,10 +1116,10 @@
   {
    "team": "Perth Scorchers",
    "short": "PRS",
-   "runs": 103,
-   "wickets": 7,
-   "overs": 14.4,
-   "rr": 7.02,
+   "runs": 111,
+   "wickets": 9,
+   "overs": 16,
+   "rr": 6.94,
    "batting": [
     {
      "name": "Mitchell Marsh",
@@ -1166,12 +1168,12 @@
     },
     {
      "name": "Ashton Turner",
-     "out": "batting",
-     "runs": 38,
-     "balls": 22,
+     "out": "c Matthew Gilkes b Daniel Sams",
+     "runs": 40,
+     "balls": 24,
      "fours": 3,
      "sixes": 2,
-     "sr": 172.73
+     "sr": 166.67
     },
     {
      "name": "Will Malajczuk",
@@ -1194,11 +1196,29 @@
     {
      "name": "Jhye Richardson",
      "out": "batting",
-     "runs": 4,
-     "balls": 4,
+     "runs": 9,
+     "balls": 7,
+     "fours": 1,
+     "sixes": 0,
+     "sr": 128.57
+    },
+    {
+     "name": "Lance Morris",
+     "out": "b Lockie Ferguson",
+     "runs": 0,
+     "balls": 1,
      "fours": 0,
      "sixes": 0,
-     "sr": 100
+     "sr": 0
+    },
+    {
+     "name": "Mahli Beardman",
+     "out": "batting",
+     "runs": 1,
+     "balls": 2,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 50
     }
    ],
    "bowling": [
@@ -1212,19 +1232,19 @@
     },
     {
      "name": "Lockie Ferguson",
-     "overs": 2,
+     "overs": 3,
      "maidens": 0,
-     "runs": 10,
-     "wickets": 2,
-     "econ": 5
+     "runs": 16,
+     "wickets": 3,
+     "econ": 5.3
     },
     {
      "name": "Daniel Sams",
-     "overs": 2.4,
+     "overs": 3,
      "maidens": 0,
-     "runs": 17,
-     "wickets": 1,
-     "econ": 6.4
+     "runs": 19,
+     "wickets": 2,
+     "econ": 6.3
     },
     {
      "name": "Tanveer Sangha",
@@ -1293,6 +1313,18 @@
      "over": 13.5,
      "runs": 95,
      "n": 7
+    },
+    {
+     "name": "Ashton Turner",
+     "over": 14.6,
+     "runs": 105,
+     "n": 8
+    },
+    {
+     "name": "Lance Morris",
+     "over": 15.2,
+     "runs": 106,
+     "n": 9
     }
    ],
    "extras": {
