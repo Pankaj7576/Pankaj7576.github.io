@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-30T14:15:04+05:30",
- "generated_ist": "30 Dec, 02:15 PM IST",
+ "generated": "2026-12-30T14:18:08+05:30",
+ "generated_ist": "30 Dec, 02:18 PM IST",
  "match": {
   "id": "167550",
   "label": "SYT vs PRS",
@@ -36,6 +36,28 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798620378927",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Will Malajczuk to David Warner, THATS OUT!! Caught!!",
+   "bat": "David Warner",
+   "bowl": "Will Malajczuk",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798620378927
+  },
+  {
+   "k": "t-1798620261851",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Will Malajczuk, right-arm off break, comes into the attack",
+   "bat": "Matthew Gilkes",
+   "bowl": "Will Malajczuk",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798620261851
+  },
   {
    "k": "t-1798619992190",
    "innings": 1,
@@ -223,6 +245,46 @@
    "kind": "over",
    "runs": 9,
    "ts": 1798620222013
+  },
+  {
+   "k": "1-6.4",
+   "innings": 1,
+   "over": 6.4,
+   "txt": "Will Malajczuk to David Warner, wide",
+   "bat": "David Warner",
+   "bowl": "Will Malajczuk",
+   "tags": [],
+   "ts": 1798620356558
+  },
+  {
+   "k": "1-6.3",
+   "innings": 1,
+   "over": 6.3,
+   "txt": "Will Malajczuk to David Warner, no run, flatter delivery outside off. Warner slaps it to covers",
+   "bat": "David Warner",
+   "bowl": "Will Malajczuk",
+   "tags": [],
+   "ts": 1798620337457
+  },
+  {
+   "k": "1-6.2",
+   "innings": 1,
+   "over": 6.2,
+   "txt": "Will Malajczuk to David Warner, 2 runs, turning into the pads. Warner walks down the track and tucks it in the gap at backward square leg. They run well for the second",
+   "bat": "David Warner",
+   "bowl": "Will Malajczuk",
+   "tags": [],
+   "ts": 1798620315229
+  },
+  {
+   "k": "1-6.1",
+   "innings": 1,
+   "over": 6.1,
+   "txt": "Will Malajczuk to Matthew Gilkes, 1 run, full and turning into the pads. Gilkes goes for the sweep and gets a little bit of bat on it",
+   "bat": "Matthew Gilkes",
+   "bowl": "Will Malajczuk",
+   "tags": [],
+   "ts": 1798620295360
   },
   {
    "k": "ov-5",
@@ -668,28 +730,37 @@
   {
    "team": "Sydney Thunder",
    "short": "SYT",
-   "runs": 72,
-   "wickets": 0,
-   "overs": 6,
-   "rr": 12,
+   "runs": 76,
+   "wickets": 1,
+   "overs": 6.5,
+   "rr": 11.12,
    "batting": [
     {
      "name": "Matthew Gilkes",
      "out": "batting",
-     "runs": 47,
-     "balls": 26,
+     "runs": 48,
+     "balls": 27,
      "fours": 5,
      "sixes": 2,
-     "sr": 180.77
+     "sr": 177.78
     },
     {
      "name": "David Warner",
-     "out": "batting",
-     "runs": 17,
-     "balls": 10,
+     "out": "c Lance Morris b Will Malajczuk",
+     "runs": 19,
+     "balls": 13,
      "fours": 2,
      "sixes": 0,
-     "sr": 170
+     "sr": 146.15
+    },
+    {
+     "name": "Cameron Bancroft",
+     "out": "batting",
+     "runs": 0,
+     "balls": 1,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 0
     }
    ],
    "bowling": [
@@ -732,16 +803,31 @@
      "runs": 9,
      "wickets": 0,
      "econ": 9
+    },
+    {
+     "name": "Will Malajczuk",
+     "overs": 0.5,
+     "maidens": 0,
+     "runs": 4,
+     "wickets": 1,
+     "econ": 4.8
     }
    ],
-   "fow": [],
+   "fow": [
+    {
+     "name": "David Warner",
+     "over": 6.4,
+     "runs": 76,
+     "n": 1
+    }
+   ],
    "extras": {
     "byes": 0,
     "legByes": 2,
     "noBalls": 0,
     "penalty": 0,
-    "total": 8,
-    "wides": 6
+    "total": 9,
+    "wides": 7
    },
    "batting_team": true,
    "id": 192
