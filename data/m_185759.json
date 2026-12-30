@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-30T15:21:03+05:30",
- "generated_ist": "30 Dec, 03:21 PM IST",
+ "generated": "2026-12-30T15:24:05+05:30",
+ "generated_ist": "30 Dec, 03:24 PM IST",
  "match": {
   "id": "185759",
   "label": "IDNW vs PHIW",
@@ -69,6 +69,40 @@
    "kind": "over",
    "runs": 6,
    "ts": 1798614468518
+  },
+  {
+   "k": "1-10.3",
+   "innings": 1,
+   "over": 10.3,
+   "txt": "Elyza Wall to Ni Luh Dewi, FOUR",
+   "bat": "Ni Luh Dewi",
+   "bowl": "Elyza Wall",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798624214546
+  },
+  {
+   "k": "1-10.2",
+   "innings": 1,
+   "over": 10.2,
+   "txt": "Elyza Wall to Ni Luh Dewi, FOUR",
+   "bat": "Ni Luh Dewi",
+   "bowl": "Elyza Wall",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798624212810
+  },
+  {
+   "k": "1-10.1",
+   "innings": 1,
+   "over": 10.1,
+   "txt": "Elyza Wall to Ni Luh Dewi, 2 runs",
+   "bat": "Ni Luh Dewi",
+   "bowl": "Elyza Wall",
+   "tags": [],
+   "ts": 1798624210164
   },
   {
    "k": "ov-9",
@@ -262,10 +296,10 @@
   {
    "team": "Indonesia Women",
    "short": "IDNW",
-   "runs": 68,
+   "runs": 79,
    "wickets": 1,
-   "overs": 10,
-   "rr": 6.8,
+   "overs": 10.3,
+   "rr": 7.52,
    "batting": [
     {
      "name": "Maria Corazon",
@@ -288,11 +322,11 @@
     {
      "name": "Ni Luh Dewi",
      "out": "batting",
-     "runs": 11,
-     "balls": 10,
-     "fours": 0,
+     "runs": 21,
+     "balls": 13,
+     "fours": 2,
      "sixes": 0,
-     "sr": 110
+     "sr": 161.54
     }
    ],
    "bowling": [
@@ -335,6 +369,14 @@
      "runs": 6,
      "wickets": 0,
      "econ": 6
+    },
+    {
+     "name": "Elyza Wall",
+     "overs": 0.3,
+     "maidens": 0,
+     "runs": 11,
+     "wickets": 0,
+     "econ": 22
     }
    ],
    "fow": [
@@ -350,8 +392,8 @@
     "legByes": 0,
     "noBalls": 0,
     "penalty": 0,
-    "total": 6,
-    "wides": 5
+    "total": 7,
+    "wides": 6
    },
    "batting_team": true,
    "id": 484

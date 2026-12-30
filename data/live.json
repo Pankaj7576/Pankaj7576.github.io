@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-30T15:21:04+05:30",
- "generated_ist": "30 Dec, 03:21 PM IST",
+ "generated": "2026-12-30T15:24:06+05:30",
+ "generated_ist": "30 Dec, 03:24 PM IST",
  "match": {
   "id": "167550",
   "label": "SYT vs PRS",
@@ -8,8 +8,8 @@
   "series": "Big Bash League 2026-27",
   "venue": "Perth Stadium",
   "city": "Perth",
-  "state": "In Progress",
-  "status": "Sydney Thunder opt to bat",
+  "state": "Innings Break",
+  "status": "Innings Break",
   "start": "1:45 PM",
   "day": "2026-12-30",
   "toss": {
@@ -17,7 +17,7 @@
    "tossWinnerName": "Sydney Thunder",
    "decision": "Batting"
   },
-  "result": "",
+  "result": "Innings Break",
   "team1": "Perth Scorchers",
   "team2": "Sydney Thunder",
   "team1s": "PRS",
@@ -36,6 +36,28 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798624279176",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Trent Boult, right handed bat, comes to the crease",
+   "bat": "Trent Boult",
+   "bowl": "Jhye Richardson",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798624279176
+  },
+  {
+   "k": "t-1798624236433",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Jhye Richardson to Tom Andrews, THATS OUT!! Caught!!",
+   "bat": "Tom Andrews",
+   "bowl": "Jhye Richardson",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798624236433
+  },
   {
    "k": "t-1798623998787",
    "innings": 1,
@@ -169,6 +191,18 @@
    "ts": 1798622638355
   },
   {
+   "k": "ov-20",
+   "innings": 1,
+   "over": 20.99,
+   "txt": "Over 20 — 4 2 0 1 W 4",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 11,
+   "ts": 1798624319586
+  },
+  {
    "k": "ov-19",
    "innings": 1,
    "over": 19.99,
@@ -179,6 +213,30 @@
    "kind": "over",
    "runs": 5,
    "ts": 1798623979025
+  },
+  {
+   "k": "1-19.6",
+   "innings": 1,
+   "over": 19.6,
+   "txt": "Jhye Richardson to Trent Boult, FOUR, to third man",
+   "bat": "Trent Boult",
+   "bowl": "Jhye Richardson",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798624319584
+  },
+  {
+   "k": "1-19.5",
+   "innings": 1,
+   "over": 19.5,
+   "txt": "Jhye Richardson to Tom Andrews, out Caught by Cooper Connolly!! Tom Andrews c Cooper Connolly b Jhye Richardson 0(4)",
+   "bat": "Tom Andrews",
+   "bowl": "Jhye Richardson",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798624237239
   },
   {
    "k": "1-19.4",
@@ -560,10 +618,10 @@
   {
    "team": "Sydney Thunder",
    "short": "SYT",
-   "runs": 191,
-   "wickets": 6,
-   "overs": 19.4,
-   "rr": 9.71,
+   "runs": 195,
+   "wickets": 7,
+   "overs": 20,
+   "rr": 9.75,
    "batting": [
     {
      "name": "Matthew Gilkes",
@@ -630,21 +688,30 @@
     },
     {
      "name": "Tom Andrews",
-     "out": "batting",
+     "out": "c Cooper Connolly b Jhye Richardson",
      "runs": 0,
-     "balls": 3,
+     "balls": 4,
      "fours": 0,
      "sixes": 0,
      "sr": 0
+    },
+    {
+     "name": "Trent Boult",
+     "out": "batting",
+     "runs": 4,
+     "balls": 1,
+     "fours": 1,
+     "sixes": 0,
+     "sr": 400
     }
    ],
    "bowling": [
     {
      "name": "Jhye Richardson",
-     "overs": 3.4,
+     "overs": 4,
      "maidens": 0,
-     "runs": 44,
-     "wickets": 0,
+     "runs": 48,
+     "wickets": 1,
      "econ": 12
     },
     {
@@ -732,6 +799,12 @@
      "over": 17.6,
      "runs": 179,
      "n": 6
+    },
+    {
+     "name": "Tom Andrews",
+     "over": 19.5,
+     "runs": 191,
+     "n": 7
     }
    ],
    "extras": {
