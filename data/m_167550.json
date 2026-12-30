@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-30T13:45:04+05:30",
- "generated_ist": "30 Dec, 01:45 PM IST",
+ "generated": "2026-12-30T13:48:06+05:30",
+ "generated_ist": "30 Dec, 01:48 PM IST",
  "match": {
   "id": "167550",
   "label": "SYT vs PRS",
@@ -8,7 +8,7 @@
   "series": "Big Bash League 2026-27",
   "venue": "Perth Stadium",
   "city": "Perth",
-  "state": "Toss",
+  "state": "In Progress",
   "status": "Sydney Thunder opt to bat",
   "start": "1:45 PM",
   "day": "2026-12-30",
@@ -36,6 +36,28 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798618540636",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Matthew Gilkes and David Warner are at the crease. Matthew Gilkes is on strike. Jhye Richardson will open the attack",
+   "bat": "SYT",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798618540636
+  },
+  {
+   "k": "t-1798618127583",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "We are all set for the start of the game, with the kids lined up to form a guard of honour as they welcome the players onto the field. The Openers, led by Warner stride out to the middle. The crowds have come in large numbers and it promises to be a cracking contest. Lets go!",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798618127583
+  },
   {
    "k": "t-1798616817348",
    "innings": 1,
@@ -134,6 +156,16 @@
    "tags": [],
    "kind": "text",
    "ts": 1798532686411
+  },
+  {
+   "k": "1-0.1",
+   "innings": 1,
+   "over": 0.1,
+   "txt": "Jhye Richardson to Matthew Gilkes, 2 runs, to deep extra cover",
+   "bat": "Matthew Gilkes",
+   "bowl": "Jhye Richardson",
+   "tags": [],
+   "ts": 1798618555130
   }
  ],
  "posts": [],
