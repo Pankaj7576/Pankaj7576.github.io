@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-30T14:51:06+05:30",
- "generated_ist": "30 Dec, 02:51 PM IST",
+ "generated": "2026-12-30T14:54:08+05:30",
+ "generated_ist": "30 Dec, 02:54 PM IST",
  "match": {
   "id": "167550",
   "label": "SYT vs PRS",
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798622638355",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Ashton Agar [2.0-0-19-0] is back into the attack",
+   "bat": "Matthew Gilkes",
+   "bowl": "Ashton Agar",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798622638355
+  },
   {
    "k": "t-1798622226708",
    "innings": 1,
@@ -103,6 +114,96 @@
    "ts": 1798621559656
   },
   {
+   "k": "ov-15",
+   "innings": 1,
+   "over": 15.99,
+   "txt": "Over 15 — 0 4 1 1 6 4",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 16,
+   "ts": 1798622602117
+  },
+  {
+   "k": "ov-14",
+   "innings": 1,
+   "over": 14.99,
+   "txt": "Over 14 — 1 1 0 4 4 2",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 12,
+   "ts": 1798622341404
+  },
+  {
+   "k": "1-14.6",
+   "innings": 1,
+   "over": 14.6,
+   "txt": "Jhye Richardson to Hugo Burdon, FOUR, too full, right in the slot and he hammers it down the ground again.",
+   "bat": "Hugo Burdon",
+   "bowl": "Jhye Richardson",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798622602115
+  },
+  {
+   "k": "1-14.5",
+   "innings": 1,
+   "over": 14.5,
+   "txt": "Jhye Richardson to Hugo Burdon, SIX, gets hold of this one! Slower length ball, Burdon lofts down the ground, strikes it well enough and clears the straight boundary",
+   "bat": "Hugo Burdon",
+   "bowl": "Jhye Richardson",
+   "tags": [
+    "6"
+   ],
+   "ts": 1798622556865
+  },
+  {
+   "k": "1-14.4",
+   "innings": 1,
+   "over": 14.4,
+   "txt": "Jhye Richardson to Matthew Gilkes, 1 run, pulled hard, goes straight to long leg on the bounce. Went so quickly that the fielder would've struggled to stop it if it hadn't been straight at him",
+   "bat": "Matthew Gilkes",
+   "bowl": "Jhye Richardson",
+   "tags": [],
+   "ts": 1798622511865
+  },
+  {
+   "k": "1-14.3",
+   "innings": 1,
+   "over": 14.3,
+   "txt": "Jhye Richardson to Hugo Burdon, 1 run, slower one close to the blockhole, squeezed back past Richardson",
+   "bat": "Hugo Burdon",
+   "bowl": "Jhye Richardson",
+   "tags": [],
+   "ts": 1798622473281
+  },
+  {
+   "k": "1-14.2",
+   "innings": 1,
+   "over": 14.2,
+   "txt": "Jhye Richardson to Hugo Burdon, FOUR, misses the yorker, ends up offering a full toss outside off and Burdon smashes it through the gap at extra cover",
+   "bat": "Hugo Burdon",
+   "bowl": "Jhye Richardson",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798622430495
+  },
+  {
+   "k": "1-14.1",
+   "innings": 1,
+   "over": 14.1,
+   "txt": "Jhye Richardson to Hugo Burdon, no run",
+   "bat": "Hugo Burdon",
+   "bowl": "Jhye Richardson",
+   "tags": [],
+   "ts": 1798622397029
+  },
+  {
    "k": "ov-13",
    "innings": 1,
    "over": 13.99,
@@ -113,6 +214,16 @@
    "kind": "over",
    "runs": 12,
    "ts": 1798621994346
+  },
+  {
+   "k": "1-13.6",
+   "innings": 1,
+   "over": 13.6,
+   "txt": "Lance Morris to Matthew Gilkes, 2 runs, slower one dug into the pitch, Gilkes pulls it in front of square and it's a chase for the fielder at long leg. Easy two on offer!",
+   "bat": "Matthew Gilkes",
+   "bowl": "Lance Morris",
+   "tags": [],
+   "ts": 1798622341402
   },
   {
    "k": "1-13.5",
@@ -332,19 +443,19 @@
   {
    "team": "Sydney Thunder",
    "short": "SYT",
-   "runs": 137,
+   "runs": 145,
    "wickets": 2,
-   "overs": 13.5,
-   "rr": 9.9,
+   "overs": 14.4,
+   "rr": 9.89,
    "batting": [
     {
      "name": "Matthew Gilkes",
      "out": "batting",
-     "runs": 94,
-     "balls": 53,
+     "runs": 97,
+     "balls": 55,
      "fours": 10,
      "sixes": 4,
-     "sr": 177.36
+     "sr": 176.36
     },
     {
      "name": "David Warner",
@@ -367,29 +478,29 @@
     {
      "name": "Hugo Burdon",
      "out": "batting",
-     "runs": 11,
-     "balls": 11,
-     "fours": 0,
+     "runs": 16,
+     "balls": 14,
+     "fours": 1,
      "sixes": 0,
-     "sr": 100
+     "sr": 114.29
     }
    ],
    "bowling": [
     {
      "name": "Jhye Richardson",
-     "overs": 2,
+     "overs": 2.4,
      "maidens": 0,
-     "runs": 21,
+     "runs": 27,
      "wickets": 0,
-     "econ": 10.5
+     "econ": 10.1
     },
     {
      "name": "Lance Morris",
-     "overs": 2.5,
+     "overs": 3,
      "maidens": 0,
-     "runs": 31,
+     "runs": 33,
      "wickets": 0,
-     "econ": 10.9
+     "econ": 11
     },
     {
      "name": "Mahli Beardman",
