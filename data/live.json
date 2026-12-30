@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-30T16:27:05+05:30",
- "generated_ist": "30 Dec, 04:27 PM IST",
+ "generated": "2026-12-30T16:30:04+05:30",
+ "generated_ist": "30 Dec, 04:30 PM IST",
  "match": {
   "id": "167550",
   "label": "SYT vs PRS",
@@ -9,7 +9,7 @@
   "venue": "Perth Stadium",
   "city": "Perth",
   "state": "In Progress",
-  "status": "Perth Scorchers need 130 runs in 56 balls",
+  "status": "Perth Scorchers need 130 runs in 55 balls",
   "start": "1:45 PM",
   "day": "2026-12-30",
   "toss": {
@@ -213,6 +213,18 @@
    "ts": 1798625487222
   },
   {
+   "k": "ov-11",
+   "innings": 2,
+   "over": 11.99,
+   "txt": "Over 11 — 0 W 1 4 0 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 6,
+   "ts": 1798628232610
+  },
+  {
    "k": "ov-10",
    "innings": 2,
    "over": 10.99,
@@ -223,6 +235,26 @@
    "kind": "over",
    "runs": 6,
    "ts": 1798627785378
+  },
+  {
+   "k": "2-10.6",
+   "innings": 2,
+   "over": 10.6,
+   "txt": "Daniel Sams to Ashton Turner, 1 run, slower length ball angled away, Turner drives on the up, takes off for a single and it's a tight one as short extra cover makes the interception",
+   "bat": "Ashton Turner",
+   "bowl": "Daniel Sams",
+   "tags": [],
+   "ts": 1798628232608
+  },
+  {
+   "k": "2-10.5",
+   "innings": 2,
+   "over": 10.5,
+   "txt": "Daniel Sams to Ashton Turner, no run, short of length around the chest, gets big on Turner as he tries tucking it through the on-side, and it hits him on the splice",
+   "bat": "Ashton Turner",
+   "bowl": "Daniel Sams",
+   "tags": [],
+   "ts": 1798628186375
   },
   {
    "k": "2-10.4",
@@ -855,40 +887,6 @@
    "bowl": "Trent Boult",
    "tags": [],
    "ts": 1798625818975
-  },
-  {
-   "k": "2-1.6",
-   "innings": 2,
-   "over": 1.6,
-   "txt": "Lockie Ferguson to Aneurin Donald, out Caught by Matthew Gilkes!! That is a brilliant change of pace from Ferguson, fullish leg-cutter just outside off. Donald was looking to go inside out, but was beaten by the lack of pace and spoons it tamely straight into the hands of Gilkes at point. Aneurin Donald c Matthew Gilkes b Lockie Ferguson 5(6) [4s-1]",
-   "bat": "Aneurin Donald",
-   "bowl": "Lockie Ferguson",
-   "tags": [
-    "W"
-   ],
-   "ts": 1798625732618
-  },
-  {
-   "k": "2-1.5",
-   "innings": 2,
-   "over": 1.5,
-   "txt": "Lockie Ferguson to Aneurin Donald, FOUR, he's found the gap, but it's a streaky, full and tailing in. Donald goes for a wild swing across the line and the ball goes off the inside half of the bat to backward square-leg",
-   "bat": "Aneurin Donald",
-   "bowl": "Lockie Ferguson",
-   "tags": [
-    "4"
-   ],
-   "ts": 1798625692450
-  },
-  {
-   "k": "2-1.4",
-   "innings": 2,
-   "over": 1.4,
-   "txt": "Lockie Ferguson to Mitchell Marsh, 1 run, pitched up and on off. Marsh drags it down to mid-on, which is bit deep",
-   "bat": "Mitchell Marsh",
-   "bowl": "Lockie Ferguson",
-   "tags": [],
-   "ts": 1798625658959
   }
  ],
  "posts": [],
@@ -1099,10 +1097,10 @@
   {
    "team": "Perth Scorchers",
    "short": "PRS",
-   "runs": 61,
+   "runs": 66,
    "wickets": 5,
-   "overs": 10.2,
-   "rr": 5.9,
+   "overs": 10.5,
+   "rr": 6.09,
    "batting": [
     {
      "name": "Mitchell Marsh",
@@ -1152,20 +1150,20 @@
     {
      "name": "Ashton Turner",
      "out": "batting",
-     "runs": 7,
-     "balls": 7,
-     "fours": 0,
+     "runs": 11,
+     "balls": 9,
+     "fours": 1,
      "sixes": 0,
-     "sr": 100
+     "sr": 122.22
     },
     {
      "name": "Will Malajczuk",
      "out": "batting",
-     "runs": 0,
-     "balls": 0,
+     "runs": 1,
+     "balls": 1,
      "fours": 0,
      "sixes": 0,
-     "sr": 0
+     "sr": 100
     }
    ],
    "bowling": [
@@ -1187,11 +1185,11 @@
     },
     {
      "name": "Daniel Sams",
-     "overs": 1.2,
+     "overs": 1.5,
      "maidens": 0,
-     "runs": 4,
+     "runs": 9,
      "wickets": 1,
-     "econ": 3
+     "econ": 4.9
     },
     {
      "name": "Tanveer Sangha",
