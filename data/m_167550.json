@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-30T15:36:05+05:30",
- "generated_ist": "30 Dec, 03:36 PM IST",
+ "generated": "2026-12-30T15:39:06+05:30",
+ "generated_ist": "30 Dec, 03:39 PM IST",
  "match": {
   "id": "167550",
   "label": "SYT vs PRS",
@@ -8,8 +8,8 @@
   "series": "Big Bash League 2026-27",
   "venue": "Perth Stadium",
   "city": "Perth",
-  "state": "Innings Break",
-  "status": "Innings Break",
+  "state": "In Progress",
+  "status": "Perth Scorchers need 192 runs",
   "start": "1:45 PM",
   "day": "2026-12-30",
   "toss": {
@@ -17,7 +17,7 @@
    "tossWinnerName": "Sydney Thunder",
    "decision": "Batting"
   },
-  "result": "Innings Break",
+  "result": "",
   "team1": "Perth Scorchers",
   "team2": "Sydney Thunder",
   "team1s": "PRS",
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798625250787",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Mitchell Marsh and Aneurin Donald are at the crease. Mitchell Marsh is on strike. Trent Boult will open the attack",
+   "bat": "PRS",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798625250787
+  },
   {
    "k": "t-1798625080137",
    "innings": 1,
@@ -112,6 +123,18 @@
    "tags": [],
    "kind": "text",
    "ts": 1798623683933
+  },
+  {
+   "k": "2-0.1",
+   "innings": 2,
+   "over": 0.1,
+   "txt": "Trent Boult to Mitchell Marsh, FOUR, to deep mid-wicket",
+   "bat": "Mitchell Marsh",
+   "bowl": "Trent Boult",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798625268091
   },
   {
    "k": "ov-20",
@@ -500,7 +523,7 @@
     "total": 19,
     "wides": 15
    },
-   "batting_team": true,
+   "batting_team": false,
    "id": 192
   }
  ],
