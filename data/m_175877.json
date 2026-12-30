@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-30T13:27:05+05:30",
- "generated_ist": "30 Dec, 01:27 PM IST",
+ "generated": "2026-12-30T13:29:09+05:30",
+ "generated_ist": "30 Dec, 01:29 PM IST",
  "match": {
   "id": "175877",
   "label": "CEN vs ND",
@@ -8,8 +8,8 @@
   "series": "Super Smash 2026-27",
   "venue": "Seddon Park",
   "city": "Hamilton",
-  "state": "In Progress",
-  "status": "Northern Districts need 65 runs in 24 balls",
+  "state": "Complete",
+  "status": "Central Stags won by 64 runs",
   "start": "10:15 AM",
   "day": "2026-12-30",
   "toss": {
@@ -17,7 +17,7 @@
    "tossWinnerName": "Northern Districts",
    "decision": "Bowling"
   },
-  "result": "",
+  "result": "Central Stags won by 64 runs",
   "team1": "Northern Districts",
   "team2": "Central Stags",
   "team1s": "ND",
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798617338626",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Result - Central Stags won by 64 runs",
+   "bat": "ND",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798617338626
+  },
   {
    "k": "t-1798617289938",
    "innings": 2,
@@ -123,28 +134,6 @@
    "tags": [],
    "kind": "text",
    "ts": 1798616759554
-  },
-  {
-   "k": "t-1798616652113",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Ajaz Patel to Xavier Bell, THATS OUT!! Caught!!",
-   "bat": "Xavier Bell",
-   "bowl": "Ajaz Patel",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798616652113
-  },
-  {
-   "k": "t-1798616562227",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Ajaz Patel [2.0-0-23-0] is back into the attack",
-   "bat": "Xavier Bell",
-   "bowl": "Ajaz Patel",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798616562227
   },
   {
    "k": "ov-16",
@@ -249,18 +238,6 @@
    "ts": 1798616894029
   },
   {
-   "k": "ov-14",
-   "innings": 2,
-   "over": 14.99,
-   "txt": "Over 14 — 4 Wd 0 1 0 1 0",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 7,
-   "ts": 1798616502640
-  },
-  {
    "k": "2-14.6",
    "innings": 2,
    "over": 14.6,
@@ -303,447 +280,7 @@
     "W"
    ],
    "ts": 1798616653356
-  },
-  {
-   "k": "2-14.2",
-   "innings": 2,
-   "over": 14.2,
-   "txt": "Ajaz Patel to Kristian Clarke, 1 run",
-   "bat": "Kristian Clarke",
-   "bowl": "Ajaz Patel",
-   "tags": [],
-   "ts": 1798616639554
-  },
-  {
-   "k": "2-14.1",
-   "innings": 2,
-   "over": 14.1,
-   "txt": "Ajaz Patel to Xavier Bell, 1 run",
-   "bat": "Xavier Bell",
-   "bowl": "Ajaz Patel",
-   "tags": [],
-   "ts": 1798616568111
-  },
-  {
-   "k": "2-13.6",
-   "innings": 2,
-   "over": 13.6,
-   "txt": "Randell to Kristian Clarke, no run",
-   "bat": "Kristian Clarke",
-   "bowl": "Brett Randell",
-   "tags": [],
-   "ts": 1798616502638
-  },
-  {
-   "k": "2-13.5",
-   "innings": 2,
-   "over": 13.5,
-   "txt": "Randell to Xavier Bell, 1 run",
-   "bat": "Xavier Bell",
-   "bowl": "Brett Randell",
-   "tags": [],
-   "ts": 1798616498495
-  },
-  {
-   "k": "2-13.4",
-   "innings": 2,
-   "over": 13.4,
-   "txt": "Randell to Xavier Bell, no run",
-   "bat": "Xavier Bell",
-   "bowl": "Brett Randell",
-   "tags": [],
-   "ts": 1798616406165
-  },
-  {
-   "k": "2-13.3",
-   "innings": 2,
-   "over": 13.3,
-   "txt": "Randell to Kristian Clarke, 1 run",
-   "bat": "Kristian Clarke",
-   "bowl": "Brett Randell",
-   "tags": [],
-   "ts": 1798616378761
-  },
-  {
-   "k": "2-13.2",
-   "innings": 2,
-   "over": 13.2,
-   "txt": "Randell to Kristian Clarke, no run",
-   "bat": "Kristian Clarke",
-   "bowl": "Brett Randell",
-   "tags": [],
-   "ts": 1798616358000
   }
  ],
- "posts": [],
- "innings": [
-  {
-   "team": "Central Stags",
-   "short": "CEN",
-   "runs": 224,
-   "wickets": 2,
-   "overs": 20,
-   "rr": 11.2,
-   "batting": [
-    {
-     "name": "Llew Johnson",
-     "out": "c Kristian Clarke b James Naylor",
-     "runs": 26,
-     "balls": 17,
-     "fours": 0,
-     "sixes": 2,
-     "sr": 152.94
-    },
-    {
-     "name": "Curtis Heaphy",
-     "out": "not out",
-     "runs": 91,
-     "balls": 58,
-     "fours": 10,
-     "sixes": 2,
-     "sr": 156.9
-    },
-    {
-     "name": "Dane Cleaver",
-     "out": "c James Naylor b Kristian Clarke",
-     "runs": 72,
-     "balls": 32,
-     "fours": 5,
-     "sixes": 6,
-     "sr": 225
-    },
-    {
-     "name": "Josh Clarkson",
-     "out": "not out",
-     "runs": 23,
-     "balls": 15,
-     "fours": 3,
-     "sixes": 0,
-     "sr": 153.33
-    }
-   ],
-   "bowling": [
-    {
-     "name": "Kristian Clarke",
-     "overs": 4,
-     "maidens": 0,
-     "runs": 39,
-     "wickets": 1,
-     "econ": 9.8
-    },
-    {
-     "name": "Scott Kuggeleijn",
-     "overs": 4,
-     "maidens": 0,
-     "runs": 51,
-     "wickets": 0,
-     "econ": 12.8
-    },
-    {
-     "name": "James Naylor",
-     "overs": 4,
-     "maidens": 0,
-     "runs": 45,
-     "wickets": 1,
-     "econ": 11.2
-    },
-    {
-     "name": "Tim Pringle",
-     "overs": 4,
-     "maidens": 0,
-     "runs": 38,
-     "wickets": 0,
-     "econ": 9.5
-    },
-    {
-     "name": "Josh Brown",
-     "overs": 2,
-     "maidens": 0,
-     "runs": 27,
-     "wickets": 0,
-     "econ": 13.5
-    },
-    {
-     "name": "Brett Hampton",
-     "overs": 2,
-     "maidens": 0,
-     "runs": 21,
-     "wickets": 0,
-     "econ": 10.5
-    }
-   ],
-   "fow": [
-    {
-     "name": "Llew Johnson",
-     "over": 5.4,
-     "runs": 49,
-     "n": 1
-    },
-    {
-     "name": "Dane Cleaver",
-     "over": 14.2,
-     "runs": 148,
-     "n": 2
-    }
-   ],
-   "extras": {
-    "byes": 2,
-    "legByes": 1,
-    "noBalls": 2,
-    "penalty": 0,
-    "total": 12,
-    "wides": 7
-   },
-   "batting_team": false,
-   "id": 156
-  },
-  {
-   "team": "Northern Districts",
-   "short": "ND",
-   "runs": 160,
-   "wickets": 10,
-   "overs": 16.1,
-   "rr": 9.9,
-   "batting": [
-    {
-     "name": "Katene Clarke",
-     "out": "c Sam Cassidy b Jayden Lennox",
-     "runs": 46,
-     "balls": 25,
-     "fours": 6,
-     "sixes": 2,
-     "sr": 184
-    },
-    {
-     "name": "Brett Hampton",
-     "out": "c Josh Clarkson b Tom Bruce",
-     "runs": 20,
-     "balls": 16,
-     "fours": 1,
-     "sixes": 1,
-     "sr": 125
-    },
-    {
-     "name": "Nick Kelly",
-     "out": "run out (Josh Clarkson)",
-     "runs": 3,
-     "balls": 5,
-     "fours": 0,
-     "sixes": 0,
-     "sr": 60
-    },
-    {
-     "name": "Robert ODonnell",
-     "out": "c Jake Gibson b Oscar Mabin",
-     "runs": 9,
-     "balls": 7,
-     "fours": 0,
-     "sixes": 1,
-     "sr": 128.57
-    },
-    {
-     "name": "Xavier Bell",
-     "out": "c Dane Cleaver b Ajaz Patel",
-     "runs": 40,
-     "balls": 17,
-     "fours": 3,
-     "sixes": 4,
-     "sr": 235.29
-    },
-    {
-     "name": "Ben Pomare",
-     "out": "lbw b Oscar Mabin",
-     "runs": 2,
-     "balls": 3,
-     "fours": 0,
-     "sixes": 0,
-     "sr": 66.67
-    },
-    {
-     "name": "Scott Kuggeleijn",
-     "out": "c Jayden Lennox b Josh Clarkson",
-     "runs": 5,
-     "balls": 4,
-     "fours": 1,
-     "sixes": 0,
-     "sr": 125
-    },
-    {
-     "name": "Kristian Clarke",
-     "out": "c Dane Cleaver b Josh Clarkson",
-     "runs": 19,
-     "balls": 14,
-     "fours": 3,
-     "sixes": 0,
-     "sr": 135.71
-    },
-    {
-     "name": "Tim Pringle",
-     "out": "b Josh Clarkson",
-     "runs": 5,
-     "balls": 3,
-     "fours": 1,
-     "sixes": 0,
-     "sr": 166.67
-    },
-    {
-     "name": "Josh Brown",
-     "out": "c Oscar Mabin b Jake Gibson",
-     "runs": 3,
-     "balls": 3,
-     "fours": 0,
-     "sixes": 0,
-     "sr": 100
-    },
-    {
-     "name": "James Naylor",
-     "out": "not out",
-     "runs": 0,
-     "balls": 0,
-     "fours": 0,
-     "sixes": 0,
-     "sr": 0
-    }
-   ],
-   "bowling": [
-    {
-     "name": "Ajaz Patel",
-     "overs": 3,
-     "maidens": 0,
-     "runs": 32,
-     "wickets": 1,
-     "econ": 10.7
-    },
-    {
-     "name": "Brett Randell",
-     "overs": 2,
-     "maidens": 0,
-     "runs": 23,
-     "wickets": 0,
-     "econ": 11.5
-    },
-    {
-     "name": "Oscar Mabin",
-     "overs": 4,
-     "maidens": 0,
-     "runs": 41,
-     "wickets": 2,
-     "econ": 10.2
-    },
-    {
-     "name": "Jake Gibson",
-     "overs": 2.1,
-     "maidens": 0,
-     "runs": 17,
-     "wickets": 1,
-     "econ": 7.8
-    },
-    {
-     "name": "Jayden Lennox",
-     "overs": 2,
-     "maidens": 0,
-     "runs": 22,
-     "wickets": 1,
-     "econ": 11
-    },
-    {
-     "name": "Tom Bruce",
-     "overs": 1,
-     "maidens": 0,
-     "runs": 3,
-     "wickets": 1,
-     "econ": 3
-    },
-    {
-     "name": "Josh Clarkson",
-     "overs": 2,
-     "maidens": 0,
-     "runs": 18,
-     "wickets": 3,
-     "econ": 9
-    }
-   ],
-   "fow": [
-    {
-     "name": "Katene Clarke",
-     "over": 6.4,
-     "runs": 71,
-     "n": 1
-    },
-    {
-     "name": "Brett Hampton",
-     "over": 7.2,
-     "runs": 73,
-     "n": 2
-    },
-    {
-     "name": "Nick Kelly",
-     "over": 7.5,
-     "runs": 75,
-     "n": 3
-    },
-    {
-     "name": "Robert ODonnell",
-     "over": 10.2,
-     "runs": 108,
-     "n": 4
-    },
-    {
-     "name": "Ben Pomare",
-     "over": 10.5,
-     "runs": 110,
-     "n": 5
-    },
-    {
-     "name": "Scott Kuggeleijn",
-     "over": 11.3,
-     "runs": 115,
-     "n": 6
-    },
-    {
-     "name": "Xavier Bell",
-     "over": 14.3,
-     "runs": 145,
-     "n": 7
-    },
-    {
-     "name": "Kristian Clarke",
-     "over": 15.3,
-     "runs": 157,
-     "n": 8
-    },
-    {
-     "name": "Tim Pringle",
-     "over": 15.6,
-     "runs": 160,
-     "n": 9
-    },
-    {
-     "name": "Josh Brown",
-     "over": 16.1,
-     "runs": 160,
-     "n": 10
-    }
-   ],
-   "extras": {
-    "byes": 4,
-    "legByes": 0,
-    "noBalls": 0,
-    "penalty": 0,
-    "total": 8,
-    "wides": 4
-   },
-   "batting_team": true,
-   "id": 294
-  }
- ],
- "snap": {
-  "striker": null,
-  "nonstriker": null,
-  "bowler": null,
-  "crr": null,
-  "rrr": null,
-  "target": null,
-  "partnership": null
- }
+ "posts": []
 }
