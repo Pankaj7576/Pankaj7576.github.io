@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-30T16:12:03+05:30",
- "generated_ist": "30 Dec, 04:12 PM IST",
+ "generated": "2026-12-30T16:15:05+05:30",
+ "generated_ist": "30 Dec, 04:15 PM IST",
  "match": {
   "id": "167550",
   "label": "SYT vs PRS",
@@ -9,7 +9,7 @@
   "venue": "Perth Stadium",
   "city": "Perth",
   "state": "In Progress",
-  "status": "Perth Scorchers need 160 runs in 78 balls",
+  "status": "Perth Scorchers need 154 runs in 72 balls",
   "start": "1:45 PM",
   "day": "2026-12-30",
   "toss": {
@@ -169,6 +169,18 @@
    "ts": 1798625487222
   },
   {
+   "k": "ov-8",
+   "innings": 2,
+   "over": 8.99,
+   "txt": "Over 8 — 1 0 2 1 1 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 6,
+   "ts": 1798627398820
+  },
+  {
    "k": "ov-7",
    "innings": 2,
    "over": 7.99,
@@ -179,6 +191,66 @@
    "kind": "over",
    "runs": 2,
    "ts": 1798627196865
+  },
+  {
+   "k": "2-7.6",
+   "innings": 2,
+   "over": 7.6,
+   "txt": "Tanveer Sangha to Aaron Hardie, 1 run, short again and turning away. Hardie punches it to mid-off, Warner with the dive to his right, leading from the front",
+   "bat": "Aaron Hardie",
+   "bowl": "Tanveer Sangha",
+   "tags": [],
+   "ts": 1798627398818
+  },
+  {
+   "k": "2-7.5",
+   "innings": 2,
+   "over": 7.5,
+   "txt": "Tanveer Sangha to Ashton Turner, 1 run, trifle short outside off and turning away. Turner cuts it to sweeper cover",
+   "bat": "Ashton Turner",
+   "bowl": "Tanveer Sangha",
+   "tags": [],
+   "ts": 1798627371629
+  },
+  {
+   "k": "2-7.4",
+   "innings": 2,
+   "over": 7.4,
+   "txt": "Tanveer Sangha to Aaron Hardie, 1 run, drags it too short. Hardie rocks back and pulls it away to deep mid-wicket",
+   "bat": "Aaron Hardie",
+   "bowl": "Tanveer Sangha",
+   "tags": [],
+   "ts": 1798627344142
+  },
+  {
+   "k": "2-7.3",
+   "innings": 2,
+   "over": 7.3,
+   "txt": "Tanveer Sangha to Aaron Hardie, 2 runs, quicker delivery on the pads. Hardie works it with soft hands to long-on for a couple",
+   "bat": "Aaron Hardie",
+   "bowl": "Tanveer Sangha",
+   "tags": [],
+   "ts": 1798627319491
+  },
+  {
+   "k": "2-7.2",
+   "innings": 2,
+   "over": 7.2,
+   "txt": "Tanveer Sangha to Aaron Hardie, no run, well bowled, much slower through the air and this one turns away. Hardie plays across the line and misses it",
+   "bat": "Aaron Hardie",
+   "bowl": "Tanveer Sangha",
+   "tags": [],
+   "ts": 1798627294340
+  },
+  {
+   "k": "2-7.1",
+   "innings": 2,
+   "over": 7.1,
+   "txt": "Tanveer Sangha to Ashton Turner, 1 run, full and on the pads. Turner clips it to backward square-leg",
+   "bat": "Ashton Turner",
+   "bowl": "Tanveer Sangha",
+   "tags": [],
+   "ts": 1798627267579
   },
   {
    "k": "ov-6",
@@ -821,10 +893,10 @@
   {
    "team": "Perth Scorchers",
    "short": "PRS",
-   "runs": 36,
+   "runs": 42,
    "wickets": 4,
-   "overs": 6.5,
-   "rr": 5.27,
+   "overs": 8,
+   "rr": 5.25,
    "batting": [
     {
      "name": "Mitchell Marsh",
@@ -865,17 +937,17 @@
     {
      "name": "Aaron Hardie",
      "out": "batting",
-     "runs": 1,
-     "balls": 2,
+     "runs": 5,
+     "balls": 7,
      "fours": 0,
      "sixes": 0,
-     "sr": 50
+     "sr": 71.43
     },
     {
      "name": "Ashton Turner",
      "out": "batting",
-     "runs": 1,
-     "balls": 1,
+     "runs": 3,
+     "balls": 3,
      "fours": 0,
      "sixes": 0,
      "sr": 100
@@ -908,19 +980,19 @@
     },
     {
      "name": "Tanveer Sangha",
-     "overs": 1,
+     "overs": 2,
      "maidens": 0,
-     "runs": 9,
+     "runs": 15,
      "wickets": 0,
-     "econ": 9
+     "econ": 7.5
     },
     {
      "name": "Tom Andrews",
-     "overs": 0.5,
+     "overs": 1,
      "maidens": 0,
      "runs": 2,
      "wickets": 2,
-     "econ": 2.4
+     "econ": 2
     }
    ],
    "fow": [
