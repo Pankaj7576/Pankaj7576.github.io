@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-30T14:18:08+05:30",
- "generated_ist": "30 Dec, 02:18 PM IST",
+ "generated": "2026-12-30T14:21:04+05:30",
+ "generated_ist": "30 Dec, 02:21 PM IST",
  "match": {
   "id": "167550",
   "label": "SYT vs PRS",
@@ -36,6 +36,28 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798620526295",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Cooper Connolly, Left arm orthodox, comes into the attack",
+   "bat": "Bancroft",
+   "bowl": "Cooper Connolly",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798620526295
+  },
+  {
+   "k": "t-1798620425051",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Cameron Bancroft, right handed bat, comes to the crease",
+   "bat": "Bancroft",
+   "bowl": "Will Malajczuk",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798620425051
+  },
   {
    "k": "t-1798620378927",
    "innings": 1,
@@ -235,6 +257,18 @@
    "ts": 1798532686411
   },
   {
+   "k": "ov-7",
+   "innings": 1,
+   "over": 7.99,
+   "txt": "Over 7 — 1 2 0 Wd W 0 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 5,
+   "ts": 1798620499699
+  },
+  {
    "k": "ov-6",
    "innings": 1,
    "over": 6.99,
@@ -245,6 +279,26 @@
    "kind": "over",
    "runs": 9,
    "ts": 1798620222013
+  },
+  {
+   "k": "1-6.6",
+   "innings": 1,
+   "over": 6.6,
+   "txt": "Will Malajczuk to Bancroft, 1 run, full on middle. Bancroft gets down reverse paddles it to backward point",
+   "bat": "Cameron Bancroft",
+   "bowl": "Will Malajczuk",
+   "tags": [],
+   "ts": 1798620499697
+  },
+  {
+   "k": "1-6.5",
+   "innings": 1,
+   "over": 6.5,
+   "txt": "Will Malajczuk to Bancroft, no run",
+   "bat": "Cameron Bancroft",
+   "bowl": "Will Malajczuk",
+   "tags": [],
+   "ts": 1798620470508
   },
   {
    "k": "1-6.4",
