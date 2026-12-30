@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-30T16:54:03+05:30",
- "generated_ist": "30 Dec, 04:54 PM IST",
+ "generated": "2026-12-30T16:57:05+05:30",
+ "generated_ist": "30 Dec, 04:57 PM IST",
  "match": {
   "id": "167550",
   "label": "SYT vs PRS",
@@ -9,7 +9,7 @@
   "venue": "Perth Stadium",
   "city": "Perth",
   "state": "In Progress",
-  "status": "Perth Scorchers need 85 runs in 23 balls",
+  "status": "Sydney Thunder won by 83 runs",
   "start": "1:45 PM",
   "day": "2026-12-30",
   "toss": {
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798629858473",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Trent Boult to Jhye Richardson, THATS OUT!! Bowled!!",
+   "bat": "Jhye Richardson",
+   "bowl": "Trent Boult",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798629858473
+  },
   {
    "k": "t-1798629758451",
    "innings": 2,
@@ -410,6 +421,38 @@
    "kind": "over",
    "runs": 6,
    "ts": 1798629696526
+  },
+  {
+   "k": "2-16.4",
+   "innings": 2,
+   "over": 16.4,
+   "txt": "Trent Boult to Jhye Richardson, out Bowled!! Richardson nearly loses his balance while looking to launch this down the ground. Full and straight, he misses it completely and it crashes into leg stump. Massive win for the ThunderJhye Richardson b Trent Boult 9(8) [4s-1]",
+   "bat": "Jhye Richardson",
+   "bowl": "Trent Boult",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798629859410
+  },
+  {
+   "k": "2-16.3",
+   "innings": 2,
+   "over": 16.3,
+   "txt": "Trent Boult to Mahli Beardman, 1 run, would've been all over with a direct hit! Round the wicket, low full toss at the stumps, Beardman makes room and drives to extra cover. Fielder is off-balance while throwing and misses the target",
+   "bat": "Mahli Beardman",
+   "bowl": "Trent Boult",
+   "tags": [],
+   "ts": 1798629833339
+  },
+  {
+   "k": "2-16.2",
+   "innings": 2,
+   "over": 16.2,
+   "txt": "Trent Boult to Mahli Beardman, no run, full on leg, Beardman backs away, drills it down the pitch and Boult gets his left hand to it",
+   "bat": "Mahli Beardman",
+   "bowl": "Trent Boult",
+   "tags": [],
+   "ts": 1798629799275
   },
   {
    "k": "2-16.1",
@@ -864,48 +907,6 @@
     "W"
    ],
    "ts": 1798628014590
-  },
-  {
-   "k": "2-10.1",
-   "innings": 2,
-   "over": 10.1,
-   "txt": "Daniel Sams to Aaron Hardie, no run",
-   "bat": "Aaron Hardie",
-   "bowl": "Daniel Sams",
-   "tags": [],
-   "ts": 1798627972697
-  },
-  {
-   "k": "ov-9",
-   "innings": 2,
-   "over": 9.99,
-   "txt": "Over 9 — 4 1 1 2 4 1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 13,
-   "ts": 1798627596480
-  },
-  {
-   "k": "2-9.6",
-   "innings": 2,
-   "over": 9.6,
-   "txt": "Tanveer Sangha to Aaron Hardie, 1 run, flatter and quicker. Hardie stays back and punches it to long-off. Sangha dove to his left, but can't stop it",
-   "bat": "Aaron Hardie",
-   "bowl": "Tanveer Sangha",
-   "tags": [],
-   "ts": 1798627785376
-  },
-  {
-   "k": "2-9.5",
-   "innings": 2,
-   "over": 9.5,
-   "txt": "Tanveer Sangha to Aaron Hardie, no run, oh the slider. Hardie picks it early and pushes it back to the bowler",
-   "bat": "Aaron Hardie",
-   "bowl": "Tanveer Sangha",
-   "tags": [],
-   "ts": 1798627764912
   }
  ],
  "posts": [],
@@ -1116,10 +1117,10 @@
   {
    "team": "Perth Scorchers",
    "short": "PRS",
-   "runs": 111,
-   "wickets": 9,
-   "overs": 16,
-   "rr": 6.94,
+   "runs": 112,
+   "wickets": 10,
+   "overs": 16.4,
+   "rr": 6.72,
    "batting": [
     {
      "name": "Mitchell Marsh",
@@ -1195,12 +1196,12 @@
     },
     {
      "name": "Jhye Richardson",
-     "out": "batting",
+     "out": "b Trent Boult",
      "runs": 9,
-     "balls": 7,
+     "balls": 8,
      "fours": 1,
      "sixes": 0,
-     "sr": 128.57
+     "sr": 112.5
     },
     {
      "name": "Lance Morris",
@@ -1213,22 +1214,22 @@
     },
     {
      "name": "Mahli Beardman",
-     "out": "batting",
-     "runs": 1,
-     "balls": 2,
+     "out": "not out",
+     "runs": 2,
+     "balls": 5,
      "fours": 0,
      "sixes": 0,
-     "sr": 50
+     "sr": 40
     }
    ],
    "bowling": [
     {
      "name": "Trent Boult",
-     "overs": 2,
+     "overs": 2.4,
      "maidens": 0,
-     "runs": 10,
-     "wickets": 0,
-     "econ": 5
+     "runs": 11,
+     "wickets": 1,
+     "econ": 4.1
     },
     {
      "name": "Lockie Ferguson",
@@ -1325,6 +1326,12 @@
      "over": 15.2,
      "runs": 106,
      "n": 9
+    },
+    {
+     "name": "Jhye Richardson",
+     "over": 16.4,
+     "runs": 112,
+     "n": 10
     }
    ],
    "extras": {
