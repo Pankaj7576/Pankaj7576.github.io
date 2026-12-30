@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-30T15:24:05+05:30",
- "generated_ist": "30 Dec, 03:24 PM IST",
+ "generated": "2026-12-30T15:27:04+05:30",
+ "generated_ist": "30 Dec, 03:27 PM IST",
  "match": {
   "id": "185759",
   "label": "IDNW vs PHIW",
@@ -8,8 +8,8 @@
   "series": "Philippines Women tour of Indonesia, 2026",
   "venue": "Udayana Cricket Ground",
   "city": "Bali",
-  "state": "In Progress",
-  "status": "Philippines Women opt to bowl",
+  "state": "Innings Break",
+  "status": "Innings Break",
   "start": "11:30 AM",
   "day": "2026-12-30",
   "toss": {
@@ -17,7 +17,7 @@
    "tossWinnerName": "Philippines Women",
    "decision": "Bowling"
   },
-  "result": "",
+  "result": "Innings Break",
   "team1": "Indonesia Women",
   "team2": "Philippines Women",
   "team1s": "IDNW",
@@ -36,6 +36,28 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798624411550",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "2nd innings reduced to 10 ovs due to rain, DLS target 107",
+   "bat": "IDNW",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798624411550
+  },
+  {
+   "k": "t-1798624352180",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Rain stops play",
+   "bat": "IDNW",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798624352180
+  },
   {
    "k": "t-1798615123043",
    "innings": 1,
@@ -303,7 +325,7 @@
    "batting": [
     {
      "name": "Maria Corazon",
-     "out": "batting",
+     "out": "not out",
      "runs": 20,
      "balls": 23,
      "fours": 1,
@@ -321,7 +343,7 @@
     },
     {
      "name": "Ni Luh Dewi",
-     "out": "batting",
+     "out": "not out",
      "runs": 21,
      "balls": 13,
      "fours": 2,
