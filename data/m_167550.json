@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-30T16:09:05+05:30",
- "generated_ist": "30 Dec, 04:09 PM IST",
+ "generated": "2026-12-30T16:12:03+05:30",
+ "generated_ist": "30 Dec, 04:12 PM IST",
  "match": {
   "id": "167550",
   "label": "SYT vs PRS",
@@ -9,7 +9,7 @@
   "venue": "Perth Stadium",
   "city": "Perth",
   "state": "In Progress",
-  "status": "Perth Scorchers need 162 runs in 84 balls",
+  "status": "Perth Scorchers need 160 runs in 78 balls",
   "start": "1:45 PM",
   "day": "2026-12-30",
   "toss": {
@@ -36,6 +36,28 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798627113828",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Ashton Turner, right handed bat, comes to the crease",
+   "bat": "Ashton Turner",
+   "bowl": "Tom Andrews",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798627113828
+  },
+  {
+   "k": "t-1798627072553",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Tom Andrews to Crawley, THATS OUT!! Caught!!",
+   "bat": "Zak Crawley",
+   "bowl": "Tom Andrews",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798627072553
+  },
   {
    "k": "t-1798627010287",
    "innings": 2,
@@ -147,6 +169,18 @@
    "ts": 1798625487222
   },
   {
+   "k": "ov-7",
+   "innings": 2,
+   "over": 7.99,
+   "txt": "Over 7 — W 1 W 1 0 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 2,
+   "ts": 1798627196865
+  },
+  {
    "k": "ov-6",
    "innings": 2,
    "over": 6.99,
@@ -157,6 +191,58 @@
    "kind": "over",
    "runs": 9,
    "ts": 1798626887527
+  },
+  {
+   "k": "2-6.6",
+   "innings": 2,
+   "over": 6.6,
+   "txt": "Tom Andrews to Aaron Hardie, no run, quicker delivery drifting in. Hardie stays back and defends it watchfully",
+   "bat": "Aaron Hardie",
+   "bowl": "Tom Andrews",
+   "tags": [],
+   "ts": 1798627196863
+  },
+  {
+   "k": "2-6.5",
+   "innings": 2,
+   "over": 6.5,
+   "txt": "Tom Andrews to Aaron Hardie, no run, flatter and quicker. Hardie stays back and blocks it",
+   "bat": "Aaron Hardie",
+   "bowl": "Tom Andrews",
+   "tags": [],
+   "ts": 1798627180289
+  },
+  {
+   "k": "2-6.4",
+   "innings": 2,
+   "over": 6.4,
+   "txt": "Tom Andrews to Ashton Turner, 1 run, full and wide outside off. Turner reaches out and drives it to sweeper cover",
+   "bat": "Ashton Turner",
+   "bowl": "Tom Andrews",
+   "tags": [],
+   "ts": 1798627158951
+  },
+  {
+   "k": "2-6.3",
+   "innings": 2,
+   "over": 6.3,
+   "txt": "Tom Andrews to Crawley, out Caught by Bancroft!! Crawley c Bancroft b Tom Andrews 4(9)",
+   "bat": "Zak Crawley",
+   "bowl": "Tom Andrews",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798627073293
+  },
+  {
+   "k": "2-6.2",
+   "innings": 2,
+   "over": 6.2,
+   "txt": "Tom Andrews to Aaron Hardie, 1 run, trifle short and turning away. Hardie goes for the cut and under-edges it to third man",
+   "bat": "Aaron Hardie",
+   "bowl": "Tom Andrews",
+   "tags": [],
+   "ts": 1798627045944
   },
   {
    "k": "2-6.1",
@@ -735,19 +821,19 @@
   {
    "team": "Perth Scorchers",
    "short": "PRS",
-   "runs": 34,
-   "wickets": 2,
-   "overs": 6,
-   "rr": 5.67,
+   "runs": 36,
+   "wickets": 4,
+   "overs": 6.5,
+   "rr": 5.27,
    "batting": [
     {
      "name": "Mitchell Marsh",
-     "out": "batting",
+     "out": "c Bancroft b Tom Andrews",
      "runs": 20,
-     "balls": 18,
+     "balls": 19,
      "fours": 1,
      "sixes": 1,
-     "sr": 111.11
+     "sr": 105.26
     },
     {
      "name": "Aneurin Donald",
@@ -769,12 +855,30 @@
     },
     {
      "name": "Zak Crawley",
-     "out": "batting",
+     "out": "c Bancroft b Tom Andrews",
      "runs": 4,
-     "balls": 8,
+     "balls": 9,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 44.44
+    },
+    {
+     "name": "Aaron Hardie",
+     "out": "batting",
+     "runs": 1,
+     "balls": 2,
      "fours": 0,
      "sixes": 0,
      "sr": 50
+    },
+    {
+     "name": "Ashton Turner",
+     "out": "batting",
+     "runs": 1,
+     "balls": 1,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 100
     }
    ],
    "bowling": [
@@ -809,6 +913,14 @@
      "runs": 9,
      "wickets": 0,
      "econ": 9
+    },
+    {
+     "name": "Tom Andrews",
+     "overs": 0.5,
+     "maidens": 0,
+     "runs": 2,
+     "wickets": 2,
+     "econ": 2.4
     }
    ],
    "fow": [
@@ -823,6 +935,18 @@
      "over": 3.5,
      "runs": 20,
      "n": 2
+    },
+    {
+     "name": "Mitchell Marsh",
+     "over": 6.1,
+     "runs": 34,
+     "n": 3
+    },
+    {
+     "name": "Zak Crawley",
+     "over": 6.3,
+     "runs": 35,
+     "n": 4
     }
    ],
    "extras": {
