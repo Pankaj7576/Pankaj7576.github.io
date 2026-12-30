@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-30T16:24:04+05:30",
- "generated_ist": "30 Dec, 04:24 PM IST",
+ "generated": "2026-12-30T16:27:05+05:30",
+ "generated_ist": "30 Dec, 04:27 PM IST",
  "match": {
   "id": "167550",
   "label": "SYT vs PRS",
@@ -9,7 +9,7 @@
   "venue": "Perth Stadium",
   "city": "Perth",
   "state": "In Progress",
-  "status": "Perth Scorchers need 135 runs in 59 balls",
+  "status": "Perth Scorchers need 130 runs in 56 balls",
   "start": "1:45 PM",
   "day": "2026-12-30",
   "toss": {
@@ -36,6 +36,28 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798628055738",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Will Malajczuk, left handed bat, comes to the crease",
+   "bat": "Will Malajczuk",
+   "bowl": "Daniel Sams",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798628055738
+  },
+  {
+   "k": "t-1798628013789",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Daniel Sams to Aaron Hardie, THATS OUT!! Caught!!",
+   "bat": "Aaron Hardie",
+   "bowl": "Daniel Sams",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798628013789
+  },
   {
    "k": "t-1798627956432",
    "innings": 2,
@@ -201,6 +223,40 @@
    "kind": "over",
    "runs": 6,
    "ts": 1798627785378
+  },
+  {
+   "k": "2-10.4",
+   "innings": 2,
+   "over": 10.4,
+   "txt": "Daniel Sams to Ashton Turner, FOUR, to deep mid-wicket",
+   "bat": "Ashton Turner",
+   "bowl": "Daniel Sams",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798628156739
+  },
+  {
+   "k": "2-10.3",
+   "innings": 2,
+   "over": 10.3,
+   "txt": "Daniel Sams to Will Malajczuk, 1 run, short ball just outside off, pulled through midwicket",
+   "bat": "Will Malajczuk",
+   "bowl": "Daniel Sams",
+   "tags": [],
+   "ts": 1798628109198
+  },
+  {
+   "k": "2-10.2",
+   "innings": 2,
+   "over": 10.2,
+   "txt": "Daniel Sams to Aaron Hardie, out Caught by Chris Green!! Aaron Hardie c Chris Green b Daniel Sams 19(17) [4s-2]",
+   "bat": "Aaron Hardie",
+   "bowl": "Daniel Sams",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798628014590
   },
   {
    "k": "2-10.1",
@@ -833,36 +889,6 @@
    "bowl": "Lockie Ferguson",
    "tags": [],
    "ts": 1798625658959
-  },
-  {
-   "k": "2-1.3",
-   "innings": 2,
-   "over": 1.3,
-   "txt": "Lockie Ferguson to Mitchell Marsh, no run, well bowled, full and swinging away. Marsh goes for a wild swing and misses it",
-   "bat": "Mitchell Marsh",
-   "bowl": "Lockie Ferguson",
-   "tags": [],
-   "ts": 1798625626672
-  },
-  {
-   "k": "2-1.2",
-   "innings": 2,
-   "over": 1.2,
-   "txt": "Lockie Ferguson to Mitchell Marsh, no run, length delivery wide outside off, Marsh goes hard at it and it goes off the inside half of the bat to mid-on",
-   "bat": "Mitchell Marsh",
-   "bowl": "Lockie Ferguson",
-   "tags": [],
-   "ts": 1798625540361
-  },
-  {
-   "k": "2-1.1",
-   "innings": 2,
-   "over": 1.1,
-   "txt": "Lockie Ferguson to Aneurin Donald, leg byes, that was quick from Ferguson, back of a length and nipping back in sharply. Donald is hit on the mid-riff and they sneak a leg bye",
-   "bat": "Aneurin Donald",
-   "bowl": "Lockie Ferguson",
-   "tags": [],
-   "ts": 1798625503769
   }
  ],
  "posts": [],
@@ -1074,9 +1100,9 @@
    "team": "Perth Scorchers",
    "short": "PRS",
    "runs": 61,
-   "wickets": 4,
-   "overs": 10,
-   "rr": 6.1,
+   "wickets": 5,
+   "overs": 10.2,
+   "rr": 5.9,
    "batting": [
     {
      "name": "Mitchell Marsh",
@@ -1116,12 +1142,12 @@
     },
     {
      "name": "Aaron Hardie",
-     "out": "batting",
+     "out": "c Chris Green b Daniel Sams",
      "runs": 19,
-     "balls": 15,
+     "balls": 17,
      "fours": 2,
      "sixes": 0,
-     "sr": 126.67
+     "sr": 111.76
     },
     {
      "name": "Ashton Turner",
@@ -1131,6 +1157,15 @@
      "fours": 0,
      "sixes": 0,
      "sr": 100
+    },
+    {
+     "name": "Will Malajczuk",
+     "out": "batting",
+     "runs": 0,
+     "balls": 0,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 0
     }
    ],
    "bowling": [
@@ -1152,11 +1187,11 @@
     },
     {
      "name": "Daniel Sams",
-     "overs": 1,
+     "overs": 1.2,
      "maidens": 0,
      "runs": 4,
-     "wickets": 0,
-     "econ": 4
+     "wickets": 1,
+     "econ": 3
     },
     {
      "name": "Tanveer Sangha",
@@ -1199,6 +1234,12 @@
      "over": 6.3,
      "runs": 35,
      "n": 4
+    },
+    {
+     "name": "Aaron Hardie",
+     "over": 10.2,
+     "runs": 61,
+     "n": 5
     }
    ],
    "extras": {
