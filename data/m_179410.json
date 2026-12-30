@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-30T20:03:06+05:30",
- "generated_ist": "30 Dec, 08:03 PM IST",
+ "generated": "2026-12-30T20:06:11+05:30",
+ "generated_ist": "30 Dec, 08:06 PM IST",
  "match": {
   "id": "179410",
   "label": "RAJY vs GB",
@@ -8,8 +8,8 @@
   "series": "Indian Softball Cricket League 2026",
   "venue": "Acharya Stadium",
   "city": "Bengaluru",
-  "state": "In Progress",
-  "status": "Rajasthani Yodhas opt to bat",
+  "state": "Innings Break",
+  "status": "Innings Break",
   "start": "7:00 PM",
   "day": "2026-12-30",
   "toss": {
@@ -17,7 +17,7 @@
    "tossWinnerName": "Rajasthani Yodhas",
    "decision": "Batting"
   },
-  "result": "",
+  "result": "Innings Break",
   "team1": "Rajasthani Yodhas",
   "team2": "Gujarat Badgers",
   "team1s": "RAJY",
@@ -36,6 +36,28 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798641216638",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "20:03 Local Time, 14:33 GMT, 20:03 IST: Innings Break : Rajasthani Yodhas - 99-6(9)",
+   "bat": "RAJY",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798641216638
+  },
+  {
+   "k": "t-1798641182075",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Karmdip Dodiya to Aamir Soyal, THATS OUT!! Run Out!!",
+   "bat": "Aamir Soyal",
+   "bowl": "Karmdip Dodiya",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798641182075
+  },
   {
    "k": "t-1798640840723",
    "innings": 1,
@@ -81,6 +103,18 @@
    "ts": 1798640469681
   },
   {
+   "k": "ov-9",
+   "innings": 1,
+   "over": 9.99,
+   "txt": "Over 9 — 0 6 Wd 1 0 4 W1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 13,
+   "ts": 1798641183181
+  },
+  {
    "k": "ov-8",
    "innings": 1,
    "over": 8.99,
@@ -91,6 +125,18 @@
    "kind": "over",
    "runs": 16,
    "ts": 1798640719412
+  },
+  {
+   "k": "1-8.6",
+   "innings": 1,
+   "over": 8.6,
+   "txt": "Karmdip Dodiya to Aamir Soyal, out Aamir Soyal Run Out!! 1 run completed Aamir Soyal run out (Sachin Parmar) 5(3) [4s-1]",
+   "bat": "Aamir Soyal",
+   "bowl": "Karmdip Dodiya",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798641183179
   },
   {
    "k": "1-8.5",
@@ -276,10 +322,10 @@
   {
    "team": "Rajasthani Yodhas",
    "short": "RAJY",
-   "runs": 98,
-   "wickets": 5,
-   "overs": 8.5,
-   "rr": 11.09,
+   "runs": 99,
+   "wickets": 6,
+   "overs": 9,
+   "rr": 11,
    "batting": [
     {
      "name": "Prashant Kumar",
@@ -328,7 +374,7 @@
     },
     {
      "name": "Vijendra Verma",
-     "out": "batting",
+     "out": "not out",
      "runs": 9,
      "balls": 5,
      "fours": 0,
@@ -337,12 +383,12 @@
     },
     {
      "name": "Aamir Soyal",
-     "out": "batting",
-     "runs": 4,
-     "balls": 2,
+     "out": "run out (Sachin Parmar)",
+     "runs": 5,
+     "balls": 3,
      "fours": 1,
      "sixes": 0,
-     "sr": 200
+     "sr": 166.67
     }
    ],
    "bowling": [
@@ -380,11 +426,11 @@
     },
     {
      "name": "Karmdip Dodiya",
-     "overs": 0.5,
+     "overs": 1,
      "maidens": 0,
-     "runs": 12,
+     "runs": 13,
      "wickets": 0,
-     "econ": 14.4
+     "econ": 13
     }
    ],
    "fow": [
@@ -417,6 +463,12 @@
      "over": 7.6,
      "runs": 86,
      "n": 5
+    },
+    {
+     "name": "Aamir Soyal",
+     "over": 9,
+     "runs": 99,
+     "n": 6
     }
    ],
    "extras": {
