@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-30T16:45:05+05:30",
- "generated_ist": "30 Dec, 04:45 PM IST",
+ "generated": "2026-12-30T16:48:03+05:30",
+ "generated_ist": "30 Dec, 04:48 PM IST",
  "match": {
   "id": "167550",
   "label": "SYT vs PRS",
@@ -9,7 +9,7 @@
   "venue": "Perth Stadium",
   "city": "Perth",
   "state": "In Progress",
-  "status": "Perth Scorchers need 97 runs in 33 balls",
+  "status": "Perth Scorchers need 91 runs in 30 balls",
   "start": "1:45 PM",
   "day": "2026-12-30",
   "toss": {
@@ -36,6 +36,39 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798629397338",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Lockie Ferguson [2.0-0-10-2] is back into the attack",
+   "bat": "Jhye Richardson",
+   "bowl": "Lockie Ferguson",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798629397338
+  },
+  {
+   "k": "t-1798629385475",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Lance Morris, right handed bat, comes to the crease",
+   "bat": "Jhye Richardson",
+   "bowl": "Tanveer Sangha",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798629385475
+  },
+  {
+   "k": "t-1798629337308",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Daniel Sams to Ashton Turner, THATS OUT!! Caught!!",
+   "bat": "Ashton Turner",
+   "bowl": "Daniel Sams",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798629337308
+  },
   {
    "k": "t-1798629114880",
    "innings": 2,
@@ -312,6 +345,18 @@
    "ts": 1798625487222
   },
   {
+   "k": "ov-15",
+   "innings": 2,
+   "over": 15.99,
+   "txt": "Over 15 — 2 0 1 4 2 W",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 9,
+   "ts": 1798629338359
+  },
+  {
    "k": "ov-14",
    "innings": 2,
    "over": 14.99,
@@ -322,6 +367,40 @@
    "kind": "over",
    "runs": 5,
    "ts": 1798629078187
+  },
+  {
+   "k": "2-14.6",
+   "innings": 2,
+   "over": 14.6,
+   "txt": "Daniel Sams to Ashton Turner, out Caught by Matthew Gilkes!! Turner was the only one showing some fight and he's gone too now. Short at the body, pulls it hard and flat, and it's taken at the square leg boundary. Ashton Turner c Matthew Gilkes b Daniel Sams 40(24) [4s-3 6s-2]",
+   "bat": "Ashton Turner",
+   "bowl": "Daniel Sams",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798629338357
+  },
+  {
+   "k": "2-14.5",
+   "innings": 2,
+   "over": 14.5,
+   "txt": "Daniel Sams to Ashton Turner, 2 runs, close to a yorker outside off, Turner opens the face and slices it past backward point. Brilliant effort in the deep to cut it off",
+   "bat": "Ashton Turner",
+   "bowl": "Daniel Sams",
+   "tags": [],
+   "ts": 1798629299790
+  },
+  {
+   "k": "2-14.4",
+   "innings": 2,
+   "over": 14.4,
+   "txt": "Daniel Sams to Ashton Turner, FOUR, hard length across off, Turner swings hard",
+   "bat": "Ashton Turner",
+   "bowl": "Daniel Sams",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798629254889
   },
   {
    "k": "2-14.3",
@@ -824,78 +903,6 @@
    "bowl": "Tanveer Sangha",
    "tags": [],
    "ts": 1798627398818
-  },
-  {
-   "k": "2-7.5",
-   "innings": 2,
-   "over": 7.5,
-   "txt": "Tanveer Sangha to Ashton Turner, 1 run, trifle short outside off and turning away. Turner cuts it to sweeper cover",
-   "bat": "Ashton Turner",
-   "bowl": "Tanveer Sangha",
-   "tags": [],
-   "ts": 1798627371629
-  },
-  {
-   "k": "2-7.4",
-   "innings": 2,
-   "over": 7.4,
-   "txt": "Tanveer Sangha to Aaron Hardie, 1 run, drags it too short. Hardie rocks back and pulls it away to deep mid-wicket",
-   "bat": "Aaron Hardie",
-   "bowl": "Tanveer Sangha",
-   "tags": [],
-   "ts": 1798627344142
-  },
-  {
-   "k": "2-7.3",
-   "innings": 2,
-   "over": 7.3,
-   "txt": "Tanveer Sangha to Aaron Hardie, 2 runs, quicker delivery on the pads. Hardie works it with soft hands to long-on for a couple",
-   "bat": "Aaron Hardie",
-   "bowl": "Tanveer Sangha",
-   "tags": [],
-   "ts": 1798627319491
-  },
-  {
-   "k": "2-7.2",
-   "innings": 2,
-   "over": 7.2,
-   "txt": "Tanveer Sangha to Aaron Hardie, no run, well bowled, much slower through the air and this one turns away. Hardie plays across the line and misses it",
-   "bat": "Aaron Hardie",
-   "bowl": "Tanveer Sangha",
-   "tags": [],
-   "ts": 1798627294340
-  },
-  {
-   "k": "2-7.1",
-   "innings": 2,
-   "over": 7.1,
-   "txt": "Tanveer Sangha to Ashton Turner, 1 run, full and on the pads. Turner clips it to backward square-leg",
-   "bat": "Ashton Turner",
-   "bowl": "Tanveer Sangha",
-   "tags": [],
-   "ts": 1798627267579
-  },
-  {
-   "k": "ov-6",
-   "innings": 2,
-   "over": 6.99,
-   "txt": "Over 6 — 6 1 0 0 1 1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 9,
-   "ts": 1798626887527
-  },
-  {
-   "k": "2-6.6",
-   "innings": 2,
-   "over": 6.6,
-   "txt": "Tom Andrews to Aaron Hardie, no run, quicker delivery drifting in. Hardie stays back and defends it watchfully",
-   "bat": "Aaron Hardie",
-   "bowl": "Tom Andrews",
-   "tags": [],
-   "ts": 1798627196863
   }
  ],
  "posts": [],
@@ -1106,10 +1113,10 @@
   {
    "team": "Perth Scorchers",
    "short": "PRS",
-   "runs": 95,
-   "wickets": 7,
-   "overs": 13.5,
-   "rr": 6.87,
+   "runs": 105,
+   "wickets": 8,
+   "overs": 15,
+   "rr": 7,
    "batting": [
     {
      "name": "Mitchell Marsh",
@@ -1158,12 +1165,12 @@
     },
     {
      "name": "Ashton Turner",
-     "out": "batting",
-     "runs": 34,
-     "balls": 21,
-     "fours": 2,
+     "out": "c Matthew Gilkes b Daniel Sams",
+     "runs": 40,
+     "balls": 24,
+     "fours": 3,
      "sixes": 2,
-     "sr": 161.9
+     "sr": 166.67
     },
     {
      "name": "Will Malajczuk",
@@ -1182,6 +1189,15 @@
      "fours": 0,
      "sixes": 0,
      "sr": 66.67
+    },
+    {
+     "name": "Jhye Richardson",
+     "out": "batting",
+     "runs": 4,
+     "balls": 4,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 100
     }
    ],
    "bowling": [
@@ -1203,19 +1219,19 @@
     },
     {
      "name": "Daniel Sams",
-     "overs": 2,
+     "overs": 3,
      "maidens": 0,
-     "runs": 10,
-     "wickets": 1,
-     "econ": 5
+     "runs": 19,
+     "wickets": 2,
+     "econ": 6.3
     },
     {
      "name": "Tanveer Sangha",
-     "overs": 3.5,
+     "overs": 4,
      "maidens": 0,
-     "runs": 24,
+     "runs": 25,
      "wickets": 1,
-     "econ": 6.3
+     "econ": 6.2
     },
     {
      "name": "Tom Andrews",
@@ -1276,6 +1292,12 @@
      "over": 13.5,
      "runs": 95,
      "n": 7
+    },
+    {
+     "name": "Ashton Turner",
+     "over": 14.6,
+     "runs": 105,
+     "n": 8
     }
    ],
    "extras": {
