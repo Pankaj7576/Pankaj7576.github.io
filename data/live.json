@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-30T13:54:06+05:30",
- "generated_ist": "30 Dec, 01:54 PM IST",
+ "generated": "2026-12-30T13:57:04+05:30",
+ "generated_ist": "30 Dec, 01:57 PM IST",
  "match": {
   "id": "167550",
   "label": "SYT vs PRS",
@@ -180,6 +180,18 @@
    "ts": 1798532686411
   },
   {
+   "k": "ov-2",
+   "innings": 1,
+   "over": 2.99,
+   "txt": "Over 2 — 0 3 L1 1 0 Wd5 4",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 14,
+   "ts": 1798619145784
+  },
+  {
    "k": "ov-1",
    "innings": 1,
    "over": 1.99,
@@ -190,6 +202,48 @@
    "kind": "over",
    "runs": 9,
    "ts": 1798618741982
+  },
+  {
+   "k": "1-1.6",
+   "innings": 1,
+   "over": 1.6,
+   "txt": "Lance Morris to David Warner, FOUR, to deep extra cover",
+   "bat": "David Warner",
+   "bowl": "Lance Morris",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798619145782
+  },
+  {
+   "k": "1-1.5",
+   "innings": 1,
+   "over": 1.5,
+   "txt": "Lance Morris to David Warner, no run",
+   "bat": "David Warner",
+   "bowl": "Lance Morris",
+   "tags": [],
+   "ts": 1798619061240
+  },
+  {
+   "k": "1-1.4",
+   "innings": 1,
+   "over": 1.4,
+   "txt": "Lance Morris to Matthew Gilkes, 1 run, top edge and it lands safely, it was short on the stumps. Gilkes goes for the pull and it went off the splice of the bat to fine leg",
+   "bat": "Matthew Gilkes",
+   "bowl": "Lance Morris",
+   "tags": [],
+   "ts": 1798619020553
+  },
+  {
+   "k": "1-1.3",
+   "innings": 1,
+   "over": 1.3,
+   "txt": "Lance Morris to David Warner, leg byes, 1 run, full on leg stump and shaping in with good pace. Warner misses out on the clip shot and they sneak a leg bye",
+   "bat": "David Warner",
+   "bowl": "Lance Morris",
+   "tags": [],
+   "ts": 1798618988978
   },
   {
    "k": "1-1.2",
@@ -281,8 +335,8 @@
    "short": "SYT",
    "runs": 14,
    "wickets": 0,
-   "overs": 1.4,
-   "rr": 8.4,
+   "overs": 1.5,
+   "rr": 7.64,
    "batting": [
     {
      "name": "Matthew Gilkes",
@@ -297,7 +351,7 @@
      "name": "David Warner",
      "out": "batting",
      "runs": 0,
-     "balls": 1,
+     "balls": 2,
      "fours": 0,
      "sixes": 0,
      "sr": 0
@@ -314,11 +368,11 @@
     },
     {
      "name": "Lance Morris",
-     "overs": 0.4,
+     "overs": 0.5,
      "maidens": 0,
      "runs": 4,
      "wickets": 0,
-     "econ": 6
+     "econ": 4.8
     }
    ],
    "fow": [],
