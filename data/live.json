@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-30T16:42:03+05:30",
- "generated_ist": "30 Dec, 04:42 PM IST",
+ "generated": "2026-12-30T16:45:05+05:30",
+ "generated_ist": "30 Dec, 04:45 PM IST",
  "match": {
   "id": "167550",
   "label": "SYT vs PRS",
@@ -9,7 +9,7 @@
   "venue": "Perth Stadium",
   "city": "Perth",
   "state": "In Progress",
-  "status": "Perth Scorchers need 101 runs in 37 balls",
+  "status": "Perth Scorchers need 97 runs in 33 balls",
   "start": "1:45 PM",
   "day": "2026-12-30",
   "toss": {
@@ -36,6 +36,28 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798629114880",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Daniel Sams [2.0-0-10-1] is back into the attack",
+   "bat": "Jhye Richardson",
+   "bowl": "Daniel Sams",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798629114880
+  },
+  {
+   "k": "t-1798629084133",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "People have started to leave the stadium",
+   "bat": "PRS",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798629084133
+  },
   {
    "k": "t-1798629017788",
    "innings": 2,
@@ -290,6 +312,48 @@
    "ts": 1798625487222
   },
   {
+   "k": "ov-14",
+   "innings": 2,
+   "over": 14.99,
+   "txt": "Over 14 — 0 L1 Wd 1 1 W 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 5,
+   "ts": 1798629078187
+  },
+  {
+   "k": "2-14.3",
+   "innings": 2,
+   "over": 14.3,
+   "txt": "Daniel Sams to Jhye Richardson, 1 run, slower short ball",
+   "bat": "Jhye Richardson",
+   "bowl": "Daniel Sams",
+   "tags": [],
+   "ts": 1798629213278
+  },
+  {
+   "k": "2-14.2",
+   "innings": 2,
+   "over": 14.2,
+   "txt": "Daniel Sams to Jhye Richardson, no run",
+   "bat": "Jhye Richardson",
+   "bowl": "Daniel Sams",
+   "tags": [],
+   "ts": 1798629174494
+  },
+  {
+   "k": "2-14.1",
+   "innings": 2,
+   "over": 14.1,
+   "txt": "Daniel Sams to Jhye Richardson, 2 runs, short ball",
+   "bat": "Jhye Richardson",
+   "bowl": "Daniel Sams",
+   "tags": [],
+   "ts": 1798629142464
+  },
+  {
    "k": "ov-13",
    "innings": 2,
    "over": 13.99,
@@ -300,6 +364,16 @@
    "kind": "over",
    "runs": 13,
    "ts": 1798628783783
+  },
+  {
+   "k": "2-13.6",
+   "innings": 2,
+   "over": 13.6,
+   "txt": "Tanveer Sangha to Jhye Richardson, 1 run, short outside off, Richardson cuts to deep point",
+   "bat": "Jhye Richardson",
+   "bowl": "Tanveer Sangha",
+   "tags": [],
+   "ts": 1798629078185
   },
   {
    "k": "2-13.5",
@@ -822,82 +896,6 @@
    "bowl": "Tom Andrews",
    "tags": [],
    "ts": 1798627196863
-  },
-  {
-   "k": "2-6.5",
-   "innings": 2,
-   "over": 6.5,
-   "txt": "Tom Andrews to Aaron Hardie, no run, flatter and quicker. Hardie stays back and blocks it",
-   "bat": "Aaron Hardie",
-   "bowl": "Tom Andrews",
-   "tags": [],
-   "ts": 1798627180289
-  },
-  {
-   "k": "2-6.4",
-   "innings": 2,
-   "over": 6.4,
-   "txt": "Tom Andrews to Ashton Turner, 1 run, full and wide outside off. Turner reaches out and drives it to sweeper cover",
-   "bat": "Ashton Turner",
-   "bowl": "Tom Andrews",
-   "tags": [],
-   "ts": 1798627158951
-  },
-  {
-   "k": "2-6.3",
-   "innings": 2,
-   "over": 6.3,
-   "txt": "Tom Andrews to Crawley, out Caught by Bancroft!! Crawley c Bancroft b Tom Andrews 4(9)",
-   "bat": "Zak Crawley",
-   "bowl": "Tom Andrews",
-   "tags": [
-    "W"
-   ],
-   "ts": 1798627073293
-  },
-  {
-   "k": "2-6.2",
-   "innings": 2,
-   "over": 6.2,
-   "txt": "Tom Andrews to Aaron Hardie, 1 run, trifle short and turning away. Hardie goes for the cut and under-edges it to third man",
-   "bat": "Aaron Hardie",
-   "bowl": "Tom Andrews",
-   "tags": [],
-   "ts": 1798627045944
-  },
-  {
-   "k": "2-6.1",
-   "innings": 2,
-   "over": 6.1,
-   "txt": "Tom Andrews to Mitchell Marsh, out Caught by Bancroft!! Mitchell Marsh c Bancroft b Tom Andrews 20(19) [4s-1 6s-1]",
-   "bat": "Mitchell Marsh",
-   "bowl": "Tom Andrews",
-   "tags": [
-    "W"
-   ],
-   "ts": 1798626966883
-  },
-  {
-   "k": "ov-5",
-   "innings": 2,
-   "over": 5.99,
-   "txt": "Over 5 — 0 1 1 0 1 1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 4,
-   "ts": 1798626704341
-  },
-  {
-   "k": "2-5.6",
-   "innings": 2,
-   "over": 5.6,
-   "txt": "Tanveer Sangha to Mitchell Marsh, 1 run, to deep extra cover",
-   "bat": "Mitchell Marsh",
-   "bowl": "Tanveer Sangha",
-   "tags": [],
-   "ts": 1798626887525
   }
  ],
  "posts": [],
@@ -1184,15 +1182,6 @@
      "fours": 0,
      "sixes": 0,
      "sr": 66.67
-    },
-    {
-     "name": "Jhye Richardson",
-     "out": "batting",
-     "runs": 0,
-     "balls": 0,
-     "fours": 0,
-     "sixes": 0,
-     "sr": 0
     }
    ],
    "bowling": [
