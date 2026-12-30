@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-30T14:36:05+05:30",
- "generated_ist": "30 Dec, 02:36 PM IST",
+ "generated": "2026-12-30T14:39:05+05:30",
+ "generated_ist": "30 Dec, 02:39 PM IST",
  "match": {
   "id": "167550",
   "label": "SYT vs PRS",
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798621634440",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Gilkes standing lower in his stance against spin",
+   "bat": "SYT",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798621634440
+  },
   {
    "k": "t-1798621559656",
    "innings": 1,
@@ -124,6 +135,36 @@
    "kind": "over",
    "runs": 1,
    "ts": 1798621521443
+  },
+  {
+   "k": "1-11.3",
+   "innings": 1,
+   "over": 11.3,
+   "txt": "Will Malajczuk to Matthew Gilkes, 1 run, to deep backward point",
+   "bat": "Matthew Gilkes",
+   "bowl": "Will Malajczuk",
+   "tags": [],
+   "ts": 1798621657067
+  },
+  {
+   "k": "1-11.2",
+   "innings": 1,
+   "over": 11.2,
+   "txt": "Will Malajczuk to Hugo Burdon, 3 runs, floated up outside off, Burdon premeditates, gets low and reverse-scoops it past the keeper",
+   "bat": "Hugo Burdon",
+   "bowl": "Will Malajczuk",
+   "tags": [],
+   "ts": 1798621632376
+  },
+  {
+   "k": "1-11.1",
+   "innings": 1,
+   "over": 11.1,
+   "txt": "Will Malajczuk to Matthew Gilkes, 1 run, drifting in on middle and leg, Gilkes steps out and whips it to long-on",
+   "bat": "Matthew Gilkes",
+   "bowl": "Will Malajczuk",
+   "tags": [],
+   "ts": 1798621597607
   },
   {
    "k": "ov-10",
@@ -437,19 +478,19 @@
   {
    "team": "Sydney Thunder",
    "short": "SYT",
-   "runs": 103,
+   "runs": 104,
    "wickets": 2,
-   "overs": 10.3,
-   "rr": 9.81,
+   "overs": 11.1,
+   "rr": 9.31,
    "batting": [
     {
      "name": "Matthew Gilkes",
      "out": "batting",
-     "runs": 69,
-     "balls": 42,
+     "runs": 70,
+     "balls": 43,
      "fours": 7,
      "sixes": 3,
-     "sr": 164.29
+     "sr": 162.79
     },
     {
      "name": "David Warner",
@@ -473,10 +514,10 @@
      "name": "Hugo Burdon",
      "out": "batting",
      "runs": 2,
-     "balls": 2,
+     "balls": 5,
      "fours": 0,
      "sixes": 0,
-     "sr": 100
+     "sr": 40
     }
    ],
    "bowling": [
@@ -498,11 +539,11 @@
     },
     {
      "name": "Mahli Beardman",
-     "overs": 1.3,
+     "overs": 2,
      "maidens": 0,
      "runs": 21,
      "wickets": 0,
-     "econ": 14
+     "econ": 10.5
     },
     {
      "name": "Ashton Turner",
@@ -522,9 +563,9 @@
     },
     {
      "name": "Will Malajczuk",
-     "overs": 2,
+     "overs": 2.1,
      "maidens": 0,
-     "runs": 12,
+     "runs": 13,
      "wickets": 2,
      "econ": 6
     },
