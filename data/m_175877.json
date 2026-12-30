@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-30T13:24:06+05:30",
- "generated_ist": "30 Dec, 01:24 PM IST",
+ "generated": "2026-12-30T13:27:05+05:30",
+ "generated_ist": "30 Dec, 01:27 PM IST",
  "match": {
   "id": "175877",
   "label": "CEN vs ND",
@@ -9,7 +9,7 @@
   "venue": "Seddon Park",
   "city": "Hamilton",
   "state": "In Progress",
-  "status": "Northern Districts need 65 runs in 25 balls",
+  "status": "Northern Districts need 65 runs in 24 balls",
   "start": "10:15 AM",
   "day": "2026-12-30",
   "toss": {
@@ -36,6 +36,50 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798617289938",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Jake Gibson to Josh Brown, THATS OUT!! Caught!!",
+   "bat": "Josh Brown",
+   "bowl": "Jake Gibson",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798617289938
+  },
+  {
+   "k": "t-1798617281883",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Jake Gibson [2.0-0-17-0] is back into the attack",
+   "bat": "Josh Brown",
+   "bowl": "Jake Gibson",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798617281883
+  },
+  {
+   "k": "t-1798617190977",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "James Naylor, right handed bat, comes to the crease",
+   "bat": "Josh Brown",
+   "bowl": "Ajaz Patel",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798617190977
+  },
+  {
+   "k": "t-1798617186693",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Josh Clarkson to Tim Pringle, THATS OUT!! Bowled!!",
+   "bat": "Tim Pringle",
+   "bowl": "Josh Clarkson",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798617186693
+  },
   {
    "k": "t-1798617155006",
    "innings": 2,
@@ -103,6 +147,30 @@
    "ts": 1798616562227
   },
   {
+   "k": "ov-16",
+   "innings": 2,
+   "over": 16.99,
+   "txt": "Over 16 — 2 4 W 2 1 W",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 9,
+   "ts": 1798617188281
+  },
+  {
+   "k": "2-16.1",
+   "innings": 2,
+   "over": 16.1,
+   "txt": "Jake Gibson to Josh Brown, out Caught by Oscar Mabin!! Josh Brown c Oscar Mabin b Jake Gibson 3(3)",
+   "bat": "Josh Brown",
+   "bowl": "Jake Gibson",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798617291442
+  },
+  {
    "k": "ov-15",
    "innings": 2,
    "over": 15.99,
@@ -113,6 +181,18 @@
    "kind": "over",
    "runs": 9,
    "ts": 1798616811597
+  },
+  {
+   "k": "2-15.6",
+   "innings": 2,
+   "over": 15.6,
+   "txt": "Josh Clarkson to Tim Pringle, out Bowled!! Tim Pringle b Josh Clarkson 5(3) [4s-1]",
+   "bat": "Tim Pringle",
+   "bowl": "Josh Clarkson",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798617188279
   },
   {
    "k": "2-15.5",
@@ -421,9 +501,9 @@
    "team": "Northern Districts",
    "short": "ND",
    "runs": 160,
-   "wickets": 8,
-   "overs": 15.5,
-   "rr": 10.11,
+   "wickets": 10,
+   "overs": 16.1,
+   "rr": 9.9,
    "batting": [
     {
      "name": "Katene Clarke",
@@ -499,21 +579,30 @@
     },
     {
      "name": "Tim Pringle",
-     "out": "batting",
+     "out": "b Josh Clarkson",
      "runs": 5,
-     "balls": 2,
+     "balls": 3,
      "fours": 1,
      "sixes": 0,
-     "sr": 250
+     "sr": 166.67
     },
     {
      "name": "Josh Brown",
-     "out": "batting",
+     "out": "c Oscar Mabin b Jake Gibson",
      "runs": 3,
-     "balls": 2,
+     "balls": 3,
      "fours": 0,
      "sixes": 0,
-     "sr": 150
+     "sr": 100
+    },
+    {
+     "name": "James Naylor",
+     "out": "not out",
+     "runs": 0,
+     "balls": 0,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 0
     }
    ],
    "bowling": [
@@ -543,11 +632,11 @@
     },
     {
      "name": "Jake Gibson",
-     "overs": 2,
+     "overs": 2.1,
      "maidens": 0,
      "runs": 17,
-     "wickets": 0,
-     "econ": 8.5
+     "wickets": 1,
+     "econ": 7.8
     },
     {
      "name": "Jayden Lennox",
@@ -567,11 +656,11 @@
     },
     {
      "name": "Josh Clarkson",
-     "overs": 1.5,
+     "overs": 2,
      "maidens": 0,
      "runs": 18,
-     "wickets": 2,
-     "econ": 9.8
+     "wickets": 3,
+     "econ": 9
     }
    ],
    "fow": [
@@ -622,6 +711,18 @@
      "over": 15.3,
      "runs": 157,
      "n": 8
+    },
+    {
+     "name": "Tim Pringle",
+     "over": 15.6,
+     "runs": 160,
+     "n": 9
+    },
+    {
+     "name": "Josh Brown",
+     "over": 16.1,
+     "runs": 160,
+     "n": 10
     }
    ],
    "extras": {
