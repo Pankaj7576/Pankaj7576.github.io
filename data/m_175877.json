@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-30T13:00:08+05:30",
- "generated_ist": "30 Dec, 01:00 PM IST",
+ "generated": "2026-12-30T13:03:04+05:30",
+ "generated_ist": "30 Dec, 01:03 PM IST",
  "match": {
   "id": "175877",
   "label": "CEN vs ND",
@@ -9,7 +9,7 @@
   "venue": "Seddon Park",
   "city": "Hamilton",
   "state": "In Progress",
-  "status": "Northern Districts need 110 runs in 52 balls",
+  "status": "Northern Districts need 110 runs in 51 balls",
   "start": "10:15 AM",
   "day": "2026-12-30",
   "toss": {
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798615816405",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Josh Clarkson to Kuggeleijn, THATS OUT!! Caught!!",
+   "bat": "Kuggeleijn",
+   "bowl": "Josh Clarkson",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798615816405
+  },
   {
    "k": "t-1798615714291",
    "innings": 2,
@@ -113,6 +124,18 @@
    "kind": "over",
    "runs": 3,
    "ts": 1798615662358
+  },
+  {
+   "k": "2-11.3",
+   "innings": 2,
+   "over": 11.3,
+   "txt": "Josh Clarkson to Kuggeleijn, out Caught by Jayden Lennox!! Kuggeleijn c Jayden Lennox b Josh Clarkson 5(4) [4s-1]",
+   "bat": "Scott Kuggeleijn",
+   "bowl": "Josh Clarkson",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798615818299
   },
   {
    "k": "2-11.2",
@@ -405,9 +428,9 @@
    "team": "Northern Districts",
    "short": "ND",
    "runs": 115,
-   "wickets": 5,
-   "overs": 11.2,
-   "rr": 10.15,
+   "wickets": 6,
+   "overs": 11.3,
+   "rr": 10,
    "batting": [
     {
      "name": "Katene Clarke",
@@ -465,12 +488,12 @@
     },
     {
      "name": "Scott Kuggeleijn",
-     "out": "batting",
+     "out": "c Jayden Lennox b Josh Clarkson",
      "runs": 5,
-     "balls": 3,
+     "balls": 4,
      "fours": 1,
      "sixes": 0,
-     "sr": 166.67
+     "sr": 125
     }
    ],
    "bowling": [
@@ -524,11 +547,11 @@
     },
     {
      "name": "Josh Clarkson",
-     "overs": 0.2,
+     "overs": 0.3,
      "maidens": 0,
      "runs": 4,
-     "wickets": 0,
-     "econ": 12
+     "wickets": 1,
+     "econ": 8
     }
    ],
    "fow": [
@@ -561,6 +584,12 @@
      "over": 10.5,
      "runs": 110,
      "n": 5
+    },
+    {
+     "name": "Scott Kuggeleijn",
+     "over": 11.3,
+     "runs": 115,
+     "n": 6
     }
    ],
    "extras": {
