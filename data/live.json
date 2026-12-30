@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-30T15:03:05+05:30",
- "generated_ist": "30 Dec, 03:03 PM IST",
+ "generated": "2026-12-30T15:06:06+05:30",
+ "generated_ist": "30 Dec, 03:06 PM IST",
  "match": {
   "id": "167550",
   "label": "SYT vs PRS",
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798623275199",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Lance Morris [3.0-0-33-0] is back into the attack",
+   "bat": "Sam Billings",
+   "bowl": "Lance Morris",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798623275199
+  },
   {
    "k": "t-1798622958575",
    "innings": 1,
@@ -103,6 +114,28 @@
    "ts": 1798622638355
   },
   {
+   "k": "ov-17",
+   "innings": 1,
+   "over": 17.99,
+   "txt": "Over 17 — W 1 1 0 2 Wd 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 6,
+   "ts": 1798623205893
+  },
+  {
+   "k": "1-17.1",
+   "innings": 1,
+   "over": 17.1,
+   "txt": "Lance Morris to Sam Billings, 5 wides, oh dear!",
+   "bat": "Sam Billings",
+   "bowl": "Lance Morris",
+   "tags": [],
+   "ts": 1798623290298
+  },
+  {
    "k": "ov-16",
    "innings": 1,
    "over": 16.99,
@@ -118,17 +151,17 @@
    "k": "1-16.6",
    "innings": 1,
    "over": 16.6,
-   "txt": "Mahli Beardman to Sam Billings, wide",
+   "txt": "Mahli Beardman to Sam Billings, 1 run, short at the body, following Billings again as he backs away. He swivels across and pulls to long leg",
    "bat": "Sam Billings",
    "bowl": "Mahli Beardman",
    "tags": [],
-   "ts": 1798623171018
+   "ts": 1798623205891
   },
   {
    "k": "1-16.5",
    "innings": 1,
    "over": 16.5,
-   "txt": "Mahli Beardman to Sam Billings, 2 runs, again he gives the charge",
+   "txt": "Mahli Beardman to Sam Billings, 2 runs, again he gives the charge, Beardman hits a hard length and produces the error as Billings miscues the pull over midwicket. It rushed onto him as he got it high on the bat",
    "bat": "Sam Billings",
    "bowl": "Mahli Beardman",
    "tags": [],
@@ -261,6 +294,28 @@
     "4"
    ],
    "ts": 1798622602115
+  },
+  {
+   "k": "1-14.5",
+   "innings": 1,
+   "over": 14.5,
+   "txt": "Jhye Richardson to Hugo Burdon, SIX, gets hold of this one! Slower length ball, Burdon lofts down the ground, strikes it well enough and clears the straight boundary",
+   "bat": "Hugo Burdon",
+   "bowl": "Jhye Richardson",
+   "tags": [
+    "6"
+   ],
+   "ts": 1798622556865
+  },
+  {
+   "k": "1-14.4",
+   "innings": 1,
+   "over": 14.4,
+   "txt": "Jhye Richardson to Matthew Gilkes, 1 run, pulled hard, goes straight to long leg on the bounce. Went so quickly that the fielder would've struggled to stop it if it hadn't been straight at him",
+   "bat": "Matthew Gilkes",
+   "bowl": "Jhye Richardson",
+   "tags": [],
+   "ts": 1798622511865
   }
  ],
  "posts": [],
@@ -268,19 +323,19 @@
   {
    "team": "Sydney Thunder",
    "short": "SYT",
-   "runs": 158,
-   "wickets": 2,
-   "overs": 15.5,
-   "rr": 9.98,
+   "runs": 170,
+   "wickets": 4,
+   "overs": 17,
+   "rr": 10,
    "batting": [
     {
      "name": "Matthew Gilkes",
-     "out": "batting",
+     "out": "c Ashton Agar b Mahli Beardman",
      "runs": 99,
-     "balls": 59,
+     "balls": 60,
      "fours": 10,
      "sixes": 4,
-     "sr": 167.8
+     "sr": 165
     },
     {
      "name": "David Warner",
@@ -302,12 +357,30 @@
     },
     {
      "name": "Hugo Burdon",
-     "out": "batting",
+     "out": "c Mahli Beardman b Ashton Agar",
      "runs": 27,
-     "balls": 17,
+     "balls": 18,
      "fours": 2,
      "sixes": 1,
-     "sr": 158.82
+     "sr": 150
+    },
+    {
+     "name": "Chris Green",
+     "out": "batting",
+     "runs": 1,
+     "balls": 1,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 100
+    },
+    {
+     "name": "Sam Billings",
+     "out": "batting",
+     "runs": 4,
+     "balls": 4,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 100
     }
    ],
    "bowling": [
@@ -323,17 +396,17 @@
      "name": "Lance Morris",
      "overs": 3,
      "maidens": 0,
-     "runs": 33,
+     "runs": 38,
      "wickets": 0,
-     "econ": 11
+     "econ": 12.7
     },
     {
      "name": "Mahli Beardman",
-     "overs": 2,
+     "overs": 3,
      "maidens": 0,
-     "runs": 21,
-     "wickets": 0,
-     "econ": 10.5
+     "runs": 27,
+     "wickets": 1,
+     "econ": 9
     },
     {
      "name": "Ashton Turner",
@@ -345,11 +418,11 @@
     },
     {
      "name": "Ashton Agar",
-     "overs": 2.5,
+     "overs": 3,
      "maidens": 0,
-     "runs": 22,
-     "wickets": 0,
-     "econ": 7.8
+     "runs": 23,
+     "wickets": 1,
+     "econ": 7.7
     },
     {
      "name": "Will Malajczuk",
@@ -380,6 +453,18 @@
      "over": 8.3,
      "runs": 86,
      "n": 2
+    },
+    {
+     "name": "Hugo Burdon",
+     "over": 15.6,
+     "runs": 159,
+     "n": 3
+    },
+    {
+     "name": "Matthew Gilkes",
+     "over": 16.1,
+     "runs": 159,
+     "n": 4
     }
    ],
    "extras": {
@@ -387,8 +472,8 @@
     "legByes": 2,
     "noBalls": 0,
     "penalty": 0,
-    "total": 10,
-    "wides": 8
+    "total": 17,
+    "wides": 15
    },
    "batting_team": true,
    "id": 192
