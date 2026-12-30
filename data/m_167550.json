@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-30T13:57:04+05:30",
- "generated_ist": "30 Dec, 01:57 PM IST",
+ "generated": "2026-12-30T14:00:25+05:30",
+ "generated_ist": "30 Dec, 02:00 PM IST",
  "match": {
   "id": "167550",
   "label": "SYT vs PRS",
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798619182077",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Mahli Beardman, right-arm fast medium, comes into the attack",
+   "bat": "Matthew Gilkes",
+   "bowl": "Mahli Beardman",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798619182077
+  },
   {
    "k": "t-1798618821709",
    "innings": 1,
@@ -192,6 +203,38 @@
    "ts": 1798619145784
   },
   {
+   "k": "1-2.3",
+   "innings": 1,
+   "over": 2.3,
+   "txt": "Mahli Beardman to Matthew Gilkes, SIX, to fine leg",
+   "bat": "Matthew Gilkes",
+   "bowl": "Mahli Beardman",
+   "tags": [
+    "6"
+   ],
+   "ts": 1798619330931
+  },
+  {
+   "k": "1-2.2",
+   "innings": 1,
+   "over": 2.2,
+   "txt": "Mahli Beardman to David Warner, 1 run, oh this one hurried onto him. Warner was shaping to to whip it through the leg side, extra bounce and pace as he gets some bat on it and it rolls away to backward square leg",
+   "bat": "David Warner",
+   "bowl": "Mahli Beardman",
+   "tags": [],
+   "ts": 1798619296513
+  },
+  {
+   "k": "1-2.1",
+   "innings": 1,
+   "over": 2.1,
+   "txt": "Mahli Beardman to Matthew Gilkes, 1 run, to fine leg",
+   "bat": "Matthew Gilkes",
+   "bowl": "Mahli Beardman",
+   "tags": [],
+   "ts": 1798619264326
+  },
+  {
    "k": "ov-1",
    "innings": 1,
    "over": 1.99,
@@ -333,28 +376,28 @@
   {
    "team": "Sydney Thunder",
    "short": "SYT",
-   "runs": 14,
+   "runs": 32,
    "wickets": 0,
-   "overs": 1.5,
-   "rr": 7.64,
+   "overs": 2.3,
+   "rr": 12.8,
    "batting": [
     {
      "name": "Matthew Gilkes",
      "out": "batting",
-     "runs": 13,
-     "balls": 9,
+     "runs": 19,
+     "balls": 11,
      "fours": 1,
-     "sixes": 0,
-     "sr": 144.44
+     "sixes": 1,
+     "sr": 172.73
     },
     {
      "name": "David Warner",
      "out": "batting",
-     "runs": 0,
-     "balls": 2,
-     "fours": 0,
+     "runs": 5,
+     "balls": 4,
+     "fours": 1,
      "sixes": 0,
-     "sr": 0
+     "sr": 125
     }
    ],
    "bowling": [
@@ -368,21 +411,29 @@
     },
     {
      "name": "Lance Morris",
-     "overs": 0.5,
+     "overs": 1,
      "maidens": 0,
-     "runs": 4,
+     "runs": 12,
      "wickets": 0,
-     "econ": 4.8
+     "econ": 12
+    },
+    {
+     "name": "Mahli Beardman",
+     "overs": 0.3,
+     "maidens": 0,
+     "runs": 9,
+     "wickets": 0,
+     "econ": 18
     }
    ],
    "fow": [],
    "extras": {
     "byes": 0,
-    "legByes": 1,
+    "legByes": 2,
     "noBalls": 0,
     "penalty": 0,
-    "total": 1,
-    "wides": 0
+    "total": 8,
+    "wides": 6
    },
    "batting_team": true,
    "id": 192
