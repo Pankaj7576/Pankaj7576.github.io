@@ -1,609 +1,88 @@
 {
- "generated": "2026-12-30T13:03:04+05:30",
- "generated_ist": "30 Dec, 01:03 PM IST",
+ "generated": "2026-12-30T13:06:06+05:30",
+ "generated_ist": "30 Dec, 01:06 PM IST",
  "match": {
-  "id": "175877",
-  "label": "CEN vs ND",
-  "desc": "6th Match",
-  "series": "Super Smash 2026-27",
-  "venue": "Seddon Park",
-  "city": "Hamilton",
-  "state": "In Progress",
-  "status": "Northern Districts need 110 runs in 51 balls",
-  "start": "10:15 AM",
+  "id": "167550",
+  "label": "SYT vs PRS",
+  "desc": "17th Match",
+  "series": "Big Bash League 2026-27",
+  "venue": "Perth Stadium",
+  "city": "Perth",
+  "state": "Toss",
+  "status": "Sydney Thunder opt to bat",
+  "start": "1:45 PM",
   "day": "2026-12-30",
   "toss": {
-   "tossWinnerId": 294,
-   "tossWinnerName": "Northern Districts",
-   "decision": "Bowling"
+   "tossWinnerId": 192,
+   "tossWinnerName": "Sydney Thunder",
+   "decision": "Batting"
   },
   "result": "",
-  "team1": "Northern Districts",
-  "team2": "Central Stags",
-  "team1s": "ND",
-  "team2s": "CEN",
+  "team1": "Perth Scorchers",
+  "team2": "Sydney Thunder",
+  "team1s": "PRS",
+  "team2s": "SYT",
   "teams": [
    {
-    "id": "294",
-    "name": "Northern Districts",
-    "short": "ND"
+    "id": "197",
+    "name": "Perth Scorchers",
+    "short": "PRS"
    },
    {
-    "id": "156",
-    "name": "Central Stags",
-    "short": "CEN"
+    "id": "192",
+    "name": "Sydney Thunder",
+    "short": "SYT"
    }
   ]
  },
  "balls": [
   {
-   "k": "t-1798615816405",
-   "innings": 2,
+   "k": "t-1798615936502",
+   "innings": 1,
    "over": 0.0,
-   "txt": "Josh Clarkson to Kuggeleijn, THATS OUT!! Caught!!",
-   "bat": "Kuggeleijn",
-   "bowl": "Josh Clarkson",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798615816405
-  },
-  {
-   "k": "t-1798615714291",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Josh Clarkson, right-arm medium, comes into the attack",
-   "bat": "Kuggeleijn",
-   "bowl": "Josh Clarkson",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798615714291
-  },
-  {
-   "k": "t-1798615654638",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Scott Kuggeleijn, right handed bat, comes to the crease",
-   "bat": "Kuggeleijn",
-   "bowl": "Oscar Mabin",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798615654638
-  },
-  {
-   "k": "t-1798615646670",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Oscar Mabin to Ben Pomare, THATS OUT!! Lbw!!",
-   "bat": "Ben Pomare",
-   "bowl": "Oscar Mabin",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798615646670
-  },
-  {
-   "k": "t-1798615638058",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Ben Pomare, right handed bat, comes to the crease",
-   "bat": "Ben Pomare",
-   "bowl": "Oscar Mabin",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798615638058
-  },
-  {
-   "k": "t-1798615381720",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Oscar Mabin to Robert ODonnell, THATS OUT!! Caught!!",
-   "bat": "Robert ODonnell",
-   "bowl": "Oscar Mabin",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798615381720
-  },
-  {
-   "k": "t-1798615366949",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Oscar Mabin [2.0-0-23-0] is back into the attack",
-   "bat": "Robert ODonnell",
-   "bowl": "Oscar Mabin",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798615366949
-  },
-  {
-   "k": "ov-11",
-   "innings": 2,
-   "over": 11.99,
-   "txt": "Over 11 — 0 W 0 2 W 1",
+   "txt": "Sydney Thunder have won the toss and have opted to bat",
    "bat": "",
    "bowl": "",
    "tags": [],
-   "kind": "over",
-   "runs": 3,
-   "ts": 1798615662358
+   "kind": "text",
+   "ts": 1798615936502
   },
   {
-   "k": "2-11.3",
-   "innings": 2,
-   "over": 11.3,
-   "txt": "Josh Clarkson to Kuggeleijn, out Caught by Jayden Lennox!! Kuggeleijn c Jayden Lennox b Josh Clarkson 5(4) [4s-1]",
-   "bat": "Scott Kuggeleijn",
-   "bowl": "Josh Clarkson",
-   "tags": [
-    "W"
-   ],
-   "ts": 1798615818299
-  },
-  {
-   "k": "2-11.2",
-   "innings": 2,
-   "over": 11.2,
-   "txt": "Josh Clarkson to Kuggeleijn, FOUR",
-   "bat": "Scott Kuggeleijn",
-   "bowl": "Josh Clarkson",
-   "tags": [
-    "4"
-   ],
-   "ts": 1798615729626
-  },
-  {
-   "k": "2-11.1",
-   "innings": 2,
-   "over": 11.1,
-   "txt": "Josh Clarkson to Kuggeleijn, no run",
-   "bat": "Scott Kuggeleijn",
-   "bowl": "Josh Clarkson",
-   "tags": [],
-   "ts": 1798615717331
-  },
-  {
-   "k": "ov-10",
-   "innings": 2,
-   "over": 10.99,
-   "txt": "Over 10 — 0 1 1 6 4 6",
+   "k": "t-1798615380181",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "15:23 Local Time, 07:23 GMT, 12:53 IST: Hello and welcome to the clash between Perth Scorchers and Sydney Thunder. We are in Perth today, where an exciting contest awaits. Both teams are tied on four points, with Perth having played a game fewer. They are currently third and fourth in the points table, separated only by net run rate. The Thunder come into this game on the back of a comfortable win over the Renegades, while Perth Scorchers will be looking to bounce back after their defeat to the Melbourne Stars. With home advantage on their side, the Scorchers will be eager to return to winning ways and strengthen their position in the standings. Stay tuned as we bring you the toss and the latest team updates.",
    "bat": "",
    "bowl": "",
    "tags": [],
-   "kind": "over",
-   "runs": 18,
-   "ts": 1798615222070
+   "kind": "text",
+   "ts": 1798615380181
   },
   {
-   "k": "2-10.6",
-   "innings": 2,
-   "over": 10.6,
-   "txt": "Oscar Mabin to Kuggeleijn, 1 run",
-   "bat": "Scott Kuggeleijn",
-   "bowl": "Oscar Mabin",
+   "k": "t-1798532832410",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Perth Scorchers Squad: Mitchell Marsh, Aneurin Donald, Cooper Connolly, Zak Crawley, Aaron Hardie, Will Malajczuk, Ashton Turner(c), Ashton Agar, Jhye Richardson, Lance Morris, Mahli Beardman, Joel Curtis(w), Albert Esterhuysen, Calvin Harrison",
+   "bat": "",
+   "bowl": "",
    "tags": [],
-   "ts": 1798615662356
+   "kind": "text",
+   "ts": 1798532832410
   },
   {
-   "k": "2-10.5",
-   "innings": 2,
-   "over": 10.5,
-   "txt": "Oscar Mabin to Ben Pomare, out Lbw!! Ben Pomare lbw b Oscar Mabin 2(3)",
-   "bat": "Ben Pomare",
-   "bowl": "Oscar Mabin",
-   "tags": [
-    "W"
-   ],
-   "ts": 1798615648955
-  },
-  {
-   "k": "2-10.4",
-   "innings": 2,
-   "over": 10.4,
-   "txt": "Oscar Mabin to Ben Pomare, 2 runs",
-   "bat": "Ben Pomare",
-   "bowl": "Oscar Mabin",
+   "k": "t-1798532686411",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Sydney Thunder Squad: Matthew Gilkes, David Warner(c), Cameron Bancroft, Sam Billings(w), Chris Green, Daniel Sams, Hugo Burdon, Aidan O’Connor, Tom Andrews, Lockie Ferguson, Trent Boult, Wes Agar, William Bosisto, Tanveer Sangha",
+   "bat": "",
+   "bowl": "",
    "tags": [],
-   "ts": 1798615644546
-  },
-  {
-   "k": "2-10.3",
-   "innings": 2,
-   "over": 10.3,
-   "txt": "Oscar Mabin to Ben Pomare, no run",
-   "bat": "Ben Pomare",
-   "bowl": "Oscar Mabin",
-   "tags": [],
-   "ts": 1798615641009
-  },
-  {
-   "k": "2-10.2",
-   "innings": 2,
-   "over": 10.2,
-   "txt": "Oscar Mabin to Robert ODonnell, out Caught by Jake Gibson!! Robert ODonnell c Jake Gibson b Oscar Mabin 9(7) [6s-1]",
-   "bat": "Robert ODonnell",
-   "bowl": "Oscar Mabin",
-   "tags": [
-    "W"
-   ],
-   "ts": 1798615383212
-  },
-  {
-   "k": "2-10.1",
-   "innings": 2,
-   "over": 10.1,
-   "txt": "Oscar Mabin to Robert ODonnell, no run",
-   "bat": "Robert ODonnell",
-   "bowl": "Oscar Mabin",
-   "tags": [],
-   "ts": 1798615370618
-  },
-  {
-   "k": "2-9.6",
-   "innings": 2,
-   "over": 9.6,
-   "txt": "Ajaz Patel to Xavier Bell, SIX",
-   "bat": "Xavier Bell",
-   "bowl": "Ajaz Patel",
-   "tags": [
-    "6"
-   ],
-   "ts": 1798615222068
-  },
-  {
-   "k": "2-9.5",
-   "innings": 2,
-   "over": 9.5,
-   "txt": "Ajaz Patel to Xavier Bell, FOUR",
-   "bat": "Xavier Bell",
-   "bowl": "Ajaz Patel",
-   "tags": [
-    "4"
-   ],
-   "ts": 1798615196497
-  },
-  {
-   "k": "2-9.4",
-   "innings": 2,
-   "over": 9.4,
-   "txt": "Ajaz Patel to Xavier Bell, SIX",
-   "bat": "Xavier Bell",
-   "bowl": "Ajaz Patel",
-   "tags": [
-    "6"
-   ],
-   "ts": 1798615192304
-  },
-  {
-   "k": "2-9.3",
-   "innings": 2,
-   "over": 9.3,
-   "txt": "Ajaz Patel to Robert ODonnell, 1 run",
-   "bat": "Robert ODonnell",
-   "bowl": "Ajaz Patel",
-   "tags": [],
-   "ts": 1798615187799
-  },
-  {
-   "k": "2-9.2",
-   "innings": 2,
-   "over": 9.2,
-   "txt": "Ajaz Patel to Xavier Bell, 1 run",
-   "bat": "Xavier Bell",
-   "bowl": "Ajaz Patel",
-   "tags": [],
-   "ts": 1798615184076
-  },
-  {
-   "k": "2-9.1",
-   "innings": 2,
-   "over": 9.1,
-   "txt": "Ajaz Patel to Xavier Bell, no run",
-   "bat": "Xavier Bell",
-   "bowl": "Ajaz Patel",
-   "tags": [],
-   "ts": 1798615180045
+   "kind": "text",
+   "ts": 1798532686411
   }
  ],
  "posts": [],
- "innings": [
-  {
-   "team": "Central Stags",
-   "short": "CEN",
-   "runs": 224,
-   "wickets": 2,
-   "overs": 20,
-   "rr": 11.2,
-   "batting": [
-    {
-     "name": "Llew Johnson",
-     "out": "c Kristian Clarke b James Naylor",
-     "runs": 26,
-     "balls": 17,
-     "fours": 0,
-     "sixes": 2,
-     "sr": 152.94
-    },
-    {
-     "name": "Curtis Heaphy",
-     "out": "not out",
-     "runs": 91,
-     "balls": 58,
-     "fours": 10,
-     "sixes": 2,
-     "sr": 156.9
-    },
-    {
-     "name": "Dane Cleaver",
-     "out": "c James Naylor b Kristian Clarke",
-     "runs": 72,
-     "balls": 32,
-     "fours": 5,
-     "sixes": 6,
-     "sr": 225
-    },
-    {
-     "name": "Josh Clarkson",
-     "out": "not out",
-     "runs": 23,
-     "balls": 15,
-     "fours": 3,
-     "sixes": 0,
-     "sr": 153.33
-    }
-   ],
-   "bowling": [
-    {
-     "name": "Kristian Clarke",
-     "overs": 4,
-     "maidens": 0,
-     "runs": 39,
-     "wickets": 1,
-     "econ": 9.8
-    },
-    {
-     "name": "Scott Kuggeleijn",
-     "overs": 4,
-     "maidens": 0,
-     "runs": 51,
-     "wickets": 0,
-     "econ": 12.8
-    },
-    {
-     "name": "James Naylor",
-     "overs": 4,
-     "maidens": 0,
-     "runs": 45,
-     "wickets": 1,
-     "econ": 11.2
-    },
-    {
-     "name": "Tim Pringle",
-     "overs": 4,
-     "maidens": 0,
-     "runs": 38,
-     "wickets": 0,
-     "econ": 9.5
-    },
-    {
-     "name": "Josh Brown",
-     "overs": 2,
-     "maidens": 0,
-     "runs": 27,
-     "wickets": 0,
-     "econ": 13.5
-    },
-    {
-     "name": "Brett Hampton",
-     "overs": 2,
-     "maidens": 0,
-     "runs": 21,
-     "wickets": 0,
-     "econ": 10.5
-    }
-   ],
-   "fow": [
-    {
-     "name": "Llew Johnson",
-     "over": 5.4,
-     "runs": 49,
-     "n": 1
-    },
-    {
-     "name": "Dane Cleaver",
-     "over": 14.2,
-     "runs": 148,
-     "n": 2
-    }
-   ],
-   "extras": {
-    "byes": 2,
-    "legByes": 1,
-    "noBalls": 2,
-    "penalty": 0,
-    "total": 12,
-    "wides": 7
-   },
-   "batting_team": false,
-   "id": 156
-  },
-  {
-   "team": "Northern Districts",
-   "short": "ND",
-   "runs": 115,
-   "wickets": 6,
-   "overs": 11.3,
-   "rr": 10,
-   "batting": [
-    {
-     "name": "Katene Clarke",
-     "out": "c Sam Cassidy b Jayden Lennox",
-     "runs": 46,
-     "balls": 25,
-     "fours": 6,
-     "sixes": 2,
-     "sr": 184
-    },
-    {
-     "name": "Brett Hampton",
-     "out": "c Josh Clarkson b Tom Bruce",
-     "runs": 20,
-     "balls": 16,
-     "fours": 1,
-     "sixes": 1,
-     "sr": 125
-    },
-    {
-     "name": "Nick Kelly",
-     "out": "run out (Josh Clarkson)",
-     "runs": 3,
-     "balls": 5,
-     "fours": 0,
-     "sixes": 0,
-     "sr": 60
-    },
-    {
-     "name": "Robert ODonnell",
-     "out": "c Jake Gibson b Oscar Mabin",
-     "runs": 9,
-     "balls": 7,
-     "fours": 0,
-     "sixes": 1,
-     "sr": 128.57
-    },
-    {
-     "name": "Xavier Bell",
-     "out": "batting",
-     "runs": 24,
-     "balls": 9,
-     "fours": 1,
-     "sixes": 3,
-     "sr": 266.67
-    },
-    {
-     "name": "Ben Pomare",
-     "out": "lbw b Oscar Mabin",
-     "runs": 2,
-     "balls": 3,
-     "fours": 0,
-     "sixes": 0,
-     "sr": 66.67
-    },
-    {
-     "name": "Scott Kuggeleijn",
-     "out": "c Jayden Lennox b Josh Clarkson",
-     "runs": 5,
-     "balls": 4,
-     "fours": 1,
-     "sixes": 0,
-     "sr": 125
-    }
-   ],
-   "bowling": [
-    {
-     "name": "Ajaz Patel",
-     "overs": 2,
-     "maidens": 0,
-     "runs": 23,
-     "wickets": 0,
-     "econ": 11.5
-    },
-    {
-     "name": "Brett Randell",
-     "overs": 1,
-     "maidens": 0,
-     "runs": 16,
-     "wickets": 0,
-     "econ": 16
-    },
-    {
-     "name": "Oscar Mabin",
-     "overs": 3,
-     "maidens": 0,
-     "runs": 26,
-     "wickets": 2,
-     "econ": 8.7
-    },
-    {
-     "name": "Jake Gibson",
-     "overs": 2,
-     "maidens": 0,
-     "runs": 17,
-     "wickets": 0,
-     "econ": 8.5
-    },
-    {
-     "name": "Jayden Lennox",
-     "overs": 2,
-     "maidens": 0,
-     "runs": 22,
-     "wickets": 1,
-     "econ": 11
-    },
-    {
-     "name": "Tom Bruce",
-     "overs": 1,
-     "maidens": 0,
-     "runs": 3,
-     "wickets": 1,
-     "econ": 3
-    },
-    {
-     "name": "Josh Clarkson",
-     "overs": 0.3,
-     "maidens": 0,
-     "runs": 4,
-     "wickets": 1,
-     "econ": 8
-    }
-   ],
-   "fow": [
-    {
-     "name": "Katene Clarke",
-     "over": 6.4,
-     "runs": 71,
-     "n": 1
-    },
-    {
-     "name": "Brett Hampton",
-     "over": 7.2,
-     "runs": 73,
-     "n": 2
-    },
-    {
-     "name": "Nick Kelly",
-     "over": 7.5,
-     "runs": 75,
-     "n": 3
-    },
-    {
-     "name": "Robert ODonnell",
-     "over": 10.2,
-     "runs": 108,
-     "n": 4
-    },
-    {
-     "name": "Ben Pomare",
-     "over": 10.5,
-     "runs": 110,
-     "n": 5
-    },
-    {
-     "name": "Scott Kuggeleijn",
-     "over": 11.3,
-     "runs": 115,
-     "n": 6
-    }
-   ],
-   "extras": {
-    "byes": 4,
-    "legByes": 0,
-    "noBalls": 0,
-    "penalty": 0,
-    "total": 6,
-    "wides": 2
-   },
-   "batting_team": true,
-   "id": 294
-  }
- ],
+ "innings": [],
  "snap": {
   "striker": null,
   "nonstriker": null,
