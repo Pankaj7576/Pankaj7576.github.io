@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-30T14:00:25+05:30",
- "generated_ist": "30 Dec, 02:00 PM IST",
+ "generated": "2026-12-30T14:03:04+05:30",
+ "generated_ist": "30 Dec, 02:03 PM IST",
  "match": {
   "id": "167550",
   "label": "SYT vs PRS",
@@ -191,6 +191,28 @@
    "ts": 1798532686411
   },
   {
+   "k": "ov-3",
+   "innings": 1,
+   "over": 3.99,
+   "txt": "Over 3 — Wd 1 1 6 4 6 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 20,
+   "ts": 1798619447413
+  },
+  {
+   "k": "1-3.1",
+   "innings": 1,
+   "over": 3.1,
+   "txt": "Lance Morris to Matthew Gilkes, no run",
+   "bat": "Matthew Gilkes",
+   "bowl": "Lance Morris",
+   "tags": [],
+   "ts": 1798619516215
+  },
+  {
    "k": "ov-2",
    "innings": 1,
    "over": 2.99,
@@ -201,6 +223,40 @@
    "kind": "over",
    "runs": 14,
    "ts": 1798619145784
+  },
+  {
+   "k": "1-2.6",
+   "innings": 1,
+   "over": 2.6,
+   "txt": "Mahli Beardman to Matthew Gilkes, 1 run, to mid-on",
+   "bat": "Matthew Gilkes",
+   "bowl": "Mahli Beardman",
+   "tags": [],
+   "ts": 1798619447411
+  },
+  {
+   "k": "1-2.5",
+   "innings": 1,
+   "over": 2.5,
+   "txt": "Mahli Beardman to Matthew Gilkes, SIX, to deep mid-wicket",
+   "bat": "Matthew Gilkes",
+   "bowl": "Mahli Beardman",
+   "tags": [
+    "6"
+   ],
+   "ts": 1798619405972
+  },
+  {
+   "k": "1-2.4",
+   "innings": 1,
+   "over": 2.4,
+   "txt": "Mahli Beardman to Matthew Gilkes, FOUR, to long-on",
+   "bat": "Matthew Gilkes",
+   "bowl": "Mahli Beardman",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798619365174
   },
   {
    "k": "1-2.3",
@@ -376,19 +432,19 @@
   {
    "team": "Sydney Thunder",
    "short": "SYT",
-   "runs": 32,
+   "runs": 47,
    "wickets": 0,
-   "overs": 2.3,
-   "rr": 12.8,
+   "overs": 3.2,
+   "rr": 14.1,
    "batting": [
     {
      "name": "Matthew Gilkes",
      "out": "batting",
-     "runs": 19,
-     "balls": 11,
-     "fours": 1,
-     "sixes": 1,
-     "sr": 172.73
+     "runs": 34,
+     "balls": 16,
+     "fours": 3,
+     "sixes": 2,
+     "sr": 212.5
     },
     {
      "name": "David Warner",
@@ -411,19 +467,19 @@
     },
     {
      "name": "Lance Morris",
-     "overs": 1,
+     "overs": 1.2,
      "maidens": 0,
-     "runs": 12,
+     "runs": 16,
      "wickets": 0,
      "econ": 12
     },
     {
      "name": "Mahli Beardman",
-     "overs": 0.3,
+     "overs": 1,
      "maidens": 0,
-     "runs": 9,
+     "runs": 20,
      "wickets": 0,
-     "econ": 18
+     "econ": 20
     }
    ],
    "fow": [],
