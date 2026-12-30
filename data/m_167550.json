@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-30T16:00:04+05:30",
- "generated_ist": "30 Dec, 04:00 PM IST",
+ "generated": "2026-12-30T16:03:06+05:30",
+ "generated_ist": "30 Dec, 04:03 PM IST",
  "match": {
   "id": "167550",
   "label": "SYT vs PRS",
@@ -9,7 +9,7 @@
   "venue": "Perth Stadium",
   "city": "Perth",
   "state": "In Progress",
-  "status": "Perth Scorchers need 173 runs in 93 balls",
+  "status": "Perth Scorchers need 175 runs in 95 balls",
   "start": "1:45 PM",
   "day": "2026-12-30",
   "toss": {
@@ -113,6 +113,16 @@
    "kind": "over",
    "runs": 4,
    "ts": 1798626432318
+  },
+  {
+   "k": "2-4.4",
+   "innings": 2,
+   "over": 4.4,
+   "txt": "Daniel Sams to Crawley, no run, shaping back in from back of a length, good hard length. Crawley looks to defend, but edges it onto the pads `",
+   "bat": "Zak Crawley",
+   "bowl": "Daniel Sams",
+   "tags": [],
+   "ts": 1798626618355
   },
   {
    "k": "2-4.3",
@@ -563,19 +573,19 @@
   {
    "team": "Perth Scorchers",
    "short": "PRS",
-   "runs": 21,
+   "runs": 23,
    "wickets": 2,
-   "overs": 4.1,
-   "rr": 5.04,
+   "overs": 4.3,
+   "rr": 5.11,
    "batting": [
     {
      "name": "Mitchell Marsh",
      "out": "batting",
-     "runs": 10,
-     "balls": 13,
+     "runs": 11,
+     "balls": 14,
      "fours": 1,
      "sixes": 0,
-     "sr": 76.92
+     "sr": 78.57
     },
     {
      "name": "Aneurin Donald",
@@ -598,11 +608,11 @@
     {
      "name": "Zak Crawley",
      "out": "batting",
-     "runs": 1,
-     "balls": 2,
+     "runs": 2,
+     "balls": 3,
      "fours": 0,
      "sixes": 0,
-     "sr": 50
+     "sr": 66.67
     }
    ],
    "bowling": [
@@ -624,11 +634,11 @@
     },
     {
      "name": "Daniel Sams",
-     "overs": 0.1,
+     "overs": 0.3,
      "maidens": 0,
-     "runs": 0,
+     "runs": 2,
      "wickets": 0,
-     "econ": 0
+     "econ": 4
     }
    ],
    "fow": [
