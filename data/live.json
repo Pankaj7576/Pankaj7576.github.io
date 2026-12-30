@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-30T16:48:03+05:30",
- "generated_ist": "30 Dec, 04:48 PM IST",
+ "generated": "2026-12-30T16:51:05+05:30",
+ "generated_ist": "30 Dec, 04:51 PM IST",
  "match": {
   "id": "167550",
   "label": "SYT vs PRS",
@@ -9,7 +9,7 @@
   "venue": "Perth Stadium",
   "city": "Perth",
   "state": "In Progress",
-  "status": "Perth Scorchers need 91 runs in 30 balls",
+  "status": "Perth Scorchers need 90 runs in 27 balls",
   "start": "1:45 PM",
   "day": "2026-12-30",
   "toss": {
@@ -36,6 +36,39 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798629551708",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Mahli Beardman, right handed bat, comes to the crease",
+   "bat": "Mahli Beardman",
+   "bowl": "Lockie Ferguson",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798629551708
+  },
+  {
+   "k": "t-1798629504652",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Lockie Ferguson to Lance Morris, THATS OUT!! Bowled!!",
+   "bat": "Lance Morris",
+   "bowl": "Lockie Ferguson",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798629504652
+  },
+  {
+   "k": "t-1798629502009",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Power Surge was taken before this over.",
+   "bat": "PRS",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798629502009
+  },
   {
    "k": "t-1798629397338",
    "innings": 2,
@@ -355,6 +388,38 @@
    "kind": "over",
    "runs": 9,
    "ts": 1798629338359
+  },
+  {
+   "k": "2-15.3",
+   "innings": 2,
+   "over": 15.3,
+   "txt": "Lockie Ferguson to Mahli Beardman, no run",
+   "bat": "Mahli Beardman",
+   "bowl": "Lockie Ferguson",
+   "tags": [],
+   "ts": 1798629592794
+  },
+  {
+   "k": "2-15.2",
+   "innings": 2,
+   "over": 15.2,
+   "txt": "Lockie Ferguson to Lance Morris, out Bowled!! Cleans him up with a full and straight one! It's slanted in on middle and leg, and Morris somehow ends up playing inside the line of it. Was hanging back in the crease, perhaps worried about the short ball. Lance Morris b Lockie Ferguson 0(1)",
+   "bat": "Lance Morris",
+   "bowl": "Lockie Ferguson",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798629505419
+  },
+  {
+   "k": "2-15.1",
+   "innings": 2,
+   "over": 15.1,
+   "txt": "Lockie Ferguson to Jhye Richardson, 1 run, to mid-off",
+   "bat": "Jhye Richardson",
+   "bowl": "Lockie Ferguson",
+   "tags": [],
+   "ts": 1798629469073
   },
   {
    "k": "ov-14",
@@ -839,70 +904,6 @@
     "4"
    ],
    "ts": 1798627558323
-  },
-  {
-   "k": "2-8.4",
-   "innings": 2,
-   "over": 8.4,
-   "txt": "Tom Andrews to Aaron Hardie, 2 runs, to long-on",
-   "bat": "Aaron Hardie",
-   "bowl": "Tom Andrews",
-   "tags": [],
-   "ts": 1798627532122
-  },
-  {
-   "k": "2-8.3",
-   "innings": 2,
-   "over": 8.3,
-   "txt": "Tom Andrews to Ashton Turner, 1 run, short on middle and turning away. Turner goes back and dabs it to short third man",
-   "bat": "Ashton Turner",
-   "bowl": "Tom Andrews",
-   "tags": [],
-   "ts": 1798627507172
-  },
-  {
-   "k": "2-8.2",
-   "innings": 2,
-   "over": 8.2,
-   "txt": "Tom Andrews to Aaron Hardie, 1 run, fired in full on off. Hardie gets across and works it to deep mid-wicket",
-   "bat": "Aaron Hardie",
-   "bowl": "Tom Andrews",
-   "tags": [],
-   "ts": 1798627483648
-  },
-  {
-   "k": "2-8.1",
-   "innings": 2,
-   "over": 8.1,
-   "txt": "Tom Andrews to Aaron Hardie, FOUR, nicely played, short outside off and turning in. Hardie switches gears and reverse pulls it past the fielder to third man",
-   "bat": "Aaron Hardie",
-   "bowl": "Tom Andrews",
-   "tags": [
-    "4"
-   ],
-   "ts": 1798627450560
-  },
-  {
-   "k": "ov-7",
-   "innings": 2,
-   "over": 7.99,
-   "txt": "Over 7 — W 1 W 1 0 0",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 2,
-   "ts": 1798627196865
-  },
-  {
-   "k": "2-7.6",
-   "innings": 2,
-   "over": 7.6,
-   "txt": "Tanveer Sangha to Aaron Hardie, 1 run, short again and turning away. Hardie punches it to mid-off, Warner with the dive to his right, leading from the front",
-   "bat": "Aaron Hardie",
-   "bowl": "Tanveer Sangha",
-   "tags": [],
-   "ts": 1798627398818
   }
  ],
  "posts": [],
@@ -1113,10 +1114,10 @@
   {
    "team": "Perth Scorchers",
    "short": "PRS",
-   "runs": 105,
-   "wickets": 8,
-   "overs": 15,
-   "rr": 7,
+   "runs": 103,
+   "wickets": 7,
+   "overs": 14.4,
+   "rr": 7.02,
    "batting": [
     {
      "name": "Mitchell Marsh",
@@ -1165,12 +1166,12 @@
     },
     {
      "name": "Ashton Turner",
-     "out": "c Matthew Gilkes b Daniel Sams",
-     "runs": 40,
-     "balls": 24,
+     "out": "batting",
+     "runs": 38,
+     "balls": 22,
      "fours": 3,
      "sixes": 2,
-     "sr": 166.67
+     "sr": 172.73
     },
     {
      "name": "Will Malajczuk",
@@ -1219,11 +1220,11 @@
     },
     {
      "name": "Daniel Sams",
-     "overs": 3,
+     "overs": 2.4,
      "maidens": 0,
-     "runs": 19,
-     "wickets": 2,
-     "econ": 6.3
+     "runs": 17,
+     "wickets": 1,
+     "econ": 6.4
     },
     {
      "name": "Tanveer Sangha",
@@ -1292,12 +1293,6 @@
      "over": 13.5,
      "runs": 95,
      "n": 7
-    },
-    {
-     "name": "Ashton Turner",
-     "over": 14.6,
-     "runs": 105,
-     "n": 8
     }
    ],
    "extras": {
