@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-30T15:18:06+05:30",
- "generated_ist": "30 Dec, 03:18 PM IST",
+ "generated": "2026-12-30T15:21:04+05:30",
+ "generated_ist": "30 Dec, 03:21 PM IST",
  "match": {
   "id": "167550",
   "label": "SYT vs PRS",
@@ -179,6 +179,48 @@
    "kind": "over",
    "runs": 5,
    "ts": 1798623979025
+  },
+  {
+   "k": "1-19.4",
+   "innings": 1,
+   "over": 19.4,
+   "txt": "Jhye Richardson to Sam Billings, 1 run, to point",
+   "bat": "Sam Billings",
+   "bowl": "Jhye Richardson",
+   "tags": [],
+   "ts": 1798624192599
+  },
+  {
+   "k": "1-19.3",
+   "innings": 1,
+   "over": 19.3,
+   "txt": "Jhye Richardson to Sam Billings, no run, walks across the stumps to scoop but misses.",
+   "bat": "Sam Billings",
+   "bowl": "Jhye Richardson",
+   "tags": [],
+   "ts": 1798624152575
+  },
+  {
+   "k": "1-19.2",
+   "innings": 1,
+   "over": 19.2,
+   "txt": "Jhye Richardson to Sam Billings, 2 runs, dropped in the deep by Connolly!",
+   "bat": "Sam Billings",
+   "bowl": "Jhye Richardson",
+   "tags": [],
+   "ts": 1798624104503
+  },
+  {
+   "k": "1-19.1",
+   "innings": 1,
+   "over": 19.1,
+   "txt": "Jhye Richardson to Sam Billings, FOUR, he has nailed the yorker but Billings still manages to find the boundary. The line is outside off and it allows Billings some room as he's able to slice it past backward point",
+   "bat": "Sam Billings",
+   "bowl": "Jhye Richardson",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798624054892
   },
   {
    "k": "ov-18",
@@ -518,10 +560,10 @@
   {
    "team": "Sydney Thunder",
    "short": "SYT",
-   "runs": 184,
+   "runs": 191,
    "wickets": 6,
-   "overs": 19,
-   "rr": 9.68,
+   "overs": 19.4,
+   "rr": 9.71,
    "batting": [
     {
      "name": "Matthew Gilkes",
@@ -571,11 +613,11 @@
     {
      "name": "Sam Billings",
      "out": "batting",
-     "runs": 10,
-     "balls": 8,
-     "fours": 0,
+     "runs": 17,
+     "balls": 12,
+     "fours": 1,
      "sixes": 0,
-     "sr": 125
+     "sr": 141.67
     },
     {
      "name": "Daniel Sams",
@@ -599,11 +641,11 @@
    "bowling": [
     {
      "name": "Jhye Richardson",
-     "overs": 3,
+     "overs": 3.4,
      "maidens": 0,
-     "runs": 37,
+     "runs": 44,
      "wickets": 0,
-     "econ": 12.3
+     "econ": 12
     },
     {
      "name": "Lance Morris",
