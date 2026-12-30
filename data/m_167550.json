@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-30T15:12:08+05:30",
- "generated_ist": "30 Dec, 03:12 PM IST",
+ "generated": "2026-12-30T15:15:06+05:30",
+ "generated_ist": "30 Dec, 03:15 PM IST",
  "match": {
   "id": "167550",
   "label": "SYT vs PRS",
@@ -36,6 +36,28 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798623730501",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Tom Andrews, left handed bat, comes to the crease",
+   "bat": "Sam Billings",
+   "bowl": "Mahli Beardman",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798623730501
+  },
+  {
+   "k": "t-1798623683933",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Lance Morris to Daniel Sams, THATS OUT!! Caught!!",
+   "bat": "Daniel Sams",
+   "bowl": "Lance Morris",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798623683933
+  },
   {
    "k": "t-1798623497385",
    "innings": 1,
@@ -136,6 +158,58 @@
    "ts": 1798622638355
   },
   {
+   "k": "ov-18",
+   "innings": 1,
+   "over": 18.99,
+   "txt": "Over 18 — Wd5 3 W 2 4 0 W",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 14,
+   "ts": 1798623684867
+  },
+  {
+   "k": "1-18.4",
+   "innings": 1,
+   "over": 18.4,
+   "txt": "Mahli Beardman to Tom Andrews, no run",
+   "bat": "Tom Andrews",
+   "bowl": "Mahli Beardman",
+   "tags": [],
+   "ts": 1798623886644
+  },
+  {
+   "k": "1-18.3",
+   "innings": 1,
+   "over": 18.3,
+   "txt": "Mahli Beardman to Sam Billings, 1 run, short ball angled into the body, Billings pulls it down to fine leg",
+   "bat": "Sam Billings",
+   "bowl": "Mahli Beardman",
+   "tags": [],
+   "ts": 1798623851008
+  },
+  {
+   "k": "1-18.2",
+   "innings": 1,
+   "over": 18.2,
+   "txt": "Mahli Beardman to Tom Andrews, leg byes, 1 run, back of a length on leg, pace off again maybe, Andrews looks to clip it away and is struck on the thigh pad",
+   "bat": "Tom Andrews",
+   "bowl": "Mahli Beardman",
+   "tags": [],
+   "ts": 1798623825350
+  },
+  {
+   "k": "1-18.1",
+   "innings": 1,
+   "over": 18.1,
+   "txt": "Mahli Beardman to Sam Billings, 1 run, slower one floated up outside off, Billings tries a scoop but edges it onto the pad",
+   "bat": "Sam Billings",
+   "bowl": "Mahli Beardman",
+   "tags": [],
+   "ts": 1798623797003
+  },
+  {
    "k": "ov-17",
    "innings": 1,
    "over": 17.99,
@@ -146,6 +220,18 @@
    "kind": "over",
    "runs": 6,
    "ts": 1798623205893
+  },
+  {
+   "k": "1-17.6",
+   "innings": 1,
+   "over": 17.6,
+   "txt": "Lance Morris to Daniel Sams, out Caught by Aaron Hardie!! Daniel Sams c Aaron Hardie b Lance Morris 6(4) [4s-1]",
+   "bat": "Daniel Sams",
+   "bowl": "Lance Morris",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798623684865
   },
   {
    "k": "1-17.5",
@@ -389,10 +475,10 @@
   {
    "team": "Sydney Thunder",
    "short": "SYT",
-   "runs": 179,
+   "runs": 173,
    "wickets": 5,
-   "overs": 17.5,
-   "rr": 10.04,
+   "overs": 17.2,
+   "rr": 9.98,
    "batting": [
     {
      "name": "Matthew Gilkes",
@@ -451,11 +537,11 @@
     {
      "name": "Daniel Sams",
      "out": "batting",
-     "runs": 6,
-     "balls": 3,
-     "fours": 1,
+     "runs": 0,
+     "balls": 0,
+     "fours": 0,
      "sixes": 0,
-     "sr": 200
+     "sr": 0
     }
    ],
    "bowling": [
@@ -469,9 +555,9 @@
     },
     {
      "name": "Lance Morris",
-     "overs": 3.5,
+     "overs": 3.2,
      "maidens": 0,
-     "runs": 47,
+     "runs": 41,
      "wickets": 1,
      "econ": 12.3
     },
