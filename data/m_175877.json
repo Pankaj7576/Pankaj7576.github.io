@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-30T13:15:06+05:30",
- "generated_ist": "30 Dec, 01:15 PM IST",
+ "generated": "2026-12-30T13:18:09+05:30",
+ "generated_ist": "30 Dec, 01:18 PM IST",
  "match": {
   "id": "175877",
   "label": "CEN vs ND",
@@ -9,7 +9,7 @@
   "venue": "Seddon Park",
   "city": "Hamilton",
   "state": "In Progress",
-  "status": "Northern Districts need 80 runs in 34 balls",
+  "status": "Northern Districts need 74 runs in 30 balls",
   "start": "10:15 AM",
   "day": "2026-12-30",
   "toss": {
@@ -36,6 +36,28 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798616759554",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Tim Pringle, right handed bat, comes to the crease",
+   "bat": "Tim Pringle",
+   "bowl": "Ajaz Patel",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798616759554
+  },
+  {
+   "k": "t-1798616652113",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Ajaz Patel to Xavier Bell, THATS OUT!! Caught!!",
+   "bat": "Xavier Bell",
+   "bowl": "Ajaz Patel",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798616652113
+  },
   {
    "k": "t-1798616562227",
    "innings": 2,
@@ -70,6 +92,29 @@
    "ts": 1798615957089
   },
   {
+   "k": "t-1798615816405",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Josh Clarkson to Kuggeleijn, THATS OUT!! Caught!!",
+   "bat": "Kuggeleijn",
+   "bowl": "Josh Clarkson",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798615816405
+  },
+  {
+   "k": "ov-15",
+   "innings": 2,
+   "over": 15.99,
+   "txt": "Over 15 — 1 1 Wd W 4 1 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 9,
+   "ts": 1798616811597
+  },
+  {
    "k": "ov-14",
    "innings": 2,
    "over": 14.99,
@@ -80,6 +125,38 @@
    "kind": "over",
    "runs": 7,
    "ts": 1798616502640
+  },
+  {
+   "k": "2-14.6",
+   "innings": 2,
+   "over": 14.6,
+   "txt": "Ajaz Patel to Kristian Clarke, 1 run",
+   "bat": "Kristian Clarke",
+   "bowl": "Ajaz Patel",
+   "tags": [],
+   "ts": 1798616811595
+  },
+  {
+   "k": "2-14.5",
+   "innings": 2,
+   "over": 14.5,
+   "txt": "Ajaz Patel to Tim Pringle, 1 run",
+   "bat": "Tim Pringle",
+   "bowl": "Ajaz Patel",
+   "tags": [],
+   "ts": 1798616779337
+  },
+  {
+   "k": "2-14.4",
+   "innings": 2,
+   "over": 14.4,
+   "txt": "Ajaz Patel to Tim Pringle, FOUR",
+   "bat": "Tim Pringle",
+   "bowl": "Ajaz Patel",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798616763133
   },
   {
    "k": "2-14.3",
@@ -294,6 +371,18 @@
    "bowl": "Josh Clarkson",
    "tags": [],
    "ts": 1798615959934
+  },
+  {
+   "k": "2-11.3",
+   "innings": 2,
+   "over": 11.3,
+   "txt": "Josh Clarkson to Kuggeleijn, out Caught by Jayden Lennox!! Kuggeleijn c Jayden Lennox b Josh Clarkson 5(4) [4s-1]",
+   "bat": "Scott Kuggeleijn",
+   "bowl": "Josh Clarkson",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798615818299
   }
  ],
  "posts": [],
@@ -421,10 +510,10 @@
   {
    "team": "Northern Districts",
    "short": "ND",
-   "runs": 142,
-   "wickets": 6,
-   "overs": 14,
-   "rr": 10.14,
+   "runs": 145,
+   "wickets": 7,
+   "overs": 14.3,
+   "rr": 10,
    "batting": [
     {
      "name": "Katene Clarke",
@@ -464,12 +553,12 @@
     },
     {
      "name": "Xavier Bell",
-     "out": "batting",
-     "runs": 39,
-     "balls": 15,
+     "out": "c Dane Cleaver b Ajaz Patel",
+     "runs": 40,
+     "balls": 17,
      "fours": 3,
      "sixes": 4,
-     "sr": 260
+     "sr": 235.29
     },
     {
      "name": "Ben Pomare",
@@ -492,21 +581,21 @@
     {
      "name": "Kristian Clarke",
      "out": "batting",
-     "runs": 11,
-     "balls": 9,
+     "runs": 12,
+     "balls": 10,
      "fours": 2,
      "sixes": 0,
-     "sr": 122.22
+     "sr": 120
     }
    ],
    "bowling": [
     {
      "name": "Ajaz Patel",
-     "overs": 2,
+     "overs": 2.3,
      "maidens": 0,
-     "runs": 23,
-     "wickets": 0,
-     "econ": 11.5
+     "runs": 26,
+     "wickets": 1,
+     "econ": 10.4
     },
     {
      "name": "Brett Randell",
@@ -593,6 +682,12 @@
      "over": 11.3,
      "runs": 115,
      "n": 6
+    },
+    {
+     "name": "Xavier Bell",
+     "over": 14.3,
+     "runs": 145,
+     "n": 7
     }
    ],
    "extras": {
@@ -600,8 +695,8 @@
     "legByes": 0,
     "noBalls": 0,
     "penalty": 0,
-    "total": 7,
-    "wides": 3
+    "total": 8,
+    "wides": 4
    },
    "batting_team": true,
    "id": 294
