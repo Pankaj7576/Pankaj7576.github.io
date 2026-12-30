@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-30T15:54:03+05:30",
- "generated_ist": "30 Dec, 03:54 PM IST",
+ "generated": "2026-12-30T15:57:04+05:30",
+ "generated_ist": "30 Dec, 03:57 PM IST",
  "match": {
   "id": "167550",
   "label": "SYT vs PRS",
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798626243525",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Lockie Ferguson to Cooper Connolly, THATS OUT!! Caught!!",
+   "bat": "Cooper Connolly",
+   "bowl": "Lockie Ferguson",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798626243525
+  },
   {
    "k": "t-1798625775437",
    "innings": 2,
@@ -80,6 +91,28 @@
    "kind": "over",
    "runs": 4,
    "ts": 1798626043565
+  },
+  {
+   "k": "2-3.5",
+   "innings": 2,
+   "over": 3.5,
+   "txt": "Lockie Ferguson to Cooper Connolly, out Caught by Tanveer Sangha!! That is some extra-ordinary teamwork from the Thunder, it was short and wide outside off. Connolly flays it on the up straight to point, where Cooper Connolly c Tanveer Sangha b Lockie Ferguson 2(5)",
+   "bat": "Cooper Connolly",
+   "bowl": "Lockie Ferguson",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798626244211
+  },
+  {
+   "k": "2-3.4",
+   "innings": 2,
+   "over": 3.4,
+   "txt": "Lockie Ferguson to Cooper Connolly, no run, slanting across the left hander. Connolly drives it straight to mid-off",
+   "bat": "Cooper Connolly",
+   "bowl": "Lockie Ferguson",
+   "tags": [],
+   "ts": 1798626202258
   },
   {
    "k": "2-3.3",
@@ -457,9 +490,9 @@
    "team": "Perth Scorchers",
    "short": "PRS",
    "runs": 20,
-   "wickets": 1,
-   "overs": 3.3,
-   "rr": 5.71,
+   "wickets": 2,
+   "overs": 3.5,
+   "rr": 5.22,
    "batting": [
     {
      "name": "Mitchell Marsh",
@@ -481,12 +514,12 @@
     },
     {
      "name": "Cooper Connolly",
-     "out": "batting",
+     "out": "c Tanveer Sangha b Lockie Ferguson",
      "runs": 2,
-     "balls": 3,
+     "balls": 5,
      "fours": 0,
      "sixes": 0,
-     "sr": 66.67
+     "sr": 40
     }
    ],
    "bowling": [
@@ -500,11 +533,11 @@
     },
     {
      "name": "Lockie Ferguson",
-     "overs": 1.3,
+     "overs": 1.5,
      "maidens": 0,
      "runs": 9,
-     "wickets": 1,
-     "econ": 6
+     "wickets": 2,
+     "econ": 4.9
     }
    ],
    "fow": [
@@ -513,6 +546,12 @@
      "over": 1.6,
      "runs": 13,
      "n": 1
+    },
+    {
+     "name": "Cooper Connolly",
+     "over": 3.5,
+     "runs": 20,
+     "n": 2
     }
    ],
    "extras": {
