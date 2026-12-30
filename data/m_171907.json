@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-29T23:57:04+05:30",
- "generated_ist": "29 Dec, 11:57 PM IST",
+ "generated": "2026-12-30T13:00:10+05:30",
+ "generated_ist": "30 Dec, 01:00 PM IST",
  "match": {
   "id": "171907",
   "label": "WPR vs BOL",
@@ -9,7 +9,7 @@
   "venue": "Boland Park",
   "city": "Paarl",
   "state": "Stumps",
-  "status": "Day 2: Stumps - Boland trail by 253 runs",
+  "status": "Day 3: Stumps - Boland need 342 runs",
   "start": "1:30 PM",
   "day": "2026-12-27",
   "toss": {
@@ -36,6 +36,39 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798614570418",
+   "innings": 4,
+   "over": 0.0,
+   "txt": "Day 3: Stumps : Boland - 38/1(19), need 342 runs",
+   "bat": "BOL",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798614570418
+  },
+  {
+   "k": "t-1798614349317",
+   "innings": 3,
+   "over": 0.0,
+   "txt": "Day 3: Innings Break : Western Province - 205/2(34)d",
+   "bat": "WPR",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798614349317
+  },
+  {
+   "k": "t-1798614005616",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Day 3: Innings Break : Boland - 252/10(85.3),trail by 174 runs",
+   "bat": "BOL",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798614005616
+  },
   {
    "k": "t-1798476739663",
    "innings": 2,
@@ -388,10 +421,10 @@
   {
    "team": "Boland",
    "short": "BOL",
-   "runs": 173,
-   "wickets": 8,
-   "overs": 57,
-   "rr": 3.04,
+   "runs": 252,
+   "wickets": 10,
+   "overs": 85.3,
+   "rr": 2.95,
    "batting": [
     {
      "name": "Ruan Gerhard Terblanche",
@@ -404,12 +437,12 @@
     },
     {
      "name": "Neil Brand",
-     "out": "batting",
-     "runs": 73,
-     "balls": 149,
-     "fours": 6,
-     "sixes": 0,
-     "sr": 48.99
+     "out": "not out",
+     "runs": 130,
+     "balls": 251,
+     "fours": 9,
+     "sixes": 3,
+     "sr": 51.79
     },
     {
      "name": "Gavin Kaplan",
@@ -476,9 +509,27 @@
     },
     {
      "name": "Lizaad Williams",
-     "out": "batting",
+     "out": "c Valentine Kitime b Tshepo Lebohang Moreki",
+     "runs": 16,
+     "balls": 61,
+     "fours": 3,
+     "sixes": 0,
+     "sr": 26.23
+    },
+    {
+     "name": "Lifa Ntanzi",
+     "out": "run out (Bongi Mfunelwa)",
+     "runs": 4,
+     "balls": 10,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 40
+    },
+    {
+     "name": "Akhona Mnyaka",
+     "out": "not out",
      "runs": 0,
-     "balls": 1,
+     "balls": 0,
      "fours": 0,
      "sixes": 0,
      "sr": 0
@@ -487,27 +538,27 @@
    "bowling": [
     {
      "name": "Kyle Simmonds",
-     "overs": 24,
-     "maidens": 6,
-     "runs": 49,
+     "overs": 35,
+     "maidens": 98,
+     "runs": 78,
      "wickets": 4,
-     "econ": 2
+     "econ": 2.2
     },
     {
      "name": "Tshepo Lebohang Moreki",
-     "overs": 10,
-     "maidens": 1,
-     "runs": 27,
-     "wickets": 0,
-     "econ": 2.7
+     "overs": 18.3,
+     "maidens": 2,
+     "runs": 44,
+     "wickets": 1,
+     "econ": 2.4
     },
     {
      "name": "Waco Bassick",
-     "overs": 7,
-     "maidens": 0,
-     "runs": 36,
+     "overs": 11,
+     "maidens": 1,
+     "runs": 44,
      "wickets": 3,
-     "econ": 5.1
+     "econ": 4
     },
     {
      "name": "Michail Tarentaal",
@@ -519,11 +570,11 @@
     },
     {
      "name": "Josh Breed",
-     "overs": 10,
+     "overs": 15,
      "maidens": 2,
-     "runs": 31,
+     "runs": 56,
      "wickets": 1,
-     "econ": 3.1
+     "econ": 3.7
     }
    ],
    "fow": [
@@ -574,14 +625,226 @@
      "over": 56.5,
      "runs": 173,
      "n": 8
+    },
+    {
+     "name": "Lizaad Williams",
+     "over": 81.3,
+     "runs": 234,
+     "n": 9
+    },
+    {
+     "name": "Lifa Ntanzi",
+     "over": 85.3,
+     "runs": 252,
+     "n": 10
+    }
+   ],
+   "extras": {
+    "byes": 1,
+    "legByes": 1,
+    "noBalls": 8,
+    "penalty": 0,
+    "total": 10,
+    "wides": 0
+   },
+   "batting_team": true,
+   "id": 1759
+  },
+  {
+   "team": "Western Province",
+   "short": "WPR",
+   "runs": 205,
+   "wickets": 2,
+   "overs": 34,
+   "rr": 6.03,
+   "batting": [
+    {
+     "name": "Jiveshan Pillay",
+     "out": "not out",
+     "runs": 79,
+     "balls": 96,
+     "fours": 7,
+     "sixes": 1,
+     "sr": 82.29
+    },
+    {
+     "name": "Edward Moore",
+     "out": "c and b Cunningham",
+     "runs": 10,
+     "balls": 22,
+     "fours": 1,
+     "sixes": 0,
+     "sr": 45.45
+    },
+    {
+     "name": "Valentine Kitime",
+     "out": "c (sub)Blayde Capell b Neil Brand",
+     "runs": 92,
+     "balls": 75,
+     "fours": 11,
+     "sixes": 2,
+     "sr": 122.67
+    },
+    {
+     "name": "Daniel Smith",
+     "out": "not out",
+     "runs": 9,
+     "balls": 13,
+     "fours": 1,
+     "sixes": 0,
+     "sr": 69.23
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Imran Manack",
+     "overs": 8,
+     "maidens": 0,
+     "runs": 33,
+     "wickets": 0,
+     "econ": 4.1
+    },
+    {
+     "name": "Ethan John Cunningham",
+     "overs": 8,
+     "maidens": 0,
+     "runs": 43,
+     "wickets": 1,
+     "econ": 5.4
+    },
+    {
+     "name": "Jevano Baron",
+     "overs": 6,
+     "maidens": 0,
+     "runs": 47,
+     "wickets": 0,
+     "econ": 7.8
+    },
+    {
+     "name": "Neil Brand",
+     "overs": 6,
+     "maidens": 0,
+     "runs": 38,
+     "wickets": 1,
+     "econ": 6.3
+    },
+    {
+     "name": "Siyabonga Mahima",
+     "overs": 2,
+     "maidens": 0,
+     "runs": 19,
+     "wickets": 0,
+     "econ": 9.5
+    },
+    {
+     "name": "Lifa Ntanzi",
+     "overs": 4,
+     "maidens": 0,
+     "runs": 24,
+     "wickets": 0,
+     "econ": 6
+    }
+   ],
+   "fow": [
+    {
+     "name": "Edward Moore",
+     "over": 5.4,
+     "runs": 21,
+     "n": 1
+    },
+    {
+     "name": "Valentine Kitime",
+     "over": 30.4,
+     "runs": 191,
+     "n": 2
     }
    ],
    "extras": {
     "byes": 0,
     "legByes": 1,
-    "noBalls": 7,
+    "noBalls": 2,
     "penalty": 0,
-    "total": 8,
+    "total": 15,
+    "wides": 12
+   },
+   "batting_team": false,
+   "id": 917
+  },
+  {
+   "team": "Boland",
+   "short": "BOL",
+   "runs": 38,
+   "wickets": 1,
+   "overs": 19,
+   "rr": 2,
+   "batting": [
+    {
+     "name": "Neil Brand",
+     "out": "c Daniel Smith b Josh Breed",
+     "runs": 12,
+     "balls": 50,
+     "fours": 1,
+     "sixes": 0,
+     "sr": 24
+    },
+    {
+     "name": "Ruan Gerhard Terblanche",
+     "out": "batting",
+     "runs": 24,
+     "balls": 64,
+     "fours": 3,
+     "sixes": 0,
+     "sr": 37.5
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Kyle Simmonds",
+     "overs": 8,
+     "maidens": 1,
+     "runs": 17,
+     "wickets": 0,
+     "econ": 2.1
+    },
+    {
+     "name": "Tshepo Lebohang Moreki",
+     "overs": 4,
+     "maidens": 1,
+     "runs": 9,
+     "wickets": 0,
+     "econ": 2.2
+    },
+    {
+     "name": "Waco Bassick",
+     "overs": 4,
+     "maidens": 1,
+     "runs": 5,
+     "wickets": 0,
+     "econ": 1.2
+    },
+    {
+     "name": "Josh Breed",
+     "overs": 3,
+     "maidens": 0,
+     "runs": 5,
+     "wickets": 1,
+     "econ": 1.7
+    }
+   ],
+   "fow": [
+    {
+     "name": "Neil Brand",
+     "over": 19,
+     "runs": 38,
+     "n": 1
+    }
+   ],
+   "extras": {
+    "byes": 0,
+    "legByes": 2,
+    "noBalls": 0,
+    "penalty": 0,
+    "total": 2,
     "wides": 0
    },
    "batting_team": true,
