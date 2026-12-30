@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-30T13:51:04+05:30",
- "generated_ist": "30 Dec, 01:51 PM IST",
+ "generated": "2026-12-30T13:54:06+05:30",
+ "generated_ist": "30 Dec, 01:54 PM IST",
  "match": {
   "id": "167550",
   "label": "SYT vs PRS",
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798618821709",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Gilkes is changing his bat.",
+   "bat": "SYT",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798618821709
+  },
   {
    "k": "t-1798618777956",
    "innings": 1,
@@ -181,6 +192,26 @@
    "ts": 1798618741982
   },
   {
+   "k": "1-1.2",
+   "innings": 1,
+   "over": 1.2,
+   "txt": "Lance Morris to Matthew Gilkes, 3 runs, to sweeper cover",
+   "bat": "Matthew Gilkes",
+   "bowl": "Lance Morris",
+   "tags": [],
+   "ts": 1798618927317
+  },
+  {
+   "k": "1-1.1",
+   "innings": 1,
+   "over": 1.1,
+   "txt": "Lance Morris to Matthew Gilkes, no run, back of a length on middle and angling across. Gilkes stays back and defends it towards point",
+   "bat": "Matthew Gilkes",
+   "bowl": "Lance Morris",
+   "tags": [],
+   "ts": 1798618876324
+  },
+  {
    "k": "1-0.6",
    "innings": 1,
    "over": 0.6,
@@ -248,25 +279,25 @@
   {
    "team": "Sydney Thunder",
    "short": "SYT",
-   "runs": 8,
+   "runs": 14,
    "wickets": 0,
-   "overs": 0.5,
-   "rr": 9.6,
+   "overs": 1.4,
+   "rr": 8.4,
    "batting": [
     {
      "name": "Matthew Gilkes",
      "out": "batting",
-     "runs": 8,
-     "balls": 5,
+     "runs": 13,
+     "balls": 9,
      "fours": 1,
      "sixes": 0,
-     "sr": 160
+     "sr": 144.44
     },
     {
      "name": "David Warner",
      "out": "batting",
      "runs": 0,
-     "balls": 0,
+     "balls": 1,
      "fours": 0,
      "sixes": 0,
      "sr": 0
@@ -275,20 +306,28 @@
    "bowling": [
     {
      "name": "Jhye Richardson",
-     "overs": 0.5,
+     "overs": 1,
      "maidens": 0,
-     "runs": 8,
+     "runs": 9,
      "wickets": 0,
-     "econ": 9.6
+     "econ": 9
+    },
+    {
+     "name": "Lance Morris",
+     "overs": 0.4,
+     "maidens": 0,
+     "runs": 4,
+     "wickets": 0,
+     "econ": 6
     }
    ],
    "fow": [],
    "extras": {
     "byes": 0,
-    "legByes": 0,
+    "legByes": 1,
     "noBalls": 0,
     "penalty": 0,
-    "total": 0,
+    "total": 1,
     "wides": 0
    },
    "batting_team": true,
