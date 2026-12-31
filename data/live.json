@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-31T15:00:04+05:30",
- "generated_ist": "31 Dec, 03:00 PM IST",
+ "generated": "2026-12-31T15:03:03+05:30",
+ "generated_ist": "31 Dec, 03:03 PM IST",
  "match": {
   "id": "167557",
   "label": "ADS vs MLS",
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798709343584",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Jamie Overton [3.0-0-20-0] is back into the attack",
+   "bat": "Liam Scott",
+   "bowl": "Jamie Overton",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798709343584
+  },
   {
    "k": "t-1798709080168",
    "innings": 1,
@@ -102,6 +113,28 @@
    "kind": "over",
    "runs": 17,
    "ts": 1798709277620
+  },
+  {
+   "k": "1-17.2",
+   "innings": 1,
+   "over": 17.2,
+   "txt": "Jamie Overton to Liam Scott, 1 run, to long-on",
+   "bat": "Liam Scott",
+   "bowl": "Jamie Overton",
+   "tags": [],
+   "ts": 1798709444761
+  },
+  {
+   "k": "1-17.1",
+   "innings": 1,
+   "over": 17.1,
+   "txt": "Jamie Overton to Liam Scott, FOUR, now Scott joins in. This is good from the Adelaide Strikers. Back of a length delivery, but there was width on offer and Scott lofts through the line, clears mid-off and the ball runs away",
+   "bat": "Liam Scott",
+   "bowl": "Jamie Overton",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798709349742
   },
   {
    "k": "ov-16",
@@ -445,10 +478,10 @@
   {
    "team": "Adelaide Strikers",
    "short": "ADS",
-   "runs": 139,
+   "runs": 146,
    "wickets": 3,
-   "overs": 17,
-   "rr": 8.18,
+   "overs": 17.2,
+   "rr": 8.42,
    "batting": [
     {
      "name": "Matthew Short",
@@ -480,11 +513,11 @@
     {
      "name": "Liam Scott",
      "out": "batting",
-     "runs": 34,
-     "balls": 30,
-     "fours": 3,
+     "runs": 39,
+     "balls": 32,
+     "fours": 4,
      "sixes": 0,
-     "sr": 113.33
+     "sr": 121.88
     },
     {
      "name": "Mark Chapman",
@@ -523,11 +556,11 @@
     },
     {
      "name": "Jamie Overton",
-     "overs": 3,
+     "overs": 3.2,
      "maidens": 0,
-     "runs": 20,
+     "runs": 27,
      "wickets": 0,
-     "econ": 6.7
+     "econ": 8.1
     },
     {
      "name": "Peter Siddle",
@@ -571,8 +604,8 @@
     "legByes": 3,
     "noBalls": 0,
     "penalty": 0,
-    "total": 5,
-    "wides": 2
+    "total": 7,
+    "wides": 4
    },
    "batting_team": true,
    "id": 199
