@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-31T16:12:04+05:30",
- "generated_ist": "31 Dec, 04:12 PM IST",
+ "generated": "2026-12-31T16:15:03+05:30",
+ "generated_ist": "31 Dec, 04:15 PM IST",
  "match": {
   "id": "167557",
   "label": "ADS vs MLS",
@@ -9,7 +9,7 @@
   "venue": "Adelaide Oval",
   "city": "Adelaide",
   "state": "In Progress",
-  "status": "Melbourne Stars need 124 runs in 72 balls",
+  "status": "Melbourne Stars need 112 runs in 59 balls",
   "start": "1:45 PM",
   "day": "2026-12-31",
   "toss": {
@@ -36,6 +36,39 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798713829390",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "What is going on here? Seems like a duck has walked onto the field, but the action carries on.",
+   "bat": "MLS",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798713829390
+  },
+  {
+   "k": "t-1798713764956",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Ben Stokes [1.0-0-3-1] is back into the attack",
+   "bat": "Hilton Cartwright",
+   "bowl": "Stokes",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798713764956
+  },
+  {
+   "k": "t-1798713719227",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Drinks are on the field, and the Stars are struggling in the run chase. They have not only lost wickets but are also going at less than six runs per over. 113 off 60 is certainly gettable, but they will need to up the ante, and the Power Surge will be crucial if they are to get back on track.",
+   "bat": "MLS",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798713719227
+  },
   {
    "k": "t-1798713300801",
    "innings": 2,
@@ -311,6 +344,16 @@
    "kind": "over",
    "runs": 5,
    "ts": 1798713598524
+  },
+  {
+   "k": "2-10.1",
+   "innings": 2,
+   "over": 10.1,
+   "txt": "Stokes to Hilton Cartwright, 1 run, fullish outside off, Hilton Cartwright leans forward and eases into a drive to long-off",
+   "bat": "Hilton Cartwright",
+   "bowl": "Ben Stokes",
+   "tags": [],
+   "ts": 1798713791311
   },
   {
    "k": "ov-9",
@@ -847,46 +890,6 @@
    "bowl": "Nathan McAndrew",
    "tags": [],
    "ts": 1798711924438
-  },
-  {
-   "k": "2-2.5",
-   "innings": 2,
-   "over": 2.5,
-   "txt": "McAndrew to Finn Allen, no run, shortish and angling into the pads, Allen swivels and misses the swipe",
-   "bat": "Finn Allen",
-   "bowl": "Nathan McAndrew",
-   "tags": [],
-   "ts": 1798711879715
-  },
-  {
-   "k": "2-2.4",
-   "innings": 2,
-   "over": 2.4,
-   "txt": "McAndrew to Finn Allen, 2 runs, 133.4kph, full around off, and Allen shuffles across and smashes it towards long-on. The fielder fumbles, allowing them to come back for two",
-   "bat": "Finn Allen",
-   "bowl": "Nathan McAndrew",
-   "tags": [],
-   "ts": 1798711853772
-  },
-  {
-   "k": "2-2.3",
-   "innings": 2,
-   "over": 2.3,
-   "txt": "McAndrew to Finn Allen, no run, 131.7kph, this is full outside off, Finn Allen drills it straight to the man at mid-off",
-   "bat": "Finn Allen",
-   "bowl": "Nathan McAndrew",
-   "tags": [],
-   "ts": 1798711810337
-  },
-  {
-   "k": "2-2.2",
-   "innings": 2,
-   "over": 2.2,
-   "txt": "McAndrew to Finn Allen, no run",
-   "bat": "Finn Allen",
-   "bowl": "Nathan McAndrew",
-   "tags": [],
-   "ts": 1798711777950
   }
  ],
  "posts": [],
@@ -1050,10 +1053,10 @@
   {
    "team": "Melbourne Stars",
    "short": "MLS",
-   "runs": 51,
+   "runs": 55,
    "wickets": 4,
-   "overs": 9.2,
-   "rr": 5.46,
+   "overs": 10,
+   "rr": 5.5,
    "batting": [
     {
      "name": "Glenn Maxwell",
@@ -1094,17 +1097,17 @@
     {
      "name": "Hilton Cartwright",
      "out": "batting",
-     "runs": 6,
-     "balls": 7,
+     "runs": 8,
+     "balls": 9,
      "fours": 0,
      "sixes": 0,
-     "sr": 85.71
+     "sr": 88.89
     },
     {
      "name": "Blake Macdonald",
      "out": "batting",
-     "runs": 3,
-     "balls": 3,
+     "runs": 5,
+     "balls": 5,
      "fours": 0,
      "sixes": 0,
      "sr": 100
@@ -1145,11 +1148,11 @@
     },
     {
      "name": "Lloyd Pope",
-     "overs": 2.2,
+     "overs": 3,
      "maidens": 0,
-     "runs": 10,
+     "runs": 14,
      "wickets": 1,
-     "econ": 4.3
+     "econ": 4.7
     },
     {
      "name": "Matthew Short",
