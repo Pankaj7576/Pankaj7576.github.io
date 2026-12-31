@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-31T15:42:05+05:30",
- "generated_ist": "31 Dec, 03:42 PM IST",
+ "generated": "2026-12-31T15:45:04+05:30",
+ "generated_ist": "31 Dec, 03:45 PM IST",
  "match": {
   "id": "167557",
   "label": "ADS vs MLS",
@@ -9,7 +9,7 @@
   "venue": "Adelaide Oval",
   "city": "Adelaide",
   "state": "In Progress",
-  "status": "Melbourne Stars need 152 runs",
+  "status": "Melbourne Stars need 144 runs",
   "start": "1:45 PM",
   "day": "2026-12-31",
   "toss": {
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798711954805",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Haris Rauf, right-arm fast, comes into the attack",
+   "bat": "Finn Allen",
+   "bowl": "Haris Rauf",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798711954805
+  },
   {
    "k": "t-1798711615713",
    "innings": 2,
@@ -169,6 +180,40 @@
    "ts": 1798709558598
   },
   {
+   "k": "ov-3",
+   "innings": 2,
+   "over": 3.99,
+   "txt": "Over 3 — 4 0 0 2 0 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 7,
+   "ts": 1798711924440
+  },
+  {
+   "k": "2-3.2",
+   "innings": 2,
+   "over": 3.2,
+   "txt": "Haris Rauf to Thomas Rogers, FOUR, to deep mid-wicket",
+   "bat": "Thomas Fraser Rogers",
+   "bowl": "Haris Rauf",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798712027666
+  },
+  {
+   "k": "2-3.1",
+   "innings": 2,
+   "over": 3.1,
+   "txt": "Haris Rauf to Finn Allen, 1 run, heavy length around off, and Allen chips the punch towards extra cover. It goes on the bounce, and they take a single",
+   "bat": "Finn Allen",
+   "bowl": "Haris Rauf",
+   "tags": [],
+   "ts": 1798711992720
+  },
+  {
    "k": "ov-2",
    "innings": 2,
    "over": 2.99,
@@ -179,6 +224,46 @@
    "kind": "over",
    "runs": 5,
    "ts": 1798711692845
+  },
+  {
+   "k": "2-2.6",
+   "innings": 2,
+   "over": 2.6,
+   "txt": "McAndrew to Finn Allen, 1 run, skids through off a length at 131.6kph. Allen gets an inside edge on the tuck onto his pads, and the ball rolls towards cover-point",
+   "bat": "Finn Allen",
+   "bowl": "Nathan McAndrew",
+   "tags": [],
+   "ts": 1798711924438
+  },
+  {
+   "k": "2-2.5",
+   "innings": 2,
+   "over": 2.5,
+   "txt": "McAndrew to Finn Allen, no run, shortish and angling into the pads, Allen swivels and misses the swipe",
+   "bat": "Finn Allen",
+   "bowl": "Nathan McAndrew",
+   "tags": [],
+   "ts": 1798711879715
+  },
+  {
+   "k": "2-2.4",
+   "innings": 2,
+   "over": 2.4,
+   "txt": "McAndrew to Finn Allen, 2 runs, 133.4kph, full around off, and Allen shuffles across and smashes it towards long-on. The fielder fumbles, allowing them to come back for two",
+   "bat": "Finn Allen",
+   "bowl": "Nathan McAndrew",
+   "tags": [],
+   "ts": 1798711853772
+  },
+  {
+   "k": "2-2.3",
+   "innings": 2,
+   "over": 2.3,
+   "txt": "McAndrew to Finn Allen, no run, 131.7kph, this is full outside off, Finn Allen drills it straight to the man at mid-off",
+   "bat": "Finn Allen",
+   "bowl": "Nathan McAndrew",
+   "tags": [],
+   "ts": 1798711810337
   },
   {
    "k": "2-2.2",
@@ -686,10 +771,10 @@
   {
    "team": "Melbourne Stars",
    "short": "MLS",
-   "runs": 12,
+   "runs": 18,
    "wickets": 1,
-   "overs": 2,
-   "rr": 6,
+   "overs": 2.4,
+   "rr": 6.75,
    "batting": [
     {
      "name": "Glenn Maxwell",
@@ -703,11 +788,11 @@
     {
      "name": "Finn Allen",
      "out": "batting",
-     "runs": 6,
-     "balls": 8,
-     "fours": 1,
+     "runs": 12,
+     "balls": 12,
+     "fours": 2,
      "sixes": 0,
-     "sr": 75
+     "sr": 100
     },
     {
      "name": "Thomas Fraser Rogers",
@@ -722,11 +807,11 @@
    "bowling": [
     {
      "name": "Nathan McAndrew",
-     "overs": 1,
+     "overs": 1.4,
      "maidens": 0,
-     "runs": 7,
+     "runs": 13,
      "wickets": 0,
-     "econ": 7
+     "econ": 7.8
     },
     {
      "name": "Liam Scott",
