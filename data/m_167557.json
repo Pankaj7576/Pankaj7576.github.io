@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-31T13:45:03+05:30",
- "generated_ist": "31 Dec, 01:45 PM IST",
+ "generated": "2026-12-31T13:48:06+05:30",
+ "generated_ist": "31 Dec, 01:48 PM IST",
  "match": {
   "id": "167557",
   "label": "ADS vs MLS",
@@ -8,7 +8,7 @@
   "series": "Big Bash League 2026-27",
   "venue": "Adelaide Oval",
   "city": "Adelaide",
-  "state": "Toss",
+  "state": "In Progress",
   "status": "Melbourne Stars opt to bowl",
   "start": "1:45 PM",
   "day": "2026-12-31",
@@ -36,6 +36,28 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798704919082",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Matthew Short and Stokes are at the crease. Matthew Short is on strike. Glenn Maxwell will open the attack",
+   "bat": "ADS",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798704919082
+  },
+  {
+   "k": "t-1798704765363",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "The players are out in the middle. It is going to be Maxwell to start proceedings. Matt Short will take strike. He usually comes round the wicket, but is coming over the wicket to Short. The countdown is done. Here we go..",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798704765363
+  },
   {
    "k": "t-1798703426878",
    "innings": 1,
@@ -112,10 +134,92 @@
    "tags": [],
    "kind": "text",
    "ts": 1798619125295
+  },
+  {
+   "k": "1-0.3",
+   "innings": 1,
+   "over": 0.3,
+   "txt": "Glenn Maxwell to Stokes, FOUR, Stokes is off and running. He backs away and creates the width, the length is short and Stokes cracks it square of the wicket. It is a packed is field and he manages to pierce it easily",
+   "bat": "Ben Stokes",
+   "bowl": "Glenn Maxwell",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798704969506
+  },
+  {
+   "k": "1-0.2",
+   "innings": 1,
+   "over": 0.2,
+   "txt": "Glenn Maxwell to Stokes, no run, sliding in from round the wicket, Stokes sits back and tucks it to square leg",
+   "bat": "Ben Stokes",
+   "bowl": "Glenn Maxwell",
+   "tags": [],
+   "ts": 1798704956780
+  },
+  {
+   "k": "1-0.1",
+   "innings": 1,
+   "over": 0.1,
+   "txt": "Glenn Maxwell to Matthew Short, 1 run, tossed up around off, the length is fuller and Short works it to long-on",
+   "bat": "Matthew Short",
+   "bowl": "Glenn Maxwell",
+   "tags": [],
+   "ts": 1798704936065
   }
  ],
  "posts": [],
- "innings": [],
+ "innings": [
+  {
+   "team": "Adelaide Strikers",
+   "short": "ADS",
+   "runs": 1,
+   "wickets": 0,
+   "overs": 0.1,
+   "rr": 6,
+   "batting": [
+    {
+     "name": "Matthew Short",
+     "out": "batting",
+     "runs": 1,
+     "balls": 1,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 100
+    },
+    {
+     "name": "Ben Stokes",
+     "out": "batting",
+     "runs": 0,
+     "balls": 0,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Glenn Maxwell",
+     "overs": 0.1,
+     "maidens": 0,
+     "runs": 1,
+     "wickets": 0,
+     "econ": 6
+    }
+   ],
+   "fow": [],
+   "extras": {
+    "byes": 0,
+    "legByes": 0,
+    "noBalls": 0,
+    "penalty": 0,
+    "total": 0,
+    "wides": 0
+   },
+   "batting_team": true,
+   "id": 199
+  }
+ ],
  "snap": {
   "striker": null,
   "nonstriker": null,
