@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-31T13:48:06+05:30",
- "generated_ist": "31 Dec, 01:48 PM IST",
+ "generated": "2026-12-31T13:51:03+05:30",
+ "generated_ist": "31 Dec, 01:51 PM IST",
  "match": {
   "id": "167557",
   "label": "ADS vs MLS",
@@ -36,6 +36,28 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798705182650",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Adelaide Strikers are sporting a differnt jersey. It is light blue in color, probably their home jersey.",
+   "bat": "ADS",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798705182650
+  },
+  {
+   "k": "t-1798705102758",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Craig Overton, right-arm fast medium, comes into the attack",
+   "bat": "Matthew Short",
+   "bowl": "Craig Overton",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798705102758
+  },
   {
    "k": "t-1798704919082",
    "innings": 1,
@@ -136,6 +158,70 @@
    "ts": 1798619125295
   },
   {
+   "k": "ov-1",
+   "innings": 1,
+   "over": 1.99,
+   "txt": "Over 1 — 1 0 4 3 4 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 13,
+   "ts": 1798705054684
+  },
+  {
+   "k": "1-1.2",
+   "innings": 1,
+   "over": 1.2,
+   "txt": "Craig Overton to Matthew Short, 1 run, to cover",
+   "bat": "Matthew Short",
+   "bowl": "Craig Overton",
+   "tags": [],
+   "ts": 1798705174772
+  },
+  {
+   "k": "1-1.1",
+   "innings": 1,
+   "over": 1.1,
+   "txt": "Craig Overton to Matthew Short, no run, fullish delivery around off, Short eases it to mid-on",
+   "bat": "Matthew Short",
+   "bowl": "Craig Overton",
+   "tags": [],
+   "ts": 1798705135067
+  },
+  {
+   "k": "1-0.6",
+   "innings": 1,
+   "over": 0.6,
+   "txt": "Glenn Maxwell to Matthew Short, 1 run, darted full and close to off, Short drives it back to Maxwell and he fumbles, conceding the single",
+   "bat": "Matthew Short",
+   "bowl": "Glenn Maxwell",
+   "tags": [],
+   "ts": 1798705054682
+  },
+  {
+   "k": "1-0.5",
+   "innings": 1,
+   "over": 0.5,
+   "txt": "Glenn Maxwell to Matthew Short, FOUR, this is turning into an expensive opening over. Fires it full and it is a half volley, Short creams the drive in front of square, splitting the fielders in the cover region",
+   "bat": "Matthew Short",
+   "bowl": "Glenn Maxwell",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798705041876
+  },
+  {
+   "k": "1-0.4",
+   "innings": 1,
+   "over": 0.4,
+   "txt": "Glenn Maxwell to Stokes, 3 runs, drifting down, Stokes sits down to play the reverse sweep and might have got a thin under-edge, the ball escapes past Liam Blackford's legs and the pair race back for three. Not sure if there was any bat, but no signal from the umpire",
+   "bat": "Ben Stokes",
+   "bowl": "Glenn Maxwell",
+   "tags": [],
+   "ts": 1798705036490
+  },
+  {
    "k": "1-0.3",
    "innings": 1,
    "over": 0.3,
@@ -169,57 +255,7 @@
   }
  ],
  "posts": [],
- "innings": [
-  {
-   "team": "Adelaide Strikers",
-   "short": "ADS",
-   "runs": 1,
-   "wickets": 0,
-   "overs": 0.1,
-   "rr": 6,
-   "batting": [
-    {
-     "name": "Matthew Short",
-     "out": "batting",
-     "runs": 1,
-     "balls": 1,
-     "fours": 0,
-     "sixes": 0,
-     "sr": 100
-    },
-    {
-     "name": "Ben Stokes",
-     "out": "batting",
-     "runs": 0,
-     "balls": 0,
-     "fours": 0,
-     "sixes": 0,
-     "sr": 0
-    }
-   ],
-   "bowling": [
-    {
-     "name": "Glenn Maxwell",
-     "overs": 0.1,
-     "maidens": 0,
-     "runs": 1,
-     "wickets": 0,
-     "econ": 6
-    }
-   ],
-   "fow": [],
-   "extras": {
-    "byes": 0,
-    "legByes": 0,
-    "noBalls": 0,
-    "penalty": 0,
-    "total": 0,
-    "wides": 0
-   },
-   "batting_team": true,
-   "id": 199
-  }
- ],
+ "innings": [],
  "snap": {
   "striker": null,
   "nonstriker": null,
