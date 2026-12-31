@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-31T15:51:05+05:30",
- "generated_ist": "31 Dec, 03:51 PM IST",
+ "generated": "2026-12-31T15:54:05+05:30",
+ "generated_ist": "31 Dec, 03:54 PM IST",
  "match": {
   "id": "167557",
   "label": "ADS vs MLS",
@@ -9,7 +9,7 @@
   "venue": "Adelaide Oval",
   "city": "Adelaide",
   "state": "In Progress",
-  "status": "Melbourne Stars need 138 runs in 94 balls",
+  "status": "Melbourne Stars need 138 runs in 92 balls",
   "start": "1:45 PM",
   "day": "2026-12-31",
   "toss": {
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798712428417",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Macalister Wright, right handed bat, comes to the crease",
+   "bat": "Macalister Wright",
+   "bowl": "Stokes",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798712428417
+  },
   {
    "k": "t-1798712380486",
    "innings": 2,
@@ -223,6 +234,26 @@
    "kind": "over",
    "runs": 10,
    "ts": 1798712176656
+  },
+  {
+   "k": "2-4.4",
+   "innings": 2,
+   "over": 4.4,
+   "txt": "Stokes to Macalister Wright, no run, Macalister Wright is half forward as he drives this fullish delivery to cover",
+   "bat": "Macalister Wright",
+   "bowl": "Ben Stokes",
+   "tags": [],
+   "ts": 1798712501106
+  },
+  {
+   "k": "2-4.3",
+   "innings": 2,
+   "over": 4.3,
+   "txt": "Stokes to Macalister Wright, no run, 135.6kph, Macalister Wright stays deep in the crease and defends this length delivery into the surface",
+   "bat": "Macalister Wright",
+   "bowl": "Ben Stokes",
+   "tags": [],
+   "ts": 1798712469327
   },
   {
    "k": "2-4.2",
@@ -880,10 +911,10 @@
   {
    "team": "Melbourne Stars",
    "short": "MLS",
-   "runs": 28,
-   "wickets": 1,
-   "overs": 3.3,
-   "rr": 8,
+   "runs": 30,
+   "wickets": 2,
+   "overs": 4.4,
+   "rr": 6.43,
    "batting": [
     {
      "name": "Glenn Maxwell",
@@ -896,21 +927,30 @@
     },
     {
      "name": "Finn Allen",
-     "out": "batting",
+     "out": "lbw b Stokes",
      "runs": 14,
-     "balls": 15,
+     "balls": 17,
      "fours": 2,
      "sixes": 0,
-     "sr": 93.33
+     "sr": 82.35
     },
     {
      "name": "Thomas Fraser Rogers",
      "out": "batting",
-     "runs": 12,
-     "balls": 4,
+     "runs": 14,
+     "balls": 7,
      "fours": 3,
      "sixes": 0,
-     "sr": 300
+     "sr": 200
+    },
+    {
+     "name": "Macalister Wright",
+     "out": "batting",
+     "runs": 0,
+     "balls": 2,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 0
     }
    ],
    "bowling": [
@@ -932,11 +972,19 @@
     },
     {
      "name": "Haris Rauf",
-     "overs": 0.3,
+     "overs": 1,
      "maidens": 0,
-     "runs": 9,
+     "runs": 10,
      "wickets": 0,
-     "econ": 18
+     "econ": 10
+    },
+    {
+     "name": "Ben Stokes",
+     "overs": 0.4,
+     "maidens": 0,
+     "runs": 1,
+     "wickets": 1,
+     "econ": 1.5
     }
    ],
    "fow": [
@@ -945,6 +993,12 @@
      "over": 1.4,
      "runs": 8,
      "n": 1
+    },
+    {
+     "name": "Finn Allen",
+     "over": 4.2,
+     "runs": 30,
+     "n": 2
     }
    ],
    "extras": {
