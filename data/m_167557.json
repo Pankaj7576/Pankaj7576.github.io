@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-31T15:03:03+05:30",
- "generated_ist": "31 Dec, 03:03 PM IST",
+ "generated": "2026-12-31T15:06:04+05:30",
+ "generated_ist": "31 Dec, 03:06 PM IST",
  "match": {
   "id": "167557",
   "label": "ADS vs MLS",
@@ -36,6 +36,28 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798709605223",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Jerrssis Wadia, left handed bat, comes to the crease",
+   "bat": "Jerrssis Wadia",
+   "bowl": "Jamie Overton",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798709605223
+  },
+  {
+   "k": "t-1798709558598",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Jamie Overton to Mark Chapman, THATS OUT!! Caught!!",
+   "bat": "Mark Chapman",
+   "bowl": "Jamie Overton",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798709558598
+  },
   {
    "k": "t-1798709343584",
    "innings": 1,
@@ -113,6 +135,38 @@
    "kind": "over",
    "runs": 17,
    "ts": 1798709277620
+  },
+  {
+   "k": "1-17.5",
+   "innings": 1,
+   "over": 17.5,
+   "txt": "Jamie Overton to Mark Chapman, out Caught by Craig Overton!! Mark Chapman c Craig Overton b Jamie Overton 23(8) [4s-2 6s-2]",
+   "bat": "Mark Chapman",
+   "bowl": "Jamie Overton",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798709559144
+  },
+  {
+   "k": "1-17.4",
+   "innings": 1,
+   "over": 17.4,
+   "txt": "Jamie Overton to Liam Scott, 1 run, to backward square leg",
+   "bat": "Liam Scott",
+   "bowl": "Jamie Overton",
+   "tags": [],
+   "ts": 1798709517104
+  },
+  {
+   "k": "1-17.3",
+   "innings": 1,
+   "over": 17.3,
+   "txt": "Jamie Overton to Mark Chapman, 1 run, off-pace short of length delivery, Chapman pulls it on the bounce to deep square leg",
+   "bat": "Mark Chapman",
+   "bowl": "Jamie Overton",
+   "tags": [],
+   "ts": 1798709480751
   },
   {
    "k": "1-17.2",
@@ -478,10 +532,10 @@
   {
    "team": "Adelaide Strikers",
    "short": "ADS",
-   "runs": 146,
-   "wickets": 3,
-   "overs": 17.2,
-   "rr": 8.42,
+   "runs": 148,
+   "wickets": 4,
+   "overs": 17.5,
+   "rr": 8.3,
    "batting": [
     {
      "name": "Matthew Short",
@@ -513,20 +567,29 @@
     {
      "name": "Liam Scott",
      "out": "batting",
-     "runs": 39,
-     "balls": 32,
+     "runs": 40,
+     "balls": 33,
      "fours": 4,
      "sixes": 0,
-     "sr": 121.88
+     "sr": 121.21
     },
     {
      "name": "Mark Chapman",
-     "out": "batting",
-     "runs": 22,
-     "balls": 6,
+     "out": "c Craig Overton b Jamie Overton",
+     "runs": 23,
+     "balls": 8,
      "fours": 2,
      "sixes": 2,
-     "sr": 366.67
+     "sr": 287.5
+    },
+    {
+     "name": "Jerrssis Wadia",
+     "out": "batting",
+     "runs": 0,
+     "balls": 0,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 0
     }
    ],
    "bowling": [
@@ -556,11 +619,11 @@
     },
     {
      "name": "Jamie Overton",
-     "overs": 3.2,
+     "overs": 3.5,
      "maidens": 0,
-     "runs": 27,
-     "wickets": 0,
-     "econ": 8.1
+     "runs": 29,
+     "wickets": 1,
+     "econ": 7.6
     },
     {
      "name": "Peter Siddle",
@@ -597,6 +660,12 @@
      "over": 15.3,
      "runs": 114,
      "n": 3
+    },
+    {
+     "name": "Mark Chapman",
+     "over": 17.5,
+     "runs": 148,
+     "n": 4
     }
    ],
    "extras": {
