@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-31T14:57:03+05:30",
- "generated_ist": "31 Dec, 02:57 PM IST",
+ "generated": "2026-12-31T15:00:04+05:30",
+ "generated_ist": "31 Dec, 03:00 PM IST",
  "match": {
   "id": "167557",
   "label": "ADS vs MLS",
@@ -92,6 +92,18 @@
    "ts": 1798708176970
   },
   {
+   "k": "ov-17",
+   "innings": 1,
+   "over": 17.99,
+   "txt": "Over 17 — 1 1 1 4 6 4",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 17,
+   "ts": 1798709277620
+  },
+  {
    "k": "ov-16",
    "innings": 1,
    "over": 16.99,
@@ -102,6 +114,52 @@
    "kind": "over",
    "runs": 13,
    "ts": 1798709009034
+  },
+  {
+   "k": "1-16.6",
+   "innings": 1,
+   "over": 16.6,
+   "txt": "Liam Hatcher to Mark Chapman, FOUR, big over -17 runs. Very similar to the previous ball but Chapman had other shot in mind, he stays put and opens the bat face to slice it over the backward point region",
+   "bat": "Mark Chapman",
+   "bowl": "Liam Hatcher",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798709277618
+  },
+  {
+   "k": "1-16.5",
+   "innings": 1,
+   "over": 16.5,
+   "txt": "Liam Hatcher to Mark Chapman, SIX, whoa! That's an incredible shot. Hatcher goes pace off - 109.2ks and keeps it outside off, but Chapman moves across and sits down to get under the ball, smokes the slog sweep 15-20 rows back at deep mid-wicket",
+   "bat": "Mark Chapman",
+   "bowl": "Liam Hatcher",
+   "tags": [
+    "6"
+   ],
+   "ts": 1798709237653
+  },
+  {
+   "k": "1-16.4",
+   "innings": 1,
+   "over": 16.4,
+   "txt": "Liam Hatcher to Mark Chapman, FOUR, nicely done! Chapman already on the charge. He shuffles across, gets under the length delivery and connects with the scoop",
+   "bat": "Mark Chapman",
+   "bowl": "Liam Hatcher",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798709195437
+  },
+  {
+   "k": "1-16.3",
+   "innings": 1,
+   "over": 16.3,
+   "txt": "Liam Hatcher to Liam Scott, 1 run, backs away and Hatcher follows him with a full delivery, flicked to deep mid-wicket",
+   "bat": "Liam Scott",
+   "bowl": "Liam Hatcher",
+   "tags": [],
+   "ts": 1798709155995
   },
   {
    "k": "1-16.2",
@@ -387,10 +445,10 @@
   {
    "team": "Adelaide Strikers",
    "short": "ADS",
-   "runs": 124,
+   "runs": 139,
    "wickets": 3,
-   "overs": 16.2,
-   "rr": 7.59,
+   "overs": 17,
+   "rr": 8.18,
    "batting": [
     {
      "name": "Matthew Short",
@@ -422,20 +480,20 @@
     {
      "name": "Liam Scott",
      "out": "batting",
-     "runs": 33,
-     "balls": 29,
+     "runs": 34,
+     "balls": 30,
      "fours": 3,
      "sixes": 0,
-     "sr": 113.79
+     "sr": 113.33
     },
     {
      "name": "Mark Chapman",
      "out": "batting",
-     "runs": 8,
-     "balls": 3,
-     "fours": 0,
-     "sixes": 1,
-     "sr": 266.67
+     "runs": 22,
+     "balls": 6,
+     "fours": 2,
+     "sixes": 2,
+     "sr": 366.67
     }
    ],
    "bowling": [
@@ -457,11 +515,11 @@
     },
     {
      "name": "Liam Hatcher",
-     "overs": 2.2,
+     "overs": 3,
      "maidens": 0,
-     "runs": 15,
+     "runs": 30,
      "wickets": 0,
-     "econ": 6.4
+     "econ": 10
     },
     {
      "name": "Jamie Overton",
