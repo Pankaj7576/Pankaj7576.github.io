@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-31T14:27:04+05:30",
- "generated_ist": "31 Dec, 02:27 PM IST",
+ "generated": "2026-12-31T14:30:06+05:30",
+ "generated_ist": "31 Dec, 02:30 PM IST",
  "match": {
   "id": "167557",
   "label": "ADS vs MLS",
@@ -36,6 +36,28 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798707518386",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Craig Overton [2.0-0-14-0] is back into the attack",
+   "bat": "Liam Scott",
+   "bowl": "Craig Overton",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798707518386
+  },
+  {
+   "k": "t-1798707385955",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Drinks are on the field. This is excellent stuff from Melbourne Stars. They haven't allowed Adelaide Strikers to run away with the game even though there was a 50+ opening stand, there's been no boundary for the last 33 balls. Stokes has gotten himself in and he will have to bat deep if the Striker's have to post a challenging total.",
+   "bat": "ADS",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798707385955
+  },
   {
    "k": "t-1798706988418",
    "innings": 1,
@@ -114,6 +136,28 @@
    "ts": 1798706406301
   },
   {
+   "k": "ov-10",
+   "innings": 1,
+   "over": 10.99,
+   "txt": "Over 10 — 1 1 0 1 1 2",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 6,
+   "ts": 1798707368185
+  },
+  {
+   "k": "1-10.1",
+   "innings": 1,
+   "over": 10.1,
+   "txt": "Craig Overton to Liam Scott, 1 run, to cover",
+   "bat": "Liam Scott",
+   "bowl": "Craig Overton",
+   "tags": [],
+   "ts": 1798707535089
+  },
+  {
    "k": "ov-9",
    "innings": 1,
    "over": 9.99,
@@ -124,6 +168,16 @@
    "kind": "over",
    "runs": 4,
    "ts": 1798707190057
+  },
+  {
+   "k": "1-9.6",
+   "innings": 1,
+   "over": 9.6,
+   "txt": "Matthew Spoors to Stokes, 2 runs, short and spinning away, Stokes slaps it in front of square and Rogers gets around from sweeper, keeps it to a brace",
+   "bat": "Ben Stokes",
+   "bowl": "Matthew Spoors",
+   "tags": [],
+   "ts": 1798707368183
   },
   {
    "k": "1-9.5",
@@ -451,10 +505,10 @@
   {
    "team": "Adelaide Strikers",
    "short": "ADS",
-   "runs": 61,
+   "runs": 67,
    "wickets": 2,
-   "overs": 9,
-   "rr": 6.78,
+   "overs": 10,
+   "rr": 6.7,
    "batting": [
     {
      "name": "Matthew Short",
@@ -468,11 +522,11 @@
     {
      "name": "Ben Stokes",
      "out": "batting",
-     "runs": 36,
-     "balls": 28,
+     "runs": 40,
+     "balls": 32,
      "fours": 4,
      "sixes": 0,
-     "sr": 128.57
+     "sr": 125
     },
     {
      "name": "Mackenzie Harvey",
@@ -486,11 +540,11 @@
     {
      "name": "Liam Scott",
      "out": "batting",
-     "runs": 4,
-     "balls": 6,
+     "runs": 6,
+     "balls": 8,
      "fours": 0,
      "sixes": 0,
-     "sr": 66.67
+     "sr": 75
     }
    ],
    "bowling": [
@@ -536,11 +590,11 @@
     },
     {
      "name": "Matthew Spoors",
-     "overs": 1,
+     "overs": 2,
      "maidens": 0,
-     "runs": 5,
+     "runs": 11,
      "wickets": 1,
-     "econ": 5
+     "econ": 5.5
     }
    ],
    "fow": [
