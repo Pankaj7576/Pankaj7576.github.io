@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-31T14:42:05+05:30",
- "generated_ist": "31 Dec, 02:42 PM IST",
+ "generated": "2026-12-31T14:45:04+05:30",
+ "generated_ist": "31 Dec, 02:45 PM IST",
  "match": {
   "id": "167557",
   "label": "ADS vs MLS",
@@ -158,6 +158,18 @@
    "ts": 1798706406301
   },
   {
+   "k": "ov-14",
+   "innings": 1,
+   "over": 14.99,
+   "txt": "Over 14 — 0 1 4 1 4 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 11,
+   "ts": 1798708406795
+  },
+  {
    "k": "ov-13",
    "innings": 1,
    "over": 13.99,
@@ -168,6 +180,38 @@
    "kind": "over",
    "runs": 6,
    "ts": 1798708114156
+  },
+  {
+   "k": "1-13.6",
+   "innings": 1,
+   "over": 13.6,
+   "txt": "Peter Siddle to Liam Scott, 1 run, fuller and around off, Scott clips it wide of long-on and retains strike",
+   "bat": "Liam Scott",
+   "bowl": "Peter Siddle",
+   "tags": [],
+   "ts": 1798708406793
+  },
+  {
+   "k": "1-13.5",
+   "innings": 1,
+   "over": 13.5,
+   "txt": "Peter Siddle to Liam Scott, FOUR, to fine leg",
+   "bat": "Liam Scott",
+   "bowl": "Peter Siddle",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798708371286
+  },
+  {
+   "k": "1-13.4",
+   "innings": 1,
+   "over": 13.4,
+   "txt": "Peter Siddle to Stokes, 1 run, full toss angled across, Stokes opens the bat face and drives square of the wicket",
+   "bat": "Ben Stokes",
+   "bowl": "Peter Siddle",
+   "tags": [],
+   "ts": 1798708333658
   },
   {
    "k": "1-13.3",
@@ -767,10 +811,10 @@
   {
    "team": "Adelaide Strikers",
    "short": "ADS",
-   "runs": 89,
+   "runs": 88,
    "wickets": 2,
-   "overs": 13.2,
-   "rr": 6.68,
+   "overs": 13,
+   "rr": 6.77,
    "batting": [
     {
      "name": "Matthew Short",
@@ -802,11 +846,11 @@
     {
      "name": "Liam Scott",
      "out": "batting",
-     "runs": 21,
-     "balls": 21,
+     "runs": 20,
+     "balls": 19,
      "fours": 1,
      "sixes": 0,
-     "sr": 100
+     "sr": 105.26
     }
    ],
    "bowling": [
@@ -844,11 +888,11 @@
     },
     {
      "name": "Peter Siddle",
-     "overs": 1.2,
+     "overs": 1,
      "maidens": 0,
-     "runs": 2,
+     "runs": 1,
      "wickets": 1,
-     "econ": 1.5
+     "econ": 1
     },
     {
      "name": "Matthew Spoors",
