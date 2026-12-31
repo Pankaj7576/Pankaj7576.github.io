@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-31T14:54:05+05:30",
- "generated_ist": "31 Dec, 02:54 PM IST",
+ "generated": "2026-12-31T14:57:03+05:30",
+ "generated_ist": "31 Dec, 02:57 PM IST",
  "match": {
   "id": "167557",
   "label": "ADS vs MLS",
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798709080168",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Liam Hatcher [2.0-0-13-0] is back into the attack",
+   "bat": "Liam Scott",
+   "bowl": "Liam Hatcher",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798709080168
+  },
   {
    "k": "t-1798708888450",
    "innings": 1,
@@ -81,6 +92,38 @@
    "ts": 1798708176970
   },
   {
+   "k": "ov-16",
+   "innings": 1,
+   "over": 16.99,
+   "txt": "Over 16 — 4 1 W 1 L1 6",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 13,
+   "ts": 1798709009034
+  },
+  {
+   "k": "1-16.2",
+   "innings": 1,
+   "over": 16.2,
+   "txt": "Liam Hatcher to Mark Chapman, 1 run, fullish delivery around off, Chapman drives uppishly to long-on",
+   "bat": "Mark Chapman",
+   "bowl": "Liam Hatcher",
+   "tags": [],
+   "ts": 1798709121451
+  },
+  {
+   "k": "1-16.1",
+   "innings": 1,
+   "over": 16.1,
+   "txt": "Liam Hatcher to Liam Scott, 1 run, to long-on",
+   "bat": "Liam Scott",
+   "bowl": "Liam Hatcher",
+   "tags": [],
+   "ts": 1798709083301
+  },
+  {
    "k": "ov-15",
    "innings": 1,
    "over": 15.99,
@@ -91,6 +134,18 @@
    "kind": "over",
    "runs": 10,
    "ts": 1798708684343
+  },
+  {
+   "k": "1-15.6",
+   "innings": 1,
+   "over": 15.6,
+   "txt": "Peter Siddle to Mark Chapman, SIX, Chapman closes the Power Surge with a maximum. Siddle went for the slower ball and paid the price, it was down leg and Chapman picks it off his pads",
+   "bat": "Mark Chapman",
+   "bowl": "Peter Siddle",
+   "tags": [
+    "6"
+   ],
+   "ts": 1798709009032
   },
   {
    "k": "1-15.5",
@@ -332,10 +387,10 @@
   {
    "team": "Adelaide Strikers",
    "short": "ADS",
-   "runs": 114,
-   "wickets": 2,
-   "overs": 15.2,
-   "rr": 7.43,
+   "runs": 124,
+   "wickets": 3,
+   "overs": 16.2,
+   "rr": 7.59,
    "batting": [
     {
      "name": "Matthew Short",
@@ -348,12 +403,12 @@
     },
     {
      "name": "Ben Stokes",
-     "out": "batting",
+     "out": "c Jamie Overton b Peter Siddle",
      "runs": 59,
-     "balls": 45,
+     "balls": 46,
      "fours": 5,
      "sixes": 1,
-     "sr": 131.11
+     "sr": 128.26
     },
     {
      "name": "Mackenzie Harvey",
@@ -367,11 +422,20 @@
     {
      "name": "Liam Scott",
      "out": "batting",
-     "runs": 32,
-     "balls": 27,
+     "runs": 33,
+     "balls": 29,
      "fours": 3,
      "sixes": 0,
-     "sr": 118.52
+     "sr": 113.79
+    },
+    {
+     "name": "Mark Chapman",
+     "out": "batting",
+     "runs": 8,
+     "balls": 3,
+     "fours": 0,
+     "sixes": 1,
+     "sr": 266.67
     }
    ],
    "bowling": [
@@ -393,11 +457,11 @@
     },
     {
      "name": "Liam Hatcher",
-     "overs": 2,
+     "overs": 2.2,
      "maidens": 0,
-     "runs": 13,
+     "runs": 15,
      "wickets": 0,
-     "econ": 6.5
+     "econ": 6.4
     },
     {
      "name": "Jamie Overton",
@@ -409,11 +473,11 @@
     },
     {
      "name": "Peter Siddle",
-     "overs": 2.2,
+     "overs": 3,
      "maidens": 0,
-     "runs": 17,
-     "wickets": 1,
-     "econ": 7.3
+     "runs": 24,
+     "wickets": 2,
+     "econ": 8
     },
     {
      "name": "Matthew Spoors",
@@ -436,14 +500,20 @@
      "over": 7.3,
      "runs": 54,
      "n": 2
+    },
+    {
+     "name": "Ben Stokes",
+     "over": 15.3,
+     "runs": 114,
+     "n": 3
     }
    ],
    "extras": {
     "byes": 0,
-    "legByes": 2,
+    "legByes": 3,
     "noBalls": 0,
     "penalty": 0,
-    "total": 4,
+    "total": 5,
     "wides": 2
    },
    "batting_team": true,
