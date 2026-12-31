@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-31T14:24:05+05:30",
- "generated_ist": "31 Dec, 02:24 PM IST",
+ "generated": "2026-12-31T14:27:04+05:30",
+ "generated_ist": "31 Dec, 02:27 PM IST",
  "match": {
   "id": "167557",
   "label": "ADS vs MLS",
@@ -114,6 +114,68 @@
    "ts": 1798706406301
   },
   {
+   "k": "ov-9",
+   "innings": 1,
+   "over": 9.99,
+   "txt": "Over 9 — 0 1 1 1 1 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 4,
+   "ts": 1798707190057
+  },
+  {
+   "k": "1-9.5",
+   "innings": 1,
+   "over": 9.5,
+   "txt": "Matthew Spoors to Liam Scott, 1 run, 94.4ks flatter and quicker, Scott mistimes the pull past mid-wicket",
+   "bat": "Liam Scott",
+   "bowl": "Matthew Spoors",
+   "tags": [],
+   "ts": 1798707346780
+  },
+  {
+   "k": "1-9.4",
+   "innings": 1,
+   "over": 9.4,
+   "txt": "Matthew Spoors to Stokes, 1 run, 93.8ks leg-lined delivery, Stokes sweeps behind square and there's a fumble, but only a single",
+   "bat": "Ben Stokes",
+   "bowl": "Matthew Spoors",
+   "tags": [],
+   "ts": 1798707321874
+  },
+  {
+   "k": "1-9.3",
+   "innings": 1,
+   "over": 9.3,
+   "txt": "Matthew Spoors to Stokes, no run, wrong 'un that is fraction short, Stokes cracks it straight to cover",
+   "bat": "Ben Stokes",
+   "bowl": "Matthew Spoors",
+   "tags": [],
+   "ts": 1798707302559
+  },
+  {
+   "k": "1-9.2",
+   "innings": 1,
+   "over": 9.2,
+   "txt": "Matthew Spoors to Liam Scott, 1 run, dragged short, Scott quickly rocks back and pulls to deep mid-wicket",
+   "bat": "Liam Scott",
+   "bowl": "Matthew Spoors",
+   "tags": [],
+   "ts": 1798707287901
+  },
+  {
+   "k": "1-9.1",
+   "innings": 1,
+   "over": 9.1,
+   "txt": "Matthew Spoors to Stokes, 1 run, spinning into the pads, Stokes nurdles it to deep square leg",
+   "bat": "Ben Stokes",
+   "bowl": "Matthew Spoors",
+   "tags": [],
+   "ts": 1798707259126
+  },
+  {
    "k": "ov-8",
    "innings": 1,
    "over": 8.99,
@@ -124,6 +186,36 @@
    "kind": "over",
    "runs": 5,
    "ts": 1798706940104
+  },
+  {
+   "k": "1-8.6",
+   "innings": 1,
+   "over": 8.6,
+   "txt": "Liam Hatcher to Liam Scott, no run, good length ball around off, Scott fails to work it into the leg-side and is beaten on the inside edge",
+   "bat": "Liam Scott",
+   "bowl": "Liam Hatcher",
+   "tags": [],
+   "ts": 1798707190055
+  },
+  {
+   "k": "1-8.5",
+   "innings": 1,
+   "over": 8.5,
+   "txt": "Liam Hatcher to Stokes, 1 run, 136.4ks back of a length delivery, Stokes tucks it in front of square on the leg-side",
+   "bat": "Ben Stokes",
+   "bowl": "Liam Hatcher",
+   "tags": [],
+   "ts": 1798707154618
+  },
+  {
+   "k": "1-8.4",
+   "innings": 1,
+   "over": 8.4,
+   "txt": "Liam Hatcher to Liam Scott, 1 run, on a length and outside off, Scott drives square and the sweeper tidies up",
+   "bat": "Liam Scott",
+   "bowl": "Liam Hatcher",
+   "tags": [],
+   "ts": 1798707118977
   },
   {
    "k": "1-8.3",
@@ -359,10 +451,10 @@
   {
    "team": "Adelaide Strikers",
    "short": "ADS",
-   "runs": 59,
+   "runs": 61,
    "wickets": 2,
-   "overs": 8.3,
-   "rr": 6.94,
+   "overs": 9,
+   "rr": 6.78,
    "batting": [
     {
      "name": "Matthew Short",
@@ -376,11 +468,11 @@
     {
      "name": "Ben Stokes",
      "out": "batting",
-     "runs": 35,
-     "balls": 27,
+     "runs": 36,
+     "balls": 28,
      "fours": 4,
      "sixes": 0,
-     "sr": 129.63
+     "sr": 128.57
     },
     {
      "name": "Mackenzie Harvey",
@@ -394,11 +486,11 @@
     {
      "name": "Liam Scott",
      "out": "batting",
-     "runs": 3,
-     "balls": 4,
+     "runs": 4,
+     "balls": 6,
      "fours": 0,
      "sixes": 0,
-     "sr": 75
+     "sr": 66.67
     }
    ],
    "bowling": [
@@ -420,11 +512,11 @@
     },
     {
      "name": "Liam Hatcher",
-     "overs": 1.3,
+     "overs": 2,
      "maidens": 0,
-     "runs": 11,
+     "runs": 13,
      "wickets": 0,
-     "econ": 7.3
+     "econ": 6.5
     },
     {
      "name": "Jamie Overton",
