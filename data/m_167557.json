@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-31T16:36:05+05:30",
- "generated_ist": "31 Dec, 04:36 PM IST",
+ "generated": "2026-12-31T16:39:05+05:30",
+ "generated_ist": "31 Dec, 04:39 PM IST",
  "match": {
   "id": "167557",
   "label": "ADS vs MLS",
@@ -9,7 +9,7 @@
   "venue": "Adelaide Oval",
   "city": "Adelaide",
   "state": "In Progress",
-  "status": "Melbourne Stars need 76 runs in 30 balls",
+  "status": "Melbourne Stars need 73 runs in 24 balls",
   "start": "1:45 PM",
   "day": "2026-12-31",
   "toss": {
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798715260377",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Haris Rauf to Hilton Cartwright, THATS OUT!! Bowled!!",
+   "bat": "Hilton Cartwright",
+   "bowl": "Haris Rauf",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798715260377
+  },
   {
    "k": "t-1798715030787",
    "innings": 2,
@@ -411,6 +422,18 @@
    "ts": 1798709558598
   },
   {
+   "k": "ov-16",
+   "innings": 2,
+   "over": 16.99,
+   "txt": "Over 16 — 2 0 1 0 0 W",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 3,
+   "ts": 1798715262699
+  },
+  {
    "k": "ov-15",
    "innings": 2,
    "over": 15.99,
@@ -421,6 +444,68 @@
    "kind": "over",
    "runs": 5,
    "ts": 1798714977307
+  },
+  {
+   "k": "2-15.6",
+   "innings": 2,
+   "over": 15.6,
+   "txt": "Haris Rauf to Hilton Cartwright, out Bowled!! Hilton Cartwright b Haris Rauf 23(24) [6s-1]",
+   "bat": "Hilton Cartwright",
+   "bowl": "Haris Rauf",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798715262697
+  },
+  {
+   "k": "2-15.5",
+   "innings": 2,
+   "over": 15.5,
+   "txt": "Haris Rauf to Hilton Cartwright, no run, this time it's pace on and on a length, skidding through as Cartwright fails to connect with the cut",
+   "bat": "Hilton Cartwright",
+   "bowl": "Haris Rauf",
+   "tags": [],
+   "ts": 1798715222167
+  },
+  {
+   "k": "2-15.4",
+   "innings": 2,
+   "over": 15.4,
+   "txt": "Haris Rauf to Hilton Cartwright, no run, Hilton Cartwrigh punches this hard-length delivery to cover, but there's no single on offer.",
+   "bat": "Hilton Cartwright",
+   "bowl": "Haris Rauf",
+   "tags": [],
+   "ts": 1798715217521
+  },
+  {
+   "k": "2-15.3",
+   "innings": 2,
+   "over": 15.3,
+   "txt": "Haris Rauf to Matthew Spoors, 1 run, to short fine leg",
+   "bat": "Matthew Spoors",
+   "bowl": "Haris Rauf",
+   "tags": [],
+   "ts": 1798715141446
+  },
+  {
+   "k": "2-15.2",
+   "innings": 2,
+   "over": 15.2,
+   "txt": "Haris Rauf to Matthew Spoors, no run, great change of pace, and the length is spot on as well. Spoors swings and misses, undone by the lack of pace and bounce",
+   "bat": "Matthew Spoors",
+   "bowl": "Haris Rauf",
+   "tags": [],
+   "ts": 1798715098121
+  },
+  {
+   "k": "2-15.1",
+   "innings": 2,
+   "over": 15.1,
+   "txt": "Haris Rauf to Matthew Spoors, 2 runs, dropped! A really tough chance, though. This is a half-tracker, and Spoors makes room, frees his arms and carves it to the left of cover-point. The fielder dives and gets a hand to it, but can't hold on",
+   "bat": "Matthew Spoors",
+   "bowl": "Haris Rauf",
+   "tags": [],
+   "ts": 1798715061916
   },
   {
    "k": "ov-14",
@@ -811,88 +896,6 @@
    "bowl": "Lloyd Pope",
    "tags": [],
    "ts": 1798713598522
-  },
-  {
-   "k": "2-9.5",
-   "innings": 2,
-   "over": 9.5,
-   "txt": "Lloyd Pope to Blake Macdonald, 1 run, to deep backward point",
-   "bat": "Blake Macdonald",
-   "bowl": "Lloyd Pope",
-   "tags": [],
-   "ts": 1798713580801
-  },
-  {
-   "k": "2-9.4",
-   "innings": 2,
-   "over": 9.4,
-   "txt": "Lloyd Pope to Hilton Cartwright, 1 run, in the arc as Hilton Cartwright backs away and drills it to long-on along the carpet",
-   "bat": "Hilton Cartwright",
-   "bowl": "Lloyd Pope",
-   "tags": [],
-   "ts": 1798713560121
-  },
-  {
-   "k": "2-9.3",
-   "innings": 2,
-   "over": 9.3,
-   "txt": "Lloyd Pope to Blake Macdonald, 1 run, mistimes the sweep to the left of short fine for another single",
-   "bat": "Blake Macdonald",
-   "bowl": "Lloyd Pope",
-   "tags": [],
-   "ts": 1798713538695
-  },
-  {
-   "k": "2-9.2",
-   "innings": 2,
-   "over": 9.2,
-   "txt": "Lloyd Pope to Hilton Cartwright, 1 run, to backward square leg",
-   "bat": "Hilton Cartwright",
-   "bowl": "Lloyd Pope",
-   "tags": [],
-   "ts": 1798713506520
-  },
-  {
-   "k": "2-9.1",
-   "innings": 2,
-   "over": 9.1,
-   "txt": "Lloyd Pope to Hilton Cartwright, no run, touch on the shorter side outside off, Hilton Cartwright stays on the back foot and chops it to short third",
-   "bat": "Hilton Cartwright",
-   "bowl": "Lloyd Pope",
-   "tags": [],
-   "ts": 1798713485288
-  },
-  {
-   "k": "ov-8",
-   "innings": 2,
-   "over": 8.99,
-   "txt": "Over 8 — 1 1 0 0 W 1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 3,
-   "ts": 1798713240458
-  },
-  {
-   "k": "2-8.6",
-   "innings": 2,
-   "over": 8.6,
-   "txt": "Jerrssis Wadia to Hilton Cartwright, 1 run, half-tracker outside off, Hilton Cartwright flat-bats it to long-on. The boundaries have completely dried up for the Stars",
-   "bat": "Hilton Cartwright",
-   "bowl": "Jerrssis Wadia",
-   "tags": [],
-   "ts": 1798713432723
-  },
-  {
-   "k": "2-8.5",
-   "innings": 2,
-   "over": 8.5,
-   "txt": "Jerrssis Wadia to Hilton Cartwright, 2 runs",
-   "bat": "Hilton Cartwright",
-   "bowl": "Jerrssis Wadia",
-   "tags": [],
-   "ts": 1798713402951
   }
  ],
  "posts": [],
@@ -1056,10 +1059,10 @@
   {
    "team": "Melbourne Stars",
    "short": "MLS",
-   "runs": 92,
+   "runs": 95,
    "wickets": 5,
-   "overs": 15,
-   "rr": 6.13,
+   "overs": 15.4,
+   "rr": 6.06,
    "batting": [
     {
      "name": "Glenn Maxwell",
@@ -1101,10 +1104,10 @@
      "name": "Hilton Cartwright",
      "out": "batting",
      "runs": 23,
-     "balls": 21,
+     "balls": 22,
      "fours": 0,
      "sixes": 1,
-     "sr": 109.52
+     "sr": 104.55
     },
     {
      "name": "Blake Macdonald",
@@ -1118,11 +1121,11 @@
     {
      "name": "Matthew Spoors",
      "out": "batting",
-     "runs": 6,
-     "balls": 7,
+     "runs": 9,
+     "balls": 10,
      "fours": 0,
      "sixes": 0,
-     "sr": 85.71
+     "sr": 90
     }
    ],
    "bowling": [
@@ -1144,11 +1147,11 @@
     },
     {
      "name": "Haris Rauf",
-     "overs": 2,
+     "overs": 2.4,
      "maidens": 0,
-     "runs": 14,
+     "runs": 17,
      "wickets": 1,
-     "econ": 7
+     "econ": 6.4
     },
     {
      "name": "Ben Stokes",
