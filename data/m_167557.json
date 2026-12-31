@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-31T16:30:05+05:30",
- "generated_ist": "31 Dec, 04:30 PM IST",
+ "generated": "2026-12-31T16:33:04+05:30",
+ "generated_ist": "31 Dec, 04:33 PM IST",
  "match": {
   "id": "167557",
   "label": "ADS vs MLS",
@@ -9,7 +9,7 @@
   "venue": "Adelaide Oval",
   "city": "Adelaide",
   "state": "In Progress",
-  "status": "Melbourne Stars need 84 runs in 38 balls",
+  "status": "Melbourne Stars need 81 runs in 36 balls",
   "start": "1:45 PM",
   "day": "2026-12-31",
   "toss": {
@@ -36,6 +36,28 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798714811649",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Nathan McAndrew [2.0-0-14-0] is back into the attack",
+   "bat": "Matthew Spoors",
+   "bowl": "McAndrew",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798714811649
+  },
+  {
+   "k": "t-1798714808865",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "81 needed off 36, and it's looking increasingly tough for the Stars from here",
+   "bat": "MLS",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798714808865
+  },
   {
    "k": "t-1798714623773",
    "innings": 2,
@@ -378,6 +400,28 @@
    "ts": 1798709558598
   },
   {
+   "k": "ov-14",
+   "innings": 2,
+   "over": 14.99,
+   "txt": "Over 14 — 0 1 W 0 2 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 4,
+   "ts": 1798714750871
+  },
+  {
+   "k": "2-14.1",
+   "innings": 2,
+   "over": 14.1,
+   "txt": "McAndrew to Matthew Spoors, no run, pace off, on a length, and Spoors attempts the pull but misses as the ball goes past off stump",
+   "bat": "Matthew Spoors",
+   "bowl": "Nathan McAndrew",
+   "tags": [],
+   "ts": 1798714825293
+  },
+  {
    "k": "ov-13",
    "innings": 2,
    "over": 13.99,
@@ -388,6 +432,16 @@
    "kind": "over",
    "runs": 12,
    "ts": 1798714435866
+  },
+  {
+   "k": "2-13.6",
+   "innings": 2,
+   "over": 13.6,
+   "txt": "Haris Rauf to Matthew Spoors, 1 run, skids through once again off the length, and Spoors is late on the slash, getting an inside edge that narrowly misses the stumps",
+   "bat": "Matthew Spoors",
+   "bowl": "Haris Rauf",
+   "tags": [],
+   "ts": 1798714750869
   },
   {
    "k": "2-13.5",
@@ -840,58 +894,6 @@
     "W"
    ],
    "ts": 1798713150766
-  },
-  {
-   "k": "2-7.4",
-   "innings": 2,
-   "over": 7.4,
-   "txt": "Lloyd Pope to Macalister Wright, no run",
-   "bat": "Macalister Wright",
-   "bowl": "Lloyd Pope",
-   "tags": [],
-   "ts": 1798713120953
-  },
-  {
-   "k": "2-7.3",
-   "innings": 2,
-   "over": 7.3,
-   "txt": "Lloyd Pope to Macalister Wright, no run",
-   "bat": "Macalister Wright",
-   "bowl": "Lloyd Pope",
-   "tags": [],
-   "ts": 1798713104744
-  },
-  {
-   "k": "2-7.2",
-   "innings": 2,
-   "over": 7.2,
-   "txt": "Lloyd Pope to Hilton Cartwright, 1 run, flatter on the stumps, Hilton Cartwright rocks back and knocks it to long on for a single",
-   "bat": "Hilton Cartwright",
-   "bowl": "Lloyd Pope",
-   "tags": [],
-   "ts": 1798713096269
-  },
-  {
-   "k": "2-7.1",
-   "innings": 2,
-   "over": 7.1,
-   "txt": "Lloyd Pope to Macalister Wright, 1 run, floated closer to the batter with some drift, Macalister Wright is forward and drives it to long-off",
-   "bat": "Macalister Wright",
-   "bowl": "Lloyd Pope",
-   "tags": [],
-   "ts": 1798713051427
-  },
-  {
-   "k": "ov-6",
-   "innings": 2,
-   "over": 6.99,
-   "txt": "Over 6 — 1 1 1 1 1 1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 6,
-   "ts": 1798712780148
   }
  ],
  "posts": [],
@@ -1055,10 +1057,10 @@
   {
    "team": "Melbourne Stars",
    "short": "MLS",
-   "runs": 84,
+   "runs": 90,
    "wickets": 5,
-   "overs": 13.3,
-   "rr": 6.22,
+   "overs": 14.4,
+   "rr": 6.14,
    "batting": [
     {
      "name": "Glenn Maxwell",
@@ -1099,11 +1101,11 @@
     {
      "name": "Hilton Cartwright",
      "out": "batting",
-     "runs": 21,
-     "balls": 19,
+     "runs": 22,
+     "balls": 20,
      "fours": 0,
      "sixes": 1,
-     "sr": 110.53
+     "sr": 110
     },
     {
      "name": "Blake Macdonald",
@@ -1117,21 +1119,21 @@
     {
      "name": "Matthew Spoors",
      "out": "batting",
-     "runs": 0,
-     "balls": 0,
+     "runs": 5,
+     "balls": 6,
      "fours": 0,
      "sixes": 0,
-     "sr": 0
+     "sr": 83.33
     }
    ],
    "bowling": [
     {
      "name": "Nathan McAndrew",
-     "overs": 2,
+     "overs": 2.4,
      "maidens": 0,
-     "runs": 14,
+     "runs": 17,
      "wickets": 0,
-     "econ": 7
+     "econ": 6.4
     },
     {
      "name": "Liam Scott",
@@ -1143,11 +1145,11 @@
     },
     {
      "name": "Haris Rauf",
-     "overs": 1.3,
+     "overs": 2,
      "maidens": 0,
-     "runs": 11,
+     "runs": 14,
      "wickets": 1,
-     "econ": 7.3
+     "econ": 7
     },
     {
      "name": "Ben Stokes",
