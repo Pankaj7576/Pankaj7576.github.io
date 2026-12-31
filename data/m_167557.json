@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-31T14:15:03+05:30",
- "generated_ist": "31 Dec, 02:15 PM IST",
+ "generated": "2026-12-31T14:18:05+05:30",
+ "generated_ist": "31 Dec, 02:18 PM IST",
  "match": {
   "id": "167557",
   "label": "ADS vs MLS",
@@ -36,6 +36,28 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798706796123",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Matthew Spoors to Mackenzie Harvey, THATS OUT!! Caught&Bowled!!",
+   "bat": "Mackenzie Harvey",
+   "bowl": "Matthew Spoors",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798706796123
+  },
+  {
+   "k": "t-1798706726653",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Matthew Spoors, right-arm leg break, comes into the attack",
+   "bat": "Mackenzie Harvey",
+   "bowl": "Matthew Spoors",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798706726653
+  },
   {
    "k": "t-1798706563442",
    "innings": 1,
@@ -235,6 +257,50 @@
    "ts": 1798619125295
   },
   {
+   "k": "ov-7",
+   "innings": 1,
+   "over": 7.99,
+   "txt": "Over 7 — 0 1 W 0 0 L1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 2,
+   "ts": 1798706693782
+  },
+  {
+   "k": "1-7.3",
+   "innings": 1,
+   "over": 7.3,
+   "txt": "Matthew Spoors to Mackenzie Harvey, out Caught&Bowled!! That's a stunner! Mackenzie Harvey c and b Matthew Spoors 1(5)",
+   "bat": "Mackenzie Harvey",
+   "bowl": "Matthew Spoors",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798706797659
+  },
+  {
+   "k": "1-7.2",
+   "innings": 1,
+   "over": 7.2,
+   "txt": "Matthew Spoors to Stokes, 1 run, dragged short, Stokes crouches low and pulls towards deep mid-wicket",
+   "bat": "Ben Stokes",
+   "bowl": "Matthew Spoors",
+   "tags": [],
+   "ts": 1798706774290
+  },
+  {
+   "k": "1-7.1",
+   "innings": 1,
+   "over": 7.1,
+   "txt": "Matthew Spoors to Mackenzie Harvey, 1 run, 91.4ks flatter and around leg, Harvey nurdles it backward of square",
+   "bat": "Mackenzie Harvey",
+   "bowl": "Matthew Spoors",
+   "tags": [],
+   "ts": 1798706752552
+  },
+  {
    "k": "ov-6",
    "innings": 1,
    "over": 6.99,
@@ -245,6 +311,26 @@
    "kind": "over",
    "runs": 5,
    "ts": 1798706374416
+  },
+  {
+   "k": "1-6.6",
+   "innings": 1,
+   "over": 6.6,
+   "txt": "Peter Siddle to Mackenzie Harvey, leg byes, 1 run",
+   "bat": "Mackenzie Harvey",
+   "bowl": "Peter Siddle",
+   "tags": [],
+   "ts": 1798706693780
+  },
+  {
+   "k": "1-6.5",
+   "innings": 1,
+   "over": 6.5,
+   "txt": "Peter Siddle to Mackenzie Harvey, no run, 137.5ks attacks the stumps, Harvey turns it gently to mid-wicket",
+   "bat": "Mackenzie Harvey",
+   "bowl": "Peter Siddle",
+   "tags": [],
+   "ts": 1798706649771
   },
   {
    "k": "1-6.4",
@@ -726,10 +812,10 @@
   {
    "team": "Adelaide Strikers",
    "short": "ADS",
-   "runs": 52,
-   "wickets": 1,
-   "overs": 7,
-   "rr": 7.43,
+   "runs": 54,
+   "wickets": 2,
+   "overs": 7.3,
+   "rr": 7.2,
    "batting": [
     {
      "name": "Matthew Short",
@@ -743,17 +829,26 @@
     {
      "name": "Ben Stokes",
      "out": "batting",
-     "runs": 32,
-     "balls": 24,
+     "runs": 33,
+     "balls": 25,
      "fours": 4,
      "sixes": 0,
-     "sr": 133.33
+     "sr": 132
     },
     {
      "name": "Mackenzie Harvey",
+     "out": "c and b Matthew Spoors",
+     "runs": 1,
+     "balls": 5,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 20
+    },
+    {
+     "name": "Liam Scott",
      "out": "batting",
      "runs": 0,
-     "balls": 3,
+     "balls": 0,
      "fours": 0,
      "sixes": 0,
      "sr": 0
@@ -799,6 +894,14 @@
      "runs": 1,
      "wickets": 1,
      "econ": 1
+    },
+    {
+     "name": "Matthew Spoors",
+     "overs": 0.3,
+     "maidens": 0,
+     "runs": 2,
+     "wickets": 1,
+     "econ": 4
     }
    ],
    "fow": [
@@ -807,6 +910,12 @@
      "over": 6.3,
      "runs": 51,
      "n": 1
+    },
+    {
+     "name": "Mackenzie Harvey",
+     "over": 7.3,
+     "runs": 54,
+     "n": 2
     }
    ],
    "extras": {
