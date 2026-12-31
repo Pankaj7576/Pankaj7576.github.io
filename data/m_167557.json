@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-31T13:54:05+05:30",
- "generated_ist": "31 Dec, 01:54 PM IST",
+ "generated": "2026-12-31T13:57:02+05:30",
+ "generated_ist": "31 Dec, 01:57 PM IST",
  "match": {
   "id": "167557",
   "label": "ADS vs MLS",
@@ -36,6 +36,28 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798705434924",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Appeal for a caught behind.",
+   "bat": "ADS",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798705434924
+  },
+  {
+   "k": "t-1798705397294",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Liam Hatcher, right-arm fast, comes into the attack",
+   "bat": "Stokes",
+   "bowl": "Liam Hatcher",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798705397294
+  },
   {
    "k": "t-1798705182650",
    "innings": 1,
@@ -313,28 +335,28 @@
   {
    "team": "Adelaide Strikers",
    "short": "ADS",
-   "runs": 14,
+   "runs": 20,
    "wickets": 0,
-   "overs": 1.2,
-   "rr": 10.5,
+   "overs": 2,
+   "rr": 10,
    "batting": [
     {
      "name": "Matthew Short",
      "out": "batting",
      "runs": 7,
-     "balls": 5,
+     "balls": 6,
      "fours": 1,
      "sixes": 0,
-     "sr": 140
+     "sr": 116.67
     },
     {
      "name": "Ben Stokes",
      "out": "batting",
-     "runs": 7,
-     "balls": 3,
-     "fours": 1,
+     "runs": 12,
+     "balls": 6,
+     "fours": 2,
      "sixes": 0,
-     "sr": 233.33
+     "sr": 200
     }
    ],
    "bowling": [
@@ -348,11 +370,11 @@
     },
     {
      "name": "Craig Overton",
-     "overs": 0.2,
+     "overs": 1,
      "maidens": 0,
-     "runs": 1,
+     "runs": 7,
      "wickets": 0,
-     "econ": 3
+     "econ": 7
     }
    ],
    "fow": [],
@@ -361,8 +383,8 @@
     "legByes": 0,
     "noBalls": 0,
     "penalty": 0,
-    "total": 0,
-    "wides": 0
+    "total": 1,
+    "wides": 1
    },
    "batting_team": true,
    "id": 199
