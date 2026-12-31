@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-31T15:27:03+05:30",
- "generated_ist": "31 Dec, 03:27 PM IST",
+ "generated": "2026-12-31T15:30:05+05:30",
+ "generated_ist": "31 Dec, 03:30 PM IST",
  "match": {
   "id": "167557",
   "label": "ADS vs MLS",
@@ -8,8 +8,8 @@
   "series": "Big Bash League 2026-27",
   "venue": "Adelaide Oval",
   "city": "Adelaide",
-  "state": "Innings Break",
-  "status": "Innings Break",
+  "state": "In Progress",
+  "status": "Melbourne Stars need 167 runs",
   "start": "1:45 PM",
   "day": "2026-12-31",
   "toss": {
@@ -17,7 +17,7 @@
    "tossWinnerName": "Melbourne Stars",
    "decision": "Bowling"
   },
-  "result": "Innings Break",
+  "result": "",
   "team1": "Adelaide Strikers",
   "team2": "Melbourne Stars",
   "team1s": "ADS",
@@ -36,6 +36,28 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798711124801",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Glenn Maxwell and Finn Allen are at the crease. Glenn Maxwell is on strike. McAndrew will open the attack",
+   "bat": "MLS",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798711124801
+  },
+  {
+   "k": "t-1798710733532",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Time to get the chase underway! The Strikers have a decent total on the board, but they'll need to ensure Finn Allen doesn't get going in the powerplay. The players are ready, and so are we.",
+   "bat": "ADS",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798710733532
+  },
   {
    "k": "t-1798710210312",
    "innings": 1,
@@ -101,6 +123,16 @@
    "tags": [],
    "kind": "text",
    "ts": 1798709558598
+  },
+  {
+   "k": "2-0.1",
+   "innings": 2,
+   "over": 0.1,
+   "txt": "McAndrew to Glenn Maxwell, wide, Nathan McAndrew starts with a wayward delivery down the leg side as Maxwell fails to connect. The keeper moves to his left to gather it",
+   "bat": "Glenn Maxwell",
+   "bowl": "Nathan McAndrew",
+   "tags": [],
+   "ts": 1798711130710
   },
   {
    "k": "ov-20",
@@ -442,7 +474,7 @@
     "total": 8,
     "wides": 4
    },
-   "batting_team": true,
+   "batting_team": false,
    "id": 199
   }
  ],
