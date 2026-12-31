@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-31T14:12:05+05:30",
- "generated_ist": "31 Dec, 02:12 PM IST",
+ "generated": "2026-12-31T14:15:03+05:30",
+ "generated_ist": "31 Dec, 02:15 PM IST",
  "match": {
   "id": "167557",
   "label": "ADS vs MLS",
@@ -36,6 +36,28 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798706563442",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Mackenzie Harvey, left handed bat, comes to the crease",
+   "bat": "Mackenzie Harvey",
+   "bowl": "Peter Siddle",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798706563442
+  },
+  {
+   "k": "t-1798706508644",
+   "innings": 1,
+   "over": 0.0,
+   "txt": "Peter Siddle to Matthew Short, THATS OUT!! Bowled!!",
+   "bat": "Matthew Short",
+   "bowl": "Peter Siddle",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798706508644
+  },
   {
    "k": "t-1798706406301",
    "innings": 1,
@@ -223,6 +245,38 @@
    "kind": "over",
    "runs": 5,
    "ts": 1798706374416
+  },
+  {
+   "k": "1-6.4",
+   "innings": 1,
+   "over": 6.4,
+   "txt": "Peter Siddle to Mackenzie Harvey, no run, 136.9ks back of a length close to off, Harvey hops and blocks it back",
+   "bat": "Mackenzie Harvey",
+   "bowl": "Peter Siddle",
+   "tags": [],
+   "ts": 1798706619831
+  },
+  {
+   "k": "1-6.3",
+   "innings": 1,
+   "over": 6.3,
+   "txt": "Peter Siddle to Matthew Short, out Bowled!! Matthew Short b Peter Siddle 18(15) [4s-1 6s-1]",
+   "bat": "Matthew Short",
+   "bowl": "Peter Siddle",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798706509366
+  },
+  {
+   "k": "1-6.2",
+   "innings": 1,
+   "over": 6.2,
+   "txt": "Peter Siddle to Stokes, 1 run, tight single. But the throw goes to the wrong end. Stokes dabs it in front of backward point and Short sets off. Stokes was a bit hesitant but the throw goes to the striker's end",
+   "bat": "Ben Stokes",
+   "bowl": "Peter Siddle",
+   "tags": [],
+   "ts": 1798706473398
   },
   {
    "k": "1-6.1",
@@ -672,28 +726,37 @@
   {
    "team": "Adelaide Strikers",
    "short": "ADS",
-   "runs": 50,
-   "wickets": 0,
-   "overs": 6,
-   "rr": 8.33,
+   "runs": 52,
+   "wickets": 1,
+   "overs": 7,
+   "rr": 7.43,
    "batting": [
     {
      "name": "Matthew Short",
-     "out": "batting",
+     "out": "b Peter Siddle",
      "runs": 18,
-     "balls": 14,
+     "balls": 15,
      "fours": 1,
      "sixes": 1,
-     "sr": 128.57
+     "sr": 120
     },
     {
      "name": "Ben Stokes",
      "out": "batting",
-     "runs": 31,
-     "balls": 22,
+     "runs": 32,
+     "balls": 24,
      "fours": 4,
      "sixes": 0,
-     "sr": 140.91
+     "sr": 133.33
+    },
+    {
+     "name": "Mackenzie Harvey",
+     "out": "batting",
+     "runs": 0,
+     "balls": 3,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 0
     }
    ],
    "bowling": [
@@ -728,15 +791,30 @@
      "runs": 5,
      "wickets": 0,
      "econ": 5
+    },
+    {
+     "name": "Peter Siddle",
+     "overs": 1,
+     "maidens": 0,
+     "runs": 1,
+     "wickets": 1,
+     "econ": 1
     }
    ],
-   "fow": [],
+   "fow": [
+    {
+     "name": "Matthew Short",
+     "over": 6.3,
+     "runs": 51,
+     "n": 1
+    }
+   ],
    "extras": {
     "byes": 0,
-    "legByes": 0,
+    "legByes": 1,
     "noBalls": 0,
     "penalty": 0,
-    "total": 1,
+    "total": 2,
     "wides": 1
    },
    "batting_team": true,
