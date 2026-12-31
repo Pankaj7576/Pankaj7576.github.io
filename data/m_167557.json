@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-31T15:48:06+05:30",
- "generated_ist": "31 Dec, 03:48 PM IST",
+ "generated": "2026-12-31T15:51:05+05:30",
+ "generated_ist": "31 Dec, 03:51 PM IST",
  "match": {
   "id": "167557",
   "label": "ADS vs MLS",
@@ -9,7 +9,7 @@
   "venue": "Adelaide Oval",
   "city": "Adelaide",
   "state": "In Progress",
-  "status": "Melbourne Stars need 139 runs",
+  "status": "Melbourne Stars need 138 runs in 94 balls",
   "start": "1:45 PM",
   "day": "2026-12-31",
   "toss": {
@@ -36,6 +36,39 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798712380486",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Stokes to Finn Allen, THATS OUT!! Lbw!!",
+   "bat": "Finn Allen",
+   "bowl": "Stokes",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798712380486
+  },
+  {
+   "k": "t-1798712323373",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Over the wicket to the right-hander, and there's a massive appeal for LBW! Ben Stokes is confident and has a word with the keeper and Short before they decide to go upstairs for the review.",
+   "bat": "MLS",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798712323373
+  },
+  {
+   "k": "t-1798712245301",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Ben Stokes, right-arm fast medium, comes into the attack",
+   "bat": "Thomas Rogers",
+   "bowl": "Stokes",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798712245301
+  },
   {
    "k": "t-1798711954805",
    "innings": 2,
@@ -180,6 +213,40 @@
    "ts": 1798709558598
   },
   {
+   "k": "ov-4",
+   "innings": 2,
+   "over": 4.99,
+   "txt": "Over 4 — 1 4 4 0 1 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 10,
+   "ts": 1798712176656
+  },
+  {
+   "k": "2-4.2",
+   "innings": 2,
+   "over": 4.2,
+   "txt": "Stokes to Finn Allen, out Lbw!! Finn Allen lbw b Stokes 14(17) [4s-2]",
+   "bat": "Finn Allen",
+   "bowl": "Stokes",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798712382211
+  },
+  {
+   "k": "2-4.1",
+   "innings": 2,
+   "over": 4.1,
+   "txt": "Stokes to Thomas Rogers, 1 run, comes round the wicket and fires in a full delivery at the stumps. The left-hander toe-ends the drive towards long-on",
+   "bat": "Thomas Fraser Rogers",
+   "bowl": "Ben Stokes",
+   "tags": [],
+   "ts": 1798712247984
+  },
+  {
    "k": "ov-3",
    "innings": 2,
    "over": 3.99,
@@ -190,6 +257,16 @@
    "kind": "over",
    "runs": 7,
    "ts": 1798711924440
+  },
+  {
+   "k": "2-3.6",
+   "innings": 2,
+   "over": 3.6,
+   "txt": "Haris Rauf to Finn Allen, no run, 138.3kph, hard length into the pads, Finn Allen tucks it to mid-wicket and does it off the back foot",
+   "bat": "Finn Allen",
+   "bowl": "Haris Rauf",
+   "tags": [],
+   "ts": 1798712176654
   },
   {
    "k": "2-3.5",
@@ -803,10 +880,10 @@
   {
    "team": "Melbourne Stars",
    "short": "MLS",
-   "runs": 29,
+   "runs": 28,
    "wickets": 1,
-   "overs": 3.5,
-   "rr": 7.57,
+   "overs": 3.3,
+   "rr": 8,
    "batting": [
     {
      "name": "Glenn Maxwell",
@@ -829,11 +906,11 @@
     {
      "name": "Thomas Fraser Rogers",
      "out": "batting",
-     "runs": 13,
-     "balls": 6,
+     "runs": 12,
+     "balls": 4,
      "fours": 3,
      "sixes": 0,
-     "sr": 216.67
+     "sr": 300
     }
    ],
    "bowling": [
@@ -855,11 +932,11 @@
     },
     {
      "name": "Haris Rauf",
-     "overs": 0.5,
+     "overs": 0.3,
      "maidens": 0,
-     "runs": 10,
+     "runs": 9,
      "wickets": 0,
-     "econ": 12
+     "econ": 18
     }
    ],
    "fow": [
