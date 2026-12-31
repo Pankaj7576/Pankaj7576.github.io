@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-31T15:33:03+05:30",
- "generated_ist": "31 Dec, 03:33 PM IST",
+ "generated": "2026-12-31T15:36:05+05:30",
+ "generated_ist": "31 Dec, 03:36 PM IST",
  "match": {
   "id": "167557",
   "label": "ADS vs MLS",
@@ -9,7 +9,7 @@
   "venue": "Adelaide Oval",
   "city": "Adelaide",
   "state": "In Progress",
-  "status": "Melbourne Stars need 162 runs",
+  "status": "Melbourne Stars need 161 runs",
   "start": "1:45 PM",
   "day": "2026-12-31",
   "toss": {
@@ -36,6 +36,28 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798711411374",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Liam Scott, right-arm fast medium, comes into the attack",
+   "bat": "Finn Allen",
+   "bowl": "Liam Scott",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798711411374
+  },
+  {
+   "k": "t-1798711365813",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Seems like Allen has done some damage to his bat, and he'll need a replacement.",
+   "bat": "MLS",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798711365813
+  },
   {
    "k": "t-1798711124801",
    "innings": 2,
@@ -123,6 +145,48 @@
    "tags": [],
    "kind": "text",
    "ts": 1798709558598
+  },
+  {
+   "k": "ov-1",
+   "innings": 2,
+   "over": 1.99,
+   "txt": "Over 1 — Wd 1 0 4 0 0 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 7,
+   "ts": 1798711385580
+  },
+  {
+   "k": "2-1.2",
+   "innings": 2,
+   "over": 1.2,
+   "txt": "Liam Scott to Finn Allen, no run",
+   "bat": "Finn Allen",
+   "bowl": "Liam Scott",
+   "tags": [],
+   "ts": 1798711496320
+  },
+  {
+   "k": "2-1.1",
+   "innings": 2,
+   "over": 1.1,
+   "txt": "Liam Scott to Finn Allen, no run, full and straight on the off, Finn Allen drives it to mid-on but can't find a single",
+   "bat": "Finn Allen",
+   "bowl": "Liam Scott",
+   "tags": [],
+   "ts": 1798711462685
+  },
+  {
+   "k": "2-0.6",
+   "innings": 2,
+   "over": 0.6,
+   "txt": "McAndrew to Finn Allen, 1 run, almost chops on! An incoming delivery on a length at 136.5kph. Allen is flat-footed and stabs at it, and the inside edge narrowly misses the leg stump",
+   "bat": "Finn Allen",
+   "bowl": "Nathan McAndrew",
+   "tags": [],
+   "ts": 1798711385578
   },
   {
    "k": "2-0.5",
@@ -518,6 +582,63 @@
    },
    "batting_team": false,
    "id": 199
+  },
+  {
+   "team": "Melbourne Stars",
+   "short": "MLS",
+   "runs": 7,
+   "wickets": 0,
+   "overs": 1.2,
+   "rr": 5.25,
+   "batting": [
+    {
+     "name": "Glenn Maxwell",
+     "out": "batting",
+     "runs": 1,
+     "balls": 1,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 100
+    },
+    {
+     "name": "Finn Allen",
+     "out": "batting",
+     "runs": 5,
+     "balls": 7,
+     "fours": 1,
+     "sixes": 0,
+     "sr": 71.43
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Nathan McAndrew",
+     "overs": 1,
+     "maidens": 0,
+     "runs": 7,
+     "wickets": 0,
+     "econ": 7
+    },
+    {
+     "name": "Liam Scott",
+     "overs": 0.2,
+     "maidens": 0,
+     "runs": 0,
+     "wickets": 0,
+     "econ": 0
+    }
+   ],
+   "fow": [],
+   "extras": {
+    "byes": 0,
+    "legByes": 0,
+    "noBalls": 0,
+    "penalty": 0,
+    "total": 1,
+    "wides": 1
+   },
+   "batting_team": true,
+   "id": 196
   }
  ],
  "snap": {
