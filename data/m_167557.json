@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-31T16:33:04+05:30",
- "generated_ist": "31 Dec, 04:33 PM IST",
+ "generated": "2026-12-31T16:36:05+05:30",
+ "generated_ist": "31 Dec, 04:36 PM IST",
  "match": {
   "id": "167557",
   "label": "ADS vs MLS",
@@ -9,7 +9,7 @@
   "venue": "Adelaide Oval",
   "city": "Adelaide",
   "state": "In Progress",
-  "status": "Melbourne Stars need 81 runs in 36 balls",
+  "status": "Melbourne Stars need 76 runs in 30 balls",
   "start": "1:45 PM",
   "day": "2026-12-31",
   "toss": {
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798715030787",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Why aren't they taking the Power Surge? Just as I type that, they finally decide to take it!",
+   "bat": "MLS",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798715030787
+  },
   {
    "k": "t-1798714811649",
    "innings": 2,
@@ -400,6 +411,18 @@
    "ts": 1798709558598
   },
   {
+   "k": "ov-15",
+   "innings": 2,
+   "over": 15.99,
+   "txt": "Over 15 — 0 1 1 1 1 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 5,
+   "ts": 1798714977307
+  },
+  {
    "k": "ov-14",
    "innings": 2,
    "over": 14.99,
@@ -410,6 +433,56 @@
    "kind": "over",
    "runs": 4,
    "ts": 1798714750871
+  },
+  {
+   "k": "2-14.6",
+   "innings": 2,
+   "over": 14.6,
+   "txt": "McAndrew to Matthew Spoors, 1 run, to deep square leg",
+   "bat": "Matthew Spoors",
+   "bowl": "Nathan McAndrew",
+   "tags": [],
+   "ts": 1798714977305
+  },
+  {
+   "k": "2-14.5",
+   "innings": 2,
+   "over": 14.5,
+   "txt": "McAndrew to Hilton Cartwright, 1 run, full around off, and Cartwright check-drives it towards long-off for a single. The boundaries are still proving elusive",
+   "bat": "Hilton Cartwright",
+   "bowl": "Nathan McAndrew",
+   "tags": [],
+   "ts": 1798714946914
+  },
+  {
+   "k": "2-14.4",
+   "innings": 2,
+   "over": 14.4,
+   "txt": "McAndrew to Matthew Spoors, 1 run, short of a length at 134.4kph, Matthew Spoors stands tall and carves it to sweeper cover",
+   "bat": "Matthew Spoors",
+   "bowl": "Nathan McAndrew",
+   "tags": [],
+   "ts": 1798714917737
+  },
+  {
+   "k": "2-14.3",
+   "innings": 2,
+   "over": 14.3,
+   "txt": "McAndrew to Hilton Cartwright, 1 run, pace off once again and keeps it away from that arc, Hilton Cartwright reaches out and mistimes it to cover",
+   "bat": "Hilton Cartwright",
+   "bowl": "Nathan McAndrew",
+   "tags": [],
+   "ts": 1798714890189
+  },
+  {
+   "k": "2-14.2",
+   "innings": 2,
+   "over": 14.2,
+   "txt": "McAndrew to Matthew Spoors, 1 run, back of a length and this one is straight, Matthew Spoors tucks it to deep mid-wicket for a single",
+   "bat": "Matthew Spoors",
+   "bowl": "Nathan McAndrew",
+   "tags": [],
+   "ts": 1798714859360
   },
   {
    "k": "2-14.1",
@@ -820,80 +893,6 @@
    "bowl": "Jerrssis Wadia",
    "tags": [],
    "ts": 1798713402951
-  },
-  {
-   "k": "2-8.4",
-   "innings": 2,
-   "over": 8.4,
-   "txt": "Jerrssis Wadia to Blake Macdonald, 1 run, slanting into middle and leg, Blake Macdonald tucks it to square leg",
-   "bat": "Blake Macdonald",
-   "bowl": "Jerrssis Wadia",
-   "tags": [],
-   "ts": 1798713380563
-  },
-  {
-   "k": "2-8.3",
-   "innings": 2,
-   "over": 8.3,
-   "txt": "Jerrssis Wadia to Hilton Cartwright, 1 run, to sweeper cover",
-   "bat": "Hilton Cartwright",
-   "bowl": "Jerrssis Wadia",
-   "tags": [],
-   "ts": 1798713360220
-  },
-  {
-   "k": "2-8.2",
-   "innings": 2,
-   "over": 8.2,
-   "txt": "Jerrssis Wadia to Hilton Cartwright, no run, flatter and quicker on off, Hilton Cartwright goes on the back foot and punches it to cover",
-   "bat": "Hilton Cartwright",
-   "bowl": "Jerrssis Wadia",
-   "tags": [],
-   "ts": 1798713343847
-  },
-  {
-   "k": "2-8.1",
-   "innings": 2,
-   "over": 8.1,
-   "txt": "Jerrssis Wadia to Blake Macdonald, 1 run, angling in, very full on leg stump, driven softly towards long-on",
-   "bat": "Blake Macdonald",
-   "bowl": "Jerrssis Wadia",
-   "tags": [],
-   "ts": 1798713310251
-  },
-  {
-   "k": "ov-7",
-   "innings": 2,
-   "over": 7.99,
-   "txt": "Over 7 — 1 0 0 1 1 W",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 3,
-   "ts": 1798712964583
-  },
-  {
-   "k": "2-7.6",
-   "innings": 2,
-   "over": 7.6,
-   "txt": "Lloyd Pope to Blake Macdonald, 1 run, 89.7kph, leg-lined wrong-un, Blake Macdonald deflects it to deep mid-wicket",
-   "bat": "Blake Macdonald",
-   "bowl": "Lloyd Pope",
-   "tags": [],
-   "ts": 1798713240456
-  },
-  {
-   "k": "2-7.5",
-   "innings": 2,
-   "over": 7.5,
-   "txt": "Lloyd Pope to Macalister Wright, out Lbw!! This is as plumb as it gets, and Wright is gone! Pope is absolutely pumped up. This one skids through off a shortish length and doesn't bounce much. Wright attempts a back-foot swipe across the line but misses, and is struck on the pads right in front. Macalister Wright lbw b Lloyd Pope 7(12)",
-   "bat": "Macalister Wright",
-   "bowl": "Lloyd Pope",
-   "tags": [
-    "W"
-   ],
-   "ts": 1798713150766
   }
  ],
  "posts": [],
@@ -1057,10 +1056,10 @@
   {
    "team": "Melbourne Stars",
    "short": "MLS",
-   "runs": 90,
+   "runs": 92,
    "wickets": 5,
-   "overs": 14.4,
-   "rr": 6.14,
+   "overs": 15,
+   "rr": 6.13,
    "batting": [
     {
      "name": "Glenn Maxwell",
@@ -1101,11 +1100,11 @@
     {
      "name": "Hilton Cartwright",
      "out": "batting",
-     "runs": 22,
-     "balls": 20,
+     "runs": 23,
+     "balls": 21,
      "fours": 0,
      "sixes": 1,
-     "sr": 110
+     "sr": 109.52
     },
     {
      "name": "Blake Macdonald",
@@ -1119,21 +1118,21 @@
     {
      "name": "Matthew Spoors",
      "out": "batting",
-     "runs": 5,
-     "balls": 6,
+     "runs": 6,
+     "balls": 7,
      "fours": 0,
      "sixes": 0,
-     "sr": 83.33
+     "sr": 85.71
     }
    ],
    "bowling": [
     {
      "name": "Nathan McAndrew",
-     "overs": 2.4,
+     "overs": 3,
      "maidens": 0,
-     "runs": 17,
+     "runs": 19,
      "wickets": 0,
-     "econ": 6.4
+     "econ": 6.3
     },
     {
      "name": "Liam Scott",
