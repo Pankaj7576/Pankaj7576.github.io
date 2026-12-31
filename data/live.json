@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-31T15:45:04+05:30",
- "generated_ist": "31 Dec, 03:45 PM IST",
+ "generated": "2026-12-31T15:48:06+05:30",
+ "generated_ist": "31 Dec, 03:48 PM IST",
  "match": {
   "id": "167557",
   "label": "ADS vs MLS",
@@ -9,7 +9,7 @@
   "venue": "Adelaide Oval",
   "city": "Adelaide",
   "state": "In Progress",
-  "status": "Melbourne Stars need 144 runs",
+  "status": "Melbourne Stars need 139 runs",
   "start": "1:45 PM",
   "day": "2026-12-31",
   "toss": {
@@ -190,6 +190,38 @@
    "kind": "over",
    "runs": 7,
    "ts": 1798711924440
+  },
+  {
+   "k": "2-3.5",
+   "innings": 2,
+   "over": 3.5,
+   "txt": "Haris Rauf to Thomas Rogers, 1 run, change up and full on the stumps, Thomas Fraser Rogers",
+   "bat": "Thomas Fraser Rogers",
+   "bowl": "Haris Rauf",
+   "tags": [],
+   "ts": 1798712142022
+  },
+  {
+   "k": "2-3.4",
+   "innings": 2,
+   "over": 3.4,
+   "txt": "Haris Rauf to Thomas Rogers, no run, Thomas Fraser Rogers punches this hard-length delivery angling away towards cover-point, where Stokes dives to his right and makes a good stop",
+   "bat": "Thomas Fraser Rogers",
+   "bowl": "Haris Rauf",
+   "tags": [],
+   "ts": 1798712105709
+  },
+  {
+   "k": "2-3.3",
+   "innings": 2,
+   "over": 3.3,
+   "txt": "Haris Rauf to Thomas Rogers, FOUR, smart batting from Rogers, making excellent use of the crease. He shuffles across and ramps it past short fine leg for four more",
+   "bat": "Thomas Fraser Rogers",
+   "bowl": "Haris Rauf",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798712067838
   },
   {
    "k": "2-3.2",
@@ -771,10 +803,10 @@
   {
    "team": "Melbourne Stars",
    "short": "MLS",
-   "runs": 18,
+   "runs": 29,
    "wickets": 1,
-   "overs": 2.4,
-   "rr": 6.75,
+   "overs": 3.5,
+   "rr": 7.57,
    "batting": [
     {
      "name": "Glenn Maxwell",
@@ -788,30 +820,30 @@
     {
      "name": "Finn Allen",
      "out": "batting",
-     "runs": 12,
-     "balls": 12,
+     "runs": 14,
+     "balls": 15,
      "fours": 2,
      "sixes": 0,
-     "sr": 100
+     "sr": 93.33
     },
     {
      "name": "Thomas Fraser Rogers",
      "out": "batting",
-     "runs": 4,
-     "balls": 2,
-     "fours": 1,
+     "runs": 13,
+     "balls": 6,
+     "fours": 3,
      "sixes": 0,
-     "sr": 200
+     "sr": 216.67
     }
    ],
    "bowling": [
     {
      "name": "Nathan McAndrew",
-     "overs": 1.4,
+     "overs": 2,
      "maidens": 0,
-     "runs": 13,
+     "runs": 14,
      "wickets": 0,
-     "econ": 7.8
+     "econ": 7
     },
     {
      "name": "Liam Scott",
@@ -820,6 +852,14 @@
      "runs": 5,
      "wickets": 1,
      "econ": 5
+    },
+    {
+     "name": "Haris Rauf",
+     "overs": 0.5,
+     "maidens": 0,
+     "runs": 10,
+     "wickets": 0,
+     "econ": 12
     }
    ],
    "fow": [
