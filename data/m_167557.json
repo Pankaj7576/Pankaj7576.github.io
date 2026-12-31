@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-31T16:51:03+05:30",
- "generated_ist": "31 Dec, 04:51 PM IST",
+ "generated": "2026-12-31T16:53:03+05:30",
+ "generated_ist": "31 Dec, 04:53 PM IST",
  "match": {
   "id": "167557",
   "label": "ADS vs MLS",
@@ -8,8 +8,8 @@
   "series": "Big Bash League 2026-27",
   "venue": "Adelaide Oval",
   "city": "Adelaide",
-  "state": "In Progress",
-  "status": "Melbourne Stars need 65 runs in 17 balls",
+  "state": "Complete",
+  "status": "Adelaide Strikers won by 64 runs",
   "start": "1:45 PM",
   "day": "2026-12-31",
   "toss": {
@@ -17,7 +17,7 @@
    "tossWinnerName": "Melbourne Stars",
    "decision": "Bowling"
   },
-  "result": "",
+  "result": "Adelaide Strikers won by 64 runs",
   "team1": "Adelaide Strikers",
   "team2": "Melbourne Stars",
   "team1s": "ADS",
@@ -36,6 +36,28 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798716059630",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "21:50 Local Time, 11:20 GMT, 16:50 IST:",
+   "bat": "MLS",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798716059630
+  },
+  {
+   "k": "t-1798715943105",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Haris Rauf to Peter Siddle, THATS OUT!! Bowled!!",
+   "bat": "Peter Siddle",
+   "bowl": "Haris Rauf",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798715943105
+  },
   {
    "k": "t-1798715822127",
    "innings": 2,
@@ -125,391 +147,6 @@
    "ts": 1798715318746
   },
   {
-   "k": "t-1798715260377",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Haris Rauf to Hilton Cartwright, THATS OUT!! Bowled!!",
-   "bat": "Hilton Cartwright",
-   "bowl": "Haris Rauf",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798715260377
-  },
-  {
-   "k": "t-1798715030787",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Why aren't they taking the Power Surge? Just as I type that, they finally decide to take it!",
-   "bat": "MLS",
-   "bowl": "",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798715030787
-  },
-  {
-   "k": "t-1798714811649",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Nathan McAndrew [2.0-0-14-0] is back into the attack",
-   "bat": "Matthew Spoors",
-   "bowl": "McAndrew",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798714811649
-  },
-  {
-   "k": "t-1798714808865",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "81 needed off 36, and it's looking increasingly tough for the Stars from here",
-   "bat": "MLS",
-   "bowl": "",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798714808865
-  },
-  {
-   "k": "t-1798714623773",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Matthew Spoors, right handed bat, comes to the crease",
-   "bat": "Matthew Spoors",
-   "bowl": "Haris Rauf",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798714623773
-  },
-  {
-   "k": "t-1798714577449",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Haris Rauf to Blake Macdonald, THATS OUT!! Caught!!",
-   "bat": "Blake Macdonald",
-   "bowl": "Haris Rauf",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798714577449
-  },
-  {
-   "k": "t-1798714509152",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Haris Rauf [1.0-0-10-0] is back into the attack",
-   "bat": "Hilton Cartwright",
-   "bowl": "Haris Rauf",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798714509152
-  },
-  {
-   "k": "t-1798714002814",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Lachlan Bangs, comes into the attack",
-   "bat": "Hilton Cartwright",
-   "bowl": "Lachlan Bangs",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798714002814
-  },
-  {
-   "k": "t-1798713829390",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "What is going on here? Seems like a duck has walked onto the field, but the action carries on.",
-   "bat": "MLS",
-   "bowl": "",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798713829390
-  },
-  {
-   "k": "t-1798713764956",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Ben Stokes [1.0-0-3-1] is back into the attack",
-   "bat": "Hilton Cartwright",
-   "bowl": "Stokes",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798713764956
-  },
-  {
-   "k": "t-1798713719227",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Drinks are on the field, and the Stars are struggling in the run chase. They have not only lost wickets but are also going at less than six runs per over. 113 off 60 is certainly gettable, but they will need to up the ante, and the Power Surge will be crucial if they are to get back on track.",
-   "bat": "MLS",
-   "bowl": "",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798713719227
-  },
-  {
-   "k": "t-1798713300801",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Jerrssis Wadia, Left arm orthodox, comes into the attack",
-   "bat": "Blake Macdonald",
-   "bowl": "Jerrssis Wadia",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798713300801
-  },
-  {
-   "k": "t-1798713217297",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Blake Macdonald, right handed bat, comes to the crease",
-   "bat": "Blake Macdonald",
-   "bowl": "Lloyd Pope",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798713217297
-  },
-  {
-   "k": "t-1798713149159",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Lloyd Pope to Macalister Wright, THATS OUT!! Lbw!!",
-   "bat": "Macalister Wright",
-   "bowl": "Lloyd Pope",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798713149159
-  },
-  {
-   "k": "t-1798713037990",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Hilton Cartwright, right handed bat, comes to the crease",
-   "bat": "Macalister Wright",
-   "bowl": "Lloyd Pope",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798713037990
-  },
-  {
-   "k": "t-1798712963995",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Matthew Short to Thomas Rogers, THATS OUT!! Caught!!",
-   "bat": "Thomas Rogers",
-   "bowl": "Matthew Short",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798712963995
-  },
-  {
-   "k": "t-1798712840445",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Matthew Short, right-arm off break, comes into the attack",
-   "bat": "Macalister Wright",
-   "bowl": "Matthew Short",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798712840445
-  },
-  {
-   "k": "t-1798712637350",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Lloyd Pope, right-arm leg break, comes into the attack",
-   "bat": "Thomas Rogers",
-   "bowl": "Lloyd Pope",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798712637350
-  },
-  {
-   "k": "t-1798712428417",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Macalister Wright, right handed bat, comes to the crease",
-   "bat": "Macalister Wright",
-   "bowl": "Stokes",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798712428417
-  },
-  {
-   "k": "t-1798712380486",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Stokes to Finn Allen, THATS OUT!! Lbw!!",
-   "bat": "Finn Allen",
-   "bowl": "Stokes",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798712380486
-  },
-  {
-   "k": "t-1798712323373",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Over the wicket to the right-hander, and there's a massive appeal for LBW! Ben Stokes is confident and has a word with the keeper and Short before they decide to go upstairs for the review.",
-   "bat": "MLS",
-   "bowl": "",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798712323373
-  },
-  {
-   "k": "t-1798712245301",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Ben Stokes, right-arm fast medium, comes into the attack",
-   "bat": "Thomas Rogers",
-   "bowl": "Stokes",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798712245301
-  },
-  {
-   "k": "t-1798711954805",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Haris Rauf, right-arm fast, comes into the attack",
-   "bat": "Finn Allen",
-   "bowl": "Haris Rauf",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798711954805
-  },
-  {
-   "k": "t-1798711615713",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Thomas Fraser Rogers, left handed bat, comes to the crease",
-   "bat": "Thomas Rogers",
-   "bowl": "Liam Scott",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798711615713
-  },
-  {
-   "k": "t-1798711568912",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Liam Scott to Glenn Maxwell, THATS OUT!! Caught!!",
-   "bat": "Glenn Maxwell",
-   "bowl": "Liam Scott",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798711568912
-  },
-  {
-   "k": "t-1798711411374",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Liam Scott, right-arm fast medium, comes into the attack",
-   "bat": "Finn Allen",
-   "bowl": "Liam Scott",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798711411374
-  },
-  {
-   "k": "t-1798711365813",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Seems like Allen has done some damage to his bat, and he'll need a replacement.",
-   "bat": "MLS",
-   "bowl": "",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798711365813
-  },
-  {
-   "k": "t-1798711124801",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Glenn Maxwell and Finn Allen are at the crease. Glenn Maxwell is on strike. McAndrew will open the attack",
-   "bat": "MLS",
-   "bowl": "",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798711124801
-  },
-  {
-   "k": "t-1798710733532",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Time to get the chase underway! The Strikers have a decent total on the board, but they'll need to ensure Finn Allen doesn't get going in the powerplay. The players are ready, and so are we.",
-   "bat": "ADS",
-   "bowl": "",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798710733532
-  },
-  {
-   "k": "t-1798710210312",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "20:13 Local Time, 09:43 GMT, 15:13 IST: For the first time this season, Melbourne Stars have allowed an opposition to breach the 160-run mark, with Mark Chapman's explosive 8-ball 23 providing the late impetus. Adelaide Strikers had two 50+ partnerships, for the first and third wickets, with Ben Stokes anchoring the innings through both phases. However, his dismissal brought Chapman to the crease, and the Kiwi made an immediate impact, injecting some much-needed urgency into the scoring. Liam Scott also played a valuable hand, first in building a partnership with Stokes and then to finish the innings strongly. 167 looks about par on this surface, and the Strikers will back their bowlers to defend it. Back shortly with the chase..",
-   "bat": "ADS",
-   "bowl": "",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798710210312
-  },
-  {
-   "k": "t-1798710154407",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Craig Overton to Liam Scott, THATS OUT!! Caught!!",
-   "bat": "Liam Scott",
-   "bowl": "Craig Overton",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798710154407
-  },
-  {
-   "k": "t-1798709952820",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Craig Overton [3.0-0-21-0] is back into the attack",
-   "bat": "Liam Scott",
-   "bowl": "Craig Overton",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798709952820
-  },
-  {
-   "k": "t-1798709688999",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Peter Siddle [3.0-0-24-2] is back into the attack",
-   "bat": "Jerrssis Wadia",
-   "bowl": "Peter Siddle",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798709688999
-  },
-  {
-   "k": "t-1798709605223",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Jerrssis Wadia, left handed bat, comes to the crease",
-   "bat": "Jerrssis Wadia",
-   "bowl": "Jamie Overton",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798709605223
-  },
-  {
-   "k": "t-1798709558598",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Jamie Overton to Mark Chapman, THATS OUT!! Caught!!",
-   "bat": "Mark Chapman",
-   "bowl": "Jamie Overton",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798709558598
-  },
-  {
    "k": "ov-17",
    "innings": 2,
    "over": 17.99,
@@ -520,6 +157,18 @@
    "kind": "over",
    "runs": 8,
    "ts": 1798715649683
+  },
+  {
+   "k": "2-17.4",
+   "innings": 2,
+   "over": 17.4,
+   "txt": "Haris Rauf to Peter Siddle, out Bowled!! It had to be Haris Rauf! The leg stump goes flying, and Siddle is beaten for pace. The Strikers win by 64 runs! This is rapid and straight, with Siddle stuck inside the crease and unable to get his bat down in time. He's rushed by the pace, and the leg stump is knocked right out of the ground! Peter Siddle b Haris Rauf 0(3)",
+   "bat": "Peter Siddle",
+   "bowl": "Haris Rauf",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798715943742
   },
   {
    "k": "2-17.3",
@@ -535,7 +184,7 @@
    "k": "2-17.2",
    "innings": 2,
    "over": 17.2,
-   "txt": "Haris Rauf to Peter Siddle, no run",
+   "txt": "Haris Rauf to Peter Siddle, no run, fullish on middle, Peter Siddle drives to the left of cover but can't get it past him",
    "bat": "Peter Siddle",
    "bowl": "Haris Rauf",
    "tags": [],
@@ -552,18 +201,6 @@
     "W"
    ],
    "ts": 1798715789211
-  },
-  {
-   "k": "ov-16",
-   "innings": 2,
-   "over": 16.99,
-   "txt": "Over 16 — 2 0 1 0 0 W",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 3,
-   "ts": 1798715262699
   },
   {
    "k": "2-16.6",
@@ -589,7 +226,7 @@
    "k": "2-16.4",
    "innings": 2,
    "over": 16.4,
-   "txt": "Stokes to Craig Overton, out Bowled!! Craig Overton b Stokes 0(1)",
+   "txt": "Stokes to Craig Overton, out Bowled!! Two in two, and Stokes is on a hat-trick! What a game he's having! This is bowled at pace, coming in with the angle and perhaps a hint of nip as well. It also stays a touch low, and Overton fails to get onto the front foot, looking to work it to the leg side. He's struck on the pads, and the ball goes on to destroy the off and middle stumps. Stokes is absolutely pumped up! Craig Overton b Stokes 0(1)",
    "bat": "Craig Overton",
    "bowl": "Ben Stokes",
    "tags": [
@@ -601,7 +238,7 @@
    "k": "2-16.3",
    "innings": 2,
    "over": 16.3,
-   "txt": "Stokes to Matthew Spoors, out Bowled!! The Strikers are completely rattling the Stars here! Spoors is undone by the lack of pace, with this delivery nearly 22kph slower than the previous one. He's early into the shot, swings and misses, and watches his bails light up as the stumps are knocked over. Matthew Spoors b Stokes 15(13) [6s-1]",
+   "txt": "Stokes to Matthew Spoors, out Bowled!! The Strikers are completely rattling the Stars here! Spoors is undone by the lack of pace, with this delivery nearly 22kph slower than the previous one. He's early into the shot, misses, and the ball brushes his back thigh before going on to crash into the stumps. Matthew Spoors b Stokes 15(13) [6s-1]",
    "bat": "Matthew Spoors",
    "bowl": "Ben Stokes",
    "tags": [
@@ -613,7 +250,7 @@
    "k": "2-16.2",
    "innings": 2,
    "over": 16.2,
-   "txt": "Stokes to Matthew Spoors, no run",
+   "txt": "Stokes to Matthew Spoors, no run, Matthew Spoors backs away a long way, looking to go over cover, but misses as the ball goes past leg stump",
    "bat": "Matthew Spoors",
    "bowl": "Ben Stokes",
    "tags": [],
@@ -623,696 +260,14 @@
    "k": "2-16.1",
    "innings": 2,
    "over": 16.1,
-   "txt": "Stokes to Matthew Spoors, SIX, to deep mid-wicket",
+   "txt": "Stokes to Matthew Spoors, SIX, Matthew Spoors needs to find a big one here and he gives himself some room. Stokes follows him with a shortish delivery, but he still manages to get enough on the pull to clear deep mid-wicket",
    "bat": "Matthew Spoors",
    "bowl": "Ben Stokes",
    "tags": [
     "6"
    ],
    "ts": 1798715369041
-  },
-  {
-   "k": "ov-15",
-   "innings": 2,
-   "over": 15.99,
-   "txt": "Over 15 — 0 1 1 1 1 1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 5,
-   "ts": 1798714977307
-  },
-  {
-   "k": "2-15.6",
-   "innings": 2,
-   "over": 15.6,
-   "txt": "Haris Rauf to Hilton Cartwright, out Bowled!! Hilton Cartwright b Haris Rauf 23(24) [6s-1]",
-   "bat": "Hilton Cartwright",
-   "bowl": "Haris Rauf",
-   "tags": [
-    "W"
-   ],
-   "ts": 1798715262697
-  },
-  {
-   "k": "2-15.5",
-   "innings": 2,
-   "over": 15.5,
-   "txt": "Haris Rauf to Hilton Cartwright, no run, this time it's pace on and on a length, skidding through as Cartwright fails to connect with the cut",
-   "bat": "Hilton Cartwright",
-   "bowl": "Haris Rauf",
-   "tags": [],
-   "ts": 1798715222167
-  },
-  {
-   "k": "2-15.4",
-   "innings": 2,
-   "over": 15.4,
-   "txt": "Haris Rauf to Hilton Cartwright, no run, Hilton Cartwrigh punches this hard-length delivery to cover, but there's no single on offer.",
-   "bat": "Hilton Cartwright",
-   "bowl": "Haris Rauf",
-   "tags": [],
-   "ts": 1798715217521
-  },
-  {
-   "k": "2-15.3",
-   "innings": 2,
-   "over": 15.3,
-   "txt": "Haris Rauf to Matthew Spoors, 1 run, to short fine leg",
-   "bat": "Matthew Spoors",
-   "bowl": "Haris Rauf",
-   "tags": [],
-   "ts": 1798715141446
-  },
-  {
-   "k": "2-15.2",
-   "innings": 2,
-   "over": 15.2,
-   "txt": "Haris Rauf to Matthew Spoors, no run, great change of pace, and the length is spot on as well. Spoors swings and misses, undone by the lack of pace and bounce",
-   "bat": "Matthew Spoors",
-   "bowl": "Haris Rauf",
-   "tags": [],
-   "ts": 1798715098121
-  },
-  {
-   "k": "2-15.1",
-   "innings": 2,
-   "over": 15.1,
-   "txt": "Haris Rauf to Matthew Spoors, 2 runs, dropped! A really tough chance, though. This is a half-tracker, and Spoors makes room, frees his arms and carves it to the left of cover-point. The fielder dives and gets a hand to it, but can't hold on",
-   "bat": "Matthew Spoors",
-   "bowl": "Haris Rauf",
-   "tags": [],
-   "ts": 1798715061916
-  },
-  {
-   "k": "ov-14",
-   "innings": 2,
-   "over": 14.99,
-   "txt": "Over 14 — 0 1 W 0 2 1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 4,
-   "ts": 1798714750871
-  },
-  {
-   "k": "2-14.6",
-   "innings": 2,
-   "over": 14.6,
-   "txt": "McAndrew to Matthew Spoors, 1 run, to deep square leg",
-   "bat": "Matthew Spoors",
-   "bowl": "Nathan McAndrew",
-   "tags": [],
-   "ts": 1798714977305
-  },
-  {
-   "k": "2-14.5",
-   "innings": 2,
-   "over": 14.5,
-   "txt": "McAndrew to Hilton Cartwright, 1 run, full around off, and Cartwright check-drives it towards long-off for a single. The boundaries are still proving elusive",
-   "bat": "Hilton Cartwright",
-   "bowl": "Nathan McAndrew",
-   "tags": [],
-   "ts": 1798714946914
-  },
-  {
-   "k": "2-14.4",
-   "innings": 2,
-   "over": 14.4,
-   "txt": "McAndrew to Matthew Spoors, 1 run, short of a length at 134.4kph, Matthew Spoors stands tall and carves it to sweeper cover",
-   "bat": "Matthew Spoors",
-   "bowl": "Nathan McAndrew",
-   "tags": [],
-   "ts": 1798714917737
-  },
-  {
-   "k": "2-14.3",
-   "innings": 2,
-   "over": 14.3,
-   "txt": "McAndrew to Hilton Cartwright, 1 run, pace off once again and keeps it away from that arc, Hilton Cartwright reaches out and mistimes it to cover",
-   "bat": "Hilton Cartwright",
-   "bowl": "Nathan McAndrew",
-   "tags": [],
-   "ts": 1798714890189
-  },
-  {
-   "k": "2-14.2",
-   "innings": 2,
-   "over": 14.2,
-   "txt": "McAndrew to Matthew Spoors, 1 run, back of a length and this one is straight, Matthew Spoors tucks it to deep mid-wicket for a single",
-   "bat": "Matthew Spoors",
-   "bowl": "Nathan McAndrew",
-   "tags": [],
-   "ts": 1798714859360
-  },
-  {
-   "k": "2-14.1",
-   "innings": 2,
-   "over": 14.1,
-   "txt": "McAndrew to Matthew Spoors, no run, pace off, on a length, and Spoors attempts the pull but misses as the ball goes past off stump",
-   "bat": "Matthew Spoors",
-   "bowl": "Nathan McAndrew",
-   "tags": [],
-   "ts": 1798714825293
-  },
-  {
-   "k": "ov-13",
-   "innings": 2,
-   "over": 13.99,
-   "txt": "Over 13 — 6 0 4 1 0 1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 12,
-   "ts": 1798714435866
-  },
-  {
-   "k": "2-13.6",
-   "innings": 2,
-   "over": 13.6,
-   "txt": "Haris Rauf to Matthew Spoors, 1 run, skids through once again off the length, and Spoors is late on the slash, getting an inside edge that narrowly misses the stumps",
-   "bat": "Matthew Spoors",
-   "bowl": "Haris Rauf",
-   "tags": [],
-   "ts": 1798714750869
-  },
-  {
-   "k": "2-13.5",
-   "innings": 2,
-   "over": 13.5,
-   "txt": "Haris Rauf to Matthew Spoors, 2 runs, fullish and straight at the stumps, Spoors whips it to the left of deep backward square leg for a brace",
-   "bat": "Matthew Spoors",
-   "bowl": "Haris Rauf",
-   "tags": [],
-   "ts": 1798714715403
-  },
-  {
-   "k": "2-13.4",
-   "innings": 2,
-   "over": 13.4,
-   "txt": "Haris Rauf to Matthew Spoors, no run, drops it on hard length once again, Matthew Spoors blocks it to cover",
-   "bat": "Matthew Spoors",
-   "bowl": "Haris Rauf",
-   "tags": [],
-   "ts": 1798714676368
-  },
-  {
-   "k": "2-13.3",
-   "innings": 2,
-   "over": 13.3,
-   "txt": "Haris Rauf to Blake Macdonald, out Caught by Harry Nielsen!! Blake Macdonald c Harry Nielsen b Haris Rauf 20(16) [4s-1 6s-1]",
-   "bat": "Blake Macdonald",
-   "bowl": "Haris Rauf",
-   "tags": [
-    "W"
-   ],
-   "ts": 1798714578115
-  },
-  {
-   "k": "2-13.2",
-   "innings": 2,
-   "over": 13.2,
-   "txt": "Haris Rauf to Hilton Cartwright, 1 run, another one on the shorter side outside off, Hilton Cartwright drags the pull to deep mid-wicket for a single",
-   "bat": "Hilton Cartwright",
-   "bowl": "Haris Rauf",
-   "tags": [],
-   "ts": 1798714543748
-  },
-  {
-   "k": "2-13.1",
-   "innings": 2,
-   "over": 13.1,
-   "txt": "Haris Rauf to Hilton Cartwright, no run, short and skids through as Cartwright looks to pull but misses. He's rushed for pace, and the ball goes under his bat",
-   "bat": "Hilton Cartwright",
-   "bowl": "Haris Rauf",
-   "tags": [],
-   "ts": 1798714510889
-  },
-  {
-   "k": "ov-12",
-   "innings": 2,
-   "over": 12.99,
-   "txt": "Over 12 — 1 1 6 1 0 Wd 1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 11,
-   "ts": 1798714191927
-  },
-  {
-   "k": "2-12.6",
-   "innings": 2,
-   "over": 12.6,
-   "txt": "Stokes to Hilton Cartwright, 1 run, to short cover",
-   "bat": "Hilton Cartwright",
-   "bowl": "Stokes",
-   "tags": [],
-   "ts": 1798714435864
-  },
-  {
-   "k": "2-12.5",
-   "innings": 2,
-   "over": 12.5,
-   "txt": "Stokes to Hilton Cartwright, no run",
-   "bat": "Hilton Cartwright",
-   "bowl": "Stokes",
-   "tags": [],
-   "ts": 1798714385307
-  },
-  {
-   "k": "2-12.4",
-   "innings": 2,
-   "over": 12.4,
-   "txt": "Stokes to Blake Macdonald, 1 run, angling in off the hard length, Blake Macdonald tucks it through backward square leg",
-   "bat": "Blake Macdonald",
-   "bowl": "Ben Stokes",
-   "tags": [],
-   "ts": 1798714350220
-  },
-  {
-   "k": "2-12.3",
-   "innings": 2,
-   "over": 12.3,
-   "txt": "Stokes to Blake Macdonald, FOUR, square of the wicket",
-   "bat": "Blake Macdonald",
-   "bowl": "Ben Stokes",
-   "tags": [
-    "4"
-   ],
-   "ts": 1798714311967
   }
  ],
- "posts": [],
- "innings": [
-  {
-   "team": "Adelaide Strikers",
-   "short": "ADS",
-   "runs": 167,
-   "wickets": 5,
-   "overs": 20,
-   "rr": 8.35,
-   "batting": [
-    {
-     "name": "Matthew Short",
-     "out": "b Peter Siddle",
-     "runs": 18,
-     "balls": 15,
-     "fours": 1,
-     "sixes": 1,
-     "sr": 120
-    },
-    {
-     "name": "Ben Stokes",
-     "out": "c Jamie Overton b Peter Siddle",
-     "runs": 59,
-     "balls": 46,
-     "fours": 5,
-     "sixes": 1,
-     "sr": 128.26
-    },
-    {
-     "name": "Mackenzie Harvey",
-     "out": "c and b Matthew Spoors",
-     "runs": 1,
-     "balls": 5,
-     "fours": 0,
-     "sixes": 0,
-     "sr": 20
-    },
-    {
-     "name": "Liam Scott",
-     "out": "c Macalister Wright b Craig Overton",
-     "runs": 49,
-     "balls": 40,
-     "fours": 4,
-     "sixes": 1,
-     "sr": 122.5
-    },
-    {
-     "name": "Mark Chapman",
-     "out": "c Craig Overton b Jamie Overton",
-     "runs": 23,
-     "balls": 8,
-     "fours": 2,
-     "sixes": 2,
-     "sr": 287.5
-    },
-    {
-     "name": "Jerrssis Wadia",
-     "out": "not out",
-     "runs": 9,
-     "balls": 6,
-     "fours": 1,
-     "sixes": 0,
-     "sr": 150
-    }
-   ],
-   "bowling": [
-    {
-     "name": "Glenn Maxwell",
-     "overs": 2,
-     "maidens": 0,
-     "runs": 22,
-     "wickets": 0,
-     "econ": 11
-    },
-    {
-     "name": "Craig Overton",
-     "overs": 4,
-     "maidens": 0,
-     "runs": 31,
-     "wickets": 1,
-     "econ": 7.8
-    },
-    {
-     "name": "Liam Hatcher",
-     "overs": 3,
-     "maidens": 0,
-     "runs": 30,
-     "wickets": 0,
-     "econ": 10
-    },
-    {
-     "name": "Jamie Overton",
-     "overs": 4,
-     "maidens": 0,
-     "runs": 30,
-     "wickets": 1,
-     "econ": 7.5
-    },
-    {
-     "name": "Peter Siddle",
-     "overs": 4,
-     "maidens": 0,
-     "runs": 31,
-     "wickets": 2,
-     "econ": 7.8
-    },
-    {
-     "name": "Matthew Spoors",
-     "overs": 3,
-     "maidens": 0,
-     "runs": 19,
-     "wickets": 1,
-     "econ": 6.3
-    }
-   ],
-   "fow": [
-    {
-     "name": "Matthew Short",
-     "over": 6.3,
-     "runs": 51,
-     "n": 1
-    },
-    {
-     "name": "Mackenzie Harvey",
-     "over": 7.3,
-     "runs": 54,
-     "n": 2
-    },
-    {
-     "name": "Ben Stokes",
-     "over": 15.3,
-     "runs": 114,
-     "n": 3
-    },
-    {
-     "name": "Mark Chapman",
-     "over": 17.5,
-     "runs": 148,
-     "n": 4
-    },
-    {
-     "name": "Liam Scott",
-     "over": 19.6,
-     "runs": 167,
-     "n": 5
-    }
-   ],
-   "extras": {
-    "byes": 0,
-    "legByes": 4,
-    "noBalls": 0,
-    "penalty": 0,
-    "total": 8,
-    "wides": 4
-   },
-   "batting_team": false,
-   "id": 199
-  },
-  {
-   "team": "Melbourne Stars",
-   "short": "MLS",
-   "runs": 103,
-   "wickets": 9,
-   "overs": 17.2,
-   "rr": 5.94,
-   "batting": [
-    {
-     "name": "Glenn Maxwell",
-     "out": "c Mackenzie Harvey b Liam Scott",
-     "runs": 1,
-     "balls": 2,
-     "fours": 0,
-     "sixes": 0,
-     "sr": 50
-    },
-    {
-     "name": "Finn Allen",
-     "out": "lbw b Stokes",
-     "runs": 14,
-     "balls": 17,
-     "fours": 2,
-     "sixes": 0,
-     "sr": 82.35
-    },
-    {
-     "name": "Thomas Fraser Rogers",
-     "out": "c Mark Chapman b Matthew Short",
-     "runs": 19,
-     "balls": 15,
-     "fours": 3,
-     "sixes": 0,
-     "sr": 126.67
-    },
-    {
-     "name": "Macalister Wright",
-     "out": "lbw b Lloyd Pope",
-     "runs": 7,
-     "balls": 12,
-     "fours": 0,
-     "sixes": 0,
-     "sr": 58.33
-    },
-    {
-     "name": "Hilton Cartwright",
-     "out": "b Haris Rauf",
-     "runs": 23,
-     "balls": 24,
-     "fours": 0,
-     "sixes": 1,
-     "sr": 95.83
-    },
-    {
-     "name": "Blake Macdonald",
-     "out": "c Harry Nielsen b Haris Rauf",
-     "runs": 20,
-     "balls": 16,
-     "fours": 1,
-     "sixes": 1,
-     "sr": 125
-    },
-    {
-     "name": "Matthew Spoors",
-     "out": "b Stokes",
-     "runs": 15,
-     "balls": 13,
-     "fours": 0,
-     "sixes": 1,
-     "sr": 115.38
-    },
-    {
-     "name": "Jamie Overton",
-     "out": "lbw b Haris Rauf",
-     "runs": 1,
-     "balls": 2,
-     "fours": 0,
-     "sixes": 0,
-     "sr": 50
-    },
-    {
-     "name": "Craig Overton",
-     "out": "b Stokes",
-     "runs": 0,
-     "balls": 1,
-     "fours": 0,
-     "sixes": 0,
-     "sr": 0
-    },
-    {
-     "name": "Liam Hatcher",
-     "out": "batting",
-     "runs": 1,
-     "balls": 1,
-     "fours": 0,
-     "sixes": 0,
-     "sr": 100
-    },
-    {
-     "name": "Peter Siddle",
-     "out": "batting",
-     "runs": 0,
-     "balls": 1,
-     "fours": 0,
-     "sixes": 0,
-     "sr": 0
-    }
-   ],
-   "bowling": [
-    {
-     "name": "Nathan McAndrew",
-     "overs": 3,
-     "maidens": 0,
-     "runs": 19,
-     "wickets": 0,
-     "econ": 6.3
-    },
-    {
-     "name": "Liam Scott",
-     "overs": 1,
-     "maidens": 0,
-     "runs": 5,
-     "wickets": 1,
-     "econ": 5
-    },
-    {
-     "name": "Haris Rauf",
-     "overs": 3.2,
-     "maidens": 0,
-     "runs": 17,
-     "wickets": 3,
-     "econ": 5.1
-    },
-    {
-     "name": "Ben Stokes",
-     "overs": 4,
-     "maidens": 0,
-     "runs": 28,
-     "wickets": 3,
-     "econ": 7
-    },
-    {
-     "name": "Lloyd Pope",
-     "overs": 3,
-     "maidens": 0,
-     "runs": 14,
-     "wickets": 1,
-     "econ": 4.7
-    },
-    {
-     "name": "Matthew Short",
-     "overs": 1,
-     "maidens": 0,
-     "runs": 3,
-     "wickets": 1,
-     "econ": 3
-    },
-    {
-     "name": "Jerrssis Wadia",
-     "overs": 1,
-     "maidens": 0,
-     "runs": 6,
-     "wickets": 0,
-     "econ": 6
-    },
-    {
-     "name": "Lachlan Bangs",
-     "overs": 1,
-     "maidens": 0,
-     "runs": 11,
-     "wickets": 0,
-     "econ": 11
-    }
-   ],
-   "fow": [
-    {
-     "name": "Glenn Maxwell",
-     "over": 1.4,
-     "runs": 8,
-     "n": 1
-    },
-    {
-     "name": "Finn Allen",
-     "over": 4.2,
-     "runs": 30,
-     "n": 2
-    },
-    {
-     "name": "Thomas Fraser Rogers",
-     "over": 6.6,
-     "runs": 41,
-     "n": 3
-    },
-    {
-     "name": "Macalister Wright",
-     "over": 7.5,
-     "runs": 43,
-     "n": 4
-    },
-    {
-     "name": "Blake Macdonald",
-     "over": 13.3,
-     "runs": 84,
-     "n": 5
-    },
-    {
-     "name": "Hilton Cartwright",
-     "over": 15.6,
-     "runs": 95,
-     "n": 6
-    },
-    {
-     "name": "Matthew Spoors",
-     "over": 16.3,
-     "runs": 101,
-     "n": 7
-    },
-    {
-     "name": "Craig Overton",
-     "over": 16.4,
-     "runs": 101,
-     "n": 8
-    },
-    {
-     "name": "Jamie Overton",
-     "over": 17.1,
-     "runs": 103,
-     "n": 9
-    }
-   ],
-   "extras": {
-    "byes": 0,
-    "legByes": 0,
-    "noBalls": 0,
-    "penalty": 0,
-    "total": 2,
-    "wides": 2
-   },
-   "batting_team": true,
-   "id": 196
-  }
- ],
- "snap": {
-  "striker": null,
-  "nonstriker": null,
-  "bowler": null,
-  "crr": null,
-  "rrr": null,
-  "target": null,
-  "partnership": null
- }
+ "posts": []
 }
