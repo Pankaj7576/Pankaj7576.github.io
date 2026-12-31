@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-31T16:48:05+05:30",
- "generated_ist": "31 Dec, 04:48 PM IST",
+ "generated": "2026-12-31T16:51:03+05:30",
+ "generated_ist": "31 Dec, 04:51 PM IST",
  "match": {
   "id": "167557",
   "label": "ADS vs MLS",
@@ -9,7 +9,7 @@
   "venue": "Adelaide Oval",
   "city": "Adelaide",
   "state": "In Progress",
-  "status": "Melbourne Stars need 65 runs in 16 balls",
+  "status": "Melbourne Stars need 65 runs in 17 balls",
   "start": "1:45 PM",
   "day": "2026-12-31",
   "toss": {
@@ -522,6 +522,16 @@
    "ts": 1798715649683
   },
   {
+   "k": "2-17.3",
+   "innings": 2,
+   "over": 17.3,
+   "txt": "Haris Rauf to Peter Siddle, no run, Siddle backs away as Rauf goes short and wide, and the right-hander drags it back towards the bowler",
+   "bat": "Peter Siddle",
+   "bowl": "Haris Rauf",
+   "tags": [],
+   "ts": 1798715908763
+  },
+  {
    "k": "2-17.2",
    "innings": 2,
    "over": 17.2,
@@ -894,16 +904,6 @@
     "4"
    ],
    "ts": 1798714311967
-  },
-  {
-   "k": "2-12.2",
-   "innings": 2,
-   "over": 12.2,
-   "txt": "Stokes to Blake Macdonald, no run, opens the bat facce and steers it straight to the man at point",
-   "bat": "Blake Macdonald",
-   "bowl": "Ben Stokes",
-   "tags": [],
-   "ts": 1798714277466
   }
  ],
  "posts": [],
@@ -1069,8 +1069,8 @@
    "short": "MLS",
    "runs": 103,
    "wickets": 9,
-   "overs": 17.1,
-   "rr": 6,
+   "overs": 17.2,
+   "rr": 5.94,
    "batting": [
     {
      "name": "Glenn Maxwell",
@@ -1161,6 +1161,15 @@
      "fours": 0,
      "sixes": 0,
      "sr": 100
+    },
+    {
+     "name": "Peter Siddle",
+     "out": "batting",
+     "runs": 0,
+     "balls": 1,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 0
     }
    ],
    "bowling": [
@@ -1182,11 +1191,11 @@
     },
     {
      "name": "Haris Rauf",
-     "overs": 3.1,
+     "overs": 3.2,
      "maidens": 0,
      "runs": 17,
      "wickets": 3,
-     "econ": 5.4
+     "econ": 5.1
     },
     {
      "name": "Ben Stokes",
