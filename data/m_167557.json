@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-31T16:00:07+05:30",
- "generated_ist": "31 Dec, 04:00 PM IST",
+ "generated": "2026-12-31T16:03:04+05:30",
+ "generated_ist": "31 Dec, 04:03 PM IST",
  "match": {
   "id": "167557",
   "label": "ADS vs MLS",
@@ -9,7 +9,7 @@
   "venue": "Adelaide Oval",
   "city": "Adelaide",
   "state": "In Progress",
-  "status": "Melbourne Stars need 129 runs in 82 balls",
+  "status": "Melbourne Stars need 125 runs in 74 balls",
   "start": "1:45 PM",
   "day": "2026-12-31",
   "toss": {
@@ -36,6 +36,28 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798713037990",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Hilton Cartwright, right handed bat, comes to the crease",
+   "bat": "Macalister Wright",
+   "bowl": "Lloyd Pope",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798713037990
+  },
+  {
+   "k": "t-1798712963995",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Matthew Short to Thomas Rogers, THATS OUT!! Caught!!",
+   "bat": "Thomas Rogers",
+   "bowl": "Matthew Short",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798712963995
+  },
   {
    "k": "t-1798712840445",
    "innings": 2,
@@ -246,6 +268,58 @@
    "ts": 1798709558598
   },
   {
+   "k": "ov-7",
+   "innings": 2,
+   "over": 7.99,
+   "txt": "Over 7 — 1 0 0 1 1 W",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 3,
+   "ts": 1798712964583
+  },
+  {
+   "k": "2-7.4",
+   "innings": 2,
+   "over": 7.4,
+   "txt": "Lloyd Pope to Macalister Wright, no run",
+   "bat": "Macalister Wright",
+   "bowl": "Lloyd Pope",
+   "tags": [],
+   "ts": 1798713120953
+  },
+  {
+   "k": "2-7.3",
+   "innings": 2,
+   "over": 7.3,
+   "txt": "Lloyd Pope to Macalister Wright, no run",
+   "bat": "Macalister Wright",
+   "bowl": "Lloyd Pope",
+   "tags": [],
+   "ts": 1798713104744
+  },
+  {
+   "k": "2-7.2",
+   "innings": 2,
+   "over": 7.2,
+   "txt": "Lloyd Pope to Hilton Cartwright, 1 run, flatter on the stumps, Hilton Cartwright rocks back and knocks it to long on for a single",
+   "bat": "Hilton Cartwright",
+   "bowl": "Lloyd Pope",
+   "tags": [],
+   "ts": 1798713096269
+  },
+  {
+   "k": "2-7.1",
+   "innings": 2,
+   "over": 7.1,
+   "txt": "Lloyd Pope to Macalister Wright, 1 run, floated closer to the batter with some drift, Macalister Wright is forward and drives it to long-off",
+   "bat": "Macalister Wright",
+   "bowl": "Lloyd Pope",
+   "tags": [],
+   "ts": 1798713051427
+  },
+  {
    "k": "ov-6",
    "innings": 2,
    "over": 6.99,
@@ -256,6 +330,18 @@
    "kind": "over",
    "runs": 6,
    "ts": 1798712780148
+  },
+  {
+   "k": "2-6.6",
+   "innings": 2,
+   "over": 6.6,
+   "txt": "Matthew Short to Thomas Rogers, out Caught by Mark Chapman at !! Thomas Rogers c Mark Chapman b Matthew Short 19(15) [4s-3]",
+   "bat": "Thomas Fraser Rogers",
+   "bowl": "Matthew Short",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798712964581
   },
   {
    "k": "2-6.5",
@@ -806,90 +892,6 @@
    "bowl": "Craig Overton",
    "tags": [],
    "ts": 1798710050002
-  },
-  {
-   "k": "1-19.2",
-   "innings": 1,
-   "over": 19.2,
-   "txt": "Craig Overton to Liam Scott, 1 run, 112.8ks off-pace delivery, Scott drives wide of long-off and calls for two, the pair don't get it",
-   "bat": "Liam Scott",
-   "bowl": "Craig Overton",
-   "tags": [],
-   "ts": 1798710015582
-  },
-  {
-   "k": "1-19.1",
-   "innings": 1,
-   "over": 19.1,
-   "txt": "Craig Overton to Liam Scott, SIX, that's a perfect start to the final over. Slower delivery and Scott has dispatched it into the crowd. He picked it early and heaved it over deep square leg. That traveled a long way..",
-   "bat": "Liam Scott",
-   "bowl": "Craig Overton",
-   "tags": [
-    "6"
-   ],
-   "ts": 1798709971826
-  },
-  {
-   "k": "ov-18",
-   "innings": 1,
-   "over": 18.99,
-   "txt": "Over 18 — 4 Wd Wd 1 1 1 W 1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 10,
-   "ts": 1798709648485
-  },
-  {
-   "k": "1-18.6",
-   "innings": 1,
-   "over": 18.6,
-   "txt": "Peter Siddle to Liam Scott, 1 run, slower ball on off, Scott miscues the lofted drive and the ball lands well short of long-on",
-   "bat": "Liam Scott",
-   "bowl": "Peter Siddle",
-   "tags": [],
-   "ts": 1798709895306
-  },
-  {
-   "k": "1-18.5",
-   "innings": 1,
-   "over": 18.5,
-   "txt": "Peter Siddle to Liam Scott, no run, off-pace delivery, Scott does not spot it and is through the shot early. The ball misses off-stump by a whisker",
-   "bat": "Liam Scott",
-   "bowl": "Peter Siddle",
-   "tags": [],
-   "ts": 1798709857827
-  },
-  {
-   "k": "1-18.4",
-   "innings": 1,
-   "over": 18.4,
-   "txt": "Peter Siddle to Jerrssis Wadia, 1 run, full toss around off, Wadia mistimes the big hit and the ball balloons towards mid-off",
-   "bat": "Jerrssis Wadia",
-   "bowl": "Peter Siddle",
-   "tags": [],
-   "ts": 1798709827473
-  },
-  {
-   "k": "1-18.3",
-   "innings": 1,
-   "over": 18.3,
-   "txt": "Peter Siddle to Liam Scott, leg byes, 1 run, angled in, Scott misses the help-along and the ball deflects of the thigh pad",
-   "bat": "Liam Scott",
-   "bowl": "Peter Siddle",
-   "tags": [],
-   "ts": 1798709796651
-  },
-  {
-   "k": "1-18.2",
-   "innings": 1,
-   "over": 18.2,
-   "txt": "Peter Siddle to Jerrssis Wadia, 1 run, back of a length delivery, Wadia mistimes the pull through mid-wicket",
-   "bat": "Jerrssis Wadia",
-   "bowl": "Peter Siddle",
-   "tags": [],
-   "ts": 1798709747208
   }
  ],
  "posts": [],
@@ -1054,9 +1056,9 @@
    "team": "Melbourne Stars",
    "short": "MLS",
    "runs": 41,
-   "wickets": 2,
-   "overs": 6.5,
-   "rr": 6,
+   "wickets": 3,
+   "overs": 7,
+   "rr": 5.86,
    "batting": [
     {
      "name": "Glenn Maxwell",
@@ -1078,12 +1080,12 @@
     },
     {
      "name": "Thomas Fraser Rogers",
-     "out": "batting",
+     "out": "c Mark Chapman b Matthew Short",
      "runs": 19,
-     "balls": 14,
+     "balls": 15,
      "fours": 3,
      "sixes": 0,
-     "sr": 135.71
+     "sr": 126.67
     },
     {
      "name": "Macalister Wright",
@@ -1138,11 +1140,11 @@
     },
     {
      "name": "Matthew Short",
-     "overs": 0.5,
+     "overs": 1,
      "maidens": 0,
      "runs": 3,
-     "wickets": 0,
-     "econ": 3.6
+     "wickets": 1,
+     "econ": 3
     }
    ],
    "fow": [
@@ -1157,6 +1159,12 @@
      "over": 4.2,
      "runs": 30,
      "n": 2
+    },
+    {
+     "name": "Thomas Fraser Rogers",
+     "over": 6.6,
+     "runs": 41,
+     "n": 3
     }
    ],
    "extras": {
