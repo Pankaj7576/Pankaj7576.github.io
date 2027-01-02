@@ -1,6 +1,6 @@
 {
- "generated": "2027-01-02T15:42:13+05:30",
- "generated_ist": "02 Jan, 03:42 PM IST",
+ "generated": "2027-01-02T15:45:07+05:30",
+ "generated_ist": "02 Jan, 03:45 PM IST",
  "match": {
   "id": "166447",
   "label": "UP vs MUM",
@@ -9,7 +9,7 @@
   "venue": "Dr PVG Raju ACA Sports Complex",
   "city": "Vizianagaram, Andhra Pradesh",
   "state": "In Progress",
-  "status": "Mumbai need 21 runs in 65 balls",
+  "status": "Mumbai need 19 runs in 60 balls",
   "start": "8:30 AM",
   "day": "2027-01-02",
   "toss": {
@@ -125,6 +125,18 @@
    "ts": 1798883690710
   },
   {
+   "k": "ov-40",
+   "innings": 2,
+   "over": 40.99,
+   "txt": "Over 40 — 1 0 0 1 1 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 3,
+   "ts": 1798884806808
+  },
+  {
    "k": "ov-39",
    "innings": 2,
    "over": 39.99,
@@ -135,6 +147,56 @@
    "kind": "over",
    "runs": 12,
    "ts": 1798884529922
+  },
+  {
+   "k": "2-39.6",
+   "innings": 2,
+   "over": 39.6,
+   "txt": "Prashant Veer to Shivam Dube, no run, in the blockhole again. Shivam Dube squeezes it out to the left of Prashant Veer",
+   "bat": "Shivam Dube",
+   "bowl": "Prashant Veer",
+   "tags": [],
+   "ts": 1798884806806
+  },
+  {
+   "k": "2-39.5",
+   "innings": 2,
+   "over": 39.5,
+   "txt": "Prashant Veer to Musheer Khan, 1 run, too full from Prashant Veer. Pushed down to long-on",
+   "bat": "Musheer Khan",
+   "bowl": "Prashant Veer",
+   "tags": [],
+   "ts": 1798884772937
+  },
+  {
+   "k": "2-39.4",
+   "innings": 2,
+   "over": 39.4,
+   "txt": "Prashant Veer to Shivam Dube, 1 run, tosses it up on middle and leg. Driven down to long-on",
+   "bat": "Shivam Dube",
+   "bowl": "Prashant Veer",
+   "tags": [],
+   "ts": 1798884740424
+  },
+  {
+   "k": "2-39.3",
+   "innings": 2,
+   "over": 39.3,
+   "txt": "Prashant Veer to Shivam Dube, no run, seam up delivery across the left-hander. Shivam Dube defends it to covers",
+   "bat": "Shivam Dube",
+   "bowl": "Prashant Veer",
+   "tags": [],
+   "ts": 1798884704927
+  },
+  {
+   "k": "2-39.2",
+   "innings": 2,
+   "over": 39.2,
+   "txt": "Prashant Veer to Shivam Dube, no run, yorker to welcome Shivam Dube, who digs it out back to Prashant Veer",
+   "bat": "Shivam Dube",
+   "bowl": "Prashant Veer",
+   "tags": [],
+   "ts": 1798884683485
   },
   {
    "k": "2-39.1",
@@ -686,10 +748,10 @@
   {
    "team": "Mumbai",
    "short": "MUM",
-   "runs": 306,
+   "runs": 309,
    "wickets": 4,
-   "overs": 39,
-   "rr": 7.85,
+   "overs": 40,
+   "rr": 7.73,
    "batting": [
     {
      "name": "Yashasvi Jaiswal",
@@ -721,11 +783,11 @@
     {
      "name": "Musheer Khan",
      "out": "batting",
-     "runs": 39,
-     "balls": 37,
+     "runs": 41,
+     "balls": 39,
      "fours": 2,
      "sixes": 2,
-     "sr": 105.41
+     "sr": 105.13
     },
     {
      "name": "Sarfaraz Khan",
@@ -735,6 +797,15 @@
      "fours": 5,
      "sixes": 6,
      "sr": 194.12
+    },
+    {
+     "name": "Shivam Dube",
+     "out": "batting",
+     "runs": 1,
+     "balls": 4,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 25
     }
    ],
    "bowling": [
@@ -788,11 +859,11 @@
     },
     {
      "name": "Prashant Veer",
-     "overs": 7,
+     "overs": 8,
      "maidens": 0,
-     "runs": 52,
+     "runs": 55,
      "wickets": 2,
-     "econ": 7.4
+     "econ": 6.9
     }
    ],
    "fow": [

@@ -1,6 +1,6 @@
 {
- "generated": "2027-01-02T15:42:11+05:30",
- "generated_ist": "02 Jan, 03:42 PM IST",
+ "generated": "2027-01-02T15:45:06+05:30",
+ "generated_ist": "02 Jan, 03:45 PM IST",
  "match": {
   "id": "166437",
   "label": "CG vs VID",
@@ -9,7 +9,7 @@
   "venue": "ACA-VDCA Cricket Stadium",
   "city": "Visakhapatnam",
   "state": "In Progress",
-  "status": "Vidarbha need 35 runs in 52 balls",
+  "status": "Vidarbha need 33 runs in 48 balls",
   "start": "8:30 AM",
   "day": "2027-01-02",
   "toss": {
@@ -81,6 +81,18 @@
    "ts": 1798883560695
   },
   {
+   "k": "ov-42",
+   "innings": 2,
+   "over": 42.99,
+   "txt": "Over 42 — 0 2 0 1 0 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 4,
+   "ts": 1798884826436
+  },
+  {
    "k": "ov-41",
    "innings": 2,
    "over": 41.99,
@@ -91,6 +103,46 @@
    "kind": "over",
    "runs": 6,
    "ts": 1798884527495
+  },
+  {
+   "k": "2-41.6",
+   "innings": 2,
+   "over": 41.6,
+   "txt": "Vijay Yadav to Yash Rathod, 1 run, on the shorter side as Yash Rathod pulls it to deep square leg",
+   "bat": "Yash Rathod",
+   "bowl": "Vijay Yadav",
+   "tags": [],
+   "ts": 1798884826434
+  },
+  {
+   "k": "2-41.5",
+   "innings": 2,
+   "over": 41.5,
+   "txt": "Vijay Yadav to Yash Rathod, no run, short of a length around off, dragged to mid-wicket by Yash Rathod",
+   "bat": "Yash Rathod",
+   "bowl": "Vijay Yadav",
+   "tags": [],
+   "ts": 1798884791592
+  },
+  {
+   "k": "2-41.4",
+   "innings": 2,
+   "over": 41.4,
+   "txt": "Vijay Yadav to Danish Malewar, 1 run, good length delivery outside off, punched through cover for one",
+   "bat": "Danish Malewar",
+   "bowl": "Vijay Yadav",
+   "tags": [],
+   "ts": 1798884739505
+  },
+  {
+   "k": "2-41.3",
+   "innings": 2,
+   "over": 41.3,
+   "txt": "Vijay Yadav to Danish Malewar, no run, short ball down the leg-side, Danish Malewar lets it go",
+   "bat": "Danish Malewar",
+   "bowl": "Vijay Yadav",
+   "tags": [],
+   "ts": 1798884689811
   },
   {
    "k": "2-41.2",
@@ -619,19 +671,19 @@
   {
    "team": "Vidarbha",
    "short": "VID",
-   "runs": 224,
+   "runs": 228,
    "wickets": 2,
-   "overs": 41.1,
-   "rr": 5.44,
+   "overs": 42,
+   "rr": 5.43,
    "batting": [
     {
      "name": "Danish Malewar",
      "out": "batting",
-     "runs": 102,
-     "balls": 125,
+     "runs": 105,
+     "balls": 128,
      "fours": 11,
      "sixes": 0,
-     "sr": 81.6
+     "sr": 82.03
     },
     {
      "name": "Aman Mokhade",
@@ -654,11 +706,11 @@
     {
      "name": "Yash Rathod",
      "out": "batting",
-     "runs": 12,
-     "balls": 15,
+     "runs": 13,
+     "balls": 17,
      "fours": 0,
      "sixes": 0,
-     "sr": 80
+     "sr": 76.47
     }
    ],
    "bowling": [
@@ -688,11 +740,11 @@
     },
     {
      "name": "Vijay Yadav",
-     "overs": 3.1,
+     "overs": 4,
      "maidens": 0,
-     "runs": 20,
+     "runs": 24,
      "wickets": 0,
-     "econ": 6.3
+     "econ": 6
     },
     {
      "name": "Ajay Jadav Mandal",
