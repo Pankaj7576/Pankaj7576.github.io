@@ -1,6 +1,6 @@
 {
- "generated": "2027-01-02T15:33:06+05:30",
- "generated_ist": "02 Jan, 03:33 PM IST",
+ "generated": "2027-01-02T15:36:09+05:30",
+ "generated_ist": "02 Jan, 03:36 PM IST",
  "match": {
   "id": "166447",
   "label": "UP vs MUM",
@@ -9,7 +9,7 @@
   "venue": "Dr PVG Raju ACA Sports Complex",
   "city": "Vizianagaram, Andhra Pradesh",
   "state": "In Progress",
-  "status": "Mumbai need 37 runs in 76 balls",
+  "status": "Mumbai need 34 runs in 72 balls",
   "start": "8:30 AM",
   "day": "2027-01-02",
   "toss": {
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798884035601",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Most individual 100s in a VHT season5 - Narayan Jagadeesan (Tamil Nadu), 2022/235 - Karun Nair (Vidarbha), 2024/255 - Aman Mokhade (Vidarbha), 2025/26 5 - Nikin Jose (Karnataka), 2026/27*5 - Yashasvi Jaiswal (Mumbai), 2026/27*",
+   "bat": "MUM",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798884035601
+  },
   {
    "k": "t-1798884032305",
    "innings": 2,
@@ -103,6 +114,18 @@
    "ts": 1798874230785
   },
   {
+   "k": "ov-38",
+   "innings": 2,
+   "over": 38.99,
+   "txt": "Over 38 — 4 0 0 1 1 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 7,
+   "ts": 1798884261982
+  },
+  {
    "k": "ov-37",
    "innings": 2,
    "over": 37.99,
@@ -113,6 +136,46 @@
    "kind": "over",
    "runs": 16,
    "ts": 1798883943566
+  },
+  {
+   "k": "2-37.6",
+   "innings": 2,
+   "over": 37.6,
+   "txt": "Karan Choudhary to Sarfaraz Khan, 1 run, banged down the ground. Can't find the gap. Long-on tides up",
+   "bat": "Sarfaraz Khan",
+   "bowl": "Karan Choudhary",
+   "tags": [],
+   "ts": 1798884261980
+  },
+  {
+   "k": "2-37.5",
+   "innings": 2,
+   "over": 37.5,
+   "txt": "Karan Choudhary to Musheer Khan, 1 run, fuller and outside off, driven along the ground through to sweeper cover",
+   "bat": "Musheer Khan",
+   "bowl": "Karan Choudhary",
+   "tags": [],
+   "ts": 1798884225561
+  },
+  {
+   "k": "2-37.4",
+   "innings": 2,
+   "over": 37.4,
+   "txt": "Karan Choudhary to Sarfaraz Khan, 1 run, shortish and on middle. Pulled to deep mid-wicket",
+   "bat": "Sarfaraz Khan",
+   "bowl": "Karan Choudhary",
+   "tags": [],
+   "ts": 1798884192164
+  },
+  {
+   "k": "2-37.3",
+   "innings": 2,
+   "over": 37.3,
+   "txt": "Karan Choudhary to Sarfaraz Khan, no run, beaten on the outside edge. This one held its line outside off. Sarfaraz Khan plays down the wrong line and beaten",
+   "bat": "Sarfaraz Khan",
+   "bowl": "Karan Choudhary",
+   "tags": [],
+   "ts": 1798884140523
   },
   {
    "k": "2-37.2",
@@ -744,10 +807,10 @@
   {
    "team": "Mumbai",
    "short": "MUM",
-   "runs": 291,
+   "runs": 294,
    "wickets": 3,
-   "overs": 37.1,
-   "rr": 7.83,
+   "overs": 38,
+   "rr": 7.74,
    "batting": [
     {
      "name": "Yashasvi Jaiswal",
@@ -779,20 +842,20 @@
     {
      "name": "Musheer Khan",
      "out": "batting",
-     "runs": 37,
-     "balls": 35,
+     "runs": 38,
+     "balls": 36,
      "fours": 2,
      "sixes": 2,
-     "sr": 105.71
+     "sr": 105.56
     },
     {
      "name": "Sarfaraz Khan",
      "out": "batting",
-     "runs": 53,
-     "balls": 25,
+     "runs": 55,
+     "balls": 29,
      "fours": 4,
      "sixes": 5,
-     "sr": 212
+     "sr": 189.66
     }
    ],
    "bowling": [
@@ -806,11 +869,11 @@
     },
     {
      "name": "Karan Choudhary",
-     "overs": 6.1,
+     "overs": 7,
      "maidens": 1,
-     "runs": 51,
+     "runs": 54,
      "wickets": 0,
-     "econ": 8.3
+     "econ": 7.7
     },
     {
      "name": "Kartik Yadav",

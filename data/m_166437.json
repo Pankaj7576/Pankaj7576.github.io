@@ -1,6 +1,6 @@
 {
- "generated": "2027-01-02T15:33:05+05:30",
- "generated_ist": "02 Jan, 03:33 PM IST",
+ "generated": "2027-01-02T15:36:08+05:30",
+ "generated_ist": "02 Jan, 03:36 PM IST",
  "match": {
   "id": "166437",
   "label": "CG vs VID",
@@ -9,7 +9,7 @@
   "venue": "ACA-VDCA Cricket Stadium",
   "city": "Visakhapatnam",
   "state": "In Progress",
-  "status": "Vidarbha need 48 runs in 67 balls",
+  "status": "Vidarbha need 45 runs in 62 balls",
   "start": "8:30 AM",
   "day": "2027-01-02",
   "toss": {
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798884156752",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Vikalp Tiwari [3.0-0-21-0] is back into the attack",
+   "bat": "Yash Rathod",
+   "bowl": "Vikalp Tiwari",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798884156752
+  },
   {
    "k": "t-1798883560695",
    "innings": 2,
@@ -113,6 +124,46 @@
    "kind": "over",
    "runs": 4,
    "ts": 1798884119463
+  },
+  {
+   "k": "2-39.4",
+   "innings": 2,
+   "over": 39.4,
+   "txt": "Vikalp Tiwari to Yash Rathod, 1 run, drifting on the pads, nudged to square leg for one",
+   "bat": "Yash Rathod",
+   "bowl": "Vikalp Tiwari",
+   "tags": [],
+   "ts": 1798884222491
+  },
+  {
+   "k": "2-39.3",
+   "innings": 2,
+   "over": 39.3,
+   "txt": "Vikalp Tiwari to Danish Malewar, 1 run, eased to long-off by Danish Malewar for a single",
+   "bat": "Danish Malewar",
+   "bowl": "Vikalp Tiwari",
+   "tags": [],
+   "ts": 1798884203023
+  },
+  {
+   "k": "2-39.2",
+   "innings": 2,
+   "over": 39.2,
+   "txt": "Vikalp Tiwari to Danish Malewar, no run, flicked towards mid-wicket by Danish Malewar",
+   "bat": "Danish Malewar",
+   "bowl": "Vikalp Tiwari",
+   "tags": [],
+   "ts": 1798884185561
+  },
+  {
+   "k": "2-39.1",
+   "innings": 2,
+   "over": 39.1,
+   "txt": "Vikalp Tiwari to Yash Rathod, 1 run, pushed to long-on for a single",
+   "bat": "Yash Rathod",
+   "bowl": "Vikalp Tiwari",
+   "tags": [],
+   "ts": 1798884160699
   },
   {
    "k": "ov-38",
@@ -807,19 +858,19 @@
   {
    "team": "Vidarbha",
    "short": "VID",
-   "runs": 213,
+   "runs": 216,
    "wickets": 2,
-   "overs": 38.5,
-   "rr": 5.48,
+   "overs": 39.4,
+   "rr": 5.45,
    "batting": [
     {
      "name": "Danish Malewar",
      "out": "batting",
-     "runs": 98,
-     "balls": 117,
+     "runs": 99,
+     "balls": 120,
      "fours": 11,
      "sixes": 0,
-     "sr": 83.76
+     "sr": 82.5
     },
     {
      "name": "Aman Mokhade",
@@ -842,11 +893,11 @@
     {
      "name": "Yash Rathod",
      "out": "batting",
-     "runs": 5,
-     "balls": 9,
+     "runs": 7,
+     "balls": 11,
      "fours": 0,
      "sixes": 0,
-     "sr": 55.56
+     "sr": 63.64
     }
    ],
    "bowling": [
@@ -868,11 +919,11 @@
     },
     {
      "name": "Dharmendrasinh Jadeja",
-     "overs": 9.5,
+     "overs": 10,
      "maidens": 0,
      "runs": 30,
      "wickets": 0,
-     "econ": 3.1
+     "econ": 3
     },
     {
      "name": "Vijay Yadav",
@@ -900,11 +951,11 @@
     },
     {
      "name": "Vikalp Tiwari",
-     "overs": 3,
+     "overs": 3.4,
      "maidens": 0,
-     "runs": 21,
+     "runs": 24,
      "wickets": 0,
-     "econ": 7
+     "econ": 6.5
     }
    ],
    "fow": [

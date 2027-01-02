@@ -1,6 +1,6 @@
 {
- "generated": "2027-01-02T15:33:06+05:30",
- "generated_ist": "02 Jan, 03:33 PM IST",
+ "generated": "2027-01-02T15:36:12+05:30",
+ "generated_ist": "02 Jan, 03:36 PM IST",
  "match": {
   "id": "167573",
   "label": "SYT vs PRS",
@@ -8,8 +8,8 @@
   "series": "Big Bash League 2026-27",
   "venue": "Sydney Showground Stadium",
   "city": "Sydney",
-  "state": "Innings Break",
-  "status": "Innings Break",
+  "state": "In Progress",
+  "status": "Perth Scorchers need 161 runs",
   "start": "1:45 PM",
   "day": "2027-01-02",
   "toss": {
@@ -17,7 +17,7 @@
    "tossWinnerName": "Sydney Thunder",
    "decision": "Batting"
   },
-  "result": "Innings Break",
+  "result": "",
   "team1": "Sydney Thunder",
   "team2": "Perth Scorchers",
   "team1s": "SYT",
@@ -37,10 +37,21 @@
  },
  "balls": [
   {
+   "k": "t-1798884155826",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Mitchell Marsh and Aneurin Donald are at the crease. Mitchell Marsh is on strike. Trent Boult will open the attack",
+   "bat": "PRS",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798884155826
+  },
+  {
    "k": "t-1798883896610",
    "innings": 1,
    "over": 0.0,
-   "txt": "Welcome back for the run chase! It might not be an easy one for the Scorchers unless the Bison gets going in the powerplay.",
+   "txt": "Welcome back for the run chase! It might not be an easy one for the Scorchers unless the Bison gets going in the powerplay. Trent Boult to start for the Thunder - expect those inswingers into the right-handers.",
    "bat": "SYT",
    "bowl": "",
    "tags": [],
@@ -114,15 +125,34 @@
    "ts": 1798882890435
   },
   {
-   "k": "t-1798882706585",
-   "innings": 1,
-   "over": 0.0,
-   "txt": "Mahli Beardman [3.0-0-27-1] is back into the attack",
-   "bat": "Daniel Sams",
-   "bowl": "Mahli Beardman",
+   "k": "2-0.3",
+   "innings": 2,
+   "over": 0.3,
+   "txt": "Trent Boult to Mitchell Marsh, no run",
+   "bat": "Mitchell Marsh",
+   "bowl": "Trent Boult",
    "tags": [],
-   "kind": "text",
-   "ts": 1798882706585
+   "ts": 1798884227534
+  },
+  {
+   "k": "2-0.2",
+   "innings": 2,
+   "over": 0.2,
+   "txt": "Trent Boult to Mitchell Marsh, no run, now the one that goes the other way! Short of a length and nipping away, it opens up Marsh, who looks to steer it towards third man but is beaten",
+   "bat": "Mitchell Marsh",
+   "bowl": "Trent Boult",
+   "tags": [],
+   "ts": 1798884185378
+  },
+  {
+   "k": "2-0.1",
+   "innings": 2,
+   "over": 0.1,
+   "txt": "Trent Boult to Mitchell Marsh, no run, starts with an incoming delivery, keeping it on the stumps. Marsh blocks it with hard hands towards short mid-wicket",
+   "bat": "Mitchell Marsh",
+   "bowl": "Trent Boult",
+   "tags": [],
+   "ts": 1798884167345
   },
   {
    "k": "ov-20",
@@ -243,36 +273,6 @@
    "bowl": "Mahli Beardman",
    "tags": [],
    "ts": 1798882826661
-  },
-  {
-   "k": "1-18.3",
-   "innings": 1,
-   "over": 18.3,
-   "txt": "Mahli Beardman to Daniel Sams, 2 runs, high full toss, Sams looks to slog but mistimes it off the splice in front of long-on. Replay shows that it is just below the waist",
-   "bat": "Daniel Sams",
-   "bowl": "Mahli Beardman",
-   "tags": [],
-   "ts": 1798882790342
-  },
-  {
-   "k": "1-18.2",
-   "innings": 1,
-   "over": 18.2,
-   "txt": "Mahli Beardman to Tom Andrews, 1 run, slower one wide of off, Andrews reaches out, and can't put much power behind it as he's at full stretch. Only manages to knock it to extra cover",
-   "bat": "Tom Andrews",
-   "bowl": "Mahli Beardman",
-   "tags": [],
-   "ts": 1798882752627
-  },
-  {
-   "k": "1-18.1",
-   "innings": 1,
-   "over": 18.1,
-   "txt": "Mahli Beardman to Daniel Sams, 1 run, 140.6kph yorker at the stumps, Sams can't do much other than squeeze it to long-on",
-   "bat": "Daniel Sams",
-   "bowl": "Mahli Beardman",
-   "tags": [],
-   "ts": 1798882712445
   }
  ],
  "posts": [],
@@ -492,8 +492,57 @@
     "total": 8,
     "wides": 4
    },
-   "batting_team": true,
+   "batting_team": false,
    "id": 192
+  },
+  {
+   "team": "Perth Scorchers",
+   "short": "PRS",
+   "runs": 4,
+   "wickets": 0,
+   "overs": 1,
+   "rr": 4,
+   "batting": [
+    {
+     "name": "Mitchell Marsh",
+     "out": "batting",
+     "runs": 4,
+     "balls": 6,
+     "fours": 1,
+     "sixes": 0,
+     "sr": 66.67
+    },
+    {
+     "name": "Aneurin Donald",
+     "out": "batting",
+     "runs": 0,
+     "balls": 0,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Trent Boult",
+     "overs": 1,
+     "maidens": 0,
+     "runs": 4,
+     "wickets": 0,
+     "econ": 4
+    }
+   ],
+   "fow": [],
+   "extras": {
+    "byes": 0,
+    "legByes": 0,
+    "noBalls": 0,
+    "penalty": 0,
+    "total": 0,
+    "wides": 0
+   },
+   "batting_team": true,
+   "id": 197
   }
  ],
  "snap": {
