@@ -1,6 +1,6 @@
 {
- "generated": "2027-01-02T16:24:12+05:30",
- "generated_ist": "02 Jan, 04:24 PM IST",
+ "generated": "2027-01-02T16:27:13+05:30",
+ "generated_ist": "02 Jan, 04:27 PM IST",
  "match": {
   "id": "167573",
   "label": "SYT vs PRS",
@@ -9,7 +9,7 @@
   "venue": "Sydney Showground Stadium",
   "city": "Sydney",
   "state": "In Progress",
-  "status": "Perth Scorchers need 100 runs in 54 balls",
+  "status": "Perth Scorchers need 96 runs in 50 balls",
   "start": "1:45 PM",
   "day": "2027-01-02",
   "toss": {
@@ -36,6 +36,39 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798887269617",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Joel Paris, left handed bat, comes to the crease",
+   "bat": "Joel Paris",
+   "bowl": "Lockie Ferguson",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798887269617
+  },
+  {
+   "k": "t-1798887200664",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Lockie Ferguson to Ashton Agar, THATS OUT!! Caught!!",
+   "bat": "Ashton Agar",
+   "bowl": "Lockie Ferguson",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798887200664
+  },
+  {
+   "k": "t-1798887186683",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Lockie Ferguson [2.0-0-9-1] is back into the attack",
+   "bat": "Ashton Agar",
+   "bowl": "Lockie Ferguson",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798887186683
+  },
   {
    "k": "t-1798886924615",
    "innings": 2,
@@ -256,6 +289,48 @@
    "kind": "over",
    "runs": 12,
    "ts": 1798887139597
+  },
+  {
+   "k": "2-11.4",
+   "innings": 2,
+   "over": 11.4,
+   "txt": "Lockie Ferguson to Joel Paris, no run, full delivery down leg, Paris looks to clip it away but misses. Goes off his pad to the keeper",
+   "bat": "Joel Paris",
+   "bowl": "Lockie Ferguson",
+   "tags": [],
+   "ts": 1798887347973
+  },
+  {
+   "k": "2-11.3",
+   "innings": 2,
+   "over": 11.3,
+   "txt": "Lockie Ferguson to Crawley, 1 run, slower short ball from round the wicket, Crawley is early through the pull and drags it through square leg",
+   "bat": "Zak Crawley",
+   "bowl": "Lockie Ferguson",
+   "tags": [],
+   "ts": 1798887310276
+  },
+  {
+   "k": "2-11.2",
+   "innings": 2,
+   "over": 11.2,
+   "txt": "Lockie Ferguson to Joel Paris, 3 runs, back of a length across off, Paris makes room and carves it through the gap at backward point.",
+   "bat": "Joel Paris",
+   "bowl": "Lockie Ferguson",
+   "tags": [],
+   "ts": 1798887285274
+  },
+  {
+   "k": "2-11.1",
+   "innings": 2,
+   "over": 11.1,
+   "txt": "Lockie Ferguson to Ashton Agar, out Caught by Trent Boult!! Pace off and he drags it straight to short fine. \"Oh no\" goes Agar as soon as he hits it. Slower length ball on leg,Ashton Agar c Trent Boult b Lockie Ferguson 4(5)",
+   "bat": "Ashton Agar",
+   "bowl": "Lockie Ferguson",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798887201730
   },
   {
    "k": "ov-10",
@@ -816,80 +891,6 @@
    "bowl": "Lockie Ferguson",
    "tags": [],
    "ts": 1798885085395
-  },
-  {
-   "k": "2-3.3",
-   "innings": 2,
-   "over": 3.3,
-   "txt": "Lockie Ferguson to Aaron Hardie, 1 run, 141.8kph, short of a length and angling into the body. The right-hander deflects it away to deep square leg",
-   "bat": "Aaron Hardie",
-   "bowl": "Lockie Ferguson",
-   "tags": [],
-   "ts": 1798885048695
-  },
-  {
-   "k": "2-3.2",
-   "innings": 2,
-   "over": 3.2,
-   "txt": "Lockie Ferguson to Aaron Hardie, no run, shortish outside off at 144.4kph, Aaron Hardie carves it to the man at backward point",
-   "bat": "Aaron Hardie",
-   "bowl": "Lockie Ferguson",
-   "tags": [],
-   "ts": 1798885012569
-  },
-  {
-   "k": "2-3.1",
-   "innings": 2,
-   "over": 3.1,
-   "txt": "Lockie Ferguson to Aneurin Donald, out Caught by Sam Billings!! Aneurin Donald's poor run of form in the BBL continues. Just 23 runs across his five games so far, and he's once again dismissed cheaply. This is short of a length, angling in before holding its line. Donald opens the face of the bat, looking to steer it fine, but only manages an edge through to the keeper. Aneurin Donald c Sam Billings b Lockie Ferguson 7(5) [4s-1]",
-   "bat": "Aneurin Donald",
-   "bowl": "Lockie Ferguson",
-   "tags": [
-    "W"
-   ],
-   "ts": 1798884926988
-  },
-  {
-   "k": "ov-2",
-   "innings": 2,
-   "over": 2.99,
-   "txt": "Over 2 — 4 1 0 2 0 0",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 7,
-   "ts": 1798884564928
-  },
-  {
-   "k": "2-2.6",
-   "innings": 2,
-   "over": 2.6,
-   "txt": "Trent Boult to Aneurin Donald, 1 run, a touch too straight, and Donald clips it away to deep square leg for a single. Just three runs and a wicket from the over",
-   "bat": "Aneurin Donald",
-   "bowl": "Trent Boult",
-   "tags": [],
-   "ts": 1798884883028
-  },
-  {
-   "k": "2-2.5",
-   "innings": 2,
-   "over": 2.5,
-   "txt": "Trent Boult to Crawley, 1 run, 135.5kph, Zak Crawley stays on the back foot and tucks this shortish straight delivery to the left of square leg",
-   "bat": "Zak Crawley",
-   "bowl": "Trent Boult",
-   "tags": [],
-   "ts": 1798884845352
-  },
-  {
-   "k": "2-2.4",
-   "innings": 2,
-   "over": 2.4,
-   "txt": "Trent Boult to Crawley, no run, drops it on length and on off, Zak Crawley dabs it to the point area",
-   "bat": "Zak Crawley",
-   "bowl": "Trent Boult",
-   "tags": [],
-   "ts": 1798884799275
   }
  ],
  "posts": [],
@@ -1115,10 +1116,10 @@
   {
    "team": "Perth Scorchers",
    "short": "PRS",
-   "runs": 61,
-   "wickets": 6,
-   "overs": 11,
-   "rr": 5.55,
+   "runs": 65,
+   "wickets": 7,
+   "overs": 11.4,
+   "rr": 5.57,
    "batting": [
     {
      "name": "Mitchell Marsh",
@@ -1141,11 +1142,11 @@
     {
      "name": "Zak Crawley",
      "out": "batting",
-     "runs": 21,
-     "balls": 19,
+     "runs": 22,
+     "balls": 20,
      "fours": 0,
      "sixes": 1,
-     "sr": 110.53
+     "sr": 110
     },
     {
      "name": "Aaron Hardie",
@@ -1185,12 +1186,21 @@
     },
     {
      "name": "Ashton Agar",
-     "out": "batting",
+     "out": "c Trent Boult b Lockie Ferguson",
      "runs": 4,
-     "balls": 4,
+     "balls": 5,
      "fours": 0,
      "sixes": 0,
-     "sr": 100
+     "sr": 80
+    },
+    {
+     "name": "Joel Paris",
+     "out": "batting",
+     "runs": 3,
+     "balls": 2,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 150
     }
    ],
    "bowling": [
@@ -1204,11 +1214,11 @@
     },
     {
      "name": "Lockie Ferguson",
-     "overs": 2,
+     "overs": 2.4,
      "maidens": 0,
-     "runs": 9,
-     "wickets": 1,
-     "econ": 4.5
+     "runs": 13,
+     "wickets": 2,
+     "econ": 4.9
     },
     {
      "name": "Daniel Sams",
@@ -1271,6 +1281,12 @@
      "over": 9.3,
      "runs": 46,
      "n": 6
+    },
+    {
+     "name": "Ashton Agar",
+     "over": 11.1,
+     "runs": 61,
+     "n": 7
     }
    ],
    "extras": {
