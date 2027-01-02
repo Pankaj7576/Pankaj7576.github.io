@@ -1,6 +1,6 @@
 {
- "generated": "2027-01-02T15:36:08+05:30",
- "generated_ist": "02 Jan, 03:36 PM IST",
+ "generated": "2027-01-02T15:39:05+05:30",
+ "generated_ist": "02 Jan, 03:39 PM IST",
  "match": {
   "id": "166437",
   "label": "CG vs VID",
@@ -9,7 +9,7 @@
   "venue": "ACA-VDCA Cricket Stadium",
   "city": "Visakhapatnam",
   "state": "In Progress",
-  "status": "Vidarbha need 45 runs in 62 balls",
+  "status": "Vidarbha need 40 runs in 58 balls",
   "start": "8:30 AM",
   "day": "2027-01-02",
   "toss": {
@@ -37,6 +37,17 @@
  },
  "balls": [
   {
+   "k": "t-1798884359021",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Jayant Yadav [6.0-0-36-0] is back into the attack",
+   "bat": "Yash Rathod",
+   "bowl": "Jayant Yadav",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798884359021
+  },
+  {
    "k": "t-1798884156752",
    "innings": 2,
    "over": 0.0,
@@ -59,59 +70,36 @@
    "ts": 1798883560695
   },
   {
-   "k": "t-1798883374965",
+   "k": "ov-40",
    "innings": 2,
-   "over": 0.0,
-   "txt": "Yash Rathod, left handed bat, comes to the crease",
+   "over": 40.99,
+   "txt": "Over 40 — 1 0 1 1 1 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 5,
+   "ts": 1798884296044
+  },
+  {
+   "k": "2-40.2",
+   "innings": 2,
+   "over": 40.2,
+   "txt": "Jayant Yadav to Yash Rathod, 1 run, to cover",
    "bat": "Yash Rathod",
-   "bowl": "DA Jadeja",
+   "bowl": "Jayant Yadav",
    "tags": [],
-   "kind": "text",
-   "ts": 1798883374965
+   "ts": 1798884406807
   },
   {
-   "k": "t-1798883329354",
+   "k": "2-40.1",
    "innings": 2,
-   "over": 0.0,
-   "txt": "Dharmendrasinh Jadeja to Dhruv Shorey, THATS OUT!! Run Out!!",
-   "bat": "Dhruv Shorey",
-   "bowl": "DA Jadeja",
+   "over": 40.1,
+   "txt": "Jayant Yadav to Yash Rathod, 2 runs, good length outside off, steered through backward point for two runs",
+   "bat": "Yash Rathod",
+   "bowl": "Jayant Yadav",
    "tags": [],
-   "kind": "text",
-   "ts": 1798883329354
-  },
-  {
-   "k": "t-1798874630948",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Dhruv Shorey, right handed bat, comes to the crease",
-   "bat": "Dhruv Shorey",
-   "bowl": "Dev Aditya Singh",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798874630948
-  },
-  {
-   "k": "t-1798874578741",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Dev Aditya Singh to Aman Mokhade, THATS OUT!! Caught!!",
-   "bat": "Aman Mokhade",
-   "bowl": "Dev Aditya Singh",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798874578741
-  },
-  {
-   "k": "t-1798874504374",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Dev Aditya Singh, right-arm fast medium, comes into the attack",
-   "bat": "Aman Mokhade",
-   "bowl": "Dev Aditya Singh",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798874504374
+   "ts": 1798884380562
   },
   {
    "k": "ov-39",
@@ -124,6 +112,26 @@
    "kind": "over",
    "runs": 4,
    "ts": 1798884119463
+  },
+  {
+   "k": "2-39.6",
+   "innings": 2,
+   "over": 39.6,
+   "txt": "Vikalp Tiwari to Yash Rathod, 1 run, worked through square leg for a single",
+   "bat": "Yash Rathod",
+   "bowl": "Vikalp Tiwari",
+   "tags": [],
+   "ts": 1798884296042
+  },
+  {
+   "k": "2-39.5",
+   "innings": 2,
+   "over": 39.5,
+   "txt": "Vikalp Tiwari to Danish Malewar, 1 run, century for Danish Malewar! On the shorter side outside off, Danish Malewar rocks back and punches it through cover for a single. Brings up a well deserved ton and raises his bat to acknowledge the crowd. Gets a hug from his partner. Has been a fine knock in a much needed scenario",
+   "bat": "Danish Malewar",
+   "bowl": "Vikalp Tiwari",
+   "tags": [],
+   "ts": 1798884247110
   },
   {
    "k": "2-39.4",
@@ -159,7 +167,7 @@
    "k": "2-39.1",
    "innings": 2,
    "over": 39.1,
-   "txt": "Vikalp Tiwari to Yash Rathod, 1 run, pushed to long-on for a single",
+   "txt": "Vikalp Tiwari to Yash Rathod, 1 run, pushed to long-on for a single by Yash Rathod",
    "bat": "Yash Rathod",
    "bowl": "Vikalp Tiwari",
    "tags": [],
@@ -181,7 +189,7 @@
    "k": "2-38.6",
    "innings": 2,
    "over": 38.6,
-   "txt": "Dharmendrasinh Jadeja to Danish Malewar, no run",
+   "txt": "Dharmendrasinh Jadeja to Danish Malewar, no run, tad short around off, punched to cover by the batsman",
    "bat": "Danish Malewar",
    "bowl": "Dharmendrasinh Jadeja",
    "tags": [],
@@ -236,18 +244,6 @@
    "bowl": "Dharmendrasinh Jadeja",
    "tags": [],
    "ts": 1798883817617
-  },
-  {
-   "k": "ov-37",
-   "innings": 2,
-   "over": 37.99,
-   "txt": "Over 37 — W 0 0 1 B4 1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 6,
-   "ts": 1798883488335
   },
   {
    "k": "2-37.6",
@@ -308,324 +304,6 @@
    "bowl": "Jayant Yadav",
    "tags": [],
    "ts": 1798883588898
-  },
-  {
-   "k": "2-36.6",
-   "innings": 2,
-   "over": 36.6,
-   "txt": "Dharmendrasinh Jadeja to Danish Malewar, 1 run, driven towards long-off for a single",
-   "bat": "Danish Malewar",
-   "bowl": "Dharmendrasinh Jadeja",
-   "tags": [],
-   "ts": 1798883488333
-  },
-  {
-   "k": "2-36.5",
-   "innings": 2,
-   "over": 36.5,
-   "txt": "Dharmendrasinh Jadeja to Danish Malewar, byes, FOUR, that has gone through everything. Danish Malewar gets beaten as the ball keeps straight, and the keeper can't gather it either",
-   "bat": "Danish Malewar",
-   "bowl": "Dharmendrasinh Jadeja",
-   "tags": [
-    "4"
-   ],
-   "ts": 1798883454999
-  },
-  {
-   "k": "2-36.4",
-   "innings": 2,
-   "over": 36.4,
-   "txt": "Dharmendrasinh Jadeja to Yash Rathod, 1 run, worked through mid-wicket for a single",
-   "bat": "Yash Rathod",
-   "bowl": "Dharmendrasinh Jadeja",
-   "tags": [],
-   "ts": 1798883449649
-  },
-  {
-   "k": "2-36.3",
-   "innings": 2,
-   "over": 36.3,
-   "txt": "Dharmendrasinh Jadeja to Yash Rathod, no run, clipped towards mid-wicket by Yash Rathod",
-   "bat": "Yash Rathod",
-   "bowl": "Dharmendrasinh Jadeja",
-   "tags": [],
-   "ts": 1798883405396
-  },
-  {
-   "k": "2-36.2",
-   "innings": 2,
-   "over": 36.2,
-   "txt": "Dharmendrasinh Jadeja to Yash Rathod, no run, knocked back to the bowler by Yash Rathod",
-   "bat": "Yash Rathod",
-   "bowl": "Dharmendrasinh Jadeja",
-   "tags": [],
-   "ts": 1798883385806
-  },
-  {
-   "k": "2-36.1",
-   "innings": 2,
-   "over": 36.1,
-   "txt": "Dharmendrasinh Jadeja to Dhruv Shorey, out Dhruv Shorey Run Out!! A slight hiccup while running between the wickets, and Shorey has to go. He had flicked this towards mid-wicket and called for a single, but Malewar sends him back as he slips at the other end. The fielder was quick to parry the ball towards the keeper, and Shorey had no chance to get back. End of a fine knock, misses out on a well deserved century. Dhruv Shorey run out (Bharat Gondwani/Rahul Pradhan) 97(104) [4s-9 6s-1]",
-   "bat": "Dhruv Shorey",
-   "bowl": "Dharmendrasinh Jadeja",
-   "tags": [
-    "W"
-   ],
-   "ts": 1798883331149
-  },
-  {
-   "k": "ov-3",
-   "innings": 2,
-   "over": 3.99,
-   "txt": "Over 3 — 1 0 1 4 1 0",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 7,
-   "ts": 1798875032838
-  },
-  {
-   "k": "2-3.3",
-   "innings": 2,
-   "over": 3.3,
-   "txt": "Dev Aditya Singh to Danish Malewar, FOUR, short, wide, Danish Malewar",
-   "bat": "Danish Malewar",
-   "bowl": "Dev Aditya Singh",
-   "tags": [
-    "4"
-   ],
-   "ts": 1798875168863
-  },
-  {
-   "k": "2-3.2",
-   "innings": 2,
-   "over": 3.2,
-   "txt": "Dev Aditya Singh to Danish Malewar, no run, chips the ball down to mid-on as the ball angled in and held on to the deck a little. The batter was a little early into the shot. Danish Malewar is not a big fan of moving his feet much",
-   "bat": "Danish Malewar",
-   "bowl": "Dev Aditya Singh",
-   "tags": [],
-   "ts": 1798875120259
-  },
-  {
-   "k": "2-3.1",
-   "innings": 2,
-   "over": 3.1,
-   "txt": "Dev Aditya Singh to Danish Malewar, no run, on a length, angled in, Danish Malewar looks to drive it and gets it off the outer-edge and down to point. The ball straightened a touch and went off the outer-half",
-   "bat": "Danish Malewar",
-   "bowl": "Dev Aditya Singh",
-   "tags": [],
-   "ts": 1798875084998
-  },
-  {
-   "k": "ov-2",
-   "innings": 2,
-   "over": 2.99,
-   "txt": "Over 2 — 0 0 W 0 1 1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 2,
-   "ts": 1798874770928
-  },
-  {
-   "k": "2-2.6",
-   "innings": 2,
-   "over": 2.6,
-   "txt": "Sourabh Majumdar to Dhruv Shorey, no run, on a length, outside off, Dhruv Shorey sees the line and lets it go",
-   "bat": "Dhruv Shorey",
-   "bowl": "Sourabh Majumdar",
-   "tags": [],
-   "ts": 1798875032836
-  },
-  {
-   "k": "2-2.5",
-   "innings": 2,
-   "over": 2.5,
-   "txt": "Sourabh Majumdar to Danish Malewar, 1 run",
-   "bat": "Danish Malewar",
-   "bowl": "Sourabh Majumdar",
-   "tags": [],
-   "ts": 1798874993934
-  },
-  {
-   "k": "2-2.4",
-   "innings": 2,
-   "over": 2.4,
-   "txt": "Sourabh Majumdar to Danish Malewar, FOUR, wow! Lovely shot. Was pitched up, fuller length delivery, on the sticks, Danish Malewar lets it come on to the bat and punches it wide of the bowler for a four. Superb timing on it",
-   "bat": "Danish Malewar",
-   "bowl": "Sourabh Majumdar",
-   "tags": [
-    "4"
-   ],
-   "ts": 1798874942227
-  },
-  {
-   "k": "2-2.3",
-   "innings": 2,
-   "over": 2.3,
-   "txt": "Sourabh Majumdar to Dhruv Shorey, 1 run, angled in, on a length, nudged down to fine leg for a single",
-   "bat": "Dhruv Shorey",
-   "bowl": "Sourabh Majumdar",
-   "tags": [],
-   "ts": 1798874904263
-  },
-  {
-   "k": "2-2.2",
-   "innings": 2,
-   "over": 2.2,
-   "txt": "Sourabh Majumdar to Dhruv Shorey, no run, dot ball again! Short, very wide outside off and has been tapped down to cover point",
-   "bat": "Dhruv Shorey",
-   "bowl": "Sourabh Majumdar",
-   "tags": [],
-   "ts": 1798874856294
-  },
-  {
-   "k": "2-2.1",
-   "innings": 2,
-   "over": 2.1,
-   "txt": "Sourabh Majumdar to Danish Malewar, 1 run, short, wide, steered down to third man for a single",
-   "bat": "Danish Malewar",
-   "bowl": "Sourabh Majumdar",
-   "tags": [],
-   "ts": 1798874816664
-  },
-  {
-   "k": "ov-1",
-   "innings": 2,
-   "over": 1.99,
-   "txt": "Over 1 — 0 0 0 0 0 0",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 0,
-   "ts": 1798874409205
-  },
-  {
-   "k": "2-1.6",
-   "innings": 2,
-   "over": 1.6,
-   "txt": "Dev Aditya Singh to Danish Malewar, 1 run, angled in, on a length, Danish Malewar looks to whip it away and gets an inside edge on to the pads. They get a single",
-   "bat": "Danish Malewar",
-   "bowl": "Dev Aditya Singh",
-   "tags": [],
-   "ts": 1798874770926
-  },
-  {
-   "k": "2-1.5",
-   "innings": 2,
-   "over": 1.5,
-   "txt": "Dev Aditya Singh to Dhruv Shorey, 1 run, first runs for the essay. Tentative tap to a length delivery wide outside off and it finds the man at deep third man",
-   "bat": "Dhruv Shorey",
-   "bowl": "Dev Aditya Singh",
-   "tags": [],
-   "ts": 1798874716311
-  },
-  {
-   "k": "2-1.4",
-   "innings": 2,
-   "over": 1.4,
-   "txt": "Dev Aditya Singh to Dhruv Shorey, no run, back of a length delivery, outside off, pats the ball down into the off-side and finds the man at point",
-   "bat": "Dhruv Shorey",
-   "bowl": "Dev Aditya Singh",
-   "tags": [],
-   "ts": 1798874671394
-  },
-  {
-   "k": "2-1.3",
-   "innings": 2,
-   "over": 1.3,
-   "txt": "Dev Aditya Singh to Aman Mokhade, out Caught by Ajay Mandal!! Taken at first slip. Soft dismissal. Tame poke outside off and catching practice for the man at first slip. On a length, outside off, nothing shot and Aman Mokhade is out for a duck. Vidarbha off to a poor start. Chhattisgarh getting off to a fine start here. Aman Mokhade c Ajay Mandal b Dev Aditya Singh 0(3)",
-   "bat": "Aman Mokhade",
-   "bowl": "Dev Aditya Singh",
-   "tags": [
-    "W"
-   ],
-   "ts": 1798874580362
-  },
-  {
-   "k": "2-1.2",
-   "innings": 2,
-   "over": 1.2,
-   "txt": "Dev Aditya Singh to Aman Mokhade, no run, angles it in, on a length, the batter pats the ball down into the on-side. The bowlers not giving much away",
-   "bat": "Aman Mokhade",
-   "bowl": "Dev Aditya Singh",
-   "tags": [],
-   "ts": 1798874560566
-  },
-  {
-   "k": "2-1.1",
-   "innings": 2,
-   "over": 1.1,
-   "txt": "Dev Aditya Singh to Aman Mokhade, no run, angles it in, length delivery, outside off, left alone",
-   "bat": "Aman Mokhade",
-   "bowl": "Dev Aditya Singh",
-   "tags": [],
-   "ts": 1798874506111
-  },
-  {
-   "k": "2-0.6",
-   "innings": 2,
-   "over": 0.6,
-   "txt": "Sourabh Majumdar to Danish Malewar, no run, maiden to start! Short of a length delivery, angled in, Danish Malewar stays his crease and pats the ball down into the off-side with soft hands",
-   "bat": "Danish Malewar",
-   "bowl": "Sourabh Majumdar",
-   "tags": [],
-   "ts": 1798874409203
-  },
-  {
-   "k": "2-0.5",
-   "innings": 2,
-   "over": 0.5,
-   "txt": "Sourabh Majumdar to Danish Malewar, no run, goes wide again, good carry, 132.4 kph, short ball, effort ball, Danish Malewar looks to poke at it and bails out as that was still well outside off",
-   "bat": "Danish Malewar",
-   "bowl": "Sourabh Majumdar",
-   "tags": [],
-   "ts": 1798874366678
-  },
-  {
-   "k": "2-0.4",
-   "innings": 2,
-   "over": 0.4,
-   "txt": "Sourabh Majumdar to Danish Malewar, no run, dot ball..four dots..back of a length delivery, outside off, Danish Malewar hangs back and stabs the ball down into the off-side",
-   "bat": "Danish Malewar",
-   "bowl": "Sourabh Majumdar",
-   "tags": [
-    "4"
-   ],
-   "ts": 1798874324085
-  },
-  {
-   "k": "2-0.3",
-   "innings": 2,
-   "over": 0.3,
-   "txt": "Sourabh Majumdar to Danish Malewar, no run, short again, little bit of bounce on it, Danish Malewar looks to slash it and misses",
-   "bat": "Danish Malewar",
-   "bowl": "Sourabh Majumdar",
-   "tags": [],
-   "ts": 1798874272679
-  },
-  {
-   "k": "2-0.2",
-   "innings": 2,
-   "over": 0.2,
-   "txt": "Sourabh Majumdar to Danish Malewar, no run, short, nips in late, Danish Malewar looks to slash it and misses. The bowler went wide of the crease, tried to angle in I guess but there was room on it and Danish Malewar missed the shot",
-   "bat": "Danish Malewar",
-   "bowl": "Sourabh Majumdar",
-   "tags": [],
-   "ts": 1798874229409
-  },
-  {
-   "k": "2-0.1",
-   "innings": 2,
-   "over": 0.1,
-   "txt": "Sourabh Majumdar to Danish Malewar, no run, on a length, outside off, hint of movement going away, left alone on line",
-   "bat": "Danish Malewar",
-   "bowl": "Sourabh Majumdar",
-   "tags": [],
-   "ts": 1798874213722
   }
  ],
  "posts": [],
@@ -858,19 +536,19 @@
   {
    "team": "Vidarbha",
    "short": "VID",
-   "runs": 216,
+   "runs": 221,
    "wickets": 2,
-   "overs": 39.4,
-   "rr": 5.45,
+   "overs": 40.2,
+   "rr": 5.48,
    "batting": [
     {
      "name": "Danish Malewar",
      "out": "batting",
-     "runs": 99,
-     "balls": 120,
+     "runs": 100,
+     "balls": 121,
      "fours": 11,
      "sixes": 0,
-     "sr": 82.5
+     "sr": 82.64
     },
     {
      "name": "Aman Mokhade",
@@ -893,11 +571,11 @@
     {
      "name": "Yash Rathod",
      "out": "batting",
-     "runs": 7,
-     "balls": 11,
+     "runs": 11,
+     "balls": 14,
      "fours": 0,
      "sixes": 0,
-     "sr": 63.64
+     "sr": 78.57
     }
    ],
    "bowling": [
@@ -943,17 +621,17 @@
     },
     {
      "name": "Jayant Yadav",
-     "overs": 6,
+     "overs": 6.2,
      "maidens": 0,
-     "runs": 36,
+     "runs": 39,
      "wickets": 0,
-     "econ": 6
+     "econ": 6.2
     },
     {
      "name": "Vikalp Tiwari",
-     "overs": 3.4,
+     "overs": 4,
      "maidens": 0,
-     "runs": 24,
+     "runs": 26,
      "wickets": 0,
      "econ": 6.5
     }
