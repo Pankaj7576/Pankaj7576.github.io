@@ -1,6 +1,6 @@
 {
- "generated": "2027-01-02T16:21:14+05:30",
- "generated_ist": "02 Jan, 04:21 PM IST",
+ "generated": "2027-01-02T16:24:11+05:30",
+ "generated_ist": "02 Jan, 04:24 PM IST",
  "match": {
   "id": "166437",
   "label": "CG vs VID",
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798887144353",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "16:22 Local Time, 10:52 GMT, 16:22 IST:",
+   "bat": "VID",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798887144353
+  },
   {
    "k": "t-1798886935390",
    "innings": 2,
@@ -1022,19 +1033,19 @@
   {
    "team": "Vidarbha",
    "short": "VID",
-   "runs": 252,
+   "runs": 263,
    "wickets": 4,
-   "overs": 47.4,
-   "rr": 5.29,
+   "overs": 48.3,
+   "rr": 5.42,
    "batting": [
     {
      "name": "Danish Malewar",
-     "out": "batting",
-     "runs": 114,
-     "balls": 141,
+     "out": "not out",
+     "runs": 117,
+     "balls": 145,
      "fours": 11,
      "sixes": 0,
-     "sr": 80.85
+     "sr": 80.69
     },
     {
      "name": "Aman Mokhade",
@@ -1074,12 +1085,12 @@
     },
     {
      "name": "Harsh Dubey",
-     "out": "batting",
-     "runs": 5,
-     "balls": 8,
+     "out": "not out",
+     "runs": 11,
+     "balls": 10,
      "fours": 0,
-     "sixes": 0,
-     "sr": 62.5
+     "sixes": 1,
+     "sr": 110
     }
    ],
    "bowling": [
@@ -1093,11 +1104,11 @@
     },
     {
      "name": "Dev Aditya Singh",
-     "overs": 7,
+     "overs": 7.3,
      "maidens": 0,
-     "runs": 38,
+     "runs": 45,
      "wickets": 1,
-     "econ": 5.4
+     "econ": 6
     },
     {
      "name": "Dharmendrasinh Jadeja",
@@ -1109,11 +1120,11 @@
     },
     {
      "name": "Vijay Yadav",
-     "overs": 6.4,
+     "overs": 7,
      "maidens": 0,
-     "runs": 33,
+     "runs": 36,
      "wickets": 1,
-     "econ": 4.9
+     "econ": 5.1
     },
     {
      "name": "Ajay Jadav Mandal",
@@ -1168,10 +1179,10 @@
    ],
    "extras": {
     "byes": 4,
-    "legByes": 2,
-    "noBalls": 0,
+    "legByes": 3,
+    "noBalls": 1,
     "penalty": 0,
-    "total": 15,
+    "total": 17,
     "wides": 9
    },
    "batting_team": true,

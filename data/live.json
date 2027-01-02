@@ -1,6 +1,6 @@
 {
- "generated": "2027-01-02T16:21:16+05:30",
- "generated_ist": "02 Jan, 04:21 PM IST",
+ "generated": "2027-01-02T16:24:12+05:30",
+ "generated_ist": "02 Jan, 04:24 PM IST",
  "match": {
   "id": "167573",
   "label": "SYT vs PRS",
@@ -9,7 +9,7 @@
   "venue": "Sydney Showground Stadium",
   "city": "Sydney",
   "state": "In Progress",
-  "status": "Perth Scorchers need 106 runs in 58 balls",
+  "status": "Perth Scorchers need 100 runs in 54 balls",
   "start": "1:45 PM",
   "day": "2027-01-02",
   "toss": {
@@ -246,6 +246,18 @@
    "ts": 1798884712378
   },
   {
+   "k": "ov-11",
+   "innings": 2,
+   "over": 11.99,
+   "txt": "Over 11 — 6 0 2 1 2 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 12,
+   "ts": 1798887139597
+  },
+  {
    "k": "ov-10",
    "innings": 2,
    "over": 10.99,
@@ -256,6 +268,46 @@
    "kind": "over",
    "runs": 4,
    "ts": 1798886855920
+  },
+  {
+   "k": "2-10.6",
+   "innings": 2,
+   "over": 10.6,
+   "txt": "Trent Boult to Ashton Agar, 1 run, 136kph, dug in short outside off, Agar flat-bats it to extra cover",
+   "bat": "Ashton Agar",
+   "bowl": "Trent Boult",
+   "tags": [],
+   "ts": 1798887139595
+  },
+  {
+   "k": "2-10.5",
+   "innings": 2,
+   "over": 10.5,
+   "txt": "Trent Boult to Ashton Agar, 2 runs, to sweeper cover",
+   "bat": "Ashton Agar",
+   "bowl": "Trent Boult",
+   "tags": [],
+   "ts": 1798887106622
+  },
+  {
+   "k": "2-10.4",
+   "innings": 2,
+   "over": 10.4,
+   "txt": "Trent Boult to Crawley, 1 run",
+   "bat": "Zak Crawley",
+   "bowl": "Trent Boult",
+   "tags": [],
+   "ts": 1798887071267
+  },
+  {
+   "k": "2-10.3",
+   "innings": 2,
+   "over": 10.3,
+   "txt": "Trent Boult to Crawley, 2 runs, backs away, gives the charge and shovels this full delivery through midwicket. Takes a diving effort in the deep to cut it off",
+   "bat": "Zak Crawley",
+   "bowl": "Trent Boult",
+   "tags": [],
+   "ts": 1798887036792
   },
   {
    "k": "2-10.2",
@@ -838,58 +890,6 @@
    "bowl": "Trent Boult",
    "tags": [],
    "ts": 1798884799275
-  },
-  {
-   "k": "2-2.3",
-   "innings": 2,
-   "over": 2.3,
-   "txt": "Trent Boult to Mitchell Marsh, out Caught by Sam Billings!! There's a fine noise, and Marsh has been caught behind! Something had to give. He comes down the track, gives himself some room, expecting the fullish delivery to come in, but it continues to shape away with the angle. Marsh looks to go big down the ground, but a huge swing only produces a faint outside edge through to the keeper. Mitchell Marsh c Sam Billings b Trent Boult 6(12) [4s-1]",
-   "bat": "Mitchell Marsh",
-   "bowl": "Trent Boult",
-   "tags": [
-    "W"
-   ],
-   "ts": 1798884716101
-  },
-  {
-   "k": "2-2.2",
-   "innings": 2,
-   "over": 2.2,
-   "txt": "Trent Boult to Mitchell Marsh, no run, Mitchell Marsh gets it off the inside half of the bat, driving this fullish delivery at 136.8kph towards mid-wicket",
-   "bat": "Mitchell Marsh",
-   "bowl": "Trent Boult",
-   "tags": [],
-   "ts": 1798884678077
-  },
-  {
-   "k": "2-2.1",
-   "innings": 2,
-   "over": 2.1,
-   "txt": "Trent Boult to Aneurin Donald, 1 run, 137.4kph, leg-lined and Aneurin Donald works it to fine leg for a single",
-   "bat": "Aneurin Donald",
-   "bowl": "Trent Boult",
-   "tags": [],
-   "ts": 1798884649270
-  },
-  {
-   "k": "2-1.6",
-   "innings": 2,
-   "over": 1.6,
-   "txt": "Lockie Ferguson to Mitchell Marsh, no run, another superb over! 143.7kph, curving in sharply and cramping Marsh for room. He gets an inside edge onto the thigh pad",
-   "bat": "Mitchell Marsh",
-   "bowl": "Lockie Ferguson",
-   "tags": [],
-   "ts": 1798884564926
-  },
-  {
-   "k": "2-1.5",
-   "innings": 2,
-   "over": 1.5,
-   "txt": "Lockie Ferguson to Mitchell Marsh, no run, how do you play that? 145kph, a hard length angling in before holding its line. Marsh is caught rooted to the crease and beaten on the outside edge",
-   "bat": "Mitchell Marsh",
-   "bowl": "Lockie Ferguson",
-   "tags": [],
-   "ts": 1798884531288
   }
  ],
  "posts": [],
@@ -1115,10 +1115,10 @@
   {
    "team": "Perth Scorchers",
    "short": "PRS",
-   "runs": 48,
+   "runs": 61,
    "wickets": 6,
-   "overs": 9.4,
-   "rr": 4.97,
+   "overs": 11,
+   "rr": 5.55,
    "batting": [
     {
      "name": "Mitchell Marsh",
@@ -1141,11 +1141,11 @@
     {
      "name": "Zak Crawley",
      "out": "batting",
-     "runs": 11,
-     "balls": 14,
+     "runs": 21,
+     "balls": 19,
      "fours": 0,
-     "sixes": 0,
-     "sr": 78.57
+     "sixes": 1,
+     "sr": 110.53
     },
     {
      "name": "Aaron Hardie",
@@ -1186,8 +1186,8 @@
     {
      "name": "Ashton Agar",
      "out": "batting",
-     "runs": 1,
-     "balls": 1,
+     "runs": 4,
+     "balls": 4,
      "fours": 0,
      "sixes": 0,
      "sr": 100
@@ -1196,11 +1196,11 @@
    "bowling": [
     {
      "name": "Trent Boult",
-     "overs": 2,
+     "overs": 3,
      "maidens": 0,
-     "runs": 7,
+     "runs": 19,
      "wickets": 1,
-     "econ": 3.5
+     "econ": 6.3
     },
     {
      "name": "Lockie Ferguson",
@@ -1220,11 +1220,11 @@
     },
     {
      "name": "Chris Green",
-     "overs": 2.4,
+     "overs": 3,
      "maidens": 0,
-     "runs": 18,
+     "runs": 19,
      "wickets": 1,
-     "econ": 6.8
+     "econ": 6.3
     },
     {
      "name": "Tanveer Sangha",
