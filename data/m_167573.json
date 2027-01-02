@@ -1,6 +1,6 @@
 {
- "generated": "2027-01-02T16:00:11+05:30",
- "generated_ist": "02 Jan, 04:00 PM IST",
+ "generated": "2027-01-02T16:03:08+05:30",
+ "generated_ist": "02 Jan, 04:03 PM IST",
  "match": {
   "id": "167573",
   "label": "SYT vs PRS",
@@ -9,7 +9,7 @@
   "venue": "Sydney Showground Stadium",
   "city": "Sydney",
   "state": "In Progress",
-  "status": "Perth Scorchers need 141 runs in 87 balls",
+  "status": "Perth Scorchers need 130 runs in 81 balls",
   "start": "1:45 PM",
   "day": "2027-01-02",
   "toss": {
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798885785719",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "The Scorchers are going nowhere with the run chase, and the required rate has almost gone up to 10.",
+   "bat": "PRS",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798885785719
+  },
   {
    "k": "t-1798885567115",
    "innings": 2,
@@ -125,6 +136,50 @@
    "ts": 1798884712378
   },
   {
+   "k": "ov-6",
+   "innings": 2,
+   "over": 6.99,
+   "txt": "Over 6 — 1 1 1 1 0 2",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 6,
+   "ts": 1798885741781
+  },
+  {
+   "k": "2-6.3",
+   "innings": 2,
+   "over": 6.3,
+   "txt": "Daniel Sams to Crawley, 3 runs, to deep extra cover",
+   "bat": "Zak Crawley",
+   "bowl": "Daniel Sams",
+   "tags": [],
+   "ts": 1798885885475
+  },
+  {
+   "k": "2-6.2",
+   "innings": 2,
+   "over": 6.2,
+   "txt": "Daniel Sams to Cooper Connolly, 1 run, shortish and angling in, Cooper Connolly works it through backward square leg for one",
+   "bat": "Cooper Connolly",
+   "bowl": "Daniel Sams",
+   "tags": [],
+   "ts": 1798885831666
+  },
+  {
+   "k": "2-6.1",
+   "innings": 2,
+   "over": 6.1,
+   "txt": "Daniel Sams to Cooper Connolly, FOUR, driven on the up, and that's been timed so well! This is fullish, and the left-hander checks his drive in the air, but places it to the right of cover for a boundary",
+   "bat": "Cooper Connolly",
+   "bowl": "Daniel Sams",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798885797382
+  },
+  {
    "k": "ov-5",
    "innings": 2,
    "over": 5.99,
@@ -135,6 +190,36 @@
    "kind": "over",
    "runs": 0,
    "ts": 1798885508512
+  },
+  {
+   "k": "2-5.6",
+   "innings": 2,
+   "over": 5.6,
+   "txt": "Chris Green to Crawley, 2 runs, to deep square leg",
+   "bat": "Zak Crawley",
+   "bowl": "Chris Green",
+   "tags": [],
+   "ts": 1798885741779
+  },
+  {
+   "k": "2-5.5",
+   "innings": 2,
+   "over": 5.5,
+   "txt": "Chris Green to Crawley, no run, Zak Crawley works this length delivery to mid-wicket",
+   "bat": "Zak Crawley",
+   "bowl": "Chris Green",
+   "tags": [],
+   "ts": 1798885717765
+  },
+  {
+   "k": "2-5.4",
+   "innings": 2,
+   "over": 5.4,
+   "txt": "Chris Green to Cooper Connolly, 1 run, 91kph, Chris Green drops it on length and on the stumps, Cooper Connolly nurdles it to the left of bowler for a quick single",
+   "bat": "Cooper Connolly",
+   "bowl": "Chris Green",
+   "tags": [],
+   "ts": 1798885694674
   },
   {
    "k": "2-5.3",
@@ -662,10 +747,10 @@
   {
    "team": "Perth Scorchers",
    "short": "PRS",
-   "runs": 20,
+   "runs": 17,
    "wickets": 3,
-   "overs": 5.3,
-   "rr": 3.64,
+   "overs": 5,
+   "rr": 3.4,
    "batting": [
     {
      "name": "Mitchell Marsh",
@@ -688,11 +773,11 @@
     {
      "name": "Zak Crawley",
      "out": "batting",
-     "runs": 3,
-     "balls": 5,
+     "runs": 1,
+     "balls": 3,
      "fours": 0,
      "sixes": 0,
-     "sr": 60
+     "sr": 33.33
     },
     {
      "name": "Aaron Hardie",
@@ -706,11 +791,11 @@
     {
      "name": "Cooper Connolly",
      "out": "batting",
-     "runs": 1,
-     "balls": 6,
+     "runs": 0,
+     "balls": 5,
      "fours": 0,
      "sixes": 0,
-     "sr": 16.67
+     "sr": 0
     }
    ],
    "bowling": [
@@ -737,14 +822,6 @@
      "runs": 0,
      "wickets": 1,
      "econ": 0
-    },
-    {
-     "name": "Chris Green",
-     "overs": 0.3,
-     "maidens": 0,
-     "runs": 3,
-     "wickets": 0,
-     "econ": 6
     }
    ],
    "fow": [

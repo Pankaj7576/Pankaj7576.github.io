@@ -1,6 +1,6 @@
 {
- "generated": "2027-01-02T16:00:08+05:30",
- "generated_ist": "02 Jan, 04:00 PM IST",
+ "generated": "2027-01-02T16:03:07+05:30",
+ "generated_ist": "02 Jan, 04:03 PM IST",
  "match": {
   "id": "166437",
   "label": "CG vs VID",
@@ -9,7 +9,7 @@
   "venue": "ACA-VDCA Cricket Stadium",
   "city": "Visakhapatnam",
   "state": "In Progress",
-  "status": "Vidarbha need 25 runs in 34 balls",
+  "status": "Vidarbha need 22 runs in 30 balls",
   "start": "8:30 AM",
   "day": "2027-01-02",
   "toss": {
@@ -36,6 +36,28 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798885864196",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Ravikumar Samarth, right handed bat, comes to the crease",
+   "bat": "Samarth R",
+   "bowl": "Jayant Yadav",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798885864196
+  },
+  {
+   "k": "t-1798885857655",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Jayant Yadav to Yash Rathod, THATS OUT!! Bowled!!",
+   "bat": "Yash Rathod",
+   "bowl": "Jayant Yadav",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798885857655
+  },
   {
    "k": "t-1798885657906",
    "innings": 2,
@@ -103,6 +125,18 @@
    "ts": 1798884359021
   },
   {
+   "k": "ov-45",
+   "innings": 2,
+   "over": 45.99,
+   "txt": "Over 45 — 1 W 0 1 1 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 4,
+   "ts": 1798885904651
+  },
+  {
    "k": "ov-44",
    "innings": 2,
    "over": 44.99,
@@ -113,6 +147,46 @@
    "kind": "over",
    "runs": 1,
    "ts": 1798885531042
+  },
+  {
+   "k": "2-44.6",
+   "innings": 2,
+   "over": 44.6,
+   "txt": "Jayant Yadav to Samarth R, 1 run, to deep backward point",
+   "bat": "Ravikumar Samarth",
+   "bowl": "Jayant Yadav",
+   "tags": [],
+   "ts": 1798885904649
+  },
+  {
+   "k": "2-44.5",
+   "innings": 2,
+   "over": 44.5,
+   "txt": "Jayant Yadav to Danish Malewar, 1 run",
+   "bat": "Danish Malewar",
+   "bowl": "Jayant Yadav",
+   "tags": [],
+   "ts": 1798885874867
+  },
+  {
+   "k": "2-44.4",
+   "innings": 2,
+   "over": 44.4,
+   "txt": "Jayant Yadav to Samarth R, 1 run, clipped towards mid-wicket by Ravikumar Samarth for a single",
+   "bat": "Ravikumar Samarth",
+   "bowl": "Jayant Yadav",
+   "tags": [],
+   "ts": 1798885870801
+  },
+  {
+   "k": "2-44.3",
+   "innings": 2,
+   "over": 44.3,
+   "txt": "Jayant Yadav to Samarth R, no run, driven to mid-off by Ravikumar Samarth",
+   "bat": "Ravikumar Samarth",
+   "bowl": "Jayant Yadav",
+   "tags": [],
+   "ts": 1798885868225
   },
   {
    "k": "2-44.2",
@@ -645,19 +719,19 @@
   {
    "team": "Vidarbha",
    "short": "VID",
-   "runs": 236,
+   "runs": 239,
    "wickets": 3,
-   "overs": 44.2,
-   "rr": 5.32,
+   "overs": 45,
+   "rr": 5.31,
    "batting": [
     {
      "name": "Danish Malewar",
      "out": "batting",
-     "runs": 108,
-     "balls": 134,
+     "runs": 109,
+     "balls": 135,
      "fours": 11,
      "sixes": 0,
-     "sr": 80.6
+     "sr": 80.74
     },
     {
      "name": "Aman Mokhade",
@@ -679,12 +753,21 @@
     },
     {
      "name": "Yash Rathod",
-     "out": "st Rahul Pradhan b Jayant Yadav",
+     "out": "b Jayant Yadav",
      "runs": 18,
      "balls": 25,
      "fours": 1,
      "sixes": 0,
      "sr": 72
+    },
+    {
+     "name": "Ravikumar Samarth",
+     "out": "batting",
+     "runs": 2,
+     "balls": 3,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 66.67
     }
    ],
    "bowling": [
@@ -730,11 +813,11 @@
     },
     {
      "name": "Jayant Yadav",
-     "overs": 8.2,
+     "overs": 9,
      "maidens": 0,
-     "runs": 49,
+     "runs": 52,
      "wickets": 1,
-     "econ": 5.9
+     "econ": 5.8
     },
     {
      "name": "Vikalp Tiwari",
