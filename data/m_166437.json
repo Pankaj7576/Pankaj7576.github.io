@@ -1,6 +1,6 @@
 {
- "generated": "2027-01-02T16:06:08+05:30",
- "generated_ist": "02 Jan, 04:06 PM IST",
+ "generated": "2027-01-02T16:09:05+05:30",
+ "generated_ist": "02 Jan, 04:09 PM IST",
  "match": {
   "id": "166437",
   "label": "CG vs VID",
@@ -9,7 +9,7 @@
   "venue": "ACA-VDCA Cricket Stadium",
   "city": "Visakhapatnam",
   "state": "In Progress",
-  "status": "Vidarbha need 20 runs in 27 balls",
+  "status": "Vidarbha need 20 runs in 24 balls",
   "start": "8:30 AM",
   "day": "2027-01-02",
   "toss": {
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798886103611",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Harsh Dubey, left handed bat, comes to the crease",
+   "bat": "Harsh Dubey",
+   "bowl": "Vijay Yadav",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798886103611
+  },
   {
    "k": "t-1798886067059",
    "innings": 2,
@@ -147,6 +158,18 @@
    "ts": 1798884359021
   },
   {
+   "k": "ov-46",
+   "innings": 2,
+   "over": 46.99,
+   "txt": "Over 46 — 1 1 W 0 0 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 2,
+   "ts": 1798886210915
+  },
+  {
    "k": "ov-45",
    "innings": 2,
    "over": 45.99,
@@ -157,6 +180,36 @@
    "kind": "over",
    "runs": 4,
    "ts": 1798885904651
+  },
+  {
+   "k": "2-45.6",
+   "innings": 2,
+   "over": 45.6,
+   "txt": "Vijay Yadav to Harsh Dubey, no run",
+   "bat": "Harsh Dubey",
+   "bowl": "Vijay Yadav",
+   "tags": [],
+   "ts": 1798886210913
+  },
+  {
+   "k": "2-45.5",
+   "innings": 2,
+   "over": 45.5,
+   "txt": "Vijay Yadav to Harsh Dubey, no run, on a length outside off, knocked to cover-point by Dubey",
+   "bat": "Harsh Dubey",
+   "bowl": "Vijay Yadav",
+   "tags": [],
+   "ts": 1798886169777
+  },
+  {
+   "k": "2-45.4",
+   "innings": 2,
+   "over": 45.4,
+   "txt": "Vijay Yadav to Harsh Dubey, no run, short of a length delivery outside off, Harsh Dubey looks to carve it away, gets an inside edge towards the keeper",
+   "bat": "Harsh Dubey",
+   "bowl": "Vijay Yadav",
+   "tags": [],
+   "ts": 1798886134474
   },
   {
    "k": "2-45.3",
@@ -774,9 +827,9 @@
    "team": "Vidarbha",
    "short": "VID",
    "runs": 241,
-   "wickets": 3,
-   "overs": 45.2,
-   "rr": 5.32,
+   "wickets": 4,
+   "overs": 46,
+   "rr": 5.24,
    "batting": [
     {
      "name": "Danish Malewar",
@@ -816,12 +869,21 @@
     },
     {
      "name": "Ravikumar Samarth",
-     "out": "batting",
+     "out": "c and b Vijay Yadav",
      "runs": 3,
-     "balls": 4,
+     "balls": 5,
      "fours": 0,
      "sixes": 0,
-     "sr": 75
+     "sr": 60
+    },
+    {
+     "name": "Harsh Dubey",
+     "out": "batting",
+     "runs": 0,
+     "balls": 3,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 0
     }
    ],
    "bowling": [
@@ -851,11 +913,11 @@
     },
     {
      "name": "Vijay Yadav",
-     "overs": 5.2,
+     "overs": 6,
      "maidens": 0,
      "runs": 27,
-     "wickets": 0,
-     "econ": 5.1
+     "wickets": 1,
+     "econ": 4.5
     },
     {
      "name": "Ajay Jadav Mandal",
@@ -900,6 +962,12 @@
      "over": 44.2,
      "runs": 236,
      "n": 3
+    },
+    {
+     "name": "Ravikumar Samarth",
+     "over": 45.3,
+     "runs": 241,
+     "n": 4
     }
    ],
    "extras": {

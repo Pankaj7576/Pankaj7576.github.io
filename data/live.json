@@ -1,6 +1,6 @@
 {
- "generated": "2027-01-02T16:06:11+05:30",
- "generated_ist": "02 Jan, 04:06 PM IST",
+ "generated": "2027-01-02T16:09:07+05:30",
+ "generated_ist": "02 Jan, 04:09 PM IST",
  "match": {
   "id": "167573",
   "label": "SYT vs PRS",
@@ -9,7 +9,7 @@
   "venue": "Sydney Showground Stadium",
   "city": "Sydney",
   "state": "In Progress",
-  "status": "Perth Scorchers need 126 runs in 76 balls",
+  "status": "Perth Scorchers need 118 runs in 71 balls",
   "start": "1:45 PM",
   "day": "2027-01-02",
   "toss": {
@@ -36,6 +36,39 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798886339727",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Ashton Turner, right handed bat, comes to the crease",
+   "bat": "Ashton Turner",
+   "bowl": "Tanveer Sangha",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798886339727
+  },
+  {
+   "k": "t-1798886285271",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Tanveer Sangha to Cooper Connolly, THATS OUT!! Run Out!!",
+   "bat": "Cooper Connolly",
+   "bowl": "Tanveer Sangha",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798886285271
+  },
+  {
+   "k": "t-1798886258088",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Tanveer Sangha, right-arm leg break, comes into the attack",
+   "bat": "Cooper Connolly",
+   "bowl": "Tanveer Sangha",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798886258088
+  },
   {
    "k": "t-1798885785719",
    "innings": 2,
@@ -136,6 +169,30 @@
    "ts": 1798884712378
   },
   {
+   "k": "ov-8",
+   "innings": 2,
+   "over": 8.99,
+   "txt": "Over 8 — 0 1 1 0 6 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 9,
+   "ts": 1798886198995
+  },
+  {
+   "k": "2-8.1",
+   "innings": 2,
+   "over": 8.1,
+   "txt": "Tanveer Sangha to Cooper Connolly, out Cooper Connolly Run Out!! oh, terrible mix-up, and it's Connolly who has been run out! Both batters are caught in the middle of the pitch, and the fielder could have thrown to either end to find a wicket. This time, he goes to the batting end, and Connolly is gone. The Scorchers continue to lose wickets at regular intervals. Cooper Connolly run out (Trent Boult/Sam Billings) 18(18) [4s-1 6s-1]",
+   "bat": "Cooper Connolly",
+   "bowl": "Tanveer Sangha",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798886286597
+  },
+  {
    "k": "ov-7",
    "innings": 2,
    "over": 7.99,
@@ -146,6 +203,48 @@
    "kind": "over",
    "runs": 11,
    "ts": 1798886004707
+  },
+  {
+   "k": "2-7.6",
+   "innings": 2,
+   "over": 7.6,
+   "txt": "Chris Green to Cooper Connolly, 1 run, to deep square leg",
+   "bat": "Cooper Connolly",
+   "bowl": "Chris Green",
+   "tags": [],
+   "ts": 1798886198993
+  },
+  {
+   "k": "2-7.5",
+   "innings": 2,
+   "over": 7.5,
+   "txt": "Chris Green to Cooper Connolly, SIX, that's been sent into orbit! Right in the arc, and the left-hander plants his knee and launches it over wide long-on for a towering six",
+   "bat": "Cooper Connolly",
+   "bowl": "Chris Green",
+   "tags": [
+    "6"
+   ],
+   "ts": 1798886167669
+  },
+  {
+   "k": "2-7.4",
+   "innings": 2,
+   "over": 7.4,
+   "txt": "Chris Green to Cooper Connolly, no run",
+   "bat": "Cooper Connolly",
+   "bowl": "Chris Green",
+   "tags": [],
+   "ts": 1798886146913
+  },
+  {
+   "k": "2-7.3",
+   "innings": 2,
+   "over": 7.3,
+   "txt": "Chris Green to Crawley, 1 run",
+   "bat": "Zak Crawley",
+   "bowl": "Chris Green",
+   "tags": [],
+   "ts": 1798886125916
   },
   {
    "k": "2-7.2",
@@ -809,10 +908,10 @@
   {
    "team": "Perth Scorchers",
    "short": "PRS",
-   "runs": 34,
+   "runs": 43,
    "wickets": 3,
-   "overs": 7,
-   "rr": 4.86,
+   "overs": 8,
+   "rr": 5.38,
    "batting": [
     {
      "name": "Mitchell Marsh",
@@ -835,8 +934,8 @@
     {
      "name": "Zak Crawley",
      "out": "batting",
-     "runs": 8,
-     "balls": 8,
+     "runs": 9,
+     "balls": 9,
      "fours": 0,
      "sixes": 0,
      "sr": 100
@@ -853,11 +952,11 @@
     {
      "name": "Cooper Connolly",
      "out": "batting",
-     "runs": 10,
-     "balls": 12,
+     "runs": 18,
+     "balls": 17,
      "fours": 1,
-     "sixes": 0,
-     "sr": 83.33
+     "sixes": 1,
+     "sr": 105.88
     }
    ],
    "bowling": [
@@ -887,11 +986,11 @@
     },
     {
      "name": "Chris Green",
-     "overs": 1,
+     "overs": 2,
      "maidens": 0,
-     "runs": 6,
+     "runs": 15,
      "wickets": 0,
-     "econ": 6
+     "econ": 7.5
     }
    ],
    "fow": [
