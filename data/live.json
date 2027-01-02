@@ -1,765 +1,544 @@
 {
- "generated": "2027-01-01T17:13:03+05:30",
- "generated_ist": "01 Jan, 05:13 PM IST",
+ "generated": "2027-01-02T13:00:20+05:30",
+ "generated_ist": "02 Jan, 01:00 PM IST",
  "match": {
-  "id": "167571",
-  "label": "HBH vs BRH",
-  "desc": "20th Match",
-  "series": "Big Bash League 2026-27",
-  "venue": "The Gabba",
-  "city": "Brisbane",
-  "state": "Complete",
-  "status": "Brisbane Heat won by 8 wkts",
-  "start": "1:45 PM",
-  "day": "2027-01-01",
+  "id": "166447",
+  "label": "UP vs MUM",
+  "desc": "2nd Quarter-Final (B1 v D2)",
+  "series": "Vijay Hazare Trophy Elite 2026-27",
+  "venue": "Dr PVG Raju ACA Sports Complex",
+  "city": "Vizianagaram, Andhra Pradesh",
+  "state": "In Progress",
+  "status": "Mumbai need 315 runs",
+  "start": "8:30 AM",
+  "day": "2027-01-02",
   "toss": {
-   "tossWinnerId": 193,
-   "tossWinnerName": "Brisbane Heat",
+   "tossWinnerId": 95,
+   "tossWinnerName": "Mumbai",
    "decision": "Bowling"
   },
-  "result": "Brisbane Heat won by 8 wkts",
-  "team1": "Brisbane Heat",
-  "team2": "Hobart Hurricanes",
-  "team1s": "BRH",
-  "team2s": "HBH",
+  "result": "",
+  "team1": "Mumbai",
+  "team2": "Uttar Pradesh",
+  "team1s": "MUM",
+  "team2s": "UP",
   "teams": [
    {
-    "id": "193",
-    "name": "Brisbane Heat",
-    "short": "BRH"
+    "id": "95",
+    "name": "Mumbai",
+    "short": "MUM"
    },
    {
-    "id": "194",
-    "name": "Hobart Hurricanes",
-    "short": "HBH"
+    "id": "93",
+    "name": "Uttar Pradesh",
+    "short": "UP"
    }
   ]
  },
  "balls": [
   {
-   "k": "t-1798803637416",
+   "k": "t-1798874706400",
    "innings": 2,
    "over": 0.0,
-   "txt": "21:40 Local Time, 11:40 GMT, 17:10 IST:",
-   "bat": "BRH",
+   "txt": "UP review for LBW. Was it straight enough? Jaiswal seems confident that he can escape this shout. Ball pitched outside leg",
+   "bat": "MUM",
    "bowl": "",
    "tags": [],
    "kind": "text",
-   "ts": 1798803637416
+   "ts": 1798874706400
   },
   {
-   "k": "t-1798803454163",
+   "k": "t-1798874395936",
    "innings": 2,
    "over": 0.0,
-   "txt": "Nathan Ellis [3.0-0-38-0] is back into the attack",
-   "bat": "Hugh Weibgen",
-   "bowl": "Nathan Ellis",
+   "txt": "Karan Choudhary, right-arm medium, comes into the attack",
+   "bat": "Angkrish Raghuvanshi",
+   "bowl": "Karan Choudhary",
    "tags": [],
    "kind": "text",
-   "ts": 1798803454163
+   "ts": 1798874395936
   },
   {
-   "k": "t-1798803276918",
+   "k": "t-1798874332746",
    "innings": 2,
    "over": 0.0,
-   "txt": "Bevon Jacobs, right handed bat, comes to the crease",
-   "bat": "Bevon Jacobs",
-   "bowl": "Rishad Hossain",
+   "txt": "Now two slips for Jaiswal as well",
+   "bat": "MUM",
+   "bowl": "",
    "tags": [],
    "kind": "text",
-   "ts": 1798803276918
+   "ts": 1798874332746
   },
   {
-   "k": "t-1798803234192",
+   "k": "t-1798874230785",
    "innings": 2,
    "over": 0.0,
-   "txt": "Rishad Hossain to Tim Robinson, THATS OUT!! Caught!!",
-   "bat": "Tim Robinson",
-   "bowl": "Rishad Hossain",
+   "txt": "Two slips to Angkrish Raghuvanshi and one slip to Jaiswal",
+   "bat": "MUM",
+   "bowl": "",
    "tags": [],
    "kind": "text",
-   "ts": 1798803234192
+   "ts": 1798874230785
   },
   {
-   "k": "t-1798803199493",
+   "k": "ov-3",
    "innings": 2,
-   "over": 0.0,
-   "txt": "Rishad Hossain [2.0-0-14-0] is back into the attack",
-   "bat": "Hugh Weibgen",
-   "bowl": "Rishad Hossain",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798803199493
-  },
-  {
-   "k": "t-1798802975769",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Adam Zampa [3.0-0-13-0] is back into the attack",
-   "bat": "Tim Robinson",
-   "bowl": "Adam Zampa",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798802975769
-  },
-  {
-   "k": "t-1798802738637",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Billy Stanlake [2.0-0-14-0] is back into the attack",
-   "bat": "Hugh Weibgen",
-   "bowl": "Billy Stanlake",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798802738637
-  },
-  {
-   "k": "ov-17",
-   "innings": 2,
-   "over": 17.99,
-   "txt": "Over 17 — 1 W 1 6 1 6",
+   "over": 3.99,
+   "txt": "Over 3 — 0 0 4 0 6 N 0",
    "bat": "",
    "bowl": "",
    "tags": [],
    "kind": "over",
-   "runs": 15,
-   "ts": 1798803400726
+   "runs": 11,
+   "ts": 1798875011595
   },
   {
-   "k": "2-17.4",
+   "k": "ov-2",
    "innings": 2,
-   "over": 17.4,
-   "txt": "Nathan Ellis to Hugh Weibgen, FOUR, on a good length and just outside off - an open-faced steer towards third man and Brisbane Heat win",
-   "bat": "Hugh Weibgen",
-   "bowl": "Nathan Ellis",
+   "over": 2.99,
+   "txt": "Over 2 — 0 0 0 0 0 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 0,
+   "ts": 1798874598436
+  },
+  {
+   "k": "2-2.6",
+   "innings": 2,
+   "over": 2.6,
+   "txt": "Bhuvneshwar Kumar to Yashasvi Jaiswal, no run",
+   "bat": "Yashasvi Jaiswal",
+   "bowl": "Bhuvneshwar Kumar",
+   "tags": [],
+   "ts": 1798875011593
+  },
+  {
+   "k": "2-2.5",
+   "innings": 2,
+   "over": 2.5,
+   "txt": "Bhuvneshwar Kumar to Yashasvi Jaiswal, SIX, now he's muscled it over wide long-on and hit it out of the venue. Advanced and whacked this short of length delivery over the infield to make a strong statement",
+   "bat": "Yashasvi Jaiswal",
+   "bowl": "Bhuvneshwar Kumar",
+   "tags": [
+    "6"
+   ],
+   "ts": 1798874890471
+  },
+  {
+   "k": "2-2.4",
+   "innings": 2,
+   "over": 2.4,
+   "txt": "Bhuvneshwar Kumar to Yashasvi Jaiswal, no run, fullish delivery, Jaiswal defends off the front foot",
+   "bat": "Yashasvi Jaiswal",
+   "bowl": "Bhuvneshwar Kumar",
+   "tags": [],
+   "ts": 1798874851360
+  },
+  {
+   "k": "2-2.3",
+   "innings": 2,
+   "over": 2.3,
+   "txt": "Bhuvneshwar Kumar to Yashasvi Jaiswal, FOUR, now he goes aerial and smacks it over cover. Wanted to break-free and the moment he got this length delivery he lofted it on the rise",
+   "bat": "Yashasvi Jaiswal",
+   "bowl": "Bhuvneshwar Kumar",
    "tags": [
     "4"
    ],
-   "ts": 1798803617666
+   "ts": 1798874817821
   },
   {
-   "k": "2-17.3",
+   "k": "2-2.2",
    "innings": 2,
-   "over": 17.3,
-   "txt": "Nathan Ellis to Bevon Jacobs, 1 run, to long-off",
-   "bat": "Bevon Jacobs",
-   "bowl": "Nathan Ellis",
+   "over": 2.2,
+   "txt": "Bhuvneshwar Kumar to Yashasvi Jaiswal, no run, short of length delivery, Jaiswal defends",
+   "bat": "Yashasvi Jaiswal",
+   "bowl": "Bhuvneshwar Kumar",
    "tags": [],
-   "ts": 1798803569166
+   "ts": 1798874779233
   },
   {
-   "k": "2-17.2",
+   "k": "2-2.1",
    "innings": 2,
-   "over": 17.2,
-   "txt": "Nathan Ellis to Bevon Jacobs, no run, the slower off-cutter, gripped off the surface and stopped onto the right-hander - Jacobs checks his push and inside halves it to the on-side",
-   "bat": "Bevon Jacobs",
-   "bowl": "Nathan Ellis",
+   "over": 2.1,
+   "txt": "Bhuvneshwar Kumar to Yashasvi Jaiswal, no run, poor review! With Bhuvi bowling from over the wicket, it had to pitch in line and move in a fair bit for the left-hander to be out LBW. This short of length delivery didn't move much, just pitched outside leg and killed the review",
+   "bat": "Yashasvi Jaiswal",
+   "bowl": "Bhuvneshwar Kumar",
    "tags": [],
-   "ts": 1798803524587
+   "ts": 1798874745396
   },
   {
-   "k": "2-17.1",
+   "k": "ov-1",
    "innings": 2,
-   "over": 17.1,
-   "txt": "Nathan Ellis to Hugh Weibgen, 1 run, on a length and at the pads, tucked in front of square on the on-side for a single",
-   "bat": "Hugh Weibgen",
-   "bowl": "Nathan Ellis",
-   "tags": [],
-   "ts": 1798803469249
-  },
-  {
-   "k": "ov-16",
-   "innings": 2,
-   "over": 16.99,
-   "txt": "Over 16 — 1 1 1 1 6 2",
+   "over": 1.99,
+   "txt": "Over 1 — L1 0 0 0 1 0",
    "bat": "",
    "bowl": "",
    "tags": [],
    "kind": "over",
-   "runs": 12,
-   "ts": 1798803143844
+   "runs": 2,
+   "ts": 1798874338123
   },
   {
-   "k": "2-16.6",
+   "k": "2-1.6",
    "innings": 2,
-   "over": 16.6,
-   "txt": "Rishad Hossain to Bevon Jacobs, SIX, smashed, flighted delivery outside off and Jacobs has picked the bones off it - leans into a drilled drive, hit hard and flat, and right over long-off's head for a maximum",
-   "bat": "Bevon Jacobs",
-   "bowl": "Rishad Hossain",
-   "tags": [
-    "6"
-   ],
-   "ts": 1798803400724
-  },
-  {
-   "k": "2-16.5",
-   "innings": 2,
-   "over": 16.5,
-   "txt": "Rishad Hossain to Hugh Weibgen, 1 run, that was a chance, but Zampa reacted late and the chance is lost, Rishad slows down the pace and drags the length back, makes Weibgen reach out on the cut - he ain't in any control, went with hard hands and slices a top-edge towards short third. Zampa probably thought it would carry to him as he stayed back, but the ball dipped and bounced in front of him",
-   "bat": "Hugh Weibgen",
-   "bowl": "Rishad Hossain",
+   "over": 1.6,
+   "txt": "Karan Choudhary to Angkrish Raghuvanshi, no run, beaten with bounce! Wanted to drive this short of length delivery off the back foot, but it swung and jumped extra to beat the bat",
+   "bat": "Angkrish Raghuvanshi",
+   "bowl": "Karan Choudhary",
    "tags": [],
-   "ts": 1798803374029
+   "ts": 1798874598434
   },
   {
-   "k": "2-16.4",
+   "k": "2-1.5",
    "innings": 2,
-   "over": 16.4,
-   "txt": "Rishad Hossain to Hugh Weibgen, SIX, hammered, a drag-down by Rishad - Weibgen rocks back and then flat-bats it high and over the bowler's head, sails over the sightscreen for a maximum",
-   "bat": "Hugh Weibgen",
-   "bowl": "Rishad Hossain",
-   "tags": [
-    "6"
-   ],
-   "ts": 1798803341155
-  },
-  {
-   "k": "2-16.3",
-   "innings": 2,
-   "over": 16.3,
-   "txt": "Rishad Hossain to Bevon Jacobs, 1 run, Rishad tosses one just outside off - Jacobs leans forward and drives it to long-off for a single",
-   "bat": "Bevon Jacobs",
-   "bowl": "Rishad Hossain",
+   "over": 1.5,
+   "txt": "Karan Choudhary to Angkrish Raghuvanshi, no run, fullish and moving away, Raghuvanshi mistimes the cut to cover",
+   "bat": "Angkrish Raghuvanshi",
+   "bowl": "Karan Choudhary",
    "tags": [],
-   "ts": 1798803313403
+   "ts": 1798874563245
   },
   {
-   "k": "2-16.2",
+   "k": "2-1.4",
    "innings": 2,
-   "over": 16.2,
-   "txt": "Rishad Hossain to Tim Robinson, out Caught by Beau Webster!! That's a wicket against the run of play, but is it too late for the Canes? Nicely bowled by Hossain - dragged the length back, went slower and shorter of off - had Robinson reaching out on the inside out drive, he hits it a lot straighter and right down Webster's throat at long-off. Tim Robinson c Beau Webster b Rishad Hossain 44(32) [4s-1 6s-2]",
-   "bat": "Tim Robinson",
-   "bowl": "Rishad Hossain",
-   "tags": [
-    "W"
-   ],
-   "ts": 1798803234969
-  },
-  {
-   "k": "2-16.1",
-   "innings": 2,
-   "over": 16.1,
-   "txt": "Rishad Hossain to Hugh Weibgen, 1 run, Rishad tosses one just outside off - dragged down to long-on for a single",
-   "bat": "Hugh Weibgen",
-   "bowl": "Rishad Hossain",
+   "over": 1.4,
+   "txt": "Karan Choudhary to Angkrish Raghuvanshi, no run, short of length delivery outside off stump, Raghuvanshi mistimes the cut to the off-side",
+   "bat": "Angkrish Raghuvanshi",
+   "bowl": "Karan Choudhary",
    "tags": [],
-   "ts": 1798803201894
+   "ts": 1798874526036
   },
   {
-   "k": "ov-15",
+   "k": "2-1.3",
    "innings": 2,
-   "over": 15.99,
-   "txt": "Over 15 — 1 6 1 1 2 1",
-   "bat": "",
-   "bowl": "",
+   "over": 1.3,
+   "txt": "Karan Choudhary to Angkrish Raghuvanshi, no run, covers the line and keeps it out",
+   "bat": "Angkrish Raghuvanshi",
+   "bowl": "Karan Choudhary",
    "tags": [],
-   "kind": "over",
-   "runs": 12,
-   "ts": 1798802925947
+   "ts": 1798874489534
   },
   {
-   "k": "2-15.6",
+   "k": "2-1.2",
    "innings": 2,
-   "over": 15.6,
-   "txt": "Adam Zampa to Tim Robinson, 2 runs, more runs for Robinson - Zampa pulls the length back by a fraction, but Robinson backs away and cuts it in front of square on the off-side, comes back for the second run",
-   "bat": "Tim Robinson",
-   "bowl": "Adam Zampa",
+   "over": 1.2,
+   "txt": "Karan Choudhary to Angkrish Raghuvanshi, no run, keeper up to the keep the batters in the crease. Raghuvanshi lets this length delivery go through",
+   "bat": "Angkrish Raghuvanshi",
+   "bowl": "Karan Choudhary",
    "tags": [],
-   "ts": 1798803143842
+   "ts": 1798874453793
   },
   {
-   "k": "2-15.5",
+   "k": "2-1.1",
    "innings": 2,
-   "over": 15.5,
-   "txt": "Adam Zampa to Tim Robinson, SIX, clubbed, fraction short and just outside off - Robinson rocks back and then flat-bats the pull, high and deep into the stands at long-off",
-   "bat": "Tim Robinson",
-   "bowl": "Adam Zampa",
-   "tags": [
-    "6"
-   ],
-   "ts": 1798803113537
-  },
-  {
-   "k": "2-15.4",
-   "innings": 2,
-   "over": 15.4,
-   "txt": "Adam Zampa to Hugh Weibgen, 1 run, pre-empted reverse sweep from Weibgen - was a full-toss and it needed a diving effort from Stanlake at short third to prevent the boundary",
-   "bat": "Hugh Weibgen",
-   "bowl": "Adam Zampa",
+   "over": 1.1,
+   "txt": "Karan Choudhary to Angkrish Raghuvanshi, no run, bit of shape back in from fullish length after pitching, Raghuvanshi wears it on the front pad but the impact seemed to be outside off",
+   "bat": "Angkrish Raghuvanshi",
+   "bowl": "Karan Choudhary",
    "tags": [],
-   "ts": 1798803083577
+   "ts": 1798874406428
   },
   {
-   "k": "2-15.3",
+   "k": "2-0.6",
    "innings": 2,
-   "over": 15.3,
-   "txt": "Adam Zampa to Tim Robinson, 1 run, the attempted wrong 'un, chopped in front of square on the off-side for a single",
-   "bat": "Tim Robinson",
-   "bowl": "Adam Zampa",
+   "over": 0.6,
+   "txt": "Bhuvneshwar Kumar to Yashasvi Jaiswal, no run, slightly squared up in defence but he does well to defend",
+   "bat": "Yashasvi Jaiswal",
+   "bowl": "Bhuvneshwar Kumar",
    "tags": [],
-   "ts": 1798803038614
+   "ts": 1798874338121
   },
   {
-   "k": "2-15.2",
+   "k": "2-0.5",
    "innings": 2,
-   "over": 15.2,
-   "txt": "Adam Zampa to Hugh Weibgen, 1 run, Zampa drags the length back on off - Weibgen backs away and pulls it down to long-on for a single",
-   "bat": "Hugh Weibgen",
-   "bowl": "Adam Zampa",
+   "over": 0.5,
+   "txt": "Bhuvneshwar Kumar to Angkrish Raghuvanshi, 1 run, cut away nicely off the back foot but it's cut off at square third man",
+   "bat": "Angkrish Raghuvanshi",
+   "bowl": "Bhuvneshwar Kumar",
    "tags": [],
-   "ts": 1798803017176
+   "ts": 1798874293075
   },
   {
-   "k": "2-15.1",
+   "k": "2-0.4",
    "innings": 2,
-   "over": 15.1,
-   "txt": "Adam Zampa to Tim Robinson, 1 run, fraction short and just outside off - Robinson makes room and cuts it square on the off-side for a single",
-   "bat": "Tim Robinson",
-   "bowl": "Adam Zampa",
+   "over": 0.4,
+   "txt": "Bhuvneshwar Kumar to Angkrish Raghuvanshi, no run, now bowls the inswinger but Raghuvanshi easily defends",
+   "bat": "Angkrish Raghuvanshi",
+   "bowl": "Bhuvneshwar Kumar",
    "tags": [],
-   "ts": 1798802986598
-  },
-  {
-   "k": "ov-14",
-   "innings": 2,
-   "over": 14.99,
-   "txt": "Over 14 — 1 1 1 Wd 2 1 1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 8,
-   "ts": 1798802683296
-  },
-  {
-   "k": "2-14.6",
-   "innings": 2,
-   "over": 14.6,
-   "txt": "Billy Stanlake to Tim Robinson, 1 run, on a good length and just outside off - nudged in front of mid-wicket for a single",
-   "bat": "Tim Robinson",
-   "bowl": "Billy Stanlake",
-   "tags": [],
-   "ts": 1798802925945
-  },
-  {
-   "k": "2-14.5",
-   "innings": 2,
-   "over": 14.5,
-   "txt": "Billy Stanlake to Tim Robinson, 2 runs, slower short ball outside off, was bowled into the pitch and Robinson drags it through mid-wicket for a couple of runs",
-   "bat": "Tim Robinson",
-   "bowl": "Billy Stanlake",
-   "tags": [],
-   "ts": 1798802892387
-  },
-  {
-   "k": "2-14.4",
-   "innings": 2,
-   "over": 14.4,
-   "txt": "Billy Stanlake to Hugh Weibgen, 1 run, fuller length delivery outside off - driven down to long-off for a single",
-   "bat": "Hugh Weibgen",
-   "bowl": "Billy Stanlake",
-   "tags": [],
-   "ts": 1798802854631
-  },
-  {
-   "k": "2-14.3",
-   "innings": 2,
-   "over": 14.3,
-   "txt": "Billy Stanlake to Tim Robinson, 1 run, Stanlake drags the length back on off, pulled through mid-wicket for a single",
-   "bat": "Tim Robinson",
-   "bowl": "Billy Stanlake",
-   "tags": [],
-   "ts": 1798802824091
-  },
-  {
-   "k": "2-14.2",
-   "innings": 2,
-   "over": 14.2,
-   "txt": "Billy Stanlake to Tim Robinson, SIX, massive, length ball from Stanlake and that's disappeared deep into the stands at backward square leg - Robinson picks the length early, uses Stanlake's pace and then nonchalantly flicks it behind square on the on-side - a 101m hit",
-   "bat": "Tim Robinson",
-   "bowl": "Billy Stanlake",
-   "tags": [
-    "6"
-   ],
-   "ts": 1798802784616
-  },
-  {
-   "k": "2-14.1",
-   "innings": 2,
-   "over": 14.1,
-   "txt": "Billy Stanlake to Hugh Weibgen, 1 run, slower ball on off, drops onto the right-hander and it's driven to mid-off for a quick single",
-   "bat": "Hugh Weibgen",
-   "bowl": "Billy Stanlake",
-   "tags": [],
-   "ts": 1798802749531
-  },
-  {
-   "k": "2-13.6",
-   "innings": 2,
-   "over": 13.6,
-   "txt": "Beau Webster to Hugh Weibgen, 1 run, low full-toss outside off - driven to the left of mid-off - 25 off the power surge",
-   "bat": "Hugh Weibgen",
-   "bowl": "Beau Webster",
-   "tags": [],
-   "ts": 1798802683294
-  },
-  {
-   "k": "2-13.5",
-   "innings": 2,
-   "over": 13.5,
-   "txt": "Beau Webster to Tim Robinson, 1 run, short and at the body - Robinson makes room and swats it past square leg for a single",
-   "bat": "Tim Robinson",
-   "bowl": "Beau Webster",
-   "tags": [],
-   "ts": 1798802645178
-  },
-  {
-   "k": "2-13.4",
-   "innings": 2,
-   "over": 13.4,
-   "txt": "Beau Webster to Tim Robinson, 2 runs, a leading edge and Robinson gets away - fuller length delivery and angling into the right-hander, Robinson swings across the line, gets a big edge and the ball clears cover-point, who was running back",
-   "bat": "Tim Robinson",
-   "bowl": "Beau Webster",
-   "tags": [],
-   "ts": 1798802611838
-  },
-  {
-   "k": "2-13.3",
-   "innings": 2,
-   "over": 13.3,
-   "txt": "Beau Webster to Hugh Weibgen, 1 run, the slower short ball from Webster, was bowled into the pitch and it's hacked through mid-wicket for a single",
-   "bat": "Hugh Weibgen",
-   "bowl": "Beau Webster",
-   "tags": [],
-   "ts": 1798802540292
-  },
-  {
-   "k": "2-13.2",
-   "innings": 2,
-   "over": 13.2,
-   "txt": "Beau Webster to Tim Robinson, 1 run, Webster goes full and follows Weibgen as hebacked away, clipped behind square on the on-side for a single",
-   "bat": "Tim Robinson",
-   "bowl": "Beau Webster",
-   "tags": [],
-   "ts": 1798802508753
+   "ts": 1798874252483
   }
  ],
  "posts": [],
  "innings": [
   {
-   "team": "Hobart Hurricanes",
-   "short": "HBH",
-   "runs": 155,
-   "wickets": 7,
-   "overs": 20,
-   "rr": 7.75,
+   "team": "Uttar Pradesh",
+   "short": "UP",
+   "runs": 327,
+   "wickets": 8,
+   "overs": 50,
+   "rr": 6.54,
    "batting": [
     {
-     "name": "Shai Hope",
-     "out": "c Nathan McSweeney b Callum Vidler",
-     "runs": 2,
-     "balls": 5,
-     "fours": 0,
-     "sixes": 0,
-     "sr": 40
-    },
-    {
-     "name": "Will Prestwidge",
-     "out": "c Tom Curran b Xavier Bartlett",
-     "runs": 21,
-     "balls": 14,
-     "fours": 4,
-     "sixes": 0,
-     "sr": 150
-    },
-    {
-     "name": "Beau Webster",
-     "out": "c Spencer Johnson b Callum Vidler",
-     "runs": 21,
-     "balls": 25,
-     "fours": 0,
-     "sixes": 0,
-     "sr": 84
-    },
-    {
-     "name": "Ben McDermott",
-     "out": "c Tim Robinson b Tom Curran",
-     "runs": 17,
-     "balls": 17,
-     "fours": 1,
-     "sixes": 0,
-     "sr": 100
-    },
-    {
-     "name": "Nikhil Chaudhary",
-     "out": "c Spencer Johnson b Tom Curran",
-     "runs": 39,
-     "balls": 26,
-     "fours": 4,
-     "sixes": 0,
-     "sr": 150
-    },
-    {
-     "name": "Tim David",
-     "out": "c Marnus Labuschagne b Callum Vidler",
-     "runs": 16,
-     "balls": 10,
-     "fours": 1,
-     "sixes": 1,
-     "sr": 160
-    },
-    {
-     "name": "Nick Hobson",
-     "out": "c Callum Vidler b Xavier Bartlett",
-     "runs": 14,
-     "balls": 14,
-     "fours": 1,
-     "sixes": 0,
-     "sr": 100
-    },
-    {
-     "name": "Nathan Ellis",
-     "out": "not out",
-     "runs": 10,
-     "balls": 7,
-     "fours": 1,
-     "sixes": 0,
-     "sr": 142.86
-    },
-    {
-     "name": "Rishad Hossain",
-     "out": "not out",
+     "name": "Abhishek Goswami",
+     "out": "lbw b Tushar Deshpande",
      "runs": 4,
-     "balls": 2,
+     "balls": 5,
+     "fours": 1,
+     "sixes": 0,
+     "sr": 80
+    },
+    {
+     "name": "Aryan Juyal",
+     "out": "c Irfan Umair b Shivam Dube",
+     "runs": 11,
+     "balls": 22,
+     "fours": 2,
+     "sixes": 0,
+     "sr": 50
+    },
+    {
+     "name": "Prince Yadav",
+     "out": "st Hardik Tamore b Musheer Khan",
+     "runs": 60,
+     "balls": 65,
+     "fours": 4,
+     "sixes": 3,
+     "sr": 92.31
+    },
+    {
+     "name": "Priyam Garg",
+     "out": "run out (Suryansh Shedge/Musheer Khan)",
+     "runs": 53,
+     "balls": 58,
+     "fours": 5,
+     "sixes": 1,
+     "sr": 91.38
+    },
+    {
+     "name": "Rinku Singh",
+     "out": "c Sarfaraz Khan b Tushar Deshpande",
+     "runs": 84,
+     "balls": 71,
+     "fours": 4,
+     "sixes": 5,
+     "sr": 118.31
+    },
+    {
+     "name": "Sameer Rizvi",
+     "out": "c Musheer Khan b Tushar Deshpande",
+     "runs": 60,
+     "balls": 48,
+     "fours": 6,
+     "sixes": 2,
+     "sr": 125
+    },
+    {
+     "name": "Prashant Veer",
+     "out": "not out",
+     "runs": 21,
+     "balls": 12,
+     "fours": 0,
+     "sixes": 2,
+     "sr": 175
+    },
+    {
+     "name": "Bhuvneshwar Kumar",
+     "out": "c Sarfaraz Khan b Irfan Umair",
+     "runs": 4,
+     "balls": 7,
      "fours": 0,
      "sixes": 0,
-     "sr": 200
+     "sr": 57.14
+    },
+    {
+     "name": "Kartik Yadav",
+     "out": "c Suryansh Shedge b Tushar Deshpande",
+     "runs": 21,
+     "balls": 12,
+     "fours": 0,
+     "sixes": 3,
+     "sr": 175
+    },
+    {
+     "name": "Zeeshan Ansari",
+     "out": "not out",
+     "runs": 1,
+     "balls": 1,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 100
     }
    ],
    "bowling": [
     {
-     "name": "Xavier Bartlett",
-     "overs": 4,
-     "maidens": 0,
-     "runs": 33,
-     "wickets": 2,
-     "econ": 8.2
+     "name": "Tushar Deshpande",
+     "overs": 10,
+     "maidens": 1,
+     "runs": 52,
+     "wickets": 4,
+     "econ": 5.2
     },
     {
-     "name": "Spencer Johnson",
-     "overs": 4,
+     "name": "Irfan Umair",
+     "overs": 9,
      "maidens": 0,
-     "runs": 37,
+     "runs": 72,
+     "wickets": 1,
+     "econ": 8
+    },
+    {
+     "name": "Shivam Dube",
+     "overs": 10,
+     "maidens": 1,
+     "runs": 65,
+     "wickets": 1,
+     "econ": 6.5
+    },
+    {
+     "name": "Suryansh Shedge",
+     "overs": 2,
+     "maidens": 0,
+     "runs": 18,
      "wickets": 0,
-     "econ": 9.2
+     "econ": 9
     },
     {
-     "name": "Callum Vidler",
-     "overs": 4,
+     "name": "Musheer Khan",
+     "overs": 10,
      "maidens": 0,
-     "runs": 45,
-     "wickets": 3,
-     "econ": 11.2
+     "runs": 58,
+     "wickets": 1,
+     "econ": 5.8
     },
     {
-     "name": "Tom Curran",
-     "overs": 4,
+     "name": "Shams Mulani",
+     "overs": 9,
      "maidens": 0,
-     "runs": 19,
-     "wickets": 2,
-     "econ": 4.8
-    },
-    {
-     "name": "Marnus Labuschagne",
-     "overs": 3,
-     "maidens": 0,
-     "runs": 15,
+     "runs": 59,
      "wickets": 0,
-     "econ": 5
-    },
-    {
-     "name": "Nathan McSweeney",
-     "overs": 1,
-     "maidens": 0,
-     "runs": 6,
-     "wickets": 0,
-     "econ": 6
+     "econ": 6.6
     }
    ],
    "fow": [
     {
-     "name": "Shai Hope",
-     "over": 2.2,
-     "runs": 12,
+     "name": "Abhishek Goswami",
+     "over": 0.5,
+     "runs": 5,
      "n": 1
     },
     {
-     "name": "Will Prestwidge",
-     "over": 3.3,
-     "runs": 31,
+     "name": "Aryan Juyal",
+     "over": 5.4,
+     "runs": 23,
      "n": 2
     },
     {
-     "name": "Ben McDermott",
-     "over": 8.6,
-     "runs": 60,
+     "name": "Prince Yadav",
+     "over": 24.2,
+     "runs": 130,
      "n": 3
     },
     {
-     "name": "Beau Webster",
-     "over": 12.1,
-     "runs": 89,
+     "name": "Priyam Garg",
+     "over": 26.3,
+     "runs": 134,
      "n": 4
     },
     {
-     "name": "Tim David",
-     "over": 14.6,
-     "runs": 118,
+     "name": "Rinku Singh",
+     "over": 43.2,
+     "runs": 263,
      "n": 5
     },
     {
-     "name": "Nikhil Chaudhary",
-     "over": 17.2,
-     "runs": 133,
+     "name": "Sameer Rizvi",
+     "over": 45.1,
+     "runs": 282,
      "n": 6
     },
     {
-     "name": "Nick Hobson",
-     "over": 19.4,
-     "runs": 151,
+     "name": "Bhuvneshwar Kumar",
+     "over": 46.5,
+     "runs": 289,
      "n": 7
+    },
+    {
+     "name": "Kartik Yadav",
+     "over": 49.2,
+     "runs": 319,
+     "n": 8
     }
    ],
    "extras": {
     "byes": 0,
-    "legByes": 0,
-    "noBalls": 0,
+    "legByes": 3,
+    "noBalls": 1,
     "penalty": 0,
-    "total": 11,
-    "wides": 11
+    "total": 8,
+    "wides": 4
    },
    "batting_team": false,
-   "id": 194
+   "id": 93
   },
   {
-   "team": "Brisbane Heat",
-   "short": "BRH",
-   "runs": 159,
-   "wickets": 2,
-   "overs": 17.4,
-   "rr": 9,
+   "team": "Mumbai",
+   "short": "MUM",
+   "runs": 13,
+   "wickets": 0,
+   "overs": 3,
+   "rr": 4.33,
    "batting": [
     {
-     "name": "Hugh Weibgen",
-     "out": "not out",
-     "runs": 76,
-     "balls": 47,
-     "fours": 6,
-     "sixes": 3,
-     "sr": 161.7
-    },
-    {
-     "name": "Usman Khawaja",
-     "out": "c Shai Hope b Beau Webster",
-     "runs": 26,
-     "balls": 23,
-     "fours": 3,
-     "sixes": 1,
-     "sr": 113.04
-    },
-    {
-     "name": "Tim Robinson",
-     "out": "c Beau Webster b Rishad Hossain",
-     "runs": 44,
-     "balls": 32,
+     "name": "Yashasvi Jaiswal",
+     "out": "batting",
+     "runs": 10,
+     "balls": 9,
      "fours": 1,
-     "sixes": 2,
-     "sr": 137.5
+     "sixes": 1,
+     "sr": 111.11
     },
     {
-     "name": "Bevon Jacobs",
-     "out": "not out",
-     "runs": 8,
-     "balls": 4,
+     "name": "Angkrish Raghuvanshi",
+     "out": "batting",
+     "runs": 1,
+     "balls": 10,
      "fours": 0,
-     "sixes": 1,
-     "sr": 200
+     "sixes": 0,
+     "sr": 10
     }
    ],
    "bowling": [
     {
-     "name": "Will Prestwidge",
+     "name": "Bhuvneshwar Kumar",
+     "overs": 2,
+     "maidens": 0,
+     "runs": 12,
+     "wickets": 0,
+     "econ": 6
+    },
+    {
+     "name": "Karan Choudhary",
      "overs": 1,
-     "maidens": 0,
-     "runs": 5,
+     "maidens": 1,
+     "runs": 0,
      "wickets": 0,
-     "econ": 5
-    },
-    {
-     "name": "Billy Stanlake",
-     "overs": 3,
-     "maidens": 0,
-     "runs": 26,
-     "wickets": 0,
-     "econ": 8.7
-    },
-    {
-     "name": "Nathan Ellis",
-     "overs": 3.4,
-     "maidens": 0,
-     "runs": 44,
-     "wickets": 0,
-     "econ": 12
-    },
-    {
-     "name": "Adam Zampa",
-     "overs": 4,
-     "maidens": 0,
-     "runs": 25,
-     "wickets": 0,
-     "econ": 6.2
-    },
-    {
-     "name": "Rishad Hossain",
-     "overs": 3,
-     "maidens": 0,
-     "runs": 29,
-     "wickets": 1,
-     "econ": 9.7
-    },
-    {
-     "name": "Beau Webster",
-     "overs": 3,
-     "maidens": 0,
-     "runs": 29,
-     "wickets": 1,
-     "econ": 9.7
+     "econ": 0
     }
    ],
-   "fow": [
-    {
-     "name": "Usman Khawaja",
-     "over": 7.3,
-     "runs": 59,
-     "n": 1
-    },
-    {
-     "name": "Tim Robinson",
-     "over": 16.2,
-     "runs": 139,
-     "n": 2
-    }
-   ],
+   "fow": [],
    "extras": {
     "byes": 0,
     "legByes": 1,
-    "noBalls": 0,
+    "noBalls": 1,
     "penalty": 0,
-    "total": 5,
-    "wides": 4
+    "total": 2,
+    "wides": 0
    },
    "batting_team": true,
-   "id": 193
+   "id": 95
   }
  ],
  "snap": {
