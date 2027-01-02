@@ -1,6 +1,6 @@
 {
- "generated": "2027-01-02T15:39:09+05:30",
- "generated_ist": "02 Jan, 03:39 PM IST",
+ "generated": "2027-01-02T15:42:16+05:30",
+ "generated_ist": "02 Jan, 03:42 PM IST",
  "match": {
   "id": "167573",
   "label": "SYT vs PRS",
@@ -9,7 +9,7 @@
   "venue": "Sydney Showground Stadium",
   "city": "Sydney",
   "state": "In Progress",
-  "status": "Perth Scorchers need 152 runs",
+  "status": "Perth Scorchers need 149 runs",
   "start": "1:45 PM",
   "day": "2027-01-02",
   "toss": {
@@ -136,6 +136,28 @@
    "ts": 1798882890435
   },
   {
+   "k": "ov-2",
+   "innings": 2,
+   "over": 2.99,
+   "txt": "Over 2 — 4 1 0 2 0 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 7,
+   "ts": 1798884564928
+  },
+  {
+   "k": "2-2.1",
+   "innings": 2,
+   "over": 2.1,
+   "txt": "Trent Boult to Aneurin Donald, 1 run, 137.4kph, leg-lined and Aneurin Donald",
+   "bat": "Aneurin Donald",
+   "bowl": "Trent Boult",
+   "tags": [],
+   "ts": 1798884649270
+  },
+  {
    "k": "ov-1",
    "innings": 2,
    "over": 1.99,
@@ -146,6 +168,46 @@
    "kind": "over",
    "runs": 4,
    "ts": 1798884323057
+  },
+  {
+   "k": "2-1.6",
+   "innings": 2,
+   "over": 1.6,
+   "txt": "Lockie Ferguson to Mitchell Marsh, no run, another superb over! 143.7kph, curving in sharply and cramping Marsh for room. He gets an inside edge onto the thigh pad",
+   "bat": "Mitchell Marsh",
+   "bowl": "Lockie Ferguson",
+   "tags": [],
+   "ts": 1798884564926
+  },
+  {
+   "k": "2-1.5",
+   "innings": 2,
+   "over": 1.5,
+   "txt": "Lockie Ferguson to Mitchell Marsh, no run",
+   "bat": "Mitchell Marsh",
+   "bowl": "Lockie Ferguson",
+   "tags": [],
+   "ts": 1798884531288
+  },
+  {
+   "k": "2-1.4",
+   "innings": 2,
+   "over": 1.4,
+   "txt": "Lockie Ferguson to Mitchell Marsh, 2 runs, not the cleanest connection, but they'll get two. There might have been three on offer as well. Marsh comes down the track, looks to heave it away but gets it off the inside half towards deep mid-wicket",
+   "bat": "Mitchell Marsh",
+   "bowl": "Lockie Ferguson",
+   "tags": [],
+   "ts": 1798884498020
+  },
+  {
+   "k": "2-1.3",
+   "innings": 2,
+   "over": 1.3,
+   "txt": "Lockie Ferguson to Mitchell Marsh, no run, oof, that's quick! 144.8kph, short of a length and nipping in as Marsh gets an inside edge onto the thigh pad",
+   "bat": "Mitchell Marsh",
+   "bowl": "Lockie Ferguson",
+   "tags": [],
+   "ts": 1798884452334
   },
   {
    "k": "2-1.2",
@@ -553,28 +615,28 @@
   {
    "team": "Perth Scorchers",
    "short": "PRS",
-   "runs": 4,
+   "runs": 9,
    "wickets": 0,
-   "overs": 1,
-   "rr": 4,
+   "overs": 1.3,
+   "rr": 6,
    "batting": [
     {
      "name": "Mitchell Marsh",
      "out": "batting",
      "runs": 4,
-     "balls": 6,
+     "balls": 7,
      "fours": 1,
      "sixes": 0,
-     "sr": 66.67
+     "sr": 57.14
     },
     {
      "name": "Aneurin Donald",
      "out": "batting",
-     "runs": 0,
-     "balls": 0,
-     "fours": 0,
+     "runs": 5,
+     "balls": 2,
+     "fours": 1,
      "sixes": 0,
-     "sr": 0
+     "sr": 250
     }
    ],
    "bowling": [
@@ -585,6 +647,14 @@
      "runs": 4,
      "wickets": 0,
      "econ": 4
+    },
+    {
+     "name": "Lockie Ferguson",
+     "overs": 0.3,
+     "maidens": 0,
+     "runs": 5,
+     "wickets": 0,
+     "econ": 10
     }
    ],
    "fow": [],

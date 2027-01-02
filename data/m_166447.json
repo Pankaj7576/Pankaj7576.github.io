@@ -1,6 +1,6 @@
 {
- "generated": "2027-01-02T15:39:07+05:30",
- "generated_ist": "02 Jan, 03:39 PM IST",
+ "generated": "2027-01-02T15:42:13+05:30",
+ "generated_ist": "02 Jan, 03:42 PM IST",
  "match": {
   "id": "166447",
   "label": "UP vs MUM",
@@ -9,7 +9,7 @@
   "venue": "Dr PVG Raju ACA Sports Complex",
   "city": "Vizianagaram, Andhra Pradesh",
   "state": "In Progress",
-  "status": "Mumbai need 26 runs in 68 balls",
+  "status": "Mumbai need 21 runs in 65 balls",
   "start": "8:30 AM",
   "day": "2027-01-02",
   "toss": {
@@ -36,6 +36,39 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798884629209",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Prashant Veer [7.0-0-52-2] is back into the attack",
+   "bat": "Musheer Khan",
+   "bowl": "Prashant Veer",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798884629209
+  },
+  {
+   "k": "t-1798884594058",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Shivam Dube, left handed bat, comes to the crease",
+   "bat": "Musheer Khan",
+   "bowl": "Karan Choudhary",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798884594058
+  },
+  {
+   "k": "t-1798884528165",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Zeeshan Ansari to Sarfaraz Khan, THATS OUT!! Caught&Bowled!!",
+   "bat": "Sarfaraz Khan",
+   "bowl": "Zeeshan Ansari",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798884528165
+  },
   {
    "k": "t-1798884342343",
    "innings": 2,
@@ -92,6 +125,28 @@
    "ts": 1798883690710
   },
   {
+   "k": "ov-39",
+   "innings": 2,
+   "over": 39.99,
+   "txt": "Over 39 — 6 0 1 1 4 W",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 12,
+   "ts": 1798884529922
+  },
+  {
+   "k": "2-39.1",
+   "innings": 2,
+   "over": 39.1,
+   "txt": "Prashant Veer to Musheer Khan, 1 run, turned to the right of mid-wicket for a single",
+   "bat": "Musheer Khan",
+   "bowl": "Prashant Veer",
+   "tags": [],
+   "ts": 1798884633926
+  },
+  {
    "k": "ov-38",
    "innings": 2,
    "over": 38.99,
@@ -102,6 +157,30 @@
    "kind": "over",
    "runs": 7,
    "ts": 1798884261982
+  },
+  {
+   "k": "2-38.6",
+   "innings": 2,
+   "over": 38.6,
+   "txt": "Zeeshan Ansari to Sarfaraz Khan, out Caught&Bowled!! Brilliant knock Sarfaraz Khan comes to an end. Sarfaraz Khan c and b Zeeshan Ansari 66(34) [4s-5 6s-6]",
+   "bat": "Sarfaraz Khan",
+   "bowl": "Zeeshan Ansari",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798884529920
+  },
+  {
+   "k": "2-38.5",
+   "innings": 2,
+   "over": 38.5,
+   "txt": "Zeeshan Ansari to Sarfaraz Khan, FOUR, this wasn't timed well. Sarfaraz Khan is early on the charge. Hits the flighted delivery early and gets it just over the in-field. The ball lands inside the ropes and trickles over for a four",
+   "bat": "Sarfaraz Khan",
+   "bowl": "Zeeshan Ansari",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798884485554
   },
   {
    "k": "2-38.4",
