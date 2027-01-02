@@ -1,6 +1,6 @@
 {
- "generated": "2027-01-02T15:51:06+05:30",
- "generated_ist": "02 Jan, 03:51 PM IST",
+ "generated": "2027-01-02T15:54:07+05:30",
+ "generated_ist": "02 Jan, 03:54 PM IST",
  "match": {
   "id": "166437",
   "label": "CG vs VID",
@@ -9,7 +9,7 @@
   "venue": "ACA-VDCA Cricket Stadium",
   "city": "Visakhapatnam",
   "state": "In Progress",
-  "status": "Vidarbha need 27 runs in 42 balls",
+  "status": "Vidarbha need 27 runs in 41 balls",
   "start": "8:30 AM",
   "day": "2027-01-02",
   "toss": {
@@ -70,6 +70,17 @@
    "ts": 1798884576245
   },
   {
+   "k": "t-1798884359021",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Jayant Yadav [6.0-0-36-0] is back into the attack",
+   "bat": "Yash Rathod",
+   "bowl": "Jayant Yadav",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798884359021
+  },
+  {
    "k": "ov-43",
    "innings": 2,
    "over": 43.99,
@@ -80,6 +91,36 @@
    "kind": "over",
    "runs": 6,
    "ts": 1798885085877
+  },
+  {
+   "k": "2-43.3",
+   "innings": 2,
+   "over": 43.3,
+   "txt": "Vijay Yadav to Yash Rathod, no run",
+   "bat": "Yash Rathod",
+   "bowl": "Vijay Yadav",
+   "tags": [],
+   "ts": 1798885322264
+  },
+  {
+   "k": "2-43.2",
+   "innings": 2,
+   "over": 43.2,
+   "txt": "Vijay Yadav to Danish Malewar, 1 run, to third man",
+   "bat": "Danish Malewar",
+   "bowl": "Vijay Yadav",
+   "tags": [],
+   "ts": 1798885280552
+  },
+  {
+   "k": "2-43.1",
+   "innings": 2,
+   "over": 43.1,
+   "txt": "Vijay Yadav to Danish Malewar, no run, they have wasted a review! Danish Malewar was trying to play the scoop, but got hit on the pads. Replays confirm the impact was outside off, hence the onfield decision stays",
+   "bat": "Danish Malewar",
+   "bowl": "Vijay Yadav",
+   "tags": [],
+   "ts": 1798885256801
   },
   {
    "k": "ov-42",
@@ -276,6 +317,16 @@
    "bowl": "Jayant Yadav",
    "tags": [],
    "ts": 1798884406807
+  },
+  {
+   "k": "2-40.1",
+   "innings": 2,
+   "over": 40.1,
+   "txt": "Jayant Yadav to Yash Rathod, 2 runs, good length outside off, steered through backward point for two runs",
+   "bat": "Yash Rathod",
+   "bowl": "Jayant Yadav",
+   "tags": [],
+   "ts": 1798884380562
   }
  ],
  "posts": [],
@@ -508,19 +559,19 @@
   {
    "team": "Vidarbha",
    "short": "VID",
-   "runs": 234,
+   "runs": 235,
    "wickets": 2,
-   "overs": 43,
-   "rr": 5.44,
+   "overs": 43.3,
+   "rr": 5.4,
    "batting": [
     {
      "name": "Danish Malewar",
      "out": "batting",
-     "runs": 106,
-     "balls": 131,
+     "runs": 107,
+     "balls": 133,
      "fours": 11,
      "sixes": 0,
-     "sr": 80.92
+     "sr": 80.45
     },
     {
      "name": "Aman Mokhade",
@@ -544,10 +595,10 @@
      "name": "Yash Rathod",
      "out": "batting",
      "runs": 18,
-     "balls": 20,
+     "balls": 21,
      "fours": 1,
      "sixes": 0,
-     "sr": 90
+     "sr": 85.71
     }
    ],
    "bowling": [
@@ -577,11 +628,11 @@
     },
     {
      "name": "Vijay Yadav",
-     "overs": 4,
+     "overs": 4.3,
      "maidens": 0,
-     "runs": 24,
+     "runs": 25,
      "wickets": 0,
-     "econ": 6
+     "econ": 5.6
     },
     {
      "name": "Ajay Jadav Mandal",

@@ -1,6 +1,6 @@
 {
- "generated": "2027-01-02T15:51:07+05:30",
- "generated_ist": "02 Jan, 03:51 PM IST",
+ "generated": "2027-01-02T15:54:11+05:30",
+ "generated_ist": "02 Jan, 03:54 PM IST",
  "match": {
   "id": "166447",
   "label": "UP vs MUM",
@@ -9,7 +9,7 @@
   "venue": "Dr PVG Raju ACA Sports Complex",
   "city": "Vizianagaram, Andhra Pradesh",
   "state": "In Progress",
-  "status": "Mumbai need 19 runs in 59 balls",
+  "status": "Mumbai need 9 runs in 52 balls",
   "start": "8:30 AM",
   "day": "2027-01-02",
   "toss": {
@@ -81,6 +81,38 @@
    "ts": 1798884342343
   },
   {
+   "k": "ov-41",
+   "innings": 2,
+   "over": 41.99,
+   "txt": "Over 41 — 0 1 Wd 4 0 1 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 8,
+   "ts": 1798885185038
+  },
+  {
+   "k": "2-41.2",
+   "innings": 2,
+   "over": 41.2,
+   "txt": "Prashant Veer to Shivam Dube, 1 run, to backward square leg",
+   "bat": "Shivam Dube",
+   "bowl": "Prashant Veer",
+   "tags": [],
+   "ts": 1798885314220
+  },
+  {
+   "k": "2-41.1",
+   "innings": 2,
+   "over": 41.1,
+   "txt": "Prashant Veer to Musheer Khan, 1 run, flighted delivery outside off, driven down to long-off",
+   "bat": "Musheer Khan",
+   "bowl": "Prashant Veer",
+   "tags": [],
+   "ts": 1798885269459
+  },
+  {
    "k": "ov-40",
    "innings": 2,
    "over": 40.99,
@@ -91,6 +123,58 @@
    "kind": "over",
    "runs": 3,
    "ts": 1798884806808
+  },
+  {
+   "k": "2-40.6",
+   "innings": 2,
+   "over": 40.6,
+   "txt": "Zeeshan Ansari to Musheer Khan, 1 run, flighted googly outside off. Musheer Khan wrists it to vacant mid-wicket region",
+   "bat": "Musheer Khan",
+   "bowl": "Zeeshan Ansari",
+   "tags": [],
+   "ts": 1798885185036
+  },
+  {
+   "k": "2-40.5",
+   "innings": 2,
+   "over": 40.5,
+   "txt": "Zeeshan Ansari to Shivam Dube, 1 run, punched off the back foot down to long-off",
+   "bat": "Shivam Dube",
+   "bowl": "Zeeshan Ansari",
+   "tags": [],
+   "ts": 1798885150415
+  },
+  {
+   "k": "2-40.4",
+   "innings": 2,
+   "over": 40.4,
+   "txt": "Zeeshan Ansari to Shivam Dube, no run, goes across the left-hander. This time the umpire thinks it was inside the line",
+   "bat": "Shivam Dube",
+   "bowl": "Zeeshan Ansari",
+   "tags": [],
+   "ts": 1798885126902
+  },
+  {
+   "k": "2-40.3",
+   "innings": 2,
+   "over": 40.3,
+   "txt": "Zeeshan Ansari to Shivam Dube, FOUR, first boundary for Shivam Dube. Waits for the short pitch delivery and powers the pull wide of deep mid-wicket. No one moved on the field. Such was the power on that shot",
+   "bat": "Shivam Dube",
+   "bowl": "Zeeshan Ansari",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798885086422
+  },
+  {
+   "k": "2-40.2",
+   "innings": 2,
+   "over": 40.2,
+   "txt": "Zeeshan Ansari to Musheer Khan, 1 run, Musheer Khan attempts the lap shot. He misses and the ball hits his right arm and rolls to the off-side. Given as runs",
+   "bat": "Musheer Khan",
+   "bowl": "Zeeshan Ansari",
+   "tags": [],
+   "ts": 1798885036014
   },
   {
    "k": "2-40.1",
@@ -498,9 +582,9 @@
   {
    "team": "Mumbai",
    "short": "MUM",
-   "runs": 309,
+   "runs": 317,
    "wickets": 4,
-   "overs": 40,
+   "overs": 41,
    "rr": 7.73,
    "batting": [
     {
@@ -533,11 +617,11 @@
     {
      "name": "Musheer Khan",
      "out": "batting",
-     "runs": 41,
-     "balls": 39,
+     "runs": 43,
+     "balls": 42,
      "fours": 2,
      "sixes": 2,
-     "sr": 105.13
+     "sr": 102.38
     },
     {
      "name": "Sarfaraz Khan",
@@ -551,11 +635,11 @@
     {
      "name": "Shivam Dube",
      "out": "batting",
-     "runs": 1,
-     "balls": 4,
-     "fours": 0,
+     "runs": 6,
+     "balls": 7,
+     "fours": 1,
      "sixes": 0,
-     "sr": 25
+     "sr": 85.71
     }
    ],
    "bowling": [
@@ -585,11 +669,11 @@
     },
     {
      "name": "Zeeshan Ansari",
-     "overs": 9,
+     "overs": 10,
      "maidens": 0,
-     "runs": 57,
+     "runs": 65,
      "wickets": 2,
-     "econ": 6.3
+     "econ": 6.5
     },
     {
      "name": "Prince Yadav",
@@ -647,8 +731,8 @@
     "legByes": 1,
     "noBalls": 2,
     "penalty": 0,
-    "total": 4,
-    "wides": 1
+    "total": 5,
+    "wides": 2
    },
    "batting_team": true,
    "id": 95
