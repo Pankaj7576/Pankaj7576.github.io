@@ -1,6 +1,6 @@
 {
- "generated": "2027-01-02T15:54:12+05:30",
- "generated_ist": "02 Jan, 03:54 PM IST",
+ "generated": "2027-01-02T15:57:05+05:30",
+ "generated_ist": "02 Jan, 03:57 PM IST",
  "match": {
   "id": "167573",
   "label": "SYT vs PRS",
@@ -9,7 +9,7 @@
   "venue": "Sydney Showground Stadium",
   "city": "Sydney",
   "state": "In Progress",
-  "status": "Perth Scorchers need 145 runs",
+  "status": "Perth Scorchers need 144 runs in 91 balls",
   "start": "1:45 PM",
   "day": "2027-01-02",
   "toss": {
@@ -124,6 +124,16 @@
    "kind": "over",
    "runs": 3,
    "ts": 1798885163285
+  },
+  {
+   "k": "2-4.5",
+   "innings": 2,
+   "over": 4.5,
+   "txt": "Daniel Sams to Cooper Connolly, no run, on the shorter side as Cooper Connolly blocks it into the surface",
+   "bat": "Cooper Connolly",
+   "bowl": "Daniel Sams",
+   "tags": [],
+   "ts": 1798885471244
   },
   {
    "k": "2-4.4",
@@ -591,8 +601,8 @@
    "short": "PRS",
    "runs": 17,
    "wickets": 3,
-   "overs": 4.3,
-   "rr": 3.78,
+   "overs": 4.4,
+   "rr": 3.64,
    "batting": [
     {
      "name": "Mitchell Marsh",
@@ -634,7 +644,7 @@
      "name": "Cooper Connolly",
      "out": "batting",
      "runs": 0,
-     "balls": 2,
+     "balls": 3,
      "fours": 0,
      "sixes": 0,
      "sr": 0
@@ -659,7 +669,7 @@
     },
     {
      "name": "Daniel Sams",
-     "overs": 0.3,
+     "overs": 0.4,
      "maidens": 0,
      "runs": 0,
      "wickets": 1,

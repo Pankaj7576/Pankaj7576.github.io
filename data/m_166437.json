@@ -1,6 +1,6 @@
 {
- "generated": "2027-01-02T15:54:07+05:30",
- "generated_ist": "02 Jan, 03:54 PM IST",
+ "generated": "2027-01-02T15:57:05+05:30",
+ "generated_ist": "02 Jan, 03:57 PM IST",
  "match": {
   "id": "166437",
   "label": "CG vs VID",
@@ -9,7 +9,7 @@
   "venue": "ACA-VDCA Cricket Stadium",
   "city": "Visakhapatnam",
   "state": "In Progress",
-  "status": "Vidarbha need 27 runs in 41 balls",
+  "status": "Vidarbha need 26 runs in 39 balls",
   "start": "8:30 AM",
   "day": "2027-01-02",
   "toss": {
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798885394183",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Review taken for a caught and bowled, but I think this one smashed into the helmet",
+   "bat": "VID",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798885394183
+  },
   {
    "k": "t-1798885190933",
    "innings": 2,
@@ -91,6 +102,26 @@
    "kind": "over",
    "runs": 6,
    "ts": 1798885085877
+  },
+  {
+   "k": "2-43.5",
+   "innings": 2,
+   "over": 43.5,
+   "txt": "Vijay Yadav to Yash Rathod, no run",
+   "bat": "Yash Rathod",
+   "bowl": "Vijay Yadav",
+   "tags": [],
+   "ts": 1798885497764
+  },
+  {
+   "k": "2-43.4",
+   "innings": 2,
+   "over": 43.4,
+   "txt": "Vijay Yadav to Yash Rathod, no run, another review lost! A short ball by Vijay Yadav and the batsman goes for a pull. Misses the glove and smashes into the helmet before it pops back to the bowler",
+   "bat": "Yash Rathod",
+   "bowl": "Vijay Yadav",
+   "tags": [],
+   "ts": 1798885446038
   },
   {
    "k": "2-43.3",
@@ -561,8 +592,8 @@
    "short": "VID",
    "runs": 235,
    "wickets": 2,
-   "overs": 43.3,
-   "rr": 5.4,
+   "overs": 43.4,
+   "rr": 5.38,
    "batting": [
     {
      "name": "Danish Malewar",
@@ -595,10 +626,10 @@
      "name": "Yash Rathod",
      "out": "batting",
      "runs": 18,
-     "balls": 21,
+     "balls": 22,
      "fours": 1,
      "sixes": 0,
-     "sr": 85.71
+     "sr": 81.82
     }
    ],
    "bowling": [
@@ -628,11 +659,11 @@
     },
     {
      "name": "Vijay Yadav",
-     "overs": 4.3,
+     "overs": 4.4,
      "maidens": 0,
      "runs": 25,
      "wickets": 0,
-     "econ": 5.6
+     "econ": 5.4
     },
     {
      "name": "Ajay Jadav Mandal",
