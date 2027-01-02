@@ -1,6 +1,6 @@
 {
- "generated": "2027-01-02T16:09:07+05:30",
- "generated_ist": "02 Jan, 04:09 PM IST",
+ "generated": "2027-01-02T16:12:11+05:30",
+ "generated_ist": "02 Jan, 04:12 PM IST",
  "match": {
   "id": "167573",
   "label": "SYT vs PRS",
@@ -9,7 +9,7 @@
   "venue": "Sydney Showground Stadium",
   "city": "Sydney",
   "state": "In Progress",
-  "status": "Perth Scorchers need 118 runs in 71 balls",
+  "status": "Perth Scorchers need 117 runs in 70 balls",
   "start": "1:45 PM",
   "day": "2027-01-02",
   "toss": {
@@ -179,6 +179,16 @@
    "kind": "over",
    "runs": 9,
    "ts": 1798886198995
+  },
+  {
+   "k": "2-8.2",
+   "innings": 2,
+   "over": 8.2,
+   "txt": "Tanveer Sangha to Ashton Turner, 1 run, to mid-off",
+   "bat": "Ashton Turner",
+   "bowl": "Tanveer Sangha",
+   "tags": [],
+   "ts": 1798886396430
   },
   {
    "k": "2-8.1",
@@ -908,10 +918,10 @@
   {
    "team": "Perth Scorchers",
    "short": "PRS",
-   "runs": 43,
-   "wickets": 3,
-   "overs": 8,
-   "rr": 5.38,
+   "runs": 44,
+   "wickets": 4,
+   "overs": 8.2,
+   "rr": 5.28,
    "batting": [
     {
      "name": "Mitchell Marsh",
@@ -951,12 +961,21 @@
     },
     {
      "name": "Cooper Connolly",
-     "out": "batting",
+     "out": "run out (Trent Boult/Sam Billings)",
      "runs": 18,
-     "balls": 17,
+     "balls": 18,
      "fours": 1,
      "sixes": 1,
-     "sr": 105.88
+     "sr": 100
+    },
+    {
+     "name": "Ashton Turner",
+     "out": "batting",
+     "runs": 1,
+     "balls": 1,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 100
     }
    ],
    "bowling": [
@@ -991,6 +1010,14 @@
      "runs": 15,
      "wickets": 0,
      "econ": 7.5
+    },
+    {
+     "name": "Tanveer Sangha",
+     "overs": 0.2,
+     "maidens": 0,
+     "runs": 1,
+     "wickets": 0,
+     "econ": 3
     }
    ],
    "fow": [
@@ -1011,6 +1038,12 @@
      "over": 4.1,
      "runs": 17,
      "n": 3
+    },
+    {
+     "name": "Cooper Connolly",
+     "over": 8.1,
+     "runs": 43,
+     "n": 4
     }
    ],
    "extras": {
