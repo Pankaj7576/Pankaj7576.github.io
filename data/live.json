@@ -1,6 +1,6 @@
 {
- "generated": "2027-01-02T16:03:08+05:30",
- "generated_ist": "02 Jan, 04:03 PM IST",
+ "generated": "2027-01-02T16:06:11+05:30",
+ "generated_ist": "02 Jan, 04:06 PM IST",
  "match": {
   "id": "167573",
   "label": "SYT vs PRS",
@@ -9,7 +9,7 @@
   "venue": "Sydney Showground Stadium",
   "city": "Sydney",
   "state": "In Progress",
-  "status": "Perth Scorchers need 130 runs in 81 balls",
+  "status": "Perth Scorchers need 126 runs in 76 balls",
   "start": "1:45 PM",
   "day": "2027-01-02",
   "toss": {
@@ -136,6 +136,38 @@
    "ts": 1798884712378
   },
   {
+   "k": "ov-7",
+   "innings": 2,
+   "over": 7.99,
+   "txt": "Over 7 — 4 1 3 2 0 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 11,
+   "ts": 1798886004707
+  },
+  {
+   "k": "2-7.2",
+   "innings": 2,
+   "over": 7.2,
+   "txt": "Chris Green to Cooper Connolly, 1 run, to short fine leg",
+   "bat": "Cooper Connolly",
+   "bowl": "Chris Green",
+   "tags": [],
+   "ts": 1798886088616
+  },
+  {
+   "k": "2-7.1",
+   "innings": 2,
+   "over": 7.1,
+   "txt": "Chris Green to Cooper Connolly, no run, no foot movement, and Cooper Connolly pushes it back to Chris Green",
+   "bat": "Cooper Connolly",
+   "bowl": "Chris Green",
+   "tags": [],
+   "ts": 1798886055920
+  },
+  {
    "k": "ov-6",
    "innings": 2,
    "over": 6.99,
@@ -146,6 +178,36 @@
    "kind": "over",
    "runs": 6,
    "ts": 1798885741781
+  },
+  {
+   "k": "2-6.6",
+   "innings": 2,
+   "over": 6.6,
+   "txt": "Daniel Sams to Cooper Connolly, 1 run, 137.4kph, kicks up a bit off the surface as Connolly steers it down to third man",
+   "bat": "Cooper Connolly",
+   "bowl": "Daniel Sams",
+   "tags": [],
+   "ts": 1798886004705
+  },
+  {
+   "k": "2-6.5",
+   "innings": 2,
+   "over": 6.5,
+   "txt": "Daniel Sams to Cooper Connolly, no run",
+   "bat": "Cooper Connolly",
+   "bowl": "Daniel Sams",
+   "tags": [],
+   "ts": 1798885963998
+  },
+  {
+   "k": "2-6.4",
+   "innings": 2,
+   "over": 6.4,
+   "txt": "Daniel Sams to Cooper Connolly, 2 runs, 133.1kph, this is short, and Connolly is a little late on the pull but gets it to the right of and in front of deep mid-wicket for two",
+   "bat": "Cooper Connolly",
+   "bowl": "Daniel Sams",
+   "tags": [],
+   "ts": 1798885933002
   },
   {
    "k": "2-6.3",
@@ -747,10 +809,10 @@
   {
    "team": "Perth Scorchers",
    "short": "PRS",
-   "runs": 17,
+   "runs": 34,
    "wickets": 3,
-   "overs": 5,
-   "rr": 3.4,
+   "overs": 7,
+   "rr": 4.86,
    "batting": [
     {
      "name": "Mitchell Marsh",
@@ -773,11 +835,11 @@
     {
      "name": "Zak Crawley",
      "out": "batting",
-     "runs": 1,
-     "balls": 3,
+     "runs": 8,
+     "balls": 8,
      "fours": 0,
      "sixes": 0,
-     "sr": 33.33
+     "sr": 100
     },
     {
      "name": "Aaron Hardie",
@@ -791,11 +853,11 @@
     {
      "name": "Cooper Connolly",
      "out": "batting",
-     "runs": 0,
-     "balls": 5,
-     "fours": 0,
+     "runs": 10,
+     "balls": 12,
+     "fours": 1,
      "sixes": 0,
-     "sr": 0
+     "sr": 83.33
     }
    ],
    "bowling": [
@@ -817,11 +879,19 @@
     },
     {
      "name": "Daniel Sams",
-     "overs": 1,
+     "overs": 2,
      "maidens": 1,
-     "runs": 0,
+     "runs": 11,
      "wickets": 1,
-     "econ": 0
+     "econ": 5.5
+    },
+    {
+     "name": "Chris Green",
+     "overs": 1,
+     "maidens": 0,
+     "runs": 6,
+     "wickets": 0,
+     "econ": 6
     }
    ],
    "fow": [

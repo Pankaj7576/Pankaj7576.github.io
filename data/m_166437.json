@@ -1,6 +1,6 @@
 {
- "generated": "2027-01-02T16:03:07+05:30",
- "generated_ist": "02 Jan, 04:03 PM IST",
+ "generated": "2027-01-02T16:06:08+05:30",
+ "generated_ist": "02 Jan, 04:06 PM IST",
  "match": {
   "id": "166437",
   "label": "CG vs VID",
@@ -9,7 +9,7 @@
   "venue": "ACA-VDCA Cricket Stadium",
   "city": "Visakhapatnam",
   "state": "In Progress",
-  "status": "Vidarbha need 22 runs in 30 balls",
+  "status": "Vidarbha need 20 runs in 27 balls",
   "start": "8:30 AM",
   "day": "2027-01-02",
   "toss": {
@@ -37,6 +37,17 @@
  },
  "balls": [
   {
+   "k": "t-1798886067059",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Vijay Yadav to Samarth R, THATS OUT!! Caught&Bowled!!",
+   "bat": "Samarth R",
+   "bowl": "Vijay Yadav",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798886067059
+  },
+  {
    "k": "t-1798885864196",
    "innings": 2,
    "over": 0.0,
@@ -57,6 +68,17 @@
    "tags": [],
    "kind": "text",
    "ts": 1798885857655
+  },
+  {
+   "k": "t-1798885757527",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Ravikumar Samarth, right handed bat, comes to the crease",
+   "bat": "Samarth R",
+   "bowl": "Jayant Yadav",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798885757527
   },
   {
    "k": "t-1798885657906",
@@ -135,6 +157,38 @@
    "kind": "over",
    "runs": 4,
    "ts": 1798885904651
+  },
+  {
+   "k": "2-45.3",
+   "innings": 2,
+   "over": 45.3,
+   "txt": "Vijay Yadav to Samarth R, out Caught&Bowled!! Samarth R c and b Vijay Yadav 3(5)",
+   "bat": "Ravikumar Samarth",
+   "bowl": "Vijay Yadav",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798886069211
+  },
+  {
+   "k": "2-45.2",
+   "innings": 2,
+   "over": 45.2,
+   "txt": "Vijay Yadav to Danish Malewar, 1 run, short and wide outside off, Danish Malewar slashes it away from his body, gets a single at third man",
+   "bat": "Danish Malewar",
+   "bowl": "Vijay Yadav",
+   "tags": [],
+   "ts": 1798886016347
+  },
+  {
+   "k": "2-45.1",
+   "innings": 2,
+   "over": 45.1,
+   "txt": "Vijay Yadav to Samarth R, 1 run, tad short outside off, Ravikumar Samarth guides it to third man",
+   "bat": "Ravikumar Samarth",
+   "bowl": "Vijay Yadav",
+   "tags": [],
+   "ts": 1798885983179
   },
   {
    "k": "ov-44",
@@ -719,19 +773,19 @@
   {
    "team": "Vidarbha",
    "short": "VID",
-   "runs": 239,
+   "runs": 241,
    "wickets": 3,
-   "overs": 45,
-   "rr": 5.31,
+   "overs": 45.2,
+   "rr": 5.32,
    "batting": [
     {
      "name": "Danish Malewar",
      "out": "batting",
-     "runs": 109,
-     "balls": 135,
+     "runs": 110,
+     "balls": 136,
      "fours": 11,
      "sixes": 0,
-     "sr": 80.74
+     "sr": 80.88
     },
     {
      "name": "Aman Mokhade",
@@ -763,11 +817,11 @@
     {
      "name": "Ravikumar Samarth",
      "out": "batting",
-     "runs": 2,
-     "balls": 3,
+     "runs": 3,
+     "balls": 4,
      "fours": 0,
      "sixes": 0,
-     "sr": 66.67
+     "sr": 75
     }
    ],
    "bowling": [
@@ -797,11 +851,11 @@
     },
     {
      "name": "Vijay Yadav",
-     "overs": 5,
+     "overs": 5.2,
      "maidens": 0,
-     "runs": 25,
+     "runs": 27,
      "wickets": 0,
-     "econ": 5
+     "econ": 5.1
     },
     {
      "name": "Ajay Jadav Mandal",
