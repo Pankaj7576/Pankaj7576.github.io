@@ -1,6 +1,6 @@
 {
- "generated": "2027-01-02T15:57:05+05:30",
- "generated_ist": "02 Jan, 03:57 PM IST",
+ "generated": "2027-01-02T16:00:11+05:30",
+ "generated_ist": "02 Jan, 04:00 PM IST",
  "match": {
   "id": "167573",
   "label": "SYT vs PRS",
@@ -9,7 +9,7 @@
   "venue": "Sydney Showground Stadium",
   "city": "Sydney",
   "state": "In Progress",
-  "status": "Perth Scorchers need 144 runs in 91 balls",
+  "status": "Perth Scorchers need 141 runs in 87 balls",
   "start": "1:45 PM",
   "day": "2027-01-02",
   "toss": {
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798885567115",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Chris Green, right-arm off break, comes into the attack",
+   "bat": "Zak Crawley",
+   "bowl": "Chris Green",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798885567115
+  },
   {
    "k": "t-1798885298651",
    "innings": 2,
@@ -114,6 +125,48 @@
    "ts": 1798884712378
   },
   {
+   "k": "ov-5",
+   "innings": 2,
+   "over": 5.99,
+   "txt": "Over 5 — W 0 0 0 0 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 0,
+   "ts": 1798885508512
+  },
+  {
+   "k": "2-5.3",
+   "innings": 2,
+   "over": 5.3,
+   "txt": "Chris Green to Crawley, 1 run, flat on the stumps, Zak Crawley punches it to long-off",
+   "bat": "Zak Crawley",
+   "bowl": "Chris Green",
+   "tags": [],
+   "ts": 1798885657208
+  },
+  {
+   "k": "2-5.2",
+   "innings": 2,
+   "over": 5.2,
+   "txt": "Chris Green to Cooper Connolly, 1 run, to long-on",
+   "bat": "Cooper Connolly",
+   "bowl": "Chris Green",
+   "tags": [],
+   "ts": 1798885621102
+  },
+  {
+   "k": "2-5.1",
+   "innings": 2,
+   "over": 5.1,
+   "txt": "Chris Green to Crawley, 1 run, 100.8kph, Zak Crawley tucks it off his pads to deep mid-wicket",
+   "bat": "Zak Crawley",
+   "bowl": "Chris Green",
+   "tags": [],
+   "ts": 1798885579678
+  },
+  {
    "k": "ov-4",
    "innings": 2,
    "over": 4.99,
@@ -124,6 +177,16 @@
    "kind": "over",
    "runs": 3,
    "ts": 1798885163285
+  },
+  {
+   "k": "2-4.6",
+   "innings": 2,
+   "over": 4.6,
+   "txt": "Daniel Sams to Cooper Connolly, no run, just a loose stab away from the body. This one also shapes away off a short of a length delivery outside off, and Connolly is beaten. A wicket maiden for Sams",
+   "bat": "Cooper Connolly",
+   "bowl": "Daniel Sams",
+   "tags": [],
+   "ts": 1798885508510
   },
   {
    "k": "2-4.5",
@@ -599,9 +662,9 @@
   {
    "team": "Perth Scorchers",
    "short": "PRS",
-   "runs": 17,
+   "runs": 20,
    "wickets": 3,
-   "overs": 4.4,
+   "overs": 5.3,
    "rr": 3.64,
    "batting": [
     {
@@ -625,11 +688,11 @@
     {
      "name": "Zak Crawley",
      "out": "batting",
-     "runs": 1,
-     "balls": 3,
+     "runs": 3,
+     "balls": 5,
      "fours": 0,
      "sixes": 0,
-     "sr": 33.33
+     "sr": 60
     },
     {
      "name": "Aaron Hardie",
@@ -643,11 +706,11 @@
     {
      "name": "Cooper Connolly",
      "out": "batting",
-     "runs": 0,
-     "balls": 3,
+     "runs": 1,
+     "balls": 6,
      "fours": 0,
      "sixes": 0,
-     "sr": 0
+     "sr": 16.67
     }
    ],
    "bowling": [
@@ -669,11 +732,19 @@
     },
     {
      "name": "Daniel Sams",
-     "overs": 0.4,
-     "maidens": 0,
+     "overs": 1,
+     "maidens": 1,
      "runs": 0,
      "wickets": 1,
      "econ": 0
+    },
+    {
+     "name": "Chris Green",
+     "overs": 0.3,
+     "maidens": 0,
+     "runs": 3,
+     "wickets": 0,
+     "econ": 6
     }
    ],
    "fow": [
