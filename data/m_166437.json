@@ -1,6 +1,6 @@
 {
- "generated": "2027-01-02T15:48:08+05:30",
- "generated_ist": "02 Jan, 03:48 PM IST",
+ "generated": "2027-01-02T15:51:06+05:30",
+ "generated_ist": "02 Jan, 03:51 PM IST",
  "match": {
   "id": "166437",
   "label": "CG vs VID",
@@ -9,7 +9,7 @@
   "venue": "ACA-VDCA Cricket Stadium",
   "city": "Visakhapatnam",
   "state": "In Progress",
-  "status": "Vidarbha need 31 runs in 44 balls",
+  "status": "Vidarbha need 27 runs in 42 balls",
   "start": "8:30 AM",
   "day": "2027-01-02",
   "toss": {
@@ -37,6 +37,28 @@
  },
  "balls": [
   {
+   "k": "t-1798885190933",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Review taken for an lbw!",
+   "bat": "VID",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798885190933
+  },
+  {
+   "k": "t-1798885160022",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Equation: 27 runs needed in 7 overs..",
+   "bat": "VID",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798885160022
+  },
+  {
    "k": "t-1798884576245",
    "innings": 2,
    "over": 0.0,
@@ -48,37 +70,16 @@
    "ts": 1798884576245
   },
   {
-   "k": "t-1798884359021",
+   "k": "ov-43",
    "innings": 2,
-   "over": 0.0,
-   "txt": "Jayant Yadav [6.0-0-36-0] is back into the attack",
-   "bat": "Yash Rathod",
-   "bowl": "Jayant Yadav",
+   "over": 43.99,
+   "txt": "Over 43 — 1 0 0 1 4 0",
+   "bat": "",
+   "bowl": "",
    "tags": [],
-   "kind": "text",
-   "ts": 1798884359021
-  },
-  {
-   "k": "t-1798884156752",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Vikalp Tiwari [3.0-0-21-0] is back into the attack",
-   "bat": "Yash Rathod",
-   "bowl": "Vikalp Tiwari",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798884156752
-  },
-  {
-   "k": "t-1798883560695",
-   "innings": 2,
-   "over": 0.0,
-   "txt": "Jayant Yadav [5.0-0-31-0] is back into the attack",
-   "bat": "Danish Malewar",
-   "bowl": "Jayant Yadav",
-   "tags": [],
-   "kind": "text",
-   "ts": 1798883560695
+   "kind": "over",
+   "runs": 6,
+   "ts": 1798885085877
   },
   {
    "k": "ov-42",
@@ -93,10 +94,32 @@
    "ts": 1798884826436
   },
   {
+   "k": "2-42.6",
+   "innings": 2,
+   "over": 42.6,
+   "txt": "Jayant Yadav to Yash Rathod, no run, grips and turns on middle and leg, Yash Rathod looks to nudge it away, gets a leading edge towards cover",
+   "bat": "Yash Rathod",
+   "bowl": "Jayant Yadav",
+   "tags": [],
+   "ts": 1798885085875
+  },
+  {
+   "k": "2-42.5",
+   "innings": 2,
+   "over": 42.5,
+   "txt": "Jayant Yadav to Yash Rathod, FOUR, lovely shot. Yash Rathod goes inside out and chips the tossed up delivery over extra cover for a well timed boundary",
+   "bat": "Yash Rathod",
+   "bowl": "Jayant Yadav",
+   "tags": [
+    "4"
+   ],
+   "ts": 1798885052442
+  },
+  {
    "k": "2-42.4",
    "innings": 2,
    "over": 42.4,
-   "txt": "Jayant Yadav to Danish Malewar, 1 run, to mid-wicket",
+   "txt": "Jayant Yadav to Danish Malewar, 1 run, flatter through the air as Danish Malewar nudges it towards mid-wicket",
    "bat": "Danish Malewar",
    "bowl": "Jayant Yadav",
    "tags": [],
@@ -188,7 +211,7 @@
    "k": "2-41.2",
    "innings": 2,
    "over": 41.2,
-   "txt": "Vijay Yadav to Danish Malewar, 2 runs, to deep mid-wicket",
+   "txt": "Vijay Yadav to Danish Malewar, 2 runs, drifting on the pads, Danish Malewar flicks it over mid-wicket for a couple of runs. Didn't middle it, but fortunately it landed in a safe region",
    "bat": "Danish Malewar",
    "bowl": "Vijay Yadav",
    "tags": [],
@@ -205,22 +228,10 @@
    "ts": 1798884607623
   },
   {
-   "k": "ov-40",
-   "innings": 2,
-   "over": 40.99,
-   "txt": "Over 40 — 1 0 1 1 1 1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 5,
-   "ts": 1798884296044
-  },
-  {
    "k": "2-40.6",
    "innings": 2,
    "over": 40.6,
-   "txt": "Jayant Yadav to Danish Malewar, 1 run",
+   "txt": "Jayant Yadav to Danish Malewar, 1 run, good length delivery around middle and leg, Danish Malewar slogs it towards deep mid-wicket for one",
    "bat": "Danish Malewar",
    "bowl": "Jayant Yadav",
    "tags": [],
@@ -260,225 +271,11 @@
    "k": "2-40.2",
    "innings": 2,
    "over": 40.2,
-   "txt": "Jayant Yadav to Yash Rathod, 1 run, to cover",
+   "txt": "Jayant Yadav to Yash Rathod, 1 run, tossed up delivery around off, pushed into the off-side for one",
    "bat": "Yash Rathod",
    "bowl": "Jayant Yadav",
    "tags": [],
    "ts": 1798884406807
-  },
-  {
-   "k": "2-40.1",
-   "innings": 2,
-   "over": 40.1,
-   "txt": "Jayant Yadav to Yash Rathod, 2 runs, good length outside off, steered through backward point for two runs",
-   "bat": "Yash Rathod",
-   "bowl": "Jayant Yadav",
-   "tags": [],
-   "ts": 1798884380562
-  },
-  {
-   "k": "ov-39",
-   "innings": 2,
-   "over": 39.99,
-   "txt": "Over 39 — 1 0 1 1 1 0",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 4,
-   "ts": 1798884119463
-  },
-  {
-   "k": "2-39.6",
-   "innings": 2,
-   "over": 39.6,
-   "txt": "Vikalp Tiwari to Yash Rathod, 1 run, worked through square leg for a single",
-   "bat": "Yash Rathod",
-   "bowl": "Vikalp Tiwari",
-   "tags": [],
-   "ts": 1798884296042
-  },
-  {
-   "k": "2-39.5",
-   "innings": 2,
-   "over": 39.5,
-   "txt": "Vikalp Tiwari to Danish Malewar, 1 run, century for Danish Malewar! On the shorter side outside off, Danish Malewar rocks back and punches it through cover for a single. Brings up a well deserved ton and raises his bat to acknowledge the crowd. Gets a hug from his partner. Has been a fine knock in a much needed scenario",
-   "bat": "Danish Malewar",
-   "bowl": "Vikalp Tiwari",
-   "tags": [],
-   "ts": 1798884247110
-  },
-  {
-   "k": "2-39.4",
-   "innings": 2,
-   "over": 39.4,
-   "txt": "Vikalp Tiwari to Yash Rathod, 1 run, drifting on the pads, nudged to square leg for one",
-   "bat": "Yash Rathod",
-   "bowl": "Vikalp Tiwari",
-   "tags": [],
-   "ts": 1798884222491
-  },
-  {
-   "k": "2-39.3",
-   "innings": 2,
-   "over": 39.3,
-   "txt": "Vikalp Tiwari to Danish Malewar, 1 run, eased to long-off by Danish Malewar for a single",
-   "bat": "Danish Malewar",
-   "bowl": "Vikalp Tiwari",
-   "tags": [],
-   "ts": 1798884203023
-  },
-  {
-   "k": "2-39.2",
-   "innings": 2,
-   "over": 39.2,
-   "txt": "Vikalp Tiwari to Danish Malewar, no run, flicked towards mid-wicket by Danish Malewar",
-   "bat": "Danish Malewar",
-   "bowl": "Vikalp Tiwari",
-   "tags": [],
-   "ts": 1798884185561
-  },
-  {
-   "k": "2-39.1",
-   "innings": 2,
-   "over": 39.1,
-   "txt": "Vikalp Tiwari to Yash Rathod, 1 run, pushed to long-on for a single by Yash Rathod",
-   "bat": "Yash Rathod",
-   "bowl": "Vikalp Tiwari",
-   "tags": [],
-   "ts": 1798884160699
-  },
-  {
-   "k": "ov-38",
-   "innings": 2,
-   "over": 38.99,
-   "txt": "Over 38 — 1 0 1 1 1 1",
-   "bat": "",
-   "bowl": "",
-   "tags": [],
-   "kind": "over",
-   "runs": 5,
-   "ts": 1798883742575
-  },
-  {
-   "k": "2-38.6",
-   "innings": 2,
-   "over": 38.6,
-   "txt": "Dharmendrasinh Jadeja to Danish Malewar, no run, tad short around off, punched to cover by the batsman",
-   "bat": "Danish Malewar",
-   "bowl": "Dharmendrasinh Jadeja",
-   "tags": [],
-   "ts": 1798884119461
-  },
-  {
-   "k": "2-38.5",
-   "innings": 2,
-   "over": 38.5,
-   "txt": "Dharmendrasinh Jadeja to Yash Rathod, 1 run, shimmies down the wicket to drive this to long-on",
-   "bat": "Yash Rathod",
-   "bowl": "Dharmendrasinh Jadeja",
-   "tags": [],
-   "ts": 1798884067814
-  },
-  {
-   "k": "2-38.4",
-   "innings": 2,
-   "over": 38.4,
-   "txt": "Dharmendrasinh Jadeja to Danish Malewar, 1 run, driven to long-off for a single",
-   "bat": "Danish Malewar",
-   "bowl": "Dharmendrasinh Jadeja",
-   "tags": [],
-   "ts": 1798884049327
-  },
-  {
-   "k": "2-38.3",
-   "innings": 2,
-   "over": 38.3,
-   "txt": "Dharmendrasinh Jadeja to Yash Rathod, 1 run, uses his feet, advances down the wicket and lofts the tossed up delivery over wide mid-off for a single",
-   "bat": "Yash Rathod",
-   "bowl": "Dharmendrasinh Jadeja",
-   "tags": [],
-   "ts": 1798884028349
-  },
-  {
-   "k": "2-38.2",
-   "innings": 2,
-   "over": 38.2,
-   "txt": "Dharmendrasinh Jadeja to Yash Rathod, no run, drifting on the pads, nudged to square leg",
-   "bat": "Yash Rathod",
-   "bowl": "Dharmendrasinh Jadeja",
-   "tags": [],
-   "ts": 1798884005362
-  },
-  {
-   "k": "2-38.1",
-   "innings": 2,
-   "over": 38.1,
-   "txt": "Dharmendrasinh Jadeja to Danish Malewar, 1 run, tossed up delivery outside off, driven through cover for one",
-   "bat": "Danish Malewar",
-   "bowl": "Dharmendrasinh Jadeja",
-   "tags": [],
-   "ts": 1798883817617
-  },
-  {
-   "k": "2-37.6",
-   "innings": 2,
-   "over": 37.6,
-   "txt": "Jayant Yadav to Danish Malewar, 1 run, tad short outside off, Danish Malewar pats it towards the off-side",
-   "bat": "Danish Malewar",
-   "bowl": "Jayant Yadav",
-   "tags": [],
-   "ts": 1798883742573
-  },
-  {
-   "k": "2-37.5",
-   "innings": 2,
-   "over": 37.5,
-   "txt": "Jayant Yadav to Yash Rathod, 1 run, tad short outside off, punched towards cover where the fielder gets his right hand to it, parrying it towards the fielder in the deep",
-   "bat": "Yash Rathod",
-   "bowl": "Jayant Yadav",
-   "tags": [],
-   "ts": 1798883717757
-  },
-  {
-   "k": "2-37.4",
-   "innings": 2,
-   "over": 37.4,
-   "txt": "Jayant Yadav to Danish Malewar, 1 run, tad short outside off, punched through cover for a single",
-   "bat": "Danish Malewar",
-   "bowl": "Jayant Yadav",
-   "tags": [],
-   "ts": 1798883680500
-  },
-  {
-   "k": "2-37.3",
-   "innings": 2,
-   "over": 37.3,
-   "txt": "Jayant Yadav to Yash Rathod, 1 run, spinning away from the batsman outside off, steering it through point for one",
-   "bat": "Yash Rathod",
-   "bowl": "Jayant Yadav",
-   "tags": [],
-   "ts": 1798883650305
-  },
-  {
-   "k": "2-37.2",
-   "innings": 2,
-   "over": 37.2,
-   "txt": "Jayant Yadav to Yash Rathod, no run, on a length around off, knocked to the fielder at cover by Yash Rathod",
-   "bat": "Yash Rathod",
-   "bowl": "Jayant Yadav",
-   "tags": [],
-   "ts": 1798883623045
-  },
-  {
-   "k": "2-37.1",
-   "innings": 2,
-   "over": 37.1,
-   "txt": "Jayant Yadav to Danish Malewar, 1 run, driven comfortably to long-on for one",
-   "bat": "Danish Malewar",
-   "bowl": "Jayant Yadav",
-   "tags": [],
-   "ts": 1798883588898
   }
  ],
  "posts": [],
@@ -711,19 +508,19 @@
   {
    "team": "Vidarbha",
    "short": "VID",
-   "runs": 229,
+   "runs": 234,
    "wickets": 2,
-   "overs": 42.2,
-   "rr": 5.41,
+   "overs": 43,
+   "rr": 5.44,
    "batting": [
     {
      "name": "Danish Malewar",
      "out": "batting",
-     "runs": 105,
-     "balls": 129,
+     "runs": 106,
+     "balls": 131,
      "fours": 11,
      "sixes": 0,
-     "sr": 81.4
+     "sr": 80.92
     },
     {
      "name": "Aman Mokhade",
@@ -746,11 +543,11 @@
     {
      "name": "Yash Rathod",
      "out": "batting",
-     "runs": 14,
-     "balls": 18,
-     "fours": 0,
+     "runs": 18,
+     "balls": 20,
+     "fours": 1,
      "sixes": 0,
-     "sr": 77.78
+     "sr": 90
     }
    ],
    "bowling": [
@@ -796,11 +593,11 @@
     },
     {
      "name": "Jayant Yadav",
-     "overs": 7.2,
+     "overs": 8,
      "maidens": 0,
-     "runs": 43,
+     "runs": 48,
      "wickets": 0,
-     "econ": 5.9
+     "econ": 6
     },
     {
      "name": "Vikalp Tiwari",
