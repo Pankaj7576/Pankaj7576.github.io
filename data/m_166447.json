@@ -1,6 +1,6 @@
 {
- "generated": "2027-01-02T15:45:07+05:30",
- "generated_ist": "02 Jan, 03:45 PM IST",
+ "generated": "2027-01-02T15:48:10+05:30",
+ "generated_ist": "02 Jan, 03:48 PM IST",
  "match": {
   "id": "166447",
   "label": "UP vs MUM",
@@ -9,7 +9,7 @@
   "venue": "Dr PVG Raju ACA Sports Complex",
   "city": "Vizianagaram, Andhra Pradesh",
   "state": "In Progress",
-  "status": "Mumbai need 19 runs in 60 balls",
+  "status": "Mumbai need 19 runs in 59 balls",
   "start": "8:30 AM",
   "day": "2027-01-02",
   "toss": {
@@ -135,6 +135,16 @@
    "kind": "over",
    "runs": 3,
    "ts": 1798884806808
+  },
+  {
+   "k": "2-40.1",
+   "innings": 2,
+   "over": 40.1,
+   "txt": "Zeeshan Ansari to Musheer Khan, no run, appeal for LBW! There was a big inside edge. UP try their luck by taking the review. Everyone in the ground knew it was notout. Was a quicker delivery on off and middle. The ball takes the inside edge of the bat first and then hits the back pad. Given notout after a review",
+   "bat": "Musheer Khan",
+   "bowl": "Zeeshan Ansari",
+   "tags": [],
+   "ts": 1798884957536
   },
   {
    "k": "ov-39",
@@ -750,8 +760,8 @@
    "short": "MUM",
    "runs": 309,
    "wickets": 4,
-   "overs": 40,
-   "rr": 7.73,
+   "overs": 40.1,
+   "rr": 7.69,
    "batting": [
     {
      "name": "Yashasvi Jaiswal",
@@ -784,10 +794,10 @@
      "name": "Musheer Khan",
      "out": "batting",
      "runs": 41,
-     "balls": 39,
+     "balls": 40,
      "fours": 2,
      "sixes": 2,
-     "sr": 105.13
+     "sr": 102.5
     },
     {
      "name": "Sarfaraz Khan",
@@ -835,11 +845,11 @@
     },
     {
      "name": "Zeeshan Ansari",
-     "overs": 9,
+     "overs": 9.1,
      "maidens": 0,
      "runs": 57,
      "wickets": 2,
-     "econ": 6.3
+     "econ": 6.2
     },
     {
      "name": "Prince Yadav",

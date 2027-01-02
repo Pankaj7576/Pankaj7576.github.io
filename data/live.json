@@ -1,6 +1,6 @@
 {
- "generated": "2027-01-02T15:45:08+05:30",
- "generated_ist": "02 Jan, 03:45 PM IST",
+ "generated": "2027-01-02T15:48:12+05:30",
+ "generated_ist": "02 Jan, 03:48 PM IST",
  "match": {
   "id": "167573",
   "label": "SYT vs PRS",
@@ -9,7 +9,7 @@
   "venue": "Sydney Showground Stadium",
   "city": "Sydney",
   "state": "In Progress",
-  "status": "Perth Scorchers need 148 runs",
+  "status": "Perth Scorchers need 145 runs",
   "start": "1:45 PM",
   "day": "2027-01-02",
   "toss": {
@@ -36,6 +36,28 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798885005860",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Aaron Hardie, right handed bat, comes to the crease",
+   "bat": "Aaron Hardie",
+   "bowl": "Lockie Ferguson",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798885005860
+  },
+  {
+   "k": "t-1798884925822",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Lockie Ferguson to Aneurin Donald, THATS OUT!! Caught!!",
+   "bat": "Aneurin Donald",
+   "bowl": "Lockie Ferguson",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798884925822
+  },
   {
    "k": "t-1798884787652",
    "innings": 2,
@@ -158,6 +180,60 @@
    "ts": 1798882890435
   },
   {
+   "k": "ov-3",
+   "innings": 2,
+   "over": 3.99,
+   "txt": "Over 3 — 1 0 W 0 1 1",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 3,
+   "ts": 1798884883030
+  },
+  {
+   "k": "2-3.4",
+   "innings": 2,
+   "over": 3.4,
+   "txt": "Lockie Ferguson to Crawley, leg byes, 1 run",
+   "bat": "Zak Crawley",
+   "bowl": "Lockie Ferguson",
+   "tags": [],
+   "ts": 1798885085395
+  },
+  {
+   "k": "2-3.3",
+   "innings": 2,
+   "over": 3.3,
+   "txt": "Lockie Ferguson to Aaron Hardie, 1 run, 141.8kph, short of a length and angling into the body. The right-hander deflects it away to deep square leg",
+   "bat": "Aaron Hardie",
+   "bowl": "Lockie Ferguson",
+   "tags": [],
+   "ts": 1798885048695
+  },
+  {
+   "k": "2-3.2",
+   "innings": 2,
+   "over": 3.2,
+   "txt": "Lockie Ferguson to Aaron Hardie, no run, shortish outside off at 144.4kph, Aaron Hardie carves it to the man at backward point",
+   "bat": "Aaron Hardie",
+   "bowl": "Lockie Ferguson",
+   "tags": [],
+   "ts": 1798885012569
+  },
+  {
+   "k": "2-3.1",
+   "innings": 2,
+   "over": 3.1,
+   "txt": "Lockie Ferguson to Aneurin Donald, out Caught by Sam Billings!! Aneurin Donald c Sam Billings b Lockie Ferguson 7(5) [4s-1]",
+   "bat": "Aneurin Donald",
+   "bowl": "Lockie Ferguson",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798884926988
+  },
+  {
    "k": "ov-2",
    "innings": 2,
    "over": 2.99,
@@ -168,6 +244,16 @@
    "kind": "over",
    "runs": 7,
    "ts": 1798884564928
+  },
+  {
+   "k": "2-2.6",
+   "innings": 2,
+   "over": 2.6,
+   "txt": "Trent Boult to Aneurin Donald, 1 run, to deep square leg",
+   "bat": "Aneurin Donald",
+   "bowl": "Trent Boult",
+   "tags": [],
+   "ts": 1798884883028
   },
   {
    "k": "2-2.5",

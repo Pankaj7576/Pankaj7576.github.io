@@ -1,6 +1,6 @@
 {
- "generated": "2027-01-02T15:45:06+05:30",
- "generated_ist": "02 Jan, 03:45 PM IST",
+ "generated": "2027-01-02T15:48:08+05:30",
+ "generated_ist": "02 Jan, 03:48 PM IST",
  "match": {
   "id": "166437",
   "label": "CG vs VID",
@@ -9,7 +9,7 @@
   "venue": "ACA-VDCA Cricket Stadium",
   "city": "Visakhapatnam",
   "state": "In Progress",
-  "status": "Vidarbha need 33 runs in 48 balls",
+  "status": "Vidarbha need 31 runs in 44 balls",
   "start": "8:30 AM",
   "day": "2027-01-02",
   "toss": {
@@ -91,6 +91,46 @@
    "kind": "over",
    "runs": 4,
    "ts": 1798884826436
+  },
+  {
+   "k": "2-42.4",
+   "innings": 2,
+   "over": 42.4,
+   "txt": "Jayant Yadav to Danish Malewar, 1 run, to mid-wicket",
+   "bat": "Danish Malewar",
+   "bowl": "Jayant Yadav",
+   "tags": [],
+   "ts": 1798885007846
+  },
+  {
+   "k": "2-42.3",
+   "innings": 2,
+   "over": 42.3,
+   "txt": "Jayant Yadav to Danish Malewar, no run, tossed up delivery outside off, sliced towards short third man",
+   "bat": "Danish Malewar",
+   "bowl": "Jayant Yadav",
+   "tags": [],
+   "ts": 1798884970951
+  },
+  {
+   "k": "2-42.2",
+   "innings": 2,
+   "over": 42.2,
+   "txt": "Jayant Yadav to Danish Malewar, no run, slower through the air around off, pushed to mid-off",
+   "bat": "Danish Malewar",
+   "bowl": "Jayant Yadav",
+   "tags": [],
+   "ts": 1798884937970
+  },
+  {
+   "k": "2-42.1",
+   "innings": 2,
+   "over": 42.1,
+   "txt": "Jayant Yadav to Yash Rathod, 1 run, grips and turns outside off, punched through cover-point",
+   "bat": "Yash Rathod",
+   "bowl": "Jayant Yadav",
+   "tags": [],
+   "ts": 1798884911476
   },
   {
    "k": "ov-41",
@@ -671,19 +711,19 @@
   {
    "team": "Vidarbha",
    "short": "VID",
-   "runs": 228,
+   "runs": 229,
    "wickets": 2,
-   "overs": 42,
-   "rr": 5.43,
+   "overs": 42.2,
+   "rr": 5.41,
    "batting": [
     {
      "name": "Danish Malewar",
      "out": "batting",
      "runs": 105,
-     "balls": 128,
+     "balls": 129,
      "fours": 11,
      "sixes": 0,
-     "sr": 82.03
+     "sr": 81.4
     },
     {
      "name": "Aman Mokhade",
@@ -706,11 +746,11 @@
     {
      "name": "Yash Rathod",
      "out": "batting",
-     "runs": 13,
-     "balls": 17,
+     "runs": 14,
+     "balls": 18,
      "fours": 0,
      "sixes": 0,
-     "sr": 76.47
+     "sr": 77.78
     }
    ],
    "bowling": [
@@ -756,11 +796,11 @@
     },
     {
      "name": "Jayant Yadav",
-     "overs": 7,
+     "overs": 7.2,
      "maidens": 0,
-     "runs": 42,
+     "runs": 43,
      "wickets": 0,
-     "econ": 6
+     "econ": 5.9
     },
     {
      "name": "Vikalp Tiwari",
