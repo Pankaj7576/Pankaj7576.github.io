@@ -1,6 +1,6 @@
 {
- "generated": "2027-01-02T16:12:09+05:30",
- "generated_ist": "02 Jan, 04:12 PM IST",
+ "generated": "2027-01-02T16:15:06+05:30",
+ "generated_ist": "02 Jan, 04:15 PM IST",
  "match": {
   "id": "166437",
   "label": "CG vs VID",
@@ -9,7 +9,7 @@
   "venue": "ACA-VDCA Cricket Stadium",
   "city": "Visakhapatnam",
   "state": "In Progress",
-  "status": "Vidarbha need 14 runs in 18 balls",
+  "status": "Vidarbha need 12 runs in 16 balls",
   "start": "8:30 AM",
   "day": "2027-01-02",
   "toss": {
@@ -168,6 +168,26 @@
    "kind": "over",
    "runs": 5,
    "ts": 1798886444464
+  },
+  {
+   "k": "2-47.3",
+   "innings": 2,
+   "over": 47.3,
+   "txt": "Vijay Yadav to Harsh Dubey, wide",
+   "bat": "Harsh Dubey",
+   "bowl": "Vijay Yadav",
+   "tags": [],
+   "ts": 1798886637607
+  },
+  {
+   "k": "2-47.2",
+   "innings": 2,
+   "over": 47.2,
+   "txt": "Vijay Yadav to Danish Malewar, 1 run, short and wide outside off, Danish Malewar slashes it towards deep point for one",
+   "bat": "Danish Malewar",
+   "bowl": "Vijay Yadav",
+   "tags": [],
+   "ts": 1798886610357
   },
   {
    "k": "2-47.1",
@@ -908,19 +928,19 @@
   {
    "team": "Vidarbha",
    "short": "VID",
-   "runs": 247,
+   "runs": 251,
    "wickets": 4,
-   "overs": 47,
-   "rr": 5.26,
+   "overs": 47.3,
+   "rr": 5.28,
    "batting": [
     {
      "name": "Danish Malewar",
      "out": "batting",
-     "runs": 113,
-     "balls": 139,
+     "runs": 114,
+     "balls": 141,
      "fours": 11,
      "sixes": 0,
-     "sr": 81.29
+     "sr": 80.85
     },
     {
      "name": "Aman Mokhade",
@@ -961,11 +981,11 @@
     {
      "name": "Harsh Dubey",
      "out": "batting",
-     "runs": 2,
-     "balls": 6,
+     "runs": 4,
+     "balls": 7,
      "fours": 0,
      "sixes": 0,
-     "sr": 33.33
+     "sr": 57.14
     }
    ],
    "bowling": [
@@ -995,11 +1015,11 @@
     },
     {
      "name": "Vijay Yadav",
-     "overs": 6,
+     "overs": 6.3,
      "maidens": 0,
-     "runs": 28,
+     "runs": 32,
      "wickets": 1,
-     "econ": 4.7
+     "econ": 4.9
     },
     {
      "name": "Ajay Jadav Mandal",
@@ -1057,8 +1077,8 @@
     "legByes": 2,
     "noBalls": 0,
     "penalty": 0,
-    "total": 14,
-    "wides": 8
+    "total": 15,
+    "wides": 9
    },
    "batting_team": true,
    "id": 248

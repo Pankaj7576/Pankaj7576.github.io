@@ -1,6 +1,6 @@
 {
- "generated": "2027-01-02T16:12:11+05:30",
- "generated_ist": "02 Jan, 04:12 PM IST",
+ "generated": "2027-01-02T16:15:08+05:30",
+ "generated_ist": "02 Jan, 04:15 PM IST",
  "match": {
   "id": "167573",
   "label": "SYT vs PRS",
@@ -9,7 +9,7 @@
   "venue": "Sydney Showground Stadium",
   "city": "Sydney",
   "state": "In Progress",
-  "status": "Perth Scorchers need 117 runs in 70 balls",
+  "status": "Perth Scorchers need 115 runs in 63 balls",
   "start": "1:45 PM",
   "day": "2027-01-02",
   "toss": {
@@ -36,6 +36,39 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798886641480",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Chris Green to Will Malajczuk, THATS OUT!! Caught!!",
+   "bat": "Will Malajczuk",
+   "bowl": "Chris Green",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798886641480
+  },
+  {
+   "k": "t-1798886555191",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Will Malajczuk, left handed bat, comes to the crease",
+   "bat": "Zak Crawley",
+   "bowl": "Chris Green",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798886555191
+  },
+  {
+   "k": "t-1798886483313",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Tanveer Sangha to Ashton Turner, THATS OUT!! Caught!!",
+   "bat": "Ashton Turner",
+   "bowl": "Tanveer Sangha",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798886483313
+  },
   {
    "k": "t-1798886339727",
    "innings": 2,
@@ -169,6 +202,50 @@
    "ts": 1798884712378
   },
   {
+   "k": "ov-9",
+   "innings": 2,
+   "over": 9.99,
+   "txt": "Over 9 — W 1 0 0 1 W",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 2,
+   "ts": 1798886485457
+  },
+  {
+   "k": "2-9.3",
+   "innings": 2,
+   "over": 9.3,
+   "txt": "Chris Green to Will Malajczuk, out Caught by Tom Andrews!! Will Malajczuk c Tom Andrews b Chris Green 0(1)",
+   "bat": "Will Malajczuk",
+   "bowl": "Chris Green",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798886642380
+  },
+  {
+   "k": "2-9.2",
+   "innings": 2,
+   "over": 9.2,
+   "txt": "Chris Green to Crawley, 1 run, Zak Crawley backs away and turns this flat delivery to square leg",
+   "bat": "Zak Crawley",
+   "bowl": "Chris Green",
+   "tags": [],
+   "ts": 1798886591550
+  },
+  {
+   "k": "2-9.1",
+   "innings": 2,
+   "over": 9.1,
+   "txt": "Chris Green to Crawley, no run, Crawley is almost beaten on the flight as he pushes this one back to Chris Green",
+   "bat": "Zak Crawley",
+   "bowl": "Chris Green",
+   "tags": [],
+   "ts": 1798886567771
+  },
+  {
    "k": "ov-8",
    "innings": 2,
    "over": 8.99,
@@ -179,6 +256,48 @@
    "kind": "over",
    "runs": 9,
    "ts": 1798886198995
+  },
+  {
+   "k": "2-8.6",
+   "innings": 2,
+   "over": 8.6,
+   "txt": "Tanveer Sangha to Ashton Turner, out Caught by Daniel Sams!! Ashton Turner c Daniel Sams b Tanveer Sangha 1(2)",
+   "bat": "Ashton Turner",
+   "bowl": "Tanveer Sangha",
+   "tags": [
+    "W"
+   ],
+   "ts": 1798886485455
+  },
+  {
+   "k": "2-8.5",
+   "innings": 2,
+   "over": 8.5,
+   "txt": "Tanveer Sangha to Crawley, 1 run, Zak Crawley shimmies down the track and drives to long-off",
+   "bat": "Zak Crawley",
+   "bowl": "Tanveer Sangha",
+   "tags": [],
+   "ts": 1798886452647
+  },
+  {
+   "k": "2-8.4",
+   "innings": 2,
+   "over": 8.4,
+   "txt": "Tanveer Sangha to Crawley, no run, fullish as Zak Crawley plays it back to Tanveer Sangha",
+   "bat": "Zak Crawley",
+   "bowl": "Tanveer Sangha",
+   "tags": [],
+   "ts": 1798886433371
+  },
+  {
+   "k": "2-8.3",
+   "innings": 2,
+   "over": 8.3,
+   "txt": "Tanveer Sangha to Crawley, no run, Zak Crawley almost chips this tossed up delivery to mid-wicket",
+   "bat": "Zak Crawley",
+   "bowl": "Tanveer Sangha",
+   "tags": [],
+   "ts": 1798886418482
   },
   {
    "k": "2-8.2",
@@ -918,10 +1037,10 @@
   {
    "team": "Perth Scorchers",
    "short": "PRS",
-   "runs": 44,
-   "wickets": 4,
-   "overs": 8.2,
-   "rr": 5.28,
+   "runs": 46,
+   "wickets": 6,
+   "overs": 9.3,
+   "rr": 4.84,
    "batting": [
     {
      "name": "Mitchell Marsh",
@@ -944,11 +1063,11 @@
     {
      "name": "Zak Crawley",
      "out": "batting",
-     "runs": 9,
-     "balls": 9,
+     "runs": 11,
+     "balls": 14,
      "fours": 0,
      "sixes": 0,
-     "sr": 100
+     "sr": 78.57
     },
     {
      "name": "Aaron Hardie",
@@ -970,12 +1089,21 @@
     },
     {
      "name": "Ashton Turner",
-     "out": "batting",
+     "out": "c Daniel Sams b Tanveer Sangha",
      "runs": 1,
+     "balls": 2,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 50
+    },
+    {
+     "name": "Will Malajczuk",
+     "out": "c Tom Andrews b Chris Green",
+     "runs": 0,
      "balls": 1,
      "fours": 0,
      "sixes": 0,
-     "sr": 100
+     "sr": 0
     }
    ],
    "bowling": [
@@ -1005,19 +1133,19 @@
     },
     {
      "name": "Chris Green",
-     "overs": 2,
+     "overs": 2.3,
      "maidens": 0,
-     "runs": 15,
-     "wickets": 0,
-     "econ": 7.5
+     "runs": 16,
+     "wickets": 1,
+     "econ": 6.4
     },
     {
      "name": "Tanveer Sangha",
-     "overs": 0.2,
+     "overs": 1,
      "maidens": 0,
-     "runs": 1,
-     "wickets": 0,
-     "econ": 3
+     "runs": 2,
+     "wickets": 1,
+     "econ": 2
     }
    ],
    "fow": [
@@ -1044,6 +1172,18 @@
      "over": 8.1,
      "runs": 43,
      "n": 4
+    },
+    {
+     "name": "Ashton Turner",
+     "over": 8.6,
+     "runs": 45,
+     "n": 5
+    },
+    {
+     "name": "Will Malajczuk",
+     "over": 9.3,
+     "runs": 46,
+     "n": 6
     }
    ],
    "extras": {
