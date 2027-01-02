@@ -1,6 +1,6 @@
 {
- "generated": "2027-01-02T16:18:11+05:30",
- "generated_ist": "02 Jan, 04:18 PM IST",
+ "generated": "2027-01-02T16:21:16+05:30",
+ "generated_ist": "02 Jan, 04:21 PM IST",
  "match": {
   "id": "167573",
   "label": "SYT vs PRS",
@@ -9,7 +9,7 @@
   "venue": "Sydney Showground Stadium",
   "city": "Sydney",
   "state": "In Progress",
-  "status": "Perth Scorchers need 113 runs in 62 balls",
+  "status": "Perth Scorchers need 106 runs in 58 balls",
   "start": "1:45 PM",
   "day": "2027-01-02",
   "toss": {
@@ -36,6 +36,28 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798886924615",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Power Surge activated!",
+   "bat": "PRS",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798886924615
+  },
+  {
+   "k": "t-1798886914717",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Trent Boult [2.0-0-7-1] is back into the attack",
+   "bat": "Zak Crawley",
+   "bowl": "Trent Boult",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798886914717
+  },
   {
    "k": "t-1798886775096",
    "innings": 2,
@@ -224,6 +246,40 @@
    "ts": 1798884712378
   },
   {
+   "k": "ov-10",
+   "innings": 2,
+   "over": 10.99,
+   "txt": "Over 10 — 0 1 W 1 Wd 1 0",
+   "bat": "",
+   "bowl": "",
+   "tags": [],
+   "kind": "over",
+   "runs": 4,
+   "ts": 1798886855920
+  },
+  {
+   "k": "2-10.2",
+   "innings": 2,
+   "over": 10.2,
+   "txt": "Trent Boult to Crawley, no run, round the wicket now! Slower length ball wide of off, Crawley backs away",
+   "bat": "Zak Crawley",
+   "bowl": "Trent Boult",
+   "tags": [],
+   "ts": 1798887001022
+  },
+  {
+   "k": "2-10.1",
+   "innings": 2,
+   "over": 10.1,
+   "txt": "Trent Boult to Crawley, SIX, didn't look like the cleanest of strikes, but it has carried all the way! Slower length ball cutting away outside off, he advances down, slices across the line of it and clears the long-off boundary",
+   "bat": "Zak Crawley",
+   "bowl": "Trent Boult",
+   "tags": [
+    "6"
+   ],
+   "ts": 1798886958865
+  },
+  {
    "k": "ov-9",
    "innings": 2,
    "over": 9.99,
@@ -234,6 +290,16 @@
    "kind": "over",
    "runs": 2,
    "ts": 1798886485457
+  },
+  {
+   "k": "2-9.6",
+   "innings": 2,
+   "over": 9.6,
+   "txt": "Chris Green to Ashton Agar, no run, 90.6kph, drifts in and Ashton Agar is solid in defence - but that's not what the Scorchers need",
+   "bat": "Ashton Agar",
+   "bowl": "Chris Green",
+   "tags": [],
+   "ts": 1798886855918
   },
   {
    "k": "2-9.5",
@@ -824,36 +890,6 @@
    "bowl": "Lockie Ferguson",
    "tags": [],
    "ts": 1798884531288
-  },
-  {
-   "k": "2-1.4",
-   "innings": 2,
-   "over": 1.4,
-   "txt": "Lockie Ferguson to Mitchell Marsh, 2 runs, not the cleanest connection, but they'll get two. There might have been three on offer as well. Marsh comes down the track, looks to heave it away but gets it off the inside half towards deep mid-wicket",
-   "bat": "Mitchell Marsh",
-   "bowl": "Lockie Ferguson",
-   "tags": [],
-   "ts": 1798884498020
-  },
-  {
-   "k": "2-1.3",
-   "innings": 2,
-   "over": 1.3,
-   "txt": "Lockie Ferguson to Mitchell Marsh, no run, oof, that's quick! 144.8kph, short of a length and nipping in as Marsh gets an inside edge onto the thigh pad",
-   "bat": "Mitchell Marsh",
-   "bowl": "Lockie Ferguson",
-   "tags": [],
-   "ts": 1798884452334
-  },
-  {
-   "k": "2-1.2",
-   "innings": 2,
-   "over": 1.2,
-   "txt": "Lockie Ferguson to Aneurin Donald, 1 run, short of a length and coming in with the angle, Aneurin Donald knocks it to the left of mid-off for a quick single",
-   "bat": "Aneurin Donald",
-   "bowl": "Lockie Ferguson",
-   "tags": [],
-   "ts": 1798884417745
   }
  ],
  "posts": [],
@@ -1079,10 +1115,10 @@
   {
    "team": "Perth Scorchers",
    "short": "PRS",
-   "runs": 46,
+   "runs": 48,
    "wickets": 6,
-   "overs": 9.3,
-   "rr": 4.84,
+   "overs": 9.4,
+   "rr": 4.97,
    "batting": [
     {
      "name": "Mitchell Marsh",
@@ -1146,6 +1182,15 @@
      "fours": 0,
      "sixes": 0,
      "sr": 0
+    },
+    {
+     "name": "Ashton Agar",
+     "out": "batting",
+     "runs": 1,
+     "balls": 1,
+     "fours": 0,
+     "sixes": 0,
+     "sr": 100
     }
    ],
    "bowling": [
@@ -1175,11 +1220,11 @@
     },
     {
      "name": "Chris Green",
-     "overs": 2.3,
+     "overs": 2.4,
      "maidens": 0,
-     "runs": 16,
+     "runs": 18,
      "wickets": 1,
-     "econ": 6.4
+     "econ": 6.8
     },
     {
      "name": "Tanveer Sangha",
@@ -1233,8 +1278,8 @@
     "legByes": 1,
     "noBalls": 0,
     "penalty": 0,
-    "total": 1,
-    "wides": 0
+    "total": 2,
+    "wides": 1
    },
    "batting_team": true,
    "id": 197

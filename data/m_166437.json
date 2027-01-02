@@ -1,6 +1,6 @@
 {
- "generated": "2027-01-02T16:18:09+05:30",
- "generated_ist": "02 Jan, 04:18 PM IST",
+ "generated": "2027-01-02T16:21:14+05:30",
+ "generated_ist": "02 Jan, 04:21 PM IST",
  "match": {
   "id": "166437",
   "label": "CG vs VID",
@@ -8,8 +8,8 @@
   "series": "Vijay Hazare Trophy Elite 2026-27",
   "venue": "ACA-VDCA Cricket Stadium",
   "city": "Visakhapatnam",
-  "state": "In Progress",
-  "status": "Vidarbha need 6 runs in 12 balls",
+  "state": "Complete",
+  "status": "Vidarbha won by 6 wkts",
   "start": "8:30 AM",
   "day": "2027-01-02",
   "toss": {
@@ -17,7 +17,7 @@
    "tossWinnerName": "Vidarbha",
    "decision": "Bowling"
   },
-  "result": "",
+  "result": "Vidarbha won by 6 wkts",
   "team1": "Vidarbha",
   "team2": "Chhattisgarh",
   "team1s": "VID",
@@ -36,6 +36,17 @@
   ]
  },
  "balls": [
+  {
+   "k": "t-1798886935390",
+   "innings": 2,
+   "over": 0.0,
+   "txt": "Equation: 6 needed in 11 balls",
+   "bat": "VID",
+   "bowl": "",
+   "tags": [],
+   "kind": "text",
+   "ts": 1798886935390
+  },
   {
    "k": "t-1798886860937",
    "innings": 2,
@@ -179,6 +190,36 @@
    "kind": "over",
    "runs": 9,
    "ts": 1798886808433
+  },
+  {
+   "k": "2-48.3",
+   "innings": 2,
+   "over": 48.3,
+   "txt": "Dev Aditya Singh to Harsh Dubey, no ball",
+   "bat": "Harsh Dubey",
+   "bowl": "Dev Aditya Singh",
+   "tags": [],
+   "ts": 1798887005888
+  },
+  {
+   "k": "2-48.2",
+   "innings": 2,
+   "over": 48.2,
+   "txt": "Dev Aditya Singh to Danish Malewar, leg byes, 1 run, good length delivery on leg, Danish Malewar looks to flick it away, clips his pads and rolls towards the on-side",
+   "bat": "Danish Malewar",
+   "bowl": "Dev Aditya Singh",
+   "tags": [],
+   "ts": 1798886947674
+  },
+  {
+   "k": "2-48.1",
+   "innings": 2,
+   "over": 48.1,
+   "txt": "Dev Aditya Singh to Danish Malewar, no run, on a length around middle and leg, Danish Malewar swings across the line, gets an inside edge on to the pads as it rolls back towards the keeper",
+   "bat": "Danish Malewar",
+   "bowl": "Dev Aditya Singh",
+   "tags": [],
+   "ts": 1798886897793
   },
   {
    "k": "ov-47",
@@ -981,19 +1022,19 @@
   {
    "team": "Vidarbha",
    "short": "VID",
-   "runs": 255,
+   "runs": 252,
    "wickets": 4,
-   "overs": 48,
-   "rr": 5.31,
+   "overs": 47.4,
+   "rr": 5.29,
    "batting": [
     {
      "name": "Danish Malewar",
      "out": "batting",
-     "runs": 117,
-     "balls": 143,
+     "runs": 114,
+     "balls": 141,
      "fours": 11,
      "sixes": 0,
-     "sr": 81.82
+     "sr": 80.85
     },
     {
      "name": "Aman Mokhade",
@@ -1068,11 +1109,11 @@
     },
     {
      "name": "Vijay Yadav",
-     "overs": 7,
+     "overs": 6.4,
      "maidens": 0,
-     "runs": 36,
+     "runs": 33,
      "wickets": 1,
-     "econ": 5.1
+     "econ": 4.9
     },
     {
      "name": "Ajay Jadav Mandal",
