@@ -1,6 +1,6 @@
 {
- "generated": "2027-01-02T13:00:20+05:30",
- "generated_ist": "02 Jan, 01:00 PM IST",
+ "generated": "2027-01-02T13:03:11+05:30",
+ "generated_ist": "02 Jan, 01:03 PM IST",
  "match": {
   "id": "166447",
   "label": "UP vs MUM",
@@ -9,7 +9,7 @@
   "venue": "Dr PVG Raju ACA Sports Complex",
   "city": "Vizianagaram, Andhra Pradesh",
   "state": "In Progress",
-  "status": "Mumbai need 315 runs",
+  "status": "Mumbai need 314 runs",
   "start": "8:30 AM",
   "day": "2027-01-02",
   "toss": {
@@ -91,6 +91,26 @@
    "kind": "over",
    "runs": 11,
    "ts": 1798875011595
+  },
+  {
+   "k": "2-3.2",
+   "innings": 2,
+   "over": 3.2,
+   "txt": "Karan Choudhary to Yashasvi Jaiswal, no run, short of length delivery on the stumps, Jaiswal clips it behind square",
+   "bat": "Yashasvi Jaiswal",
+   "bowl": "Karan Choudhary",
+   "tags": [],
+   "ts": 1798875103122
+  },
+  {
+   "k": "2-3.1",
+   "innings": 2,
+   "over": 3.1,
+   "txt": "Karan Choudhary to Angkrish Raghuvanshi, 1 run, full delivery, Raghuvanshi pushes it to mid-on",
+   "bat": "Angkrish Raghuvanshi",
+   "bowl": "Karan Choudhary",
+   "tags": [],
+   "ts": 1798875063667
   },
   {
    "k": "ov-2",
@@ -486,28 +506,28 @@
   {
    "team": "Mumbai",
    "short": "MUM",
-   "runs": 13,
+   "runs": 14,
    "wickets": 0,
-   "overs": 3,
-   "rr": 4.33,
+   "overs": 3.2,
+   "rr": 4.2,
    "batting": [
     {
      "name": "Yashasvi Jaiswal",
      "out": "batting",
      "runs": 10,
-     "balls": 9,
+     "balls": 10,
      "fours": 1,
      "sixes": 1,
-     "sr": 111.11
+     "sr": 100
     },
     {
      "name": "Angkrish Raghuvanshi",
      "out": "batting",
-     "runs": 1,
-     "balls": 10,
+     "runs": 2,
+     "balls": 11,
      "fours": 0,
      "sixes": 0,
-     "sr": 10
+     "sr": 18.18
     }
    ],
    "bowling": [
@@ -521,11 +541,11 @@
     },
     {
      "name": "Karan Choudhary",
-     "overs": 1,
+     "overs": 1.2,
      "maidens": 1,
-     "runs": 0,
+     "runs": 1,
      "wickets": 0,
-     "econ": 0
+     "econ": 0.8
     }
    ],
    "fow": [],
